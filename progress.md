@@ -14,14 +14,9 @@ Source: https://raw.githubusercontent.com/Sefaria/Sefaria-Export/3f1013631fdfe45
 
 ## Editorial workflow
 
-Use GPT-6.2 Sol at **medium reasoning** for routine drafting and source review. Use GPT-6.2 Sol at **high reasoning** for a se’if or a related group of se’ifim when any of these issues could change the practical meaning:
+Use GPT-6.2 Sol at **medium reasoning** for all drafting, source review, bilingual review, and resolution of difficult passages. Preserve unresolved uncertainty and leave claims pending when it prevents verification. Retain the five-hour usage checkpoint and scheduling rule.
 
-- The source wording, technical term, or textual variant has competing plausible readings.
-- It is unclear which authority holds a view, whether the author adopts it, or how the author resolves a dispute.
-- Interlocking exceptions, thresholds, or cross-references change when a ruling applies.
-- A source or bilingual review exposes a discrepancy that medium reasoning cannot resolve confidently.
-
-Route known difficult passages directly to high. When difficulty emerges during a medium pass, send high only the disputed passage, necessary neighboring source, and the specific issue. Preserve unresolved uncertainty and leave claims pending when it prevents verification. Apply the same source review, Hebrew–English equivalence check, and structural validation at either setting. Use scripts for numbering and paired-block checks. Retain the five-hour usage checkpoint and scheduling rule.
+After a siman passes final QA, update the edition and this checkpoint, commit the completed siman, and push to `2wor/AHS` on `main`. Verify the remote commit. Once the private backup is initialized, push the same commit to `2wor/AHS-backup` on `main` and verify it there. Record publication failures and retry pending commits before advancing GitHub publication. The original AHS checkout remains the working copy.
 
 Use a single draft per entry. Load only the assigned Hebrew se’ifim, the neighboring clauses needed to resolve a dependency, and a short format example when necessary. In the same pass, check source-to-draft coverage, draft-to-source fidelity and legal force, and Hebrew–English equivalence. Save the checked draft and return a short report with the entry range, any unresolved points, and exact references that warrant a second review.
 
