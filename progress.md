@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 33
+- **Target:** Orach Chaim, Siman 34
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–32 passed editorial and structural review, totaling 458 se’ifim.
+- **Review status:** Simanim 1–33 passed editorial and structural review, totaling 466 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 33 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 34 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -49,3 +49,5 @@ Siman 32:53–57 passed source, bilingual, and structural checks. The prior high
 Siman 32:58–83 passed source, Hebrew–English, and structural checks. The batch preserves the differing legal force of paragraph layout, the separate writing and placement orders under Rabbeinu Tam, and the qualifications for dimensions, squareness, head-tefillin grooves, and wrapping. Se’if 65 retains the Hebrew export’s unusual “or” in the opening instruction. The medium agent hit its usage limit after saving and reporting its verified contribution. Next is 32:84.
 
 Siman 32 is complete. Se’ifim 84–91 passed Hebrew source and bilingual review. Final chapter QA verified all 91 entries and checked interactions among the spacing, housing, and assembly rulings. Se’if 76 now uses the thumb-joint minimum from 11:14. The pinned export has a malformed link in 85, an ellipsis before the cut measurement in 86, and inconsistent wording about which layer is visible in 88. The edition retains the identifiable Rambam reference and the explicit placement and coating rulings without supplying a missing measurement or reversing the source wording. Se’ifim 65 and 91 retain their textual uncertainties. Next is Orach Chaim 33:1.
+
+Siman 33 is complete. All eight se’ifim passed source, bilingual, and structural QA. Chapter review reconciled the age distinctions for housing damage and torn stitching, the different kinds of strap repair, and the scope of the pressing-need permission and blessing. Checked the hanging strap measures against 27:22. Next is Orach Chaim 34:1.

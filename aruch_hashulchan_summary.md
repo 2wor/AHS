@@ -6020,3 +6020,104 @@
 
 - **HE** — אין מנהגנו לעשות את הדל״ת משני צדדים כמגן אברהם (ס״ק ס״ט). המחבר מתקשה בלשון הרמ״א (סעיף נ״ב) להעביר עור על בית של יד לרוחב הזרוע וברוחב הבית. על פי הטור הוא מציע שהכוונה להעברת הרצועה על המעברתא בשעת הקשירה לחיזוק, כמנהג הספרדים. הלשון על הרוחב נשארת תמוהה, ואולי יש כאן טעות דפוס.
 - **EN** — The author’s community does not follow Magen Avraham’s practice of forming the dalet on two sides (subpar. 69). The author finds Rema’s instruction (se’if 52) to pass leather over the arm housing across the arm and at the housing’s width unclear. Based on Tur, he suggests passing the strap over the ma’avarta when tying to secure it, as in the Sephardic custom. The reference to the width remains puzzling and may be a printing error.
+
+# Orach Chaim — סימן 33
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדיון במנחות ל״ה ע״א מדובר בשני בתים סמוכים של ראש שנקרע מעט העור שביניהם, והדפנות והגג שלמים. לפי גרסת הרמב״ם, ישנות פסולות וחדשות כשרות כל זמן שהתיתורא ועיקר הבתים קיימים. לפי גרסת רש״י, חדשות פסולות וישנות כשרות. הרמב״ם מפרש את הסוגיה בתפירות ולא בעור הבתים, כמבואר בסעיף ד׳.**
+- **EN** — **The discussion in Menachot 35a is presented here as concerning two adjacent head compartments with a slight tear in the leather between them and intact sides and tops. In Rambam’s version of the Talmudic text, old tefillin are invalid and new ones are valid so long as the titura and the main structure remain intact. Rashi’s version invalidates new ones and validates old ones. Rambam interprets the passage as referring to the stitching, as explained in se’if 4.**
+
+### טעם הדין / Rationale
+
+- **HE** — ללבוש, עור חדש עדיין רך ורפוי וניזוק בקלות. ועוד, קלקול מהיר מעיד שעורו היה לקוי מתחילה, ואילו עור ישן כבר הוכיח את חוזקו. המחבר מסביר שרש״י עוסק בעור, שבו פגם מוקדם מעיד על ריקבון, והרמב״ם בגידים, הנרקבים ביושנם וגידים חדשים בדרך כלל חזקים.
+- **EN** — Levush explains that new leather is still soft and loose and is easily damaged. Rapid damage also suggests that the leather was defective from the start, while older leather has proved sound. The author explains that Rashi addresses leather, where early failure indicates deterioration. Rambam addresses sinews, which rot with age and are generally strong when new.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתקלקלו שני בתים שאינם סמוכים, כגון הראשון והשלישי, כשר אף בישנות לגרסת הרמב״ם ואף בחדשות לרש״י. נתקלקלו שלושה בתים, פסול בכל גיל. בשני בתים סמוכים אין להבחין בין קלקול בדפנות זו כנגד זו לקלקול מצדדים שונים של שני הבתים (ט״ז ס״ק ג׳).**
+- **EN** — **Damage to two nonadjacent compartments, such as the first and third, leaves the tefillin valid even when old in Rambam’s version of the text and even when new in Rashi’s. Damage to three compartments invalidates them regardless of age. The rule for adjacent compartments applies whether the damaged walls face one another or the damage is on different sides of the two compartments (Taz, subpar. 3).**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״חדשות״ הן כשהבית מתפשט ונפתח במשיכת הרצועות, ו״ישנות״ כשהוא אינו נפתח. סימן זה שייך כשהקציצה והמעברתא מעור אחד (ט״ז ס״ק ב׳). כשהמעברתא נפרדת, המחבר מציע את הסימן השני שבגמרא. אוחז בעור ומותחו, ואם כשמשחררו הוא חוזר ומתכווץ, אלו ישנות. אם אינו חוזר ומתכווץ, אלו חדשות. בבתים הקשים שלנו אין אנו בקיאים בסימנים הללו.**
+- **EN** — **Tefillin are “new” if pulling the straps makes the housing stretch and open, and “old” if it does not open. This test applies when the housing and ma’avarta are of one hide (Taz, subpar. 2). Where the ma’avarta is separate, the author proposes the Talmud’s second test. Stretch the leather and let it go. If it contracts again, the tefillin are old. If it does not, they are new. These tests cannot reliably be applied to the very stiff housings used in the author’s time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נראה שבימי הגמרא הבתים לא היו קשים כל כך. חילוקי הקלקול נאמרו בשל ראש שיש בהן ארבעה בתים. בשל יד, משנתקלקלה אחת הדפנות הן פסולות (שו״ת פני יהושע).
+- **EN** — The author suggests that Talmudic-era housings were more pliable. The distinctions for damage apply to head tefillin, which have four compartments. Arm tefillin are invalid if even one wall is damaged (Pnei Yehoshua, responsa).
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם (הלכות תפילין ג׳:י״ח), הדיון הוא בגידי התפירה. בתפילין ישנות, אם נפסקו שתי תפירות סמוכות ממש, או שלוש אף שאינן זו כנגד זו, פסולות. בחדשות כשרות כל זמן שפני התיתורא קיימים. תולים את התפילין במקצת העור שנקרע תפרו. אם העור חזק ואינו נקרע, אלו חדשות. אם הוא נקרע, אלו ישנות.**
+- **EN** — **Rambam (Hilchot Tefillin 3:18) applies the discussion to the sewing sinews. Old tefillin are invalid if two immediately adjacent stitches break or if three break, even when they do not face one another. New tefillin remain valid as long as the face of the titura is intact. Suspend the tefillin by some of the leather at the torn seam. If it holds without tearing, they are new. If it tears, they are old.**
+
+### טעם הדין / Rationale
+
+- **HE** — בעלי השולחן ערוך מביאים את שתי השיטות, ובמקרי הפסול מחמירים בין בחדשות ובין בישנות, כי לרש״י ישנות עדיפות ולרמב״ם חדשות עדיפות. לדעת המחבר אין הכרח להשוותן, שהרי רש״י עוסק בעור הבתים והרמב״ם בתפירות (סעיף א׳).
+- **EN** — Shulchan Aruch and Rema cite both approaches and apply the stringency to both new and old tefillin in the cases of disqualifying damage, since Rashi favors old tefillin and Rambam favors new ones. The author sees no need to equate the cases, since Rashi addresses torn housings and Rambam broken stitches (se’if 1).
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למעשה המחבר מורה שלא להקל. תפירות שנפסלו אפשר לתקן בגידים חדשים. בקלקול הבתים הקרעים מעידים על קלקול גמור, ואין תיקון מועיל אלא יש לעשות בתים חדשים.
+- **EN** — In practice, the author rules against leniency. Invalid stitching can be replaced with new sinews. Tears that disqualify the housings indicate deeper deterioration and cannot be repaired. Make new housings.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרצועות יהיו מעור בהמה, חיה או עוף טהורים. עיבודן לשם רצועות תפילין ושחרותן הם הלכה למשה מסיני. גם העיבוד וגם ההשחרה נעשים לשמה בידי ישראל גדול, ובידי כותי פסול. השחרות נדרשת מבחוץ. מבפנים כל הצבעים כשרים, אבל חכמים אמרו שלא יהיו אדומות, שלא יאמרו שנצבעו בדם חטטיו (מנחות ל״ה ע״א).**
+- **EN** — **The straps must come from a kosher domestic animal, wild animal, or bird. Processing them for use as tefillin straps and making them black are laws transmitted to Moshe at Sinai. Both processing and blackening must be done lishmah by an adult Jew. Work done by a Kuti is invalid. Only the outside must be black. All colors are valid on the inside, but the Sages prohibit making it red so people will not claim that the straps were stained with blood from the wearer’s sores (Menachot 35a).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם, לטור ולשולחן ערוך, שחרות הבתים אינה נדרשת מעיקר הדין, ולכן השחרה בידי כותי כשרה. למצריכים שחרות בבתים, דינם כרצועות.
+- **EN** — According to Rambam, Tur, and Shulchan Aruch, the housings do not have to be black under the basic law, so blackening them by a Kuti is valid. Those who require black housings apply the strap rules to them as well.
+
+- **HE** — רצועות כשרות מעור או מקלף. נהגו בעור עגלים או כבשים, ושל עגלים טובות וחזקות יותר. השחירן כותי וישראל חזר והשחירן לשמן, כשרות (מגן אברהם ס״ק ז׳). עיבוד שלא לשמה פוסל לגמרי. אין למשוח את הרצועות בשומן דגים טמאים (עיין שערי תשובה ס״ק ה׳).
+- **EN** — Leather and parchment straps are valid. Calfskin or sheepskin is customary, and calfskin is better and stronger. If a Kuti blackened the straps and a Jew blackened them again lishmah, they are valid (Magen Avraham, subpar. 7). Processing without lishmah invalidates them altogether. Do not grease the straps with fat from nonkosher fish (see Sha’arei Teshuvah, subpar. 5).
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרמב״ם (סוף הלכות תפילין פרק ג׳), אם נפסק החלק הנצרך להקיף את הראש או הזרוע, אין תקנה בקשירה או בתפירה. בחלק התלוי של ראש ובאורך הנוסף לכריכות שעל הזרוע מותר לקשור, וכל שכן לתפור.**
+- **EN** — **According to Tur and Rambam (end of Hilchot Tefillin, chapter 3), a break in the portion needed to encircle the head or arm cannot be repaired by tying or sewing. A break in the hanging part of the head strap or the extra length used for arm windings may be repaired by tying or sewing.**
+
+### טעם הדין / Rationale
+
+- **HE** — מ״וקשרתם״ למדו ״קשירה תמה״ ברצועה שלמה (מנחות ל״ה ע״ב). על תפירת קרע אמרה הגמרא לברר כיצד העם נוהג. רש״י פוסל תפירה בעיקר הרצועה, כי אינה קשירה תמה. רבנו תם בתוספות מתיר תפירה מבפנים כשהרצועה נראית שלמה מבחוץ. הטור פוסק כרש״י, והמחבר מעמיד את דבריו בחלק הרצועה הנצרך מן התורה להקפה.
+- **EN** — “You shall bind them” requires complete binding with a whole strap (Menachot 35b). On sewing a break, the Talmud directs readers to see what people do. Rashi disallows sewing the essential portion because it is not complete binding. Rabbeinu Tam in Tosafot permits sewing from the inside if the strap looks whole from the outside. Tur follows Rashi, and the author limits Tur’s ruling to the length required by Torah law to encircle the head or arm.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית יוסף (שולחן ערוך סעיף ה׳) מביא את רבנו תם, המתיר לתפור מבפנים. יש אוסרים קשירה ותפירה במקיף את הראש, ובשל יד באורך המקיף את הזרוע וקושר את התפילה עליה, מגיע לאצבע האמצעית ומספיק לשלוש כריכות וקשירה. באורך שמעבר לכך, לכריכות הנוספות על הזרוע או לחלק התלוי בשל ראש, קשירה ותפירה אינן פוסלות.**
+- **EN** — **Beit Yosef (Shulchan Aruch, se’if 5) cites Rabbeinu Tam, who permits sewing on the inside. Some disallow tying or sewing in the portion around the head and in the arm-strap length needed to encircle the arm and bind the tefillin to it, reach the middle finger, and make three windings and a tie. Beyond those lengths, in the additional arm windings or hanging head straps, tying and sewing do not invalidate.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשעת הדחק סומכים על רבנו תם ותופרים אף בעיקר הרצועה כדי שלא יתבטל מן המצווה. טוב לתפור בגיד, ואם אין גיד תופר בחוט. התפר יהיה בצד הפנימי הפונה לגוף כדי שלא ייראה מבחוץ. יש אומרים שהסומך על היתר זה לא יברך, שברכות אינן מעכבות (ט״ז ס״ק ז׳).
+- **EN** — In pressing circumstances, rely on Rabbeinu Tam and sew even the essential portion to avoid missing the mitzvah. Prefer sinew, using thread if sinew is unavailable. Keep the seam on the inside, facing the body, so it cannot be seen from outside. Some say to omit the blessing when relying on this permission, since blessings are not essential to validity (Taz, subpar. 7).
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לתפור גם בחלק התלוי של רצועות הראש, עד הטבור בימין ועד החזה בשמאל (בית יוסף וט״ז ס״ק ו׳). בית יוסף אינו חושש לשיטה זו, והמחבר נוהג כדבריו.**
+- **EN** — **Some disallow sewing even the hanging portions of the head straps, down to the navel on the right and the chest on the left (Beit Yosef and Taz, subpar. 6). Beit Yosef does not adopt this restriction, and the author follows his practice.**
+
+### טעם הדין / Rationale
+
+- **HE** — שיעורי האורך הללו הם קבלת הקדמונים משימושא רבה (סימן כ״ז), ואינם הלכה למשה מסיני (מנחות ל״ה ע״ב ותוספות שם). המחבר דוחה את החומרה בתפירת החלק התלוי, שהרי רבנו תם וראשונים נוספים התירו תפירה אף בעיקר הרצועה. הט״ז התקשה בדברי בית יוסף, ולמחבר הכרעתו ברורה.
+- **EN** — These lengths come from the early tradition recorded in Shimusha Rabbah (Siman 27). They are not a law transmitted to Moshe at Sinai (Menachot 35b and Tosafot there). The author rejects the additional restriction on sewing the hanging portion, since Rabbeinu Tam and other early authorities permit sewing even the essential portion. Taz had difficulty with Beit Yosef’s view, which the author considers clear.
