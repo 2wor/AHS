@@ -5825,8 +5825,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ריבוע תפילין מהלכה למשה מסיני נדרש בכל עת. בציצית מרחק הנקב מן הכנף נדרש בשעת העשייה, ולכן קריעת חוטי הערב לאחר מכן אינה פוסלת כשהמרחק נעשה פחות מכאגודל (סימן י״א).
-- **EN** — The Sinaitic rule of squareness applies throughout the life of the tefillin. The required distance between the tzitzit hole and the garment’s edge applies when the tzitzit are attached. If weft threads later break and leave less than a thumbbreadth to the edge, the tzitzit remain valid (Siman 11).
+- **HE** — ריבוע תפילין מהלכה למשה מסיני נדרש בכל עת. בציצית מרחק הנקב מן הכנף נדרש בשעת העשייה, ולכן קריעת חוטי הערב לאחר מכן אינה פוסלת כשהמרחק נעשה פחות משיעור קשר האגודל (סימן י״א, סעיף י״ד).
+- **EN** — The Sinaitic rule of squareness applies throughout the life of the tefillin. The required distance between the tzitzit hole and the garment’s edge applies when the tzitzit are attached. If weft threads later break and reduce the distance to the edge below the thumb-joint minimum, the tzitzit remain valid (Siman 11, se’if 14).
 
 ## סעיף 77 / Se’if 77
 
@@ -5916,3 +5916,107 @@
 
 - **HE** — לדעת המחבר, שיער המשמש את הקלף מקבל טומאה בחיבורו לקלף כשנטמא הקלף, כעץ המשמש מתכת (כלים יג, ו). פחות מכשעורה אינו מקבל טומאה אף בחיבור, ובזה מתבאר שיעור הזוהר (עיינו מגן אברהם ס״ק ס״א).
 - **EN** — The author explains that hair serving the parchment can contract impurity through its attachment when the parchment becomes impure, like wood serving metal (Kelim 13:6). Less than a barley grain’s measure cannot contract impurity even through attachment. This accounts for the Zohar’s measure (see Magen Avraham, subpar. 61).
+
+## סעיף 84 / Se’if 84
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מניחים כל פרשה זקופה בביתה כשיטת רש״י. השורה העליונה למעלה, התחתונה לצד פי הבתים, וראש הפרשה לימין הקורא, כך שאם יפתחנה יוכל לקרוא כסדרה. לדעת המחבר נראה שפרטים אלו מעכבים, בפרט כשאפשר לתקן (עיין מגן אברהם ס״ק ס״ב).**
+- **EN** — **Place each passage upright in its compartment, following Rashi. The top line goes above, the bottom line toward the opening of the housings, and the start of the passage toward the reader’s right, so it can be unrolled and read in order. The author inclines to treat these details as essential to validity, especially since they can be corrected (see Magen Avraham, subpar. 62).**
+
+### טעם הדין / Rationale
+
+- **HE** — רבנו תם מצריך להשכיב את הפרשיות (תוספות מנחות ל״ג ע״א, ד״ה ״הא״). בסדר הפרשיות חוששים לרבנו תם משום שכמה מן הגאונים סוברים כן (סימן ל״ד). לעניין תנוחתן נוקטים כרש״י.
+- **EN** — Rabbeinu Tam requires the passages to lie flat (Tosafot, Menachot 33a, s.v. Ha). His view is taken into account for the order of the passages because several early Geonim agree with him on that question (Siman 34). For their orientation the ruling follows Rashi.
+
+## סעיף 85 / Se’if 85
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבים את ארבע פרשיות של יד בעור אחד, גוללים מסופן לתחילתן, כורכים עליהן קלף ומעליו שיער, ולמנהגנו כורכים שיער גם ישירות על קלף הפרשיות. מכניסים אותן זקופות בביתן כשל ראש. בדיעבד, נכתבו בארבעה קלפים והונחו בבית אחד, כשר אף בלי להדביקם. אף אם הונחו בארבעה בתים, כשר כשמחפים את כולם בעור אחד הנראה מבחוץ (מנחות ל״ד ע״ב, רמב״ם פרק ג׳, טור ושולחן ערוך סעיף מ״ז).**
+- **EN** — **Write all four arm-tefillin passages on one hide and roll them from end to beginning. Wrap them with parchment and then hair. The author’s custom also places hair directly around the passage parchment. Insert the roll upright as for the head tefillin. After the fact, four separate parchments in one compartment are valid even without gluing them together. Even if placed in four compartments, they are valid if one piece of leather covers all four so that only one hide is visible outside (Menachot 34b, Rambam ch. 3, Tur, and Shulchan Aruch, se’if 47).**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מביא את המנהג להדביק בדבק כשר כדי שהקלפים יהיו כאחד. המחבר מסביר שאין דבריו על קלפים המופרדים בארבעה בתים, אלא על ארבעה קלפים הבאים להיכנס לבית אחד. התורה הקפידה ששל יד ייראה מבחוץ כאות אחד.
+- **EN** — Rema records the custom of joining the parchments with kosher glue so they resemble one parchment. The author applies this to four pieces about to go into one compartment, since parchments in four separate compartments cannot be glued together. The Torah requires the arm tefillin to appear as a single sign on the outside.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אין לו של יד ויש לו שניים של ראש, יכול לחפות אחד מהם בעור ולהניחו על היד, ובלבד שטרם לבשו, שהזמנה אינה כלום. לאחר לבישתו אסור להורידו מקדושת של ראש לקדושת של יד (מנחות שם).
+- **EN** — If one lacks arm tefillin and has two head tefillin, one may cover one with leather and wear it on the arm, provided it has never been worn. Designation alone does not establish its status. Once worn, it may not be lowered from the sanctity of head tefillin to that of arm tefillin (Menachot, ibid.).
+
+## סעיף 86 / Se’if 86
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפילין של ראש שפרשיותיהן נכתבו בעור אחד והוכנסו לארבעה בתים כשרות (מנחות ל״ד ע״ב, טור ושולחן ערוך סעיף מ״ז). אין צריך רווח גדול, אבל צריך רווח מועט המאפשר להכניס כל פרשה לביתה (נימוקי יוסף), ונותנים חוט או משיחה בין הפרשות להיכר ההפרדה.**
+- **EN** — **Head tefillin are valid if their passages were written on one hide and inserted into four compartments (Menachot 34b, Tur, and Shulchan Aruch, se’if 47). A small gap is needed to let each passage enter its own compartment (Nimukei Yosef). Place a thread or cord between the passages to mark the separation.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מן הראשונים שלמדו מכאן שעמידת הפרשיות אינה מעכבת, כי סברו שבהכרח הן שוכבות כשהן מחוברות. המחבר דוחה את הראיה. לרש״י חותכים את העור מלמעלה ומשאירים אותו מחובר מלמטה, ואפשר להכניס כל פרשה זקופה מלמטה לביתה. יש מפרשים שחותכים רק את הגיליון שמעל הכתב, כדי שהכתב כולו יישאר בקלף אחד (ט״ז ס״ק ל״ו). הרמב״ם השמיט דין זה והמחבר משאיר את הטעם בצריך עיון.
+- **EN** — Some early authorities infer that upright positioning is not essential, since they assume joined passages have to lie flat. The author rejects the inference. On Rashi’s reading, the parchment can be cut from above and left connected at the bottom, allowing each passage to be inserted upright into its compartment from below. Some limit the cuts to the margin above the writing so that all the writing remains on one piece of parchment (Taz, subpar. 36). Rambam omits this case, and the author leaves the reason for further study.
+
+## סעיף 87 / Se’if 87
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם (הלכות תפילין ג׳:י״א), כשאין החריצים ניכרים התפילין פסולות. מעבירים חוט או משיחה על העור בכל חריץ כדי להבדיל בין הבתים, ונהגו להעביר גיד מגידי התפירה בכל אחד משלושת החריצים. לדעת המחבר מעבירים אותם בשעת העשייה ומסירים אחר גמרה.**
+- **EN** — **According to Rambam (Hilchot Tefillin 3:11), if the grooves are indistinct, the tefillin are invalid. Run a thread or cord over the leather in each groove to separate the compartments. The common practice is to pass a sewing sinew through each of the three grooves. The author understands these separators to be placed during manufacture and removed once it is complete.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מדמה זאת לאימום העץ שמוציאים אחר העשייה (סעיף ס״ט) ולמלאכת המזבח (זבחים נ״ד ע״ב). לפי קריאתו ברמב״ם, הרווח והחוט שבברייתא נדרשים בכל תפילין של ראש. לשאר הפוסקים הם נאמרו כשכל הפרשיות בקלף אחד. לדעתו הרמב״ם מפרש שמותר לכתוב תחילה על קלף אחד ולחתוך אחר כך כל פרשה לגמרי, כך שבשעת ההכנסה לבתים הן נפרדות.
+- **EN** — The author compares this to removing the wooden mold after manufacture (se’if 69) and to the construction of the altar (Zevachim 54b). On his reading of Rambam, the gap and thread in the baraita apply to all head tefillin. Other authorities apply them where the passages share one parchment. The author understands Rambam to permit starting with one parchment and then cutting the passages apart completely, so they are separate when inserted.
+
+## סעיף 88 / Se’if 88
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך (סעיף מ״ח), ציפוי הבתים בזהב או בעור ממין טמא פוסל (סנהדרין מ״ח ע״ב). לדעת המחבר גם עשיית הבתים עצמם מחומרים אלו פסולה. תיק שאינו מחובר וניתן להסירו אינו פוסל אף אם נשאר בשעת ההנחה, אך אין זה ראוי. אין נכון להשאיר את תיק של יד בתפילה.**
+- **EN** — **Tur and Shulchan Aruch (se’if 48) invalidate a housing coated with gold or with hide from a nonkosher species (Sanhedrin 48b). The author holds that making the housing itself from these materials is invalid as well. A removable case that is not attached does not invalidate the tefillin even if left on during donning, but this is unfitting. The arm-tefillin case should not be left on during prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — מרש״י במנחות מ״ב ע״ב משמע שעשיית הבתים עצמם בטמאה או בזהב פסולה, כי צריך תיק עור (עיין נודע ביהודה סימן א׳). המחבר כולל בברייתא גם חיפוי של בית קיים, כמשמעות רש״י בגיטין מ״ה ע״ב. ציפוי מחובר מבטל את הבית שתחתיו, והבתים אינם רואים את האוויר. גם בדיני טומאה הציפוי מבטל את הכלי (רמב״ם, הלכות כלים ד׳:ד׳).
+- **EN** — Rashi in Menachot 42b implies that making the housings themselves of nonkosher hide or gold is invalid, since the case must be leather (see Noda BiYehudah, Siman 1). The author includes coating an existing housing under the same baraita, as Rashi in Gittin 45b implies. An attached coating nullifies the underlying housing, and the housing is no longer exposed to the air. A coating also nullifies the underlying vessel for purposes of impurity (Rambam, Hilchot Kelim 4:4).
+
+## סעיף 89 / Se’if 89
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תופרים תפילין בגידי בהמה או חיה טהורה, מהלכה למשה מסיני. גידי עוף חלשים וקשה להבחין בהם בין גיד לבשר. טוב להשתמש בגידי שור. נוטלים את הגידים הלבנים שבעקב, מרככים קשים באבנים עד שיהיו כפשתן, וטווים ושוזרים אותם (מגן אברהם ס״ק ס״ה). אין קונים גידים מכותי מחשש שהם ממין טמא.**
+- **EN** — **A law transmitted to Moshe at Sinai requires sewing tefillin with sinews from a kosher domestic or wild animal. Bird sinews are weak and hard to distinguish from flesh. Ox sinews are preferable. Take the white sinews from the heel, soften any hard ones with stones until they are like flax, and spin and ply them (Magen Avraham, subpar. 65). Do not buy sinews from a Kuti, since they may come from a nonkosher species.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום שאין גידים מצויים, בית יוסף (סעיף נ׳) מתיר לתפור בטאלידור״ש העשויים מקלף עד שיימצאו גידים. נודע ביהודה (תניינא סימן ב׳) מקשה על היתר זה מכוח ההלכה. המחבר מציע שבית יוסף דורש חומר ממין טהור, וגידים הם הדרך הרגילה. לפי זה אפשר להקל בשעת הדחק בבני מעיים דקים יבשים. יש אוסרים, והמחבר מעדיף להחמיר, שמא ההלכה טעונה גידים דווקא (שערי תשובה ס״ק ס״ט).
+- **EN** — Where sinews are unavailable, Beit Yosef (se’if 50) permits using parchment stitching material known as טאלידור״ש until sinews become available. Noda BiYehudah (second series, Siman 2) questions this permission in light of the Sinaitic rule. The author suggests that Beit Yosef requires material from a kosher species and regards sinews as the usual material. On that reading, dried small intestines may be used in pressing circumstances. Some forbid this, and the author prefers stringency because the law may specifically require sinews (Sha’arei Teshuvah, subpar. 69).
+
+- **HE** — מגן אברהם (ס״ק ס״ו) אוסר לקנות גידים מכותי אף כשידוע שהם ממין טהור, מפני שעשייתם צריכה להיות לשמה.
+- **EN** — Magen Avraham (subpar. 66) forbids buying sinews from a Kuti even when they are known to be from a kosher species, because their preparation must be lishmah.
+
+## סעיף 90 / Se’if 90
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תופרים שלוש תפירות בכל צד, שתים עשרה בשל יד וכן בשל ראש. חוט התפירה מקיף מלמעלה ומלמטה, התפרים בצמוד לבתים ולא במעברתא, והחוט עובר בין כל בית לבית (עיין ט״ז ס״ק ל״ח וסעיף פ״ז). עשר תפירות ואף פחות אינן פוסלות בדיעבד.**
+- **EN** — **Make three stitches on each side, twelve for arm tefillin and twelve for head tefillin. Run the thread around both above and below, sew immediately adjacent to the housings and clear of the ma’avarta, and pass the thread between each pair of compartments (see Taz, subpar. 38, and se’if 87). Ten stitches or fewer do not invalidate the tefillin after the fact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים חוט אחד לכל שתים עשרה התפירות, ואם נפסק הן פסולות עד שיקשור אותו שוב (ט״ז ס״ק ל״ט). אם החוט קצר, מגן אברהם (ס״ק ס״ח) מתיר לסיים בחוט אחר. לדעת המחבר, כשרואה שהחוט לא יספיק, יקשור חוט נוסף לסופו, ואין לשנות.
+- **EN** — Some require one thread for all twelve stitches. If it breaks, the tefillin are invalid until it is tied back together (Taz, subpar. 39). If the thread is too short, Magen Avraham (subpar. 68) permits finishing with another thread. The author directs tying a second thread onto its end as soon as one sees the first will be too short and says to follow this practice.
+
+## סעיף 91 / Se’if 91
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכניסים את הרצועה במעברתא ועושים קשר דל״ת בשל ראש וקשר יו״ד בשל יד. עם השי״ן של ראש הן משלימות את שמו בן שלוש האותיות של ה׳ שבתפילין. צורות האותיות הן הלכה למשה מסיני (שבת ס״ב ע״א, ועיין תוספות). לכתחילה עושים שי״ן, אחריה דל״ת ואחריה יו״ד. שינוי הסדר אינו מעכב.**
+- **EN** — **Insert the strap through the ma’avarta and form a dalet knot for the head tefillin and a yod knot for the arm tefillin. With the shin on the head housing they complete Hashem’s three-letter Name represented in tefillin. The letter forms are a law transmitted to Moshe at Sinai (Shabbat 62a, and see Tosafot). Make the shin first, then the dalet, then the yod. A different order does not invalidate.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מנהגנו לעשות את הדל״ת משני צדדים כמגן אברהם (ס״ק ס״ט). המחבר מתקשה בלשון הרמ״א (סעיף נ״ב) להעביר עור על בית של יד לרוחב הזרוע וברוחב הבית. על פי הטור הוא מציע שהכוונה להעברת הרצועה על המעברתא בשעת הקשירה לחיזוק, כמנהג הספרדים. הלשון על הרוחב נשארת תמוהה, ואולי יש כאן טעות דפוס.
+- **EN** — The author’s community does not follow Magen Avraham’s practice of forming the dalet on two sides (subpar. 69). The author finds Rema’s instruction (se’if 52) to pass leather over the arm housing across the arm and at the housing’s width unclear. Based on Tur, he suggests passing the strap over the ma’avarta when tying to secure it, as in the Sephardic custom. The reference to the width remains puzzling and may be a printing error.
