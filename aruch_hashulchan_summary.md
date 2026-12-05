@@ -6121,3 +6121,108 @@
 
 - **HE** — שיעורי האורך הללו הם קבלת הקדמונים משימושא רבה (סימן כ״ז), ואינם הלכה למשה מסיני (מנחות ל״ה ע״ב ותוספות שם). המחבר דוחה את החומרה בתפירת החלק התלוי, שהרי רבנו תם וראשונים נוספים התירו תפירה אף בעיקר הרצועה. הט״ז התקשה בדברי בית יוסף, ולמחבר הכרעתו ברורה.
 - **EN** — These lengths come from the early tradition recorded in Shimusha Rabbah (Siman 27). They are not a law transmitted to Moshe at Sinai (Menachot 35b and Tosafot there). The author rejects the additional restriction on sewing the hanging portion, since Rabbeinu Tam and other early authorities permit sewing even the essential portion. Taz had difficulty with Beit Yosef’s view, which the author considers clear.
+
+# Orach Chaim — סימן 34
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבים את הפרשיות כסדרן בתורה, ״קדש״, ״והיה כי יביאך״, ״שמע״ ו״והיה אם שמע״. במכילתא נאמר שאם כתבן שלא כסדרן ייגנזו. לרש״י (מנחות ל״ד ע״ב) ולרמב״ם (הלכות תפילין פרק ג׳), גם ההנחה בבתים היא בסדר זה. בשל ראש ״קדש״ בבית החיצון משמאל המניח, שהוא ימין הקורא העומד מולו. אחריו ״והיה כי יביאך״, אחריו ״שמע״, ו״והיה אם שמע״ בבית החיצון מימין המניח ומשמאל הקורא. כך קורא כסדר התורה. וכן סדרן בשל יד.**
+- **EN** — **Write the passages in Torah order, Kadesh, Vehayah Ki Yevi’acha, Shema, and Vehayah Im Shamoa. The Mekhilta says that if they were written out of order, they require genizah. Rashi (Menachot 34b) and Rambam (Hilchot Tefillin, ch. 3) require the same order for placement. In head tefillin, Kadesh goes in the outer compartment on the wearer’s left, which is the right of a reader facing the wearer. Next are Vehayah Ki Yevi’acha and Shema. Vehayah Im Shamoa goes in the outer compartment on the wearer’s right, the reader’s left. The reader thus reads them in Torah order. The arm tefillin use the same sequence.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם, סדר ההנחה הוא ״קדש״, ״והיה כי יביאך״, ״והיה אם שמע״, ״שמע״, אך בכתיבה מקדימים ״שמע״ ל״והיה אם שמע״. בשל יד כותבים ״קדש״ ו״והיה כי יביאך״, מניחים מקום ריק ל״והיה אם שמע״, כותבים ״שמע״ בקצה הקלף, ואז כותבים ״והיה אם שמע״ במקום שהושאר.**
+- **EN** — **Rabbeinu Tam’s placement order is Kadesh, Vehayah Ki Yevi’acha, Vehayah Im Shamoa, and Shema. In writing, Shema still precedes Vehayah Im Shamoa. For the arm tefillin, write Kadesh and Vehayah Ki Yevi’acha, leave room for Vehayah Im Shamoa, write Shema at the end of the parchment, and then write Vehayah Im Shamoa in the space left for it.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחלוקת בפירוש הסוגיה במנחות. הרא״ש והטור מביאים שרב שרירא ורב האי גאון סוברים כרבנו תם. הסימן הוא ״הוויות להדדי ושיני״ן לשיני״ן מבחוץ״, ששתי פרשיות ״והיה״ סמוכות, והשי״ן של ״קדש״ ושל ״שמע״ לצד השיני״ן החיצוניות של התפילין. גם רבנו חננאל והראב״ד סוברים כך.
+- **EN** — The dispute concerns how to read the passage in Menachot. Rosh and Tur report that Rav Sherira and Rav Hai Gaon follow Rabbeinu Tam. Their mnemonic puts the two Vehayah passages together and the shins beside the outer shins: the shin in Kadesh and the shin in Shema are beside the shins of the housings. Rabbeinu Chananel and Raavad agree.
+
+- **HE** — הברצלוני רואה טעות בסדר המובא בשימושא רבה כרש״י ורמב״ם, ומעמידו בסדר הכתיבה. סדר ההכנסה לדבריו, מימין המניח, הוא ״שמע״, ״והיה אם שמע״, ״והיה כי יביאך״, ״קדש״ (סוף הרי״ף, הלכות תפילין).
+- **EN** — HaBarceloni considers it an error for Shimusha Rabbah to present the Rashi–Rambam sequence as the placement order. He treats it as the writing order. For placement, counting from the wearer’s right, he gives Shema, Vehayah Im Shamoa, Vehayah Ki Yevi’acha, and Kadesh (end of Rif, Hilchot Tefillin).
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מסיק שכבר הקדמונים נחלקו בסדר, והתקבל סדר רש״י ורמב״ם להלכה. גם המניחים תפילין של רבנו תם מברכים רק על של רש״י ורמב״ם ומתפללים בהן, כאילו בת קול הכריעה כן.**
+- **EN** — **The author concludes that the dispute is ancient and that the order of Rashi and Rambam was accepted in practice. Even those who wear Rabbeinu Tam tefillin bless only over the Rashi–Rambam pair and wear that pair for prayer, as though a heavenly voice had confirmed the ruling.**
+
+### טעם הדין / Rationale
+
+- **HE** — חכמי לוני״ל כתבו לרמב״ם שקיבלו מהגאונים, ובראשם רב האי, ששתי ״והיה״ באמצע. הרמב״ם השיב שגם תפיליו במערב היו כך, לפי חיבור שהטעה אותו ואת אנשי המערב. גאונים רבים, אנשי המזרח וקדמוני ארץ ישראל חלקו. נמסר שהגאונים פתחו את תפילי רב האי ומצאו אותן כסדר הרמב״ם. רבי משה דרעי בא מן המערב לארץ ישראל, ולאחר שראה את ראיות הגאונים החליף את תפיליו (תשובת הרמב״ם בכסף משנה).
+- **EN** — The sages of Lunel told Rambam that they had received from the Geonim, foremost Rav Hai, that the two Vehayah passages go in the middle. Rambam replied that his own tefillin in the West had followed that order, on the basis of a work that misled him and the Western communities. Many Geonim, the people of the East, and the early authorities of Eretz Yisrael disagreed. It was reported that the Geonim opened Rav Hai’s tefillin and found them in Rambam’s order. R. Moshe Dera’i came from the West to Eretz Yisrael and replaced his tefillin after seeing the Geonim’s proofs (Rambam’s responsum, cited by Kesef Mishneh).
+
+- **HE** — הרמב״ם הוכיח מנוסחאות ישנות של ״הקומץ רבה״, ״והקורא קורא כסדרן״, כלומר כסדר התורה. נוסח זה לא היה בספרים שהיו בידו תחילה. המחבר תמה על הסתירה בייחוס דעת רב האי. המרדכי וראשונים נוספים מספרים שנפלה הבימה שעל קבר יחזקאל, ונמצאו תפיליו כסדר רש״י ורמב״ם.
+- **EN** — Rambam’s proof was the old text of HaKometz Rabbah, “the reader reads them in order,” meaning Torah order. That wording was absent from the copies he initially had. The author notes the conflicting reports of Rav Hai’s position. Mordechai and other early authorities recount that when the platform over Yechezkel’s grave fell, his tefillin were found there in the Rashi–Rambam order.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולטור, ירא שמים יוצא ידי שתי השיטות בשני זוגות בבת אחת. יכוון לצאת באלו שעשויות כהלכה, והאחרות כרצועות בעלמא. ייחד לכל זוג כיס מסומן, כי זוג אחד הוא חול לשיטה הפוסלת אותו. כך נהגו הרא״ש ורבו רבנו מאיר. הדבר אפשרי בתפילין קטנות מאוד, ובתפילין שבזמן המחבר אי אפשר להניח את שני הזוגות יחד.**
+- **EN** — **Rosh and Tur say that one who fears Heaven can satisfy both views by wearing both pairs at once. Intend to fulfill the mitzvah with the pair made according to halacha and treat the other as mere straps. Keep the pairs in separate marked pouches, since one pair is unconsecrated on the view that invalidates it. Rosh and his teacher Rabbeinu Meir followed this practice. It requires very small tefillin and was impracticable with tefillin of the size used in the author’s time.**
+
+### טעם הדין / Rationale
+
+- **HE** — לכל שיטה תפילי חברתה פסולות, כדין החלפת פרשה מבית לבית. יש מקום לשתי תפילין בראש וכן בזרוע (עירובין, תחילת פרק י׳). בכוונה זו אין בל תוסיף, ששייך כאן בעשיית חמישה בתים.
+- **EN** — Each view invalidates the other pair under the rule against switching passages between compartments. There is room for two tefillin on the head and likewise on the arm (Eruvin, beginning of ch. 10). With this intent there is no bal tosif, which in this case would apply to making five compartments.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאינו יודע לכוון את מקום שני הזוגות יחד, בית יוסף מביא שיניח של יד ושל ראש מזוג אחד, יסלקם מיד ויניח את האחרים על סמך הברכה הראשונה. המחבר מבין שבדרך זו יכול לברך על איזה זוג שירצה. לדעה השנייה, מברך על של רש״י, לובשן בקריאת שמע ובתפילה, ואחר התפילה מניח של רבנו תם בלי ברכה וקורא בהן ״שמע״ ו״והיה אם שמע״.**
+- **EN** — **If one cannot position both pairs together, Beit Yosef gives one option of putting on the arm and head tefillin of one pair, removing them immediately, and relying on the first blessing for the second pair. The author understands this option to allow blessing over either pair. Under the second view, bless over Rashi tefillin and keep them on for Shema and prayer. After prayer put on Rabbeinu Tam tefillin without a blessing and read Shema and Vehayah Im Shamoa in them.**
+
+### טעם הדין / Rationale
+
+- **HE** — הדעה השנייה מברכת רק על של רש״י וממתינה לאחר התפילה להנחת של רבנו תם, מפני שעיקר ההלכה כרש״י ורמב״ם. כעין זה פירש הט״ז (ס״ק ג׳). המחבר מוצא את פירוש מגן אברהם (ס״ק ד׳–ה׳) דחוק, ומשער שהיה לפניו נוסח אחר בשולחן ערוך.
+- **EN** — The second view blesses only over Rashi tefillin and waits until after prayer to put on Rabbeinu Tam’s because the accepted ruling follows Rashi and Rambam. Taz interprets the passage similarly (subpar. 3). The author finds Magen Avraham’s reading (subpars. 4–5) strained and suggests that he had a different text of Shulchan Aruch.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מגן אברהם (ס״ק ו׳) מתיר כיס אחד אם התנה עליו מתחילה לשני הזוגות. בית יוסף הגביל הנחת של רבנו תם למוחזק ומפורסם בחסידות. משנתפשט המנהג בכמה מדינות, המחבר סובר שאין בו יוהרא, כל אחד רשאי לעשות כן ותבוא עליו ברכה.
+- **EN** — Magen Avraham (subpar. 6) permits one pouch if it was designated for both pairs from the outset. Beit Yosef limits wearing Rabbeinu Tam tefillin to someone established and publicly known for piety. Since the practice spread in several regions, the author finds no appearance of ostentation in it and says anyone may follow it and is deserving of blessing.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל כיצד אפשר שלפי כל שיטה גאונים, חסידי הדורות וקהילות ישראל לא קיימו תפילין וברכו לבטלה, מפני שתפילי השיטה האחרת פסולות. הוא מציע לבאר מעט מן העניין הנסתר לפי הבנתו, אף שעניינים אלו אינם מקומו של ספר הלכה וידיעתו בהם מוגבלת.
+- **EN** — The author asks how, if each view invalidates the other pair, leading Geonim, pious people, and Jewish communities could have missed the mitzvah and blessed in vain. He offers a limited explanation of the esoteric subject as he understands it, while recognizing that such matters are generally outside a halachic work and that his knowledge of them is limited.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — מגדול עוז מביא את השגת הראב״ד מדעת רב האי, ועונה שהרמב״ם מפרש לפי קבלת רבותיו ומביא את שאלת חכמי לוני״ל ותשובתו. לדבריו, היודע את הסוד ישכיל שלכל השיטות שורש וענף, ואלו ואלו דברי ה׳ חיים. משהאירו להם מלמעלה ומצאו מדרש נסתר שינו את מנהגם, וכן נהגו רבותיהם האחרונים.
+- **EN** — Migdal Oz cites Raavad’s objection from Rav Hai’s view and replies that Rambam follows the tradition of his teachers. He cites the exchange with the sages of Lunel and says that one who knows the esoteric meaning will see that every view has roots and branches and both are words of the living Hashem. A prompting from above led them to a hidden midrash, after which they changed their practice, as did their later teachers.
+
+- **HE** — המחבר מבין שמתחילה עשו כרבנו תם, ובעקבות המדרש עברו לסדר רש״י ורמב״ם.
+- **EN** — The author understands that they initially followed Rabbeinu Tam and changed to the Rashi–Rambam order after finding the midrash.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר משער שהמדרש הנסתר הוא זוהר פנחס (רנ״ח ע״א). בסוף פרשת בא הזוהר מונה ״קדש״ ראשונה, ״והיה כי יביאך״ שנייה, ״שמע״ שלישית וסמוכה ל״והיה״, והרביעית עניינה דין קשה של ״השמרו לכם״. כך סדר רש״י. יש הסבורים שהזוהר עוסק בכתיבה, ולמחבר ההקשר מוכיח שמדובר בהנחה.
+- **EN** — The author suggests that the hidden midrash is Zohar Pinchas (258a). At the end of Bo, the Zohar lists Kadesh first, Vehayah Ki Yevi’acha second, Shema third and next to Vehayah, and the fourth passage as the harsh judgment of “Take care.” This is Rashi’s order. Some take the Zohar to describe writing, but the author understands the context to concern placement.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — בזוהר פנחס סדר התפילין כנגד סדר שמו בן ארבע האותיות של ה׳ הוא ״קדש״, ״והיה כי יביאך״, ״שמע״, ״והיה אם שמע״, ובעולם הבא שתי ״והיה״ באמצע. המחבר מסביר שלעתיד ייקרא השם ככתיבתו (פסחים סוף פרק ג׳), ככתוב ״ביום ההוא יהיה ה׳ אחד ושמו אחד״. יתבטלו היצר הרע והצרות, ככתוב ״לא ירעו ולא ישחיתו״.
+- **EN** — In Zohar Pinchas, the order corresponding to Hashem’s four-letter Name is Kadesh, Vehayah Ki Yevi’acha, Shema, and Vehayah Im Shamoa. In the world to come, the two Vehayah passages are in the middle. The author explains that in the future the Name will be read as written (Pesachim, end of ch. 3), as in “On that day Hashem will be one and His Name one.” The evil inclination and suffering will cease, as in “They shall do no harm or destruction.”
+
+- **HE** — עתה ״והיה אם שמע״ אחרונה, ובה אזהרת ״השמרו לכם״ ועונש ״ואבדתם מהרה״, כסוד הדין הקשה שבזוהר בא. לעתיד ״שמע״ אחרונה, שעיקרה אהבת ה׳ ואין בה עונש. שתי ״והיה״ יסמכו זו לזו, כי בכל אחת נמצאות אותיות השם בן ארבע האותיות. כך מפרש המחבר את ״דאינון ה׳ ה׳״ בזוהר, שתי הופעות של השם שייקרא ככתיבתו.
+- **EN** — Now Vehayah Im Shamoa comes last, with its warning “Take care” and the punishment “you shall perish quickly,” corresponding to the harsh judgment in Zohar Bo. In the future Shema will be last. It teaches love of Hashem and contains no punishment. The Vehayah passages will be adjacent because each Vehayah contains the letters of the four-letter Name. The author reads the Zohar’s “ה׳ ה׳” as two occurrences of the Name, then read as written.
+
+- **HE** — ראשי השיני״ן של ״קדש״ ו״שמע״ עם השיני״ן של תפילי הראש הסמוכות להן הם שלושה עשר, כמניין ״אחד״. שני הסדרים אמת בכוונת התורה, וכעת סדר רש״י נכון יותר לדעת המחבר. עתה קוראים את ״שמע״ ו״והיה אם שמע״ שבצד שמאל בסדר הקריאה, ״שמע״ תחילה. לעתיד יפרש מן השמאל פנימה, ״שמע״ בחוץ ואחריה ״והיה אם שמע״, ונמצאו ״שמע״ בסוף הסדר ושתי ״והיה״ באמצע.
+- **EN** — The shins of Kadesh and Shema and the adjacent shins of the head housings have thirteen heads together, the numerical value of echad, “one.” Both arrangements express the Torah’s intent, and the author considers Rashi’s order more fitting now. The baraita’s Shema and Vehayah Im Shamoa on the left are read in ordinary reading order today, with Shema first. For the future the author reads them from the outer left inward, with Shema first from that side, so Shema is last in the ordinary sequence and the two Vehayah passages are in the middle.
