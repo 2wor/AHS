@@ -6262,3 +6262,325 @@
 
 - **HE** — סופרים מומחים במקומו של המחבר מכוונים את ראשי השיטות בלי להאריך או לקצר אותיות. המחבר מבקש להישמר בכל הוראות הקדמונים, שלהם נגלו תעלומות חכמה.
 - **EN** — Expert scribes in the author’s region match the customary line openings without lengthening or shortening the letters. The author urges care in following all the early authorities’ instructions, since hidden wisdom was revealed to them.
+
+# Orach Chaim — סימן 36
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הסופר ידקדק שצורת כל אות תישאר עליה ולא תדמה לאחרת. דיבוק יו״די האל״ף בכל עוביין עלול לבטל את צורתה. רגל שמאל של ה״א צריכה הפסק ניכר כדי שלא תיראה כחי״ת, ובחי״ת צריך חיבור ממש כדי שלא תיראה כה״א. אין לפצל קו של אות באמצעו.**
+- **EN** — **The scribe must preserve each letter’s form and keep it from resembling another. Joining the yod components of an alef across their full thickness can destroy its form. Leave a visible gap at the left leg of a heh so it does not look like a chet, and join the chet firmly so it does not look like a heh. Do not split a letter’s stroke in the middle.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבי ישמעאל הזהיר את רבי מאיר הסופר ״הזהר בני, שמלאכתך מלאכת שמים היא״ (עירובין י״ג ע״א). כל שכן שחובה עלינו להיזהר. שכרו של סופר זהיר ועונשו של סופר שאינו זהיר אין להם קץ.
+- **EN** — R. Yishmael warned R. Meir the scribe, “Take care, my son, for your work is Heaven’s work” (Eruvin 13a). All the more must we take care. The reward for a careful scribe and the punishment for a careless one have no end.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל אות תהיה גולם אחד חוץ מה״א וקו״ף. נקודות האל״ף העליונה והתחתונה יהיו כיו״ד, והעליונה זקופה כלפי מעלה. היו״דין ייגעו בגוף האל״ף בקוצין דקים. כך גם יו״די השי״ן והעי״ן, ויו״ד שבאחורי הצד״י, צריכות לגעת באות. אם אחת אינה נוגעת, האות פסולה ואין קריאת התינוק מכשירה (סימן ל״ב).**
+- **EN** — **Each letter must be one continuous form except heh and qof. The upper and lower points of an alef should be yod-shaped, with the upper yod upright. Both yods must meet the body of the alef at fine tips. The yods of shin and ayin and the yod at the back of tzadi must likewise touch the letter. If any does not, the letter is invalid and a child’s reading cannot validate it (Siman 32).**
+
+### טעם הדין / Rationale
+
+- **HE** — באותיות דרבי עקיבא מבואר שהיו״ד העליונה של אל״ף זקופה כלפי מעלה מפני שהיא מעידה וצופה לה׳ שהוא אמת (הגהות מיימוניות).
+- **EN** — Otiyot deRabbi Akiva explains that the upper yod of alef stands upright because it bears witness and looks toward Hashem, who is truth (Hagahot Maimoniyot).
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גומר כל אות לפני שמתחיל אחרת, משום ״שלא כסדרן״. קוצין קטנים אפשר להשלים אחר כך כשהאות עצמה כבר שלמה (ט״ז ס״ק א׳). רגל הה״א והקו״ף לא תיגע בגג. נגעה, פסול להלכה למעשה אף שיש מכשירים. ההפסק יהיה ניכר לאדם בינוני העומד אצל ספר התורה (מגן אברהם ס״ק א׳).
+- **EN** — Complete each letter before starting another to preserve the writing order. Small tips may be added later if the letter itself is already complete (Taz, subpar. 1). The leg of a heh or qof must remain separate from its roof. Contact invalidates the letter in practice, although some validate it. The gap must be visible to an ordinary person standing by the Torah scroll (Magen Avraham, subpar. 1).
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתייגים אותיות שעטנ״ז ג״ץ, והסופרים נהגו לתייג גם אותיות אחרות. כל תג ייגע בגוף האות ויהיה נפרד משאר התגים. אם לא תייג אפילו שעטנ״ז ג״ץ, העיקר שאינו פוסל אף שיש פוסלים, וצריך לתקן (סימן ל״ב).**
+- **EN** — **Add crowns to the letters שעטנ״ז ג״ץ. Scribes customarily crown other letters as well. Each crown must touch the body of the letter and remain separate from the others. If even the required crowns of שעטנ״ז ג״ץ were omitted, the accepted view is that the writing remains valid, though some invalidate it. The crowns must be added (Siman 32).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מגן אברהם (ס״ק ג׳) פוסל כשהתגים אינם נוגעים באות או נוגעים זה בזה. המחבר תמה על כך כי עצם העדר התגים אינו מעכב, ומשאיר בצריך עיון.
+- **EN** — Magen Avraham (subpar. 3) rules the writing invalid if the crowns do not touch the letter or if they touch one another. The author questions the ruling because even omission of the crowns does not invalidate, and leaves it for further study.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א (סעיף א׳) מצריך לכתחילה כתיבה תמה בצורת הכתב המובאת בטור ובפוסקים והידועה לסופרים. בדיעבד גם כתב אחר, כגון וועלי״ש, כשר. בכל כתב מעכב שתהיה לכל אות צורתה, שלא תדמה לאחרת ושתהיה גולם אחד, חוץ מה״א וקו״ף.**
+- **EN** — **Rema (se’if 1) prescribes using the fully formed style described by Tur and the authorities and familiar to scribes. Another script, such as Velish, is valid after the fact. In every script, a letter must retain its shape, be distinct from other letters, and form one continuous body, except for heh and qof. These requirements are essential to validity.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבחין בין צורת הכתב הנהוגה בספרי תורה, תפילין ומזוזות ובין דיני ״כתיבה תמה״ הנדרשים בכל כתב (מנחות ל״ד ע״א ושבת ק״ג ע״ב).
+- **EN** — The author distinguishes the customary letterforms used in Torah scrolls, tefillin, and mezuzot from the rules of fully formed writing that apply in every script (Menachot 34a and Shabbat 103b).
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן ערוך לא פירט את תמונות האותיות מפני שהן ידועות לסופרים, והטור ובית יוסף ביארו אותן. בשבת דרשו מ״וכתבתם״ שלא יכתוב אל״ף כעי״ן, מ״ם כסמ״ך ווי״ו כיו״ד. מ״ם וסמ״ך דומות, אלא שקרנות המ״ם מחודדות ושל הסמ״ך עגולות. וי״ו ויו״ד נבדלות באורכן. המחבר שואל מה דמיון יש בין אל״ף לעי״ן. גם אם הן שוות בקריאתן כדברי רש״י, מדוע צריך פסוק לפסול אות אחרת לגמרי?
+- **EN** — Shulchan Aruch leaves out detailed letterforms because scribes know them. Tur and Beit Yosef describe them. Shabbat derives from “you shall write them” that one must avoid writing alef like ayin, mem like samekh, or vav like yod. Mem and samekh are similar, with pointed corners on mem and rounded ones on samekh. Vav and yod differ in length. The author asks how alef and ayin resemble one another. Even if they are pronounced alike, as Rashi explains, why is a verse needed to rule out an entirely different letter?
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אל״ף הדומה לעי״ן פסולה אף שעדיין נקראת אל״ף, כגון שנמשכה היו״ד העליונה ממש למטה והתחתונה ממש למעלה (הגהות מיימוניות פרק א׳, וסימן ל״ב סעיף י״ב). בי״ת צריכה ריבוע למעלה ולמטה, וכ״ף כפופה עיגול בשני המקומות. אם אחד מרובע והשני עגול, לדעת המחבר פסולה.**
+- **EN** — **An alef that resembles an ayin is invalid even if still recognizable as an alef, for example when the upper yod is extended far downward and the lower yod far upward (Hagahot Maimoniyot, ch. 1, and Siman 32, se’if 12). A bet needs square corners above and below, and a medial kaf needs rounded corners at both points. If one is square and the other rounded, the author invalidates it.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״כתיבה תמה״ כוללת צורה שלמה גם כשאפשר לזהות את האות, ונראה שמעכבת בדיעבד (מנחות ל״ד ע״א ושבת ק״ג ע״ב), ששם נמנתה עם דינים מעכבים.
+- **EN** — Fully formed writing requires a complete shape even when the letter is recognizable. This appears essential after the fact, since it is listed with other indispensable rules (Menachot 34a and Shabbat 103b).
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הפגם ניכר בצד אחד, המחבר מסתפק אם קריאת תינוק מועילה. אם אין הקצוות ניכרים כעגולים או כמרובעים, שואלים תינוק שאינו חכם ואינו טיפש (ועיין סעיף ט״ו).
+- **EN** — Where the defect on one side is clear, the author doubts that a child’s reading can help. If the corners are neither clearly round nor clearly square, ask a child of ordinary discernment (see se’if 15).
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנקודה העליונה של אל״ף כעין יו״ד ועוקץ קטן עליה. פניה ועוקצה פונים למעלה, וירך היו״ד נוגעת באמצע גג הגוף. סוף הגג מתעקל מעט למעלה מאחוריו. הנקודה התחתונה רחוקה מראש הגוף כעובי קולמוס וחצי, ועוקצה קטן לימין למטה. מכוונים את עוקץ שמאל של הנקודה העליונה כנגד עוקץ ימין של התחתונה (בית יוסף בשם ברוך שאמר).**
+- **EN** — **The upper point of an alef is yod-shaped with a small tip on it. Its face and tip turn upward, and the yod’s leg joins the middle of the body’s roof. The end of the roof curves slightly upward at the back. The lower point sits one and a half quill strokes from the head of the letter’s body and has a small tip at the lower right. Align the left tip of the upper point with the right tip of the lower point (Beit Yosef, citing Baruch She’amar).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש שכתבו על פי האר״י שבתפילין היו״ד התחתונה תהיה כדל״ת קטנה הפוכה (הגר״ז). מלשון הגר״ז משמע שלפעמים כך גם בספר תורה, ולא נתבאר מתי. המחבר משאיר זאת בצריך עיון.
+- **EN** — Some write, following the Ari, that the lower yod in tefillin should be a small reversed dalet (R. Zalman). R. Zalman’s wording suggests that this also applies sometimes in a Torah scroll, without specifying when. The author leaves that point unresolved.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בי״ת מרובעת למעלה ולמטה. למעלה מימין יש עוקץ חד הנוטה לצד אל״ף, למטה עקב עב, ולמעלה משמאל מקל קטן על פניה (בית יוסף). אורכה ורוחבה כשלושה קולמוסים, וחללה ברוחב קולמוס אחד (רמ״א בדרכי משה). קולמוס הוא רוחב הקו שיוצא ממנו בכתיבה (ועיין סעיף ו׳).**
+- **EN** — **A bet is square above and below. It has a sharp upper-right tip leaning toward the alef side, a thick heel below, and a small upright at the upper left on its face (Beit Yosef). Its length and width are about three quill strokes, and the open space is one stroke wide (Rema in Darkei Moshe). A quill stroke is measured by the width of the line the quill produces in writing (see se’if 6).**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש הגימ״ל עב ועליו שלושה תגים. ראשה וגופה כזיי״ן, שהקו הארוך מתחיל באמצע הראש העב. רגל ימין יורדת מעט מתחת לירך שמאל. הירך השמאלית מחוברת בעוקץ דק, עבה ורחבה מן הראש, ומשוכה לפנים ברוחב, בשיפוע קל ובמקום נמוך מעט. לא תימשך כלפי מטה (בית יוסף בשם ברוך שאמר, דרכי משה בשם הגהות מיימוניות).**
+- **EN** — **A gimel has a thick head with three crowns. Its head and body resemble a zayin, with the long stroke starting at the center of the thick head. The right leg descends slightly below the left limb. The left limb is joined by a fine tip, is thick and wider than the head, and extends forward and across with a slight slope, set a little low. It should extend forward rather than down (Beit Yosef citing Baruch She’amar, and Darkei Moshe citing Hagahot Maimoniyot).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאר״י, הקו הארוך מתחיל בקצה הימני של הראש כוי״ו (הגר״ז).
+- **EN** — According to the Ari, the long stroke starts at the right edge of the head, as in a vav (R. Zalman).
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דל״ת גגה ארוך ורגלה קצרה כדי שלא תדמה לכ״ף סופית. לכתחילה הרגל ישרה ונוטה מעט לימין, ותג קטן משמאל על גגה. במיוחד שומרים על זווית מרובעת מאחור כדי שלא תיראה כרי״ש.**
+- **EN** — **A dalet has a long roof and a short leg so it does not resemble a final kaf. Ideally, the leg is straight with a slight slant to the right, and a small crown sits on the left of the roof. Take particular care to keep a square angle at the back so it does not look like a resh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים עקב בולט נוסף על הזווית, שמשאירים מעט מן הגג מעבר לרגל מאחור, כדי להרחיק את הדמיון לרי״ש. גם בקצה הימני של הגג עושים עוקץ קטן. לדעת המחבר נראה שפרט זה אינו מעכב בדיעבד.
+- **EN** — Some require a prominent heel in addition to the angle, leaving a small extension of the roof beyond the leg at the back to distinguish it further from resh. Make a small tip at the right edge of the roof as well. The author suggests that this detail is not essential after the fact.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גג הה״א ורגל ימין כדל״ת, ונקודה כיו״ד תלויה בקצה השמאלי. מניחים רווח רחב מן הגג, כדי שהעומד אצל ספר התורה יכיר שזו ה״א. הנקודה דקה למעלה, עבה מעט למטה ומתעקלת לימין בחלקה התחתון.**
+- **EN** — **The roof and right leg of a heh form a dalet, with a yod-shaped point suspended at the left edge. Leave enough space between it and the roof for a person standing by the Torah scroll to recognize a heh. The point is thin above, a little thicker below, and curves rightward at the bottom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם היו״ד באמצע הגג, הגר״ז פוסל ומגן אברהם מכשיר (סימן ל״ב, סוף ס״ק ל״ג). המחבר פוסק לפסול. אם היו״ד נוגעת בגג אפילו במשהו, פסול. חקיקת הרווח אינה מתקנת, משום ״חק תוכות״. יגרור את היו״ד לגמרי, כמבואר בסימן ל״ב.
+- **EN** — If the yod is under the middle of the roof, R. Zalman invalidates it and Magen Avraham validates it (Siman 32, end of subpar. 33). The author invalidates it. Even slight contact between the yod and the roof invalidates the letter. Scraping out the gap is chak tochot and does not repair it. Scrape away the entire yod, as explained in Siman 32.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש הוי״ו קצר כדי שלא תדמה לרי״ש, ורגלה ארוכה כדי שלא תדמה ליו״ד. טוב לעגל את הראש לימין כדי להבדילה מזיי״ן, אף שגם מקום הרגל מבדיל ביניהן. הרגל ישרה ללא עיקום, ומתדקקת מעט מעט עד שחודה למטה חד.**
+- **EN** — **A vav has a short head to distinguish it from resh and a long leg to distinguish it from yod. Preferably round the head on the right to distinguish it from zayin, though the position of the leg also distinguishes them. The leg is straight and gradually tapers to a sharp point at the bottom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי קבלת האר״י, בתפילין עושים בראש כל וי״ו עוקץ קטן משמאל. פרט זה אינו נוהג בספר תורה ובמזוזה.
+- **EN** — According to the Ari, in tefillin each vav has a small tip on the left of its head. This detail does not apply to Torah scrolls or mezuzot.
+
+- **HE** — לזיי״ן ראש מרובע ושלושה תגים. רגלה יוצאת מאמצע הראש, והראש בולט לשני צדדיה כדי להבדילה מוי״ו. אין להאריך אותה עד שתדמה לנו״ן סופית.
+- **EN** — A zayin has a square head with three crowns. Its leg starts at the center, and the head projects to both sides to distinguish it from vav. Do not make it so long that it resembles a final nun.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, חי״ת כדפוס ומקל קטן למעלה משמאל. לרבנו תם שתי רגליים כזיי״נין וחטוטרת מעליהן, וכן המנהג. עושים כעין תג קטן על ראש רגל שמאל, ולכתחילה מעגלים את ראש רגל ימין לצד ימין.**
+- **EN** — **For Rashi, a chet resembles the printed form with a small upright at the upper left. For Rabbeinu Tam, it consists of two zayin-shaped legs with a raised bridge above them, which is the custom. Make a small crown-like mark on the left leg’s head. Preferably, round the head of the right leg on its right side.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי קבלת האר״י, בתפילין רגל ימין כוי״ו. קו החטוטרת שעליה עב, והקו שעל רגל שמאל דק. חי״ת שנעשתה כרש״י כשרה בדיעבד כל שצורת חי״ת עליה, וכן הדין בכל האותיות שצורתן ניכרת.
+- **EN** — According to the Ari, in tefillin the right leg resembles a vav. The bridge stroke above it is thick and the stroke above the left leg is thin. A chet written according to Rashi is valid after the fact if it retains the shape of a chet. The same principle applies to other letters that retain their form.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש ימין של טי״ת ארוך מעט, נמוך מעט ומעוגל למעלה. עוקץ פניו נמשך פנימה ולמטה. ראש שמאל כזיי״ן ועליו שלושה תגים, והרגל נמשכת ישר למטה. לאר״י, ראש שמאל כוי״ו (הגר״ז). ביו״ד עושים לכתחילה תג קטן למעלה. צד שמאל של ראשה כפוף למטה בעוקץ קצר מאוד כדי שלא תדמה לחי״ת קטנה. רגל ימין כפופה מעט לכתחילה. עליה להיות קטנה שלא תדמה לרי״ש, וקצרה שלא תדמה לוי״ו.**
+- **EN** — **The right head of a tet is slightly long, lowered a little, and rounded above. Its front tip extends inward and downward. The left head is like a zayin with three crowns, and the leg runs straight down. For the Ari, the left head resembles a vav (R. Zalman). Ideally, a yod has a small crown above. The left of its head bends into a very short downward tip so it does not resemble a small chet. Preferably curve the right leg slightly. Keep it small enough to distinguish it from resh and short enough to distinguish it from vav.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חסרה רגל ימין של היו״ד, פסולה, ואין להוסיפה אחרי כתיבת אותיות נוספות משום ״שלא כסדרן״. אם חסר עוקץ שמאל, אפשר לתקנו בלי חשש זה (סימן ל״ב).
+- **EN** — If the right leg of the yod is missing, the letter is invalid. Adding it after writing later letters would break the writing order. A missing left tip may be restored without that concern (Siman 32).
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כ״ף כפופה עגולה מכל צד וללא זווית, ופניה שווים למעלה ולמטה. יש המכשירים זווית למעלה כשהתחתית עגולה (בית יוסף אות מ׳ והגר״ז). המחבר משאיר זאת בצריך עיון (סעיף ו׳). לכ״ף סופית גג קצר ורגל ארוכה, והכיפוף יהיה עגול. אורך הרגל כפול מן הגג, שאם יכפפנה תהיה כ״ף כפופה.**
+- **EN** — **A medial kaf is rounded throughout, with its upper and lower sides alike. Some validate a square upper corner if the lower one is round (Beit Yosef, letter mem, and R. Zalman). The author leaves this for further study (se’if 6). A final kaf has a short roof, a long leg, and a rounded bend. The leg is twice the length of the roof, so bending it would form a medial kaf.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בכ״ף סופית, הגר״ז פוסל זווית למעלה, ומגן אברהם בשם גלאנטי מכשיר (סימן ל״ב ס״ק כ״ו). המחבר נוקט להכשיר.
+- **EN** — R. Zalman invalidates a final kaf with an upper angle. Magen Avraham, citing Galanti, validates it (Siman 32, subpar. 26). The author follows the validating view.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למ״ד עשויה מכ״ף כפופה ומוי״ו. לכתחילה צווארה ארוך כוי״ו, וראשו עגול לימין וזוויתי לשמאל כראש הוי״ו. זנבה עב, כפוף לפנים ועגול מאחור ככ״ף. בחיבור הגוף והצוואר עושים זווית בין הקצה הדק של הוי״ו היורדת ובין הכ״ף. לפי הקבלה עושים שני תגים בראש הצוואר, הגדול מימין והקטן משמאל (הגר״ז).**
+- **EN** — **A lamed combines a medial kaf and a vav. Ideally, the neck is long like a vav, with a head rounded on the right and angular on the left. Its tail is thick, bent forward, and rounded at the back like a kaf. At the junction of neck and body, make an angle between the thin descending tip of the vav and the kaf. Kabbalistic practice places two crowns on the head of the neck, the larger one on the right and the smaller on the left (R. Zalman).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרדב״ז משווה את הקו התחתון של הכ״ף לעליון. קהלת יעקב בשם הגר״א מצריך שלא יהיו שווים. מנהג הסופרים לקצר את התחתון עד מחצית העליון.
+- **EN** — Radbaz makes the lower stroke of the kaf equal to the upper one. Kehilat Yaakov, citing Gra, requires unequal lengths. Scribes customarily make the lower stroke reach halfway along the upper one.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש עושים מ״ם פתוחה מנו״ן ומוי״ו (ט״ז סימן ל״ב ס״ק י״ז, ומשמע מבית יוסף שם סעיף י״ח, ועיין סעיף ל״ט ופרי מגדים). הוי״ו נוטה מעט באלכסון. זו צורת המ״ם בדפוס ולדעת המחבר כנראה גם בכתב וועלי״ש. כאן בית יוסף מתאר כ״ף המחוברת לוי״ו ישרה. שתי הצורות כשרות, ורוב הגדולים מצריכים לכתחילה כ״ף וי״ו. כך המנהג ואין לשנות.**
+- **EN** — **Some form an open mem from a nun and a vav (Taz, Siman 32, subpar. 17, also implied by Beit Yosef there, se’if 18, and see se’if 39 and Pri Megadim). The vav slants slightly. This is the printed form and, the author thinks, probably also the Velish form. Here Beit Yosef describes a kaf joined to a straight vav. Both forms are valid. Most authorities prefer the kaf and vav form initially. That is the established custom and should be retained.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מ״ם פתוחה וסתומה יהיו דומות ככל האפשר. לכתחילה עושים זווית למטה מימין בשתיהן, כדי שהסתומה לא תדמה לסמ״ך. יש מעגלים למעלה כדי לדמותה מעט לכ״ף כפופה ויו״ו. הגג אינו עגול, אלא מגיע עד כנגד קצה התחתון. החרטום מגיע עד כנגד המושב התחתון ומתחבר למעלה בקוץ דק.**
+- **EN** — **Open and final mem should be shaped alike as far as possible. Ideally, both have a lower-right angle so the final mem does not resemble samekh. Some round the upper corner to give it a slight resemblance to a medial kaf and vav. Keep the roof straight and extend it to align with the lower edge. The projecting front stroke reaches the level of the base and joins at the top by a fine tip.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם מ״ם סתומה בנויה ככ״ף ויו״ו, אלא שהוי״ו סוגרת אותה. להגר״ז מעגלים מימין למעלה לכתחילה, ולמטה משאירים זווית להבדילה מסמ״ך. לפרי מגדים עדיף שתהיה מרובעת מכל צד.
+- **EN** — A final mem also has a kaf-and-vav form, with the vav closing it. R. Zalman prefers rounding the upper-right corner and keeping the lower-right angle to distinguish it from samekh. Pri Megadim prefers a square shape on all sides.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש נו״ן כפופה קצר כזיי״ן ועליו שלושה תגים. המושב נמשך לשמאל מעט מעבר לראש, כדי שלא תדמה לבי״ת, וראשה התחתון עגול. אם התחיל הקו בקצה הראש כוי״ו, כשרה בדיעבד, שראשה התחתון מבדיל בינה לבין וי״ו. נו״ן סופית ראשה כזיי״ן ושלושה תגים עליה, והיא ארוכה מזיי״ן כדי שאם יכפפנה תהיה נו״ן כפופה.**
+- **EN** — **A medial nun has a short zayin-shaped head with three crowns. Its base extends slightly farther left than the head to distinguish it from bet, and the lower head is rounded. If its stroke starts at the edge of the head as in vav, it is valid after the fact because its lower head distinguishes it from vav. A final nun has a zayin-shaped head with three crowns and is longer than a zayin, long enough to become a medial nun if bent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נו״ן סופית שנעשתה כוי״ו פסולה כי אפשר לקרותה כוי״ו ארוכה, שרגילים להאריך, שלא כזיי״ן. המחבר מסתפק אם תיקונה ״שלא כסדרן״ ומציע לשאול תינוק. אם קוראה וי״ו, אין תיקון מועיל. אם קוראה נו״ן, אפשר לתקן.
+- **EN** — A final nun made like a vav is invalid because it can be read as a long vav. Long vavs occur, whereas zayins are not written long. The author questions whether repair would break the writing order and suggests asking a child. If the child reads vav, repair does not help. If the child reads nun, it may be repaired.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סמ״ך סגורה לגמרי, גגה ארוך ומושבה קצר. מעגלים את הפינה הימנית העליונה ואת שתי הפינות התחתונות. הפינה השמאלית העליונה אינה עגולה ולכתחילה הגג בולט שם מעט מעבר לסגירה. בעי״ן, ראש ימין כיו״ד שפניה מעט למעלה, הגוף נמשך מעט זקוף, וראש שמאל כזיי״ן עומדת ומחוברת לגוף. יש בה שלושה תגים.**
+- **EN** — **A samekh is fully closed, with a long roof and a short base. Round the upper-right corner and both lower corners. The upper-left corner is not rounded, and ideally the roof projects slightly past the closure there. In an ayin the right head resembles a yod whose face turns slightly upward. The body is somewhat upright, and the left head resembles a standing zayin joined to the body. It has three crowns.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לעקם את גוף העי״ן ממש כבדפוס. יו״די ימין בעי״ן, צד״י ושי״ן פונות למעלה, ולכן התגים בצד שמאל של האות. לפי קבלת האר״י, שני קווי העי״ן שבתפילין כשתי ווי״ן ישרות (הגר״ז).
+- **EN** — Do not curve the body of ayin fully like the printed form. The right yod components of ayin, tzadi, and shin face upward, so the crowns sit on the letter’s left side. In tefillin the Ari prescribes two straight vav-shaped strokes for ayin (R. Zalman).
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפ״א כפופה, בצד ימין, יש זווית מבפנים למעלה ולמטה, ועיגול מבחוץ למטה. ברוך שאמר מעגל גם למעלה מבחוץ, ובית יוסף בשם ר׳ יהודה החסיד מצריך שם זווית. לובן הפנים בצורת בי״ת וברוחב קולמוס וחצי, כדי שהנקודה התלויה לא תיגע בגוף האות. לכתחילה עושים עוקץ על פניה משמאל היורד אל הנקודה. הנקודה ועוקצה נראים כוי״ו כשהופכים את הפ״א.**
+- **EN** — **On the right of a medial peh, both inner corners are angular and the lower outer corner is rounded. Baruch She’amar rounds the upper outer corner too. Beit Yosef, citing R. Yehudah HaChasid, requires an angle there. The white space forms a bet and is one and a half quill strokes wide, so the suspended point does not touch the letter’s body. Ideally, a tip on the left face descends to the point. The point and its tip resemble a vav when the peh is turned over.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החלק החיצון התחתון בכל האותיות הכפופות מעוגל. בפ״א סופית יש מעגלים מימין למעלה לכתחילה, ומקבלת החסיד לרבע שם. היא ארוכה כדי שאם יכפפנה תהיה פ״א כפופה. נקודתה ועוקצה כבכפופה, ויזהר שלא תבלוט הנקודה החוצה ותדמה לתי״ו.
+- **EN** — Bent letters are rounded on the lower outside. For final peh, some prefer rounding the upper right, and HaChasid’s tradition makes it square. Its length should allow it to form a medial peh if bent. The point and tip are as in medial peh. Keep the point from projecting out and making it resemble tav.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש ימין של צד״י כפופה פונה מעט כלפי מעלה, וירכו מתחברת באמצע הצוואר כדי שלא תדמה לעי״ן. ראש שמאל כזיי״ן וצווארה ארוך מעט. המושב משוך היטב לשמאל, ותמונתה כנו״ן כפופה ויו״ד עליה. לכתחילה מעגלים למטה מימין. יש בה שלושה תגים.**
+- **EN** — **The right head of a medial tzadi turns slightly upward. Join its leg at the middle of the neck to distinguish it from ayin. The left head resembles a zayin and its neck is a little long. Extend the base well to the left, giving it the form of a medial nun with a yod on it. Ideally round the lower right corner. It has three crowns.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתפילין, לפי קבלת האר״י, ראש ימין כיו״ד הפוכה והשמאל כנו״ן כפופה (הגר״ז). ראשי צד״י סופית כראשי הכפופה. רגלה יורדת ממקום חיבור הראשים, ולכתחילה אורכה כדי שאם יכפפנה תתקבל צד״י כפופה.
+- **EN** — In tefillin, the Ari prescribes a reversed yod for the right head and a medial nun on the left (R. Zalman). A final tzadi has the same heads as the medial form. Its leg descends from their junction and should be long enough to produce a medial tzadi if bent.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גג הקו״ף ישר, והרגל האחורית מעוקלת היטב. בצד שמאל של הגג יש תג קטן ורגל תלויה שאינה נוגעת בגוף. נגעה, פסולה כמו ה״א. הרווח מן הגג לא יעלה על עובי קולמוס, והרגל עבה מעט למעלה ומתדקקת והולכת. רי״ש עגולה לגמרי מאחור כדי שלא תדמה לדל״ת, וירכה קצרה כדי שלא תדמה לכ״ף סופית.**
+- **EN** — **A qof has a straight roof and a well-curved rear leg. On the left of the roof is a small crown and a suspended leg that must stay separate from the body. Contact invalidates it, as with heh. The gap from the roof should be no more than one quill stroke. The suspended leg is slightly thick at the top and tapers downward. A resh is fully rounded at the back to distinguish it from dalet, with a short leg to distinguish it from final kaf.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראשי ימין ואמצע של שי״ן כיו״ד שפניה למעלה, וראש שמאל כזיי״ן. לאר״י, בתפילין שלושת הקווים כווי״ן ישרות (הגר״ז). מחברים את הראש האמצעי לשמאל למטה. המושב צר ומחודד לשמאל, ושלושת הראשים עומדים על רגל אחת כקו״ף ורי״ש. לא ייגעו הראשים זה בזה, ושלושת התגים בראש השמאלי.**
+- **EN** — **The right and middle heads of a shin resemble a yod facing upward. The left head resembles a zayin. In tefillin the Ari prescribes three straight vav-shaped strokes (R. Zalman). Join the middle head toward the left below. Make the base narrow and pointed to the left, so the heads stand on one leg as in qof and resh. Keep the heads apart and place three crowns on the left head.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתיו״ו, הגג ורגל ימין כדל״ת. מנהג הסופרים לעשות את רגל שמאל כדל״ת קטנה הפוכה, כצורת הרוקח (בית יוסף). יש שעושים אותה כוי״ו הפוכה על פי ספר התמונות, ובמקום שנהגו כך אין מוחים. רגל שמאל תיגע בגג, ורגל ימין לא תתארך עד שתדמה לפ״א סופית. הבליטה בתחתית רגל שמאל תפנה החוצה, והגג לא יבלוט מעבר לה.
+- **EN** — In tav the roof and right leg form a dalet. Scribes customarily make the left leg like a small reversed dalet, Rokeach’s form (Beit Yosef). Some make it a reversed vav, following Sefer HaTemunot. Where that is the custom, do not object. The left leg must touch the roof. Keep the right leg short enough to distinguish it from final peh. The projection at the bottom of the left leg faces outward, and the roof must not extend beyond it.
+
+- **HE** — הכלל בדיני הצורות הוא שאות שצורתה קיימת ואינה דומה לאחרת כשרה בדיעבד.
+- **EN** — The general rule for letterforms is that a letter is valid after the fact if it retains its form and does not resemble another letter.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך לתייג שעטנ״ז ג״ץ בשלושה תגים כזיי״נין קטנים מאוד על הראש השמאלי. אם לא תייג, כשר לרמב״ם, והב״ח פוסל. יתקן את התגים, שאין בכך ״שלא כסדרן״.**
+- **EN** — **Add three crowns shaped like very small zayins to the left head of the letters שעטנ״ז ג״ץ. Rambam validates the writing if the crowns were omitted, and Bach invalidates it. Add the missing crowns. This does not break the writing order.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נכון להקפיד גם על התגים הנוספים שנהגו הסופרים בתפילין מקבלת הקדמונים. העדרם ודאי אינו פוסל. הרמב״ם מונה בפרק ב׳ את האותיות המתוייגות בארבע הפרשיות.
+- **EN** — It is proper to observe the additional crowns scribes apply in tefillin according to early tradition. Their omission certainly does not invalidate. In chapter 2 Rambam lists the crowned letters in the four passages.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקבלת הרמב״ם יש שש עשרה אותיות מתוייגות בארבע הפרשיות. אם לא תייגן, התפילין כשרות.**
+- **EN** — **Rambam’s tradition assigns crowns to sixteen letters across the four passages. The tefillin remain valid if these crowns were omitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ב״קדש״, מ״ם סופית של ״מימים״ בשלושה תגים. ב״והיה כי יביאך״, חמישה ה״א בארבעה תגים כל אחת: ב״ונתנה לך״, הראשונה והאחרונה של ״הקשה״ שב״הקשה פרעה״, ב״ויהרג״ וב״ידכה״.
+- **EN** — In Kadesh, the final mem of ״מימים״ takes three crowns. In Vehayah Ki Yevi’acha, five hehs take four crowns each: in ״ונתנה לך״, the first and last heh of ״הקשה״ in ״הקשה פרעה״, in ״ויהרג״, and in ״ידכה״.
+
+- **HE** — ב״שמע״, קו״ף של ״ובקומיך״ וקו״ף של ״וקשרתם״ בשלושה תגים כל אחת, וטט״פ של ״טוטפות״ בארבעה כל אחת. ב״והיה אם שמע״, פ״א של ״ואספת״ בשלושה, תי״ו שלה באחד, וטט״פ של ״טוטפות״ בארבעה כל אחת.
+- **EN** — In Shema, the qof of ״ובקומיך״ and the qof of ״וקשרתם״ take three crowns each. Both tets and the peh of ״טוטפות״ take four each. In Vehayah Im Shamoa, the peh of ״ואספת״ takes three, its tav takes one, and both tets and the peh of ״טוטפות״ take four each.
+
+- **HE** — שימושא רבה, המובא בטור, מונה ל״קדש״ ח״ץ, ו״ס, ש״י, למע״ת. חי״ת של ״חמץ״ בתג אחד וצד״י שלה בחמישה. וי״ו וסמ״ך של ״היבוסי״ בשלושה כל אחת, שי״ן של ״אשר״ בשניים, ויו״ד של ״לי״ בשלושה. למ״ד, מ״ם ועי״ן של ״למען״ בארבעה כל אחת, ותי״ו של ״תורת״ בשלושה. המחבר מסתפק איזו תי״ו. דקים מאוד יהיו התגים על וי״ו ועל יו״ד, שלא יתקלקל ציורן.
+- **EN** — For Kadesh, Shimusha Rabbah, cited by Tur, lists ח״ץ, ו״ס, ש״י, למע״ת. The chet of ״חמץ״ takes one crown and its tzadi five. The vav and samekh of ״היבוסי״ take three each, the shin of ״אשר״ takes two, and the yod of ״לי״ takes three. The lamed, mem, and ayin of ״למען״ take four each, and the tav of ״תורת״ takes three. The author is unsure which tav. Use very fine crowns on vav and yod to preserve their shapes.
+
+- **HE** — ל״והיה כי יביאך״ מונה שימושא רבה בפ״ר, הז״ם, א״ך, דק״ח, כ״ה, ט״ט. בי״ת של ״יביאך״ ופ״א ורי״ש של ״פטר״ בשלושה כל אחת, וכן ה״א, זיי״ן ומ״ם של ״הזכרים״. אל״ף וכ״ף סופית של ״ישאלך״ בארבעה כל אחת. דל״ת של ״יד״, קו״ף של ״הקשה״, חי״ת של ״לשלחנו״ וכ״ף וה״א של ״ידכה״ בשלושה כל אחת. שתי טי״תין של ״לטוטפות״ בחמישה כל אחת.
+- **EN** — For Vehayah Ki Yevi’acha, Shimusha Rabbah lists בפ״ר, הז״ם, א״ך, דק״ח, כ״ה, ט״ט. The bet of ״יביאך״, the peh and resh of ״פטר״, and the heh, zayin, and final mem of ״הזכרים״ take three each. The alef and final kaf of ״ישאלך״ take four each. The dalet of ״יד״, qof of ״הקשה״, chet of ״לשלחנו״, and kaf and heh of ״ידכה״ take three each. The two tets of ״לטוטפות״ take five each.
+
+- **HE** — ב״שמע״ וב״והיה אם שמע״ מונה שעטנ״ז ג״ץ ושלושה תגים לכל אחת מן האותיות האלה: שי״ן ועי״ן של ״שמע״, שתי טי״תין של ״לטוטפות״, נו״ן של ״נפשך״, שתי זיי״נין של ״מזוזת״, גימ״ל של ״דגנך״ וצד״י של ״הארץ״. הטור תמה על הזכרת שעטנ״ז ג״ץ, והמחבר מסביר שהוזכרו להשלמת האל״ף בי״ת.
+- **EN** — For Shema and Vehayah Im Shamoa, it lists שעטנ״ז ג״ץ and three crowns each for the following: shin and ayin of ״שמע״, both tets of ״לטוטפות״, nun of ״נפשך״, both zayins of ״מזוזת״, gimel of ״דגנך״, and tzadi of ״הארץ״. Tur questions why שעטנ״ז ג״ץ is mentioned. The author explains that it completes the alphabet.

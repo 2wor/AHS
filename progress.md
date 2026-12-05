@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 36
+- **Target:** Orach Chaim, Siman 37
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–35 passed editorial and structural review, totaling 478 se’ifim.
+- **Review status:** Simanim 1–36 passed editorial and structural review, totaling 504 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 36 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 37 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -55,3 +55,9 @@ Siman 33 is complete. All eight se’ifim passed source, bilingual, and structur
 Siman 34 is complete. All nine entries passed source, bilingual, and structural QA. Verified Torah writing order against the differing housing arrangements and the wearer and reader perspectives. Preserved the separate pouch rule, the designation exception, and the author’s uncertainties about attribution and textual variants. Next is Orach Chaim 35:1.
 
 Siman 35 is complete. All three se’ifim passed source, bilingual, and structural QA. Verified all 44 prescribed line openings in both blocks, the distinction between customary and invalidating line counts, and the limits on lengthening letters. Next is Orach Chaim 36:1.
+
+Siman 36:1–8 passed Hebrew source, bilingual, and structural batch QA. The edition preserves the tentative scope of child identification and the open Torah-scroll question. At 36:1, the pinned export’s split-letter illustration is malformed. The clear prohibition is retained. Final chapter QA is pending.
+
+Siman 36:9–17 passed Hebrew source, bilingual, and structural batch QA. Preserved required versus preferred letterforms, the different rulings for medial and final kaf, and the two open-mem forms. Final chapter QA is pending.
+
+Siman 36 is complete. The last nine se’ifim passed source and bilingual QA. Final review verified all 26 entries, cross-checked essential contact, medial and final kaf, and the vav, zayin, and nun distinctions. Crowning instructions and cited lists match the Hebrew source. Se’ifim 1, 6–7, and 26 preserve or record the source’s defective illustration, unclear reading, or unresolved alternatives. Next is Orach Chaim 37:1.
