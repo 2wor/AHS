@@ -6584,3 +6584,64 @@
 
 - **HE** — ב״שמע״ וב״והיה אם שמע״ מונה שעטנ״ז ג״ץ ושלושה תגים לכל אחת מן האותיות האלה: שי״ן ועי״ן של ״שמע״, שתי טי״תין של ״לטוטפות״, נו״ן של ״נפשך״, שתי זיי״נין של ״מזוזת״, גימ״ל של ״דגנך״ וצד״י של ״הארץ״. הטור תמה על הזכרת שעטנ״ז ג״ץ, והמחבר מסביר שהוזכרו להשלמת האל״ף בי״ת.
 - **EN** — For Shema and Vehayah Im Shamoa, it lists שעטנ״ז ג״ץ and three crowns each for the following: shin and ayin of ״שמע״, both tets of ״לטוטפות״, nun of ״נפשך״, both zayins of ״מזוזת״, gimel of ״דגנך״, and tzadi of ״הארץ״. Tur questions why שעטנ״ז ג״ץ is mentioned. The author explains that it completes the alphabet.
+
+# Orach Chaim — סימן 37
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל איש מישראל ייזהר במצוות תפילין ויהדר אחר סופר ירא ה׳ ותפילין נאות ומהודרות. קונים תפילין לשנים רבות, וראוי שלא לחסוך בהוצאה זו.**
+- **EN** — **Every Jewish man should take care to observe tefillin and seek a scribe who fears Hashem and fine tefillin made to a high standard. Since one buys tefillin to last many years, one should not skimp on this mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — המניח תפילין מאריך ימים, שנאמר ״ה׳ עליהם יחיה״ (מנחות מ״ד ע״א). לרש״י, יחיו הנושאים עליהם את שם ה׳ בתפילין. בשימושא רבה נאמר שהמניח תפילין, מתעטף בציצית, קורא שמע ומתפלל מובטח שהוא בן העולם הבא, אין אש גיהינום שולטת בו ועוונותיו נמחלים (טור).
+- **EN** — One who wears tefillin merits a long life, as derived from “Hashem, upon them one lives” (Menachot 44a). Rashi explains that those who bear Hashem’s Name in their tefillin will live. Shimusha Rabbah says that one who puts on tefillin, wraps in tzitzit, recites Shema, and prays is assured a share in the World to Come. The fire of Gehinnom has no power over him, and his sins are forgiven (Tur).
+
+- **HE** — הנפנה, נוטל ידיו, מניח תפילין, קורא שמע ומתפלל כאילו בנה מזבח והקריב קרבן (ברכות ט״ו ע״א). מי שאינו מניח עובר בשמונה עשה, כי של יד ושל ראש נאמרו בכל אחת מארבע הפרשיות (מנחות שם), ונקרא ״פושע ישראל בגופו״ (ראש השנה ט״ז ע״א).
+- **EN** — One who relieves himself, washes his hands, puts on tefillin, recites Shema, and prays is regarded as having built an altar and offered a sacrifice on it (Berachot 15a). One who omits tefillin transgresses eight positive commands, since both arm and head tefillin are prescribed in each of the four passages (Menachot, ibid.). The Talmud calls such a person a Jew who sins with his body (Rosh Hashanah 16a).
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרא״ש (מובא בב״ח), מי שנמנע מתפילין מפני שהן בזויות עליו הוא ״פושע ישראל בגופו״ ונדון לדורי דורות בגיהינום (ראש השנה י״ז ע״א). הנמנע מפני שאינו רוצה להפסיק ממלאכתו נכלל גם הוא בכך, ונידון שנים עשר חודש. החושש שאין גופו נקי אינו בכלל ״פושע ישראל״, אבל חוטא בכך שאינו נזהר במשך הזמן הקצר של קריאת שמע ותפילה.
+- **EN** — According to Rosh, cited by Bach, one who omits tefillin out of contempt is counted as a Jew who sins with his body and is judged in Gehinnom for generations (Rosh Hashanah 17a). One who omits them because he is unwilling to pause his work also falls in that category and is judged for twelve months. One who refrains out of concern that he cannot maintain bodily cleanliness falls outside that category. He still sins by failing to take care for the short period of Shema and prayer.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, מצוות תפילין שיהיו עליו כל היום. מאחר שצריך גוף נקי ולהיזהר מהפחה ומהיסח הדעת, ולא כל אדם יכול להיזהר, המנהג להניחן בשעת קריאת שמע ותפילה. המחבר מבאר שיוצא ידי חובת התורה בהנחה לזמן קצר ביום, בשעת קריאת שמע ותפילה, ואין חובה ללובשן כל היום. אם לא הניח כלל באותו יום, ביטל עשה.**
+- **EN** — **According to Tur and Shulchan Aruch, the mitzvah is to wear tefillin throughout the day. Since this requires bodily cleanliness, care against passing wind, and avoiding diversion of attention, which not everyone can sustain, the custom is to wear them during Shema and prayer. The author explains that one fulfills the Torah obligation by wearing them for a short period during the day, at Shema and prayer. All-day wear is recommended. Omitting them for the entire day neglects a positive command.**
+
+### טעם הדין / Rationale
+
+- **HE** — ראוי ללבוש תפילין כל היום מפני שיש בהן ייחוד ה׳, יראתו ואהבתו ועול מצוות. כך נהגו חכמי המשנה והגמרא, רבנן סבוראי והגאונים.
+- **EN** — Wearing tefillin all day is fitting because they express Hashem’s oneness, fear and love of Him, and acceptance of the yoke of mitzvot. This was the practice of the Sages of the Mishnah and Gemara, the Savoraim, and the Geonim.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש שמבינים שכיום גם הבטוח שייזהר מהפחה ומהיסח הדעת לא יניח כל היום (עיין מגן אברהם ס״ק ב׳). המחבר חולק, ומזכיר יחידי סגולה שלבשו כל היום ואת מנהג היחידים במקומו ללמוד מעט בתפילין לאחר התפילה. מגן אברהם מביא שהרמ״ע מפאנו תיקן להניחן שנית במנחה, והמחבר משבח את הנוהגים כך.
+- **EN** — Some read the present custom to preclude wearing tefillin all day even for someone confident of avoiding passing wind or diversion of attention (see Magen Avraham, subpar. 2). The author disagrees and mentions exemplary individuals who wore them throughout the day and the few in his time who studied briefly in tefillin after prayer. Magen Avraham reports that R. Menachem Azariah of Fano instituted putting them on again for Minchah, and the author praises those who do so.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן היודע לשמור תפילין בטהרה, שלא יפיח או יישן בהן ושלא ייכנס בהן לבית הכיסא, אביו חייב לקנות לו תפילין לחינוך. עד שיודע להיזהר אסור לתת לו תפילין. הרמ״א מביא דעה שמתחילים רק בגיל שלוש עשרה שנה ויום אחד, וקובע שכך המנהג ואין לשנות. מגן אברהם (ס״ק ד׳) מתאר התחלה חודשיים או שלושה לפני כן. בזמן המחבר מתחילים חודש קודם, ויש שאינם מתחילים כלל לפני הזמן.**
+- **EN** — **A father must buy tefillin for a minor who knows how to safeguard their sanctity by avoiding passing wind, sleeping in them, and entering a privy in them. This is for chinuch. Until the child knows how to take such care, giving him tefillin is forbidden. Rema cites a view that one starts only at thirteen years and one day and says that this custom should be retained. Magen Avraham (subpar. 4) reports starting two or three months earlier. In the author’s time the practice was to start one month earlier, and some did not start early at all.**
+
+### טעם הדין / Rationale
+
+- **HE** — הב״ח, אליה רבה, פרי מגדים ורבי עקיבא איגר דוחים את הדעה המצמצמת, כי בגיל שלוש עשרה שנה ויום אחד חיוב המצוות כבר מוטל עליו עצמו. יש מפרשים שהדעה מחייבת אז אף שלא הביא שתי שערות (רבי עקיבא איגר, וכן משמע מפרי מגדים). זו דעת יחיד של העיטור, ובית יוסף דוחה אותה מדברי הראשונים שדיברו בקטן ממש.
+- **EN** — Bach, Eliyah Rabbah, Pri Megadim, and R. Akiva Eiger reject the restrictive view because at thirteen years and one day the person’s mitzvah obligation rests on him directly. Some explain the view as requiring tefillin at that age even if he has not developed two hairs (R. Akiva Eiger, with the same implication in Pri Megadim). It is Itur’s isolated opinion. Beit Yosef rejects it because the early authorities speak of an actual minor.
+
+- **HE** — המחבר מסכים שמעיקר הדין מדובר בקטן ממש, כפי שנהגו בימי התלמוד שהיו פרושים וזריזים. הוא מבאר שהרמ״א מתאר מנהג שנקבע מפני שאין לסמוך בזמן הזה על קטן שטרם מלאו לו שלוש עשרה שישמור על הקדושה, והלוואי שייזהר אף לאחר מכן.
+- **EN** — The author agrees that the underlying law applies to an actual minor, as in Talmudic times when people were exceptionally careful. He explains Rema’s custom on the grounds that in his time a child under thirteen could not be relied on to safeguard sanctity, and even at thirteen one could only hope for such care.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו יודע טעם למנהג העממי שיתום יתחיל שנה קודם, ואינו רואה לנכון לנהוג כך. אין לתת תפילין לחרש או לשוטה, מפני שלא ייזהרו בקדושתן.
+- **EN** — The author knows no reason for the popular practice of an orphan starting a year early and considers it improper. Do not give tefillin to a cheresh or shoteh, since they will not safeguard their sanctity.
