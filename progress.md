@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 35
+- **Target:** Orach Chaim, Siman 36
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–34 passed editorial and structural review, totaling 475 se’ifim.
+- **Review status:** Simanim 1–35 passed editorial and structural review, totaling 478 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 35 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 36 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -53,3 +53,5 @@ Siman 32 is complete. Se’ifim 84–91 passed Hebrew source and bilingual revie
 Siman 33 is complete. All eight se’ifim passed source, bilingual, and structural QA. Chapter review reconciled the age distinctions for housing damage and torn stitching, the different kinds of strap repair, and the scope of the pressing-need permission and blessing. Checked the hanging strap measures against 27:22. Next is Orach Chaim 34:1.
 
 Siman 34 is complete. All nine entries passed source, bilingual, and structural QA. Verified Torah writing order against the differing housing arrangements and the wearer and reader perspectives. Preserved the separate pouch rule, the designation exception, and the author’s uncertainties about attribution and textual variants. Next is Orach Chaim 35:1.
+
+Siman 35 is complete. All three se’ifim passed source, bilingual, and structural QA. Verified all 44 prescribed line openings in both blocks, the distinction between customary and invalidating line counts, and the limits on lengthening letters. Next is Orach Chaim 36:1.

@@ -6226,3 +6226,39 @@
 
 - **HE** — ראשי השיני״ן של ״קדש״ ו״שמע״ עם השיני״ן של תפילי הראש הסמוכות להן הם שלושה עשר, כמניין ״אחד״. שני הסדרים אמת בכוונת התורה, וכעת סדר רש״י נכון יותר לדעת המחבר. עתה קוראים את ״שמע״ ו״והיה אם שמע״ שבצד שמאל בסדר הקריאה, ״שמע״ תחילה. לעתיד יפרש מן השמאל פנימה, ״שמע״ בחוץ ואחריה ״והיה אם שמע״, ונמצאו ״שמע״ בסוף הסדר ושתי ״והיה״ באמצע.
 - **EN** — The shins of Kadesh and Shema and the adjacent shins of the head housings have thirteen heads together, the numerical value of echad, “one.” Both arrangements express the Torah’s intent, and the author considers Rashi’s order more fitting now. The baraita’s Shema and Vehayah Im Shamoa on the left are read in ordinary reading order today, with Shema first. For the future the author reads them from the outer left inward, with Shema first from that side, so Shema is last in the ordinary sequence and the two Vehayah passages are in the middle.
+
+# Orach Chaim — סימן 35
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על פי קבלת הקדמונים, כותבים כל פרשה בשל יד בשבע שיטות ובשל ראש בארבע. שינוי המניין אינו פוסל, כי הדבר לא נתפרש בגמרא וטעמו לא נתגלה. עם זאת, סופר שאינו נוהג כן אינו משובח וצריך לבדוק אחריו.**
+- **EN** — **Following the early tradition, write each arm-tefillin passage on seven lines and each head-tefillin passage on four. A different line count does not invalidate the tefillin, since the Talmud does not specify the count and the reason was not disclosed. Still, a scribe who departs from the custom is not deserving of praise, and his work should be checked.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע ששבע שיטות של יד כנגד הלב, הנתון תחת הזמן ובו טוב ורע, והזמן כלול בשבעה ימים. של ראש כנגד המוח שכולו קודש, וארבע השיטות כנגד ארבע אותיות שמו של ה׳ (עיין זוהר פנחס רנ״ז ע״א, ״פקודא שתיתאה״).
+- **EN** — The author suggests that the seven lines of the arm tefillin correspond to the heart, which is subject to time and contains good and evil. Time is encompassed by the seven days. The head tefillin correspond to the brain, which is entirely sacred, and their four lines to the four letters of Hashem’s Name (see Zohar Pinchas 257a, “Pekuda Shetita’ah”).
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראשי השיטות בשל יד. ״קדש״ — ״וידבר״, ״את היום״, ״יוצאים״, ״לתת״, ״חג״, ״ההוא״, ״תורת״. ״והיה כי יביאך״ — ״והיה״, ״רחם״, ״בשה״, ״לאמר״, ״הקשה״, ״בהמה״, ״לאות״. ״שמע״ — ״שמע״, ״את״, ״והיו״, ״לבבך״, ״ובלכתך״, ״ידך״, ״מזוזות״. ״והיה אם שמע״ — ״והיה״, ״ובכל נפשכם״, ״ואכלת״, ״ה׳ בכם״, ״אשר ה׳״, ״בין עיניכם״, ״ביתך ובשעריך״.**
+- **EN** — **Line openings for the arm tefillin. Kadesh — ״וידבר״, ״את היום״, ״יוצאים״, ״לתת״, ״חג״, ״ההוא״, ״תורת״. Vehayah Ki Yevi’acha — ״והיה״, ״רחם״, ״בשה״, ״לאמר״, ״הקשה״, ״בהמה״, ״לאות״. Shema — ״שמע״, ״את״, ״והיו״, ״לבבך״, ״ובלכתך״, ״ידך״, ״מזוזות״. Vehayah Im Shamoa — ״והיה״, ״ובכל נפשכם״, ״ואכלת״, ״ה׳ בכם״, ״אשר ה׳״, ״בין עיניכם״, ״ביתך ובשעריך״.**
+
+- **HE** — **ראשי השיטות בשל ראש. ״קדש״ — ״וידבר״, ״מזה״, ״הזאת״, ״זה״. ״והיה כי יביאך״ — ״והיה״, ״וכל פטר חמור״, ״ממצרים מבית״, ״כל פטר רחם הזכרים״. ״שמע״ — ״שמע״, ״נפשך״, ״לבבך״, ״על״. ״והיה אם שמע״ — ״והיה״, ״עשב״, ״לא תתן״, ״את בניכם״.**
+- **EN** — **Line openings for the head tefillin. Kadesh — ״וידבר״, ״מזה״, ״הזאת״, ״זה״. Vehayah Ki Yevi’acha — ״והיה״, ״וכל פטר חמור״, ״ממצרים מבית״, ״כל פטר רחם הזכרים״. Shema — ״שמע״, ״נפשך״, ״לבבך״, ״על״. Vehayah Im Shamoa — ״והיה״, ״עשב״, ״לא תתן״, ״את בניכם״.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגר״ז כותב שהסופרים מדקדקים במניין השיטות ואינם מדקדקים בראשיהן, ואין להאריך או לקצר אותיות כדי לכוון את ראשי השיטות. מותר להאריך מעט אותיות בשיטה השנייה כדי לכוון את סופי השיטות. הארכה הניכרת לעין לעומת שאר האותיות אסורה, מפני שהכתב נראה כמנומר (יורה דעה רע״ג ורע״ה).**
+- **EN** — **R. Zalman writes that scribes are particular about the number of lines and do not insist on the line openings. One should not lengthen or shorten letters to match the prescribed openings. It is permissible to extend letters slightly in the second line to align the line endings. Letters may not be visibly longer than the others, because this makes the writing look uneven (Yoreh De’ah 273 and 275).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סופרים מומחים במקומו של המחבר מכוונים את ראשי השיטות בלי להאריך או לקצר אותיות. המחבר מבקש להישמר בכל הוראות הקדמונים, שלהם נגלו תעלומות חכמה.
+- **EN** — Expert scribes in the author’s region match the customary line openings without lengthening or shortening the letters. The author urges care in following all the early authorities’ instructions, since hidden wisdom was revealed to them.
