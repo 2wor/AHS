@@ -2534,6 +2534,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 325,
+      "expected_source_seif_count": 32,
+      "completed_verified_seif_count": 32,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:325",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0325.md",
+      "output_sha256": "910e11c585de7a8936476cdbb5171c3dbd4847b82e6870de9f67191198ab1d8d",
+      "source_he_words": 4718,
+      "kitzur_he_words": 1593,
+      "he_compression_pct": 33.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "325:5 (SA Seif 2 omission of no-biblical-public-domain condition from Tosafos Yeshanim/BY tzarich iyun)",
+        "325:25 (apparent printing error in MA/gloss on giving money to non-Jew on Shabbos)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
