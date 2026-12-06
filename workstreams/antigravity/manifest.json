@@ -2069,6 +2069,45 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 310,
+      "expected_source_seif_count": 16,
+      "completed_verified_seif_count": 16,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:310",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0310.md",
+      "output_sha256": "cbdef66cda242029ec3f7ff2279ee7f4b273cb69d4a82b2d4c5193254723079e",
+      "source_he_words": 2602,
+      "kitzur_he_words": 926,
+      "he_compression_pct": 35.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        {
+          "seif": 10,
+          "note": "Author leaves tz.i. on Rema Seif 7 implying empty purses are melachto l-heter per Rif/Rambam."
+        },
+        {
+          "seif": 11,
+          "note": "Author notes he does not have Raavan book on hand and critiques Magen Avraham subpar. 5 citations."
+        },
+        {
+          "seif": 13,
+          "note": "Author leaves tz.i. on why a table drawer with coins would not be subordinate to the table, rejecting Magen Avraham analogy to muchni."
+        }
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"

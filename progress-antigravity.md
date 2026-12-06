@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 310, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 310:1
-- **Completed simanim:** Orach Chaim 242–309 (68 / 456 simanim)
-- **Verified se’ifim total:** 1,159 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 825 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 311, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 311:1
+- **Completed simanim:** Orach Chaim 242–310 (69 / 456 simanim)
+- **Verified se’ifim total:** 1,175 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 841 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed #9 at 810 se’ifim (Siman 308, 75 se’ifim: 45.9% compression, 1.30 EN/HE parity, 0 Shemos/formatting/parity defects; next check #10 due at <=910 se’ifim, scheduled after Siman 313 at 907 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–308 published and verified; Siman 309 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–308 verified identical; Siman 309 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–309 published and verified; Siman 310 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–309 verified identical; Siman 310 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -103,6 +103,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0307.md` — Orach Chaim Siman 307 (33/33 se’ifim verified; SHA-256 `b83b550ea79734da74cbe44fc882577d262c4455fa3771bf2126e105aec424b6`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0308.md` — Orach Chaim Siman 308 (75/75 se’ifim verified; SHA-256 `75488c60dd978f8b1b7717ee43d945ce7f1a28a2ade5999cf811c7b160847ccb`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0309.md` — Orach Chaim Siman 309 (15/15 se’ifim verified; SHA-256 `70b562925b4261672bcfd6fd3aafe05d0b24804d0ee050ae76dc1e7990e07cf2`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0310.md` — Orach Chaim Siman 310 (16/16 se’ifim verified; SHA-256 `cbdef66cda242029ec3f7ff2279ee7f4b273cb69d4a82b2d4c5193254723079e`).
 
 ## Material source anomalies & open questions
 
@@ -164,6 +165,7 @@
 - **307:6, 307:16, 307:31, 307:33** — Author leaves `צ״ע` on Tur/SA Se’if 12 needing the business-document decree for high wall writing, Taz subpar. 3 forbidding Shabbat benefit from an uninstructed purchase, and separating definite tithes during *bein hashemashot* when preoccupied all day; notes the Talmudic source of Rambam 6:21 is unknown to him.
 - **308:25, 308:28, 308:40, 308:48, 308:57, 308:61, 308:67** — Author leaves `צ״ע`/`צע״ג` on Magen Avraham subpar. 21 departing from Rashi on utensil-building, dissenting view rejecting mental designation for flax/wool on wounds, `בשר תפוח` tension between Rambam/Tur/SA and Tosafot/Rashi-in-Rif, pre-Shabbat *graf shel re’i* vs. Se’if 63, and Ba’al HaMa’or in Magen Avraham subpar. 71; identifies probable printing error in Tur/SA Se’if 11 (`מחט שלימה` for `מחט של יד`); pinned export cites `סעיף ב׳` for `סעיף כ׳` in 308:40.
 - **309:3, 309:11** — Author notes Magen Avraham subpar. 3 (wedging a stone in a basket) appears erroneous (confirmed by Yerushalmi in Se’if 4), and notes Taz subpar. 1 leaves moving a tablecloth after candles are removed as `צ״ע` (resolved in Se’if 12).
+- **310:10, 310:11, 310:13** — Author leaves `צ״ע` on Rema Se’if 7 implying empty purses are *melachto l’heter* per Rif/Rambam and on why a table drawer with coins would not be subordinate to the table; notes he does not have Ra’avan’s book on hand.
 
 ## Unresolved editorial issues
 
@@ -228,8 +230,9 @@
 - **Siman 306 (25 se’ifim):** Completed, QA passed, published and verified (`a51ab11`).
 - **Siman 307 (33 se’ifim):** Completed, QA passed, published and verified (`7ba5a24`). **Consistency Check #8 (Simanim 304–307, 87 se’ifim):** Passed (37.2%–60.5% compression, 1.35–1.51 EN/HE parity, 0 defects).
 - **Siman 308 (75 se’ifim):** Completed, QA passed, published and verified (`c9cd2bf`). **Consistency Check #9 (Siman 308, 75 se’ifim):** Passed (45.9% compression, 1.30 EN/HE parity, 0 defects).
-- **Siman 309 (15 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0309.md`, 1,912 -> 938 words, 49.1%; 0 errors). Cumulative Session 4: 825/1,500 (total workstream: 1,159/5,467).
+- **Siman 309 (15 se’ifim):** Completed, QA passed, published and verified (`141adb8`).
+- **Siman 310 (16 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0310.md`, 2,602 -> 926 words, 35.6%; 0 errors). Cumulative Session 4: 841/1,500 (total workstream: 1,175/5,467).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 310, Se’if 1 (16 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 311, Se’if 1 (22 se’ifim in the authoritative export).
