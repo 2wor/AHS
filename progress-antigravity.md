@@ -4,12 +4,12 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 302, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 302:1
-- **Completed simanim:** Orach Chaim 242–301 (60 / 456 simanim)
-- **Verified se’ifim total:** 926 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 592 / 1,500 (Session 4)
-- **Last 100-se’if editorial consistency check:** Passed #6 at 549 se’ifim (Mid-Siman 301:1–80, 80 se’ifim: 67.7% compression, 1.46 EN/HE parity, 0 defects; plus full Siman 301 123/123 QA at 66.1% / 1.47 EN/HE, 0 defects; next check #7 due at <=649 se’ifim)
+- **Current target:** Orach Chaim, Siman 303, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 303:1
+- **Completed simanim:** Orach Chaim 242–302 (61 / 456 simanim)
+- **Verified se’ifim total:** 950 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 616 / 1,500 (Session 4)
+- **Last 100-se’if editorial consistency check:** Passed #6 at 549 se’ifim (Mid-Siman 301:1–80, 80 se’ifim: 67.7% compression, 1.46 EN/HE parity, 0 defects; plus full Siman 301 123/123 QA at 66.1% / 1.47 EN/HE, 0 defects; next check #7 due at <=649 se’ifim, scheduled after Siman 303 at 648 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–300 published and verified; Siman 301 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–300 verified identical; Siman 301 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–301 published and verified; Siman 302 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–301 verified identical; Siman 302 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -95,6 +95,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0299.md` — Orach Chaim Siman 299 (24/24 se’ifim verified; SHA-256 `e198d086646ce1137295e6031d2fbd1b4257efc5951f7af8d6907e00b6308093`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0300.md` — Orach Chaim Siman 300 (4/4 se’ifim verified; SHA-256 `96ad8227f47fcf831983b7c7fcbfca6a2fa24408e1516c2d214519ecf5d40418`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0301.md` — Orach Chaim Siman 301 (123/123 se’ifim verified; SHA-256 `dd4a2fab3b0fa4a93a90a3de8667df8d7499a7dbdbd36daff83db0391d8dc706`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0302.md` — Orach Chaim Siman 302 (24/24 se’ifim verified; SHA-256 `de7c5b1e9a94cdbb92f06bb829bebdb714fa26eb61d368135756f8682924521c`).
 
 ## Material source anomalies & open questions
 
@@ -149,6 +150,7 @@
 - **298:4, 298:10, 298:16, 298:17** — Author leaves `צ״ע` on Ra’avad (searching for fire on Yom Kippur night), Rama of Fano (fire struck by a non-Jew on Motza’ei Shabbat), individual flame blessings contrary to Beit Hillel in Bavli (pinned export also has raw wikilink artifact `ה[תוספתא ברכות פרק ה|תוספתא פרק ה׳ דברכות]]`), and Geonim in Rashba (blind person’s cup-Havdalah).
 - **299:13, 299:15, 299:16, 299:23** — Author notes printing errors in Taz subpar. 6 and rejects Magen Avraham subpar. 10’s objection from the Four Cups; notes puzzling internal tension in our text of the Rif (`כל היום` vs. `עד יום ג׳`); pinned export has typo `כבעל הלכות גדולות` for `בבעל הלכות גדולות`; author resolves puzzling Zohar wording (`עד דמבדלי על כסא`) as exclusive (`עד ולא עד בכלל`).
 - **301:1, 301:2, 301:6, 301:9, 301:18, 301:24, 301:34, 301:63, 301:77, 301:82, 301:91, 301:101, 301:102** — Pinned export typos (`מהבית` for `מהביא`, `קדוש` for `קרוש`, `ומפץ שמע מינהייר`, `אמונתו` for `אומנתו`); author leaves `צ״ע`/`צע״ג` on shoulder-carrying small loads, Rambam’s unconditional quarter-*revi’it* for wine, Rambam omitting Yerushalmi on Median wheat, omission of reed mat (*mapatz*), Tosefta Beitzah 4:2 on half-measure, Hagahot Maimoniot on R. Meir, Magen Avraham subpar. 32 / Levush on bells, Magen Avraham subpar. 45 outside an eruv, and men wearing coarse sheets in rain; notes printing error in Magen Avraham subpar. 39 and misplaced Rema gloss in SA Se’if 30 (belongs to Se’if 29).
+- **302:12, 302:18, 302:19, 302:23** — Author leaves `צ״ע`/`צע״ג` on Tur/SA omitting bed-making, the opinion forbidding all water-washing on leather, Magen Avraham subpar. 19 citing 301:46, and Shulchan Aruch Se’if 12 forbidding wiping a wet cup (noting universal lenient custom, Radbaz §213).
 
 ## Unresolved editorial issues
 
@@ -205,8 +207,9 @@
 - **Siman 298 (18 se’ifim):** Completed, QA passed, published and verified (`e4f865c`).
 - **Siman 299 (24 se’ifim):** Completed, QA passed, published and verified (`fa979ed`).
 - **Siman 300 (4 se’ifim):** Completed, QA passed, published and verified (`9f93e2a`). **Consistency Check #5 (Simanim 294–300, 87 se’ifim):** Passed (74.4%–100.0% compression, 1.26–1.53 EN/HE parity, 0 defects).
-- **Siman 301 (123 se’ifim):** Drafted in 8 internal batches, source-checked, bilingual-checked, QA passed (`siman-0301.md`, 17,879 -> 11,810 words, 66.1%; EN/HE 1.47; 0 errors). **Consistency Check #6 (Mid-Siman 301:1–80, 80 se’ifim):** Passed (67.7% compression, 1.46 EN/HE parity, 0 defects). Cumulative Session 4: 592/1,500.
+- **Siman 301 (123 se’ifim):** Completed, QA passed, published and verified (`f230839`). **Consistency Check #6 (Mid-Siman 301:1–80, 80 se’ifim):** Passed (67.7% compression, 1.46 EN/HE parity, 0 defects).
+- **Siman 302 (24 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0302.md`, 2,895 -> 1,752 words, 60.5%; 0 errors). Cumulative Session 4: 616/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 302, Se’if 1 (24 se’ifim in the authoritative export), followed by Siman 303 (32 se’ifim) and Periodic Editorial Consistency Check #7 (301:81–123 + Simanim 302–303 = 99 se’ifim, at 648/1,500).
+Draft Orach Chaim, Siman 303, Se’if 1 (32 se’ifim in the authoritative export), followed by Periodic Editorial Consistency Check #7 (301:81–123 + Simanim 302–303 = 99 se’ifim, at 648/1,500).
