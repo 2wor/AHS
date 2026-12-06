@@ -2200,6 +2200,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 314,
+      "expected_source_seif_count": 26,
+      "completed_verified_seif_count": 26,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:314",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0314.md",
+      "output_sha256": "2567362524b8059faab0ba4970a7db3c5047224a86ab7b2c365cbc44facb7e0d",
+      "source_he_words": 3710,
+      "kitzur_he_words": 1464,
+      "he_compression_pct": 39.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "314:7 (Tur/SA omission of lenient view on breaking intact barrel tzarich iyun)",
+        "314:15 (source typo לסתום שרשרות החבל for לסתור שרשרות החבל, confirmed by 314:19)",
+        "314:21 (tzarich iyun on night-only encampment in Bamidbar)",
+        "314:23 (tzarich iyun on wax muktzeh and MA subpar. 16 preparation)",
+        "314:25 (possible printing error אז in Rema gloss; Taz tzarich iyun)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
