@@ -2108,6 +2108,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 311,
+      "expected_source_seif_count": 22,
+      "completed_verified_seif_count": 22,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:311",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0311.md",
+      "output_sha256": "5acc00652367f96a0fef04f07b4738dafbbb249764af068caf144f7d4fd14396",
+      "source_he_words": 3608,
+      "kitzur_he_words": 1812,
+      "he_compression_pct": 50.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "311:6 (Beis Yosef difficulty from Rav Sheshes remains severe)",
+        "311:7 (MA subpar. 18 tzarich iyun on sukkah vs. home)",
+        "311:8 (Tur stricter on muktzeh than carrying)",
+        "311:17 (MA subpar. 20 query on non-Jew closing eyes)",
+        "311:22 (Rema broad rule on food as basis reconciled via Kol Bo)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
