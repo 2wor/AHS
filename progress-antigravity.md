@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–336 published and verified; Siman 337 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–336 verified identical; Siman 337 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–337 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–337 verified identical (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -285,7 +285,7 @@
 - **Siman 334 (45 se’ifim):** Completed, QA passed, published and verified (`4cac45f`).
 - **Siman 335 (9 se’ifim):** Completed, QA passed, published and verified (`a101874`). **Consistency Check #17 (Simanim 332–335, 65 se’ifim):** Passed (80.9%–94.2% compression, 1.29–1.40 EN/HE parity, 0 defects).
 - **Siman 336 (38 se’ifim):** Completed, QA passed, published and verified (`102249f`).
-- **Siman 337 (8 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0337.md`, 837 -> 763 words, 91.2%; 0 errors). **Final Consistency Check #18 (Simanim 336–337, 46 se’ifim):** Passed (77.6%–91.2% compression, 1.27–1.29 EN/HE parity, 0 defects). Cumulative Session 4: **1,489/1,500** (clean stop; Siman 338 has 15 se’ifim -> 1,504 > 1,500; total workstream: **1,823/5,467**; **96/456** simanim).
+- **Siman 337 (8 se’ifim):** Completed, QA passed, published and verified (`e7bbcde`). **Final Consistency Check #18 (Simanim 336–337, 46 se’ifim):** Passed (77.6%–91.2% compression, 1.27–1.29 EN/HE parity, 0 defects). Cumulative Session 4: **1,489/1,500** (clean stop; Siman 338 has 15 se’ifim -> 1,504 > 1,500; total workstream: **1,823/5,467**; **96/456** simanim).
 
 ## Exact next action
 
