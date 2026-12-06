@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 258, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 258:1
-- **Completed simanim:** Orach Chaim 242–257 (16 / 456 simanim)
-- **Verified se’ifim total:** 286 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 200 / 250 (Session 3)
+- **Current target:** Orach Chaim, Siman 259, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 259:1
+- **Completed simanim:** Orach Chaim 242–258 (17 / 456 simanim)
+- **Verified se’ifim total:** 290 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 204 / 250 (Session 3)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -28,8 +28,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–256 published and verified; Siman 257 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–256 verified identical; Siman 257 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–257 published and verified; Siman 258 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–257 verified identical; Siman 258 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -50,6 +50,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0255.md` — Orach Chaim Siman 255 (4/4 se’ifim verified; SHA-256 `9b53cc8c5fcaf7bc03c6644fc29f1ac98596186ae3a2e4ca6467979b5384a53b`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0256.md` — Orach Chaim Siman 256 (3/3 se’ifim verified; SHA-256 `45088905eb1e3effac46190dc7c2014af203f65b03a4d98f112fa15c5dfa3c89`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0257.md` — Orach Chaim Siman 257 (22/22 se’ifim verified; SHA-256 `a7c8f2190f84ef05ff5e983a974cb9d36892fb86af25a7aa5e074b631c05fb9d`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0258.md` — Orach Chaim Siman 258 (4/4 se’ifim verified; SHA-256 `f42c038ea4d9e4a41b7bcfae81e29497e883f7fedd32c4783c906090ce29ef6d`).
 
 ## Material source anomalies & open questions
 
@@ -105,8 +106,9 @@
 - **Siman 254 (21 se’ifim):** Completed, QA passed, published and verified (`534aff7`).
 - **Siman 255 (4 se’ifim):** Completed, QA passed, published and verified (`3d66b34`).
 - **Siman 256 (3 se’ifim):** Completed, QA passed, published and verified (`47a10f7`).
-- **Siman 257 (22 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0257.md`, 3,165 -> 1,330 words, 42.0%; 0 errors). Cumulative Session 3: 200/250.
+- **Siman 257 (22 se’ifim):** Completed, QA passed, published and verified (`24c4315`).
+- **Siman 258 (4 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0258.md`, 440 -> 238 words, 54.1%; 0 errors). Cumulative Session 3: 204/250.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 258, Se’if 1 (4 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 259, Se’if 1 (15 se’ifim in the authoritative export).
