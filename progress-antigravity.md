@@ -28,8 +28,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–261 published and verified; Siman 262 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–261 verified identical; Siman 262 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–262 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–262 verified identical to primary (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -119,7 +119,7 @@
 - **Siman 259 (15 se’ifim):** Completed, QA passed, published and verified (`03eee46`).
 - **Siman 260 (7 se’ifim):** Completed, QA passed, published and verified (`c06b26f`).
 - **Siman 261 (17 se’ifim):** Completed, QA passed, published and verified (`412649c`).
-- **Siman 262 (5 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0262.md`, 611 -> 545 words, 89.2%; 0 errors). Session 3 total: 248/250.
+- **Siman 262 (5 se’ifim):** Completed, QA passed, published and verified (`dc1ff8c`). Session 3 total: 248/250.
 
 ## Exact next action
 
