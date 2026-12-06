@@ -2386,6 +2386,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 320,
+      "expected_source_seif_count": 36,
+      "completed_verified_seif_count": 36,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:320",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0320.md",
+      "output_sha256": "dbddbd53cc9508fb2c550785f8398c3ffdac3a58338faf17d66a4cb27e34fc9f",
+      "source_he_words": 4979,
+      "kitzur_he_words": 1619,
+      "he_compression_pct": 32.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "320:15 (MA subpar. 5 misquoted Bach on grapes in wine)",
+        "320:22 (SA Seif 9 tension between nolad and sun-melting snow)",
+        "320:23 (complete nolad classification of snow/fat tzarich iyun)",
+        "320:25 (crushing ice itself left tzarich iyun ldina)",
+        "320:26 (MA subpar. 15 prohibition on breaking river/well ice puzzling)",
+        "320:34 (Taz subpar. 12 on SA wine/laundering tzarich iyun)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
