@@ -411,6 +411,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 256,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:256",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0256.md",
+      "output_sha256": "45088905eb1e3effac46190dc7c2014af203f65b03a4d98f112fa15c5dfa3c89",
+      "source_he_words": 382,
+      "kitzur_he_words": 243,
+      "he_compression_pct": 63.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "256:2 — Author notes Rambam omitted hiding the shofar on the spot (Shabbat 35b)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
