@@ -2232,6 +2232,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 315,
+      "expected_source_seif_count": 18,
+      "completed_verified_seif_count": 18,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:315",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0315.md",
+      "output_sha256": "4577ac92ffbfa13b367528c738a0b131e4f1384e0a5cb870a4edd721f03db8b7",
+      "source_he_words": 2722,
+      "kitzur_he_words": 1183,
+      "he_compression_pct": 43.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "315:17 (Rambam/SA wording מעל הארץ noted as likely textual error for על הארץ)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
