@@ -1979,6 +1979,61 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 308,
+      "expected_source_seif_count": 75,
+      "completed_verified_seif_count": 75,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:308",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0308.md",
+      "output_sha256": "75488c60dd978f8b1b7717ee43d945ce7f1a28a2ade5999cf811c7b160847ccb",
+      "source_he_words": 10385,
+      "kitzur_he_words": 4771,
+      "he_compression_pct": 45.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        {
+          "seif": 25,
+          "note": "Author leaves tz.i. on Magen Avraham subpar. 21 departing from Rashi regarding building/demolishing in utensils."
+        },
+        {
+          "seif": 28,
+          "note": "Author identifies probable printing error in Tur/SA Seif 11 (מחט שלימה for מחט של יד as in Gemara and Rambam)."
+        },
+        {
+          "seif": 40,
+          "note": "Pinned Sefaria export cites טור וש״ע סעיף ב׳ (typo for סעיף כ׳); edition cites סעיף כ׳."
+        },
+        {
+          "seif": 48,
+          "note": "Author leaves tz.i. on the dissenting view rejecting mental designation alone for flax/wool on a wound."
+        },
+        {
+          "seif": 57,
+          "note": "Author leaves tz.i. on textual/interpretive tension between Rambam/Tur/SA and Tosafot/Rashi-in-Rif on בשר תפוח."
+        },
+        {
+          "seif": 61,
+          "note": "Author leaves tz.i. on whether a graf shel rei present from before Shabbat may be cleaned on Shabbat without a non-Jew, noting tension with Seif 63."
+        },
+        {
+          "seif": 67,
+          "note": "Author flags Baal HaMaor in Magen Avraham subpar. 71 as tz.i.g."
+        }
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
