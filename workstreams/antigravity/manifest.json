@@ -2260,6 +2260,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 316,
+      "expected_source_seif_count": 38,
+      "completed_verified_seif_count": 38,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:316",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0316.md",
+      "output_sha256": "e20add2969ddfb063cefd7694a8b430d65e1d67be805c0ef0caaf216e3186e55",
+      "source_he_words": 5990,
+      "kitzur_he_words": 2009,
+      "he_compression_pct": 33.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "316:4 (Beis Yosef distinction for tzipor dror against Rif/Rambam/Rosh/Tur tzarich iyun)",
+        "316:5 (trapping from non-escaped enclosure by first trapper tzarich iyun)",
+        "316:7 (Tur printing error omitting חייב after ישן סומא)",
+        "316:19 (MA subpar. 12 printing error שאין במינן נצוד for שיש במינן נצוד)",
+        "316:21 (Maggid Mishneh tzarich iyun gadol on Rashi, possibly student error)",
+        "316:33 (Beis Yosef misapplication of three permitted exemptions to domesticated birds)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
