@@ -2619,6 +2619,45 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 328,
+      "expected_source_seif_count": 58,
+      "completed_verified_seif_count": 58,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:328",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0328.md",
+      "output_sha256": "ffc6edfebdc9fb6e64839a876b10866b59a8bbbc1a44fadbd5b742570489a7c8",
+      "source_he_words": 7933,
+      "kitzur_he_words": 6268,
+      "he_compression_pct": 79.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "328:7 Rema 12 shinui/non-Jew astonishment (with Taz 5)",
+        "328:11 MA 9 hutrah vs dechuyah astonishment",
+        "328:16 MA 7 explanation of R\"I astonishment",
+        "328:21 BY/Bach/MA 2 unclear",
+        "328:32 wool sponge status tzarich iyun",
+        "328:37 legume in drainage issue tzarich iyun",
+        "328:39 SA 30 vs 47 apparent contradiction and Rambam omission wonder",
+        "328:42 Mishnah and Tosafos phrasing tzarich iyun",
+        "328:44 MA 39 Ramban hunger vs craving astonishment",
+        "328:45 MA 41 melacha she-eina tzericha legufa astonishment",
+        "328:47 Berachos 38a vs Rambam/Tur/SA tzarich iyun gadol",
+        "328:49 Taz 25 unclear"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
