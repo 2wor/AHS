@@ -2859,6 +2859,41 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 336,
+      "expected_source_seif_count": 38,
+      "completed_verified_seif_count": 38,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:336",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0336.md",
+      "output_sha256": "65149a7a786436c41430edbf2a9ee2dfe75329f55ce53b1c8ce539b581830289",
+      "source_he_words": 4885,
+      "kitzur_he_words": 3793,
+      "he_compression_pct": 77.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "336:7 gourd extending outside unperforated pot tzarich iyun",
+        "336:13 tzarich iyun on MA 1 positing dispute between Rashi and Rambam",
+        "336:16 source reversed editorial correction [לעלות] (לענות)",
+        "336:17 astonishment at Bach and Taz 4 forbidding soft reeds/herbs",
+        "336:21 rejects Biur Halacha stringency based on Semag",
+        "336:24 tzarich iyun on Taz 8 regarding mefarek on fruit on detached branch",
+        "336:31 astonishment at Tosefos Yom Tov and MA 14 regarding Yerushalmi",
+        "336:34-35 astonishment and tzarich iyun gadol on plucking hair/feathers after death vs memachek"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
