@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 268, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 268:1
-- **Completed simanim:** Orach Chaim 242–267 (26 / 456 simanim)
-- **Verified se’ifim total:** 424 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 90 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 269, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 269:1
+- **Completed simanim:** Orach Chaim 242–268 (27 / 456 simanim)
+- **Verified se’ifim total:** 442 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 108 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed at 90 se’ifim (Simanim 263–267: 50.7%–70.6% compression, 0 Shemos/formatting/parity defects; next check due at <=190 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–266 published and verified; Siman 267 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–266 verified identical; Siman 267 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–267 published and verified; Siman 268 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–267 verified identical; Siman 268 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -61,6 +61,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0265.md` — Orach Chaim Siman 265 (13/13 se’ifim verified; SHA-256 `6782ee444988033d3fbfc1af4efc4ae3cc10a81ed3df8a66ce621688e7a98ba7`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0266.md` — Orach Chaim Siman 266 (28/28 se’ifim verified; SHA-256 `a8eee358bf4115c2b030a2311283ceb2c499ba4857edff5e169fc1a0d84a9f47`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0267.md` — Orach Chaim Siman 267 (8/8 se’ifim verified; SHA-256 `8678407dadf41c28e6d869d72120441a32fe2357e89357b5c74cf1f0990a4192`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0268.md` — Orach Chaim Siman 268 (18/18 se’ifim verified; SHA-256 `724cc5df119fa80639dda92a854ed34666781209b112330289d99e76803b5ddb`).
 
 ## Material source anomalies & open questions
 
@@ -96,6 +97,7 @@
 - **263:2, 263:9, 263:12, 263:19, 263:22, 263:26** — Author notes he did not find the Yerushalmi citations for Shabbat/Yom Tov candle blessings; pinned export cites `סימן קצ״ח` for Havdalah by a blind person (actually Siman 298) and `מג״א בסימן קס״א סק״י` (typo for `רס״א` 261:10); author leaves `צ״ע לדינא` on household dragging (*gerirah d’gerirah*) and `צ״ע` on saying *Retzei* after saying *HaMavdil* mid-meal.
 - **265:2** — Author notes `צ״ע` on Rashi and Beit Yosef explaining oil taken from a separate perforated vessel above a lamp as `מכבה` (Rashi begins with `מוקצה` and ends with `מכבה`).
 - **266:14, 266:19, 266:22** — Author notes `צ״ע` on Magen Avraham (subpar. 7) regarding *shevitat behemto* in the wagon case, notes surprise that Ra’avad did not challenge Rambam on carrying a found purse under 4 *amot* (later located in Avodah Zarah 70a), and leaves Rambam’s Mishnah Commentary on the outer courtyard as `צ״ע בכל זה`.
+- **268:2, 268:10, 268:14** — Author notes he does not know why Ashkenazim omit *Yismechu* in Ma’ariv (`ולא ידעתי טעם לזה`), leaves Beit Yosef 268:4 (bare mention of Shabbat in weekday Amidah) as `צע״ג`, and pinned export cites Ex. 20:7 for `זכור את יום השבת לקדשו` (Ex. 20:8; disputed pointer omitted).
 
 ## Unresolved editorial issues
 
@@ -118,8 +120,9 @@
 - **Siman 264 (13 se’ifim):** Completed, QA passed, published and verified (`1720eb8`).
 - **Siman 265 (13 se’ifim):** Completed, QA passed, published and verified (`69d4958`).
 - **Siman 266 (28 se’ifim):** Completed, QA passed, published and verified (`8dbdc91`).
-- **Siman 267 (8 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0267.md`, 1,299 -> 779 words, 60.0%; 0 errors). **Consistency Check #1 (Simanim 263–267, 90 se’ifim):** Passed (0 defects). Cumulative Session 4: 90/1,500.
+- **Siman 267 (8 se’ifim):** Completed, QA passed, published and verified (`4e862e0`). **Consistency Check #1 (Simanim 263–267, 90 se’ifim):** Passed (0 defects).
+- **Siman 268 (18 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0268.md`, 2,691 -> 1,430 words, 53.1%; 0 errors). Cumulative Session 4: 108/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 268, Se’if 1 (18 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 269, Se’if 1 (5 se’ifim in the authoritative export).
