@@ -580,6 +580,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 262,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:262",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0262.md",
+      "output_sha256": "a34a95bb930d4151a307981cf04abdd609bacd8f54187b585d1e46a0f82b6ba1",
+      "source_he_words": 611,
+      "kitzur_he_words": 545,
+      "he_compression_pct": 89.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "262:5 — Author concludes with cross-reference to Shabbat 113a, 119a, and Rambam ch. 30, noting צ\"ע קצת; retained as open."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"

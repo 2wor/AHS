@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 262, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 262:1
-- **Completed simanim:** Orach Chaim 242–261 (20 / 456 simanim)
-- **Verified se’ifim total:** 329 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 243 / 250 (Session 3)
+- **Current target:** Orach Chaim, Siman 263, Se’if 1 (pending drafting — Session 4)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 263:1
+- **Completed simanim:** Orach Chaim 242–262 (21 / 456 simanim)
+- **Verified se’ifim total:** 334 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 248 / 250 (Session 3 complete; stopped cleanly at Siman 262 boundary because Siman 263 has 28 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -28,8 +28,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–260 published and verified; Siman 261 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–260 verified identical; Siman 261 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–261 published and verified; Siman 262 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–261 verified identical; Siman 262 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -54,6 +54,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0259.md` — Orach Chaim Siman 259 (15/15 se’ifim verified; SHA-256 `01e8d2e65bd5614bb62485b4206440153e7d3cf66c36df65f6dab99ca1e5c9e4`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0260.md` — Orach Chaim Siman 260 (7/7 se’ifim verified; SHA-256 `6806ea95dbf8137860a81d219db20c2c974b6bfc5afb431a509d67e622cf6294`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0261.md` — Orach Chaim Siman 261 (17/17 se’ifim verified; SHA-256 `40533a0c39d1d9a2439d37cbdc0ad8833ec6efcf228d01f3e6fba5b5a1ca8af5`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0262.md` — Orach Chaim Siman 262 (5/5 se’ifim verified; SHA-256 `a34a95bb930d4151a307981cf04abdd609bacd8f54187b585d1e46a0f82b6ba1`).
 
 ## Material source anomalies & open questions
 
@@ -85,6 +86,7 @@
 - **259:3, 259:8** — Author notes `צ״ע` on Bach regarding repeated use not designating stones; pinned export reads `אלא לפתוח התנור` in the clause justifying telling a non-Jew to close the oven door (`לסתום פי התנור`) — edition preserves the intended meaning (closing).
 - **260:6** — Author notes he does not know the reason for Kol Bo’s custom to trim left-hand nails before right (`ולא ידעתי טעמו`).
 - **261:12, 261:16** — Author wonders at Taz (subpar. 1) forbidding utensil immersion during bein hashemashot via gifting to a non-Jew, and rejects Dagul MeRevavah’s distinction between accepting tosefet vs. actual Shabbat sanctity before nightfall (`איני יודע טעם בזה`).
+- **262:5** — Author concludes with cross-reference to Shabbat 113a, 119a, and Rambam ch. 30, noting `צ״ע קצת`; retained as open.
 
 ## Unresolved editorial issues
 
@@ -99,7 +101,7 @@
 - **Siman 243 (17 se’ifim):** Completed, QA passed, published and verified (`87a24e1`).
 - **Siman 244 (24 se’ifim):** Completed, QA passed, published and verified (`14253d0`). Session total: 41/45.
 
-### Session 3 (2026-12-06, in progress — cap 250 se’ifim)
+### Session 3 (2026-12-06 — cap 250 se’ifim; completed at 248/250)
 - **Siman 245 (18 se’ifim):** Completed, QA passed, published and verified (`379b677`).
 - **Siman 246 (24 se’ifim):** Completed, QA passed, published and verified (`13f6e7e`).
 - **Siman 247 (14 se’ifim):** Completed, QA passed, published and verified (`02ff66d`).
@@ -116,8 +118,9 @@
 - **Siman 258 (4 se’ifim):** Completed, QA passed, published and verified (`c5c22a1`).
 - **Siman 259 (15 se’ifim):** Completed, QA passed, published and verified (`03eee46`).
 - **Siman 260 (7 se’ifim):** Completed, QA passed, published and verified (`c06b26f`).
-- **Siman 261 (17 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0261.md`, 2,378 -> 1,947 words, 81.9%; 0 errors). Cumulative Session 3: 243/250.
+- **Siman 261 (17 se’ifim):** Completed, QA passed, published and verified (`412649c`).
+- **Siman 262 (5 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0262.md`, 611 -> 545 words, 89.2%; 0 errors). Session 3 total: 248/250.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 262, Se’if 1 (5 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 263, Se’if 1 (28 se’ifim in the authoritative export).
