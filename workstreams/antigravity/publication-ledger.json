@@ -523,6 +523,19 @@
       "backup_private_verified": true,
       "canonical_integrated": false,
       "verified_at_utc": "2026-12-06T12:57:30Z"
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 282,
+      "commit_sha": "5c7e2160719019cea2ca1c8be090ac86c6b7a1f3",
+      "commit_message": "feat(orah-chaim): complete siman 282 [antigravity]",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0282.md",
+      "output_sha256": "e33fc249ccb5f513fe2b6bff3a2863c8a56f57b28374873432e8f369ca3ddf0c",
+      "primary_verified": true,
+      "backup_verified": true,
+      "backup_private_verified": true,
+      "canonical_integrated": false,
+      "verified_at_utc": "2026-12-06T13:01:23Z"
     }
   ]
 }
