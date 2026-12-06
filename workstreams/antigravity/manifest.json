@@ -693,6 +693,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 266,
+      "expected_source_seif_count": 28,
+      "completed_verified_seif_count": 28,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:266",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0266.md",
+      "output_sha256": "a8eee358bf4115c2b030a2311283ceb2c499ba4857edff5e169fc1a0d84a9f47",
+      "source_he_words": 3871,
+      "kitzur_he_words": 2193,
+      "he_compression_pct": 56.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "266:14 — Author notes צ\"ע on Magen Avraham (subpar. 7) writing that shevitat behemto does not apply in the wagon case.",
+        "266:19 — Author notes astonishment that Ra'avad did not challenge Rambam on carrying a found purse under 4 amot (later scholars located the source in Avodah Zarah 70a).",
+        "266:22 — Author notes Rambam's Commentary on the Mishnah contains statements not understood (דברים שאינם מובנים) and concludes צ\"ע בכל זה; retained as open."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"

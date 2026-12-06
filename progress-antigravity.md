@@ -4,12 +4,12 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 266, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 266:1
-- **Completed simanim:** Orach Chaim 242–265 (24 / 456 simanim)
-- **Verified se’ifim total:** 388 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 54 / 1,500 (Session 4)
-- **Last 100-se’if editorial consistency check:** N/A (first check due at <=100 se’ifim in Session 4)
+- **Current target:** Orach Chaim, Siman 267, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 267:1
+- **Completed simanim:** Orach Chaim 242–266 (25 / 456 simanim)
+- **Verified se’ifim total:** 416 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 82 / 1,500 (Session 4)
+- **Last 100-se’if editorial consistency check:** N/A (first check due after Siman 267 at 90 se’ifim, <=100)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–264 published and verified; Siman 265 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–264 verified identical; Siman 265 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–265 published and verified; Siman 266 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–265 verified identical; Siman 266 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -59,6 +59,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0263.md` — Orach Chaim Siman 263 (28/28 se’ifim verified; SHA-256 `8f97787ec4a990b9dc408cd3c0f421f55a6c61763f9e43a04918f3d8f2abf8c4`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0264.md` — Orach Chaim Siman 264 (13/13 se’ifim verified; SHA-256 `25b5bbc0fc492e293f546d52c845ea4f06228e0ab06d0a0f232110e5c5d16422`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0265.md` — Orach Chaim Siman 265 (13/13 se’ifim verified; SHA-256 `6782ee444988033d3fbfc1af4efc4ae3cc10a81ed3df8a66ce621688e7a98ba7`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0266.md` — Orach Chaim Siman 266 (28/28 se’ifim verified; SHA-256 `a8eee358bf4115c2b030a2311283ceb2c499ba4857edff5e169fc1a0d84a9f47`).
 
 ## Material source anomalies & open questions
 
@@ -93,6 +94,7 @@
 - **262:5** — Author concludes with cross-reference to Shabbat 113a, 119a, and Rambam ch. 30, noting `צ״ע קצת`; retained as open.
 - **263:2, 263:9, 263:12, 263:19, 263:22, 263:26** — Author notes he did not find the Yerushalmi citations for Shabbat/Yom Tov candle blessings; pinned export cites `סימן קצ״ח` for Havdalah by a blind person (actually Siman 298) and `מג״א בסימן קס״א סק״י` (typo for `רס״א` 261:10); author leaves `צ״ע לדינא` on household dragging (*gerirah d’gerirah*) and `צ״ע` on saying *Retzei* after saying *HaMavdil* mid-meal.
 - **265:2** — Author notes `צ״ע` on Rashi and Beit Yosef explaining oil taken from a separate perforated vessel above a lamp as `מכבה` (Rashi begins with `מוקצה` and ends with `מכבה`).
+- **266:14, 266:19, 266:22** — Author notes `צ״ע` on Magen Avraham (subpar. 7) regarding *shevitat behemto* in the wagon case, notes surprise that Ra’avad did not challenge Rambam on carrying a found purse under 4 *amot* (later located in Avodah Zarah 70a), and leaves Rambam’s Mishnah Commentary on the outer courtyard as `צ״ע בכל זה`.
 
 ## Unresolved editorial issues
 
@@ -113,8 +115,9 @@
 ### Session 4 (2026-12-06, in progress — cap 1,500 se’ifim)
 - **Siman 263 (28 se’ifim):** Completed, QA passed, published and verified (`05dcdfc`).
 - **Siman 264 (13 se’ifim):** Completed, QA passed, published and verified (`1720eb8`).
-- **Siman 265 (13 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0265.md`, 1,997 -> 1,013 words, 50.7%; 0 errors). Cumulative Session 4: 54/1,500.
+- **Siman 265 (13 se’ifim):** Completed, QA passed, published and verified (`69d4958`).
+- **Siman 266 (28 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0266.md`, 3,871 -> 2,193 words, 56.7%; 0 errors). Cumulative Session 4: 82/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 266, Se’if 1 (28 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 267, Se’if 1 (8 se’ifim in the authoritative export), then run the first <=100-se’if editorial consistency check (at 90 se’ifim).
