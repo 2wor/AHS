@@ -1219,6 +1219,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 285,
+      "expected_source_seif_count": 13,
+      "completed_verified_seif_count": 13,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:285",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0285.md",
+      "output_sha256": "ada0df09171b5484a3234399208671b71c86a47ec7ba8123d0febdc9d3d17f0e",
+      "source_he_words": 1705,
+      "kitzur_he_words": 1424,
+      "he_compression_pct": 83.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "285:2 — Pinned export cites (נחמיה ט ג) for ויקראו בספר תורת אלקים מפורש (actually Nehemiah 8:8); verse preserved, disputed pointer omitted.",
+        "285:13 — Author leaves as צ\"ע Knesset HaGedolah (cited in Magen Avraham) stating one should read the weekly Haftarah rather than the Four Parshiyot Haftarah after shnayim mikra."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
