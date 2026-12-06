@@ -4,10 +4,10 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 244, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 244:1
-- **Completed simanim:** Orach Chaim 242–243 (2 / 456 simanim)
-- **Verified se’ifim total:** 62 / 5,467 se’ifim
+- **Current target:** Orach Chaim, Siman 245, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 245:1
+- **Completed simanim:** Orach Chaim 242–244 (3 / 456 simanim)
+- **Verified se’ifim total:** 86 / 5,467 se’ifim
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -27,14 +27,15 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Siman 242 published and verified at commit `058b6f225751bc1825c9a8be6fcd22f76a513f6a`; Siman 243 staged for publication (commit SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Siman 242 verified identical at `058b6f225751bc1825c9a8be6fcd22f76a`; Siman 243 to be pushed immediately following primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Siman 242 (`058b6f225751bc1825c9a8be6fcd22f76a513f6a`) and Siman 243 (`87a24e1955ebc8acd8c94956be7ce0061ca2c1c2`) published and verified; Siman 244 staged for publication (commit SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242 and 243 verified identical; Siman 244 to be pushed immediately following primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
 
 - `workstreams/antigravity/completed/orach-chaim/siman-0242.md` — Orach Chaim Siman 242 (45/45 se’ifim verified; final siman QA passed; SHA-256 `f7d51be6465efc0af0e03204af46de7e62a3761b3a54c42156d75ccce7ae1b87`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0243.md` — Orach Chaim Siman 243 (17/17 se’ifim verified; final siman QA passed; SHA-256 `dfa06f75126e14723ff8e4c305873ef765f95ac53f8677c894c34025c5e4ea6f`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0244.md` — Orach Chaim Siman 244 (24/24 se’ifim verified; final siman QA passed; SHA-256 `73467227f54945fba51e174a1b9f7db77206e521f9584c5793548ff4a5177984`).
 
 ## Material source anomalies & open questions
 
@@ -45,6 +46,8 @@
 - **242:35** — Author flags Tosefta Beitzah 4:2 as `צריך עיון גדול`, deferring resolution to the start of Siman 243; retained as open.
 - **242:44** — Author notes `ועיין פסחים קיב ב, וצריך עיון`; retained as open.
 - **243:2** — Pinned export cites `(נחמיה יג יג)` for the Tyrian fish-sellers / Shabbat profanation rebuke (found in Nehemiah 13:16–17); edition retains the substance and omits the disputed verse pointer.
+- **244:10** — Author leaves `ולדינא צריך עיון` on actual building construction in another city where ownership is not publicized (Pnei Moshe vs. Korban HaEdah/Rema); retained as open.
+- **244:22** — Author notes R. Zalman’s distinction between customs and salt boiling is unclear to him (`לא נתבררו אצלי`) and rules like Magen Avraham and Pri Megadim.
 
 ## Unresolved editorial issues
 
@@ -57,9 +60,11 @@
 - **Siman 242 (45 se’ifim):** Drafted, source-checked, bilingual-checked, and completed final chapter-level QA on all 45 se’ifim (`siman-0242.md`, 6,808 source Hebrew words -> 4,607 kitzur Hebrew words, 67.7%; 0 validator errors, 0 warnings). Published and verified on both `2wor/AHS` and `2wor/AHS-backup` (`058b6f2`).
 - **Session processing total:** 45 distinct new se’ifim (session cap reached).
 
-### Session 2 (2026-12-06, in progress)
-- **Siman 243 (17 se’ifim):** Drafted, source-checked, bilingual-checked, and completed final chapter-level QA on all 17 se’ifim (`siman-0243.md`, 2,379 source Hebrew words -> 1,478 kitzur Hebrew words, 62.1%; 0 validator errors, 0 warnings). Preserved *shevutim* foundations, *amirah le'akum* rationales and *bi'chdei she'ya'asu*, protesting a non-Jew's work, leasing vs. *arisut* vs. *kablanut* vs. daily/yearly hire for bathhouses, ovens, fields, and mills, local-custom/sublease/courtyard exceptions, and *sechar Shabbat* / *havla'ah*.
+### Session 2 (2026-12-06)
+- **Siman 243 (17 se’ifim):** Drafted, source-checked, bilingual-checked, and completed final chapter-level QA on all 17 se’ifim (`siman-0243.md`, 2,379 source Hebrew words -> 1,478 kitzur Hebrew words, 62.1%; 0 validator errors, 0 warnings). Published and verified on both `2wor/AHS` and `2wor/AHS-backup` (`87a24e1`).
+- **Siman 244 (24 se’ifim):** Drafted, source-checked, bilingual-checked, and completed final chapter-level QA on all 24 se’ifim (`siman-0244.md`, 3,761 source Hebrew words -> 2,230 kitzur Hebrew words, 59.3%; 0 validator errors, 0 warnings). Preserved *kablanut* vs. *sachir yom* in movables and *mechubar*, *techum* boundaries, synagogue construction prohibition, beam/stone preparation and *bedi'eved* rules, annual hire for specific vs. continuous tasks, workshops and maidservants, customs/mint/salt concessions, and halachic sale for factories and postal horses.
+- **Session processing total:** 41 distinct new se’ifim (stopped cleanly at chapter boundary within the 45-se’ifim cap; Siman 245 has 18 se’ifim).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 244, Se’if 1 (24 se’ifim in the authoritative export).
+Resume on branch `antigravity/orach-chaim` in `/home/antigravity/2wor/AHS-antigravity`, fetch remote changes, verify clean status, and begin drafting Orach Chaim, Siman 245, Se’if 1 (Siman 245 has 18 se’ifim in the authoritative export).
