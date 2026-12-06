@@ -237,6 +237,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 250,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:250",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0250.md",
+      "output_sha256": "7888f8db254bb31b2320bc573216e89d3111bb30314d037180ce9538d7c6b099",
+      "source_he_words": 419,
+      "kitzur_he_words": 305,
+      "he_compression_pct": 72.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "250:3 — Author notes R. Zalman’s Kuntres Acharon requires study (צ\"ע).",
+        "250:4 — Pinned export cites 242:40 for preparing for Shabbat all week; that discussion (Shammai) appears at 242:45 in the same export. Edition cites siman 242 without the disputed se’if pointer."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
