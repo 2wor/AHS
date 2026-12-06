@@ -355,6 +355,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 254,
+      "expected_source_seif_count": 21,
+      "completed_verified_seif_count": 21,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:254",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0254.md",
+      "output_sha256": "68de88ba9612a6624301c747008df098e4d817945d610d8f238aa5015052fbae",
+      "source_he_words": 3211,
+      "kitzur_he_words": 1418,
+      "he_compression_pct": 44.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "254:1 — Author notes Tosafot Shabbat 37a (s.v. ee amrat) on Rav and eggs is very difficult (צע\"ג).",
+        "254:9 — Pinned export cites 253:27 for deliberate vs. forgotten shehiyah; that discussion appears at 253:28 in the same export. Edition points to 253:28.",
+        "254:21 — Author notes Rambam’s explanation of lupines as quick-cooking requires study (צ\"ע) against Shabbat 74a."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
