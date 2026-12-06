@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 288, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 288:1
-- **Completed simanim:** Orach Chaim 242–287 (46 / 456 simanim)
-- **Verified se’ifim total:** 669 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 335 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 289, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 289:1
+- **Completed simanim:** Orach Chaim 242–288 (47 / 456 simanim)
+- **Verified se’ifim total:** 686 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 352 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed #3 at 284 se’ifim (Simanim 274–282, 99 se’ifim: 55.7%–84.9% compression, 1.30–1.44 EN/HE parity, 0 Shemos/formatting/parity defects; next check #4 due at <=384 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–286 published and verified; Siman 287 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–286 verified identical; Siman 287 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–287 published and verified; Siman 288 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–287 verified identical; Siman 288 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -81,6 +81,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0285.md` — Orach Chaim Siman 285 (13/13 se’ifim verified; SHA-256 `ada0df09171b5484a3234399208671b71c86a47ec7ba8123d0febdc9d3d17f0e`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0286.md` — Orach Chaim Siman 286 (17/17 se’ifim verified; SHA-256 `175130baa3a0fe5fa6df505ebb93d49a1fbb5300448443e9b76f708ee91b3424`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0287.md` — Orach Chaim Siman 287 (3/3 se’ifim verified; SHA-256 `7e14a77338e503cc61eda0ebefb103c7c7098fdc2368561eeef415e172b2dd4c`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0288.md` — Orach Chaim Siman 288 (17/17 se’ifim verified; SHA-256 `8092e9599922af9455ba22a5aaf0436f948e816ad9d93c0ce670477122cdc429`).
 
 ## Material source anomalies & open questions
 
@@ -128,6 +129,7 @@
 - **284:7** — Pinned export contains raw wikilink artifact `ה[[טור אורח חיים רפד|טור]`; edition renders `הטור` / the Tur.
 - **285:2, 285:13** — Pinned export cites `(נחמיה ט ג)` for Nehemiah 8:8 (disputed pointer omitted); author leaves as `צ״ע` Knesset HaGedolah on reading the regular weekly Haftarah during the Four Parshiyot after *shnayim mikra*.
 - **286:5, 286:9, 286:10** — Pinned export cites `(ישעיהו כט כד)` for Isaiah 29:23 (disputed pointer omitted); author did not find Beit Yosef’s citation of Rashba, and flags Rama se’if 1 (Musaf before Shacharit valid *b’di’avad*) as `צע״ג` (`ולמעשה יש להתיישב`).
+- **287:2, 288:15** — Author notes he does not know who permitted printing direct healing petitions in Shabbat *Mi Shebeirach* (absent immediate danger), and leaves as `צ״ע` why Rav Papa did not suggest a nicer dining room or special utensils as a Shabbat distinction for the wealthy.
 
 ## Unresolved editorial issues
 
@@ -170,8 +172,9 @@
 - **Siman 284 (15 se’ifim):** Completed, QA passed, published and verified (`af772d4`).
 - **Siman 285 (13 se’ifim):** Completed, QA passed, published and verified (`7f37f3c`).
 - **Siman 286 (17 se’ifim):** Completed, QA passed, published and verified (`5b19005`).
-- **Siman 287 (3 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0287.md`, 288 -> 320 words, 111.1%; 0 errors). Cumulative Session 4: 335/1,500.
+- **Siman 287 (3 se’ifim):** Completed, QA passed, published and verified (`0c49cb0`).
+- **Siman 288 (17 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0288.md`, 2,260 -> 1,878 words, 83.1%; 0 errors). Cumulative Session 4: 352/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 288, Se’if 1 (17 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 289, Se’if 1 (5 se’ifim in the authoritative export).

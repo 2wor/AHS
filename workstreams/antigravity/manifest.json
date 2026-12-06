@@ -1306,6 +1306,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 288,
+      "expected_source_seif_count": 17,
+      "completed_verified_seif_count": 17,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:288",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0288.md",
+      "output_sha256": "8092e9599922af9455ba22a5aaf0436f948e816ad9d93c0ce670477122cdc429",
+      "source_he_words": 2260,
+      "kitzur_he_words": 1878,
+      "he_compression_pct": 83.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "288:15 — Author leaves as צ\"ע why Rav Papa did not suggest a nicer dining room or special Shabbat utensils as a distinction for a wealthy person."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
