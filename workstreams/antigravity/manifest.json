@@ -523,6 +523,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 260,
+      "expected_source_seif_count": 7,
+      "completed_verified_seif_count": 7,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:260",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0260.md",
+      "output_sha256": "6806ea95dbf8137860a81d219db20c2c974b6bfc5afb431a509d67e622cf6294",
+      "source_he_words": 947,
+      "kitzur_he_words": 769,
+      "he_compression_pct": 81.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "260:6 — Author notes he does not know the reason for Kol Bo's custom to trim left-hand nails before right (ולא ידעתי טעמו)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
