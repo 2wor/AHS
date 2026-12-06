@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 305, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 305:1
-- **Completed simanim:** Orach Chaim 242–304 (63 / 456 simanim)
-- **Verified se’ifim total:** 989 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 655 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 306, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 306:1
+- **Completed simanim:** Orach Chaim 242–305 (64 / 456 simanim)
+- **Verified se’ifim total:** 1,011 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 677 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed #7 at 648 se’ifim (301:81–123 + Simanim 302–303, 99 se’ifim: 49.7%–66.1% compression, 1.37–1.47 EN/HE parity, 0 Shemos/formatting/parity defects; next check #8 due at <=748 se’ifim, scheduled after Siman 307 at 735 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–303 published and verified; Siman 304 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–303 verified identical; Siman 304 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–304 published and verified; Siman 305 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–304 verified identical; Siman 305 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -98,6 +98,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0302.md` — Orach Chaim Siman 302 (24/24 se’ifim verified; SHA-256 `de7c5b1e9a94cdbb92f06bb829bebdb714fa26eb61d368135756f8682924521c`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0303.md` — Orach Chaim Siman 303 (32/32 se’ifim verified; SHA-256 `46c2b464208d2900392af7deacf4cfe43b51991ea6fa9e6ba80eaab521f44b8a`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0304.md` — Orach Chaim Siman 304 (7/7 se’ifim verified; SHA-256 `0665a6ef2690435d2fb7942033bea966f5329404a7c37edbbd7f6e7c5c6cb2a5`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0305.md` — Orach Chaim Siman 305 (22/22 se’ifim verified; SHA-256 `8ab7522a21f5c390965bdbf6b8bc4bea9da23d5b670c74780908bcfd2b78314a`).
 
 ## Material source anomalies & open questions
 
@@ -154,6 +155,7 @@
 - **301:1, 301:2, 301:6, 301:9, 301:18, 301:24, 301:34, 301:63, 301:77, 301:82, 301:91, 301:101, 301:102** — Pinned export typos (`מהבית` for `מהביא`, `קדוש` for `קרוש`, `ומפץ שמע מינהייר`, `אמונתו` for `אומנתו`); author leaves `צ״ע`/`צע״ג` on shoulder-carrying small loads, Rambam’s unconditional quarter-*revi’it* for wine, Rambam omitting Yerushalmi on Median wheat, omission of reed mat (*mapatz*), Tosefta Beitzah 4:2 on half-measure, Hagahot Maimoniot on R. Meir, Magen Avraham subpar. 32 / Levush on bells, Magen Avraham subpar. 45 outside an eruv, and men wearing coarse sheets in rain; notes printing error in Magen Avraham subpar. 39 and misplaced Rema gloss in SA Se’if 30 (belongs to Se’if 29).
 - **302:12, 302:18, 302:19, 302:23** — Author leaves `צ״ע`/`צע״ג` on Tur/SA omitting bed-making, the opinion forbidding all water-washing on leather, Magen Avraham subpar. 19 citing 301:46, and Shulchan Aruch Se’if 12 forbidding wiping a wet cup (noting universal lenient custom, Radbaz §213).
 - **303:3, 303:14, 303:31** — Author notes Taz subpar. 1 is `צ״ע`, Taz on pins is unclear, Magen Avraham subpars. 7–8 are `צ״ע`, and forbidding a perforated pin fastening wraps is `צע״ג` (noting lenient custom per Shiltei Giborim); pinned export cites `מג״א סק״ב` in 303:31 (typo for subpar. 20/21; edition cites `מג״א` without disputed subpar.).
+- **305:10, 305:19** — Author wonders at commentaries omitting the discrepancy between Tur/SA (forbidding goats’ udder-bags, omitting rams’ chest-leather) and Rambam 20:12, and notes Eliyah Rabbah subpar. 18 requires study (`צ״ע`).
 
 ## Unresolved editorial issues
 
@@ -213,8 +215,9 @@
 - **Siman 301 (123 se’ifim):** Completed, QA passed, published and verified (`f230839`). **Consistency Check #6 (Mid-Siman 301:1–80, 80 se’ifim):** Passed (67.7% compression, 1.46 EN/HE parity, 0 defects).
 - **Siman 302 (24 se’ifim):** Completed, QA passed, published and verified (`f77e29c`).
 - **Siman 303 (32 se’ifim):** Completed, QA passed, published and verified (`231c7dc`). **Consistency Check #7 (301:81–123 + Simanim 302–303, 99 se’ifim):** Passed (49.7%–66.1% compression, 1.37–1.47 EN/HE parity, 0 defects).
-- **Siman 304 (7 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0304.md`, 933 -> 564 words, 60.5%; 0 errors). Cumulative Session 4: 655/1,500.
+- **Siman 304 (7 se’ifim):** Completed, QA passed, published and verified (`0f9a921`).
+- **Siman 305 (22 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0305.md`, 3,786 -> 1,660 words, 43.8%; 0 errors). Cumulative Session 4: 677/1,500 (total workstream: 1,011/5,467).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 305, Se’if 1 (22 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 306, Se’if 1 (25 se’ifim in the authoritative export).

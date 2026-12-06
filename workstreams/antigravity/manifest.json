@@ -1862,6 +1862,41 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 305,
+      "expected_source_seif_count": 22,
+      "completed_verified_seif_count": 22,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:305",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0305.md",
+      "output_sha256": "8ab7522a21f5c390965bdbf6b8bc4bea9da23d5b670c74780908bcfd2b78314a",
+      "source_he_words": 3786,
+      "kitzur_he_words": 1660,
+      "he_compression_pct": 43.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        {
+          "seif": 10,
+          "note": "Author wonders at commentaries not addressing the discrepancy between Tur/SA (forbidding goats udder-bags, omitting rams chest-leather) and Rambam 20:12."
+        },
+        {
+          "seif": 19,
+          "note": "Author notes Eliyah Rabbah subpar. 18 requires study (tz.i.)."
+        }
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
