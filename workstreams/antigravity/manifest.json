@@ -2356,6 +2356,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 319,
+      "expected_source_seif_count": 42,
+      "completed_verified_seif_count": 42,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:319",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0319.md",
+      "output_sha256": "1b9bfaa601c150fe3d79a6f58d310239854e334eff7a718b6a264c86c97527a6",
+      "source_he_words": 5783,
+      "kitzur_he_words": 1997,
+      "he_compression_pct": 34.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "319:14 (Beis Yosef copied Rambam wording without deciding distinction between food-from-refuse and food-from-food)",
+        "319:34 (MA subpar. 14 tzarich iyun for overlooking Rashi on Shabbos 139b)",
+        "319:42 (Rema ruling spitting in wind is zoreh suggested to be printing error for zorek)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
