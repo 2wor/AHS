@@ -27,8 +27,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Ready for initial publication of Siman 242; commit SHAs are tracked in `workstreams/antigravity/publication-ledger.json`.
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Backup push of Siman 242 commit will be executed and verified immediately after primary push and recorded in `workstreams/antigravity/publication-ledger.json`.
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Siman 242 published and verified at commit `058b6f225751bc1825c9a8be6fcd22f76a513f6a` (recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Siman 242 published and verified at identical commit `058b6f225751bc1825c9a8be6fcd22f76a513f6a` (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material

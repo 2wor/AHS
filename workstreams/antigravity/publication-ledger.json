@@ -1,0 +1,21 @@
+{
+  "workstream": "antigravity",
+  "branch": "antigravity/orach-chaim",
+  "primary_repository": "2wor/AHS",
+  "backup_repository": "2wor/AHS-backup",
+  "publications": [
+    {
+      "section": "Orach Chaim",
+      "siman": 242,
+      "commit_sha": "058b6f225751bc1825c9a8be6fcd22f76a513f6a",
+      "commit_message": "feat(orah-chaim): complete siman 242 [antigravity]",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0242.md",
+      "output_sha256": "f7d51be6465efc0af0e03204af46de7e62a3761b3a54c42156d75ccce7ae1b87",
+      "primary_verified": true,
+      "backup_verified": true,
+      "backup_private_verified": true,
+      "canonical_integrated": false,
+      "verified_at_utc": "2026-12-06T03:24:30Z"
+    }
+  ]
+}
