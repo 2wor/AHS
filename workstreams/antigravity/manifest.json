@@ -1521,6 +1521,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 296,
+      "expected_source_seif_count": 18,
+      "completed_verified_seif_count": 18,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:296",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0296.md",
+      "output_sha256": "f21662879894232588f577bc7cced9bff9fd30f8b7d51ff34a9d9797c03a32e3",
+      "source_he_words": 2505,
+      "kitzur_he_words": 1877,
+      "he_compression_pct": 74.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "296:14 — Author leaves as צ״ע whether Magen Avraham subpar. 7 meant reciting Havdalah without a cup with a blessing (rejecting his comparison to Birkat HaMazon)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
