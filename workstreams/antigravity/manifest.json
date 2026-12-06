@@ -551,6 +551,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 261,
+      "expected_source_seif_count": 17,
+      "completed_verified_seif_count": 17,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:261",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0261.md",
+      "output_sha256": "40533a0c39d1d9a2439d37cbdc0ad8833ec6efcf228d01f3e6fba5b5a1ca8af5",
+      "source_he_words": 2378,
+      "kitzur_he_words": 1947,
+      "he_compression_pct": 81.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "261:12 — Author wonders at Taz (subpar. 1) forbidding utensil immersion during bein hashemashot via gifting to a non-Jew.",
+        "261:16 — Author rejects Dagul MeRevavah's distinction between accepting tosefet vs. actual Shabbat sanctity before nightfall (איני יודע טעם בזה)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
