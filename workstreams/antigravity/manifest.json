@@ -1334,6 +1334,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 289,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:289",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0289.md",
+      "output_sha256": "a11fd03db761b584cbca95f19afedfedb914a9fc945202631801837361c115c0",
+      "source_he_words": 685,
+      "kitzur_he_words": 578,
+      "he_compression_pct": 84.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "289:3 — Pinned export cites בסימן רפ\"ג for bezichin before midday (typo for סימן רפ\"א 281:3); edition points to Siman 281:3."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
