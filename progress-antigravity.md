@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 281, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 281:1
-- **Completed simanim:** Orach Chaim 242–280 (39 / 456 simanim)
-- **Verified se’ifim total:** 592 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 258 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 282, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 282:1
+- **Completed simanim:** Orach Chaim 242–281 (40 / 456 simanim)
+- **Verified se’ifim total:** 600 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 266 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed #2 at 185 se’ifim (Simanim 268–273, 95 se’ifim: 37.7%–79.8% compression, 0 Shemos/formatting/parity defects; note: keep Rationale/Conditions rich; next check due at <=285 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–279 published and verified; Siman 280 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–279 verified identical; Siman 280 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–280 published and verified; Siman 281 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–280 verified identical; Siman 281 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -74,6 +74,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0278.md` — Orach Chaim Siman 278 (2/2 se’ifim verified; SHA-256 `db4428a92b6fd162c3add8a54bcfef21689902f5eef20794e174fe49f12c27d1`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0279.md` — Orach Chaim Siman 279 (14/14 se’ifim verified; SHA-256 `43aabc9c7d71f1f96d4c71bd0feea976d96f80bd7455d6a22ee95e10d4f23dc5`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0280.md` — Orach Chaim Siman 280 (3/3 se’ifim verified; SHA-256 `1e9cb4350ce4f11681ec5eb63619f3683b53098207041fb63aa98498ec9c88e6`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0281.md` — Orach Chaim Siman 281 (8/8 se’ifim verified; SHA-256 `f02cbbffdff40295dbde31e116db2a46c9f9e0528c2f3f4d828a083967150c8b`).
 
 ## Material source anomalies & open questions
 
@@ -116,6 +117,7 @@
 - **275:11, 275:13** — Author notes he does not know why Rambam omitted both the *adam chashuv* leniency and the bonfire prohibition (and why Tur/SA omitted R. Yishmael ben Elisha’s exception), and offers suggested explanations.
 - **276:1, 276:17** — Pinned export has bracketed correction `[סימן קכ״ה] (שכה)` for Siman 325 and typo `סקי״י` in Taz cross-reference; edition cites Siman 325 and `ט״ז שם` without corrupt numeral.
 - **279:6, 279:8** — Author flags Bach permitting moving an extinguished lamp as *graf shel re’i* even for non-*istenis* as `צע״ג`, and leaves Magen Avraham subpar. 6 on Tashbetz and shaky sukkah as `צ״ע`.
+- **281:1, 281:8** — Author leaves as `צ״ע` why Rif, Rambam, Rosh, and Tur omitted the Megillah 23a passage, and why Masechet Soferim (chs. 18–19) and custom omit the Shabbat Musaf song (`הזי״ו ל״ך`).
 
 ## Unresolved editorial issues
 
@@ -151,8 +153,9 @@
 - **Siman 277 (12 se’ifim):** Completed, QA passed, published and verified (`2210b38`).
 - **Siman 278 (2 se’ifim):** Completed, QA passed, published and verified (`3dd4c2d`).
 - **Siman 279 (14 se’ifim):** Completed, QA passed, published and verified (`1b50242`).
-- **Siman 280 (3 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0280.md`, 411 -> 338 words, 82.2%; 0 errors). Cumulative Session 4: 258/1,500.
+- **Siman 280 (3 se’ifim):** Completed, QA passed, published and verified (`aea7b66`).
+- **Siman 281 (8 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0281.md`, 1,114 -> 938 words, 84.2%; 0 errors). Cumulative Session 4: 266/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 281, Se’if 1 (8 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 282, Se’if 1 (18 se’ifim in the authoritative export), then perform Periodic Editorial Consistency Check #3 (at 284 se’ifim).
