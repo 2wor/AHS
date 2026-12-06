@@ -27,8 +27,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Siman 242 (`058b6f225751bc1825c9a8be6fcd22f76a513f6a`) and Siman 243 (`87a24e1955ebc8acd8c94956be7ce0061ca2c1c2`) published and verified; Siman 244 staged for publication (commit SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242 and 243 verified identical; Siman 244 to be pushed immediately following primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Siman 242 (`058b6f225751bc1825c9a8be6fcd22f76a513f6a`), Siman 243 (`87a24e1955ebc8acd8c94956be7ce0061ca2c1c2`), and Siman 244 (`14253d0eed2a9ee9382cc1b4960fb3610cd375b3`) published and verified (recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242, 243, and 244 verified identical on remote (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
