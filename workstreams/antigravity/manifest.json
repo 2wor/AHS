@@ -323,6 +323,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 253,
+      "expected_source_seif_count": 39,
+      "completed_verified_seif_count": 39,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:253",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0253.md",
+      "output_sha256": "5454fd1c4278824a16a8ce9d14730a7c2d44b39bbfac0e65149ef5d9b0e2dbab",
+      "source_he_words": 5418,
+      "kitzur_he_words": 2735,
+      "he_compression_pct": 50.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "253:2 — Author notes צע\"ג on Tur CM 155 citing Rashbam that a kirah opens on the side.",
+        "253:3 — Author notes Rambam ch. 3 reverses Yerushalmi’s distinction between small- and large-animal dung (attributing it to a variant reading).",
+        "253:5 — Author notes צ\"ע why Rambam, Rif, Tur, and SA omitted the Talmudic ruling (Shabbat 37b) on covered coals that flare up again.",
+        "253:15 — Author notes צ\"ע why Rambam and Tur omitted the adjacent swept/unswept kirah ruling (Shabbat 37a).",
+        "253:38 — Pinned export cites se’if 23 for returning after setting on the ground; that discussion appears at se’if 19 in the same export. Edition points to se’if 19."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
