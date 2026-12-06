@@ -2831,6 +2831,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 335,
+      "expected_source_seif_count": 9,
+      "completed_verified_seif_count": 9,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:335",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0335.md",
+      "output_sha256": "2146660f0c21812045fad79de6a486061d535ea34c4b758c29a98ec997efeaf4",
+      "source_he_words": 1063,
+      "kitzur_he_words": 970,
+      "he_compression_pct": 91.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "335:8 tzarich iyun on SA 335:4 advising pouring back into leaking vat"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
