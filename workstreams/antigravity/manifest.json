@@ -2716,6 +2716,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 331,
+      "expected_source_seif_count": 12,
+      "completed_verified_seif_count": 12,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:331",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0331.md",
+      "output_sha256": "5d6d6ebd913aac61e5316977915d06c56a7f823d2d092b738f7f1f016f179a5f",
+      "source_he_words": 1821,
+      "kitzur_he_words": 1480,
+      "he_compression_pct": 81.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "331:4 tzarich iyun on Rif regarding nolad mahul vs androgynos verse",
+        "331:5 wonder at not checking for nolad mahul on Shabbos; astonishment at Panim Meiros on two foreskins; stray pipe in source",
+        "331:10 astonishment at Rambam phrasing on pre-milah heating (resolved via Lunel responsum); stray pipe in source"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
