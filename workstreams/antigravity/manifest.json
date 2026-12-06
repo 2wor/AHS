@@ -1675,6 +1675,85 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 301,
+      "expected_source_seif_count": 123,
+      "completed_verified_seif_count": 123,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:301",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0301.md",
+      "output_sha256": "dd4a2fab3b0fa4a93a90a3de8667df8d7499a7dbdbd36daff83db0391d8dc706",
+      "source_he_words": 17879,
+      "kitzur_he_words": 11810,
+      "he_compression_pct": 66.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        {
+          "seif": 1,
+          "note": "Pinned Sefaria export has typo ויכלא העם מהבית for מהביא (Ex. 36:6); edition renders מהביא."
+        },
+        {
+          "seif": 2,
+          "note": "Author wonders why Rambam classifies hachnasah as an av melachah contrary to the Gemara."
+        },
+        {
+          "seif": 6,
+          "note": "Author leaves tz.i. on small loads carried on the shoulder (Mishnah vs. Yerushalmi) and notes textual gap in Yerushalmi."
+        },
+        {
+          "seif": 9,
+          "note": "Author flags tz.i.g. on Rambam ruling unconditionally quarter-reviit for wine; pinned export has typo קדוש for קרוש."
+        },
+        {
+          "seif": 18,
+          "note": "Author leaves tz.i. on Rambam omitting Yerushalmi on Median wheat (two kernels)."
+        },
+        {
+          "seif": 24,
+          "note": "Pinned export has corrupted phrase ומפץ שמע מינהייר; author leaves tz.i. why reed mat (mapatz) is omitted from carrying baraita."
+        },
+        {
+          "seif": 34,
+          "note": "Author leaves tz.i. on Tosefta Beitzah 4:2 stating half-measure on Shabbat is only rabbinic shevut."
+        },
+        {
+          "seif": 63,
+          "note": "Pinned export has typo אמונתו for אומנתו; author notes Hagahot Maimoniot leaves Rambam ruling like R. Meir as tz.i."
+        },
+        {
+          "seif": 77,
+          "note": "Author notes printing error in Magen Avraham subpar. 39 (per Machatzit HaShekel)."
+        },
+        {
+          "seif": 82,
+          "note": "Author leaves tz.i. on Magen Avraham subpar. 32 and Levush regarding bells (zugin)."
+        },
+        {
+          "seif": 91,
+          "note": "Author notes Rema gloss printed in Shulchan Aruch Seif 30 belongs to Seif 29."
+        },
+        {
+          "seif": 101,
+          "note": "Author flags Magen Avraham subpar. 45 on carrying outside an eruv as tz.i.g. and not to be permitted."
+        },
+        {
+          "seif": 102,
+          "note": "Author leaves men wearing coarse sheets in rain as tz.i. l-dina."
+        }
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
