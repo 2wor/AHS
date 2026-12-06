@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 276, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 276:1
-- **Completed simanim:** Orach Chaim 242–275 (34 / 456 simanim)
-- **Verified se’ifim total:** 543 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 209 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 277, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 277:1
+- **Completed simanim:** Orach Chaim 242–276 (35 / 456 simanim)
+- **Verified se’ifim total:** 561 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 227 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed #2 at 185 se’ifim (Simanim 268–273, 95 se’ifim: 37.7%–79.8% compression, 0 Shemos/formatting/parity defects; note: keep Rationale/Conditions rich; next check due at <=285 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–274 published and verified; Siman 275 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–274 verified identical; Siman 275 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–275 published and verified; Siman 276 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–275 verified identical; Siman 276 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -69,6 +69,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0273.md` — Orach Chaim Siman 273 (10/10 se’ifim verified; SHA-256 `f4fcb28f55a9e50a1d282c5df0cf9804e7f7b85bec128d3674a5ef54a91251b3`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0274.md` — Orach Chaim Siman 274 (7/7 se’ifim verified; SHA-256 `ed1df7ce1160461a7635a2081464839fe2a5e93b59931f5f431a7a69a75c385b`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0275.md` — Orach Chaim Siman 275 (17/17 se’ifim verified; SHA-256 `db265794a236b8dc1d06f0f8c841f71d713d0c8de67878aec48382fe37bcd787`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0276.md` — Orach Chaim Siman 276 (18/18 se’ifim verified; SHA-256 `0d64ece030dd0a921e5da4f51b36646f3c5c2deb086db20e71fa5804eca02c34`).
 
 ## Material source anomalies & open questions
 
@@ -109,6 +110,7 @@
 - **273:10** — Pinned export cites `סימן קס״ג` for courtyard eating/candle blessing (typo for `רס״ג` 263:4; edition points to `סימן רס״ג`); author notes `צ״ע` on Magen Avraham subpar. 14 regarding relying on synagogue Kiddush.
 - **274:2, 274:3** — Author notes he did not find Kol Bo’s Mekhilta quote in our Mekhilta, and leaves the Vilna Gaon’s custom of slicing both loaves at every meal as `צע״ג`.
 - **275:11, 275:13** — Author notes he does not know why Rambam omitted both the *adam chashuv* leniency and the bonfire prohibition (and why Tur/SA omitted R. Yishmael ben Elisha’s exception), and offers suggested explanations.
+- **276:1, 276:17** — Pinned export has bracketed correction `[סימן קכ״ה] (שכה)` for Siman 325 and typo `סקי״י` in Taz cross-reference; edition cites Siman 325 and `ט״ז שם` without corrupt numeral.
 
 ## Unresolved editorial issues
 
@@ -139,8 +141,9 @@
 - **Siman 272 (17 se’ifim):** Completed, QA passed, published and verified (`c1bb8e9`).
 - **Siman 273 (10 se’ifim):** Completed, QA passed, published and verified (`b625a83`). **Consistency Check #2 (Simanim 268–273, 95 se’ifim):** Passed (0 defects).
 - **Siman 274 (7 se’ifim):** Completed, QA passed, published and verified (`ae29bc7`).
-- **Siman 275 (17 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0275.md`, 2,464 -> 2,092 words, 84.9%; 0 errors). Cumulative Session 4: 209/1,500.
+- **Siman 275 (17 se’ifim):** Completed, QA passed, published and verified (`4ba54a3`).
+- **Siman 276 (18 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0276.md`, 2,531 -> 2,024 words, 80.0%; 0 errors). Cumulative Session 4: 227/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 276, Se’if 1 (18 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 277, Se’if 1 (12 se’ifim in the authoritative export).
