@@ -2476,6 +2476,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 323,
+      "expected_source_seif_count": 12,
+      "completed_verified_seif_count": 12,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:323",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0323.md",
+      "output_sha256": "8ca79e0a40f9ed76c81f856470509c96a3139302f26b99b49fc57de8a69b7fb8",
+      "source_he_words": 1811,
+      "kitzur_he_words": 675,
+      "he_compression_pct": 37.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "323:1 (Graz wording allowing mention of payment questioned)",
+        "323:9 (Rambam different rationales for Shabbos vs. Yom Tov immersion tzarich iyun)",
+        "323:10 (Beis Yosef attributing leniency on new utensil immersion to Rambam tzarich iyun gadol)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
