@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 286, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 286:1
-- **Completed simanim:** Orach Chaim 242–285 (44 / 456 simanim)
-- **Verified se’ifim total:** 649 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 315 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 287, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 287:1
+- **Completed simanim:** Orach Chaim 242–286 (45 / 456 simanim)
+- **Verified se’ifim total:** 666 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 332 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** Passed #3 at 284 se’ifim (Simanim 274–282, 99 se’ifim: 55.7%–84.9% compression, 1.30–1.44 EN/HE parity, 0 Shemos/formatting/parity defects; next check #4 due at <=384 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–284 published and verified; Siman 285 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–284 verified identical; Siman 285 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–285 published and verified; Siman 286 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–285 verified identical; Siman 286 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -79,6 +79,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0283.md` — Orach Chaim Siman 283 (3/3 se’ifim verified; SHA-256 `a9d0bf23d1925db00495760ec01422ee339277f7ff029a309d33933caa91b3df`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0284.md` — Orach Chaim Siman 284 (15/15 se’ifim verified; SHA-256 `3ac89e0df8059f81d8f216c695eed3c781853318af26c48b3c2c4628d2895387`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0285.md` — Orach Chaim Siman 285 (13/13 se’ifim verified; SHA-256 `ada0df09171b5484a3234399208671b71c86a47ec7ba8123d0febdc9d3d17f0e`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0286.md` — Orach Chaim Siman 286 (17/17 se’ifim verified; SHA-256 `175130baa3a0fe5fa6df505ebb93d49a1fbb5300448443e9b76f708ee91b3424`).
 
 ## Material source anomalies & open questions
 
@@ -125,6 +126,7 @@
 - **282:2, 282:10** — Pinned export has minor transposition typo `הג״ן סדרות` for `נ״ג` (53); author corrects Magen Avraham subpar. 6’s citation of Rivash (321) and Rokeach (53, 56) regarding minors being called among the seven.
 - **284:7** — Pinned export contains raw wikilink artifact `ה[[טור אורח חיים רפד|טור]`; edition renders `הטור` / the Tur.
 - **285:2, 285:13** — Pinned export cites `(נחמיה ט ג)` for Nehemiah 8:8 (disputed pointer omitted); author leaves as `צ״ע` Knesset HaGedolah on reading the regular weekly Haftarah during the Four Parshiyot after *shnayim mikra*.
+- **286:5, 286:9, 286:10** — Pinned export cites `(ישעיהו כט כד)` for Isaiah 29:23 (disputed pointer omitted); author did not find Beit Yosef’s citation of Rashba, and flags Rama se’if 1 (Musaf before Shacharit valid *b’di’avad*) as `צע״ג` (`ולמעשה יש להתיישב`).
 
 ## Unresolved editorial issues
 
@@ -165,8 +167,9 @@
 - **Siman 282 (18 se’ifim):** Completed, QA passed, published and verified (`5c7e216`). **Consistency Check #3 (Simanim 274–282, 99 se’ifim):** Passed (55.7%–84.9% compression, 1.30–1.44 EN/HE parity, 0 defects).
 - **Siman 283 (3 se’ifim):** Completed, QA passed, published and verified (`404ad05`).
 - **Siman 284 (15 se’ifim):** Completed, QA passed, published and verified (`af772d4`).
-- **Siman 285 (13 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0285.md`, 1,705 -> 1,424 words, 83.5%; 0 errors). Cumulative Session 4: 315/1,500.
+- **Siman 285 (13 se’ifim):** Completed, QA passed, published and verified (`7f37f3c`).
+- **Siman 286 (17 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0286.md`, 2,774 -> 1,936 words, 69.8%; 0 errors). Cumulative Session 4: 332/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 286, Se’if 1 (17 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 287, Se’if 1 (3 se’ifim in the authoritative export).
