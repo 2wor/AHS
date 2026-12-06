@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 265, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 265:1
-- **Completed simanim:** Orach Chaim 242–264 (23 / 456 simanim)
-- **Verified se’ifim total:** 375 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 41 / 1,500 (Session 4)
+- **Current target:** Orach Chaim, Siman 266, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 266:1
+- **Completed simanim:** Orach Chaim 242–265 (24 / 456 simanim)
+- **Verified se’ifim total:** 388 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 54 / 1,500 (Session 4)
 - **Last 100-se’if editorial consistency check:** N/A (first check due at <=100 se’ifim in Session 4)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–263 published and verified; Siman 264 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–263 verified identical; Siman 264 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–264 published and verified; Siman 265 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–264 verified identical; Siman 265 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -58,6 +58,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0262.md` — Orach Chaim Siman 262 (5/5 se’ifim verified; SHA-256 `a34a95bb930d4151a307981cf04abdd609bacd8f54187b585d1e46a0f82b6ba1`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0263.md` — Orach Chaim Siman 263 (28/28 se’ifim verified; SHA-256 `8f97787ec4a990b9dc408cd3c0f421f55a6c61763f9e43a04918f3d8f2abf8c4`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0264.md` — Orach Chaim Siman 264 (13/13 se’ifim verified; SHA-256 `25b5bbc0fc492e293f546d52c845ea4f06228e0ab06d0a0f232110e5c5d16422`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0265.md` — Orach Chaim Siman 265 (13/13 se’ifim verified; SHA-256 `6782ee444988033d3fbfc1af4efc4ae3cc10a81ed3df8a66ce621688e7a98ba7`).
 
 ## Material source anomalies & open questions
 
@@ -91,6 +92,7 @@
 - **261:12, 261:16** — Author wonders at Taz (subpar. 1) forbidding utensil immersion during bein hashemashot via gifting to a non-Jew, and rejects Dagul MeRevavah’s distinction between accepting tosefet vs. actual Shabbat sanctity before nightfall (`איני יודע טעם בזה`).
 - **262:5** — Author concludes with cross-reference to Shabbat 113a, 119a, and Rambam ch. 30, noting `צ״ע קצת`; retained as open.
 - **263:2, 263:9, 263:12, 263:19, 263:22, 263:26** — Author notes he did not find the Yerushalmi citations for Shabbat/Yom Tov candle blessings; pinned export cites `סימן קצ״ח` for Havdalah by a blind person (actually Siman 298) and `מג״א בסימן קס״א סק״י` (typo for `רס״א` 261:10); author leaves `צ״ע לדינא` on household dragging (*gerirah d’gerirah*) and `צ״ע` on saying *Retzei* after saying *HaMavdil* mid-meal.
+- **265:2** — Author notes `צ״ע` on Rashi and Beit Yosef explaining oil taken from a separate perforated vessel above a lamp as `מכבה` (Rashi begins with `מוקצה` and ends with `מכבה`).
 
 ## Unresolved editorial issues
 
@@ -110,8 +112,9 @@
 
 ### Session 4 (2026-12-06, in progress — cap 1,500 se’ifim)
 - **Siman 263 (28 se’ifim):** Completed, QA passed, published and verified (`05dcdfc`).
-- **Siman 264 (13 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0264.md`, 1,730 -> 1,037 words, 59.9%; 0 errors). Cumulative Session 4: 41/1,500.
+- **Siman 264 (13 se’ifim):** Completed, QA passed, published and verified (`1720eb8`).
+- **Siman 265 (13 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0265.md`, 1,997 -> 1,013 words, 50.7%; 0 errors). Cumulative Session 4: 54/1,500.
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 265, Se’if 1 (13 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 266, Se’if 1 (28 se’ifim in the authoritative export).

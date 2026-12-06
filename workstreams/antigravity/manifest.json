@@ -665,6 +665,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 265,
+      "expected_source_seif_count": 13,
+      "completed_verified_seif_count": 13,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:265",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0265.md",
+      "output_sha256": "6782ee444988033d3fbfc1af4efc4ae3cc10a81ed3df8a66ce621688e7a98ba7",
+      "source_he_words": 1997,
+      "kitzur_he_words": 1013,
+      "he_compression_pct": 50.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "265:2 — Author notes צ\"ע on Rashi and Beit Yosef explaining oil taken from a separate perforated vessel above a lamp as mechabeh (Rashi starts with muktzeh and ends with mechabeh)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
