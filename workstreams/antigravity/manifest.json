@@ -1,0 +1,52 @@
+{
+  "workstream": "antigravity",
+  "section": "Orach Chaim",
+  "assigned_range": {
+    "start_siman": 242,
+    "end_siman": 697,
+    "total_simanim": 456,
+    "total_source_seifim": 5467
+  },
+  "branch": "antigravity/orach-chaim",
+  "source": {
+    "path": "sources/ahs-sefaria-hebrew.json",
+    "commit": "3f1013631fdfe452e953a93a2c5f921319e394ed",
+    "url": "https://raw.githubusercontent.com/Sefaria/Sefaria-Export/3f1013631fdfe452e953a93a2c5f921319e394ed/json/Halakhah/Arukh%20HaShulchan/Hebrew/merged.json",
+    "sha256": "61ab70a5bf2c67cf04b3eb48d637d2d00324a3babfde911c9c77be2f259e11ce"
+  },
+  "completed_simanim": [
+    {
+      "section": "Orach Chaim",
+      "siman": 242,
+      "expected_source_seif_count": 45,
+      "completed_verified_seif_count": 45,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:242",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0242.md",
+      "output_sha256": "f7d51be6465efc0af0e03204af46de7e62a3761b3a54c42156d75ccce7ae1b87",
+      "source_he_words": 6808,
+      "kitzur_he_words": 4607,
+      "he_compression_pct": 67.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "242:8 — Pinned export cites (שמות כ ט) for 'וביום השביעי תשבות' (which appears in Ex. 23:12 / 34:21); edition preserves the verse quote and omits the disputed pointer.",
+        "242:10 — Pinned export contains malformed citation 'וכן משמע בשבת).'; edition preserves the substantive ruling without supplying an unverified folio.",
+        "242:19 — Author notes 'צריך עיון קצת' on Rambam ruling like Rav and Shmuel over R. Yochanan and Reish Lakish; preserved as open.",
+        "242:25 — Pinned export contains stray closing parenthesis 'בכריתות)' without folio; edition retains the Keritot reference without adding a folio.",
+        "242:35 — Author flags Tosefta Beitzah 4:2 as 'צריך עיון גדול' and defers resolution to beginning of Siman 243; preserved as open.",
+        "242:44 — Author notes 'ועיין פסחים קיב ב, וצריך עיון'; preserved as open."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    }
+  ]
+}
