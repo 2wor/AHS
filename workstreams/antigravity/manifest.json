@@ -2687,6 +2687,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 330,
+      "expected_source_seif_count": 15,
+      "completed_verified_seif_count": 15,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:330",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0330.md",
+      "output_sha256": "638eb46bffe7e49a21fa62f053d5242d7e87c411877009f0165b49358388683e",
+      "source_he_words": 2178,
+      "kitzur_he_words": 1571,
+      "he_compression_pct": 72.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "330:3 author notes cannot elaborate further on non-Jewish childbirth",
+        "330:13 astonishment at opinion in MA 15 requiring full term for Seif 8"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
