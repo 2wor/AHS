@@ -3297,6 +3297,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 351,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:351",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0351.md",
+      "output_sha256": "d971e2801b0c77be8a33ad278b704d5594f9726f0d50bce117650922f4e46502",
+      "source_he_words": 775,
+      "kitzur_he_words": 819,
+      "he_compression_pct": 105.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "351:3 — AHS leaves as tzarich iyun whether the decree on a narrow spout above 10 tefachim applies in a karmelis.",
+        "351:5 — AHS expresses astonishment (tamihani) that Beis Yosef omitted the Rif and Rambam dissenting view from Shulchan Aruch."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
