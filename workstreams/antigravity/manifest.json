@@ -2983,6 +2983,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 340,
+      "expected_source_seif_count": 35,
+      "completed_verified_seif_count": 35,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:340",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0340.md",
+      "output_sha256": "3c5ab27e2fc510bfc51eea18295fde769f1b830b349d697a575cf9bfa82ec62b",
+      "source_he_words": 4219,
+      "kitzur_he_words": 3162,
+      "he_compression_pct": 74.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "340:7 printing error in Rambam exempting cutting moist wart with utensil",
+        "340:19 astonishment at Mareh HaPanim claiming Rambam followed R. Yose on roshem",
+        "340:30 textual inversion in printed Tosefta ch. 12 vs Rambam and Yerushalmi",
+        "340:33 MA citation of Gittin 20a on silver letters proves opposite",
+        "340:35 astonishment and tzarich iyun gadol at Rambam 23:6 and SA 340:13 citing Beitzah 32b in Shabbos"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
