@@ -398,7 +398,7 @@
 - **Siman 389 (4 se’ifim):** Completed, QA passed, published and verified (`e3116d9`).
 - **Siman 390 (3 se’ifim):** Completed, QA passed, published and verified (`e0e98cd`).
 - **Siman 391 (5 se’ifim):** Completed, QA passed, published and verified (`8f63dfe`). **Consistency Check #25 (Simanim 381–391, 85 se’ifim):** Passed (47.4%–73.2% compression, 1.26–1.44 EN/HE parity, 0 defects). Cumulative Session 5: 663/1,500 (total workstream: 2,486/5,467; 150/456 simanim).
-- **Siman 392 (15 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 5: 678/1,500 (total workstream: 2,501/5,467; 151/456 simanim).
+- **Siman 392 (15 se’ifim):** Completed, QA passed, published and verified (`218746c`). Cumulative Session 5: 678/1,500 (total workstream: 2,501/5,467; 151/456 simanim).
 
 ## Exact next action
 
