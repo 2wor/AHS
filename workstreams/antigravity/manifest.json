@@ -3761,6 +3761,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 367,
+      "expected_source_seif_count": 9,
+      "completed_verified_seif_count": 9,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:367",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0367.md",
+      "output_sha256": "36d36f16a337afc8c79e0dc1070410ba919fcd6d6b4a90c71cb9a5200a4832f6",
+      "source_he_words": 1171,
+      "kitzur_he_words": 899,
+      "he_compression_pct": 76.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "367:3 — AHS expresses astonishment (ותמיהני) at Maggid Mishneh and Beis Yosef attributing court-enforced eruv to the Yerushalmi when Yerushalmi explicitly says they take it themselves, notes a printing error in Yerushalmi Eruvin vs. Bava Basra, and critiques Pnei Moshe.",
+        "367:9 — AHS flags Magen Avraham s.k. 4 as puzzling (תמוה) for equating the wife's authority with courtyard residents under the Rambam when the Rambam explicitly states she cannot act against his protest."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
