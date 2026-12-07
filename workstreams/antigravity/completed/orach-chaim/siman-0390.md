@@ -1,0 +1,31 @@
+# Orach Chaim — סימן 390
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **מבוי שבצדו אחד דר נכרי ובצדו השני דר יהודי אחד, וליד בית היהודי יש בית של יהודי אחר הפתוח לרשות הרבים ולא למבוי ויש ביניהם חלון — אינם יכולים לערב דרך החלון כדי להוציא כלי היהודי השני למבוי דרך בית חברו; ואם יש ביניהם פתח גמור — לר״י מותר לערב, ולרש״י גם בפתח אסור.**
+- **EN** — **In a *mavoi* with a non-Jew on one side and one Jew on the other, where another Jew’s house stands beside the first Jew’s house—opening to the public domain rather than the *mavoi*, with a window between them—they cannot merge via the window to carry the second Jew’s utensils into the *mavoi* through his neighbor’s house; if there is a full doorway between them, the Ri permits merging while Rashi forbids it even with a doorway.**
+
+### טעם הדין / Rationale
+- **HE** — זהו אותו דין וטעם שנתבארו בחצר בסימן שפ״ב — שאסור לעשות יחיד במקום נכרי (ומעיר ה*בית יוסף* שאף שיש כאן רק חצר אחת של יהודי, חצר הנכרי מצטרפת להחשיבו מבוי שיש בו חצרות).
+- **EN** — This follows the exact same rule and rationale explained for a courtyard in Siman 382—one may not artificially create a lone Jew in a non-Jew’s domain (and the *Beis Yosef* notes that although only one Jewish courtyard opens to the *mavoi*, the non-Jew’s courtyard counts toward qualifying it as a *mavoi* with multiple courtyards).
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **לדעת הרמב״ם (פ״ה הי״ח), מבוי שבצדו אחד נכרים ובצדו אחד יהודים עם חלונות מחצר לחצר של יהודים — מותרים היהודים לערב דרך החלונות כדי להוציא ולהכניס דרך החלונות בלא שכירות מן הנכרים, אך אסורים להשתמש במבוי דרך הפתחים עד שישכרו מן הנכרים.**
+- **EN** — **According to the Rambam (5:18), in a *mavoi* with non-Jews on one side and Jews on the other with windows between the Jewish courtyards, the Jews may merge via the windows to carry through the windows without renting from the non-Jews, though they remain forbidden to use the *mavoi* via the doorways until they rent from the non-Jews.**
+
+### טעם הדין / Rationale
+- **HE** — כפי שביאר המחבר בסימן שפ״ב סעיף י״א, שיטת הרמב״ם חולקת על שיטת רש״י והטור (שבסעיף א׳) ומקילה הרבה יותר, וכל שכן שהרמב״ם אינו סובר את חומרת הטור; ותמה המחבר על ה*בית יוסף* שהביא גם כאן את שתי הדעות כאילו אינן סותרות, ומניח ב״וצע״ג״.
+- **EN** — As explained in Siman 382:11, the Rambam disagrees with Rashi and the Tur (Se’if 1) and is far more lenient, certainly not accepting the Tur’s stringency; the author expresses astonishment that the *Beis Yosef* again cites both views as if non-contradictory, leaving this as *ve-tzarich iyun gadol*.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **שתי חצרות הפתוחות זו לזו וכל אחת פתוחה גם לרשות הרבים או למבוי, ודר נכרי באחת ושני יהודים בשנייה — אין הנכרי אוסר על החצרות (אף שלפעמים עובר דרכן), ואפילו כשחצר הנכרי מפסקת בין שתי חצרות של יהודים יכולים היהודים לערב דרך הפתחים שביניהם ולטלטל דרך חצר הנכרי בלא שכירות (מג״א; וכן עיקר לדעת המחבר, שלא כהב״ח האוסר כשיש לנכרי פתח או חלון למטה מי׳ לחצרות ישראל או למבוי); ורק במבוי עצמו אוסר הנכרי כשפתחו פתוח למבוי.**
+- **EN** — **If two courtyards open into each other and each also opens to a public domain or *mavoi*, with a non-Jew in one and two Jews in the other, the non-Jew does not restrict the courtyards (even if he occasionally walks through); even if a non-Jew’s courtyard intervenes between two Jewish courtyards, the Jews may merge through their doorways and carry through the non-Jew’s courtyard without renting (*Magen Avraham*, which the author endorses as authoritative, contrary to the *Bach* who forbids it if the non-Jew has a doorway or low window to the Jewish courtyards or *mavoi*). The non-Jew restricts only the *mavoi* itself if his entrance opens to it.**
+
+### טעם הדין / Rationale
+- **HE** — כיון שיש לנכרי יציאה אחרת ואין לו דריסת רגל הכרחית על חצר היהודים, אינו אוסר על החצרות ואינו נחשב הפסק בין חצרות היהודים (כבסימן שפ״ב סעיף ו׳).
+- **EN** — Because the non-Jew has an independent exit and no mandatory right of passage through the Jewish courtyards, he does not restrict them and does not constitute an interruption between them (as in Siman 382:6).
