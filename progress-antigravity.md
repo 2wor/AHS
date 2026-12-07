@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 362, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 362:1
-- **Completed simanim:** Orach Chaim 242–361 (120 / 456 simanim)
-- **Verified se’ifim total:** 2,109 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 286 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
+- **Current target:** Orach Chaim, Siman 363, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 363:1
+- **Completed simanim:** Orach Chaim 242–362 (121 / 456 simanim)
+- **Verified se’ifim total:** 2,146 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 323 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
 - **Last 100-se’if editorial consistency check:** Passed #21 (Session 5 Check #3) at 286 se’ifim (Simanim 351–361, 99 se’ifim: 74.6%–129.7% compression, 1.26–1.51 EN/HE parity, 0 Shemos/formatting/parity defects; next check #22 due at <=386 se’ifim, scheduled after Siman 363 at 386 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–360 published and verified; Siman 361 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–360 verified identical; Siman 361 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–361 published and verified; Siman 362 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–361 verified identical; Siman 362 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -155,6 +155,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0359.md` — Orach Chaim Siman 359 (2/2 se’ifim verified; SHA-256 `98dbd56904b48be5d7831f69931bc4b3c98079cc1d6ebbbb338ae72367b9b9af`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0360.md` — Orach Chaim Siman 360 (13/13 se’ifim verified; SHA-256 `d9cbd3eb4f6c1445b9a0d7b55321725ddef60c107effa364562f50a652ab34c5`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0361.md` — Orach Chaim Siman 361 (5/5 se’ifim verified; SHA-256 `5e225198a9cd7e947ab960a1a16e7d4125abd07bc60406e0784bd2d8c6846cf6`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0362.md` — Orach Chaim Siman 362 (37/37 se’ifim verified; SHA-256 `85cd309aed73076c0a0652e87a80ddca2dd31ab44089e6a613bcb073b3831b20`).
 
 ## Material source anomalies & open questions
 
@@ -336,8 +337,9 @@
 - **Siman 358 (25 se’ifim):** Completed, QA passed, published and verified (`9511d7e`).
 - **Siman 359 (2 se’ifim):** Completed, QA passed, published and verified (`c6a4aeb`).
 - **Siman 360 (13 se’ifim):** Completed, QA passed, published and verified (`7b7d5c3`).
-- **Siman 361 (5 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0361.md`, 855 -> 804 words, 94.0%; 0 errors). **Consistency Check #21 (Simanim 351–361, 99 se’ifim):** Passed (74.6%–129.7% compression, 1.26–1.51 EN/HE parity, 0 defects). Cumulative Session 5: 286/1,500 (total workstream: 2,109/5,467).
+- **Siman 361 (5 se’ifim):** Completed, QA passed, published and verified (`9d75c6f`). **Consistency Check #21 (Simanim 351–361, 99 se’ifim):** Passed (74.6%–129.7% compression, 1.26–1.51 EN/HE parity, 0 defects).
+- **Siman 362 (37 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0362.md`, 5,521 -> 4,621 words, 83.7%; 0 errors). Cumulative Session 5: 323/1,500 (total workstream: 2,146/5,467).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 362, Se’if 1 (37 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 363, Se’if 1 (63 se’ifim in the authoritative export), followed by Periodic Editorial Consistency Check #22 (Simanim 362–363, 100 se’ifim).
