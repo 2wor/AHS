@@ -4513,6 +4513,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 394,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:394",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0394.md",
+      "output_sha256": "dbe5da9c45a7530c51058f356792a9a62b13a34418380c1d5762a7b111a8dcd0",
+      "source_he_words": 498,
+      "kitzur_he_words": 369,
+      "he_compression_pct": 74.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "394:3 — Author leaves צ״ע on Tur (dismantling a structure invalidates eruv even when rabbinic); see Taz and Magen Avraham s.k. 2 (retained as open)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
