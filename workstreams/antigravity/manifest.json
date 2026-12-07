@@ -2924,6 +2924,37 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 338,
+      "expected_source_seif_count": 15,
+      "completed_verified_seif_count": 15,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:338",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0338.md",
+      "output_sha256": "ed8e2a088fa7db6abfe45ddfc1c1ab8716a5c5492ab23a11a325e17310c565d2",
+      "source_he_words": 2209,
+      "kitzur_he_words": 1442,
+      "he_compression_pct": 65.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "338:6-7 questioning novelty of Rema/Riaz on bird whistling (resolved as finger in mouth)",
+        "338:9 unclear rationale for door knocker restriction; rejects BY and Taz 1",
+        "338:10 astonishment at Rema 338:2 permitting non-Jew to repair instrument for wedding",
+        "338:15 source typo שדולק for שדולף (leaking from ceiling)"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
