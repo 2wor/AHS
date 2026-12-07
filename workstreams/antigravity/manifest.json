@@ -3790,6 +3790,37 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 368,
+      "expected_source_seif_count": 7,
+      "completed_verified_seif_count": 7,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:368",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0368.md",
+      "output_sha256": "24eeea94ad968a0024b077d8303628656e8802abca58f79ab04c7fc3c77d102c",
+      "source_he_words": 1158,
+      "kitzur_he_words": 761,
+      "he_compression_pct": 65.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "368:1 — AHS notes Yerushalmi wording on sheirei eruv is imprecise compared to Mishnah Parah 11 and interprets it as requiring two-thirds.",
+        "368:2 — AHS expresses astonishment (תימה רבה) that Tur and Shulchan Aruch omit Rambam's rejection of sheirei eruv and state the rule unqualifiedly for eruvei chatzeros.",
+        "368:3 — AHS flags as a major difficulty (תימא רבה) reconciling 18 grogeros = 6 eggs with ke-zayis = half an egg when grogeres > ke-zayis, resolving via eggs with shells and size variations.",
+        "368:7 — AHS leaves as וצ״ע the Taz's suggestion (s.k. 4) to make a weekly eruv without a blessing alongside the annual synagogue eruv."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
