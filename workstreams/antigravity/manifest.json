@@ -4569,6 +4569,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 396,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:396",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0396.md",
+      "output_sha256": "6a7df8fe28591b131969daffab8649cbd941121c9391d0c14d73afa8a129c7b0",
+      "source_he_words": 337,
+      "kitzur_he_words": 270,
+      "he_compression_pct": 80.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "396:2 — Pinned export bracket corrections (שמונה) [שמנה]; Magen Avraham s.k. 1 difficulty on Tur/Rema citing Rambam, resolved per Raza״h; Taz notes Rif may also disagree (preserved)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
