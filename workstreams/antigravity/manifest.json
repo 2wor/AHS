@@ -3464,6 +3464,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 357,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:357",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0357.md",
+      "output_sha256": "e5d3b56c786b9a0d4ab010c6ae674e4908bf0905cdbb17e99419a060a75f9f6b",
+      "source_he_words": 1273,
+      "kitzur_he_words": 1204,
+      "he_compression_pct": 94.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "357:1 — Source typo petuchah for pechusah in Mishnah Eruvin 88a quotation.",
+        "357:2 — AHS questions Tur/SA/Rashi calling the exterior catch-pit mekom petur since it is 4 tefachim wide (karmelis, per Ritva and Ri).",
+        "357:3 — AHS finds Magen Avraham s.k. 2 rationale for a pre-filled pit very puzzling (u-meod tamuah) and flags s.k. 1 as tzarich iyun.",
+        "357:4-5 — AHS notes he does not understand (v-eini mevin / tzarich iyun) Tur and SA waiving a catch-pit in winter while adopting the water-absorption rationale.",
+        "357:6 — AHS notes Taz s.k. 5 rationale is unclear (lo nisbarer li)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
