@@ -3212,6 +3212,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 348,
+      "expected_source_seif_count": 6,
+      "completed_verified_seif_count": 6,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:348",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0348.md",
+      "output_sha256": "9850ad8e53cd1e3de4c9981bd6f0904a7050d051a620ca99e45bedf32427829d",
+      "source_he_words": 704,
+      "kitzur_he_words": 805,
+      "he_compression_pct": 114.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "348:6 — AHS flags Maggid Mishneh citing Rashba on wind holding a thrown object as tzarich iyun."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
