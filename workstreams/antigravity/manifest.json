@@ -3847,6 +3847,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 370,
+      "expected_source_seif_count": 21,
+      "completed_verified_seif_count": 21,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:370",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0370.md",
+      "output_sha256": "b7a144f4a993a4d76d87be67fcba7108dda3607efb4e424b10728028d57f3ad0",
+      "source_he_words": 2647,
+      "kitzur_he_words": 1804,
+      "he_compression_pct": 68.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "370:2 — AHS notes (ולא ידעתי למה, וצ״ע) that Tur and Shulchan Aruch omit the law of a private gatehouse (beis sha'ar de-yachid).",
+        "370:12 — AHS notes וצ״ע on Taz s.k. 2 and endorses the Bach."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
