@@ -4541,6 +4541,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 395,
+      "expected_source_seif_count": 2,
+      "completed_verified_seif_count": 2,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:395",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0395.md",
+      "output_sha256": "58d5b5256b52b763c1d32078c7f2003384d388bba2fcf65c8d9e91b704b7ae75",
+      "source_he_words": 267,
+      "kitzur_he_words": 231,
+      "he_compression_pct": 86.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "395:2 — Levush vs. Taz on flour-collection eruv without blessing (preserved)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
