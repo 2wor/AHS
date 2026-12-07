@@ -3988,6 +3988,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 375,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:375",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0375.md",
+      "output_sha256": "8771d0ba6995b109b2e22e8e0169b4f278c34a512e189f866e97b80d5679e42e",
+      "source_he_words": 1183,
+      "kitzur_he_words": 790,
+      "he_compression_pct": 66.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "375:6 — AHS notes (ובאמת לא אבין מה עניינו לדינים אלו) on Shulchan Aruch §3 citing Rambam 4:16 on a 4-tefach partition before a high gallery, explaining it must permit even courtyard objects convenient to the gallery.",
+        "375:8 — AHS expresses astonishment (ותמיהני על הפוסקים שהשמיטו דין זה) that codifiers omitted Eruvin 60a on a low gallery under 10 tefachim with a 4-tefach partition before its doorway."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
