@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–390 published and verified; Siman 391 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–390 verified identical; Siman 391 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–391 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–391 verified identical (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -396,7 +396,7 @@
 - **Siman 388 (4 se’ifim):** Completed, QA passed, published and verified (`ff921d1`).
 - **Siman 389 (4 se’ifim):** Completed, QA passed, published and verified (`e3116d9`).
 - **Siman 390 (3 se’ifim):** Completed, QA passed, published and verified (`e0e98cd`).
-- **Siman 391 (5 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0391.md`, 903 -> 486 words, 53.8%; 0 errors). **Consistency Check #25 (Simanim 381–391, 85 se’ifim):** Passed (47.4%–73.2% compression, 1.26–1.44 EN/HE parity, 0 defects). Cumulative Session 5: 663/1,500 (total workstream: 2,486/5,467; 150/456 simanim). Paused cleanly at user request after Siman 391.
+- **Siman 391 (5 se’ifim):** Completed, QA passed, published and verified (`8f63dfe`). **Consistency Check #25 (Simanim 381–391, 85 se’ifim):** Passed (47.4%–73.2% compression, 1.26–1.44 EN/HE parity, 0 defects). Cumulative Session 5: 663/1,500 (total workstream: 2,486/5,467; 150/456 simanim). Paused cleanly at user request after Siman 391.
 
 ## Exact next action
 
