@@ -4456,6 +4456,37 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 392,
+      "expected_source_seif_count": 15,
+      "completed_verified_seif_count": 15,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:392",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0392.md",
+      "output_sha256": "bae2cf4b6822c71b0d9911623e90c0e8db5c62e05ae0caf0061796b7ab650c0a",
+      "source_he_words": 2010,
+      "kitzur_he_words": 1423,
+      "he_compression_pct": 70.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "392:1 — Pinned export bracket correction (שייכת) [שייך]; substance unaffected.",
+        "392:5 — Pinned export bracket correction (דביותר) [דביתר]; author rejects Magen Avraham s.k. 4 restriction (preserved).",
+        "392:13 — Author rejects Magen Avraham s.k. 9 doubt re: city locked at night; defends Rema against Magen Avraham s.k. 11, Eliyah Rabbah, Tosefes Shabbos.",
+        "392:14 — Author finds Rashi/Tosafos 600,000 definition difficult; resolves as illustrative (preserved)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
