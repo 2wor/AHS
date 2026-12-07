@@ -3067,6 +3067,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 343,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:343",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0343.md",
+      "output_sha256": "8d128b5c4e6bd8b15d3d7309ed502db65c7689a8aecd048b0479f38c9f938f6b",
+      "source_he_words": 1011,
+      "kitzur_he_words": 805,
+      "he_compression_pct": 79.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "343:6 astonishment at Rema limiting father duty to biblical prohibitions and at MA 2 and Bach explanations"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
