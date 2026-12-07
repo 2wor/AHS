@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 339, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 339:1
-- **Completed simanim:** Orach Chaim 242–338 (97 / 456 simanim)
-- **Verified se’ifim total:** 1,838 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 15 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
+- **Current target:** Orach Chaim, Siman 340, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 340:1
+- **Completed simanim:** Orach Chaim 242–339 (98 / 456 simanim)
+- **Verified se’ifim total:** 1,860 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 37 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
 - **Last 100-se’if editorial consistency check:** Passed #18 (Session 4 final) at Siman 337; Session 5 Check #19 due at <=100 se’ifim (scheduled after Siman 344 at 90 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–337 published and verified; Siman 338 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–337 verified identical; Siman 338 to be pushed immediately after primary publication (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–338 published and verified; Siman 339 staged for publication (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–338 verified identical; Siman 339 to be pushed immediately after primary publication (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -132,6 +132,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0336.md` — Orach Chaim Siman 336 (38/38 se’ifim verified; SHA-256 `65149a7a786436c41430edbf2a9ee2dfe75329f55ce53b1c8ce539b581830289`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0337.md` — Orach Chaim Siman 337 (8/8 se’ifim verified; SHA-256 `543334f0e42bdaf5cdaac1a997149ea3cb8539491c3a72e0d5ef9313ac47e121`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0338.md` — Orach Chaim Siman 338 (15/15 se’ifim verified; SHA-256 `ed8e2a088fa7db6abfe45ddfc1c1ab8716a5c5492ab23a11a325e17310c565d2`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0339.md` — Orach Chaim Siman 339 (22/22 se’ifim verified; SHA-256 `b9ca97e58ccf46da4ae3f227687b25ebb385905f5762c4239a502746e61e7f41`).
 
 ## Material source anomalies & open questions
 
@@ -290,8 +291,9 @@
 
 ### Session 5 (Cap: 1,500 distinct new se’ifim; Siman 338–466 = 1,465 se’ifim)
 
-- **Siman 338 (15 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0338.md`, 2,209 -> 1,442 words, 65.3%; 0 errors). Cumulative Session 5: 15/1,500 (total workstream: 1,838/5,467).
+- **Siman 338 (15 se’ifim):** Completed, QA passed, published and verified (`835bbec`).
+- **Siman 339 (22 se’ifim):** Drafted, source-checked, bilingual-checked, QA passed (`siman-0339.md`, 3,227 -> 2,306 words, 71.5%; 0 errors). Cumulative Session 5: 37/1,500 (total workstream: 1,860/5,467).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 339, Se’if 1 (22 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 340, Se’if 1 (35 se’ifim in the authoritative export).

@@ -2951,6 +2951,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 339,
+      "expected_source_seif_count": 22,
+      "completed_verified_seif_count": 22,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:339",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0339.md",
+      "output_sha256": "b9ca97e58ccf46da4ae3f227687b25ebb385905f5762c4239a502746e61e7f41",
+      "source_he_words": 3227,
+      "kitzur_he_words": 2306,
+      "he_compression_pct": 71.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "339:6 MA 13 requiring two knots for tying boat unexplained",
+        "339:8 astonishment at Rema 339:3 rationale of lack of skill in making instruments",
+        "339:12 astonishment at Rambam rationale for commerce as lest one write",
+        "339:18 Taz 4 very puzzling; source for Rambam forbidding sanctifying mei chatas not found",
+        "339:21 astonishment at Tosefos Yom Tov in Demai overlooking Rambam"
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
