@@ -3240,6 +3240,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 349,
+      "expected_source_seif_count": 7,
+      "completed_verified_seif_count": 7,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:349",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0349.md",
+      "output_sha256": "592a8cef1d7f45e61f4333d01f97d658faab168fbb460da3530e2f8ff4c6665c",
+      "source_he_words": 1149,
+      "kitzur_he_words": 1108,
+      "he_compression_pct": 96.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "349:1 — AHS rejects Kesef Mishneh interpretation that Rambam ruled like R. Meir against Talmudic decision rules, explaining Rambam like Rashi (metzumtzamos) while noting Rif reads meruvachos."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
