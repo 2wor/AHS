@@ -3352,6 +3352,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 353,
+      "expected_source_seif_count": 6,
+      "completed_verified_seif_count": 6,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:353",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0353.md",
+      "output_sha256": "6073b4b8a4281d2d0204e5eb223bb21d954b597004bf1be6225b04c9ae673fe8",
+      "source_he_words": 917,
+      "kitzur_he_words": 939,
+      "he_compression_pct": 102.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "353:1 — AHS notes Magen Avraham s.k. 1 on throwing above 10 tefachim is tzarich iyun, citing Eliyah Rabbah critique and Tosefes Shabbos defense."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
