@@ -3553,6 +3553,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 360,
+      "expected_source_seif_count": 13,
+      "completed_verified_seif_count": 13,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:360",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0360.md",
+      "output_sha256": "d9cbd3eb4f6c1445b9a0d7b55321725ddef60c107effa364562f50a652ab34c5",
+      "source_he_words": 1926,
+      "kitzur_he_words": 1694,
+      "he_compression_pct": 88.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "360:5 — AHS notes Rambam 16:12 appears very puzzling (temuhim meod) for not specifying substandard partitions, before explaining Rambam independent view in 360:6.",
+        "360:10 — Source cross-reference cites Siman 55 (typo for Siman 374 on diyurei gedolah b-ketanah); substance preserved without erroneous pointer."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
