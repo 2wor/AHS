@@ -3902,6 +3902,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 372,
+      "expected_source_seif_count": 32,
+      "completed_verified_seif_count": 32,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:372",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0372.md",
+      "output_sha256": "fd6e1d0e13f550d1fe92fede08dcf0fca42c62fb99c19138dd49e5a970d3db1b",
+      "source_he_words": 4457,
+      "kitzur_he_words": 2977,
+      "he_compression_pct": 66.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "372:5 — AHS flags three words (או לגבי חצר) in Rashi Shabbos 130b s.v. Karfifos as a certain printing error.",
+        "372:12 — AHS rejects Magen Avraham s.k. 3 as untenable (דברים תמוהים / ליתא להך דינא), concurring with Even HaOzer, Tosefes Shabbos, and Pri Megadim.",
+        "372:23 — AHS notes (לא ידעתי טעמן ... ונעלם ממני הטעם וצ״ע) regarding Tur/SA placing sub-3-tefach rung spacing under a ledge-ladder while all authorities omit open-rung ladders."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
