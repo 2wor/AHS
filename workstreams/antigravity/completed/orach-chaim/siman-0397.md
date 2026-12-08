@@ -19,12 +19,12 @@
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **קידש עליו היום בבקעה ואינו יודע שיעור תחום שבת — מהלך אלפיים פסיעות בינוניות, וכל פסיעה כאורך שני מנעלים (מנעל אחד מקום הרגל ומנעל אחד בין רגל לרגל; מג״א), ובמקור נאמר שפסיעה היא חצי אמה. וההילוך נמדד בקו ישר, ועיקומי הדרך אינם בחשבון; ופעמים שלפי הדרך הוא הרבה יותר מתחום שבת ובקו ישר עדיין אינו תחום. ומדידת התחומין תתבאר בסימן הבא.**
-- **EN** — **One overtaken by Shabbos in a valley who does not know the *techum*’s extent walks 2,000 average paces, each pace the length of two shoes (one for the foot’s placement and one between the feet; *Magen Avraham*), since the text describes a pace as half an *amah*. Distance is measured in a straight line; the road’s windings do not count, so sometimes the road distance far exceeds the *techum* while the straight-line distance does not yet reach it. Measuring *techumin* is explained in the next siman.**
+- **HE** — **קידש עליו היום בבקעה ואינו יודע שיעור תחום שבת — משער אותו באלפיים פסיעות בינוניות בקו ישר, בלי למנות את עיקומי הדרך. כל פסיעה כאורך שני מנעלים: אחד כנגד כף הרגל ואחד כנגד הרווח בין הרגליים (מג״א). לפי ביאור המחבר בסימן ש״א סעיף מ״ג, כל אחד משני החלקים הוא כחצי אמה, וביחד כאמה. ייתכן שהמרחק בדרך גדול מן התחום, אבל בקו ישר עדיין לא הגיע לסופו. מדידת התחומין תתבאר בסימן הבא.**
+- **EN** — **If Shabbos begins while a person is in a valley and he does not know the extent of his *techum*, he estimates it by 2,000 ordinary paces in a straight line, without counting bends in the road. A pace is two shoe-lengths: the length of the foot and the gap between the feet (*Magen Avraham*). By the author’s explanation in 301:43, each part is about half an *amah*, making the full pace about one *amah*. The road distance may exceed the limit even though the straight-line distance is still within it. The next siman explains how to measure the *techum*.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
-- **HE** — הערת נוסח: במקור נאמרו אלפיים פסיעות וגם חצי אמה לפסיעה; בחשבון מילולי אין השיעורים תואמים. לא שינינו את המספרים שבמקור.
-- **EN** — Source note: The text gives both 2,000 paces and half an *amah* per pace, which do not add up to 2,000 *amos* if read literally. The figures are retained as printed.
+- **HE** — הערת נוסח: בסעיף זה נאמר שהפסיעה היא חצי אמה. הסיכום מבאר את מידת שני המנעלים לפי שני חלקי הפסיעה שבסימן ש״א סעיף מ״ג; נוסח המקור נשאר ללא שינוי.
+- **EN** — Source note: This se’if calls a pace half an *amah*. The summary reads its two-shoe-length measure in light of the author’s two-part explanation in 301:43. The source text is unchanged.
 
 ## סעיף 4 / Se’if 4
 
