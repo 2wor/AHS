@@ -19,12 +19,12 @@
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **קידש עליו היום בבקעה ואינו יודע שיעור תחום שבת — משער אותו באלפיים פסיעות בינוניות בקו ישר, בלי למנות את עיקומי הדרך. כל פסיעה כאורך שני מנעלים: אחד כנגד כף הרגל ואחד כנגד הרווח בין הרגליים (מג״א). לפי ביאור המחבר בסימן ש״א סעיף מ״ג, כל אחד משני החלקים הוא כחצי אמה, וביחד כאמה. ייתכן שהמרחק בדרך גדול מן התחום, אבל בקו ישר עדיין לא הגיע לסופו. מדידת התחומין תתבאר בסימן הבא.**
-- **EN** — **If Shabbos begins while a person is in a valley and he does not know the extent of his *techum*, he estimates it by 2,000 ordinary paces in a straight line, without counting bends in the road. A pace is two shoe-lengths: the length of the foot and the gap between the feet (*Magen Avraham*). By the author’s explanation in 301:43, each part is about half an *amah*, making the full pace about one *amah*. The road distance may exceed the limit even though the straight-line distance is still within it. The next siman explains how to measure the *techum*.**
+- **HE** — **קידש עליו היום בבקעה ואינו יודע שיעור תחום שבת — משער אותו באלפיים פסיעות בינוניות בקו ישר, בלי למנות את עיקומי הדרך. כל פסיעה כאורך שני מנעלים: אחד כנגד כף הרגל ואחד כנגד הרווח בין הרגליים (מג״א). לפי ביאור ערוך השולחן בסימן ש״א סעיף מ״ג, כל אחד משני החלקים הוא כחצי אמה, וביחד כאמה. ייתכן שהמרחק בדרך גדול מן התחום, אבל בקו ישר עדיין לא הגיע לסופו. מדידת התחומין תתבאר בסימן הבא.**
+- **EN** — **If Shabbos begins while a person is in a valley and he does not know the extent of his *techum*, he estimates it by 2,000 ordinary paces in a straight line, without counting bends in the road. A pace is two shoe-lengths: the length of the foot and the gap between the feet (*Magen Avraham*). By the Aruch HaShulchan’s explanation in 301:43, each part is about half an *amah*, making the full pace about one *amah*. The road distance may exceed the limit even though the straight-line distance is still within it. The next siman explains how to measure the *techum*.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 - **HE** — הערת נוסח: בסעיף זה נאמר שהפסיעה היא חצי אמה. הסיכום מבאר את מידת שני המנעלים לפי שני חלקי הפסיעה שבסימן ש״א סעיף מ״ג; נוסח המקור נשאר ללא שינוי.
-- **EN** — Source note: This se’if calls a pace half an *amah*. The summary reads its two-shoe-length measure in light of the author’s two-part explanation in 301:43. The source text is unchanged.
+- **EN** — Source note: This se’if calls a pace half an *amah*. The summary reads its two-shoe-length measure in light of the Aruch HaShulchan’s two-part explanation in 301:43. The source text is unchanged.
 
 ## סעיף 4 / Se’if 4
 
@@ -33,8 +33,8 @@
 - **EN** — **Although *eruv chatzeiros* and *shituf mevo’os* do not apply on Yom Tov, *techumin* apply equally on Shabbos and Yom Tov, and all *techum* laws are the same for both.**
 
 ### טעם הדין / Rationale
-- **HE** — נראה למחבר: גדר עירוב ושיתוף הוא משום הוצאה, וביום טוב אין איסור הוצאה, ולא רצו לגדור טלטול ביום טוב שהוא הכרחי לאוכל נפש; אבל תחומין — חכמים לא רצו שיהלך אדם מישראל הרבה בשבת כבחול, אלא יתעסק בעונג שבת ובתורה, וטעם זה שייך גם ביום טוב.
-- **EN** — The author suggests: *eruv* and *shituf* address carrying, which is not forbidden on Yom Tov, and the Sages did not wish to restrict carrying on Yom Tov, as it is necessary for food preparation; but with *techumin* the Sages did not want a Jew to travel extensively on Shabbos as on a weekday, but rather to engage in Shabbos delight and Torah—a reason equally applicable to Yom Tov.
+- **HE** — נראה לבעל ערוך השולחן: גדר עירוב ושיתוף הוא משום הוצאה, וביום טוב אין איסור הוצאה, ולא רצו לגדור טלטול ביום טוב שהוא הכרחי לאוכל נפש; אבל תחומין — חכמים לא רצו שיהלך אדם מישראל הרבה בשבת כבחול, אלא יתעסק בעונג שבת ובתורה, וטעם זה שייך גם ביום טוב.
+- **EN** — The Aruch HaShulchan suggests: *eruv* and *shituf* address carrying, which is not forbidden on Yom Tov, and the Sages did not wish to restrict carrying on Yom Tov, as it is necessary for food preparation; but with *techumin* the Sages did not want a Jew to travel extensively on Shabbos as on a weekday, but rather to engage in Shabbos delight and Torah—a reason equally applicable to Yom Tov.
 
 ## סעיף 5 / Se’if 5
 
@@ -95,8 +95,8 @@
 - **EN** — **A woman who borrowed from her friend on Yom Tov water and salt for her dough or spices for her pot—the dough or dish is like both women’s feet; if the food would spoil by evening (or, on the first day, by the next evening), the water, salt, and spices are nullified (as explained in Yoreh De’ah Siman 102). Likewise, if she borrowed a cooked dish on Yom Tov and mixed it with her own, it is like both women’s feet, regardless of majority and minority.**
 
 ### טעם הדין / Rationale
-- **HE** — המים, המלח והתבלין באו לתקן העיסה והקדרה, והרי הם כמין במינו, ואינם בטלים מפני שהם ״דבר שיש לו מתירין״ (אפילו בדרבנן), שהרי בערב יותר לגמרי. ורש״י (ביצה ל״ט ע״א) פירש ״יש לו מתירין״ — למחר יוליכוהו או היום יאכלוהו כאן, ולטעם זה לא שייך קלקול עד מחר; ולדעת המחבר העיקר כטעם הראשון, שלטעם השני אין זה ״דבר שיש לו מתירין״, שהרי לא נאסר מעולם (כעין יבמות פ״ב ע״א).
-- **EN** — The water, salt, and spices serve to complete the dough and dish, so they are like the same kind, and are not nullified, since they are “something that will become permitted,” a principle that applies even to rabbinic restrictions, since by evening it becomes fully permitted. Rashi (Beitzah 39a) explains “will become permitted” as “tomorrow they can carry it, or today eat it here,” under which spoilage by the next day is irrelevant; the author holds the first reason primary, since under the second it is not “something that will become permitted,” as it was never forbidden (cf. Yevamos 82a).
+- **HE** — המים, המלח והתבלין באו לתקן העיסה והקדרה, והרי הם כמין במינו, ואינם בטלים מפני שהם ״דבר שיש לו מתירין״ (אפילו בדרבנן), שהרי בערב יותר לגמרי. ורש״י (ביצה ל״ט ע״א) פירש ״יש לו מתירין״ — למחר יוליכוהו או היום יאכלוהו כאן, ולטעם זה לא שייך קלקול עד מחר; ולדעת ערוך השולחן העיקר כטעם הראשון, שלטעם השני אין זה ״דבר שיש לו מתירין״, שהרי לא נאסר מעולם (כעין יבמות פ״ב ע״א).
+- **EN** — The water, salt, and spices serve to complete the dough and dish, so they are like the same kind, and are not nullified, since they are “something that will become permitted,” a principle that applies even to rabbinic restrictions, since by evening it becomes fully permitted. Rashi (Beitzah 39a) explains “will become permitted” as “tomorrow they can carry it, or today eat it here,” under which spoilage by the next day is irrelevant; the Aruch HaShulchan holds the first reason primary, since under the second it is not “something that will become permitted,” as it was never forbidden (cf. Yevamos 82a).
 
 ## סעיף 12 / Se’if 12
 
@@ -111,8 +111,8 @@
 ## סעיף 13 / Se’if 13
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **בור של יחיד — כרגלי היחיד; ושל אותה העיר — כרגלי אנשי העיר, אלפיים לכל רוח (משנה ביצה ל״ט ע״א; רש״י). ומשמע שאפילו עירב אחד מאנשי העיר — אינו יכול להוליכם חוץ לאלפיים, וכן כתב הטור; אבל הרשב״א והר״ן כתבו שאם אחד עירב לצפון ואחד לדרום — כל אחד מוליך לרוחו. מילא אחד מאנשי העיר ונתן לאחר — כרגלי הממלא. ואדם שאינו מבני העיר שמילא לעצמו — לא יזיזם ממקומם (עיין ב״י), ולדעת המחבר זה תמוה, שרוב העיר מסתמא לא עירבו, ולמה לא יהיו לממלא אלפיים לכל רוח — וצריך עיון. ובור של הפקר — כרגלי הממלא. וכל זה בבור של מים מכונסים, אבל באר של מעיין אין לה שביתה.**
-- **EN** — **A private cistern is like the owner’s feet; a town cistern, like the townspeople’s feet—2,000 *amos* in every direction (Mishnah Beitzah 39a; Rashi). It is implied that even if one townsman made an *eruv techumin*, he may not take its water beyond 2,000, as the Tur writes; but the Rashba and Ran write that if one made an *eruv* north and another south, each takes it in his direction. If a townsman drew water and gave it to another, it is like the drawer’s feet. An outsider who drew for himself may not move it from its place (see *Beis Yosef*); the author finds this puzzling, since presumably most townspeople made no *eruv*, so why should the drawer not have 2,000 in every direction—this requires study. An ownerless cistern is like the drawer’s feet. All this concerns a cistern of collected water; a spring-fed well has no *shevisah*.**
+- **HE** — **בור של יחיד — כרגלי היחיד; ושל אותה העיר — כרגלי אנשי העיר, אלפיים לכל רוח (משנה ביצה ל״ט ע״א; רש״י). ומשמע שאפילו עירב אחד מאנשי העיר — אינו יכול להוליכם חוץ לאלפיים, וכן כתב הטור; אבל הרשב״א והר״ן כתבו שאם אחד עירב לצפון ואחד לדרום — כל אחד מוליך לרוחו. מילא אחד מאנשי העיר ונתן לאחר — כרגלי הממלא. ואדם שאינו מבני העיר שמילא לעצמו — לא יזיזם ממקומם (עיין בדברי רבי יוסף קארו ב*בית יוסף*), ולדעת ערוך השולחן זה תמוה, שרוב העיר מסתמא לא עירבו, ולמה לא יהיו לממלא אלפיים לכל רוח — וצריך עיון. ובור של הפקר — כרגלי הממלא. וכל זה בבור של מים מכונסים, אבל באר של מעיין אין לה שביתה.**
+- **EN** — **A private cistern is like the owner’s feet; a town cistern, like the townspeople’s feet—2,000 *amos* in every direction (Mishnah Beitzah 39a; Rashi). It is implied that even if one townsman made an *eruv techumin*, he may not take its water beyond 2,000, as the Tur writes; but the Rashba and Ran write that if one made an *eruv* north and another south, each takes it in his direction. If a townsman drew water and gave it to another, it is like the drawer’s feet. An outsider who drew for himself may not move it from its place (see Rav Yosef Karo in the *Beis Yosef*); the Aruch HaShulchan finds this puzzling, since presumably most townspeople made no *eruv*, so why should the drawer not have 2,000 in every direction—this requires study. An ownerless cistern is like the drawer’s feet. All this concerns a cistern of collected water; a spring-fed well has no *shevisah*.**
 
 ### טעם הדין / Rationale
 - **HE** — מימי היחיד הם כרגלי הבעלים. ולרשב״א ולר״ן הבור כבור של שותפים, ויש ברירה בדרבנן — הוברר שהמים שמילא עמדו מאתמול לחלקו; והממלא זכה בהם. והאוסר על מי שאינו מבני העיר — טעמו שאנשי העיר מערבים לכל הרוחות. ומעיין אין לו שביתה, שאינו נח וכל דנייד לא קנה שביתה.
@@ -121,16 +121,16 @@
 ## סעיף 14 / Se’if 14
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **נהרות המושכים ומעיינות הנובעים — כרגלי הממלא, אף שאינם נמשכים הלאה ממקום נביעתם כבארות שלנו (מג״א סקי״ג), ואפילו יש להם בעלים; ולכן אפילו נמשכים מחוץ לתחום העיר לתוכו — ממלאים מהם בשבת, ואין צריך לומר ביום טוב. גשמים היורדים סמוך לעיר (שנקרא בתוך התחום; מג״א) וכל שכן בתוך העיר — כרגלי אנשי העיר, ונראה למחבר שזהו רק בזמן הגשמים; וגשמים שירדו חוץ לתחום העיר — כרגלי הממלא.**
-- **EN** — **Flowing rivers and gushing springs are like the drawer’s feet—even when they do not flow beyond their source, like our wells (*Magen Avraham* s.k. 13), and even if they have owners; thus even if they flow from beyond the town’s *techum* into it, one may draw from them on Shabbos, and certainly on Yom Tov. Rain falling near the town (considered within the *techum*; *Magen Avraham*), and certainly within it, is like the townspeople’s feet—the author holds this applies only in the rainy season; rain that fell outside the town’s *techum* is like the drawer’s feet.**
+- **HE** — **נהרות המושכים ומעיינות הנובעים — כרגלי הממלא, אף שאינם נמשכים הלאה ממקום נביעתם כבארות שלנו (מג״א סקי״ג), ואפילו יש להם בעלים; ולכן אפילו נמשכים מחוץ לתחום העיר לתוכו — ממלאים מהם בשבת, ואין צריך לומר ביום טוב. גשמים היורדים סמוך לעיר (שנקרא בתוך התחום; מג״א) וכל שכן בתוך העיר — כרגלי אנשי העיר, ונראה לבעל ערוך השולחן שזהו רק בזמן הגשמים; וגשמים שירדו חוץ לתחום העיר — כרגלי הממלא.**
+- **EN** — **Flowing rivers and gushing springs are like the drawer’s feet—even when they do not flow beyond their source, like our wells (*Magen Avraham* s.k. 13), and even if they have owners; thus even if they flow from beyond the town’s *techum* into it, one may draw from them on Shabbos, and certainly on Yom Tov. Rain falling near the town (considered within the *techum*; *Magen Avraham*), and certainly within it, is like the townspeople’s feet—the Aruch HaShulchan holds this applies only in the rainy season; rain that fell outside the town’s *techum* is like the drawer’s feet.**
 
 ### טעם הדין / Rationale
 - **HE** — מים נדים אינם שובתים ואינם קונים שביתה; ואין לומר בהם ״כרגלי הבעלים״, שהבעלים עצמם אילו היו נדים לא היו קונים שביתה, ואין הכלים עדיפים מהם. וגשמים לא קנו שביתה באוקיינוס או בעבים שבהם הם נדים תמיד (עירובין מ״ו ע״א), ואנשי העיר דעתם עליהם.
 - **EN** — Moving water does not rest and thus acquires no *shevisah*; “like the owner’s feet” does not apply, for if the owners themselves were constantly moving they would not acquire *shevisah*, and their possessions are no better than they. Rain did not acquire *shevisah* in the ocean or clouds, where it is constantly moving (Eruvin 46a), and the townspeople have it in mind.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
-- **HE** — מהגמרא משמע להדיא שביום טוב הגשמים כרגלי כל אדם (וכן כתבו הא״ר ומחצית השקל), אבל ביש״ש ובמג״א כמו שנתבאר, ולדברי המחבר (שזהו רק בזמן הגשמים) מיושב.
-- **EN** — The Gemara clearly implies that on Yom Tov rain is like anyone’s feet (so the *Eliyah Rabbah* and *Machatzis ha-Shekel*), but the *Yam shel Shlomo* and *Magen Avraham* rule as above; the author’s qualification (only in the rainy season) reconciles them.
+- **HE** — מהגמרא משמע להדיא שביום טוב הגשמים כרגלי כל אדם (וכן כתבו הא״ר ומחצית השקל), אבל ביש״ש ובמג״א כמו שנתבאר, ולדברי ערוך השולחן (שזהו רק בזמן הגשמים) מיושב.
+- **EN** — The Gemara clearly implies that on Yom Tov rain is like anyone’s feet (so the *Eliyah Rabbah* and *Machatzis ha-Shekel*), but the *Yam shel Shlomo* and *Magen Avraham* rule as above; the Aruch HaShulchan’s qualification (only in the rainy season) reconciles them.
 
 ## סעיף 15 / Se’if 15
 

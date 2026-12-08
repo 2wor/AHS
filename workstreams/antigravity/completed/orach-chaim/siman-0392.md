@@ -13,8 +13,8 @@
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **רבים תמהו מדוע אנו מערבים ערינו בלי שום שיור, נגד המשנה (נ״ט ע״א), הגמרא וכל הפוסקים. יש שתירצו שסומכים על פירוש רש״י ש״עיר של רבים״ היינו שיש בה ששים רבוא (מג״א סק״ב), ויש שתירצו שבתי נכרים נחשבים כשיור (א״ר סק״ב) — והדוחק מבואר. ולדעת המחבר אין כאן קושיא כלל: חכמים הצריכו שיור בעריהם המוקפות חומה, שלא חסר בהן אלא העירוב; אבל בערינו שאינן מוקפות חומה, ועושים אותן כמוקפות על ידי צורות הפתח (וכשנתקלקלה אחת מכריזים שאסור לטלטל) — אין היכר גדול מזה, שהכל רואים את צורות הפתח בקצוות העיר ושמיד אחריהן אסור להוציא.**
-- **EN** — **Many wondered why we make *eruvin* for our cities without any *shiyur*, contrary to the Mishnah (59a), the Gemara, and all the poskim. Some answer that we rely on Rashi’s definition of a city “of the many” as one with 600,000 people (*Magen Avraham* s.k. 2); others, that non-Jewish houses count as the *shiyur* (*Eliyah Rabbah* s.k. 2)—both evidently strained. In the author’s view there is no difficulty: the Sages required a *shiyur* in their walled cities, where only the *eruv* was lacking; but our cities are unwalled and made “enclosed” by *tzuros ha-pesach* (and when one breaks, it is announced that carrying is forbidden)—no reminder could be greater, for all see the *tzuros ha-pesach* at the city’s edges and know that immediately beyond them carrying is forbidden.**
+- **HE** — **רבים תמהו מדוע אנו מערבים ערינו בלי שום שיור, נגד המשנה (נ״ט ע״א), הגמרא וכל הפוסקים. יש שתירצו שסומכים על פירוש רש״י ש״עיר של רבים״ היינו שיש בה ששים רבוא (מג״א סק״ב), ויש שתירצו שבתי נכרים נחשבים כשיור (א״ר סק״ב) — והדוחק מבואר. ולדעת ערוך השולחן אין כאן קושיא כלל: חכמים הצריכו שיור בעריהם המוקפות חומה, שלא חסר בהן אלא העירוב; אבל בערינו שאינן מוקפות חומה, ועושים אותן כמוקפות על ידי צורות הפתח (וכשנתקלקלה אחת מכריזים שאסור לטלטל) — אין היכר גדול מזה, שהכל רואים את צורות הפתח בקצוות העיר ושמיד אחריהן אסור להוציא.**
+- **EN** — **Many wondered why we make *eruvin* for our cities without any *shiyur*, contrary to the Mishnah (59a), the Gemara, and all the poskim. Some answer that we rely on Rashi’s definition of a city “of the many” as one with 600,000 people (*Magen Avraham* s.k. 2); others, that non-Jewish houses count as the *shiyur* (*Eliyah Rabbah* s.k. 2)—both evidently strained. In the Aruch HaShulchan’s view there is no difficulty: the Sages required a *shiyur* in their walled cities, where only the *eruv* was lacking; but our cities are unwalled and made “enclosed” by *tzuros ha-pesach* (and when one breaks, it is announced that carrying is forbidden)—no reminder could be greater, for all see the *tzuros ha-pesach* at the city’s edges and know that immediately beyond them carrying is forbidden.**
 
 ### טעם הדין / Rationale
 - **HE** — ועוד: בלא היקף חומה אין בית מסוים שהוא קצה העיר, וממילא יש בתים מחוץ לצורות הפתח, והם השיור.
@@ -55,8 +55,8 @@
 - **EN** — Though a *mavoi* normally needs only a *lechi* or *korah*, that is in a city of mere alleys and a public domain; a walled city that can be wholly included in an *eruv* is like one courtyard, and a courtyard requires two *pasin*. His mention of a *tzuras ha-pesach* beyond ten is incidental, as even an ordinary *mavoi* wider than ten requires one.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
-- **HE** — המג״א (סק״ד) הקשה שלרש״י זהו רק בעיר של יחיד; ולדעת המחבר דין זה נוהג גם בשל רבים (כמו שהקשו התוספות ד״ה ״מבוי״ על רש״י, וכמשמעות הרא״ש והטור), וחילוקו של המג״א שמדובר כשהשיור באמצע המבוי — אין לו מקור.
-- **EN** — The *Magen Avraham* (s.k. 4) objected that according to Rashi this applies only to a city “of an individual”; in the author’s view it applies equally to a city “of the many” (as Tosafos s.v. “*mavoi*” challenged Rashi, and as implied by the Rosh and Tur), and the *Magen Avraham*’s limitation to a *shiyur* in the middle of the *mavoi* has no source.
+- **HE** — המג״א (סק״ד) הקשה שלרש״י זהו רק בעיר של יחיד; ולדעת ערוך השולחן דין זה נוהג גם בשל רבים (כמו שהקשו התוספות ד״ה ״מבוי״ על רש״י, וכמשמעות הרא״ש והטור), וחילוקו של המג״א שמדובר כשהשיור באמצע המבוי — אין לו מקור.
+- **EN** — The *Magen Avraham* (s.k. 4) objected that according to Rashi this applies only to a city “of an individual”; in the Aruch HaShulchan’s view it applies equally to a city “of the many” (as Tosafos s.v. “*mavoi*” challenged Rashi, and as implied by the Rosh and Tur), and the *Magen Avraham*’s limitation to a *shiyur* in the middle of the *mavoi* has no source.
 
 ## סעיף 6 / Se’if 6
 
@@ -105,8 +105,8 @@
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **הרמב״ם לא חילק בין עיר של יחיד לשל רבים בדין זה, ואילו המחבר (סעיף ד׳) העתיק את לשונו והוסיף ״לפיכך עיר שהייתה קניין של יחיד ונעשית של רבים אין מערבים אותה לחצאין״. ולדעת המחבר (בעל ערוך השולחן) כוונת השו״ע רק לתקן את הלשון ״אין מערבים לחצאין״, שהרי בעיר של רבים בעל כורחם מתחלקים בשביל השיור (שאין לו שיעור); אבל זולת השיור — דין אחד לשתיהן, וגם לשיור צריך היכר.**
-- **EN** — **The Rambam drew no distinction here between a city “of an individual” and one “of the many,” whereas the *Shulchan Aruch* (se’if 4) copied his wording and added, “hence a city that was an individual’s and became public may not receive an *eruv* in halves.” In the author’s view, the *Shulchan Aruch* merely meant to refine the phrase “not in halves,” since a public city is necessarily divided by its *shiyur* (which has no fixed size); apart from the *shiyur*, both share one law, and the *shiyur* too requires a marker.**
+- **HE** — **הרמב״ם לא חילק בין עיר של יחיד לשל רבים בדין זה, ואילו רבי יוסף קארו בשולחן ערוך (סעיף ד׳) העתיק את לשונו והוסיף ״לפיכך עיר שהייתה קניין של יחיד ונעשית של רבים אין מערבים אותה לחצאין״. ורבי יחיאל מיכל אפשטיין (ערוך השולחן) מסביר שכוונת רבי יוסף קארו רק לתקן את הלשון ״אין מערבים לחצאין״, שהרי בעיר של רבים בעל כורחם מתחלקים בשביל השיור (שאין לו שיעור); אבל זולת השיור — דין אחד לשתיהן, וגם לשיור צריך היכר.**
+- **EN** — **The Rambam drew no distinction here between a city “of an individual” and one “of the many,” whereas Rav Yosef Karo, in the *Shulchan Aruch* (se’if 4), copied his wording and added, “hence a city that was an individual’s and became public may not receive an *eruv* in halves.” Rav Yechiel Michel Epstein (the Aruch HaShulchan) understands Rav Yosef Karo to be refining only the phrase “not in halves,” since a public city is necessarily divided by its *shiyur* (which has no fixed size); apart from the *shiyur*, both share one law, and the *shiyur* too requires a marker.**
 
 ### טעם הדין / Rationale
 - **HE** — אין הכרח מהרמב״ם ולא מהטור לייחס דין זה לעיר של יחיד, ואין טעם בדבר.
@@ -115,8 +115,8 @@
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **האיסור לערב עיר לחצאין הוא דווקא בעיר מוקפת חומה גבוהה עשרה טפחים שיש לה דלתות; אבל אם לא הייתה כל העיר מוכשרת במחיצות ובאו להכשיר חציה ולערבה — הרשות בידם (שו״ע סעיף ה׳). ו״אין מערבים לחצאין״ היינו שלחי וקורה אינם מועילים לחלקם; אבל בפס ארבעה או בשני פסים משהויים נחלקים ומערבים לחצאין, ואם הפתח רחב מעשר אמות — עושים צורת הפתח (סעיף ו׳). ומצבה אינה מועילה לחצאין (כבסעיף ט׳), וכל שכן שמחיצה גבוהה עשרה לפתח המבוי מועילה, שהיא טובה מכולם.**
-- **EN** — **The prohibition against an *eruv* for half a city applies only to a city walled ten *tefachim* high with gates; if the city was not fully enclosed and they wish to enclose and include half, they may (*Shulchan Aruch* se’if 5). “Not in halves” means a *lechi* or *korah* cannot divide them; but with a four-*tefach* post or two minimal *pasin* they may separate and make half-city *eruvin*, and if the opening exceeds ten *amos* a *tzuras ha-pesach* is made (se’if 6). A *matzevah* does not work for halves (as se’if 9), and certainly a ten-*tefach* partition at the *mavoi*’s entrance works, being best of all.**
+- **HE** — **רבי יוסף קארו (שו״ע סעיף ה׳) כתב שהאיסור לערב עיר לחצאין הוא דווקא בעיר מוקפת חומה גבוהה עשרה טפחים שיש לה דלתות; אבל אם לא הייתה כל העיר מוכשרת במחיצות ובאו להכשיר חציה ולערבה — הרשות בידם. ובסעיף ו׳ כתב ש״אין מערבים לחצאין״ היינו שלחי וקורה אינם מועילים לחלקם; אבל בפס ארבעה או בשני פסים משהויים נחלקים ומערבים לחצאין, ואם הפתח רחב מעשר אמות — עושים צורת הפתח. ערוך השולחן מוסיף שמצבה אינה מועילה לחצאין (כבסעיף ט׳), וכל שכן שמחיצה גבוהה עשרה לפתח המבוי מועילה, שהיא טובה מכולם.**
+- **EN** — **Rav Yosef Karo (*Shulchan Aruch*, se’if 5) rules that the prohibition against an *eruv* for half a city applies only to a city walled ten *tefachim* high with gates; if the city was not fully enclosed and they wish to enclose and include half, they may. In se’if 6 he explains that “not in halves” means a *lechi* or *korah* cannot divide them; but with a four-*tefach* post or two minimal *pasin* they may separate and make half-city *eruvin*, and if the opening exceeds ten *amos* a *tzuras ha-pesach* is made. The Aruch HaShulchan adds that a *matzevah* does not work for halves (as se’if 9), and certainly a ten-*tefach* partition at the *mavoi*’s entrance works, being best of all.**
 
 ### טעם הדין / Rationale
 - **HE** — עיקר טעם האיסור הוא שהעיר כחצר אחת, וזה רק בהיקף חומה ודלתות.
@@ -135,8 +135,8 @@
 ## סעיף 13 / Se’if 13
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **כולם הקשו על הרמ״א שכתב לחי או קורה, שהרי מדובר בעיר שיש לה היקף ודלתות, ובמקום החלוקה כתב הטור לעשות צורת הפתח (מג״א סקי״א, א״ר ות״ש). ולדעת המחבר דבריו נכונים: אין כוונתו למקום החלוקה (שבו ודאי צריך צורת הפתח), אלא שאם נחלקו לרחבה ורוצים לעשות שם גם מבואות מבואות בפני עצמם — צריך לחי או קורה לחלק מבוי ממבוי. ועיר של רבים שדלתותיה נעולות בלילה — יש מי שמסתפק אם דינה כעיר של יחיד לעניין שיור (מג״א סק״ט), ולדעת המחבר ודאי צריך שיור.**
-- **EN** — **All objected to the Rema’s mention of a *lechi* or *korah*, since the case involves a walled city with gates, and at the dividing line the Tur requires a *tzuras ha-pesach* (*Magen Avraham* s.k. 11, *Eliyah Rabbah*, *Tosefes Shabbos*). The author defends the Rema: he did not refer to the dividing line (which certainly requires a *tzuras ha-pesach*), but to a case where, after a widthwise division, they also wish to make separate alleys there—then a *lechi* or *korah* is needed to separate one *mavoi* from another. As for a public city whose gates are locked at night, one authority is unsure whether it is treated as a city “of an individual” regarding *shiyur* (*Magen Avraham* s.k. 9); in the author’s view a *shiyur* is certainly required.**
+- **HE** — **כולם הקשו על הרמ״א שכתב לחי או קורה, שהרי מדובר בעיר שיש לה היקף ודלתות, ובמקום החלוקה כתב הטור לעשות צורת הפתח (מג״א סקי״א, א״ר ות״ש). ולדעת ערוך השולחן דבריו נכונים: אין כוונתו למקום החלוקה (שבו ודאי צריך צורת הפתח), אלא שאם נחלקו לרחבה ורוצים לעשות שם גם מבואות מבואות בפני עצמם — צריך לחי או קורה לחלק מבוי ממבוי. ועיר של רבים שדלתותיה נעולות בלילה — יש מי שמסתפק אם דינה כעיר של יחיד לעניין שיור (מג״א סק״ט), ולדעת ערוך השולחן ודאי צריך שיור.**
+- **EN** — **All objected to the Rema’s mention of a *lechi* or *korah*, since the case involves a walled city with gates, and at the dividing line the Tur requires a *tzuras ha-pesach* (*Magen Avraham* s.k. 11, *Eliyah Rabbah*, *Tosefes Shabbos*). The Aruch HaShulchan defends the Rema: he did not refer to the dividing line (which certainly requires a *tzuras ha-pesach*), but to a case where, after a widthwise division, they also wish to make separate alleys there—then a *lechi* or *korah* is needed to separate one *mavoi* from another. As for a public city whose gates are locked at night, one authority is unsure whether it is treated as a city “of an individual” regarding *shiyur* (*Magen Avraham* s.k. 9); in the Aruch HaShulchan’s view a *shiyur* is certainly required.**
 
 ### טעם הדין / Rationale
 - **HE** — טעם השיור הוא שלא ישכחו שהעירוב מתירם, ואין נפקא מינה אם הדלתות ננעלות בלילה או לא.
@@ -149,8 +149,8 @@
 - **EN** — **A public city that dwindled to fifty households is treated as a city “of an individual” and needs no *shiyur* (Gemara).**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
-- **HE** — רש״י ותוספות פירשו ש״של יחיד״ היינו שאין בה ששים רבוא ו״של רבים״ שיש בה ששים רבוא; ולדעת המחבר קשה לפי זה מה שאמרו בגמרא ״בצפרא דשבתא נמי שכיחי״ ומעניין ריש גלותא, וכי היו שם ששים רבוא — וצריך לומר שנקטו לדוגמא בעלמא.
-- **EN** — Rashi and Tosafos define “of an individual” as lacking 600,000 people and “of the many” as having them; the author finds this difficult given the Gemara’s remarks (“on Shabbos morning too they are common”) and the case of the Exilarch—were there 600,000 there?—and concludes they must have been mere illustrations.
+- **HE** — רש״י ותוספות פירשו ש״של יחיד״ היינו שאין בה ששים רבוא ו״של רבים״ שיש בה ששים רבוא; ולדעת ערוך השולחן קשה לפי זה מה שאמרו בגמרא ״בצפרא דשבתא נמי שכיחי״ ומעניין ריש גלותא, וכי היו שם ששים רבוא — וצריך לומר שנקטו לדוגמא בעלמא.
+- **EN** — Rashi and Tosafos define “of an individual” as lacking 600,000 people and “of the many” as having them; the Aruch HaShulchan finds this difficult given the Gemara’s remarks (“on Shabbos morning too they are common”) and the case of the Exilarch—were there 600,000 there?—and concludes they must have been mere illustrations.
 
 ## סעיף 15 / Se’if 15
 
