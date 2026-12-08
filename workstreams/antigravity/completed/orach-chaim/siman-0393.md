@@ -8,7 +8,7 @@
 
 ### טעם הדין / Rationale
 - **HE** — אף שביום טוב עצמו אין צורך בעירובי חצרות והוא כחול לעניין זה, אסור לערב בו משום שנראה כמתקן ביום טוב (רש״י ביצה ט״ז ע״ב), ומשום הכנה — שמכין מיום טוב לשבת היתר טלטול (תוספות עירובין ל״ח ע״א ד״ה ״ור״א״). שני ימי ראש השנה כיומא אריכתא וקדושה אחת הם; אבל ביום טוב של גלויות רק יום אחד קודש, ומספק עושים שניים.
-- **EN** — Although an *eruv chatzeiros* is not needed on Yom Tov itself (it is like a weekday in this respect), making one then is forbidden as it resembles “fixing” on Yom Tov (Rashi, Beitzah 16b), and because it prepares carrying permission from Yom Tov for Shabbos (Tosafos, Eruvin 38a s.v. “*ve-Rabbi Eliezer*”). The two days of Rosh Hashanah are one extended day of single sanctity, whereas of the diaspora festival days only one is truly holy, the second kept out of doubt.
+- **EN** — Although an *eruv chatzeiros* is not needed on Yom Tov itself (it is like a weekday in this respect), making one then is forbidden as it resembles “fixing” on Yom Tov (Rashi, Beitzah 16b), and because it prepares carrying permission from Yom Tov for Shabbos (Tosafos, Eruvin 38a s.v. “*ve-Rabbi Eliezer*”). The two days of Rosh Hashanah are one extended day of single sanctity, whereas of the diaspora festival days only one is truly holy, and both are observed because of the doubt.
 
 ## סעיף 2 / Se’if 2
 

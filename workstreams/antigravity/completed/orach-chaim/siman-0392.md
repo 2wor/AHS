@@ -3,12 +3,12 @@
 ## סעיף 1 / Se’if 1
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **אף שהתירו חכמים לערב כל העיר, יש ערים שצריך לשייר (״שיור״) מקצת בתים שלא ייכנסו בעירוב (ויערבו לעצמם אם ירצו), ויהיו אסורים לטלטל משם לעיר ומן העיר לשם. דין זה הוא דווקא בעיר של רבים ולא בעיר של יחיד; ולהרי״ף והרמב״ם ״של רבים״ היינו שהיא קניין רבים, ו״של יחיד״ היינו שבנאה יחיד לעצמו (והשכירה או מכרה אחר כך לרבים, או בנאה להושיב בה דיורין ושייר לעצמו דרכים ופלטיות) — ולפי זה אין עיר של יחיד מצויה בינינו כלל.**
-- **EN** — **Although the Sages permitted an *eruv* for an entire city, certain cities require a *shiyur*—leaving some houses outside the *eruv* (they may make their own *eruv* if they wish), with carrying forbidden from there into the city and from the city to there. This applies only to a city “of the many,” not one “of an individual”; per the Rif and Rambam, “of the many” means owned by the public, while “of an individual” means a city built by one person for himself (later rented or sold to the public, or built to settle residents while he retained the roads and plazas)—hence, by this definition, no city “of an individual” exists among us at all.**
+- **HE** — **אף שהתירו חכמים לערב כל העיר, יש ערים שצריך לשייר (״שיור״) מקצת בתים שלא ייכנסו בעירוב (ויערבו לעצמם אם ירצו), ויהיו אסורים לטלטל משם לעיר ומן העיר לשם. דין זה הוא דווקא בעיר של רבים ולא בעיר של יחיד; ולהרי״ף והרמב״ם ״של רבים״ היינו שהיא קניין רבים, ו״של יחיד״ היינו שבנאה יחיד לעצמו (והשכירה או מכרה אחר כך לרבים, או בנאה להושיב בה דיורין ושייר לעצמו דרכים ופלטיות; מג״א סק״א בשם המגיד משנה) — ולפי זה אין עיר של יחיד מצויה בינינו כלל.**
+- **EN** — **Although the Sages permitted an *eruv* for an entire city, certain cities require a *shiyur*—leaving some houses outside the *eruv* (they may make their own *eruv* if they wish), with carrying forbidden from there into the city and from the city to there. This applies only to a city “of the many,” not one “of an individual”; per the Rif and Rambam, “of the many” means owned by the public, while “of an individual” means a city built by one person for himself (later rented or sold to the public, or built to settle residents while he retained the roads and plazas; *Magen Avraham* s.k. 1 citing the *Maggid Mishneh*)—hence, by this definition, no city “of an individual” exists among us at all.**
 
 ### טעם הדין / Rationale
-- **HE** — השיור הוא להיכר, שידעו שעל ידי העירוב הותר להם הטלטול, שהרי לבתים שבחוץ אסור לטלטל; ואם לא ישיירו — ישכחו לגמרי איסור הוצאה מרשות היחיד לרשות הרבים (מג״א סק״א בשם המגיד משנה).
-- **EN** — The *shiyur* serves as a reminder that the *eruv* is what permits carrying, since carrying to the excluded houses remains forbidden; without it, people would entirely forget the prohibition of carrying from a private to a public domain (*Magen Avraham* s.k. 1 citing the *Maggid Mishneh*).
+- **HE** — השיור הוא להיכר, שידעו שעל ידי העירוב הותר להם הטלטול, שהרי לבתים שבחוץ אסור לטלטל; ואם לא ישיירו — ישכחו לגמרי איסור הוצאה מרשות היחיד לרשות הרבים.
+- **EN** — The *shiyur* serves as a reminder that the *eruv* is what permits carrying, since carrying to the excluded houses remains forbidden; without it, people would entirely forget the prohibition of carrying from a private to a public domain.
 
 ## סעיף 2 / Se’if 2
 
@@ -86,7 +86,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 - **HE** — **יש אומרים שהשיור צריך להיות דווקא מבתי ישראל (מג״א סק״ג בשם ריב״ל), וכן מבואר בירושלמי; ויש אומרים שמועיל גם מבתי נכרים (שם בשם תשובות הר״ן). ואם השיור מבתי ישראל — צריך לעשות שם היכר וסימן כעין מחיצה קטנה (כמבואר בשיור מבוי) שלא יאסור על בני העיר (באה״ט בשם גינת ורדים); והטור כתב לעשות צורת הפתח או שני פסים.**
-- **EN** — **Some hold the *shiyur* must consist specifically of Jewish houses (*Magen Avraham* s.k. 3 citing Rival), as is evident in the Yerushalmi; others hold non-Jewish houses also suffice (ibid., citing the Ran’s responsa). If the *shiyur* consists of Jewish houses, a marker such as a small partition (as explained regarding a *mavoi*’s *shiyur*) must be made so that it does not restrict the city’s residents (*Ba’er Heitev* citing *Ginas Veradim*); the Tur requires a *tzuras ha-pesach* or two *pasin*.**
+- **EN** — **Some hold the *shiyur* must consist specifically of Jewish houses (*Magen Avraham* s.k. 3 citing Rival), as is evident in the Yerushalmi; others hold non-Jewish houses also suffice (ibid., citing the Ran’s responsa). If the *shiyur* consists of Jewish houses, a marker such as a small partition (as explained regarding a *mavoi*’s *shiyur*) must be made so that it does not restrict the city’s residents (*Ba’er Heitev* citing *Ginas Veradim*); the Tur specifies a *tzuras ha-pesach* or two *pasin*.**
 
 ### טעם הדין / Rationale
 - **HE** — לדעה הראשונה, אין היכר בכך שנכרים אינם מטלטלים לעיר; ולדעה השנייה ההיכר הוא בכך שבני העיר אינם מטלטלים לשם.
@@ -99,8 +99,8 @@
 - **EN** — **The Rambam (end of ch. 5) writes: if all residents of a city joined except one *mavoi*, it restricts them all, but if they built a *matzevah* (partition) at the *mavoi*’s entrance, it does not; hence a city may not receive an *eruv* in halves, only entirely or *mavoi* by *mavoi*, with a *matzevah* built at the entrance of any *mavoi* wishing to separate. For division into halves, even a partition does not help, since it is ineffective where the public treads (Ra’avad). It appears two *pasin* or a *tzuras ha-pesach* also suffice (as the Rema in se’if 5), and certainly *pasin* ten *tefachim* high even if minimally thick (as implied by *Magen Avraham* s.k. 7).**
 
 ### טעם הדין / Rationale
-- **HE** — בעיר שכולה מבואות ואינה מוקפת חומה אין צריך כלום בין מבוי למבוי; אבל בעיר מוקפת חומה שהיא כחצר אחת — כל מבוי אוסר על חברו כחצי חצר, ולכן צריך מחיצה קלה להראות שנסתלקו משאר המבואות. והגמרא והרמב״ם נקטו ״מצבה״ לרבותא, שהיא מחיצה קלה בגובה ארבעה טפחים בלבד (רי״ף ורא״ש).
-- **EN** — In an unwalled city of alleys nothing is needed between one *mavoi* and another; but in a walled city that is like one courtyard, each *mavoi* restricts the other like half a courtyard, requiring a light partition to show they have withdrawn from the other alleys. The Gemara and Rambam cited a *matzevah* to teach a novelty—it is only a light partition four *tefachim* high (Rif and Rosh).
+- **HE** — בעיר שאינה מוקפת חומה ובה מבואות ורשות הרבים אין צריך כלום בין מבוי למבוי; אבל בעיר מוקפת חומה שהיא כחצר אחת — כל מבוי אוסר על חברו כחצי חצר, ולכן צריך מחיצה קלה להראות שנסתלקו משאר המבואות. והגמרא והרמב״ם נקטו ״מצבה״ לרבותא, שהיא מחיצה קלה בגובה ארבעה טפחים בלבד (רי״ף ורא״ש).
+- **EN** — In an unwalled city with alleys and a public domain, nothing is needed between one *mavoi* and another; but in a walled city that is like one courtyard, each *mavoi* restricts the other like half a courtyard, requiring a light partition to show they have withdrawn from the other alleys. The Gemara and Rambam cited a *matzevah* to teach a novelty—it is only a light partition four *tefachim* high (Rif and Rosh).
 
 ## סעיף 10 / Se’if 10
 
@@ -146,7 +146,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 - **HE** — **עיר של רבים שנתמעטה עד חמישים דיורין — דינה כשל יחיד ואין צריך שיור (גמרא).**
-- **EN** — **A public city whose population dwindled to fifty residents is treated as a city “of an individual” and needs no *shiyur* (Gemara).**
+- **EN** — **A public city that dwindled to fifty households is treated as a city “of an individual” and needs no *shiyur* (Gemara).**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 - **HE** — רש״י ותוספות פירשו ש״של יחיד״ היינו שאין בה ששים רבוא ו״של רבים״ שיש בה ששים רבוא; ולדעת המחבר קשה לפי זה מה שאמרו בגמרא ״בצפרא דשבתא נמי שכיחי״ ומעניין ריש גלותא, וכי היו שם ששים רבוא — וצריך לומר שנקטו לדוגמא בעלמא.

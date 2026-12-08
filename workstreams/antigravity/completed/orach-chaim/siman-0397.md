@@ -13,14 +13,18 @@
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **לדעת הרמב״ם (ריש פרק כ״ז) יש גם תחום דאורייתא — שלוש פרסאות (י״ב מיל), כנגד מחנה ישראל, והיוצא חוצה לו לוקה; ואלפיים אמה (מגרש העיר) הם מדברי סופרים — וזו שיטת הירושלמי (פרק ג׳ הלכה ד׳). ואם גם בכלים יש שיעור זה מן התורה — יתבאר בסימן ת״ד. אבל רוב רבותינו הסכימו שמש״ס שלנו מוכח שאין שום עיקר מן התורה בתחומין, ואינו סובר כירושלמי (והרמב״ן ביאר שגם כוונת הרי״ף, שהביא את הירושלמי בסוף פרק קמא, היא שהתלמוד שלנו אינו סובר כן), וזו דעת רוב הפוסקים.**
-- **EN** — **According to the Rambam (beginning of ch. 27) there is also a Torah-level *techum* of three *parsaos* (12 *mil*), corresponding to the Israelite camp, and one who exceeds it receives lashes, while the 2,000 *amos* (the city’s pasture) are rabbinic—following the Yerushalmi (3:4). Whether this Torah limit also applies to objects is explained in Siman 404. However, most of our authorities agree that our Talmud clearly shows that *techumin* have no Torah basis and does not follow the Yerushalmi (the Ramban explains that even the Rif, who cites that Yerushalmi at the end of ch. 1, meant that our Talmud disagrees); this is the view of most poskim.**
+- **HE** — **לדעת הרמב״ם (ריש פרק כ״ז) יש גם תחום דאורייתא, והיוצא חוצה לו לוקה; התורה לא נתנה לו שיעור, וחכמים מסרו שהוא שלוש פרסאות (י״ב מיל), כנגד מחנה ישראל; ואלפיים אמה (מגרש העיר) הם מדברי סופרים — וזו שיטת הירושלמי (פרק ג׳ הלכה ד׳). ואם גם בכלים יש שיעור זה מן התורה — יתבאר בסימן ת״ד. אבל רוב רבותינו הסכימו שמש״ס שלנו מוכח שאין שום עיקר מן התורה בתחומין, ואינו סובר כירושלמי (והרמב״ן ביאר שגם כוונת הרי״ף, שהביא את הירושלמי בסוף פרק קמא, היא שהתלמוד שלנו אינו סובר כן), וזו דעת רוב הפוסקים.**
+- **EN** — **According to the Rambam (beginning of ch. 27) there is also a Torah-level *techum*, and one who exceeds it receives lashes. The Torah does not state its measure; the Sages transmitted that it is three *parsaos* (12 *mil*), corresponding to the Israelite camp. The 2,000 *amos* (the city’s pasture) are rabbinic—following the Yerushalmi (3:4). Whether this Torah limit also applies to objects is explained in Siman 404. However, most of our authorities agree that our Talmud clearly shows that *techumin* have no Torah basis and does not follow the Yerushalmi (the Ramban explains that even the Rif, who cites that Yerushalmi at the end of ch. 1, meant that our Talmud disagrees); this is the view of most poskim.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **קידש עליו היום בבקעה ואינו יודע שיעור תחום שבת — מהלך אלפיים פסיעות בינוניות, וכל פסיעה כאורך שני מנעלים (מנעל אחד מקום הרגל ומנעל אחד בין רגל לרגל; מג״א), שפסיעה היא חצי אמה. וההילוך נמדד בקו ישר, ועיקומי הדרך אינם בחשבון; ופעמים שלפי הדרך הוא הרבה יותר מתחום שבת ובקו ישר עדיין אינו תחום. ומדידת התחומין תתבאר בסימן הבא.**
-- **EN** — **One overtaken by Shabbos in a valley who does not know the *techum*’s extent walks 2,000 average paces, each pace the length of two shoes (one for the foot’s placement and one between the feet; *Magen Avraham*), since a pace is half an *amah*. Distance is measured in a straight line; the road’s windings do not count, so sometimes the road distance far exceeds the *techum* while the straight-line distance does not yet reach it. Measuring *techumin* is explained in the next siman.**
+- **HE** — **קידש עליו היום בבקעה ואינו יודע שיעור תחום שבת — מהלך אלפיים פסיעות בינוניות, וכל פסיעה כאורך שני מנעלים (מנעל אחד מקום הרגל ומנעל אחד בין רגל לרגל; מג״א), ובמקור נאמר שפסיעה היא חצי אמה. וההילוך נמדד בקו ישר, ועיקומי הדרך אינם בחשבון; ופעמים שלפי הדרך הוא הרבה יותר מתחום שבת ובקו ישר עדיין אינו תחום. ומדידת התחומין תתבאר בסימן הבא.**
+- **EN** — **One overtaken by Shabbos in a valley who does not know the *techum*’s extent walks 2,000 average paces, each pace the length of two shoes (one for the foot’s placement and one between the feet; *Magen Avraham*), since the text describes a pace as half an *amah*. Distance is measured in a straight line; the road’s windings do not count, so sometimes the road distance far exceeds the *techum* while the straight-line distance does not yet reach it. Measuring *techumin* is explained in the next siman.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — הערת נוסח: במקור נאמרו אלפיים פסיעות וגם חצי אמה לפסיעה; בחשבון מילולי אין השיעורים תואמים. לא שינינו את המספרים שבמקור.
+- **EN** — Source note: The text gives both 2,000 paces and half an *amah* per pace, which do not add up to 2,000 *amos* if read literally. The figures are retained as printed.
 
 ## סעיף 4 / Se’if 4
 
@@ -61,8 +65,8 @@
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **שניים שלקחו בהמה בשותפות מערב יום טוב ושחטוה ביום טוב — אף שחילקו הבשר, כל הבשר כרגלי שניהם, ואין אחד מהם מוליך הבשר למקום שהשני אסור לילך. ואם לקחו ביום טוב בהמה מרועה בהמות העיר (שיש לו רשות למכור הבשר) — יש לה תחום העיר; ואפילו עירב הרועה אלפיים לצד אחר — אינו מעכב על הלוקח מבני העיר להוליכה לרוח שכנגדו (ועיין סעיף י״ז).**
-- **EN** — **Two who bought an animal in partnership on Erev Yom Tov and slaughtered it on Yom Tov: even after dividing the meat, all of it is like both partners’ feet, and neither may take meat where the other may not go. If on Yom Tov they bought an animal from the town herdsman (authorized to sell the meat), it has the town’s *techum*; even if the herdsman made an *eruv* 2,000 *amos* in one direction, a townsman who bought from him may take it in the opposite direction (see se’if 17).**
+- **HE** — **שניים שלקחו בהמה בשותפות מערב יום טוב ושחטוה ביום טוב — אף שחילקו הבשר, כל הבשר כרגלי שניהם, ואין אחד מהם מוליך הבשר למקום שהשני אסור לילך. ואם לקחו ביום טוב בהמה מרועה בהמות העיר (שיש לו רשות למכור הבשר) — יש לה תחום העיר; ואפילו עירב הרועה ארבעת אלפים לצד אחר — אינו מעכב על הלוקח מבני העיר להוליכה לרוח שכנגדו (ועיין סעיף י״ז).**
+- **EN** — **Two who bought an animal in partnership on Erev Yom Tov and slaughtered it on Yom Tov: even after dividing the meat, all of it is like both partners’ feet, and neither may take meat where the other may not go. If on Yom Tov they bought an animal from the town herdsman (authorized to sell the meat), it has the town’s *techum*; even if the herdsman made an *eruv* for 4,000 *amos* in another direction, a townsman who bought from him may take it in the opposite direction (see se’if 17).**
 
 ### טעם הדין / Rationale
 - **HE** — בשותפים, בבין השמשות ינקו התחומים זה מזה, שכל אבר יונק מחברו, שכבר נתייחד עליה שם הבעלים מערב יום טוב; מה שאין כן בשור פטם, שבערב יום טוב היה הכל ברשות הבעלים ולא נתייחד שם הקונים. ובהמת רועה העיר — מאתמול עומדת ברשות בני העיר הרגילים לקנות ממנו (ורק שור העומד לרעייה ברשות הרועה, לא העומד למכירה ולשחיטה), וכיון שכל בהמות העיר שם — דעת כולם שיהיה לה תחום העיר, אלפיים לכל רוח.
@@ -71,8 +75,8 @@
 ## סעיף 9 / Se’if 9
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **כלים המיוחדים לאחד מן האחים שבבית — כרגליו; ושאינם מיוחדים — של כולם, ואין מוליכים אותם אלא למקום שכולם הולכים. וזהו באחים אחר מיתת אביהם שהם יחד בתפיסת בית אביהם; אבל כשאביהם חי — הכל ברשותו ובתחומו.**
-- **EN** — **Utensils designated for one of the brothers in a household are like his feet; undesignated utensils belong to all and may be taken only where all may go. This applies to brothers jointly holding their late father’s house; while the father lives, everything is in his domain and *techum*.**
+- **HE** — **כלים המיוחדים לאחד מן האחים שבבית — כרגליו; ושאינם מיוחדים — של כולם, ואין מוליכים אותם אלא למקום שכולם הולכים. וזהו באחים אחר מיתת אביהם שהם מחזיקים יחד בנכסי אביהם שטרם חולקו; אבל כשאביהם חי — הכל ברשותו ובתחומו.**
+- **EN** — **Utensils designated for one of the brothers in a household are like his feet; undesignated utensils belong to all and may be taken only where all may go. This applies to brothers jointly holding their late father’s undivided estate; while the father lives, everything is in his domain and *techum*.**
 
 ## סעיף 10 / Se’if 10
 
@@ -87,12 +91,12 @@
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **אשה ששאלה מחברתה ביום טוב מים ומלח לעיסתה או תבלין לקדרתה — העיסה והתבשיל כרגלי שתיהן; ואם יתקלקל המאכל עד הערב (או ביום ראשון — עד מחר בערב) — המים והתבלין בטלים (כמבואר ביורה דעה סימן ק״ב). וכן שאלה ממנה תבשיל ביום טוב ועירבתו בתבשיל שלה — כרגלי שתיהן, ואין הולכים אחר רוב ומיעוט.**
-- **EN** — **A woman who borrowed from her friend on Yom Tov water and salt for her dough or spices for her pot—the dough or dish is like both women’s feet; if the food would spoil by evening (or, on the first day, by the next evening), the water and spices are nullified (as explained in Yoreh De’ah Siman 102). Likewise, if she borrowed a cooked dish on Yom Tov and mixed it with her own, it is like both women’s feet, regardless of majority and minority.**
+- **HE** — **אשה ששאלה מחברתה ביום טוב מים ומלח לעיסתה או תבלין לקדרתה — העיסה והתבשיל כרגלי שתיהן; ואם יתקלקל המאכל עד הערב (או ביום ראשון — עד מחר בערב) — המים, המלח והתבלין בטלים (כמבואר ביורה דעה סימן ק״ב). וכן שאלה ממנה תבשיל ביום טוב ועירבתו בתבשיל שלה — כרגלי שתיהן, ואין הולכים אחר רוב ומיעוט.**
+- **EN** — **A woman who borrowed from her friend on Yom Tov water and salt for her dough or spices for her pot—the dough or dish is like both women’s feet; if the food would spoil by evening (or, on the first day, by the next evening), the water, salt, and spices are nullified (as explained in Yoreh De’ah Siman 102). Likewise, if she borrowed a cooked dish on Yom Tov and mixed it with her own, it is like both women’s feet, regardless of majority and minority.**
 
 ### טעם הדין / Rationale
-- **HE** — המים והתבלין באו לתקן העיסה והקדרה, והרי הם כמין במינו, ואינם בטלים מפני שהם ״דבר שיש לו מתירין״ (אפילו בדרבנן), שהרי בערב יותר לגמרי. ורש״י (ביצה ל״ט ע״א) פירש ״יש לו מתירין״ — למחר יוליכוהו או היום יאכלוהו כאן, ולטעם זה לא שייך קלקול עד מחר; ולדעת המחבר העיקר כטעם הראשון, שלטעם השני אין זה ״דבר שיש לו מתירין״, שהרי לא נאסר מעולם (כעין יבמות פ״ב ע״א).
-- **EN** — The water and spices serve to complete the dough and dish, so they are like the same kind, and are not nullified as “something that will become permitted” (even rabbinically), since by evening it becomes fully permitted. Rashi (Beitzah 39a) explains “will become permitted” as “tomorrow they can carry it, or today eat it here,” under which spoilage by the next day is irrelevant; the author holds the first reason primary, since under the second it is not “something that will become permitted,” as it was never forbidden (cf. Yevamos 82a).
+- **HE** — המים, המלח והתבלין באו לתקן העיסה והקדרה, והרי הם כמין במינו, ואינם בטלים מפני שהם ״דבר שיש לו מתירין״ (אפילו בדרבנן), שהרי בערב יותר לגמרי. ורש״י (ביצה ל״ט ע״א) פירש ״יש לו מתירין״ — למחר יוליכוהו או היום יאכלוהו כאן, ולטעם זה לא שייך קלקול עד מחר; ולדעת המחבר העיקר כטעם הראשון, שלטעם השני אין זה ״דבר שיש לו מתירין״, שהרי לא נאסר מעולם (כעין יבמות פ״ב ע״א).
+- **EN** — The water, salt, and spices serve to complete the dough and dish, so they are like the same kind, and are not nullified, since they are “something that will become permitted,” a principle that applies even to rabbinic restrictions, since by evening it becomes fully permitted. Rashi (Beitzah 39a) explains “will become permitted” as “tomorrow they can carry it, or today eat it here,” under which spoilage by the next day is irrelevant; the author holds the first reason primary, since under the second it is not “something that will become permitted,” as it was never forbidden (cf. Yevamos 82a).
 
 ## סעיף 12 / Se’if 12
 
@@ -141,8 +145,8 @@
 ## סעיף 16 / Se’if 16
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **מי שהיו לו פירות מופקדים בעיר אחרת רחוקה, ובני אותה העיר עירבו לבוא אצלו — לא יביאו עמהם מפירותיו, שהפיקדון ברשות בעליו ומונח חוץ לתחומו. ודווקא כשייחד לפיקדון קרן זווית מיוחדת אצל הנפקד, שאז אין אחריות השמירה על הנפקד; אבל בלא זה, כיון שאחריות השמירה על הנפקד — הפיקדון בתחומו של הנפקד.**
-- **EN** — **One whose produce is deposited in a distant town, whose residents made an *eruv* to come to him, may not have them bring his produce, since a deposit is in its owner’s domain and lies outside his *techum*. This applies only when a specific corner was designated for the deposit at the bailee’s premises, so the bailee bears no safeguarding responsibility; otherwise, since the bailee is responsible for it, the deposit falls within the bailee’s *techum*.**
+- **HE** — **מי שהיו לו פירות מופקדים בעיר אחרת רחוקה, ובני אותה העיר עירבו לבוא אצלו — לא יביאו עמהם מפירותיו, שהפיקדון ברשות בעליו ומונח חוץ לתחומו, ואסור להזיזו ממקומו. ודווקא כשייחד לפיקדון קרן זווית מיוחדת אצל הנפקד, שאז אין אחריות השמירה על הנפקד; אבל בלא זה, כיון שאחריות השמירה על הנפקד — הפיקדון בתחומו של הנפקד.**
+- **EN** — **One whose produce is deposited in a distant town, whose residents made an *eruv* to come to him, may not have them bring his produce, since the deposit is in its owner’s domain, outside his *techum*, and may not be moved from its place. This applies only when a specific corner was designated for the deposit at the bailee’s premises, so the bailee bears no safeguarding responsibility; otherwise, since the bailee is responsible for it, the deposit falls within the bailee’s *techum*.**
 
 ### טעם הדין / Rationale
 - **HE** — שאלה לטובת השואל ולכן החפץ ברשותו כל זמן השאלה, אבל פיקדון לטובת המפקיד ועומד ברשותו; ומכל מקום כשהאחריות על הנפקד — בהכרח שיהא ברשותו לעניין תחומין, שאם לא כן איך ישמרנו כשאינו רשאי ליטלו למקום אשר ילך.
