@@ -182,15 +182,15 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0386.md` — Orach Chaim Siman 386 (15/15 se’ifim verified; SHA-256 `850927dcfb288ff045cb0a2a4be145bea82335d8b5d0e58ff22cf0d874a6ec1f`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0387.md` — Orach Chaim Siman 387 (7/7 se’ifim verified; SHA-256 `3d3ca0f667586f6b4f253652f28a11412226240570315eb582b03afddc095cdd`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0388.md` — Orach Chaim Siman 388 (4/4 se’ifim verified; SHA-256 `79a583c271e6b24642b4ca00f883dc2e4efd2535b8f4329206f5b2aac886fa22`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0389.md` — Orach Chaim Siman 389 (4/4 se’ifim verified; SHA-256 `c70d5c9906c79e58a340d21871ba38c17ca70b3de057e96a519664a71210c630`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0390.md` — Orach Chaim Siman 390 (3/3 se’ifim verified; SHA-256 `f4798eda113fefe139436b0f9f60ae97e4c8012d11457c2b2e3d81255ee497a0`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0391.md` — Orach Chaim Siman 391 (5/5 se’ifim verified; SHA-256 `ec285010ee8928e085ab2bcda10f6dda459b00a16b977404fb6fa453abfc62ec`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0392.md` — Orach Chaim Siman 392 (15/15 se’ifim verified; SHA-256 `bae2cf4b6822c71b0d9911623e90c0e8db5c62e05ae0caf0061796b7ab650c0a`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0393.md` — Orach Chaim Siman 393 (5/5 se’ifim verified; SHA-256 `e28ca306847e297ed3b814d506c8e911027cacd56a206add85a6d84cd752d71f`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0394.md` — Orach Chaim Siman 394 (4/4 se’ifim verified; SHA-256 `dbe5da9c45a7530c51058f356792a9a62b13a34418380c1d5762a7b111a8dcd0`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0395.md` — Orach Chaim Siman 395 (2/2 se’ifim verified; SHA-256 `58d5b5256b52b763c1d32078c7f2003384d388bba2fcf65c8d9e91b704b7ae75`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0396.md` — Orach Chaim Siman 396 (3/3 se’ifim verified; SHA-256 `6a7df8fe28591b131969daffab8649cbd941121c9391d0c14d73afa8a129c7b0`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0397.md` — Orach Chaim Siman 397 (17/17 se’ifim verified; SHA-256 `54c7998e1a232d7fc6ed2ff49a04dd4ece370418e6dd481b115aafed112f4a51`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0389.md` — Orach Chaim Siman 389 (4/4 se’ifim verified; SHA-256 `0dff3f98dff576c31489403d928f7c1b1a220ef1261c924b26fdeb3223fce449`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0390.md` — Orach Chaim Siman 390 (3/3 se’ifim verified; SHA-256 `0470e206653f52da93e59adf1762231f000f062c6be8c237b5672d3755e3baa8`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0391.md` — Orach Chaim Siman 391 (5/5 se’ifim verified; SHA-256 `649abeb36b2c1d8c28b43fb15f590f56899be38ac24b9e51348d1d3e3f642efd`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0392.md` — Orach Chaim Siman 392 (15/15 se’ifim verified; SHA-256 `9413e78ff65767ddefe3c83950a6d7f5471457d20f19fbcd20791c60cdd13ece`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0393.md` — Orach Chaim Siman 393 (5/5 se’ifim verified; SHA-256 `cc550338fecaa3450b057728aad6dd11a60a67f065e9a768ca09ac4686f4302f`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0394.md` — Orach Chaim Siman 394 (4/4 se’ifim verified; SHA-256 `68678d92423b13b8810a219b047aed68bc9920058648624bbca52925d396fc38`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0395.md` — Orach Chaim Siman 395 (2/2 se’ifim verified; SHA-256 `5f01ebb18b20d64893641d89d6b546fabf0ea8604cbb0efe09589a437e4ef6d9`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0396.md` — Orach Chaim Siman 396 (3/3 se’ifim verified; SHA-256 `e44265a132e713ad576163d78e92ffd933d3fb3ba59c002a71a21220261be82b`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0397.md` — Orach Chaim Siman 397 (17/17 se’ifim verified; SHA-256 `4c3768e8d97a77e374e46e15a0e5ee588b28a355e456ad7e24aee3644b53eb29`).
 
 ## Material source anomalies & open questions
 
@@ -408,7 +408,8 @@
 - **Siman 394 (4 se’ifim):** Completed, QA passed, published and verified (`347e620`). Cumulative Session 5: 687/1,500 (total workstream: 2,510/5,467; 153/456 simanim).
 - **Siman 395 (2 se’ifim):** Completed, QA passed, published and verified (`813d3f6`). Cumulative Session 5: 689/1,500 (total workstream: 2,512/5,467; 154/456 simanim).
 - **Siman 396 (3 se’ifim):** Completed, QA passed, published and verified (`bdfb2f1`). Cumulative Session 5: 692/1,500 (total workstream: 2,515/5,467; 155/456 simanim).
-- **Siman 397 (17 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 5: 709/1,500 (total workstream: 2,532/5,467; 156/456 simanim).
+- **Siman 397 (17 se’ifim):** Completed, QA passed, published and verified (`e59f166`). Cumulative Session 5: 709/1,500 (total workstream: 2,532/5,467; 156/456 simanim).
+- **Dec. 7 Source & Attribution QA Pass (Simanim 389–397, 58 se’ifim):** Passed (`6b180ab`, `e6b6851`, `a3e8eef`; report in `workstreams/antigravity/qa/2026-12-07.md`; synced to primary, backup, manifest, and ledger).
 
 ## Exact next action
 

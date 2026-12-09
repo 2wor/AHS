@@ -1918,106 +1918,119 @@
     {
       "section": "Orach Chaim",
       "siman": 389,
-      "commit_sha": "e3116d982aa7fc4cef8766f31f969bbe427d6063",
-      "commit_message": "feat(orah-chaim): complete siman 389 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0389.md",
-      "output_sha256": "c70d5c9906c79e58a340d21871ba38c17ca70b3de057e96a519664a71210c630",
+      "output_sha256": "0dff3f98dff576c31489403d928f7c1b1a220ef1261c924b26fdeb3223fce449",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T10:40:51Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 390,
-      "commit_sha": "e0e98cd55b79a42f6a41ca6f757893d81c547820",
-      "commit_message": "feat(orah-chaim): complete siman 390 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0390.md",
-      "output_sha256": "f4798eda113fefe139436b0f9f60ae97e4c8012d11457c2b2e3d81255ee497a0",
+      "output_sha256": "0470e206653f52da93e59adf1762231f000f062c6be8c237b5672d3755e3baa8",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T10:42:40Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 391,
-      "commit_sha": "8f63dfe47cca69269abccd4bd4350a4a08606631",
-      "commit_message": "feat(orah-chaim): complete siman 391 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0391.md",
-      "output_sha256": "ec285010ee8928e085ab2bcda10f6dda459b00a16b977404fb6fa453abfc62ec",
+      "output_sha256": "649abeb36b2c1d8c28b43fb15f590f56899be38ac24b9e51348d1d3e3f642efd",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T10:44:30Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 392,
-      "commit_sha": "218746c146770d2e1c4c6d28b003cfaaa54e501d",
-      "commit_message": "feat(orah-chaim): complete siman 392 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0392.md",
-      "output_sha256": "bae2cf4b6822c71b0d9911623e90c0e8db5c62e05ae0caf0061796b7ab650c0a",
+      "output_sha256": "9413e78ff65767ddefe3c83950a6d7f5471457d20f19fbcd20791c60cdd13ece",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T23:07:48Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 393,
-      "commit_sha": "31a699185e2fd529b4c759841b2a49730fe8fc5c",
-      "commit_message": "feat(orah-chaim): complete siman 393 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0393.md",
-      "output_sha256": "e28ca306847e297ed3b814d506c8e911027cacd56a206add85a6d84cd752d71f",
+      "output_sha256": "cc550338fecaa3450b057728aad6dd11a60a67f065e9a768ca09ac4686f4302f",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T23:09:30Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 394,
-      "commit_sha": "347e6201df9d9f2f6d156cb25c36ce8d44c99d68",
-      "commit_message": "feat(orah-chaim): complete siman 394 [antigravity]",
+      "commit_sha": "6b180ab13f7a958e82580b4235277dd0f675ed60",
+      "commit_message": "QA Antigravity Orach Chaim 389–397 against pinned Hebrew source",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0394.md",
-      "output_sha256": "dbe5da9c45a7530c51058f356792a9a62b13a34418380c1d5762a7b111a8dcd0",
+      "output_sha256": "68678d92423b13b8810a219b047aed68bc9920058648624bbca52925d396fc38",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T23:10:17Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 395,
-      "commit_sha": "813d3f6d0da73987e80a5e9bdb224beac5c28208",
-      "commit_message": "feat(orah-chaim): complete siman 395 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0395.md",
-      "output_sha256": "58d5b5256b52b763c1d32078c7f2003384d388bba2fcf65c8d9e91b704b7ae75",
+      "output_sha256": "5f01ebb18b20d64893641d89d6b546fabf0ea8604cbb0efe09589a437e4ef6d9",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T23:10:49Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     },
     {
       "section": "Orach Chaim",
       "siman": 396,
-      "commit_sha": "bdfb2f10409b3e2b43c4f0837b1a91d118f3260f",
-      "commit_message": "feat(orah-chaim): complete siman 396 [antigravity]",
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0396.md",
-      "output_sha256": "6a7df8fe28591b131969daffab8649cbd941121c9391d0c14d73afa8a129c7b0",
+      "output_sha256": "e44265a132e713ad576163d78e92ffd933d3fb3ba59c002a71a21220261be82b",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-07T23:11:25Z"
+      "verified_at_utc": "2026-12-09T08:35:11Z"
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 397,
+      "commit_sha": "a3e8eef965bfa45e477c93e825b0364b5069bf66",
+      "commit_message": "Distinguish Rav Yosef Karo from the Aruch HaShulchan in Orach Chaim 389–397",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0397.md",
+      "output_sha256": "4c3768e8d97a77e374e46e15a0e5ee588b28a355e456ad7e24aee3644b53eb29",
+      "primary_verified": true,
+      "backup_verified": true,
+      "backup_private_verified": true,
+      "canonical_integrated": false,
+      "verified_at_utc": "2026-12-09T08:35:11Z"
     }
   ]
 }
