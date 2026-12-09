@@ -3,7 +3,7 @@
 ## סעיף 1 / Se’if 1
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **חריץ מלא מים מכונסים בין שני תחומי שבת (מקצתו בתוך תחום עיר זו ומקצתו בתוך תחום עיר אחרת) — שתי הערים אסורות למלא ממנו אפילו בתוך תחומו, כי המים שבתחום קונים שביתת העיר ומתערבים זה בזה. יש לעשות מחיצה בסוף התחומים להפסיק ביניהם, ואפילו מחיצה תלויה שאינה מגעת לקרקע החריץ ושל קנים בעלמא מועילה. במים מושכים אין צריך שום תיקון, כי אינם קונים שביתה והם כרגלי הממלא (טור ורבי יוסף קארו בשולחן ערוך).**
+- **HE** — **חריץ מלא מים מכונסים בין שני תחומי שבת (מקצתו בתוך תחום עיר זו ומקצתו בתוך תחום עיר אחרת) — שתי הערים אסורות למלא ממנו אפילו בתוך תחומן, כי המים שבתחום קונים שביתת העיר ומתערבים זה בזה. יש לעשות מחיצה בסוף התחומים להפסיק ביניהם, ואפילו מחיצה תלויה שאינה מגעת לקרקע החריץ ושל קנים בעלמא מועילה. במים מושכים אין צריך שום תיקון, כי אינם קונים שביתה והם כרגלי הממלא (טור ורבי יוסף קארו בשולחן ערוך).**
 - **EN** — **If a ditch filled with still, gathered water lies between two Shabbos *techumin* (part within one city’s *techum* and part within another city’s *techum*), both cities are forbidden to draw from it even within their own *techum*, because the water within each *techum* acquires that city’s *shevisah* and the waters commingle. One must erect a partition at the *techum* boundary to separate them; even a suspended partition not reaching the ditch floor, made merely of reeds, suffices. For flowing water, no partition is needed, since it acquires no *shevisah* and is like the drawer’s feet (Tur and Rav Yosef Karo in the *Shulchan Aruch*).**
 
 ## סעיף 2 / Se’if 2
@@ -19,5 +19,5 @@
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **בור מלא תבן או חבילת תבן העומדת בין שני תחומי שבת — בני כל עיר מאכילים בהמותיהם מצידם (ומעמידים את הבהמות לאכול), ולא חיישינן שייקח אחד ממה שחוץ לתחומו; אבל לתת תבן לתוך קופה — אסור (עירובין ע״ט ע״א, וטעמו בסימן שע״ב במתבן שבין שתי חצרות).**
-- **EN** — **If a pit filled with straw or a bundle of straw straddles two Shabbos *techumin*, residents of each city may feed their animals from their own side (standing the animals there to eat), without concern that one might take straw from beyond his *techum*; however, placing the straw into a basket is forbidden (*Eruvin* 79a; reason explained in Siman 372 regarding a straw store between two courtyards).**
+- **HE** — **בור מלא תבן או חבילת תבן העומדת בין שני תחומי שבת — בני כל עיר מאכילים בהמותיהם מצידם (ומעמידים את הבהמות לאכול), ולא חיישינן שייקח אחד ממה שחוץ לתחומו; ונראה לבעל ערוך השולחן מהגמרא (עירובין ע״ט ע״א) שדווקא להעמיד הבהמות לאכול מותר, אבל לתת תבן לתוך קופה — אסור (וטעמו בסימן שע״ב במתבן שבין שתי חצרות).**
+- **EN** — **If a pit filled with straw or a bundle of straw straddles two Shabbos *techumin*, residents of each city may feed their animals from their own side (standing the animals there to eat), without concern that one might take straw from beyond his *techum*; the Aruch HaShulchan infers from the Gemara (*Eruvin* 79a) that only standing animals there to eat is permitted, whereas placing the straw into a basket is forbidden (reason explained in Siman 372 regarding a straw store between two courtyards).**

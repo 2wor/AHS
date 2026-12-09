@@ -3,8 +3,8 @@
 ## סעיף 1 / Se’if 1
 
 ### טעם הדין / Rationale
-- **HE** — הואיל ומקום השביתה אינו עולה בחשבון אלפיים האמה (סימן שצ״ו), ומחיצה שנעשתה בשבת שמה מחיצה (סימן שס״ב) — אילו שבת בבקעה גדולה והקיפוה כותים בשבת מחיצות לדירה (כגון שהיו בה בתים מפוזרים והקיפום בשביל הבתים, דהוי ״פתוח ולבסוף הוקף״), לכאורה היה ראוי שיהלך את כל הבקעה וחוצה לה אלפיים אמה.
-- **EN** — Since one’s *shevisah* enclosure does not count toward the 2,000 *amos* (Siman 396) and a partition erected on Shabbos is legally valid (Siman 362), if one began Shabbos in a large valley and non-Jews surrounded it on Shabbos with partitions for habitation (e.g., scattered houses enclosed for their sake, constituting “settled before enclosed”), it would seemingly follow that he could walk the entire valley plus 2,000 *amos* beyond it.
+- **HE** — הואיל ומקום השביתה אינו עולה בחשבון אלפיים האמה (סימן שצ״ו), ומחיצה שנעשתה בשבת שמה מחיצה (סימן שס״ב) — אילו שבת בבקעה גדולה והקיפוה כותים בשבת מחיצות לדירה (כגון שהיו בה בתים מפוזרים והקיפום בשביל הבתים, דהוי ״פתח ולבסוף הוקף״), לכאורה היה ראוי שיהלך את כל הבקעה וחוצה לה אלפיים אמה.
+- **EN** — Since one’s *shevisah* enclosure does not count toward the 2,000 *amos* (Siman 396) and a partition erected on Shabbos is legally valid (Siman 362), if one began Shabbos in a large valley and non-Jews surrounded it on Shabbos with partitions for habitation (e.g., scattered houses enclosed for their sake, constituting “opened before enclosed,” i.e., enclosed for habitation), it would seemingly follow that he could walk the entire valley plus 2,000 *amos* beyond it.
 
 ## סעיף 2 / Se’if 2
 

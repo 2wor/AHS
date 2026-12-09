@@ -3,8 +3,8 @@
 ## סעיף 1 / Se’if 1
 
 ### טעם הדין / Rationale
-- **HE** — שנינו במשנה (סוף פרק ד׳; וכן ברמב״ם פכ״ז הי״א, טור ושולחן ערוך): ״מי שיצא חוץ לתחום אפילו אמה אחת — לא יכנס״. בעל ערוך השולחן מקשה: הרי לכל אדם יש ד׳ אמות לבד התחום (סימן שצ״ו), וקיימא לן ״הבלעת תחומין מילתא היא״ (עירובין מ״ד ע״ב; סימן ת״ז), שאם התחום החדש נבלע בישן חוזר לתחומו — ואם כן כשיצא אמה אחת עדיין יש לו ג׳ אמות בתחומו, ומדוע לא יחזור?
-- **EN** — The Mishnah (end of ch. 4; likewise Rambam 27:11, Tur, and *Shulchan Aruch*) states: “One who went outside the *techum* even one *amah* may not re-enter.” The Aruch HaShulchan raises a major question: every person has four *amos* outside the *techum* (Siman 396), and we hold that “overlapping *techumin* are effective” (*Eruvin* 44b; Siman 407), allowing one whose new *techum* overlaps the old to return—so stepping one *amah* out still leaves three *amos* inside his *techum*; why may he not re-enter?
+- **HE** — שנינו במשנה (סוף פרק ד׳; וכן ברמב״ם פכ״ז הי״א, טור ורבי יוסף קארו בשולחן ערוך): ״מי שיצא חוץ לתחום אפילו אמה אחת — לא יכנס״. בעל ערוך השולחן מקשה: הרי לכל אדם יש ד׳ אמות לבד התחום (סימן שצ״ו), וקיימא לן ״הבלעת תחומין מילתא היא״ (עירובין מ״ד ע״ב; סימן ת״ז), שאם התחום החדש נבלע בישן חוזר לתחומו — ואם כן כשיצא אמה אחת עדיין יש לו ג׳ אמות בתחומו, ומדוע לא יחזור?
+- **EN** — The Mishnah (end of ch. 4; likewise Rambam 27:11, Tur, and Rav Yosef Karo in the *Shulchan Aruch*) states: “One who went outside the *techum* even one *amah* may not re-enter.” The Aruch HaShulchan raises a major question: every person has four *amos* outside the *techum* (Siman 396), and we hold that “overlapping *techumin* are effective” (*Eruvin* 44b; Siman 407), allowing one whose new *techum* overlaps the old to return—so stepping one *amah* out still leaves three *amos* inside his *techum*; why may he not re-enter?
 
 ## סעיף 2 / Se’if 2
 
@@ -71,8 +71,8 @@
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **לרמ״א, אם באמצע הספינה יש מחיצות עשרה טפחים ובראשה אין לה — הולכים אחר האמצעי (כפירצה ברשות היחיד, ובלבד שלא יהא פרוץ מרובה על העומד ולא פירצה יתירה מעשר אמות; מג״א סק״י); ואם אין בה י׳ אך יש מה לחקוק עשרה — אומרים ״חוקקים להשלים״.**
-- **EN** — **According to the Rema, if the middle of the ship has ten-*tefach* walls and its end does not, we follow the middle (treated as a breach in a private domain, provided the open gap does not exceed the standing wall nor exceed ten *amos*; *Magen Avraham* s.k. 10); even if it lacks ten *tefachim* of wall, if there is room to hollow out ten, we apply “carving out to complete” (*chokekin l’hashlim*).**
+- **HE** — **לרמ״א, אם באמצע הספינה יש מחיצות עשרה טפחים ובראשה אין לה — הולכים אחר האמצעי (כחורי רשות היחיד, ובלבד שלא יהא פרוץ מרובה על העומד ולא פירצה יתירה מעשר אמות; מג״א סק״י); ואם אין בה י׳ אך יש מה לחקוק עשרה — אומרים ״חוקקים להשלים״.**
+- **EN** — **According to the Rema, if the middle of the ship has ten-*tefach* walls and its end does not, we follow the middle (treated as recesses of a private domain, provided the open gap does not exceed the standing wall nor exceed ten *amos*; *Magen Avraham* s.k. 10); even if it lacks ten *tefachim* of wall, if there is room to hollow out ten, we apply “carving out to complete” (*chokekin l’hashlim*).**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 - **HE** — בעל ערוך השולחן מעיר שאמירת ״חוקקים להשלים״ תמוהה, שהרי להלכה אין חוקקים להשלים (סימן שמ״ה, שבת ז׳ ע״ב, מג״א סקי״א), ומיישב שכונתו שאם תחת רצפת הספינה יש עוד חלל — מצטרף החלל לדפנות שנפחתו להשלימן לעשרה, ואין זה אלא דוגמה ל״חוקקים להשלים״.
@@ -95,8 +95,8 @@
 - **EN** — **Produce carried outside the *techum* and returned to its place—even deliberately—does not forfeit its original place: on Yom Tov (when carrying is permitted), the whole city counts as its four *amos* plus 2,000 *amos* beyond it as at first; on Shabbos, it may be eaten in its place, even by the Jew for whom it was deliberately returned.**
 
 ### טעם הדין / Rationale
-- **HE** — הפירות אנוסים הם, ולא נעשה בהם שינוי בגופם ועתה חזרו למקומם (שלא כמבשל בשבת או מטביל ומעשר). ובכמה דינים הקילו בתחומין יותר מבשאר איסורים (כסימן תקט״ו וב״בכדי שיעשו״, תוספות עירובין ל״ט ע״ב ד״ה ״אי״; ובעל ערוך השולחן אינו מצמצם כפירוש מג״א סקי״ד בדלית ליה פירא אחרינא, ועיין א״ר ות״ש).
-- **EN** — The produce is coerced, underwent no intrinsic change, and is now back in its place (unlike cooking, immersing vessels, or tithing on Shabbos). In several respects the Sages were more lenient in *techumin* than other prohibitions (as in Siman 515 and *k’dei sheya’asu*, *Tosafos Eruvin* 39b s.v. *i*; the Aruch HaShulchan does not restrict this to lacking other fruit as *Magen Avraham* s.k. 14 did; see *Eliyah Rabbah* and *Tosefes Shabbos*).
+- **HE** — הפירות אנוסים הם, ולא נעשה בהם שינוי בגופם ועתה חזרו למקומם (שלא כמבשל בשבת או מטביל ומעשר). ובכמה דינים הקילו בתחומין יותר מבשאר איסורים (כגון הבא מחוץ לתחום בשביל ישראל זה מותר לישראל אחר, סימן תקט״ו, וכן לעניין ״בכדי שיעשו״, תוספות עירובין ל״ט ע״ב ד״ה ״אי״; ובעל ערוך השולחן אינו מצמצם כפירוש מג״א סקי״ד בדלית ליה פירא אחרינא, ועיין א״ר ות״ש).
+- **EN** — The produce is coerced, underwent no intrinsic change, and is now back in its place (unlike cooking, immersing vessels, or tithing on Shabbos). In several respects the Sages were more lenient in *techumin* than other prohibitions (such as an item brought from beyond the *techum* for one Jew being permitted to another Jew, Siman 515, and regarding *k’dei sheya’asu*, *Tosafos Eruvin* 39b s.v. *i*; the Aruch HaShulchan does not restrict this to lacking other fruit as *Magen Avraham* s.k. 14 did; see *Eliyah Rabbah* and *Tosefes Shabbos*).
 
 ## סעיף 14 / Se’if 14
 
