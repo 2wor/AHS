@@ -4632,6 +4632,282 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 398,
+      "expected_source_seif_count": 22,
+      "completed_verified_seif_count": 22,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:398",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0398.md",
+      "output_sha256": "1d6a7ace8ebe9d3254bfdb8c8217bb77fedd74750d81de0fcda0aab1a4ca6fff",
+      "source_he_words": 3163,
+      "kitzur_he_words": 1984,
+      "he_compression_pct": 62.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "398:2 — Pinned export cites (כ\"ו.) for the 'new city / old city' baraita (found at Eruvin 61a); edition preserves the baraita and omits the disputed folio pointer.",
+        "398:16 — Aruch HaShulchan questions Sha'arei Teshuvah s.k. 5 (citing Dagul MeRevavah) on burganin under 4x4 amos (preserved).",
+        "398:20-21 — Open uncertainty around Eruvin 61a (be'eisa tashmishta) vs. Rambam/Shulchan Aruch on wadi without a partition, and reconciliation of Rashi/Rosh, Tur, and Rambam (preserved)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 399,
+      "expected_source_seif_count": 16,
+      "completed_verified_seif_count": 16,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:399",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0399.md",
+      "output_sha256": "a3a8e33d2b72f3b6e1c5b92f227463fe5c623d13c813efd35b60226c2b138d5c",
+      "source_he_words": 1784,
+      "kitzur_he_words": 1149,
+      "he_compression_pct": 64.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "399:2 — Aruch HaShulchan expresses surprise (ותמיהני) that Tur and Shulchan Aruch omitted how to measure a river inside the techum (preserved).",
+        "399:8 — Aruch HaShulchan flags Rashi, Tosafos, and especially Rashbam (Tosafos s.v. vechi) on 4-amah plumb-line offset in deep ravines/tall mountains as צע״ג, contrasting Rambam 28:11 (retained as open).",
+        "399:15 — Aruch HaShulchan leaves צ״ע on relying on Rabbeinu Tam's 2,800-amah techum (retained as open)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 400,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:400",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0400.md",
+      "output_sha256": "48d664649624d955c448808eb7e55a1e2ffd492c5f618172c37af29e327047ff",
+      "source_he_words": 488,
+      "kitzur_he_words": 329,
+      "he_compression_pct": 67.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 401,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:401",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0401.md",
+      "output_sha256": "51f01336635c5922dc0935f503aace46a7370d322052e9b126e3ad9a37122607",
+      "source_he_words": 341,
+      "kitzur_he_words": 271,
+      "he_compression_pct": 79.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "401:3 — Aruch HaShulchan notes Taz s.k. 1 is puzzling (citing Eliyah Rabbah and Tosefes Shabbos) and endorses Shulchan Aruch as decisive halacha (preserved)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 402,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:402",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0402.md",
+      "output_sha256": "85ddf1fd67c4f2a743845659248f46a0b52ae899670c06a543fdfdfb5ca6d875",
+      "source_he_words": 264,
+      "kitzur_he_words": 213,
+      "he_compression_pct": 80.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 403,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:403",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0403.md",
+      "output_sha256": "d4a598f707cebc01d0406069cce154e2dd3bc1a698d523ac0a9b9cba0b996291",
+      "source_he_words": 466,
+      "kitzur_he_words": 267,
+      "he_compression_pct": 57.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 404,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:404",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0404.md",
+      "output_sha256": "5bdec0b7d7135f8a34b3b84765d183b32de3bf0e06bbdf61cf79ada97defdc9e",
+      "source_he_words": 1043,
+      "kitzur_he_words": 657,
+      "he_compression_pct": 63.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "404:3 — Aruch HaShulchan critiques Bach/Korban Nesanel and Rabbeinu Yerucham's reading of the Rif while resolving Tur's stringency and ruling leniently with Shulchan Aruch (preserved).",
+        "404:5 — Aruch HaShulchan leaves צ״ע on treating very steep mountains as above 10 tefachim (retained as open).",
+        "404:8 — Pinned export contains a duplicated clause on ships below 10 tefachim; summary states the rule cleanly once."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 405,
+      "expected_source_seif_count": 14,
+      "completed_verified_seif_count": 14,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:405",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0405.md",
+      "output_sha256": "22118095901d37f10e6bed285660e4b4270f26c08bb204135be04d18f29ed87b",
+      "source_he_words": 1613,
+      "kitzur_he_words": 1052,
+      "he_compression_pct": 65.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "405:10-11 — Aruch HaShulchan flags Magen Avraham s.k. 7 as צע״ג and resolves Rema's puzzling invocation of chokekin l'hashlim as sub-floor hull space combining with damaged walls (preserved)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 406,
+      "expected_source_seif_count": 2,
+      "completed_verified_seif_count": 2,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:406",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0406.md",
+      "output_sha256": "f5c5d366b82951da0062a287f016849fffe7c01012c0e46da556fde80eea4f9b",
+      "source_he_words": 196,
+      "kitzur_he_words": 165,
+      "he_compression_pct": 84.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 407,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:407",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0407.md",
+      "output_sha256": "0f78bf95fe9ff19d50548ff399040b0b33be4f55e625356400e894f60cbdfef6",
+      "source_he_words": 241,
+      "kitzur_he_words": 182,
+      "he_compression_pct": 75.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
