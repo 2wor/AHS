@@ -10430,3 +10430,41 @@
 
 - **HE** — הצואה לא היתה בתוך ארבע אמותיו ולא היה חייב לבדוק שם. לא החמירו כל כך בצואה שכנגדו, ולכן לא אמרו שתפילתו תועבה.
 - **EN** — The feces was outside the reader’s four cubits, where no inspection was required. The law is less stringent with feces ahead at that distance, so it does not deem the prayer an abomination.
+
+# Orach Chaim — סימן 82
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צואה יבשה כחרס אסורה. לבית יוסף מותר לקרות כנגדה אם היא מתפוררת בזריקה, ולרמ״א כדעת הטור אינה מותרת עד שתתפורר בגלילה ותהיה כעפר.**
+- **EN** — **Feces dry like earthenware is still prohibited. The Beit Yosef permits reciting opposite it if it crumbles when thrown. The Rema follows the Tur and permits it only if it crumbles when rolled and has the status of dust.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם כתב זריקה. המגן אברהם מפרשו לחומרא כרבינו יונה, שלדעתו גלילה מפוררת בקלות מזריקה.
+- **EN** — Rambam specifies throwing. The Magen Avraham reads this as the stringent position, following Rabbeinu Yonah’s view that rolling breaks it up more easily than throwing.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבירה לשניים אינה מועילה. צואה שאינה מתפוררת אסורה אף בלי ריח, אלא שמרחיקים ממנה ארבע אמות כמבואר בסימן ע״ט סעיף ו׳. צואה שקפאה כאבן דינה כצואה לחה.**
+- **EN** — **Breaking in two does not suffice. Feces that does not crumble remains prohibited even if odorless, with a distance of four cubits as explained in 79:6. Feces frozen solid retains the status of moist feces.**
+
+### טעם הדין / Rationale
+
+- **HE** — לאחר הקור תשוב הצואה לקדמותה.
+- **EN** — Once the cold passes, the feces returns to its former condition.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי רגלים שנבלעו בקרקע אסורים כל זמן שמרטיבים את היד. יש אומרים שאסורים רק אם דבר הנוגע בהם נרטב במידה המספיקה להרטיב דבר נוסף, ויש לסמוך על דעה זו.**
+- **EN** — **Urine absorbed into the ground prohibits recitation as long as it can moisten a hand. Some say it prohibits recitation only if it can wet an object enough for that object to moisten another. One may rely on this view.**
+
+### טעם הדין / Rationale
+
+- **HE** — איסור זה מדרבנן.
+- **EN** — This prohibition is rabbinic.

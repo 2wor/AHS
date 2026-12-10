@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 82
+- **Target:** Orach Chaim, Siman 83
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–81 passed editorial and structural review, totaling 951 se’ifim.
+- **Review status:** Simanim 1–82 passed editorial and structural review, totaling 954 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 82 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 83 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -185,3 +185,5 @@ Siman 79 is complete. All 18 se’ifim passed Hebrew source, bilingual, and stru
 Siman 80 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the temporary and chronic cases, prayer make-up, and the author’s distinct rulings for Shema, its blessings, tefillin, tallit and morning blessings. Next is Orach Chaim 81:1.
 
 Siman 81 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the grain and consumption thresholds, the dispute about the child's ability and actual consumption, infant cleanliness and circumcision, and the distance and resumption rules. Next is Orach Chaim 82:1.
+
+Siman 82 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the rolling and throwing tests, odorless and frozen feces, and the two moisture thresholds for urine. Next is Orach Chaim 83:1.
