@@ -9980,3 +9980,152 @@
 
 - **HE** — **לבית יוסף מותר בהחזרת פנים, עצימת עיניים, לילה או סומא, משום שאינו רואה. להלכה המחבר מצריך להפוך כל גופו, שהכתוב מצריך שלא תהא ערווה ראויה להיראות ממקומו. עצימה, חשכה או עיוורון אינם מועילים. הרהור מותר (סימן ע״ד).**
 - **EN** — **Beit Yosef permits recitation after turning away, closing the eyes, in darkness, or when blind, because one cannot see. The author requires turning the entire body, since the verse excludes nakedness visible from the reader’s place. Closed eyes, darkness, and blindness are insufficient. Thought remains permitted (Siman 74).**
+
+# Orach Chaim — סימן 76
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צואה אוסרת שמע, תפילה, ברכות ולימוד אף בהרהור, יותר מערווה. אבל צואה בתוך זכוכית מותרת אף שנראית, ש״וכסית את צאתך״ תולה בכיסוי, ואילו בערווה תלה הכתוב בראייה.**
+- **EN** — **Excrement precludes Shema, prayer, blessings, and even Torah thought, more strictly than exposed nakedness. But excrement enclosed in transparent glass is permitted, since the verse requires covering it, whereas the rule for nakedness depends on visibility.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צואה בגומה מכסה בסנדלו וקורא כשאין הריח מגיע אליו, ובלבד שהסנדל אינו נוגע בה. כיסוי אינו מחיצה להפסיק ריח. נגיעה בסנדל שעל רגלו כצואה על גופו. לכן יקנח מנעליו היטב ביציאה ממקום מטונף קודם תפילה.**
+- **EN** — **One may cover excrement in a depression with a sandal and recite if no odor reaches him and the sandal does not touch it. A covering, unlike a partition under some opinions, does not interrupt odor. Contact with a worn sandal is like contact with the body. Clean shoes thoroughly before prayer after leaving a filthy place.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף צואה המועברת לפניו אוסרת. לפניו מרחיק כמלא עיניו, ולא די בארבע אמות כדעת המקילים. מאחוריו ומצדדיו ארבע אמות כשאין ריח מגיע אליו. וכן צואה הצפה ועוברת במים.**
+- **EN** — **Even excrement carried past the reader precludes recitation. In front, remove it from the full field of view. The author rejects the view that four amot suffice there. Behind or to the side, four amot suffice if odor does not reach him. The same applies to excrement floating past in water.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צואה במים אינה בטלה עד שיהיו עכורים ותיעלם מן העין, ובתנאי שאין ריח רע. פי חזיר כצואה עוברת אף כשעלה מן הנהר, כגרף של רעי. במקום שחזירים מצויים אין להתפלל, לברך או להניח תפילין, וייזהרו בדרך.**
+- **EN** — **Excrement in water is not nullified unless the water is cloudy enough to conceal it and there is no offensive odor. A pig’s mouth is like passing excrement even after bathing, like a vessel used for waste. Avoid prayer, blessings, and tefillin where pigs are present, particularly when traveling.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — בצואה המכוסה על גופו או ביד שהושטה דרך חור לבית הכיסא בלי ריח נחלקו רב הונא ורב חסדא (ברכות כ״ה ע״א). רב הונא מתיר שהפה והאף משבחים, ורב חסדא אוסר משום ״כל עצמותי תאמרנה״. הרי״ף והרא״ש כרב הונא וכן משמע מרמב״ם, ורבנו חננאל אוסר.
+- **EN** — Rav Huna and Rav Chisda differ over covered excrement on the body or reaching a hand through a hole into a privy when no odor reaches the reader (Berachot 25a). Rav Huna permits since the organs of breath give praise. Rav Chisda requires all limbs clean, based on “All my bones shall say.” Rif and Rosh follow Rav Huna, as Rambam implies, while Rabbeinu Chananel forbids.
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מביא שההיתר רק בצואה המכוסה מאליה, כגון בכפל שבמרפק, ומעדיף להחמיר. המחבר מסביר שצואה ממש על הגוף אינה ניתרת בכיסוי בגד, שהגוף עצמו בכלל המחנה.
+- **EN** — Beit Yosef cites limiting the permission to a spot concealed on its own, such as the bend of an elbow, and prefers stringency. The author explains that a garment does not remedy actual excrement on the body, since the body itself forms part of the camp.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מתיר ״נטישת צואה״ או רשמי טינוף ביד כשאין ריח מחמת קוטן או יובש. למחבר אין זו צואה ממש ולא יד שהוכנסה לבית הכיסא, אלא שיירים אחרי קינוח כשאין מים. אף אז הרמב״ם מציין שהגאונים אסרו בידיים מטונפות ושכך ראוי.
+- **EN** — Rambam permits traces of excrement on the body or hands when they are small or dry and have no odor. The author reads this as traces, rather than actual waste or a hand in the privy, after wiping when water is unavailable. Rambam still says that the Geonim forbade reciting with soiled hands and that it is proper to follow them.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צואה ממש על הבשר אוסרת. בשיירים או במקום המכוסה מאליו כשאין מים אפשר לסמוך על המתירים. צואה על בגד המכוסה בבגד אחר מותרת לכל הדעות. סנדל חמור כי נחשף בהליכה, קרוב לגוף או כגרף של רעי. לרמ״א שכבת זרע כצואה: יסיר ממשות על בשרו, אך ברושם או במקום שאינו נחשף בין ירכותיו כשאין מים מותר. בבגד מכוסה מותר לשמע, תפילה ולימוד. הרחיצה כשקלה הידור וכבוד שמים.**
+- **EN** — **Actual excrement on the skin prohibits recitation. Without water, one may rely on leniency for traces or an area naturally concealed. Waste on a garment covered by another garment is permitted by all views. A sandal is stricter because walking exposes it, it is closely attached to the body, or it is likened to a waste vessel. Rema applies the rule to seminal fluid: remove actual residue on the skin, but traces or a permanently concealed spot between the thighs are permitted when water is unavailable. Covered residue on a garment permits Shema, prayer, and study. If washing is easy, it honors Heaven and is preferable.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צואה בפי הטבעת אוסרת כשממנה נראית בחוץ בישיבה, אף שאינה נראית בעמידה, שזוהמתה במקום יציאתה חמורה. כשאין ממנה כלום נראה, מותר, שלא ניתנה תורה למלאכי השרת (יומא ל׳ ע״א).**
+- **EN** — **Feces at the anus forbid recitation if any is visible when sitting, even if not visible when standing, because contamination at its point of exit is more severe. If none is visible outside, recitation is permitted, since the Torah was not given to angels (Yoma 30a).**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטחורים עם ליחה סרוחה שריחה רע אסור בכל דבר שבקדושה בזמן שהיא שותתת, אף אם יעברו זמני שמע ותפילה. בלא ריח, אם דם או ליחה יוצאים לסירוגין, רוחץ את המקום. אם שותת מאליו תמיד, דינו כצואה במקומה עד שייפסק.**
+- **EN** — **A hemorrhoidal discharge with offensive odor prevents sacred speech while flowing, even if the times for Shema and prayer will pass. Without odor, intermittent blood or discharge can be addressed by washing the area. A continuous spontaneous discharge is treated as waste at its source until it stops.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעט צואה שלפניו מבטל ברוק עבה וקורא. ההיתר לזמן קצר בלבד, שעם הזמן הרוק נימוח ונבלע. מים אינם מועילים אלא עכורים שמסתירים, שלא ככלי זכוכית שהוא כיסוי ממש.**
+- **EN** — **A small amount before the reader can be covered with thick saliva and recitation may proceed. This works only briefly, since it dissolves and is absorbed. Water works only if cloudy enough to conceal the waste, unlike glass, which is a true covering.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ספק צואה בבית מותר ובאשפה אסור (ברכות כ״ה ע״א). אפשר שחזקת ניקוי הבית מועילה גם כשידוע שתינוקות עשו שם, או שאז צריך לוודא שהוציאוה ורק נוכחותם בלי ידיעה מתירה.
+- **EN** — Doubt about excrement is permitted in a house and prohibited at a refuse heap (Berachot 25a). The author considers whether the presumption of household cleaning covers a place children are known to use, or whether that requires confirming removal and only their presence without known use is permitted.
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — מתלמידי רבנו יונה משמע שאף כשקטנים מצויים שם חייב לבדוק. התפלל בלי בדיקה ומצא צואה, חוזר. לשיטתם היתר ספק בבית בלי קטנים, והמחבר מתקשה מה יצר אז את הספק.
+- **EN** — Rabbeinu Yonah’s students imply that even the ordinary presence of children requires checking. One who prayed unchecked and then found waste repeats. Their household permission concerns a home without children, and the author asks what gives rise to doubt there.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הטור והשולחן ערוך מעמידים בית בחזקת נקיות. קרא במקום שיש מקום לספק ואחר כך מצא צואה, חוזר. במקום שלא היה מקום לחשוש, אינו חוזר. הם לא הגדירו איזה מקום ראוי להסתפק.
+- **EN** — Tur and Shulchan Aruch presume a home clean. If one read where there was grounds for doubt and afterward found excrement, repeat the recitation. If there were no grounds for concern, do not repeat. They leave the classification of places unspecified.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם התיר כשהיה קורא בבית ונסתפק. לא פסק במפורש שמצא לאחר תפילה חוזר, אלא כלל שהקורא במקום שאסור לקרוא חוזר, כגון מרחץ ובית הכיסא.
+- **EN** — Rambam permits continuing when doubt arises while reading in a house. He does not expressly rule on finding waste after prayer, but says in general to repeat a recitation made in a prohibited place, such as a bathhouse or privy.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר אם חשש קודם שמע או תפילה, כגון במקום תינוקות, בודק לפני שמתחיל, שהספק נוגע לדין תורה. לא בדק ומצא צואה, חוזר. הרמב״ם כללו בדין מי שקרא במקום אסור.**
+- **EN** — **In the author’s reading, if concern arose before Shema or prayer, such as where children are present, inspect before starting, since the doubt concerns Torah law. If one failed to check and found waste, repeat. Rambam includes this under reciting in a prohibited place.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הספק נולד רק לאחר שהתחיל בהיתר בבית, גומר מכוח חזקת נקיות, שדרך בני אדם לנקות אחרי תינוקות. אף אם מצא אחר כך אינו חוזר, שהיה אנוס. כך משמעות ״היה קורא ונסתפק״ ברמב״ם.**
+- **EN** — **If doubt arose only after a lawful start in the house, finish on the presumption that people clean up after children. Even if waste is later found, do not repeat, because the reader could not have known. The author derives this from Rambam’s wording “was reading and became uncertain.”**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשפה בחצר בחזקת שיש בה צואה, ויבדוק לפני שמע, תפילה או ברכה אף בלא ריח. באשפה שריחה רע אסור מטעם הריח. הגר״ז כולל אשפת הבית, והמחבר חולק שאין דרך להשליך בה פסולת המסריחה (חולין י״ב ע״א ויורה דעה א׳).**
+- **EN** — **Outdoor refuse is presumed to contain feces. Inspect before Shema, prayer or a blessing even without odor. Foul odor itself prohibits. Shulchan Aruch HaRav includes indoor refuse. The author disagrees, because people ordinarily do not put foul waste there (Chullin 12a and Yoreh De’ah 1).**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידוע שיש צואה וספק אם של אדם או כלב, לריא״ז בבית מותר ובאשפה אסור. למגן אברהם הולכים אחר המצוי לקולא ולחומרא. לפרי חדש אשפה אסורה בכל עניין, ובבית כשהוחזקה צואה אין לקרוא עד שוודאי של כלב. כן המחבר, ואם נודע שהייתה של אדם חוזר.**
+- **EN** — **If feces are known to be present but could be human or canine, Riaz permits in a house and forbids at a refuse heap. Magen Avraham follows the more common source either way. Pri Chadash forbids at a heap and, when feces are known to be in the house, forbids until their canine origin is certain. The author concurs. If later found to be human, repeat.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק מי רגליים מותר אף באשפה. מן התורה אסור רק כנגד ההשתנה כדרכה, ולא אחר שהגיעו לארץ, ובספק דרבנן לא גזרו. אף אם מצא מי רגליים לאחר הקריאה במקום שהיה ראוי להסתפק, אינו חוזר על שמע או תפילה. בשותת יש מתירים מן התורה.**
+- **EN** — **Doubt about urine is permitted even at a refuse heap. Only an ordinary stream of urination is biblically prohibited. Once urine reaches the ground it is rabbinic, and the Sages did not prohibit in doubt. Even if found afterward where doubt was reasonable, do not repeat Shema or prayer. Some also treat dribbling as outside the Torah prohibition.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר אוסר מדרבנן גם כנגד דברים מאוסים כגון קיא, ליחת האף וכיח, כדין מי רגליים, ויש מקלים. קרא כנגד אשפה בלי לבדוק והלך, עבר איסור אך אינו חוזר כל שלא הוחזקה צואה בוודאי, ויש חולקים.**
+- **EN** — **The author applies the rabbinic ban to repulsive matter such as vomit, heavy nasal discharge, and phlegm, as with urine, while some permit. Reciting by a refuse heap without inspection was prohibited, but after leaving one need not repeat unless waste was established with certainty. Others disagree.**
