@@ -5393,6 +5393,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 425,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:425",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0425.md",
+      "output_sha256": "9b378954b09cfb494ebf6a3cfb67491b0ad004146e0fab931d29de506882d0ee",
+      "source_he_words": 658,
+      "kitzur_he_words": 504,
+      "he_compression_pct": 76.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "425:1 — Aruch HaShulchan holds concluding Atah yatzarta with only Mekadesh ha-Shabbos or only Rosh Chodesh fails to fulfill duty and requires repetition (contrary to Eliyah Rabbah citing Kenesses HaGedolah, and Magen Avraham in Siman 487 who left it צ״ע).",
+        "425:2 — Aruch HaShulchan wonders at omission of Kaddesheinu be-mitzvosecha from Ashkenazic Atah yatzarta (present in Nusach Sepharad), attributing it to a printing omission and noting his personal practice to recite it.",
+        "425:3 — Rav Yosef Karo vs. Rema on reciting opening/closing verses of Machar Chodesh after Ha-shamayim kis’i; Aruch HaShulchan notes unfamiliarity with the Sos asis groom custom."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
