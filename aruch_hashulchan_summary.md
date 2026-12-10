@@ -9495,3 +9495,33 @@
 
 - **HE** — אין מונים אותה לעצמה, ש״למען תזכור״ תכלית המצוות שבפסוק ולא ציווי נפרד. בליל פסח יש מצוות עשה עצמאית הנמנית.
 - **EN** — The author explains its absence from the mitzvah count because “so that you remember” gives a purpose for the preceding commands rather than an independent command. Pesach night has its own counted positive mitzvah.
+
+# Orach Chaim — סימן 68
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — יש שהתנגדו לפיוטים בברכות שמע, אבל רבנו יוסף טוב עלם ורבנו אליהו והכרעת גדולים התירו. לרבנו תם איסור הארכה וקיצור במשנה ובתוספתא עוסק בשינוי בין ברכה שחותמת לשאינה חותמת, ומותר להאריך או לקצר באמצע בלי לשנות את המסגרת.
+- **EN** — Some opposed piyyutim in the Shema blessings, but R. Yosef Tov Elem, R. Eliyahu, and other authorities permit them. Rabbeinu Tam reads restrictions on lengthening or shortening as changes between blessings with and without a formal closing. One may lengthen or shorten the middle while retaining the structure.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — אין שואלים צרכים בשלוש ראשונות ואחרונות כיחיד, אבל צורכי ציבור מותרים לרב האי ורבנו חננאל, ומכאן זכרנו לחיים, מי כמוך, כתוב ובספר חיים. המחבר משבח את קדושת פיוטי הקליר ורבנו שמעון, ומסביר שלשון סתומה מסתירה סודות בכוונה.
+- **EN** — Personal petitions are excluded from the first and last three Amidah blessings. Rav Hai and Rabbeinu Chananel permit communal needs, including the four additions for the Ten Days of Repentance. The author commends the sanctity of the poems of Kalir and R. Shimon and reads their obscurity as intentional concealment of mysteries.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האר״י אמר פיוטים רק משל הראשונים כגון הקליר. אין לשנות ממנהג אבותיו ומקומו, שי״ב שערים כנגד השבטים, והאמור בגמרא שווה לכולם. נוסחי אשכנז וספרד שווים במניין, בפתיחות ובחתימות, וחילופי לשון כגון באתה חונן אינם פירוד.**
+- **EN** — **Arizal used piyyutim only from early composers such as Kalir. Keep ancestral and local custom, corresponding to twelve heavenly gates for the tribes. What the Gemara prescribes is common to all. Ashkenazic and Sephardic rites agree in number, openings, and closings. Variants such as those in Atah Chonen do not divide the community.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף נכון למנוע פיוט בברכות שמע, ולרמ״א מותר וכן המנהג, ומי שאינו אומר לא הפסיד. בשעת הפיוט אינו עוסק בשיחה ואפילו לא בלימוד בפה. עיון בהרהור מותר מעיקר הדין, אך עלול להביא לדיבור, ולכן לא יפרוש מן הציבור. יש משמיטים לפני העמידה ואומרים בחזרה, וכן נכון, בלי לבטל פיוט של הציבור. המחבר מקבל גם לומר קודם יוצר ואחר כך לברך.**
+- **EN** — **Beit Yosef prefers omitting piyyutim in the Shema blessings, while Rema permits them and records the custom. One who omits them loses nothing. While the congregation recites them, do not converse or study aloud. Silent study is technically permitted but may lead to speech, so do not separate from the congregation. Some omit them before the Amidah and recite those in the repetition, an appropriate practice if the congregation’s piyyutim are retained. The author also approves placing them before Yotzer.**

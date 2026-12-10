@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 68
+- **Target:** Orach Chaim, Siman 69
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–67 passed editorial and structural review, totaling 825 se’ifim.
+- **Review status:** Simanim 1–68 passed editorial and structural review, totaling 829 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 68 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 69 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -149,3 +149,5 @@ Siman 65 is complete. All 7 se’ifim passed Hebrew source, bilingual, and struc
 Siman 66 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Verified permissions by location and occasion, the differing prayer responses, aliyah exceptions, and the tighter requirements for joining redemption to prayer. Next is Orach Chaim 67:1.
 
 Siman 67 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked distinct doubts about Shema, the preceding and following blessings, their deadlines, and the separate oral remembrance of the Exodus. Next is Orach Chaim 68:1.
+
+Siman 68 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Preserved the dispute and local customs about piyyutim, the boundary of the fixed blessing, and the limit on conversation and study while the congregation recites them. Next is Orach Chaim 69:1.
