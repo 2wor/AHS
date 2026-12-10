@@ -5686,6 +5686,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 435,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:435",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0435.md",
+      "output_sha256": "5222efba4e486220cb734e03d35443d40cee6f60f948bb22a7711e7381ec30a9",
+      "source_he_words": 344,
+      "kitzur_he_words": 275,
+      "he_compression_pct": 79.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "435:3 — Aruch HaShulchan resolves dispute on blessing when finding chametz or leavened dough on Pesach after proper night bedikah via safek berachos le-hakel (citing Kreisi u-Fleisi in Sar HaElef)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
