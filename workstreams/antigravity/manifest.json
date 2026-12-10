@@ -5365,6 +5365,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 424,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:424",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0424.md",
+      "output_sha256": "f25fbe5eedf1a21f64bb49ea956d9629c0ac0afa89c29162e23a13c672e92050",
+      "source_he_words": 399,
+      "kitzur_he_words": 265,
+      "he_compression_pct": 66.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "424:3 — Aruch HaShulchan emends Maseches Soferim ch. 19 text (moving Barchi Nafshi to Rosh Chodesh) to resolve his question from 423:5, noting Gra deleted Barchi Nafshi from Yom Kippur."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
