@@ -9690,3 +9690,33 @@
 
 - **HE** — **האוכל, רוחץ, מסתפר, מעבד עורות או דן, לרמב״ם גומר כשיש שהות לשמע, והמקדים מחשש איחור משובח. לראב״ד מפסיק לשמע מן התורה אף כשיש שהות, ובאין שהות אף לתפילה. המחבר מיישב שהרמב״ם בהתחיל בהיתר קודם הזמן, והראב״ד בהתחיל באיסור, וכן הלכה.**
 - **EN** — **Rambam lets one finish eating, bathing, having a haircut, processing hides, or judging if time remains, and praises interrupting when there is a risk of delay. Ra’avad requires interrupting for biblical Shema even with time remaining, and for prayer too if time is short. The author rules that Rambam addresses an activity started permissibly before the time, and Ra’avad an activity begun when prohibited.**
+
+# Orach Chaim — סימן 71
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אונן על מת שחייב להתאבל עליו פטור משמע ותפילה אף שאין הקבורה מוטלת עליו, ואינו רשאי להחמיר. לבית יוסף כשיש מטפל אחר אין מוחים אם קורא, ולרמ״א וגדולי האחרונים מוחים גם אז, וכן הלכה (יורה דעה שמ״א:י׳).**
+- **EN** — **An onen for someone he must mourn is exempt from Shema and prayer even when not personally responsible for burial, and may not choose to recite. Beit Yosef would not stop him if someone else handles burial. Rema and leading later authorities prohibit it even then, and that is the practical ruling (Yoreh De’ah 341:10).**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משמתחילים לתת עפר על המת קורא שמע ומתפלל, ותפילת שחרית רק עד חצות. ברכות השחר פטור כי היה אונן בזמנן, אבל מברך ברכות התורה ושלוש ברכות שלא עשני במשך היום. ביום ראשון אינו מניח תפילין (סימן ל״ח). קדיש אחר קבורה, ויש מתיר לבן על אביו אף לפני קבורה, ויש חולקים.**
+- **EN** — **Once earth is placed on the deceased, recite Shema and pray, with Shacharit only until midday. The morning blessings were missed while exempt, but recite the Torah blessings and the three SheLo Asani blessings during the day. No tefillin on the first day of mourning (Siman 38). Kaddish begins after burial. Some permit a son to say it for his father before burial; others disagree.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת האונן חייב במצוות. אם מחשיך על התחום לצורכי קבורה, אנינות חלה אז אף מבעוד יום. בלא כן חייב עד הלילה, ולמחבר פטור תמיד מערבית של מוצאי שבת, שלא כמפרשים אחרים. יום טוב שני כחול. בראשון נוהגת אנינות אם ירצה לקבור בידי נכרי, ואם לאו אינה נוהגת.**
+- **EN** — **On Shabbat an onen remains obligated. If he waits at the boundary for nightfall to arrange burial, aninut applies then even while it is day. Otherwise he remains obligated until night. The author exempts him from Saturday night Maariv in either case, against other readings. The second festival day is like a weekday. On the first, aninut applies if he intends to have burial done by non-Jews.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שומר מת פטור אף שאינו מתו. בשניים מתחלפים בשמירה ובקריאה. בחופרים, כל הדרושים יחד פטורים, והמיותרים קוראים ומחליפים אחרים (יורה דעה שס״ה). אין קוראים תוך ארבע אמות למת או בבית הקברות. תוך ארבע אמות לקבר שקרא, אף בשוגג, לא יצא משום קנס. מחוץ להן בבית הקברות אסור לכתחילה ויצא בדיעבד.**
+- **EN** — **A person guarding a body is exempt even for someone outside his family. Two guards alternate watching and reading. All diggers needed together are exempt, while others read and then relieve them (Yoreh De’ah 365). Do not read within four amot of the dead or in a cemetery. Within four amot of a grave, recitation is invalid even inadvertently, as a penalty. Farther away inside the cemetery it is forbidden lechatchilah but valid after the fact.**
