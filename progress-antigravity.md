@@ -8,7 +8,7 @@
 - **Earliest unverified checkpoint within assigned range:** Orach Chaim 436:1
 - **Completed simanim:** Orach Chaim 242–435 (194 / 456 simanim)
 - **Verified se’ifim total:** 2,809 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 986 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
+- **Current session cumulative new se’ifim:** 986 / 1,500 (Session 5 paused cleanly at user request after Siman 435; planned clean stop at Siman 466 = 1,465/1,500)
 - **Last 100-se’if editorial consistency check:** Passed #28 (Session 5 Check #10) at 983 se’ifim (Simanim 426–434, 98 se’ifim: 47.5%–95.1% compression, 1.31–1.48 EN/HE parity, 0 Shemos/attribution/formatting defects; next check #29 due at <=1,083 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -476,7 +476,7 @@
 - **Siman 432 (5 se’ifim):** Completed, QA passed, published and verified (`25e0e34`). Cumulative Session 5: 957/1,500 (total workstream: 2,780/5,467; 191/456 simanim).
 - **Siman 433 (14 se’ifim):** Completed, QA passed, published and verified (`7fd3cdd`). Cumulative Session 5: 971/1,500 (total workstream: 2,794/5,467; 192/456 simanim).
 - **Siman 434 (12 se’ifim):** Completed, QA passed, published and verified (`4280ddf`). **Consistency Check #28 (Simanim 426–434, 98 se’ifim):** Passed (47.5%–95.1% compression, 1.31–1.48 EN/HE parity, 0 Shemos/attribution/formatting defects). Cumulative Session 5: 983/1,500 (total workstream: 2,806/5,467; 193/456 simanim).
-- **Siman 435 (3 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 5: 986/1,500 (total workstream: 2,809/5,467; 194/456 simanim).
+- **Siman 435 (3 se’ifim):** Completed, QA passed, published and verified (`d0f6bd4`). Cumulative Session 5: 986/1,500 (total workstream: 2,809/5,467; 194/456 simanim). Paused cleanly at user request after Siman 435.
 
 ## Exact next action
 
