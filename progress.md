@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 70
+- **Target:** Orach Chaim, Siman 71
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–69 passed editorial and structural review, totaling 844 se’ifim.
+- **Review status:** Simanim 1–70 passed editorial and structural review, totaling 852 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 70 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 71 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -153,3 +153,5 @@ Siman 67 is complete. All 7 se’ifim passed Hebrew source, bilingual, and struc
 Siman 68 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Preserved the dispute and local customs about piyyutim, the boundary of the fixed blessing, and the limit on conversation and study while the congregation recites them. Next is Orach Chaim 69:1.
 
 Siman 69 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Preserved the separate explanations of pores al Shema, minimum attendance and late-arrival practice, successive services, and the independent threshold for repeat Torah reading. Next is Orach Chaim 70:1.
+
+Siman 70 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the separate exemptions and obligations for women and minors, the changed practice for a groom, public needs and public study, and permitted versus prohibited starts. Next is Orach Chaim 71:1.
