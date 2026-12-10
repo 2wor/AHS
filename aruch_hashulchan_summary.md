@@ -7532,3 +7532,237 @@
 
 - **HE** — חותם ״ברוך אתה ה׳ מקדש שמו ברבים״, ויש ״מקדש את שמך ברבים״. בספרד בלי שם, שאינה בגמרא אך ישנה בתנא דבי אליהו. יש שייחסה לירושלמי, והמחבר לא ידע מקומה. אחר כך ״אתה הוא ה׳״, כיור ותרומת הדשן, תמיד וקטורת, איזהו מקומן, ומזמור שיר חנוכת. להבדלי הנוסחאות עיין סימן נ״א.
 - **EN** — The closing is “Blessed are You, Hashem,” with either “who sanctifies His Name in public” or “who sanctifies Your Name in public.” The Sephardic rite omits Hashem’s Name, since the blessing appears in Tanna Devei Eliyahu but not the Gemara. Some attribute it to the Yerushalmi, whose location the author did not know. The order continues with Atah Hu Hashem, the laver and removal of ashes, the daily offering and incense, Eizehu Mekoman, and Mizmor Shir Chanukat. See Siman 51 for differences between the rites.
+
+# Orach Chaim — סימן 47
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ן ברכת התורה מצוות עשה בפני עצמה, להודות לה׳ בכל קריאה על שנתן תורתו והודיע המעשים המביאים לחיי העולם הבא. בברכות כ״א ע״א למדו ברכה לפניה מ״כי שם ה׳ אקרא״, שהתורה שמו של ה׳, ולאחריה מברכת המזון.
+- **EN** — Ramban counts the Torah blessing as a separate positive command. Whenever we read Torah, we thank Hashem for giving it and for teaching us the deeds that lead to life in the World to Come. Berachot 21a derives the blessing before study from “When I proclaim Hashem’s Name,” since the Torah is His Name, and the blessing afterward from Birkat Hamazon.
+
+- **HE** — לרמב״ן אין למנותה עם הקריאה, כשם שמקרא ביכורים אינו נמנה עם הבאתם וסיפור יציאת מצרים אינו נמנה עם אכילת הפסח.
+- **EN** — Ramban counts the blessing separately from the reading, as the declaration over first fruits is counted separately from bringing them, and recounting the Exodus separately from eating the Pesach offering.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — פרי חדש, מגן אברהם ושאגת אריה הסכימו שהיא מן התורה, והתקשו ברמב״ם שלא מנאה. לדעת המחבר גם לרמב״ם היא מן התורה, כמפורש בבבלי ובירושלמי, ונכללת במצוות לימוד תורה.
+- **EN** — Pri Chadash, Magen Avraham, and Sha’agat Aryeh agree that the blessing is a Torah obligation. Rambam’s omission from his count led authorities to infer that he regarded it as rabbinic. The author understands Rambam to agree with the Bavli and Yerushalmi that it is a Torah obligation, while counting it as part of Torah study.
+
+- **HE** — בביכורים ובפסח יש הפסק בין המעשים, אבל אחר ברכת התורה צריך ללמוד מעט מיד (עיין סוף סעיף כ״א). ברכת המזון נמנית לעצמה אף שסמוכה לאכילה, מפני שהאכילה צורך האדם ואינה מצוה כשלעצמה.
+- **EN** — The acts involving first fruits and the Pesach offering occur at separate times, while a little study must immediately follow the Torah blessing (see the end of se’if 21). Birkat Hamazon is counted separately despite immediately following food, since eating is a human necessity and, in itself, does not constitute a mitzvah.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — משכנות יעקב (סימן ס׳) למד מן הירושלמי שברכת התורה מן התורה בציבור ומדרבנן ביחיד. רבי זעירא שאל אם שלושת הקרואים במנחת שבת ובשני וחמישי מצטרפים כשלושה שאכלו יחד ואחד מברך לכולם, או שכל אחד מברך לפניו ולאחריו, אף האמצעי. רבי שמואל אמר שלמדו מזימון רק לרבים, וליחיד אין מכאן ברכה. רבי אבא הצריך כדרך שאר ברכות המצוות, ומכאן דייק שהיא מדרבנן ביחיד.
+- **EN** — Mishkenot Yaakov (Siman 60) infers from the Yerushalmi that the Torah blessing is biblical in public and rabbinic for an individual. R. Zeira asks whether the three readers on Shabbat afternoon and on Mondays and Thursdays are like three who ate together, for whom one blesses on behalf of all, or whether each blesses before and after, including the middle reader. R. Shmuel limits the analogy to zimmun to the group, and R. Abba requires a blessing as for other mitzvot. Mishkenot Yaakov infers that the individual obligation is rabbinic.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר חולק: הראשונה נלמדה מ״כי שם ה׳ אקרא״, והאחרונה מברכת המזון שגם יחיד חייב בה מן התורה. מהי האחרונה, כשאין מברכים בסוף לימוד ותלמוד תורה נמשך יום ולילה לפי כוחו? אין לפרש על קריאה בציבור, שבה אומרים לפניה רק ״אשר בחר״, והברכות לפניה ולאחריה הן תקנת חכמים נפרדת (רבנו תם בתוספות ראש השנה ל״ג ע״א וטור ושולחן ערוך סימן קל״ט).
+- **EN** — The author challenges this reading. The first blessing comes from “When I proclaim Hashem’s Name,” and the last from Birkat Hamazon, which the Torah requires even of an individual. What is the after-blessing, given that study has no fixed end and one must learn day and night as able? The passage cannot concern public readings, where only Asher Bachar is said beforehand and the blessings before and after are a separate rabbinic institution (Rabbeinu Tam in Tosafot, Rosh Hashanah 33a, and Tur and Shulchan Aruch, Siman 139).
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — ״והערב נא״ בקשה למתיקות התורה וללימוד לשמה, אף שלרמב״ם היא ברכה בפני עצמה. כנגד מקרא, משנה וגמרא אין די להסביר ברכה נוספת. לדעת המחבר, ״אשר בחר״ באה במקום הברכה שלאחר הלימוד, ותיקנוה בתחילתו מפני שאין לו סוף קבוע, וכעין דברי הלבוש.
+- **EN** — VeHa’arev Na is a petition for the sweetness of Torah and study for its own sake, even on Rambam’s view that it is a separate blessing. Matching blessings to Scripture, Mishnah, and Gemara does not fully explain the extra blessing. The author regards Asher Bachar as taking the place of an after-blessing, moved to the beginning because study has no fixed ending. Levush gives a similar explanation.
+
+- **HE** — בבבלי למדו לאחריה בקל וחומר מברכת המזון. בירושלמי יש כן ויש גזירה שווה ה׳–ה׳, והמילים שבברכת המזון נדרשות לזימון (תוספתא ברכות ו׳ וברכות מ״ח ע״ב). לפיכך הגבלת הירושלמי לרבים שייכת רק ל״אשר בחר״ ורק לדרשת גזירה שווה. לבבלי אף היא מן התורה, והראשונות מן התורה לכל הדעות.
+- **EN** — The Bavli derives the after-blessing by an a fortiori argument from Birkat Hamazon. The Yerushalmi records both that argument and a verbal analogy based on Hashem’s Name. The corresponding words in Birkat Hamazon are expounded as zimmun (Tosefta Berachot 6 and Berachot 48b). The Yerushalmi’s limitation to a group therefore concerns only Asher Bachar and only under the verbal analogy. In the Bavli even that blessing is a Torah obligation. The earlier blessings are Torah obligations on either reading.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסופק אם בירך ברכות התורה, חוזר כדין ספק תורה. לפרי חדש מברך כולן. לשאגת אריה די ב״אשר בחר בנו״, המעולה שבברכות. אף שלבבלי משמע שכולן מן התורה, למעשה המחבר מעדיף למעט ולברך אחת.**
+- **EN** — **If unsure whether one recited the Torah blessings, one repeats them under the rule for doubt about a Torah obligation. Pri Chadash requires all of them. Sha’agat Aryeh requires only Asher Bachar Banu, the most excellent of the blessings. Although the Bavli implies that all are Torah obligations, the author prefers reciting just one to minimize blessings in practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשנזכר קודם אהבה רבה. אחריה נפטר בה כדלהלן. ביום קריאה ישתדל לעלות לתורה, ויוצא ממה נפשך.
+- **EN** — This applies if he remembers before Ahavah Rabbah. Afterward, that blessing covers him under the rule explained below. On a Torah-reading day he should try to receive an aliyah, which resolves the doubt either way.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש להיזהר מאוד בברכת התורה. מותר לברך בעמידה או בישיבה.**
+- **EN** — **Take exceptional care to recite the Torah blessing. It may be said standing or seated.**
+
+### טעם הדין / Rationale
+
+- **HE** — הארץ חרבה על שלא בירכו בתורה, שגילו שאינה חביבה בקדושתה ולמדוה כשאר חכמות (נדרים פ״א ע״א ור״ן). היא כלי חמדתו של ה׳ עוד קודם הבריאה, וכל כולה שמותיו. היא עיקר מעלת ישראל, מזכה בחיי שני העולמות, ובשבילה נברא העולם, ״אם לא בריתי יומם ולילה, חוקות שמים וארץ לא שמתי״.
+- **EN** — The Land of Israel was laid waste because people failed to bless over Torah. They thereby showed that they did not cherish its sanctity and studied it as another discipline (Nedarim 81a and Ran). It was Hashem’s cherished possession even before creation and consists throughout of His Names. It is Israel’s chief distinction, grants life in both worlds, and is the reason the world was created, as the verse links the covenant day and night to the laws of heaven and earth.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך למקרא, משנה, גמרא ומדרש הכתובים, כגון מכילתא, ספרא וספרי (רש״י ברכות י״א ע״ב). באגדה, כגון מדרש רבה, ובקבלה מסתפק המחבר לדינא.**
+- **EN** — **Recite the blessing for Scripture, Mishnah, Gemara, and scriptural exegesis such as Mekhilta, Sifra, and Sifrei (Rashi, Berachot 11b). The author leaves the requirement open for aggadah, such as Midrash Rabbah, and for Kabbalah.**
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא רב הונא מחייב למקרא, רבי יוחנן אף למשנה לפי הרי״ף, רבי אלעזר אף לגמרא, ולמסקנה אף למדרש. תלמידי רבינו יונה תולים בביאור טעמי מצוות, עיקרי פסוקים ודרשות המידות. לפי זה יש מקום לפטור אגדה וקבלה שאינן בעיקרן להלכה. לגר״ז הכל ניתן מסיני, וללבוש הכל תורה, ולשניהם אף אלו בכלל.
+- **EN** — Rav Huna requires the blessing for Scripture, R. Yochanan also for Mishnah according to Rif’s text, R. Elazar also for Gemara, and the conclusion also for midrash. Rabbeinu Yonah’s students explain that these elucidate mitzvot and verses or draw laws through the rules of interpretation. This leaves room to exempt aggadah and Kabbalah, whose principal concern is not law. Shulchan Aruch HaRav grounds the rule in revelation at Sinai and Levush in its status as Torah. Both grounds include these subjects.
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשולחן ערוך, כותב בדברי תורה צריך לברך אף שאינו קורא, ומהרהר אינו צריך. הרמ״א מתיר גם לפסוק בלא נתינת טעם. הט״ז והגר״א הקשו, שאם הרהור אינו כדיבור מה יתרון הכתיבה? הגר״א מחייב בהרהור עצמו משום ״והגית בו״, והגיון יכול להיות בלב. הבית יוסף בבדק הבית הפנה מדין הכותב באבודרהם לדין האגור בהרהור, והמחבר שואל מדוע פסק כשניהם.
+- **EN** — Shulchan Aruch requires the blessing for writing Torah even without reading aloud and exempts silent contemplation. Rema also allows giving a ruling without explanation. Taz and the Vilna Gaon ask why writing should differ if thought lacks the status of speech. The Vilna Gaon requires the blessing even for thought because of the command to meditate on Torah, which can be done in the heart. In Bedek HaBayit, Beit Yosef cross-references Abudraham on writing and Agur on thought. The author asks how he could rule both ways.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר יש מצוה בהרהור, אבל עיקר תלמוד תורה בפה ועליו נתקנה הברכה. הכותב דרך לימוד מוציא הרהורו לחוץ בכתיבה שהיא כדיבור, וחייב לברך.**
+- **EN** — **The author regards contemplating Torah as a mitzvah, but spoken study is its main form and the blessing was instituted for it. A person who writes as a form of study expresses thought outwardly through writing, which counts as speech and requires the blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״הגיון״ במקרא משמש לדיבור, ובהרהור מצוין הלב. ״והגית בו״ נאמר בלא לב, ונוסח הברכה מזכיר פה ודברי תורה. אף לימוד בלחש גינו, שתהא התורה ערוכה ברמ״ח איברים (עירובין נ״ד ע״א). כתיבת תורה שבכתב ואף תורה שבעל פה משהותרה מקיימת את התורה שלא תשתכח וכמלמד לרבים. כן משמע במכילתא ובמדרש בראש יתרו.
+- **EN** — Scripture uses hagayon for speech and specifies the heart when it means thought. The command VeHagita Bo does not mention the heart, and the blessing refers to the mouth and to words of Torah. The Sages criticized even studying in a whisper, urging that Torah be arranged in all 248 limbs (Eruvin 54a). Writing preserves Scripture and, once permission was given, the Oral Torah, keeping them from being forgotten. It is like teaching in public. The opening midrashim on Yitro also imply that writing counts as speech.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רק כתיבה דרך לימוד מחייבת. סופר המעתיק בלי לכוון להבין פטור, וכן הכותב דברי רשות שעיקרם חול אף אם משלב פסוקים או דרשה. מותר להשיב ״אסור״, ״מותר״, ״כשר״ או ״פסול״ בלי לבאר הטעם, שדינו כהרהור אף שזו מצוה גדולה, וכן המנהג.**
+- **EN** — **Only writing as study requires the blessing. A scribe copying without intending to understand is exempt, as is someone writing about an ordinary subject who includes verses or a rabbinic teaching incidentally. One may answer “forbidden,” “permitted,” “valid,” or “invalid” without giving the reason. This is treated like silent thought for this purpose, even though giving the ruling is a great mitzvah, and that is the practice.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בברכה הראשונה אומרים ״על דברי תורה״, ומנהג אשכנז ״לעסוק בדברי תורה״, שעסק הוא עמל. לדעה אחת ״על דברי תורה״ כולל עשיית מצוות. המחבר מפרש ששני הנוסחים על הלימוד, שלכל מצוה ברכתה, וכך מוכח מ״והערב נא … בפינו״.**
+- **EN** — **The first blessing uses Al Divrei Torah. Ashkenazim say La’asok BeDivrei Torah, with eisek implying diligent effort. One view reads Al Divrei Torah as including performance of mitzvot. The author understands both texts as referring to study, since individual mitzvot have their own blessings and VeHa’arev Na asks for Torah to be sweet in our mouths.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ב״והערב נא״ מבקשים שיהיו דברי התורה מתוקים בפינו ובפי ישראל, ושאנו וצאצאינו נדע שמו ונלמד לשמה. ״צאצאינו״ כולל כמה דורות, ואין צורך להוסיף ״וצאצאי צאצאינו״. לתוספות ולרא״ש זו המשך ״לעסוק״ בוי״ו, וחותמת ״המלמד תורה לעמו ישראל״. לרמב״ם זו ברכה בפני עצמה בלא וי״ו. לרמ״א עדיף בוי״ו, ומותר לענות אמן אחר ״לעסוק״, וכן נהג האר״י.**
+- **EN** — **VeHa’arev Na asks that Torah be sweet in our mouths and those of Israel, and that we and our descendants know Hashem’s Name and learn for its own sake. “Our descendants” already includes several generations, so adding “and the descendants of our descendants” is unnecessary. Tosafot and Rosh treat this as a continuation of La’asok, say VeHa’arev with the conjunction, and close with HaMelamed Torah Le’Amo Yisrael. Rambam counts it separately and omits the conjunction. Rema prefers the conjunction and permits answering amen after La’asok, as Arizal did.**
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות ולרא״ש ריבוי ענייניה מצדיק פתיחה וחתימה בברוך. אחריה ״אשר בחר בנו״ וחותמים ״נותן התורה״ בהווה, על הבנת התורה וחידושיה שה׳ מעניק תמיד. לרמב״ם שלוש ברכות כנגד מקרא, משנה וגמרא. לתוספות ולרא״ש שתיים כנגד תורה שבכתב ושבעל פה.
+- **EN** — On Tosafot and Rosh’s reading, the many themes explain why the combined blessing opens and closes with Baruch. Asher Bachar Banu follows and closes in the present tense, Noten HaTorah, because Hashem continually gives understanding, including new insights. Rambam’s three blessings correspond to Scripture, Mishnah, and Gemara. The two of Tosafot and Rosh correspond to the Written and Oral Torah.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הראשונה ברכת המצוה קודם לימוד. אחריה בקשת הבנה, מתיקות ולב טהור ללמוד לשמה, כי תלמוד תורה במוח ובלב, ובלעדי הבנה וכוונה לשמה אין לימודו כלום. ״אשר בחר״ ברכת הודאה על הבחירה ומתן תורה, והיא במקום ברכה לאחריה (סעיף ה׳).
+- **EN** — The first blessing precedes study as a mitzvah blessing. The petition then asks for understanding, sweetness, and a pure heart to study for its own sake. Torah study takes place in the mind and heart and in the author’s account it amounts to nothing without understanding and that intention. Asher Bachar gives thanks for Hashem’s choice of Israel and gift of Torah, and stands in place of an after-blessing (se’if 5).
+
+- **HE** — בקריאה בציבור תקנה לעצמה לברך ״אשר בחר בנו״ בתחילה ו״אשר נתן לנו״ בסוף. בראשונה יכוון לסיני, שה׳ השמיע דבריו מתוך האש ונתן תורתו, והיא המעולה שבברכות. ״וחיי עולם נטע בתוכנו״ על חיי עולם שבתורה ובמצוות, תורה שבעל פה עם תורה שבכתב.
+- **EN** — Public reading has its own institution, Asher Bachar Banu before and Asher Natan Lanu after. In the first and most excellent blessing, have Sinai in mind, when Hashem spoke from the fire and gave us His Torah. “And planted eternal life within us” refers to the eternal life gained through Torah and mitzvot, encompassing the Oral and Written Torah.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה למה שתי ברכות קצרות אלה חותמות בברוך, ומציע שהפתיחה על מתן תורה בסיני והחתימה ״נותן התורה״ על נתינתה בכל יום. צירפו שתי הודאות שונות כפתיחה וחתימה.
+- **EN** — The author asks why these two short blessings end with Baruch. He proposes that their openings concern the past gift of Torah at Sinai, while Noten HaTorah concerns its daily renewal. Two distinct grounds for thanks were joined as opening and closing.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא בירך ברכת התורה קודם שמע, אהבה רבה יכולה לפוטרו (ברכות י״א ע״ב). לרש״י נזכר בה ״ותן בלבנו ללמוד וללמד״. לדעת המחבר אף פתיחתה ״אהבה רבה״ או ״אהבת עולם״ וחתימתה ״הבוחר בעמו ישראל באהבה״ עניינן מתן התורה, שהוא גילוי האהבה.**
+- **EN** — **If the Torah blessing was omitted before Shema, Ahavah Rabbah can cover it (Berachot 11b). Rashi points to its request for the ability to learn and teach. The author understands its opening, Ahavah Rabbah or Ahavat Olam, and its closing, HaBocher Be’Amo Yisrael BeAhavah, as referring to the gift of Torah, the expression of that love.**
+
+## סעיף 17 / Se’if 17
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הירושלמי מצריך ״שנה על אתר״, שלמד מיד באותו מקום. לר״י בתוספות, אהבה רבה שאינה עיקר ברכת התורה פוטרת רק אם למד מיד ולא הסיח דעתו. ברכות התורה העיקריות פוטרות כל היום אף אם טרוד עד חצות או יותר, שחיובו ללמוד בכל שעה ואין היסח דעת גמור. בצרפת נהגו לסמוך פסוקים, ברכת כוהנים ומשנת אלו דברים מחשש לירושלמי (רא״ש וטור).
+- **EN** — The Yerushalmi requires study immediately, in the same place. Ri in Tosafot applies this to Ahavah Rabbah, which covers the obligation only if one studies immediately and does not divert attention. The express Torah blessings cover the whole day, even if one is busy until midday or later, since the ongoing duty to study precludes a complete break in intent. In France, people recited verses, the priestly blessing, and the Mishnah Elu Devarim immediately as a precaution for the Yerushalmi (Rosh and Tur).
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף והאחרונים הבינו בתוספות שאהבה רבה דורשת לימוד מיד, ואילו ברכת התורה פוטרת כל היום אף אם לא למד מיד כלל. בשאר מצוות הפסק לפני המעשה מחייב ברכה מחדש, אבל בתורה הוא חייב ללמוד אף בשעת ההפסק, ולכן אין כאן היסח הדעת (מגן אברהם ס״ק ז׳ וט״ז ס״ק ו׳).
+- **EN** — Beit Yosef and later authorities read Tosafot to require immediate study after Ahavah Rabbah, while the Torah blessings cover the full day even without immediate study. Ordinarily a break between a mitzvah blessing and the act calls for a new blessing. The Torah study obligation persists during the interval, so it does not count as a break in intent (Magen Avraham, subpar. 7, and Taz, subpar. 6).
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך נכון שלא להפסיק בין ברכות התורה ללימוד, אף שיש אומרים שאין הפסק זה מעכב. לכן סומכים ברכת כוהנים, ואפשר לאומרה קודם אור היום דרך לימוד ולא כנשיאת כפים. אהבת עולם פוטרת לכל היום לשיטה זו אם למד מיד בלא הפסק.**
+- **EN** — **Shulchan Aruch prefers avoiding an interval between the Torah blessings and study, though some say an interval does not invalidate them. Thus the priestly blessing is recited next. It may be read before daylight as study rather than as the priestly service. Under this approach, Ahavat Olam covers study for the whole day if followed immediately by study without interruption.**
+
+## סעיף 20 / Se’if 20
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם צריך ללמוד אחר אהבת עולם, הרי קוראים מיד את שלוש פרשיות שמע. תירצו ששמע ותפילה אינם לימוד לעניין זה, או שאפשר לאומרה בלי שמע מיד, כדרך המקדש. השולחן ערוך מסתפק אם שמע הסמוך מועיל, ולפיכך ייזהר לברך ברכת התורה קודם אהבת עולם.
+- **EN** — The immediate recitation of all three passages of Shema raises a question about requiring immediate study after Ahavat Olam. One answer distinguishes Shema and prayer from study for this purpose. Another allows the possibility of reciting the blessing without immediate Shema, as in the Temple. Shulchan Aruch leaves open whether immediately reciting Shema suffices, so take care to say the Torah blessings before Ahavat Olam.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, אף לאחר ברכות התורה חובה ללמוד מעט מיד כבכל ברכת מצוה, ובהפסק קודם לימוד חוזר ומברך. כשסמך לימוד לברכות התורה הן פוטרות כל היום. אהבה רבה פוטרת רק את מה שלמד מיד לאחר התפילה, ואם הפסיק אחר כך חוזר ומברך כשיושב ללמוד.**
+- **EN** — **The author requires a little study immediately even after the express Torah blessings, as with other mitzvah blessings. If one interrupts before studying, repeat the blessings. When study immediately follows the Torah blessings, they cover the entire day. Ahavah Rabbah covers only the study immediately after prayer. If one then interrupts, recite the Torah blessings on sitting down to study again.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך פירש את שאלת ר״י ותשובתו ואת מנהג צרפת לשנות אף משנה סמוך לברכה. כעין זה בתלמידי רבינו יונה, ולשון הרא״ש סובלת שני פירושים. גם ברמב״ם משמע שצריך לסמוך לימוד. אבן העוזר מצריך מקרא, משנה וגמרא או הלכה.
+- **EN** — This explains Ri’s exchange and the French practice of including Mishnah immediately after the blessing. Rabbeinu Yonah’s students appear to read similarly, and Rosh’s wording permits either reading. Rambam also implies that study must follow immediately. Even HaOzer requires Scripture, Mishnah, and Gemara or halacha.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, אחרי שהתחיל ללמוד, הפסק לעסקיו אינו מחייב ברכה כשדרכו ללמוד או כשדעתו לחזור. אף שינה, מרחץ ובית הכיסא אינם מפסיקים לשיטתם כשדעתו לחזור. הט״ז אינו מצריך דעת לחזור, וכן המנהג, שכל מברך כאילו התנה על כל המעת לעת.**
+- **EN** — **For Tur and Shulchan Aruch, after study has begun, business does not require a new blessing if one regularly studies or intends to return. With that intent, sleep, the bathhouse, and the privy also do not interrupt. Taz dispenses with explicit intent to return. That is the custom, treating the original blessing as implicitly covering the full day and night.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגר״א הקשה שאין ללמוד במקומות אלו, כמו בתפילין, ודחה תשובת האגור שיש בהם דינים, שאין דינים אלו טעונים ברכה. למחבר חיוב ללמוד בכל היום והלילה כשיש שהות מונע הפסק, שלא כמצוות שאינן מוטלות כל היום.
+- **EN** — The Vilna Gaon asks how intention helps when study is impossible there, as with tefillin. He rejects Agur’s answer that those places have their own laws, since attending to those laws requires no blessing. The author answers that the obligation to study whenever time permits continues through day and night, unlike mitzvot with no all-day obligation.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מחשיבים שינת קבע ביום במיטה הפסק, והמנהג שלא לברך אחריה. הלילה נמשך אחר היום כל זמן שלא ישן. בקימה משנת לילה מברך כשיושב ללמוד, אף קודם היום ואף בלא כ״ד שעות שלמות. לא ישן בלילה, מברך באור הבוקר. אין לפרש שפטור לגמרי אם לא ישן.**
+- **EN** — **Some consider sustained daytime sleep in bed an interruption. The custom is to recite no new blessing afterward. The night follows the preceding day until one sleeps. On rising from nighttime sleep, recite the blessings when sitting down to study, even before daylight and before a full 24 hours have elapsed. If awake all night, recite them at dawn. Staying awake does not exempt one altogether.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, קם קודם חצות ודעתו לישן עוד, ממתין לקימה השנייה. אחר חצות מברך אף שעתיד לישן, שהמקובלים מחשיבים אותו כיום. קם על מנת שלא לישן עוד, מברך אף קודם חצות.
+- **EN** — The author holds that one rising before halachic midnight with intent to sleep again waits until the second rising. After midnight one blesses even if planning to sleep again, since the kabbalists treat it as the new day. One who rises for good blesses even before midnight.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המשכים ללמוד קודם היום מברך ברכות התורה ואינו חוזר עליהן בבית הכנסת. אומר שאר ברכות השחר, אבל ממתין לאור היום בהנותן לשכוי ובפרשת התמיד, שאין התמיד קרב בלילה. שמע תרנגול אחר חצות מברך הנותן לשכוי. על פי הקבלה יש נוהגים לברך בקימה אחר חצות אף שלא שמע.**
+- **EN** — **One who rises before dawn to study recites the Torah blessings and does not repeat them in synagogue. Recite the other morning blessings but wait until daylight for HaNoten LaSekhvi and the passage of the daily offering, which was not offered at night. One who hears a rooster after halachic midnight may say HaNoten LaSekhvi. Following Kabbalah, some say it on rising after midnight even without hearing a rooster.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים מברכות ברכות התורה, וכן גר בזמן הקדמון.**
+- **EN** — **Women recite the Torah blessings, as did a convert in former times.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שפטורות מתלמוד תורה ומקריאת התורה, חייבות בתפילה וקיבלו עליהן שמע, פסוקי דזמרה ושירת הים. לסמ״ג חייבות ללמוד דיניהן. הן נוהגות לברך גם על מצוות עשה שהזמן גרמן, ובברכת המזון אומרות ״ועל תורתך שלמדתנו״. מכל אלו רשאיות לברך.
+- **EN** — Women are exempt from the general duty of Torah study and from public Torah reading, but are obligated in prayer and accepted Shema, Pesukei DeZimrah, and Shirat HaYam as duties. Semag requires them to study the laws that apply to them. They customarily bless even over time-bound positive mitzvot, and in Birkat Hamazon say “for Your Torah that You taught us.” These considerations permit the Torah blessings.
