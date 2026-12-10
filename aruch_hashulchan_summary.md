@@ -10159,3 +10159,40 @@
 
 - **HE** — לרשב״א רביעית אחת לכמה השתנות. יש מפרשים כן גם ברמב״ם אם נתן מים רק בסוף, וצריך להוסיף עוד אם השתינו שוב לאחר הביטול. הגר״א כדעת הרשב״א, ויש לסמוך בשעת הדחק.
 - **EN** — Rashba allows one revi’it for multiple urinations. Some read Rambam to allow this if water is added only at the end, while a further urination after nullification requires more water. The Vilna Gaon follows Rashba, whose view can be relied on in pressing circumstances.
+
+# Orach Chaim — סימן 78
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — התחילו מי רגליו לשתות על ברכיו בתפילה, פוסק עד שיכלו. שהה כשיעור כולה חוזר לראש, ואם לאו למקום שפסק (ברכות כ״ב ע״ב). לרי״ף ורמב״ם כך בתפילה בלבד, ולתוספות ורא״ש אף בשמע, כשההפסק מוכרח (סימן ס״ה).
+- **EN** — If urine begins running onto one’s knees during the Amidah, stop until the flow ends. Resume where interrupted unless the pause lasted long enough to finish the whole prayer, in which case restart (Berachot 22b). Rif and Rambam limit restarting to prayer, while Tosafot and Rosh apply it to Shema as well for forced interruptions (Siman 65).
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקריאת שמע פוסק עד שיכלו המים. לבית יוסף תמיד ממשיך ממקום שפסק. לטור ולרמ״א, וכן עיקר, בשהייה כשיעור לגמור כולה חוזר לראש, ומשערים לפי הקורא עצמו.**
+- **EN** — **During Shema, stop until the flow ends. Beit Yosef always resumes where interrupted. Tur and Rema require restarting after a pause long enough for the full recitation, measured at that reader’s own pace. The author follows them.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפלו על הארץ, יתרחק ארבע אמות או ייכנס לחדר אחר, אף באמצע העמידה. לחלוחית מועטה על ברכיו אינה מעכבת. בשמע אפשר להמתין שייבלעו בקרקע רכה עד שלא יהא טופח להטפיח, אבל עדיף להרחיק. בעמידה ובברכות שמע מתרחק וממשיך מיד, שמא יצטרך לחזור ולגרום ברכות שאינן צריכות.**
+- **EN** — **If the urine fell to the ground, move four amot away or enter another room even during the Amidah. Slight dampness on the knees does not prevent resuming. For Shema one may wait for soft soil to absorb the urine below the moisture threshold, but moving is preferable. In the Amidah or Shema blessings one moves and resumes promptly to avoid a wait requiring unnecessary repeated blessings.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגד לח כשיעור טופח להטפיח המכוסה בבגד נקי אינו אוסר. אם הוא גלוי או שגם העליון נרטב, מסירו לשמע. באמצע העמידה מותר להמשיך בלי להסירו אף שהוא גלוי, כשההסרה מחייבת הפסק גדול, כי לאחר נפילה האיסור מדרבנן.**
+- **EN** — **A garment wet enough to transfer moisture does not prohibit recitation when covered by a clean garment. If exposed or if the outer garment is wet too, remove it for Shema. During the Amidah one may continue even with it exposed when removing it would make an undue interruption, since wet clothing is a rabbinic restriction.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהטפה תדירה מחמת חולי, הרמ״א מתיר לשים בגד סופג באופן שהבגדים החיצוניים יישארו נקיים וללכת לבית הכנסת. מתחיל להתפלל בין הטיפות אף שיודע שיפסיק, ובשעת ההטפה פוסק וממשיך לאחריה (שו״ת רמ״א צ״ח).**
+- **EN** — **For involuntary recurrent leakage, Rema allows placing cloth so outer garments remain clean and attending synagogue. One may start prayer between episodes even if another interruption is expected. Stop during the leakage and resume afterward (Rema, responsum 98).**
