@@ -5507,6 +5507,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 429,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:429",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0429.md",
+      "output_sha256": "202614f508badc7cab5cb5f8b07329da9f1fee17fdc0c63d3851398bab738716",
+      "source_he_words": 1076,
+      "kitzur_he_words": 690,
+      "he_compression_pct": 64.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "429:3 — Rav Yosef Karo in Shulchan Aruch (only public fast barred) vs. Rema (custom forbids all fasts, even parent yahrtzeit); Aruch HaShulchan deems Magen Avraham s.k. 3 unnecessary because all Nisan is holy.",
+        "429:8 — Pinned export preserves term ה״כעיגול״ for Shabbos HaGadol flour custom; retained verbatim."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
