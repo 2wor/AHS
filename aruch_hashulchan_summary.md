@@ -9311,3 +9311,131 @@
 
 - **HE** — הבית יוסף מעדיף לקרוא כל שמע עם הציבור כשכבר יצא, ומקבל שכר כקורא בתורה. לרמ״א החובה רק בפסוק ראשון, וכן מנהג המחבר לומר רק אותו.
 - **EN** — Beit Yosef prefers repeating all of Shema with the congregation after fulfilling it, with the reward of Torah reading. Rema requires only the first verse, and the author’s custom says that alone.
+
+# Orach Chaim — סימן 66
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באמצע ברכות שמע או אחת מפרשיותיה שואל בשלום מפני היראה ומשיב מפני הכבוד. בין יוצר לאהבה, אהבה לשמע, שמע לוהיה, והיה לויאמר, שואל מפני הכבוד ומשיב לכל אדם.**
+- **EN** — **Within a blessing or passage of Shema, greet out of fear and reply out of honor. Between Yotzer and Ahavah, Ahavah and Shema, Shema and VeHayah, or VeHayah and VaYomer, greet out of honor and reply to anyone.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י כבוד הוא אדם נכבד ויראה חשש שייהרג. לרמב״ם יראה כרש״י, וכבוד אביו או רבו. לרא״ש ורשב״א סכנה פשוט שמותרת, ויראה היא חיוב מורא אביו או רבו, וכבוד אדם נכבד, וכן בטור ושולחן ערוך. הבית יוסף מוסיף גדול ממנו בחכמה, ושמא רק מופלג בדורו.
+- **EN** — For Rashi, honor concerns a distinguished person and fear concerns danger of being killed. Rambam agrees on fear but identifies honor with a parent or teacher. Rosh and Rashba consider danger self-evident, explain fear as reverence for a parent or teacher, and honor as a distinguished person. Tur and Shulchan Aruch follow them. Beit Yosef adds someone greater in wisdom, which may mean an outstanding scholar of the generation.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — ב״ח וט״ז מסכימים עם רש״י ורמב״ם ביראה אף בחשש הריגה רחוק. לטעמו של חשש זה מותר לשאול באמצע. לאביו או לרבו רק משיב, כיעקב שלא הפסיק ליוסף המלך. בכבוד הכריעו כרש״י.
+- **EN** — Bach and Taz follow Rashi and Rambam on fear even for a remote risk of death, permitting initiating a greeting mid-passage. For a parent or teacher one only replies, as Ya’akov did not interrupt on meeting Yosef the ruler. They adopt Rashi’s sense of honor.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באמצע שמע ישראל וברוך שם אין מפסיקים אלא בחשש הריגה. יש מצריכים לסיים כל פסוק קודם הפסק, ואם הפסיק חוזר לראשו. ההיתר והאיסור שווים בחול ובלשון הקודש. בזמננו שאין מקפידים על ברכה, אין מפסיקים לברך אף הורה או רב ואף בין הפרקים. שאלה דחופה באיסור והיתר מותר לשאול, והמורה משיב בין הפרקים.**
+- **EN** — **Inside the first verse or Baruch Shem, interrupt only for danger of death. Some require finishing any verse first, and returning to its beginning if interrupted. Permission or prohibition applies equally in Hebrew and other languages. In the author’s time people did not demand greetings, so do not interrupt for them, even for a parent or teacher and between sections. An urgent halachic question may be asked, and the rabbi answers between sections.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגיעו טלית או תפילין או נזכר בהן, מניח בין הפרקים. לבית יוסף מברך על שתיהן. לרמ״א המנהג לדחות ברכת הטלית, שאינה חובה לתפילה, אבל על תפילין מברך שם מפני חובתן וכבוד המצוה.**
+- **EN** — **If tallit or tefillin arrive or he remembers them, put them on between sections. Beit Yosef recites both blessings then. Rema’s custom delays the tallit blessing because it is not required for prayer. Bless on tefillin then because they are obligatory and the blessing honors the mitzvah.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפסיק אף בתוך פסוק לקדיש, קדושה, ברכו, ברכת רעם או ברק, ומודים עד ״מודים אנחנו לך״ בלבד. בקדיש עונה עד יתברך ואמן אחר דאמירן בעלמא, לא שאר אמנים. בקדושה אומר קדוש וברוך, וימלוך כרצונו, ולא פתיחה או פיוטי שבת ומועד. לשמע שבקדושת מוסף המחבר מתיר לענות עד אחד, ולבית יוסף אינו מפסיק.**
+- **EN** — **Interrupt even mid-verse for Kaddish, Kedushah, Barechu, a blessing for thunder or lightning, and Modim through Modim Anachnu Lach only. In Kaddish answer through Yitbarach and amen after DaAmiran BeAlma, omitting other amens. In Kedushah respond Kadosh and Baruch, with Yimloch optional, and omit the introduction and Shabbat and festival additions. The author permits joining Shema in Musaf Kedushah through Echad, while Beit Yosef does not interrupt.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לברכו של עולה לתורה עונה ״ברוך ה׳ המבורך לעולם ועד״, לא אמן ולא יתברך וישתבח. אין עונים אמן סתם כשעוסק בכבוד שמים, אבל לרמ״א עונים אמן להאל הקדוש ולשומע תפילה כדין קדושה. כל אלו ודאי מותרים בתחנונים אחר העמידה.**
+- **EN** — **At Torah Barechu, answer Baruch Hashem HaMevorach LeOlam VaEd, without amen or Yitbarach VeYishtabach. Ordinary amens do not interrupt when already engaged in divine praise. Rema treats amen to HaEl HaKadosh and Shome’a Tefillah like Kedushah. These responses are certainly permitted in supplications after the Amidah.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — יש מסבירים שני האמנים כסיום שלוש הראשונות והאמצעיות, ומוסיפים אמן לברכת השלום. המחבר מציע שלרמ״א קדוש ושומע תפילה הם שבח כללי, והבית יוסף חולק. מסתפק אם אחר שענה ברכו של תורה אפשר לענות גם אמן לנותן התורה, ולא לאמירת הציבור ״ברוך ה׳ המבורך״.
+- **EN** — Some explain these amens as ending the first and middle sets of blessings and add amen to the blessing for peace. The author suggests that for Rema, holiness and hearing prayer are general divine praises. Beit Yosef disagrees. The author is unsure whether, having answered Barechu for Torah reading, one may also answer amen to Noten HaTorah. The customary response itself does not take an amen.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקרא לתורה באמצע הפרק, לבית יוסף לא יעלה, לט״ז עולה בברכות ולא בשמע, ומנהג המחבר לעלות גם בשמע. כך בכוהן, לוי וישראל, ובאין כוהן או לוי אחר ודאי עולה. בין הפרקים עולה, ואם יכול יסיים בדרך. אינו קורא עם הקורא ואינו מבקש מי שבירך, ויורד מיד אחר ברכה אחרונה. בין גאולה לתפילה לא יעלה כלל. חוזר למקומו אף אחר הפסק ארוך (סימן ס״ה).**
+- **EN** — **If called for an aliyah mid-section, Beit Yosef says decline, Taz allows it in blessings but not Shema, and the author’s custom accepts even in Shema. This applies to kohen, levi, and yisrael. If no other kohen or levi is present, he certainly goes up. Between sections accept, and finish the section on the way if possible. Do not read with the reader or request a Mi SheBerach, and leave promptly after the second blessing. Never go up between redemption and the Amidah. Resume where interrupted even after a long pause (Siman 65).**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין הפרקים הם ארבעת המקומות שבסעיף א׳. בין סוף ויאמר ל״אמת״ אסור להפסיק, ואחר אמת כאמצע הפרק. המחבר נוטה שאחר קדושת יוצר אינו כבין הפרקים, אף שלמחליף החזן ראש ברכה, ומתקשה מלשון הירושלמי.**
+- **EN** — **The four section breaks are listed in se’if 1. Do not interrupt between the end of VaYomer and Emet. After Emet it is like mid-section. The author inclines against treating the end of Yotzer Kedushah as a break, though a substitute leader starts there, and leaves a difficulty from the Yerushalmi.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיים אמת והמתין לחזן או הפסיק בהיתר, מתחיל ויציב בלי לחזור על אמת, אף בהמתנה מרובה. אין נוהגים להוסיף אמת לצד ויציב. אמת של עזרת מותר כשמילים ביניהן, ובספרד ארבע פעמים על פי הזוהר. הכופל אמת ברצף בניגון חוטא.**
+- **EN** — **After Emet, if one waits for the leader or makes a permitted interruption, resume at VeYatziv without repeating Emet even after a long wait. The custom does not add Emet to VeYatziv. Multiple occurrences in Ezrat are permitted when other words intervene. Sephardim say four following the Zohar. Chanting Emet twice in succession is prohibited.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשמע גאל ישראל על העבר, ובעמידה גואל ישראל לעתיד (פסחים קי״ז ע״ב). יש במערבית יום טוב ״מלך צור ישראל וגואלו״. הציעו שערבית גם לעתיד, שהווה יכול לשמש עבר, או לומר ״וגאלו״. המחבר רואה דוחק ומנהגו לחתום גאל ישראל כרגיל.
+- **EN** — Shema’s blessing says Ga’al Yisrael for past redemption, while the Amidah says Go’el Yisrael for future redemption (Pesachim 117b). Some festival evening texts end Melech Tzur Yisrael VeGo’alo. Defenses include evening’s future theme, use of the present for the past, or reading VeGa’alo. The author finds these strained and closes regularly with Ga’al Yisrael.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין גאל ישראל לעמידה אין מפסיקים אפילו לקדיש, קדושה וברכו, כדעת רוב הפוסקים ושלא כרוקח. ימתין בעושה פלא, בשירה חדשה או בצור ישראל. עדיף בתהלות לאל עליון ששם עומד על פי הזוהר. ״לָמלך״ ו״לָאל עליון״ בקמץ.**
+- **EN** — **Between Ga’al Yisrael and the Amidah, do not interrupt even for Kaddish, Kedushah, or Barechu, following most authorities over Rokeach. Wait at Oseh Feleh, Shirah Chadashah, or Tzur Yisrael. Tehillot LeEl Elyon is preferable, since the Zohar has one stand there. The lamed of LaMelech and LaEl Elyon takes qamatz.**
+
+## סעיף 14 / Se’if 14
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור עונה אמן אחר גאל ישראל של עצמו כסוף עניין, ומנהגנו לענות על עצמו רק בבונה ירושלים. לזוהר ולבית יוסף אין עונים אף לחזן. לרמ״א עונה לחזן כחלק מחובת הברכה, ולא לעצמו. המחבר נוהג שלא לענות.
+- **EN** — Tur answers amen to one’s own Ga’al Yisrael as the end of a series. Our practice answers oneself only at Boneh Yerushalayim. The Zohar and Beit Yosef omit even amen to the leader there. Rema answers the leader as part of the blessing obligation but not oneself. The author’s custom omits it.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לסיים עם החזן ולהימנע מאמן. אין להמתין בצור ישראל או שירה חדשה כדי לענות אמן, שאין עונים באמצע הברכה. שמא בשבת ויום טוב יש היתר בסיום לפני החזן לדעה שאין סמיכה מעכבת (סימן קי״א). להמתנת קדושה יש מקדימים לשירה חדשה, ובאשכנז עם צור ישראל המחבר אינו מחלק.**
+- **EN** — **One may finish with the leader and avoid amen. Do not wait at Tzur Yisrael or Shirah Chadashah to answer amen, which is forbidden inside the blessing. On Shabbat or Yom Tov it may be permitted after finishing before the leader according to the view that joining redemption to prayer is not required (Siman 111). Some wait for Kedushah only before Shirah Chadashah. In the Ashkenazic rite with Tzur Yisrael the author sees no distinction.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפילין שהגיעו באונס אחרי גאל ישראל מניח בלי ברכה עד אחר העמידה, וטלית אינו מניח. קודם גאל ישראל מניח שתיהן, ולבית יוסף דוחה ברכותיהן. לרמ״א מברך אז על תפילין כחובה שבאה בשעתה. המחבר נוהג לדחות אף אותה.**
+- **EN** — **If tefillin unexpectedly arrive after Ga’al Yisrael, put them on and defer the blessing until after the Amidah. Do not put on a tallit then. Before Ga’al Yisrael put on both. Beit Yosef defers their blessings. Rema blesses on tefillin then as an immediate obligation. The author’s custom defers it too.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם יעבור זמן שמע או תפילה, מקיימם בלי תפילין. כשאין חשש איחור, עדיף להתפלל ביחידות בתפילין משיתפלל בציבור בלעדיהן. על טלית לא ימתין. אמת ויציב ואמת ואמונה מעכבות לברכות. לטור בשם הירושלמי מזכיר יציאת מצרים, מלכות, קריעת ים סוף ומכת בכורות אף בערבית. המחבר נוטה שמעכבים ומותיר ספק בדיעבד.**
+- **EN** — **If waiting would miss the Shema or prayer deadline, recite without tefillin. Otherwise prayer alone in tefillin is preferable to communal prayer without them. Do not delay for a tallit. Emet VeYatziv and Emet VeEmunah are indispensable to the blessings. Tur citing the Yerushalmi requires mention of the Exodus, sovereignty, the split sea, and the death of the firstborn, also in the evening. The author inclines to requiring these but leaves their bedi’eved status open.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל כסדר ונאנס להפסיק אחר שמע, מסיים ״אמת״ וממתין, וכשיכול מתחיל ויציב וסומך גאולה לתפילה. ידע מראש שלא יוכל להתפלל כעת וחושש לזמן שמע, קורא אותה בלא ברכות, ואחר כך חוזר וקורא עם הברכות ומתפלל.**
+- **EN** — **If he began normally and was then forced to stop after Shema, finish Emet and wait. Resume with VeYatziv when able and join redemption to prayer. If he knew in advance he could not complete prayer and might miss the Shema deadline, read Shema without blessings and later repeat it with the blessings and pray.**
