@@ -6962,3 +6962,51 @@
 
 - **HE** — לפי המנהג ללבוש כל היום, בסעודת קבע חולץ ומניחן על השולחן, וחוזר ומניחן בשעת ברכת המזון. באכילת עראי אינו חייב לחלוץ (שולחן ערוך סעיף ח׳). לפי מנהגנו, לדעת המחבר אין נכון לאכול בתפילין אפילו עראי.
 - **EN** — Under the custom of all-day wear, remove them for a regular meal, place them on the table, and put them back on for Birkat Hamazon. A snack does not require removal (Shulchan Aruch, se’if 8). Under the author’s custom, he considers it improper to eat even a snack in tefillin.
+
+# Orach Chaim — סימן 41
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בברייתא, הנושא משא ארבעה קבין על ראשו, אם דוחק את התפילין אסור ואם לאו מותר. לרבי חייא, המוציא זבל על ראשו לא יסלק את התפילין לצדדים ולא יקשרן בידו, משום ביזיון, אלא קושרן על זרועו במקום תפילין (בבא מציעא ק״ה ע״ב).**
+- **EN** — **The baraita permits carrying a four-kav load on one’s head if it does not press on the tefillin, and forbids it if it does. R. Chiya says that one carrying manure on his head may not move the tefillin to the side or tie them to his hand, which would degrade them. He ties them on the upper arm at the place for tefillin (Bava Metzia 105b).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דבי שילא אוסרים אפילו מטפחת, ויש גורסים של לחם. אביי משערה ברבע של רבע המידה של פומבדיתא.
+- **EN** — The school of Shila forbids even a cloth, with a variant reading “a bread cloth.” Abaye gives the measure as a quarter of a quarter of the Pumbedita measure.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולשולחן ערוך, הנושא משא בראשו חולץ של ראש עד שיסירנו, אף במטפחת. כובע או מצנפת שדרכו ללבוש מותר להניח על התפילין, וכן המנהג.**
+- **EN** — **According to Rambam and Shulchan Aruch, one carrying a load on his head removes the head tefillah until he sets down the load, even if it is only a cloth. One may wear a hat or turban ordinarily worn on the head over the tefillin, and this is the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי דרך זו רב שילא חולק על הברייתא, והלכה כמותו מפני שאביי מפרשו. קצה המצנפת הוא מלבוש ולכן אינו ביזיון, ואף מחזק את התפילין במקומן.
+- **EN** — On this reading, Rav Shila disputes the baraita, and his view governs because Abaye explains it. The edge of a habitual turban is clothing and entails no degradation. It can even help hold the tefillin in place.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הרי״ף והרא״ש הביאו את שתי הברייתות ואת רב שילא. לר״י אבוהב, שיעור ארבעה קבין נאמר כשכבר נושא את המשא או שפרנסתו בכך, ובאחר לכתחילה אסורה אף מטפחת. זבל אסור בכל עניין משום ביזיון. המחבר מעדיף פירוש זה, וכן הב״ח והדרישה.
+- **EN** — Rif and Rosh record both baraitot and Rav Shila. According to R. Yitzchak Abohav, the four-kav threshold applies if one already carries the load or does so for a livelihood. Otherwise, lechatchilah even a cloth is forbidden. Manure is forbidden in every case because it is degrading. The author favors this explanation, as do Bach and Derishah.
+
+- **HE** — עוד פירש הבית יוסף שהטוען משא קודם לתפילין רשאי להניחן תחת פחות מארבעה קבין, חוץ מזבל. כשהתפילין עליו, אסור להוסיף אף מטפחת. לר״י אסכנדרי, הברייתא עוסקת במשא המופשל לאחור וקשור בחבל על הראש, והחבל דוחק כשהמשא ארבעה קבין.
+- **EN** — Beit Yosef also explains that if the load was placed first, one may put on tefillin beneath less than four kav, except beneath manure. If the tefillin were put on first, one may add no load, even a cloth. According to R. Y. of Alexandria, the baraita concerns a load slung behind the wearer and tied with a rope around the head. The rope presses on the tefillin when the load is four kav.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, מלבוש שרגיל בראשו מותר, אבל אם הוא ארבעה קבין ודוחק את התפילין יסירן. לדעת המחבר, היושב בביתו לא יניח אפילו מטפחת של משא. בהולך בדרך מותר עד שיעור ארבעה קבין, בכפוף לדין דחיקת התפילין שבברייתא, וזבל אסור משום ביזיון.**
+- **EN** — **Rema permits habitual headwear, but requires removing the tefillin if it weighs four kav and presses on them. The author forbids even a cloth as a load when sitting at home. While traveling, one may carry up to the four-kav threshold, subject to the baraita’s restriction when the load presses on the tefillin. Manure is forbidden because it is degrading.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי הרמ״א שיעור ארבעה קבין נאמר בדבר שדרכו לשים על ראשו, ואיסור מטפחת בדבר שאינו רגיל. המחבר מתקשה, שאין דרך ללבוש דבר של ארבעה קבין, וכל שכן בפירוש הט״ז שמטפחת אסורה אם דוחקת, ובלא דחיקה מותר עד ארבעה קבין, שאין דחיקה מצויה במצנפת. יש שמחלקים לפי מנהג המקום בנשיאת משאות על הראש (מגן אברהם). המחבר מחלק בין בית לדרך על פי לשון ״נושא משא״.
+- **EN** — On Rema’s reading, the four-kav limit applies to habitual headwear, and the ban on a cloth applies when it is not ordinarily worn. The author finds this difficult because customary headwear does not weigh four kav. He finds Taz’s reading still harder. Taz forbids even a cloth if it presses, and permits up to four kav without pressure, but a turban ordinarily does not press in that way. Another view distinguishes places where carrying loads on the head is customary from places where it is not (Magen Avraham). The author reads “carrying a load” as referring to travel and distinguishes travel from sitting at home.

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 41
+- **Target:** Orach Chaim, Siman 42
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–40 passed editorial and structural review, totaling 535 se’ifim.
+- **Review status:** Simanim 1–41 passed editorial and structural review, totaling 539 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 41 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 42 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -69,3 +69,5 @@ Siman 38 is complete. All 16 se’ifim passed Hebrew source, bilingual, and stru
 Siman 39 is complete. All six se’ifim passed Hebrew source, bilingual, and structural QA. The chapter preserves the distinction between the general rule and the author’s conclusion on women’s stitching and straps, checked against Yoreh De’ah 278:11. The sampling rule concerns different questions from periodic inspection. The phrase פעמיים בשבוע means twice in a seven-year cycle, as the author explains in Yoreh De’ah 291:1. Next is Orach Chaim 40:1.
 
 Siman 40 is complete. All five se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled designated and undesignated coverings, the limited permission to store tefillin near the head of the bed, and the different handling after relations and after an emission during sleep. The author’s practical doubt about covering the straps remains explicit. Next is Orach Chaim 41:1.
+
+Siman 41 is complete. All four se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review retained the baraita’s pressure condition and four-kav measure, the ordinary headwear and manure rules, the alternative readings, and the author’s final distinction between sitting at home and carrying a load on the road. Next is Orach Chaim 42:1.
