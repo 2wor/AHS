@@ -7766,3 +7766,36 @@
 
 - **HE** — אף שפטורות מתלמוד תורה ומקריאת התורה, חייבות בתפילה וקיבלו עליהן שמע, פסוקי דזמרה ושירת הים. לסמ״ג חייבות ללמוד דיניהן. הן נוהגות לברך גם על מצוות עשה שהזמן גרמן, ובברכת המזון אומרות ״ועל תורתך שלמדתנו״. מכל אלו רשאיות לברך.
 - **EN** — Women are exempt from the general duty of Torah study and from public Torah reading, but are obligated in prayer and accepted Shema, Pesukei DeZimrah, and Shirat HaYam as duties. Semag requires them to study the laws that apply to them. They customarily bless even over time-bound positive mitzvot, and in Birkat Hamazon say “for Your Torah that You taught us.” These considerations permit the Torah blessings.
+
+# Orach Chaim — סימן 48
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכות השחר והתורה, עקדה, תרומת הדשן, כיור ומקדש שמך ברבים אפשר קודם היום. משיאיר אומר פרשת התמיד ופסוק ״ושחט אותו על ירך״, קטורת ואחד עשר סממניה והברייתות, סדר המערכה ״אביי הוה מסדר״, אנא בכוח ורבון העולמים. אחר כך איזהו מקומן וברייתא דרבי ישמעאל. יש מצריכים עמידה בקרבנות כעבודה, ורבים חולקים (א׳:כ״ו).**
+- **EN** — **The morning blessings, Torah blessings, Akedah, ash removal, laver, and Mekadesh Shimcha BaRabbim may precede daylight. From daylight recite the daily offering with the verse VeShachat Oto Al Yerech, followed by the incense, its eleven ingredients and related baraitot, Abaye’s altar order, Ana BeChoach, and Ribbon HaOlamim. Then say Eizehu Mekoman and R. Yishmael’s baraita. Some require standing for the sacrifices as in the Temple service, and many disagree (1:26).**
+
+### טעם הדין / Rationale
+
+- **HE** — ה׳ הבטיח לאברהם שאחר החורבן הקריאה נחשבת כהקרבה ומביאה מחילת עוונות (מגילה ל״א ע״ב). איזהו מקומן עיקר דיני הקרבנות, וברייתא דרבי ישמעאל כללי תורה שבעל פה.
+- **EN** — Hashem promised Avraham that after the destruction, reciting the offerings would count as bringing them and bring forgiveness (Megillah 31b). Eizehu Mekoman covers the principal sacrificial laws, and R. Yishmael’s baraita gives the rules of the Oral Torah.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת אומרים פסוקי מוסף אחר הקטורת, שקדמה למוספים. אין נוהגים לומר פרשת הבזיכים, שלדעת המחבר קרבו אחר חצות. בראש חודש יש שאינם אומרים פסוקי מוסף מפני הקריאה בתורה, ובאשכנז אומרים לפרסם שהוא ראש חודש.**
+- **EN** — **On Shabbat say the Musaf verses after the incense, which preceded the additional offerings. The verses of the frankincense bowls are not customary. The author attributes this to their being offered after midday. Some omit the Rosh Chodesh Musaf verses because they will be read from the Torah. Ashkenazim say them to make Rosh Chodesh known.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפרסום זה נתנו איברי ראש חודש למעלה במזבח (סוף שקלים). שבת ויום טוב אינם צריכים לכך, שהכינו להם מאתמול ויש בהם איסור מלאכה.
+- **EN** — For the same publicity, the limbs of the Rosh Chodesh offerings were placed higher on the altar (end of Shekalim). Shabbat and Yom Tov are recognized through prior preparation and the ban on labor.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, המדקדקים מתנועעים בלימוד התורה, שניתנה ברתת ונמשלה לאש, ובתפילה משום ״כל עצמותי תאמרנה״. בעמידה יעשה כפי מה שמסייע לכוונתו, בהתנועעות או בעמידה בשווה, והכל לשם שמים (זוהר פינחס רי״ח ע״ב).**
+- **EN** — **Rema records that meticulous people sway when studying Torah, which was given with trembling and is likened to fire, and in prayer, in keeping with “All my bones shall say.” During the Amidah, sway or stand still according to which improves concentration, having the service of Hashem in mind (Zohar, Pinchas 218b).**
