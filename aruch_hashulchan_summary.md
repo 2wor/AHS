@@ -10354,3 +10354,79 @@
 
 - **HE** — **להלכה במקרה חולף דוחה תפילה ופסוקי דזמרה, אבל קורא שמע וברכותיה ומברך ברכות השחר. אין דוחים שמע מפני שאין יכול להניח תפילין. אם יכול להניחן בין אהבה לשמע, יברך. טלית מניח בברכה אף כך. בחולי תדיר ודאי מתפלל כדלעיל.**
 - **EN** — **In a temporary case, defer the Amidah and Pesukei DeZimrah, but recite Shema with its blessings and the morning blessings. Do not delay Shema because tefillin cannot be worn. If able to put them on between Ahavah and Shema, bless then. A tallit may still be worn with a blessing. With a chronic condition, pray as explained above.**
+
+# Orach Chaim — סימן 81
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרחיקים ארבע אמות מצואתו וממימי רגליו של קטן היכול לאכול כזית מחמשת מיני דגן בכדי אכילת פרס. בגדול מרחיקים גם כשאינו יכול לאכול בשיעור זמן זה.**
+- **EN** — **Keep four cubits from the feces and urine of a child who can eat an olive’s bulk of any of the five grains within the time needed to eat a peras. For an adult, keep that distance even if the adult cannot eat that much within that time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י אף דגן יבש, לח, שרוי או מבושל בכלל. פרס הוא ארבע ביצים לאדם בינוני, ולרמב״ם שלוש. חלקי כזית שנאכלו במשך זמן ארוך מזה אינם מצטרפים, בהלכה למשה מסיני.
+- **EN** — Rashi includes grain eaten dry, moist, soaked or cooked. A peras is four eggs for an average person, or three according to Rambam. Under the law transmitted to Moshe at Sinai, portions eaten over a longer interval do not combine.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף די שהגיע לגיל שבו בני גילו יכולים לאכול כזית דגן בכדי אכילת פרס, גם אם הוא חלוש ואינו יכול. כמה פוסקים מצריכים שיוכל בעצמו, ואף אם יכול, מקילים כשעברו כמה ימים בלי שאכל כזית דגן.**
+- **EN** — **For the Beit Yosef, it suffices that the child is at an age when peers can eat an olive’s bulk of grain within the time needed to eat a peras, even if the child is too weak to do so. Several authorities require the child’s own ability and are lenient even then if several days have passed without the child eating an olive’s bulk of grain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בבית יוסף פירש שרש״י מצריך יכולת בעצמו, והט״ז פירש שגם רש״י מודה לדין זה. בגדול אין חילוק בין אכל ללא אכל ובין יכול לאינו יכול.
+- **EN** — The Beit Yosef reads Rashi as requiring the child’s own ability, while the Taz reads Rashi as agreeing with the age-based rule. For an adult, neither actual consumption nor the ability to eat matters.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי מסייע לבית יוסף. לאחר שנזכרה היכולת לאכול שאלו למה פורשים מצואתו, ורבי אבהו השיב שמחשבותיו רעות כבר מנעוריו. השאלה מובנת אם פורשים אף כשלא אכל או אינו יכול בעצמו: משהגיע לשלב זה גם שאר מאכליו גורמים לצואתו להסריח.
+- **EN** — The Yerushalmi supports the Beit Yosef. After the ability to eat was stated, the students asked why one keeps away from the child’s feces. Rabbi Abbahu answered that the child’s thoughts are already wicked from youth. The question makes sense if the rule applies even when the child has eaten no grain or cannot eat the required amount. Once the child reaches this stage, other foods also cause the feces to smell foul.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהתינוק לבוש בכתונת וידיו נראות נקיות, אין חשש לקרות קריאת שמע אצלו. יש שהמליצו להרחיק אף מצואת בן שמונה ימים, אך ניקוי התינוק לברכת המילה הוא הידור במצוה הנעשית בו ואינו ראיה לקורא לידו.**
+- **EN** — **Shema may be recited near an infant who is clothed and whose hands appear clean. Some recommend keeping away even from the feces of an eight-day-old infant, but cleaning the infant before the circumcision blessing enhances the mitzvah performed on the infant and does not establish a rule for someone reciting nearby.**
+
+### טעם הדין / Rationale
+
+- **HE** — חוששים שתינוק נגע באשפה ושלא קינחו אותו. כשהוא לבוש, הלכלוך בפי הטבעת מכוסה בבגד ודינו כצואה מכוסה.
+- **EN** — An infant may have touched refuse or may not have been wiped. When the infant is clothed, the garment covers any feces at the anal opening and gives it the status of covered feces.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקורא ורואה צואה כנגדו ילך עד שתהיה ארבע אמות מאחוריו. אם נהר או מעכב אחר אינו מניחו, ילך עד שתהיה ארבע אמות מצדו.**
+- **EN** — **Someone who sees feces ahead while reciting should walk until it is four cubits behind. If a river or another obstacle prevents this, one should walk until it is four cubits to the side.**
+
+### טעם הדין / Rationale
+
+- **HE** — הצדדים דינם כלאחריו, אך מאחר שממילא עליו לזוז, עדיף שתהיה מאחוריו אם אפשר.
+- **EN** — The sides have the same status as behind, but since the reader must already move, leaving it behind is preferable when possible.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקורא קריאת שמע בדרך ממשיך בדרכו עד שהצואה מאחוריו, או עד שירחיקנה לצד כשאין הדבר אפשרי. אין מחייבים אותו להפוך פניו ולעמוד מהליכתו.**
+- **EN** — **A traveler reciting Shema continues along the route until the feces is behind, or until it is far enough to the side when passing it is impossible. The traveler need not turn around and stop walking.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משהתרחק הקורא, חוזר למקום שפסק, ואם שהה כדי לגמור את כולה חוזר לראש. רבינו יונה מחייב חזרה לראש כשהיה עליו לשער שיש שם צואה, והעיקר כרשב״א החולק.**
+- **EN** — **After moving away, the reader resumes where interrupted. If the pause lasted long enough to finish the entire recitation, the reader starts over. Rabbeinu Yonah requires starting over where the reader should have anticipated feces. The ruling follows Rashba, who disagrees.**
+
+### טעם הדין / Rationale
+
+- **HE** — הצואה לא היתה בתוך ארבע אמותיו ולא היה חייב לבדוק שם. לא החמירו כל כך בצואה שכנגדו, ולכן לא אמרו שתפילתו תועבה.
+- **EN** — The feces was outside the reader’s four cubits, where no inspection was required. The law is less stringent with feces ahead at that distance, so it does not deem the prayer an abomination.
