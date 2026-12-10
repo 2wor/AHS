@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 64
+- **Target:** Orach Chaim, Siman 65
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–63 passed editorial and structural review, totaling 788 se’ifim.
+- **Review status:** Simanim 1–64 passed editorial and structural review, totaling 793 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 64 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 65 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -141,3 +141,5 @@ The existing continuation was moved to 2026-12-10 09:16:37 UTC, five hours after
 Siman 62 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled ordinary accent, inaudible articulation, mental recitation under compulsion, and hearing the leader with a minyan. The pending private mirror remains at Siman 54 after automatic approval review. Next is Orach Chaim 63:1.
 
 Siman 63 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Verified posture against the Beit Shammai distinction, repetition for lost concentration, casual recitation, and obligations of workers and travelers. Next is Orach Chaim 64:1.
+
+Siman 64 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked verse versus passage order, resumption after a known or uncertain omission, and the independent blessing rule. The author’s tzitzit-passage question remains open. Next is Orach Chaim 65:1.

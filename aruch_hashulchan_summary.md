@@ -9223,3 +9223,40 @@
 
 - **HE** — אומן או בעל הבית במלאכתו אינו יורד ממקומו, כגון בראש אילן או בניין, שלא כבתפילה (סימן צ׳). נושא משא רשאי לקרוא כשהוא עליו, לא בשעת טעינה או פריקה, ולמחבר ימתין גם באמצע עד סוף שמע. בתפילה יפרוק קודם. שתוי ושיכור כדין תפילה (סימן צ״ט).
 - **EN** — A worker, even one working for himself, may read without coming down from a tree or building, unlike prayer (Siman 90). One carrying a load may read while it rests on him, but not while loading or unloading. The author also says to wait until the end of Shema before moving it. Put it down before prayer. The rules for a person who has drunk or is intoxicated follow those for prayer (Siman 99).
+
+# Orach Chaim — סימן 64
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקדים פסוק למקומו, לא יצא, ש״והיו״ מלמד שיהיו כסדרם. הקדים פרשה לחברתה יצא בדיעבד, שאינן רצופות בתורה, אף שלכתחילה הסדר שמע, והיה אם שמע, ויאמר.**
+- **EN** — **Reading verses out of order invalidates Shema, since VeHayu teaches retaining their order. A different order of passages is valid bedi’eved because they are not consecutive in the Torah. Lechatchilah read Shema, VeHayah Im Shamoa, then VaYomer.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר רואה בדין למפרע חיזוק לחיוב כל הפרשיות מן התורה. בתפילין ומזוזה הסדר מעכב בכתיבה כי כולן מצוה אחת ואינן מועילות לחוד. בקריאה כל פרשה עניין לעצמו. בפרשת ציצית אין ״והיו״, ושמא חכמים השוו אותה לשתי הראשונות, וצריך עיון.
+- **EN** — The author sees the order requirement as evidence that all passages are biblical. In tefillin and mezuzah the writing order is indispensable because the passages form one mitzvah and do not stand alone. In recitation each has its own subject. The tzitzit passage has no VeHayu. Perhaps the Sages applied the other two passages’ rule to it, a question he leaves open.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דילג פסוק או מקצתו, חוזר לראש אותו הפסוק ועד סוף הפרשה. אינו יודע היכן טעה, חוזר לראש הפרשה. ספק אם אמר שמע, חוזר לפסוק ראשון. ידוע שאמרו, מתחיל מואהבת, או מברוך שם אם אף בו ספק. בספק ברוך שם בלבד אחרי ואהבת אינו חוזר.**
+- **EN** — **If a verse or part was skipped, resume at its beginning through the end of the passage. If the error’s location is unknown, return to the passage’s start. If unsure whether the first verse was said, begin there. If it was certainly said, begin VeAhavta, or Baruch Shem if it too is in doubt. Doubt about Baruch Shem alone after VeAhavta does not require returning.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיים פרשה ואינו יודע אם ראשונה או שנייה, מתחיל והיה אם שמע. בספק בתיבה משותפת כגון ״וכתבתם״ חוזר למקומה בראשונה, אלא אם הגיע ל״למען ירבו״ או התחיל ציצית, שחזקה המשיך כהרגלו מהשנייה. יודע בוודאות תיבה מסוימת שאמר, חוזר רק לראש פסוקה.**
+- **EN** — **If unsure which of the first two passages he has completed, start VeHayah Im Shamoa. If unsure which occurrence of a shared phrase such as UCh’tavtam he reached, return to the first, unless he reached LeMa’an Yirbu or began the tzitzit passage, when normal habit establishes the second. If certain of a particular word already recited, return only to that verse’s beginning.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בברכות שמע שינוי בפתיחה או בחתימה מחייב לחזור לראש הברכה. הוסיף או החסיר תיבות באמצע ופתיחה וחתימה כראוי, יצא (סימן נ״ט).**
+- **EN** — **An altered opening or closing of a Shema blessing requires restarting that blessing. Added or omitted words in the middle do not invalidate it if its opening and closing were proper (Siman 59).**
