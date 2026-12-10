@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 73
+- **Target:** Orach Chaim, Siman 74
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–72 passed editorial and structural review, totaling 860 se’ifim.
+- **Review status:** Simanim 1–73 passed editorial and structural review, totaling 865 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 73 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 74 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -159,3 +159,5 @@ Siman 70 is complete. All 8 se’ifim passed Hebrew source, bilingual, and struc
 Siman 71 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the onset and end of aninut, distinctions on Shabbat and festivals, and the separate duties of guards and diggers and the grave-distance rule. Next is Orach Chaim 72:1.
 
 Siman 72 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the thresholds for active burial service, timing a funeral near Shema, and joining the condolence line before a deadline. Next is Orach Chaim 73:1.
+
+Siman 73 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked barrier, posture, bedi’eved recitation, and the age thresholds, keeping the laws of Shema distinct from the separate restrictions cited in Even HaEzer. Next is Orach Chaim 74:1.
