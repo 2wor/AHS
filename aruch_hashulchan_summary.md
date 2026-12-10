@@ -10630,3 +10630,29 @@
 
 - **HE** — אסור להרהר בדברי תורה במרחץ ובבית הכסא. מי ששגורה משנתו בפיו והיא עולה במחשבתו בעל כרחו אינו עובר.
 - **EN** — Thinking words of Torah is prohibited in the bathhouse and privy. When familiar learning comes to mind involuntarily, there is no violation.
+
+# Orach Chaim — סימן 85
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המהלך במבואות המטונפים לא יקרא קריאת שמע, ואם התחיל יפסיק וישלים כשיצא. אף אם שהה כדי לגמור את כולה, לבית יוסף כדעת הרי״ף והרמב״ם חוזר למקום שפסק, ורק בתפילה חוזר לראש. הרמ״א מביא את דעת התוספות והרא״ש שחוזר לראש גם בקריאת שמע.**
+- **EN** — **A person walking through filthy alleys must refrain from reciting Shema. If already reciting, one must pause and finish after leaving. Even after a pause long enough to finish the entire recitation, the Beit Yosef follows Rif and Rambam in requiring the reader to resume where interrupted. Only prayer must be started over. The Rema cites Tosafot and Rosh, who require starting Shema over as well.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שיש בו צואה או מי רגלים, במרחץ ובבית הכסא אסור אף להרהר בדברי תורה, גם בדיני המקום עצמו. אסור לומר או להרהר בשמות שאינם נמחקים, ואסור לשאול בשלום. מותר לומר דברי חול בלשון הקודש, ומידת חסידות להחמיר. כינויים כגון ״רחום״ ו״נאמן״ מותרים.**
+- **EN** — **Even thinking words of Torah is prohibited where feces or urine is present and in a bathhouse or privy, including thinking about the laws of that place. Divine names that may not be erased may neither be spoken nor thought, and greeting with shalom is prohibited. Ordinary speech in Hebrew is allowed, though it is pious to refrain. Titles such as ‘merciful’ and ‘faithful’ are allowed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כדי להפריש מאיסור מותר לדבר אף בלשון הקודש ובענייני קודש. אם עלה הרהור ערוה מותר להרהר בתורה כדי להפסיקו, ואף כנגד ערוה מותר להרהר. במקום שמותר להרהר בתורה, הרמ״א מתיר לפסוק בלי לתת טעם. מותר לבקש ״עשה לי כך וכך״ שלא בלשון הוראה גם כשאפשר להסיק מזה דין. הערום לא ישמע ברכה מאחר ולא יענה אמן.
+- **EN** — To prevent a violation, one may speak even in Hebrew and about sacred matters. If an immodest thought arises, one may think about Torah to stop it. Thinking Torah is also permitted while facing nakedness. Where Torah thought is permitted, the Rema allows stating a ruling without its reasoning. One may ask someone to do something without phrasing it as a ruling, even if a law can be inferred from the request. An unclothed person may not listen to another’s blessing or answer amen.
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר לעסוק בחשבונות כדי להסיח את דעתו מדברי תורה במקום האסור.
+- **EN** — One may keep one’s mind on calculations to avoid thinking about Torah in a prohibited place.

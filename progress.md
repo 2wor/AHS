@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 85
+- **Target:** Orach Chaim, Siman 86
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–84 passed editorial and structural review, totaling 968 se’ifim.
+- **Review status:** Simanim 1–85 passed editorial and structural review, totaling 970 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 85 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 86 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -191,3 +191,5 @@ Siman 82 is complete. All 3 se’ifim passed Hebrew source, bilingual, and struc
 Siman 83 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed designation language and its after-the-fact effect, the walls and doorway distinctions, sloped privies and urine, covered commodes, and when recitation must be repeated. Next is Orach Chaim 84:1.
 
 Siman 84 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the three rooms against each rule for speech and tefillin, the distinction between new and used bathhouses, names and titles, and the exceptions for preventing a violation and involuntary thought. Next is Orach Chaim 85:1.
+
+Siman 85 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed interruption and resumption of Shema, the limits on thought and speech, prevention of a violation, and the rules for an unclothed listener. Next is Orach Chaim 86:1.
