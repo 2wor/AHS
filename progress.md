@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 87
+- **Target:** Orach Chaim, Siman 88
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–86 passed editorial and structural review, totaling 973 se’ifim.
+- **Review status:** Simanim 1–87 passed editorial and structural review, totaling 980 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 87 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 88 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -195,3 +195,9 @@ Siman 84 is complete. All 3 se’ifim passed Hebrew source, bilingual, and struc
 Siman 85 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed interruption and resumption of Shema, the limits on thought and speech, prevention of a violation, and the rules for an unclothed listener. Next is Orach Chaim 86:1.
 
 Siman 86 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed sources of foul odors and synagogue removal, retained the author's unresolved practical distance question, and distinguished strong beer and fish-brine odors from filth. Next is Orach Chaim 87:1.
+
+Siman 87 se’ifim 1–5 passed Hebrew source, bilingual, and structural batch QA. Checked the laws of absorbed filth, differences by vessel material, covering and residual odor, and the revi’it of water. The chapter remains pending at 87:6. This run reached 110 new se’ifim. Primary main was verified through Siman 86 at e1cf9cf332812f3218b52de750149bf70ca3dd5e. The private backup remains pending after automatic approval review rejected the mirror.
+
+Verified one continuation for 2026-12-10 22:59:59 UTC in the original Cloud workspace, to resume at 87:6.
+
+Siman 87 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the material and odor rules with ordinary distance in a single house, the effect of an external cover, and the different measurements for a partition and a cover beneath furniture. Next is Orach Chaim 88:1.

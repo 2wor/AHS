@@ -10684,3 +10684,79 @@
 
 - **HE** — גדולי החכמים לא התפללו במקום שיש בו שכר או מורייס בשעת עיפושו. ריחם העז קשה למי שאינו רגיל בו כריח של שכרות, ודינו שונה מריח טינוף האסור מעיקר הדין.
 - **EN** — The leading sages avoided praying where there was beer or fish brine as it spoiled. Their strong odor is hard to tolerate for someone unaccustomed to it, like the smell of intoxication. It differs in law from the intrinsically prohibited odor of filth.
+
+# Orach Chaim — סימן 87
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרף של רעי ועביט של מי רגלים אסור לקרות כנגדם אף כשהם ריקים ואין בהם ריח. מלפניו מרחיק כמלא עיניו, ומאחוריו ארבע אמות ממקום שכלה הריח, או מן הכלי כשאין ריח. נתינת מים מועילה למי הרגלים עצמם ואינה מועילה לכלים אלו.**
+- **EN** — **One may not recite opposite a feces pot or urine vessel even when empty and odorless. If it is in front, keep it beyond the full range of sight. If it is behind, keep four cubits beyond where the odor ends, or four cubits from the vessel if odorless. Adding water helps with urine itself, but does not make these vessels permissible.**
+
+### טעם הדין / Rationale
+
+- **HE** — שני הכלים של חרס. המים מתערבים במי הרגלים ומבטלים אותם, אבל הזוהמה הבלועה בכלים נשארת בהם. כלי ריק דומה לבית הכסא שאין בו צואה.
+- **EN** — Both vessels are earthenware. Water mixes with urine and neutralizes its status, but the filth absorbed into the vessels remains. An empty vessel is like a privy with no feces inside.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי מתכת, זכוכית וחרס המצופה מבפנים ומבחוץ מותרים לאחר רחיצה יפה ובהיעדר ריח רע. חרס שאינו מצופה בולע זוהמה בשימוש חוזר.**
+- **EN** — **Metal, glass and earthenware glazed inside and out are permitted after thorough washing if they have no foul odor. Unglazed earthenware absorbs filth with repeated use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הט״ז מחמיר בזכוכית מדין הגעלה. המחבר מתיר בפשיטות: לכלוך הכלי מסתלק ברחיצה, ודין פליטת איסור בהגעלה עניין אחר.
+- **EN** — The Taz treats glass stringently based on the laws of kashering by boiling. The author permits it because washing removes the filth, while expelling an absorbed prohibition by boiling is a separate issue.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרף ועביט של עץ, סיד או גבס דינם כחרס, וכן חרס לבן וחלק. של אבן או עצם דינם כמתכת, שאינם בולעים הרבה זוהמה.**
+- **EN** — **A feces pot or urine vessel of wood, lime or plaster has the status of earthenware, as does smooth white earthenware. Stone or bone vessels have the status of metal since they absorb little filth.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגרף ועביט של חרס או עץ שהפכום על פיהם, יש מתירים משום כיסוי ויש דורשים כיסוי אחר מפני הזוהמה הבלועה בכל הכלי. בכלי מתכת ובדומיו די להפכו גם כשפנים הכלי לא נרחץ. כך גם בזכוכית אף כשהלכלוך נראה.**
+- **EN** — **Some treat turning a feces pot or urine vessel of earthenware or wood upside down as covering it. Others require a separate cover because filth is absorbed throughout the vessel. For metal and comparable vessels, turning them over suffices even if the inside is unwashed. This applies to glass even if the filth is visible.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם נודף ריח רע לאחר הכיסוי, בחרס אפילו רחוץ ובמתכת שאינה רחוצה מרחיק ארבע אמות ממקום שכלה הריח. במתכת רחוצה די להגיע למקום שכלה הריח.
+- **EN** — If a foul odor escapes after covering, keep four cubits beyond where the odor ends for earthenware even if washed, and for unwashed metal. With washed metal, moving to where the odor ends suffices.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכון להשתמש בעביט נקי ורחוץ של מתכת או זכוכית, ולהטיל לתוכו רביעית מים כשמשתינים בו. אז מותר לברך אשר יצר וללמוד אצלו. כל עוד הוא נקי ואינו מסריח, די ברחיצה מערב שבת לערב שבת.**
+- **EN** — **It is proper to use a clean, washed metal or glass urine vessel and add a revi’it of water when urinating in it. One may then say Asher Yatzar and study nearby. As long as the vessel stays clean and odorless, washing it each Friday suffices.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לקרות קריאת שמע בבית שיש בו צואה, מי רגלים, גרף או עביט, לאחר שהרחיק מהם כשיעור. אם כפה עליהם כלי, הרי הם כקבורים ומותר לקרות ולהתפלל כנגדם.**
+- **EN** — **One may recite Shema in a house containing feces, urine, a feces pot or a urine vessel after moving the required distance away. If one inverts a vessel over them, they are treated as buried and one may recite and pray facing them.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין דנים את כל הבית כארבע אמות.
+- **EN** — The entire house is not treated as a single area of four cubits.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיטה שגובהה עשרה טפחים ודפנותיה כלפי הבית מגיעות לקרקע או סמוכות לה בפחות משלושה טפחים, חוצצת בפני צואה, גרף או עביט שמאחוריה. מותר לקרות לפניה כשאין ריח מגיע ואין רואים את הטינופת. כלי שתחת מיטה שדפנותיה סמוכות כך לקרקע נחשב מכוסה אפילו אין המיטה גבוהה עשרה, כשאין ריח מגיע לקורא.**
+- **EN** — **A bed ten handbreadths high whose sides facing the room reach the floor or come within fewer than three handbreadths of it separates the reader from feces, a feces pot or a urine vessel behind it. One may recite in front of it when no foul odor reaches the reader and the filth is out of sight. A vessel beneath a bed with sides that close to the floor is treated as covered even if the bed is lower than ten handbreadths, provided no odor reaches the reader.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מצריך במחיצה שתגיע מכותל לכותל, והמחבר תמה עליו ומביא שחלקו עליו. מיטה, שולחן או כיסא שדפנותיהם רחוקות מן הקרקע שלושה טפחים ומעלה אינם חוצצים או מכסים, ויש להוציא את הטינופת או לכסותה כדין.
+- **EN** — The Magen Avraham requires that the partition extend from wall to wall. The author questions this and notes that others disagree. A bed, table or chair whose sides are three or more handbreadths off the floor supplies neither a partition nor a cover. Remove the filth or cover it as required.
