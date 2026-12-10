@@ -9901,3 +9901,82 @@
 
 - **HE** — **העיקר שאין באשה דין לבה רואה ערוותה, ולכן בחלוק מברכת ומתפללת בלי חציצה נוספת, שלא כב״ח. כשהיא ערומה אסורה אלא אם יושבת באופן שהערווה טמונה בקרקע או בדבר רך. באיש ישיבה כזו אינה מכסה כראוי.**
 - **EN** — **The prevailing rule does not require separating a woman’s heart from her own nakedness. In a robe she may bless and pray without an added divider, contrary to Bach. If unclothed, she may not do so unless seated so the ground or a soft surface conceals the nakedness. Such seating does not adequately cover a man.**
+
+# Orach Chaim — סימן 75
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באיש שאר בשרו אינו ערווה. באשה לפי ביאור המחבר ברמב״ם, כשמסתכל אסור לקרוא אף בגילוי פחות מטפח, ובלי הסתכלות בגילוי טפח אסור אף באשתו.**
+- **EN** — **A man’s exposed skin apart from his private parts does not count as nakedness. On the author’s reading of Rambam, looking at a woman’s exposed body prevents recitation even below a tefach. Exposure of a tefach prevents recitation even without looking, including with one’s wife.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מביא שבאשה אחרת אף פחות מטפח אוסר, כהגהות מיימוניות. המחבר אינו מקבל את ייחוס לחם משנה לרמב״ם ולבה״ג, שלשונם כוללת אשתו וכל שכן אחרת בשיעור טפח.
+- **EN** — Rema cites the view that with a woman other than one’s wife even less than a tefach prohibits recitation, as in Hagahot Maimoniyot. The author rejects Lechem Mishneh’s attribution of this opinion to Rambam and Behag, whose tefach includes one’s wife and all the more another woman.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טפח אוסר במקום שדרכה לכסות, אפילו אשתו. בהסתכלות המחבר מחמיר גם במקומות המגולים. בב״ח וט״ז שוק אוסר אף בפחות מטפח. למחבר הטור בא לכלול שוק בכלל מקום מכוסה אף כשהרגליים יחפות, ושיעורו כשאר הגוף.**
+- **EN** — **A tefach in an area ordinarily covered precludes recitation, even with one’s wife. When actively looking, the author also restricts normally exposed areas. Bach and Taz read Tur as making the lower leg prohibitive even below a tefach. The author reads him as including the lower leg among normally covered parts even where feet are bare, with the ordinary measure.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א הבין ברא״ש שטפח מגולה באשה אוסר גם לאשה אחרת. הרשב״א מתיר משום שהאיסור לאיש מחמת הרהור, והמחבר פוסק כמותו. לגר״א הנוסח ״לאחרים״, ולא ״באחרת״. לאליה רבה אף הרמ״א רק בא להתיר פחות מטפח באשה שאינה אשתו.**
+- **EN** — **Rema took Rosh to bar even another woman from reciting before a tefach. Rashba permits her because the concern for men is distraction through desire, and the author follows him. The Vilna Gaon reads Rosh as saying “for others,” rather than “with another woman.” Eliyah Rabbah reads Rema as merely permitting less than a tefach even when the woman is not one’s wife.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק באשה הקוראת או מברכת כנגד טפח במקום מוצנע באיש. שמא משווים לאיש באשה, ושמא רק באיש חשש הרהור, כמשמעות שתיקת הפוסקים וכתובות ס״ד ע״ב.
+- **EN** — The author leaves open whether a woman may recite Shema or a blessing facing a man’s exposed tefach in a normally private area. The rules may be parallel, or the concern may apply particularly to men, as the authorities’ silence and Ketubot 64b suggest.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שער שדרכה לכסות אוסר אף באשתו. מותר כנגד שער הבתולות הרגילות בגילוי, השער היוצא כרגיל מחוץ לצמה ופאה נכרית אף אם דרכה לכסותה. דין פנויות באבן העזר כ״א באלמנות וגרושות וכיוצא בהן, לא בבתולות. יש אוסר בבתולה שער סתור, ויש מתיר גילוי בחצר אף בנשואה, והזוהר מזהיר. העוברת להשתקע במקום שנוהגים לגלות מותר לה כמנהגם.**
+- **EN** — **Hair normally covered prevents recitation, including one’s wife’s. One may recite facing the hair of unmarried virgins who ordinarily uncover, hair usually outside the braid or covering, and a wig even if customarily covered. Even HaEzer 21 concerns widows, divorcees and comparable cases rather than virgins. Some require a virgin to keep her hair braided. Some allow even married women to uncover in a courtyard, while the Zohar strongly cautions against it. A woman relocating permanently to a place with a custom of uncovering may follow that local practice.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מגנה את גילוי הראש של נשואות, ואף על פי כן מתיר להתפלל ולברך כנגד שערן במקום שרובן הולכות כך, מפני שהורגלו ואינו מעורר הרהור. ראבי״ה במרדכי תולה ברגילות הגילוי. הרי״ף והרמב״ם השמיטו שער וקול, כנראה משום שלא נאמרו על שמע.**
+- **EN** — **The author condemns married women uncovering their hair. He nevertheless permits praying or blessing in its presence where most do so, since its familiarity removes the concern for distraction. Ra’avyah in Mordechai makes habitual exposure decisive. Rif and Rambam omit hair and voice, apparently reading the rule as unrelated to Shema.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש להיזהר מקול שירת אשה בשמע אף באשתו, וקול שירת אחרת נאסר גם שלא בשמע. דיבור רגיל מותר, וקול שהורגל בו מותר באשתו אף לשמע. המחבר מבחין בין שירה בפה לנגינה בכלי, שאינה בכלל האיסור.**
+- **EN** — **Avoid a woman’s singing voice during Shema, including one’s wife’s. The singing of another woman is restricted outside Shema too. Ordinary speech is allowed, and a familiar voice is permitted with one’s wife even during Shema. The author distinguishes vocal singing from instrumental music, to which the restriction does not apply.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קוראים כנגד ערווה אף של נכרי או קטן. העיקר כדעה המתירה בקטן קודם גיל תשע שנים ויום אחד. בברכת מילה יש נמנעים מלאחוז במקום המילה, ויש אוחזים כי עוסקים בקדושת המילה (יורה דעה רס״ה).**
+- **EN** — **Do not recite facing exposed private parts even of a non-Jew or a minor. The author follows the lenient view for a boy below nine years and one day. During the circumcision blessing some avoid holding the site, while others do so because it serves the sanctity of circumcision (Yoreh De’ah 265).**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זכוכית אינה מכסה ערווה לענין שמע מפני שהיא נראית, אף שמועילה לצואה. וכן בגד דק שנראית הערווה דרכו, או שנראה דרכו בשר אשה שבכלל האיסור, נחשב גילוי.**
+- **EN** — **Glass is ineffective for nakedness because it remains visible, although glass is effective for excrement. A thin garment through which private parts remain visible, or through which one sees skin subject to the rule for a woman, counts as exposure.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מותר בהחזרת פנים, עצימת עיניים, לילה או סומא, משום שאינו רואה. להלכה המחבר מצריך להפוך כל גופו, שהכתוב מצריך שלא תהא ערווה ראויה להיראות ממקומו. עצימה, חשכה או עיוורון אינם מועילים. הרהור מותר (סימן ע״ד).**
+- **EN** — **Beit Yosef permits recitation after turning away, closing the eyes, in darkness, or when blind, because one cannot see. The author requires turning the entire body, since the verse excludes nakedness visible from the reader’s place. Closed eyes, darkness, and blindness are insufficient. Thought remains permitted (Siman 74).**

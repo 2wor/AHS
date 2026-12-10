@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 75
+- **Target:** Orach Chaim, Siman 76
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–74 passed editorial and structural review, totaling 881 se’ifim.
+- **Review status:** Simanim 1–75 passed editorial and structural review, totaling 892 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 75 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 76 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -171,3 +171,5 @@ The current goal no longer specifies a model. The continuation prompt was update
 Current session limits: schedule the next five-hour continuation after 110 distinct new se’ifim and stop at no more than 120. The automation prompt was updated and verified without changing the 2026-12-10 17:46:08 UTC start.
 
 Siman 74 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked exposed nakedness against the rabbinic heart-barrier rule, physical covering, and the distinct permissions for thought and speech. The weakly supported interpretations are retained with attribution. Next is Orach Chaim 75:1.
+
+Siman 75 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Compared deliberate looking with ordinary exposure and common custom, distinguished voice from instrumental music, and verified the author’s rule on visibility and turning away. Next is Orach Chaim 76:1.
