@@ -8633,3 +8633,24 @@
 
 - **HE** — **לרמ״א עומדים בקדיש ובכל דבר שבקדושה. למהרי״ל ולאר״י היושב אינו צריך לקום, והעומד נשאר עד אחר אמן יהא שמיה רבה. יש ראיה מעגלון שקם בשמעו דבר ה׳, ונראה למחבר שהמנהג לעמוד בקדישים הקבועים בתפילה ולאו דווקא בשאר. הבא כשהציבור עונה, עונה עמהם אף שלא שמע יתגדל. אין נוהגים להוסיף ״ועתה יגדל נא״ או פסוקים בתתקבל וביהא שלמא, והאר״י ציווה להשמיטם.**
 - **EN** — **Rema requires standing for Kaddish and every sacred public recitation. Maharil and Arizal do not require a seated person to rise, but one already standing remains so through Amen Yehei Shemei Rabbah. Eglon’s rising upon hearing Hashem’s word supports standing. The author thinks the custom is to stand for the required Kaddishes within prayer, though not necessarily for the others. An arrival joins the congregation’s response even without having heard Yitgadel. The custom omits VeAtah Yigdal Na and added verses at Titkabbal and Yehei Shelama, as directed by Arizal.**
+
+# Orach Chaim — סימן 57
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר קדיש החזן אומר ״ברכו את ה׳ המבורך״, והקהל עונה ״ברוך ה׳ המבורך לעולם ועד״. החזן חוזר על תשובתם לכלול עצמו, שלא כרמב״ם ומהר״ם. אין עונים אמן אחר חזרתו. לרמ״א אומרים ״יתברך וישתבח״ בזמן ניגונו בלבד, ולא בשעת התיבות. במקום שאין מאריכים בניגון אין נוהגים לאומרו.**
+- **EN** — **After Kaddish, the leader says Barechu Et Hashem HaMevorach, and the congregation responds Baruch Hashem HaMevorach LeOlam VaEd. The leader repeats their answer to include himself. Rambam and Maharam omit this repetition. Do not answer amen after it. Rema’s custom of Yitbarach VeYishtabach applies only during the leader’s prolonged melody, not while he says the words. Where the chant is not prolonged, omit this text.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתפילה נוהגים לשחות מעט בברכו, ולא ככריעות שבעמידה. אף לדעה שאין לכרוע בברכו שבקריאת התורה (סימן קל״ט), בתפילה כורע. יש מצריכים להישאר פניו למזרח עד ״ברוך״, ולמחבר אינו מעכב.
+- **EN** — At Barechu in prayer, the custom is a slight bend rather than an Amidah bow. Even the view that omits the bend before Torah reading (Siman 139) allows it here. Some require continuing to face east through the response. The author considers this nonessential.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפסיקים בין קדיש לברכו או בין ברכו ליוצר, אף לצורך מצוה, וכן בערבית. במקום שנהגו לעכב התפילה לצורך, יעשו קודם קדיש. אצל המחבר אין נוהגים לעכב אף שם (סימן נ״ד).**
+- **EN** — **Do not interrupt between Kaddish and Barechu or between Barechu and Yotzer even for a mitzvah, and likewise at Maariv. Where the service is customarily paused for a pressing matter, do so before Kaddish. The author’s community does not stop even there (Siman 54).**

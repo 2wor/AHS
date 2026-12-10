@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 57
+- **Target:** Orach Chaim, Siman 58
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–56 passed editorial and structural review, totaling 710 se’ifim.
+- **Review status:** Simanim 1–57 passed editorial and structural review, totaling 712 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 57 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 58 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -123,3 +123,5 @@ Siman 55 is complete. All 26 se’ifim passed Hebrew source, bilingual, and stru
 Publication checkpoint: the primary main was verified at b6903baa31be9084ee9922ab19c6b9bdc519d621 after Siman 55. The private backup was verified writable but automatic approval review rejected the non-forced backup push. Its last verified commit was b4e405f865852f843661d21b7becd59d92317ee6. The backup update remains pending and the primary workflow continues.
 
 Siman 56 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Verified Kaddish wording, pronunciation, congregational answers, bowing, and standing. Preserved the variant attachment of Berich Hu and the different endpoints of the response. Next is Orach Chaim 57:1.
+
+Siman 57 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the leader’s repetition and the distinct congregational responses, the timing of the cantor’s melody, and the continuity rules after Kaddish and Barechu. Next is Orach Chaim 58:1.
