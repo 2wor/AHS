@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 74
+- **Target:** Orach Chaim, Siman 75
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–73 passed editorial and structural review, totaling 865 se’ifim.
+- **Review status:** Simanim 1–74 passed editorial and structural review, totaling 881 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 74 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 75 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -14,7 +14,7 @@ Source: https://raw.githubusercontent.com/Sefaria/Sefaria-Export/3f1013631fdfe45
 
 ## Editorial workflow
 
-Use GPT-6.2 Sol at **medium reasoning** for all drafting, source review, bilingual review, and resolution of difficult passages. Preserve unresolved uncertainty and leave claims pending when it prevents verification. Retain the five-hour usage checkpoint and scheduling rule.
+Use the current goal’s editorial requirements for all drafting, source review, and bilingual review. Preserve unresolved uncertainty and leave claims pending when it prevents verification. Retain the five-hour usage checkpoint and scheduling rule.
 
 After a siman passes final QA, update the edition and this checkpoint, commit the completed siman, and push to `2wor/AHS` on `main`. Verify the remote commit. Once the private backup is initialized, push the same commit to `2wor/AHS-backup` on `main` and verify it there. Record publication failures and retry pending commits before advancing GitHub publication. The original AHS checkout remains the working copy.
 
@@ -161,3 +161,13 @@ Siman 71 is complete. All 4 se’ifim passed Hebrew source, bilingual, and struc
 Siman 72 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the thresholds for active burial service, timing a funeral near Shema, and joining the condolence line before a deadline. Next is Orach Chaim 73:1.
 
 Siman 73 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked barrier, posture, bedi’eved recitation, and the age thresholds, keeping the laws of Shema distinct from the separate restrictions cited in Even HaEzer. Next is Orach Chaim 74:1.
+
+The session drafted and checked 90 new se’ifim, Orach Chaim 62:8 through 74:3. Simanim 62–73 passed final QA and were verified on the primary repository, through 1df4ca29dae72168492cb09422c2d6fe885656b4. The backup retry remains pending after the earlier automatic review rejection. Siman 74:1–3 passed source, bilingual, and structural batch QA, distinguishing the camp’s cleanliness from the separate restriction on speech in the presence of nakedness. Final siman QA is pending. Next is Orach Chaim 74:4.
+
+The next one-time continuation was verified active for 2026-12-10 17:46:08 UTC, five hours after scheduling, with the same inherited Cloud environment. The scheduler did not record a model or overlap setting. The previous scheduled run exited before drafting because it could not verify the required model.
+
+The current goal no longer specifies a model. The continuation prompt was updated to follow the current goal rather than the older model requirement recorded above. The scheduler independently confirmed the same 2026-12-10 17:46:08 UTC start and Cloud environment.
+
+Current session limits: schedule the next five-hour continuation after 110 distinct new se’ifim and stop at no more than 120. The automation prompt was updated and verified without changing the 2026-12-10 17:46:08 UTC start.
+
+Siman 74 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked exposed nakedness against the rabbinic heart-barrier rule, physical covering, and the distinct permissions for thought and speech. The weakly supported interpretations are retained with attribution. Next is Orach Chaim 75:1.

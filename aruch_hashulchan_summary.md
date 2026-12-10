@@ -9787,3 +9787,117 @@
 
 - **HE** — **עד מלאת י״ב לבן וי״א לבת, שערות אינן משנות. בשנה הי״ג לבן והי״ב לבת, שתי שערות מחייבות חציצה. מגיל י״ג לבן וי״ב לבת צריך חציצה אף בלי שערות. זהו דין שמע לכל שני אנשים, ולא היתר לקירוב בשר שאסור לפי אבן העזר כ״א, לרבות בת י״ב ואביה לעומת אמה, ובן עם אביו או אמו כדין שם.**
 - **EN** — **Before a boy turns twelve or a girl eleven, hairs do not change the rule. In the boy’s thirteenth year or the girl’s twelfth, two hairs require a divider. Once the boy is thirteen or the girl twelve, it is required even without hairs. This determines only whether Shema may be recited and applies to any two people. Separate restrictions on skin contact still apply (Even HaEzer 21), including the author’s distinction between a twelve-year-old girl with her father and with her mother, and the rules for a son with either parent.**
+
+# Orach Chaim — סימן 74
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ״והיה מחניך קדוש ולא יראה בך ערות דבר״ נאמר במחנה המלחמה שבו הארון והשם. נצטוו להוציא צואה מחוץ למחנה, ושלא תיראה בו ערווה. אף לאונקלוס שמפרש ״ערות דבר״ כעבירה, כינויה ערווה מלמד כל שכן על ערווה עצמה.
+- **EN** — The command that the camp be holy and no nakedness appear applies to the military camp, which held the Ark and Hashem’s Name. Waste had to be taken outside, and nakedness could not appear. Even Onkelos, who interprets the latter phrase as wrongdoing, leaves the literal inference: if wrongdoing is called nakedness, nakedness itself is all the more excluded.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתפילה, שמע, ברכות ולימוד סביביו כמחנה שכינה, וצריך נקיות מצואה ומערווה. הכתוב בצואה מצריך קדושת המחנה, ואף הרהור תורה אסור. בערווה ״דבר״ אוסר דיבור ומתיר הרהור (שבת ק״נ ע״א). כל לימוד בפה בכלל, מקרא, תורה שבעל פה, מדרש, זוהר ושאר ספרי קודש.**
+- **EN** — **During prayer, Shema, blessings, and study, the surrounding space is like a camp of the Shechinah and must be clear of excrement and exposed nakedness. The duty of a holy camp forbids even Torah thought where excrement is present. For nakedness, the word davar restricts speech but permits thought (Shabbat 150a). The speech restriction includes Scripture, Oral Torah, midrash, Zohar, and other sacred books.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור שיהא כנגדו ערווה גלויה של זכר או נקבה בשמע, תפילה, ברכה או לימוד, וכל שכן ערוותו שלו אף שאינו רואה. עצימת עיניים אינה מועילה לערוות חברו. ״לא יראה בך״ משמע שלא תיראה לעומד שם, ולא רק שהקורא לא יראה (רשב״א בשם ראב״ד).**
+- **EN** — **Exposed nakedness, male or female, may not be in front of one reciting Shema, praying, blessing, or studying. His own nakedness is all the more included even if he cannot see it. Closing his eyes does not help for someone else’s nakedness. The verse requires it not to be visible in his surroundings, even to another observer (Rashba citing Ra’avad).**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איסור ערווה גלויה מדאורייתא, ולא לוקים עליו משום שאין בו מעשה. בצואה עוברים על עשה ״והיה מחניך קדוש״. חומר שניהם מפני ביזיון שמים, ובאופנים שיתבארו צריך לחזור על תפילתו ועל שמע (סימן ע״ו).**
+- **EN** — **The ban on exposed nakedness is biblical, with no lashes because it involves no act. Excrement violates the positive duty of a holy camp. Both are especially serious because they show disrespect toward Heaven. Prayer and Shema must be repeated in the cases detailed in Siman 76.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף כשהערווה מכוסה, רוב הפוסקים אסרו מדרבנן כשאין חציצה בינה ללבו, שעיקר מחשבת הקדושה בלב. למחבר הדין בשמע, בתפילה ובברכות שיש בהן הזכרת השם, ולא בלימוד. בדיעבד יצא, שלא כדעה המצריכה לחזור על שמע, כי אין כאן גילוי ערווה.**
+- **EN** — **Most authorities impose a rabbinic requirement to separate the heart from one’s nakedness even if covered, since the heart is the seat of sacred thought. The author applies this to Shema, the Amidah, and blessings that name Hashem, while Torah study is permitted. Bedi’eved the recitation is valid, unlike the view requiring Shema to be repeated, since nothing was exposed.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שוכב ערום שכיסה גופו וראשו עדיין אין חציצה בין עיניו לערווה. כיסוי עד הצוואר חוצץ לעיניים אבל לא ללב. יחצוץ בבגד על לבו לקריאה. וכן בחלוק המכסה גופו, כל שאין חציצה ללב.**
+- **EN** — **An unclothed person under a cover that includes his head has no separation between his eyes and his nakedness. A cover up to the neck separates the eyes but not the heart. Draw a garment across the heart before reciting. The same applies in a robe that covers the body without a separation at the heart.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חציצה על הלב אינה מועילה אם ערוותו עדיין גלויה. כיסה ממותניו ולמטה וחגר, רשאי לקרוא שמע ולברך אף שהחלק העליון חשוף. לעמידה יכסה גם כנגד לבו מלפנים ומאחור, כעומד לפני המלך.**
+- **EN** — **A separation at the heart does not permit recitation while nakedness remains exposed. With a garment secured at the waist and covering below, one may say Shema and blessings even with the upper body exposed. For the Amidah, cover at heart level both front and back, as one stands before a king.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א והטור אוסרים כשלבו רואה ערוות חברו. הב״ח מפרש בשניים במים, ערוות עצמו מכוסה וערוות חברו גלויה, ועיניו מעל המים. למחבר פירוש זה אינו מתאים לשיטתם בסימן ע״ה שעצימת עיניים בערוות אחר מועילה, אף שיש חולקים שם.
+- **EN** — Rema and Tur prohibit when the heart sees another’s nakedness. Bach explains this as two people in water, with the reader himself covered and his eyes above water. The author finds that explanation inconsistent with their view in Siman 75, which allows closing the eyes before another’s nakedness, though others disagree there.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — מגן אברהם מצריך הפסק בין הלב לערוות חברו, כגון תחת טלית אחת בלי מגע וערוות עצמו מכוסה. המחבר תמה מניין להחמיר כך מדרבנן, ומביא משמעות רש״י ותוספות שאין חשש בלב בלבד.
+- **EN** — Magen Avraham requires a separation between the heart and another’s nakedness, such as under a shared cover without contact when one’s own nakedness is covered. The author questions the basis for extending the rabbinic rule and reads Rashi and Tosafot as implying that the heart alone creates no such concern.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר הטור והרמ״א כללו בלשון ״לבו״ את ערוות חברו הגלויה כנגד עיניו, כגון השוכבים פנים כנגד פנים, שאסורה אף שיש הפסק על הלב. אין הכוונה להשוות לבו רואה ערוות אחר ללבו רואה ערוות עצמו.
+- **EN** — The author explains that Tur and Rema refer to another person’s nakedness exposed in one’s line of sight, as when they lie face to face. That remains prohibited despite a separation at the heart. They do not equate the heart’s relation to another’s nakedness with its relation to one’s own.
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העומד ערום בבית אינו קורא בהוצאת ראשו לחלון, שהראש נגרר אחר רובו במקום קבוע. וכן בכילה גבוהה עשרה. בכילה נמוכה מעשרה מוציא ראשו וקורא כבחלוק, בכפוף לחציצת הלב. כך בבבלי סוכה י׳ ע״א. המחבר תמה שהפוסקים השמיטו, ואף שהירושלמי מסתפק בבית ובמגדל לברכות, אינו דוחה את הבבלי.
+- **EN** — An unclothed person in a house cannot recite by putting his head out a window, since the head follows most of his body in that fixed place. Likewise in a bed enclosure ten tefachim high. In a lower enclosure he may extend his head and recite as with a robe, subject to separating the heart. So rules Sukkah 10a. The author is surprised the authorities omit this. The Yerushalmi’s question about blessings in a house or tower does not displace the Bavli.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במים צלולים הערווה נחשבת מכוסה, וראשו טעון כיסוי לברכה, שלא בידו. כשלבו מעל המים המים חוצצים לדעת המחבר, ולפרי חדש צריך בגד גם אז. כשהלב בתוך המים חוצץ בבגד ולא ביד, כרבנו תם. מים עכורים המסתירים את איבריו חוצצים אם אינם סרוחים. במעיין שעפר בקרקעו יכול לעכר ברגליו, ובכלי לא. לדעת המחבר גם מים שהלבינו בבורית כעכורים.**
+- **EN** — **In clear water the nakedness counts as covered. For a blessing, cover the head with something other than one’s own hand. If the heart is above water, the author treats the water as a separation, while Pri Chadash still requires a garment. With the heart submerged, separate with cloth rather than a hand, as Rabbeinu Tam did. Cloudy water that conceals the limbs serves as a separation unless foul. Stir up an earthen-bottom spring with the feet, an option unavailable in a vessel. Water whitened by soap counts as cloudy in the author’s view.**
+
+## סעיף 13 / Se’if 13
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ידיו אינן כיסוי לבשרו, שאין מין מכסה את מינו. לבית יוסף חיבוק הגוף בזרועות נחשב חציצה, לפי שאינו מבקש לכסות אלא להפריד. פרי חדש ואחרים חולקים בקל וחומר מכיסוי.
+- **EN** — One’s hands do not count as a covering for one’s own body. Beit Yosef treats wrapping one’s arms around the body as a barrier, since it separates rather than covers. Pri Chadash and others reason that if it fails as a covering it certainly fails as a barrier.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צריך לקשור את החוצץ כחגורה. בגד המונח על בשרו או חלוקו ומסתיים מתחת ללב, או מתחיל שם כמכנסיים, חוצץ (סימן צ״א).**
+- **EN** — **The divider need not be tied like a belt. A garment resting on the body or on the robe and ending below the heart, or beginning there as trousers do, serves as a barrier (Siman 91).**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלבד עין ולב אין הקפדה באיברים הפונים לערווה, אבל נגיעה בערוות עצמו או חברו אוסרת בשמע ותפילה. גם בשכיבה ירחיק את הירכיים או יפסיק בבגד. יש מקילים בנגיעה בערוות בניו הקטנים, והעיקר לאסור.**
+- **EN** — **Aside from the eyes and heart, other limbs facing nakedness do not matter. Contact with one’s own or another’s private parts prohibits Shema and prayer. While lying down, keep the thighs apart from them or use a cloth barrier. Some are lenient for contact involving one’s young children, but the author follows the stricter view.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר שאין באשה דין לבה רואה ערוותה, ולכן בחלוק מברכת ומתפללת בלי חציצה נוספת, שלא כב״ח. כשהיא ערומה אסורה אלא אם יושבת באופן שהערווה טמונה בקרקע או בדבר רך. באיש ישיבה כזו אינה מכסה כראוי.**
+- **EN** — **The prevailing rule does not require separating a woman’s heart from her own nakedness. In a robe she may bless and pray without an added divider, contrary to Bach. If unclothed, she may not do so unless seated so the ground or a soft surface conceals the nakedness. Such seating does not adequately cover a man.**
