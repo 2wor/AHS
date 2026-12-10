@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 77
+- **Target:** Orach Chaim, Siman 78
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–76 passed editorial and structural review, totaling 913 se’ifim.
+- **Review status:** Simanim 1–77 passed editorial and structural review, totaling 917 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 77 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 78 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -175,3 +175,5 @@ Siman 74 is complete. All 16 se’ifim passed Hebrew source, bilingual, and stru
 Siman 75 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Compared deliberate looking with ordinary exposure and common custom, distinguished voice from instrumental music, and verified the author’s rule on visibility and turning away. Next is Orach Chaim 76:1.
 
 Siman 76 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled cover and odor, moving waste and direction, bodily traces, and repeat-recitation rules by prior knowledge and the kind of impurity. Next is Orach Chaim 77:1.
+
+Siman 77 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the wetness threshold, order of mixing, vessel and odor exceptions, and competing water measures. Next is Orach Chaim 78:1.

@@ -10129,3 +10129,33 @@
 
 - **HE** — **המחבר אוסר מדרבנן גם כנגד דברים מאוסים כגון קיא, ליחת האף וכיח, כדין מי רגליים, ויש מקלים. קרא כנגד אשפה בלי לבדוק והלך, עבר איסור אך אינו חוזר כל שלא הוחזקה צואה בוודאי, ויש חולקים.**
 - **EN** — **The author applies the rabbinic ban to repulsive matter such as vomit, heavy nasal discharge, and phlegm, as with urine, while some permit. Reciting by a refuse heap without inspection was prohibited, but after leaving one need not repeat unless waste was established with certainty. Others disagree.**
+
+# Orach Chaim — סימן 77
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מן התורה מי רגליים אוסרים רק בשעת ההשתנה עצמה. הכתוב דורש לצאת לקטנים ואינו מזכיר כיסוי, לעומת ״וכסית״ בגדולים. מדרבנן אוסרים גם לאחר שנפלו כל שיש טופח להטפיח, שדבר הנוגע בהם נעשה לח כדי להרטיב דבר אחר.**
+- **EN** — **By Torah law urine precludes recitation only during urination. The verse requires going outside, without requiring coverage as it does for excrement. Rabbinically, urine on the ground still prohibits while wet enough to moisten an object that can in turn moisten another.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שיש בו מי רגליים, מוסיף מים ובטל, בין קדמו המים ובין באו אחריהם, בלי דין ראשון ראשון בטל. בכלי חרס המיוחד לכך אין ההוספה מתירה, שדינו כעביט (סימן פ״ז). אם יש סירחון, אסור אף לאחר הוספת מים.**
+- **EN** — **Add water to urine in a vessel to nullify it, regardless of which liquid came first. The later liquid does not disappear by successive nullification. A designated earthenware urinal remains prohibited as a vessel for waste (Siman 87). An offensive odor prohibits even after adding water.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור רביעית מים לכל השתנה, בין מרובה בין מועטת. חכם צבי מתיר ברוב מים אם השתן פחות מרביעית, ושלטי גיבורים בכמות שווה. יש להקל בדרבנן. בשתן על הארץ שופך רביעית על פני כל השטח הלח כשיעור טופח להטפיח.**
+- **EN** — **The measure is a revi’it of water per urination, regardless of amount. Chacham Tzvi allows a majority of water when the urine is less than a revi’it, and Shiltei Gibborim allows equal parts. Leniency is possible for the rabbinic rule. On the ground, spread a revi’it over the full area still wet enough to transmit moisture.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרשב״א רביעית אחת לכמה השתנות. יש מפרשים כן גם ברמב״ם אם נתן מים רק בסוף, וצריך להוסיף עוד אם השתינו שוב לאחר הביטול. הגר״א כדעת הרשב״א, ויש לסמוך בשעת הדחק.
+- **EN** — Rashba allows one revi’it for multiple urinations. Some read Rambam to allow this if water is added only at the end, while a further urination after nullification requires more water. The Vilna Gaon follows Rashba, whose view can be relied on in pressing circumstances.
