@@ -10760,3 +10760,53 @@
 
 - **HE** — המגן אברהם מצריך במחיצה שתגיע מכותל לכותל, והמחבר תמה עליו ומביא שחלקו עליו. מיטה, שולחן או כיסא שדפנותיהם רחוקות מן הקרקע שלושה טפחים ומעלה אינם חוצצים או מכסים, ויש להוציא את הטינופת או לכסותה כדין.
 - **EN** — The Magen Avraham requires that the partition extend from wall to wall. The author questions this and notes that others disagree. A bed, table or chair whose sides are three or more handbreadths off the floor supplies neither a partition nor a cover. Remove the filth or cover it as required.
+
+# Orach Chaim — סימן 88
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל הטמאים חייבים בקריאת שמע ובברכות שלפניה ואחריה בעודם טמאים, גם אם יכולים להיטהר בו ביום. עזרא ובית דינו תיקנו שבעל קרי לא יקרא בדברי תורה עד שיטבול. התקנה בטלה, ונוהגים ללמוד ולקרות קריאת שמע גם בלי טבילה.**
+- **EN** — **People in a state of ritual impurity must recite Shema and its preceding and following blessings even if they could become pure that day. Ezra and his court enacted that someone who had a seminal emission should refrain from reciting words of Torah until immersion. The enactment lapsed, and the practice is to study and recite Shema without that immersion.**
+
+### טעם הדין / Rationale
+
+- **HE** — התקנה לא פשטה בכל ישראל ורוב הציבור לא יכול לעמוד בה. דברי תורה כאש, שאינה מקבלת טומאה.
+- **EN** — The enactment never became universal and most of the community could not sustain it. Words of Torah are compared to fire, which does not contract impurity.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר להדר בטבילת בעל קרי, ובלבד שלא יעבור בגללה זמן קריאת שמע או יפסיד תפילה בציבור. הרמב״ם העיד שנהג בה כל ימיו.**
+- **EN** — **One may observe immersion after a seminal emission as a stringency, provided it does not cause one to miss the deadline for Shema or communal prayer. Rambam testified that he observed it throughout his life.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטבילה נתקנה מפני קלות ראש וכדי שתלמידי חכמים לא יהיו רגילים ביותר בתשמיש. לפי הרמב״ם הציבור חדל מן התקנה מעצמו, והחכמים הסכימו מפני ביטול תורה ופרייה ורבייה. המשניות שבהן נהגו בה משקפות את הזמן שלפני ביטולה.
+- **EN** — The immersion was enacted because of levity and to keep Torah scholars from having intercourse excessively. In Rambam’s account, the public stopped observing it on its own, and the sages accepted this because of the loss of Torah study and interference with procreation. Mishnayot that observe it reflect the period before it lapsed.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים שהטבילה בטלה לתורה בלבד. העיקר שבטלה גם לתפילה, ואין צריך טבילה או רחיצת תשעה קבין, אף שמקצת הגאונים חייבו רחיצה זו.**
+- **EN** — **Some explain that immersion lapsed only for Torah study. The ruling is that it also lapsed for prayer, and neither immersion nor washing with nine kav is required, though some Geonim required the washing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טבילה זו כשרה גם במים שאובים. אף בתקנת עזרא נצרכה רק בקרי גמור היורה כחץ. תשעה קבין שופכים משלושה כלים לכל היותר בלי הפסק בין כלי לכלי.
+- **EN** — This immersion is valid even in drawn water. Even under Ezra’s enactment it applied only to a full, forceful seminal emission. The nine kav are poured from at most three vessels with no interruption between them.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש שנמנעו בימי ראיית נידה מכניסה לבית הכנסת, מתפילה, מהזכרת השם ומנגיעה בספר קודש. העיקר שהכול מותר. הרמ״א מביא מנהג להחמיר בימי הראייה ולהקל בימי הליבון.**
+- **EN** — **Some refrained during active menstrual bleeding from entering a synagogue, praying, uttering a divine name or touching a sacred book. The ruling permits all of these. The Rema records the custom to be stringent during bleeding and lenient during the clean days.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם במקום שמחמירים, מותר ללכת ולהתפלל בימים נוראים החל מיום ראשון של סליחות, וכן כשמתאספים רבים, בביקור הנהוג לאחר לידה ובנישואי בן או בת. אף בימי נידתה חייבת בברכת המזון כשנקייה מדם וטינוף. לא תביט בספר התורה בשעת הגבהה.
+- **EN** — Even where the stringent custom is observed, she may attend and pray on the High Holidays beginning with the first day of Selichot, at comparable large gatherings, on the customary visit after childbirth or at a son’s or daughter’s wedding. Even during menstruation she must recite Birkat HaMazon when clean of blood and filth. She should not look at the Torah scroll when it is lifted.

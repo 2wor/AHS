@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 88
+- **Target:** Orach Chaim, Siman 89
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–87 passed editorial and structural review, totaling 980 se’ifim.
+- **Review status:** Simanim 1–88 passed editorial and structural review, totaling 984 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 88 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 89 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -201,3 +201,5 @@ Siman 87 se’ifim 1–5 passed Hebrew source, bilingual, and structural batch Q
 Verified one continuation for 2026-12-10 22:59:59 UTC in the original Cloud workspace, to resume at 87:6.
 
 Siman 87 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the material and odor rules with ordinary distance in a single house, the effect of an external cover, and the different measurements for a partition and a cover beneath furniture. Next is Orach Chaim 88:1.
+
+Siman 88 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the enactment, its lapse, voluntary observance, the nine-kav method, and the distinction between the ruling and the recorded customs during menstruation. Next is Orach Chaim 89:1.
