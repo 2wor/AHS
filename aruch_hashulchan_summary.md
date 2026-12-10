@@ -6904,3 +6904,61 @@
 
 - **HE** — **בזמן המחבר, שהדיו מתקלף מן הקלף בתוך כמה שנים, לדעתו מן הדין לבדקן מזמן לזמן, וכן יש לנהוג.**
 - **EN** — **In the author’s time, when ink would flake off the parchment after some years, he holds that the law requires inspection periodically, and that this is how one should act.**
+
+# Orach Chaim — סימן 40
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לתלות תפילין בבית או ברצועה, אף על יתד, מפני ביזיון. מותר לאחוז בהן באקראי כשהרצועות תלויות, אבל לא כשהבתים תלויים. מותר שייתלה של ראש מן הרצועה בדרך הנחתו, ושהרצועות ייתלו בדרך חליצתו. ייזהר שלא ייגררו בארץ.**
+- **EN** — **Hanging tefillin by the housing or strap, even on a peg, is forbidden because it is degrading. One may briefly hold the housings with the straps hanging, but may not let the housings hang. One may let the head tefillah hang from its strap in the course of putting it on, and let the straps hang in the course of removal. Keep the straps from dragging on the ground.**
+
+- **HE** — **תולים תפילין בכיסן, וכן סידורים ושאר ספרי קודש בכיס, אבל לא בשלשלת כסף המחוברת לספר. ספר תורה אסור לתלות אף בכיס, ומניחים אותו בארון או בתיבה (ברכות כ״ד ע״א ומגן אברהם ס״ק א׳).**
+- **EN** — **One may hang tefillin in their pouch, and likewise prayer books and other sacred books in a pouch, but may not hang a book by a silver chain attached to it. A Torah scroll may never be hung, even in a bag. Place it in an ark or chest (Berachot 24a and Magen Avraham, subpar. 1).**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחדר שיש בו תפילין אסור לשמש מיטתו עד שיוציאן או יניחן כלי בתוך כלי. אם שני הכלים מיוחדים להן, אף מאה נחשבים כאחד. די שאחד משני הכיסויים אינו מיוחד, בין הפנימי בין החיצון. גם בגד הפרוס מלמעלה בלבד עולה לכיסוי.**
+- **EN** — **Marital relations are forbidden in a room with tefillin unless they are removed or placed within two coverings. If both coverings are designated for them, even a hundred count as one. It suffices for either the inner or the outer covering to be undesignated. A garment draped only over the top also counts as a covering.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טלית אינה כלי המיוחד לתפילין. הרגיל להניח כיס תפילין בתוך כיס טלית, כיס הטלית נחשב מיוחד וצריך כיסוי נוסף (מגן אברהם ס״ק ב׳). לעניין מזוזה עיין יורה דעה רפ״ו.
+- **EN** — The tallit itself is not a covering designated for tefillin. If the tefillin pouch is regularly kept inside the tallit bag, the tallit bag counts as designated, and an additional covering is required (Magen Avraham, subpar. 2). On a mezuzah, see Yoreh De’ah 286.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להניח תפילין במיטה תחת רגליו, לצד גופו או כנגד ראשו ממש, אף בכלי בתוך כלי ואף בלא אשתו, מפני ביזיון. מותר להניחן למראשותיו שלא כנגד ראשו בכלי אחד. כשמתכוון לשמש צריך כלי בתוך כלי, והכר נחשב כלי (ט״ז ומגן אברהם ס״ק ג׳). אשתו במיטה בלא כוונה לשמש אינה מחייבת שני כיסויים לדעת המחבר. הט״ז מחמיר אף כשאינו מתכוון לשמש (ס״ק ד׳).**
+- **EN** — **Do not place tefillin in the bed under one’s feet, at one’s side, or directly beneath one’s head, even inside two coverings and without one’s wife present, because it is degrading. They may be kept near the head, away from the spot directly beneath it, in one covering. If relations are intended, two coverings are required, and the pillow counts as a covering (Taz and Magen Avraham, subpar. 3). On the author’s view, having one’s wife in the bed without intent to have relations does not require two coverings. Taz is stringent even without that intent (subpar. 4).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש שכתבו שבכיס הנחת הטלית על התפילין היא ביזיון. לכיסוי או לשמירתן מותר (שערי תשובה ס״ק ד׳). כשהבתים בתיק והרצועות יוצאות ממנו, כיסוי נוסף נותן שני כיסויים לבתים בלבד. נראה למחבר שעיקר הדין בבתים, וצריך להתיישב למעשה אם גם הרצועות צריכות שני כיסויים.
+- **EN** — Some write that placing a tallit on tefillin in a pouch degrades the tefillin. When the tallit serves to cover or protect them, it is permitted (Sha’arei Teshuvah, subpar. 4). If the housings are in their case and the straps extend outside it, an additional covering gives only the housings two coverings. The author takes the rule to concern primarily the housings and leaves it open in practice whether the straps also require two.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההיתר למראשותיו מן הצד נאמר כשאין מקום אחר המשתמר מן העכברים. כשאפשר לשמרן במקום אחר, אין דרך ארץ להניחן במיטתו, אלא בגובה שלושה טפחים מעל מראשותיו או שלושה למטה (מגן אברהם ס״ק ד׳). אף ישיבה בשווה עם התפילין על ספסל אחד היא ביזיון (יורה דעה רפ״ב).**
+- **EN** — **The permission to place tefillin off to one side near the head applies when no other place is safe from mice. If they can be kept safely elsewhere, it is improper to leave them in the bed unless they are three tefachim above or below the head of the bed (Magen Avraham, subpar. 4). Even sitting at the same level as tefillin on one bench is degrading (Yoreh De’ah 282).**
+
+- **HE** — **בתיבת בית הכנסת שיושבים עליה כספסל, יש להניח חלל שלושה טפחים מפתחה העליון עד התפילין, ולפחות טפח, שלא יהא כיושב עליהן. כן בסידורים ובשאר ספרים, וכן המנהג ואין לשנות (שערי תשובה ס״ק ה׳).**
+- **EN** — **In a synagogue chest that doubles as a bench, leave three tefachim of space from the top opening to the tefillin, with one tefach as the minimum, to avoid sitting as though directly on them. This also applies to prayer books and other sacred books. Retain the established custom (Sha’arei Teshuvah, subpar. 5).**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח ושימש בתפילין, לא יגע אף ברצועות קודם נטילת ידיים, שידיו עסקניות ובוודאי נגע במקום הטעון נטילה. אחר הנטילה יחלוץ עד שיקנח הקרי, ואז מותר לחזור ולהניח, שבעל קרי מותר בתפילין (סוכה כ״ו ע״ב). ישן בתפילין וראה קרי, לא יגע בבתים אלא יחלוץ ברצועות, ויקנח וייטול ידיו.**
+- **EN** — **If he forgot and had relations while wearing tefillin, he must wash his hands before touching even the straps, since his hands certainly touched an area that requires washing. After washing, remove them until he wipes away the emission. He may then put them on again, since a ba’al keri may wear tefillin (Sukkah 26b). If he slept in tefillin and had an emission, he removes them by the straps without touching the housings, then wipes himself and washes his hands.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי המנהג ללבוש כל היום, בסעודת קבע חולץ ומניחן על השולחן, וחוזר ומניחן בשעת ברכת המזון. באכילת עראי אינו חייב לחלוץ (שולחן ערוך סעיף ח׳). לפי מנהגנו, לדעת המחבר אין נכון לאכול בתפילין אפילו עראי.
+- **EN** — Under the custom of all-day wear, remove them for a regular meal, place them on the table, and put them back on for Birkat Hamazon. A snack does not require removal (Shulchan Aruch, se’if 8). Under the author’s custom, he considers it improper to eat even a snack in tefillin.
