@@ -10656,3 +10656,31 @@
 
 - **HE** — אפשר לעסוק בחשבונות כדי להסיח את דעתו מדברי תורה במקום האסור.
 - **EN** — One may keep one’s mind on calculations to avoid thinking about Torah in a prohibited place.
+
+# Orach Chaim — סימן 86
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרחיקים ממים סרוחים, ממי שריית פשתן וקנבוס, ממי כיבוס בגדי קטנים שיש בהם צואה, מהקאות שריחן רע, מליחות סרוחות ומשופכים שהסריחו בכלי. אשה אינה מברכת במקוה סרוח. מי שהביא דבר סרוח סמוך לבית הכנסת חייב לסלקו גם אם קדם לבית הכנסת.**
+- **EN** — **Keep away from foul water, water used to soak flax or hemp, water used to wash children’s garments soiled with feces, foul-smelling vomit, foul secretions and standing wastewater that has begun to stink. A woman may not bless in a foul-smelling mikveh. Whoever brought a foul-smelling substance near a synagogue must remove it even if it predates the synagogue.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור שיעור ההרחקה כצואה: לפניו כמלא עיניו, ומאחוריו ארבע אמות ממקום שכלה הריח. למעשה נשאר הדין בצריך עיון.**
+- **EN** — **The Tur gives the same distances as for feces. In front, it must be beyond the full range of sight. Behind, keep four cubits beyond where the odor ends. The practical ruling requires further study.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור משווה מי משרה ומים רעים לצואה על פי המשנה. רש״י והרמב״ם מפרשים את שיעור המשנה על מי רגלים, והרמב״ם לא כתב שיעור הרחקה למים רעים ולמי משרה בדין העוסק בהם.
+- **EN** — The Tur reads the Mishnah as equating foul water and soaking water with feces. Rashi and Rambam read the distance in the Mishnah as referring to urine, and Rambam specifies no distance in his ruling on foul water and soaking water.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — גדולי החכמים לא התפללו במקום שיש בו שכר או מורייס בשעת עיפושו. ריחם העז קשה למי שאינו רגיל בו כריח של שכרות, ודינו שונה מריח טינוף האסור מעיקר הדין.
+- **EN** — The leading sages avoided praying where there was beer or fish brine as it spoiled. Their strong odor is hard to tolerate for someone unaccustomed to it, like the smell of intoxication. It differs in law from the intrinsically prohibited odor of filth.
