@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 42
+- **Target:** Orach Chaim, Siman 43
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–41 passed editorial and structural review, totaling 539 se’ifim.
+- **Review status:** Simanim 1–42 passed editorial and structural review, totaling 552 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 42 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 43 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -71,3 +71,5 @@ Siman 39 is complete. All six se’ifim passed Hebrew source, bilingual, and str
 Siman 40 is complete. All five se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled designated and undesignated coverings, the limited permission to store tefillin near the head of the bed, and the different handling after relations and after an emission during sleep. The author’s practical doubt about covering the straps remains explicit. Next is Orach Chaim 41:1.
 
 Siman 41 is complete. All four se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review retained the baraita’s pressure condition and four-kav measure, the ordinary headwear and manure rules, the alternative readings, and the author’s final distinction between sitting at home and carrying a load on the road. Next is Orach Chaim 42:1.
+
+Siman 42 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled preliminary designation, actual or permanent use, explicit conditions, consent through agency, and the difference between lowering sanctity and ordinary use. The author’s doubts on verbal designation and on the scope of Riaz’s position remain explicit. Next is Orach Chaim 43:1.

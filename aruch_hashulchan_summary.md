@@ -7010,3 +7010,142 @@
 
 - **HE** — לפי הרמ״א שיעור ארבעה קבין נאמר בדבר שדרכו לשים על ראשו, ואיסור מטפחת בדבר שאינו רגיל. המחבר מתקשה, שאין דרך ללבוש דבר של ארבעה קבין, וכל שכן בפירוש הט״ז שמטפחת אסורה אם דוחקת, ובלא דחיקה מותר עד ארבעה קבין, שאין דחיקה מצויה במצנפת. יש שמחלקים לפי מנהג המקום בנשיאת משאות על הראש (מגן אברהם). המחבר מחלק בין בית לדרך על פי לשון ״נושא משא״.
 - **EN** — On Rema’s reading, the four-kav limit applies to habitual headwear, and the ban on a cloth applies when it is not ordinarily worn. The author finds this difficult because customary headwear does not weigh four kav. He finds Taz’s reading still harder. Taz forbids even a cloth if it presses, and permits up to four kav without pressure, but a turban ordinarily does not press in that way. Another view distinguishes places where carrying loads on the head is customary from places where it is not (Magen Avraham). The author reads “carrying a load” as referring to travel and distinguishes travel from sitting at home.
+
+# Orach Chaim — סימן 42
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים של יד מתפילין של ראש, ואף אין מעבירים רצועה משל ראש לשל יד. משל יד עושים של ראש, ויעשה ארבעה בתים (סימן ל״ב).**
+- **EN** — **Do not convert a head tefillah into an arm tefillah or transfer its strap to an arm tefillah. An arm tefillah may be converted into a head tefillah by making four compartments (Siman 32).**
+
+### טעם הדין / Rationale
+
+- **HE** — קדושת של ראש חמורה מפני השי״ן שבבית, ועוד שבו שי״ן ודל״ת מרוב אותיות השם, ובשל יד היו״ד בלבד. מעלין בקודש ואין מורידין.
+- **EN** — The head tefillah has greater sanctity because of the shin on its housing. It also bears the shin and dalet, two of the three letters of Hashem’s Name represented on the tefillin, while the arm tefillah bears only the yod. One may increase sanctity but may not lower it.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההורדה אסורה אחר שלבשן. בשל ראש חדשה מותר לכסות את הבתים בעור אחד שייראו כבית אחד ולעשותה של יד, שהזמנה לאו מילתא היא. אף רצועה חדשה שנתנה בשל ראש ישנה ועדיין לא לבשה, מותר להעבירה לשל יד. התנה מתחילה שיוכל לשנות, מותר אף משל ראש לשל יד.**
+- **EN** — **Lowering sanctity is prohibited after the tefillin have been worn. For an unworn head tefillah, cover its compartments with one piece of leather so they appear as one, and it may serve as an arm tefillah, since designation alone does not prevent the change. A new strap installed on an old head tefillah may likewise be transferred to an arm tefillah before the strap has been worn. A condition made at the outset permits even conversion from head to arm.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תנאי בקלפים המוכנים לספר תורה, תפילין ומזוזות מתיר להשתמש בהם לחול, כגון לכתוב גיטין. לענין קלף שכבר התחיל לכתוב עליו, עיין סעיף י״ב. אין סתם כתנאי, אבל די במחשבה, ואף כשמוכח מן העניין שזו דעתו הרי הוא כמפורש. מנהג הסופרים להשתמש במקצת הקלפים לחול נחשב כתנאי (ט״ז ס״ק א׳).
+- **EN** — A condition on parchment prepared for a Torah scroll, tefillin, or mezuzot allows ordinary use, such as writing gittin. For parchment on which writing has begun, see se’if 12. Designation without qualification carries no condition. A mental condition suffices, and circumstances that clearly show such intent are treated as explicit. The scribes’ practice of using some parchment for ordinary purposes counts as a condition (Taz, subpar. 1).
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפסקה רצועה סמוך לקשר, הסתפק מגן אברהם אם להפכה ולקשור בקצה השני, ואליה רבה מתיר. המחבר אוסר להפוך את מקום קשר הדל״ת או היו״ד לרצועה פשוטה. שאר הרצועה מותר להפוך, שקדושתה שווה למעלה ולמטה.**
+- **EN** — **If a strap breaks near its knot, Magen Avraham questions whether it may be reversed and knotted at the other end. Eliyah Rabbah permits it. The author forbids using the place of the dalet or yod knot as plain strap, but permits reversing the rest, whose sanctity is the same at either end.**
+
+### טעם הדין / Rationale
+
+- **HE** — קל וחומר מן השי״ן שבבית של ראש שאסור להורידו. ברצועה פשוטה אין הבדל בין סמוך לבית לרחוק ממנו, שכולה נכרכת ביד או תלויה מן הראש. בקרשי המשכן הצד התחתון סמוך לקרקע וכבודו פחות. מסתבר שעיקר ספק מגן אברהם במקום הקשר (ס״ק ג׳ ושערי תשובה).
+- **EN** — The prohibition follows a fortiori from the shin on the head housing, whose sanctity may not be lowered. For plain strap there is no difference between the parts near and far from the housing. The whole strap is wound around the arm or hangs from the head. The Tabernacle boards differ because the lower end lies close to the ground and has less honor. The author thinks Magen Avraham’s doubt chiefly concerns the place of the knot (subpar. 3 and Sha’arei Teshuvah).
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, הכין כלי לתפילין והניחן בו, נתקדש ואסור לחול. הכין ולא השתמש, או השתמש עראי בלא הכנה, נשאר חול. המחבר מדייק ששימוש קבוע עושה גם הכנה, ונראה לו ששלושה ימים הם קביעות. אמר בשעת השימוש שאינו לקביעות, אינו מקדישו אף בשימוש ימים רבים.**
+- **EN** — **According to Rambam, a container prepared for tefillin and then used for them becomes sacred and may not be used for ordinary purposes. Preparation without use, or temporary use without preparation, leaves it ordinary. The author infers that regular use itself constitutes preparation and suggests that three days constitute regular use. A statement at the time of use that it is temporary prevents sanctification even after many days of use.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי זה ההיתר בצר ולא הזמין (ברכות כ״ג ע״ב) הוא בשימוש עראי. אמירה שאינו משתמש לקביעות היא תנאי.
+- **EN** — On this reading, the permission in Berachot 23b for wrapping without prior designation concerns temporary use. A statement that the use is temporary functions as a condition.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ייחד סודר לתפילין לעולם, וכרך בו פעם אחת, אסור לכרוך בו מעות. ייחוד סתם נחשב לעולם. פירש מתחילה שאינו לעולם, הרי זה תנאי ומותר גם אחר שימושים רבים.**
+- **EN** — **After a cloth has been designated permanently for tefillin and used for them once, it may not be used to wrap money. Unqualified designation counts as permanent. If one expressly limited the designation at the outset, that condition permits ordinary use even after repeated use for tefillin.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הזמינו הוא והשתמש בו אחר, המחבר מסתפק ומצדד שאינו מתקדש, אלא אם כן המשתמש הוא המייעד. ועיין בסעיף י׳ כשהשימוש בהסכמת הבעלים.
+- **EN** — If one person designated it and another used it, the author raises a doubt and inclines to require the person designating it to use it himself. See the role of the owner’s consent in se’if 10.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — בשלטי גיבורים נחלקו ריא״ז וזקנו רבינו ישעיה אם הזמנה טעונה מעשה. לזקנו, קרקע אינה נזמנת בדיבור, ומיטלטלין נזמנים. אמר ״יהא סודר זה לתפילין״ וקשר בו תפילין אפילו לשעה, אסור לקשור בו מעות.
+- **EN** — Shiltei Gibborim records a dispute between Riaz and his grandfather R. Yeshayah over whether designation requires an act. His grandfather distinguishes land, which cannot be designated by speech, from movable goods, which can. If one designated a cloth for tefillin verbally and tied tefillin in it even temporarily, he may no longer wrap money in it.
+
+- **HE** — לריא״ז גם מיטלטלין צריכים מעשה, כגון שתפר כיס או תיקן בו דבר לתפילין. נשתמש אחר התיקון אף לשעה, נאסר. בדיבור בלבד ושימוש לשעה מותר, אבל ייחדו לתפילין לעולם והניחן בו, הרי זו הזמנה גמורה.
+- **EN** — Riaz requires an act even for movable goods, such as sewing a pouch or adapting it for tefillin. After such an act, even temporary use prohibits ordinary use. Speech alone followed by temporary use does not prohibit it, but permanent designation followed by use is fully effective.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — עולה מריא״ז שדיבור מועיל לייחוד עולמי, ומעשה אף בלא ייחוד עולמי. המחבר תמה, שלבית יוסף כל הזמנה צריכה להיות לעולם, וייחוד לזמן הוא כתנאי. שמא ריא״ז סובר שתנאי אינו מועיל להוציא לחול לגמרי, אלא להוריד לקדושה קלה כשל ראש לשל יד (מנחות ל״ד ע״ב). שאר הפוסקים לא חילקו, ונשאר בצריך עיון.
+- **EN** — Riaz’s view implies that speech suffices for permanent designation, while an act suffices even without permanence. The author questions this because Beit Yosef requires permanence for any designation and treats a time limit as a condition. Perhaps Riaz permits a condition to lower sanctity, as in changing head tefillin to arm tefillin (Menachot 34b), but not to permit ordinary use altogether. The other authorities did not make this distinction, and the author leaves the issue open.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר פוסק כתוספות (סנהדרין מ״ח ע״א, ד״ה נתנו) בדעת רבינו ישעיה. נטלו בידו וייחדו בדיבור, מועיל. דיבור בלא נטילה אינו מועיל. אין צריך אריגה דווקא, שהוזכרה לרבותא של היתר רבא.**
+- **EN** — **The author follows Tosafot’s account of R. Yeshayah (Sanhedrin 48a, s.v. Natnu). Verbal designation is effective when one takes the object in hand and designates it. Speech alone is ineffective. Weaving is not required. The example is given to show the extent of Rava’s permission even in that case.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם, עשה כיס לתפילין וכרך בו אף על דעת לפנותן, נאסר. הוסיף דבר לכיס קיים לשמן, נאסר בשימוש כזה עד שיסיר את התוספת. כרך פעם אחת על דעת להשתמש לעולם, נאסר אף בלי הזמנה קודמת (ס״ק ה׳).**
+- **EN** — **According to Magen Avraham, a pouch made for tefillin becomes forbidden for ordinary use once used for them, even with intent to remove them. If an existing pouch was adapted for them, such use prohibits it until the addition is removed. One use with intent to use it permanently also prohibits it, even without prior designation (subpar. 5).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסנהדרין מ״ח ע״א השוו זאת להזמנה למת (יורה דעה שס״ד). המחבר מסתפק בשניהם אם הכנה בדיבור אוסרת כשמשתמש על דעת לפנות, או רק הכנה במעשה. לשון הטור והשולחן ערוך שם נוטה קצת למעשה דווקא, ונשאר בצריך עיון לדינא.
+- **EN** — Sanhedrin 48a compares this to designation for the dead (Yoreh De’ah 364). In both cases the author asks whether verbal designation followed by use with intent to remove has this effect, or whether preparation by an act is required. The wording of Tur and Shulchan Aruch there slightly favors requiring an act. The law remains open for him.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לקטן יש מעשה ואין לו מחשבה (חולין י״ג ע״א). הזמנתו בלבד אינה אוסרת גוף קדושה, אבל אם ייחד כלי והניח בו קדושה, נאסר. אף הזמנה שבמעשה מועילה בקטן.**
+- **EN** — **A minor’s act has legal effect, while his intent alone does not (Chullin 13a). His designation alone cannot prohibit ordinary use of an intrinsically sacred object, but a container he designated and then used for a sacred object becomes forbidden. His designation by an act also takes effect.**
+
+- **HE** — **אין אדם אוסר דבר שאינו שלו. ייחד הבעלים והשתמש אחר מעצמו, אינו נאסר, וכל שכן כשהאחר ייחדו מעצמו. ייחד האחר בהסכמת הבעלים והניחו בו קדושה, נאסר אף אם האחר הניחה בהסכמתם, שהוא כשלוחם. גנב בגד ועשה ממנו כיס לתפילין, קנה בשינוי מעשה ויכול לאוסרו.**
+- **EN** — **One cannot prohibit ordinary use of someone else’s property. If the owner designated it and another used it on his own initiative, it does not become forbidden. All the more so if someone else designated it on his own. If another designated it with the owner’s consent and a sacred object was placed in it, it becomes forbidden even if that other person placed it there with consent, since he acts as the owner’s agent. A thief who makes a stolen garment into a tefillin pouch acquires it through physical transformation and can render it forbidden.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, קלף המעובד לשם תפילין אסור לכתיבת דברי חול. בתשמיש קדושה, כגון כיס תפילין, הזמנה לבד אינה אוסרת. בגוף הקדושה הזמנה אוסרת, כעגלה ערופה שנאסרה בהזמנה (סנהדרין מ״ח ע״א).**
+- **EN** — **According to Rema, parchment processed for tefillin may not be used for ordinary writing. Designation alone does not prohibit ordinary use of an accessory to a sacred object, such as a tefillin pouch. It does prohibit ordinary use of an intrinsically sacred object, as the designated heifer whose neck is to be broken becomes prohibited by designation (Sanhedrin 48a).**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגוף הקדושה, הזמנה לבד אוסרת להוציאו לחול לדעת הרמ״א שהמחבר נוקט, אבל אינה אוסרת להוריד לקדושה קלה. לכן מותר לשנות בתי של ראש חדשים לשל יד (מנחות ל״ד ע״ב). רצועות הן תשמיש קדושה.**
+- **EN** — **The author follows Rema that designation alone prohibits ordinary use of an intrinsically sacred object, although it permits a change to lesser sanctity. Thus new head-tefillin housings may be changed to arm use (Menachot 34b). Straps are accessories to sanctity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים, והגר״ז מכריע כן, שגם גוף הקדושה אינו נאסר עד מעשה בגופו, כגון שהתחיל לכתוב על הקלף. אחר כך אין תנאי מתיר חול בעודו בקדושתו. בתשמישי קדושה תנאי מועיל לכל הדעות אף בקדושתם (סימן קנ״ד), ובלבד שאין התשמיש מגונה (סימן קנ״א).
+- **EN** — Another view, favored by Shulchan Aruch HaRav, requires an act on the object itself, such as beginning to write on the parchment. After that act, a condition does not permit ordinary use while the object retains its sanctity. All agree that a condition can permit ordinary use of sacred accessories even while they retain their sanctity (Siman 154), provided the use is not degrading (Siman 151).
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשמישי מצוה, כגון ציצית, שופר, אתרוג, לולב ונר חנוכה, מוקצים מחמת מצוותם ואסורים בשימוש חול בשעת המצוה. אחר שנעשתה המצוה מותר להשתמש בהם לחול אף אחר פעמים רבות, בלא תנאי. לכן כלי המיוחד לאתרוג מותר לחול אחר סוכות.**
+- **EN** — **Mitzvah objects such as tzitzit, shofar, etrog, lulav, and a Chanukah lamp are set aside for their mitzvah and may not be used for ordinary purposes while it applies. Once the mitzvah is over, ordinary use is allowed even if the objects were used for it many times, with no condition required. A container designated for an etrog may therefore be used for ordinary purposes after Sukkot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — את היתר התנאי בדבר שבקדושה שבמגן אברהם ס״ק ו׳ מפרש המחבר בלא הזמנה קודמת, כבסעיף ד׳. כשהיתה הזמנה, אין תנאי מועיל במקרה הנדון לעיל סעיף ט׳ (שם ס״ק ה׳).
+- **EN** — The author reads Magen Avraham’s permission based on a condition for a sacred item (subpar. 6) as applying where there was no prior designation, as in se’if 4. Where there was prior designation, the condition is ineffective in the case discussed in se’if 9 (Magen Avraham, subpar. 5).
