@@ -8301,3 +8301,36 @@
 
 - **HE** — בגמרא שליח ציבור היה ממונה לצורכי העיר והוציא את הרבים בשלוש תפילות כל יום (רש״י חולין כ״ד ע״ב). במשנה ״חזן״ גם מלמד תינוקות, שמש או שליח בית דין. בערוך הוא שליח ציבור מלשון חוזה, שרואה איך יקרא. בימינו חזן ושליח ציבור אחד הם, בעיקר לתפילה ולניגון בשבתות ובמועדים, והקהל מתפלל בעצמו. לכן אין מדקדקים כבעבר, אך חובה שיהא ירא ה׳.
 - **EN** — In the Gemara, the community’s representative managed town affairs and discharged the public obligation in the three daily prayers (Rashi, Chullin 24b). In the Mishnah, chazzan can also mean a teacher, attendant, or court officer. Aruch derives it from seeing how the reading should be done and identifies it with the prayer leader. In the author’s time the terms converged for someone appointed principally to pray and chant on Shabbat and festivals. Since people pray for themselves, selection is less exacting, but fear of Hashem remains obligatory.
+
+# Orach Chaim — סימן 54
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישתבח סמוכה לברוך שאמר דרך הזמירות ולכן אינה פותחת בברוך. אין אומרה בלי ברוך שאמר ומקצת מזמורים. עונים אמן רק אחר ״חֵי העולמים״, חי בציר״י, ולא אחר ״גדול ומהולל בתשבחות״ אף שבזה מסתיים הלל. אין המנהג לענות על ברכת עצמו, אבל המסיים עם החזן עונה (נ״א:ד׳).**
+- **EN** — **Yishtabach is joined to Baruch She’amar through the psalms and therefore does not open with Baruch. It requires Baruch She’amar and some psalms. Answer amen only after Chei HaOlamim, with a tzeirei in Chei, rather than after Gadol UMehulal BaTishbachot, even though Hallel ends with similar words. The custom is to answer amen to the leader when finishing together, but not to one’s own blessing (51:4).**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפסיקים בדברי חול בין ישתבח ליוצר. אף שנפרדים בקדיש, הם מסדר תפילה אחד. בירושלמי אמרו שעבירה היא וחוזר עליה ממערכי המלחמה. ״ממעמקים״ בעשרת ימי תשובה בכלל סדר התפילה, כדרך שהרמב״ם קבע אז ישיר אחר ישתבח.**
+- **EN** — **Ordinary speech between Yishtabach and Yotzer is forbidden. Although Kaddish separates the sections, they belong to one service. The Yerushalmi treats such speech as an offense for which one withdraws from the ranks of battle. MiMa’amakim during the Ten Days of Repentance belongs to the service, much as Rambam places Az Yashir after Yishtabach.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים להפסיק לצורך ציבור, צדקה, ברכת חולה או קובלנה לדין. כשחוזרים יאמר החזן מקצת זמירות לפני קדיש, שאין קדיש בלא שבח קודם, ולכן אין מתחילים ערבית בקדיש. יחיד שהובאו לו טלית ותפילין לפני קדיש מניח ומברך. בין קדיש לברכו וכל שכן אחר ברכו קודם יוצר אין מפסיקים כלל.**
+- **EN** — **Some permit an interruption for a communal need, charity, a blessing for the ill, or requesting justice. On resuming, the leader says some psalms before Kaddish, which requires preceding praise. For this reason Maariv does not start with Kaddish. An individual who receives tallit or tefillin before Kaddish puts them on with the blessings. Do not interrupt at all from Kaddish to Barechu, and certainly not after Barechu before Yotzer.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפסק מצוה נקבע לפני קדיש, שאין להפסיק אחריו על פי הקבלה. חוזרים למקצת הזמירות כדי להסמיך קדיש. בזמן המחבר לא הפסיקו שם, ועיכובים וצדקה קבעו קודם קריאת התורה. חזן מניח טלית ותפילין קודם ישתבח (נ״ג:ב׳).
+- **EN** — A mitzvah interruption was placed before Kaddish because Kabbalah precludes interruptions after it. Reciting some psalms again gives Kaddish an immediate antecedent. In the author’s time this interval was not used for such interruptions, and claims or charity were handled before Torah reading. The leader puts on tallit and tefillin before Yishtabach (53:2).
+
+- **HE** — במקום שנוהגים פריסת שמע אחר העמידה והקדיש, אין אומרים שני קדישים רצופים בלי מזמורים ביניהם, ויש לקצר בקדישים.
+- **EN** — Where the introductory public recitation of Shema is held after the Amidah and Kaddish, two Kaddishes must have psalms between them. Keep the number of Kaddishes down.

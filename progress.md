@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 54
+- **Target:** Orach Chaim, Siman 55
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–53 passed editorial and structural review, totaling 671 se’ifim.
+- **Review status:** Simanim 1–54 passed editorial and structural review, totaling 675 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 54 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 55 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -99,3 +99,5 @@ Siman 51 is complete. All 9 se’ifim passed Hebrew source, bilingual, and struc
 Siman 52 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the priorities for shortening Pesukei DeZimrah, the conditions for joining a late congregation, the disputes about making up omissions, and the doubtful morning blessings after prayer. Next is Orach Chaim 53:1.
 
 Siman 53 is complete. All 32 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed age and beard requirements against occasional service and public-fast exceptions, reconciled objections to appointment with protection from removal on rumor, and checked congregational consent, compensation, and the distinction between assistance and succession. Next is Orach Chaim 54:1.
+
+Siman 54 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the conclusion of Yishtabach, practical distinctions between ordinary speech and communal needs, the requirement for a recitation before Kaddish, and the different timing of tallit and tefillin for the leader and others. Next is Orach Chaim 55:1.
