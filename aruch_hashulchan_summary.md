@@ -10810,3 +10810,324 @@
 
 - **HE** — גם במקום שמחמירים, מותר ללכת ולהתפלל בימים נוראים החל מיום ראשון של סליחות, וכן כשמתאספים רבים, בביקור הנהוג לאחר לידה ובנישואי בן או בת. אף בימי נידתה חייבת בברכת המזון כשנקייה מדם וטינוף. לא תביט בספר התורה בשעת הגבהה.
 - **EN** — Even where the stringent custom is observed, she may attend and pray on the High Holidays beginning with the first day of Selichot, at comparable large gatherings, on the customary visit after childbirth or at a son’s or daughter’s wedding. Even during menstruation she must recite Birkat HaMazon when clean of blood and filth. She should not look at the Torah scroll when it is lifted.
+
+# Orach Chaim — סימן 89
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מצות עשה להתפלל בכל יום, בלי מניין, נוסח או זמן קבועים מן התורה. נשים ועבדים חייבים, שאין זו מצוה שהזמן גרמה. כל אחד משבח את הקב״ה, מבקש צרכיו בתחינה ומסיים בשבח ובהודיה על הטובה שקיבל, לפי כוחו.**
+- **EN** — **Rambam counts daily prayer as a positive commandment, with no number, text or time prescribed by Torah law. Women and slaves are obligated because it is not time-bound. Each person praises Hashem, pleads for what they need and concludes with praise and thanks for the good they have received, according to their ability.**
+
+### טעם הדין / Rationale
+
+- **HE** — מפי השמועה למדו שעבודה שבלב היא תפילה.
+- **EN** — The received interpretation identifies service of the heart as prayer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ן חולק ורואה תפילה כחיוב מדרבנן. לרמב״ם נוסח התפילה וזמניה מדרבנן, ולכן ספק התפלל אינו חוזר על התפילה הקבועה. בדין בעל קרי נאסרה התפילה הקבועה, אבל יכול להתחנן על צרכיו בלי להזכיר את השם המיוחד ולצאת ידי חובתו מן התורה. חיוב נשים לשיטה זו הוא בתפילה ותחנונים לפני הקב״ה.**
+- **EN** — **Ramban disagrees and treats prayer as a rabbinic obligation. For Rambam, the prescribed text and times are rabbinic, so someone unsure whether they prayed does not repeat the fixed prayer. Under the rule for a seminal emission, the fixed prayer was prohibited, but personal supplication without uttering the distinctive divine name could fulfil the Torah obligation. On this view, women are obligated in personal prayer and supplication before Hashem.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהספק הוא על אחת משלוש התפילות וכבר התפלל את האחרות, יצא ממילא ידי חובתו מן התורה.
+- **EN** — When the doubt concerns one of the three prayers and the others were already said, the Torah obligation has already been fulfilled.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שהרמב״ם למד ממשה להקדים שבח לבקשה. שלוש חטיבות התפילה נמשלו לעבד המשבח את רבו, מבקש ממנו ולבסוף מודה לו. אם כך לפני בשר ודם, קל וחומר לפני הקב״ה, ועל יסוד זה תיקנו אנשי כנסת הגדולה את סדר התפילה.
+- **EN** — The author explains that Rambam derives putting praise before petition from Moshe. The three divisions of prayer resemble a servant who praises his master, makes a request and finally gives thanks. If this is appropriate before a human master, all the more so before Hashem. The Men of the Great Assembly established the order of prayer on this basis.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אף לרמב״ן עיקר החיוב מן התורה, אלא שאינו במניין המצוות ודינו כדין דרבנן לעניין ספק. כך ביאר הרמב״ן שמסחר בשבת אסור מן התורה מכוח השביתה, אף שאינו ממלאכות שעונשן סקילה.
+- **EN** — The author understands Ramban to hold that the underlying duty comes from the Torah, though it is not counted separately among the commandments and doubts are treated as in rabbinic law. Ramban likewise explains that commerce on Shabbat is prohibited by the Torah’s requirement of rest, though it is outside the categories of labor punishable by stoning.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — התפילה עומדת במקום העבודה לאחר החורבן. לרמב״ן מצות עבודה בכל הלב מחייבת כוונה רצויה, והתפילה בכלל עבודה זו. כשם שהוא מונה ברכת התורה כהודאה על נתינת התורה, כך מתחייבים להודות על החסדים ולבקש בכל יום רחמים על הבריאות והפרנסה. לדעת המחבר זו חובה מן התורה גם אם אינה נמנית כמצוה בפני עצמה.
+- **EN** — Prayer takes the place of the Temple service after the destruction. For Ramban, wholehearted service requires proper intent, and prayer is part of that service. Just as he counts the Torah blessing as thanks for the gift of Torah, so one must give thanks for kindnesses and ask daily for mercy in matters of health and livelihood. The author regards this as a Torah duty even if it is not counted as a separate commandment.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, תפילה לרמב״ן היא עניין כללי הכולל את כל המצוות, ולכן אינה נמנית בפרטיהן. היא כעמידה לפני המלך פנים בפנים, ומשום כך מתפללים בעמידה באימה ויראה, ובחזרת שליח הציבור אומרים קדושה כמלאכים.
+- **EN** — The author understands Ramban to treat prayer as encompassing all the commandments, which accounts for its omission as a separate item. Prayer resembles standing face to face before the King. One therefore prays standing in awe and fear, and in the repetition the congregation says Kedushah like the angels.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשנות את נוסח אנשי כנסת הגדולה, ובפרט אין להחליף את לשון הקודש בנוסח לועזי. ההבדלים הקטנים בין מנהגי אשכנז וספרד מותרים, שכן שניהם התקבלו מקדם ושווים במניין הברכות ובעיקריהן.**
+- **EN** — **The wording established by the Men of the Great Assembly must be preserved, and in particular Hebrew must not be replaced with a foreign-language liturgy. Minor differences between Ashkenazic and Sephardic rites are permitted because both were accepted long ago and agree in the number and essential content of the blessings.**
+
+### טעם הדין / Rationale
+
+- **HE** — דוד התפלל ערב, בוקר וצהריים ודימה את התפילה לקטורת. דניאל התפלל שלוש פעמים ביום ומסר נפשו עליה. אנשי כנסת הגדולה, ובהם נביאים, קבעו את הנוסח ברוח קדושתם.
+- **EN** — David prayed evening, morning and midday and compared prayer to incense. Daniel prayed three times daily and risked his life for it. The Men of the Great Assembly, who included prophets, established the wording through their holy inspiration.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — שלוש הברכות הראשונות הן שבח, שלוש האחרונות הודיה, והאמצעיות כוללות את צרכי היחיד והציבור. בברכות נרמזים גם עניינים נסתרים, ולפיכך אמרו שתפילה צורך גבוה.
+- **EN** — The first three blessings offer praise and the last three give thanks. The middle blessings cover individual and communal needs. The blessings also allude to hidden matters, and the sages describe prayer as serving a heavenly need.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שחרית כנגד תמיד של שחר, מנחה כנגד תמיד של בין הערביים, ומוסף כנגד קרבן מוסף בשבת, ביום טוב ובראש חודש. ערבית כנגד איברי תמיד של בין הערביים המתעכלים כל הלילה. ערבית לא נתקנה כחובה כשחרית ומנחה, אך כל ישראל קיבלוה עליהם לחובה.**
+- **EN** — **Shacharit corresponds to the morning daily offering, Minchah to the afternoon daily offering, and Musaf to the additional offering on Shabbat, festivals and Rosh Chodesh. Maariv corresponds to the limbs of the afternoon offering that burn throughout the night. Maariv was instituted without the obligatory status of Shacharit and Minchah, but all Israel accepted it as obligatory.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין לערבית קרבן בפני עצמו, אך יש לה יסוד בתפילות דוד ודניאל.
+- **EN** — Maariv has no offering of its own, but has a precedent in the prayers of David and Daniel.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית ציבור תיקנו נעילה אחר מנחה סמוך לשקיעה, להוסיף תחינה ובקשה. בחוץ לארץ אומרים אותה רק ביום הכיפורים, ואף תשעה באב אינו תענית ציבור לעניין נעילה. נמצאו שלוש תפילות ביום רגיל, ארבע בשבת, ביום טוב ובראש חודש, וחמש ביום הכיפורים.**
+- **EN** — **On a communal fast, Ne’ilah was established after Minchah near sunset to add supplication and petition. Outside the Land of Israel it is said only on Yom Kippur. Even Tisha B’Av lacks the status of a communal fast for Ne’ilah. Thus there are three prayers on an ordinary day, four on Shabbat, festivals and Rosh Chodesh, and five on Yom Kippur.**
+
+### טעם הדין / Rationale
+
+- **HE** — נעילה נקראת על שם נעילת שערי השמים בפני השמש. שחרית, מנחה וערבית מיוחסות גם לאברהם, יצחק ויעקב בהתאמה. מהירושלמי משמע כחיוב מן התורה לדעת הרמב״ם.
+- **EN** — Ne’ilah is named for the closing of heaven’s gates before the sun. Shacharit, Minchah and Maariv are also attributed to Avraham, Yitzchak and Yaakov respectively. The Yerushalmi implies a Torah obligation in line with Rambam.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות שחרית להתחיל עם הנץ החמה. אם התפלל משעלה עמוד השחר והאיר פני המזרח, יצא. זמנה עד סוף ארבע שעות, שליש היום.**
+- **EN** — **Shacharit should begin at sunrise. One who prayed once dawn broke and the eastern horizon began to brighten fulfilled the obligation. Its time extends to the end of four hours, one third of the day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הארת פני המזרח היא עמוד השחר, ולפניה לילה. הארת כל המזרח הנזכרת ביומא היא התפשטות האור לאחר מכן.
+- **EN** — The eastern horizon’s first brightening is dawn, and before then it is night. The lighting of the entire east mentioned in Yoma is the later spread of daylight.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — במדרש נאמר שמעמוד השחר להארת המזרח ארבעה מילין, ומשם להנץ עוד ארבעה. הירושלמי קורא לתחילה ״איילת השחר״, והגר״א מבחין בינה לעמוד השחר. המחבר מקשה מלשון המדרש, ואינו רואה בשיעור ארבעה מילין שבבבלי ראיה מוכרחת לדחיית דבריהם, לפי יישובו בשיטת רבינו תם.
+- **EN** — The Midrash gives four mil from dawn to the brightening of the east and four more to sunrise. The Yerushalmi calls the first point ‘ayelet hashachar,’ which the Vilna Gaon distinguishes from dawn. The author challenges this from the Midrash’s wording and, in light of his explanation of Rabbeinu Tam, sees no conclusive rejection of these sources in the Bavli’s four-mil interval.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההלכה כרבי יהודה ששחרית עד סוף ארבע שעות. מי שטעה או עבר ולא התפלל עד אז יתפלל עד חצות, ויש לו שכר תפילה בלי שכר תפילה בזמנה. הרמ״א כותב שלאחר חצות אין מתפללים שחרית.**
+- **EN** — **The ruling follows Rabbi Yehudah that Shacharit is due by the end of four hours. One who missed that time inadvertently or deliberately should pray by midday and receives the reward of prayer without the reward of prayer in its proper time. The Rema rules that after midday one may not pray Shacharit.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר חצות אין תשלומים למי שהזיד. מי שטעה או נאנס מתפלל מנחה ואחריה תפילת תשלומים, כמבואר בסימן ק״ח.**
+- **EN** — **After midday, one who deliberately missed Shacharit has no make-up prayer. Someone who missed it by mistake or through circumstances beyond their control prays Minchah followed by a make-up prayer, as explained in Siman 108.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שהרי״ף והרמב״ם לא נקטו חצות בפירוש, ההיתר המאוחר מבוסס על דעת חכמים שהתירו רק עד חצות. דברי הרמ״א על העובר אינם שוללים תשלומים לטועה.
+- **EN** — Although Rif and Rambam do not expressly mention midday, the later allowance rests on the sages’ view, which extends only to midday. The Rema’s ruling concerning a deliberate omission leaves the make-up prayer for an inadvertent omission in place.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משעלה עמוד השחר אין מקדימים לפתח חברו לתת לו שלום לפני תפילה. לטור אם פגש אותו באקראי יכול לומר לו שלום.**
+- **EN** — **From dawn one must not go to another person’s door to greet them with shalom before praying. The Tur permits saying shalom in a chance encounter.**
+
+### טעם הדין / Rationale
+
+- **HE** — שלום הוא שם הקב״ה, והמקבל פני חברו קודם פני השכינה דומה למקריב בבמה במקום במקדש.
+- **EN** — Shalom is a divine name. Greeting another person before greeting the Divine Presence is compared to offering a sacrifice at a private altar in place of the Temple.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין ללכת רק כדי להקביל פני חברו, אפילו באמירת ״צפרא דמרי טב״. כשהוצרך ללכת לעניין אחר התיר לשון זו. אין כורעים לפניו כשהשכים לפתחו, ויש אוסרים כריעה גם בלי השכמה לפתחו. משהתחיל בברכות השחר, אין לחוש כל כך.**
+- **EN** — **The Beit Yosef prohibits going solely to greet someone, even merely to say ‘Good morning.’ When one needed to go for another matter, he permits that wording. One must not bow when going to the person’s door, and some prohibit bowing even without doing so. Once one has begun the morning blessings, there is less concern.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפגישה בדרך יש מתירים לומר שלום, ויש מצריכים ״צפרא דמרי טב״ כדי שיזכור שלא להתעכב לפני התפילה.
+- **EN** — In a chance encounter, some permit saying shalom and others require ‘Good morning’ as a reminder to avoid delaying prayer.
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם מפרש שההיתר לומר ״צפרא דמרי טב״ הוא כשהולך לעסק ובדרך סר לפתח חברו. המחבר מקשה שלשון זו חסרה בדברי הבית יוסף, ושקשה להבחין בין ההולכים לפתחו לפי מטרתם. ועוד, אסור לעסוק בעסק לפני התפילה.
+- **EN** — The Magen Avraham explains that ‘Good morning’ is permitted when someone goes out on business and stops at the other person’s door along the way. The author questions the absence of this detail from the Beit Yosef’s wording and the distinction based on the visitor’s original purpose. Moreover, attending to business before prayer is prohibited.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים להשכים לפתח חברו באמירת ״צפרא דמרי טב״. להלכה, כדעת הבית יוסף לפי המחבר, עצם ההליכה להקביל פניו אסורה אף בלי דיבור. ״עסק״ שהותר שם פירושו עניין מצוה. אם הלך למצוה ופגשו, לדעה הראשונה מותר אף לומר שלום.**
+- **EN** — **Some permit going to another person’s door to say ‘Good morning.’ The practical ruling follows the author’s reading of the Beit Yosef, under which going to greet the person is itself prohibited even without speech. The permitted ‘business’ there means a mitzvah. If one encounters the person while going to perform a mitzvah, the first view even permits saying shalom.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי ברכות השחר מקילים בכריעה, או באמירת שלום בלי להשכים לפתחו. מותר אז גם להשכים ולומר ״צפרא דמרי טב״, אבל אסור להשכים ולומר שלום, אף למי שרגיל להקדים לו שלום.**
+- **EN** — **After the morning blessings one may be lenient about bowing or saying shalom without going to the person’s door. One may then also go to the door and say ‘Good morning,’ but going there and saying shalom remains prohibited, even to someone one regularly greets first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף לדעה שאין מתחילים בשלום בשוק, מותר להשיב שלום למי שהקדים לו.
+- **EN** — Even the view that prohibits initiating shalom in the marketplace permits returning the greeting.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעמוד השחר ועד תפילת שמונה עשרה של שחרית אסור להתעסק בצרכיו, לעשות מלאכה או לצאת לדרך.**
+- **EN** — **From dawn until the Shacharit Amidah one may not attend to personal affairs, work or set out on a journey.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש להקדים תפילה לדרכי חפציו ולהסמיכה לקימתו. העושה מלאכתו תחילה מקדים את עסקיו לעבודת שמים.
+- **EN** — Prayer should follow closely on rising and precede one’s personal affairs. Doing one’s work first gives it precedence over heavenly service.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לצאת לעסקיו אחרי מקצת הברכות ולפני שמונה עשרה. הרמ״א מביא מקילים לאחר ברכות שלפני ״ברוך שאמר״ וכותב שטוב להחמיר. לדעת התרומת הדשן והלבוש זו הלכה מעיקר הדין, וכן עיקר.**
+- **EN** — **One may not leave to attend to personal affairs after some of the blessings and before the Amidah. The Rema cites a lenient practice after some blessings before Baruch She’amar and advises stringency. Terumat HaDeshen and Levush hold that the prohibition is binding law, and the ruling follows them.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חפצי שמים מותרים לפני התפילה, כגון איסוף צדקה, הכנת צרכי שבת בערב שבת וצרכי יום טוב ביום טוב, ויציאה לדרך למצוה. יש מתירים לצאת אף לדבר הרשות כשהשיירה לא תמתין. קודם אור היום מותר לצאת בכל עניין.**
+- **EN** — **Activities for a mitzvah are permitted before prayer, including collecting charity, preparing for Shabbat on Friday, preparing for a festival on the festival itself, and traveling for a mitzvah. Some permit even ordinary travel if the caravan will not wait. Before daybreak one may leave for any purpose.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לאכול או לשתות קודם תפילה. לרוב הפוסקים מותר לשתות מים גם בשבת ויום טוב, שעדיין לא חל חיוב קידוש, אף שמלשון הרמב״ם משמע שאף טעימה אסורה. המנהג לשתות תה, והמחבר מתיר אף בסוכר, בין בפה ובין כשהומס בתה. גם קפה מותר.**
+- **EN** — **Eating and drinking before prayer are prohibited. Most authorities permit water even on Shabbat and festivals because the obligation of Kiddush has not yet taken effect, though Rambam’s wording implies that even tasting is prohibited. The practice permits tea, and the author permits sugar whether held in the mouth or dissolved in the tea. Coffee is also permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר נוטה לאסור חלב מפני שהוא משביע ומפני זיקתו לדם, אך המנהג להקל כשהוא ניתן לטעם בלבד. הוא מסתפק במי סודה ובלימונדה שלא לרפואה ונוטה לדונם כמים.
+- **EN** — The author inclines to prohibit milk because it satiates and because of its association with blood. The custom permits milk added only for flavor. He raises a doubt about soda water or lemonade taken for reasons other than health and inclines to treat them like water.
+
+### טעם הדין / Rationale
+
+- **HE** — הדרשה מחייבת להתפלל על דמו קודם אכילה. האוכל ושותה תחילה נוהג בגאווה, ובמים אין גאווה.
+- **EN** — The verse is read as requiring prayer for one’s life before eating. Eating and drinking first expresses pride, which does not apply to water.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכל ומשקה לרפואה מותרים קודם התפילה, גם במיחוש קל או לחיזוק הגוף בלי מיחוש, ואף אם אפשר לדחותם לאחר התפילה. בעל חולשת הלב יכול לאכול לרפואה.**
+- **EN** — **Food and drink taken for health are permitted before prayer, even for minor discomfort or to strengthen the body without a current ailment, and even if they could be taken after prayer. A person with weakness of the heart may eat for health.**
+
+### טעם הדין / Rationale
+
+- **HE** — אכילה לצורך רפואה אין בה משום גאווה.
+- **EN** — Eating for health does not express pride.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרעב והצמא היכולים לכוון יתפללו. לרמב״ם אם אינם יכולים לכוון לא יתפללו עד שיאכלו וישתו. לבית יוסף רשאים להתפלל אם רצו, אבל כשיש חשש נזק לגוף אסור להתפלל קודם אכילה ושתייה.**
+- **EN** — **Hungry or thirsty people who can concentrate should pray. Rambam rules that if they cannot concentrate, they must eat and drink before praying. The Beit Yosef allows them to pray first if they wish. If delaying food or drink risks bodily harm, they must eat and drink before praying.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף מקל לפי שבזמננו ממילא אין מכוונים כל כך. כשהבריאות בסיכון חלה חובת שמירת הגוף.
+- **EN** — The Beit Yosef allows this because concentration in prayer is generally limited in our times. Where health is at risk, the obligation to protect the body applies.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם התחיל לאכול לפני עלות השחר, לבית יוסף כדעת הרא״ש צריך להפסיק. לדעה השנייה, שהמחבר פוסק כמותה, אינו מפסיק אף לקריאת שמע. אם התחיל לאחר עלות השחר, לדעה זו מפסיק לקריאת שמע וחוזר לאכול, ואינו מפסיק לתפילה כשיש שהות להתפלל אחר כך.**
+- **EN** — **If a meal began before dawn, the Beit Yosef follows Rosh in requiring an interruption. Under the second view, which the author follows, one need not interrupt even for Shema. If one began after dawn, under this view one interrupts for Shema and resumes eating, without interrupting for prayer if time will remain to pray afterward.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למחבר הטור צדק בייחוס ההיתר לרמב״ם, שהרי התיר לגמור אכילה שהתחילה בהיתר אפילו לפני קריאת שמע. כך גם עולה מן הראב״ד והרשב״א. המנהג להמשיך בסעודות נישואין שהגיעו ליום. למחמירים אפשר שסעודת מצוה שונה. החומרא מחצות אינה מעיקר הדין.
+- **EN** — The author upholds the Tur’s attribution of the leniency to Rambam, who permits completing a meal begun permissibly even before Shema. This also follows from Raavad and Rashba. The custom permits wedding meals to continue into the day. Even under the stricter view, a mitzvah meal may differ. The stringency from midnight is beyond the requirements of law.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י אין להתחיל לימוד משהגיע זמן תפילה אם לומד ומתפלל באותו מקום, שמא יימשך ויעבור זמן קריאת שמע ותפילה. אף לשיטתו, אם מתפלל במקום אחר או מלמד לרבים מותר. המחבר מתיר ללמד גם כשאפשר לדחות, והמנהג ללמוד בכל אופן כדעת התוספות והרא״ש.**
+- **EN** — **According to Rashi, one should not begin studying when prayer time arrives if one studies and prays in the same place, lest study run past the time for Shema and prayer. Even on this view, one may study if praying elsewhere or when teaching others. The author permits teaching even when it can be postponed, and the custom follows Tosafot and Rosh in permitting study in all these cases.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהשעה עוברת ויש חשש שיתבטלו מלימודם, ההיתר ללמד ברור יותר. גם לרש״י הלכה פסוקה קצרה אינה בכלל חשש המשכה.
+- **EN** — The permission to teach applies all the more when postponement would cost the students their study time. Even for Rashi, studying a brief settled ruling poses no concern that it will draw one in.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סמוך לשחרית מותר להסתפר, להיכנס למרחץ או לבורסקי ולשבת בדין. הגזרה באלה היא סמוך למנחה, כשפעולות אלו מצויות. אכילה אסורה כדיניה.**
+- **EN** — **Close to Shacharit one may get a haircut, enter a bathhouse or tannery, or sit in judgment. The restriction on these activities applies close to Minchah, when they commonly occur. Eating remains subject to its own prohibition.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שמוכרח לצאת לפני זמן קריאת שמע רשאי לפי פסק הטור והבית יוסף להתפלל בביתו מעומד מעלות השחר. יקרא קריאת שמע בדרך בזמנה, משיכול להכיר חבר שרגיל עמו קצת מארבע אמות, ויעמוד ויכוון בפסוק הראשון.**
+- **EN** — **Under the ruling of the Tur and Beit Yosef, someone compelled to leave before the time for Shema may pray standing at home from dawn. On the road, one recites Shema at its proper time, once one can recognize a somewhat familiar person from four cubits away, and stops and concentrates for the first verse.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשיטה זו תפילה מעומד קודמת לסמיכת גאולה לתפילה כשבדרך יצטרך להתפלל מהלך.
+- **EN** — On this view, praying while standing takes precedence over joining redemption to prayer when the alternative would be to pray while walking.
+
+## סעיף 30 / Se’if 30
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשעת הדחק קורא קריאת שמע מעלות השחר אם בדרך לא יוכל לעמוד ולכוון אף בפסוק ראשון, כגון במקום גדודי חיות ולסטים. בדרך בטוחה יקרא בזמנה ויעמוד בפסוק ראשון, אבל את התפילה שכולה בעמידה רשאי להקדים בביתו לשיטה זו.
+- **EN** — In pressing circumstances, one may recite Shema from dawn if one cannot stop and concentrate even for the first verse on the road, such as in an area of wild animals and bandits. On a safe route one recites it in its time and stops for the first verse. Under this view one may still pray early at home so as to stand for the whole Amidah.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לצאת כשמוכרח, ולקרות קריאת שמע ולהתפלל בדרך כדי לסמוך גאולה לתפילה אף כשהוא מהלך. ישיבה בקרון נוסע או בספינה נחשבת כמהלך. אם יכול להמתין בבית עד שיכיר חברו מארבע אמות, יקרא ויתפלל בבית. היתר היציאה הוא למצוה, כשהשיירה לא תמתין או באונס אחר.**
+- **EN** — **The custom when departure is unavoidable is to recite Shema and pray on the road, joining redemption to prayer even while moving. Sitting in a moving carriage or ship counts as moving. If one can wait at home until one can recognize an acquaintance at four cubits, one should recite and pray at home. Early travel is allowed for a mitzvah, if the caravan will not wait or for another compelling reason.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם זמן קריאת שמע עומד לעבור, יקרא בדרך ויעמוד בפסוק ראשון, אף בלי תפילין אם אינו יכול להניחן. לכשיגיע לאכסניה יקרא שוב בברכותיה ויתפלל. מסמיכים גאולה לתפילה בדרך מפני שאין הכוונה בעמידה עדיפה כל כך בזמננו.
+- **EN** — If the time for Shema is about to expire, recite on the road and stop for the first verse, even without tefillin if putting them on is impossible. On reaching lodging, recite Shema again with its blessings and pray. The custom prioritizes joining redemption to prayer on the road because standing makes less difference to concentration nowadays.
+
+## סעיף 32 / Se’if 32
+
+### טעם הדין / Rationale
+
+- **HE** — רב אשי דרש לציבור בשבת הרגל עם אור הבוקר והתפלל בישיבה בשעת הדרשה, והעם נשמטו להתפלל אחד אחד. הדבר היה שייך כשבדרשות אלו לימדו את עיקרי הדינים והוכיחו את העם לשם שמים, ואינו נוהג בזמננו.
+- **EN** — Rav Ashi taught at daybreak on the festival lecture Shabbat and prayed seated during the lecture, while listeners slipped out one at a time to pray. This applied when those lectures taught essential laws and admonished the public for the sake of Heaven. The practice does not apply nowadays.

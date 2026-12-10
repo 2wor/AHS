@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 89
+- **Target:** Orach Chaim, Siman 90
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–88 passed editorial and structural review, totaling 984 se’ifim.
+- **Review status:** Simanim 1–89 passed editorial and structural review, totaling 1016 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 89 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 90 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -203,3 +203,5 @@ Verified one continuation for 2026-12-10 22:59:59 UTC in the original Cloud work
 Siman 87 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the material and odor rules with ordinary distance in a single house, the effect of an external cover, and the different measurements for a partition and a cover beneath furniture. Next is Orach Chaim 88:1.
 
 Siman 88 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the enactment, its lapse, voluntary observance, the nine-kav method, and the distinction between the ruling and the recorded customs during menstruation. Next is Orach Chaim 89:1.
+
+Siman 89 is complete. All 32 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the Torah and rabbinic dimensions of prayer, the dawn and midday rules, greetings and personal affairs, pre-prayer food, and the difference between the codified travel ruling and custom. Next is Orach Chaim 90:1.
