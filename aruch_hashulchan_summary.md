@@ -7290,3 +7290,39 @@
 
 - **HE** — **רופא רשאי ליטול עביט מי רגלים בידו כשהתפילין בראשו, ובעל נפש יחמיר. למעשה אין נכון להשתין אף בשל יד. לדעת הרמב״ם שביאר המחבר גם קטנים אסורים מעיקר הדין, ובפני ההמון יש חילול ה׳, ונכון לגעור בעושה כן.**
 - **EN** — **A physician may handle a vessel of urine while wearing head tefillin. A particularly scrupulous person should refrain. In practice one should not urinate even in arm tefillin. On the author’s reading of Rambam, urination itself is covered by the basic prohibition. Before the public it also desecrates Hashem’s Name, and it is right to rebuke someone who does this.**
+
+# Orach Chaim — סימן 44
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בשינה קרוב להפיח, ותפילין צריכות גוף נקי (שבת מ״ט ע״א). בסוכה כ״ו ע״א שלוש ברייתות. באוחזן בידו אף עראי אסור שמא ייפלו. כשהן בראשו עראי מותר וקבע אסור משום הפחה. כשפרס סודר עליהן מותר אף קבע, ולרש״י הן מונחות אצל מראשותיו.
+- **EN** — Passing wind is likely during sleep, and tefillin require bodily cleanliness (Shabbat 49a). Sukkah 26a reconciles three baraitot. One holding tefillin may not even nap, lest they fall. When they are worn, a nap is permitted and sustained sleep is forbidden due to the risk of passing wind. With a cloth spread over them, even sustained sleep is permitted. Rashi understands them to be lying near one’s head.
+
+- **HE** — לפי זה איסור שינת קבע ועראי בברכות כ״ג ע״ב נאמר באוחזן, מחשש נפילה. המחבר תמה על רש״י שם שפירש משום הפחה, ונשאר בצריך עיון.
+- **EN** — On this reading the baraita in Berachot 23b forbids both kinds of sleep when holding the tefillin because they could fall. The author questions Rashi’s explanation there that the concern is passing wind and leaves it open.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, אסור לישן בתפילין לבושות אף עראי, אלא כיסה אותן בסודר ואין אשתו עמו, שאז מותר עראי בישיבה כשראשו בין ברכיו. תפילין הכרוכות בחוזק בידו שלא במקום הנחתן מותר לישן בהן אף קבע.**
+- **EN** — **Rambam forbids even napping in worn tefillin unless a cloth covers them and one’s wife is not with him. In that case he may nap while sitting with his head between his knees. If the tefillin are wrapped securely in his hand, away from the place where they are worn, he may even sleep for a sustained period.**
+
+### טעם הדין / Rationale
+
+- **HE** — הכיסוי מזכיר לו את התפילין ומונע הפחה, ולכן מועיל לעראי בלבד (כסף משנה). היסח הדעת פירושו שחוק וקלות ראש. גם אין איסור היסח הדעת בשינה כשאינו מודע כלל (סימן כ״ח ולבוש).
+- **EN** — The covering reminds him of the tefillin and helps him avoid passing wind, so it suffices only for a nap (Kesef Mishneh). Distraction in this context means joking and levity. Moreover, one is unaware while sleeping, so the prohibition against diverting one’s attention does not apply then (Siman 28 and Levush).
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך פוסק כרמב״ם ומפורש בו שאם אוחזן בידו בלא כריכה, אסור אף עראי שמא ייפלו. לרמ״א, כשהן בנרתיקן מותר בכל אופן. נפלו בנרתיקן, אין צריך להתענות או לתת צדקה כמנהג בנפילה בלי נרתיק.**
+- **EN** — **Shulchan Aruch follows Rambam and specifies that when holding tefillin without securing them one may not even nap, lest they fall. Rema permits sleeping while holding them if they are in their case. If they fall in the case, one need not fast or give charity, as is customary when they fall without a case.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה מדוע מגן אברהם (ס״ק ג׳) נתן שיעור עראי בשולחן ערוך, שהרי לרמב״ם העיקר ראשו בין ברכיו, כרבי יוחנן. השיעור שייך לטור שלא פירש עראי (ט״ז ס״ק א׳).
+- **EN** — The author questions why Magen Avraham (subpar. 3) attaches a measure of a nap to Shulchan Aruch, since Rambam follows R. Yochanan in defining it by the head being between the knees. Such a measure belongs with Tur, who gives no definition (Taz, subpar. 1).
