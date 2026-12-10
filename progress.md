@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 45
+- **Target:** Orach Chaim, Siman 46
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–44 passed editorial and structural review, totaling 569 se’ifim.
+- **Review status:** Simanim 1–45 passed editorial and structural review, totaling 571 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 45 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 46 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -77,3 +77,5 @@ Siman 42 is complete. All 13 se’ifim passed Hebrew source, bilingual, and stru
 Siman 43 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled the prohibition while wearing either tefillah, the different concerns while holding them, the four-amah distance, and the nighttime and secure-storage restrictions. The author’s objections concerning an improvised place and his reading of Rambam remain explicit. Next is Orach Chaim 44:1.
 
 Siman 44 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review kept the Talmudic and Rambam readings distinct, including the difference between worn, held, secured, and cased tefillin. The author’s question on Rashi and his objection to applying a duration to Rambam’s posture-based rule remain explicit. Next is Orach Chaim 45:1.
+
+Siman 45 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review distinguished the distance from a grave from the cemetery boundary and preserved the author’s reading of the apparent conflict. Verified the coverage of straps, the three bathhouse rooms, and the empty-mikveh exception. Next is Orach Chaim 46:1.

@@ -7326,3 +7326,29 @@
 
 - **HE** — המחבר מקשה מדוע מגן אברהם (ס״ק ג׳) נתן שיעור עראי בשולחן ערוך, שהרי לרמב״ם העיקר ראשו בין ברכיו, כרבי יוחנן. השיעור שייך לטור שלא פירש עראי (ט״ז ס״ק א׳).
 - **EN** — The author questions why Magen Avraham (subpar. 3) attaches a measure of a nap to Shulchan Aruch, since Rambam follows R. Yochanan in defining it by the head being between the knees. Such a measure belongs with Tur, who gives no definition (Taz, subpar. 1).
+
+# Orach Chaim — סימן 45
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להיכנס בתפילין גלויות לבית הקברות או לתוך ארבע אמות של מת משום ״לועג לרש״. אף תוך ארבע אמות לבית הקברות אסור, ובמחיצה מותר עד המחיצה (מגן אברהם ס״ק א׳). בכיסוי מותר, ויכסה אף את הרצועות ויסיר את הכריכה מן האצבע ויסתירה בבגדו.**
+- **EN** — **Do not enter a cemetery or come within four amot of a body in exposed tefillin, because it mocks those unable to perform the mitzvah. The restriction extends within four amot of the cemetery, though where there is a partition one may approach it (Magen Avraham, subpar. 1). Covered tefillin are permitted. Cover the straps too, unwinding the finger wrap and concealing it under the clothing.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשון הטור והשולחן ערוך משמיעה שבתוך בית הקברות אסור אף מחוץ לארבע אמות מן הקברים, אבל בברכות י״ח ע״א מפורש שמותר. המחבר מפרש שגם הם מתכוונים לתוך ארבע אמות מן הקברים, ודוחה כדוחק את הט״ז, שמפרש שאסרו אף בחוץ כגדר שמא ייכנס לתוכן.
+- **EN** — Tur and Shulchan Aruch sound as if uncovered tefillin are forbidden anywhere inside the cemetery, even beyond four amot from a grave. Berachot 18a expressly permits that distance. The author reads them as referring to within four amot of a grave and finds strained Taz’s view that they imposed a wider safeguard against coming closer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחדר החיצון של מרחץ, שכולם לבושים, מניח ומברך לכתחילה. באמצעי, שמקצתם לבושים ומקצתם ערומים, לא יניח, ואם היו עליו אינו חולץ. בפנימי, שכולם ערומים, חולץ אף אם היו עליו. מלשון הטור והשולחן ערוך משמע שהקפידו בשל ראש הגלויה, ולא בשל יד המכוסה.**
+- **EN** — **In the outer bathhouse room, where everyone is clothed, one may put on tefillin and recite the blessing lechatchilah. In the middle room, where some are clothed and some naked, one may not put them on, but may keep wearing them if already on. In the inner room, where everyone is naked, one must remove them even if already on. Tur and Shulchan Aruch imply that this restriction concerns exposed head tefillin, while covered arm tefillin are permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במרחץ האיסור אף כשהוא ריק, שרבה זוהמתו. במקווה ריק מותר. אין מכניסים דברי קדושה למרחץ אלא מכוסים היטב. משום כך גער הרמב״ם ברוקמי פסוקים על בגדים שלובשים למרחץ (מגן אברהם ס״ק ב׳).
+- **EN** — The bathhouse restriction applies even when it is empty because of its pervasive grime. An empty mikveh is permitted. Sacred objects require a thorough covering to enter a bathhouse. Rambam therefore rebuked those who embroidered verses on clothes they wore to the bathhouse (Magen Avraham, subpar. 2).
