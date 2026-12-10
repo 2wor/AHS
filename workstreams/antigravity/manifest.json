@@ -5134,6 +5134,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 416,
+      "expected_source_seif_count": 9,
+      "completed_verified_seif_count": 9,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:416",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0416.md",
+      "output_sha256": "f8ac42ef3d81e45072caac59afd4f0e0bac242afd4482852bb98a9809126ad49",
+      "source_he_words": 1002,
+      "kitzur_he_words": 754,
+      "he_compression_pct": 75.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "416:6 — Aruch HaShulchan’s own inference from Eruvin 39a that if one made no eruv at all on the first day, making an on-foot eruv on the second is forbidden and invalid.",
+        "416:7 — Rambam vs. Ra’avad on Rosh Hashanah as one sanctity leniently as well as stringently; most poskim, Tur, and Rav Yosef Karo follow Rambam.",
+        "416:9 — Pinned export bracket corrections (חמש) [חמשה] and (לתינוק) [לתנוק]."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
