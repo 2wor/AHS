@@ -9044,8 +9044,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יפסיק מעט אחר ״ישראל״ ואחר ״ה׳״ הראשון עם תיבת ״אלהינו״, כדי שיישמע שה׳ שהוא אלוקינו הוא אחד. יטעים יו״ד ישראל והיו שלא תיבלע, ואת מ״ם שמע באופן שתישמע העי״ן. יפסיק מעט בין אחד לברוך שם, ובין לעולם ועד לואהבת, ששמע וברוך שם קבלת מלכות מעצמנו, ואהבה נצטווינו בה.**
-- **EN** — **Pause after Yisrael and after the phrase Hashem Eloheinu so the verse is heard affirming the oneness of Hashem whom we acknowledge. Pronounce the yod in Yisrael and VeHayu, and pronounce Shema so the ayin is heard before the mem. Pause briefly between Echad and Baruch Shem, and between LeOlam VaEd and VeAhavta. Shema and Baruch Shem express willingly accepting His sovereignty, followed by the commanded love.**
+- **HE** — **יפסיק מעט אחר ״ישראל״ ואחר הזכרת השם הראשונה עם התיבה הסמוכה לו, כדי שיישמע שה׳ שאנו מקבלים את מלכותו הוא אחד. יטעים יו״ד ישראל והיו שלא תיבלע, ואת מ״ם שמע באופן שתישמע העי״ן. יפסיק מעט בין אחד לברוך שם, ובין לעולם ועד לואהבת, ששמע וברוך שם קבלת מלכות מעצמנו, ואהבה נצטווינו בה.**
+- **EN** — **Pause after Yisrael and after the words affirming that Hashem is ours, so the verse is heard affirming the oneness of Hashem whom we acknowledge. Pronounce the yod in Yisrael and VeHayu, and pronounce Shema so the ayin is heard before the mem. Pause briefly between Echad and Baruch Shem, and between LeOlam VaEd and VeAhavta. Shema and Baruch Shem express willingly accepting His sovereignty, followed by the commanded love.**
 
 ## סעיף 8 / Se’if 8
 
@@ -9077,7 +9077,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בשמע רמ״ה תיבות. החזן מסיים באמת וחוזר שלוש תיבות ״ה׳ … אמת״ בקול, להשלמת רמ״ח כנגד האיברים. השומעים יוצאים, והרוצה להצטרף לא מחו בו. אמת השנייה שייכת לויציב ונכון ולכן אינה מוסיפה למניין. איסור ״אמת אמת״ כשסמוכות בלבד. לרמ״ע מפאנו אינו אומר אמת בראשונה, וכן יש נוהגים.**
+- **HE** — **בשמע רמ״ה תיבות. החזן מסיים באמת וחוזר בקול שלוש תיבות מהזכרת השם עד אמת, להשלמת רמ״ח כנגד האיברים. השומעים יוצאים, והרוצה להצטרף לא מחו בו. אמת השנייה שייכת לויציב ונכון ולכן אינה מוסיפה למניין. איסור ״אמת אמת״ כשסמוכות בלבד. לרמ״ע מפאנו אינו אומר אמת בראשונה, וכן יש נוהגים.**
 - **EN** — **Shema has 245 words. The leader ends with Emet and then repeats the three words ending in Emet aloud to complete 248, corresponding to the body’s limbs. The congregation can fulfill the addition by listening. An individual who joins need not be stopped. The second Emet belongs to VeYatziv VeNachon and is outside the count. Repeating Emet is prohibited only when the two instances are adjacent. R. Menahem Azariah of Fano omits the first Emet, and some follow him.**
 
 ## סעיף 12 / Se’if 12
@@ -9098,5 +9098,5 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **גם בסליחות ובנעילה ובציבור אין כופלים שמע. לא כיוון בפסוק ראשון, חוזר בלחש. ״ברוך שם״ שלוש פעמים ו״ה׳ הוא בעליונותו״ שבע פעמים בנוסח נעילה, מנהג כשר, כנגד שבעה רקיעים, וכבר כפל העם בהכרעת אליהו. יש נזהרים גם מלכפול אמן, ויש מתירים כבסוטה ובתהלים. מהרמב״ם משמע שאין לכפול שום תיבה או פסוק כך.**
+- **HE** — **גם בסליחות ובנעילה ובציבור אין כופלים שמע. לא כיוון בפסוק ראשון, חוזר בלחש. ״ברוך שם״ שלוש פעמים והכרזת מלכות ה׳ בנוסח סיום נעילה שבע פעמים, מנהג כשר, כנגד שבעה רקיעים, וכבר כפל העם בהכרעת אליהו. יש נזהרים גם מלכפול אמן, ויש מתירים כבסוטה ובתהלים. מהרמב״ם משמע שאין לכפול שום תיבה או פסוק כך.**
 - **EN** — **Do not repeat Shema even in public at Selichot or Ne’ilah. If the first verse was said without concentration, repeat it quietly. Reciting Baruch Shem three times and the Ne’ilah declaration of Hashem’s sovereignty seven times is a proper custom, corresponding to the seven heavens. The people already repeated that declaration at Eliyahu’s victory. Some also avoid saying amen twice, while others permit it, as in the Torah’s sotah passage and Psalms. Rambam implies that the restriction on repetition extends to all words and verses.**
