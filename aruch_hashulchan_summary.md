@@ -11465,3 +11465,74 @@
 
 - **HE** — אם אין מים ואי אפשר לצאת, יכול לסמוך על הרשב״א להמשיך משום שאיסור מי רגלים מדרבנן. בצואה שהאיסור מן התורה יצא או ירמוז לציבור לצאת או לפנותה ולהמתין עד שיכלה הריח. המחבר דוחה את ההיתר להפסיק בדיבור בצואה.
 - **EN** — If there is no water and leaving is impossible, one may rely on Rashba and continue because the urine prohibition is rabbinic. For feces, where the prohibition is from the Torah, leave or signal to the congregation to leave or remove it and wait for the odor to end. The author rejects interrupting with speech even for feces.
+
+# Orach Chaim — סימן 91
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תיקון המלבושים בתפילה מחייב לבוש ראוי אף כשדי בלבושו לקריאת שמע. רבה בר רב הונא לבש בתי רגליים חשובים קודם תפילתו.**
+- **EN** — **Proper dress for prayer requires suitable clothing even when one’s clothes suffice for Shema. Rabbah bar Rav Huna put on fine footwear before praying.**
+
+### טעם הדין / Rationale
+
+- **HE** — המתפלל עומד לפני המלך, ונאמר ״הכון לקראת״.
+- **EN** — In prayer one stands before the King, and Scripture calls for preparation.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רב כהנא היה לובש ומתעטף בשעת שלום, ובשעת צער פושט את אדרתו וחובק אצבעותיו כעבד לפני רבו. יש הנוהגים משום צער שלא ללבוש בגד עליון במנחה וערבית בחול, וללבשו בשבת ויום טוב. שליח הציבור לובש גם בחול בגד עליון או טלית, ובעת עלייה לתורה או הגבהה לובשים בגד עליון לכבוד התורה.**
+- **EN** — **Rav Kahana dressed and wrapped himself in times of peace. In times of distress he removed his cloak and interlaced his fingers like a servant before his master. Some omit an outer garment for weekday Minchah and Maariv on account of distress, but wear one on Shabbat and festivals. Even on weekdays a prayer leader wears an outer garment or tallit. One wears an outer garment for an aliyah or when lifting the Torah scroll, out of respect for the Torah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתפילה צריך לכסות את לבו וכל גופו מלפנים ומאחור, אף שכיסוי מהמותניים ולמטה עם הפסק מספיק לקריאת שמע. אם התפלל כשערוותו מכוסה ולבו מגולה, יצא. לדעת המחבר אף כשלבו רואה את הערווה אינו חוזר, ויש חולקים. אם הערווה עצמה מגולה, חוזר ומתפלל.**
+- **EN** — **For prayer one must cover the chest and entire body in front and back, even though coverage from the waist down with a separation suffices for Shema. One who prayed with the nakedness covered and the chest uncovered fulfilled the obligation. In the author’s view even if there was no barrier between the heart and the nakedness, one need not repeat the prayer, though some disagree. If the nakedness itself was uncovered, one must pray again.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לחגור חגורה לשמונה עשרה אף כשהמכנסיים כבר מפסיקים בין לבו לערווה. למגן אברהם מי שאינו חוגר כל היום אינו צריך לחגור לתפילה, ויש מדקדקים גם בזה. לקריאת שמע ולברכות אין צריך חגורה אם המכנסיים או בגד הנוגע בבטן מפסיקים.**
+- **EN** — **It is a mitzvah to wear a belt for the Amidah even if trousers already separate the heart from the nakedness. The Magen Avraham exempts someone who wears no belt the rest of the day, though some are careful even then. For Shema and blessings no belt is required if trousers or a garment resting against the abdomen provide separation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, מי שאין לו כיסוי ללבו רשאי להתפלל כשערוותו מכוסה, שהדחק כדיעבד. יש אוסרים.
+- **EN** — The author allows someone who has no chest covering to pray if the nakedness is covered, treating the inability to cover as an after-the-fact case. Others prohibit it.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתקן ויהדר את מלבושיו, ולא יתפלל בחגורת מעות או בגילוי הראש. במקום שאין עומדים לפני הגדולים בלי נעליים אין מתפללים בלעדיהן. במקום שנוהגים לעמוד בלי נעליים, המחבר מפרש שהיתר הרמב״ם הוא בגרביים, שכן יחף אסור.**
+- **EN** — **Arrange one’s clothing respectfully and do not pray in a money belt or with the head uncovered. Where people do not appear before dignitaries without shoes, one must wear them for prayer. Where people do appear before dignitaries without shoes, the author reads Rambam’s leniency as allowing socks, since praying barefoot is prohibited.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיסוי הראש בתפילה חיוב מעיקר הדין בכל מקום, גם אם מנהג המקום לעמוד כך לפני הגדולים.
+- **EN** — Covering the head for prayer is required by law everywhere, even where the local custom permits appearing before dignitaries bareheaded.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתפלל בבגדים שבהם יוצא לרחוב. לפי מנהג המקום המתואר חובשים כובע רגיל ולא כיסוי קטן בלבד, ואין מתפללים בבגד בית או בבגד קצר שאין יוצאים בו. מגפי חורף שיוצאים בהם מותרים. אסור להוציא אזכרה בראש מגולה.**
+- **EN** — **Pray in clothing suitable for going out in public. Under the local custom described here one wears an ordinary hat in addition to a small head covering, and avoids a housecoat or short garment unsuitable for the street. Winter boots worn outdoors are permitted. One may not utter a divine name bareheaded.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ידו לבדה אינה כיסוי, אבל שרוולו המשוך על ידו מועיל, וכן יד של אחר או כובע קלוע מקש.
+- **EN** — One’s bare hand does not cover one’s own head, but a sleeve pulled over the hand suffices, as does another person’s hand or a woven straw hat.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג החכמים להתפלל עטופים, להתקשט בעת שלום ולחבוק אצבעותיהם בעת זעם. בעת שלום ראוי שלא לשלב אצבעות, אלא להניח יד על יד. רשאי להניח ידיו על המעמד או המדף כפי שנוח לו לכוון. לא יתפלל בכפפות.**
+- **EN** — **Scholars customarily pray wrapped, wearing fine clothing in times of peace and interlacing their fingers in times of distress. In times of peace it is proper to rest one hand on the other without interlacing the fingers. One may rest one’s hands on a stand or ledge in whatever way helps one concentrate. Do not pray in gloves.**
