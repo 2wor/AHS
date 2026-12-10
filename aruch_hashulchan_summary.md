@@ -10592,3 +10592,41 @@
 
 - **HE** — הבית יוסף מבאר שחזרה זו היא קנס חכמים. הראב״ד חולק בחזרה אם קרא בצד המת.
 - **EN** — The Beit Yosef explains that requiring repetition is a rabbinic penalty. Raavad disputes the requirement to recite again after reciting beside a corpse.
+
+# Orach Chaim — סימן 84
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחדר החיצון של המרחץ, שכולם לבושים בו, מותר לקרות, להתפלל, לשאול בשלום ולהניח תפילין. בחדר האמצעי, שבו אנשים לבושים וערומים, שואלים בשלום ומשאירים תפילין שכבר הונחו, אבל אין קורין ומתפללים ואין מניחים תפילין לכתחילה. בחדר הפנימי, שבו רוחצים ערומים, אסורים אף שאלת שלום והנחת תפילין, וחולצים תפילין שכבר הונחו.**
+- **EN** — **In the outer bathhouse room, where everyone is dressed, one may recite Scripture, pray, greet with shalom and put on tefillin. In the middle room, where people are dressed or undressed, one may greet with shalom and keep tefillin on, but may not recite Scripture, pray or put on tefillin. In the inner room, where people bathe unclothed, even greeting with shalom and putting on tefillin are prohibited, and tefillin already worn must be removed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שלום הוא שם הקב״ה, ולכן אסור לברך בו גם במבואות המטונפים. יש שנזהרים במרחץ אף בקריאה לאדם ששמו שלום, ומתירים לומר ״סאלאם״. הט״ז מתיר לקרוא לו בשמו כשמתכוון לאדם.
+- **EN** — Shalom is a divine name, so greeting with it is also prohibited in filthy alleys. Some avoid even calling a person named Shalom by name in the bathhouse and permit saying ‘salaam.’ The Taz permits using the person’s name when referring to that person.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להתפלל במרחץ שעדיין לא השתמשו בו. במרחץ שכבר השתמשו בו אסור אף כשהוא ריק. לעניין ברכת טבילת נשים במקוה אין להחיל עליו דין מרחץ, כמבואר ביורה דעה סימן ר׳. הרוצה לשתות בחדר הפנימי יברך בחדר החיצון על דעת לשתות בפנים.**
+- **EN** — **One may pray in a bathhouse that has never been used. A used bathhouse is prohibited even when empty. The bathhouse rule does not govern a woman’s immersion blessing in a mikveh, as explained in Yoreh De’ah 200. To drink in the inner room, say the blessing in the outer room with the intention of drinking inside.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העיקר כרמב״ם שמותר לומר ״רחום״ במרחץ, כי גם אדם יכול להיקרא בתואר זה. הראב״ד אוסר. מרחץ חדש קל מבית כסא חדש כי מיאוסו פחות.
+- **EN** — The ruling follows Rambam, who permits saying ‘merciful’ in a bathhouse because a person can also bear that description. Raavad prohibits it. An unused bathhouse is treated more leniently than an unused privy because it is less repugnant.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משיבים הלכה בחדר הפנימי, ואף אין אומרים שם ״אין משיבין במרחץ״. באמצעי מותר לומר כך, ובחיצון משיבים. כדי להפריש מאיסור חייבים להזהיר אף בפנימי, בין בלשון הקודש ובין בלשון חול.**
+- **EN** — **One may not answer a halachic question in the inner room or even say, ‘We do not answer in a bathhouse.’ In the middle room one may state that rule, and in the outer room one may give the answer. One must warn someone about to do something prohibited even in the inner room, in Hebrew or another language.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור להרהר בדברי תורה במרחץ ובבית הכסא. מי ששגורה משנתו בפיו והיא עולה במחשבתו בעל כרחו אינו עובר.
+- **EN** — Thinking words of Torah is prohibited in the bathhouse and privy. When familiar learning comes to mind involuntarily, there is no violation.
