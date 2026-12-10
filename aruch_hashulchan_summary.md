@@ -9158,3 +9158,68 @@
 
 - **HE** — **השומע שמע מחברו אינו יוצא, אף שכיוון להוציאו ואף אם השומע אינו בקי, שנאמר ״ודברת בם״ (מהר״ם אלשקר). בעשרה החזן מוציא את שאינו בקי. לאבודרהם הדבר נאמר רק על הברכות, ואליה רבה והמחבר חולקים. ישמיע החזן ״שמע ישראל״ בקול, שימליכו שם שמים יחד.**
 - **EN** — **Listening to another individual recite Shema does not fulfill it, even if he intends to discharge the listener or the listener cannot read it, since the Torah says “speak of them” (Maharam Alashkar). With ten, the prayer leader can discharge a person who is not proficient. Abudraham limits this to the blessings. Eliyah Rabbah and the author disagree. The leader says the first verse aloud so all can accept Hashem’s sovereignty together.**
+
+# Orach Chaim — סימן 63
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בית שמאי קוראים ״ובשכבך ובקומך״ כהטיה בערב ועמידה בבוקר. לבית הלל קורא כדרכו כ״ובלכתך בדרך״, והכתוב קובע זמנים. רבי טרפון שהיטה בדרך כדברי בית שמאי הסתכן בלסטים, ואמרו שעבר על דברי בית הלל (ברכות י׳ ע״ב).
+- **EN** — Beit Shammai read “when you lie down and rise” as requiring reclining at night and standing in the morning. Beit Hillel allow ordinary posture, as “when you walk on the way,” and read the former words as setting times. R. Tarfon reclined on the road, risking bandits, and was rebuked for contravening Beit Hillel (Berachot 10b).
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורא כשהולך, עומד, שוכב כדין, רוכב או יושב. היושב ועומד להחמיר כבית שמאי נקרא עבריין. לבית הלל אין זו חומרא, ונראה כפוסק כבית שמאי וכמבטל את דרשת זמן הקריאה.**
+- **EN** — **One may recite while walking, standing, lying as permitted, riding, or sitting. A seated person who stands to follow Beit Shammai is called a transgressor. Beit Hillel see no additional stringency in the posture, which suggests following Beit Shammai and rejecting the derivation of Shema’s times.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אוסר לעמוד מן הישיבה בשחרית ולשבת מן העמידה בערבית לשם שיטת בית שמאי, ובהפך מותר. שינוי תנוחה בלי כוונה זו אינו אסור. לפי הזוהר שמע וברכותיה בשחרית מיושב עד ״תהלות לאל עליון״, ואז עומד.
+- **EN** — The author forbids standing from sitting in the morning or sitting from standing at night to follow Beit Shammai. The reverse is permitted. An incidental change of posture is permitted. The Zohar directs sitting for morning Shema and its blessings until Tehillot LeEl Elyon, then standing.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מהלך עוצר בפסוק ראשון ובברוך שם לכוונה. יש מצריכים עצירה לכל הפרשה הראשונה שלא יהא עראי. הב״ח חשש לבית שמאי, וט״ז ומגן אברהם חולקים, שכבר עמד בשביל הפסוק. הרוכב על חמור יעצור, והיושב בעגלה במנוחה אינו צריך.**
+- **EN** — **One walking stops for the first verse and Baruch Shem to concentrate. Some require stopping throughout the first passage to avoid casual recitation. Bach worries this resembles Beit Shammai, while Taz and Magen Avraham disagree since he already stopped for the first verse. A donkey rider stops, while someone sitting steadily in a wagon need not.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קוראים פרקדן, על הגב לרש״י, ואף על הפנים לרמב״ם. על הצד מותר לכתחילה לרוב הפוסקים. לרמ״א יש להחמיר כשקימה קלה, ולהקל כשיש טורח לקום ולהתלבש. חולה או כבד גוף יטה מעט אם יכול, ואם אינו יכול מותר כמות שהוא. בריא לא ישכב פרקדן אף בלא שמע, ובייחוד על הגב מחשש קרי.**
+- **EN** — **Do not recite lying flat on the back according to Rashi, or also face down according to Rambam. Most allow lying on the side lechatchilah. Rema inclines to require rising if easily done and allow lying if getting dressed or up is burdensome. A sick or very heavy person tilts a little if able and may recite as is if unable. A healthy person avoids lying flat even without Shema, especially on the back because of the risk of an emission.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא כיוון בפסוק ראשון, חוזר בלחש, ואפשר להמתין מעט. נזכר אחר הפרשה הראשונה או השנייה, חוזר על הראשונה כולה, ולא על השנייה, שסדר הפרשיות אינו מעכב. לא כיוון בברוך שם, חוזר רק אם טרם התחיל ואהבת (ס״א:ו׳). כוונת משמעות הפסוק מעכבת אף לדעה שמצוות אינן צריכות כוונה.**
+- **EN** — **If concentration was lacking in the first verse, repeat it quietly, with a brief interval if desired. If he remembers after the first or second passage, repeat the entire first passage, but not the second, since passage order is not indispensable. Repeat Baruch Shem for lack of concentration only before beginning VeAhavta (61:6). Attention to the verse’s meaning is indispensable even on the view that mitzvot require no intent to fulfill.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעירים מתנמנם עד שיהא ער ממש לפסוק ראשון. מכאן ואילך אינו צריך להתעורר לגמרי, ויצא אם קרא מתנמנם או לא יכול לכוון מחמת אונס, אף לשיטה שכל הפרשיות מן התורה.**
+- **EN** — **Wake a drowsy reader fully for the first verse. Thereafter full wakefulness is unnecessary. Recitation while drowsy or unable to concentrate under compulsion suffices, even on the view that all three passages are biblical.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפרשה ראשונה לא ירמוז בעיניים, בשפתיים או באצבעות אף לצורך מצוה, ויפסיק מלאכתו עד סופה. ״ודברת בם״, עשה אותם קבע (יומא י״ט ע״א). לרמב״ם משמע שגם בפרשה שנייה אסור, ואפשר שכן במלאכה.**
+- **EN** — **Do not signal with the eyes, lips, or fingers during the first passage even for a mitzvah, and stop working until its end. “Speak of them” requires settled rather than casual recitation (Yoma 19a). Rambam appears to restrict signaling in the second passage too, and perhaps work as well.**
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אומן או בעל הבית במלאכתו אינו יורד ממקומו, כגון בראש אילן או בניין, שלא כבתפילה (סימן צ׳). נושא משא רשאי לקרוא כשהוא עליו, לא בשעת טעינה או פריקה, ולמחבר ימתין גם באמצע עד סוף שמע. בתפילה יפרוק קודם. שתוי ושיכור כדין תפילה (סימן צ״ט).
+- **EN** — A worker, even one working for himself, may read without coming down from a tree or building, unlike prayer (Siman 90). One carrying a load may read while it rests on him, but not while loading or unloading. The author also says to wait until the end of Shema before moving it. Put it down before prayer. The rules for a person who has drunk or is intoxicated follow those for prayer (Siman 99).
