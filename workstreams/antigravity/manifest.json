@@ -5104,6 +5104,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 415,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:415",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0415.md",
+      "output_sha256": "914b371b427ae6413ce5696532efb2364798a49d8eae73603a2d781d01684026",
+      "source_he_words": 452,
+      "kitzur_he_words": 348,
+      "he_compression_pct": 77.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "415:1 — Behag vs. Rashba vs. Rambam/Rav Yosef Karo on eruv bedi’eved for an optional matter; Eliyah Rabbah permits relying on Ri in sha’at hadechak for an on-foot eruv.",
+        "415:3 — Rabbeinu Tam vs. Rashi/Rambam on eruvei techumin bedi’eved during bein ha-shemashos.",
+        "415:4 — Aruch HaShulchan suggests reciting the blessing suffices even without saying be-hadein (against Magen Avraham s.k. 5 requiring be-hadein)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
