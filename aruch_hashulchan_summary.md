@@ -7799,3 +7799,29 @@
 
 - **HE** — **לרמ״א, המדקדקים מתנועעים בלימוד התורה, שניתנה ברתת ונמשלה לאש, ובתפילה משום ״כל עצמותי תאמרנה״. בעמידה יעשה כפי מה שמסייע לכוונתו, בהתנועעות או בעמידה בשווה, והכל לשם שמים (זוהר פינחס רי״ח ע״ב).**
 - **EN** — **Rema records that meticulous people sway when studying Torah, which was given with trembling and is likened to fire, and in prayer, in keeping with “All my bones shall say.” During the Amidah, sway or stand still according to which improves concentration, having the service of Hashem in mind (Zohar, Pinchas 218b).**
+
+# Orach Chaim — סימן 49
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בגיטין ס׳ ע״א אסרו לומר דברים שבכתב בעל פה, וקשה ממזמורי התפילה, שמע, שירת הים, עקדה וקרבנות. הכהן הגדול קרא ״ובעשור״ שבבמדבר בעל פה (יומא ע׳ ע״א). אנשי המעמד קראו בראשית מספר בשחרית ומוסף. במנחה נאמר שיחיד קורא בעל פה, ולרבי יוסי יחיד אינו קורא לציבור בעל פה, אלא כולם קוראים בעצמם כשמע (תענית כ״ח ע״א).
+- **EN** — Gittin 60a forbids reciting the Written Torah from memory. This raises a question about the psalms in prayer, Shema, the Song at the Sea, the Akedah, and the offerings. The High Priest recited UveAsor from Numbers by heart (Yoma 70a). The ma’amad participants read from Genesis in a scroll at Shacharit and Musaf. At Minchah one view has an individual read by heart. R. Yose forbids an individual to do so for the congregation, and has everyone recite for themselves as with Shema (Ta’anit 28a).
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר, רבי יוסי אוסר ביחיד המוציא אחרים, ומותר לכל אחד לומר לעצמו כבמנהג התפילה. תוספות בתמורה י״ד ע״ב מציעים תחילה שהקפידא בחומש, ומיישבים שמע ושירת הים לפי שאין מוציאים אחרים. הכהן הגדול לא הוציא את הקהל, שלא נתחייבו בקריאתו. וכן בזוהר ויקהל ר״ו ע״ב עיקר האיסור בקריאה ברבים.**
+- **EN** — **The author reads R. Yose as restricting someone who reads on behalf of others. Each person may recite for himself, as in ordinary prayer. Tosafot in Temurah 14b first distinguishes the Pentateuch from psalms, then explains Shema and the Song at the Sea on the ground that the reciter is not discharging others’ obligations. The congregation had no obligation in the High Priest’s reading. Zohar, Vayakhel 206b, likewise locates the restriction in public Torah reading.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי מותר סדרו של יום. תוספות ישנים אומרים שקריאה מן הכתב מצוה מן המובחר, או שרק להוציא אחרים אסור, ובהלל אף שליח הציבור רשאי משום שהוא שבח והודאה. עיקר הקפידא בלימוד תורה שבחומש. לרבנו תם במרדכי ולשולחן ערוך, הרגיל בפי הכל מותר. הטור מביא גם את היתר הרא״ש לקורא לעצמו, ותלמידי רבינו יונה מתירים דבר שבחובה.
+- **EN** — The Yerushalmi permits the prescribed reading of the day. Tosafot Yeshanim offers two explanations: reading from the text is ideal, or only reading on behalf of others is forbidden. Even the leader may recite Hallel on behalf of others because it is praise and thanksgiving. The primary concern is study from the Pentateuch. Rabbeinu Tam, cited in Mordechai, and Shulchan Aruch permit familiar passages. Tur also cites Rosh’s permission to read for oneself, and Rabbeinu Yonah’s students permit obligatory recitations.
+
+- **HE** — הרמב״ם השמיט דין זה. שמא משום ״עת לעשות לה׳״, שאין ספר לכל אחד בתפילה, כשם שהתירו לכתוב תורה שבעל פה. המחבר רואה על מי לסמוך להקל. סומא מותר מטעם זה. הרדב״ז נזהר מלקרוא בעל פה עם שליח הציבור ואינו מוחה באחרים. לתוספות ולרא״ש אין חשש לקורא לעצמו.
+- **EN** — Rambam omits this rule. The author suggests practical necessity, as with writing down the Oral Torah, since not everyone can have a text at prayer. He finds ample authority for leniency. The same principle permits a blind person to recite by heart. Radbaz personally avoids reciting the portion by heart with the public reader but does not object to others. On Tosafot and Rosh’s view there is no concern for one reading for himself.

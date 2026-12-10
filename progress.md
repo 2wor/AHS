@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 49
+- **Target:** Orach Chaim, Siman 50
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–48 passed editorial and structural review, totaling 615 se’ifim.
+- **Review status:** Simanim 1–49 passed editorial and structural review, totaling 618 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 49 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 50 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -89,3 +89,5 @@ A one-time continuation was scheduled for 2026-12-10 07:05:14 UTC, five hours af
 Siman 47 is complete. All 25 se’ifim passed Hebrew source, bilingual, and structural QA. Se’ifim 12–25 were newly drafted and checked. Final QA reconciled the competing readings of immediate study, the author’s distinction between Ahavah Rabbah and an express Torah blessing, breaks after study has begun, and the rules for sleep and dawn. The chapter retains the separate institutions for study and public Torah reading. Next is Orach Chaim 48:1.
 
 Siman 48 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Verified which readings may precede daylight, the sequence of daily and additional offerings, the different Rosh Chodesh practices, and the concentration-based rule for movement during the Amidah. Next is Orach Chaim 49:1.
+
+Siman 49 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the distinction between recitation for oneself and discharging others, and the separate permissions for familiar passages, obligatory recitation, the order of the day, Hallel, and blindness. Next is Orach Chaim 50:1.
