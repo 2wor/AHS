@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 62
+- **Target:** Orach Chaim, Siman 63
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–61 passed editorial and structural review, totaling 771 se’ifim.
+- **Review status:** Simanim 1–62 passed editorial and structural review, totaling 779 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 62 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 63 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -133,3 +133,9 @@ Siman 59 is complete. All 15 se’ifim passed Hebrew source, bilingual, and stru
 Siman 60 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the morning and evening variants, independent obligation of the blessings, the six remembrances and their distinct force, intent to fulfill the mitzvah versus attention to meaning, and the tzitzit customs. Next is Orach Chaim 61:1.
 
 Siman 61 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Verified meaning, pronunciation, pauses, rites for completing the word count, and when repetition is prohibited or required for concentration. The attribution to Levush in se’if 6 remains qualified. Next is Orach Chaim 62:1.
+
+Siman 62:1–7 passed source, Hebrew–English, and structural batch QA. Preserved the difference between ordinary accents and omitted text, the author’s historical restriction on translation, and the difference between inaudible speech and thought under compulsion. Final chapter QA remains pending. The interim session newly drafted and checked 90 se’ifim from Orach Chaim 55:14 through 62:7. Simanim 55–61 passed final QA and are verified on the primary main, including the clarification of the liturgical references in Siman 61 at commit a780866f5c7f994cf526a2d26ef2af6567487d53. The automatic approval review rejected the separate mirror push after repository verification. Backup publication is pending explicit approval; its last verified commit is b4e405f865852f843661d21b7becd59d92317ee6. Next is Orach Chaim 62:8.
+
+The existing continuation was moved to 2026-12-10 09:16:37 UTC, five hours after scheduling. A separate scheduler read confirmed the active time and inherited Cloud environment. The task’s model and overlap settings could not be independently verified.
+
+Siman 62 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled ordinary accent, inaudible articulation, mental recitation under compulsion, and hearing the leader with a minyan. The pending private mirror remains at Siman 54 after automatic approval review. Next is Orach Chaim 63:1.
