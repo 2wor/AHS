@@ -11131,3 +11131,337 @@
 
 - **HE** — רב אשי דרש לציבור בשבת הרגל עם אור הבוקר והתפלל בישיבה בשעת הדרשה, והעם נשמטו להתפלל אחד אחד. הדבר היה שייך כשבדרשות אלו לימדו את עיקרי הדינים והוכיחו את העם לשם שמים, ואינו נוהג בזמננו.
 - **EN** — Rav Ashi taught at daybreak on the festival lecture Shabbat and prayed seated during the lecture, while listeners slipped out one at a time to pray. This applied when those lectures taught essential laws and admonished the public for the sake of Heaven. The practice does not apply nowadays.
+
+# Orach Chaim — סימן 90
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שמונה דברים צריך לעשות בתפילה: עמידה, פנייה למקדש, תיקון הגוף, המלבושים והמקום, השוויית הקול, כריעה והשתחוויה. כולם אינם מעכבים בדיעבד, אף אם התפלל במזיד מיושב ושלא לכיוון המקדש.**
+- **EN** — **Rambam requires eight things in prayer: standing, facing the Temple, preparing the body, clothing and place, moderating the voice, bowing and prostration. None invalidates prayer after the fact, even if one deliberately prayed seated and facing away from the Temple.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתפללים על כיסא, שרפרף או מקום גבוה שלושה טפחים. לזקן או לחולה מותר, וכן למי שצריך לעמוד בגובה כדי שהציבור ישמע. לרמ״א אין מתפללים על כלי צר אף בפחות משלושה טפחים, מחשש נפילה והפרעת הכוונה, ויש חולקים.**
+- **EN** — **One must not pray on a chair, stool or platform three handbreadths high. An elderly or ill person may do so, as may someone who needs height to be heard by the congregation. The Rema prohibits praying on a narrow object even below three handbreadths because fear of falling distracts from prayer. Others disagree.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין גבהות לפני הקב״ה, ועל שם ״ממעמקים קראתיך״ יש מקומות שהנמיכו את עמידת שליח הציבור.
+- **EN** — Prayer before Hashem calls for humility. Some synagogues lower the prayer leader’s place in keeping with the verse about calling from the depths.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום גבוה שמידותיו ארבע אמות על ארבע אמות, או שמוקף מחיצות אף אם קטן מזה, הוא רשות בפני עצמו ומותר להתפלל עליו. כך גם בבימה המקיימת אחד מתנאים אלה. לדעת המחבר די במחיצות משני צדדים.**
+- **EN** — **A raised area at least four by four cubits, or one enclosed by partitions even if smaller, is a separate domain and one may pray on it. The same applies to a bimah that meets either condition. The author holds that partitions on two sides suffice.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פועלים מתפללים בראש זית ותאנה אם הירידה והעלייה טורחות ומבטלותם מעבודתם, ובשאר אילנות יורדים. בעל הבית יורד אף מזית ותאנה. כך גם בעבודה על גג או מקום גבוה, כשיש טורח לרדת ולעלות. במקום החולק רשות במחיצות או בארבע אמות על ארבע אמות, מותר לכל אדם.**
+- **EN** — **Workers may pray atop an olive or fig tree because descending and climbing back would disrupt work. They descend from other trees. The owner must descend even from an olive or fig tree. The same distinction applies to work on a roof or other high place where going down and back up is burdensome. Anyone may pray where partitions or a size of four by four cubits make it a separate domain.**
+
+### טעם הדין / Rationale
+
+- **HE** — הקילו לפועלים מפני ביטול מלאכת אחרים. לריבוי הענפים בזית ותאנה יש השפעה על טורח הירידה והעלייה.
+- **EN** — The leniency for workers prevents loss of their employer’s work. The many branches of olive and fig trees make descending and climbing back burdensome.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתפלל בבית שיש בו חלונות. לשיטת רש״י ראוי שהחלונות יהיו בכיוון תפילתו, כדניאל שחלונותיו נפתחו לירושלים.**
+- **EN** — **One should pray in a room with windows. On Rashi’s view the windows should be in the direction of prayer, as Daniel’s opened toward Jerusalem.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שעיניו למטה בתפילה, מבט חטוף כלפי שמים דרך החלון מכניע את הלב ומסייע לכוונה.
+- **EN** — Although one looks downward during prayer, a passing glance toward heaven through the window humbles the heart and helps concentration.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם פותחים חלונות או פתחים לכיוון ירושלים כדי להתפלל כנגדם. המחבר מציע שמבט לשמים לכיוון ירושלים מסייע גם לכוונה ולהכנעה. תלמידי רבינו יונה מציעים שהאור מיישב את הדעת או שהפנייה לירושלים מסייעת לכוון למקום.
+- **EN** — Rambam calls for windows or openings toward Jerusalem so one can pray facing them. The author suggests that looking heavenward in that direction also aids concentration and humility. Rabbeinu Yonah’s students suggest that light settles the mind or that facing Jerusalem helps direct one’s prayer to Hashem.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג הוא להקפיד שיהיו חלונות בבית, בלי לעמוד דווקא כנגדם. טוב שיהיו שנים עשר חלונות כשאפשר, כדברי הזוהר והבית יוסף.**
+- **EN** — **The custom requires windows in the room and allows praying away from them. Where possible, twelve windows are preferable, as stated by the Zohar and the Beit Yosef.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשון הגמרא מצריכה בית עם חלונות, ומבט לחלון אפשר גם שלא כנגדו ממש. העומד מול החלון עלול להיות מוטרד מן העוברים לפניו.
+- **EN** — The Gemara calls for a room with windows, and one can glance at a window without standing directly opposite it. Standing opposite a window can also distract the worshipper with passersby.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתפלל בבית, אפילו בלי חלונות, ולא בשדה, בבקעה או בחצר. ההולך בדרך רשאי להתפלל בחוץ, ועדיף בין אילנות אם ישנם. אם בבית יש טינופת או חזירים, יתפלל בחצר נקייה.**
+- **EN** — **One should pray indoors, even without windows, in preference to a field, valley or courtyard. A traveler may pray outside, preferably among trees when available. If the building contains filth or pigs, pray in a clean courtyard.**
+
+### טעם הדין / Rationale
+
+- **HE** — מקום מוצנע מכניע את הלב. לתירוץ בתוספות החשש בחוץ הוא שהעוברים יפסיקוהו.
+- **EN** — A sheltered place humbles the heart. One answer in Tosafot identifies the concern outdoors as interruption by passersby.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההולך בדרך לא יתפלל בחורבה מחשד זנות, סכנת מפולת ומזיקים. בחורבה חזקה שבשדה מותר כשיש שניים או אבוקה, ועדיף מלהתפלל בדרך אף בלי תקרה. החושש מהפרעת עוברים יתפלל הביננו, כדין סימן ק״י.**
+- **EN** — **A traveler should not pray in a ruin because of suspicion of a sexual encounter, risk of collapse and harmful spirits. A sound ruin in a field is permitted with two people or a torch, and is preferable to praying on the road even without a roof. Someone concerned about interruption may pray Havineinu under the rules of Siman 110.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשדה אין חשד, ובשניים אין חשד אלא בפרוצים. למזיקים אבוקה נחשבת כשניים ואור הלבנה כשלושה. בשלושה אין חשש אלא במקום שמזיקים רגילים בו.
+- **EN** — There is no suspicion in a field, and with two people there is no suspicion unless they are known for licentious conduct. For harmful spirits, a torch counts as a second person and moonlight as three. Three need not be concerned except where harmful spirits are known to frequent.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתפללים מאחורי בית הכנסת באופן שנראה פורש מן הציבור. לדעה אחת ״אחורי בית הכנסת״ הוא מערבו, מקום הפתח, ויעמוד שם ופניו לצד בית הכנסת ולמזרח. אם עומד ממזרח, פונה מזרחה כשאר העם אף שאחוריו לבית הכנסת.**
+- **EN** — **One must not pray behind the synagogue in a manner that appears to separate from the congregation. One view identifies ‘behind the synagogue’ as the west side, where the entrance is. There one must face the synagogue and east. Standing on the east side, one faces east like the congregation even though one’s back is to the synagogue.**
+
+### טעם הדין / Rationale
+
+- **HE** — הפונה מערבה בשעה שהקהל פונה מזרחה נראה כמשתחווה לרשות אחרת.
+- **EN** — Facing west while the congregation faces east appears like bowing to a separate authority.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעה השנייה העומד בחוץ ממזרח לא יפנה עורף לבית הכנסת, אלא יפנה כלפיו. לצאת ידי שתי הדעות לא יעמוד ממזרח ברחוב. ממערב יפנה לבית הכנסת, ובצפון או בדרום יפנה מזרחה. מחוץ לבית הכנסת יכול להיחשב מתפלל עם הציבור, ומצוה מן המובחר להתפלל בתוכו.**
+- **EN** — **The second view requires someone standing outside on the east to face the synagogue. To satisfy both views, avoid standing in the street on the east side. On the west side face the synagogue, and on the north or south side face east. Praying outside may count as praying with the congregation, though praying inside is preferable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העומד בבניין נפרד החולק את כותל המזרח של בית הכנסת פונה מזרחה אף לדעה השנייה.
+- **EN** — Someone standing in a separate building sharing the synagogue’s east wall faces east even under the second view.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עוברים ליד פתח פתוח של בית הכנסת בשעת תפילת הציבור, מפני שנראה כפורק עול. מותר כשיש מקום תפילה אחר או מניינים נוספים באותו בית כנסת, או פתח אחר ברוח אחרת. מותר גם כשהוא נושא משא, רוכב או נוסע, הולך עם אינו יהודי, או לובש או נושא טלית או תפילין.**
+- **EN** — **Do not pass an open synagogue entrance during communal prayer, because it appears that one is casting off the obligation. It is permitted if another place has communal prayer, if the same synagogue has other services, or if it has another entrance on a different side. It is also permitted to someone carrying a load, riding or traveling in a vehicle, accompanying a non-Jew, or wearing or carrying a tallit or tefillin.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המצוה המובחרת להתפלל עם הציבור בבית הכנסת. מי שאינו יכול להגיע יאסוף מניין בביתו אם הדבר קל לכולם. המתפלל ביחידות ישתדל לומר אותה תפילה בשעה שהציבור מתפלל, ואף ביישוב שאין בו מניין יכוון לשעת הציבור בעיר. אם הציבור מאחר מאוד או מתפלל ערבית מבעוד יום, יתפלל בזמנו, וטוב שחרית בהנץ אם יכול.**
+- **EN** — **Praying with the congregation in the synagogue is preferred. If one cannot attend, one should gather a minyan at home if it is easy for everyone. A person praying alone should try to say the same prayer at the congregation’s time, including in a settlement without a minyan by following the city’s service. If the congregation prays very late or says Maariv before nightfall, pray at the proper time. Shacharit at sunrise is preferable when feasible.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם כשאיחר את הציבור, מצוה להתפלל ביחידות בבית הכנסת מפני קדושתו. תפילה אחרת בזמן תפילת הציבור, כגון שחרית כנגד מוסף, אינה תפילה עם הציבור.
+- **EN** — Even after missing the congregation, one should pray alone in the synagogue because of its sanctity. Saying a different prayer at the same time, such as Shacharit while the congregation says Musaf, does not count as praying with them.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העומד עם הציבור לא יקדים את תפילתו, אף ביציאה מבית הכנסת, אלא כשזמן התפילה עלול לעבור. לב״ח מוטב לצאת לביתו כשיש שהות, ויש מתירים להקדים אף בבית הכנסת כשהציבור מאחר מעבר לזמן.**
+- **EN** — **Someone with the congregation must not pray before them even by leaving the synagogue, unless the prayer time is about to pass. Bach prefers going home if time permits. Others allow praying ahead even in the synagogue when the congregation will go past the deadline.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעל חלישות הלב שצריך לאכול יכול להקדים בביתו, אבל לא בבית הכנסת. חולה או מי שאונסו ניכר יכול להקדים אף בבית הכנסת.
+- **EN** — Someone with weakness of the heart who needs to eat may pray early at home, but not in the synagogue. Someone who is ill or whose compelling circumstances are apparent may pray early even in the synagogue.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישתף אדם עצמו עם הציבור כל זמן שיכול, וישכים ויעריב לבית הכנסת. מי שיש בית כנסת בעירו ואינו נכנס להתפלל נקרא ״שכן רע״. כשיש שני בתי כנסיות, בהליכה לרחוק יש שכר פסיעות, ובמניין גדול יש משום ״ברוב עם״. אם מדברים בגדול, עדיף מניין קטן שאין מדברים בו. אסיר שקיבל רשות חד־פעמית להתפלל עם הציבור יקיים את המצוה מיד.**
+- **EN** — **One should join the congregation whenever possible and go to the synagogue morning and evening. A person who has a synagogue in town and does not enter to pray is called a ‘bad neighbor.’ Of two synagogues, the farther affords reward for the extra steps, and a larger minyan honors Hashem through greater attendance. If people talk in the larger minyan, prefer a smaller one where they do not talk. A prisoner granted one opportunity for communal prayer should take it at once.**
+
+### טעם הדין / Rationale
+
+- **HE** — תפילת הרבים נשמעת גם אם יש ביניהם חוטאים.
+- **EN** — Communal prayer is heard even when the congregation includes sinners.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לרוץ לבית הכנסת ולשאר מצוות אף בשבת וביום טוב. עד הפתח ירוץ, ובפנים ילך באימה ויראה. ביציאה ילך לאט, אלא אם יוצא כדי לשוב במהרה, ומבית הכנסת לבית המדרש מצוה לרוץ.**
+- **EN** — **It is a mitzvah to hurry to the synagogue and to other mitzvot, even on Shabbat or a festival. Run as far as the entrance and walk inside with reverence. Leave slowly unless intending to return promptly. It is a mitzvah to hurry from the synagogue to the study hall.**
+
+### טעם הדין / Rationale
+
+- **HE** — הריצה למצות מראה חביבות, וביציאה היא נראית כשמחה לעזוב. קדושת בית המדרש גדולה משל בית הכנסת.
+- **EN** — Hurrying to a mitzvah expresses eagerness. Hurrying out appears to show gladness to leave. The study hall has greater sanctity than the synagogue.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לרוק בבית הכנסת שלא בשעת התפילה, בנחת ולא למרחוק, ויכסה את הרוק או ידרוס עליו. יש אוסרים גם אז לרוק לפניו ולימינו, ואין כן משמעות הפוסקים. בשעת תפילה נוהגים כדיני סימן צ״ז.**
+- **EN** — **One may spit in a synagogue outside prayer, discreetly and without spitting far, and should cover it or tread on it. Some also prohibit spitting ahead or to the right at those times, though the authorities’ general wording suggests otherwise. During prayer the rules of Siman 97 apply.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיסוי הרוק נצרך בכל מקום כדי שלא ימאס לאחרים. אפשר ללעוס שוש קודם ההליכה כדי שלא ירוק, אבל לא בערב יום הכיפורים או תשעה באב, שמא יבלע מתיקותו בצום. רוק לבדו מותר לבלוע.
+- **EN** — Spittle should be covered wherever it would disgust others. Chewing licorice before going can reduce the need to spit, but not on the eve of Yom Kippur or Tisha B’Av, lest one swallow its sweetness during the fast. Swallowing saliva alone is permitted.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישכים להיות מעשרת הראשונים ויתפלל עמם, ושכרו כנגד הבאים אחריהם. מהזוהר משמע שיבואו כל העשרה בבת אחת. מי שאינו יכול להיות מהם, כגון מחמת נקיות, יבוא מוקדם ככל יכולתו.**
+- **EN** — **Arrive early enough to be among the first ten and pray with them. The reward corresponds to all who come afterward. The Zohar implies that the ten should arrive together. Someone unable to be among them, for example because of bodily needs, should come as early as possible.**
+
+### טעם הדין / Rationale
+
+- **HE** — השכינה שורה כשנאספים עשרה, והראשונים גורמים לכך.
+- **EN** — The Divine Presence rests where ten gather, and the first ten bring that about.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אדם יישאר לבדו ויפחד בתפילתו, ימתין לו האחר עד שיסיים את תפילתו הקבועה, כגון בערבית או אפילו בשחרית בבית כנסת שמחוץ לעיר. המתפלל לא יאריך בתחנונים, ואין חובה להמתין להם. יש מחמירים גם בשחרית בעיר.**
+- **EN** — **If someone left alone would be afraid while praying, the other person must stay until the regular prayer ends, as at Maariv or even Shacharit in a synagogue outside town. The person praying should avoid extended supplications, and there is no duty to wait for them. Some are stringent even at Shacharit in town.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחייבים רק אם בא עם הציבור והתעכב באונס, ולא כשבא סמוך לסיום תפילתם. רבינו יונה המתין אף אז משום גמילות חסדים.
+- **EN** — Some require waiting only if the person arrived with the congregation and was unavoidably delayed, and exempt one if the person arrived as the service was ending. Rabbeinu Yonah waited even then as an act of kindness.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההולך בדרך ומבקש ללון מבעוד יום חייב להמשיך בדרך עד ארבעה מילין למניין, כשיכול להגיע בעוד יום ואינו צריך ללכת יחידי בלילה. לחזור או לסטות לצד חייב רק בפחות ממיל, וכן הדר בתוך מיל ממניין חייב ללכת בבוקר ובערב.**
+- **EN** — **A traveler planning to stop before nightfall must continue up to four mil along the route for a minyan if arrival before nightfall is possible and no nighttime travel alone is needed. Backtracking or detouring is required only for less than one mil. A resident within one mil of a minyan must attend morning and evening.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לצאת בהשכמה לדבר הרשות מעיר שיש בה בית כנסת אף לפני אור הבוקר, כשיכול להגיע ליעדו מבעוד יום. נסיעה לפרנסת אשתו וילדיו נחשבת לדבר מצוה.
+- **EN** — One must not depart early for an ordinary trip from a town with a synagogue, even before daybreak, when one can still reach the destination by daylight. Traveling to support one’s wife and children counts as travel for a mitzvah.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תלמיד חכם שתורתו קבועה תמיד יתפלל ביחידות כשמניין יגרום ביטול תורה מרובה, אך לא ירגיל בכך כדי שלא יזלזלו בתפילת ציבור. אם יכול לאסוף מניין בביתו, עדיף כשיציאה תבטל מעט מלימודו. משום ביטול מועט לא יתפלל ביחידות בעיר ולא ילמד בזמן סליחות ותחנוני הציבור.**
+- **EN** — **A scholar who studies constantly may pray alone if attending a minyan would cause substantial loss of study, but should not make this a habit lest people devalue communal prayer. If possible, a home minyan is preferable when going out would cost some study time. A minor loss does not justify praying alone in town or studying while the congregation says Selichot and supplications.**
+
+### טעם הדין / Rationale
+
+- **HE** — תפילת הציבור מצוה גדולה, ויש בה גם קדושה, קדיש וברכו.
+- **EN** — Communal prayer is a major mitzvah and also includes Kedushah, Kaddish and Barechu.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תלמיד חכם שלומד בבית המדרש יעדיף להתפלל שם אף כשבבית הכנסת קהל גדול יותר. מי שאינו תלמיד חכם יעדיף את בית הכנסת, המיוחד לתפילה ובו רוב עם.**
+- **EN** — **A Torah scholar should prefer praying in the study hall where he studies even if more people attend the synagogue. A person who is not a scholar should prefer the synagogue, which is designated for prayer and has the larger congregation.**
+
+### טעם הדין / Rationale
+
+- **HE** — קדושת מקום הלימוד המצויין בהלכה עדיפה לתלמיד חכם ממעלת ״ברוב עם״.
+- **EN** — For the scholar, the sanctity of a place distinguished by halachic study outweighs the merit of greater attendance.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יקבע בית תפילה ומקום קבוע בתוכו, וכן מקום קבוע בביתו. תוך ארבע אמות נחשב מקום אחד. לא ישנה אלא לצורך גדול או באונס.**
+- **EN** — **Choose a regular place of prayer and a fixed spot within it, and also a fixed spot at home. Within four cubits counts as one spot. Change places only for a substantial need or compelling circumstances.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש ראשונים הרואים את כל בית הכנסת כמקום אחד. מהירושלמי משמע שצריך מקום מיוחד גם בתוכו, וכך פסקו הטור והבית יוסף.
+- **EN** — Some early authorities treat the whole synagogue as one place. The Yerushalmi implies a fixed spot within it, as the Tur and Beit Yosef rule.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ייכנס לבית הכנסת שיעור שני פתחים, שמונה אמות, לפני שמתפלל. לרש״י ישיבה סמוך לפתח נראית כמי שמתכונן לצאת, ולכן מקום קבוע אצל הפתח מותר לשיטתו. מהירושלמי משמע שצריך לעבור שתי דלתות, ויש שנהגו בבית שער לפני בית הכנסת.**
+- **EN** — **Enter the synagogue by the distance of two entrances, eight cubits, before praying. In Rashi’s view, sitting near the entrance makes one appear ready to leave, so a regular seat there is permitted. The Yerushalmi implies passing through two doors, and some provide a vestibule before the synagogue.**
+
+## סעיף 25 / Se’if 25
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מפרשים שההרחקה מהפתח רק בפתוח לרשות הרבים, כדי שלא יסתכל החוצה. לרא״ש ימתין כשיעור הכניסה בשני פתחים לפני שיתפלל. נכון לחוש לכולם: יעבור דרך בית שער, ואם מקומו הקבוע ליד פתח שאינו פתוח לרשות הרבים, ישהה כשיעור זה.
+- **EN** — Some require distance from the door only if it opens onto a public thoroughfare, to avoid looking outside. For Rosh, wait as long as entering through two doors would take before praying. It is proper to account for all views. Pass through a vestibule, and if one’s regular place is at a door that does not open to the thoroughfare, wait that interval.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יתפלל כשחפץ גבוה עשרה טפחים ורחב ארבעה טפחים חוצץ בינו לקיר. אדם אינו חוצץ, ולרמ״א בעלי חיים חוצצים. נכון להימנע מלהתפלל מאחורי אדם או בעל חיים מפני שנראה כמשתחווה להם. בסידור הרגיל בבית הכנסת מותר להתפלל זה אחר זה.**
+- **EN** — **One should avoid praying with an object ten handbreadths high and four wide between oneself and the wall. A person does not constitute a barrier, and the Rema treats animals as barriers. It is proper to avoid praying behind a person or animal because one appears to bow to them. The usual arrangement of rows in a synagogue is permitted.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארון ותיבה קבועים אינם חוצצים. מיטה חוצצת, ולבית יוסף מיטת שינה העומדת תמיד במקומה אינה חוצצת, ויש חולקים. דבר הנצרך לתפילה, כגון מעמד לסידור, אינו חוצץ לדעת המחבר.**
+- **EN** — **A fixed cabinet or reader’s desk does not interrupt between the worshipper and the wall. A bed does, though the Beit Yosef exempts a sleeping bed that stays in place, and others disagree. The author permits items needed for prayer, such as a stand for the siddur.**
+
+### טעם הדין / Rationale
+
+- **HE** — החשש הוא שיביט לצדדים או בציורים ויאבד כוונה. אין חציצה מעכבת, ועצימת עיניים מועילה למנוע הסחת הדעת.
+- **EN** — The concern is that looking around or at illustrations will break concentration. A barrier does not invalidate prayer, and closing one’s eyes can prevent distraction.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יתפלל כנגד בגד או קיר מצויר אף כשהציור שטוח. אם נזדמן לו, יעלים עיניו. אין לצייר כנגד פני המתפללים, אלא למעלה משלוש אמות, ואין לצייר בסידורים. אסור אף לשבת בבית הכנסת על דבר המצויר בתיפלות, וגם בבית יתרחק ממנו.**
+- **EN** — **Avoid praying facing illustrated cloth or walls even when the image is flat. If unavoidable, avert the eyes. Do not place illustrations at worshippers’ eye level, but only above three cubits, and do not illustrate prayer books. One may not even sit in the synagogue on something bearing indecent images, and should avoid it at home too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראוי להסיר מבתי כנסיות ציורי חיות ועופות וכל שכן אדם. עדיף קיר חלק בלי דבר לפניו. בפתח בית הכנסת מכבדים את הגדול להיכנס ראשון.
+- **EN** — It is proper to remove depictions of animals and birds from synagogues, and all the more depictions of people. A plain wall with nothing in front is preferable. At the synagogue entrance, give the senior person precedence.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יתפלל לצד רבו, אחריו או לפניו בתוך ארבע אמות. יש מצריכים מאחוריו ארבע אמות ועוד שלוש פסיעות.**
+- **EN** — **One should not pray within four cubits beside, behind or in front of one’s teacher. Some require another three steps in addition to four cubits behind the teacher.**
+
+### טעם הדין / Rationale
+
+- **HE** — לצדו נראה כשווה לו, מאחוריו נראה כגאווה או כהשתחוויה לו, ולפניו מחזיר לו עורף. תוספת שלוש פסיעות מניחה לרב לסיים ולפסוע לאחור בלי לעבור לפני המתפלל.
+- **EN** — Beside the teacher one appears to claim equal status, behind him one appears presumptuous or to bow to him, and in front one turns one’s back on him. The additional three steps let the teacher step back at the end without passing in front of someone still praying.
+
+## סעיף 30 / Se’if 30
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דין זה ברבו מובהק או גדול הדור. ברבו שאינו מובהק או תלמיד חבר מותר בצד ומאחור, ולפניו עיקר לאסור. בציבור כשהמקומות קבועים המנהג להקל כדברי הרמ״א, אך נכון להחמיר. על הבימה מותר.
+- **EN** — This applies to one’s principal teacher or the leading scholar of the generation. With a secondary teacher or colleague who is also a student, one may pray beside or behind him, while the ruling prohibits standing in front. In a congregation with assigned seats, the custom is lenient as the Rema records, though stringency is proper. On the bimah it is permitted.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל מקום האסור לקריאת שמע אסור לתפילה ולדברי קדושה, ומרחיקים מצואה, מי רגלים, ריח רע, מת וראיית ערוה. אם תינוק השתין באמצע התפילה, ישתוק עד שיטילו מים, אף בשבת, או ירחיק ארבע אמות לפנים או לצד, או יצא ויגמור תפילתו. עדיף לצאת כדי שלא ישהה כשיעור חזרת כל התפילה. לא יפסיק בדיבור.**
+- **EN** — **A place prohibited for Shema is prohibited for prayer and sacred speech. Keep the prescribed distance from feces, urine, foul odor, a corpse and visible nakedness. If a child urinates during the Amidah, pause until water is added, even on Shabbat, or move four cubits forward or sideways, or leave and finish elsewhere. Leaving is preferable to a pause long enough to require restarting the entire prayer. Do not interrupt by speaking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אין מים ואי אפשר לצאת, יכול לסמוך על הרשב״א להמשיך משום שאיסור מי רגלים מדרבנן. בצואה שהאיסור מן התורה יצא או ירמוז לציבור לצאת או לפנותה ולהמתין עד שיכלה הריח. המחבר דוחה את ההיתר להפסיק בדיבור בצואה.
+- **EN** — If there is no water and leaving is impossible, one may rely on Rashba and continue because the urine prohibition is rabbinic. For feces, where the prohibition is from the Torah, leave or signal to the congregation to leave or remove it and wait for the odor to end. The author rejects interrupting with speech even for feces.
