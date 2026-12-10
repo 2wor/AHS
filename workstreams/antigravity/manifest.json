@@ -4964,6 +4964,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 410,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:410",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0410.md",
+      "output_sha256": "54865c95d668f09f8d1d348a9d0d670ec1283ce17ed7992961f23de7ba563cf9",
+      "source_he_words": 569,
+      "kitzur_he_words": 405,
+      "he_compression_pct": 71.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "410:2 — Rashi (52b, second version) and Rashba vs. Rambam and Rav Yosef Karo on whether verbal declaration is required when setting out on the road (preserved).",
+        "410:3 — Aruch HaShulchan leaves צ״ע on Rav Yosef Karo ruling unattributed like Rashba/Tur at end of Siman 409 yet like Rambam (allowing a poor person without setting out) here."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
