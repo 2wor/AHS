@@ -9439,3 +9439,59 @@
 
 - **HE** — **התחיל כסדר ונאנס להפסיק אחר שמע, מסיים ״אמת״ וממתין, וכשיכול מתחיל ויציב וסומך גאולה לתפילה. ידע מראש שלא יוכל להתפלל כעת וחושש לזמן שמע, קורא אותה בלא ברכות, ואחר כך חוזר וקורא עם הברכות ומתפלל.**
 - **EN** — **If he began normally and was then forced to stop after Shema, finish Emet and wait. Resume with VeYatziv when able and join redemption to prayer. If he knew in advance he could not complete prayer and might miss the Shema deadline, read Shema without blessings and later repeat it with the blessings and pray.**
+
+# Orach Chaim — סימן 67
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק אם קרא שמע, קורא את כולה עם ברכות לפניה ולאחריה. כשחוזר מחמת ספק תורה, כך תיקנו אף לדעה שרק פסוק או פרשה דאורייתא. ודאי קרא וספק רק בברכות, אינו חוזר שספק דרבנן לקולא. יש הבדל בין ספק אם חל חיוב לבין ספק אם קיים חיוב ודאי, ואין ללמוד מכאן לכל המצוות.**
+- **EN** — **If uncertain whether one said Shema, repeat it all with the blessings before and after. That is its institution when repeating for a Torah doubt, even if only a verse or passage is biblical. If Shema was certainly recited and only the blessings are in doubt, do not repeat the rabbinic blessings. A doubt about having fulfilled a definite obligation differs from doubt whether it ever applied, but this rule does not extend to all mitzvot.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק בשמע בלבד והברכות ודאיות, חוזר על שמע בלבד. כשוודאי אמר אמת ויציב, אפשר להחזיק שקרא שמע כהרגלו. ודאי אמר רק ברכות שלפניה, חוזר על שמע וברכות שאחריה.**
+- **EN** — **If only Shema is uncertain and the blessings certainly recited, repeat Shema alone. If he certainly said Emet VeYatziv, ordinary habit may establish that he also said Shema. If certain only of the preceding blessings, repeat Shema and the ones after it.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בשופר, לולב ושאר מצוות תורה חוזר בספק בלא ברכה, כריב״ש. יום טוב שני תקנה קבועה לחוד ואינה ראיה לכל ספק מזדמן (רא״ש, יורה דעה כ״ח:י״א). הגר״א ופרי מגדים תמהו על ההכללה.
+- **EN** — For shofar, lulav, and other Torah mitzvot, repeat when in doubt without a blessing, following Rivash. The second festival day is a standing enactment, unlike an occasional doubt (Rosh, Yoreh De’ah 28:11). The Vilna Gaon and Pri Megadim question the generalization.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א (שו״ת ש״כ) אמר שכך נתקנה שמע, ואף אם ודאי אמר פסוק ראשון המספיק לשיטתו מן התורה, חוזר בברכות. המחבר שואל מה מקור התקנה בגמרא, ושמא ״הקורא מכאן ואילך״.
+- **EN** — Rashba (responsum 320) describes a special institution for Shema: even if the first verse was certainly read and suffices biblically on his view, repeat with blessings. The author asks where the Gemara establishes this and suggests the rule on late reading.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — יש מחייבים מן התורה פסוק, פרשה או שתיים, ולמחבר ברמב״ם שלושתן. קרית ספר מציע שכל שלוש הפרשיות מצוה מן התורה ובכל זאת יוצא בפסוק ראשון, כשם שיכול לקיים לימוד במעט ביום ובלילה וכל תוספת מצוה. המחבר מחזק סברה זו.
+- **EN** — Views require one verse, one passage, or two by Torah law. The author reads Rambam to require all three. Kiryat Sefer suggests all three are biblical, while the first verse alone can fulfill the minimum, as a little Torah study day and night fulfills the minimum and further study adds merit. The author favors this reasoning.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספק חוזר עם הברכות רק בעוד זמן שמע. אחר הזמן היתר ברכות נאמר רק כשוודאי לא קרא.**
+- **EN** — **When uncertain, repeat with the blessings only within the Shema time. The allowance for blessings afterward applies only when certain that Shema was omitted.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זכירת יציאת מצרים ביום ובלילה מן התורה ובפה, לא בהרהור. ביום זמנה כל היום ואף בבין השמשות אם נזכר, ובלילה עד עלות השחר.**
+- **EN** — **Remembering the Exodus by day and night is a Torah duty fulfilled orally, not mentally. By day it applies throughout the day and even at twilight if one remembers then. At night it lasts until dawn.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין מונים אותה לעצמה, ש״למען תזכור״ תכלית המצוות שבפסוק ולא ציווי נפרד. בליל פסח יש מצוות עשה עצמאית הנמנית.
+- **EN** — The author explains its absence from the mitzvah count because “so that you remember” gives a purpose for the preceding commands rather than an independent command. Pesach night has its own counted positive mitzvah.
