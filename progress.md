@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 61
+- **Target:** Orach Chaim, Siman 62
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–60 passed editorial and structural review, totaling 757 se’ifim.
+- **Review status:** Simanim 1–61 passed editorial and structural review, totaling 771 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 61 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 62 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -131,3 +131,5 @@ Siman 58 is complete. All 21 se’ifim passed Hebrew source, bilingual, and stru
 Siman 59 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Checked blessing order and structure, mistaken openings and closings, the Kedushah of Yotzer and replacement of its leader, and the distinct rules for listening and answering amen. Next is Orach Chaim 60:1.
 
 Siman 60 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the morning and evening variants, independent obligation of the blessings, the six remembrances and their distinct force, intent to fulfill the mitzvah versus attention to meaning, and the tzitzit customs. Next is Orach Chaim 61:1.
+
+Siman 61 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Verified meaning, pronunciation, pauses, rites for completing the word count, and when repetition is prohibited or required for concentration. The attribution to Levush in se’if 6 remains qualified. Next is Orach Chaim 62:1.

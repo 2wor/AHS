@@ -8995,3 +8995,108 @@
 
 - **HE** — נוהגים לאסוף הציציות ב״והביאנו לשלום מארבע כנפות הארץ״, ויש נוטלים רק שתיים שלפניו. מביטים בהן ב״וראיתם אותו״ ומנשקים אותן. הכל לחיבוב מצוה ואינו מעכב.
 - **EN** — The custom is to gather the tzitzit at VeHavi’enu LeShalom Me’Arba Kanfot HaAretz. Some take just the front two. Look at them at URe’item Oto and kiss them. These practices express love of the mitzvah and are not indispensable.
+
+# Orach Chaim — סימן 61
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורא שמע בכוונה, באימה וביראה וברתת, כמי ששומע דברי המלך, ויחבבה כאילו חדשה בכל יום. יקבל מלכות שמים אף במסירות נפש לקידוש ה׳, ״ובכל נפשך״ אפילו נוטל נפשך, כרבי עקיבא שקרא שמע בייסוריו וכקדושים שקראוה בשעת מותם.**
+- **EN** — **Recite Shema attentively and with trembling reverence, as one hearing a king’s words, and cherish it as new each day. Accept Hashem’s sovereignty even at the cost of one’s life for sanctification of His Name. “With all your soul” means even if your life is taken, as R. Akiva said Shema amid persecution, and other martyrs recited it at death.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יפסיק מעט בין ״היום״ ל״על לבבך״ ובפרשה שנייה בין ״היום״ ל״לאהבה״. ״היום״ מוסב על ״מצוך״ שיהיו חדשים בכל יום, ולא להגביל את החיוב להיום. גם הטפחא מורה על ההפסק.**
+- **EN** — **Pause briefly between HaYom and Al Levavecha, and in the second passage between HaYom and LeAhavah. HaYom belongs with “I command you,” making the words new every day, rather than limiting their obligation to today. The tipcha also marks the division.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים לומר פסוק שמע בקול רם לעורר כוונה, ולכסות הפנים ביד ימין שלא יביט בדבר אחר, כרבי (ברכות י״ג ע״ב). יקצר באל״ף של אחד, יאריך מעט בחי״ת להמליכו בשבעה רקיעים ובארץ, ובדל״ת עד שיכוון שהוא יחיד ומושל בארבע רוחות, ולא יותר. ידגיש הברת דל״ת שלא תישמע רי״ש, ויאמרנה בנח ולא בשווא. יש מטים ראשם לפי הכוונה, ואם מבלבלו לא יטה.**
+- **EN** — **The custom is to say the first verse aloud to awaken concentration and cover the face with the right hand to avoid distraction, as Rabbi did (Berachot 13b). Keep the alef of Echad short. Extend the chet briefly to acclaim Hashem’s sovereignty over the seven heavens and earth, and extend the dalet enough to think of His oneness and rule in all four directions, no longer. Pronounce the dalet clearly, distinct from resh and without an added sheva. Some tilt their head in those directions. If distracting, refrain.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ״ה׳״ שבפסוק הוא המוכר עתה לישראל, ולעתיד כל העמים יכירו באחדותו. ברוך שם מבטא גילוי כבוד מלכותו, ובזמננו אומרים בחשאי חוץ מיום הכיפורים כשדומים למלאכים. בפסחים נ״ו ע״א הטעם שיעקב אמרו ומשה לא כתבו. המחבר קושר זאת לצדקת בני יעקב ולחטאי דור המדבר.
+- **EN** — Rashi reads the verse as affirming that Hashem is recognized by Israel now, and all peoples will acknowledge His oneness in the future. Baruch Shem anticipates that public revelation. It is whispered except on Yom Kippur, when Israel resembles angels. Pesachim 56a explains that Ya’akov said it and Moshe left it out. The author relates this to the righteousness of Ya’akov’s sons and the sins of the wilderness generation.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם, יעקב קיבץ את בניו במצרים והזהירם על ייחוד ה׳ ודרך אברהם ויצחק. שאל אם יש בהם מי שאינו עומד עמו בייחוד. אמרו ״שמע ישראל״, כלומר שמע אבינו, ה׳ אחד. השיב ״ברוך שם כבוד מלכותו לעולם ועד״, ולכן אומרים שבח זה בלחש אחרי הפסוק הראשון.
+- **EN** — Rambam relates that Ya’akov gathered his sons in Egypt and charged them to affirm Hashem’s oneness and follow Avraham and Yitzchak. He asked whether anyone departed from that commitment. They replied “Hear, Israel,” addressing their father, and affirmed Hashem’s oneness. He answered Baruch Shem Kevod Malchuto LeOlam VaEd. We therefore say that praise quietly after the first verse.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השמיט ברוך שם והתחיל ואהבת, אינו חוזר, ואף אין מקום לאומרו בין הפרקים, שאינו בתורה. אמרו בלי כוונה ועדיין לא התחיל ואהבת, לדעת המחבר חוזר בכוונה. כך מיישב את המיוחס ללבוש עם הב״ח ושלטי גיבורים, אף שלא מצאו בלבוש.**
+- **EN** — **If one omitted Baruch Shem and started VeAhavta, do not go back or insert it later between passages, since it is not in the Torah text. If it was said without concentration and VeAhavta has not begun, the author calls for repeating it attentively. This reconciles the position attributed to Levush with Bach and Shiltei Gibborim, although the author did not find it in Levush.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יפסיק מעט אחר ״ישראל״ ואחר ״ה׳״ הראשון עם תיבת ״אלהינו״, כדי שיישמע שה׳ שהוא אלוקינו הוא אחד. יטעים יו״ד ישראל והיו שלא תיבלע, ואת מ״ם שמע באופן שתישמע העי״ן. יפסיק מעט בין אחד לברוך שם, ובין לעולם ועד לואהבת, ששמע וברוך שם קבלת מלכות מעצמנו, ואהבה נצטווינו בה.**
+- **EN** — **Pause after Yisrael and after the phrase Hashem Eloheinu so the verse is heard affirming the oneness of Hashem whom we acknowledge. Pronounce the yod in Yisrael and VeHayu, and pronounce Shema so the ayin is heard before the mem. Pause briefly between Echad and Baruch Shem, and between LeOlam VaEd and VeAhavta. Shema and Baruch Shem express willingly accepting His sovereignty, followed by the commanded love.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתן רווח בין ״וחרה אף״ שלא יישמע ״וחרף״, ובין אותיות סמוכות שוות: בכל לבבך, על לבבך, בכל לבבכם, עשב בשדך, ואבדתם מהרה, על לבבכם, הכנף פתיל, אתכם מארץ. יפריד אל״ף אחרי מ״ם, כגון ולמדתם אותם, וקשרתם אותם, ושמתם את, וראיתם אותו, וזכרתם את, ועשיתם את. יטעים זיי״ן בתזכרו ובוזכרתם, שלא יישמע תשקרו או תשכרו.**
+- **EN** — **Separate VeCharah from Af to avoid sounding like VeCheref. Separate adjacent identical sounds in BeChol Levavecha, Al Levavecha, BeChol Levavchem, Esev BeSadecha, VaAvadtem Meherah, Al Levavchem, HaKanaf Petil, and Etchem Me’Eretz. Separate an alef after a mem, as in VeLimadtem Otam, UKshartem Otam, VeSamtem Et, URe’item Oto, UZchartem Et, and VaAsitem Et. Articulate the zayin of Tizkeru and UZchartem so it does not sound like lying or serving for reward.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ידקדק להבחין עי״ן מאל״ף, שי״ן שמאלית וסמ״ך מתי״ו רפה, ובי״ת רפה מפ״א רפה, כגון ואהבת, לבבך ובכל. ידקדק במיוחד בעשיתם ובעי״ן של ״אשר נשבע״.
+- **EN** — Distinguish ayin from alef, sin and samech from soft tav, and soft bet from soft peh, as in VeAhavta, Levavecha, and UVechol. Take particular care with VaAsitem and the ayin of Asher Nishba.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יבחין דגש ורפה בבי״ת, כ״ף, פ״א ותי״ו. שווא בסוף תיבה ואחר תנועה קטנה באמצע נח. בראש תיבה ואחר תנועה גדולה באמצע נע, ובשניים רצופים הראשון נח והשני נע. יש ללמוד כללי הדקדוק ולדקדק גם בתפילה, בזמירות ובקריאת תנ״ך, ובייחוד בשמע, שמדקדק באותיותיה מצננים לו גיהינום (ברכות ט״ו ע״ב).**
+- **EN** — **Distinguish hard and soft bet, kaf, peh, and tav. A sheva at a word’s end or after a short vowel within it is silent. At the start or after a long vowel within it, it is vocal. Of two consecutive shevas, the first is silent and the second vocal. Learn the rules and pronounce carefully in prayer, the psalms, and Scripture, especially in Shema. The Sages say that accurate articulation in Shema cools Gehinnom for the reciter (Berachot 15b).**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראוי לקרוא שמע בטעמי המקרא כשאינם מבלבלים את הכוונה. במדינת המחבר אין נוהגים בנגינה, והמדקדקים קוראים בטעמים ומכוונים. ב״וקשרתם״ ימשמש בשל יד, וב״והיו לטוטפות״ בשל ראש. יש מנשקים היד ואינו עיקר. כל שמע קורא בקול או בלחש לפי כוונתו, ופסוק ראשון בקול כמנהג שאין לשנות. בפרשת ציצית נוטלן גם בימין ומנשקן לחיבוב מצוה.**
+- **EN** — **Read Shema with biblical cantillation if it does not interfere with concentration. The author’s region generally omitted the melody, though meticulous readers use it while attending to the words. Touch the arm tefillah at UKshartem and the head tefillah at VeHayu LeTotafot. Some kiss the hand, which is secondary. For the rest of Shema, choose a voice level that helps concentration. Keep the custom of saying the first verse aloud. In the tzitzit passage take the fringes in the right hand too and kiss them out of love for the mitzvah.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמע רמ״ה תיבות. החזן מסיים באמת וחוזר שלוש תיבות ״ה׳ … אמת״ בקול, להשלמת רמ״ח כנגד האיברים. השומעים יוצאים, והרוצה להצטרף לא מחו בו. אמת השנייה שייכת לויציב ונכון ולכן אינה מוסיפה למניין. איסור ״אמת אמת״ כשסמוכות בלבד. לרמ״ע מפאנו אינו אומר אמת בראשונה, וכן יש נוהגים.**
+- **EN** — **Shema has 245 words. The leader ends with Emet and then repeats the three words ending in Emet aloud to complete 248, corresponding to the body’s limbs. The congregation can fulfill the addition by listening. An individual who joins need not be stopped. The second Emet belongs to VeYatziv VeNachon and is outside the count. Repeating Emet is prohibited only when the two instances are adjacent. R. Menahem Azariah of Fano omits the first Emet, and some follow him.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביחיד מכוון בט״ו ווין שבאמת ויציב, גימטריא צ׳, כנגד ג׳ פעמים שלושים של שם ה׳ ואותיותיו. ועוד עם הקריאה צ״א, כנגד קריאת השם וכתיבתו. יש אומרים ״אל מלך נאמן״ להשלמת שלוש תיבות ובמקום אמן, ובציבור עונים אמן לחזן במקום זה. המחבר אינו נוהג להוסיף ביחיד, ומעדיף לחזור ״אתכם מארץ מצרים״ בלי שם במקום חזרת החזן.
+- **EN** — A person praying alone may focus on the fifteen vavs of Emet VeYatziv, totaling ninety, equal to three times the value of Hashem’s Name plus its four letters. With one for the recitation, the total is ninety-one, the combined value of the pronounced and written Names. Some add El Melech Ne’eman both to supply three words and to stand for amen. With the congregation, answer amen instead. The author does not customarily add it and prefers repeating the three words Etchem Me’Eretz Mitzrayim, which contain no Name, to adopting the leader’s repetition.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין כופלים תיבת שמע או הפסוק, שנראה כשתי רשויות. לרש״י משתקין בכפילת פסוק ולתוספות בכפילת תיבה, ולכן משתקין בשניהם. אף כפילת פרשה אינה ראויה. בשמע שעל המיטה מותר לחזור על כל הפרשה כדי להירדם מתוכה, ויש מצריכים להתחיל בחזרה מואהבת.**
+- **EN** — **Do not repeat either the word Shema or its verse, as it suggests two powers. Rashi requires silencing repetition of the verse and Tosafot repetition of the word. In practice silence either. Repeating the whole passage is also improper. At bedtime one may repeat the passage to fall asleep while reciting it. Some require beginning the repetition at VeAhavta.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם בסליחות ובנעילה ובציבור אין כופלים שמע. לא כיוון בפסוק ראשון, חוזר בלחש. ״ברוך שם״ שלוש פעמים ו״ה׳ הוא בעליונותו״ שבע פעמים בנוסח נעילה, מנהג כשר, כנגד שבעה רקיעים, וכבר כפל העם בהכרעת אליהו. יש נזהרים גם מלכפול אמן, ויש מתירים כבסוטה ובתהלים. מהרמב״ם משמע שאין לכפול שום תיבה או פסוק כך.**
+- **EN** — **Do not repeat Shema even in public at Selichot or Ne’ilah. If the first verse was said without concentration, repeat it quietly. Reciting Baruch Shem three times and the Ne’ilah declaration of Hashem’s sovereignty seven times is a proper custom, corresponding to the seven heavens. The people already repeated that declaration at Eliyahu’s victory. Some also avoid saying amen twice, while others permit it, as in the Torah’s sotah passage and Psalms. Rambam implies that the restriction on repetition extends to all words and verses.**
