@@ -7954,3 +7954,76 @@
 
 - **HE** — ״כל פסוק דלא פסקיה משה״ אמור כשקורא בתורה מסיים באמצע פסוק ויש הפסק עד הבא. אין מזה איסור כשחזן וקהל משלימים מיד יחד, כגון יהללו וקדושה. אף שמסיימים קריאת שני וחמישי באמצע פרשה, המחבר מציע שגמר הקריאה בשבת מיישב זאת.
 - **EN** — The restriction on splitting a verse concerns Torah reading when one reader ends midway and there is a gap before the next. It does not prohibit the leader and congregation immediately completing a verse together, as in Yehalelu and Kedushah. The author suggests that completing the reading on Shabbat explains why the Monday and Thursday readings can stop partway through a passage.
+
+# Orach Chaim — סימן 52
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — תמוה ששירת הים בתורה באה אחר מזמורי כתובים, שהרי תורה קודמת כניכר במלכויות, זכרונות ושופרות. שמא לכן הרמב״ם סידרה אחר ישתבח קודם יוצר, מחוץ לזמירות. הזוהר תרומה קל״א ע״ב מסביר שמפני מעלתה סמכוה דווקא לשמע וברכותיה, ״צלותא דמיושב״ (נ״א:ח׳).
+- **EN** — The Song at the Sea is from the Torah, which normally precedes the Writings, as in Malchuyot, Zichronot, and Shofarot. This may explain why Rambam places the Song after Yishtabach before Yotzer, outside Pesukei DeZimrah. Zohar, Terumah 131b, explains the usual order by the Song’s distinction, which places it next to Shema and its blessings, the “seated prayer” (51:8).
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י, סמ״ג והגהות מיימוניות, עיקר הזמירות ״הללו את ה׳ מן השמים״ ו״הללו אל בקדשו״ (שבת קי״ח ע״ב). לרב נטרונאי רק האחרון. הרי״ף והרמב״ם מונים מתהילה לדוד עד כל הנשמה, ואפשר שמודים שיש קדימות כשאי אפשר לומר הכל.
+- **EN** — Rashi, Semag, and Hagahot Maimoniyot identify Hallelu Et Hashem Min HaShamayim and Hallelu El BeKodsho as the core (Shabbat 118b). Rav Natronai identifies only the final psalm. Rif and Rambam include everything from Tehillah LeDavid through Kol HaNeshamah. The author suggests they may also allow prioritizing some psalms when one cannot say them all.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בא בסוף הזמירות, לשולחן ערוך יאמר ברוך שאמר, תהילה לדוד עד ״מעתה ועד עולם״, הללו מן השמים, הללו אל בקדשו, וישתבח. אם אין שהות משמיט הללו מן השמים. התחילו יוצר ואין שהות אף לדילוג, אומר שמע וברכותיה ומתפלל עם הציבור. אחר התפילה רשאי להשלים מזמורים בלא ברכות לשיטתו.**
+- **EN** — **If one arrives near the end of Pesukei DeZimrah, Shulchan Aruch directs him to say Baruch She’amar, Tehillah LeDavid through Me’Atah VeAd Olam, Hallelu Min HaShamayim, Hallelu El BeKodsho, and Yishtabach. If there is insufficient time, omit Hallelu Min HaShamayim. Once the congregation starts Yotzer and there is no time even for the abridged order, recite Shema and its blessings and pray with them. On this view one may make up the psalms afterward without their blessings.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברכות הזמירות הותקנו רק להקדים שבח לתפילה (ריש נ״א).
+- **EN** — The blessings over the psalms were instituted to precede prayer with praise (opening of Siman 51).
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — מעלת תפילה בציבור דוחה אף את כל הזמירות כסדרן עם ברכות. לבית יוסף, רב נטרונאי שאמר שלא יקרא אחר כך התכוון לברכות בלבד. בלי ברכה הרי אלו מזמורים בעלמא ואינם חובה, וכן כשהשמיט מקצתן.
+- **EN** — Communal prayer takes priority even over reciting the psalms in their instituted form with blessings. Beit Yosef reads Rav Natronai’s instruction against reciting them afterward as limited to the blessings. Without blessings the psalms can be read like other psalms and are optional, whether one omitted all or only some.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מעדיף שלא להשלים את הזמירות אחר התפילה. רב נטרונאי אסר להשלים המזמורים אף כשכבר בירך על מקצתם, וב״ח אוסר אף אם לא אמר כלל. בשם רבינו יונה הביא הטור שאם לא אמרן יברך עליהן אחר התפילה, ואין הלכה כן.**
+- **EN** — **The author prefers leaving the psalms omitted after prayer. Rav Natronai forbids making them up even when some were said with the blessings. Bach forbids doing so even if none were said. Tur cites Rabbeinu Yonah as permitting the omitted service with its blessings after prayer, a view that does not govern practice.**
+
+### טעם הדין / Rationale
+
+- **HE** — רב נטרונאי מדבר כשברוך שאמר וישתבח כבר נאמרו, ולכן דיבר במזמורים עצמם. האגור מחלק שאם לא אמר כלל משלים בברכות ואם אמר מקצתן אין משלים אף בלא ברכות, והבית יוסף והב״ח דחו. לכמה ראשונים ומקובלים יש איסור לאומרן אחר התפילה.
+- **EN** — Rav Natronai discusses someone who already said Baruch She’amar and Yishtabach, so his restriction concerns the psalms themselves. Agur distinguishes total omission, which he would make up with blessings, from partial omission, which he would not make up even without blessings. Beit Yosef and Bach reject that distinction. Several early authorities and kabbalists prohibit reciting the psalms after prayer.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אין זמן לאשרי ושני הללויות, יאמר האחרון עם אשרי וב׳ הברכות. לרמ״א, בשעת הדחק די בברוך שאמר, אשרי וישתבח. למעשה המחבר אומר גם מזמור לתודה והללו אל בקדשו מפני קיצורם.**
+- **EN** — **If there is no time for Ashrei and both Halleluyah psalms, say the final one with Ashrei and the two blessings. In pressing circumstances Rema permits just Baruch She’amar, Ashrei, and Yishtabach. The author’s practice also retains Mizmor LeTodah and Hallelu El BeKodsho because they take very little time.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיש שהות מוסיף לפי הסדר: כל הללויות, שירת הים, ״ברוך ה׳ לעולם״, ויברך דוד, והודו עד רוממו וחוזר לאשרי. לרמ״א אומר הודו עד ״והוא רחום״ ומדלג ל״והוא רחום״ שלפני אשרי, שהאמצע פסוקים מלוקטים. המחבר מקדים כל הללויות להודו, כדעת רוב הפוסקים, שלא כסמ״ק.**
+- **EN** — **As time allows, prioritize the remaining Halleluyah psalms, the Song at the Sea, Baruch Hashem LeOlam, VaYevarech David, and Hodu through Romemu before resuming at Ashrei. Rema says to recite Hodu through VeHu Rachum and skip to the VeHu Rachum before Ashrei, since the intervening verses are a collection of excerpts. The author puts all Halleluyah psalms before Hodu, following most authorities over Semak.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אחר הנחת טלית ותפילין לא יוכל להשיג הציבור אף בהתחלה מיוצר, מתפלל לעצמו כסדר בשלמות. אם יכול להשיגם בהתחלה מיוצר, חייב משום תפילה בציבור.
+- **EN** — If after putting on tallit and tefillin he still could not catch the congregation even by starting at Yotzer, pray alone in full order. If starting at Yotzer would let him catch them, he must do so for communal prayer.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, המדלג יאמר ברכות השחר אחר התפילה. פרי חדש חושש שמחיה המתים פטרה ברכת הנשמה, וכן אהבה רבה עשויה לפטור ברכות התורה (סימן מ״ז). המחבר מסתפק בשכוי אחר יוצר המאורות ובמתיר אסורים אחר מכלכל חיים. ייזהר לברכן קודם, ואם לא בירך ספק ברכות להקל באלו.**
+- **EN** — **Rema directs someone who skipped to say the morning blessings after prayer. Pri Chadash considers the soul blessing covered by Mechayeh HaMetim. Ahavah Rabbah may cover the Torah blessings (Siman 47). The author questions reciting HaNoten LaSekhvi after Yotzer HaMe’orot or Matir Asurim after Mechalkel Chaim. Take care to say them beforehand. If omitted, refrain from a doubtful blessing in these cases.**
