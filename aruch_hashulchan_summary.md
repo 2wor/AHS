@@ -7352,3 +7352,183 @@
 
 - **HE** — במרחץ האיסור אף כשהוא ריק, שרבה זוהמתו. במקווה ריק מותר. אין מכניסים דברי קדושה למרחץ אלא מכוסים היטב. משום כך גער הרמב״ם ברוקמי פסוקים על בגדים שלובשים למרחץ (מגן אברהם ס״ק ב׳).
 - **EN** — The bathhouse restriction applies even when it is empty because of its pervasive grime. An empty mikveh is permitted. Sacred objects require a thorough covering to enter a bathhouse. Rambam therefore rebuked those who embroidered verses on clothes they wore to the bathhouse (Magen Avraham, subpar. 2).
+
+# Orach Chaim — סימן 46
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב לברך מאה ברכות בכל יום (מנחות מ״ג ע״ב), וסמכו על ״מה ה׳ שואל מעמך״.**
+- **EN** — **One must recite one hundred blessings daily (Menachot 43b). The Sages anchored this in the verse asking what Hashem asks of Israel.**
+
+### טעם הדין / Rationale
+
+- **HE** — לגאונים שבטור דוד תיקן מאה ברכות כשמאה מישראל מתו מדי יום. הבין ברוח הקודש ותיקן ונעצרה המגפה. ״הוקם על״ רומז לכך, שע״ל בגימטריא מאה. ״ברוך אתה״ בנוכח ו״אשר קדשנו״ בנסתר, כי ה׳ נגלה ונסתר וקדושתו אינה מורגשת בחושים (סימן ה׳). בעשר יש קדושה ומעשר מן המעשר קודש קדשים, ומאה ברכות ממשיכות ברכה ממקור זה.
+- **EN** — The Geonim, cited by Tur, say that David instituted one hundred blessings when one hundred Israelites were dying daily. He understood through divine inspiration, instituted the blessings, and the plague ceased. The numerical value of al in “raised on high” is one hundred. “Blessed are You” addresses Hashem directly, while “who sanctified us” speaks indirectly, because Hashem is revealed and hidden and His sanctity lies beyond sensory experience (Siman 5). Ten carries sanctity, and a tithe of the tithe is most holy. One hundred blessings draw blessing from that highest source.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף מנה מאה וחמש, ומגן אברהם מנה מאה בתענית. למחבר, באשכנז עד תפילת שחרית כ״ו: נטילת ידיים, אשר יצר, ברכת הנשמה, טלית קטן, ט״ו ברכות השחר, מקדש את שמך ברבים, ג׳ ברכות התורה, טלית גדול וב׳ תפילין. ברוך שאמר, ישתבח, יוצר, אהבה רבה, גאל ישראל וי״ט בעמידה משלימים לנ׳.
+- **EN** — Beit Yosef counts 105, and Magen Avraham counts 100 on a fast day. In the author’s Ashkenazic count, 26 precede the morning service proper: handwashing, Asher Yatzar, the soul blessing, tallit katan, 15 morning blessings, Mekadesh Et Shimcha BaRabbim, three Torah blessings, tallit gadol, and two tefillin blessings. Baruch She’amar, Yishtabach, Yotzer, Ahavah Rabbah, Ga’al Yisrael, and the 19 of the Amidah bring the total to 50.
+
+- **HE** — י״ט במנחה וי״ט בערבית, מעריב ערבים, אוהב עמו ישראל, גאל ישראל, השכיבנו, יראו עינינו והמפיל, הרי מ״ד. לסעודה אחת הנצרכת בכל מעת לעת מצטרפות שש: נטילת ידיים, המוציא וד׳ דברכת המזון, והרי מאה. בספרד חסרות הנותן ליעף, מקדש את שמך, יראו עינינו וברכה אחת של תפילין, ולדעתו גם ברכת תורה אחת (סימן מ״ז) וברכת טלית קטן (ח׳:ט״ז). סעודה שנייה משלימה שש.
+- **EN** — The 19 blessings at Minchah and 19 at Maariv, plus Maariv Aravim, Ohev Amo Yisrael, Ga’al Yisrael, Hashkiveinu, Yir’u Eineinu, and HaMapil, yield 44 more. One necessary meal per day adds six: handwashing, HaMotzi, and the four of Birkat Hamazon. That reaches 100. The Sephardic rite lacks HaNoten LaYa’ef, Mekadesh Et Shimcha, Yir’u Eineinu, and one tefillin blessing. In the author’s view it also counts one fewer Torah blessing (Siman 47) and omits the tallit katan blessing (8:16). A second meal supplies six.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשבת ויום טוב כ״ח ברכות בד׳ עמידות במקום נ״ז, ונחסרות גם ברכות התפילין, סך ל׳ לספרד ול״א לאשכנז. שלוש סעודות שבת מוסיפות לעומת חול שש לספרד וי״ב לאשכנז, וקידוש מוסיף ב׳ בלילה ואחת ביום. עדיין חסרות כ״א לספרד וט״ז לאשכנז. משלימים בפירות ובשמים (מנחות שם). בהיעדרם יש שכתבו לשמוע ברכות העולים ולענות אמן, שגדול העונה מן המברך. יש מתירים לענות אף כשהברכה בלחש אם יודע איזו ברכה (בית יוסף וסימן קכ״ד).
+- **EN** — On Shabbat and Yom Tov four Amidahs yield 28 instead of 57, and the tefillin blessings are also absent. That removes 30 for Sephardim and 31 for Ashkenazim. Compared with weekdays, the three Shabbat meals add six and twelve respectively, and Kiddush adds two at night and one by day. That still leaves deficits of 21 and 16. Make them up with fruit and fragrances (Menachot, ibid.). In their absence, some count the blessings heard from those called to the Torah and answered with amen, since the one answering is greater than the one blessing. Some permit answering even if the blessing was said quietly, provided one knows which blessing it was (Beit Yosef and Siman 124).
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסדר הגמרא, כשנעור לקום אומר ברכת הנשמה עד ״המחזיר נשמות״. בשמיעת תרנגול אומר ״הנותן לשכוי בינה״. גרסת הגמרא ״אשר נתן״, ועיקר כרמב״ם, הטור והשולחן ערוך בהווה.**
+- **EN** — **In the Gemara’s order, on waking to rise one recites the soul blessing through HaMachazir Neshamot. On hearing a rooster one says HaNoten LaSekhvi Vinah. The Gemara reads Asher Natan in the past tense, but the author prefers the present tense used by Rambam, Tur, and Shulchan Aruch.**
+
+### טעם הדין / Rationale
+
+- **HE** — שכוי הוא לב בלשון הקודש ותרנגול בערבית. הלב וגם התרנגול מבחינים בין יום ללילה. מברכים על תועלת אור היום, שאין ליהנות בלא ברכה. לשון הווה מורה שה׳ פועל ומשגיח בכל עת, שלא כאומן שסיים מלאכתו. ״אשר יצר״ פותחת בעבר על מה שכבר אירע, וחותמת ״רופא כל בשר״ בהווה.
+- **EN** — Sekhvi means heart in Hebrew and rooster in Arabic. Both discern day from night. The blessing acknowledges the benefit of daylight, since benefit from the world requires a blessing. The present tense reflects Hashem’s constant action and providence, which continue after creation unlike a human craftsman’s work. Asher Yatzar opens in the past because it concerns an act already completed, and closes with Rofei Chol Basar in the present.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגמרא: פותח עיניו — פוקח עורים. יושב — מתיר אסורים. לובש — מלביש ערומים. מזדקף — זוקף כפופים. יורד לארץ — רוקע הארץ על המים. הולך — המכין מצעדי גבר. נועל — שעשה לי כל צרכִי, בכ״ף חרוקה. חוגר — אוזר ישראל בגבורה. מכסה ראשו — עוטר ישראל בתפארה. רוחץ פניו — המעביר שינה מעיני.**
+- **EN** — **The Gemara assigns Poke’ach Ivrim to opening the eyes, Matir Asurim to sitting up, Malbish Arumim to dressing, Zokef Kefufim to straightening up, Roka HaAretz Al HaMayim to stepping onto the ground, HaMechin Mitz’adei Gaver to walking, SheAsah Li Kol Tzorki with a chiriq under the kaf to putting on shoes, Ozer Yisrael BiGevurah to fastening a belt, Oter Yisrael BeTifarah to covering the head, and HaMa’avir Shenah MeEinai to washing the face.**
+
+### טעם הדין / Rationale
+
+- **HE** — הארץ מעל המים נותנת לאדם מקום לעמוד, והליכתו הזקופה על שתיים מאפשרת להביט למעלה ולהודות. המנעלים משלימים צורך הלבוש, ולכן ״צרכִי״ לעניין זה בלבד. החגורה מחזקת והכיסוי מפאר. נזכר ישראל מפני כוונת קדושה, לחצוץ בין הלב לערווה ולכסות את הראש (ב״ח).
+- **EN** — The land above the water gives people a place to stand. Walking upright on two feet lets them look upward and give thanks. Shoes complete one’s clothing needs, so Tzorki refers to that particular need. The belt strengthens and the head covering dignifies. These blessings name Israel because the two acts serve sanctity, screening the heart from nakedness and covering the head (Bach).
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — ברמב״ם סדר אחר: הנותן לשכוי, מלביש, עוטר, פוקח, מתיר, רוקע, זוקף, המעביר, אוזר, שעשה לי כל צרכי, המכין. הרי״ף גורס במקום עוטר ״להתעטף בציצית״. למחבר אין מחלוקת: המתעטף בגופו ובראשו מברך ציצית בלבד, שאין שתי ברכות על מעשה אחד. בכיסוי הראש בלבד מברך עוטר.
+- **EN** — Rambam’s order is HaNoten LaSekhvi, Malbish, Oter, Poke’ach, Matir, Roka, Zokef, HaMa’avir, Ozer, SheAsah Li Kol Tzorki, HaMechin. Rif gives LeHit’atef BaTzitzit in place of Oter. The author reconciles them. Wrapping body and head together calls for the tzitzit blessing only, since one action does not have two blessings. Covering only the head calls for Oter.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש והטור הקדימו מלביש לפוקח ומתיר, והרא״ש הקדים גם ״שעשה לי כל צרכי״ להמכין, וכן בשולחן ערוך. בסידורי המחבר: פוקח, מלביש, מתיר, זוקף, רוקע, שעשה לי כל צרכי, המכין (ויש ״אשר הכין״), אוזר, עוטר. בספרד: פוקח, מתיר, זוקף, מלביש, רוקע, המכין, שעשה לי כל צרכי, אוזר, עוטר. אין טעם ברור לשינויים, ומגן אברהם תולה בסדר המעשים לפי הזמן והמקום.
+- **EN** — Rosh and Tur place Malbish before Poke’ach and Matir. Rosh also puts SheAsah Li Kol Tzorki before HaMechin, as does Shulchan Aruch. The author’s siddurim order them Poke’ach, Malbish, Matir, Zokef, Roka, SheAsah Li Kol Tzorki, HaMechin (some say Asher Hechin), Ozer, Oter. The Sephardic order is Poke’ach, Matir, Zokef, Malbish, Roka, HaMechin, SheAsah Li Kol Tzorki, Ozer, Oter. The author finds no clear rationale for the variants. Magen Avraham attributes them to the order of activities in different times and places.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״הנותן ליעף כוח״ אינה בגמרא שלפנינו והבית יוסף התנגד לה. אצלנו הכל אומרים אותה כדברי הרמ״א. באשכנז לפני המעביר שינה, ובנוסחת ספרד אחר מלביש ערומים. שמא היתה בנוסח גמרא אחר (ב״ח).**
+- **EN** — **HaNoten LaYa’ef Koach does not appear in the available Gemara text, and Beit Yosef objected to saying it. The author’s communities all recite it as Rema records. The Ashkenazic rite places it before HaMa’avir Shenah and the Sephardic text after Malbish Arumim. It may have appeared in another version of the Gemara (Bach).**
+
+### טעם הדין / Rationale
+
+- **HE** — לטור, המדרש על ״חדשים לבקרים רבה אמונתך״ אומר שה׳ מחזיר בבוקר את הנשמה שהופקדה עייפה כשהיא חדשה ורעננה. המחבר מוסיף שאלמלא השגחתו לא היינו עומדים בתלאות אף יום אחד.
+- **EN** — Tur explains from the midrash on “renewed every morning, great is Your faithfulness” that Hashem receives the weary soul at night and returns it fresh in the morning. The author adds that without Hashem’s providence we could not withstand the hardships of the times for even one day.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המעביר שינה ו״ויהי רצון״ ברכה אחת עד ״גומל חסדים טובים לעמו ישראל״. יאמר ״ויהי רצון״ בוי״ו, שמחובר לפתיחה. לדעת המחבר עיקר לומר את הבקשה בלשון יחיד כגמרא, כרמב״ם וכטור. בסידורים ובפי העולם לשון רבים.**
+- **EN** — **HaMa’avir Shenah and VeYehi Ratzon form a single blessing through Gomel Chasadim Tovim Le’Amo Yisrael. Say VeYehi with the conjunction because it continues the opening. The author favors the singular petition of the Gemara, Rambam, and Tur. Printed siddurim and common practice use the plural.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש שמעדיפים רבים כתפילת הדרך (מגן אברהם בשם אורחות חיים). המחבר מחלק, ששם נתקנה ברבים וכאן פתיחתה ״מעיני״ ועניינה ביחיד, כ״שעשה לי כל צרכי״. יש ברכות השחר אף על הכלל, כגון פוקח, מלביש ואוזר, וטעם החלוקה בכלל אינו ברור. נוסח הרבים כאן צריך עיון.
+- **EN** — Some favor the plural by analogy to the traveler’s prayer (Magen Avraham citing Orchot Chaim). The author distinguishes them. The traveler’s prayer was instituted in the plural, while this blessing begins MeEinai, “from my eyes,” and concerns the individual, like SheAsah Li Kol Tzorki. Other morning blessings concern people generally, such as Poke’ach, Malbish, and Ozer, and no clear principle explains the difference. The plural here remains an open question.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן הגמרא בירכו כל ברכה במקומה, ששמרו ידיהם אף בשינה. כיום אין הידיים נקיות בקימה. אף שאפשר לנקותן בכותל וכדומה, לכמה אין הדבר ידוע או שאינם יודעים הברכות, ולכן סידרו אותן בבית הכנסת והם יוצאים בעניית אמן. מנהג המחבר לברך בבית אחר נטילת ידיים ואחר נקיות כשצריך.**
+- **EN** — **In Talmudic times each blessing was said at its occasion because people kept their hands clean even in sleep. Now hands cannot be presumed clean upon rising. Though one could clean them against a wall or similar surface, some do not know to do so or do not know the blessings. The blessings were therefore arranged in synagogue, where such people fulfill their duty by answering amen. The author’s practice is to recite them at home after handwashing and attending to cleanliness when needed.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכל יום מברכים ״שלא עשני עובד כוכבים״, ״שלא עשני עבד״ ו״שלא עשני אשה״ (מנחות מ״ג ע״ב). גר בזמן הקדמון אינו מברך הראשונה, שהרי היה כן. בשתיים האחרונות יש מכשירים ויש חולקים, שמישראל לא נולד אלא בחר להתגייר (ב״ח, ט״ז ס״ק ה׳ ומגן אברהם ס״ק י׳).**
+- **EN** — **The three daily blessings are SheLo Asani Oved Kokhavim, SheLo Asani Eved, and SheLo Asani Ishah (Menachot 43b). A convert in former times did not say the first because he previously belonged to that category. Some permit the other two, while others object that he became Jewish by choice, having been born outside Israel (Bach, Taz, subpar. 5, and Magen Avraham, subpar. 10).**
+
+### טעם הדין / Rationale
+
+- **HE** — אשה פטורה מתלמוד תורה וממצוות עשה שהזמן גרמה. נוסח השלילה מורה שכל הבריות נצרכות לעולם אלא שחלקו עדיף. ״שעשני ישראל״ היה נשמע ששאר הבריאה אינה עשייה. ועוד שנוח לאדם שלא נברא, ולכן אין מברכים בחיוב על עצם בריאתו (ט״ז ס״ק ד׳).
+- **EN** — Women are exempt from Torah study and time-bound positive mitzvot. Taz explains that the negative wording acknowledges that all kinds of people are needed while expressing gratitude for one’s own portion of obligations. “Who made me an Israelite” could imply that the others’ creation does not count. Further, since the Sages say it would have been better for a person not to have been created, the blessings do not directly praise the fact of his creation (Taz, subpar. 4).
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסידורי אשכנז שלוש הברכות אחר הנותן לשכוי, ובספרד בסוף. בזמן שבירכו כל ברכה על מעשה היו אלו נשארות לסוף. כשמברכים יחד, ראוי להקדימן מפני שהן בעיקר הבריאה. אין להוסיף ״מגביה שפלים״, ״סומך נופלים״ וכדומה, ומוחים בנוהגים כן. יש לגעור במדפיסים חתימת ברכה בשם בסוף תחנה (הגר״ז).**
+- **EN** — **Ashkenazic siddurim place the three blessings after HaNoten LaSekhvi, and Sephardic siddurim put them at the end. When blessings were said as each action occurred, these remained until the end because no action occasioned them. When all are recited together, the author favors moving the three forward because they concern the basics of creation. Additional blessings such as Magbiah Shefalim or Somech Noflim are improper and should be opposed. The author calls for rebuking printers who add a closing blessing with Hashem’s Name to a supplication (Shulchan Aruch HaRav).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השולחן ערוך כתב שנשים מברכות ״שעשני כרצונו״ כעין הצדקת הדין. כך נדפס במקצת סידורים, אך לא נזכרה בגמרא, וכמדומה למחבר שאין נוהגים לברכה בזמנו.
+- **EN** — Shulchan Aruch says that women recite SheAsani Kirtzono as an acceptance of Hashem’s judgment. Some siddurim print it. It is absent from the Gemara, and the author thinks women in his time did not ordinarily recite it.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקדים ברכה לחברתה, חוזר לברך את הראשונה. יש אומרים שלא יאמר ״שלא עשני עבד״ אחר ״שלא עשני אשה״, ולא ״מתיר אסורים״ אחר ״זוקף כפופים״, שהאחרונה כוללת מעלה יתרה. רש״ל וב״ח מתירים אף באלו, שכל אחת תקנה בפני עצמה. מכל מקום ספק ברכות להקל (מגן אברהם).**
+- **EN** — **If blessings were said out of order, say the earlier one afterward. Some say not to recite SheLo Asani Eved after SheLo Asani Ishah, or Matir Asurim after Zokef Kefufim, since the blessing already recited acknowledges a greater benefit. Maharshal and Bach permit even these because each was instituted separately. In a doubt over a blessing, refrain (Magen Avraham).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מתיר אסורים על מתיחת האיברים בישיבה לאחר הלילה, וזוקף כפופים על עמידה שלמה. סומא, ממזר, טומטום ואנדרוגינוס חייבים בברכות, וטומטום ואנדרוגינוס אינם אומרים ״שלא עשני אשה״. יש פוטרים סומא מ״פוקח עורים״, ולמחבר נראה שהמנהג לברך על מנהג העולם.
+- **EN** — Matir Asurim concerns stretching the limbs while sitting up after the night, while Zokef Kefufim concerns standing fully upright. A blind person, a mamzer, a tumtum, and an androgynos are obligated in the blessings. A tumtum and an androgynos omit SheLo Asani Ishah. Some exempt a blind person from Poke’ach Ivrim. The author thinks the practice is to bless for the ordinary functioning of the world.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, מי שלא שמע תרנגול, הלך, לבש או חגר, וכן בכל ברכה שלא נתחייב בה, אומרה בלי הזכרת השם. לרמ״א מברך על צורכי העולם אף שלא נהנה בעצמו, וכן המנהג ואין לשנות. לדעת המחבר והאר״י גם הניעור כל הלילה אומר ברכת הנשמה והמעביר שינה, שלא כאליה רבה.**
+- **EN** — **According to Beit Yosef, one who did not hear the rooster, walk, dress, fasten a belt, or otherwise incur an individual blessing recites it without Hashem’s Name. According to Rema, one blesses for the needs Hashem provides to the world even without personal benefit. Retain that custom. The author and Arizal apply it to the soul blessing and HaMa’avir Shenah for someone awake all night. Eliyah Rabbah disagrees.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתשעה באב וביום הכיפורים אין אומרים ״שעשה לי כל צרכי״ מפני שאיסור נעילת הסנדל לכל ישראל. אבל מברך על מנהג העולם. ברכות השחר נאמרות גם קודם אור היום, ולעניין הנותן לשכוי עיין סוף סימן מ״ז.
+- **EN** — SheAsah Li Kol Tzorki is omitted on Tisha B’Av and Yom Kippur because all Israel are forbidden footwear of the prohibited kind. A mourner may recite it because the blessing follows the general practice. Morning blessings may be said before daylight. For the timing of HaNoten LaSekhvi, see the end of Siman 47.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך אומר שנכון להימנע מפסוקים קודם ברכות התורה אף דרך תחנונים, ויש מתירים. לרמ״א המנהג להקל בתחנונים ובסליחות, ולסדר ברכות התורה מיד אחרי אשר יצר. למנהג המחבר מסמיכים ברכת הנשמה לאשר יצר, ואחריה ברכות התורה. בגוף נקי לגמרי עיקר לומר תחילה את כל ברכות השחר עד גומל חסדים ואחריהן ברכות התורה, אף שהסידורים וההמון אינם מסדרים כן (ו׳:י׳).**
+- **EN** — **Shulchan Aruch says it is proper to avoid verses before the Torah blessings even as supplications, although some permit them. Rema records the lenient practice for supplications and Selichot, and places the Torah blessings immediately after Asher Yatzar. The author’s practice places the soul blessing next to Asher Yatzar, followed by the Torah blessings. When fully clean, one should first say all the morning blessings through Gomel Chasadim and then the Torah blessings, though common practice follows a different printed order (6:10).**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבין שגם הבית יוסף נוטה להקל, שהאיסור על לימוד ופסוקים אלו נאמרים לתפילה.
+- **EN** — The author understands Beit Yosef as inclining to leniency in principle. The restriction concerns study, and these verses are recited as prayer.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוב לומר בשחרית פסוק שמע, ״ברוך שם כבוד מלכותו לעולם ועד״ ופרשה ראשונה. יתנה שאם יעברו הציבור את הזמן יצא עתה, ואם לאו יצא בשמע עם ברכותיה. בחול אין זה מועיל בלא תפילין (דגול מרבבה). ההיתר למקרה בלבד. אין לסמוך עליו בקביעות, אף אם קורא שלוש פרשיות בתפילין, מפני שמבטל סדר הברכות, שמע ותפילה שתיקנו חכמים.**
+- **EN** — **It is preferable in the morning to say the first verse of Shema, Baruch Shem Kevod Malchuto LeOlam VaEd, and the first paragraph. Intend to fulfill the obligation then if the congregation will miss the deadline, and otherwise to fulfill it with the blessings. On a weekday this does not work without tefillin (Dagul MeRevavah). The permission is for an occasional need. Making it a regular practice, even with tefillin and all three paragraphs, displaces the order of blessings, Shema, and prayer instituted by the Sages.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש המסתייגים מקריאה זו לכתחילה בלי ברכות ובלי סמיכת גאולה לתפילה (הגר״א), וכמה פוסקים מצריכים שלוש פרשיות.
+- **EN** — Some object to relying lechatchilah on a recitation without blessings or without joining redemption to prayer (Vilna Gaon). Several authorities require all three paragraphs.
+
+## סעיף 16 / Se’if 16
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסידורים קודם ברוך שאמר: בכניסה לבית הכנסת מה טובו, אדון עולם ויגדל. מקובלים מסתייגים מיגדל (א׳:י״ג). לאחר ברכות השחר והתורה אומרים עקדה וריבונו של עולם ״כמו שכבש אברהם אבינו״. אומרים ״לעולם יהא אדם ירא שמים בסתר ובגלוי״, ״ומודה על האמת״ עד ״אתה הוא עד שלא נברא העולם״, ולא ״עד שלא בראת העולם״.
+- **EN** — The siddur order before Baruch She’amar begins on entering the synagogue with Mah Tovu, Adon Olam, and Yigdal. Kabbalists object to Yigdal (1:13). The morning and Torah blessings are followed by the Akedah and the prayer addressing the Master of the universe, “just as our father Avraham restrained himself.” Say that one should fear Heaven “in private and in public,” acknowledge the truth, and continue through “You are He before the world was created,” using the passive wording.
+
+- **HE** — חותם ״ברוך אתה ה׳ מקדש שמו ברבים״, ויש ״מקדש את שמך ברבים״. בספרד בלי שם, שאינה בגמרא אך ישנה בתנא דבי אליהו. יש שייחסה לירושלמי, והמחבר לא ידע מקומה. אחר כך ״אתה הוא ה׳״, כיור ותרומת הדשן, תמיד וקטורת, איזהו מקומן, ומזמור שיר חנוכת. להבדלי הנוסחאות עיין סימן נ״א.
+- **EN** — The closing is “Blessed are You, Hashem,” with either “who sanctifies His Name in public” or “who sanctifies Your Name in public.” The Sephardic rite omits Hashem’s Name, since the blessing appears in Tanna Devei Eliyahu but not the Gemara. Some attribute it to the Yerushalmi, whose location the author did not know. The order continues with Atah Hu Hashem, the laver and removal of ashes, the daily offering and incense, Eizehu Mekoman, and Mizmor Shir Chanukat. See Siman 51 for differences between the rites.

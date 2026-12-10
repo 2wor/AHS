@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 46
+- **Target:** Orach Chaim, Siman 47
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–45 passed editorial and structural review, totaling 571 se’ifim.
+- **Review status:** Simanim 1–46 passed editorial and structural review, totaling 587 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 46 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 47 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -79,3 +79,5 @@ Siman 43 is complete. All 14 se’ifim passed Hebrew source, bilingual, and stru
 Siman 44 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review kept the Talmudic and Rambam readings distinct, including the difference between worn, held, secured, and cased tefillin. The author’s question on Rashi and his objection to applying a duration to Rambam’s posture-based rule remain explicit. Next is Orach Chaim 45:1.
 
 Siman 45 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review distinguished the distance from a grave from the cemetery boundary and preserved the author’s reading of the apparent conflict. Verified the coverage of straps, the three bathhouse rooms, and the empty-mikveh exception. Next is Orach Chaim 46:1.
+
+Siman 46 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review checked the weekday and Shabbat blessing totals, the orders and variants of the morning blessings, the circumstances for blessings before dawn, and the limited permission to fulfill Shema early. The author’s doubts on the plural petition and the Yerushalmi attribution remain explicit. Next is Orach Chaim 47:1.
