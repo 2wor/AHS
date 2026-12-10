@@ -9720,3 +9720,33 @@
 
 - **HE** — **שומר מת פטור אף שאינו מתו. בשניים מתחלפים בשמירה ובקריאה. בחופרים, כל הדרושים יחד פטורים, והמיותרים קוראים ומחליפים אחרים (יורה דעה שס״ה). אין קוראים תוך ארבע אמות למת או בבית הקברות. תוך ארבע אמות לקבר שקרא, אף בשוגג, לא יצא משום קנס. מחוץ להן בבית הקברות אסור לכתחילה ויצא בדיעבד.**
 - **EN** — **A person guarding a body is exempt even for someone outside his family. Two guards alternate watching and reading. All diggers needed together are exempt, while others read and then relieve them (Yoreh De’ah 365). Do not read within four amot of the dead or in a cemetery. Within four amot of a grave, recitation is invalid even inadvertently, as a penalty. Farther away inside the cemetery it is forbidden lechatchilah but valid after the fact.**
+
+# Orach Chaim — סימן 72
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נושאי המיטה ומחליפיהם ומחליפי מחליפיהם פטורים כשצריכים להם, לפניה או אחריה. שאר המלווים חייבים אף שליווי מצוה. למחבר אם אינם צריכים לשאת יחד, יקראו ויתחלפו כנושאי צורכי החפירה.**
+- **EN** — **Pallbearers, their substitutes, and the substitutes’ replacements are exempt when needed, before or behind the bier. Other escorts remain obligated despite the mitzvah of accompanying the dead. If not all must carry together, the author has them alternate reading and carrying, as with diggers.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוציאים מת סמוך לשמע כשאין שהות לקבור קודם הזמן. התחילו אין מפסיקים, אף אם יעבור הזמן. הרמב״ם מתיר לאדם חשוב, והטור והשולחן ערוך השמיטו שאין כמותו בזמנם לענין קולא. הדין בבוקר ובערב, ויש מקילים בערב (יורה דעה שנ״ח:ב׳). אין נוהגים לקרוא קודם אחר פלג המנחה, שכל הלילה זמנה.**
+- **EN** — **Do not start a funeral near Shema if burial cannot be completed before its time. Once begun, do not interrupt even if it will pass. Rambam permits starting for a distinguished individual. Tur and Shulchan Aruch omit this leniency, since their time had no one of the requisite stature. The rule applies morning and evening, though some are lenient at night (Yoreh De’ah 358:2). The custom does not take early Shema after pelag before burial, since there is all night.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המת לפני המספידים, נשמטים אחד אחד לשמע ותפילה, לא כולם יחד משום כבודו. אינו לפניהם, קוראים ומתפללים והאוננים דוממים. אם הקהל כבר התפלל, החזנים המספידים אינם מפסיקים ביום ראשון אף שטרם התפללו, וביום שני ואילך מפסיקים.**
+- **EN** — **When the deceased lies before the eulogizers, people slip out one at a time for Shema and prayer, preserving the deceased’s honor. When the body is absent, they recite and pray while the onenim remain silent. If the congregation has prayed, appointed eulogizers do not interrupt on the first day though they have not prayed, but do interrupt from the second day.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר קבורה, אם יספיקו פסוק ראשון קודם שורת התנחומים, יתחילו ויקראו מה שיוכלו, אף בדרך הילוך מפני כבוד האבלים. אם לא יספיקו פסוק והזמן לא יעבור, ימתינו. אם יעבור הזמן, יקראו תחילה. הפנימיים הרואים פני האבל פטורים והחיצונים חייבים, ויש כוללים את השורה הסמוכה. בערב קוראים ומתפללים אחר כך כי כל הלילה זמנה.**
+- **EN** — **After burial, if there is time for the first verse before the condolence line, begin and read as much as possible, even walking for the mourners’ honor. If unable to finish one verse and the deadline will not pass, wait. If it will pass, read before consoling. The inner people who see the mourner’s face are exempt and the outer ones obligated. Some include the row adjoining the first. In the evening they read and pray afterward, since the time lasts all night.**
