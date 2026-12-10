@@ -8558,3 +8558,78 @@
 
 - **HE** — למהרי״ל אין מחייבים את בני הסביבה הרגילים לבוא ליישוב להשתתף בשכר מניין וחזן, שיכולים לנסוע למקום אחר. המחבר תולה לפי העניין, ובמקומו כולם משתתפים.
 - **EN** — Maharil does not require residents of surrounding areas who regularly attend a settlement’s services to share the cost of a minyan and leader, since they could travel elsewhere. The author makes it depend on the circumstances. In his community all surrounding residents shared the expense.
+
+# Orach Chaim — סימן 56
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — קדיש מבקש קידוש שם ה׳ לעת מלחמת גוג ומגוג, כתכלית הבריאה. ״שמיה רבה״ פירושו שמו הגדול, שם ארבע אותיות. יש מפרשים ״שמיה״ כשתי תיבות, שם ושתי אותיותיו הראשונות. אחר החורבן אין השם והכיסא שלמים עד מחיית עמלק, ומתפללים שיתווספו האותיות האחרונות ויהיה שמו אחד.
+- **EN** — Kaddish asks for the sanctification of Hashem’s Name at the war of Gog and Magog, the purpose of creation. Shemei Rabbah means His great Name, the four-letter Name. Some divide Shemei into “Name” and the first two letters. Since the destruction, the Name and throne remain incomplete until Amalek is erased. The prayer asks for the last letters to be restored and His Name to be one.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ״כרעותיה״ על העולם שברא כרצונו, והכ״ף רפה אחר אהו״י. לגר״א הכ״ף דגושה לאחר הפסק, שקאי על יתגדל ויתקדש, כ״על הכל״ בהוצאת ספר תורה. ״וימליך מלכותיה״ על מלכות ה׳ בכל הארץ. בספרד מוסיפים ״ויצמח פורקניה ויקרב משיחיה״, ויש ״קץ משיחיה״. ביאת המשיח כבר כלולה ב״וימליך״.
+- **EN** — Khir’utei describes the world He created according to His will, with a soft kaf after an alef, heh, vav, or yod. The Vilna Gaon uses a hard kaf after a pause, attaching the phrase to the sanctification of the Name, as in Al HaKol when the scroll is brought out. VeYamlich Malchutei asks for Hashem’s reign on earth. Sephardim add the flourishing of redemption and the nearness of Mashiach, with a variant Ketz Meshichei. The coming of Mashiach is already implicit in VeYamlich.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״בחייכון… בעגלא ובזמן קריב״ מבקש שנראה הגאולה בחיינו, במהירות מפני קושי חבליה ובזמן קרוב. אחרי ״ואמרו אמן״ עונים אמן, שיהא שמו מבורך לעד, בלי חילול נוסף כלאחר שני הבתים. עיקר ״מברך״ בלי וי״ו. לגרסת ״ומברך״ פירוש ״שמיה״ כשתי תיבות. לרמ״א אין להפריד ״שמיה רבה״ מ״מברך״ כהפסק עניין, אבל אין צורך בנשימה אחת. עונה בכוונה ובקול רם.**
+- **EN** — **BeChayeichon through Ba’agala UViZman Kariv asks to see redemption in our lifetime, soon and swiftly because of its painful birth pangs. After VeImru Amen, answer amen, praying that His Name remain blessed forever without the renewed desecration that followed the two Temples. The preferred text is Mevarach without a conjunction. UMevarach follows the two-word reading of Shemei. Rema disallows separating Shemei Rabbah from Mevarach as separate thoughts, but they need not be said in one breath. Respond with concentration and aloud.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דל״ת של יתגדל ויתקדש בציר״י, שמיה בלי מפיק, מברך בקמץ בבי״ת ופתח ברי״ש, לעלם בקמץ בעי״ן, ו״ולעלמי״ בוי״ו כמנהג.
+- **EN** — Use tzeirei on the dalet of Yitgadel and VeYitkadesh, no mappiq in Shemei, qamatz on the bet and patach on the resh of Mevarach, and qamatz on the ayin of LeAlam. The customary ULeAlmei takes a conjunction.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולגר״א עונים עד ״עלמיא״, וכן משמע מהרמב״ם. למקובלים ולבית יוסף כוללים ״יתברך״ שלא להפרידם, וכן המנהג. לאבודרהם עד ״דאמירן בעלמא״. כשהחזן ממהר ונמצא בסוף הקדיש בעוד היחיד ב״יתברך״, יענה עד ״דאמירן בעלמא״.**
+- **EN** — **Tur and the Vilna Gaon stop at Almaya, as Rambam implies. The kabbalists and Beit Yosef include Yitbarach to keep the two words together, and that is the custom. Abudraham extends it through DaAmiran BeAlma. If the leader races to the end while a congregant is still at Yitbarach, the congregant should continue through DaAmiran BeAlma.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם עונים אמן אחר יתברך, ולא נהגו, כל שכן כשאומרים יתברך בעצמם. מנהג לומר ״ויתהלל״. יש משמיטים לשבעה שבחים כנגד רקיעים, והאומרים מונים מוישתבח. יכוון להבין תפילת הקדיש, יענה בקול רם וישתדל להגיע לשמעו. בלא כוונה המחבר אומר שמוטב שלא יאמר.**
+- **EN** — **Rambam answers amen after Yitbarach. This is not customary, all the more when the congregation says Yitbarach themselves. The custom includes VeYithallal. Some omit it for seven praises corresponding to the seven heavens. Those including it start the count at VeYishtabach. Attend to the meaning, answer aloud, and hurry to hear Kaddish. The author prefers foregoing recitation to saying it without concentration.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עונים אמן אחר ״יתגדל ויתקדש שמיה רבה״, אחר ״ויקרב משיחיה״ בספרד, אחר ״בריך הוא״, ואחר ״ואמרו אמן״. באשכנז עונים ״בריך הוא״ במקומו. לרמ״א מחברים ״בריך הוא לעילא״, אבל המנהג ש״בריך הוא״ מסיים ״קודשא״ ו״לעילא״ חוזר לשבחים. בעשרת ימי תשובה כופלים ״לעילא ולעילא״ ואומרים ״מכל ברכתא״ במקום ״מן כל״ להשוות את מניין התיבות.**
+- **EN** — **Answer amen after Yitgadel VeYitkadesh Shemei Rabbah, after ViKarev Meshichei in the Sephardic rite, after Berich Hu, and after VeImru Amen. Ashkenazim respond Berich Hu at its place. Rema connects Berich Hu to Le’eila. The custom completes Kudsha with Berich Hu and connects Le’eila back to the praises. During the Ten Days of Repentance repeat Le’eila ULe’eila and use MiKol Birchata in place of Min Kol to keep the word count.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״ונחמתא״ על נחמות הנביאים, שגדולת העולם הבא עולה על מה שנתנבאו לימות המשיח.
+- **EN** — VeNechemata refers to the prophets’ consolations. The greatness of the World to Come surpasses what they foretold for the messianic age.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך שוחים בחמישה מקומות, יתגדל, יהא שמיה רבה, יתברך, בריך הוא, ואמרו אמן. לרב נחשון ארבע חובה ואחת רשות בעושה שלום. הגר״א מסתייג מהוספה על הכריעות. המחבר מצריך שחייה קלה, שלא כבעמידה. בסוף פוסע שלוש ואומר עושה שלום, ונוהגים לשחות מעט.**
+- **EN** — **Tur and Shulchan Aruch prescribe bends at five places: Yitgadel, Yehei Shemei Rabbah, Yitbarach, Berich Hu, and VeImru Amen. Rav Nachshon counts four obligatory bends and an optional one at Oseh Shalom. The Vilna Gaon objects to adding bows. The author calls for a slight bend, distinct from the Amidah’s bows. At the end take three steps and say Oseh Shalom, customarily with a slight bend.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר הקדיש נגמר ב״דאמירן בעלמא״, ו״חצי קדיש״ שם בעלמא. בסיום התפילה מוסיפים תתקבל ויהא שלמא רבה לבקש שלום ביציאה לעולם. עושה שלום בקשה נוספת, שאם תפרוץ מחלוקת יעשה ה׳ שלום בין ההפכים כאש ומים שבמלאכים.
+- **EN** — Kaddish proper ends at DaAmiran BeAlma, and “half Kaddish” is only a name. At the end of the service add Titkabbal and Yehei Shelama Rabbah, asking for peace upon returning to the world. Oseh Shalom adds a separate petition that, if disagreement arises, Hashem reconcile opposites as He does the fire and water among the angels.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א עומדים בקדיש ובכל דבר שבקדושה. למהרי״ל ולאר״י היושב אינו צריך לקום, והעומד נשאר עד אחר אמן יהא שמיה רבה. יש ראיה מעגלון שקם בשמעו דבר ה׳, ונראה למחבר שהמנהג לעמוד בקדישים הקבועים בתפילה ולאו דווקא בשאר. הבא כשהציבור עונה, עונה עמהם אף שלא שמע יתגדל. אין נוהגים להוסיף ״ועתה יגדל נא״ או פסוקים בתתקבל וביהא שלמא, והאר״י ציווה להשמיטם.**
+- **EN** — **Rema requires standing for Kaddish and every sacred public recitation. Maharil and Arizal do not require a seated person to rise, but one already standing remains so through Amen Yehei Shemei Rabbah. Eglon’s rising upon hearing Hashem’s word supports standing. The author thinks the custom is to stand for the required Kaddishes within prayer, though not necessarily for the others. An arrival joins the congregation’s response even without having heard Yitgadel. The custom omits VeAtah Yigdal Na and added verses at Titkabbal and Yehei Shelama, as directed by Arizal.**

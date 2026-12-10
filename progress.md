@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 56
+- **Target:** Orach Chaim, Siman 57
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–55 passed editorial and structural review, totaling 701 se’ifim.
+- **Review status:** Simanim 1–56 passed editorial and structural review, totaling 710 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 56 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 57 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -119,3 +119,7 @@ The official current merged Hebrew file at https://storage.googleapis.com/sefari
 The same current merged file was compared by original siman index with the historical pin. It has the same section lengths and none of the 98 empty Yoreh De’ah slots or 53 empty Even HaEzer slots listed above contains replacement text. These gaps remain pending rather than being renumbered.
 
 Siman 55 is complete. All 26 se’ifim passed Hebrew source, bilingual, and structural QA. Finished se’ifim 14–26. Final review reconciled joining and responding from outside, all threshold and adjoining-room cases, and the High Holy Day hiring rules. The incompatible views about sleeping attendees and the author’s uncertainty on the maftir remain explicit. Next is Orach Chaim 56:1.
+
+Publication checkpoint: the primary main was verified at b6903baa31be9084ee9922ab19c6b9bdc519d621 after Siman 55. The private backup was verified writable but automatic approval review rejected the non-forced backup push. Its last verified commit was b4e405f865852f843661d21b7becd59d92317ee6. The backup update remains pending and the primary workflow continues.
+
+Siman 56 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Verified Kaddish wording, pronunciation, congregational answers, bowing, and standing. Preserved the variant attachment of Berich Hu and the different endpoints of the response. Next is Orach Chaim 57:1.
