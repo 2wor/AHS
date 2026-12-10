@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 38
+- **Target:** Orach Chaim, Siman 39
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–37 passed editorial and structural review, totaling 508 se’ifim.
+- **Review status:** Simanim 1–38 passed editorial and structural review, totaling 524 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 38 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 39 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -63,3 +63,5 @@ Siman 36:9–17 passed Hebrew source, bilingual, and structural batch QA. Preser
 Siman 36 is complete. The last nine se’ifim passed source and bilingual QA. Final review verified all 26 entries, cross-checked essential contact, medial and final kaf, and the vav, zayin, and nun distinctions. Crowning instructions and cited lists match the Hebrew source. Se’ifim 1, 6–7, and 26 preserve or record the source’s defective illustration, unclear reading, or unresolved alternatives. Next is Orach Chaim 37:1.
 
 Siman 37 is complete. All four se’ifim passed source, bilingual, and structural QA. Chapter review verified which motives the author distinguishes and preserved the separate standards for daily and all-day wear, and the rulings and customs concerning a minor. Next is Orach Chaim 38:1.
+
+Siman 38 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled the initial and final explanations of the intestinal-illness exemption and its practical limits in se’ifim 2–5, the distinction between the wedding-feast exemption and actual custom, and the rules for simultaneous mitzvot and distress. The author’s uncertainties in se’ifim 7, 13, and 14 remain explicit. Next is Orach Chaim 39:1.

@@ -6645,3 +6645,195 @@
 
 - **HE** — המחבר אינו יודע טעם למנהג העממי שיתום יתחיל שנה קודם, ואינו רואה לנכון לנהוג כך. אין לתת תפילין לחרש או לשוטה, מפני שלא ייזהרו בקדושתן.
 - **EN** — The author knows no reason for the popular practice of an orphan starting a year early and considers it improper. Do not give tefillin to a cheresh or shoteh, since they will not safeguard their sanctity.
+
+# Orach Chaim — סימן 38
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, חולה מעיים פטור מתפילין. הרמב״ם פוטר גם כל שאינו יכול לשמור את נקביו אלא בצער.**
+- **EN** — **Tur and Shulchan Aruch exempt someone with an intestinal illness from tefillin. Rambam also exempts anyone who can control his bodily functions only with distress.**
+
+### טעם הדין / Rationale
+
+- **HE** — רב יהודה פטר חולה מעיים לאחר שרבי חנינא שאל חולה מדוע אינו מניח (חולין ק״י ע״א). רבי הניח אף בצער מחלה זו מפני שנהג בקדושה יתירה (כתובות ק״ד ע״א ותוספות שם).
+- **EN** — Rav Yehudah exempted a person with an intestinal illness after R. Chanina asked such a person why he was without tefillin (Chullin 110a). Rabbi wore them despite distress from this illness because he observed an exceptional standard of sanctity (Ketubot 104a and Tosafot there).
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בסברתו הראשונה המחבר מחייב חולה מעיים בשמע ותפילה כשיכול להיזהר לזמן קצר. מגן אברהם (ס״ק א׳) כתב שמותר, ולדעת המחבר לכאורה חייב. בחולין פלפל רבי חנינא עם החולה, ומכאן שלא היה זה בשעת שמע ותפילה. השאלה היתה לפי מנהגם ללבוש כל היום.
+- **EN** — In his initial reading, the author requires a person with an intestinal illness to wear tefillin during Shema and prayer if he can take care for a short time. Magen Avraham (subpar. 1) calls it permissible, while the author initially sees it as obligatory. R. Chanina discussed Torah with the patient in Chullin, showing that the exchange took place outside Shema and prayer. His question reflected their practice of wearing tefillin all day.
+
+- **HE** — לפי זה תמה המחבר למה הטור והשולחן ערוך הביאו פטור סתם, לאחר שכתבו בסימן הקודם שלובשים רק בשמע ותפילה. אין לפרש שאסרו לחולה ללבוש כל היום, שהרי כתבו פטור, ומעשה רבי מוכיח שאין איסור למי שנוהג בקדושה יתירה. היה להם לפרש את גבול הפטור. הרמב״ם דרכו כלשון הגמרא, ולא הזכיר את מנהג הסימן הקודם.
+- **EN** — On that reading, the author asks why Tur and Shulchan Aruch state an unqualified exemption after recording in the previous siman that tefillin are worn only for Shema and prayer. Their wording gives an exemption, and Rabbi’s practice shows that all-day wear is permissible for someone observing exceptional sanctity. They should have specified the exemption’s scope. Rambam ordinarily follows the Gemara’s wording and did not record the practice in the previous siman.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מיישב את פטור החולה שבמרדכי עם פטור חולה מעיים בגמרא. הרמ״א פוסק שחולה מעיים פטור אף בלא צער. חולה אחר פטור אם מצטער בחוליו ואין דעתו מיושבת, ואם לאו חייב.
+- **EN** — Beit Yosef reconciles Mordechai’s exemption of the sick with the Gemara’s exemption for intestinal illness. Rema rules that intestinal illness exempts even without distress. A person with another illness is exempt if it causes distress and unsettles his mind, and otherwise is obligated.
+
+### טעם הדין / Rationale
+
+- **HE** — לפי הסברה הראשונה תמה המחבר על ההשוואה. חולה המוטל במיטה פטור אף בשמע ותפילה. בירושלמי ברכות (ב׳:ג׳), רבי ינאי לא לבש עד שלושה ימים לאחר חוליו. אם חולה מעיים חייב בשמע ותפילה, אין הפטורים מקבילים. המחבר מניח שאלה זו בצריך עיון עד לביאורו להלן.
+- **EN** — On his initial reading, the author questions the comparison. A bedridden patient is exempt even during Shema and prayer. In Yerushalmi Berachot (2:3), R. Yannai did not wear tefillin until three days after his illness. If someone with an intestinal illness is obligated for Shema and prayer, the exemptions differ in scope. The author leaves the question open here and returns to it below.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למסקנת המחבר בביאור השולחן ערוך, פטור חולה מעיים כולל שמע ותפילה, אף שאין לו צער מעצם ההנחה. בשאר חולי, מי שיכול להתחזק ולהניח פטור רק אם ההנחה מצערת אותו מחולשתו ואין דעתו מיושבת מחמת כך.**
+- **EN** — **In the author’s resulting reading of Shulchan Aruch, an intestinal illness exempts even during Shema and prayer, even if putting on the tefillin causes no distress. With another illness, a patient who can muster the strength to put them on is exempt only if doing so causes distress because of his weakness and thereby unsettles his mind.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא פטרה חולה מעיים בסתם, שמא יפיח או ישלשל ואינו יכול להסיר חשש זה. מעשה רבי מונע לשון איסור. המרדכי מדבר במי שיכול להתחזק, שעליו חידש הירושלמי פטור, ואילו בחולה כבד המוטל במיטה בלי כוח או דעת אין מקום לדון בחיוב ופטור. בכך מתיישבת השוואת הבית יוסף, והמחבר חולק על האחרונים שלא כתבו פטור גמור לחולה מעיים.
+- **EN** — The Gemara gives an unqualified exemption because the illness creates an unavoidable risk of passing wind or diarrhea. Rabbi’s practice accounts for stating the law as an exemption. Mordechai concerns someone who can muster the strength, for whom the Yerushalmi establishes an exemption. For a severely ill bedridden patient without strength or mental clarity, the question of obligation or exemption does not arise. This explains Beit Yosef’s comparison. The author differs from later authorities who did not give a full exemption for intestinal illness.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחולי מעיים הדבר תלוי במחלתו ובכוחו להתאפק. אם ברור לו שיפיח בתפילה, מוטב שיעבור זמנה מלהתפלל בלא גוף נקי. אם נראה לו שיוכל לשמור גופו נקי בשמע, יניח תפילין בברכה בין ״אהבה״ לשמע. אחרי התפילה לא יניח אף אם משער שלא יפיח, כדי שלא יכניס עצמו לספק.**
+- **EN** — **With intestinal illness, the rule depends on the illness and the person’s capacity for control. If he is certain he will pass wind during prayer, he should let the prayer deadline pass rather than pray without bodily cleanliness. If he thinks he can maintain cleanliness for Shema, he puts on tefillin with a blessing between Ahavah and Shema. After prayer he should refrain even if he estimates that he will avoid passing wind, so as to avoid the risk.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מגן אברהם (ס״ק א׳) אוסר להחמיר על עצמו. אם משער שיוכל להתאפק רק עד שיחלוץ של ראש, יניח בכל זאת את שתיהן, כי עיקר הקפידא בשל ראש.
+- **EN** — Magen Avraham (subpar. 1) forbids taking on this stringency. If he expects to retain control only until he can remove the head tefillah, he still puts on both, since the principal concern is the head tefillah.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים ועבדים פטורים מתפילין, שמצוותן עשה שהזמן גרמה מפני שאין חיוב בשבת וביום טוב. אם רוצים להחמיר ולהניח, מוחין בידם.**
+- **EN** — **Women and slaves are exempt from tefillin, a time-bound positive mitzvah because it does not apply on Shabbat and Yom Tov. If they wish to wear them voluntarily, they are to be stopped.**
+
+### טעם הדין / Rationale
+
+- **HE** — הן רשאיות לברך על סוכה ולולב, אבל תפילין צריכות גוף נקי כאלישע בעל כנפים (שבת מ״ט ע״א וירושלמי ברכות). המחויבים נזהרים בשמע ותפילה ונמנעים מללבוש כל היום. לפטורים גם שמע ותפילה דומים ללבישה כל היום אצל המחויבים. לא מיחו במיכל בת שאול (עירובין צ״ו ע״א), כי מסתמא ידעו שהיא צדקת גמורה ויודעת להיזהר. אין ללמוד ממנה לכלל.
+- **EN** — Women may recite the blessing over sukkah and lulav, but tefillin require bodily cleanliness like that of Elisha Ba’al Kenafayim (Shabbat 49a and Yerushalmi Berachot). Those obligated take care during Shema and prayer and refrain from wearing them all day. For those exempt, wear at Shema and prayer is like all-day wear for those obligated. The Sages did not stop Michal daughter of Shaul (Eruvin 96a), presumably because they knew her to be exceptionally righteous and careful. Her case sets no general precedent.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המניח תפילין ייזהר מהרהורי תאוות אשה. אם אינו יכול להימנע מהם, מוטב שלא יניח. בחשש ספק להרהור בלבד אין לאסור (מגן אברהם ס״ק ד׳). סומא חייב בתפילין, כרא״ש המובא בבית יוסף, שלא כספר העתים.**
+- **EN** — **One who puts on tefillin must guard against lustful thoughts about a woman. If he cannot avoid them, it is better to refrain from putting on tefillin. A mere possibility of such thoughts is insufficient to prohibit wearing them (Magen Avraham, subpar. 4). A blind person is obligated, following Rosh as cited by Beit Yosef, who differs from Sefer Ha’Ittim.**
+
+### טעם הדין / Rationale
+
+- **HE** — בסוכה כ״ו ע״ב אין לאסור מספק, ומרש״י שם משמע שאין איסור מחמת ההרהור עצמו. הבית יוסף בשם אורחות חיים מביא מירושלמי ״גוף נקי ממחשבה רעה״, והמחבר לא מצאו שם. המחבר מורה לאסור בהרהור ודאי משום היסח הדעת, שגם לפירושו בסימן כ״ח שהיינו קלות ראש הרהורים אלו בכלל.
+- **EN** — Sukkah 26b does not warrant a prohibition for a mere possibility, and Rashi there implies that the thoughts themselves do not prohibit wear. Beit Yosef cites Orchot Chaim quoting a Yerushalmi about cleanliness from improper thought, which the author did not find there. The author rules that when such thoughts are certain, wearing tefillin is prohibited because of diversion of attention. Even under his reading in Siman 28, which defines that as levity, such thoughts qualify.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבל אסור בתפילין כל היום הראשון, אף לאחר הקבורה. ביום השני חייב להניח לאחר הנץ החמה. באו פנים חדשות לאחר שהניח, אינו חולץ. אם טרם הניח, ימתין עד שילכו (יורה דעה שפ״ח ומגן אברהם ס״ק ה׳). בתשעה באב חייב בתפילין, ומנהגנו להניח במנחה, כשהצער פג מעט (סימן תקנ״ה).**
+- **EN** — **A mourner may not wear tefillin throughout the first day, even after burial. On the second day he must put them on after sunrise. If new visitors arrive after he puts them on, he leaves them on. If he has yet to put them on, he waits until the visitors leave (Yoreh De’ah 388 and Magen Avraham, subpar. 5). Tefillin are obligatory on Tisha B’Av, and our custom is to put them on at Minchah when the sorrow has eased somewhat (Siman 555).**
+
+### טעם הדין / Rationale
+
+- **HE** — יום ראשון הוא עיקר תוקף האבלות, ״ואחריתה כיום מר״, ואין ללבוש בו תפילין הקרויות ״פאר״. האבל חייב להתאמץ להסיח צערו בעת ההנחה ביום השני (סוכה כ״ה ע״ב). פטור המצטער הוא בצער שאינו יכול להסיח. תשעה באב הוא אבלות ישנה, ואין מניחים בבוקר מפני שהוא ״יום מר״ ביותר.
+- **EN** — Mourning is most intense on the first day, described as a bitter day, when tefillin, called adornment, are inappropriate. On the second day a mourner must try to put his sorrow aside while donning them (Sukkah 25b). The exemption for distress applies to distress one cannot put aside. Tisha B’Av commemorates an old loss, and the custom is to refrain in the morning because of the exceptional bitterness of the day.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חתן, שושבינים וכל בני החופה פטורים מתפילין בשעת משתה שנמשך עד הבוקר, מפני חשש שכרות וקלות ראש (סוכה כ״ה ע״ב). בזמן חז״ל פטרום גם מתפילה מחמת חסרון כוונה, אבל חייבום בשמע, שיכולים לכוון בפסוק ראשון, ועיקר הכוונה בו בדיעבד. בזמן המחבר, שגם בשאר ימים אין מכוונים כל כך, חייבים גם בתפילה.**
+- **EN** — **The groom, his attendants, and all wedding participants are exempt from tefillin while a wedding feast continues into the morning because of the risk of drinking and levity (Sukkah 25b). In Talmudic times they were also exempt from prayer due to inadequate concentration, but required to recite Shema, since they can concentrate on the first verse, which is the essential requirement bedi’eved. In the author’s time, when concentration at prayer is usually more limited anyway, they are also obligated to pray.**
+
+### טעם הדין / Rationale
+
+- **HE** — כשהם פטורים מתפילין, קוראים שמע ומתפללים בלעדיהן כשבת ויום טוב (מגן אברהם ס״ק ז׳). שמחתם היתרה אינה שכרות ממש לפוטרם משמע ותפילה, אבל לתפילין היא קלות ראש ואסורה.
+- **EN** — When exempt from tefillin they recite Shema and pray without them, as on Shabbat and Yom Tov (Magen Avraham, subpar. 7). Their exuberance falls short of intoxication that would exempt them from Shema and prayer, but amounts to levity that precludes wearing tefillin.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג הפשוט, כדברי הרמ״א בתשובה קל״ב, להפסיק את המשתה בהגיע זמן התפילה. בהפסקה לשם תפילה מסתלקת קלות הראש, וכולם, אף החתן, מניחים תפילין, קוראים שמע ומתפללים כרגיל.**
+- **EN** — **The prevailing custom, as recorded in Rema’s responsum 132, is to interrupt the feast when the time for prayer arrives. Pausing to pray dispels the levity, and everyone, including the groom, puts on tefillin, recites Shema, and prays as usual.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש ראשונים שפוטרים מטעם ״העוסק במצוה פטור מן המצוה״, ששמחת חתן וכלה מצוה. לשיטתם הפטור נוהג גם בזמן הזה, והרוצה לסמוך רשאי. כגון בסעודת קיץ שנמשכה כמה שעות עד הבוקר, רשאים להמשיך לאכול ולשתות כל זמן שהחתן עמם. הלך החתן, אין כאן מצוה זו (עיין סוף סימן ע׳).
+- **EN** — Some early authorities exempt the party on the principle that one engaged in a mitzvah is exempt from another, since rejoicing with the bride and groom is a mitzvah. On their view the exemption also applies in the author’s time, and one may rely on it. For example, at a summer feast lasting several hours into the morning, guests may continue to eat and drink while the groom remains with them. Once he leaves, this mitzvah no longer applies (see the end of Siman 70).
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבי תפילין ומזוזות, תגריהם ותגרי תגריהם ושאר עוסקים במלאכת הקודש העושים לשם מצוה בלבד פטורים בשעת מלאכתם מלבישת תפילין כל היום. כשהגיע זמן שמע ותפילה בעודם עוסקים, אין מפסיקים אף אם יעבור הזמן. לכתחילה ייזהרו שלא להתחיל משהגיע זמן שמע. אם התחילו אז, וכל שכן קודם לכן, אין מפסיקים. סופרים העושים לפרנסתם חייבים להפסיק בכל אופן.**
+- **EN** — **Scribes writing tefillin and mezuzot, their dealers and resellers, and others engaged in sacred work solely for the mitzvah are exempt from all-day wear while engaged in that work. If the time for Shema and prayer arrives while they are working, they do not interrupt even if the deadline will pass. Lechatchilah they should avoid beginning once the time for Shema arrives. If they began then, and certainly if they began earlier, they do not interrupt. Scribes working for a livelihood must interrupt in every case.**
+
+### טעם הדין / Rationale
+
+- **HE** — הפטור מלבישה כל היום שמחוץ לשמע ותפילה אינו מעשי לפי מנהגנו. הפטור בשעת העיסוק נוהג אף לנו, משום שעוסק במצוה פטור מן המצוה.
+- **EN** — The exemption from all-day wear outside Shema and prayer has no practical effect under our custom. The exemption while actually engaged in the work still applies, since one engaged in a mitzvah is exempt from another.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צריך להפסיק את הכתיבה לשמע ותפילה אף כשיכול לגומרה אחר כך ומצות שמע ותפילה עוברת. גזירת התורה שהעוסק במצוה פטור מאחרות בשעת מעשה.**
+- **EN** — **One need not interrupt the writing to recite Shema and pray even if the writing can be finished later and the time for Shema and prayer will pass. The Torah exempts one actively engaged in a mitzvah from other mitzvot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגר״ז מדגים במשמר את המת, הפטור משמע, תפילה ותפילין אף שיכול לקיימן בשמירתו, ובחופר קבר, הפטור אף בנוחו מעט בין חפירה לחפירה, שמנוחתו לחיזוק כוחו. וכן כל כיוצא בזה.
+- **EN** — Shulchan Aruch HaRav gives the examples of one guarding the dead, who is exempt from Shema, prayer, and tefillin even if able to do them while guarding, and a gravedigger, who remains exempt during short rests taken to recover strength. The same rule applies in comparable cases.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוסק במצוה פטור מאחרות בשעת עשייתה. המניח תפילין או המטפל באבדה בכלל זה. הלובש תפילין שכבר הניחן או השומר אבדה שכבר הניחה בביתו מקיים מצוה, אך אינו בכלל עוסק. המשמר את המת עוסק בכל רגע, שצריך להשגיח מפני עכברים וכיוצא בהם.**
+- **EN** — **The exemption applies while actively performing the first mitzvah. It covers putting on tefillin or attending to a lost item. Continuing to wear tefillin or keeping a lost item already stored at home fulfills a mitzvah without giving this exemption. A person guarding the dead is actively engaged throughout, since he must keep watch against mice and similar hazards.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף בעוסק ממש, אם נזדמנה מצוה ויכול לקיים שתיהן בלא טורח נוסף, נכון לקיים שתיהן (הגר״ז). אפשר שכך מעיקר הדין, שהפטור נאמר בטורח אחר בשביל המצוה השנייה, ונשאר בצריך עיון.
+- **EN** — Even while actively engaged, it is right to do both mitzvot when a second presents itself and both can be fulfilled without extra effort (Shulchan Aruch HaRav). The author suggests that this may be the law itself, with the exemption applying when the second mitzvah requires separate effort, and leaves the question open.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שדעתו אינה מיושבת מחמת צינה, כאב הגוף או השיניים וכיוצא בהם, ואינו יכול להסיח את הצער, פטור מתפילין. אם יכול ליישב דעתו חייב להניח. טרדת עסק וצער אבלות בידו להתאמץ להסיחם, כדלעיל סעיף ח׳. למעשה המחבר לא שמע שנפטרו משום צער, ואין להקל לגמרי בדבר.**
+- **EN** — **Someone whose mind is unsettled by cold, bodily pain, toothache, or a similar distress he cannot put aside is exempt from tefillin. If he can settle his mind, he must put them on. One can make an effort to put aside business worries or the sorrow of mourning, as in se’if 8. In practice the author had never heard of someone claiming this exemption for distress, and one should avoid relying on it outright.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם הצער מסיח דעת כפשוטו. לטור ולשולחן ערוך, היסח הדעת הוא קלות ראש, ובצער אין קלות ראש כשלעצמו. בסימן כ״ח סעיף ד׳ הציע המחבר שהצער עלול להביא לקלות ראש, ועדיין אין ההיתר ברור לשיטתם, וצריך עיון.
+- **EN** — On Rambam’s literal understanding of diversion of attention, distress diverts attention. Tur and Shulchan Aruch understand it as levity, and distress in itself entails no levity. In Siman 28, se’if 4, the author suggested that distress may lead to levity. The exemption remains unclear on their view, and he leaves the question open.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלומד תורה פטור מתפילין כל היום, חוץ משמע ותפילה (שולחן ערוך סעיף י׳).**
+- **EN** — **One studying Torah is exempt from all-day wear of tefillin, except during Shema and prayer (Shulchan Aruch, se’if 10).**
+
+### טעם הדין / Rationale
+
+- **HE** — הר״י פירש כך את פטור העוסק בתורה במכילתא לפרשת בא. אף שבזמננו אין לובשים כל היום, הבית יוסף הביאו כדי שלא יטעו לפטור גם בשמע ותפילה. לאור זרוע (תקצ״ד) נוסח אחר, שהמניח תפילין כעוסק בתורה, שנאמר ״למען תהיה תורת ה׳ בפיך״.
+- **EN** — Ri reads the exemption for Torah study in the Mekhilta on Bo this way. Although people in the author’s time did not wear tefillin all day, Beit Yosef records the rule to prevent a mistaken exemption during Shema and prayer. Or Zarua (594) had a different reading, in which wearing tefillin is like studying Torah, as in “so that Hashem’s Torah may be in your mouth.”
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חולצים תפילין בפני רבו או בפני ספר תורה. יפנה לצד אחר ויחלוץ, וכן המנהג. אם אין ידו משגת לקנות תפילין ומזוזה, תפילין קודמות מפני שהן חובת גופו. אם יכול לשאול תפילין, מזוזה קודמת (מגן אברהם ס״ק ט״ו). מנודה ומצורע אסורים בתפילין.**
+- **EN** — **Do not remove tefillin while facing one’s teacher or a Torah scroll. Turn aside to remove them, as is customary. If one cannot afford both tefillin and a mezuzah, tefillin take precedence because the obligation rests on the person himself. If he can borrow tefillin, the mezuzah takes precedence (Magen Avraham, subpar. 15). A person under niddui and a metzora may not wear tefillin.**
+
+### טעם הדין / Rationale
+
+- **HE** — גילוי הראש בפני רבו זלזול באימתו. לפי הטעם היה ראוי להיזהר אף בפני אביו, אך לא נהגו כך ולא הזכירוהו הפוסקים (טור ומגן אברהם ס״ק י״ד).
+- **EN** — Uncovering one’s head in the teacher’s presence shows a lack of the reverence due to him. The reason would also apply before one’s father, though the practice does not extend to him and the authorities do not mention it (Tur and Magen Avraham, subpar. 14).
