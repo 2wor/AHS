@@ -4908,6 +4908,35 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 408,
+      "expected_source_seif_count": 7,
+      "completed_verified_seif_count": 7,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:408",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0408.md",
+      "output_sha256": "b29e11163b0ab1102450e0cabcd0e3f4c5d1a7c23a8d1d84734a886b7f477dd7",
+      "source_he_words": 863,
+      "kitzur_he_words": 690,
+      "he_compression_pct": 80.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "408:7 — Pinned export forward pointer `ויתבאר בסימן קמ״א` is implausible in context (Siman 141 concerns Torah reading); pointer omitted, substance retained. Bracket correction (כנינוה) [כננוה].",
+        "408:6 — Others (Magen Avraham s.k. 3) question Rema on north/south beyond the city; Even HaOzer defense preserved."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
