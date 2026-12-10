@@ -8654,3 +8654,167 @@
 
 - **HE** — **אין מפסיקים בין קדיש לברכו או בין ברכו ליוצר, אף לצורך מצוה, וכן בערבית. במקום שנהגו לעכב התפילה לצורך, יעשו קודם קדיש. אצל המחבר אין נוהגים לעכב אף שם (סימן נ״ד).**
 - **EN** — **Do not interrupt between Kaddish and Barechu or between Barechu and Yotzer even for a mitzvah, and likewise at Maariv. Where the service is customarily paused for a pressing matter, do so before Kaddish. The author’s community does not stop even there (Siman 54).**
+
+# Orach Chaim — סימן 58
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולרי״ף, עיקר זמן שמע להתחיל כעשירית שעה קודם הנץ, לגמור גאל ישראל עם הנץ ולהתחיל העמידה מיד, כוותיקין. איחר לאחר הנץ יצא עד סוף ג׳ שעות. מעלות השחר יצא בדיעבד, ובשעת הדחק כגון משכים לדרך קורא אז לכתחילה.**
+- **EN** — **Rambam and Rif place the primary time for Shema at about one-tenth of an hour before sunrise, so Ga’al Yisrael ends at sunrise and the Amidah immediately follows, as with the vatikin. If delayed past sunrise, one fulfills the obligation through the end of the third hour. From dawn it is valid bedi’eved. In pressing circumstances, such as an early departure on a journey, one may recite it then lechatchilah.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״ייראוך עם שמש״ על תפילה. אביי פוסק לשמע כוותיקין ולתפילין כאחרים, ששיעורם הכרת חבר מארבע אמות (ברכות ט׳ ע״ב).
+- **EN** — “May they fear You with the sun” concerns prayer. Abaye follows the vatikin for Shema and the Others for tefillin, whose measure is recognizing a companion four amot away (Berachot 9b).
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרבנו תם ורבנו חננאל עיקר הזמן מן התורה אחר הנץ (יומא ל״ז ע״ב), ו״ייראוך עם שמש״ על שמע. הוותיקין הקדימו מעט להסמיך עמידה להנץ, וסמכו שמעלות השחר יצא. לשיטתם ״כוותיקין״ סימן לזמן הנץ. כשיטת הרמב״ם, אין פוסקים לאחרים בזמן שמע, ורוב הפוסקים חולקים.
+- **EN** — Rabbeinu Tam and Rabbeinu Chananel put the primary Torah time after sunrise (Yoma 37b), reading “May they fear You with the sun” as Shema. The vatikin anticipated sunrise shortly to begin the Amidah at sunrise, relying on validity from dawn. “Like the vatikin” signals the sunrise time on this view. Here, as for Rambam, the Others’ measure is not adopted for Shema. Most authorities disagree.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור, תוספות, רא״ש והשולחן ערוך, הזמן משיכיר חבר שרגיל עמו קצת מארבע אמות עד סוף ג׳ שעות. רגיל הרבה מזהה בלילה, וזר לא יכיר אף אחר כך. זה זמן רב לפני הנץ. מצוה מן המובחר כוותיקין לסיים שמע וברכותיה בהנץ ולהתחיל תפילה מיד. כך כתב הרמב״ם לעניין ותיקין בלבד, ולנוהג כן שכר רב, ומובטח לו שהוא בן העולם הבא ולא יוזק כל היום.**
+- **EN** — **Tur, Tosafot, Rosh, and Shulchan Aruch give the time from when a somewhat familiar person can be recognized four amot away, through the end of the third hour. A close acquaintance can be identified at night, and a stranger cannot be identified even later. This measure is well before sunrise. The ideal is to finish Shema and its blessings at sunrise and begin the Amidah immediately, as the vatikin did. Tur cites Rambam for this ideal only, and the practice carries great reward. He is assured a share in the World to Come and protection from harm that day.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — מעלות השחר יום לכל מצוות היום בדיעבד, ועיקר תוקפו מהנץ (מגילה סוף פרק ב׳), כדעת רבנו תם. לרמב״ם מקדימים כדי להסמיך גאולה לתפילה בהנץ. המחבר שואל מניין לרוב הפוסקים שיעור ביניים של הכרת חבר.
+- **EN** — Dawn counts as day for daytime mitzvot bedi’eved, while sunrise establishes its full force (Megillah, end of chapter 2), fitting Rabbeinu Tam’s view. Rambam starts earlier to join redemption to prayer at sunrise. The author asks how the majority derives an intermediate measure, recognizing a companion.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — שמע תלויה ב״ובשכבך ובקומך״, שלא כשאר מצוות יום ולילה. אחר עלות השחר יש שעוד שוכבים, ולכן לפעמים יוצאים אז שמע של לילה עד הנץ, ויש שקמים ולכן יוצאים גם של יום. בסוף ג׳ שעות קמו אף בני מלכים והסתיים ״ובקומך״. התנאים נחלקו מתי רוב העולם קמים, והלכה כאחרים.
+- **EN** — Unlike other day and night mitzvot, Shema follows “when you lie down and when you rise.” Some still lie down after dawn, allowing fulfillment of the nighttime Shema until sunrise in some circumstances. Some are already rising, so daytime Shema can also be fulfilled then. By the end of the third hour even royalty have risen, ending “when you rise.” The Tannaim differ on when most people rise. The ruling follows the Others.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה קורא בזמן שרוב העולם קמים, ובדיעבד עד סוף ג׳ שעות כשהמאחרים כבני מלכים עוד קמים. שכיבה נמשכת כל זמן ששוכב, וקימה רק בשעת קימתו. לא קרא קודם הנץ, יקדים ככל שיוכל, שכל שמקדים יש יותר קמים.**
+- **EN** — **Lechatchilah recite when most people rise. Bedi’eved the time lasts through the third hour, when late risers such as royalty may still be getting up. Lying down covers the full period of lying, while rising refers to the act itself. If one did not recite before sunrise, do so as early as possible, while more people are still rising.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — למה לא יוצאים של לילה עד סוף ג׳ שעות כבני מלכים? למלחמות הם שוכבים ערים, ונחשבים בקימה ולא בשכיבה. לרשב״א ביום גמור מיעוט המאחרים מועיל לשמע של יום ולא לשל לילה. קודם הנץ רבים ישנים והיום טרם זרח.
+- **EN** — Why does the late rising of royalty not extend nighttime Shema through the third hour? Milchamot says they lie awake, which counts as rising rather than lying down for sleep. Rashba says that in full daylight the minority of late risers affects daytime Shema only. Before sunrise many remain asleep and the sun has yet to rise.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נאנס בשמע של ערבית, קורא משעלה השחר עד הנץ. אף אם אנוס לצאת לדרך מסוכנת, לא יקרא באותה שעה שוב לשחרית, שכבר עשאה לילה. לכן אין מקום לערבית אחר הנץ, שאז כל הזמן באותו מצב, ובסוף שלוש שעות לא יישאר זמן לשחרית. אי אפשר גם להקדים שמע של שחרית לערבית של אמש.**
+- **EN** — **If prevented from saying nighttime Shema, one may recite it from dawn until sunrise. Even if forced to leave on a dangerous journey then, one may not reread it during that period for daytime Shema, having treated it as night. There is therefore no place for nighttime Shema after sunrise, when the period has one status. At the third-hour deadline no time would remain for morning Shema, and morning Shema cannot precede the prior night’s Shema.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מתקשה בסברת המלחמות שקבעו זמן משיכיר תכלת משום ״וראיתם אותו״, שהלכה כאחרים, ובשמע לא נאמר בוקר אלא ״ובקומך״.
+- **EN** — The author questions Milchamot’s explanation based on seeing the tekhelet: the ruling follows the Others’ measure, and the Torah says “when you rise,” without specifying morning.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משכים למקום חיות ולסטים שלא יוכל לכוון כדרך קבע, או בשיירה שלא תמתין לו, קורא בברכות מעלות השחר. יש אומרים שאינו אומר יוצר אור אז. בלא אונס ימתין לזמן, אף שיוצא לדרך. בדיעבד יצא משעלה השחר, ואם קרא בלא ברכות יחזור בזמנה בברכות. כך מקילים בצורך נחוץ בעיר, כגון מת, מילה, הושענא רבה או תפילת הבוקר המוקדמת בשבועות.**
+- **EN** — **One leaving early for a place of wild animals or bandits where he cannot concentrate properly, or with a caravan unwilling to wait, may recite Shema and its blessings from dawn. Some omit Yotzer Or then. Without pressure, wait for the regular time even if traveling. Reading from dawn is valid bedi’eved. If read without blessings, reread it at its proper time with them. The early permission also applies to urgent local needs such as a funeral, circumcision, the extra supplications of Hoshana Rabbah, or the early Shavuot morning service.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף שהכוונה מעכבת בעיקר בפסוק ראשון, אין קוראים דרך עראי. לבה״ג צריך כוונה עד ״על לבבך״ (סימן ס״ג).
+- **EN** — Even though concentration is indispensable mainly in the first verse, casual recitation is forbidden. Behag requires concentration through Al Levavecha (Siman 63).
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ג׳ שעות הן רביע היום. ביום בן ט״ז שעות הן ד׳, וביום בן ח׳ הן ב׳. במדינת המחבר בצפון, בקיץ הזמן נגמר בערך בשבע וחצי אף בחשבון מהנץ, ויתחילו להתפלל עד שבע. בחורף עד עשר ומעט יותר, לפי הלוחות והמקום.**
+- **EN** — **Three seasonal hours are one quarter of daylight. They equal four clock hours in a sixteen-hour day and two in an eight-hour day. In the author’s northern region, the summer deadline was about 7:30 even counting from sunrise, so he urges starting prayer by seven. The winter deadline was a little after ten, according to the local calendars.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם היום והלילה מתחלקים כל אחד לי״ב שעות זמניות, השוות רק בשווי היום והלילה. דברי הזוהר ויקהל קצ״ה ע״ב על תוספת שעות ביום ובלילה עוסקים בגן עדן, לא בזמני ההלכה, שאם לא כן היה משתנה זמן כניסת שבת ויציאתה.
+- **EN** — Rambam divides day and night each into twelve seasonal hours, equal only when day and night are equal. Zohar, Vayakhel 195b, discusses the transfer of hours in the context of Gan Eden. Applying it to law would distort the beginning and end of Shabbat.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — משכנות יעקב ע״ו העלה בהסתייגות שמא שמע שונה, שהרי זמני קימת בני מלכים קבועים לפי שעות השעון אף כשהיום מתארך, ולפי זה ״ובקומך״ יימשך תמיד עד אחר השעה התשיעית.
+- **EN** — Mishkenot Yaakov 76 tentatively suggests that Shema could differ because late risers keep the same clock time even when daylight length changes. On that reasoning, “when you rise” would always last until after nine.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר דוחה זמן קימה קבוע בשעון. דיני יום ולילה נמדדים בכל מקום לפי יומו ולילו, כשבת ״בכל מושבותיכם״. חכמים שיערו לפי זמן קימת רוב העולם ורביע היום לאחרונים. מכאן ואילך הדין נקבע לפי רביע היום המקומי, אף שבעיר מסוימת ישנים אז או שכבר קמו כולם.**
+- **EN** — **The author rejects a fixed clock deadline. Day and night follow local daylight, as Shabbat does “in all your dwellings.” The Sages used the usual times for rising and a quarter of the day for late risers. The local quarter-day determines the deadline even if people in a particular town are still asleep or have all risen.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגן אברהם מחשב רביע היום מעלות השחר, ובקיץ במדינת המחבר הזמן נגמר בערך בשש וחצי. לגר״א, סידור הגרש״ז ולבוש מחשבים מהנץ, וכן עיקר למחבר. כשיעבור הזמן יקרא אף בלי ברכות ובלי תפילין שאינן מזומנות, ויוצא מן התורה. ״כאילו מעיד עדות שקר״ נאמר כשיש לו תפילין, לא לדחות מעבר לזמן. יש אומרים שיקרא גם בברכותיה.**
+- **EN** — **Magen Avraham counts the quarter-day from dawn, placing the local summer deadline about 6:30. The Vilna Gaon, Shulchan Aruch HaRav’s siddur, and Levush count from sunrise, as the author rules. If the deadline is imminent, recite even without the blessings or tefillin that are unavailable, fulfilling the Torah duty. The comparison to false testimony applies where tefillin are available and does not justify missing the deadline. Some say to recite with the blessings too.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמע פעמיים ביום מצוות עשה מן התורה. אף הקוראים לנוסח זה דרבנן מחייבים לקרוא בתורה בשכיבה ובקימה, וחכמים קבעו שלוש פרשיות. להלכה שמע עצמה מן התורה. נחלקו אם פסוק ראשון, פרשה ראשונה כרש״י, שתי פרשיות או שלושתן כתוספות ורא״ש. בספק אם קרא, חוזר וקורא כולן לכל הדעות (סימן ס״ז).**
+- **EN** — **Shema twice daily is a Torah command. Even those who call this particular text rabbinic require some Torah reading at lying down and rising and assign the three passages to rabbinic enactment. The operative view treats Shema itself as a Torah obligation. Authorities differ whether it includes the first verse, the first passage as Rashi implies, two passages, or all three as Tosafot and Rosh imply. If uncertain whether it was recited, repeat all three according to everyone (Siman 67).**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר, הרמב״ם מונה את שלוש הפרשיות כהגדרת שמע ואינו מבדיל בין תורה לדרבנן. הן מסודרות לפי ייחוד ה׳, אהבה ולימוד, אחר כך ציווי המצוות, ולבסוף זכירתן בציצית. אילו הייתה אחת מדרבנן היה מנמק קדימתה של דאורייתא. רבי אמר פסוק ראשון בלבד, שהיה פטור מחמת לימוד לתלמידים, ואמרו בלא להפסיק בלימוד. עומד בפסוק ראשון משום יתר כוונה.
+- **EN** — The author reads Rambam’s definition of Shema as all three passages, with no distinction between Torah and rabbinic status. The order moves from Hashem’s oneness, love, and study, to observing mitzvot and finally remembering them through tzitzit. If any were rabbinic, that would explain the precedence of the biblical ones. Rabbi recited the first verse alone because teaching exempted him and that short recitation did not interrupt his lesson. The first verse alone requires stopping because it needs heightened concentration.
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — איסור רמיזה בפרשה ראשונה מפני עיקר קבלת המלכות אינו ראיה ששאר דרבנן. הרמב״ם אף לא הזכיר שם פרשה ראשונה. האומנים קוראים את כולן בראש האילן, ולא הקילו להשמיט כדוגמת הטוב והמטיב שבברכת המזון (סימן קצ״א), אבל אפשר משום שמותרים במלאכה מפרשה שנייה. דקדוק כל הפרשיות וטעמי המשנה להקדים שמע ואחריה והיה אם שמע לציצית מחזקים את דעת המחבר שכולן מן התורה.
+- **EN** — The ban on gesturing in the first passage reflects its particular role in accepting divine sovereignty and does not establish that the others are rabbinic. Rambam does not specify the first passage there. Workers read them all even in a tree, rather than omitting any, as they do HaTov VeHaMetiv in Birkat Hamazon (Siman 191). This proof can be answered because they may work from the second passage onward. The care required in pronouncing all the passages and the Mishnah’s reasons for their order support the author’s view that all three are biblical.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר זמן שמע, הקריאה מזכה כשאר לימוד ואינה מקיימת שמע בזמנה. לרב האי, רשב״א, רא״ש ושולחן ערוך מברך ברכות שמע עד סוף שעה רביעית, שליש היום וזמן תפילה. אחר כך אסור לברך, ואם בירך עובר על לא תשא. לרמב״ם מברך כל היום, והמחבר מתקשה איך ״כאדם הקורא בתורה״ מתיישב עם שיטתו. קריאה בזמנה עדיפה. תוספות רבינו יהודה פירשו ״לא הפסיד״ לקריאה בעל פה, והמחבר תמה שהגמרא העמידה בברכות.**
+- **EN** — **After the deadline, reading earns the reward of study and does not fulfill timely Shema. Rav Hai, Rashba, Rosh, and Shulchan Aruch allow its blessings through the fourth hour, one third of the day and the prayer deadline. Beyond that they are forbidden and violate the prohibition against taking Hashem’s Name in vain. Rambam allows the blessings all day. The author questions how “like one reading Torah” fits that opinion. Timely Shema is superior. Tosafot of R. Yehudah read “he has lost nothing” as permitting recitation by heart. The author objects that the Gemara explains it as referring to the blessings.**
+
+## סעיף 19 / Se’if 19
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור כתב ״אם נאנס״ והרמב״ם בפירוש המשנה ״מי ששכח״. הבית יוסף סובר שהטור לא דייק להגביל, והמחבר נוטה שהיתר ברכות אחרי הזמן לנאנס ולא למאחר בשאט נפש. אף שהברכות עניין בפני עצמו, חכמים קבעום עם שמע, ומסתבר למחבר שלא התירו אותן למי שביטל זמנה מדעת. נשאר בצריך עיון.
+- **EN** — Tur speaks of someone prevented and Rambam’s Mishnah commentary of someone who forgot. Beit Yosef treats Tur’s wording as nonexclusive. The author inclines to restrict the late blessings to someone prevented, excluding deliberate delay. Although the blessings have independent content, they were fixed with Shema, and the author doubts the Sages permitted them to a person who knowingly missed its time. He leaves the matter open.
+
+## סעיף 20 / Se’if 20
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי רבי אחא רצה למחות בקריאה ציבורית אחר ג׳ שעות שמא יחשבו שהיא בזמנה. רבי יוסי השיב שכבר קראו בזמן, וזו לעמוד לתפילה מתוך תורה. הבית יוסף כתב שלא מיחה בפועל ושלא ישמעו למחאה, ובימי רבי יוחנן נהגו כך. המחבר מדגיש שההיתר המשתמע רק כשכבר קראו בזמנה, ומתקשה במנהג איחור הקיץ.
+- **EN** — In the Yerushalmi R. Acha wished to protest public recitation after three hours lest people think it timely. R. Yose replied that they had read on time and were now entering prayer after Torah study. Beit Yosef observes that he did not actually protest, that people would not heed a protest, and that this occurred in R. Yochanan’s time. The author limits any implied permission to those who already read on time and questions late summer services.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים ששמע שהוחמצה באונס משלימים בקריאה שנייה בזמן שמע הבאה, כחזרת תפילה (סימן ק״ח). החולקים אומרים שתפילה בקשת רחמים בכל זמן ושמע תלויה בשכיבה וקימה ואין לה תשלומין. לא שמעו להורות כהיתר, ופשיטא שאין מברכים על ההשלמה.**
+- **EN** — **Some allow one forced to miss Shema to make it up by a second recitation at the next Shema, as with a missed prayer (Siman 108). Others distinguish prayer, a petition for mercy possible at any time, from Shema, tied to lying down and rising. The author never heard the permissive view put into practice. In any case the make-up recitation carries no blessings.**
