@@ -11536,3 +11536,121 @@
 
 - **HE** — **מנהג החכמים להתפלל עטופים, להתקשט בעת שלום ולחבוק אצבעותיהם בעת זעם. בעת שלום ראוי שלא לשלב אצבעות, אלא להניח יד על יד. רשאי להניח ידיו על המעמד או המדף כפי שנוח לו לכוון. לא יתפלל בכפפות.**
 - **EN** — **Scholars customarily pray wrapped, wearing fine clothing in times of peace and interlacing their fingers in times of distress. In times of peace it is proper to rest one hand on the other without interlacing the fingers. One may rest one’s hands on a stand or ledge in whatever way helps one concentrate. Do not pray in gloves.**
+
+# Orach Chaim — סימן 92
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצריך לנקביו, לגדולים או לקטנים, לא יתפלל עד שיתפנה. התפלל כשהיה צריך לגדולים, תפילתו תועבה וחוזר לפי התנאי שבסעיף הבא. לקטנים יצא בדיעבד. לגדולים אין להתפלל כך אף אם יעבור זמן קריאת שמע.**
+- **EN** — **A person who needs to defecate or urinate must relieve themselves before praying. If one prayed while needing to defecate, the prayer is deemed an abomination and must be repeated under the condition in the next se’if. A need to urinate does not invalidate a prayer already said. One must refrain where defecation is needed even if the time for Shema will pass.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוזר כשלא היה יכול להתאפק כדי הילוך פרסה, שעה ושתים עשרה דקות. אם יכול היה להתאפק כשיעור זה, יצא בדיעבד. לרמב״ם, לטור ולשולחן ערוך יבדוק עצמו היטב קודם תפילה. רש״י והרי״ף מתירים כשיכול להתאפק כשיעור זה.**
+- **EN** — **One repeats the prayer if unable to wait the time to walk a parasah, one hour and twelve minutes. If one could wait that long, the prayer counts after the fact. Rambam, the Tur and Shulchan Aruch require checking oneself thoroughly first. Rashi and Rif permit praying when one can wait that long.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש סומכים על רש״י והרי״ף כשהזמן עומד לעבור. המחבר מיישב שאין מחלוקת למעשה, כמבואר בסעיף הבא.
+- **EN** — Some rely on Rashi and Rif if the deadline is about to pass. The author reconciles the views in practice in the following se’if.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, אם יכול להתפנות עכשיו חייב לעשות כן אף שיכול להתאפק יותר מפרסה. אם אינו יכול להתפנות עכשיו, רשאי להתפלל לכתחילה כשיכול להתאפק כדי פרסה. אם יודע שיצטרך להתפנות בתוך השיעור, לא יתפלל, ואם התפלל חוזר.**
+- **EN** — **In the author’s view, anyone able to relieve themselves now must do so even if able to wait longer than a parasah. Someone unable to relieve themselves now may pray if able to wait a parasah. If they know they will need to relieve themselves sooner, they must refrain from praying and repeat the prayer if they already prayed.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנצרך לנקביו אסור אף בדברי תורה כל עוד גופו משוקץ. לפני התפילה יסיר ליחה וכל דבר המטרידו, ינקה פניו, ידיו, חוטמו, עיניו ואוזניו, ויסדר שערו כעומד לפני המלך.**
+- **EN** — **Someone who needs to relieve themselves must refrain even from Torah study while the body is in that condition. Before praying one should clear mucus and other distractions, clean the face, hands, nose, eyes and ears, and arrange one’s hair as if standing before the King.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתעורר הצורך באמצע התפילה, לבית יוסף לא יפסיק אלא יתאפק עד שיגמור. בקריאת שמע וברכותיה ממשיך כדרכו, ואם רצה רשאי לצאת להתפנות. לרמ״א כשעוצמת הצורך מגיעה ל״בל תשקצו״ עדיף להפסיק.**
+- **EN** — **If the need arises during the Amidah, the Beit Yosef says to wait and finish without interruption. During Shema and its blessings one may continue, or may leave to relieve oneself if desired. The Rema prefers interrupting if the urge is strong enough to raise the prohibition of making oneself repulsive.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם סומך על הרשב״א להמשיך כשהתחיל בהיתר אף ביחידות, ובציבור מוסיף טעם כבוד הבריות. המחבר מסתפק בייחוס איסור הקריאה והתפילה לדרבנן בלבד, ומפרש שהרשות לצאת בקריאת שמע גם לגדולים.
+- **EN** — The Magen Avraham relies on Rashba to continue even in private if the prayer began permissibly, adding human dignity for public prayer. The author questions treating the prohibition on recitation and prayer as merely rabbinic and applies the permission to leave during Shema to defecation as well.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה שהתרומת הדשן דן בהתרחקות ארבע אמות להפחה, שהתירו להימנע ממנה בציבור משום כבוד הבריות. הרשב״א דן בצורך לצאת לגמרי להתפנות, ולכן אין להעמיד את דבריהם כמחלוקת אחת.
+- **EN** — The author objects that Terumat HaDeshen addresses moving four cubits to pass gas, which may be avoided in public for human dignity. Rashba addresses leaving entirely to relieve oneself, so the two rulings do not address the same dispute.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — לרשב״א מותר להמשיך גם בקריאת שמע וברכותיה מפני שהתחיל בהיתר, אף שמעיקר דיני ההפסק היה מקום להתיר לצאת. התרחקות מועטת להפחה אינה הפסק גמור, ויציאה לבית הכסא היא הפסק גמור.
+- **EN** — Rashba permits continuing even Shema and its blessings because one began permissibly, although the rules of interruption would leave room to allow departure. Moving a little to pass gas is not a full interruption, while leaving for the privy is.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ירחץ ידיו במים קודם תפילה. ההולך בדרך יחפש מים לפניו עד פרסה, ולאחוריו עד מיל. בביתו יטרח עד מיל. אם חושש שיעבור זמן התפילה, ינקה ידיו בצרור, עפר או דבר אחר המנקה, בלי לחפש מים. לרי״ף אף אז מחזרים אחר מים לתפילה, ורק לקריאת שמע די בניקוי.**
+- **EN** — **Wash the hands with water before prayer. A traveler should seek water up to a parasah ahead and up to one mil back. At home, go up to a mil. If the prayer deadline may pass, clean the hands with a pebble, dirt or another cleansing material without seeking water. Rif requires seeking water for prayer even then, though dry cleaning suffices for Shema.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידיים שידוע שנתלכלכו או נגעו במקום מטונף צריכות מים. לאחר נטילה והיסח הדעת, בלי לכלוך ידוע, יש מכשירים בלי ניקוי, והעיקר כרמב״ם והרא״ש שנדרשת נטילה כשמים מצויים. כשאין מים במקום ינקה בצרור, עפר, קורה או כותל ואינו מחזר אחריהם.**
+- **EN** — **Hands known to be dirty or to have touched a soiled area require water. After washing and then ceasing to guard the hands, some require no cleaning in the absence of known dirt. The ruling follows Rambam and Rosh in requiring washing if water is available. If none is on hand, rub the hands on a pebble, earth, beam or wall without looking for water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נזכר בשמונה עשרה שנגע במקום מטונף, ינקה בדברים אלו במקומו. בפסוקי דזמרה, בקריאת שמע ובברכותיה ייטול אם המים בבית הכנסת, ואם אינם שם די בניקוי. בלימוד תורה די תמיד בניקוי כזה.
+- **EN** — If one remembers during the Amidah that one touched a soiled area, clean the hands in place with one of these materials. During Pesukei DeZimrah, Shema or its blessings, wash if there is water in the synagogue. Otherwise dry cleaning suffices. For Torah study, such cleaning always suffices.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נגיעה במקומות המכוסים מחייבת נטילה. היד עד המרפק והצוואר עד החזה נחשבים מגולים. נגיעה בשיער, או חיכוך בזקן ובפאות, אינה מחייבת, אבל חיכוך בקרקפת מחייב. נגיעה בכינה או בפשפש מחייבת, ולדעת המחבר פרעוש מחייב רק אם הרגו.**
+- **EN** — **Touching covered parts of the body requires washing. The arm to the elbow and the neck to the chest count as exposed. Touching the hair or scratching the beard or sidelocks does not require washing, but scratching the scalp does. Handling a louse or bedbug requires washing. The author requires it for a flea only if one killed it.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לגעת בתפילה או בלימוד במקומות המטונפים או בלכלוך האוזן והאף אלא דרך בגד. לדעת המחבר, נגע בלכלוך האוזן או האף, די לנקות בקורה, בכותל וכדומה. יש חולקים. לאחר נגיעה במקומות מטונפים מותר להרהר בדברי תורה.**
+- **EN** — **During prayer or study, touch soiled places or discharge from the ears or nose only through cloth. The author holds that after touching ear or nose discharge, cleaning on a beam, wall or similar surface suffices. Others disagree. One may think words of Torah after touching soiled places.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר השתנה ימתין כשיעור הילוך ארבע אמות קודם תפילה, מפני טיפות שיוצאות עדיין. לדעת המחבר ימתין במקום שהשתין, ואם לא המתין שם ישהה כשיעור זה עד שייבלעו הטיפות בכסותו.**
+- **EN** — **After urinating, wait the time to walk four cubits before praying because drops may still emerge. The author says to wait where one urinated. If one did not, wait that interval for the drops to be absorbed into one’s clothing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר שבברכת אשר יצר לא החמירו בהמתנה כבכל התפילה.
+- **EN** — The author suggests that the waiting requirement may be less strict for the single blessing Asher Yatzar than for the Amidah.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר תפילה ימתין שיעור הילוך ארבע אמות קודם השתנה, שתפילתו עדיין שגורה בפיו. ראוי שלא להשתין במקום שהתפלל בחצר או בשדה. לפני תפילה ואחריה ימתין כשיעור זה לרקיקה מרצונו, אבל רוק או ליחה שמוכרח להוציא מותרים. טוב לתת צדקה קודם תפילה, ויש נותנים ב״ויברך דוד״.**
+- **EN** — **After praying, wait the time to walk four cubits before urinating, because the prayer is still on one’s lips. As a pious practice, avoid urinating outdoors where one prayed. Wait the same interval before or after prayer when spitting voluntarily, but one may expel saliva or mucus when necessary. It is proper to give charity before prayer, and some give at Vayevarech David.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם בלימוד תורה יש מקום להמתנה אחר הלימוד, אך המחבר מסתפק אם ההקפדה היא רק על דיבור שגור בפיו.
+- **EN** — The wait may also apply after Torah study. The author questions whether the concern is limited to words still on one’s lips.
