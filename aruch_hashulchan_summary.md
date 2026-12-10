@@ -10324,3 +10324,33 @@
 
 - **HE** — **ריח מצואה יש לו עיקר, וריח הפחה אין לו עיקר. בהפחת חברו ממתין לכלות הריח לשמע, תפילה וברכות בלי ארבע אמות נוספות, וללימוד מותר אף בעוד הריח משום ביטול תורה. בהפחת עצמו ממתין אף ללימוד.**
 - **EN** — **Odor from excrement has a source. Odor from passing wind does not. When it comes from another person, wait for it to clear before Shema, prayer, or blessings, with no additional four amot. Study may continue to avoid lost Torah learning. When it comes from oneself, wait even for study.**
+
+# Orach Chaim — סימן 80
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, כשאינו יכול לגמור שמע ותפילה בלי הפחה, עדיף שיעבור הזמן מתפילה בלא גוף נקי. עבר זמן תפילה, משלים במנחה פעמיים כאנוס. יכול להיזהר בשמע, יניח תפילין בברכה בין אהבה לשמע (שו״ת הרא״ש).**
+- **EN** — **Tur and Shulchan Aruch prefer letting the time pass rather than praying without bodily cleanliness if one cannot finish Shema and prayer without passing wind. A missed prayer in these circumstances is made up by praying twice at Minchah. If able to maintain cleanliness during Shema, put on tefillin with a blessing between Ahavah and Shema (Rosh’s responsum).**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגר״א חולק על הדחייה. לפרי חדש נכון לדחות במקרה חולף כגון קלקול קיבה כשהוא יכול להתפלל בערב. בחולי תדיר יתפלל וישהה בשתיקה בעת ההפחה עד שיכלה הריח. בשהייה כשיעור כולה חוזר לראש.
+- **EN** — The Vilna Gaon disputes the delay. Pri Chadash limits it to a temporary condition, such as an upset stomach, when prayer can be said later. With a chronic condition, pray and pause silently when passing wind until the odor clears. If the pause lasts long enough to complete the whole, restart.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א (שו״ת צ״ח) מתיר לרגיל בכך כדי שלא ייפטר לעולם, שאין איסור דרבנן דוחה חיוב תורה או תפילת רבים. המחבר מקשה שגם אם יש תשלומים לתפילה, בשמע הדבר שנוי במחלוקת, והרא״ש לא דיבר אלא בתפילה.
+- **EN** — Rema (responsum 98) allows regular sufferers to pray so that they are not permanently exempt. A rabbinic restriction does not displace a Torah obligation or a public prayer mitzvah. The author notes that although prayer can be made up, make-up Shema is disputed, and Rosh addressed only prayer.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה במקרה חולף דוחה תפילה ופסוקי דזמרה, אבל קורא שמע וברכותיה ומברך ברכות השחר. אין דוחים שמע מפני שאין יכול להניח תפילין. אם יכול להניחן בין אהבה לשמע, יברך. טלית מניח בברכה אף כך. בחולי תדיר ודאי מתפלל כדלעיל.**
+- **EN** — **In a temporary case, defer the Amidah and Pesukei DeZimrah, but recite Shema with its blessings and the morning blessings. Do not delay Shema because tefillin cannot be worn. If able to put them on between Ahavah and Shema, bless then. A tallit may still be worn with a blessing. With a chronic condition, pray as explained above.**
