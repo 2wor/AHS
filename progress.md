@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 93
+- **Target:** Orach Chaim, Siman 94
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–92 passed editorial and structural review, totaling 1067 se’ifim.
+- **Review status:** Simanim 1–93 passed editorial and structural review, totaling 1075 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 93 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 94 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -211,3 +211,5 @@ Siman 90 is complete. All 31 se’ifim passed Hebrew source, bilingual, and stru
 Siman 91 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked prayer dress against Shema and after-the-fact validity, local standards of dress, belts and head coverings, distinctions in times of distress, and hand position. Next is Orach Chaim 92:1.
 
 Siman 92 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked urgency and after-the-fact repetition, the discrepancy the author resolves between authorities, hand cleaning and touching covered skin, and pauses around urination and spitting. Next is Orach Chaim 93:1.
+
+Siman 93 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked concentration and repetition under current practice, the initial and final pauses, joyful and settled preparation, communal work and make-up prayer, and the individualized choice of prayer aid. Next is Orach Chaim 94:1.

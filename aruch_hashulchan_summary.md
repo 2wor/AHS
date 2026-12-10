@@ -11654,3 +11654,76 @@
 
 - **HE** — גם בלימוד תורה יש מקום להמתנה אחר הלימוד, אך המחבר מסתפק אם ההקפדה היא רק על דיבור שגור בפיו.
 - **EN** — The wait may also apply after Torah study. The author questions whether the concern is limited to words still on one’s lips.
+
+# Orach Chaim — סימן 93
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם תפילה בלי כוונה אינה תפילה וחוזר בכוונה. מי שדעתו משובשת או טרודה ימתין עד שתתיישב, כגון הבא עייף או מיצר מן הדרך, שאמרו שישהה שלושה ימים עד שינוח.**
+- **EN** — **For Rambam, prayer without concentration does not count and must be repeated with concentration. Someone whose mind is unsettled or troubled must wait until calm. For example, the sages told a traveler who returns tired or distressed to wait three days until rested.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הימנעות החכמים מתפילה במקום שיש בו ריח שכר או מאכל סרוח היתה הנהגתם ולא חיוב לכל.
+- **EN** — The sages who avoided praying where they could smell beer or spoiled food followed a personal practice that does not bind everyone.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והבית יוסף כתבו שבזמננו אין נמנעים מתפילה מחמת טרדה זו, לפי שאין מכוונים כל כך. לרמ״א גם אין חוזרים משום חסרון כוונה, שקרוב שלא יכוון אף בחזרה.**
+- **EN** — **The Tur and Beit Yosef write that nowadays one does not refrain from prayer on account of such distraction because concentration is generally limited. The Rema also rules against repeating for lack of concentration, since the repetition is likely to suffer from the same difficulty.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יפנה לבו ממחשבות, יראה עצמו כעומד לפני השכינה, ישהה מעט קודם התפילה ויתפלל בנחת ובתחנונים. ישהה מעט גם אחריה, שלא תהא נראית כמשא שמשליכו. לחסידים הראשונים היתה שעה שלמה לפני התפילה, שעה בתפילה ושעה אחריה. לדעת המחבר לכל אדם די בשיעור הילוך שמונה אמות לפני ואחרי.**
+- **EN** — **Clear other thoughts, picture oneself before the Divine Presence, pause briefly, and pray calmly and in supplication. Pause again afterward so prayer does not seem like a burden cast off. The early pious spent an hour before prayer, an hour in prayer and an hour afterward. For everyone else, the author holds that the time to walk eight cubits suffices before and after.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השהייה היא בשתיקה והתבוננות לפני כל סדר התפילה, ולא רק לפני שמונה עשרה. ״שעה״ שבשולחן ערוך פירושה זמן מועט, ויש מצריכים לשבת. אף בזמננו יש לעשות מה שמסייע לכוונה.**
+- **EN** — **The pause is for quiet reflection before the whole prayer service, beyond any pause before the Amidah. ‘Hour’ in the Shulchan Aruch means a short time, and some require sitting. Even nowadays one must take steps to improve concentration.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם יכול, יפה להישאר אחר התפילה עד שלא יישארו עשרה. כשיש עשרה בדיוק, לא יצא ראשון, שבכך מבטל השראת השכינה.
+- **EN** — If possible, it is proper to stay after prayer until fewer than ten remain. When exactly ten are present, one should avoid being the first to leave, since that ends the presence of the Shechinah with the minyan.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עומדים לתפילה מתוך כובד ראש, הכנעה ואימה. גם מי שאינו מגיע לכך לא יעמוד מתוך שחוק, קלות ראש, דברים בטלים או כעס, אלא מתוך שמחה של מצוה.**
+- **EN** — **Begin prayer with seriousness, humility and awe. Even someone unable to attain this should begin with the joy of a mitzvah and avoid beginning in laughter, levity, idle talk or anger.**
+
+### טעם הדין / Rationale
+
+- **HE** — השהייה מסייעת להתבונן בגדולת הקב״ה ובשפלות עצמו.
+- **EN** — The pause helps one reflect on Hashem’s greatness and one’s own lowliness.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשמונה עשרה יעמוד מתוך שמחה של מצוה, כגון גאולת מצרים בשחרית או אשרי במנחה. לפני סדר התפילה לא יעסוק בדין או בהלכה שאינה פסוקה, אלא בהלכה פסוקה. אם כבר עסק בפלפול, לא יפסיד תפילת ציבור או זמן תפילה בגללו.**
+- **EN** — **Approach the Amidah with the joy of a mitzvah, for example through the redemption from Egypt at Shacharit or Ashrei at Minchah. Before the service, study a settled ruling in preference to litigation or an unresolved halachic question. If already engaged in intricate analysis, do not miss communal prayer or the deadline for prayer because of it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צרכי ציבור שאין בהם טרדה דומים ללימוד תורה לעניין עמידה מתוכם לתפילה. יש מפרשים שאין צריך להפסיקם לתפילה משום שעוסק במצוה. אם עבר הזמן כשהיה פטור מחמת עסקו בציבור, אין צריך תשלומים.**
+- **EN** — **Communal affairs that do not preoccupy the mind are like Torah study for purposes of beginning prayer afterward. Some also understand this to mean one need not interrupt them, because one is engaged in a mitzvah. If the prayer deadline passed while one was exempt due to the communal work, no make-up prayer is required.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכניסתו לבית הכנסת יאמר ״ואני ברוב חסדיך אבא ביתך״. לפי הזוהר לא ימשיך ״אשתחוה אל היכל קדשך ביראתך״ אלא כשהוא עטוף בתפילין. יש מתפללים מסידור, ויש מכוונים יותר בעל פה. עצימת עיניים מברוך שאמר עד עלינו מסייעת לכוונה, והכול לפי האדם, ובלבד שיכוון לשמים.**
+- **EN** — **On entering the synagogue, say ‘But I, through Your abundant kindness, will enter Your house.’ According to the Zohar, continue with ‘I will bow toward Your holy sanctuary in awe of You’ only while wearing tefillin. Some concentrate better with a siddur and others by heart. Closing one’s eyes from Baruch She’amar through Aleinu can help. Follow what works for the individual with intent directed to Heaven.**
