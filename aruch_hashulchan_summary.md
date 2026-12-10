@@ -10468,3 +10468,127 @@
 
 - **HE** — איסור זה מדרבנן.
 - **EN** — This prohibition is rabbinic.
+
+# Orach Chaim — סימן 83
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקרות כנגד בית כסא משומש אף לאחר שפינו ממנו את הצואה. בית כסא חדש שהוזמן לכך מותר כנגדו, אבל רוב הפוסקים אוסרים לקרות ולהתפלל בתוכו, וכך ההלכה. אף הרהור אסור, ויש מקיל בו.**
+- **EN** — **One may not recite opposite a used privy even after its feces has been removed. One may recite opposite an unused place designated as a privy, but most authorities prohibit recitation and prayer inside it, and the ruling follows them. Even thinking sacred words there is prohibited, though some are lenient about thought.**
+
+### טעם הדין / Rationale
+
+- **HE** — בית כסא משומש נשאר מאוס. בחדש נסתפקה הגמרא אם מיאוסו גורם שהזמנה תועיל. הראב״ד מתיר בפנים מספק דרבנן ולפי הכלל שאין הזמנה מועילה, וכן משמע מהרי״ף.
+- **EN** — A used privy remains repugnant. For an unused privy, the Gemara asks whether its repugnant function makes designation effective. Raavad permits reciting inside because the uncertainty is rabbinic and designation ordinarily has no effect. Rif appears to agree.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כנגד בית הכסא מרחיקים כמלא עיניו, ומאחוריו ארבע אמות ממקום שכלה הריח. לשיטה שאינה מקבלת את מחיצותיו, אין לברך כנגדו אף בקצה חצר גדולה ונקייה, בעיניים עצומות או בלילה.**
+- **EN** — **Keep a privy beyond the full range of sight if it is in front and four cubits beyond where its odor ends if it is behind. Under the view that its own walls are ineffective, no blessing may be said facing it even across a large clean courtyard, with eyes closed or at night.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזמנה או עשייה לבית הכסא לזמן דינן כלעולם. מקום שנפנה בו באקראי בלי כוונה לקובעו מותר לאחר פינוי הצואה. אף מקום בית כסא ישן מותר לאחר עקירתו וביטול בניינו, ניקויו והשוואת הקרקע עד שאין זכר ניכר לבית הכסא.**
+- **EN** — **Temporary designation or construction of a privy has the same effect as permanent designation or construction. A place used once without intent to establish a privy is permitted once the feces is removed. The site of an old privy is also permitted once the structure is removed and dismantled and the ground is cleaned and leveled until no trace of the privy is visible.**
+
+### טעם הדין / Rationale
+
+- **HE** — שינוי מעשה מועיל אפילו לבטל טומאה קודמת.
+- **EN** — A physical alteration can even end a prior status of impurity.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר על בית אחד שהוא לבית הכסא ועל השני ״וגם זה״, שניהם מוזמנים לכך: מותר לקרות כנגד השני ואסור בתוכו. אמר ״ובית זה״, אין קורין בתוכו לכתחילה, ואם קרא יצא.**
+- **EN** — **If one designates one building as a privy and says “this one too” about another, both are designated. One may recite opposite the second but may not recite inside it. If one says “and this building,” one should not recite inside it initially, but a recitation already made fulfills the obligation.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״ובית זה״ נוטה להתפרש כהמשך ההזמנה אך יכול להתפרש לשימוש אחר, ובעיקר דין הזמנה מקילים בדיעבד.
+- **EN** — “And this building” more naturally continues the designation but may refer to a different use. The law of designation allows leniency after the fact.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מותר לקרות סמוך כנגד בית כסא מוקף מחיצות גם כשיש בו צואה, אם אין הריח מגיע אליו. כמה פוסקים מסכימים ומצריכים מחיצות בגובה עשרה טפחים. החולקים מצריכים מחיצה נוספת או מחיצה שנעשתה לשם הבית.**
+- **EN** — **The Beit Yosef permits reciting nearby opposite a partitioned privy even when it contains feces, provided the odor does not reach the reader. Several authorities agree and require partitions ten handbreadths high. The dissenting view requires a separate barrier or a wall made for the building itself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הט״ז אוסר כנגד מחיצות שנעשו לבית הכסא עצמו, והמגן אברהם מסתפק. בקרון רכבת שאחד מכותליו משמש גם לבית הכסא, מותר לקרות, להתפלל ולברך מול כותל הקרון.
+- **EN** — The Taz prohibits reciting opposite walls made for the privy itself, and the Magen Avraham expresses doubt. When a railway carriage wall also serves as a wall of its privy, one may recite, pray and say blessings facing the carriage wall.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר כדעת הבית יוסף: בית כסא שלנו שפתחו נסגר בדלת נחשב מוקף מחיצה גמורה.**
+- **EN** — **The ruling follows the Beit Yosef. A privy like ours with a door that closes its entrance has a complete partition.**
+
+### טעם הדין / Rationale
+
+- **HE** — בתי הכסאות שבגמרא היו מוקפים מחיצות אך פתחם לא נסגר, והצואה נראתה דרכו. במסכת תמיד ״בית הכסא של כבוד״ במקדש נבדל בכך שהיתה לו דלת ננעלת.
+- **EN** — The privies in the Gemara had walls but their entrances did not close, so the feces could be seen through them. In Tamid, the Temple’s ‘privy of honor’ was distinguished by its lockable door.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — מעשה רבי עקיבא שראה את רבי יהושע נפנה לצפון ודרום מוכיח שהיה גם בית כסא בלי מחיצות. אילו היו מחיצות, מקום המושב היה קבוע וניכר גם בלעדיו. רבי עקיבא עמד מאחוריו כדי ללמוד כיצד ישב.
+- **EN** — The account of Rabbi Akiva seeing Rabbi Yehoshua relieve himself facing north or south shows that some privies lacked walls. With walls, the seat’s orientation would have been fixed and apparent even in Rabbi Yehoshua’s absence. Rabbi Akiva stood behind him to learn how he sat.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לסמוך על הבית יוסף ולקרות כנגד מחיצות המקיפות את בית הכסא מארבע רוחותיו, אם ריח רע אינו מגיע לקורא.**
+- **EN** — **One may rely on the Beit Yosef and recite facing the walls enclosing a privy on four sides if its foul odor does not reach the reader.**
+
+### טעם הדין / Rationale
+
+- **HE** — מחיצות המושב עצמו דינן כצואה. המחיצות שסביבו כדין כותלי בית לעניין קריאה כנגדן, וכמחיצה נוספת מחוץ למחיצות המושב. דין הזמנת הבית לבית הכסא הוא לעניין תוכו.
+- **EN** — The partitions of the seat itself have the status of feces. Walls around the seat have the status of building walls for recitation opposite them and serve as an additional barrier outside the seat’s own partitions. Designating the building as a privy affects recitation inside it.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית כסא שבמדרון שפיו רחוק ארבע אמות מהגומא, והצואה ומי הרגלים יורדים מיד לגומא, נחשב כסתום. מותר לקרות בו אם אין ריח רע ואין משתינים מחוץ לגומא.**
+- **EN** — **A sloped privy whose opening is four cubits from the pit and whose feces and urine immediately descend into the pit is treated as closed. One may recite there if there is no foul odor and people do not urinate outside the pit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם משתינים שם לפעמים מחוץ לגומא, אסור בפנים אף הרהור בדברי תורה. כנגדו מותר כדין מי רגלים.
+- **EN** — If people sometimes urinate there outside the pit, even thinking words of Torah inside is prohibited. Recitation opposite it is permitted subject to the rules for urine.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מותר לקרות כנגד ספסל נקוב שהנקב מכוסה תמיד בלוח, ואין הצואה על הנקב ואין כלי הצואה תחתיו. החולקים דנים אותו כבית כסא ומצריכים להוציאו או לכסותו סביב סביב, וכן יש להורות.**
+- **EN** — **The Beit Yosef permits recitation opposite a commode bench whose opening is always covered with a board, when no feces is on the opening and the waste vessel is absent from beneath it. The practical ruling follows the authorities who treat the bench as a privy and require removing or covering it on all sides.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כך גם בכיסאות קטנים לילדים שצואתם אסורה לפי סימן פ״א.
+- **EN** — The same rule applies to children’s potty chairs when their feces falls under the prohibition in Siman 81.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין קורין בבית המרחץ, בבית הכסא אף כשהוא נקי מצואה, בבית הקברות או בצד המת. מי שקרא במקום שאסור לקרות בו חוזר וקורא, וכן פסק הבית יוסף בסוף סימן ע״א.**
+- **EN** — **Rambam prohibits reciting in a bathhouse, a privy even when free of feces, a cemetery or beside a corpse. One who recited in a prohibited place must recite again, as the Beit Yosef rules at the end of Siman 71.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מבאר שחזרה זו היא קנס חכמים. הראב״ד חולק בחזרה אם קרא בצד המת.
+- **EN** — The Beit Yosef explains that requiring repetition is a rabbinic penalty. Raavad disputes the requirement to recite again after reciting beside a corpse.
