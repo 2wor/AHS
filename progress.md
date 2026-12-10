@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 59
+- **Target:** Orach Chaim, Siman 60
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–58 passed editorial and structural review, totaling 733 se’ifim.
+- **Review status:** Simanim 1–59 passed editorial and structural review, totaling 748 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 59 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 60 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -127,3 +127,5 @@ Siman 56 is complete. All 9 se’ifim passed Hebrew source, bilingual, and struc
 Siman 57 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the leader’s repetition and the distinct congregational responses, the timing of the cantor’s melody, and the continuity rules after Kaddish and Barechu. Next is Orach Chaim 58:1.
 
 Siman 58 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the sunrise and dawn opinions, the day–night overlap and seasonal hours, the scope of the Torah obligation, and the distinctions between late recitation, its blessings, and make-up recitation. The author’s unresolved objections remain explicit. Next is Orach Chaim 59:1.
+
+Siman 59 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Checked blessing order and structure, mistaken openings and closings, the Kedushah of Yotzer and replacement of its leader, and the distinct rules for listening and answering amen. Next is Orach Chaim 60:1.
