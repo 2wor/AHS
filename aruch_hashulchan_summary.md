@@ -7825,3 +7825,43 @@
 
 - **HE** — הרמב״ם השמיט דין זה. שמא משום ״עת לעשות לה׳״, שאין ספר לכל אחד בתפילה, כשם שהתירו לכתוב תורה שבעל פה. המחבר רואה על מי לסמוך להקל. סומא מותר מטעם זה. הרדב״ז נזהר מלקרוא בעל פה עם שליח הציבור ואינו מוחה באחרים. לתוספות ולרא״ש אין חשש לקורא לעצמו.
 - **EN** — Rambam omits this rule. The author suggests practical necessity, as with writing down the Oral Torah, since not everyone can have a text at prayer. He finds ample authority for leniency. The same principle permits a blind person to recite by heart. Radbaz personally avoids reciting the portion by heart with the public reader but does not object to others. On Tosafot and Rosh’s view there is no concern for one reading for himself.
+
+# Orach Chaim — סימן 50
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר תמיד וקטורת קבעו משנה ״איזהו מקומן״ וברייתא דרבי ישמעאל, כדי ללמוד בכל יום מקרא, משנה וגמרא (קידושין ל׳ ע״א). צריך להבין שאם לא כן אין זה לימוד. בעולה, תודה ושלמים יאמר ״יהי רצון כאילו הקרבתי״ (סימן א׳).**
+- **EN** — **After the daily offering and incense, recite the Mishnah Eizehu Mekoman and R. Yishmael’s baraita to study Scripture, Mishnah, and Gemara each day (Kiddushin 30a). Understand what one studies, since otherwise it does not count as study. For the burnt, thanksgiving, and peace offerings, add the petition that it be as if one offered them (Siman 1).**
+
+### טעם הדין / Rationale
+
+- **HE** — מקרא מצוי בתפילה. איזהו מקומן כולל הקרבנות בלא מחלוקת, והעוסקים בעבודה בכל מקום כאילו הקריבו (מנחות ק״י ע״א). י״ג מידות שבראש תורת כוהנים הן כללי תורה שבעל פה, ומדרש בכלל גמרא.
+- **EN** — Scripture already abounds in prayer. Eizehu Mekoman covers all the offerings without recording disagreements, and studying the service anywhere is counted as offering it (Menachot 110a). The thirteen rules at the beginning of Torat Kohanim are principles of the Oral Torah. Exegesis counts as Gemara.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים כן גם בבית האבל. יש אוסרים משום תלמוד תורה, והמחבר מתיר מפני שנקבע בסדר היום ככל התפילה (יורה דעה שפ״ד).**
+- **EN** — **Recite these texts in a mourner’s house too. Some forbid them as Torah study. The author permits them because their inclusion in the daily order makes them part of the service (Yoreh De’ah 384).**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באשכנז אחר ברייתא דרבי ישמעאל אומרים ״מזמור שיר חנוכת״ וברוך שאמר, אחריו הודו עד רוממו וליקוטי פסוקים, ובהם ״והוא רחום״ ו״ה׳ צבאות״, ומזמור לתודה. אחריהם י״ח פסוקי יהי כבוד ואשרי עד סוף הזמירות. בספרד מקדימים הודו וליקוטיו לברוך שאמר, חוץ ממזמור לתודה, ומוסיפים ״ה׳ מלך״ ו״למנצח בנגינות״. לא ישנה ממנהג המקום משום מחלוקת ו״לא תתגודדו״.**
+- **EN** — **In the Ashkenazic order, R. Yishmael’s baraita is followed by Mizmor Shir Chanukat and Baruch She’amar, then Hodu through Romemu, selected verses including VeHu Rachum and Hashem Tzeva’ot, and Mizmor LeTodah. Then come the eighteen verses of Yehi Chevod and Ashrei through the end of the psalms. The Sephardic rite places Hodu and its accompanying verses before Baruch She’amar, except Mizmor LeTodah, and adds Hashem Melech and LaMenatze’ach BiNeginot. Keep local practice to avoid dispute and factional division.**
+
+### טעם הדין / Rationale
+
+- **HE** — ארבעה חלקים עד אחר העמידה: קודם ברוך שאמר, פסוקי דזמרה עד יוצר, יוצר עד גאל ישראל, והעמידה. הם רומזים לעניינים נעלמים. באשכנז הודו וליקוטיו בכלל השבח של פסוקי דזמרה. בספרד עיקר הזמירות מתהילה לדוד. שני המנהגים ראויים.
+- **EN** — The service through the Amidah has four parts: before Baruch She’amar, Pesukei DeZimrah through to Yotzer, Yotzer through Ga’al Yisrael, and the Amidah. They allude to hidden matters. The Ashkenazic rite includes Hodu and its verses among the praises of Pesukei DeZimrah. The Sephardic rite locates the core from Tehillah LeDavid. Both practices are valid.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — שלמה אמר ״מזמור שיר חנוכת״ בהכנסת הארון לקודש הקודשים ולא נענה עד שהזכיר זכות דוד (שבת ל׳ ע״א). לכן הקדימוהו לזמירות דוד מחוץ לסדרן. דוד תיקן הודו כשהארון היה ביריעה (סדר עולם). בירושלמי ״ה׳ צבאות״ לא ימוש מפיו. י״ח פסוקי יהי כבוד כנגד י״ח ברכות, ולכן אף בספרד הם בתוך פסוקי דזמרה.
+- **EN** — Shlomo recited Mizmor Shir Chanukat when bringing the Ark into the Holy of Holies and was answered only after invoking David’s merit (Shabbat 30a). The psalm therefore precedes David’s praises, outside their sequence. David instituted Hodu while the Ark stood under a curtain (Seder Olam). The Yerushalmi says the verses of Hashem Tzeva’ot should never leave one’s lips. The eighteen verses of Yehi Chevod correspond to the eighteen blessings of the Amidah and are therefore within Pesukei DeZimrah even in the Sephardic rite.

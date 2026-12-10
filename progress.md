@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 50
+- **Target:** Orach Chaim, Siman 51
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–49 passed editorial and structural review, totaling 618 se’ifim.
+- **Review status:** Simanim 1–50 passed editorial and structural review, totaling 622 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 50 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 51 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -91,3 +91,5 @@ Siman 47 is complete. All 25 se’ifim passed Hebrew source, bilingual, and stru
 Siman 48 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Verified which readings may precede daylight, the sequence of daily and additional offerings, the different Rosh Chodesh practices, and the concentration-based rule for movement during the Amidah. Next is Orach Chaim 49:1.
 
 Siman 49 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the distinction between recitation for oneself and discharging others, and the separate permissions for familiar passages, obligatory recitation, the order of the day, Hallel, and blindness. Next is Orach Chaim 50:1.
+
+Siman 50 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the daily study sequence, its inclusion in the regular service for mourners, the Ashkenazic and Sephardic orders, and the place of Yehi Chevod in both. Next is Orach Chaim 51:1.
