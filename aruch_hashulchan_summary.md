@@ -7149,3 +7149,144 @@
 
 - **HE** — את היתר התנאי בדבר שבקדושה שבמגן אברהם ס״ק ו׳ מפרש המחבר בלא הזמנה קודמת, כבסעיף ד׳. כשהיתה הזמנה, אין תנאי מועיל במקרה הנדון לעיל סעיף ט׳ (שם ס״ק ה׳).
 - **EN** — The author reads Magen Avraham’s permission based on a condition for a sacred item (subpar. 6) as applying where there was no prior designation, as in se’if 4. Where there was prior designation, the condition is ineffective in the case discussed in se’if 9 (Magen Avraham, subpar. 5).
+
+# Orach Chaim — סימן 43
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפילין צריכות גוף נקי. אסור להפיח בהן, לעשות צרכיו בהן, ואף ללבשן כשהוא צריך לנקביו. אין חילוק בין של ראש לשל יד.**
+- **EN** — **Tefillin require bodily cleanliness. One may not pass wind or relieve oneself in them, or wear them when one needs to relieve oneself. This applies to both the head and the arm tefillah.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא (שבת מ״ט ע״א) נקטה ״תפילין״ בלשון רבים והרמב״ם לא חילק. ״תפילין שבראשו״ שבטור ובשולחן ערוך בא למעט תפילין שבידו או בחיקו, כדעת מגן אברהם. אף לספק התוספות שהביא הרא״ש בשל יד, זהו ספק תורה. שבת ס״ב ע״א עוסק בחליצה ארבע אמות קודם.
+- **EN** — The Gemara uses the plural “tefillin” (Shabbat 49a), and Rambam makes no distinction. The wording “tefillin on his head” in Tur and Shulchan Aruch excludes tefillin held in the hand or lap, as Magen Avraham explains. The doubt about arm tefillin raised by Tosafot and cited by Rosh concerns Torah law. Shabbat 62a concerns removal four amot beforehand.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרוב רבותינו רק גדולים אסורים מעיקר הדין. בבית הכיסא קבוע גוזרים אף בקטנים כשהם עליו שמא ייפנה, ובמקום עראי מותר להשתין כשהם עליו. כשהם בידו יש חשש אחר כדלהלן. הרמב״ם אוסר אף בעראי. כסף משנה ומגן אברהם תלו בחשש הפחה (ברכות כ״ג ע״א), והמחבר חולק בביאור הרמב״ם בסעיפים ה׳–ו׳.
+- **EN** — Most authorities understand the basic prohibition to apply to defecation. An established privy is restricted even for urination while wearing tefillin, lest one defecate, while one may urinate in an improvised place while wearing them. Holding them raises a separate concern discussed below. Rambam forbids urination while wearing them even in an improvised place. Kesef Mishneh and Magen Avraham explain this as a safeguard against passing wind (Berachot 23a). The author reads Rambam differently in se’ifim 5–6.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, אין נכנסים לקבוע להשתין בתפילין לבושות, שמא ייפנה, אבל מותר כשאוחזן בידו. בעראי מותר כשהן עליו. כשהן בידו אסור להשתין מעומד אף אם תופסן בבגדו, שמא ישפשף בידו ניצוצות שעל רגליו. חולצן ברחוק ארבע אמות ונותנן לחברו.**
+- **EN** — **Tur and Shulchan Aruch forbid entering an established privy to urinate while wearing tefillin, lest one defecate, and permit holding them in the hand there. At an improvised place one may urinate while wearing them on their view. While holding them, one may not urinate standing even if gripping them with a garment, since a hand may be needed to rub droplets from the legs. They direct removal four amot away and entrusting them to another person.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א, באחיזה ביד תלוי בניצוצות ולא בקביעות המקום. מיושב או בעפר תחוח מותר אף בעראי. מעומד כשיש ניצוצות אסור גם בקבוע. בדרך כלל בקבוע יושב ובעראי עומד. המחבר תמה על ההיתר בעראי כשהן עליו, שהרי חשש הפחה שייך גם שם, ונשאר בצריך עיון לשיטת המתירים.
+- **EN** — For Rema, when the tefillin are held in the hand, the distinction is whether droplets may splash. Sitting or urinating onto loose soil is permissible even at an improvised place. Standing where droplets can splash is forbidden even at an established privy. Typically one sits in the latter and stands in the former. The author asks why wearing tefillin is permitted at an improvised place when passing wind is possible there too. He leaves the lenient view’s reasoning open.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש לחוש לרמב״ם שאוסר להשתין בתפילין לבושות אף בעראי. בקבוע חולצן אף לקטנים ברחוק ארבע אמות, כורכן בבגד כספר תורה ואוחזן בימינו כנגד לבו, בלי שתצא רצועה טפח. אין מניחן בחורים הסמוכים לרשות הרבים משום גניבה. אחר שיצא מרחיק ארבע אמות ולובשן. בעראי מוסרן לחברו כשיש חשש ניצוצות, ומי רגלים כלים בישיבה, בעפר תחוח או במדרון.**
+- **EN** — **One should heed Rambam, who forbids urinating while wearing tefillin even at an improvised place. At an established privy remove them four amot away even for urination, wrap them in a garment like a Torah scroll, and hold them in the right hand against the heart, with less than a tefach of strap protruding. Do not leave them in recesses near the public domain, where passersby may take them. On leaving, go four amot away before putting them on again. At an improvised place entrust them to another person where splashing is a concern. Urine is discharged fully when sitting, onto loose soil, or on a slope.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשיטת המחבר הרמב״ם אוסר קטנים מעיקר הדין. אילו רק חשש להפחה, היה מתיר לשוכח לגמור. הרמב״ם התיר לו רק לסיים עמוד ראשון מפני הסכנה שבהפסקתו, בין בגדולים בין בקטנים, ואז יוצא וחולץ.
+- **EN** — The author reads Rambam as prohibiting urination under the basic law. If Rambam were only concerned about passing wind, he would let someone who forgot finish. Instead, Rambam lets him finish only the first discharge because interrupting it is dangerous, whether for defecation or urination. He then leaves and removes the tefillin.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם כדעת המחבר, השתנה בשל ראש או בשל יד היא ביזיון וחסרון גוף נקי מעיקר הדין. שאלת ברכות כ״ג ע״א היא באוחזן בידו ונכנס לקבוע לקטנים, אם צריך לחלוץ ארבע אמות קודם. רבינא התיר בלא הרחקה. רב אדא ורבא אסרו משום שמא ייפנה או יפיח, ולמסקנה דינו לעניין הרחקה כנפנה.
+- **EN** — On the author’s reading of Rambam, urinating while wearing either tefillah violates the basic law of bodily cleanliness and degrades the tefillin. Berachot 23a asks whether one who will enter an established privy holding them, intending only to urinate, must remove them four amot beforehand. Ravina dispenses with the distance. Rav Adda and Rava require it in case he defecates or passes wind. The conclusion requires the same distance as for defecation.
+
+- **HE** — רב ששת חילק שבקבוע חולץ בארבע אמות, ובעראי חולץ מיד, אבל ביציאה מרחיק ארבע אמות מפני שעשאו קבוע. רב ששת ורבא לא חששו לניצוצות בשלב זה. למסקנת הגמרא חוששים להם, וכן פסק הרמב״ם. גם אז יש היתר באחיזה כשמשתין מיושב, בעפר תחוח או במדרון.
+- **EN** — Rav Sheshet distinguishes an established privy, where removal is four amot away, from an improvised place, where removal is immediate. On leaving the latter one moves four amot away because one has made it an established privy. Rav Sheshet and Rava did not account for splashing at that stage. The Gemara ultimately does, as Rambam rules. One may still hold the tefillin when sitting, on loose soil, or on a slope.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה המחבר מצריך כריכה בבגד ואחיזה ביד גם לקטנים בקבוע, כדברי הרמב״ם המפורשים.**
+- **EN** — **In practice the author requires wrapping the tefillin in a garment and holding them in the hand even for urination at an established privy, following Rambam’s explicit ruling.**
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז הקשה שהשולחן ערוך כתב אחיזה ביד בלבד. המחבר מפרש שכיוון לרש״י ולבית הלל, כנגד רבי עקיבא המצריך בגד ויד. יש שפוסקים כבית הלל במחלוקתם (פני יהושע). הכריכה המפורשת בשולחן ערוך סעיף ה׳ נאמרה לגדולים.
+- **EN** — Taz objects that Shulchan Aruch mentions only holding them in the hand. The author reads that wording as deliberate, following Rashi and Beit Hillel, whereas R. Akiva requires garment and hand. Some rule with Beit Hillel in their disputes (Penei Yehoshua). The explicit wrapping requirement in Shulchan Aruch se’if 5 is stated for defecation.
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור והשולחן ערוך נראים מצריכים ארבע אמות אף בעראי, ותמה המחבר, שהרי האיסור באחיזה שם משום ניצוצות. הרמב״ם לא הזכיר הרחקה בעראי, ומגן אברהם וט״ז פירשו שההרחקה לקבוע בלבד. אפשר שמאחר שנדחה רב ששת באחיזה בעראי, לא קיבלו גם את היתר החליצה מיד, שהרי הרי״ף והרמב״ם השמיטוהו (פני יהושע).
+- **EN** — Tur and Shulchan Aruch appear to require four amot even at an improvised place. The author questions this because the problem with holding tefillin there is splashing. Rambam does not specify a distance at an improvised place, and Magen Avraham and Taz limit the distance to an established privy. Perhaps once Rav Sheshet was rejected on holding them at an improvised place, his permission to remove them immediately was also rejected, as Rif and Rambam omit it (Penei Yehoshua).
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, הגדרת השולחן ערוך מלמדת שהיתר אחיזה בקבוע הוא אף כשצואה גלויה בשדה בלא חפירה. היתר לבישה לקטנים בעראי נאמר במקום המשמש לכך עתה לראשונה, ולא בעראי שכבר היה שם. מגן אברהם, פרי מגדים והגר״ז פירשו שהגדרת קבוע באה לחייב הרחקת ארבע אמות בצואה גלויה ולפטור במכוסה. המחבר חולק, ולדעתו אף מרש״י אין ראיה לכך.
+- **EN** — In the author’s reading, Shulchan Aruch’s definition means that holding tefillin at an established privy is permitted even when the feces lie exposed in a field without a pit. The permission to wear them for urination at an improvised place applies when it is being used for the first time. Magen Avraham, Pri Megadim, and Shulchan Aruch HaRav interpret the definition as requiring a distance of four amot for exposed feces and waiving it when covered. The author disagrees and finds no proof from Rashi.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעראי מותר להשתין ולהיפנות כשהתפילין בחיקו וחגור חגורה, או כשהן כרוכות בבגדו והוא אוחז בבגד. אחיזה בבגד כשהתפילין מגולות אינה בכלל ההיתר.**
+- **EN** — **At an improvised place one may urinate or defecate with the tefillin held securely in one’s lap by a belt, or wrapped in a garment held in the hand. Gripping exposed tefillin through a garment does not qualify for this permission.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחיקו אינו אוחזן ביד, ובכרוכות אף אם ישפשף ניצוצות יגע בבגד בלבד. מגן אברהם פירש שקשורות בבגד, והט״ז שאוחזן בידו מתחת לבגדו בלחיצה מעליו. המחבר תמה בפירוש הט״ז שמא יסיר ידו וייפלו.
+- **EN** — With the tefillin in his lap he is not holding them. When wrapped, even if he rubs away droplets he will touch only the covering. Magen Avraham understands this as tefillin tied in his garment. Taz understands it as tefillin beneath his clothing, held by pressing on the clothing with his hand. The author questions Taz’s reading because removing his hand might let them fall.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנכנס לקבוע להיפנות חולץ בארבע אמות, גוללן ברצועות ואוחזן בימינו ובבגדו כנגד לבו, בלי שתצא רצועה טפח. ביציאה מרחיק ארבע אמות ומניחן. אסור ליכנס בתפילין לבית הכיסא או לבית מרחץ אף בלא צרכיו. דברי הרמ״א שטוב להחמיר אף בלא צרכיו נאמרו בהרחקת ארבע אמות.**
+- **EN** — **One entering an established privy to defecate removes the tefillin four amot away, rolls them up with their straps, and holds them in a garment in his right hand against his heart, with less than a tefach of strap protruding. On leaving he goes four amot away and puts them back on. One may not enter a privy or bathhouse wearing tefillin even without needing to relieve oneself. On the author’s reading, Rema’s preference for stringency in that case refers to the four-amah distance.**
+
+### טעם הדין / Rationale
+
+- **HE** — אוחזן בימין משום שבשמאל מקנח (סימן ג׳).
+- **EN** — He holds them in his right hand because he uses the left for wiping (Siman 3).
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לעבור בתפילין במבואות מטונפים, אף כשהטינוף גלוי. טוב לכסותן בכובע. הרוצה לחלוץ ולחזור ולהניח רשאי אף שיברך שוב. לדעת המחבר ההיתר לעבור בלבד, ואסור לעמוד שם (מגן אברהם ס״ק י״א).**
+- **EN** — **One may pass through filthy alleys wearing tefillin, even when the filth is exposed. It is preferable to cover them with a hat. One may remove and put them back on even though doing so entails a new blessing. The author permits passing through but forbids standing there (Magen Avraham, subpar. 11).**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר דוחה את הראיה מברכות כ״ד ע״ב, שמא מדובר בשמע של ערבית.
+- **EN** — The author rejects the proof from Berachot 24b because the passage may concern the evening Shema.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתרי הכנסת תפילין נאמרו כשיחזור ויניחן. בלילה או סמוך לחשיכה כשאין שהות להחזירן, לא יכניסן אף כרוכות ואף להשתין מיושב. בבית הכיסא שבשדה חולצן ומכניסן בידו בכלי שיש בו טפח, או בכלי שאינו מיוחד להן אף בפחות מטפח. בבית, או כשיכול לשמרן בעגלה או למוסרן לחברו, לא יכניסן כלל (עטרת זקנים). על הארץ מניחן רק בכלי שיש בחללו טפח, להפסיק כאוהל.**
+- **EN** — **The permissions to take tefillin into a privy apply when one will put them back on. At night or close to dark, when there is no time to put them back on, he may not take them in simply wrapped, even to urinate sitting down. At a field privy he removes them and carries them in by hand in a container with a tefach of space, or in a container not designated for them even if smaller. At home, or if he can leave them safely on a wagon or with someone else, he may not take them in at all (Ateret Zekenim). Setting them on the ground requires a container with a tefach of interior space to form a separating enclosure.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם, קמיע שיש בו מדברי כתבי הקודש טעון חיפוי עור כדי להיכנס בו לבית הכיסא. ספר תורה אסור להכניס אף כרוך במטפחת (מגן אברהם ס״ק י״ג–י״ד).
+- **EN** — According to Rambam, an amulet containing passages from Scripture requires a leather covering to be taken into a privy. One may not bring in a Torah scroll even wrapped in a cloth (Magen Avraham, subpars. 13–14).
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח ועשה צרכיו בתפילין, לגדולים או לקטנים, יניח ידו עליהן עד שיגמור עמוד ראשון, ואז יוצא וחולץ וחוזר לגמור. הפסקת עמוד של גדולים מביאה להדרוקן ושל קטנים לירקון.**
+- **EN** — **If he forgot and began relieving himself in tefillin, whether defecating or urinating, he should put a hand on them until the first discharge ends. He then leaves, removes them, and returns to finish. Interrupting the first discharge risks dropsy in defecation and jaundice in urination.**
+
+- **HE** — **רופא רשאי ליטול עביט מי רגלים בידו כשהתפילין בראשו, ובעל נפש יחמיר. למעשה אין נכון להשתין אף בשל יד. לדעת הרמב״ם שביאר המחבר גם קטנים אסורים מעיקר הדין, ובפני ההמון יש חילול ה׳, ונכון לגעור בעושה כן.**
+- **EN** — **A physician may handle a vessel of urine while wearing head tefillin. A particularly scrupulous person should refrain. In practice one should not urinate even in arm tefillin. On the author’s reading of Rambam, urination itself is covered by the basic prohibition. Before the public it also desecrates Hashem’s Name, and it is right to rebuke someone who does this.**

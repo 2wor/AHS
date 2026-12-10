@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 43
+- **Target:** Orach Chaim, Siman 44
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–42 passed editorial and structural review, totaling 552 se’ifim.
+- **Review status:** Simanim 1–43 passed editorial and structural review, totaling 566 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 43 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 44 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -73,3 +73,5 @@ Siman 40 is complete. All five se’ifim passed Hebrew source, bilingual, and st
 Siman 41 is complete. All four se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review retained the baraita’s pressure condition and four-kav measure, the ordinary headwear and manure rules, the alternative readings, and the author’s final distinction between sitting at home and carrying a load on the road. Next is Orach Chaim 42:1.
 
 Siman 42 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled preliminary designation, actual or permanent use, explicit conditions, consent through agency, and the difference between lowering sanctity and ordinary use. The author’s doubts on verbal designation and on the scope of Riaz’s position remain explicit. Next is Orach Chaim 43:1.
+
+Siman 43 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled the prohibition while wearing either tefillah, the different concerns while holding them, the four-amah distance, and the nighttime and secure-storage restrictions. The author’s objections concerning an improvised place and his reading of Rambam remain explicit. Next is Orach Chaim 44:1.
