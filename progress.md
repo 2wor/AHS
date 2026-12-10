@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 79
+- **Target:** Orach Chaim, Siman 80
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–78 passed editorial and structural review, totaling 922 se’ifim.
+- **Review status:** Simanim 1–79 passed editorial and structural review, totaling 940 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 79 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 80 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -179,3 +179,5 @@ Siman 76 is complete. All 21 se’ifim passed Hebrew source, bilingual, and stru
 Siman 77 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the wetness threshold, order of mixing, vessel and odor exceptions, and competing water measures. Next is Orach Chaim 78:1.
 
 Siman 78 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Distinguished the restart dispute from the rules for moving away, absorbed moisture, wet clothing, and involuntary recurring leakage. Next is Orach Chaim 79:1.
+
+Siman 79 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled odor and sight with separation of domains, the synagogue response rules, animal categories, and odor with or without a source. Next is Orach Chaim 80:1.
