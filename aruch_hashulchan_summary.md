@@ -8334,3 +8334,227 @@
 
 - **HE** — במקום שנוהגים פריסת שמע אחר העמידה והקדיש, אין אומרים שני קדישים רצופים בלי מזמורים ביניהם, ויש לקצר בקדישים.
 - **EN** — Where the introductory public recitation of Shema is held after the Amidah and Kaddish, two Kaddishes must have psalms between them. Keep the number of Kaddishes down.
+
+# Orach Chaim — סימן 55
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — אנשי כנסת הגדולה תיקנו קדיש אחר חורבן בית ראשון, להתפלל על קידוש שם ה׳ שנתחלל בחורבן ובגלות. בברכות מסופר שרבי יוסי שמע בת קול המצטערת על החורבן והגלות, ואליהו אמר שיוצאת שלוש פעמים ביום. כשישראל עונים ״אמן יהא שמיה רבה״, ה׳ משבח את קלס המלך בביתו וכביכול מצטער על האב שהגלה את בניו ועל הבנים שגלו משולחנו. תיקנוהו בארמית המדוברת בבבל כדי שכולם יבינו, ויש גם טעמים נסתרים.
+- **EN** — The Men of the Great Assembly instituted Kaddish after the First Temple’s destruction, praying that Hashem’s Name, desecrated in destruction and exile, be sanctified. Berachot relates that R. Yose heard a heavenly voice lament the destruction and exile, and Eliyahu said it sounds three times daily. When Israel answers Amen Yehei Shemei Rabbah, Hashem praises such homage to a king in his house and, as it were, laments the father who exiled his children and the children banished from their father’s table. They used the spoken Aramaic of Babylonia so all would understand, and there are also hidden reasons.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ייזהר לענות ״אמן יהא שמיה רבה״ בכוונה ובקול רם. העונה בכל כוחו קורעים גזר דינו ופותחים לו שערי גן עדן (שבת קי״ט ע״ב). בפסיקתא אמרו שמבטל גזרות קשות, ובסוף סוטה שהוא מעמודי העולם.**
+- **EN** — **Take care to answer Amen Yehei Shemei Rabbah with concentration and aloud. The decree against one who answers with all his strength is torn up and the gates of Gan Eden opened to him (Shabbat 119b). Pesikta says this response annuls harsh decrees, and the end of Sotah counts it among the pillars of the world.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להרבות בקדישים מעבר למקומות שנקבעו, שהריבוי מזלזל בקדושתם. כשם שטוב למעט בברכות כך בקדישים (כנסת הגדולה ודבר שמואל קפ״ג). פירוש הקדיש בסימן נ״ו.**
+- **EN** — **Do not multiply Kaddishes beyond their established places, since adding them demeans their sanctity. As with blessings, prefer fewer Kaddishes (Kenesset HaGedolah and Devar Shmuel 183). Siman 56 explains the text.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתחילה ז׳ קדישים, כנגד ״שבע ביום הללתיך״: בשחרית אחרי ישתבח, תחנון ובא לציון, במנחה אחרי אשרי ותחנון, ובערבית לפני ואחרי העמידה. הוסיפו קדיש יתום אחר עלינו בכל תפילה למי שאינו יכול לעבור לפני התיבה. ביום קריאה עוד קדיש אחר התורה. הוסיפו אחד אחר שיר של יום מפני ריבוי היתומים, ולא יוסיפו עוד.**
+- **EN** — **Originally there were seven Kaddishes, corresponding to “Seven times a day I praise You”: at Shacharit after Yishtabach, Tachanun, and Uva LeTziyon, at Minchah after Ashrei and Tachanun, and at Maariv before and after the Amidah. Mourner’s Kaddish was added after Aleinu at each service for orphans unable to lead. On Torah-reading days add one after the reading. One more was added after the daily psalm because of the number of orphans. Add no others.**
+
+### טעם הדין / Rationale
+
+- **HE** — סימן צדי״ק ליום: צ׳ אמנים, ד׳ קדושות, י׳ קדישים וק׳ ברכות. יאמר קדיש בנחת ובכוונה, ויצטער על גלות השכינה.
+- **EN** — Tzaddik serves as a daily mnemonic: ninety amens, four Kedushot, ten Kaddishes, and one hundred blessings. Recite Kaddish deliberately and with concentration, sharing the sorrow of the Shechinah’s exile.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, עשרה מישראל שלמדו תורה שבעל פה יחד, אף מדרש או אגדה, אחד מהם אומר קדיש דרבנן בסיום. למחבר אין לאומרו אם למדו פחות מעשרה, וכל שכן יחיד הלומד משניות ליארצייט. יש מצריכים אגדה, ומכאן המנהג להוסיף מאמר אגדי. מלשון הרמב״ם משמע שגם הלכות מספיקות (עיין סעיף ט׳).**
+- **EN** — **Rambam says that if at least ten Israelites study Oral Torah together, including midrash or aggadah, one of them says Kaddish DeRabbanan on finishing. The author prohibits it when fewer than ten studied, even more clearly when one person studies Mishnah alone for a death anniversary. Some require aggadah, giving rise to adding an aggadic passage. Rambam’s wording implies that halachic study also suffices (see se’if 9).**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שבקדושה, כגון קדיש, קדושה וברכו, טעון עשרה ישראלים זכרים, בני חורין וגדולים שהביאו שתי שערות (ברכות כ״א ע״ב). התחילו בעשרה ויצאו מקצתם, גומרים את שהתחילו כשנשארו שישה לפחות. אסור לצאת אם לא יישארו עשרה. למחבר, אף כשנשארים עשרה אין לצאת אלא לצורך הכרחי כגון לנקביו.**
+- **EN** — **Kaddish, Kedushah, Barechu, and other sacred public recitations require ten free adult Jewish males who have developed two hairs (Berachot 21b). If some leave after the recitation starts with ten, finish it if at least six remain. Leaving is forbidden if fewer than ten will remain. The author permits leaving even when ten will remain only for a pressing need, such as relieving oneself.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יצאו מקצתם לאחר שהתחיל עניין בעשרה, משלימים עניין זה וקדיש השייך לו בלבד. בזמירות גומרים ישתבח וקדיש, לא יוצר. ביוצר גומרים עד העמידה, ואין חזרה אם יצאו קודם התחלתה. בחזרה משלימים קדושה, חזרה וקדיש, לא אשרי ובא לציון בציבור. יצאו אחרי תחילת אשרי ובא לציון, אומרים קדיש שלם. התחילו עלינו, אין אומרים אחריו קדיש בלא עשרה, שהוא מנהג בלבד.**
+- **EN** — **If some leave after a section began with ten, finish that section and its associated Kaddish only. During the psalms, finish through Yishtabach and Kaddish, without beginning Yotzer. During Yotzer, finish through the silent Amidah. The leader may not begin the repetition if they left beforehand. If they leave during the repetition, complete Kedushah, the repetition, and Kaddish, but say Ashrei and Uva LeTziyon individually. If they leave after Ashrei and Uva LeTziyon have begun, say full Kaddish. Beginning Aleinu does not permit its Kaddish without ten, since that Kaddish is customary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — וכן במנחה וערבית. הלל, מוסף וקריאת התורה עניינים נפרדים. המחבר מפרש שלרמ״א כשגמרו חזרה בלי עשרה יאמרו את חצי הקדיש שאחריה בנוסח השלם עם תתקבל, כי לא יהיה קדיש שלם אחר ובא לציון.
+- **EN** — Apply the same principle at Minchah and Maariv. Hallel, Musaf, and Torah reading are separate units. The author reads Rema as directing the half Kaddish following the repetition to be said in full with Titkabbal in this case, since the full Kaddish after Uva LeTziyon will be omitted.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, יצאו מקצת מניין בקריאת התורה, גומרים מניין קרואי היום. הפטרה עניין אחר, ולכן אין המפטיר מברך עליה ואף לא על עלייתו. במנחת תענית עולה המפטיר לתורה בברכה כשלישי, אבל אין מברכים על ההפטרה, שעניינה נפרד. המחבר משאיר בצריך עיון (סימן קמ״ג).**
+- **EN** — **In the author’s view, if some participants leave during Torah reading, complete the day’s required aliyot. The haftarah is a separate unit, so the maftir says neither its blessings nor the blessings for his aliyah. At Minchah on a public fast, he receives the third aliyah with its blessings because it is required, while the haftarah blessings are omitted because the haftarah is a separate unit. The author leaves the matter open for further consideration (Siman 143).**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחילו ברוך שאמר בפחות מעשרה והשיגו מניין לישתבח, אומרים קדיש, וכן בערבית. בלימוד, באו עשרה ולמדו יחד מקצת, אומרים קדיש. אם באו רק לאחר הלימוד או נכחו עשרה ולא למדו כולם, לדעת המחבר אין אומרים, אף שיש מתירים.**
+- **EN** — **If Baruch She’amar began with fewer than ten and a minyan assembled for Yishtabach, say Kaddish. The same principle applies at Maariv. If ten assemble during study and learn part of it together, say Kaddish. If they only arrive afterward, or ten are present but do not all study, the author forbids it, although some permit it.**
+
+### טעם הדין / Rationale
+
+- **HE** — בתפילה המניין והקדיש מעיקר התקנה, וקדושה אף בשביל יחיד החייב בה (סימן ס״ט). קדיש דרבנן רשות שניתנה לעשרה שלמדו יחד (סעיף ה׳).
+- **EN** — A minyan and Kaddish are part of the institution of communal prayer. Kedushah can be arranged even for one person who owes it (Siman 69). Kaddish DeRabbanan is a permission given to ten who studied together (se’if 5).
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצרפים לתשעה קטן יותר מבן שש היודע למי מתפללים, ויש מקילים בשעת הדחק. גדולי הפוסקים דחו זאת, ואף חומש בידו אינו מצרפו. אין מצרפים עבד או אשה. למעשה אין סומכים על קטן אף בשעת הדחק, כדברי הלבוש. לתוספות ולרא״ש אין סניף לעשרה בזימון ובתפילה עד שתי שערות, ואף רבנו תם לא עשה מעשה להקל.**
+- **EN** — **Some count a minor older than six who knows to whom one prays as the tenth, and some allow it in pressing circumstances. Leading authorities reject it, even if the child holds a Chumash. A slave or woman does not count. In practice the author follows Levush in refusing to count a minor even in pressing circumstances. Tosafot and Rosh require two hairs for counting toward ten for zimmun or prayer. Even Rabbeinu Tam did not apply his leniency in practice.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בן י״ג ויום אחד מצטרף בחזקת שתי שערות לדין דרבנן, ולא לדאורייתא. אם ידוע שלא הביא, אינו מצטרף עד שיביא. בסימני סריס נחשב גדול בגיל עשרים, ובלא סימנים כשהגיע לשלושים ושש שזה רוב שנותיו. המחבר תמה שהשולחן ערוך לא הזכיר גיל עשרים, המפורש ביבמות פ׳ ע״א ובנידה מ״ז ע״א.**
+- **EN** — **A boy of thirteen years and one day counts for a rabbinic requirement on the presumption of two hairs, which does not apply to a Torah-law requirement. If known to lack them, he does not count until they appear. With signs of a saris, he is an adult at twenty. Without those signs, he reaches majority at thirty-six, representing most of his allotted years. The author questions why Shulchan Aruch omits age twenty, explicit in Yevamot 80a and Niddah 47a.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שוטה ומי שאינו שומע ואינו מדבר אינם מצטרפים. מדבר ואינו שומע או שומע ואינו מדבר נחשב פיקח ומצטרף. אף העומד בעמידה מצטרף אף שאינו יכול לענות. כשעשרה נוכחים השכינה שורה, ואין ענייה ושמיעה של כולם מעכבות (ועיין סעיף י״ג).**
+- **EN** — **A shoteh and one who neither hears nor speaks do not count. One who speaks without hearing or hears without speaking is legally competent and counts. Someone in the Amidah also counts although he cannot respond. The Shechinah rests wherever ten are present, so the ability of every person to hear and respond is not indispensable (see se’if 13).**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מצטרף אחד העומד בעמידה או ישן. הט״ז חולק בישן, שאינו יכול לשתוק ולשמוע ואינו עוסק בצורכי שמים. מגן אברהם ואליה רבה מקילים, אך לא יותר מישן אחד, ולכתחילה יקיצוהו. מן המתפללים אפשר לצרף עד ארבעה. נכון להמתין למי שעדיין מתפלל כדי שיזכה לענות, אבל למאריך הרבה אין ממתינים.**
+- **EN** — **Beit Yosef counts a person already praying the Amidah and even a sleeper. Taz excludes the sleeper, who cannot remain silent and listen and is not engaged in prayer. Magen Avraham and Eliyah Rabbah are lenient, but count no more than one sleeper, and wake him lechatchilah. Up to four who are still praying may count. It is preferable to wait for someone still praying so he can respond, unless he is taking a long time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חולה שבדעתו מצטרף אם שוכב בחדר המתפללים. אם אינו בדעתו, לדעת המחבר אינו מצטרף אף למתירים בישן, שהישן אפשר להקיצו.
+- **EN** — A lucid patient counts if lying in the room where they pray. The author excludes one who is not lucid even on the lenient view of a sleeper, because the sleeper can be awakened.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״י״ג שנה ויום אחד״ פירושו מיד בסיום י״ג שנים, בכפוף לשתי שערות ולחזקה שבסעיף י״א. שנת עיבור נמנית בי״ג חודשים. נולד באדר של שנה פשוטה, ובשנת בר המצוה יש שני אדרים, נעשה גדול באדר שני, אף שבנדרים אדר סתם הוא ראשון. נולד באדר ראשון בשנה מעוברת וגם שנת בר המצוה מעוברת, העיקר כרוב הפוסקים שנעשה גדול באדר ראשון, ויש חולקים.**
+- **EN** — **“Thirteen years and one day” means immediately upon completing thirteen years, subject to two hairs and the presumption in se’if 11. A leap year counts as thirteen months. One born in Adar of an ordinary year reaches majority in Adar II if his bar mitzvah year is a leap year, even though for vows an unspecified Adar means Adar I. If both years are leap years and he was born in Adar I, the author follows the majority that he reaches majority in Adar I. Some disagree.**
+
+## סעיף 15 / Se’if 15
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשנה פשוטה, הנולד בא׳ אדר שני נעשה גדול בא׳ אדר לפני הנולד בכ״ט אדר ראשון, שנעשה גדול בכ״ט. בשנה מעוברת הראשון שנולד נעשה גדול בכ״ט אדר ראשון. הנולד בראש חודש נעשה גדול בראש חודש אף כשמספר ימי ראש חודש השתנה, כגון בכסלו וטבת.
+- **EN** — In a non-leap bar mitzvah year, someone born on 1 Adar II reaches majority on 1 Adar, before someone born on 29 Adar I, who reaches majority on the 29th. In a leap bar mitzvah year the earlier-born boy reaches majority on 29 Adar I. One born on Rosh Chodesh reaches majority on Rosh Chodesh even if its number of days has changed, as can occur for Kislev and Tevet.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבריין לכל התורה אינו מצטרף. עבריין לדבר אחד או לגזירת הציבור מצטרף. המרוחק בקללת הציבור אינו מצטרף לשום דבר הטעון עשרה (יורה דעה של״ד). מותר להתפלל בבית הכנסת שהוא בו, ואין להתרחק ממנו אלא אם כן החמירו בפירוש.**
+- **EN** — **One who rejects the entire Torah does not count. One who transgresses a particular obligation or a communal decree counts. A person formally excluded by the community does not count for anything requiring ten (Yoreh De’ah 334). One may pray in the same synagogue and need not keep away unless expressly required.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השומע מן הרחוב קדיש, קדושה או ברכו של מניין, עונה אף שמחיצה ביניהם, ובלבד שאין טינוף או עבודה זרה מפסיקים (פסחים פ״ה ע״ב). לצירוף עשרה צריכים ככלל חדר אחד עם החזן, שעל עשרה מקובצים שורה שכינה.**
+- **EN** — **Someone in the street who hears a minyan reciting Kaddish, Kedushah, or Barechu responds despite a partition, provided filth or an object of idolatry does not intervene (Pesachim 85b). To form a minyan, the ten and the leader generally need to be in one room, since the Shechinah rests on ten assembled together.**
+
+## סעיף 18 / Se’if 18
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשולחן ערוך תחום עובי הדלת משפתה הפנימית ולחוץ כחוץ, אף בפתוחה. יש חולקים וסוברים שפתח פתוח כלפנים (שבת ט׳ ע״א), והמחבר מקל בעת הצורך לעומדים תחת המשקוף כשהדלת פתוחה.
+- **EN** — Shulchan Aruch treats the area occupied by the door, from its inner edge outward, as outside even when open. Others treat an open doorway as inside (Shabbat 9a). The author allows relying on that view when necessary for people under the lintel with the door open.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גגות ועליות אינם מצטרפים לבית. מקצתם בפנים ומקצתם בחוץ והחזן בפתח, מצרפם אף שאינם רואים אלו את אלו, ששני הצדדים נמשכים אחריו (סימן קצ״ה).**
+- **EN** — **Those on roofs or upper floors do not combine with those indoors. If some are inside and some outside and the leader is in the doorway, he joins them even without mutual visibility, since both groups follow him (Siman 195).**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שמראה פניו בחלון מאחורי בית הכנסת מצטרף אף שהחלון גבוה כמה קומות וצר מארבעה. לדעת המחבר זה לאחד בלבד, העומד בחצר או ברחוב ולא ברשות סגורה אחרת. בעזרת נשים בעלת מחיצות גמורות אין מצטרפים אף שרואים דרך חלונות.**
+- **EN** — **One who shows his face through a window behind the synagogue counts even if it is several stories up and less than four tefachim wide. The author limits this to one person standing in a yard or street rather than another enclosed space. A fully partitioned women’s gallery does not combine with the main room even when people can see one another through its windows.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעלייה המופרדת בכלונסאות בלבד, כשרואים אלו את אלו וקשה ליורדים לרדת, יש מצרפים ויש מגמגמים. שמא יש להקל בשעת הדחק. ראיית פנים נחשבת כנוכחות, ושמא מפני שעיקר השכינה על הפנים, כקרינת פני משה.
+- **EN** — Where an upper gallery is separated only by posts, people see each other, and descending is difficult, some combine the groups and others hesitate. There may be room for leniency in pressing circumstances. A visible face counts as presence, perhaps because the Shechinah is chiefly manifest in the face, as with the radiance of Moshe’s face.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — חצר קטנה שנפרצה בכל רוחבה לגדולה, ונשארו כתפי כותל רק לגדולה, נראית מן הקטנה כחצר אחת ומן הגדולה כשתיים. לכן הקטנה בטלה לגדולה ונגררת אחריה ולא להפך (עירובין צ״ב ע״א).
+- **EN** — When the whole width of a smaller courtyard opens into a larger one and only the larger retains wall projections, the smaller appears joined to the larger, while from the larger they appear separate. The smaller is therefore subsidiary to the larger, while the larger retains its independence (Eruvin 92a).
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנאים אלו הציבור בגדולה והחזן בקטנה מצטרפים, ולא בחילוף, שאין ציבור נמשך אחר יחיד. הוא הדין לתשעה בגדולה ואחד בקטנה. למחבר אף רוב של שישה בגדולה ומיעוט של ארבעה בקטנה מצטרפים, אבל רוב בקטנה או מחצה על מחצה אינם מצטרפים. העומדים על מפתן הגדולה, אפילו החזן, מצטרפים לרוב שבקטנה.**
+- **EN** — **In those circumstances, when the congregation is in the larger courtyard and the leader in the smaller, they combine. The reverse fails since a congregation does not follow an individual. Nine in the larger combine with one in the smaller. The author also combines six in the larger with four in the smaller. A majority in the smaller or an even split does not combine. People on the larger courtyard’s threshold, including the leader, can join a majority in the smaller.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הקטנה לא נפרצה במילואה אין צירוף, וכן שני חדרים אף שפתוחים זה לזה, או בית הכנסת ובית הכניסה. כשיש מניין במקום אחד, העומדים במקומות אחרים עונים אמן, קדיש, קדושה וברכו, ואם מתפללים יחד נחשבים כמתפללים בציבור.**
+- **EN** — **If the smaller courtyard does not open across its whole width, the groups do not combine. Neither do separate rooms with a doorway between them, or the synagogue and its vestibule. Once a minyan is assembled in one place, people elsewhere can answer amen, Kaddish, Kedushah, and Barechu. If they pray together with it, they are considered to pray communally.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בימה גבוהה עשרה ורחבה ארבעה, אף כשיש לה מחיצות, מצטרפת לבית הכנסת מפני שהיא משמשת אותו. אף תשעה בבימה ואחד בבית הכנסת מצטרפים. אם מחיצותיה מגיעות לתקרה יש לחוש שנחלקה רשות, אבל כשמגיעות מצד אחד או שניים בלבד מצטרפים.**
+- **EN** — **A bimah ten tefachim high and four wide, even with partitions, counts as part of the synagogue because it serves the room. Even nine on the bimah and one elsewhere combine. If its partitions reach the ceiling, heed the view that it is separate. If only one or two sides reach the ceiling, they combine.**
+
+### טעם הדין / Rationale
+
+- **HE** — לעניין עמידה מפני ספר תורה ניכר חילוק הרשות ומסתלק חיוב הכבוד (יורה דעה רמ״ב). לצירוף תשמישם מאחדם.
+- **EN** — For standing before a Torah scroll, the visible division removes the duty of honor (Yoreh De’ah 242). For a minyan, their common use unites them.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר שיש בה עשרה בלבד, בימות השנה אין מעכבים על יוצא. לימים נוראים מעכבים עד שיעמיד אחר. נשארו עשרה בלעדיו, אין מעכבים מחשש חולי או יציאה. היו י״א ושניים יוצאים, שוכרים אחד יחד ומשלמים חצי לפי ממון וחצי לפי נפשות. יש אומרים ששניהם משלמים שווה, שרק בשמונה השוכרים שניים גובים חצי לפי ממון, מפני שהעניים יכולים לנסוע והעשירים חוששים לרכושם.**
+- **EN** — **In a town of exactly ten, one cannot prevent someone from leaving on ordinary days. For the High Holy Days they can prevent his departure unless he provides a substitute. If ten remain, fears of illness or someone stepping out do not warrant preventing departure. If two out of eleven leave, they jointly hire one replacement. One view splits the cost half by wealth and half per person. Another divides it equally and uses the wealth formula only when eight need to hire two, because the poor could travel elsewhere, while the wealthy fear leaving property behind.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היוצאים משלמים גם חלקם בחזן, אף אם עזבו זמן רב לפני הימים הנוראים ולא יחזרו. האנוס לברוח פטור אם אינו אשם בבריחתו, כגון שלא גרם לה בחבלה או בהיזק.
+- **EN** — Those leaving also pay their share of the leader’s fee, even if they left long before the High Holy Days and will not return. Someone forced to flee is exempt when not responsible for the flight, as by injuring someone or damaging property.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כופים לשכור להשלמת מניין בימים נוראים אם חסרים אחד או שניים, או יותר לפי מנהג קבוע ומפורסם. יש מניין ואין מי שיודע לעבור לפני התיבה, כופים לשכור חזן. אפשר לקנוס כדי לקיים מניין קבוע, אך כשיש בית כנסת אחר אין כופים להתפלל דווקא בזה.**
+- **EN** — **For the High Holy Days, a community can compel hiring to fill one or two places in the minyan, or more under a public, established custom. If a minyan exists but no one can lead, it can compel hiring a leader. Attendance at a regular minyan can be enforced by fines, but where another synagogue exists, one cannot compel attendance at this particular one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למהרי״ל אין מחייבים את בני הסביבה הרגילים לבוא ליישוב להשתתף בשכר מניין וחזן, שיכולים לנסוע למקום אחר. המחבר תולה לפי העניין, ובמקומו כולם משתתפים.
+- **EN** — Maharil does not require residents of surrounding areas who regularly attend a settlement’s services to share the cost of a minyan and leader, since they could travel elsewhere. The author makes it depend on the circumstances. In his community all surrounding residents shared the expense.

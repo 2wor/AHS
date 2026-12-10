@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 55
+- **Target:** Orach Chaim, Siman 56
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–54 passed editorial and structural review, totaling 675 se’ifim.
+- **Review status:** Simanim 1–55 passed editorial and structural review, totaling 701 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 55 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 56 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -101,3 +101,21 @@ Siman 52 is complete. All 8 se’ifim passed Hebrew source, bilingual, and struc
 Siman 53 is complete. All 32 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed age and beard requirements against occasional service and public-fast exceptions, reconciled objections to appointment with protection from removal on rumor, and checked congregational consent, compensation, and the distinction between assistance and succession. Next is Orach Chaim 54:1.
 
 Siman 54 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the conclusion of Yishtabach, practical distinctions between ordinary speech and communal needs, the requirement for a recitation before Kaddish, and the different timing of tallit and tefillin for the leader and others. Next is Orach Chaim 55:1.
+
+Siman 55:1–13 passed source, Hebrew–English, and structural batch QA. Checked the Kaddish count, the distinction between completing an existing section and beginning a new one without a full minyan, the conditions for Kaddish following study, and the differing qualifications of attendees unable to respond. The reference ״מגן אברהם סימן ?״ in 55:4 is incomplete in the pinned export. The numerical mnemonic is present and has been retained. The author’s reservations in 55:8 remain explicit. Final Siman 55 QA is pending. The interim session newly drafted and checked 90 se’ifim, Orach Chaim 47:12 through 55:13. Simanim 47–54 were committed and verified on both remotes. Next is Orach Chaim 55:14.
+
+The existing one-time continuation was moved to 2026-12-10 07:20:33 UTC, five hours after this interim session scheduled its continuation. The scheduler confirmed the active time and inherited Cloud environment. Its saved model and overlap enforcement are unverified. The last published commit on both repositories is b4e405f865852f843661d21b7becd59d92317ee6.
+
+## Export structure check
+
+The pinned Hebrew export has nonempty text in all siman slots in Orach Chaim and Choshen Mishpat. Yoreh De’ah has empty slots at simanim 123–182, 203–239, and 332, and a blank entry at 296:66. Even HaEzer’s main text is under the empty-string key, with empty slots at simanim 66–118 and a blank entry at 141:145. Seder HaGet and Seder Chalitza are separate ordered lists of 142 and 26 nonempty entries. Keep slot indices and list order in the edition. Where the pinned export has a gap, verify whether official Sefaria supplies Hebrew before drafting or recording the entry as absent.
+
+The local merged file matches GitHub blob c9485f1b75d369b5cca43a0a97918d449de63f54 at the pinned Sefaria-Export commit. The Cloud command sandbox rejected direct requests to Sefaria’s live text API for the two isolated blanks. The corresponding historical export directory was verified at the pin but was not present at the same path on the current default branch. No replacement Hebrew was verified for those two entries.
+
+Sefaria’s current export README identifies its public Google Cloud Storage bucket, https://storage.googleapis.com/sefaria-export/, as the location of current text files and https://github.com/Sefaria/Sefaria-Export-Archive as the historical archive. The current index is https://github.com/Sefaria/Sefaria-Export/blob/master/books.json. These are official leads for gap verification. The existing historical pin remains the edition source.
+
+The official current merged Hebrew file at https://storage.googleapis.com/sefaria-export/json/Halakhah/Arukh%20HaShulchan/Hebrew/merged.json (Last-Modified 2026-12-01 03:43:53 UTC, ETag 092256da4b9118cc399f6f2a8d9957a7) has the same blank values at Yoreh De’ah 296:66 and Even HaEzer 141:145. Exact Sefaria v3 Hebrew API requests for both returned HTTP 404 through the Cloud proxy. Both entries remain pending. This verification does not change the edition’s source pin.
+
+The same current merged file was compared by original siman index with the historical pin. It has the same section lengths and none of the 98 empty Yoreh De’ah slots or 53 empty Even HaEzer slots listed above contains replacement text. These gaps remain pending rather than being renumbered.
+
+Siman 55 is complete. All 26 se’ifim passed Hebrew source, bilingual, and structural QA. Finished se’ifim 14–26. Final review reconciled joining and responding from outside, all threshold and adjoining-room cases, and the High Holy Day hiring rules. The incompatible views about sleeping attendees and the author’s uncertainty on the maftir remain explicit. Next is Orach Chaim 56:1.
