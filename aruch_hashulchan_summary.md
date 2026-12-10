@@ -6837,3 +6837,70 @@
 
 - **HE** — גילוי הראש בפני רבו זלזול באימתו. לפי הטעם היה ראוי להיזהר אף בפני אביו, אך לא נהגו כך ולא הזכירוהו הפוסקים (טור ומגן אברהם ס״ק י״ד).
 - **EN** — Uncovering one’s head in the teacher’s presence shows a lack of the reverence due to him. The reason would also apply before one’s father, though the practice does not extend to him and the authorities do not mention it (Tur and Magen Avraham, subpar. 14).
+
+# Orach Chaim — סימן 39
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פסולים לכתיבת תפילין עבד, אשה, קטן אף שהגיע לחינוך, חרש, שוטה, כותי, עבריין לכל התורה, עובד כוכבים, מחלל שבת, עבריין להכעיס אף בעבירה אחת מדרבנן, ומלשין לאנס. אף משהגיע לשנים אין הקטן כשר עד שנודע שהביא שתי שערות. מי שנקטעה ידו השמאלית כשר.**
+- **EN** — **A slave, woman, minor even of chinuch age, cheresh, shoteh, Samaritan, transgressor against the entire Torah, idolater, Shabbat desecrator, one who transgresses even a single rabbinic law out of defiance, and an informer to a coercive authority are disqualified from writing tefillin. Even upon reaching the required age, a minor remains disqualified until two hairs are confirmed. A man whose left arm was amputated may write them.**
+
+- **HE** — **המחבר פוסל אף עבריין לתפילין בלבד שלא להכעיס. מגן אברהם מכשיר לתיאבון מפני שהוא בר קשירה. המחבר תמה, שהרי אין לסמוך עליו שטרח לכתוב כדין.**
+- **EN** — **The author disqualifies even a person whose sole transgression is neglecting tefillin without defiance. Magen Avraham qualifies one who neglects them out of personal inclination because he remains subject to binding them. The author objects that such a person cannot be trusted to have taken the trouble to write them properly.**
+
+### טעם הדין / Rationale
+
+- **HE** — מ״וקשרתם […] וכתבתם״ למדו שרק המחויב בקשירה ומאמין בה כשר לכתיבה. הקטוע בר קשירה אלא שאין לו על מה לקשור. בדין תורה אין סומכים על חזקת הבאת סימנים (מגן אברהם ס״ק א׳, ג׳, ה׳, וט״ז ס״ק א׳ לעניין מלשין).
+- **EN** — “You shall bind them … you shall write them” teaches that writing requires both obligation in binding and belief in the mitzvah. An amputee remains subject to binding even though he has no arm on which to bind them. For a Torah law, one cannot presume that the signs of maturity have appeared (Magen Avraham, subpars. 1, 3, and 5, and Taz, subpar. 1, on an informer).
+
+- **HE** — ההיתר בשחיטת עבריין הוא כשישראל אחר בדק לו את הסכין (יורה דעה סימן ב׳). בלי בדיקה אין אוכלים משחיטתו, וכן אין לסמוך עליו בכתיבת תפילין הטעונה טורח.
+- **EN** — The corresponding permission in slaughter applies when another Jew checks the knife (Yoreh De’ah, Siman 2). Without that check his slaughter may not be eaten. Similarly, one cannot rely on him to take the necessary care in writing tefillin.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפסולים לכתיבת הפרשיות פסולים גם לעשיית הבתים והרצועות ולתפירתן, אבל כשרים לעיבוד. אם גררו בין אות לאות אין חוששים. יש מכשירים בתפירת ספר תורה, והמחבר מכשיר תפירתו בנשים (יורה דעה רע״ח סעיף י״א). לפי ביאורו שם מכשיר גם בתפירה וברצועות, ופוסל בבתים מחמת השי״ן, שעשייתה ככתיבה.**
+- **EN** — **Those disqualified from writing the passages are also disqualified from making the housings or straps and from stitching. They may process the hides. Scraping between letters poses no concern after the fact. Some permit them to stitch a Torah scroll, and the author permits women to do so (Yoreh De’ah 278:11). Applying his reasoning there, he also permits women to stitch tefillin and make the straps, while the housings remain invalid because forming the shin counts as writing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש, לטור ולשולחן ערוך, גר שבימים קדמונים חזר לדתו מחמת יראה כשר לכתוב. מתוספות גיטין מ״ה ע״ב לא נראה כן, והרי״ף והרמב״ם לא הביאו היתר זה. לכן אין להקל (מגן אברהם ס״ק ז׳). ממזר כשר לכתוב (יורה דעה רפ״א).**
+- **EN** — **Rosh, Tur, and Shulchan Aruch allow a convert who in former times returned to his former religion out of fear to write tefillin. Tosafot on Gittin 45b appears to disagree, and Rif and Rambam omit the permission. One should therefore rule stringently (Magen Avraham, subpar. 7). A mamzer may write tefillin (Yoreh De’ah 281).**
+
+- **HE** — **תפילין שכתבן מין או כותי ישרופו, ויש אומרים יגנוזו. נמצאו ביד מין ולא נודע מי כתבן, יגנוזו. נמצאו ביד עובד כוכבים, כשרים, שבוודאי ישראל כתבן, שאין אלו בקיאים בכתיבתן (מגן אברהם ס״ק ט׳).**
+- **EN** — **Tefillin written by a sectarian or Samaritan are burned. Some say to place them in genizah. If found in a sectarian’s possession with their writer unknown, place them in genizah. If found in an idolater’s possession, they are valid, since the author presumes that a Jew wrote them because idolaters lack the necessary expertise (Magen Avraham, subpar. 9).**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לפדות ספרים, תפילין ומזוזות מיד עובדי כוכבים, ומותר להוסיף מעט על דמיהם. אסור להוסיף הרבה מפני תיקון העולם, שלא להרגילם לגנוב ולגזול.**
+- **EN** — **It is a mitzvah to redeem sacred books, tefillin, and mezuzot from idolaters, and one may pay slightly above their value. Paying substantially more is forbidden for the public good, to avoid encouraging theft and robbery.**
+
+- **HE** — **תפילין קונים רק מסופר הבקי בחסרות ויתרות ובהלכות תפילין. קנה ממי שאינו מומחה, בודק. נמצאו החסרות והיתרות כדין, מחזיקים את הכותב בקי גם בשאר הדינים. לדעת המחבר, אם השיטות אינן מכוונות כדין סימן ל״ה, אין לסמוך עד שיתברר שמומחה כתבן. אף שהדבר אינו פוסל בדיעבד, הוא ריעותא.**
+- **EN** — **Buy tefillin only from a qualified scribe who knows the defective and plene spellings and the laws of tefillin. If bought from someone without known expertise, inspect them. If those spellings are correct, presume the writer also knew the other laws. The author holds that if the lines are arranged differently from Siman 35, one may rely on them only once a qualified scribe is confirmed as the writer. The irregularity itself leaves them valid bedi’eved but casts doubt on the writer’s expertise.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לקח זוגות רבים ממי שאינו ידוע כמומחה, וניכר שכולם מכתב סופר אחד, בודק שלוש תפילין, שתיים של יד ואחת של ראש או להפך. נמצאו כשרות, הוחזקו כולן בכשרות. בכמה כריכות שניכרים בהן סופרים שונים, בודק כן מכל כריכה (עירובין צ״ז ע״א).**
+- **EN** — **If someone buys many pairs from a person of unverified expertise and they clearly share one scribe’s handwriting, inspect three tefillin, two arm and one head, or the reverse. If all three are valid, presume the entire lot valid. If separate bundles clearly come from different scribes, inspect three in the same combination from each bundle (Eruvin 97a).**
+
+- **HE** — **מוכר המוחזק בכשרות ואומר ״של אדם גדול הם״ נאמן, ואין צורך לבדוק, שעד אחד נאמן באיסורין.**
+- **EN** — **A seller of established reliability who says the tefillin belonged to a distinguished person is believed, so no inspection is required. One witness is trusted in matters of prohibition.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין תפילין שהוחזקו בכשרות אינן צריכות בדיקה לעולם. מניחן רק לפרקים, בודקן פעמיים בשבע שנים מחשש ריקבון. באו במים, צריכות בדיקה. אין מי שיתפרן לאחר הפתיחה, מוטב להניחן בלא בדיקה.**
+- **EN** — **Under the basic rule, tefillin with established validity never require inspection. If worn only occasionally they require inspection twice in seven years due to the risk of decay. If exposed to water, they require inspection. If no one can stitch them afterward, it is preferable to wear them without opening them for inspection.**
+
+- **HE** — **בזמן המחבר, שהדיו מתקלף מן הקלף בתוך כמה שנים, לדעתו מן הדין לבדקן מזמן לזמן, וכן יש לנהוג.**
+- **EN** — **In the author’s time, when ink would flake off the parchment after some years, he holds that the law requires inspection periodically, and that this is how one should act.**

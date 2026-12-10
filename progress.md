@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 39
+- **Target:** Orach Chaim, Siman 40
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–38 passed editorial and structural review, totaling 524 se’ifim.
+- **Review status:** Simanim 1–39 passed editorial and structural review, totaling 530 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 39 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 40 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -65,3 +65,5 @@ Siman 36 is complete. The last nine se’ifim passed source and bilingual QA. Fi
 Siman 37 is complete. All four se’ifim passed source, bilingual, and structural QA. Chapter review verified which motives the author distinguishes and preserved the separate standards for daily and all-day wear, and the rulings and customs concerning a minor. Next is Orach Chaim 38:1.
 
 Siman 38 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Chapter review reconciled the initial and final explanations of the intestinal-illness exemption and its practical limits in se’ifim 2–5, the distinction between the wedding-feast exemption and actual custom, and the rules for simultaneous mitzvot and distress. The author’s uncertainties in se’ifim 7, 13, and 14 remain explicit. Next is Orach Chaim 39:1.
+
+Siman 39 is complete. All six se’ifim passed Hebrew source, bilingual, and structural QA. The chapter preserves the distinction between the general rule and the author’s conclusion on women’s stitching and straps, checked against Yoreh De’ah 278:11. The sampling rule concerns different questions from periodic inspection. The phrase פעמיים בשבוע means twice in a seven-year cycle, as the author explains in Yoreh De’ah 291:1. Next is Orach Chaim 40:1.
