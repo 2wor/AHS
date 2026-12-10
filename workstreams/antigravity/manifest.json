@@ -5564,6 +5564,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 431,
+      "expected_source_seif_count": 31,
+      "completed_verified_seif_count": 31,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:431",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0431.md",
+      "output_sha256": "8f98e59d52e31053cc1ebfc0323f76c755b6e3a1ed1b479974db60e18c3ee1d0",
+      "source_he_words": 4545,
+      "kitzur_he_words": 2160,
+      "he_compression_pct": 47.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "431:16 — Pinned export bracket correction ריש פרק [שני] (קמא); Aruch HaShulchan reconciles Rambam with all poskim via 3:7.",
+        "431:17 — Rejected corrupt variant text in Rambam (distinguishing known vs. unknown chametz by Torah law); Kol Bo Geon interpreted rabbinically in se’if 18.",
+        "431:19 — Aruch HaShulchan reconciles dispute over bal yera’eh on unknown chametz via two-tier distinction.",
+        "431:20 — Aruch HaShulchan refutes inference from Rashi (6a) and Rashi/Tosafos (chayah).",
+        "431:27–28 — Aruch HaShulchan interprets Rambam’s prohibition of study before bedikah as public/prolonged study only, opposing Taz/Alter Rebbe and challenging Magen Avraham s.k. 5.",
+        "431:30 — Aruch HaShulchan resolves optional-activity interruption via appointing a reminder (citing Eliyah Rabbah s.k. 8, Mekor Chayim s.k. 8); pinned export acronym (מ\"ח) retained via substance."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
