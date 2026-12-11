@@ -13416,3 +13416,45 @@
 
 - **HE** — **שליח הציבור אומר לפני החזרה ״ה׳ שפתי תפתח״ ובסופה ״יהיו לרצון״ בלחש. ראוי שלא להפסיק בין הלחש לחזרה ולא להוסיף פסוק אחר. בשחרית, מי שטרם קרא שמע ומצא ציבור בעמידה יתפלל כסדר, שסמיכת גאולה עדיפה. בערבית אינו כן.**
 - **EN** — **The prayer leader quietly says ‘Hashem, open my lips’ before the repetition and Yihyu LeRatzon at the end. It is proper to avoid interruption between the silent prayer and the repetition and to add no other verse. At Shacharit, someone who has not yet recited Shema and finds the congregation praying the Amidah follows the regular order, because joining redemption takes precedence. Maariv follows a different rule.**
+
+# Orach Chaim — סימן 112
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להוסיף בקשת יחיד בברכות האמצעיות, ולא בשלוש ראשונות או אחרונות. צרכי ציבור מותרים, כגון יעלה ויבוא, תוספות עשרת ימי תשובה ו״וכן תן פחדך״. לבית יוסף אין לומר פיוטים וקרוב״ץ, ולרמ״א המנהג לאומרם כצרכי רבים, ואין לשנותו.**
+- **EN** — **Personal requests may be added to the middle blessings but not the first or last three. Communal needs may be added, as in Ya’aleh VeYavo, the Ten Days of Repentance insertions and Uvechen Ten Pachdecha. The Beit Yosef prohibits adding liturgical poems. The Rema records the custom of saying them for communal needs, and the author retains it.**
+
+### טעם הדין / Rationale
+
+- **HE** — הראשונות מיוחדות לשבח והאחרונות להודיה. לציבור ניתנה רשות להוסיף בהן בקשותיו.
+- **EN** — The first blessings are reserved for praise and the last for thanksgiving. The congregation is permitted to insert its needs.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — מאה ועשרים זקנים ובהם נביאים סדרו את הברכות. האגדה מייחסת את אמירת הראשונות להצלת אברהם, עקדת יצחק וקידוש השם בידי יעקב. דעת נרמזה בלימוד יוסף, תשובה בראובן, סליחה ביהודה, גאולה במצרים, רפואה באברהם, ברכת השנים ביבול יצחק וקיבוץ גלויות בהתכנסות השבטים.
+- **EN** — One hundred and twenty elders, including prophets, arranged the blessings. The aggadah associates the opening blessings with Avraham’s rescue, Yitzchak’s binding and Yaakov’s sanctification of the Name. It links understanding to Yosef’s learning, repentance to Reuven, forgiveness to Yehudah, redemption to Egypt, healing to Avraham, the blessing for the years to Yitzchak’s harvest, and the ingathering to the tribes reuniting.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — האגדה קושרת את הברכות הבאות למשפטים שניתנו למשה, טביעת המצרים, בטחון יעקב, בניין המקדש, שירת הים, שמיעת זעקת ישראל, השראת השכינה במשכן, הודאת שלמה בכניסת הארון ושלום ישראל בכניסתם לארץ.
+- **EN** — The aggadah links the following blessings to the laws given to Moshe, the drowning of the Egyptians, Yaakov’s trust, construction of the Temple, the song at the sea, Israel’s cry being heard, the Divine Presence resting in the Mishkan, Solomon’s thanksgiving when the Ark entered, and Israel’s peace on entering the land.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — חסידי אשכנז ופרי עץ חיים מנו תיבות בברכות והציעו בהן רמזים וסודות. מניין הברכה הראשונה הוא 42, או 48 עם ״ה׳ שפתי תפתח״, והשנייה 51 עם משיב הרוח. כמה מן המניינים חסרים בטור ובברכה האחרונה גם בפרי עץ חיים.
+- **EN** — The pious of Ashkenaz and Pri Etz Chaim counted words in the blessings and found allusions and mystical meanings. The first blessing has 42, or 48 including ‘Hashem, open my lips,’ and the second has 51 including Mashiv HaRuach. The Tur omits several counts, and Pri Etz Chaim also leaves the final blessing’s count unspecified.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — מעלת אנשי כנסת הגדולה, ובהם נביאים, מלמדת על עומק הכוונות שבכל תיבה. על כל אדם לשים לב לפחות לפירוש המילים כפשוטן.
+- **EN** — The stature of the Men of the Great Assembly, who included prophets, reflects the depth of intent in every word. Everyone should at least attend to the plain meaning of the words.
