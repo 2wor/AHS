@@ -13986,3 +13986,66 @@
 
 - **HE** — **לבית יוסף אין יחיד אומר ברכת כהנים. הרמ״א הביא מנהג לומר אפילו ביחיד בשעה הראויה לנשיאת כפיים, אך בזמנו של המחבר לא נהגו כן. המתפלל מילה במילה עם שליח הציבור יאמרנה עמו. בבית האבל אין אומרים אותה, וכך המנהג אף שיש מפקפקים.**
 - **EN** — **The Beit Yosef rules that an individual does not say the priestly blessing. The Rema records a custom of saying it privately when the priests could bless, but the author knew no such practice in his time. A person praying word for word with the leader says it together with the leader. The custom omits it in a mourner’s house, though some question this.**
+
+# Orach Chaim — סימן 122
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שים שלום היא הברכה האחרונה, וסמוכה לברכת כהנים מפני שברכת ה׳ לעמו היא שלום. המחבר מונה 53 תיבות, או 54 כשמוסיפים ״חיים״.
+- **EN** — Sim Shalom is the concluding blessing and follows the priestly blessing because Hashem blesses His people with peace. The author counts 53 words, or 54 in the version that adds chaim.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין עונים קדיש וקדושה בין סוף העמידה ל״יהיו לרצון״, שהוא חלק מן התפילה. לאחר הפסוק אפשר לענות גם בתוך תחנונים רגילים, ולדעת המחבר אף אמן.**
+- **EN** — **The Beit Yosef prohibits answering Kaddish or Kedushah between the final blessing of the Amidah and Yihyu LeRatzon, which is part of the prayer. After the verse one may respond even during customary supplications, and the author also permits Amen.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״יהיו לרצון״ מיד אחרי ברכת השלום בלי הפסק, כמנהג תלמידי החכמים. מותר לחזור עליו אחרי התחנונים. כשהשליח מגיע לקדיש או לקדושה, טוב לקצר בתחנונים ולסיים, ואם לא קיצר מפסיק כפי הדין שלהלן.**
+- **EN** — **Say Yihyu LeRatzon immediately after the blessing for peace without interruption, as Torah scholars do. One may repeat it after the supplications. When the leader reaches Kaddish or Kedushah, it is preferable to shorten the supplications and finish. Otherwise respond under the following rule.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי ״יהיו לרצון״, תחנונים שאינם קבועים אינם מעכבים הפסק. בתחינה קבועה כגון ״ה׳ נצור לשוני״ טוב לקצר ולומר עושה שלום. אם לא קיצר, עונה באמצע כדין ברכות שמע, ולמחבר אף אמן רגיל. לדבר אחר לא יפסיק קודם עקירת רגליים.**
+- **EN** — **After Yihyu LeRatzon, occasional supplications do not restrict interruption. In a fixed supplication such as Elokai Netzor, it is better to shorten it and say Oseh Shalom. If one continues, respond as in the blessings of Shema. The author permits an ordinary Amen as well. Do not interrupt for other matters before stepping back.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א, במקום שנוהגים תחנונים לפני ״יהיו לרצון״ מותר לענות שם קדיש, קדושה וברכו. כמה גדולים חלקו ודרשו לומר ״יהיו לרצון״ מיד אחר העמידה.
+- **EN** — The Rema allows answering Kaddish, Kedushah and Barechu in communities that say the supplications before Yihyu LeRatzon. Several authorities disagree and require Yihyu LeRatzon immediately after the Amidah.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מעדיף ״יהיו לרצון״ מיד אחרי הברכות, אך מיישב את מנהג הרמ״א ורבים בזמנו לאומרו רק אחרי התחנונים. כך משמע מהטור, ובגמרא תפילת מר בריה דרבינא מסתיימת ב״יהיו לרצון״ אחרי נצור לשוני.
+- **EN** — The author prefers Yihyu LeRatzon immediately after the blessings but explains the Rema’s custom, still common in his time, of saying it only after supplications. The Tur implies that order, and in the Gemara Mar son of Ravina ends his personal prayer with Yihyu LeRatzon after Netzor Leshoni.
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, רב עמרם גאון מתיר תחינה קצרה אחרי הברכות גם לפני ״יהיו לרצון״, אבל לא שבח נוסף או תחנונים ארוכים שמרחיקים את הפסוק מהעמידה. כך הוא מצדיק גם מענה לקדיש ולקדושה.
+- **EN** — In the author’s reading, Rav Amram Gaon allows a brief supplication after the blessings and before Yihyu LeRatzon. Additional praise or lengthy supplications that separate the verse from the Amidah are out of place. On the same basis, the author justifies responding to Kaddish and Kedushah.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר נצור לשוני אומרים ״עשה למען שמך, עשה למען ימינך, עשה למען קדושתך, עשה למען תורתך״. נהגו להוסיף ״למען יחלצון ידידיך״ ופסוק הפותח ומסיים באותיות שמו. לא יאריך הרבה בתחנונים.**
+- **EN** — **After Netzor Leshoni, make the four requests for the sake of Hashem’s name, right hand, holiness and Torah. The custom adds the verse beginning ‘So Your beloved may be rescued’ and a verse beginning and ending with the first and last letters of one’s name. Avoid lengthy supplications.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״יהיו לרצון״ מבקש על קבלת התפילה, ואפשר לצרף בקשה קצרה. ״ה׳ שפתי תפתח״ שלפני העמידה מוביל ישירות לשבח שקבעו חכמים.
+- **EN** — Yihyu LeRatzon asks for the prayer to be accepted and can be accompanied by a short request. ‘Hashem, open my lips’ introduces the praise prescribed by the sages directly.
