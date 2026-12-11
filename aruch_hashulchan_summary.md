@@ -11930,3 +11930,65 @@
 
 - **HE** — **הסמוך למלון שיש בו גילולים יעדיף להתפלל מעומד במקום צדדי בלי הפרעת עוברים, או בחצר המלון ובגינתו. אם אי אפשר, יתפלל בפינה שקטה בבית אף שיש בו גילולים. אם לא ימצא מקום שקט גם בבית ויכול לכוון יותר בהליכה, יתפלל תוך כדי הליכה.**
 - **EN** — **Near an inn containing idols, prefer praying standing off the road where passersby will not interrupt, or in the inn’s courtyard or garden. If that is unavailable, pray in a quiet corner indoors despite the idols. If even indoors there is no quiet corner and concentration will be better while walking, pray while walking.**
+
+# Orach Chaim — סימן 95
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמונה עשרה יכוון שתי רגליו זו אצל זו, וכן בקדושה. יש הנוהגים כך גם בברכו.**
+- **EN** — **Place both feet together for the Amidah and Kedushah. Some also do so for Barechu.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך עומדים כמלאכים, שעל שתי רגליהם נאמר ״רגל ישרה״ בלשון יחיד.
+- **EN** — This imitates the angels, whose two feet Scripture calls one straight foot.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מציע ללכת בכניסה לבית הכנסת עקב בצד גודל ככהנים. מי שאינו יכול להצמיד את רגליו בתפילה, יעמיד לכל הפחות עקב אחת בצד גודל חברתה, וכן עיקר לדעתו.**
+- **EN** — **The author proposes entering the synagogue heel alongside toe, like the priests. In his ruling, someone unable to place the feet together for prayer should at least place the heel of one foot beside the big toe of the other.**
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי מדמה את העמידה למלאכים או לכהנים. אף שההלכה כמלאכים, אפשר להידמות לכהנים כשאי אפשר בדרך הראשונה.
+- **EN** — The Yerushalmi compares the posture either to angels or to priests. Although the angelic posture is standard, the priestly posture serves when the first is impossible.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג הרמ״א פוסע שלוש פסיעות קדימה לפני התפילה דרך הגשה. יש פוטרים את העומד במקומו מלחזור תחילה לאחור, והמנהג לפסוע לאחור תחילה. המהרי״ל נעמד בשחרית ב״תהילות לאל עליון״, ובמנחה וערבית בתחילת הקדיש.**
+- **EN** — **The Rema’s custom is to take three steps forward before the Amidah as an act of approach. Some exempt a person already in place from first stepping backward, but the custom is to step back first. Maharil stood at Tehillot Le’El Elyon in Shacharit and at the start of Kaddish in Minchah and Maariv.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרוקח מוצא רמז בשלוש לשונות הגשה לתפילה אצל אברהם, יהודה ואליהו.
+- **EN** — Rokeach finds an allusion in three Scriptural approaches to prayer involving Avraham, Yehudah and Eliyahu.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכוף ראשו מעט ועיניו לארץ, יחשוב כאילו עומד במקדש ולבו יכוון לשמים. רבינו יונה מתאר תחילה כוונה כאילו עומד בשמים והסרת תענוגי העולם מן הלב, ואחר כך מחשבה שעומד במקדש של מטה. ראוי לעצום עיניו בשמונה עשרה.**
+- **EN** — **Bow the head slightly with the eyes toward the ground, picture oneself in the Temple and direct the heart to Heaven. Rabbeinu Yonah describes first imagining oneself in Heaven and clearing worldly pleasures from the heart, and then imagining oneself in the earthly Temple. It is proper to close one’s eyes during the Amidah.**
+
+### טעם הדין / Rationale
+
+- **HE** — השכינה לא זזה ממקומה אחר החורבן, והמקדש של מעלה מכוון כנגד המקדש של מטה.
+- **EN** — The Divine Presence has not departed from its place after the destruction, and the heavenly Temple corresponds to the earthly Temple.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מניח יד ימין על שמאל כנגד לבו כעבד לפני רבו, ולא על חלציו משום יוהרה. תנוחת הידיים נוהגת לפי מנהג המקום, והמתפלל מיושב יושב בהכנעה. טוב להצמיד רגליים בקדושה עד אחר ברכת ״האל הקדוש״. לפני שמונה עשרה יכול להביט לחלונות, ובתפילה עיניו למטה ולא יביט למעלה.**
+- **EN** — **Rambam places the right hand over the left at the chest like a servant before a master, and forbids putting the hands on the hips because it looks presumptuous. Hand posture follows local custom. Someone praying seated sits humbly. It is good to keep the feet together from Kedushah through HaEl HaKadosh. Before the Amidah one may look toward the windows, and during it one looks down and avoids looking up.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנחת יד על יד שונה מחיבוק האצבעות בשעת צער. יש הנוהגים לכוון את פרק הזרועות לפניו, ויש כופפים את האגודל לתוך כף היד.
+- **EN** — Resting one hand on the other differs from interlacing the fingers in times of distress. Some position the middle joints of the arms toward the worshipper’s face, and some bend the thumb into the palm.
