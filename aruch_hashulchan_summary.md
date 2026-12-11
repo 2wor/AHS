@@ -13533,3 +13533,143 @@
 
 - **HE** — לטור ״וזוכר חסדי אבות ומביא גואל״ מלמד שגם אם תמה זכות אבות תבוא גאולה למען שמו. המחבר מוסיף שאף כשאין עושים רצונו והגאולה למען שמו, היא תבוא באהבה.
 - **EN** — For the Tur, remembering the patriarchs’ kindness and bringing a redeemer means that redemption will come for Hashem’s name even if their merit is exhausted. The author adds that even when the people do not do His will and redemption comes for His name, it will come in love.
+
+# Orach Chaim — סימן 114
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת אתה גיבור חותמת מחיה המתים. הזכרת גשם נקבעה בה מפני שגשם שקול כתחיית המתים, שניהם חיים לעולם ולא נמסרו לשליח. רוח נזכרת מפני שהיא מביאה ענני גשם, אך אינה מעכבת.
+- **EN** — Atah Gibor ends with Mechayeh HaMetim. Rain is mentioned there because it is comparable to resurrection. Both give life to the world and were not entrusted to an intermediary. Wind is mentioned because it brings rain clouds, but its mention is dispensable.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהזכרה אומרים ״גשם״ ובבקשה ״מטר״. לדעת המחבר, אם החליף ביניהם יצא בדיעבד.**
+- **EN** — **Say geshem in the mention of rain and matar in the request. The author rules that using the other term still counts after the fact.**
+
+### טעם הדין / Rationale
+
+- **HE** — בדרך כלל ״גשם״ מתאר את הירידה מן השמים שבה ניכרת הגבורה, ו״מטר״ את המים המגיעים לארץ שעליהם מבקשים.
+- **EN** — Geshem generally describes rain descending from the heavens, where divine might is seen. Matar describes the water reaching the land, which one requests.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזכרת גשם מתחילה בכל המקומות בשמיני עצרת, זמן גשמים בארץ ישראל. בקשת גשם משתנה לפי המקום. בארץ ישראל ממתינים עד שבעה במרחשוון כדי שעולי הרגל יגיעו לביתם.**
+- **EN** — **The mention of rain begins everywhere on Shemini Atzeret, the rainy season in the Land of Israel. The request for rain varies by location. In the Land of Israel the request waits until 7 Marcheshvan to let pilgrims reach home.**
+
+### טעם הדין / Rationale
+
+- **HE** — הזכרה היא שבח על גבורות הקב״ה, ובקשה נאמרת בזמן שצריכים גשם.
+- **EN** — The mention praises Hashem’s might. The request is made when rain is needed.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתחילים להזכיר במוסף של שמיני עצרת ומפסיקים במוסף של יום ראשון של פסח.**
+- **EN** — **Begin mentioning rain at Musaf on Shemini Atzeret and end at Musaf on the first day of Pesach.**
+
+### טעם הדין / Rationale
+
+- **HE** — בערבית אין כל הציבור נוכח, ובשחרית אי אפשר להכריז בין גאולה לתפילה. במוסף הציבור נוכח וההתחלה והסיום מתפרסמים באותה דרך.
+- **EN** — At Maariv not everyone is present, and at Shacharit one cannot announce between redemption and prayer. Musaf brings everyone together and publicizes the change in the same way at the start and end.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יזכיר קודם הכרזה. המנהג שהשמש מכריז משיב הרוח אחר חצי קדיש. אפשר גם בהשמעתו על ידי שליח הציבור בלחש, אך אין לשנות מן המנהג. יחיד לא יקדים לציבור אף כשהוא חולה או אנוס. אם יודע שהכריזו או מצא את הציבור במוסף, מזכיר אף שלא שמע, ובביתו יכוון לשעת הציבור ויזכיר.**
+- **EN** — **Do not mention rain before the announcement. The custom is for the attendant to announce Mashiv HaRuach after half Kaddish. The leader can also say it audibly during the silent Amidah, though the regular custom should be retained. An individual should not pray ahead of the congregation even in illness or compulsion. Someone who knows the announcement was made or finds the congregation at Musaf mentions rain even without hearing it. At home, pray at the congregation’s time and say it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טל ורוח אינם מעכבים. הספרדים מזכירים מוריד הטל בקיץ, והאשכנזים אינם מזכירים טל כלל אלא בבקשה. מי שהזכיר רוח בקיץ בלי גשם או השמיט רוח בחורף כשהזכיר גשם אינו חוזר. גם הוספת טל בהזכרת חורף או השמטת טל בבקשה או בהזכרת קיץ אינה מחייבת חזרה. אף באמצע הברכה אין חוזרים על טל או רוח שהושמטו.**
+- **EN** — **Dew and wind are optional. Sephardim mention dew in summer, while Ashkenazim include dew only in the request for rain. Mentioning wind without rain in summer, or omitting wind in winter when rain was mentioned, does not require repeating. Adding dew to the winter mention or omitting dew from the request or summer mention likewise does not require repeating. Even within the blessing one need not go back for omitted dew or wind.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג הרמ״א ביום ראשון של פסח שליח הציבור מפסיק במוסף, והציבור ממשיך במוסף ומפסיק במנחה לאחר ששמעו את החזרה. אין מכריזים להפסיק כדי שלא ייראה כממאן בגשם. לנוהגים להזכיר טל מובא בטור בשם הראב״ד שאפשר להכריז מוריד הטל.**
+- **EN** — **Under the Rema’s custom, on the first day of Pesach the leader stops mentioning rain at Musaf. The congregation still mentions it in Musaf and stops at Minchah once they have heard the repetition. One does not announce an end to rain lest it appear unwelcome. For those who mention dew, the Tur cites Raavad that Morid HaTal may be announced.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזכיר מוריד הגשם בקיץ, אף במקום שצריכים אז לגשם, חוזר לאתה גיבור לפני סיום הברכה, ואם סיים מחיה המתים חוזר לראש התפילה. לדעת המחבר חוזר גם על הפסוק ״ה׳ שפתי תפתח״, ויש חולקים.**
+- **EN** — **If one mentioned rain in summer, even where it is needed then, restart Atah Gibor if still in the blessing. After completing Mechayeh HaMetim, restart the Amidah. In the author’s view also repeat ‘Hashem, open my lips,’ though others disagree.**
+
+### טעם הדין / Rationale
+
+- **HE** — בקיץ הגשם מזיק בעונת הקציר, וקבעו דין אחד להזכרה בכל המקומות ובכל ימות הקיץ.
+- **EN** — Summer rain can harm the harvest, and one rule applies to the mention of rain everywhere throughout summer.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחורף מי שלא הזכיר גשם חוזר אף במקום שאינו צריך גשם. אם הזכיר טל במקום גשם יצא. בבקשת גשם אין יוצאים בטל בלבד.**
+- **EN** — **In winter one who omitted rain repeats even where rain is unnecessary. Mentioning dew in place of rain suffices. Dew alone does not fulfill the request for rain.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטל מחיה את העולם ושייך לתחיית המתים, והוא שבח כהזכרת גשם. בבקשה צריך לבקש מטר שיכול להיעצר, ולא די בטל שאינו נעצר.
+- **EN** — Dew sustains the world and is linked to resurrection, making it praise like the mention of rain. The request is for rain, which may be withheld. Dew, which is not withheld, is insufficient.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח להזכיר גשם בחורף ונזכר בתוך הברכה, יוסיף במקומו. סיים את הברכה ועדיין לא התחיל אתה קדוש, לבית יוסף אומר משיב הרוח שם. אם התחיל אתה קדוש חוזר לראש. כך בשאלת טל ומטר שנזכר בה לפני תקע בשופר, יכול לאומרה בין הברכות.**
+- **EN** — **If one forgot to mention rain in winter and remembers within the blessing, add it where remembered. After completing the blessing but before Atah Kadosh, the Beit Yosef allows adding Mashiv HaRuach there. Once Atah Kadosh has begun, restart the Amidah. Similarly, one who remembers Tal UMatar before Teka BeShofar may add it between blessings.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחייבים לחזור מיד בסיום הברכה, ולמחבר כשאומר בין הברכות יאמר בתכוף לסיומה. הזכרה אסורה בקיץ אינה ניתנת לתיקון בתוספת.
+- **EN** — Some require restarting once the blessing ends. When inserting between blessings, the author requires doing so immediately after the conclusion. A prohibited summer mention of rain cannot be corrected by an addition.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוש ראשונות כאחת, ובטעות מעכבת חוזר לראש כגון גשם שלא בעונתו, השמטת גשם כשצריך, או חתימה שגויה במגן אברהם, מחיה המתים והמלך הקדוש. שינוי קטן או הבדל נוסח אינו מעכב. נוסח קצר לגמרי משנה ממטבע הברכה ומחייב חזרה.**
+- **EN** — **The first three blessings form a unit. An invalidating error requires starting over, such as mentioning rain out of season, omitting it when required or using the wrong conclusion for Magen Avraham, Mechayeh HaMetim or HaMelech HaKadosh. Minor changes and customary variants do not invalidate. Reducing a blessing to a bare short formula changes its form and requires repetition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק באומר המלך הקדוש בשאר השנה ונוטה שהוא שינוי, מפני שגילוי המלכות לדין מיוחד לעשרת ימי תשובה.
+- **EN** — The author leaves open HaMelech HaKadosh during the rest of the year and inclines to treat it as an error, because the manifestation of sovereignty in judgment is particular to the Ten Days of Repentance.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזרה לתחילת הברכה או לרצה במקום שחייבו כן היא בטעות בשוגג. המשנה במזיד דבר המעכב חוזר לראש התפילה. אין זה כדיבור במזיד, שאפשר שאמר את כל נוסח התפילה כראוי.**
+- **EN** — **A return to the start of a blessing or to Retzeh when required applies to inadvertent mistakes. A deliberate change that invalidates the prayer requires starting the Amidah over. This differs from deliberately speaking, where the full prescribed prayer may still have been said.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספק אם נקט את נוסח העונה, בתוך שלושים יום חזקה שאמר כהרגלו הקודם ויחזור כשזה מעכב. לאחר שלושים יום חזקה שאמר כראוי. לנוהגים לומר טל בקיץ אין ספק חורף מחייב חזרה, שאף אם שכח גשם ואמר כהרגלו הקודם יצא בטל.**
+- **EN** — **If unsure whether one used the new seasonal wording, within thirty days assume the previous habit and repeat if it invalidates the prayer. After thirty days assume the proper text. For those who say dew in summer, winter doubt does not require repetition because the former wording would have included dew.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתרגל ביום ראשון של פסח תשעים פעם מ״אתה גיבור״ עד מוריד הטל, או למנהג אשכנז עד מכלכל חיים בלי גשם, מוחזק כאומר כראוי. כך בשמיני עצרת כשמתרגל עד מוריד הגשם. יש חולקים על השוואת חזרה אחת מרוכזת לשלושים יום, והמחבר מקיים את ההיתר לפי עיקר ההרגל.**
+- **EN** — **On the first day of Pesach, practicing ninety times from Atah Gibor to Morid HaTal, or under Ashkenazic custom through Mechalkel Chaim without rain, establishes a presumption of correct recitation. Likewise on Shemini Atzeret one practices through Morid HaGeshem. Some dispute equating one concentrated rehearsal with thirty days, and the author upholds the allowance on the basis of established habit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שלשליח ציבור הקורא גם את החזרה די בעשרים יום, מפני שבערבית אין חזרה.
+- **EN** — The author suggests twenty days suffice for a leader who also says the repetition, counting that Maariv has no repetition.
