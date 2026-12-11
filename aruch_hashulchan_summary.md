@@ -13708,3 +13708,19 @@
 
 - **HE** — ברכת הגאולה שביעית מפני שהגאולה עתידה לבוא בשביעית.
 - **EN** — The redemption blessing is seventh because redemption is destined for the seventh year.
+
+# Orach Chaim — סימן 116
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — רפאנו נקבעה בשמינית מפני שמילה ביום השמיני טעונה רפואה. יש בה 27 תיבות כנגד פסוקי פרשת מילה ותיבות הפסוק המסיים ״כי אני ה׳ רפאך״.
+- **EN** — Refa’enu is eighth because circumcision on the eighth day requires healing. Its 27 words correspond to the verses in the circumcision passage and the words of the verse ending ‘for I am Hashem who heals you.’
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים רפאנו בלשון רבים אף שבירמיה לשון יחיד. לרמ״ה מותר לשנות כשאומר דרך תפילה ולא כקורא פסוק או מתרגמו. לרבינו יונה ולהרא״ש מותר לשנות גם בפסוקים מלוקטים כשאינו אומר מזמור שלם. לפיכך בפסוקי הבדלה נחלקו אם מותר לשנות. אומרים ״חולֵי עמו ישראל״ בצירי תחת הלמ״ד.**
+- **EN** — **Say Refa’enu in the plural although Jeremiah uses the singular. Ramah permits changing wording in prayer, while formal recitation or translation of a verse preserves its wording. Rabbeinu Yonah and Rosh allow changes to selected verses even when quoting them, provided one does not recite the whole psalm. The views therefore differ about changing the verses of Havdalah. Pronounce cholei with a tzeirei under the lamed.**
