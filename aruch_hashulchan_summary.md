@@ -15394,3 +15394,269 @@
 
 - **HE** — **בהוצאת הספר אומרים ויהי בנסוע ובריך שמיה. החזן אומר גדלו כלפי ההיכל, מגביה מעט וכורע, ואומרים לך ה׳ הגדולה ואב הרחמים. בשבת ויום טוב פונה לקהל לשמע ישראל ואחד, וחוזר להיכל לגדלו. מחזיק את הספר בימין והולך צפונה. העולה הראשון אומר ברוך שנתן תורה ואתם הדבקים.**
 - **EN** — **When taking out the scroll say VaYehi Binsoa and Berich Shemei. The leader says Gadlu facing the Ark, lifts the scroll slightly and bows, and the congregation says Lecha Hashem HaGedulah and Av HaRachamim. On Shabbat and festivals the leader faces the congregation for Shema Yisrael and Echad, then turns to the Ark for Gadlu. Carry the scroll on the right and go north. The first person called says Baruch SheNatan Torah and VeAtem HaDevekim.**
+
+# Orach Chaim — סימן 135
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משה תיקן לקרוא בשבת, שני וחמישי בשחרית כדי שלא יעברו שלושה ימים בלי תורה. בשבת קוראים סדרה בשבעה עולים. עזרא תיקן שלושה עולים ולפחות עשרה פסוקים בשני ובחמישי, ועוד קריאה בשבת במנחה.**
+- **EN** — **Moshe enacted public Torah reading on Shabbat and on Monday and Thursday mornings so three days would not pass without Torah. Shabbat has the weekly portion with seven readers. Ezra instituted three readers and at least ten verses on Monday and Thursday, and an additional reading at Shabbat Minchah.**
+
+### טעם הדין / Rationale
+
+- **HE** — קריאת מנחה נתקנה ליושבי קרנות, לרש״י בעלי חנויות שהחמיצו קריאה בחול, ויש מפרשים כדי להביאם לבית הכנסת במקום לשתות.
+- **EN** — Shabbat Minchah was enacted for those who sit at street corners. Rashi explains this as shopkeepers who miss the weekday readings. Another interpretation is to bring them to the synagogue instead of lingering over drink.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים בעניינו של יום במועדים, ראש חודש וחול המועד מתקנת משה. גם קריאות תעניות ותשעה באב נובעות מכך. ההפטרות וקריאת תורה לפניהן מיוחסות לאנשי כנסת הגדולה. הגאונים תיקנו לקרוא למפטיר את המוסף שבפינחס במועדים. ארבע פרשיות ומפטיר ראש חודש בשבת כבר נזכרו במשנה.**
+- **EN** — **Read the occasion’s passage on festivals, Rosh Chodesh and Chol HaMoed under Moshe’s enactment. Readings on fasts and Tisha B’Av follow the same principle. The author attributes haftarah and the preceding Torah reading to the Men of the Great Assembly. The Geonim instituted reading the Musaf passage from Pinchas for festival maftir. The four special readings and maftir on a Shabbat Rosh Chodesh are already in the Mishnah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קריאת זכור מן התורה, ויש אומרים גם פרה.
+- **EN** — Zachor is a Torah obligation, and some say the same of Parah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני ובחמישי ובשבת במנחה עולים שלושה בדיוק ואין הפטרה. קוראים לפחות עשרה פסוקים, שניים קוראים שלושה ואחד ארבעה.**
+- **EN** — **On Monday, Thursday and Shabbat Minchah call exactly three and read no haftarah. Read at least ten verses: two read three verses each, and one reads four.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחול נמנעים מביטול מלאכה, ובשבת מטרחת הציבור שכבר קראו בבוקר ועסקו בדרשה. שלושה כנגד חלקי המקרא או כהן לוי וישראל, ועשרה כנגד הדברות או מאמרות הבריאה.
+- **EN** — On weekdays this avoids interrupting work. On Shabbat it avoids burdening those who already heard the morning reading and attended study. Three corresponds to the parts of Scripture or the three groups of Israel, and ten to the commandments or creation utterances.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מתיר עולה רביעי לשני חתנים ישראלים, וכן מציע בשני בעלי ברית. המנהג אינו כן, אלא אחד עולה ואחד מגביה, וכן בשאר חיובים. המחבר מתיר לסמוך על הרמ״א למנוע מחלוקת, והרביעי חוזר על קריאת השלישי.
+- **EN** — The Rema permits a fourth aliyah for two Israelite bridegrooms and suggests it for two principals at a circumcision. The custom gives one an aliyah and the other Hagbah, as with other claims to honors. The author permits relying on the Rema to avert a dispute, with the fourth repeating the third reading.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במנחת שבת מתחילים את הסדרה הבאה, וחוזרים על הפרשה הראשונה בשני ובחמישי בלי להתקדם. בשבת בבוקר, אם קראו סדרה אחרת, קוראים את של היום. לדעת המחבר אם טעו במנחה או בחול וקראו פרשה אחרת, אינם חוזרים. אם נזכרו באמצע, משלימים במקום הנכון.**
+- **EN** — **At Shabbat Minchah begin the next portion and repeat its first passage on Monday and Thursday. If the wrong weekly portion was read on Shabbat morning, read the correct one. The author does not require repeating for a wrong passage at Minchah or on a weekday. If the error is noticed mid-reading, finish from the correct passage.**
+
+### טעם הדין / Rationale
+
+- **HE** — קריאות קצרות אלה אינן מקדמות את סדר הקריאה של שבת; עניינן שלא ישהו בלי תורה.
+- **EN** — These shorter readings do not advance the Shabbat reading cycle. They ensure that the people do not go without Torah.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם בטלה קריאת שבת, קוראים בשבת הבאה את מה שהחסירו עם חובת היום, וממקום שהפסיקו אם קראו חלק. למחבר משלימים גם כמה סדרות, מחוברות או משני חומשים, אף שיש חולקים. אין משלימים באמצע השבוע. אם אפשר עוד בשבת עצמה במנחה, יקראו אז בשבעה ויצרפו את תחילת הבאה.**
+- **EN** — **If a Shabbat reading was missed, read the omitted part with the next Shabbat’s portion, starting where the earlier reading stopped if it was partial. The author makes up even several portions, including combined portions or portions across books, though some disagree. Do not make up the reading on a weekday. If still possible that Shabbat at Minchah, use seven aliyot and include the beginning of the next portion.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משלימים קריאה שבטלה בשני, חמישי, מנחת שבת, ראש חודש, יום טוב או תענית. המחבר דוחה קריאה ביום שלישי במקום שני. אם קראו סדרת שבת בלי מפטיר והפטרה, אין משלימים אותם. כשמשלימים את הסדרה עצמה, המחבר מציע לומר את שתי ההפטרות.**
+- **EN** — **Do not make up missed readings of Monday, Thursday, Shabbat Minchah, Rosh Chodesh, festivals or fasts. The author rejects reading on Tuesday in place of Monday. If the Shabbat portion was read without maftir and haftarah, do not make those up. When the portion itself is made up, the author proposes reading both haftarot.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים ראשון כהן, שני לוי ושלישי ישראל. הכהן יכול למחול על כיבודים אחרים, אך לא על העלייה הראשונה, מפני דרכי שלום.**
+- **EN** — **Call a priest first, a Levite second and an Israelite third. A priest may waive other honors, but the enactment protecting communal peace prevents waiving the first aliyah.**
+
+### טעם הדין / Rationale
+
+- **HE** — נחלקו בירושלמי אם סדר זה מן התורה, ומהבבלי משמע שהוא מן התורה. דרכי שלום קובעים שלא יעבירו את הכיבוד במחילה.
+- **EN** — The Yerushalmi disputes whether this order comes from Torah law, and the Bavli implies it does. The practice for communal peace prevents changing it by waiver.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן אף שאינו תלמיד חכם קודם לישראל חכם. לבית יוסף די שיכול לקרוא מילה במילה עם הקורא, והמנהג אינו מדקדק אף בכך. אין מקדימים ישראל אף במחילת הכהן, כל עוד הכהנים נמצאים.**
+- **EN** — **Even an unlearned priest precedes an Israelite scholar. For the Beit Yosef it suffices that the priest can read word for word with the reader. In practice even this is not scrutinized. Do not call an Israelite ahead while priests are present, even with a priest’s waiver.**
+
+## סעיף 10 / Se’if 10
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגמרא, ברא״ש ובטור כהן יכול למחול בשני וחמישי, אך לתוספות גם בחול רבים באים, וכן למעשה אין מחילה מועילה. קריאת רב ורב הונא במקום כהן אינה תקדים בזמננו. גם למעדיפים תלמיד חכם יש חשש מחלוקת. אם הכהנים יוצאים קודם הקריאה, קוראים לישראל.
+- **EN** — The Gemara, Rosh and the Tur allow a priest’s waiver on Monday and Thursday. Tosafot note that weekday attendance also became substantial, and in practice waiver does not work. Rav and Rav Huna reading first is not a precedent nowadays. Even on views that prefer a scholar, disputes are a concern. If the priests leave before the reading, call an Israelite.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לפירוש ראשון ברש״י ולרמב״ם, כשאין כהן ״נתפרדה החבילה״ והלוי אינו עולה באותו סדר. אין לו קדימה בלי כהן, ואין להקדימו באופן שייראה כחיוב או לאחרו באופן שייראה שהישראל קודם לו.
+- **EN** — On Rashi’s first reading and Rambam’s, without a priest the established order breaks up and the Levite does not take a place in it. Without a priest there is no required precedence for the Levite. Giving him either position could falsely imply that he or the Israelite has priority.
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפירוש שני ברש״י, בלא כהן אין סדר בין לוי לישראל ויקדימו כרצונם. לרא״ש, אם הישראל גדול ממנו קודם, ואם שווים או הלוי גדול, הלוי קודם, מפני קדושת שבטו.
+- **EN** — On Rashi’s second reading, without a priest the order between Levite and Israelite is optional. For Rosh, an Israelite of greater standing goes first. If they are equal or the Levite ranks higher, the Levite goes first by virtue of the tribe’s sanctity.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין כהן יכול לעלות ראשון לוי או ישראל ואומרים ״במקום כהן״ כדי שלא יטעו. לוי אינו עולה מיד אחר ישראל, וכן המנהג.**
+- **EN** — **When no priest is present, a Levite or Israelite may go first, and is called ‘in place of a priest’ to avoid confusion. A Levite does not follow an Israelite in the second place, as is customary.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהספר פתוח והכהן קורא שמע או ברכותיה, אין קוראים לו לכתחילה ואין ממתינים, אלא קוראים ישראל. בפסוקי דזמרה אפשר לקרוא לו. בתענית, כהן שאינו מתענה אינו עולה לויחל וטוב שיצא שלא יחשדוהו. המחבר אינו נותן ללא מתענה אף הגבהה, גלילה, הוצאה או הכנסה.**
+- **EN** — **If the scroll is open while the priest is saying Shema or its blessings, do not call or wait for him initially. Call an Israelite instead. During Pesukei DeZimrah he may be called. On a fast, a priest who is not fasting does not take an aliyah for VaYechal and should leave to avoid suspicion. The author also withholds lifting, rolling, taking out and returning the scroll from those not fasting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם כבר קראוהו בזמן שמע חלים דיני ההפסק. יש מתירים עלייה בתענית ציבור גם ללא מתענה מכוח חובת הקריאה, והמחבר חולק.
+- **EN** — If already called during Shema, the rules of interruption apply. Some allow a non-faster to take an aliyah on a public fast because the reading is a duty of the day. The author disagrees.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכנס כהן אחרי שהישראל התחיל בברוך אתה של ברכת התורה, הישראל ממשיך. אם רק עלה או אמר ברכו, הכהן עולה ומברך. למחבר אינו חוזר על ברכו, והישראל ממתין לעלות אחר כהן ולוי, אלא אם אינו מקפיד ויכול לרדת.**
+- **EN** — **If a priest arrives after the Israelite has begun Baruch Atah of the Torah blessing, the Israelite continues. If he only ascended or said Barechu, the priest takes over. The author omits a second Barechu. The Israelite waits to be called after the priest and Levite, unless willing to step down without an aliyah.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין לוי, הכהן הראשון מברך לאחר קריאתו ועולה שוב במקום לוי בברכו ובברכות. אין קוראים ישראל או כהן אחר במקום הלוי, מחשש שיחשדו בראשון. גם אין קוראים לוי אחר לוי, מחשש פגם בשניהם.**
+- **EN** — **If no Levite is present, the first priest concludes his aliyah and is called again in place of a Levite, with Barechu and blessings. Do not call an Israelite or another priest for the second aliyah, lest people question the first priest’s status. Likewise avoid consecutive Levites, lest either Levite’s status be questioned.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם חזר הכהן לעלות מפני שסברו שאין לוי, ונמצא לוי לאחר ברכו בלבד, הלוי מחליפו. אם כבר התחיל את הברכה, גומר הכהן כדי שלא תהא לבטלה. תוספת העלייה לאותו כהן תובן כטעות בזיהוי נוכחות הלוי.**
+- **EN** — **If the priest was called again because no Levite was thought present, and a Levite is found after Barechu alone, the Levite takes over. If the priest began the blessing, he finishes to avoid a blessing in vain. The unusual second aliyah will be understood as a mistake about the Levite’s presence.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קוראים שני לויים ברצף, שמא יאמרו שהראשון לוי פסול ולכן החליפוהו, או שהשני ישראל כי בא אחר הלוי.**
+- **EN** — **Do not call two Levites consecutively, lest people suspect the first was disqualified and replaced, or that the second is an Israelite because he followed a Levite.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר הסדר כהן לוי וישראל, נוהגים יש מקומות להוסיף כהנים או לויים עם ישראל ביניהם. קוראים לנוסף ״אף על פי שהוא כהן״ או לוי להיכר.**
+- **EN** — **After the initial priest, Levite and Israelite sequence, some communities call additional priests or Levites with an Israelite between them. Announce the added reader as ‘although he is a priest’ or ‘although he is a Levite’ for clarity.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צורך לפתוח מחדש בסדר כהן לוי ישראל לכל כהן נוסף. אחר שקראו את הסדר הרגיל, ישראל מפסיק ומונע קריאת כהן אחר כהן ולוי אחר לוי. גם כשאין לוי והכהן הראשון קרא פעמיים ואחריו ישראל, כהן נוסף יכול לעלות ואחריו ישראל, בלי לחזור פעמיים.**
+- **EN** — **There is no need to start a new priest–Levite–Israelite sequence for each additional priest. Once the normal order has been read, an Israelite separates consecutive priestly or Levitical aliyot. Even if no Levite was present and the first priest read twice followed by an Israelite, a later priest may read once and be followed by an Israelite.**
+
+### טעם הדין / Rationale
+
+- **HE** — לא יחשדו בראשון כי הסדר הראשוני נשמר, והכרזה על כהונה או לויה היא היכר נוסף. הלבוש ואחד המפרשים מחמירים והמחבר חולק.
+- **EN** — The initial order prevents suspicion about the first reader, and announcing priestly or Levitical status makes this clearer still. Levush and another commentator are stricter, and the author disagrees.
+
+## סעיף 21 / Se’if 21
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מתיר כהן או לוי למפטיר כשיש הפסק ישראל. כשקוראים ״יעמוד המפטיר״ בלי שם, אין צריך להוסיף הכרזה על כהונתו. המחבר מציע שההיתר בא לשלול כהן למפטיר מיד אחר כהן בשביעי בלי הפסק.
+- **EN** — The Rema permits a priest or Levite as maftir when an Israelite intervenes. When maftir is called without a name, no status announcement is needed. The author suggests this excludes calling a priest as maftir directly after a priest as seventh with no separation.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג הרמ״א כהן ולוי נוספים עולים רק לאחר שבעה, ובדוחק אפשר בתוך שבעה בהפסק ישראל. במקומו עולים לאחרון ולמפטיר, וקדיש מפסיק אף בין שני כהנים. בשמחת תורה חתן תורה, חתן בראשית ומפטיר יכולים כולם להיות כהנים או לויים כי קוראים בעניינים ובספרים נפרדים. בתענית אין קוראים כהן או לוי למפטיר שבמניין, אלא מקריאים לישראל אם צריך.**
+- **EN** — **Under the Rema’s custom, additional priests and Levites follow the seven aliyot, though necessity permits them among the seven with an Israelite intervening. Locally they are called for the final aliyah or maftir, and Kaddish separates even two priests. On Simchat Torah the last reader of Torah, first reader of Bereishit and maftir can all be priests or Levites, since their readings are distinct and use different scrolls. On a fast, do not call a priest or Levite to maftir when it counts among the required aliyot. Prompt an Israelite if necessary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשצריך עליות רבות, נוהגים להתחיל קבוצות של כהן ולוי וחמישה ישראלים בחלקים שונים של הסדרה. ראוי שלא לחזור על פרשה, אך אין מוחים במקילים.
+- **EN** — When many aliyot are needed, the custom is to read successive parts of the portion in groups of priest, Levite and five Israelites. It is preferable to avoid reading any passage twice, though the lenient practice is tolerated.
+
+## סעיף 23 / Se’if 23
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מביא מנהג למכור פתיחת בראשית, ואם קנה ישראל הכהן יוצא. יש מתירים לקרוא לישראל אף אם הכהן לא יצא, ואין כן משמעות המהרי״ק. המחבר מזהיר שלא לפגוע בכבוד הכהונה לשם הכנסות בית הכנסת.
+- **EN** — The Magen Avraham cites auctioning the opening of Bereishit, with the priest stepping out if an Israelite buys it. Some permit calling the Israelite even if the priest stays, which Maharik’s wording does not support. The author warns against undermining priestly precedence to raise synagogue income.
+
+## סעיף 24 / Se’if 24
+
+### טעם הדין / Rationale
+
+- **HE** — היתר המהרי״ק עסק במנהג ותיק פעם בשנה, בהסכמת הכהנים, למימון מאור כל השנה לכבוד התורה. הכהן סירב גם להצעה לעלות ראשון בבית כנסת אחר. המחבר מגביל את ההיתר לנסיבות אלו ואוסר ללמוד ממנו למכירת עלייה רגילה לפני כהן.
+- **EN** — Maharik’s allowance involved a longstanding once-a-year custom accepted by priests to fund synagogue lighting for the entire year in honor of the Torah. The priest refused an offer to take the first aliyah at another synagogue. The author limits the precedent to those circumstances and rejects using it to sell an ordinary first aliyah ahead of a priest.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קראו כהן או לוי שאינו שם, יש אומרים שהמחליף יעלה בלי קריאת שמו מחשש פגם לראשון. אם הראשון עומד בתפילה, ניכר למה לא עלה ואפשר לקרוא למחליף בשמו. חזן או סגן כהן רשאי לקרוא לכהן אחר, וכן כהן שקנה כיבוד יכול לכבד כהן אחר. במקום שמוכרים יקראו למי שקנה.**
+- **EN** — **If the priest or Levite called is absent, some have the replacement ascend unnamed to avoid casting doubt on the first person’s status. If the first is visibly praying, the replacement may be called by name. A leader or gabbai who is a priest can call another priest, and a priest who bought an honor may give it to another priest. Where honors are sold, call the purchaser.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר שכולה כהנים מלבד ישראל אחד, לבית יוסף הישראל קורא ראשון מפני דרכי שלום. המחבר מסביר שכאן מועילה מחילת הכהנים גם אם קדימתם מן התורה. אם אינם רוצים למחול, הכהן עולה ראשון.**
+- **EN** — **In a town consisting of priests except for one Israelite, the Beit Yosef calls the Israelite first for communal peace. The author explains that the priests’ waiver works here even if their precedence is a Torah rule. If they decline to waive it, a priest goes first.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם בין הכהנים יש גם לוי וישראל, קוראים תחילה כהן לוי ישראל ואחר כך כהנים ברצף, החשוב קודם. כשיש שני לויים ושני ישראלים, קוראים פעמיים כהן לוי ישראל ולבסוף כהן.**
+- **EN** — **If a Levite and an Israelite are present among the priests, call priest, Levite and Israelite first, then consecutive priests in order of standing. With two Levites and two Israelites, repeat the priest–Levite–Israelite sequence twice and end with a priest.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין די ישראלים, אפשר לקרוא כהן אחר כהן או לוי אחר לוי כשאין ברירה, שכן כולם מכירים את הצורך. אין מדלגים על הישראלים שישנם, ועדיף להשתמש בהם להפריד בין כהנים ככל האפשר. לאחרון אפשר לקרוא כהן.**
+- **EN** — **If there are too few Israelites, consecutive priests or Levites may be called when necessary, since everyone knows why. Do not skip the Israelites who are present. It is preferable to use them to separate priestly aliyot where feasible. The final aliyah can go to a priest.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שמדין המשנה קטן עולה לשבעה, למנהג שכל העולים מברכים אינו עולה מלבד למפטיר שאינו מן המניין. לכן אינו עולה בשני וחמישי, מנחת שבת, ראש חודש או יום טוב, וגם לא למפטיר בתענית או במנחת יום הכיפורים כשהוא מן המניין.**
+- **EN** — **Although a minor counts among the seven under the Mishnah, the custom in which every reader blesses limits a minor to maftir outside the required count. A minor therefore does not take a required aliyah on Monday, Thursday, Shabbat Minchah, Rosh Chodesh or festivals, or maftir on a fast or Yom Kippur Minchah when it counts.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוליכים ספר תורה לאסירים בשעת הקריאה אפילו בראש השנה ויום הכיפורים. אם מכינים אותו שם יום או יומיים מראש מותר. בשביל אדם חשוב המחבר מתיר אף בשעת הקריאה גם כשאינו אנוס.**
+- **EN** — **Do not bring a Torah scroll to prisoners at the time of reading even on Rosh Hashanah or Yom Kippur. Bringing it a day or two in advance is permitted. For a prominent person the author allows bringing it at reading time even if the person could come to the scroll.**
+
+## סעיף 31 / Se’if 31
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים שיהא חשוב וגם אנוס, ויש מסתפקים באחד מהם, כגון חולה או אסיר, והמחבר מקיים את המורה להקל. בזכור מותר להביא לכל הדעות, והמחבר מציע גם בשאר ארבע פרשיות.
+- **EN** — Some require that the person be both prominent and unable to come, while others accept either circumstance, including illness or imprisonment. The author accepts a ruling based on the lenient view. All allow bringing the scroll for Zachor, and the author proposes extending this to the other special readings.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההיתר להביא מראש הוא כשמייחדים לספר מקום בארון או בתיבה. המנהג לדקדק שיקראו בו שלוש פעמים לקביעות. אין ליטול ספר מבית הכנסת סמוך לקריאה כדי לקרוא במקום אחר ולהחזירנו מיד, אף בימים נוראים ושמחת תורה.**
+- **EN** — **Advance transport is permitted when the scroll is given a designated place in an Ark or chest. The custom is to arrange three readings to establish a regular use. Do not take a scroll from the synagogue just before reading elsewhere and return it immediately, even on the High Holidays or Simchat Torah.**
