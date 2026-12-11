@@ -15660,3 +15660,31 @@
 
 - **HE** — **ההיתר להביא מראש הוא כשמייחדים לספר מקום בארון או בתיבה. המנהג לדקדק שיקראו בו שלוש פעמים לקביעות. אין ליטול ספר מבית הכנסת סמוך לקריאה כדי לקרוא במקום אחר ולהחזירנו מיד, אף בימים נוראים ושמחת תורה.**
 - **EN** — **Advance transport is permitted when the scroll is given a designated place in an Ark or chest. The custom is to arrange three readings to establish a regular use. Do not take a scroll from the synagogue just before reading elsewhere and return it immediately, even on the High Holidays or Simchat Torah.**
+
+# Orach Chaim — סימן 136
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי כהן ולוי קוראים לישראל לפי מעלתם: תלמידי חכמים שמונו על הציבור, הראויים להתמנות שיודעים להשיב הלכה בכל מקום, בני חכמים הממונים לכבוד אבותיהם, ראשי בתי כנסת ושאר העם. כך בשבת, יום טוב, ראש השנה ויום הכיפורים.**
+- **EN** — **After the priest and Levite, call Israelites in order of standing: scholars appointed to lead the community, scholars qualified for appointment who can answer halachic questions on any topic, sons of appointed scholars in honor of their fathers, synagogue leaders and the rest. This applies on Shabbat, festivals, Rosh Hashanah and Yom Kippur.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באשכנז מחשיבים שלישי ובספרד שישי על פי הזוהר. כשמוכרים עליות עולים הקונים, ומי שקנה את כולן ומכבד אחרים יעשה כן בכבוד התורה. מכבדים גם תומכי בית הכנסת. המחבר משבח את העולה בכוונה לעלייה שהציבור מחשיב פחותה כדי לבטל מחלוקת.**
+- **EN** — **Ashkenaz values the third aliyah and Sephardim the sixth based on the Zohar. Where aliyot are sold, purchasers go up. Someone buying all of them to give to others should honor the Torah in assigning them. Synagogue benefactors are also honored. The author commends taking an aliyah people disparage in order to end disputes.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין הבדל מהותי בין העליות, שהכל תורה אחת וברכה אחת.
+- **EN** — The aliyot have the same essential standing, with one Torah and the same blessing.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סדר החיובים תלוי במנהג. למהר״ל מפראג קודם חתן ביום חופתו או בשבת שאחריה, ואז בר מצוה, שושבינים, סנדק, מוהל, אבי הבן ויארצייט. הובא סדר בין חתנים: נושא בתולה, אלמנה, חלוצה, גרושה. במקומו מנהגים אחרים.
+- **EN** — Priority among claims to aliyot follows custom. Maharal of Prague prioritizes a groom on the wedding day or the following Shabbat, then a bar mitzvah, wedding attendants, sandek, mohel, the child’s father and yahrzeit. One cited order among grooms gives priority to marrying a virgin, widow, chalutzah and divorcée, in that order. The author’s region had different customs.

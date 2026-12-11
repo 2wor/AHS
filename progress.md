@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 136
+- **Target:** Orach Chaim, Siman 137
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–135 passed editorial and structural review, totaling 1507 se’ifim.
+- **Review status:** Simanim 1–136 passed editorial and structural review, totaling 1510 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 136 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 137 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -327,3 +327,5 @@ Siman 133 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 134 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the Monday and Thursday additions, aloud versus silent practice, the lifting and display of the scroll, and the removal procession. Next is Orach Chaim 135:1.
 
 Siman 135 is complete. All 32 se’ifim passed Hebrew source, bilingual, and structural QA. Checked weekday and Shabbat reading, make-up obligations, priestly and Levitical precedence and exceptions, minors, and bringing a Sefer Torah elsewhere. Next is Orach Chaim 136:1.
+
+Siman 136 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed customary and Talmudic priority, the sale of aliyot, and the author’s distinction between honors and the substance of an aliyah. Next is Orach Chaim 137:1.
