@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 118
+- **Target:** Orach Chaim, Siman 119
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–117 passed editorial and structural review, totaling 1297 se’ifim.
+- **Review status:** Simanim 1–118 passed editorial and structural review, totaling 1303 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 118 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 119 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -269,3 +269,5 @@ Siman 115 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 116 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the reason for the blessing's position, the distinction between prayer and quoting Scripture, and the concluding pronunciation. Next is Orach Chaim 117:1.
 
 Siman 117 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled seasonal and local rain requests, when to restore an omission, the status of whole regions and their custom, and drought petitions. Next is Orach Chaim 118:1.
+
+Siman 118 is complete. All 6 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the sequence and wording of the middle blessings, the dispute over the Ten Days of Repentance conclusion, and the connection to the author's reservation in Siman 114. Next is Orach Chaim 119:1.

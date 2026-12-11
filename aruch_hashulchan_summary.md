@@ -13809,3 +13809,62 @@
 
 - **HE** — **בעצירת גשמים קשה בקיץ, כשהתבואה מתקלקלת, המנהג לבקש ותן טל ומטר בשומע תפילה, ולא בעצירה מועטת. יש מעדיפים רק תחנונים ופסוקים על גשם. יש שכתבו לומר גם בשבת שלוש עשרה מידות ופסוקי מטר, ולא נהגו כך במקומו.**
 - **EN** — **In a severe summer drought when crops are deteriorating, the custom is to request Tal UMatar in Shome’a Tefillah, without doing so for a slight delay. Some prefer only supplications and verses about rain. Some prescribe the Thirteen Attributes and rain verses even on Shabbat, which was not customary in the author’s region.**
+
+# Orach Chaim — סימן 118
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — תקע בשופר באה אחרי ברכת השנים, שבנבואת יחזקאל תנובת הרי ישראל קודמת לשיבת ישראל. יש בה 20 תיבות כנגד פסוק התקיעה. השיבה באה לאחר קיבוץ גלויות, שאז נעשה דין ברשעים, ויש בה 24 תיבות כנגד ״ואשיבה״ ו״וארשתיך״.
+- **EN** — Teka BeShofar follows the blessing for the years because Ezekiel places the fruitfulness of Israel’s mountains before Israel’s return. Its 20 words correspond to the verse about sounding trumpets. Hashivah follows the ingathering, when the wicked are judged, and its 24 words correspond to the verses beginning ‘I will restore’ and ‘I will betroth you.’
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חותם ״מלך אוהב צדקה ומשפט״, ובעשרת ימי תשובה ״המלך המשפט״. בבית יוסף שינוי מעכב: לפני עקירת רגליים חוזר להשיבה, ואחריה לראש. לרמ״א, אם אמר ״מלך אוהב צדקה ומשפט״ אינו חוזר, ורק האומר כנוסח ״האל אוהב״ חוזר. הט״ז מחמיר אף כשאמר מלך.**
+- **EN** — **Conclude ‘King who loves righteousness and judgment,’ and during the Ten Days of Repentance, ‘the King of judgment.’ Under the strict rule a mistaken conclusion requires returning to Hashivah before stepping back or restarting afterward. The Rema counts the usual wording with ‘King’ after the fact, requiring repetition only for the version with ‘the Divine One who loves.’ The Taz requires repetition even with ‘King.’**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכאן חוזר המחבר לספק בסימן קי״ד: אפשר שהמלך הקדוש בשאר השנה אינו מעכב, ואפשר לחלק, וצריך עיון.
+- **EN** — This leads the author to reconsider Siman 114. Saying HaMelech HaKadosh during the rest of the year may count after the fact, though the cases may differ. He leaves it open.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — ולמלשינים סמוכה למשפט, שאחר המשפט כלים המלשינים, המינים והזדים. יש בה 29 תיבות כנגד שתי התורות ו־27 אותיות עם הסופיות. המחבר מביא נוסח מספר ישן בגלל שינויי המגיהים, וחותם ״שובר אויבים ומכניע זדים״.
+- **EN** — VeLaMalshinim follows judgment because after judgment informers, sectarians and the willfully wicked come to an end. Its 29 words correspond to the written and oral Torahs and 27 letter forms including the finals. Because editors altered the different versions, the author records wording from an old book, concluding ‘who breaks enemies and subdues the willfully wicked.’
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל הצדיקים אומר ״יהמו רחמיך״ בלי נא ו״פליטת סופריהם״ בלי בית, כדי לקיים 42 תיבות.**
+- **EN** — **In Al HaTzaddikim omit Na from Yehemu Rachamecha and Beit from Peleitat Sofreihem, maintaining 42 words.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחרי עקירת הרשעים תתרומם קרן הצדיקים. המניין רומז לשם בן 42 אותיות שבו נברא העולם, שנברא בשביל הצדיקים.
+- **EN** — After the wicked are uprooted, the righteous are raised. The count alludes to the 42-letter name through which the world was created, for the sake of the righteous.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בולירושלים אומר ״וכסא דוד מהרה״ בלי עבדך, לשמור על 24 תיבות.**
+- **EN** — **In VeLiYerushalayim say ‘and David’s throne speedily’ without Avdecha to maintain 24 words.**
+
+### טעם הדין / Rationale
+
+- **HE** — מעלת הצדיקים ניכרת בירושלים, ולכן בניינה בא אחר ברכתם. אחר בניין ירושלים באה מלכות דוד, ולכן את צמח דוד אחריה. יש בברכת צמח דוד 20 תיבות.
+- **EN** — The righteous flourish in Jerusalem, so its rebuilding follows their blessing. David’s kingship follows the rebuilding of Jerusalem, so Et Tzemach David comes next. That blessing has 20 words.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — שמע קולנו סמוכה לצמח דוד, שאחרי ביאת דוד באה תפילה בהר הקודש. יש בה 35 תיבות כמניין הקטע מתהלים ״שמעה ה׳ צדק״ עד ״בל יעבר פי״.
+- **EN** — Shema Kolenu follows Tzemach David because prayer on the holy mountain follows David’s arrival. Its 35 words correspond to the psalm passage from ‘Hear, Hashem, a just plea’ through ‘it will not pass my lips.’
