@@ -12785,3 +12785,136 @@
 
 - **HE** — המחבר מציע שלרמב״ם הקובע הוא שאינו מפסיק לשום מלאכה לפרנסתו. לפי זה גם בזמננו מי שאינו עושה מלאכה אינו מפסיק מתורתו לתפילה. נשאר בצריך עיון אם לשאר לומדים ההפסק בהגיע הזמן או רק כשהוא עומד לעבור.
 - **EN** — The author proposes that Rambam’s criterion is whether the person interrupts for any work to earn a living. On that reading, someone who does no work would still not interrupt Torah study for prayer today. It remains open whether others interrupt when prayer time arrives or only as it is about to pass.
+
+# Orach Chaim — סימן 107
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נזכר באמצע תפילה שכבר התפלל, פוסק אף באמצע ברכה. בספק אם התפלל, לדעה הראשונה אינו חוזר מספק דרבנן, ולרבי יוחנן לפי רש״י, התוספות ובה״ג חוזר מספק. בוודאי התפלל נשאר דין ההפסק.**
+- **EN** — **If one remembers during prayer that it was already said, stop even in mid-blessing. If unsure whether it was said, the first view dispenses with repetition because the doubt is rabbinic, while Rabbi Yochanan as read by Rashi, Tosafot and Behag permits repeating in doubt. When one knows it was already said, the rule to stop still applies.**
+
+### טעם הדין / Rationale
+
+- **HE** — אנשי כנסת הגדולה קבעו שלוש תפילות, כדניאל. גם לרמב״ם נוסח התפילה וזמניה מדרבנן. הירושלמי מביא את דברי רבי יוחנן במפורש בספק.
+- **EN** — The Men of the Great Assembly established three prayers, following Daniel. Even for Rambam the prescribed wording and times are rabbinic. The Yerushalmi cites Rabbi Yochanan explicitly about a doubt.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כבר התפלל ומצא ציבור שמתפללים, יחזור רק אם יכול להוסיף בקשה חדשה. מלשון בה״ג משמע שההיתר בחידוש הוא רק בציבור, ומתוספות משמע שגם היחיד לעצמו יכול לחזור בחידוש.**
+- **EN** — **Someone who already prayed and found a congregation praying may pray again only if able to add a new request. Behag’s wording suggests that this allowance applies only with a congregation. Tosafot imply that a person praying alone may repeat with an addition too.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב האי גאון כפי שביארו הרא״ש, תלמידי רבינו יונה והטור, בין יחיד בין בציבור יכול להוסיף תפילה בחידוש אם ודאי התפלל. כשספק אם התפלל חוזר בלי חידוש, שעצם הספק מחשיב אותה חדשה.**
+- **EN** — **Under Rav Hai Gaon as understood by Rosh, Rabbeinu Yonah’s students and the Tur, someone who definitely prayed may add another prayer with a new request, alone or with a congregation. In doubt, no new request is required, because the doubt itself makes the prayer new.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא התבררה דעת רש״י בוודאי התפלל ורוצה לחדש ביחידות.
+- **EN** — Rashi’s view on a new request in a second prayer said alone after a definite first prayer is unclear.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם יכול היחיד להוסיף תפילות נדבה. לכתחילה יחדש בכל ברכה אמצעית מעין עניינה, ודי בחידוש בברכה אחת לסמן שהיא נדבה. בשלוש ראשונות ובשלוש אחרונות אין מוסיפים, גורעים או משנים.**
+- **EN** — **Rambam allows an individual to add voluntary prayers. Ideally add a relevant request in each middle blessing. One addition suffices to mark the prayer as voluntary. In the first and last three blessings, add, omit or change nothing.**
+
+### טעם הדין / Rationale
+
+- **HE** — תפילה נוספת היא כקרבן נדבה, והחידוש מבדיל בינה לבין תפילת חובה.
+- **EN** — An additional prayer resembles a voluntary offering, and the new request distinguishes it from an obligatory prayer.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גם המסופק אם התפלל רשאי לחזור רק על דעת תפילת נדבה ובחידוש, כדין מי שבוודאי התפלל. רבינו יונה מתיר בספק בלי חידוש.**
+- **EN** — **For Rambam, even someone unsure whether they prayed may pray again only with intent to offer a voluntary prayer and with a new request, just like someone who certainly prayed. Rabbeinu Yonah permits repeating without an addition in a case of doubt.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהתחיל לשם חובה ונזכר שכבר התפלל, פוסק אף באמצע ברכה ואינו הופך את תפילתו לנדבה. לרמב״ם בערבית אינו פוסק מפני שעיקר דינה רשות. הראב״ד חולק מפני שקיבלו ערבית כחובה. המחבר מיישב שהרמב״ם נשען כאן על עיקר הדין ומציע שבכל זאת יחדש דבר.**
+- **EN** — **Someone who began the prayer as obligatory and then remembers already praying stops even during a blessing, without turning it into a voluntary prayer. Rambam makes an exception for Maariv because it was originally optional. Raavad disagrees because Maariv was accepted as obligatory. The author explains that Rambam applies the original status here and suggests still adding a new request.**
+
+### טעם הדין / Rationale
+
+- **HE** — תפילת חובה כפולה דומה להקרבת שני תמידים.
+- **EN** — Two obligatory prayers for one occasion would resemble offering two daily offerings.
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרי״ף כפי שקרא אותו הטור, ולראב״ד, אפשר להתפלל נדבה בלי חידוש. לרב האי גאון ולרמב״ם צריך חידוש. דין המוצא ציבור שמתפללים, שהרי״ף הביא בו חידוש, אינו מכריע בשאר תפילות נדבה.
+- **EN** — For Rif as read by the Tur, and for Raavad, a voluntary prayer may be said without a new request. Rav Hai Gaon and Rambam require an addition. Rif’s requirement of a new request when one finds the congregation praying does not settle other voluntary prayers.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ציבור אינו מתפלל נדבה, ויחיד אינו מוסיף מוסף לנדבה. יש מן הגאונים שאוסרים כל תפילת נדבה בשבת ויום טוב. יחיד יכול להתפלל נדבה בנוכחות הציבור.**
+- **EN** — **A congregation does not offer a voluntary prayer, and an individual does not add a voluntary Musaf. Some Geonim prohibit all voluntary prayers on Shabbat and festivals. An individual may offer a voluntary prayer in the presence of the congregation.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם אין לציבור קרבן נדבה רגיל ואין מוסף בנדבה, ובשבת ויום טוב אין מקריבים נדבות. לראב״ד עיקר נדבה לבקשת רחמים, ובתפילות שבת ויום טוב אין אלא שבח והודאה. גם אין לכפול ברכות יוצר וערבית, פירות ומצוות.
+- **EN** — Rambam bases this on the lack of a regular congregational voluntary offering or voluntary Musaf offering, and on voluntary offerings being excluded on Shabbat and festivals. Raavad explains that voluntary prayer is for requests, while Shabbat and festival prayers contain praise and thanks. Likewise, do not double the blessings of Yotzer and Maariv, or ordinary blessings over fruit and mitzvot.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל איך מתפללים מנחת נדבה אחר מנחת חובה, כשאין שוחטים וזורקים דם קרבן לאחר תמיד של בין הערביים. הוא מציע שהנדבה כנגד ההקטרה המותרת אחר התמיד כל הלילה, כיסוד תפילת ערבית.
+- **EN** — The author asks how a voluntary Minchah can follow the obligatory Minchah when slaughter and application of sacrificial blood are prohibited after the afternoon daily offering. He suggests that the extra prayer can correspond to the burning of offerings, which continues after that offering throughout the night, as in the basis of Maariv.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, ספק אם התפלל חוזר בלי חידוש. לרשב״א יתנה שתהא לחובה אם לא התפלל, ולנדבה אם התפלל. יש פוטרים בספק ערבית מפני שהיא רשות, ואין כן משמעות שאר הפוסקים.**
+- **EN** — **The Beit Yosef requires repeating without an addition when unsure whether one prayed. Rashba makes it conditional: if one did not pray it counts as obligatory, and if one did it counts as voluntary. Some exempt a doubtful Maariv because of its optional status, though other authorities imply otherwise.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר משאיר בצריך עיון כיצד תנאי הרשב״א מתיישב עם הצורך בחידוש בנדבה, ומציע שהוא נוקט כרי״ף והראב״ד.
+- **EN** — The author leaves open how Rashba’s condition fits the requirement of an addition in a voluntary prayer and suggests that Rashba may follow Rif and Raavad.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה יחדש בכל ברכה אמצעית, ולדיעבד די באחת. לטור חידוש בשומע תפילה אינו ניכר, שכן זו ברכה כללית. הרא״ש והרמ״א מצריכים בקשה על צורך שנתחדש בפועל, והבית יוסף מפרש שהקושי יכול להיות בעצם היכולת לנסח תוספת.**
+- **EN** — **Ideally add a new request in each middle blessing, while one suffices after the fact. For the Tur, an addition to Shome’a Tefillah is not distinctive because it already accommodates every request. Rosh and the Rema require that a new need actually have arisen. The Beit Yosef takes the difficulty as potentially being unable to formulate an addition.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתפלל נדבה רק מי שמכיר בעצמו שהוא זהיר וזריז ויכול לכוון מתחילה ועד סוף. בזמננו ראוי להימנע מתפילת נדבה מחמת הקושי לכוון.**
+- **EN** — **Only someone who knows they are careful, diligent and able to concentrate from beginning to end should say a voluntary prayer. Nowadays one should generally avoid voluntary prayer because concentration is difficult.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שהרא״ש עוסק במי שראוי לנדבה ובוודאי יודע לנסח תוספת, ואילו הסוגיה שאומרת שיש שאינם יודעים עוסקת בכלל הציבור.
+- **EN** — The author explains that Rosh is discussing someone suited to voluntary prayer, who can be expected to formulate an addition. The passage about those unable to do so concerns the public at large.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספק אם התפלל, גם בזמננו חוזר ומתפלל בלי חידוש ובלי תנאי, וכן יש להורות. החיי אדם פוטר והמחבר חולק.**
+- **EN** — **If one is unsure whether one prayed, repeat even nowadays without a new request or a condition. That is the practical ruling. Chayei Adam exempts the person, and the author disagrees.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרוב הפוסקים זו חובת תפילה מעיקר הדין, ולא תפילת נדבה. התנאי שהצריך הרשב״א אינו לדעת רובם.
+- **EN** — Most authorities treat the repetition as a binding prayer obligation. In the author’s view, most do not require Rashba’s condition.

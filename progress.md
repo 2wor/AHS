@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 107
+- **Target:** Orach Chaim, Siman 108
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–106 passed editorial and structural review, totaling 1186 se’ifim.
+- **Review status:** Simanim 1–107 passed editorial and structural review, totaling 1199 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 107 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 108 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -243,3 +243,9 @@ Siman 104 is complete. All 14 se’ifim passed Hebrew source, bilingual, and str
 Siman 105 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked what triggers the pause, how it is measured, and when Ashrei already provides it. Next is Orach Chaim 106:1.
 
 Siman 106 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed funeral attendants, exemptions and make-up, the different bases of women's obligation, education of children, and the scope of interruption for Torah study. Next is Orach Chaim 107:1.
+
+Siman 107 se’ifim 1–12 passed Hebrew source, bilingual, and structural batch QA. Checked uncertain versus known prior prayer, the conditions for a voluntary Amidah, the new request, limits on communal or festival prayer, and the distinct case of Maariv. The chapter remains pending at 107:13. This run reached 110 new se’ifim. Primary main was verified through Siman 106 at 1c8ea7d493a9c50f68e0505a379450ec3f4df4b1. The private backup remains pending after automatic approval review rejected the mirror.
+
+Verified one continuation for 2026-12-11 09:27:02 UTC in the original Cloud workspace, to resume at 107:13.
+
+Siman 107 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the author's final rule for an uncertain prior prayer with the earlier opinions on a conditional or voluntary Amidah and the rules for adding a request. Next is Orach Chaim 108:1.
