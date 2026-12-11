@@ -14359,3 +14359,43 @@
 
 - **HE** — יש מתירים בדיעבד גם ליחיד ששכח יעלה ויבוא בשחרית של ראש חודש לסמוך על מוסף, אף כשהתפלל ביחידות. במוסף שבת ויום טוב, יש מתירים למחליף החזן להתחיל ב״ומפני חטאנו״ או באמצע ״תכנת שבת״, שעיקר הברכה קרבנות המוסף וחתימתה.
 - **EN** — Some allow even an individual who omitted Ya’aleh VeYavo at Rosh Chodesh Shacharit to rely on Musaf after the fact, even when praying alone. At Shabbat or festival Musaf, some allow a replacement leader to start at UMipnei Chata’einu or within Tikanta Shabbat, because the Musaf offerings and conclusion are the blessing’s essential parts.
+
+# Orach Chaim — סימן 127
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהחזן כורע במודים, הציבור כורע עמו. לרמב״ם שוחים מעט ולא יותר מדי, ואין זו כריעה גמורה מארבע הכריעות שבעמידה.**
+- **EN** — **When the leader bows at Modim, the congregation bows along. Rambam requires a slight bow, distinct from the four full bows of the Amidah.**
+
+### טעם הדין / Rationale
+
+- **HE** — הציבור מראה הכנעה כשהחזן מודה בקול. המחבר מפרש שהגבלת הכריעה בירושלמי נאמרה כאן.
+- **EN** — The congregation shows humility when the leader gives thanks aloud. The author applies the Yerushalmi’s restriction on the depth of the bow here.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מפרש שכריעה זו כשאר כריעות, בלי לשחות יותר מדי. המחבר מקשה שהרמב״ם התיר כריעה מעטה בשאר מקומות רק בדיעבד, וכאן כתב כך לכתחילה.
+- **EN** — The Beit Yosef reads this as a bow like the others, without bending excessively. The author objects that Rambam normally accepts a slight bow only after the fact, while here he prescribes it initially.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים לומר מודים דרבנן בנוסח הבבלי ובלי שם בחתימה. לבית יוסף טוב לכרוע גם בסוף, והרמ״א מביא מנהג לאומרו בשחייה אחת. לרב שרירא גאון יש שחוזרים וכורעים בסוף ויש שמסיימים זקופים. המחבר מקיים את המנהגים.**
+- **EN** — **The custom follows the Bavli’s Modim DeRabbanan without Hashem’s name in the conclusion. The Beit Yosef recommends bowing at the end as well, and the Rema records a custom to say it in one bow. Rav Sherira Gaon reports both bowing again at the end and finishing upright. The author accepts the different customs.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין נשיאת כפיים בזמן הראוי לה, החזן אומר את נוסח הבקשה לברכה המשולשת. לבית יוסף עד ״ואני אברכם״, ובמנהג המחבר עד ״שלום״. עונים ״כן יהי רצון״ במקום אמן, ויש שעונים אחרי כל פסוק ומוסיפים זכות אחד האבות. במקומו מטים ראש לימין ולשמאל לסירוגין ומסיימים שלום לימין.**
+- **EN** — **When the priestly blessing could be given but is not, the leader recites the request for the threefold blessing. The Beit Yosef includes ‘and I will bless them,’ while the author’s custom ends at ‘peace.’ Respond ‘may it be His will’ in place of Amen. Some respond after each verse and add the merit of a patriarch. The author’s community alternates turning right and left and turns right for the closing word ‘peace.’**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א אומרים שים שלום בשחרית או בזמן שהחזן מזכיר את הברכה, כגון מנחה בתענית, ובשאר מנחה וערבית שלום רב. יש אומרים שים שלום במנחת שבת מפני קריאת התורה. לספרדים ולמנהג האר״י תמיד שים שלום.
+- **EN** — The Rema prescribes Sim Shalom at Shacharit and when the leader recites the priestly blessing passage, such as Minchah on a fast. At other Minchah and Maariv services say Shalom Rav. Some use Sim Shalom at Shabbat Minchah because of the Torah reading. Sephardim and the Ari use Sim Shalom throughout.
