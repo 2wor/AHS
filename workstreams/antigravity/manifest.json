@@ -5834,6 +5834,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 440,
+      "expected_source_seif_count": 20,
+      "completed_verified_seif_count": 20,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:440",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0440.md",
+      "output_sha256": "ab1e7049e34f82c4223081668fb45dd9263031fab2fd71f64627b24bbc0fb8f5",
+      "source_he_words": 2979,
+      "kitzur_he_words": 2568,
+      "he_compression_pct": 86.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "440:5-6 — Aruch HaShulchan resolves Rambam via Tanach/Mechilta meaning of gevul (entire territory, referring to control over chametz rather than land ownership).",
+        "440:11 — Notes textual puzzle in Behag mentioning theft/loss alongside negligence (tzarich iyun); rules stringently like Behag/Rosh for Torah prohibition.",
+        "440:12 — Reconciles Rambam on extortionist deposit with Raavad by distinguishing voluntary acceptance of deposit from coerced payment.",
+        "440:15 — Notes Ran cites Rashi contrary to our Rashi text on 6a.",
+        "440:20 — Strongly rejects Noda BiYehudah Tinyana 63 on selling/gifting chametz after chatzos (chalilah laasos kein), ruling like Chasam Sofer, Mekor Chaim, and R. Akiva Eiger."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
