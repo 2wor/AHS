@@ -15307,3 +15307,50 @@
 
 - **HE** — **יאמר קדושת ובא לציון בכוונה, עם התרגום. יחיד רשאי לאומרה כדין יוצר, ואת התרגום אומרים ביחידות ובלחש. אין לצאת לפני קדושה דסידרא. מכריזים לפני אשרי, ולא בינו לובא לציון. לדעת המחבר טוב לומר את שניהם בישיבה.**
 - **EN** — **Say the Kedushah of Uva LeTzion with concentration and its translation. An individual may say it as with Yotzer, and the translation is said individually and quietly. Do not leave before Kedushah deSidra. Make announcements before Ashrei, without interrupting between Ashrei and Uva LeTzion. The author prefers saying both seated.**
+
+# Orach Chaim — סימן 133
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר ובא לציון אומר החזן קדיש תתקבל. נוהגים לומר עלינו אחר כל תפילה בכוונה, בקול, בעמידה ובשמחה, להפסיק מעט קודם ״ואנחנו כורעים״ ולכרוע שם. אומרים אחריו קדיש יתום, ואף כשאין יתום יאמר מי שאין לו אב ואם, או מי שהוריו אינם מקפידים.**
+- **EN** — **After Uva LeTzion the leader says Titkabel. Say Aleinu after every service attentively, audibly, standing and joyfully. Pause before VaAnachnu Kore’im and bow there. Say Mourner’s Kaddish afterward. If no mourner is present, someone without parents, or whose parents do not object, may say it.**
+
+### טעם הדין / Rationale
+
+- **HE** — עלינו מחזק אמונה בה׳ וציפייה למלכותו. הקדיש משלים ארבעה קדישים בשחרית. במקומו אומרים ״וכסא כבודו״, ויש נוסח ״ומושב יקרו״.
+- **EN** — Aleinu strengthens faith in Hashem and hope for His sovereignty. The Kaddish completes four at Shacharit. The author’s community says VeChisei Chevodo, while another version has UMoshav Yekaro.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים שיר של יום בשחרית לזכר שיר הלויים, ודי בכך אף שבמקדש שרו גם בתמיד של בין הערביים. לאחר השיר קדיש הוא מנהג יתומים, ובלי יתום אין צורך בו.**
+- **EN** — **Say the daily psalm at Shacharit in memory of the Levites’ song. This suffices even though the Temple also had a song for the afternoon offering. Kaddish after the psalm is a mourners’ custom and is unnecessary with no mourner present.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום שיש מוסף נכון לומר את השיר היומי אחרי שחרית כמנהג ספרד. במקומו אמרוהו אחרי מוסף, ולא אמרו שירי מוסף. ספרדים אומרים ברכי נפשי בראש חודש. המחבר תמה מדוע אין אומרים את שיר מוסף שבת מהאזינו ומדוע אין נוהגים תמיד בשירי מוסף החגים.**
+- **EN** — **On days with Musaf, the author favors the Sephardic custom of saying the daily psalm after Shacharit. His community said it after Musaf and omitted the Musaf songs. Sephardim say Barchi Nafshi on Rosh Chodesh. The author questions the omission of the Shabbat Musaf song from Ha’azinu and the inconsistent use of festival Musaf songs.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספרד אומרים לאחר ובא לציון תפילה לדוד, הושיענו, שיר של יום, אין כאלהינו, פיטום הקטורת, דברי חכמים וקדיש דרבנן, ואחריהם עלינו. לרמ״א קוראים פיטום הקטורת מתוך הכתב מחשש דילוג, ולפיכך נהגו לדלג בחול כשממהרים. המדקדקים אומרים בכל יום ויש מונים באצבעות.**
+- **EN** — **The Sephardic order after Uva LeTzion is Tefillah LeDavid, Hoshi’enu, the daily psalm, Ein Kelokeinu, Pitum HaKetoret, rabbinic teachings and Kaddish DeRabbanan, followed by Aleinu. The Rema advises reading Pitum HaKetoret from the text to avoid omissions, leading to the custom of skipping it on hurried weekdays. Careful worshippers say it daily, and some count on their fingers.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביציאה אומרים ״ה׳ נחני״ ומשתחווים. המהרי״ל השתחווה שלוש פעמים ויצא בהטיה שלא להפנות עורף להיכל. כשהבימה מפסקת אין חשש.
+- **EN** — On leaving say Hashem Necheni and bow. Maharil bowed three times and left sideways so as not to turn his back to the Ark. When the bimah intervenes, there is no concern.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שאומרים ברכו אחרי הקדיש האחרון בחול למי שהחמיץ, אין אומרים אותו בשבת ויום טוב כי הכל מקדימים. במקומו של המחבר לא נהגו בברכו אחרון כלל.**
+- **EN** — **Where Barechu is repeated after the final Kaddish on weekdays for people who missed it, omit it on Shabbat and festivals because people arrive earlier. The author’s community did not repeat Barechu at all.**

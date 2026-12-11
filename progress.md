@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 133
+- **Target:** Orach Chaim, Siman 134
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–132 passed editorial and structural review, totaling 1466 se’ifim.
+- **Review status:** Simanim 1–133 passed editorial and structural review, totaling 1471 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 133 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 134 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -321,3 +321,5 @@ Siman 130 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 131 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled posture and flooring, the Ashkenazic and Sephardic texts, timing and Sefer Torah, and distinctions among the calendar, mourning, weddings and circumcision. Next is Orach Chaim 132:1.
 
 Siman 132 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the order, frequency and reasons for the closing prayers, and the individual and translation rules for Kedushah deSidra. Next is Orach Chaim 133:1.
+
+Siman 133 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed Aleinu, the two reasons for closing Kaddish, daily and Musaf songs, Sephardic closing order, and the custom of a final Barechu. Next is Orach Chaim 134:1.
