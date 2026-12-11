@@ -15688,3 +15688,78 @@
 
 - **HE** — סדר החיובים תלוי במנהג. למהר״ל מפראג קודם חתן ביום חופתו או בשבת שאחריה, ואז בר מצוה, שושבינים, סנדק, מוהל, אבי הבן ויארצייט. הובא סדר בין חתנים: נושא בתולה, אלמנה, חלוצה, גרושה. במקומו מנהגים אחרים.
 - **EN** — Priority among claims to aliyot follows custom. Maharal of Prague prioritizes a groom on the wedding day or the following Shabbat, then a bar mitzvah, wedding attendants, sandek, mohel, the child’s father and yahrzeit. One cited order among grooms gives priority to marrying a virgin, widow, chalutzah and divorcée, in that order. The author’s region had different customs.
+
+# Orach Chaim — סימן 137
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים לפחות עשרה פסוקים לשלושה עולים בשני, בחמישי ובמנחת שבת. גם פסוק ״וידבר״ עולה למניין. בפורים קוראים את תשעת פסוקי ויבא עמלק, מפני שנשלם העניין.**
+- **EN** — **Read at least ten verses for three aliyot on Monday, Thursday and Shabbat Minchah. An introductory verse beginning VaYedaber counts. On Purim read the nine verses of VaYavo Amalek, since the passage is complete.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הובא טעם נוסף על מעשה עמלק הקטוע בשם הירושלמי. המחבר לא מצאו ומצא שם שהקריאה היא מסדר היום.
+- **EN** — Another explanation attributed to the Yerushalmi links the short reading to Amalek’s attempt to cut Israel short. The author did not find this there and instead found that it is the prescribed reading for the day.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתוך עשרה פסוקים אחד קורא ארבעה. כל אחד משלושת העולים יכול להיות הקורא ארבעה, ואין הדבר נקבע לפי עלייתו.**
+- **EN** — **Of ten verses, one reader reads four. Any of the three readers can do so, regardless of position.**
+
+### טעם הדין / Rationale
+
+- **HE** — לראשון מעלת הקדימה, לאחרון מעלין בקודש, ולאמצעי דמיון לנר האמצעי של המנורה. המחבר שומר דין זה גם כשבעל הקריאה קורא לכולם.
+- **EN** — The first has precedence, the last reflects ascending in sanctity, and the middle corresponds to the central lamp of the menorah. The author retains this flexibility when a designated reader reads for all.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י כשיש רווח טוב שכל אחד יקרא ארבעה, אך המנהג מחלק לפי הפרשיות. המחבר תמה על כמה חלוקות, ובפרט על תשעה פסוקים בוילך. הוא מציע שהעניין נחשב שלם כסדר עמלק, ומשאיר בצריך עיון.
+- **EN** — Rashi favors four verses for each reader where space permits, but customary divisions follow the passages. The author questions some divisions, especially nine verses in Vayelech. He suggests the passage may count as complete like Amalek’s reading and leaves it open.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דילג פסוק בקריאה קצרה של חול, מנחת שבת או מועד, אינו חוזר כשנשאר המניין, עשרה בשלושה עולים וחמישה עשר בחמישה ביום טוב. אם לא הגיע למניין חוזר, ויש צד להכשיר תשעה. בשבת שחרית חוזר אף לאחר קדיש, החזרת הספר ומוסף. קורא בברכות את הפסוק המדולג ועוד שניים, בדרך כלל לאחריו, ואם יש הפסק פרשה לפני ההמשך יקדים שניים לפניו.**
+- **EN** — **If a verse was skipped in a short weekday, Shabbat Minchah or festival reading, do not repeat if the required total remains, ten for three readers or fifteen for five on a festival. Otherwise repeat, though nine may suffice. On Shabbat morning correct the omission even after Kaddish, returning the scroll or Musaf. Read the skipped verse with two others and both blessings, usually taking the two afterward. If a paragraph break follows the omitted verse, take the two before it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עלה וקרא רק שני פסוקים ובירך, חוזרים עליהם ומוסיפים שלישי. בשבת יכול אחר לקרוא, ובקריאת שלושה יקרא אותו עולה כדי שלא ייראה כמוסיף. אם נזכרו מיד לפני שקראו לאחר, מוסיף פסוק ומברך רק לאחריו כדעת הט״ז. אם כבר עלה אחר, חוזר בברכה לפניה ולאחריה.**
+- **EN** — **If a reader said only two verses and blessed, read them again with a third. On Shabbat someone else may read, but for a three-aliyah reading use the same person to avoid appearing to add an aliyah. If noticed immediately before the next person is called, add a verse and say only the closing blessing, following the Taz. If another already went up, repeat with both blessings.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשעה פסוקים, שלושה לכל אחד, מועילים בדיעבד כשלא דילגו. בפחות מתשעה המחבר מחייב תיקון גם אם חזרו על פסוק. אם הספר עדיין במקומו ולא אמרו קדיש, משלים השלישי. לאחר שסילקו את הספר או אמרו קדיש חוזרים כולם.**
+- **EN** — **Nine verses, three for each reader, count after the fact when there was no skipped verse. With fewer than nine, the author requires correction even if a verse was repeated. If the scroll is still in place and Kaddish has not been said, the third reader completes the reading. After removal or Kaddish all read again.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפרשת פרה אם פסקו ב״הגר הגר בתוכם״ לפני עיקר דיני הטהרה, חוזרים מתחילת הפרשה בברכות. למחבר אם סיימו ״מים חיים אל כלי״ או רק דילגו פסוק, אין חוזרים. כשהרגישו מיד אחרי הברכה האחרונה, משלימים ומברכים לאחריה בלבד, ויש חולקים. כך בעיקר עניין של החודש או קריאת חג.**
+- **EN** — **For Parah, if one stopped at ‘the stranger dwelling among them’ before the principal purification laws, restart with both blessings. The author does not require repeating if the reading ended at ‘living water into a vessel’ or only skipped a verse. If noticed immediately after the closing blessing, complete the passage with only the closing blessing, though others disagree. The same principle applies to the core material of HaChodesh or a festival reading.**
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במפטיר שבת חול המועד סוכות שקרא וביום השני בלבד וגללו, יש משלימים וביום השלישי בלי ברכות ויש מחייבים ברכות כי הוא עיקר הקריאה. המחבר מקל בספק ברכות אף שהטעם של המחמירים נראה לו.
+- **EN** — When maftir on Shabbat Chol HaMoed Sukkot read only ‘on the second day’ and the scroll was rolled up, some add ‘on the third day’ without blessings. Others require blessings because the third-day passage is the main reading. The author is lenient in the doubt over blessings even though he finds the stricter rationale persuasive.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזרה על מה שקרא הקודם אינה עולה למניין. תוספת שלושה פסוקים חדשים מועילה, ובדוחק גם שניים כר״ח, אבל אחד אינו רוב. בסוכות חוזרים מחוסר מקום מספיק. לכתחילה מתחילים בפסוקים חדשים. כשאינו עולה למניין יש מתירים לקרות חזרה ויש אוסרים אף אז.**
+- **EN** — **Repeating the previous reader’s verses does not count toward the required aliyot. Adding three new verses counts, and if needed two suffice as on Rosh Chodesh. One is not a majority. On Sukkot passages are repeated because there is insufficient material. Ideally begin with new verses. Some permit an extra repeat reading outside the required count, and others prohibit it.**
