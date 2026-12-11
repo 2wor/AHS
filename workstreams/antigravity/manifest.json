@@ -6009,6 +6009,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 446,
+      "expected_source_seif_count": 12,
+      "completed_verified_seif_count": 12,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:446",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0446.md",
+      "output_sha256": "ddb540def2672a91a48264df27c8033f807abc4e6f80e64b87c5df5b64e6119c",
+      "source_he_words": 1579,
+      "kitzur_he_words": 687,
+      "he_compression_pct": 43.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "446:5 — Aruch HaShulchan rejects muktzeh-only rationale for Rambam (Taz/Magen Avraham), explaining via biblical grinding/winnowing concerns.",
+        "446:9 — Records dispute on destroying chametz on second day Yom Tov (Magen Avraham/Taz lenient to cast in river/privy vs. Tur/Chok Yaakov/Eliyah Rabbah stringent)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
