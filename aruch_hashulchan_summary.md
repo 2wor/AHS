@@ -12089,3 +12089,84 @@
 
 - **HE** — **משא ארבעה קבין מניח על הקרקע. בפחות מזה יכול להפשילו לאחוריו אם חושש מגניבה או מוכרח להתפלל בהליכה. כשיכול להניחו ולהתפלל מעומד, יניחו אף בפחות מארבעה. לא יחזיק מקל בידו, אלא יניחנו לפניו אם צריך להשגיח עליו. משקפיים המונחים היטב מותרים.**
 - **EN** — **Set a load of four kav on the ground. With a smaller load one may shift it behind the shoulders if there is a concern of theft or one must pray while walking. If able to put it down and pray standing, do so even with a smaller load. Do not hold a walking stick. Set it in front if it needs watching. Securely positioned eyeglasses are permitted.**
+
+# Orach Chaim — סימן 98
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכוון לפירוש מה שמוציא בשפתיו, יראה עצמו כאילו השכינה כנגדו, ויסיר מחשבות המטרידות אותו. כשם שהיה מסדר דבריו היטב לפני מלך בשר ודם, כל שכן לפני הקב״ה היודע מחשבותיו.**
+- **EN** — **Attend to the meaning of the words spoken, picture the Divine Presence before oneself and clear distracting thoughts. Just as one would carefully arrange one’s words before an earthly king, all the more before Hashem, who knows one’s thoughts.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חסידים הגיעו בהתבודדותם ובכוונתם למדרגה קרובה לנבואה. בזמננו עיקר המאמץ להבין את המילים ולשפוך את הלב בתפילה.
+- **EN** — Through solitude and concentration, pious people approached the level of prophecy. In our time the main effort is to understand the words and pour out the heart in prayer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכנסה מחשבה זרה בתפילה, ישתוק עד שתעבור ויחשוב במה שמכניע ומכוון את הלב לשמים. קודם התפילה יתבונן ברוממות הקב״ה ובשפלות האדם ויסיר תענוגי העולם מלבו. אין לנשק את בניו הקטנים בבית הכנסת, כדי לקבוע שאין אהבה כאהבת המקום.**
+- **EN** — **When a distracting thought enters during prayer, pause until it passes and think of what humbles the heart and directs it to Heaven. Before prayer, reflect on Hashem’s greatness and human lowliness and set aside worldly pleasures. Do not kiss one’s small children in the synagogue, to impress on the heart the primacy of love for Hashem.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מציעים להעביר יד ימין על המצח שלוש פעמים קודם תפילה ולומר בכל פעם את הפסוק ״לב טהור ברא לי״, ואם תבוא מחשבה זרה בתפילה להרהר בו.
+- **EN** — Some suggest passing the right hand over the forehead three times before prayer, saying the verse beginning ‘Create a pure heart for me’ each time, and then thinking of it if a distracting thought arises during prayer.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוונות נסתרות שבתפילה אינן לכל אדם. מי שאינו צדיק גמור ופרוש, או שאינו חכם גדול בנגלה ובנסתר, מוטב שיכוון את פירוש המילים בלבו.**
+- **EN** — **The mystical intentions of prayer are beyond many people. Someone who lacks complete righteousness and detachment, or great learning in both revealed and mystical Torah, should concentrate on the meaning of the words.**
+
+### טעם הדין / Rationale
+
+- **HE** — אנשי כנסת הגדולה רמזו בתפילה עניינים נסתרים, והזוהר מזהיר מייחוד בלי כוונת הלב, רצון ויראה.
+- **EN** — The Men of the Great Assembly alluded to mystical matters in the prayers, and the Zohar warns against undertaking a unification without heartfelt intent, will and awe.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להתפלל במקום או בשעה המבטלים כוונה, כגון מחמת כעס, צער, טורח הדרך או ריח חזק. הטור והבית יוסף כתבו שבזמננו אין נזהרים בכל זה לפי שאין מכוונים כל כך. יתפלל בנחת ובתחנונים כעני בפתח, ולא כמי שמבקש להיפטר ממשא.**
+- **EN** — **Avoid praying where or when concentration is impossible, such as because of anger, distress, travel fatigue or a strong smell. The Tur and Beit Yosef write that these restrictions are not generally observed nowadays because concentration is limited. Pray calmly and pleadingly, like a poor person at the door, without treating prayer as a burden to discharge.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אמירת לשון תחנונים אינה מספיקה כשהוא חושב רק לצאת ידי חובה; יחשוב שהוא צריך דבר ומבקשו מהמלך.
+- **EN** — The wording of supplication alone does not suffice when one thinks only of discharging the duty. Think of actually needing something and asking it of the King.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפילה במקום קרבן, ולכן יכוון בלא מחשבה זרה, יעמוד ברגליים מכוונות, יקבע מקום ולא יחצוץ בינו לקיר. יעמוד באימה ויראה ויהדר בבגדים נאים כשידו משגת. טוב לייחד מכנסיים לתפילה כששלו מתלכלכים, וכן מנעלים נקיים.**
+- **EN** — **Prayer stands in place of an offering. Concentrate without foreign thoughts, stand with feet aligned, choose a fixed place and avoid a barrier between oneself and the wall. Stand with awe and wear fine clothing when one can afford it. It is good to set aside trousers for prayer when ordinary trousers become soiled, and to wear clean shoes.**
+
+### טעם הדין / Rationale
+
+- **HE** — מחשבת פיגול וחציצה פוסלות בעבודה, שלכל חלק ממנה מקום קבוע, והכהנים עובדים בעמידה ובבגדי כהונה.
+- **EN** — Improper intent and a barrier invalidate the Temple service, whose acts have assigned places. Priests serve standing and in priestly garments.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם כשכיוון אל יחשוב שהוא ראוי שתיענה בקשתו. יבקש בענווה ויתלה את המענה בחסדי הקב״ה.**
+- **EN** — **Even after praying with concentration, do not presume to deserve an answer. Ask humbly and rely on Hashem’s kindness.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבוטח בזכויותיו גורם שיפשפשו במעשיו ויזכירו את עוונותיו.
+- **EN** — Relying on one’s merits invites scrutiny of one’s deeds and recollection of one’s sins.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמונה עשרה שלוש ראשונות שבח, אמצעיות בקשה ושלוש אחרונות כפרידה אחרי קבלת הבקשה. ישים עצמו כעני, וב״עוזר דלים״ ישתתף בצער השכינה. יעמוד ב״תהילות לאל עליון״, ולפני ״צור ישראל״ יפסע שלוש לאחור ויחזור למקומו להתפלל בעיניים סגורות ובכוונה.**
+- **EN** — **The first three blessings of the Amidah offer praise, the middle ones present requests and the last three are a parting after receiving what was asked for. Think of oneself as poor, and at Ozer Dalim share the sorrow of the Divine Presence. Stand at Tehillot Le’El Elyon and before Tzur Yisrael take three steps back, return to one’s place and pray with eyes closed and concentration.**
