@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 96
+- **Target:** Orach Chaim, Siman 97
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–95 passed editorial and structural review, totaling 1103 se’ifim.
+- **Review status:** Simanim 1–96 passed editorial and structural review, totaling 1105 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 96 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 97 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -221,3 +221,5 @@ Verified one continuation for 2026-12-11 04:13:09 UTC in the original Cloud work
 Siman 94 is complete. All 23 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled geographic orientation, custom and facing the congregation with the rules for travelers, a sick person, supported standing, and prayer repeated after sitting. Next is Orach Chaim 95:1.
 
 Siman 95 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked feet and fallback posture, the approach to prayer, direction of eyes and heart, local hand posture, and the extension through Kedushah. Next is Orach Chaim 96:1.
+
+Siman 96 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Distinguished prohibited distractions, initially avoidable objects, and prayer aids or a lulav used for a mitzvah. Next is Orach Chaim 97:1.

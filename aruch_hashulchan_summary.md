@@ -11992,3 +11992,29 @@
 
 - **HE** — הנחת יד על יד שונה מחיבוק האצבעות בשעת צער. יש הנוהגים לכוון את פרק הזרועות לפניו, ויש כופפים את האגודל לתוך כף היד.
 - **EN** — Resting one hand on the other differs from interlacing the fingers in times of distress. Some position the middle joints of the arms toward the worshipper’s face, and some bend the thumb into the palm.
+
+# Orach Chaim — סימן 96
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתפילת שמונה עשרה אסור לאחוז תפילין, ספר תורה, סכין, מעות, קערה או כיכר, שהחשש שייפלו מטריד. גם חוט או מטפחת שאין חשש בנפילתם, לכתחילה לא יאחז. מי שאחז אינו חוזר להתפלל מחמת זה, אף שיש מחייבים חזרה בחפצים האסורים.**
+- **EN** — **During the Amidah one may not hold tefillin, a Torah scroll, a knife, money, a bowl or a loaf, because concern that they might fall distracts from prayer. Initially one should avoid holding even thread or a handkerchief whose fall poses no concern. Holding an item does not require repeating the prayer, though some require repetition for the prohibited items.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף בזמן שחזרו מחמת חסרון כוונה, לא חזר אלא אם ידע שלא כיוון מחמת החפץ. בזמננו אין חוזרים מחמת חסרון כוונה.
+- **EN** — Even when lack of concentration warranted repetition, it did so in this case only if one knew that the object had prevented concentration. Nowadays one does not repeat for lack of concentration.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לאחוז לולב בסוכות או סידור ומחזור שמתפלל מתוכם. ייטול את הסידור קודם שמונה עשרה ולא יחפש אחריו באמצע, אבל אם היה מוכן במקומו מותר ליטלו אף באמצע. תפילה מתוך סידור או בעל פה לפי מה שמסייע לאדם לכוון.**
+- **EN** — **One may hold a lulav on Sukkot or a siddur or machzor used for prayer. Pick up the prayer book before the Amidah and do not look for it during prayer, but one already prepared in place may be picked up even then. Use a prayer book or pray by heart according to what helps one concentrate.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחיזה לצורך מצוה בזמנה אינה מטרידה, וכל שכן כשמשמשת לתפילה עצמה.
+- **EN** — Holding an item for a mitzvah at its proper time need not distract, and all the more when the item serves the prayer itself.
