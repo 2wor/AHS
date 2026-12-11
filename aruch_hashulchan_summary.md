@@ -15239,3 +15239,71 @@
 
 - **HE** — **אדם חשוב לא ייפול על פניו בתפילה בעד הציבור בלי ביטחון שייענה כיהושע. יש מגבילים זאת כשעושה כן בפני הציבור, והמחבר מחיל גם בביתו כשמתפלל בעדם. הרמ״א חושש לפישוט ידיים ורגליים אף בלי רצפת אבנים. בהטיה כשאין אבן, או כשפורסים עשבים או כיסוי להפסיק בינו לקרקע, יש היתר. כן נוהגים בהשתחוויה ביום הכיפורים ובראש השנה.**
 - **EN** — **A prominent person should not fall on the face when praying for the community unless sure of being answered like Yehoshua. Some limit this to doing so in public, while the author applies it at home when praying for the community. The Rema is stringent about full prostration even without stone flooring. One may tilt to the side where there is no stone, or place grass or another covering between oneself and the ground. This is the practice for prostration on Yom Kippur and Rosh Hashanah.**
+
+# Orach Chaim — סימן 132
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי חצי קדיש אומרים אשרי, למנצח, ובא לציון ואתה קדוש. אומרים תהילה לדוד פעמיים בשחרית ופעם אחת במנחה, ולא בערבית.**
+- **EN** — **After half Kaddish say Ashrei, LaMenatze’ach, Uva LeTzion and VeAtah Kadosh. Say Tehillah LeDavid twice at Shacharit and once at Minchah, with no recitation at Maariv.**
+
+### טעם הדין / Rationale
+
+- **HE** — חכמים שיבחו את האומרו שלוש פעמים ביום. מספר האמירות כנגד הקדושות שבהן הציבור מקדש, מלבד יוצר. המזמור מחבר בין רוממות ה׳ לרחמיו ולפרנסתו את בריותיו, כדרך שקדושת ה׳ אינה מונעת שכבודו מלא את הארץ.
+- **EN** — The sages praised saying it three times a day. The number corresponds to the Kedushah passages in which the congregation sanctifies Hashem, excluding Yotzer. The psalm links Hashem’s greatness to His mercy and sustenance of creatures, just as His holiness is compatible with His glory filling the earth.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לאחר מזון הנפש בשמע, בתפילה ובמצוות, מבקשים באשרי את מזון הגוף, בייחוד ב״פותח את ידך״. שני הפסוקים שלפני תהילה לדוד ו״ואנחנו נברך״ שאחריו משווים את הנוסח לאשרי שבפסוקי דזמרה.
+- **EN** — After nourishing the soul through Shema, prayer and mitzvot, Ashrei asks for bodily sustenance, especially at Pote’ach Et Yadecha. The two introductory verses and the closing VaAnachnu Nevarech match the Ashrei of Pesukei DeZimrah.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — אחרי בקשת פרנסה אומרים ״יענך ביום צרה״. יעקב שטרח בגידול בניו ובפרנסתם מבקש רחמים עליהם, וה׳ שהצילו מצרות נמצא עם ישראל בצרתם. המזמור מבטא ביטחון בה׳ גם לאחר החורבן ונאמר אחר שמונה עשרה כדוד, שאמרו לאחר שמונה עשר מזמורים לפי מניין חכמים.
+- **EN** — The request for sustenance is followed by ‘May He answer you in a day of distress.’ Yaakov, who labored to raise and support his children, pleads for them. Hashem rescued him and is with Israel in distress. The psalm voices trust after the destruction and follows the Amidah just as David said it after eighteen psalms according to the sages’ count.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — אחרי ״יענך ביום צרה״ אומרים ״ובא לציון גואל״ ו״ואני זאת בריתי״ כפי סדר ישעיה. הברית מבטיחה שהתורה לא תשתכח בצרות, וכך נתחזקה בימי התנאים והאמוראים אחר החורבן.
+- **EN** — After the psalm about distress, say ‘a redeemer will come to Zion’ and the covenant verse in Isaiah’s order. The covenant promises Torah will not be forgotten through adversity, as illustrated by its growth among the Tannaim and Amoraim after the destruction.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — קדושה דסידרא ואמן יהא שמיה רבה מקיימים את העולם אחר החורבן. לרש״י קריאת הפסוקים ותרגומם משלבת קדושת השם ולימוד תורה לכל ישראל. המחבר מוסיף שהקדושה והקדיש משתפים את כבוד ה׳ בצער ישראל ובגלות השכינה, ומבקשים גילוי מלכותו והסרת הקללה.
+- **EN** — Kedushah deSidra and Amen Yehei Shemei Rabbah sustain the world after the destruction. Rashi explains that reading and translating the verses give everyone a share in sanctifying Hashem’s name and studying Torah. The author adds that Kedushah and Kaddish link Hashem’s honor to Israel’s distress and the exile of the Divine Presence, asking for His sovereignty to be revealed and the curse removed.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתרגמים את הקדושה כדי שיבינו הכול, כפי שדיברו ארמית בבבל. יש אומרים את התרגום בלחש ויש שאינם מקפידים.**
+- **EN** — **Translate Kedushah so all can understand, as Aramaic was spoken in Babylonia. Some say the translation quietly, while others do not insist on this.**
+
+### טעם הדין / Rationale
+
+- **HE** — ואתה קדוש מקדים שה׳ חפץ בשבח ישראל, ובכך מצדיק אמירת קדושה נוספת.
+- **EN** — VeAtah Kadosh introduces the additional Kedushah by affirming that Hashem desires Israel’s praises.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — אחר הקדושה מבקשים שישמרנה לנו לכוף את היצר ויכפר על העבר. מצדיקים את הדין, בוטחים בקיום ההבטחות לאבות ובפרנסה יום־יום, ומוסיפים את שלושת פסוקי הביטחון שהירושלמי שיבח. מודים על התורה ומבקשים לשמור חוקיה. ״יגדיל תורה ויאדיר״ מזכיר גם לטרוד בפרנסתו ללמד את בניו ולהחזיק בלומדים.
+- **EN** — After Kedushah ask that it be preserved to curb the inclination and that past sins be forgiven. Acknowledge the judgment, trust the promises to the patriarchs and daily sustenance, and recite the three verses of trust commended by the Yerushalmi. Thank Hashem for Torah and ask to keep its laws. ‘Magnify Torah and glorify it’ reminds even those occupied with earning a living to teach their children and support Torah study.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יאמר קדושת ובא לציון בכוונה, עם התרגום. יחיד רשאי לאומרה כדין יוצר, ואת התרגום אומרים ביחידות ובלחש. אין לצאת לפני קדושה דסידרא. מכריזים לפני אשרי, ולא בינו לובא לציון. לדעת המחבר טוב לומר את שניהם בישיבה.**
+- **EN** — **Say the Kedushah of Uva LeTzion with concentration and its translation. An individual may say it as with Yotzer, and the translation is said individually and quietly. Do not leave before Kedushah deSidra. Make announcements before Ashrei, without interrupting between Ashrei and Uva LeTzion. The author prefers saying both seated.**
