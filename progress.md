@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 128
+- **Target:** Orach Chaim, Siman 129
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–127 passed editorial and structural review, totaling 1362 se’ifim.
+- **Review status:** Simanim 1–128 passed editorial and structural review, totaling 1434 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 128 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 129 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -293,3 +293,23 @@ Siman 125 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 126 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed correction and replacement, the Yerushalmi’s wording, exceptions based on Mussaf, and errors during the leader’s silent Amidah. Next is Orach Chaim 127:1.
 
 Siman 127 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked congregational bows and Modim variants, when the leader says the priestly blessing passage, the responses to it, and the closing peace formulas. Next is Orach Chaim 128:1.
+
+Siman 128 batch through se’if 8 passed source, bilingual, and structural QA. Checked obligation, Temple timing, minyan, and the distinction between a non-priest and an exempt or disqualified priest.
+
+Siman 128 batch through se’if 16 passed source, bilingual, and structural QA. Checked the call, leaving for exemption, footwear, handwashing, and movement at Retzeh.
+
+Siman 128 batch through se’if 24 passed source, bilingual, and structural QA. Checked liturgical order and timing, orientation, preliminary blessing, hand position, and required language, posture, and voice.
+
+Siman 128 batch through se’if 32 passed source, bilingual, and structural QA. Checked turns, Temple practice, prompts and responses, and the role of a priest serving as prayer leader.
+
+Siman 128 batch through se’if 40 passed source, bilingual, and structural QA. Checked when the only priest is the leader, prompter customs, who receives the blessing, congregational silence, and what counts as an addition.
+
+Siman 128 batch through se’if 48 passed source, bilingual, and structural QA. Checked interruption of prayer, visible differences and familiarity, pronunciation, and the age distinctions for blessing alone or regularly.
+
+Siman 128 batch through se’if 56 passed source, bilingual, and structural QA. Checked marriage and age, alleged or established wrongdoing, repentance and disqualification, and the thresholds for wine and other drinks.
+
+This run reached 110 new se’ifim from 119:6 through 128:56. The first 56 se’ifim of Siman 128 passed batch QA. Siman 128 is pending at 128:57. Primary main was verified through Siman 127 at 565c1315b1ef8f94052f903dbce07d0c7e702531. The private backup remains pending after automatic approval review rejected the mirror.
+
+Verified one continuation for 2026-12-11 19:50:19 UTC in the original Cloud workspace, to resume at 128:57.
+
+Siman 128 is complete. All 72 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the 56 previously checked entries with the remaining rules on priestly status, mourning and festival customs, the timing of the congregational petition, and waiver of priestly honor. Next is Orach Chaim 129:1.

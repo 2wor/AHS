@@ -14399,3 +14399,629 @@
 
 - **HE** — לרמ״א אומרים שים שלום בשחרית או בזמן שהחזן מזכיר את הברכה, כגון מנחה בתענית, ובשאר מנחה וערבית שלום רב. יש אומרים שים שלום במנחת שבת מפני קריאת התורה. לספרדים ולמנהג האר״י תמיד שים שלום.
 - **EN** — The Rema prescribes Sim Shalom at Shacharit and when the leader recites the priestly blessing passage, such as Minchah on a fast. At other Minchah and Maariv services say Shalom Rav. Some use Sim Shalom at Shabbat Minchah because of the Torah reading. Sephardim and the Ari use Sim Shalom throughout.
+
+# Orach Chaim — סימן 128
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה על הכהנים לברך את ישראל גם בזמן הזה. במקדש בירכו אחר הקטורת והקטרת איברי התמיד.**
+- **EN** — **Priests have a positive commandment to bless Israel, also nowadays. In the Temple they blessed after the incense and the burning of the limbs of the daily offering.**
+
+### טעם הדין / Rationale
+
+- **HE** — במילואים נשא אהרן את ידיו וברך בגמר עשיית הקרבן.
+- **EN** — At the inauguration Aharon raised his hands and blessed when the offering was completed.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתפילה הכהנים עוקרים רגליהם לדוכן ברצה, מברכים קודם שים שלום ונשארים עד סוף ברכת השלום.**
+- **EN** — **In prayer, the priests begin moving to the platform at Retzeh, bless before Sim Shalom and remain through the conclusion of the blessing for peace.**
+
+### טעם הדין / Rationale
+
+- **HE** — התפילה במקום קרבן. הבקשות מסתיימות בשומע תפילה, וברכת כהנים הסמוכה לסיום התפילה מסתיימת בשלום. הכהנים יורדים לאחר הגמר כאהרן בגמר העבודה.
+- **EN** — Prayer stands for the offering. The petitions end with Shome’a Tefillah. The priestly blessing near the end of prayer concludes with peace. The priests step down after the service ends, as Aharon did.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן שחיסר תיבה לא קיים את המצוה וברכתו לבטלה, ש״כה תברכו״ מעכב.**
+- **EN** — **A priest who omits a word has not fulfilled the commandment, and the blessing is in vain because ‘thus shall you bless’ requires this form.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״ושמו את שמי״ מלמד על חביבות הברכה. לרבי ישמעאל ״ואני אברכם״ מוסב לכהנים, ולרבי עקיבא ה׳ מסכים לברכת ישראל, והכהנים מתברכים מ״ואברכה מברכיך״.
+- **EN** — ‘They shall place My name’ shows the importance of the blessing. Rabbi Yishmael reads ‘I will bless them’ as referring to the priests. Rabbi Akiva takes it to mean Hashem confirms the blessing for Israel, while priests receive a blessing under ‘I will bless those who bless you.’
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן הכשר ואינו עולה מבטל עשה אחד ונחשב כעובר על שלושה: כה תברכו, אמור להם ושמו את שמי. לישראל יש חיוב לקבל את הברכה. המחבר אינו מונה זאת כעשה עצמאי, בניגוד ללשון ספר חרדים.**
+- **EN** — **An eligible priest who does not ascend forgoes one positive commandment and is treated as violating three Scriptural directives: ‘thus shall you bless,’ ‘say to them,’ and ‘they shall place My name.’ An Israelite must receive the blessing. The author does not count that as a separate positive commandment, despite the wording of Sefer Chareidim.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אדם האומר ״כהן אני״ נאמן לנשיאת כפיים. המגן אברהם חולק משום איסור עשה לזר, והמחבר מקיים את פסק הרמ״א.**
+- **EN** — **The Rema trusts someone’s declaration ‘I am a priest’ for the priestly blessing. The Magen Avraham objects because a non-priest is prohibited by a positive commandment, and the author upholds the Rema.**
+
+### טעם הדין / Rationale
+
+- **HE** — מן התורה אדם נאמן על שלו. הגבלות הנאמנות בתרומה נתקנו מפני החשש שיעלו ממנה ליוחסין, ואינן קובעות דין זה בזמננו.
+- **EN** — Torah law credits a person concerning their own status. Limitations for terumah arose because it could establish priestly lineage, and do not govern this case nowadays.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — רבי יוסי אמר שהיה עולה לדוכן אילו ביקשו חבריו אף שאינו כהן. המחבר מבאר כדעת המהרש״א שעלייה בלי אמירה אינה אסורה. זר המברך עובר בעשה, והברכה המקדימה מפיו לבטלה.
+- **EN** — Rabbi Yose said he would ascend the platform at his colleagues’ request although he was no priest. The author follows Maharsha in allowing ascent without recitation. A non-priest who gives the blessing violates a positive commandment, and the introductory blessing would be in vain.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מחלק בין זר לבדו לזר העומד עם כהנים. לדעת המחבר יכול לומר את הפסוקים עם הכהנים בלי ברכה ובלי כוונה לברך בעצמו, אבל לבדו אסור גם בלי הברכה המקדימה.**
+- **EN** — **The Rema distinguishes a non-priest alone from one standing with priests. The author allows reciting the verses with priests without the introductory blessing or intent to confer a blessing personally. Doing so alone is prohibited even without the introductory blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת המצוה אינה מעכבת, ולכן בלעדיה עדיין יש איסור כשעומד לבדו ומברך את העם.
+- **EN** — The introductory blessing does not determine whether the act counts, so omitting it does not permit a non-priest to bless the people alone.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נשיאת כפיים בפחות מעשרה, והכהנים מן המניין. כהן שנפסל מלברך אסור לעלות. מי שרק פטור יכול לברך אם רצה, ומכל מקום נכון שיצא מבית הכנסת אם אינו מברך.**
+- **EN** — **The priestly blessing requires ten, counting the priests. A disqualified priest may not ascend. A priest who is merely exempt may bless voluntarily, though if refraining it is proper to leave the synagogue.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם הכהנים בכלל הברכה, ונצרכת השראת השכינה האמורה בעשרה.
+- **EN** — The priests share in the blessing, which requires the Divine Presence associated with ten.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן אינו עובר כשלא היה בשעת קריאת כהנים, או כשלא עקר ברצה ולא אמרו לו לעלות או ליטול ידיו. אם כבר בירך באותו יום אינו עובר אף שקראוהו. כהן יחיד מברך בלי קריאת כהנים, ולדעת המחבר עובר אם אמרו לו לעלות וסירב. אפשר שגם רבינו פרץ מודה בזה.**
+- **EN** — **A priest does not violate the commandment if absent for the call of Kohanim, or if he did not move at Retzeh and was not asked to ascend or wash. If he already blessed that day, there is no violation even if called again. A lone priest blesses without a call of Kohanim, but the author holds that declining an express request is a violation. Rabbeinu Peretz may agree.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן שאינו עולה מחמת חולשה יוצא בשעת קריאת כהנים. נהגו לצאת קודם רצה ולהישאר בחוץ עד גמר הברכה שלא ייחשד בפסול. העושה סימן לחולשתו יכול לצאת רק בשעת הקריאה. לדעת המחבר, מי שאסור לעלות אף מדרבנן רשאי להישאר בפנים.**
+- **EN** — **A priest refraining due to weakness leaves for the call of Kohanim. It is proper to go out before Retzeh and customary to stay out until the blessing ends to avoid suspicion of disqualification. Someone visibly signaling weakness may leave just for the call. The author allows someone prohibited from blessing, even rabbinically, to stay inside.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתקנת רבן יוחנן בן זכאי חולצים מנעלים לפני העלייה ועומדים בבתי שוקיים, ולא יחפים. התקנה חלה גם במנעלים בלי רצועות.**
+- **EN** — **Under Rabban Yochanan ben Zakkai’s enactment, remove shoes before ascending and stand in stockings, avoiding bare feet. The enactment applies even to shoes without straps.**
+
+### טעם הדין / Rationale
+
+- **HE** — חששו שתיקרע רצועה והכהן יישאר לקשרה במקום לברך, ויחשדוהו בפסול.
+- **EN** — A strap might break, and the priest might remain to fix it instead of blessing, creating suspicion that he is disqualified.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנעל שאינו מעור מותר בלי רצועות ולמחבר אסור ברצועות. בבתי שוקיים עם קישורים יש מקילים. הרמ״א מביא מחמירים בשל עור ומנהג להקל במקצת מקומות. בשל בגד המצופה עור המחבר מתיר רק בלי קישורים.**
+- **EN** — **Nonleather shoes without straps are allowed, and the author prohibits them with straps. Some allow tied stockings. The Rema cites a stricter view for leather stockings and leniency in some places. For leather-covered cloth footwear, the author allows it only without ties.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן נוטל ידיו לפני נשיאת כפיים. לרש״י ולתוספות זו נטילה מיוחדת גם כשידיו נקיות ולטור מברך עליה. מלשון הרמב״ם משמע שנצרכת מפני טומאה, והמנהג שלא לברך מספק.**
+- **EN** — **A priest washes his hands before giving the blessing. Rashi and Tosafot require this separate washing even when his hands are clean, and the Tur requires a blessing. Rambam’s wording suggests the rule is due to impurity, and the custom omits the blessing because of the doubt.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף נוטלים שוב עד חיבור היד והזרוע אף שנטל שחרית, בלי ברכה אם בירך בבוקר. המחבר מצדד לברך אם הוצרך לנקביו קודם הדוכן, אך אין המנהג כן, מפני שבדרך כלל רוחץ קודם לכן בנפרד.**
+- **EN** — **The Beit Yosef requires washing again to the wrist even after morning washing, without a blessing if one was said in the morning. The author favors a blessing if one needed to relieve oneself before ascending, though the custom omits it because priests usually wash separately first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשלא היו מים בבוקר וניקה ידיו, מובא שיברך על הנטילה לדוכן. המחבר מציין מנהגים שונים במקומות אחרים.
+- **EN** — If no water was available in the morning and the priest cleaned his hands dry, one opinion requires a blessing on washing for the platform. The author notes different customs elsewhere.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלויים יוצקים על ידי הכהנים, ובהיעדר לוי בכור לאמו. לוי תלמיד חכם לא יצוק לכהן עם הארץ, אך בזמננו יש להיזהר ממחלוקת. לבית יוסף הלוי נוטל תחילה, ולרמ״א סומך על נטילת שחרית. משתמשים בכלי ובמים כשרים לנטילה בלי להוסיף ריחות.**
+- **EN** — **Levites pour over the priests’ hands, or a firstborn to his mother if no Levite is present. A learned Levite should not pour for an unlearned priest, though nowadays disputes should be avoided. The Beit Yosef has the Levite wash first, and the Rema relies on the morning washing. Use a vessel and suitable water without added fragrances.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוטלים קודם רצה ומתחילים לנוע לדוכן ברצה, גם אם לא יגיעו עד סיומה. שלא עקר ברצה לא יעלה אף שנאנס, ואם עלה לא ירד. יציאה מביתו אינה עקירה אלא כשהבית סמוך לבית הכנסת. לדעת המחבר, עקירה לנטילה ברצה מועילה בדיעבד.**
+- **EN** — **Wash before Retzeh and begin moving toward the platform during Retzeh, even if arrival is later. A priest who did not move at Retzeh may not ascend even if prevented by circumstances. If already up, stay. Leaving home counts only if it adjoins the synagogue. The author counts movement to wash at Retzeh after the fact.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכהנים אומרים ״יהי רצון״ שתהא ברכתם שלמה בלי מכשול ועוון, ומאריכים עד שכלה אמן של הודאה. לרש״י ותוספות אומרים בדוכן, ולרמב״ם, לטור ולשולחן ערוך מתחילים בהליכה. במקומו התחילו אחרי מודים, כשהקדימו את תחינות החג.**
+- **EN** — **The priests ask for their blessing to be complete and free of stumbling and sin, and extend the supplication through the Amen after thanksgiving. Rashi and Tosafot place it at the platform. Rambam, the Tur and Shulchan Aruch start it in transit. The author’s community began after Modim, following the festival supplications.**
+
+### טעם הדין / Rationale
+
+- **HE** — מבקשים שמעשי הכהנים לא יעכבו את השפעת הברכה.
+- **EN** — They ask that the priests’ deeds not impede the blessing.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדוכן עומדים תחילה כלפי ההיכל ואצבעותיהם כפופות. לאחר גמר אמן של מודים החזן קורא כהנים, והם פונים אל העם פנים כנגד פנים. החזן אינו אומר ״ברכנו״, ולמנהג האומרו יאמר בלחש מלבד ״כהנים״. בכהן יחיד אין קריאה, והוא פונה ומברך מעצמו. חלוק אם חובתו מן התורה או לפחות מדרבנן.**
+- **EN** — **At the platform first face the Ark with fingers curled. After the congregation’s Amen to Modim, the leader calls Kohanim and they turn to face the people. The leader omits the Barcheinu passage, or under the custom to say it, says it quietly except for ‘Kohanim.’ A lone priest turns and blesses without being called. His duty is from the Torah on one view and at least rabbinic on another.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכהנים עומדים בדוכן אצל ארון הקודש, ואם רבים עומדים גם לצדדיו. אין הכהן נשאר במקומו הרגיל. כשהארון אינו במזרח, יש מורים לפנות לצד החזן. המחבר מורה לפנות לכיוון רוב הציבור.**
+- **EN** — **Stand at the platform by the Ark, or at its sides if there are many priests. A priest does not stay in his ordinary place. If the Ark is not on the east, some direct the priests toward the leader. The author directs them toward the majority of the congregation.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מברכים את ברכת המצוה כשפניהם להיכל ואז פונים לעם. לטור ולשולחן ערוך פונים לעם לפני הברכה, וכן המנהג. יש שמתחילים להיכל ופונים באמצע, והמחבר מקשה על כך.**
+- **EN** — **For Rambam, say the introductory blessing facing the Ark and then turn to the people. The Tur and Shulchan Aruch turn before the blessing, as is customary. Some begin toward the Ark and turn midway, which the author questions.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״באהבה״ מלמד לפי הזוהר שאין נושא כפיו כשיש שנאה בינו לציבור, ולכן יקבלו עליהם הכהן והציבור לאהוב זה את זה. כל כהן מברך לעצמו, כדי שלא יתבלבלו אם אחד מוציא את כולם.**
+- **EN** — **According to the Zohar, ‘with love’ excludes blessing where there is hostility between priest and congregation, so each should undertake to love the other. Each priest says the introductory blessing separately to avoid confusion if one speaks for all.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגביהים כפות עד גובה הכתפיים, הימין מעט מעל השמאל, ובפנים הכף לארץ. מחלקים לחמישה רווחים: בכל יד בין שני זוגות האצבעות ובין האצבע לאגודל, ועוד בין האגודלים. יש לשמור על מגע בין הידיים כדי שלא ייווצר רווח נוסף. אין נוהגים לצייר שמות באצבעות מפני הקושי לדייק.**
+- **EN** — **Raise the hands to shoulder height, the right a little above the left, palms down. Leave five openings: between the two pairs of fingers and between index finger and thumb on each hand, plus one between the thumbs. Keep contact between the hands so as not to form an extra opening. The practice avoids shaping divine names with the fingers because precision is difficult.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החזן מקריא מילה במילה, ולמנהג הרמ״א גם ״יברכך״ הראשון. הציבור עונה אמן אחרי כל פסוק. בתחילת שים שלום פונים הכהנים להיכל ואומרים ״ריבון העולמים״, ומסיימים עם החזן כדי שאמן יחול על שניהם. יכולים להוסיף אדיר במרום אם סיימו מוקדם, ומאחרים להתחיל כשמאריכים בתוספות.**
+- **EN** — **The leader prompts word by word, including the opening Yevarechecha under the Rema’s custom. The people answer Amen after each verse. At Sim Shalom the priests turn to the Ark and say ‘Master of the worlds,’ timing the end with the leader so the Amen applies to both. They may say Adir BaMarom if they finish early, or start later when the service has extended additions.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברכים בלשון הקודש, בעמידה, בהרמת כפות ובקול הנשמע כמדבר לחברו. אין פונים להיכל לפני תחילת שים שלום, ואין כופפים אצבעות עד שפנו. יורדים לאחר סיום שים שלום, והמנהג להמתין גם לגמר אמן. נהגו לומר לכהנים ״יישר כוחכם״ והם עונים ״ברוך תהיה״.**
+- **EN** — **Bless in Hebrew, standing, with hands raised and in a normal audible speaking voice. Do not turn to the Ark before Sim Shalom begins or curl the fingers before turning. Leave the platform after Sim Shalom, and the custom waits through the Amen. People customarily thank the priests with Yishar Kochachem, and the priests answer Baruch Tihyeh.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פונים תמיד דרך ימין: מן המזרח אל העם דרך דרום, ומן המערב אל ההיכל דרך צפון. יורדים לאחור כשפניהם לארון. נועלים בעזרת מטפחת, ואם נגעו במנעלים בידיהם נוטלים שוב בשביל המשך התפילה.**
+- **EN** — **Always turn to the right, passing south when turning from the east to the people and north when turning from the west to the Ark. Step down backward facing the Ark. Use a cloth to put on shoes. If the hands touch the shoes, wash again for the remainder of prayer.**
+
+## סעיף 26 / Se’if 26
+
+### טעם הדין / Rationale
+
+- **HE** — במקדש בירכו אחר תמיד של שחר. לר״ש ולרע״ב הדוכן היה בין עזרת ישראל לעזרת כהנים, על מעלה של אמה ושלוש מדרגות של חצי אמה. לרמב״ם עמדו במעלות האולם. המחבר מסתפק אם בגדי כהונה מעכבים, שכן אפשר ללמוד אותם מההיקש לשירות.
+- **EN** — In the Temple the blessing followed the morning daily offering. According to Rash and Bartenura the platform stood between the courts of Israel and the priests on a cubit-high step and three half-cubit steps. Rambam places it on the steps of the sanctuary porch. The author leaves open whether priestly garments are indispensable, through analogy to Temple service.
+
+## סעיף 27 / Se’if 27
+
+### טעם הדין / Rationale
+
+- **HE** — במקדש הגביהו כפות מעל הראש, חוץ מכהן גדול שלא הגביה מעל הציץ מפני השם שבו. הקריאו מילה במילה. מחוץ למקדש עונים אמן לכל פסוק, ובמקדש אמרו את שלושתם כברכה אחת, והעם ענה בסוף ״ברוך ה׳… מן העולם ועד העולם״.
+- **EN** — In the Temple the priests raised their hands above their heads. The High Priest kept his hands below the frontplate because it bore the Name. A prompter read word for word. Outside the Temple the people answer Amen to each verse. In the Temple the three verses formed one blessing, and the people answered at the end, ‘Blessed is Hashem … from eternity to eternity.’
+
+## סעיף 28 / Se’if 28
+
+### טעם הדין / Rationale
+
+- **HE** — במקדש אמרו את השם ככתבו ובגבולין בכינויו. אחרי פטירת שמעון הצדיק פסקו מלומר ככתבו אף במקדש, שלא ילמדנו מי שאינו ראוי. החכמים לימדו אותו רק לבנים ותלמידים הגונים פעם בשבע שנים.
+- **EN** — In the Temple the Name was pronounced as written, while elsewhere it was pronounced by its substitute. After Shimon HaTzaddik died, the Temple stopped using the written form lest someone unworthy learn it. The early sages taught it only to worthy children and students once in seven years.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החזן יקרא כהנים לאחר גמר אמן של מודים. הכהנים מתחילים את ברכת המצוה אחר גמר הקריאה, ויברכך אחר גמר אמן של הברכה. בכל תיבה הכהנים ממתינים לחזן והוא ממתין עד שכולם סיימו. הציבור ממתין לסוף כל פסוק והחזן לגמר המענה. ממתינים גם לגמר תחינת ריבון לפני וישמרך, ויחונך ושלום.**
+- **EN** — **The leader calls Kohanim after the entire Amen to Modim. The priests start the introductory blessing after the call and begin Yevarechecha after its Amen. At each word, the priests wait for the prompt and the leader waits until they all finish. The people wait for the verse to end, and the leader waits for their response to end. Also wait for the congregation’s petition before VeYishmerecha, ViChuneka and Shalom.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א הכהנים לא יתחילו ריבון עד שכלה אמן האחרון. המחבר מפרש שהתחלת שים שלום היא סימן בלבד שסיימו אמן, ולפיכך מותר להתחיל ריבון לאחר אמן אף קודם שים שלום.**
+- **EN** — **The Rema has the priests wait for the final Amen before beginning Ribbon. The author reads the start of Sim Shalom as a sign that Amen has ended, and permits beginning Ribbon after Amen even before Sim Shalom.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח הציבור אינו עונה אמן אחרי הכהנים, מחשש שיתבלבל בהמשך התפילה. יש מתירים אחרי ברכת המצוה לפני הפסוקים, ויש מתירים את כל האמנים אם בטוח שלא יתבלבל. אין המנהג כן. כל כהן אומר את הברכה בעצמו.**
+- **EN** — **The prayer leader does not answer Amen after the priests, lest it cause confusion in continuing the prayer. Some allow it after the introductory blessing before the verses. Others allow all the responses if the leader is sure there will be no confusion. This is not the custom. Each priest recites the blessing personally.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזן כהן אינו נושא כפיים כשיש כהנים אחרים. לא יאמרו לו לעלות קודם רצה, שאז חייב. קריאת כהנים שלו אינה מחייבת אותו. יש שנהגו שאחר ששמע את כל החזרה מקריא ומסיים שים שלום, והחזן הכהן מברך. לדעת המחבר העיקר שהחזן עצמו מקריא ואינו נוטל ידיו או מברך עם הכהנים.**
+- **EN** — **A priest who leads does not bless if other priests are present. Do not ask him to ascend before Retzeh, since that would obligate him. His own call of Kohanim does not oblige him. Some communities have someone who heard the entire repetition take over prompting and finishing Sim Shalom so the leader can bless. The author rules that the leader himself prompts and does not wash or bless with the priests.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהחזן הכהן היחיד ויש ישראל ששמע את כל החזרה, החזן עוקר מעט בעבודה, חוזר לתפילתו עד הטוב שמך ועולה לברך. הישראל מקריא ומסיים שים שלום. כשידיו נקיות החזן סומך על נטילת שחרית. כשאין מי ששמע הכול, יברך רק אם בטוח שיכול לחזור לחזרה בלי להתבלבל. אחר מקריאו והוא חוזר לשים שלום.**
+- **EN** — **If the prayer leader is the only priest and an Israelite heard the whole repetition, the leader moves slightly at the service blessing, returns to the prayer through HaTov Shimcha and ascends to bless. The other person prompts and finishes Sim Shalom. With clean hands the leader relies on the morning washing. If no one heard the whole repetition, the leader blesses only if sure of resuming without confusion. Another person prompts, and the leader returns to Sim Shalom.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף ולרמב״ם משתדלים שהמקריא יהיה ישראל. כשהחזן כהן, ישראל קורא כהנים ומקריא, והחזן שותק. הלבוש מתיר שחזן כהן יקריא בדיעבד, ולמחבר כך נראה המנהג.**
+- **EN** — **The Beit Yosef and Rambam favor an Israelite prompter. When the leader is a priest, an Israelite calls Kohanim and prompts while the leader remains silent. Levush allows the priestly leader to prompt when necessary, and the author believes that is the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — מן ״אמור להם״ למדו שיש מקריא. לדעה המקילה אין דרשה מחייבת מי יהיה המקריא.
+- **EN** — ‘Say to them’ establishes a prompter. On the lenient view, the interpretation does not prescribe who must prompt.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מחליפים בין ניגונים בברכת כהנים אלא מנגנים ניגון אחד מתחילה ועד סוף, כדי שלא יתבלבלו. המחבר מציע שהניגון מסייע להתעורר ולכוון.**
+- **EN** — **Use one melody throughout the priestly blessing. Switching melodies can cause confusion. The author suggests that melody encourages devotion and concentration.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקהל יפנה לכהנים בעיניים למטה ויכוון לברכה בלי להסתכל בהם. הכהנים לא יסתכלו בידיהם, והמנהג לכסות פניהם בטלית. יש מניחים ידיהם מחוץ לטלית, ובמקומו של המחבר מכסים גם את הידיים.**
+- **EN** — **The people face the priests with eyes lowered and attend to the blessing without looking at them. Priests avoid looking at their own hands and customarily cover their faces with a tallit. Some leave the hands outside. In the author’s community the hands were covered too.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך נמנעת הסחת דעת ונעשה זכר למקדש. האמור על כהות העיניים נאמר במקדש.
+- **EN** — This prevents distraction and recalls the Temple. The teaching about dimmed eyesight applies to the Temple.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העומדים לפני הכהנים או בצדדים שלפניהם בכלל הברכה כשהם פונים אליהם. העומדים מאחור או אלכסונית מאחור אינם בכלל ויעברו לפנים כשאפשר. בדוחק יש להקל ליושב במקומו הקבוע. מחיצה אינה מפסקת, והעומדים בחצר יפנו אל הכהנים. אנוסים כגון עם שבשדות בכלל, ומי שאינו אנוס יבוא לשמוע.**
+- **EN** — **Those in front of the priests or to their forward sides are included when facing them. Those behind or diagonally behind are excluded and should move forward when possible. In crowded conditions one may be lenient about someone in an assigned place. A barrier does not separate, and people in the courtyard face the priests. Those kept away by circumstances, such as workers in the fields, are included. Others should come to hear the blessing.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במניין שכולו כהנים ויש יותר מעשרה, היתרים מברכים ועשרה עונים אמן. כשיש בדיוק עשרה כולם מברכים את העם שבשדות, והנשים והטף עונים אמן. כשיש ישראל השומע, אף אחד מספיק.**
+- **EN** — **If all are priests and more than ten are present, those above ten bless and ten answer Amen. If there are exactly ten, they all bless those in the fields, and women and children answer Amen. When an Israelite is present to hear, even one Israelite suffices.**
+
+### טעם הדין / Rationale
+
+- **HE** — כשהשומעים כהנים נדרשים עשרה להשראת השכינה. בני הבית בכלל הברכה שבאה לאנשי הבית.
+- **EN** — When the listeners are priests, ten are required for the Divine Presence. A blessing received by members of a household extends to their families.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת הברכה שותקים, שומעים ועונים אמן, בלי לומר פסוקים. תחינה על חלום רע הותרה מפני הסכנה ובזמן הניגון. הרמ״א מתיר למנהג גם פסוקים בניגון ממושך, אבל מעדיף שלא לאומרם. המחבר מעדיף להקשיב לברכה.**
+- **EN** — **During the blessing listen silently and answer Amen without reciting verses. The petition about a bad dream is allowed because of the danger and is said during the melody. The Rema recognizes the custom of verses during a prolonged melody but prefers omitting them. The author prefers attending to the blessing.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לכהן להוסיף פסוק לברכה משום בל תוסיף או לגרוע ממנה משום בל תגרע. מותר לברך שוב באותו יום במקום אחר, שעשיית המצוה שוב אינה תוספת בגופה. אם כבר בירך אינו עובר כשנמנע, וטוב שיצא שלא ייחשד.**
+- **EN** — **A priest may not add a verse to the blessing or omit part of it, under the prohibitions against adding or subtracting. He may bless again at another synagogue the same day, since repeating the mitzvah adds nothing to its form. A priest who already blessed does not violate the duty by refraining, though it is proper to leave to avoid suspicion.**
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן באמצע תפילתו לא יפסיק אם יש כהנים אחרים, אלא אם אמרו לו לעלות. כשהוא יחיד חייב להפסיק. אם עוד לא התפלל יברך תחילה, וכשהשעה עוברת יצא להתפלל, אלא אם קראוהו או שאין אחר. אם זמן שמע עומד לעבור יאמר פסוק ראשון ויעלה אף שיש כהנים אחרים.**
+- **EN** — **A priest in the middle of prayer does not interrupt if others can bless, unless asked to ascend. A lone priest must interrupt. If he has not prayed, bless first. If prayer time is about to pass, leave to pray unless expressly called or there is no other priest. If the time for Shema is about to pass, say its first verse and ascend even if there are other priests.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מום ניכר בפנים או בידיים, וברגליים במקום שהן גלויות, מונע עלייה משום הסחת דעת, וכן ריר זולג, עיניים דומעות או עיוורון אף בעין אחת. אף אם קראוהו לא יעלה. במקום שמכירים אותו מותר אף בסומא בשתי עיניים. שלושים יום בישיבת קבע, גם לחצי שנה או שנה, מספיקים. באורח אין די בכך לדעת המחבר, והב״ח מקל.**
+- **EN** — **A visible difference in the face or hands, or in exposed feet, prevents ascent because it distracts the people. The same applies to drooling, watery eyes or blindness even in one eye. Do not ascend even if called. Where people are accustomed to the priest, even blindness in both eyes is no bar. Thirty days suffice for someone settled there, even for six months or a year. The author does not count thirty days for a visitor, while Bach is lenient.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמנהג הכהנים לכסות את פניהם אין חוששים למום בפנים, וכן בידיים כשלפי המנהג הן מתחת לטלית. כיסוי חריג שאינו מנהג המקום מעורר הסתכלות ואינו מועיל, וגם כיסוי פני הקהל אינו פותר את החשש.**
+- **EN** — **A facial difference presents no concern where priests customarily cover their faces, and the same applies to the hands where these are customarily covered. An unusual covering draws attention and does not help, and covering the congregation’s faces does not resolve the concern.**
+
+## סעיף 44 / Se’if 44
+
+### טעם הדין / Rationale
+
+- **HE** — מום כשלעצמו אינו פוסל ברכת כהנים מן התורה. ״אהרן ואל בניו״ כולל בעלי מומים, ואיסור מום בפרשת אמור נאמר בהקרבת הקרבן. ההשוואה לשירות מלמדת על עמידה, והגמרא בתענית אינה פוסלת בעל מום לברכה.
+- **EN** — A physical difference does not in itself disqualify the priestly blessing under Torah law. ‘Aharon and his sons’ includes priests with blemishes, and the Torah bars those priests from offering sacrifices. The comparison with service establishes standing, and the discussion in Ta’anit does not disqualify them from blessing.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן שידיו צבועות בצבע שאינו יורד ברחיצה לא יברך כשיסתכלו בהן. פיח הניתן לרחיצה ירחץ. מותר כשהמלאכה רווחת בעיר, כשהציבור מכירו או כשהידיים מכוסות כמנהג. מי שמחליף אותיות במקום שכולם מבטאים כראוי לא יברך, אבל מבטא משותף או שיבוש קל ומצוי אינם פוסלים.**
+- **EN** — **A priest whose hands have dye that does not wash off should refrain where it will draw attention. Wash off soot that can be removed. If the occupation is common locally, the congregation knows him, or the hands are customarily covered, he may bless. Someone who substitutes letters where people otherwise distinguish them should not bless, while a shared accent or common minor pronunciation difference does not disqualify.**
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לקטן שלא הביא שתי שערות מותר לברך רק עם כהנים אחרים. משהביא, יכול לברך לבדו באקראי, אבל דרך קבע רק משנתמלא זקנו, כדעת התוספות והרא״ש ובית יוסף. די שהגיע לגיל הראוי לזקן אף אם טרם נתמלא בפועל.**
+- **EN** — **A minor who has not developed two hairs may bless only with other priests. After developing them, he may bless alone on occasion, but regularly only once of age for a full beard, as Tosafot, Rosh and the Beit Yosef rule. Reaching that age suffices even if the beard has not actually filled in.**
+
+## סעיף 47 / Se’if 47
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מלשון הרמב״ם משמע שנער לא נושא כפיו כלל עד שנתמלא זקנו. לטור הוא יכול עם אחרים משיודע לברך. המחבר מציע שלרמב״ם נוסח אחר בסוכה לעניין חלוקת תרומה, העוסק בקטן היודע לשמור הנהגתו ולא בנשיאת כפיים.
+- **EN** — Rambam’s wording appears to bar a youth from blessing altogether until a full beard. The Tur allows him to bless along with others once he knows how. The author suggests Rambam read a different text in Sukkah, about a child who can conduct himself responsibly for receiving terumah rather than about the priestly blessing.
+
+## סעיף 48 / Se’if 48
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר את דרישת הזקן על פי אהרן ובניו. לרמב״ם הפטור מוחלט, לטור הצעיר מצטרף לאחרים שכבר חייבים, ולתוספות והרא״ש ההשוואה לאהרן ובניו מחייבת כן רק בקביעות.
+- **EN** — The author traces the beard requirement to Aharon and his sons. For Rambam the exemption is complete. For the Tur the youth may join others already obligated. For Tosafot and Rosh the analogy to Aharon and his sons applies only to regular blessing.
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבעלי השולחן ערוך כהן פנוי נושא כפיו. יש אומרים שלא יברך מפני שהשרוי בלא אשה שרוי בלא שמחה והמברך צריך שמחה.**
+- **EN** — **Under the Shulchan Aruch an unmarried priest may give the blessing. Some forbid it because a person without a spouse lacks the joy required of one who blesses.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר את הזוהר על פי הדמיון לאהרן ובניו, שהיו נשואים ובירכו בשמחת המילואים. מזה הוא מציע טעם למנהג לברך רק ביום טוב.
+- **EN** — The author explains the Zohar by analogy to Aharon and his sons, who were married and blessed at the joyful inauguration. He also suggests this as a reason for the custom of blessing only on festivals.
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגן אברהם משמע שאף בן שלוש עשרה אינו מברך לבדו בלי בירור שהביא שתי שערות. המחבר פוסק שמבן שלוש עשרה ויום אחד מוחזק כגדול, אלא כשידוע שלא הביא סימנים.**
+- **EN** — **The Magen Avraham implies that even a thirteen-year-old should not bless alone without confirmation of two hairs. The author rules that at thirteen years and a day one is presumed an adult unless the absence of signs is known.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם קטן מברך עם אחרים, ולפי התוספות חשש ברכה לבטלה מדרבנן, ובדרבנן סומכים על החזקה.
+- **EN** — Even a minor blesses with others, and Tosafot treat a blessing in vain as rabbinically prohibited, where the presumption is accepted.
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן שאין בו פסול מיוחד נושא כפיו גם אם אינו חכם או מדקדק במצוות, מרננים אחריו או אין משאו ומתנו בצדק.**
+- **EN** — **A priest with no specific disqualification gives the blessing even if unlearned, lax in observing commandments, the subject of rumors or dishonest in business.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין מורים לעובר עבירה להוסיף ולבטל מצוה. הכהן מקיים את חובתו והקב״ה נותן את הברכה כרצונו.
+- **EN** — Someone who sins is not told to neglect another commandment. The priest does his duty and Hashem confers the blessing as He wills.
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כהן שהרג נפש או עבד עבודה זרה אף בשוגג או באונס, וכן מי שהמיר, פסול גם לאחר תשובה. רש״י מתיר לאחר תשובה, והרמ״א נוהג להקל כדי שלא לנעול דלת. הבית יוסף מקל גם בחזרה מהמרה, ומתיר באונס לדברי הכל. המחבר תמה על הייחוס לכל הדעות משום הרמב״ם.**
+- **EN** — **Rambam disqualifies a priest who killed, worshipped idols even inadvertently or under compulsion, or converted away, even after repentance. Rashi permits after repentance, and the Rema follows the leniency to keep repentance open. The Beit Yosef is lenient after return from conversion and says all permit in a case of compulsion. The author questions the claim of unanimity given Rambam’s ruling.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הירושלמי שנשמע מקל בשפיכות דמים אפשר שעוסק בחשד בלבד.
+- **EN** — The Yerushalmi that appears lenient about bloodshed may concern mere suspicion.
+
+## סעיף 53 / Se’if 53
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שמל תינוק ומת נושא כפיו, שהרי כיוון למצוה ואין ברור שגרם למותו. כך בהרג בשוגג כשלא מת מיד, או כשיש רינון בלי בירור. היודע ששפך דמים לא יברך, ויש להקל אם עשה תשובה.**
+- **EN** — **A priest who circumcised an infant who died may bless because he intended the mitzvah and causation is uncertain. The same applies to an inadvertent killing where death was not immediate, or an unconfirmed accusation. Someone who knows that he caused a death may not bless, with leniency after repentance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ערל שמתו אחיו מחמת מילה, יש פוסלים כבקרבנות ויש מכשירים. יש צד להכשיר אף את הערל במזיד, והמחבר מחמיר למעשה.
+- **EN** — Some disqualify an uncircumcised priest whose brothers died because of circumcision, as in sacrificial service, while others permit. Some arguments could permit even deliberate noncircumcision, but the author rules stringently in practice.
+
+## סעיף 54 / Se’if 54
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתה רביעית יין בבת אחת, אף יין מגתו, לא יברך עד שיפוג היין. רביעית בשתי פעמים או במעט מים מותרת. יותר מרביעית מעכב אף במזיגה או בכמה פעמים. רביעית היא שתי אצבעות על שתיים ברום שתי אצבעות ועוד חצי וחומש, ברוחב האגודל.**
+- **EN** — **After drinking a revi’it of wine at once, even fresh wine from the press, wait until its effects pass before blessing. A revi’it in two portions or with a little water is permitted. More than a revi’it disqualifies even diluted or in multiple portions. A revi’it is two thumb-widths by two by two and seven tenths.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש רואים בהשוואה לעבודת המקדש אסמכתא ויש רואים בה היקש גמור.
+- **EN** — Some treat the comparison to the Temple service as Scriptural support and others as a binding analogy.
+
+## סעיף 55 / Se’if 55
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשכרות ממשקה אחר יש מחמירים כבמקדש, ורבינו ירוחם מתיר עד שכרותו של לוט שאז פטור מן המצוות. הבית יוסף אוסר קודם שיגיע לכך כדין תפילה, וכן עיקר למחבר, והמגן אברהם חולק.**
+- **EN** — **For intoxication from other drinks, some apply the strict rule of Temple service. Rabbeinu Yerucham permits until one reaches Lot’s intoxication and becomes exempt from mitzvot. The Beit Yosef prohibits blessing at a lesser degree, as with prayer. The author follows him, while the Magen Avraham disagrees.**
+
+## סעיף 56 / Se’if 56
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שאר עבירות שאינן מן הפסולים אינן מונעות נשיאת כפיים אף בלי תשובה, כדברי הרמב״ם והירושלמי. המחבר דוחה את הדעה המצריכה תשובה.**
+- **EN** — **Sins outside the specified disqualifications do not prevent giving the blessing even before repentance, under Rambam and the Yerushalmi. The author rejects the view requiring repentance.**
+
+## סעיף 57 / Se’if 57
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלל אינו נושא כפיו. כהן שנשא אשה האסורה לו אינו נעשה חלל בעצמו, אבל חכמים קנסוהו: הנושא גרושה אינו מברך ואינו מקבל קדושת כהונה, לרבות עלייה ראשונה, גם לאחר גירושיה או מותה, עד שידור על דעת רבים שלא ליהנות מנשים האסורות לו.**
+- **EN** — **A chalal does not give the priestly blessing. A priest who marries a woman forbidden to him does not himself become a chalal, but the sages imposed a penalty. A priest who marries a divorcée loses the priestly blessing and priestly privileges, including the first aliyah, even after divorcing her or after her death, until he vows on the authority of the public to abstain from benefit from women forbidden to him.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף והרשב״א החילו את הקנס של עבודת המקדש על שאר דיני הכהונה. רק זרעו מתחלל מן העבירה.
+- **EN** — The Beit Yosef and Rashba apply the Temple-service penalty to the other priestly privileges. The union makes the offspring chalalim, without changing the priest’s own status.
+
+## סעיף 58 / Se’if 58
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהן שנטמא למת שאסור לו להיטמא לו נפסל לבית יוסף מנשיאת כפיים וממעלות הכהונה עד שיקבל שלא יטמא עוד. אין צריך נדר כפי שצריך באיסורי ביאה.**
+- **EN** — **According to the Beit Yosef, a priest who contracts impurity from a corpse forbidden to him loses the blessing and priestly privileges until he undertakes to stop. The vow required in cases of forbidden unions is unnecessary here.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר נוטה שהקנס רק במי שרגיל להיטמא, ולא בפעם אחת. כך הוא מציע גם בנישואין אסורים, שבמקרה יחיד יגרש ודי. הדבר נשאר בצריך עיון.
+- **EN** — The author inclines to limit the penalty to someone who habitually contracts impurity. He suggests a similar limit for prohibited marriages, where ending an isolated marriage would suffice. He leaves the matter for further examination.
+
+## סעיף 59 / Se’if 59
+
+### טעם הדין / Rationale
+
+- **HE** — אף שלהלכה מפרטים נדר לפני התרתו, המחבר מצדיק את הדרישה לנדור גם על דעת רבים כדי לחזק את הקנס ולמנוע התרה. הגמרא נתנה דרך המועילה לכל הדעות.
+- **EN** — Although the details of a vow must be disclosed when seeking release, the author also requires the vow to be made on the authority of the public, strengthening the penalty and preventing annulment. The Gemara supplies an approach effective under all views.
+
+## סעיף 60 / Se’if 60
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדעה שהרמ״א הביא על כהן שבתו זינתה או המירה עוסקת בכיבודים, כגון עלייה ראשונה, ואינה מבטלת נשיאת כפיים. המחבר מציע שמקומה בסימן קל״ה. חלל, אף מדרבנן כגון בן חלוצה, אינו נושא כפיו.**
+- **EN** — **The Rema’s cited view concerning a priest whose daughter engaged in a forbidden sexual relationship or converted away concerns honors such as the first aliyah. It does not bar the priestly blessing. The author suggests the ruling belongs in Siman 135. A chalal, even one of rabbinic status such as the son of a chalutzah, does not bless.**
+
+## סעיף 61 / Se’if 61
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אונן לא יישא כפיו, שהוא פטור מן המצוות ואסור בעבודה. לאבל בשבעה טוב לצאת קודם הדוכן, גם בשבת. אם נקרא או נמצא בעת קריאת כהנים, חייב לעלות. יש מתירים לעלות בשבת, ולדעת המחבר כהן יחיד ודאי עולה.**
+- **EN** — **An onen does not give the blessing, being exempt from mitzvot and barred from Temple service. During shivah it is proper for a mourner to leave before the blessing, even on Shabbat. If called or present at the call of Kohanim, he must ascend. Some allow him to ascend on Shabbat, and the author requires it if he is the only priest.**
+
+## סעיף 62 / Se’if 62
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מנהג שלא לישא כפיים כל האבלות, עד שנים עשר חודש להורים ועד שלושים יום לשאר קרובים. כהן שאינו נשוי נושא כפיו למנהג. הרוצה להימנע לא יהיה שם בעת קריאת כהנים או כשאומרים ליטול ידיים. המחבר מאשר את המנהג שבחורים עולים.**
+- **EN** — **The Rema records the custom of omitting the blessing throughout mourning, up to twelve months for a parent and thirty days for other relatives. An unmarried priest customarily blesses. If he chooses to refrain, he should be absent for the call of Kohanim or the invitation to wash. The author approves the custom of unmarried youths ascending.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מתקשה במנהג האבלות ומקשרו לסברת הזוהר שהברכה טעונה שמחה.
+- **EN** — The author questions the mourning custom and relates it to the Zohar’s view that the blessing calls for joy.
+
+## סעיף 63 / Se’if 63
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרמ״א לברך ביום טוב במוסף בלבד. בשחרית או מוסף שאין בהם נשיאת כפיים החזן אומר את תפילת הברכה המשולשת. ביום הכיפורים מברכים כמנהג יום טוב, ובמקצת מקומות גם בנעילה או בשחרית.**
+- **EN** — **The Rema records the custom of blessing only at festival Musaf. When there is no priestly blessing at Shacharit or Musaf, the leader says the prayer introducing the threefold blessing. On Yom Kippur the blessing follows festival practice. Some places also bless at Ne’ilah or Shacharit.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביום טוב שרויים בשמחה, ובמוסף עומדים לצאת לשמחת החג. ביום הכיפורים קדושת היום מצדיקה את המנהג אף בלי שמחת אכילה.
+- **EN** — Festivals bring joy, and after Musaf people leave to celebrate. On Yom Kippur the sanctity of the day accounts for the blessing even without the joy of eating.
+
+## סעיף 64 / Se’if 64
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתקשה במנהג שלא לברך כל השנה ומציע לו טעם על פי דרישת השמחה של הזוהר. בארץ ישראל, במצרים ובארצות אסיה נושאים כפיים בכל יום. במקומו כבר ביטלו את המנהג שלא לברך ביום טוב שחל בשבת. בעל קרי רשאי לברך, והטובל קודם לכן משובח.**
+- **EN** — **The author questions the custom of omitting the blessing all year and suggests a basis in the Zohar’s requirement of joy. In the Land of Israel, Egypt and Asian communities the priests bless daily. His region had already abandoned the custom of omitting it on a festival that falls on Shabbat. A priest who had a seminal emission may bless, and voluntary immersion beforehand is commendable.**
+
+## סעיף 65 / Se’if 65
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכהנים מטים פניהם לדרום ולצפון ביברכך, וישמרך, אליך, ויחנך, אליך, לך ושלום. לרמ״א מאריכים בניגון במילים אלו, שהן סיומים של חלקי הברכה. במקומו של המחבר, כשהחזן גומר וישמרך, ויחנך או שלום, הכהנים מנגנים והקהל אומר ריבונו של עולם קודם שהכהנים אומרים את התיבה. המקריא אינו אומר את התחינה.**
+- **EN** — **The priests turn south and north at Yevarechecha, VeYishmerecha, Elecha, ViChuneka, the second Elecha, Lecha and Shalom. The Rema prolongs the melody on those words, which end clauses of blessing. In the author’s community, after the prompter finishes VeYishmerecha, ViChuneka or Shalom, the priests sing while the people say Ribbono Shel Olam, then pronounce the word. The prompter does not say the petition.**
+
+## סעיף 66 / Se’if 66
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אסור להשתמש בכהן גם בזמן הזה אלא אם מחל. הירושלמי מדמה שימוש בכהונה למעילה בכלי קודש. המחבר שואל כיצד מחילה מועילה, ולמה מחו ברבה בר בר חנה רק לאחר שביזה את רבי זעירא ששימש לפניהם.**
+- **EN** — **The Rema prohibits using a priest’s services even nowadays unless the priest waives the honor. The Yerushalmi compares using a priest to misuse of sacred vessels. The author asks why waiver works and why Rabbah bar bar Chanah was rebuked only after insulting Rabbi Zeira, who had been serving him.**
+
+## סעיף 67 / Se’if 67
+
+### טעם הדין / Rationale
+
+- **HE** — הגהות מיימוניות הקשו מהיתר למכור כהן כעבד עברי. הסמ״ג יישב ששימוש בשכר מותר, והמחבר מקשה ממכירה בגניבה. במרדכי רבינו תם הזכיר קדושה שבבגדי כהונה, ורבינו פטר ביאר שכהן יכול למחול על כבודו.
+- **EN** — Hagahot Maimoniyot raises the permission to sell a priest as a Hebrew servant. Semag resolves this by permitting paid service, and the author asks how that applies to sale for theft. In Mordechai, Rabbeinu Tam mentions sanctity associated with priestly garments, and Rabbeinu Peter explains that a priest may waive his honor.
+
+## סעיף 68 / Se’if 68
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין הכהנים יכולים למחול על דיני קדושתם שקבעה התורה, אבל הם יכולים למחול על הכבוד שהציבור חייב להם. בקריאה ראשונה בתורה הגבילו חכמים את המחילה מפני דרכי שלום.**
+- **EN** — **Priests cannot waive the sanctity rules fixed by Torah law, but may waive the honor others owe them. The sages restricted waiver of the first Torah reading to preserve communal peace.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״וקדשתו״ מחייב לכבדו בפתיחה, בברכה ובמנה יפה בראשונה. המעילה כאן פירושה עבירה על הכבוד, ולא חיוב קרבן מעילה.
+- **EN** — The duty to honor a priest gives him precedence in opening, blessing and receiving a choice portion. Misuse here means violating the duty of honor, without liability for a misuse offering.
+
+## סעיף 69 / Se’if 69
+
+### טעם הדין / Rationale
+
+- **HE** — רבי זעירא שימש מרצונו, ולכן לא מחו תחילה. הביזיון עשה את השימוש ככפוי. כך מפרש המחבר את ההשוואה לכלי קודש ששימוש בהם בלי רשות הוא מעילה.
+- **EN** — Rabbi Zeira served voluntarily, so no one objected at first. The insult made the service effectively coerced. The author thus reads the analogy to sacred vessels as concerning use without permission.
+
+## סעיף 70 / Se’if 70
+
+### טעם הדין / Rationale
+
+- **HE** — כהן שנשכר מרצונו מוחל על כבודו. המחבר מפרש שהסמ״ג מדמה לכך כהן שנמכר לתשלום גניבתו, מפני שהתורה עצמה הטילה עליו את העבודה והוא חייב לקבל את רצונה.
+- **EN** — A priest who hires himself out voluntarily waives his honor. The author reads Semag as treating compulsory sale to repay theft similarly because the Torah itself imposes the service and the priest must accept its will.
+
+## סעיף 71 / Se’if 71
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, רבינו תם מבחין בין קדושה בזמן לבישת בגדי כהונה, שאינה ביד הכהן למחול, לכבוד מחוץ לעבודה, שאפשר למחול עליו. רבינו פטר הבהיר בכך את תשובתו לתלמיד.
+- **EN** — The author reads Rabbeinu Tam as distinguishing sanctity while wearing priestly garments, which the priest cannot waive, from honor outside the service, which may be waived. Rabbeinu Peter used this distinction to clarify the answer to the student.
+
+## סעיף 72 / Se’if 72
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להשתמש בכהן שלא ברצונו, ומותר ברצונו אף בלי הנאה לכהן. אין להקל מחמת היותו עם הארץ או מחמת העדר ייחוס מבורר בזמננו.**
+- **EN** — **It is prohibited to use a priest’s services against his will, and permitted with his consent even if he gains nothing. Being unlearned or lacking established lineage nowadays does not create a leniency.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם האיסור גם בין כהן לכהן, ונוטה להקל בשימוש בכהן בעל מום שאינו ראוי לעבודה.
+- **EN** — The author leaves open whether the restriction applies between two priests, and inclines to permit using the services of a priest whose physical condition disqualifies him from Temple service.
