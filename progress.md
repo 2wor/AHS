@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 131
+- **Target:** Orach Chaim, Siman 132
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–130 passed editorial and structural review, totaling 1440 se’ifim.
+- **Review status:** Simanim 1–131 passed editorial and structural review, totaling 1458 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 131 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 132 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -317,3 +317,5 @@ Siman 128 is complete. All 72 se’ifim passed Hebrew source, bilingual, and str
 Siman 129 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the distinction between Minchah and Ne’ilah, late Minchah on fasts, Yom Kippur, and the wording when no priests bless. Next is Orach Chaim 130:1.
 
 Siman 130 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked known versus unknown dreams, the alternatives for the shorter prayer, and local practice and timing of the response. Next is Orach Chaim 131:1.
+
+Siman 131 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled posture and flooring, the Ashkenazic and Sephardic texts, timing and Sefer Torah, and distinctions among the calendar, mourning, weddings and circumcision. Next is Orach Chaim 132:1.

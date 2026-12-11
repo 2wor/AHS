@@ -15071,3 +15071,171 @@
 
 - **HE** — **המנהג לומר אדיר במרום אחרי פניית הכהנים, כנוסח הרי״ף והרא״ש. במקומו של המחבר כולם אומרים ריבונו של עולם ביום טוב, גם מי שלא חלם. במקום שאין עולים לדוכן, לרמ״א אומר בשים שלום ומסיים עם החזן. אם לא יספיק מתחיל ביברכך. אין לאומרו בכל יום.**
 - **EN** — **The custom follows Rif and Rosh in saying Adir BaMarom after the priests turn away. In the author’s region everyone says Ribbono Shel Olam on festivals, even someone who did not dream. Where the priests do not ascend, the Rema places the prayer during Sim Shalom, ending with the leader. Begin at Yevarechecha if more time is needed. Do not say it every day.**
+
+# Orach Chaim — סימן 131
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר חזרת הש״ץ אומרים תחנונים בנפילת אפיים.**
+- **EN** — **After the repetition, say supplications with Nefilat Apayim.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך משלימים תפילה בישיבה, בעמידה ובנפילה כמשה. ״ואנחנו לא נדע״ מבטא שעשינו את שביכולתנו ועינינו לה׳.
+- **EN** — This completes the three forms of prayer exemplified by Moshe: sitting, standing and falling. VaAnachnu Lo Neda expresses that we have done what we can and now look to Hashem.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב נטרונאי גאון נפילת אפיים רשות, ולכן מקילים לבטלה בכמה נסיבות. המחבר סבור שמנהג כל ישראל קיבלה כחובה, אם מעט ואם הרבה.**
+- **EN** — **Rav Natronai Gaon calls Nefilat Apayim optional, which explains omitting it in various circumstances. The author regards its universal adoption as making some form of it obligatory.**
+
+### טעם הדין / Rationale
+
+- **HE** — מעשה רבי אליעזר ורבן גמליאל מעיד שאפשר היה לוותר עליה, ועם זאת תפילתה מתקבלת במהרה.
+- **EN** — The account of Rabbi Eliezer and Rabban Gamliel illustrates that it could be omitted and also that the supplication was answered quickly.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף לא ידבר בין העמידה לנפילת אפיים. יש מחלקים בין עיסוק אחר לשיחה בלבד. לדעת המחבר, גם שיחה גרידא פוגעת בתועלת התחינה.**
+- **EN** — **The Beit Yosef says to avoid speaking between the Amidah and Nefilat Apayim. Some distinguish taking up another matter from mere conversation. The author takes even conversation to lessen the supplication’s efficacy.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כריעה על הברכיים, קידה על הפנים והשתחוויה בפישוט ידיים ורגליים. אין להשתחוות על אבנים מחוץ למקדש. אדם חשוב אינו נופל על פניו בציבור אלא אם יודע שראוי להיענות כיהושע. המנהג להטות על הצד בלי להיצמד לקרקע.**
+- **EN** — **Keri’ah is on the knees, kidah on the face, and prostration extends arms and legs. Do not prostrate on stone outside the Temple. A prominent person does not fall fully on the face in public unless sure of being worthy of an answer like Yehoshua. The custom is to lean to one side without pressing the face to the ground.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י החשש הוא שיתבזה אם לא ייענה מיד, ולפי הירושלמי ביחידות אין חשש זה.
+- **EN** — For Rashi the concern is public embarrassment if the prayer is not answered immediately. The Yerushalmi removes that concern when alone.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולבית יוסף נופלים מיושב, אף שליח הציבור. במקום שכלו הפסיעות ישב, ואם אי אפשר ימתין כדי הילוך ארבע אמות, יחזור למקומו וישב. יש מתירים מעומד, וכך עושים כשאי אפשר לשבת, כגון בתוך ארבע אמות של מתפלל. במקומו של המחבר החזן מטה מעומד.**
+- **EN** — **Rambam and the Beit Yosef require sitting, even for the leader. Sit where the steps back ended. If that is impossible, wait the time to walk four cubits and return to sit in place. Some permit standing, and the custom does so where sitting is impossible, such as within four cubits of someone praying. The author’s community had the leader lean while standing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרא״ש ולטור על רצפת אבנים אסרו חכמים אף נפילה בלי פישוט ידיים ורגליים.
+- **EN** — For Rosh and the Tur, the sages forbade falling on a stone floor even without extending arms and legs.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הטור מביא הטיה לשמאל לאדם חשוב. טעמיה: כך השכיבו את התמיד, הסיבת שמאל היא דרך חירות שהאדם מכניע בה עצמו, או שהמטה לשמאל מפנה פניו לשכינה שבימינו.
+- **EN** — The Tur cites leaning left for a prominent person. The reasons given are the position of the daily offering, showing submission in the posture of free people, and turning one’s face toward the Divine Presence on one’s right.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מנהג להטות לימין על פי ״וימינו תחבקני״. למנהג הרמ״א בשחרית עם תפילין בשמאל מטים לימין לכבוד התפילין, ובלי תפילין מטים לשמאל. נופלים על בגד ולא על עור היד. החזן יטה לכיוון התיבה, והיושב מול הארון יטה כלפיו. מותר ליפול במקום אחר ממקום תפילתו.**
+- **EN** — **Some lean right based on ‘His right hand embraces me.’ Under the Rema’s custom, lean right at Shacharit with tefillin on the left arm, out of respect for them, and left without tefillin. Rest the face on cloth rather than bare skin. The leader leans toward the reader’s desk, and someone opposite the Ark leans toward it. One may change places after the Amidah before doing this.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור הביא תחינה לקבלת תפילה במקום הקרבנות. מנהג המחבר לומר מזמור ״רחום וחנון חטאתי״ בלי פסוק ״ויאמר דוד אל גד״, ויש מקדימים אותו. בספרד אומרים ״לדוד אליך ה׳ נפשי אשא״ ומכוונים למסירות נפש, ובאשכנז נמנעו מכך מחמת אזהרת הזוהר כשאין כוונה שלמה.**
+- **EN** — **The Tur records a supplication asking that prayer be accepted in place of offerings. The author’s custom says the psalm beginning Rachum VeChanun Chatati without the verse about David and Gad, which some add. Sephardim say LeDavid Elecha Hashem Nafshi Esa with intent to surrender the soul. Ashkenaz avoided it because of the Zohar’s warning against reciting it without full intent.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר שמרים ראשו אומר תחינה לפי המנהג, ובמקומו ״שומר ישראל״. את ״ואנחנו לא נדע״ טוב לומר בישיבה ו״מה נעשה״ בעמידה ובקול. אחר כך חצי קדיש, אשרי, למנצח ובא לציון.**
+- **EN** — **After raising the head, say the customary supplication, Shomer Yisrael in the author’s community. Say VaAnachnu Lo Neda seated and Mah Na’aseh standing and aloud. Then follow half Kaddish, Ashrei, LaMenatze’ach and Uva LeTzion.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א אומרים למנצח גם ביום בלי תחנון, חוץ מראש חודש, חנוכה, פורים, ערב פסח, ערב יום הכיפורים ותשעה באב, וכן אל ארך אפיים בשני וחמישי. לספרדים למנצח תלוי בתחנון.
+- **EN** — The Rema retains LaMenatze’ach on days without Tachanun except Rosh Chodesh, Chanukah, Purim, the eves of Pesach and Yom Kippur, and Tisha B’Av. The same applies to El Erech Apayim on Monday and Thursday. Sephardim omit LaMenatze’ach whenever Tachanun is omitted.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג הרמ״א נופלים על הפנים במקום שיש בו ארון וספר תורה. בלעדיהם אומרים תחינה בלי כיסוי פנים. חצר הפתוחה לבית הכנסת דינה כמותו כשהפתח פתוח, וכן עזרת נשים וחדרים סמוכים. ביחיד בביתו יש מתירים בזמן תחנון הציבור ויש בזמן תפילת הציבור, וכל שכן במניין בבית באותה שעה. המחבר מעדיף פירוש זה אף שאין המנהג כן.**
+- **EN** — **Under the Rema’s custom, cover the face for Nefilat Apayim where there is an Ark with a Torah scroll. Elsewhere say the prayer without covering the face. An adjoining courtyard counts while the synagogue doorway is open, as do the women’s section and surrounding rooms. At home, some permit an individual during communal Tachanun and others during the communal prayer generally, all the more for a home minyan at that time. The author prefers the latter reading though it is not the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרוקח מסמיך את הדין לנפילת יהושע לפני הארון, והבית יוסף מפקפק אם זו ראיה מחייבת.
+- **EN** — Rokeach cites Yehoshua falling before the Ark. The Beit Yosef questions whether the verse establishes a requirement.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נפילת אפיים בלילה, ולכן אין נופלים בערבית. מותר בסליחות באשמורת הקרובה ליום. כשנמשכה מנחה לבין השמשות, אפשר ליפול כל עוד אינו לילה ודאי.**
+- **EN** — **Nefilat Apayim is omitted at night, including Maariv. It is permitted at Selichot in the early morning near daybreak. If Minchah extends into twilight, it may be said as long as night has not certainly begun.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נופלים בשבת, יום טוב, ראש השנה, ראש חודש, חנוכה ופורים, ובמנחה שלפני שבת ויום טוב, ראש חודש וחנוכה למנהג. גם בט״ו באב ובשבט, ל״ג בעומר, ערב יום הכיפורים וערב ראש השנה אף בשחרית, כל ניסן, תשעה באב, בין יום הכיפורים לסוכות ומראש סיוון עד אחר שבועות.**
+- **EN** — **Omit Nefilat Apayim on Shabbat, festivals, Rosh Hashanah, Rosh Chodesh, Chanukah and Purim, and by custom at Minchah before Shabbat, festivals, Rosh Chodesh and Chanukah. Also omit on Tu BeAv, Tu BiShvat, Lag BaOmer, the eves of Yom Kippur and Rosh Hashanah even at Shacharit, throughout Nisan, on Tisha B’Av, between Yom Kippur and Sukkot and from Rosh Chodesh Sivan through Shavuot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מאריכים את ההשמטה לשבעה ימי תשלומי שבועות. ספרדים משמיטים בפסח שני. המחבר אינו מקבל השמטה עד מרחשוון אחרי סוכות. המנהג משמיט גם במנחה שלפני ט״ו באב ובשבט, ל״ג בעומר ופורים. הרמב״ם מביא נפילה ביום הכיפורים ויחידים בערבית, שלא נהגו כך במקומו.
+- **EN** — Some extend the omission through the seven days for making up the Shavuot offering. Sephardim omit on Pesach Sheni. The author does not accept extending the omission after Sukkot through Rosh Chodesh Marcheshvan. The custom also omits it at Minchah before Tu BeAv, Tu BiShvat, Lag BaOmer and Purim. Rambam records it on Yom Kippur and for some individuals at Maariv, practices not known in the author’s community.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נופלים בבית האבל ובבית החתן, או בבית הכנסת שבו מילה או חתן. בבית כנסת אחר אומרים. במילה משמיטים בשחרית ולא במנחה אף אצל התינוק. בחתן משמיטים כל היום שמתפללים עמו, ולדעה זו נקרא חתן ביום החופה בלבד.**
+- **EN** — **Omit Nefilat Apayim in a mourner’s or bridegroom’s house, or in the synagogue where the circumcision or groom is present. Other synagogues say it. For circumcision omit at Shacharit, but say it at Minchah even near the child. With a groom omit it throughout the day when praying with him. On this view he counts as a groom only on the wedding day.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבית האבל בשבעה משמיטים תחינות, למנצח והוא רחום. המתפללים שם אומרים והוא רחום בביתם, אבל לא נפילת אפיים שאינה אלא מיד אחר התפילה. האבלים אינם אומרים הלל, ובחנוכה המתפללים יאמרוהו בביתם; בראש חודש אין צריכים. ״ואני זאת בריתי״ אומרים. סליחות מותרות בלי וידוי ותחנונים.**
+- **EN** — **During shivah omit supplications, LaMenatze’ach and VeHu Rachum at the mourner’s house. Those who prayed there say VeHu Rachum at home, but do not make up Nefilat Apayim, which belongs immediately after prayer. Mourners omit Hallel. On Chanukah the other worshippers say it at home, while on Rosh Chodesh they need not. Say VaAni Zot Beriti. Selichot may be said without confession or supplications.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל זה במקום שיש אבל, גם אם המת מת במקום אחר. במקום מיתה בלי אבל אומרים הכל, ובבית הכנסת רק האבל עצמו משמיט. המחבר מסביר שאין מגבירים דין בבית שכבר נתון בדין.
+- **EN** — This applies where a mourner is present even if the death occurred elsewhere. At a place of death with no mourner present, say everything. In the synagogue only the mourner omits the passages. The author explains that the custom avoids intensifying judgment in a house already subject to it.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתפללים אצל חתן או במילה ופטורים מתחנון אינם משלימים והוא רחום אחר כך בביתם. כשמחת חתן או מילה בבית הכנסת היא פוטרת את המתפללים שם. אבלות של יחיד אינה הופכת את בית הכנסת לבית האבל.**
+- **EN** — **Those exempt from Tachanun because of a groom or circumcision do not make up VeHu Rachum at home. The joy of a groom or circumcision extends to the synagogue where they are present. An individual mourner does not turn a synagogue into a mourner’s house.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השמטת תחנון לחתן חלה מיום החופה בשחרית ונמשכת בשבעת ימי המשתה, ולא קודם ליום החופה. במנחה ביום מילה יש חולקים. המחבר מעדיף להשמיט אם הסעודה אחרי מנחה, ולומר אם כבר היתה. במקומו משמיטים גם כשאבי הבן, המוהל או הסנדק מתפלל שם אף שהמילה במקום אחר, ויש מנהג להשמיט בכל העיר.**
+- **EN** — **The groom’s exemption begins at Shacharit on the wedding day and extends through the seven days of celebration. It does not begin before the wedding day. Authorities disagree about Minchah on the day of a circumcision. The author prefers omitting if the meal follows Minchah and reciting if it has already taken place. His community omits Tachanun when the father, mohel or sandek prays there even if the circumcision is elsewhere, and some omit it throughout the town.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבעת ימי המשתה נמנים לפי ימים ולא לפי שעות, ובבוקר השמיני אומרים תחנון. כשיש סיבה להשמיט תחנון ביום חול, בשבת משמיטים אב הרחמים וצדקתך צדק. חתן או מילה בתענית אינם מבטלים סליחות, וידוי ואבינו מלכנו, אלא תחנון והוא רחום.**
+- **EN** — **Count the seven days of celebration by calendar days, and say Tachanun on the eighth morning even following an evening wedding. An occasion that would omit Tachanun on a weekday omits Av HaRachamim and Tzidkatecha Tzedek on Shabbat. A groom or circumcision on a fast does not cancel Selichot, confession or Avinu Malkeinu, only Tachanun and VeHu Rachum.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אדם חשוב לא ייפול על פניו בתפילה בעד הציבור בלי ביטחון שייענה כיהושע. יש מגבילים זאת כשעושה כן בפני הציבור, והמחבר מחיל גם בביתו כשמתפלל בעדם. הרמ״א חושש לפישוט ידיים ורגליים אף בלי רצפת אבנים. בהטיה כשאין אבן, או כשפורסים עשבים או כיסוי להפסיק בינו לקרקע, יש היתר. כן נוהגים בהשתחוויה ביום הכיפורים ובראש השנה.**
+- **EN** — **A prominent person should not fall on the face when praying for the community unless sure of being answered like Yehoshua. Some limit this to doing so in public, while the author applies it at home when praying for the community. The Rema is stringent about full prostration even without stone flooring. One may tilt to the side where there is no stone, or place grass or another covering between oneself and the ground. This is the practice for prostration on Yom Kippur and Rosh Hashanah.**
