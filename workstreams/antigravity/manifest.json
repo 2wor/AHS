@@ -5924,6 +5924,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 443,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:443",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0443.md",
+      "output_sha256": "28698d5dfe39424eb52f3b68e03e94288e4d827af09b6f6b55d42207b69d47e0",
+      "source_he_words": 1111,
+      "kitzur_he_words": 529,
+      "he_compression_pct": 47.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "443:8 — Aruch HaShulchan critiques Beis Yosef 443:3 blanket leniency on proceeds of chametz after six hours, ruling like Rashi/Tosafos/Tur that proceeds are rabbinically forbidden to the seller, while permitting reliance on Beis Yosef/Pri Chadash in great financial loss per Grz."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
