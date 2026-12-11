@@ -15354,3 +15354,43 @@
 
 - **HE** — **במקום שאומרים ברכו אחרי הקדיש האחרון בחול למי שהחמיץ, אין אומרים אותו בשבת ויום טוב כי הכל מקדימים. במקומו של המחבר לא נהגו בברכו אחרון כלל.**
 - **EN** — **Where Barechu is repeated after the final Kaddish on weekdays for people who missed it, omit it on Shabbat and festivals because people arrive earlier. The author’s community did not repeat Barechu at all.**
+
+# Orach Chaim — סימן 134
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני ובחמישי מוסיפים תחנונים וקוראים בתורה שלושה מתקנת עזרא.**
+- **EN** — **On Monday and Thursday add supplications and call three to the Torah under Ezra’s enactment.**
+
+### טעם הדין / Rationale
+
+- **HE** — הם ימי רצון, זכר לעליית משה בחמישי וירידתו בשני עם הלוחות האחרונים, וגם ימי דין. התורה מגינה מפני מידת הדין.
+- **EN** — They are days of favor, recalling Moshe’s ascent on Thursday and descent on Monday with the second tablets, and also days of judgment. Torah protects against judgment.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים והוא רחום הארוך בעמידה. הבית יוסף מצריך בקול רם, והמנהג כרמ״א בלחש. תעניות שקובעים נוהגים בשני ובחמישי, וכן בה״ב אחרי פסח וסוכות. יש מוסיפים וידוי וי״ג מידות. אחר והוא רחום אומרים תחנון ואת הפסוקים הנהוגים. אל ארך אפיים נאמר אחר קדיש בעמידה מפני ״חטאנו״.**
+- **EN** — **Say the long VeHu Rachum standing. The Beit Yosef requires it aloud, and the Rema’s custom is quiet recitation. Declared fasts are generally on Mondays and Thursdays, including the Monday–Thursday–Monday fasts after Pesach and Sukkot. Some add confession and the Thirteen Attributes. After VeHu Rachum say Tachanun and the customary verses. El Erech Apayim is said after Kaddish while standing because it contains ‘we sinned.’**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהגבהה מראים את הכתב לימין, לשמאל, לפנים ולאחור. מצוה לאנשים ולנשים לראותו, לכרוע ולומר ״וזאת התורה״ ו״תורת ה׳ תמימה״. פותחים את הספר על שלושה דפים כשהכתב כלפי המגביה. אשכנז מגביהים אחרי הקריאה וספרד לפניה.**
+- **EN** — **At Hagbah show the writing to those to the right, left, front and back. Men and women should see it, bow and say VeZot HaTorah and Torat Hashem Temimah. Open the scroll across three columns with the writing toward the person lifting it. Ashkenaz lifts after the reading and Sephardim before.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר תמה על המנהג לצרף ״על פי ה׳ ביד משה״ ל״וזאת התורה״, שכן אינם מפסוק אחד.
+- **EN** — The author questions joining Al Pi Hashem BeYad Moshe to VeZot HaTorah because they come from different verses.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהוצאת הספר אומרים ויהי בנסוע ובריך שמיה. החזן אומר גדלו כלפי ההיכל, מגביה מעט וכורע, ואומרים לך ה׳ הגדולה ואב הרחמים. בשבת ויום טוב פונה לקהל לשמע ישראל ואחד, וחוזר להיכל לגדלו. מחזיק את הספר בימין והולך צפונה. העולה הראשון אומר ברוך שנתן תורה ואתם הדבקים.**
+- **EN** — **When taking out the scroll say VaYehi Binsoa and Berich Shemei. The leader says Gadlu facing the Ark, lifts the scroll slightly and bows, and the congregation says Lecha Hashem HaGedulah and Av HaRachamim. On Shabbat and festivals the leader faces the congregation for Shema Yisrael and Echad, then turns to the Ark for Gadlu. Carry the scroll on the right and go north. The first person called says Baruch SheNatan Torah and VeAtem HaDevekim.**
