@@ -15763,3 +15763,48 @@
 
 - **HE** — **חזרה על מה שקרא הקודם אינה עולה למניין. תוספת שלושה פסוקים חדשים מועילה, ובדוחק גם שניים כר״ח, אבל אחד אינו רוב. בסוכות חוזרים מחוסר מקום מספיק. לכתחילה מתחילים בפסוקים חדשים. כשאינו עולה למניין יש מתירים לקרות חזרה ויש אוסרים אף אז.**
 - **EN** — **Repeating the previous reader’s verses does not count toward the required aliyot. Adding three new verses counts, and if needed two suffice as on Rosh Chodesh. One is not a majority. On Sukkot passages are repeated because there is insufficient material. Ideally begin with new verses. Some permit an extra repeat reading outside the required count, and others prohibit it.**
+
+# Orach Chaim — סימן 138
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסיימים עלייה כשנשארו פחות משלושה פסוקים לפני פתוחה או סתומה. סימון שלישי וכדומה בחומש אינו גבול פרשה לעניין זה.**
+- **EN** — **Do not end an aliyah with fewer than three verses before an open or closed paragraph. Printed aliyah markers such as Shelishi do not count as paragraph boundaries.**
+
+### טעם הדין / Rationale
+
+- **HE** — היוצאים בין העולים עלולים לחשוב שהבא קרא רק את שני הפסוקים הנותרים.
+- **EN** — Someone leaving between aliyot may think the next reader read only the two remaining verses.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסיימים עלייה בתוך שני הפסוקים הראשונים של פרשה, גם אם קראו הרבה בפרשה הקודמת. מותר לסיים ממש בגבול פרשה, גם אם הבאה קצרה משלושה פסוקים.**
+- **EN** — **Do not end an aliyah within the first two verses of a paragraph even after a long reading from the previous paragraph. One may stop at a paragraph boundary even if the next paragraph is shorter than three verses.**
+
+### טעם הדין / Rationale
+
+- **HE** — הנכנסים עלולים לחשוב שהקודם קרא רק את שני הפסוקים בתחילת הפרשה. בסיום בגבול הפרשה אין שינוי המעורר חשש, ויש פרשיות קצרות מטבען.
+- **EN** — Someone entering may think the previous reader read only the opening two verses. Stopping at the boundary gives no such impression, and some paragraphs are inherently short.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טעה וסיים בתוך שני פסוקים מגבול פרשה וכבר בירך לאחריה, אינו חוזר. אם קרא רק שני פסוקים בסך הכל חוזר. המחבר מעדיף שהעולה הבא יתחיל מראש הפרשה או שלושה פסוקים לפני סופה, ויש שאינם מצריכים תיקון.**
+- **EN** — **An aliyah that mistakenly ended within two verses of a paragraph boundary does not repeat once the concluding blessing was said. If only two verses were read in all, repeat. The author prefers that the next reader start at the beginning of the paragraph or three verses before its end. Some require no correction.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם מפטיר לא יתחיל אחרי שני פסוקים של פרשה. בפרשת סיום של חמישה יקרא את כולם, ויש מקילים. יתחיל ויסיים בדבר טוב, ולא יכוון ברכות או קללות לאדם מסוים. לא יקרא לעיוור ״עורת או שבור״ או לחשוד בעריות את פרשת העריות. אין מפסיקים במ״ב מסעות.**
+- **EN** — **Maftir should not start two verses into a paragraph either. For a final five-verse paragraph, read all five, though some allow less. Begin and end with something favorable. Do not direct blessings or curses at any particular person. Avoid calling a blind person for ‘blind or broken,’ or someone merely suspected of a sexual offense for the related passage. Do not split the forty-two journeys.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — האליה רבה מבחין בין חשד בלבד למי שעבר בוודאות ולא שב, שלדעתו ראוי לקרוא לו כדי שיעשה תשובה.
+- **EN** — Eliyah Rabbah distinguishes suspicion from an established offense without repentance, in which case he considers calling the person to encourage repentance.
