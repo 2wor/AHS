@@ -13230,3 +13230,149 @@
 
 - **HE** — **הגיע למקום קדושה בעמידה והציבור אומר קדושת יוצר או ובא לציון, לא יאמר עמהם. הגיע בשחרית והציבור אומר כתר של מוסף, לבית יוסף ישתוק וישמע, ולרמ״א יענה ששתיהן קדושת העמידה. כך המנהג.**
 - **EN** — **If one reaches Kedushah in the Amidah while the congregation says the Kedushah of Yotzer or Uva LeTzion, do not say it with them. If one reaches it in Shacharit while the congregation says Keter of Musaf, the Beit Yosef says to listen silently. The Rema permits responding because both are Kedushah of the Amidah, and that is the custom.**
+
+# Orach Chaim — סימן 110
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההלכה כרבי עקיבא: כששגורה תפילתו יתפלל שמונה עשרה, ואם לאו מתפלל מעין שמונה עשרה. אומר שלוש ראשונות ושלוש אחרונות, וביניהן ברכת הביננו הכוללת את כל האמצעיות וחותמת בשומע תפילה.**
+- **EN** — **The ruling follows Rabbi Akiva. If the prayer is fluent, say the full Amidah. Otherwise say its abbreviated form, retaining the first and last three blessings and combining all the middle blessings into Havineinu, ending with Shome’a Tefillah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הביננו נתקנה לשעת הדחק בלבד. לרמב״ם אומרה כשהוא טרוד ודחוק או כשלשונו קצרה מלהתפלל תפילה שלמה. אביי גינה את מי שמרגיל עצמו בה בלי אונס.**
+- **EN** — **Havineinu is reserved for pressing circumstances. Rambam permits it when hurried and preoccupied or unable to recite the full text fluently. Abaye condemned making a habit of it without necessity.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת הדחק, כגון שהולך בדרך וחושש שיפסיקוהו או שהוא טרוד ולא יכוון בתפילה ארוכה, אומר הביננו מעומד. כשיבוא לביתו אינו צריך לחזור. הטור והבית יוסף לא הזכירו חוסר שגירות, והמחבר תולה זאת בכך שהנוסח מצוי בסידורים.**
+- **EN** — **Under pressure, such as when travel exposes one to interruption or preoccupation prevents concentration on a longer prayer, say Havineinu standing. There is no need to repeat it after reaching home. The Tur and Beit Yosef omit lack of fluency, which the author attributes to the availability of prayer books.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף כשהתירו להתפלל עמידה שלמה בהליכה, הביננו טעונה עמידה. אין אומרים הביננו במוצאי שבת ויום טוב כשצריך הבדלה, ולא בימות הגשמים כשצריך טל ומטר.**
+- **EN** — **Even where the full Amidah may be said while walking, Havineinu requires standing. Do not say it after Shabbat or festivals, when Havdalah is needed, or during the rainy season, when Tal UMatar is needed.**
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות בנוסח שאינו שגור עלולות לבלבל. אף שהגמרא נשארה בקושיה על הבדלה בתחילת הברכה, לא דחתה את הדין.
+- **EN** — Adding words to a rarely used text may cause confusion. Although the Gemara leaves open why Havdalah cannot be included at the beginning of the blessing, it does not overturn the rule.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שכשזמן התפילה עומד לעבור אומר הביננו כדי לסיים בזמן. לדעת המחבר הולכים אחר תחילת התפילה, ולכן התחיל בזמנה והתפלל כולה, נחשבת תפילה בזמנה אף שסיים לאחר הזמן.
+- **EN** — Some say to use Havineinu when the deadline is near in order to finish in time. The author measures by when prayer began, so a full Amidah begun on time counts as timely even if finished after the deadline.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התפלל הביננו שלא בשעת הדחק, לדעת המחבר יצא בדיעבד, ויש חולקים. בזמנו לא נהגו לאומרה מחמת הקושי לכוון אף בתפילה הרגילה, אך הציע להרגיל בה אנשי חיל שנחוצים לעבודתם.**
+- **EN** — **If Havineinu was said without pressing circumstances, the author counts it after the fact, though others disagree. In his time it was not customary even when concentration was difficult, since concentration was already limited in ordinary prayer. He proposed teaching it to soldiers urgently needed at work.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדין הגמרא, שכיר יום הנוטל רק מזונות מתפלל עמידה שלמה, והנוטל שכר ממון מתפלל הביננו. גם המקבל מזונות בלבד לא ישמש שליח ציבור או יישא כפיים. קבלן מתפלל כרגיל. בזמננו מסתמא שוכרים פועל על דעת שיתפלל בשלמות, והליכתו לבית הכנסת תלויה במנהג המקום כשלא התנו.**
+- **EN** — **Under the Talmudic rule, a day worker paid only in food says the full Amidah, while a worker paid in money says Havineinu. Even a worker paid only in food may not lead the service or give the priestly blessing. Independent contractors pray as usual. Nowadays a worker is presumed hired on the understanding that the full prayer is permitted. Attending the synagogue follows local custom absent an agreement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק במזונות גם לאשתו ולבניו, או בשכר המספיק רק למזונותיו, וכן אם תנאי מפורש להגביל להביננו מועיל נגד המנהג.
+- **EN** — The author leaves open how to treat food for the worker’s family, money sufficient only for the worker’s food, and an express condition limiting prayer to Havineinu despite the custom.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום גדודי חיות ולסטים אומר ״צרכי עמך מרובין״ וחותם שומע תפילה בלי שלוש ראשונות ואחרונות. מותר לאומרה בהליכה ואם רצה יעמוד. אין זו הביננו ואינה פוטרת מן העמידה. כשיגיע ליישוב ותתיישב דעתו, יתפלל עמידה שלמה.**
+- **EN** — **In a place of wild animals or bandits, say the short prayer beginning ‘Your people’s needs are many,’ ending with Shome’a Tefillah and omitting the first and last three blessings. It may be said walking or, if desired, standing. It differs from Havineinu and does not fulfill the Amidah obligation. On reaching a settled place and recovering composure, say the full Amidah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, בשחרית חוזר אפילו לאחר ארבע שעות עד חצות. אם הגיע רק לאחר חצות פטור ואינו משלים במנחה. הרי״ף ועוד מוסיפים בנוסח ״והטוב בעיניך עשה״.
+- **EN** — For Shacharit, the author requires praying even after four hours up to midday. If one arrives only after midday, there is no make-up at Minchah. Rif and others add to the short prayer, ‘Do what is good in Your eyes.’
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היוצא לדרך אומר תפילת הדרך, מבקש הליכה לשלום, הצלה, ברכה במעשי ידיו וחן וחסד ורחמים, וחותם שומע תפילה. הרי״ף מוסיף חזרה לבית לשלום, ובטור נוספות הזכרת אבות והקדמה לחתימה.**
+- **EN** — **A traveler says Tefillat HaDerech, asking for safe travel, rescue, blessing on one’s work, favor, kindness and mercy, and ending with Shome’a Tefillah. Rif adds a safe return home. The Tur adds a reference to the ancestors and a preface to the concluding blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שהרמב״ם כלל אותה בתפילת היוצא מן הכרך, אך משאיר בצריך עיון את השמטת החתימה ושאר דיני התפילה.
+- **EN** — The author suggests Rambam included it in the prayer on leaving a city, but leaves unresolved why he omitted the closing formula and the other rules.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר תפילת הדרך בלשון רבים אף כשהוא לבדו. המגן אברהם מציע לומר ״ותנני לחן״ ביחיד, ויש חולקים. מצוה ללמוד בדרך בלי עיון המסיח דעתו, ובעגלה יכול לעיין. לא יאכל יותר מכדי רעבונו. ייכנס ויצא לאור היום, ומעירו רשאי לצאת בלילה עם אחרים.**
+- **EN** — **Say Tefillat HaDerech in the plural even when alone. The Magen Avraham says to ask for favor in the singular, and others disagree. It is a mitzvah to study en route without absorbing analysis that distracts from travel, though one may analyze while riding in a carriage. Avoid eating more than needed to satisfy hunger. Arrive and depart in daylight, though one may leave one’s own town at night with company.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכול לומר תפילת הדרך בהליכה, ועדיף לעמוד אם אפשר. רוכב אינו צריך לרדת, ויעצור אם אפשר. נוסע בקרון אינו צריך לרדת, וטוב לעצור את הסוסים כשקל. ברכבת או בספינה גדולה יעמוד כשיכול. חייב בה בכל אופן נסיעה, גם בים ובנהר, ורשאי להוסיף תחינות.**
+- **EN** — **One may say Tefillat HaDerech while walking, preferably standing still if possible. A rider need not dismount but should stop if possible. A carriage passenger need not get out and should stop the horses if easily done. On a train or large ship, stand when possible. The prayer is required regardless of the means of travel, including at sea or on a river, and petitions may be added.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר פעם אחת בחתימה בתחילת הנסיעה בכל יום. אם תכנן ללון במקום ואחר כך נמלך להמשיך או לשוב לביתו, יאמר שוב בחתימה. עצירה למנוחה מתוך כוונה להמשיך באותו יום אינה מחייבת חזרה, ויכול לחזור בלי חתימה אם ירצה.**
+- **EN** — **Say it with the concluding blessing on the first journey each day. If one intended to stay overnight and then decided to continue or return home, say it again with the concluding blessing. Resting with intent to continue the same day does not require repetition, but one may repeat it without the closing blessing.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אומרה לאחר שהחזיק בדרך ויצא מעיבורה של עיר, בלי להמתין עד מחוץ לתחום. הכנה בלבד אינה יציאה. מי שכבר עקר מביתו כמה פסיעות ואמרה יצא בדיעבד.**
+- **EN** — **Ideally say it after setting out beyond the city’s outskirts, with no need to wait until beyond its Shabbat boundary. Preparations alone do not count. If one has already taken steps away from home and said the prayer, it counts after the fact.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפילת הדרך אינה פותחת בברוך מפני שהיא בקשת רחמים, אבל חותמת בברוך מפני אורכה. מהר״ם מרוטנבורג סמכה לברכת גומל חסדים שבברכות השחר. אפשר להסמיכה גם לברכה אחרונה על מאכל או משקה, או לאשר יצר.**
+- **EN** — **Tefillat HaDerech does not open with a blessing formula because it is a petition, but closes with one because of its length. Maharam of Rothenburg joined it to Gomel Chasadim in the morning blessings. It may also follow a blessing after food or drink, or Asher Yatzar.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרה לדרך של פרסה, ארבעה מילין, או גם בפחות מזה במקום סכנה. לכתחילה בפרסה הראשונה. אם שכח, אומרה כל עוד יש פרסה עד מקום חנייתו. בפחות מפרסה אומר בלי חתימה.**
+- **EN** — **Say it for a journey of a parasah, four mil, or for a shorter journey through danger. Ideally say it within the first parasah. If forgotten, say it while at least a parasah remains to the stopping place. With less remaining, say it without the concluding blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טוב להיפרד מתלמיד חכם שיאמר לו ״לך לשלום״ ולא ״בשלום״. ייקח מזונות, תפילין, סידור וספר ללימוד.
+- **EN** — It is good to take leave of a scholar who says ‘Go toward peace’ in the customary wording. Carry provisions, tefillin, a siddur and a book to study.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכניסה לבית המדרש מתפלל שלא יטעה בדין ולא תבוא תקלה על ידו או על ידי חבריו, ושישמחו בתיקון הטעות. ביציאתו מודה על חלקו בלימוד תורה ובעמלה. בזמנו לא נהגו בכך, והמחבר מציע שהלומדים לא היו בעלי הוראה. האר״י נהג לומר את התפילה בכל בוקר והוסיף פסוקים על חכמה ופקיחת עיניים בתורה.**
+- **EN** — **On entering the study hall, pray against error and harmful rulings by oneself or one’s colleagues, and for joy when errors are corrected. On leaving, give thanks for one’s share in Torah study and labor. The practice was uncommon in the author’s time, perhaps because the students were not issuing rulings. The Ari said this prayer every morning and added verses about wisdom and seeing wonders in Torah.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם הלומד ביחידות, ובייחוד המורה, ראוי שיבקש אור בתורה והצלה מטעות בהלכה, בין באיסור והיתר ובין בממונות, בלימוד ובהוראה. יבקש לעמוד על האמת גם במה שכבר שגה. העוסק בתורה כל היום יאמר בערב תפילת מודה אני של היציאה מבית המדרש.**
+- **EN** — **One who studies alone, especially when issuing rulings, should ask for illumination in Torah and protection from error in questions of prohibition and permission and in civil law, in study and in rulings. Ask to recognize the truth even where one has already erred. Someone studying throughout the day should say the study hall’s closing prayer of thanks in the evening.**

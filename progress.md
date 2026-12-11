@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 110
+- **Target:** Orach Chaim, Siman 111
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–109 passed editorial and structural review, totaling 1233 se’ifim.
+- **Review status:** Simanim 1–110 passed editorial and structural review, totaling 1250 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 110 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 111 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -253,3 +253,5 @@ Siman 107 is complete. All 13 se’ifim passed Hebrew source, bilingual, and str
 Siman 108 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed make-up eligibility, order, timing, substitutions and service repetition, and the consequences of omitted or misplaced calendar insertions. Next is Orach Chaim 109:1.
 
 Siman 109 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the priorities of Kedushah, Kaddish, Modim and prayer time, prayers said with the repetition, and the differing Kedushah texts. Next is Orach Chaim 110:1.
+
+Siman 110 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Separated the embedded heading for 110:8 from the preceding source field and counted the 17 logical se’ifim in order without changing the pinned file. Reviewed the three distinct forms of prayer, travel timing and distance, and prayers for Torah study. Next is Orach Chaim 111:1.
