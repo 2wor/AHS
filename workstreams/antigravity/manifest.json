@@ -5718,6 +5718,37 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 436,
+      "expected_source_seif_count": 15,
+      "completed_verified_seif_count": 15,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:436",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0436.md",
+      "output_sha256": "92d73716ea8ada46b55509a28ba092f30caeb10e9aac3aa87c624183b85dacf2",
+      "source_he_words": 2117,
+      "kitzur_he_words": 2197,
+      "he_compression_pct": 103.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "436:5 — Aruch HaShulchan reconciles Rambam with Yerushalmi by reading Bavli (zakuk levaer) as definite chametz and Yerushalmi (livdok) as doubtful chametz; rules stringently for definite chametz and like Rashi/Tur for doubtful chametz.",
+        "436:7 — Aruch HaShulchan resolves Rema on wife searching and nullifying: household members perform bedikah while primary bitul remains on the traveler, so his wife also nullifies lest he forget.",
+        "436:9 — Notes inconsistency in Magen Avraham between s.k. 1 (traveler = known chametz) and s.k. 7 (storehouse = doubtful chametz) as tzarich iyun.",
+        "436:13-14 — Dispute in Shulchan Aruch on Jew leaving non-Jew house within 30 days when non-Jew enters on Pesach and Jew has no other house; Aruch HaShulchan explains first view via mitzvas bedikah on chametz still called his at hour 1 of Pesach."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
