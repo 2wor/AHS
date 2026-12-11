@@ -12918,3 +12918,212 @@
 
 - **HE** — לרוב הפוסקים זו חובת תפילה מעיקר הדין, ולא תפילת נדבה. התנאי שהצריך הרשב״א אינו לדעת רובם.
 - **EN** — Most authorities treat the repetition as a binding prayer obligation. In the author’s view, most do not require Rashba’s condition.
+
+# Orach Chaim — סימן 108
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המבטל תפילה במזיד אינו משלים. בשוגג, באונס או בטרדה משלים בתפילה הסמוכה, תחילה של הזמן ואחריה תשלומים. כך מנחה לשחרית, ערבית למנחה ושחרית לערבית. אם החסיר שתיים, משלים רק את האחרונה, כגון מנחה בערבית כשגם שחרית הוחסרה.**
+- **EN** — **There is no make-up for a prayer deliberately omitted. If missed through error, compulsion or preoccupation, make it up at the next prayer, saying the current prayer first. Thus Minchah makes up Shacharit, Maariv makes up Minchah and Shacharit makes up Maariv. If two were missed, only the latest is made up, such as Minchah at Maariv when Shacharit was also missed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שביטל במזיד רשאי, לדעת הגאון והפוסקים, להוסיף תפילת רשות בתפילה הבאה אחר תפילת החובה בלי חידוש. שכר תפילת רחמים יש לו, ושכר מצות התפילה שהפסיד אין לו. בשוגג התשלומים חובה ויש בהם שכר מצוה.**
+- **EN** — **Someone who deliberately omitted prayer may, according to the Gaon and the codifiers, add an optional prayer after the next obligatory prayer without a new request. This earns the reward of supplication but does not recover the reward of the missed commandment. After an inadvertent omission, the make-up is obligatory and earns the reward of a mitzvah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תשלומים אלא לתפילה האחרונה, אף שבה״ג מתיר לשתיים. לבית יוסף נכון להתפלל נדבה על תפילה קודמת שהפסיד, בתוספת בקשה חדשה.**
+- **EN** — **Only the most recent prayer may be made up, although Behag allows two. The Beit Yosef recommends an optional prayer for an earlier missed prayer, with a new request.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה עם הב״ח והגר״א, שאם בשוגג מעבר לתפילה הסמוכה מצריכים חידוש, לכאורה קל וחומר במזיד.
+- **EN** — With Bach and the Vilna Gaon, the author asks why a new request is needed for an inadvertently missed prayer older than the immediately preceding one, yet not for one deliberately missed.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שהגאון למד מהשוואת תפילה לקריאת שמע: כשם שאפשר לקרות שמע כרשות כלימוד תורה, כן הוכרה בגמרא תפילת רשות סמוכה גם במזיד. היא אינה נדבה רגילה. תפילה שאינה סמוכה לא הוכרה שם, והיא נדבה הטעונה חידוש.
+- **EN** — The author explains that the Gaon relies on the comparison with Shema. Just as Shema may be recited voluntarily as Torah study, the Gemara recognizes an optional prayer at the next service even after a deliberate omission. An earlier missed prayer can only be said as an ordinary voluntary prayer, which requires an addition.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משלים גם מי שסבר שיישאר זמן אחרי עסקיו או מניעת הפסד, מי שהתעצל ואחר כך שכח, ומי ששתה בחושבו שלא ישתכר ושכרותו נמשכה עד שעבר הזמן. רק מזיד גמור אינו בכלל שוגג, טועה או אנוס.**
+- **EN** — **Make-up applies if one thought time would remain after attending to business or preventing a loss, delayed and then forgot, or drank thinking intoxication would not occur and remained intoxicated past the deadline. Only a wholly deliberate omission falls outside mistake, error or compulsion.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מזהיר שלא להחמיץ תפילה משום ממון. המחבר שולל חיוב להפסיד ממון רב בוודאות, שהרי אפילו במצות עשה מן התורה שזמנה עובר אין חייבים להוציא ממון רב, ולתפילה יש גם תשלומים. ויתור על הפסד כזה משום תפילה הוא מידת חסידות.
+- **EN** — The Rema warns against missing prayer for financial reasons. The author rules out an obligation to incur a substantial definite loss, since even a time-limited Torah commandment does not require great expense and prayer also has make-up. Accepting such a loss in order to pray is an act of piety.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר דברי הרמ״א נאמרו בחשש הפסד. אין לבטל תפילה לכתחילה בגלל חשש זה, כגון כשהטיפול בגביית חובות נמשך. הפסד ברור נדון כפי שנתבאר.**
+- **EN** — **The author reads the Rema as referring to a possible loss. One should not miss prayer because of that concern, such as when arrangements to collect debts are taking longer than expected. A definite loss follows the rule just explained.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהתפלל ערבית מבעוד יום לפני מנחה אינו כמבטל מנחה במזיד, כי עוד היה זמנה. אחר שעשהו לילה לא יתפלל עוד מנחה עצמה, אלא ישלים בערבית. אם אמר יעלה ויבוא בערבית של ראש חודש, יאמר גם בתשלומים אף שעדיין יום.**
+- **EN** — **Someone who said Maariv before nightfall before praying Minchah is not considered to have deliberately missed Minchah, because its time had not passed. After treating the day as night, one makes up Minchah at Maariv. If one said Ya’aleh VeYavo in Maariv for Rosh Chodesh, say it in the make-up as well even though it is still daylight.**
+
+### טעם הדין / Rationale
+
+- **HE** — מנחה שייכת בלילה בתשלומים, ולכן אין כאן סתירה כמו בהנחת תפילין אחרי ערבית.
+- **EN** — Minchah can be made up at night, avoiding the contradiction involved in putting on tefillin after Maariv.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הקדים תשלומים לחובת השעה, החובה עולה לו וצריך לחזור על התשלומים אחרי החובה. כן בכל תשלומים, אף כששינה את הסדר בשוגג.**
+- **EN** — **If one said the make-up before the current prayer, the current prayer counts and the make-up must be repeated afterward. This applies even when the order was reversed inadvertently.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שהעומד לפני המלך מקיים תחילה את חובתו עתה, ואחר כך מבקש לתקן את מה שהחסיר.
+- **EN** — The author explains that someone standing before the King first meets the present duty and then asks to repair the earlier omission.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ולמחבר, כיוון בלבו את הראשונה לתשלומים ואת השנייה לחובה, צריך לחזור על התשלומים. יש מצריכים גילוי דעת בדיבור, ואפשר שלשיטתם נדרש סימן בתפילה עצמה, כגון הבדלה במוצאי שבת.**
+- **EN** — **For the Rema and the author, intending in one’s heart the first prayer as make-up and the second as obligatory requires repeating the make-up. Some require an outward indication in speech, which may need to occur in the prayer itself, such as adding Havdalah after Shabbat.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתשלומי מנחה, יאמר ערבית כדרכה עם שמע וברכותיה, ימתין כדי הילוך ארבע אמות ויתפלל שנית. הרמ״א אומר אשרי לפני השנייה, אך לפי המקובלים טוב לומר מזמור אחר. ההמתנה לבדה מספיקה. אם סמך שמע וברכותיה רק לשנייה, גילה שהראשונה לתשלומים וחוזר עליה.**
+- **EN** — **To make up Minchah, say Maariv as usual with Shema and its blessings, wait the time to walk four cubits and pray again. The Rema prescribes Ashrei before the second prayer, but in light of the kabbalists’ practice it is preferable to say a different psalm. The pause alone suffices. Saying Shema and its blessings only before the second Amidah indicates that the first was make-up and must be repeated.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר דוחה טענתו שכיוון בראשונה לחובה במקרה זה. אמירת אשרי בנעילה שונה מפני שכל יום הכיפורים עת רצון.
+- **EN** — In this case, the author rejects a claim that the first prayer was intended as obligatory. Saying Ashrei at Ne’ilah is different because all of Yom Kippur is a favorable time.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשלומי ערבית בשחרית יהיו אחר תחנון, או אחר אשרי ובא לציון. אם אמר עמידה לפני סדר התפילה ואחר כך התפלל כרגיל, גילה שהקדים תשלומים וחוזר עליהם. לתשלומי שחרית במנחה יאמר אשרי קודם הראשונה ואחריה תחנון, מזמור או שהייה כשיעור ארבע אמות. עדיף מזמור כדי לעמוד מתוך תורה.**
+- **EN** — **To make up Maariv at Shacharit, say the second Amidah after Tachanun or after Ashrei and Uva LeTzion. Saying an Amidah before the whole service and then praying as usual shows the make-up was said first and must be repeated. To make up Shacharit at Minchah, say Ashrei before the first prayer and then Tachanun, a psalm or a pause of four cubits before the second. A psalm is preferable so prayer follows Torah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם במנחה אמר אשרי רק לפני השנייה, נאמן לומר שהתכוון לחובה בראשונה. אשרי אינו מגלה כוונה בבירור כמו שמע וברכותיה.
+- **EN** — If at Minchah one said Ashrei only before the second prayer, a claim that the first was obligatory is accepted. Ashrei does not reveal intent as clearly as Shema and its blessings.
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף מתיר תשלומים רק בזמן תפילה. מקורו ברשב״א, המתיר להשלים כמה תפילות אבל מחייב להקדים תפילת החובה. המחבר תמה מה הוסיף הבית יוסף בזה לאחר שכבר חייב להקדים את החובה.
+- **EN** — The Beit Yosef allows make-up only during prayer time. His source is Rashba, who permits making up several prayers but requires the current obligatory prayer first. The author asks what the Beit Yosef adds here after already requiring the current prayer first.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם נזכר לאחר תפילת חובתו שלא התפלל את הקודמת, רשאי להשלים. יש מגבילים תשלומי ערבית לסוף ארבע שעות ותשלומי מנחה לחצות הלילה. המחבר נוקט שתשלומי ערבית עד חצות היום ותשלומי מנחה כל הלילה, כזמן שבו אפשר עדיין להתפלל שחרית או ערבית. אינו מצריך תשלומים מיד לאחר החובה.**
+- **EN** — **Someone who remembers after the current prayer that the previous one was missed may still make it up. Some limit make-up of Maariv to the first four hours of the day and make-up of Minchah to midnight. The author holds that Maariv can be made up until midday and Minchah all night, as long as Shacharit or Maariv can still be said. The make-up need not follow the current prayer immediately.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תשלומים למוסף לאחר שעבר היום, גם למוסף ראש השנה שיש בו מלכויות, זכרונות ושופרות. אין משלימים אותו אף בנוסח חול בלי קרבנות.**
+- **EN** — **Musaf cannot be made up after the day has passed, including on Rosh Hashanah with its blessings of Kingship, Remembrance and Shofar. It cannot be made up even with a weekday text omitting the offerings.**
+
+### טעם הדין / Rationale
+
+- **HE** — המוסף בעיקרו כנגד הקרבן, וכשעבר הזמן בטל הקרבן. שאר תפילות הן בקשת רחמים.
+- **EN** — Musaf primarily corresponds to an offering, which lapses when its time has passed. Other prayers are pleas for mercy.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח ציבור המחויב בתשלומים יוצא בחזרה. גם אחר יוצא כששומע את כל החזרה ומכוון לתשלומים. מוסף אינו עולה לתשלומים. אם התפלל מוסף לפני שחרית ונזכר קודם חצות, יתפלל שחרית בזמנה.**
+- **EN** — **A prayer leader who owes a make-up prayer may fulfill it in the repetition. Another person may fulfill it by listening to the entire repetition with that intent. Musaf cannot count as a make-up. If one said Musaf first and remembered Shacharit before midday, say Shacharit then.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נזכר אחרי חצות שלא התפלל שחרית ומוסף, יתפלל מנחה, מוסף ותשלומי שחרית בסדר זה. אם הקדים מוסף למנחה יצא, ואם הקדים שחרית למנחה לא יצא. אם אמר תשלומי שחרית לאחר מנחה אבל לפני מוסף, לדעת המחבר יצא.
+- **EN** — If one remembers after midday that both Shacharit and Musaf were missed, say Minchah, Musaf and the make-up of Shacharit in that order. Musaf said before Minchah still counts, but make-up of Shacharit before Minchah does not. The author counts a make-up said after Minchah but before Musaf.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החסיר מנחה בערב שבת, מתפלל שתי עמידות של שבת בערבית, ראשונה לחובה ושנייה לתשלומים. אם לא הזכיר שבת בשנייה, יש פוסלים, והמחבר פוסק שיצא מפני שהוא משלים תפילת חול.**
+- **EN** — **If one missed Minchah on Friday, say two Shabbat Amidah prayers at Maariv, first for the current duty and second as make-up. Some invalidate the second if Shabbat was omitted, but the author rules that it counts because it makes up a weekday prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — תשלומים נתקנו לפי נוסח זמן התפילה הבאה.
+- **EN** — The prescribed text for a make-up follows the next prayer’s occasion.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החסיר מנחה בערב ראש חודש, יאמר יעלה ויבוא בשתי תפילות ערבית. אם החסיר בשתיהן או בשנייה בלבד יצא. אם אמר בשנייה בלבד גילה שהקדים תשלומים ויחזור. החסיר ערבית בראש חודש ואמר בשחרית עמידה שנייה בלי יעלה ויבוא, לדעת המחבר חוזר, ויש חולקים.**
+- **EN** — **If one missed Minchah before Rosh Chodesh, include Ya’aleh VeYavo in both Maariv prayers. Omitting it in both, or only in the second, is valid. Including it only in the second shows the make-up was said first and must be repeated. If one missed Maariv on Rosh Chodesh and omitted Ya’aleh VeYavo in the make-up at Shacharit, the author requires repetition, though others disagree.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חוזרים על השמטת יעלה ויבוא בערבית, שאין מקדשים את החודש בלילה. בתשלומים ביום טעם זה אינו שייך.
+- **EN** — Omission at Maariv does not require repeating because the month is not sanctified at night. That reason does not apply to make-up during the day.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החסיר מנחה בשבת, מתפלל במוצאי שבת שתי תפילות חול ומבדיל רק בראשונה. אם הבדיל בשתיהן או באף אחת יצא. הבדיל בשנייה בלבד, השנייה חובה וצריך לחזור על התשלומים, אלא אם אומר בבירור שכיוון בראשונה לחובה והשמיט הבדלה בטעות.**
+- **EN** — **If one missed Minchah on Shabbat, say two weekday Amidah prayers after Shabbat and include Havdalah only in the first. Both prayers count if Havdalah was included in both or neither. If included only in the second, it counts as obligatory and make-up must be repeated, unless one clearly states that the first was intended as obligatory and Havdalah was omitted by mistake.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבדלה בעמידה נצרכת רק פעם אחת, בשונה מהזכרות שבת וראש חודש.
+- **EN** — Havdalah is said only once in the Amidah, while Shabbat and Rosh Chodesh insertions apply to each prayer of the occasion.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התפלל מנחה בלי יעלה ויבוא בראש חודש או התפלל של חול בשבת, ונזכר כשכבר עבר היום: יש פוטרים מתשלומים כשיאמר שוב אותו נוסח. העיקר שצריך לחזור מפני שהתפילה הראשונה לא היתה כדין, ויכוון לנדבה לצאת מהספק בלי להוסיף חידוש.**
+- **EN** — **If one omitted Ya’aleh VeYavo on Rosh Chodesh at Minchah or said a weekday Minchah on Shabbat and remembered after the day ended, some dispense with make-up because it would use the same text. The ruling requires repeating because the first prayer was invalid. To account for the other view, intend a voluntary prayer without adding a new request.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ירוויח את ההזכרה בתשלומים, כגון שגם הלילה ראש חודש, או שטעה במנחה של יום טוב ראשון, או שהחסיר טל ומטר או משיב הרוח, חוזר לכל הדעות.
+- **EN** — If the make-up will restore the missing words, as when the following night is also Rosh Chodesh, when the error occurred at Minchah on the first day of a festival, or when Tal UMatar or Mashiv HaRuach was omitted, all views require repetition.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אזכור יום אחר בתפילה אינו הפסק, והרמ״א מורה להפסיק את הטעות אף באמצע הברכה. רבים פוסלים הזכרה שאינה שייכת ליום, אפילו כשכבר גמר. טוב לחזור ולהתפלל נדבה בלי חידוש.**
+- **EN** — **For the Beit Yosef, mentioning a different occasion in prayer does not count as interruption. The Rema says to stop the erroneous text even mid-blessing. Many authorities invalidate prayer containing an insertion that does not belong to the day, even if one already finished. It is preferable to repeat as a voluntary prayer without an addition.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבדלה מיותרת במוצאי שבת שייכת לזמן, ואינה ראיה להזכרה של יום אחר.
+- **EN** — An unnecessary Havdalah after Shabbat still fits the occasion, so it supplies no precedent for mentioning a different day.

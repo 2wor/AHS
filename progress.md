@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 108
+- **Target:** Orach Chaim, Siman 109
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–107 passed editorial and structural review, totaling 1199 se’ifim.
+- **Review status:** Simanim 1–108 passed editorial and structural review, totaling 1220 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 108 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 109 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -249,3 +249,5 @@ Siman 107 se’ifim 1–12 passed Hebrew source, bilingual, and structural batch
 Verified one continuation for 2026-12-11 09:27:02 UTC in the original Cloud workspace, to resume at 107:13.
 
 Siman 107 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the author's final rule for an uncertain prior prayer with the earlier opinions on a conditional or voluntary Amidah and the rules for adding a request. Next is Orach Chaim 108:1.
+
+Siman 108 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed make-up eligibility, order, timing, substitutions and service repetition, and the consequences of omitted or misplaced calendar insertions. Next is Orach Chaim 109:1.
