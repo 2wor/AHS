@@ -13868,3 +13868,72 @@
 
 - **HE** — שמע קולנו סמוכה לצמח דוד, שאחרי ביאת דוד באה תפילה בהר הקודש. יש בה 35 תיבות כמניין הקטע מתהלים ״שמעה ה׳ צדק״ עד ״בל יעבר פי״.
 - **EN** — Shema Kolenu follows Tzemach David because prayer on the holy mountain follows David’s arrival. Its 35 words correspond to the psalm passage from ‘Hear, Hashem, a just plea’ through ‘it will not pass my lips.’
+
+# Orach Chaim — סימן 119
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להוסיף בקשה מעין כל ברכה אמצעית, כגון רפואה ברפאנו ופרנסה בברכת השנים. בשומע תפילה יכול לבקש כל דבר. יתחיל בנוסח הברכה, יוסיף לפני חתימתה ויסיים את בקשתו מעין החתימה. המבקש על חולה בפניו אינו צריך שם. שלא בפניו יזכיר את שמו ושם אביו או אמו.**
+- **EN** — **One may add a request related to any middle blessing, such as healing in Refa’enu and livelihood in the blessing for the years. Any request may be made in Shome’a Tefillah. Begin with the prescribed wording, insert the request before the concluding formula and end the request in keeping with that formula. When praying in the sick person’s presence, no name is needed. Otherwise give the person’s name and the name of their father or mother.**
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר הברכה הוא מטבע החכמים, ותפילה על חולה צריכה לברר על מי היא נאמרת.
+- **EN** — The prescribed text remains central, and prayer for a sick person should make clear who is meant.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לקבוע נוסח תוספת קבוע בתוך העמידה. תוספת נועדה לצורך מזדמן, ולכן המחבר מתנגד לנוסחי וידוי ופרנסה שנדפסו כתוספת יומית בשמע קולנו. יכול לומר אותם אחרי יהיו לרצון ולהאריך אף כסדר יום הכיפורים.**
+- **EN** — **Do not establish a permanent addition within the Amidah. Insertions are for needs as they arise, so the author objects to formulas for confession and livelihood printed as daily additions to Shema Kolenu. They may be said after Yihyu LeRatzon, even at the length of the Yom Kippur order.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הזוהר מעודד וידוי ובקשת מזונות אף לעשיר, ולדעת המחבר אין מזה היתר לקבוע נוסח בעמידה.
+- **EN** — The Zohar encourages confession and prayers for sustenance even for the wealthy. The author sees no basis there for fixing an addition in the Amidah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבינו יונה, בקשה על כלל ישראל בברכה מעניינה נאמרת בלשון רבים ובסוף הברכה בלבד. צורך אישי ממש אפשר לבקש גם באמצע, בלשון יחיד. בשומע תפילה ובסוף העמידה לפני או אחרי יהיו לרצון אפשר לבקש בלשון יחיד או רבים על עצמו או על הציבור. יש מחמירים בלשון רבים אפילו בשומע תפילה.**
+- **EN** — **For Rabbeinu Yonah, a request for all Israel in its subject-specific blessing should use the plural and come only at the end. An immediate personal need may be inserted mid-blessing in the singular. In Shome’a Tefillah and at the end of the Amidah, before or after Yihyu LeRatzon, singular or plural may be used for private or communal needs. Some restrict the plural even in Shome’a Tefillah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הציבור יכול להוסיף גם באמצע, כגון סליחות בסלח לנו. לדעת הבית יוסף הרמב״ם והרא״ש מקילים בכל הכללים הללו מעיקר הדין, וטוב לחוש לרבינו יונה.
+- **EN** — The congregation may add even mid-blessing, as with Selichot in Selach Lanu. The Beit Yosef understands Rambam and Rosh to allow flexibility in these rules as a matter of law, while advising regard for Rabbeinu Yonah’s view.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שלא יאריך בבקשה פרטית בתוך הברכה, אבל אחר התפילה רשאי להאריך. הציבור יכול להאריך אפילו באמצע ברכה לצורך אדם גדול שתורתו נחוצה להם, כמו שהתפללו כשחלה מהרי״ל.**
+- **EN** — **Some advise keeping an individual request brief within a blessing, while one may expand after prayer. A congregation may make a lengthy request even mid-blessing for an eminent scholar whose Torah it needs, as when Maharil was ill.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכות אמצעיות נאמרות כסדרן. טעה טעות המחייבת חזרה או דילג ברכה בשוגג, חוזר לברכה זו ואומר ממנה והלאה את הברכות כסדר, אף את אלו שכבר אמר. אינו חוזר לאתה חונן אלא אם שם היתה הטעות. דילג או שינה במזיד דבר המעכב, חוזר לראש העמידה.**
+- **EN** — **The middle blessings must be said in order. If one inadvertently made an error that requires going back or skipped a blessing, return to that blessing and repeat every blessing from there in order, including those already said. Return to Atah Chonen only if that was where the error occurred. Deliberately skipping a blessing or changing an essential part requires restarting the Amidah.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח ציבור ששכח עננו בין גואל לרופא חוזר לעננו אם טרם סיים רפאנו. אם סיים, יאמר עננו בשומע תפילה כיחיד. יכול לחתום ״העונה בעת צרה ושומע תפילה״, ודי בשומע תפילה. כך אם הגיעו עשרה מתענים רק לאחר רפאנו.**
+- **EN** — **If the leader omitted Aneinu between redemption and healing, return to Aneinu if Refa’enu is still unfinished. If it has ended, say Aneinu in Shome’a Tefillah like an individual. The leader may conclude ‘who answers in time of trouble and hears prayer,’ though Shome’a Tefillah alone suffices. The same applies if ten fasting people became present only after Refa’enu.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שכח גם בשומע תפילה, אומר עננו אחרי שים שלום. יש אומרים שלא יחתום שם בשם. אמרה לפני ראה בענינו, יש אומרים שיחזור עליה במקומה ויש חולקים. לרש״י אומרה כברכה בין הברכות. דינים אלו מתבארים בסימן תקס״ו.
+- **EN** — If it was also omitted in Shome’a Tefillah, say it after Sim Shalom. Some omit Hashem’s name in the conclusion there. If said before Re’eh VeOnyenu, some require repeating it in its proper place and others disagree. Rashi has it said as a separate blessing among the blessings. Siman 566 further discusses these rules.
+
+### טעם הדין / Rationale
+
+- **HE** — עננו אינה מעכבת, ולכן אין לחזור על רפאנו שכבר נחתמה כדי להשלים את עננו כסדרה.
+- **EN** — Aneinu does not invalidate the prayer if omitted, so do not repeat a completed Refa’enu merely to restore Aneinu to its place.

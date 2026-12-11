@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 119
+- **Target:** Orach Chaim, Siman 120
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–118 passed editorial and structural review, totaling 1303 se’ifim.
+- **Review status:** Simanim 1–119 passed editorial and structural review, totaling 1309 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 119 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 120 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -271,3 +271,9 @@ Siman 116 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 117 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled seasonal and local rain requests, when to restore an omission, the status of whole regions and their custom, and drought petitions. Next is Orach Chaim 118:1.
 
 Siman 118 is complete. All 6 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the sequence and wording of the middle blessings, the dispute over the Ten Days of Repentance conclusion, and the connection to the author's reservation in Siman 114. Next is Orach Chaim 119:1.
+
+Siman 119 se’ifim 1–5 passed Hebrew source, bilingual, and structural batch QA. Checked where private and communal requests belong, address and naming, limits on recurring additions, and the restart rule for the middle blessings. The chapter remains pending at 119:6. This run reached 110 new se’ifim, counting the embedded 110:8 separately. Primary main was verified through Siman 118 at 92375cc2ec22a4074f00d305fde9b76bd8ac3dbd. The private backup remains pending after automatic approval review rejected the mirror.
+
+Verified one continuation for 2026-12-11 14:39:34 UTC in the original Cloud workspace, to resume at 119:6.
+
+Siman 119 is complete. All 6 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the closing se’if’s rule for Aneinu against the distinctions between the order of the middle blessings and the correction of an optional insertion. Next is Orach Chaim 120:1.
