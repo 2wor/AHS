@@ -11727,3 +11727,206 @@
 
 - **HE** — **בכניסתו לבית הכנסת יאמר ״ואני ברוב חסדיך אבא ביתך״. לפי הזוהר לא ימשיך ״אשתחוה אל היכל קדשך ביראתך״ אלא כשהוא עטוף בתפילין. יש מתפללים מסידור, ויש מכוונים יותר בעל פה. עצימת עיניים מברוך שאמר עד עלינו מסייעת לכוונה, והכול לפי האדם, ובלבד שיכוון לשמים.**
 - **EN** — **On entering the synagogue, say ‘But I, through Your abundant kindness, will enter Your house.’ According to the Zohar, continue with ‘I will bow toward Your holy sanctuary in awe of You’ only while wearing tefillin. Some concentrate better with a siddur and others by heart. Closing one’s eyes from Baruch She’amar through Aleinu can help. Follow what works for the individual with intent directed to Heaven.**
+
+# Orach Chaim — סימן 94
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחוץ לארץ יפנה לארץ ישראל, בארץ ישראל לירושלים, בירושלים למקדש ובמקדש לקודש הקודשים. ממזרח פונה למערב, ממערב למזרח, מדרום לצפון ומצפון לדרום. סומא או מי שאינו יכול לכוון את הרוחות, כגון בקרון או בספינה שאינם בכיוון הנצרך, יכוון לבו לאביו שבשמים. הכיוון אינו מעכב בדיעבד.**
+- **EN** — **Outside the Land of Israel, face the Land of Israel. In the Land of Israel, face Jerusalem. In Jerusalem, face the Temple, and in the Temple face the Holy of Holies. From the east face west, from the west east, from the south north and from the north south. A blind person or anyone unable to face the proper direction, such as in a carriage or ship traveling the wrong way, should direct the heart to Heaven. Direction does not invalidate the prayer after the fact.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך כל ישראל מכוונים לבם למקום אחד.
+- **EN** — In this way all Israel directs their hearts to one place.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עם הפניית הפנים יכוון גם בלבו אל המקומות המקודשים עד קודש הקודשים. העומד ממערב לקודש הקודשים, מאחורי הכפורת, מחזיר פניו אליה.**
+- **EN** — **When turning toward the applicable place, also direct the heart toward the sacred places within it, through to the Holy of Holies. A person standing west of the Holy of Holies, behind the Ark’s cover, faces that cover.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשון ״יכוין לבו״ מלמדת שהפניית הפנים לבדה אינה מספיקה, וממנה למדו תלמידי רבינו יונה לכוון גם למקומות המקודשים יותר.
+- **EN** — The wording ‘direct the heart’ shows that bodily direction alone is insufficient. From it, Rabbeinu Yonah’s students derive directing the heart also toward the holier places.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתפלל לצפון או לדרום כמנהג מקומו יצדד פניו אל ארץ ישראל, ירושלים או המקדש לפי מקומו. אם נזכר באמצע תפילה שפנה לרוח אחרת, לא יפסיק לעבור אלא יצדד כשאפשר.**
+- **EN** — **Someone who prays facing north or south according to local custom should angle the face toward the Land of Israel, Jerusalem or the Temple as applicable. If one remembers mid-prayer that one is facing the wrong direction, do not interrupt to move. Turn the face if possible.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ממזרח למערב או להפך אין צידוד אפשרי, שהרי צריך להפוך פניו. מצינו צידוד גם לדרום לחכמה ולצפון לעושר.
+- **EN** — East to west or west to east requires turning around, beyond a partial turn of the face. Angling the face is also used for the teachings about turning south for wisdom and north for wealth.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במערב ארץ ישראל מתפללים מזרחה. בארצות שמצפון־מערב לה, כגון פולין ורוסיה, כתבו הלבוש ואחרונים שראוי להטות את כותל המזרח וארון הקודש לדרום־מזרח כדי לכוון לארץ ישראל ולירושלים, כשאפשר לבנות כך.**
+- **EN** — **West of the Land of Israel, one prays eastward. In lands northwest of it, such as Poland and Russia, Levush and other authorities advise angling the east wall and Ark southeast toward the Land of Israel and Jerusalem where construction permits.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפינה הדרומית־מזרחית מתאימה ביותר לכיוון זה. מצפון לארון הקודש אפשר לעמוד מזרחה ולצדד דרומה. מדרום לארון יעמוד מזרחה כדי שלא יפנה לו עורף, ובכריעות יצדד ראשו דרומה.**
+- **EN** — **The southeast corner best accommodates this direction. North of the Ark, one can face east and angle south. South of the Ark, face east to avoid turning one’s back to it, and angle the head south when bowing.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המנהג לבנות ולהתפלל מזרחה ממש. כמה תנאים ואמוראים אמרו שהשכינה במערב, ואחרים שהיא בכל מקום. התוספות והרא״ש ראו בזה מחלוקת על הברייתא המחייבת לכוון לירושלים. המחבר תמה איך פוסקים כדעת יחיד, וכיצד יחלוקו על תפילות שלמה ודניאל המפורשות.
+- **EN** — The custom is to build and pray due east. Some early sages say the Divine Presence is in the west and others that it is everywhere. Tosafot and Rosh understand these views to dispute the baraita requiring orientation toward Jerusalem. The author asks how the law could follow a lone view and how the sages could disagree with the explicit prayers of Solomon and Daniel.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא מיישבת את השיטות בצידוד, ולמחבר אין כאן מחלוקת על הצורך לכוון לארץ ישראל וירושלים. במקום שאפשר פונים לכיוון אחד ומצדדים לשני. ממערב לארץ ישראל אין לפנות מערבה, שאז יפנה לה עורף. גם האומר שכינה בכל מקום מצריך לפנות לארץ ישראל או לצדד אליה.
+- **EN** — The Gemara reconciles the directions by angling the face. In the author’s reading all agree on orienting toward the Land of Israel and Jerusalem. Where possible, face one direction and angle toward the other. West of the Land of Israel one cannot face west, which would turn one’s back to it. Even the view that the Divine Presence is everywhere requires facing the Land of Israel or angling toward it.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, במקום שאין אפשרות לעמוד ממש כנגד ארץ ישראל או ירושלים, די בנטייה ובהכוונת הלב. על כן שנינו ״יכוין לבו״. שלמה אמר ״דרך ארצם״ ו״דרך העיר״, אבל לעומדים בירושלים אמר ״אל המקום הזה״, שאפשר לפנות משם ממש למקדש.
+- **EN** — The author holds that where directly facing the Land of Israel or Jerusalem is not possible, some inclination that way together with directing the heart suffices. This explains the wording ‘direct the heart.’ Solomon said ‘by way of their land’ and ‘by way of the city,’ but for those in Jerusalem he said ‘toward this place,’ since from there one can face the Temple directly.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לפי זה המחבר מקיים את המנהג להתפלל מזרחה גם בארצות שמצפון־מערב לארץ ישראל. לדעתו יש בפנייה זו נטייה מספקת לכיוונה, ועיקר הכוונה בלב לארץ ישראל.
+- **EN** — This is the author’s basis for retaining the custom of praying eastward even in lands northwest of the Land of Israel. In his view this supplies sufficient inclination in its direction, with the heart primarily directed toward the Land of Israel.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין קובעים את הארון ואת כיוון התפילה בדיוק כנגד זריחת השמש, משום דרך המינים, אלא כנגד ״אמצע היום״. הרוצה לפנות לצפון לעושר או לדרום לחכמה יצדד פניו למזרח.**
+- **EN** — **The Rema says to set the Ark and the direction of prayer by ‘the middle of the day’ and avoid aligning them exactly with sunrise, an observance of sectarians. One who wishes to face north for wealth or south for wisdom should angle the face eastward.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המעדני יום טוב מפרש שהכוונה למזרח ממש, כי בארצות הצפוניות מקום הזריחה המתואר נוטה דרומה. גדולים אחרים הסכימו ללבוש שראוי לכוון לדרום־מזרח.
+- **EN** — Ma’adanei Yom Tov reads this as due east because the sunrise point described for the northern lands lies to the south of east. Other authorities agree with Levush in preferring a southeast orientation.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שהרמ״א מודע לנטייה לדרום־מזרח, אך אוסר לכוון לזריחה עצמה מחמת מנהג המינים. מעמידים אפוא כנגד אמצע המזרח בלי לדקדק בכיוון ממש לארץ ישראל. הצידוד למזרח שבסוף דבריו כדעת הסמ״ג מסייע לכך שדי בצידוד.
+- **EN** — The author reads the Rema as taking the southeast bearing into account but avoiding the exact point of sunrise because of sectarian practice. The synagogue is therefore aligned due east without requiring an exact bearing to the Land of Israel. The Rema’s last instruction to angle east, in line with Semag, supports the sufficiency of a partial turn.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קובעים את ארון הקודש במזרח. אם נקבע בצד אחר, התפילה עדיין למזרח. אין לקבוע אותו במערב כדי שלא יפנו לו עורף. לנוהגים לצדד דרומה יש להימנע גם מקביעתו בצפון. המנהג בפועל לקובעו במזרח.**
+- **EN** — **Set the Ark on the east side. If it was placed elsewhere, prayer is still directed eastward. Avoid placing it on the west so worshippers will not turn their backs to it. Those who angle south should also avoid placing it on the north. In practice the custom is to place it on the east wall.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הארון בצפון או בדרום והציבור פונה אליו, היחיד יפנה עמם ויצדד קצת למזרח. לא יתפלל מזרחה בנפרד מהם, שמא ייראה כמשתחווים לשתי רשויות. כשהוא שם לבדו שלא בשעת תפילת הציבור רשאי לפנות מזרחה.**
+- **EN** — **If the Ark is on the north or south and the congregation faces it, an individual should face with them and angle slightly east. Facing east apart from them would appear like bowing to two separate authorities. When praying there alone outside the congregation’s service, one may face east.**
+
+## סעיף 14 / Se’if 14
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשיטה שמעמידים את הכותל לדרום־מזרח, הנטייה משתנה לפי המקום. המחבר מתאר את נקודת המזרח לפי מקום זריחת השמש כשהיום והלילה שווים. במקומות הצפוניים ביותר, שבהם לדבריו אינם שווים בתקופות ניסן ותשרי, יש לברר מתי הם שווים במקום זה ולכוון בהתאם את הכותל והארון.
+- **EN** — Under the view that the wall should face southeast, the angle varies by location. The author describes the eastern point by where the sun rises when day and night are equal. For the far northern places where, in his account, they are unequal at the Nisan and Tishrei turning points, determine the local date of equal day and night and orient the wall and Ark accordingly.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרוכב על חמור או סוס מתפלל כשהוא רוכב, אף כשיש מי שיחזיק את הבהמה. טוב להפנות פניו לארץ ישראל כשיכול, ומשובח היורד מרצונו אם יודע שיוכל לכוון.**
+- **EN** — **Someone riding a donkey or horse prays while mounted, even if another person could hold the animal. It is preferable to face the Land of Israel when possible. Dismounting voluntarily is commendable if the rider knows they can concentrate.**
+
+### טעם הדין / Rationale
+
+- **HE** — לא הטריחוהו לרדת מפני שירידה עלולה להטרידו, אף שדהרת הסוס מקשה על הכוונה.
+- **EN** — The sages did not require dismounting because the delay can be distracting, even though a fast horse also makes concentration difficult.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנוסע בקרון או בספינה יעמוד לתפילה אם יכול לעמוד בבטחה תוך כדי נסיעה. אם אינו יכול, יתפלל מיושב ויפנה לארץ ישראל אם אפשר. אין חובה לעצור את כלי הנסיעה גם כשהוא בידו, והעוצר מרצונו משובח.**
+- **EN** — **A passenger in a carriage or boat must stand for prayer if able to do so safely while moving. Otherwise pray seated and face the Land of Israel if possible. One need not stop the vehicle even if able to do so, though stopping voluntarily is commendable.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך ברגל מתפלל תוך כדי הליכה גם שלא במקום סכנה ואף אם אינו פונה לארץ ישראל. לפי הדרך ויישוב דעתו, המחמיר לעמוד משובח. יש מחייבים לעצור בברכת אבות, וראוי לחוש לכך כשאין סכנה, וכן לעצור בהמה או עגלה כשאפשר בלי לרדת. לא נהגו כן מפני הטורח.**
+- **EN** — **Someone traveling on foot may pray while walking even outside danger and without facing the Land of Israel. Depending on the route and ability to concentrate, standing is commendable. Some require stopping for the blessing of Avot, and it is proper to observe this when safe, including by stopping a mount or carriage without getting off when possible. The custom dispenses with this because of the burden.**
+
+### טעם הדין / Rationale
+
+- **HE** — העיכוב עלול להטרידו, והמהלך צריך להסתכל לכיוון הליכתו.
+- **EN** — The delay may distract the traveler, and a walker has to watch the path ahead.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המהלך ברגל יכול לכרוע ולפסוע שלוש פסיעות לאחור בסוף התפילה. היושב בעגלה או בספינה יעמוד לכריעות ולפסיעות אם יכול. אם לא, יכרע מיושב ופטור מהפסיעות. הרוכב אינו צריך לעמוד לכריעות, ויחזיר את הבהמה שלוש פסיעות או יסיג עצמו לאחור עליה אם אפשר, ואם לאו פטור.**
+- **EN** — **A person on foot can bow and take three steps back at the end. A passenger in a carriage or boat should stand for bowing and for the steps if possible. Otherwise bow seated and omit the steps. A rider need not stand to bow. If possible, back the animal three steps or move oneself back on it. Otherwise the steps are excused.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה המסוגל לכוון מתפלל אף בשכיבה על צדו, וקורא קריאת שמע ומתפלל אף אם אינו יכול להניח תפילין. אם אינו יכול לכוון לא יתפלל בפיו, אך יהרהר ככל יכולתו. אם יכול לומר רק פסוק ראשון של שמע או ברכת אבות, יאמר מה שיכול ואת השאר יהרהר.**
+- **EN** — **A sick person who can concentrate may pray lying on their side and should recite Shema and pray even if unable to put on tefillin. If unable to concentrate, refrain from verbal prayer and think it to the extent possible. If able to say only the first verse of Shema or the blessing of Avot, say what is possible and think the rest.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחולה, הרהור מועיל לפי יכולתו אף שבדרך כלל אינו כדיבור.
+- **EN** — For a sick person, thought can serve to the extent possible even though it does not ordinarily count as speech.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם בריא מתפלל מיושב אם כשיעמוד יחשוש שיגנבו את חפציו או יפריעו לתפילתו, כגון בין נוסעים שאינם מהוגנים ברכבת. יכרע מיושב ופטור משלוש פסיעות כשאינן אפשריות.**
+- **EN** — **Even a healthy person may pray seated if standing would cause concern that belongings will be stolen or the prayer interrupted, as among untrustworthy passengers on a train. Bow while seated and omit the three steps if they cannot be taken.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יישען בתפילה על עמוד, אדם או מעמד באופן שאם יינטל ייפול, שהרי זו ישיבה. יש אוסרים גם הישענות קלה משום אימה ויראה, אבל לחלוש המוכרח לסמוך מותר.**
+- **EN** — **Do not lean on a post, person or stand during prayer in such a way that removing it would cause a fall, since that is treated as sitting. Some prohibit even light leaning out of reverence, but someone too weak to stand without support may lean.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מקורות שהישענות נחשבת עמידה, ויש אומרים שבדין דרבנן היא נחשבת עמידה, ולפי זה יש צד להתירה בתפילה. המחבר משאיר את הדבר בצריך עיון.
+- **EN** — Some sources treat supported standing as standing. Others do so for rabbinic requirements, which could permit it in prayer. The author leaves the question open.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, מי שנאלץ להתפלל מיושב חוזר ומתפלל מעומד בלי חידוש כשיכול. המנהג והכרעת האחרונים שאין חוזרים אלא אם רוצה להתפלל נדבה, ובזמננו אין כדאי להתפלל נדבה מחמת חסרון כוונה.**
+- **EN** — **The Beit Yosef rules that one compelled to pray seated prays again standing when able without adding a new request. The custom and later authorities dispense with repetition unless one chooses a voluntary prayer, which is inadvisable nowadays because concentration is limited.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הסמוך למלון שיש בו גילולים יעדיף להתפלל מעומד במקום צדדי בלי הפרעת עוברים, או בחצר המלון ובגינתו. אם אי אפשר, יתפלל בפינה שקטה בבית אף שיש בו גילולים. אם לא ימצא מקום שקט גם בבית ויכול לכוון יותר בהליכה, יתפלל תוך כדי הליכה.**
+- **EN** — **Near an inn containing idols, prefer praying standing off the road where passersby will not interrupt, or in the inn’s courtyard or garden. If that is unavailable, pray in a quiet corner indoors despite the idols. If even indoors there is no quiet corner and concentration will be better while walking, pray while walking.**

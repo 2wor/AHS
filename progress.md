@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 94
+- **Target:** Orach Chaim, Siman 95
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–93 passed editorial and structural review, totaling 1075 se’ifim.
+- **Review status:** Simanim 1–94 passed editorial and structural review, totaling 1098 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 94 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 95 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -213,3 +213,9 @@ Siman 91 is complete. All 7 se’ifim passed Hebrew source, bilingual, and struc
 Siman 92 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked urgency and after-the-fact repetition, the discrepancy the author resolves between authorities, hand cleaning and touching covered skin, and pauses around urination and spitting. Next is Orach Chaim 93:1.
 
 Siman 93 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked concentration and repetition under current practice, the initial and final pauses, joyful and settled preparation, communal work and make-up prayer, and the individualized choice of prayer aid. Next is Orach Chaim 94:1.
+
+Siman 94 se’ifim 1–13 passed Hebrew source, bilingual, and structural batch QA. Preserved the distinction between ideal orientation and partial turning, and between the southeast placement favored by several authorities and the due-east custom defended by the author. The chapter remains pending at 94:14. This run reached 110 new se’ifim. Primary main was verified through Siman 93 at 268c4b0aa9d60503ff211104013da54e170d6c8c. The private backup remains pending after automatic approval review rejected the mirror.
+
+Verified one continuation for 2026-12-11 04:13:09 UTC in the original Cloud workspace, to resume at 94:14.
+
+Siman 94 is complete. All 23 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled geographic orientation, custom and facing the congregation with the rules for travelers, a sick person, supported standing, and prayer repeated after sitting. Next is Orach Chaim 95:1.
