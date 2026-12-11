@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 130
+- **Target:** Orach Chaim, Siman 131
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–129 passed editorial and structural review, totaling 1437 se’ifim.
+- **Review status:** Simanim 1–130 passed editorial and structural review, totaling 1440 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 130 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 131 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -315,3 +315,5 @@ Verified one continuation for 2026-12-11 19:50:19 UTC in the original Cloud work
 Siman 128 is complete. All 72 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the 56 previously checked entries with the remaining rules on priestly status, mourning and festival customs, the timing of the congregational petition, and waiver of priestly honor. Next is Orach Chaim 129:1.
 
 Siman 129 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the distinction between Minchah and Ne’ilah, late Minchah on fasts, Yom Kippur, and the wording when no priests bless. Next is Orach Chaim 130:1.
+
+Siman 130 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked known versus unknown dreams, the alternatives for the shorter prayer, and local practice and timing of the response. Next is Orach Chaim 131:1.

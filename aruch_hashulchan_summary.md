@@ -15048,3 +15048,26 @@
 
 - **HE** — **לרמ״א המנהג לומר ״ברכנו״ גם במנחת יום הכיפורים, שהרי אם עלה אינו יורד. כל שכן בתענית שמנחתה ראויה לנשיאת כפיים. כשאומרים ״ברכנו״ אומרים שים שלום. כשמתענים עד חצות ומתפללים מנחה גדולה, אין אומרים ״ברכנו״ ואומרים שלום רב.**
 - **EN** — **The Rema’s custom says Barcheinu even at Yom Kippur Minchah because a priest who ascended would remain. This certainly applies on a fast whose Minchah is eligible for the blessing. Where Barcheinu is said, use Sim Shalom. When fasting only until midday and praying early Minchah, omit Barcheinu and say Shalom Rav.**
+
+# Orach Chaim — סימן 130
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שחלם ואינו יודע מה ראה אומר ״ריבונו של עולם״ בשעת נשיאת כפיים, ומסיים עם הכהנים כדי שאמן של הציבור יחול גם על תפילתו. כשיודע מה חלם, לדעת המחבר צריך הטבת חלום. נהגו לסיים ותשמרני, ותחנני ותרצני כנגד סופי הפסוקים.**
+- **EN** — **Someone who dreamed and does not know what was seen says Ribbono Shel Olam during the priestly blessing and finishes with the priests so the congregation’s Amen applies to the petition too. If the dream is known, the author requires the separate procedure for improving a dream. The customary endings ask for protection, favor and acceptance, corresponding to the verse endings.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגמרא ״ואי לא״ אומר אדיר במרום. המחבר מציע שהכוונה כשלא הספיק לומר ריבונו של עולם עד שהכהנים פנו. יש מפרשים שאם כבר גמר והכהנים טרם גמרו, מוסיף אדיר במרום. ויש מפרשים שהוא נוסח קצר למי שאין כוחו לארוכה.
+- **EN** — The Gemara says to use Adir BaMarom ‘if not.’ The author suggests this means one did not manage to say Ribbono Shel Olam before the priests turned away. Some understand it as an addition when the worshipper finished before the priests, and others as a shorter alternative for someone unable to say the longer prayer.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לומר אדיר במרום אחרי פניית הכהנים, כנוסח הרי״ף והרא״ש. במקומו של המחבר כולם אומרים ריבונו של עולם ביום טוב, גם מי שלא חלם. במקום שאין עולים לדוכן, לרמ״א אומר בשים שלום ומסיים עם החזן. אם לא יספיק מתחיל ביברכך. אין לאומרו בכל יום.**
+- **EN** — **The custom follows Rif and Rosh in saying Adir BaMarom after the priests turn away. In the author’s region everyone says Ribbono Shel Olam on festivals, even someone who did not dream. Where the priests do not ascend, the Rema places the prayer during Sim Shalom, ending with the leader. Begin at Yevarechecha if more time is needed. Do not say it every day.**
