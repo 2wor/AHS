@@ -12476,3 +12476,43 @@
 
 - **HE** — כיסוי פני המתפלל בטלית אינו מתיר לעבור לפניו. חפץ גבוה עשרה טפחים ורחב ארבעה מפסיק.
 - **EN** — Covering the worshipper’s face with a tallit does not permit passing in front. An object ten handbreadths high and four wide serves as a barrier.
+
+# Orach Chaim — סימן 103
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפיח בתפילתו, ימתין עד שיכלה הריח ויחזור למקום שפסק. אם שהה כדי לגמור את כולה, לרי״ף ולרמב״ם חוזר לראש תמיד. לתוספות, לרא״ש, לטור ולבית יוסף חוזר לראש רק כשהריח חייב אותו להמתין כל השיעור. אם הריח כלה קודם והאריך מרצונו, חוזר למקום שפסק.**
+- **EN** — **If one passes gas during prayer, wait until the odor ends and resume where interrupted. If the delay was long enough to finish the whole prayer, Rif and Rambam always require restarting. Tosafot, Rosh, the Tur and Beit Yosef require restarting only if the odor forced the whole delay. If the odor ended sooner and one chose to wait longer, resume where interrupted.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המרגיש צורך להפיח באמצע התפילה יתאפק אם יכול עד שיסיים, וכל שכן בתפילין. אין בזה בל תשקצו כדין משהה נקביו, ואף לצד שיש איסור דרבנן לא גזרו במקום הפסק וביזיון התפילה.**
+- **EN** — **If one feels a need to pass gas during prayer, delay until the end if possible, especially while wearing tefillin. The prohibition against making oneself repulsive by delaying bodily needs does not apply the same way here. Even if there is a rabbinic restriction, it was not imposed here at the cost of interrupting and dishonoring prayer.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אינו יכול להתאפק, יסיר תפילין אם מניחן, יתרחק ארבע אמות דווקא לאחוריו, יפיח וימתין עד שיכלה הריח. יאמר את תחינת ״ריבון העולמים, יצרתנו נקבים״, ישוב למקומו וימשיך כדין ההפסק. לא יגמור במקום שהפיח, ולא יחזור להניח תפילין באמצע.**
+- **EN** — **If unable to wait, remove tefillin if worn, move four cubits directly back, pass gas and wait for the odor to end. Say the supplication beginning ‘Master of the worlds, You created us with openings,’ return to the original place and resume under the interruption rules. Do not finish where one passed gas or put the tefillin back on mid-prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — נסוג לאחור מפני השכינה שמולו, וחוזר למקום שבו כבר נקבעה השכינה.
+- **EN** — One steps backward out of respect for the Divine Presence in front and returns to the place it already occupied.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבית הכנסת המנהג להישאר במקומו מפני הביזיון, ולהמתין עד שיכלה הריח בלי לומר את התחינה. גם שם חייב לחלוץ תפילין תחילה. אין חילוק בין הפחה בקול או בשקט.**
+- **EN** — **In the synagogue the custom is to stay in place to avoid embarrassment, wait until the odor ends and omit the supplication. Even there one must remove tefillin first. The rule is the same whether the gas was audible or silent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפחה נחשבת סימן רע מפני ההפסק, ועיטוש דרך האף סימן יפה ואינו הפסק.
+- **EN** — Passing gas is considered a poor sign because it interrupts prayer. Sneezing is regarded as a favorable sign and does not interrupt prayer.
