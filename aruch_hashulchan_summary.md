@@ -14049,3 +14049,76 @@
 
 - **HE** — ״יהיו לרצון״ מבקש על קבלת התפילה, ואפשר לצרף בקשה קצרה. ״ה׳ שפתי תפתח״ שלפני העמידה מוביל ישירות לשבח שקבעו חכמים.
 - **EN** — Yihyu LeRatzon asks for the prayer to be accepted and can be accompanied by a short request. ‘Hashem, open my lips’ introduces the praise prescribed by the sages directly.
+
+# Orach Chaim — סימן 123
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוף תפילתו כורע ופוסע לאחור שלוש פסיעות בכריעה אחת, עקב בצד גודל, ומתחיל בשמאל. לא יוסיף פסיעות משום יוהרה.**
+- **EN** — **At the end of prayer, bow and take three steps backward in a single bow, heel by toe, starting with the left. Do not add steps, which appears presumptuous.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך עבד נפטר מרבו. לדברי הגאונים הוא יוצא ממקום קדושה, כנגד שלוש המחיצות שמהן יצא משה בסיני וכפסיעות הכהן מן המזבח.
+- **EN** — So a servant takes leave of a master. The Geonim describe leaving a sacred place, corresponding to Moshe’s departure through three barriers at Sinai and to the priest’s steps away from the altar.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעודו כפוף פונה לשמאלו ב״עושה שלום במרומיו״, לימינו ב״הוא יעשה שלום עלינו״ ומשתחווה לפניו ב״ועל כל ישראל״. נהגו לבקש שייבנה המקדש ושיינתן חלקנו בתורה, ויש מוסיפים ״ושם נעבודך״.**
+- **EN** — **While still bowed, turn left at Oseh Shalom Bimromav, right at Hu Ya’aseh Shalom Aleinu, and bow forward at VeAl Kol Yisrael. The custom is to ask for the Temple to be rebuilt and for a share in Torah, and some add ‘there we will serve You.’**
+
+### טעם הדין / Rationale
+
+- **HE** — שמאל המתפלל הוא ימין השכינה שמולו. התפילה במקום קרבן, ולכן מבקשים לשוב לעבודת הקרבנות ולזכות לאור התורה מהמקדש.
+- **EN** — The worshipper’s left corresponds to the right of the Divine Presence opposite. Since prayer stands in place of an offering, one asks to return to Temple service and receive the Torah’s light from the Temple.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ימתין במקום שכלו הפסיעות עד קדושה. במקום צפוף רשאי לחזור בתחילת החזרה, וכן בתחילת פיוטים. לפני תחילת החזרה לא יסתובב אל העומדים בתפילה. אין צריך להצמיד רגליו בעת ההמתנה.**
+- **EN** — **Remain where the steps ended until Kedushah. If space is tight, one may return at the start of the repetition, and one may also return when liturgical poems begin. Before the repetition, do not turn toward those still praying. No special foot posture is needed while waiting.**
+
+### טעם הדין / Rationale
+
+- **HE** — חזרה מיד נראית כחזרה מדבריו לפני המלך; בקדושה, בחזרה או בפיוטים ניכר למה חזר. הסתכלות במתפללים מפריעה לכוונתם.
+- **EN** — Returning at once looks like retracting what was said before the King. At Kedushah, the repetition or the poems, the reason for returning is apparent. Looking at people still praying can distract them.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נזהרים שלא יעברו בין מקום הפסיעות למקום התפילה, כדי לצרף את שלוש הפסיעות בחזרה לשלוש הראשונות. לא יחזור מיד כדי למנוע מעבר, ואף אם התחילה קדושה עדיף לאומרה שם או להמתין לפחות כשיעור הילוך ארבע אמות. אפשר לחזור בהגיע השליח ל״קדוש״.
+- **EN** — Some avoid anyone passing between the place of prayer and the end of the steps, so the three steps returning can join the three steps back. Do not hurry back to prevent someone passing. Even if Kedushah has begun, preferably say it there, or at least wait the time to walk four cubits. One may return when the leader reaches Kadosh.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשדחוק המקום מאחור, המחבר נוהג לפסוע לצדדים. סמך לכך מכהנים בעבודתם ותלמיד הנפטר מרבו, שמצדדים פניהם ביציאה.**
+- **EN** — **If there is very little room behind, the author takes the steps to the side. He cites the priests leaving their service and a student taking leave of a teacher, who turn sideways as they withdraw.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח הציבור והמתפלל ביחידות ממתינים אחר הפסיעות כדי הילוך ארבע אמות קודם החזרה למקומם. יש מחמירים ביחיד להמתין עד שיעור הזמן שבו היו מגיעים לקדושה בציבור. יחיד בציבור לא יחזיר פניו לציבור עד ששליח הציבור סיים את תפילתו בלחש.**
+- **EN** — **The prayer leader and someone praying alone wait the time to walk four cubits after the steps before returning. Some require a person praying alone to wait as long as it would take a congregation to reach Kedushah. A person praying with a congregation should not turn around to face it until the leader finishes the silent prayer.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פוסע שמאל, ימין בעקב שמאל, ושמאל בעקב ימין, בלי פסיעות גסות. לפי הטעם ששמאלו ימין השכינה, אף איטר מתחיל בשמאל של כולם, ויש אומרים שיתחיל בימין שלו מצד חולשת הרגל. יש מצמידים ימין לשמאל בכל פסיעה וכך עוקרים את שתיהן שלוש פעמים.**
+- **EN** — **Take a left step, then right heel by left toe, then left heel by right toe, without large steps. On the rationale that the left corresponds to the right of the Divine Presence, even a left-footed person starts with the ordinary left. On the rationale of starting with the weaker foot, some would have that person start with the right. Some bring the right foot alongside the left each time, moving both feet three times.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח הציבור פוסע בתפילת הלחש. בחזרה יכול לסמוך על הפסיעות ב״עושה שלום״ של הקדיש שאחר ובא לציון, ואין מוחים במי שפוסע מיד. כשלא התפלל בלחש פוסע מיד אחר החזרה. לפני החזרה אומר ״ה׳ שפתי תפתח״. בסופה יש סומכים על תתקבל, והמנהג במקומו של המחבר לומר גם ״יהיו לרצון״.**
+- **EN** — **The leader takes the steps after the silent prayer. After the repetition the leader may rely on the steps at Oseh Shalom in the Kaddish after Uva LeTzion, though taking them immediately is allowed. When there was no silent Amidah, take the steps immediately after the public prayer. Say ‘Hashem, open my lips’ before the repetition. At its end some rely on Titkabel, while the author’s custom also says Yihyu LeRatzon.**
