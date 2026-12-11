@@ -14122,3 +14122,139 @@
 
 - **HE** — **שליח הציבור פוסע בתפילת הלחש. בחזרה יכול לסמוך על הפסיעות ב״עושה שלום״ של הקדיש שאחר ובא לציון, ואין מוחים במי שפוסע מיד. כשלא התפלל בלחש פוסע מיד אחר החזרה. לפני החזרה אומר ״ה׳ שפתי תפתח״. בסופה יש סומכים על תתקבל, והמנהג במקומו של המחבר לומר גם ״יהיו לרצון״.**
 - **EN** — **The leader takes the steps after the silent prayer. After the repetition the leader may rely on the steps at Oseh Shalom in the Kaddish after Uva LeTzion, though taking them immediately is allowed. When there was no silent Amidah, take the steps immediately after the public prayer. Say ‘Hashem, open my lips’ before the repetition. At its end some rely on Titkabel, while the author’s custom also says Yihyu LeRatzon.**
+
+# Orach Chaim — סימן 124
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר תפילת הלחש חוזר שליח הציבור על כל העמידה. מי שאינו בקי יוצא בשמיעת כל החזרה בכוונה מתחילה ועד סוף, בלי דיבור והפסק, ופוסע שלוש פסיעות. מי שבקי חייב להתפלל בעצמו כדעת חכמים.**
+- **EN** — **After the silent prayer, the leader repeats the whole Amidah. Someone unable to pray independently fulfills the duty by listening attentively to the whole repetition without speaking or interruption, and takes three steps back. Someone proficient must pray independently, as the sages rule.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים ששומע יוצא רק כשמבין את הנוסח. מי שאינו מבין יאמר מילה במילה עם החזן ויוצא אף שאינו מבין לשון הקודש. בלשון אחרת חייב להבין. לרש״י יש מקום לצאת בשמיעה אף בלי הבנה, והמחבר נוטה ששליח הציבור מוציא בשמיעה גם מי שאינו מבין.**
+- **EN** — **Some understand that a listener fulfills the duty only if they understand the text. A person who does not understand should say it word for word with the leader and fulfills the duty despite not understanding Hebrew. For another language, comprehension is required. Rashi’s view supports fulfillment through listening even without comprehension, and the author inclines to count it when listening to the leader.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרב שרירא גאון ורי״ץ גאות רק שליח הציבור יכול להוציא אחר בתפילה. הר״ן ואחרים חולקים.
+- **EN** — Rav Sherira Gaon and Ritz Giat limit fulfilling another’s prayer obligation to the prayer leader. Ran and others disagree.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוזרים על כל העמידה אף כשכולם בקיאים, כדברי הרמב״ם שזו תקנה קבועה.**
+- **EN** — **Repeat the entire Amidah even when everyone is proficient. Rambam treats the repetition as a fixed enactment.**
+
+### טעם הדין / Rationale
+
+- **HE** — שלוש ראשונות נחוצות לקדושה והאחרונות לברכת כהנים. כדי להוציא את שאינו בקי תיקנו גם את האמצעיות, ולא חילקו בתקנה.
+- **EN** — The first three blessings are needed for Kedushah and the last three for the priestly blessing. The middle blessings were included to fulfill the duty for those who cannot pray independently, and the enactment applies uniformly.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — שליח הציבור מתפלל תחילה בלחש גם כדי לסדר את הנוסח שיהא שגור בפיו, מפני אימת הציבור, אף שבתפילה פרטית רק נוסח שאינו שגור צריך סידור.
+- **EN** — The leader first prays silently also to rehearse the wording and speak fluently before the congregation. When praying privately, only unfamiliar prayers require rehearsal.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזן שבא לאחר שהציבור התפלל בלחש וצריך לעבור מיד לפני התיבה, מתפלל בקול רם בלבד ויוצא בעצמו. אינו חוזר להתפלל בלחש.**
+- **EN** — **A leader who arrives after the congregation’s silent prayer and must lead immediately prays aloud only and fulfills the duty personally as well. No silent prayer follows.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת הדחק כשזמן התפילה עומד לעבור, לרמ״א שליח הציבור מתחיל בקול רם והציבור מתפלל עמו בלחש עד אחר האל הקדוש. טוב שיהיה מי שיענה אמן. המחבר נוקט שהדחק הוא כשלא יספיק החזן להתחיל בזמן, גם אם אפשר שיגמור אחר הזמן.**
+- **EN** — **Under time pressure the Rema allows the leader to start aloud while the congregation prays quietly along through HaEl HaKadosh. It is preferable that someone answer Amen. The author reads the deadline as applying to the leader’s start. The prayer may finish later.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמן אחד רצוי ואינו מעכב כששליח הציבור מתפלל פעם אחת. המחבר מעדיף את המנהג שהציבור עונה לשלוש הברכות הראשונות ורק אז מתחיל בלחש. אפשר גם להתפלל עם החזן כל העמידה.**
+- **EN** — **One person answering Amen is preferable and is not essential when the leader prays only once. The author prefers the custom for everyone to answer the first three blessings and only then start the silent prayer. It is also possible to pray the whole Amidah with the leader.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החזן מתחיל בחזרה כשסיימו רוב הציבור. אם רובם ממהרים, נכון להמתין למתפלל מילה במילה בקצב רגיל. אין ממתינים למאריכים אף אם הם חשובים, ורב שמאריך יורה שלא ימתינו לו. הגיע הזמן ויש מניין אין מעכבים את הציבור בשביל מאחרים, וגם אין ממתינים לרב שנאלץ לצאת בתפילה או בקריאה.**
+- **EN** — **The leader starts the repetition after most have finished. If most rush, it is proper to wait for someone who prays word for word at a normal pace. Do not wait for those who take a long time, even prominent people. A rabbi who prays slowly should tell the congregation not to wait. When the time comes and a minyan is present, do not delay for latecomers or for a rabbi who has had to leave during prayer or Torah reading.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחזרה ישתקו, יכוונו לכל ברכה ויענו אמן. בלי תשעה מכוונים קרוב שהברכות לבטלה. מי שאינו שומע מצטרף למניין אך לא לתשעת השומעים. אין ללמוד או לקרוא תהלים אף אם עונה אמן. ראוי לעמוד בחזרה, ולמי שאינו בקו הבריאות מותר לשבת.**
+- **EN** — **During the repetition, remain silent, attend to every blessing and answer Amen. Without nine attentive listeners the blessings risk being in vain. Someone unable to hear counts for the minyan but not among the nine listeners. Do not study or say Tehillim even if answering Amen. Stand for the repetition when able. If unwell, one may sit.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרא״ש לומר ברוך הוא וברוך שמו כששומעים ברכה שאין צריכים לצאת בה. בברכת חובה, כגון קידוש, הבדלה, שופר ומגילה, אין לענות כך מפני ההפסק. יש גדולים שלא רצו לעודד את המנהג מחשש שיטעו בברכות חובה, והמחבר מקשה גם על טעמו.**
+- **EN** — **Rosh records the custom of saying Baruch Hu Uvaruch Shemo upon hearing a blessing one need not fulfill by listening. Do not say it for an obligatory blessing such as Kiddush, Havdalah, shofar or Megillah, since it interrupts. Some authorities discouraged the custom to prevent mistakes in obligatory blessings, and the author also questions its rationale.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל השומע ברכה חייב לענות אמן, אף אם כבר יצא ידי תפילה. בברכות שבח והודאה מכוון שהדבר אמת, ובענייני אמונה כגון תחיית המתים מכוון שמאמין בכך. בבקשה שבקדיש מכוון יהי רצון שיתקיים. יחנך את ילדיו לענות אמן.**
+- **EN** — **Everyone who hears a blessing must answer Amen even if already fulfilled the prayer. In praise and thanksgiving, affirm that the words are true. In statements of faith such as resurrection, affirm belief. For the petitions in Kaddish, intend that they be fulfilled. Train children to answer Amen.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לדבר בחזרת הש״ץ, אף בדברי תורה, וגוערים במי ששח. רב העוסק בהוראה ונשאל שאלה חייב להשיב כשאפשר שהצורך דחוף. שיחה בחזרה עלולה גם לחלל שם שמים בפני האומות.**
+- **EN** — **Do not speak during the repetition, even to discuss Torah, and rebuke someone who does. A rabbi asked for a ruling must answer when the matter may be urgent. Conversation during the repetition can also desecrate Hashem’s name before other peoples.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יענה אמן מיד אחר החתימה, בלי לחטוף קודם הסיום, לחטוף את האל״ף או לקטוף את הנו״ן. יאמר בכוונה ובמשך ״אל מלך נאמן״ בקירוב, בלי להאריך עד שאין המילה נשמעת. אין ממתינים למאריכים יתר על המידה, חוץ מברכות שהקהל יוצא בהן ובברכת כהנים. בקדיש אין להמתין לניגון ממושך ב״ואמרו אמן״.**
+- **EN** — **Answer Amen immediately after the blessing ends, without anticipating the ending, shortening the opening vowel or dropping the final consonant. Say it attentively, for about the time it takes to say El Melech Ne’eman, without stretching it until it is unclear. The leader need not wait for excessively prolonged responses except for blessings through which others fulfill a duty and for the priestly blessing. In Kaddish, do not wait for a prolonged melody at VeImru Amen.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ולתוספות אמן יתומה היא כשלא שמע ואינו יודע איזו ברכה הסתיימה. אם יודע, יכול לענות אף שלא שמע, כגון בבית הכנסת הגדול באלכסנדריה שבו הניפו סודרים לסמן את סוף הברכה.
+- **EN** — For Rashi and Tosafot, an orphaned Amen is one said without hearing or knowing which blessing ended. When one knows, one may respond even without having heard, as in the great Alexandria synagogue, where cloths signaled each blessing’s end.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מצרף למעשה את שני התנאים: אם צריך לצאת בברכה חייב לשומעה מפי המברך. אם אינו צריך לצאת בה, די שיודע איזו ברכה הסתיימה, כדין אלכסנדריה.**
+- **EN** — **For practice, the Rema combines both conditions. If relying on the blessing to fulfill an obligation, one must hear it from the person saying it. Otherwise, knowing which blessing ended is enough, as in Alexandria.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שסיים תפילתו בעוד הציבור עונה אמן ויודע איזו ברכה נאמרה, יכול להצטרף. וכן בקדיש, קדושה וברכו אף אם שמע רק את תשובת הציבור. כשכל הציבור לא שמע ברכו שבקריאת התורה, אינו עונה ברוך על תשובת החזן אלא אמן בלבד.**
+- **EN** — **Someone who finishes praying while the congregation is still answering Amen may join if they know the blessing. The same applies to Kaddish, Kedushah and Barechu even if only the congregation’s response was heard. If the whole congregation missed Barechu at the Torah reading, they answer only Amen to the leader’s response, without repeating Baruch.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השמיט הזכרה שמחייבת חזרה, יכול לצאת אף אם בקי בשמיעת כל העמידה מן החזן, בלי שיחה, ויפסע שלוש פסיעות. יענה אמן, ולא ברוך הוא וברוך שמו או מודים דרבנן. אם החזן מנמיך קולו במודים יאמר בעצמו מה שאינו שומע. אם אינו בטוח שישמע הכול, יחזור בעצמו.**
+- **EN** — **Someone who omitted a required insertion may fulfill the prayer by hearing the whole repetition, even if proficient. Do not speak, and take three steps back. Answer Amen but omit Baruch Hu Uvaruch Shemo and Modim DeRabbanan. Say any words of Modim the leader says too quietly to hear. If unsure of hearing it all, repeat independently.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבית יוסף כך גם אם החסיר ברכה שלמה. אם נזכר בהשמטת יעלה ויבוא בעודו במודים, המחבר מחזירו לרצה כדי לתקן בתוך תפילתו.
+- **EN** — The Beit Yosef applies this even when an entire blessing was omitted. If the omission of Ya’aleh VeYavo is remembered while still in Modim, the author sends the worshipper back to Retzeh to correct it within the prayer.
