@@ -5895,6 +5895,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 442,
+      "expected_source_seif_count": 33,
+      "completed_verified_seif_count": 33,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:442",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0442.md",
+      "output_sha256": "ffb99c5ca6dbef8849152e12b78b49c725fbb679fd4ab5a4e1672cd847d53274",
+      "source_he_words": 4738,
+      "kitzur_he_words": 2215,
+      "he_compression_pct": 46.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "442:5-7 — Aruch HaShulchan resolves Rambam (as aligned with Rif and Sages) via biblical verses on machmetzes, rejecting views that Rambam ruled like R. Eliezer.",
+        "442:17 — Leaves as tzarich iyun whether bread molding after the prohibited hour requires biur on the view that bal yeraeh begins at night."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
