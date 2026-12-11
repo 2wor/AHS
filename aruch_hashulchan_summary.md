@@ -15025,3 +15025,26 @@
 
 - **HE** — המחבר מסתפק אם האיסור גם בין כהן לכהן, ונוטה להקל בשימוש בכהן בעל מום שאינו ראוי לעבודה.
 - **EN** — The author leaves open whether the restriction applies between two priests, and inclines to permit using the services of a priest whose physical condition disqualifies him from Temple service.
+
+# Orach Chaim — סימן 129
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נושאים כפיים בשחרית, במוסף ובנעילה ביום שיש בו נעילה. אין נושאים במנחה רגילה, שמא שתו יין בסעודה. אפילו במנחה של תענית שיש בה נעילה גזרו משום מנחה רגילה.**
+- **EN** — **The priests bless at Shacharit, Musaf and Ne’ilah on a day with Ne’ilah. At ordinary Minchah they do not bless, as they may have drunk wine at the meal. The restriction extends to Minchah on a fast with Ne’ilah because of ordinary Minchah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית שאין בה נעילה, מנחה הסמוכה לשקיעה דומה לנעילה ונושאים בה כפיים. כהן שעלה במנחת יום הכיפורים מברך ואינו יורד, כי אין חשש שכרות וירידתו תעורר חשד פסול. בה״ג מתיר לכתחילה, ולא נהגו כך באשכנז. במקומו של המחבר נושאים ביום הכיפורים רק במוסף.**
+- **EN** — **On a fast without Ne’ilah, Minchah close to sunset resembles Ne’ilah and has the priestly blessing. A priest who ascended at Yom Kippur Minchah blesses and does not step down. Intoxication is not at issue, and stepping down would invite suspicion of disqualification. Behag permits it initially, but Ashkenaz did not follow that practice. The author’s community blesses on Yom Kippur only at Musaf.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א המנהג לומר ״ברכנו״ גם במנחת יום הכיפורים, שהרי אם עלה אינו יורד. כל שכן בתענית שמנחתה ראויה לנשיאת כפיים. כשאומרים ״ברכנו״ אומרים שים שלום. כשמתענים עד חצות ומתפללים מנחה גדולה, אין אומרים ״ברכנו״ ואומרים שלום רב.**
+- **EN** — **The Rema’s custom says Barcheinu even at Yom Kippur Minchah because a priest who ascended would remain. This certainly applies on a fast whose Minchah is eligible for the blessing. Where Barcheinu is said, use Sim Shalom. When fasting only until midday and praying early Minchah, omit Barcheinu and say Shalom Rav.**
