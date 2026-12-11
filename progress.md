@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 106
+- **Target:** Orach Chaim, Siman 107
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–105 passed editorial and structural review, totaling 1174 se’ifim.
+- **Review status:** Simanim 1–106 passed editorial and structural review, totaling 1186 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 106 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 107 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -241,3 +241,5 @@ Siman 103 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 104 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked danger and minimal interruption, movement for prayer or a mitzvah, the personal measure for restarting, and how to respond to communal prayer and a Torah call. Next is Orach Chaim 105:1.
 
 Siman 105 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked what triggers the pause, how it is measured, and when Ashrei already provides it. Next is Orach Chaim 106:1.
+
+Siman 106 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed funeral attendants, exemptions and make-up, the different bases of women's obligation, education of children, and the scope of interruption for Torah study. Next is Orach Chaim 107:1.

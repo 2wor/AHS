@@ -12684,3 +12684,104 @@
 
 - **HE** — **מונים את ההמתנה אחרי שלוש הפסיעות לאחור, גם כשרוצה להתפלל במקום שאליו פסע. ההקפדה רק בשתי עמידות. בשאר תפילות אין צריך להמתין. אמירת אשרי בין שחרית למוסף מספיקה, וכל שכן עם קריאת התורה.**
 - **EN** — **Count the pause after taking three steps back, even if intending to pray again where the steps ended. This applies only between two Amidah prayers. Other prayers may follow immediately. Ashrei between Shacharit and Musaf provides sufficient time, all the more with the Torah reading.**
+
+# Orach Chaim — סימן 106
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפטורים מקריאת שמע מפני שעוסקים במצוה, טרודים בה או מטפלים במת, פטורים מתפילה. גם המשתתפים בנשיאת המיטה מאחור שחייבים בקריאת שמע פטורים מתפילה.**
+- **EN** — **Those exempt from Shema because they are occupied with a mitzvah, preoccupied by it or attending to the deceased are exempt from prayer. Even those behind the bier who must recite Shema are exempt from prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעה שתפילה דרבנן היא קלה מקריאת שמע. לדעה שהיא מן התורה, אין לנושאים פנאי לעמוד לתפילה, וקריאת שמע אפשר לקרוא בהליכה חוץ מפסוק ראשון.
+- **EN** — For the rabbinic view of prayer, it has less force than Torah-mandated Shema. For the Torah view, the bearers have no time to stand in prayer, whereas one may recite Shema walking except for the first verse.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משמע מהטור שמלווים שאינם שייכים לנשיאת המיטה חייבים בתפילה. הרמב״ם והבית יוסף פוטרים את כל המלווים, ואפשר שגם הטור מודה למעשה.**
+- **EN** — **The Tur implies that escorts with no part in carrying the bier are obligated in prayer. Rambam and the Beit Yosef exempt all escorts. The Tur may agree in practice.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפטור בשעת החיוב אינו חייב להתפלל אף אם יעבור הזמן, ואין לו תשלומים בתפילה הבאה. אם פקע הפטור אחרי שליש היום ולפני חצות, יש מחייבים להתפלל עד חצות. המחבר נוטה שאין חיוב ומסתפק אם זו תפילה שלא בזמנה שיש בה שכר או שאין להתפלל כלל.**
+- **EN** — **Someone exempt during the time of obligation remains exempt if it passes and owes no make-up prayer. If the exemption ends after one third of the day but before midday, some require praying by midday. The author inclines to exempt and leaves open whether praying then is a rewarded late prayer or should be avoided entirely.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — תפילה תוך כדי הליכה הותרה להולך בדרך שמחויב בתפילה. למלווה המת הפטור לא תיקנו תפילה בהליכה, שאין זו צורת התפילה מעיקר הדין.
+- **EN** — Praying while walking was allowed for a traveler who is obligated in prayer. It was not instituted for an exempt funeral escort, since standing is the ordinary form of prayer.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים ועבדים חייבים בתפילה אף שפטורים מקריאת שמע. לרמב״ם ולרי״ף החיוב מן התורה אינו תלוי בזמן, וזמני התפילה שקבעו חכמים אינם מפקיעים אותו.**
+- **EN** — **Women and slaves are obligated in prayer though exempt from Shema. For Rambam and Rif, the Torah obligation is independent of time, and the times set by the sages do not remove it.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י, לתוספות ולרמב״ן התפילה מדרבנן והכניסו בה נשים מפני שהיא בקשת רחמים. לרש״י לא חילקו בדרבנן בין הזמן גרמא לשאינו גרמא, ולתוספות חילקו, כגון בהלל, אלא שבתפילה חייבו משום רחמים.
+- **EN** — For Rashi, Tosafot and Ramban, prayer is rabbinic, and women were included because it is a plea for mercy. Rashi does not distinguish rabbinic duties based on time. Tosafot do, as with Hallel, but make prayer obligatory because it is a plea for mercy.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולתוספות נשים חייבות בשלוש תפילות ביום בזמנן כאנשים. לרי״ף ולרמב״ם די להן בתפילה אחת ביום בכל נוסח. מנהג הנשים שאינן מקפידות על כל השלוש מובן לשיטה זו, וקשה יותר לשיטה הראשונה.**
+- **EN** — **Under Rashi and Tosafot, women are obligated in three daily prayers at their appointed times, as men are. For Rif and Rambam, one prayer each day in any wording suffices. The practice of women who do not observe all three fits this latter view and is more difficult under the former.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על האב לחנך קטנים שהגיעו לחינוך לתפילה. מאכילים אותם אף קודם התפילה, שמא יחלשו. גם קודם קידוש מותר להאכילם בידיים.**
+- **EN** — **A father must train children of the age of education to pray. They may be fed before prayer lest they become weak. One may also feed them directly before Kiddush.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם למי שתפילה מדרבנן חינכו בה מפני שהיא רחמים. אין מחנכים בהגבלת אכילה התלויה בזמן כשאין איסור בעצם האכילה.
+- **EN** — Even for the rabbinic view, children are trained because prayer is a plea for mercy. Training does not impose a time-dependent restriction on food that is otherwise permissible.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המשנה מחייבת להפסיק לימוד קבוע לקריאת שמע ולא לתפילה. הירושלמי מבאר שקריאת שמע מן התורה ותפילה מדרבנן, או שלתפילה אין זמן קבוע מן התורה, או שקריאת שמע צריכה כוונה רק בראשיתה ותפילה צריכה כוונה. המחבר רואה בכך את יסוד מחלוקת הרמב״ם והרמב״ן.
+- **EN** — The Mishnah requires interrupting constant study for Shema but not for prayer. The Yerushalmi explains either that Shema is a Torah duty and prayer rabbinic, that prayer has no fixed time by Torah law, or that Shema needs concentration only at its start while prayer requires it throughout. The author sees here the basis of the dispute between Rambam and Ramban.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שתורתו אומנתו כרבי שמעון בן יוחאי וחבריו מפסיק לשמע וברכותיה וחוזר ללימוד, ואינו מפסיק לתפילה אף אם יעבור זמנה. שאר לומדים מפסיקים לשמע ולתפילה כשהזמן עומד לעבור. אם יש שהות, לרוב הפוסקים ממשיכים, ואף לרש״י מי שכבר התחיל אינו מפסיק כשיש שהות.**
+- **EN** — **Someone whose occupation is constant Torah study like Rabbi Shimon bar Yochai and his colleagues interrupts for Shema with its blessings and returns to study, even if prayer time will pass. Other students interrupt for Shema and prayer when the deadline approaches. With time remaining, most authorities permit continuing, and even Rashi permits continuing study already begun.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המלמד לרבים אינו צריך להפסיק לתפילה או לקריאת שמע. רבי יהודה הנשיא היה קורא פסוק ראשון, מהדר להזכיר יציאת מצרים בלימודו, וגומר שמע לאחר הלימוד.
+- **EN** — Someone teaching others need not interrupt for prayer or Shema. Rabbi Yehudah HaNasi recited the first verse, sought to mention the Exodus in his teaching and finished Shema after the lesson.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם פוטר מהפסקה לתפילה מי שתורתו אומנתו ואינו עושה מלאכה כלל, מפני שתלמוד תורה גדול. המחבר מקשה שרבי יוחנן שהיה שקוע בתורה הפסיק, והגביל את ההיתר לרבי שמעון בן יוחאי וחבריו.
+- **EN** — Rambam exempts someone whose occupation is Torah and who does no work from interrupting for prayer, because Torah study takes precedence. The author asks how this fits Rabbi Yochanan, who was devoted to Torah yet interrupted and limited the exemption to Rabbi Shimon bar Yochai and his colleagues.
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שלרמב״ם הקובע הוא שאינו מפסיק לשום מלאכה לפרנסתו. לפי זה גם בזמננו מי שאינו עושה מלאכה אינו מפסיק מתורתו לתפילה. נשאר בצריך עיון אם לשאר לומדים ההפסק בהגיע הזמן או רק כשהוא עומד לעבור.
+- **EN** — The author proposes that Rambam’s criterion is whether the person interrupts for any work to earn a living. On that reading, someone who does no work would still not interrupt Torah study for prayer today. It remains open whether others interrupt when prayer time arrives or only as it is about to pass.
