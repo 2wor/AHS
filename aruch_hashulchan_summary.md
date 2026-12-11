@@ -13724,3 +13724,88 @@
 
 - **HE** — **אומרים רפאנו בלשון רבים אף שבירמיה לשון יחיד. לרמ״ה מותר לשנות כשאומר דרך תפילה ולא כקורא פסוק או מתרגמו. לרבינו יונה ולהרא״ש מותר לשנות גם בפסוקים מלוקטים כשאינו אומר מזמור שלם. לפיכך בפסוקי הבדלה נחלקו אם מותר לשנות. אומרים ״חולֵי עמו ישראל״ בצירי תחת הלמ״ד.**
 - **EN** — **Say Refa’enu in the plural although Jeremiah uses the singular. Ramah permits changing wording in prayer, while formal recitation or translation of a verse preserves its wording. Rabbeinu Yonah and Rosh allow changes to selected verses even when quoting them, provided one does not recite the whole psalm. The views therefore differ about changing the verses of Havdalah. Pronounce cholei with a tzeirei under the lamed.**
+
+# Orach Chaim — סימן 117
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת השנים נקבעה תשיעית כנגד מפקיעי שערים, על פי ״שבור זרוע רשע״ הנחשב במזמור התשיעי כששני הראשונים אחד. לטור יש בה שלושים תיבות. יש אומרים ״מטובך״ ויש ״מטובה״ של הארץ. המקובלים הסכימו לנוסח ״מטובה״ בעיר ו״מטובך״ בדרך.
+- **EN** — The blessing for the years is ninth, directed against those who inflate prices, based on ‘Break the arm of the wicked,’ counted in the ninth psalm when the first two are treated as one. The Tur counts thirty words. Some say ‘from Your goodness’ and others ‘from its goodness,’ referring to the land. The kabbalists favor ‘its goodness’ in town and ‘Your goodness’ on the road.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בארץ ישראל מתחילים ותן טל ומטר בליל שבעה במרחשוון. התקנה נשארה גם לאחר שפסקה עלייה לרגל וגם כשאין פירות בשדות.**
+- **EN** — **In the Land of Israel, begin VeTen Tal UMatar on the evening of 7 Marcheshvan. The enactment remains even after pilgrimage ceased and when no produce lies in the fields.**
+
+### טעם הדין / Rationale
+
+- **HE** — הארץ צריכה גשם אחר החג, אך דחו את הבקשה עד שוב עולי הרגל לבתיהם. טעם נוסף הוא שלא ירקבו הפירות שבשדות עד אז.
+- **EN** — The land needs rain after the festival, but the request was delayed to let pilgrims return home. Another reason was to avoid spoiling produce still in the fields.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבבל מתחילים בערבית של יום שישים לתקופת תשרי, ויום התקופה בכלל גם אם התחילה בהמשך היום לפני הלילה. השמש מכריז אחר חצי קדיש, וחסרון הכרזה אינו מעכב.**
+- **EN** — **In Babylonia, begin at Maariv opening the sixtieth day from the Tishrei turning point. Count the day of the turning point even if it falls later in the day before nightfall. The attendant announces it after half Kaddish, but lack of an announcement does not prevent beginning.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפרי חדש מקל בשכחה בערבית הראשונה מפני שלא עברו שישים יום שלמים, ומכאן צד להקל גם בשחרית כשנפלה התקופה מאוחר. הפרי מגדים חולק.
+- **EN** — Pri Chadash is lenient after omission at the first Maariv because sixty complete days have not passed, with a possible extension to Shacharit if the turning point was late. Pri Megadim disagrees.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחוץ לארץ נוהגים כבבל, אף בארצות שזריעתן אחר פסח וצריכות גשם בקיץ. הצעת הרא״ש לשנות לפי צורך הארצות לא התקבלה. שואלים עד ערב יום ראשון של פסח ואחר כך מפסיקים.**
+- **EN** — **Outside the Land of Israel, follow Babylonia even in countries that sow after Pesach and need summer rain. Rosh’s proposal to vary the season by country was not accepted. Continue the request through the eve of the first day of Pesach and then stop.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שאל גשם בקיץ, חוזר לתחילת ברכת השנים, אפילו טרם סיימה. אם כבר עקר רגליו חוזר לראש. בחורף השמטת מטר מעכבת אפילו אמר טל, אבל המבקש מטר בלי טל יצא.**
+- **EN** — **If one asked for rain in summer, restart the blessing for the years even if it has not ended. If one already stepped back, restart the Amidah. In winter, omitting rain invalidates the request even if dew was included. Asking for rain without dew suffices.**
+
+### טעם הדין / Rationale
+
+- **HE** — טל לבדו מספיק בשבח של הזכרה, אבל בבקשה נדרש מטר לתבואה.
+- **EN** — Dew alone suffices as praise in the mention, but the request must include the rain needed for crops.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח מטר, מוסיפו כשנזכר בתוך ברכת השנים או מיד אחריה לפני תקע בשופר. התחיל תקע, יאמר בשומע תפילה, ולפני עננו בתענית. סיים שומע תפילה ולא התחיל רצה, מוסיף שם. התחיל רצה חוזר לברך עלינו, ואחר סיום התפילה חוזר לראש.**
+- **EN** — **If one forgot to ask for rain, add it when remembered in the blessing for the years or immediately afterward before Teka BeShofar. If Teka has begun, add it in Shome’a Tefillah, before Aneinu on a fast. After Shome’a Tefillah but before Retzeh, insert it there. Once Retzeh has begun, return to Barech Aleinu. After completing the prayer, start over.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סיום התפילה נחשב כעקירת רגליים אף טרם פסע, לאחר יהיו לרצון, או לאחר גמר התחנונים הרגילים והפסוק שאחריהם אם רגיל בו. יש המצריכים עקירה ממש.
+- **EN** — Finishing the prayer counts as stepping back even if the feet have not moved. This is after Yihyu LeRatzon or, for someone who regularly says supplications, after those supplications and any customary closing Yihyu LeRatzon. Some require actually stepping back.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצריכים גשם בקיץ, גם עיר גדולה או ארץ שלמה, מבקשים בשומע תפילה. בארץ שכולה צריכה גשם וטעה וביקש בברכת השנים, אינו חייב לחזור. רשאי להתפלל נדבה בלי בקשה בברכת השנים, אך בזמננו נזהרים מנדבה מחמת חסרון כוונה.**
+- **EN** — **People who need rain in summer, even a large city or a whole country, request it in Shome’a Tefillah. In a country where rain is needed throughout, someone who mistakenly requested it in the blessing for the years need not repeat. A voluntary prayer may be said without the request in that blessing, though voluntary prayer is avoided nowadays because of limited concentration.**
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר משווה לכך מי שלא ביקש בחורף בארץ שאינה צריכה גשם בחורף, אך לא הורה בזה למעשה, והפוסקים בדרך כלל מחייבים לחזור. המחויב לחזור יכול לשמוע מהחזן מתחילה ועד סוף, בלי דיבור ובלי ברוך הוא וברוך שמו, ויענה אמן בלבד. בשעת הקציר בקשת גשם בקיץ מחייבת חזרה.
+- **EN** — The author compares this to omitting the request in winter in a country that does not need winter rain, but did not issue a practical ruling. Authorities generally require repetition. Someone who must repeat can listen to the leader from beginning to end, answering Amen alone and omitting conversation and Baruch Hu Uvaruch Shemo. A summer rain request at harvest time requires repetition.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעצירת גשמים קשה בקיץ, כשהתבואה מתקלקלת, המנהג לבקש ותן טל ומטר בשומע תפילה, ולא בעצירה מועטת. יש מעדיפים רק תחנונים ופסוקים על גשם. יש שכתבו לומר גם בשבת שלוש עשרה מידות ופסוקי מטר, ולא נהגו כך במקומו.**
+- **EN** — **In a severe summer drought when crops are deteriorating, the custom is to request Tal UMatar in Shome’a Tefillah, without doing so for a slight delay. Some prefer only supplications and verses about rain. Some prescribe the Thirteen Attributes and rain verses even on Shabbat, which was not customary in the author’s region.**
