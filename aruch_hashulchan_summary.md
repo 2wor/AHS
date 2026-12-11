@@ -12018,3 +12018,74 @@
 
 - **HE** — אחיזה לצורך מצוה בזמנה אינה מטרידה, וכל שכן כשמשמשת לתפילה עצמה.
 - **EN** — Holding an item for a mitzvah at its proper time need not distract, and all the more when the item serves the prayer itself.
+
+# Orach Chaim — סימן 97
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לגהק או לפהק מרצונו בשמונה עשרה. אם חייב לפהק, יכסה פיו בידו. בשאר הזמן לא יניח ידו על סנטרו, משום גסות הרוח. תנועות החזנים לצורך הקול והנגינה מותרות.**
+- **EN** — **Do not burp or yawn voluntarily during the Amidah. If a yawn is unavoidable, cover the mouth with the hand. Otherwise avoid resting the hand on the chin, which appears arrogant. Cantors may make gestures needed for the voice and melody.**
+
+### טעם הדין / Rationale
+
+- **HE** — בתפילה עומדים לפני המלך.
+- **EN** — In prayer one stands before the King.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדרך כלל יכול לעצור גיהוק ועליו לעשות כן. אם אינו יכול, יכסה פיו בידו ויגהק. כך מיישב המחבר את לשון הבית יוסף עם הגמרא והרמב״ם והטור שהתירו גם גיהוק באונס.**
+- **EN** — **A person can usually suppress a burp and should do so. If it cannot be suppressed, cover the mouth and burp. The author thus reconciles the Beit Yosef’s wording with the Gemara, Rambam and Tur, which permit an unavoidable burp.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ירוק בשמונה עשרה אלא יבליע את הרוק. אם מוכרח להוציאו, יבליעו בבגד שאינו נראה או במטפחת. אם אינו סובל זאת, יזרקנו לאחוריו, והמחבר מעדיף לעשות כן ביד כרמב״ם. כך גם בלכלוך האף, ויכול לנקות ידו בכותל. הדין נמשך בתחנונים עד שלוש הפסיעות.**
+- **EN** — **Do not spit in the Amidah. Swallow the saliva, or if it must be expelled, absorb it in a concealed garment or handkerchief. If unable to tolerate that, cast it behind. The author prefers doing so by hand following Rambam. The same applies to nasal discharge, and the hand can be cleaned on a wall. This rule extends to supplications until the three steps back.**
+
+### טעם הדין / Rationale
+
+- **HE** — כשמוכרח, מוטב להסיר את המטריד כדי להתפלל בנקיות ובכוונה.
+- **EN** — When it cannot be avoided, removing the distraction helps one pray with cleanliness and concentration.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור זורק לאחוריו או לשמאלו. לרמ״א זורק לשמאלו רק כשאי אפשר לאחוריו. לא לימין וכל שכן לא לפניו.**
+- **EN** — **The Tur allows casting it behind or to the left. The Rema allows the left only if behind is impossible. Do not cast it to the right, and all the more so not ahead.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשלוש פסיעות השמאל קודם מפני שהוא לימין השכינה. ברקיקה אין מחשיבים את השמאל לימין השכינה, ולכן ימין המתפלל קודם בכבודו.
+- **EN** — At the three steps the left is honored first because it corresponds to the right of the Divine Presence. In spitting, the worshipper’s left is not treated as the right of the Divine Presence, so the worshipper’s right is accorded more respect.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבית יוסף הרמב״ם מתיר רק לאחוריו. המחבר מתיר לשמאל כשאי אפשר לאחור, כגון כשעומדים שם אנשים, כדברי הירושלמי והטור.
+- **EN** — The Beit Yosef reads Rambam as allowing only behind. The author permits the left when behind is unavailable, such as when people are standing there, in line with the Yerushalmi and Tur.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כינה העוקצת בבשרו יסיר דרך בגד, וכינה שעל בגדו לא ייגע בה. אם נטלה ביד ינקה בכותל. טלית שנשמטה אפילו ברובה יחזיר, ואם נפלה כולה לא יתעטף עד שיגמור. כך גם תפילין: יחזקן אם נתרופפו, ואם נפלו יגמור בלעדיהן.**
+- **EN** — **Remove a louse biting the skin through a garment, and leave one on the clothing untouched. If handled, clean the hand on a wall. A tallit that slipped partly, even mostly, may be adjusted. If it fell entirely, finish praying before putting it on. Likewise tighten loose tefillin, but finish without them if they fell off.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שלא בשעת תפילה מותר להסיר את הכינה ביד ולהשליכה, ויכול לנקות ידו בכותל.
+- **EN** — Outside prayer, one may remove and discard a louse by hand and clean the hand on a wall.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משא ארבעה קבין מניח על הקרקע. בפחות מזה יכול להפשילו לאחוריו אם חושש מגניבה או מוכרח להתפלל בהליכה. כשיכול להניחו ולהתפלל מעומד, יניחו אף בפחות מארבעה. לא יחזיק מקל בידו, אלא יניחנו לפניו אם צריך להשגיח עליו. משקפיים המונחים היטב מותרים.**
+- **EN** — **Set a load of four kav on the ground. With a smaller load one may shift it behind the shoulders if there is a concern of theft or one must pray while walking. If able to put it down and pray standing, do so even with a smaller load. Do not hold a walking stick. Set it in front if it needs watching. Securely positioned eyeglasses are permitted.**
