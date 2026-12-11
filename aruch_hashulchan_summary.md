@@ -12516,3 +12516,138 @@
 
 - **HE** — הפחה נחשבת סימן רע מפני ההפסק, ועיטוש דרך האף סימן יפה ואינו הפסק.
 - **EN** — Passing gas is considered a poor sign because it interrupts prayer. Sneezing is regarded as a favorable sign and does not interrupt prayer.
+
+# Orach Chaim — סימן 104
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמונה עשרה אין מפסיקים מפני יראה, כבוד או הפסד ממון. מפסיקים בחשש סכנת נפשות, כדין פסוק ראשון של שמע.**
+- **EN** — **Do not interrupt the Amidah out of fear or respect for another person or to avert financial loss. Interrupt for a threat to life, as with the first verse of Shema.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשמונה עשרה עומד לפני המלך, ופיקוח נפש דוחה את האיסור.
+- **EN** — The Amidah is like standing before the King, and danger to life overrides the restriction.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפילו מלך ישראל שאל בשלומו אין מפסיקים. במלך מאומות העולם או אנס שיש לחשוש שיהרגנו, חייב להפסיק. המחבר מסתפק אם מותר להפסיק מחשש מכות וייסורים בלי חשש הריגה.**
+- **EN** — **Do not interrupt even when an Israelite king greets you. If a foreign king or violent person may kill you, you must interrupt. The author leaves open whether fear of being beaten without danger to life permits interruption.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החסיד שלא ענה להגמון סמך שיקבל את תשובתו אחר כך ולא יהרגנו.
+- **EN** — The pious man who did not answer the governor was confident his later explanation would be accepted and he would survive.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמוכרח להפסיק מחמת סכנה, אם יכול יקצר באמירת תחילת כל ברכה וסופה, או יטה מן הדרך בלי דיבור. אם אין אפשרות כזו ויש סכנה, יפסיק בדיבור.**
+- **EN** — **When danger makes an interruption necessary, if possible shorten the prayer by saying the beginning and end of each blessing, or move aside without speaking. If neither is possible and danger remains, interrupt by speaking.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים לרמוז לתינוק בוכה שישתוק ולהתרחק אם לא הועיל, או לרמוז לשליח הציבור שלא ימתין. לדעת המחבר אין להפסיק אפילו ברמז לצרכים אלה. כשהציבור ממתין יקצר בתפילתו.**
+- **EN** — **Some permit gesturing to quiet a crying child and moving away if the gesture fails, or signaling the prayer leader not to wait. The author prohibits even gesturing for these purposes. If the congregation is waiting, shorten the prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף בפרשה ראשונה של שמע אסור לרמוז, וכל שכן בשמונה עשרה.
+- **EN** — Gesturing is prohibited even in the first paragraph of Shema, and all the more in the Amidah.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנחש הכרוך על עקבו אין מפסיקים בדיבור, מפני שברוב הפעמים אינו נושך. לרמ״א מותר ללכת מעט עד שייפול. בעקרב או בנחש שנראה מוכן להזיק מפסיקים. בכל ספק סכנת נפשות מקילים להפסיק.**
+- **EN** — **The baseline rule for a snake wound around one’s heel prohibits interrupting by speaking because it usually does not bite. The Rema permits moving a short distance so it falls away. Interrupt for a scorpion or a snake that appears ready to harm. Any actual doubt about danger to life permits interruption.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מבחין בין הליכה קלה להפסק בדיבור או במעשה גדול. לדעתו נחש שעל הגוף יכול להסיר בידו. הוא משאיר פתוח אם עקב מגולה משנה את הדין מצד קרבת הסכנה.
+- **EN** — The author treats a short movement as less disruptive than speech or a substantial action. In his view a snake on the body may be removed by hand. He leaves open whether an uncovered heel makes danger more immediate.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתפלל מעומד בדרך ובהמה או קרון באים מולו, יטה מן הדרך בלי דיבור. בשאר עניינים אין לעקור ממקומו באמצע התפילה, וכשאין המקום ראוי עוד לתפילה, כגון שנעשה ריח רע, יכול לעקור.**
+- **EN** — **Someone praying while standing on a road should step aside without speaking if an animal or carriage approaches. Otherwise one should stay in place during prayer unless the place has become unfit, for example because of a foul odor.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — רבי עקיבא היה מקצר בציבור, וביחידות זז ממקומו מרוב כריעות והשתחוויות. לרא״ש ולתלמידי רבינו יונה היה זה בתחנונים שאחר התפילה, שאסור לעקור באמצעה. לתוספות יכול להשתחוות באמצע ברכה, ועקירה בדרך השתחוויה אינה דומה להליכה.
+- **EN** — Rabbi Akiva prayed briefly in public but moved from his spot through repeated bows and prostrations in private. Rosh and Rabbeinu Yonah’s students place this during supplications after prayer, since leaving one’s place mid-prayer is prohibited. Tosafot allow extra prostration in the middle of a blessing, and movement through prostration differs from walking.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יוצאים מהמקום באמצע שמונה עשרה אפילו למצוה. בתחנונים שאחריה התיר הבית יוסף למצוה גמורה, אבל לצורך רשות ממתינים לפסיעות. כשאפשר לקצר בתחנונים, כגון לפתיחת הארון או לעלייה, יקצר ויפסע לפני שילך. אין ראוי לחזנים לעקור לכריעה ביום הכיפורים.**
+- **EN** — **Do not leave one’s place during the Amidah even for a mitzvah. In the closing supplications the Beit Yosef permits leaving for a full mitzvah, while an optional matter must wait until the steps. When the supplications can be shortened, as for opening the Ark or an aliyah, finish them and take the steps before leaving. It is improper for cantors to move away for the Yom Kippur prostration.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה שור בא כנגדו מפסיק, שמרחיקים משור תם חמישים אמות וממועד כמלא עיניו. במקום שהשוורים מוחזקים שאינם מזיקים אינו מפסיק. מפסיק מפני חיה מזיקה כגון כלב שוטה, לפי הסכנה.**
+- **EN** — **Interrupt if an ox approaches, keeping fifty cubits away from an ox not known to gore and beyond sight of one known to gore. Where local oxen are established as harmless, do not interrupt. Interrupt for a dangerous animal such as a rabid dog, according to the circumstances.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהפסק מחמת אונס כדי לגמור את כל התפילה חוזר לראש לדברי הכול. אם שהה פחות, חוזר לתחילת הברכה, ובשלוש ראשונות חוזר לראש ובשלוש אחרונות לרצה.**
+- **EN** — **After a compelled interruption equal to the whole prayer, all views require starting over. After a shorter interruption, restart the blessing. In the first three blessings restart the Amidah, and in the last three restart from Retzeh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבית יוסף גם שהייה מרצון בשיעור זה מחייבת חזרה לראש, ולרמ״א לא. כאן מדובר בהפסק כפוי מחמת סכנה.
+- **EN** — The Beit Yosef also requires starting over after a voluntary delay this long, while the Rema does not. The cases here involve a compelled pause due to danger.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור כדי לגמור את כולה נמדד מתחילת התפילה ועד סופה לפי קצב המתפלל עצמו. יש המחזירים לתחילת הברכה רק בהפסק בדיבור, והמחבר מחזיר גם בהפסק בלי דיבור.**
+- **EN** — **Measure the time to complete the whole prayer at the worshipper’s own pace from beginning to end. Some require restarting the blessing only after a spoken interruption. The author requires it after a silent interruption too.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שח בשוגג או באונס אפילו רגע, חוזר לתחילת הברכה, או לראש קבוצת שלוש הראשונות או האחרונות. אם שהה כדי לגמור את כולה חוזר לראש. במזיד יש משווים לשוגג ויש מחייבים חזרה לראש בכל עניין. בין ברכות, אם לא שהה כשיעור, ממשיך.**
+- **EN** — **Even a moment of speech through mistake or compulsion requires restarting the blessing, or the group of three when in the first or last group. A delay equal to the whole prayer requires starting over. Some treat deliberate speech the same way, and others always require starting over. Between blessings, if the delay was shorter than the whole prayer, continue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם לא חזר כראוי וכבר גמר את התפילה, לדעת המחבר אינו חוזר להתפלל, ויש חולקים. כאן אמר את כל הנוסח, שלא כששכח יעלה ויבוא.
+- **EN** — If one failed to go back as required and already finished the prayer, the author dispenses with repeating the prayer. Others disagree. Here the full text was said, unlike an omission of Ya’aleh VeYavo.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עונים בפה לקדיש, לקדושה או לברכו באמצע התפילה. למנהג ולבית יוסף שותקים ומקשיבים בכוונה: בקדיש עד ״יתברך״, בקדושה עד ״ימלוך״ ובברכו עד תשובת הציבור, ואז ממשיכים.**
+- **EN** — **Do not answer Kaddish, Kedushah or Barechu aloud during the Amidah. The custom and Beit Yosef require pausing and listening attentively through Yitbarach in Kaddish, through Yimloch in Kedushah, and through the congregation’s response to Barechu, then continuing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י ובה״ג מחשיבים שמיעה בכוונה כענייה בלי הפסק. לרבינו תם ור״י אותה שמיעה עצמה הפסק, והמנהג לשתוק ולשמוע.
+- **EN** — Rashi and Behag count attentive listening as responding without interruption. Rabbeinu Tam and Ri consider that listening itself an interruption. The custom is to pause and listen.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העומד בתפילה וקראוהו לתורה לא יפסיק. אם ענה בפה לקדיש, קדושה או ברכו דינו כשח שיחת רשות. כשסיים את ברכות העמידה, יכול לענות להם ולכל אמן אף לפני הפסיעות. לעלייה לתורה יאמר ״יהיו לרצון״ ויפסע ואחר כך יעלה.**
+- **EN** — **Do not interrupt the Amidah if called to the Torah. Answering Kaddish, Kedushah or Barechu aloud during it counts as ordinary speech. After the Amidah blessings, one may answer these and any amen even before the steps. For an aliyah, say Yihyu LeRatzon and take the steps before going up.**

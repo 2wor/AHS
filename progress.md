@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 104
+- **Target:** Orach Chaim, Siman 105
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–103 passed editorial and structural review, totaling 1157 se’ifim.
+- **Review status:** Simanim 1–104 passed editorial and structural review, totaling 1171 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 104 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 105 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -237,3 +237,5 @@ Siman 101 is complete. All 9 se’ifim passed Hebrew source, bilingual, and stru
 Siman 102 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed sitting in the worshipper's space, its relation to Torah study and an earlier seat, and movement in front of someone praying, including at the three steps. Next is Orach Chaim 103:1.
 
 Siman 103 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed compulsory and voluntary pauses, tefillin removal, where to resume, and the synagogue exception based on embarrassment. Next is Orach Chaim 104:1.
+
+Siman 104 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked danger and minimal interruption, movement for prayer or a mitzvah, the personal measure for restarting, and how to respond to communal prayer and a Torah call. Next is Orach Chaim 105:1.
