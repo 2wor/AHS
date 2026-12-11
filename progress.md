@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 126
+- **Target:** Orach Chaim, Siman 127
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–125 passed editorial and structural review, totaling 1351 se’ifim.
+- **Review status:** Simanim 1–126 passed editorial and structural review, totaling 1358 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 126 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 127 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -289,3 +289,5 @@ Siman 123 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 124 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the repetition’s audience and purpose, listening requirements, response timing, orphaned Amen, and using the repetition to repair an omission. Next is Orach Chaim 125:1.
 
 Siman 125 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the three Kedushah passages, leader and congregation timing, posture and repeats, and additions in the customary rites. Next is Orach Chaim 126:1.
+
+Siman 126 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed correction and replacement, the Yerushalmi’s wording, exceptions based on Mussaf, and errors during the leader’s silent Amidah. Next is Orach Chaim 127:1.

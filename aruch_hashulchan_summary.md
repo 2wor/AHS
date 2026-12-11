@@ -14308,3 +14308,54 @@
 
 - **HE** — עונה קדושה עם הציבור אף שכבר אמרה, ואפילו פעמים רבות. לא ידבר באמצעה, ויכוון למצות ״ונקדשתי״. הספרדים אומרים אתה קדוש והאשכנזים לדור ודור בחזרה. יחיד האומר קדושה ימשיך אתה קדוש. ״הָאמור״ בקמץ.
 - **EN** — Respond even if one has already said Kedushah, even many times. Do not speak during it, and intend the commandment of sanctifying Hashem. In the repetition Sephardim say Atah Kadosh and Ashkenazim LeDor VaDor. An individual who says Kedushah continues with Atah Kadosh. Pronounce ha’amur with a kamatz under the heh.
+
+# Orach Chaim — סימן 126
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח ציבור שדילג בשגגה אפילו כמה ברכות, אם יכול לחזור כשמזכירים לו אינו מסתלק. דילג על ולמלשינים, מחליפים אותו לאותה חזרה בלי להזכיר לו, מחשש מינות, אלא אם נזכר ואמר מעצמו. אם התחיל ונתקע או אמר חתימה בלי ההתחלה, מזכירים לו. דילג במזיד על ברכה כלשהי, מסלקים אותו עד תשובה שלמה.**
+- **EN** — **If the leader skipped even several blessings by mistake, keep the leader in place if a reminder enables correction. If VeLaMalshinim was skipped entirely, replace the leader for that repetition without prompting, because of possible sectarian belief, unless the leader recalls and says it unprompted. If the leader began and faltered or gave the conclusion without the opening, prompt them. Deliberate omission of any blessing disqualifies a leader until full repentance.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הטור הביא מהירושלמי גם מחיה המתים ובונה ירושלים מחשש כפירה בתחייה או בביאת המשיח. הבית יוסף ראה בזה מחלוקת עם הבבלי. המחבר מציע שהבבלי דן בפתיחת הברכה והירושלמי בחתימה, ואפשר שאין מחלוקת, ומשאיר את הדבר לעיון.
+- **EN** — The Tur cites the Yerushalmi concerning Mechayeh HaMetim and Boneh Yerushalayim as well, for possible denial of resurrection or the Messiah. The Beit Yosef sees a disagreement with the Bavli. The author suggests the Bavli may discuss omitting a beginning and the Yerushalmi a conclusion, which could reconcile them, and leaves it open.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בנוסח הירושלמי שלפני המחבר מדובר על החזרת החזן לאחר שהמשיך, ולא על סילוקו. הירושלמי חוזר רק בשלוש הברכות הנזכרות, מפני טורח הציבור. אין הלכה כן, ואפשר שלטור היה נוסח אחר.
+- **EN** — The author’s text of the Yerushalmi addresses sending the leader back after continuing, rather than replacing the leader. It requires going back only for those three blessings, to avoid burdening the congregation. The ruling does not follow that view, and the Tur may have had a different text.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם החזן אינו מצליח לתקן גם כשמזכירים לו, אחר יחליף אותו מיד בלי לסרב. בראשונות מתחיל מראש העמידה, באחרונות מרצה ובאמצעיות מראש הברכה שטעה בה, וממשיך משם כסדר.**
+- **EN** — **If the leader cannot correct the mistake even when prompted, another takes over immediately without demurring. Restart the Amidah for an error in the first three blessings, begin at Retzeh for the last three, and at the affected blessing for the middle blessings. Continue in order.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטעות בחזרה המחייבת יחיד לחזור, אף החזן חוזר. בשחרית של ראש חודש אם השמיט יעלה ויבוא וכבר סיים, אינו חוזר משום טורח הציבור, שיזכיר במוסף. אם טרם סיים חוזר לרצה. הרמ״א פוסק שנוהגים כך גם בשחרית של שבת ויום טוב.**
+- **EN** — **In the repetition, the leader goes back for errors that would require an individual to do so. If the leader left out Ya’aleh VeYavo at Rosh Chodesh Shacharit and already finished, omit repetition to spare the congregation, since Rosh Chodesh will be mentioned at Musaf. If the prayer remains unfinished, return to Retzeh. The Rema records the same practice at Shabbat and festival Shacharit.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזן שטעה בלחש סומך על החזרה משום טורח הציבור. לפי נוסח הרמב״ם המחלק בשלוש ראשונות, המחבר מפרש שחוזר רק אם נזכר בעודו בראשונות. נזכר אחר כך אינו חוזר, וסומך גם על נוסח הטור שאינו מחלק.**
+- **EN** — **A leader who erred in the silent prayer relies on the repetition to spare the congregation. In the version of Rambam distinguishing the first three blessings, the author requires restarting only if the leader remembers while still in those blessings. If remembered later, do not restart, relying also on the Tur’s version, which makes no distinction.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים בדיעבד גם ליחיד ששכח יעלה ויבוא בשחרית של ראש חודש לסמוך על מוסף, אף כשהתפלל ביחידות. במוסף שבת ויום טוב, יש מתירים למחליף החזן להתחיל ב״ומפני חטאנו״ או באמצע ״תכנת שבת״, שעיקר הברכה קרבנות המוסף וחתימתה.
+- **EN** — Some allow even an individual who omitted Ya’aleh VeYavo at Rosh Chodesh Shacharit to rely on Musaf after the fact, even when praying alone. At Shabbat or festival Musaf, some allow a replacement leader to start at UMipnei Chata’einu or within Tikanta Shabbat, because the Musaf offerings and conclusion are the blessing’s essential parts.
