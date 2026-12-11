@@ -13673,3 +13673,38 @@
 
 - **HE** — המחבר מציע שלשליח ציבור הקורא גם את החזרה די בעשרים יום, מפני שבערבית אין חזרה.
 - **EN** — The author suggests twenty days suffice for a leader who also says the repetition, counting that Maariv has no repetition.
+
+# Orach Chaim — סימן 115
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — אתה חונן סמוכה לקדושה כפי שסמך ישעיה בינה לקדושת יעקב, וראשונה לאמצעיות כי הבינה מייחדת את האדם ונצרכת לתפילה. בה מבדילים במוצאי שבת ויום טוב, שהבחנה בין קודש לחול מחכמה. עיקר הבקשה לדעת למאוס ברע ולבחור בטוב. בברכה 17 תיבות.
+- **EN** — Atah Chonen follows Kedushah as Isaiah places understanding after the sanctification of Yaakov. It begins the middle blessings because understanding distinguishes human beings and is necessary for prayer. Havdalah after Shabbat and festivals belongs here because distinguishing sacred and ordinary requires wisdom. The request chiefly seeks insight to reject evil and choose good. The blessing has 17 words.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — השיבנו באה אחרי בינה מפני שהבינה מביאה לתשובה. יש בה 15 תיבות כנגד ״יעזוב רשע דרכו״, ורמז לרקיעים ולאווירים עד כיסא הכבוד. היא מתחילה ומסיימת בה״א כנגד עשרת ימי תשובה.
+- **EN** — Hashivenu follows understanding because understanding leads to repentance. Its 15 words correspond to the verse beginning ‘Let the wicked forsake his way’ and allude to the heavens and spaces up to the Throne of Glory. It begins and ends with heh, corresponding to the Ten Days of Repentance.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — סלח לנו סמוכה לתשובה, שעל השב נאמר שירבה לסלוח. אומרים ״אבינו״ בהשיבנו כי האב מלמד תורה, ובסלח לנו מבקשים רחמים כרחמי אב על בנו. יש בברכה 20 תיבות לפי פרי עץ חיים.
+- **EN** — Selach Lanu follows repentance because abundant forgiveness is promised to one who returns. ‘Our Father’ is said in Hashivenu because a father teaches Torah, and in Selach Lanu to ask for a father’s mercy. Pri Etz Chaim counts 20 words.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולמגן אברהם אומרים ״ראה נא בענינו״. לפרי עץ חיים ולמהרש״ל אומרים ״ראה בענינו״ בלי נא, כמניין 17 תיבות, וכן נוטה המחבר.**
+- **EN** — **The Tur and Magen Avraham use the wording Re’eh Na VeOnyenu. Pri Etz Chaim and Maharshal omit Na, in line with a count of 17 words, and the author favors their wording.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת הגאולה שביעית מפני שהגאולה עתידה לבוא בשביעית.
+- **EN** — The redemption blessing is seventh because redemption is destined for the seventh year.
