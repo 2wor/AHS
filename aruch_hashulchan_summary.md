@@ -12368,3 +12368,111 @@
 
 - **HE** — לדעת המחבר, ההיתרים אמורים בתחינות כגון סליחות ויוצרות. את נוסח תפילות הקבע של חול, שבת ומועדים אין לשנות או להחליף בלשון אחרת.
 - **EN** — In the author’s view, these allowances concern supplications such as Selichot and Yotzer poems. The prescribed prayers for weekdays, Shabbat and festivals must be retained in their original wording and language.
+
+# Orach Chaim — סימן 102
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף וללבוש אסור לשבת בתוך ארבע אמות לפני המתפלל או בצדדיו, ומותר מאחוריו. הרמ״א אוסר גם מאחוריו.**
+- **EN** — **The Beit Yosef and Levush prohibit sitting within four cubits in front of or beside a person praying, and permit it behind. The Rema prohibits sitting behind as well.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר רואה ב״לאחריו״ שבדפוסי הטור והרא״ש טעות, על פי קיצור פסקי הרא״ש וקריאת הבית יוסף. כבוד השכינה מתייחס בעיקר לשטח שלפני המתפלל, כדין הפסיעות והרקיקה. הסומך על הבית יוסף והלבוש להתיר מאחוריו לא הפסיד.
+- **EN** — The author treats ‘behind’ in editions of the Tur and Rosh as a printing error, based on the abridged rulings of Rosh and the Beit Yosef’s reading. Honor for the Divine Presence concerns chiefly the space in front of the worshipper, as the rules for stepping back and spitting indicate. One may rely on the Beit Yosef and Levush to sit behind.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האיסור ביושב בטל. העוסק בתיקוני התפילה, אף בפרק איזהו מקומן, רשאי לשבת. הטור אוסר בעוסק בתורה, והבית יוסף מביא היתר בלימוד בפיו, בלי להסתפק בהרהור.**
+- **EN** — **The prohibition applies to someone sitting idle. Someone reciting part of the prayer service, even Eizehu Mekoman, may sit. The Tur prohibits sitting while studying Torah, while the Beit Yosef cites permission for study aloud, as distinct from silent thought.**
+
+### טעם הדין / Rationale
+
+- **HE** — לטור תפילה מבטאת שגם היושב מקבל עליו מלכות שמים. לבית יוסף גם לימוד תורה בכלל זה.
+- **EN** — For the Tur, joining in prayer shows that the seated person also accepts the sovereignty of Heaven. The Beit Yosef includes Torah study in that acceptance.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מעמיד את הדין על קדושת ארבע אמותיו של המתפלל, הטעונות כבוד. העוסק בתפילה או בתורה עוסק בקדושה, ולכן רשאי לשבת כדעת הלבוש.
+- **EN** — The author grounds the rule in the sanctity of the worshipper’s four cubits, which must be treated with respect. Someone praying or studying is engaged in sacred activity and may sit, as Levush rules.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסר לשבת לפני המתפלל כמלא עיניו אף כשקורא קריאת שמע. לדעת המחבר החומרה היא כנגד פניו ממש, שנראה כאילו משתחווה לו. לפניו שלא ממש כנגד פניו חלים ההיתרים של העוסק בתפילה או בתורה.**
+- **EN** — **One view prohibits sitting in front of the worshipper within the full range of sight, even while reciting Shema. The author limits this stringency to sitting directly opposite the worshipper, who would seem to bow to the seated person. In front but off to one side, the allowances for someone praying or studying still apply.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצדדים שלפנים כדין לפניו, והצדדים שמאחור כדין מאחוריו לפי המחלוקת. ביושב באלכסון מודדים ארבע אמות במרחק הישיר באלכסון.**
+- **EN** — **The sides toward the front follow the rule for in front, and the sides toward the rear follow the disputed rule for behind. If seated diagonally, measure four cubits along the direct diagonal.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים לחלוש לשבת סמוך למתפלל כשניכר שהוא מוכרח לשבת ואין לו מקום אחר. אם יכול להעביר את המושב מחוץ לארבע אמות, חייב לעשות כן.
+- **EN** — Some permit a weak person to sit near someone praying when the need to sit is evident and there is nowhere else to sit. If the seat can be moved beyond four cubits, it must be moved.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם ישב תחילה ובא אחר להתפלל לידו, אינו חייב לקום. ממידת חסידות יקום כדי לסלק את המכשול מן המתפלל שבא לגבולו.**
+- **EN** — **If someone was sitting first and another began praying nearby, the seated person need not stand. As an act of piety one may stand to remove the difficulty for the worshipper who came into the seated person’s space.**
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחייבים את היושב תחילה לקום במקום המיוחד לתפילה, גם אם יושב במקומו הקבוע בבית הכנסת. אם כבר ישב ולמד, אינו צריך לקום אף לשיטת הטור, ואין בכך אף מידת חסידות.
+- **EN** — Some require a person sitting first to stand in a place set aside for prayer, even from an assigned synagogue seat. If the person was already seated and studying, even the Tur’s view imposes no duty to stand, and there is no pious practice to do so.
+
+## סעיף 10 / Se’if 10
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק ביושב ליד מי שכבר אומר פסוקי דזמרה. הוא נוטה לדונו כיושב תחילה, שהקדים לישב לפני תחילת שמונה עשרה.
+- **EN** — The author considers a person sitting beside someone already saying Pesukei DeZimrah. He inclines to treat the person as seated first, because they sat before the Amidah began.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עוברים כנגד פני המתפלל בתוך ארבע אמות, מחשש ביטול כוונתו. בצדדיו או במרחק ארבע אמות מותר. מי שכבר עומד לפניו רשאי להישאר, אבל אין לבוא לעמוד שם דרך מעבר לפניו. גם לפני האומר פסוק שמע ישראל אין לעבור.**
+- **EN** — **Do not pass directly in front of a worshipper within four cubits, lest it disrupt concentration. At the sides or four cubits away, passing is allowed. Someone already standing there may remain, but do not approach a place in front by passing before the worshipper. Do not pass in front of someone saying the verse Shema Yisrael either.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מחמיר בצד כשהעובר ניכר לעיני המתפלל, והמחבר והאליה רבה אינם מחמירים כשאינו כנגד פניו ממש.
+- **EN** — The Magen Avraham is stringent about passing to the side when visible to the worshipper. The author and Eliyah Rabbah are lenient when one is not directly in front.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — יש שדייקו מהזוהר שאסור לעבור בתוך ארבע אמות מכל צד. המחבר קורא את לשונו כמתירה בצדדים ואוסרת רק מלפנים, כדברי הגמרא.
+- **EN** — Some read the Zohar as prohibiting passage within four cubits on every side. The author reads it as permitting passage at the sides and prohibiting it only in front, in accord with the Gemara.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המסיים תפילתו ויש מתפלל מאחוריו ימתין בשלוש הפסיעות עד שיגמור האחרון, גם אם האחרון התחיל אחריו. לאחר שסיים הלה שמונה עשרה ונשאר בתחנונים, המחבר מתיר לעבור ובפרט לצורך הפסיעות. רב ששליח הציבור ממתין לו רשאי לפסוע משום טורח הציבור.**
+- **EN** — **If someone is praying behind you when you finish, wait to take the three steps until that person finishes, even if they began later. Once they finish the Amidah and remain in supplication, the author permits passing, especially to take the three steps. A rabbi for whom the prayer leader is waiting may step back to avoid burdening the congregation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיסוי פני המתפלל בטלית אינו מתיר לעבור לפניו. חפץ גבוה עשרה טפחים ורחב ארבעה מפסיק.
+- **EN** — Covering the worshipper’s face with a tallit does not permit passing in front. An object ten handbreadths high and four wide serves as a barrier.
