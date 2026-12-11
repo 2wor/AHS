@@ -14258,3 +14258,53 @@
 
 - **HE** — לבית יוסף כך גם אם החסיר ברכה שלמה. אם נזכר בהשמטת יעלה ויבוא בעודו במודים, המחבר מחזירו לרצה כדי לתקן בתוך תפילתו.
 - **EN** — The Beit Yosef applies this even when an entire blessing was omitted. If the omission of Ya’aleh VeYavo is remembered while still in Modim, the author sends the worshipper back to Retzeh to correct it within the prayer.
+
+# Orach Chaim — סימן 125
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקדושת העמידה עומדים ברגליים צמודות. אין חיוב זה בקדושת יוצר או ובא לציון.**
+- **EN** — **For the Amidah’s Kedushah, stand with the feet together. This is not required in the Kedushah of Yotzer or Uva LeTzion.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביוצר מספרים איך מלאכים מקדשים, ובובא לציון קדושה נתקנה ללימוד. בעמידה הציבור עצמו מקדש, והחזן מזמינו באמירת נקדישך או נקדש, כפתיחת הקדיש קודם יהא שמיה רבה.
+- **EN** — Yotzer recounts how the angels sanctify Hashem, and Uva LeTzion’s Kedushah is for study. In the Amidah the congregation itself sanctifies, and the leader invites it with Nakdishach or Nekadesh, like the opening of Kaddish before Yehei Shemei Rabbah.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף שותקים ומקשיבים לנקדישך ועונים מקדוש ואילך. במקומו של המחבר הציבור אומר גם את ההזמנה הראשונה, אך לא את ״לעומתם״ ו״ובדברי קדשך״, שהחזן אומרם לבדו.**
+- **EN** — **The Beit Yosef says to listen silently to Nakdishach and join at Kadosh. In the author’s region the congregation also says the first invitation, while the leader alone says Le’umatam and UveDivrei Kodshecha.**
+
+### טעם הדין / Rationale
+
+- **HE** — הציבור יכול להזמין את עצמו לפני הקדושה, אבל בתוכה אינו מפסיק להזמנה נוספת.
+- **EN** — The congregation can invite itself before Kedushah begins, but does not interrupt it with additional invitations.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקדושה יישא עיניו כלפי מעלה כשהן עצומות, יניע גופו וירים עקביו בקדוש, בברוך כבוד ובימלוך. לדעת המחבר הרמה אחת לשלוש אמירות קדוש.**
+- **EN** — **In Kedushah direct closed eyes upward, sway and lift the heels at Kadosh, Baruch Kevod and Yimloch. The author favors one lift for all three utterances of Kadosh.**
+
+### טעם הדין / Rationale
+
+- **HE** — ספר היכלות מעמיד את נשיאת העיניים על הפניית המבט כלפי מעלה, והתנחומא מסמיך הרמת עקבים ל״ובשתים יעופף״.
+- **EN** — Sefer Heichalot describes raising the eyes heavenward, and Tanchuma associates raising the heels with ‘and with two he would fly.’
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הציבור ממתין עד סוף ״וקרא זה אל זה ואמר״ לפני קדוש. אם ענה קודם שסיים, לדעת המחבר יצא ויש חולקים. וכן החזן יסיים ״לעומתם״ ו״ובדברי קדשך״ לפני המענה. התוספות של שבת ומוסף אינן עיקר, ולא יאמרן כשאסור להפסיק.**
+- **EN** — **Wait for the leader to finish ‘and one called to the other and said’ before saying Kadosh. If one responded early, the author counts it after the fact, though others disagree. The leader should likewise finish Le’umatam and UveDivrei Kodshecha before the response. Shabbat and Musaf expansions are not essential and should be omitted where interruption is prohibited.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עונה קדושה עם הציבור אף שכבר אמרה, ואפילו פעמים רבות. לא ידבר באמצעה, ויכוון למצות ״ונקדשתי״. הספרדים אומרים אתה קדוש והאשכנזים לדור ודור בחזרה. יחיד האומר קדושה ימשיך אתה קדוש. ״הָאמור״ בקמץ.
+- **EN** — Respond even if one has already said Kedushah, even many times. Do not speak during it, and intend the commandment of sanctifying Hashem. In the repetition Sephardim say Atah Kadosh and Ashkenazim LeDor VaDor. An individual who says Kedushah continues with Atah Kadosh. Pronounce ha’amur with a kamatz under the heh.
