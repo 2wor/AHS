@@ -13937,3 +13937,29 @@
 
 - **HE** — עננו אינה מעכבת, ולכן אין לחזור על רפאנו שכבר נחתמה כדי להשלים את עננו כסדרה.
 - **EN** — Aneinu does not invalidate the prayer if omitted, so do not repeat a completed Refa’enu merely to restore Aneinu to its place.
+
+# Orach Chaim — סימן 120
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוש הברכות האחרונות כאחת. טעה באחת מהן טעות המעכבת, חוזר לרצה.**
+- **EN** — **The last three blessings form a unit. An invalidating error in any of them requires returning to Retzeh.**
+
+### טעם הדין / Rationale
+
+- **HE** — רצה, מודים ושים שלום הן הברכות ה־17 עד ה־19, לאחר שנוספה ברכת המינים ביבנה. ברצה מבקשים שיתרצה בעבודה ובתפילה שמקומה כקרבן. ״ואשי ישראל״ יכול להיקרא עם השבת העבודה או עם קבלת התפילה. סדר הברכות הוא תפילה, עבודה, תודה, ברכת כהנים ושלום, שבו מסתיימת ברכת כהנים.
+- **EN** — Retzeh, Modim and Sim Shalom are blessings 17 through 19 after the addition of the blessing concerning sectarians at Yavneh. Retzeh asks that the service and the prayer that stands for the offering be accepted. ‘The offerings of Israel’ can go with restoring the service or accepting prayer. The sequence is prayer, service, thanksgiving, the priestly blessing and peace, with which the priestly blessing ends.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי פרי עץ חיים ברצה 34 תיבות. מדרש מפרש ״ואשי ישראל״ על נשמות הצדיקים שמיכאל מקריב במזבח של מעלה, כלומר דבקותן באור של מעלה.
+- **EN** — Pri Etz Chaim counts 34 words in Retzeh. A Midrash understands ‘the offerings of Israel’ as the souls of the righteous offered by Michael above, understood as their drawing close to the heavenly light.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים רצה בכל התפילות, לרבות מנחה. הטור הביא בשם הגאונים מנהג שאמרוה רק בשעת נשיאת כפיים, ובמנחה התחילו ״ואשי ישראל״. הבית יוסף פסק לאומרה בכל תפילה.**
+- **EN** — **Say Retzeh at every prayer, including Minchah. The Tur cites a custom of the Geonim to say it only when the priests gave their blessing, beginning at ‘the offerings of Israel’ at Minchah. The Beit Yosef rules to say it at every prayer.**
