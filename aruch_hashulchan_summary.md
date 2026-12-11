@@ -13127,3 +13127,106 @@
 
 - **HE** — הבדלה מיותרת במוצאי שבת שייכת לזמן, ואינה ראיה להזכרה של יום אחר.
 - **EN** — An unnecessary Havdalah after Shabbat still fits the occasion, so it supplies no precedent for mentioning a different day.
+
+# Orach Chaim — סימן 109
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא ומצא ציבור מתפלל, אם יסיים עמידתו קודם קדושה יתפלל, ואם לאו ימתין. נכנס אחר קדושה, יתחיל אם יסיים קודם מודים, ואם לאו ימתין כדי לכרוע עם הציבור, שלא ייראה ככופר במי שמשתחווים לו.**
+- **EN** — **Someone arriving while the congregation prays may begin the Amidah if able to finish before Kedushah. Otherwise wait. If arriving after Kedushah, begin only if able to finish before Modim; otherwise wait to bow with the congregation, so as not to appear to deny the One they bow to.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — קדושה אין אומרים ביחיד, ושמיעה בשתיקה אינה מוסכמת ואינה עדיפה מאמירה. במודים אפשר לכרוע גם כשהוא באמצע תפילתו, כמעשה רבינו תם, ואין בגמרא יסוד לדחות תפילה מפני אמירת מודים דרבנן.
+- **EN** — Kedushah is not recited alone, and silent listening is disputed and inferior to responding. At Modim one can bow even in the midst of one’s prayer, as Rabbeinu Tam did. The Gemara does not require delaying prayer for the words of Modim DeRabbanan themselves.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, המאחר ימתין לקדושה אף אם יפסיד תפילה בציבור, אך לא יפסיד תפילה בציבור משום מודים. ההמתנה למודים היא למי שבא לאחר קדושה וממילא מתפלל ביחיד. אם יעבור זמן תפילה, לא ימתין אף לקדושה.**
+- **EN** — **In the author’s view, a latecomer waits for Kedushah even at the cost of communal prayer, but does not forgo communal prayer for Modim. Waiting for Modim concerns someone arriving after Kedushah who will in any event pray alone. If waiting would cost the prayer deadline, do not wait even for Kedushah.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם הביא רק דין קדושה. לדעת המחבר הוא הכריע שאין חובת המתנה למודים. כך הוא מבין את מנהג המהרי״ל ורבינו תם, ואת המנהג בזמנו. יש אחרונים שמשווים מודים לקדושה, והמחבר חולק גם בפירוש הטור והבית יוסף.
+- **EN** — Rambam records only Kedushah. The author understands him to rule that one need not wait for Modim, and explains Maharil’s practice, Rabbeinu Tam’s and the contemporary custom accordingly. Some later authorities equate Modim with Kedushah. The author disagrees even in reading the Tur and Beit Yosef.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שדרכו להאריך בעמידה מתחיל עם הציבור אף שלא יסיים קודם קדושה. כשאומרים קדושה ישתוק וישמע. הדין להמתין נאמר במי שבא לאחר שהציבור התחיל, ולא במי שדרכו להאריך ומתפלל עמהם מתחילה.**
+- **EN** — **Someone who regularly takes a long time over the Amidah begins with the congregation even if unable to finish before Kedushah, then pauses and listens. The requirement to wait applies to a person arriving after the congregation has begun, while someone who prays slowly may start with them.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להתחיל כשלא יסיים לפני אמן יהא שמיה רבה, שמעלתו אף מקדושה. הדבר מצוי בערבית ובמנחה לפני הקדיש שלאחר התפילה. בשחרית אפשר שדי בקדיש השלם שאחרי ובא לציון, אף כשמפסיד קדיש שאחר תחנון. קדיש יתום שאחרי עלינו אינו כקדיש העיקרי.**
+- **EN** — **Do not begin if unable to finish before Amen Yehei Shemei Rabbah, whose importance exceeds Kedushah. This comes up at Maariv and at Minchah before the Kaddish after prayer. At Shacharit the full Kaddish after Uva LeTzion may suffice when one misses the Kaddish after Tachanun. The mourner’s Kaddish after Aleinu does not substitute for the principal Kaddish.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, די שישמע קדיש אחד השייך לאותה תפילה. לברכו ולקדושה אינו צריך להמתין אם כבר שמע או ישמע אחר כך. לא יתחיל עמידה אם לא יסיים לפני קריאת התורה. בפסוקי דזמרה ובברכות שמע יקשיב לקריאה ויענה ברכו ואמן יהא שמיה רבה, בלי לענות לשאר אמן שם.**
+- **EN** — **The author holds that hearing one Kaddish belonging to the service suffices. One need not wait for Barechu or Kedushah already heard or to be heard later. Do not start the Amidah if unable to finish before the Torah reading. During Pesukei DeZimrah or the blessings of Shema, listen to the reading and answer Barechu and Amen Yehei Shemei Rabbah, omitting other Amen responses there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מצריך להמתין לקדישים שבתוך התפילה, גם כשכבר שמע אחד, ואינו מצריך לקדישים שמעלינו ואילך.
+- **EN** — The Magen Avraham requires waiting for Kaddish during the service even if one has already heard one, but exempts those from Aleinu onward.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא במנחה אחר קדושה ואין לו פנאי לסיים לפני מודים וקדיש, ימתין לקדיש שלם כל עוד לא יעבור זמן מנחה. לדעת המחבר קדיש של מנחה קודם לערבית בציבור, ואמן יהא שמיה רבה קודם למודים. אם השעה עוברת יתפלל מיד. הבא סמוך לקדושה ימתין לקדושה ולאמן של האל הקדוש ויתפלל.**
+- **EN** — **Someone arriving after Kedushah at Minchah who cannot finish before Modim and Kaddish should wait for the full Kaddish if the time for Minchah will remain. In the author’s ruling, Minchah’s Kaddish takes precedence over communal Maariv, and Amen Yehei Shemei Rabbah takes precedence over Modim. If the deadline is about to pass, pray immediately. When arriving just before Kedushah, wait through Kedushah and the Amen of HaEl HaKadosh, then pray.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א משווה את אמן של האל הקדוש ושל שומע תפילה לקדיש וקדושה. המחבר מפרש שבפועל הראשון סמוך לקדושה והשני למודים, וטוב לענות לכל אמן בחזרה אם יש שהות. הבא כשהם עונים קדושה או אמן יהא שמיה רבה יצטרף, ולמנהג יתחיל באמן אף אם לא שמע את הפתיחה.**
+- **EN** — **The Rema treats the Amen of HaEl HaKadosh and Shome’a Tefillah like Kaddish and Kedushah. The author notes that one follows Kedushah and the other is close to Modim, and advises answering every Amen in the repetition when time permits. Someone who arrives as the congregation answers Kedushah or Amen Yehei Shemei Rabbah may join. The custom includes Amen even without hearing the opening.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר להתחיל כשיגיע בשעת מודים לאחת הכריעות. בשחרית ימתין בשירה חדשה, שאין מפסיקים בין גאולה לתפילה. אם סיים גאל ישראל, יתחיל ויענה לקדושה ולקדיש בשתיקה. במודים יכרע עם הציבור באמצע ברכה, ולא בתחילתה או בסופה חוץ מאבות ומודים שתיקנו בהם כריעה.**
+- **EN** — **One may begin if one of the prescribed bows will coincide with Modim. At Shacharit wait at Shirah Chadashah, since one must not interrupt between redemption and prayer. If Go’al Yisrael was already said, begin and respond to Kedushah and Kaddish by listening silently. At Modim bow with the congregation in the middle of a blessing, not at the beginning or end except at the prescribed bows in Avot and Modim.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם יכול להתחיל בלחש עם החזרה מילה במילה, ולומר עם השליח את הקדושה ולדור ודור. אחר כך מתפלל לעצמו אם יסיים קודם שומע תפילה. אם לא, ממשיך עם השליח מילה במילה וכורע עמו במודים, או מכוון להגיע לסוף מודים כשהשליח מתחיל בו.**
+- **EN** — **Rambam allows beginning quietly with the repetition word for word and saying Kedushah and LeDor VaDor with the leader. Then pray independently if able to finish before Shome’a Tefillah. Otherwise continue word for word with the leader and bow with the leader at Modim, or reach the end of one’s Modim when the leader starts it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתענית יאמר עננו בשומע תפילה כיחיד, ולא כברכה בפני עצמה עם החזן. לדעת המחבר יכול לומר עם החזן ״ברכנו בברכה המשולשת״, שהיא בקשה בלבד.
+- **EN** — On a fast say Aneinu in Shome’a Tefillah like an individual, without the separate blessing said by the leader. The author permits saying the leader’s request for the threefold blessing along with the leader, since it is only a request.
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א בנוסח שלפנינו מתיר להתחיל עם החזרה רק כשהזמן עובר או לצורך סמיכת גאולה לתפילה. המחבר מציע שההגהה שייכת לדין שמיעת כתר מתוך שחרית, ומקיים את ההיתר להתחיל עם החזרה גם לכתחילה כרמב״ם.
+- **EN** — In the printed text, the Rema allows starting with the repetition only when time is running out or to join redemption to prayer. The author proposes that the gloss belongs to the case of hearing Keter while praying Shacharit. He upholds Rambam’s permission to start with the repetition even initially.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגיע למקום קדושה בעמידה והציבור אומר קדושת יוצר או ובא לציון, לא יאמר עמהם. הגיע בשחרית והציבור אומר כתר של מוסף, לבית יוסף ישתוק וישמע, ולרמ״א יענה ששתיהן קדושת העמידה. כך המנהג.**
+- **EN** — **If one reaches Kedushah in the Amidah while the congregation says the Kedushah of Yotzer or Uva LeTzion, do not say it with them. If one reaches it in Shacharit while the congregation says Keter of Musaf, the Beit Yosef says to listen silently. The Rema permits responding because both are Kedushah of the Amidah, and that is the custom.**
