@@ -12250,3 +12250,31 @@
 
 - **HE** — המחבר מציין שהיינות מזוגים ושיעור רביעית הוא בבת אחת. יין בתוך המזון אינו משכר באותה מידה, ויש מקילים גם לפני המזון. להורות אסור אף אחרי שתייה בתוך הסעודה.
 - **EN** — The author notes that wines are diluted and the revi’it measure is drunk at one time. Wine with food is less intoxicating, and some extend the leniency to wine before eating. One may not issue a halachic ruling even after drinking during the meal.
+
+# Orach Chaim — סימן 100
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם יסדיר מראש תפילות שאינן שגורות, כגון מוסף של ראש חודש ומועדות, כדי שלא יטעה. הטור מביא בשם הרא״ש שצריך רק ברגלים, וכן משמע מרש״י, אף שהמפרשים כתבו שאין הכרח ברא״ש.**
+- **EN** — **Rambam requires rehearsing infrequent prayers, such as Musaf for Rosh Chodesh and festivals, to avoid error. The Tur cites Rosh as requiring this only on festivals, as Rashi also implies, though commentators find this reading of Rosh inconclusive.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע לתקן בנוסח הבית יוסף ״ראש השנה״ ל״ראש חודש״, כלשון הלבוש.
+- **EN** — The author proposes reading ‘Rosh Chodesh’ for ‘Rosh Hashanah’ in the Beit Yosef, as in Levush.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כשמתפלל מתוך הסידור אין צריך להסדיר מראש, וכן המנהג שהביא. יש מפקפקים והמחבר מקל. יעלה ויבוא לא נזכר בין התפילות הצריכות סידור, מפני שהוא קצר ונאמר כמה פעמים בראש חודש בתפילה ובברכת המזון.**
+- **EN** — **The Rema records the custom that praying from a siddur requires no rehearsal. Some question this, and the author accepts the leniency. Ya’aleh VeYavo is not listed because it is short and repeated on Rosh Chodesh in the prayers and Birkat HaMazon.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקומו של המחבר אין מסדירים מראש אף כשמתפללים בעל פה בימים נוראים. אפשר שסומכים על הרי״ף שגם בקי יוצא בשמיעה משליח הציבור מתחילה ועד סוף אם טעה. יחיד בדרך בראש חודש יכול לסמוך על דעת הטור ורש״י. היישוב נשאר בצריך עיון.
+- **EN** — In the author’s community, people pray by heart without rehearsal even on the High Holidays. They may be relying on Rif, who allows even a proficient worshipper who made an error to fulfill the obligation by hearing the leader from beginning to end. A traveler praying alone on Rosh Chodesh can rely on the Tur and Rashi. The author leaves this explanation open.
