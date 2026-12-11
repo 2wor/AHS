@@ -12278,3 +12278,93 @@
 
 - **HE** — במקומו של המחבר אין מסדירים מראש אף כשמתפללים בעל פה בימים נוראים. אפשר שסומכים על הרי״ף שגם בקי יוצא בשמיעה משליח הציבור מתחילה ועד סוף אם טעה. יחיד בדרך בראש חודש יכול לסמוך על דעת הטור ורש״י. היישוב נשאר בצריך עיון.
 - **EN** — In the author’s community, people pray by heart without rehearsal even on the High Holidays. They may be relying on Rif, who allows even a proficient worshipper who made an error to fulfill the obligation by hearing the leader from beginning to end. A traveler praying alone on Rosh Chodesh can rely on the Tur and Rashi. The author leaves this explanation open.
+
+# Orach Chaim — סימן 101
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכוון בכל ברכות התפילה, ולכל הפחות בברכת אבות. ישער מראש אם יוכל לכוון באבות. אם יכול, יתפלל אף שלא יוכל לכוון בשאר, ואם לאו לא יתפלל לפי עיקר הדין.**
+- **EN** — **Concentrate throughout the blessings, and at least during Avot. Assess beforehand whether concentration in Avot is possible. If it is, pray even if concentration in the rest is impossible. If not, the baseline rule is to refrain.**
+
+### טעם הדין / Rationale
+
+- **HE** — אבות פותחת וחותמת בברוך, נזכרים בה שמות הקודש וזכות שלושת האבות, והיא סמוכה לברכת הגאולה ומזכירה גואל.
+- **EN** — Avot begins and ends with a blessing formula, includes divine names and the merit of the three patriarchs, follows the blessing of redemption and mentions a redeemer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולבית יוסף אם לא כיוון באבות חוזר, אפילו כיוון בשאר. לרמ״א בזמננו אין חוזרים, שמא לא יכוון גם בחזרה. הפסוק הראשון של שמע שונה, שקל יותר לכוון בו וחוזר אם לא כיוון.**
+- **EN** — **The Tur and Beit Yosef require repeating the prayer if concentration was absent in Avot even when present throughout the rest. The Rema says not to repeat nowadays, since the second attempt may also lack concentration. The first verse of Shema is easier to concentrate on and must be repeated if said without concentration.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר נוטה תחילה שלא יתפלל גם בזמננו אם יודע שלא יוכל לכוון באבות, אך מהשמטת השולחן ערוך משמע שאין מדקדקים בכך היום, והדבר צריך עיון.
+- **EN** — The author first inclines to refrain even nowadays if one knows concentration in Avot is impossible. The Shulchan Aruch’s omission suggests this is no longer enforced, and the author leaves it open.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יזהר במיוחד בכוונה במודים, שהודאה ושבח טעונים כוונה יתרה. הטור מביא לכוון בחתימות כל הברכות, שהן עיקרי ההודאות, ורומז למאה ושלוש עשרה תיבות שבתפילת חנה.**
+- **EN** — **Take particular care to concentrate in Modim, because praise and thanksgiving require greater attention. The Tur urges concentrating at the conclusion of each blessing, where the principal acknowledgments occur, and alludes to the 113 words in Hannah’s prayer.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחתוך את המילים בשפתיו, יתפלל בלחש ויכוון בלבו, כדוגמת חנה. הרהור לבדו אינו מוציא ידי חובה. חולה שאינו יכול לדבר יהרהר כפי שנתבאר בסימן צ״ד.**
+- **EN** — **Articulate the words with the lips, pray quietly and pay attention to their meaning, following Hannah. Thought alone does not fulfill the obligation. A sick person unable to speak should think the words as explained in Siman 94.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגביה קולו נראה כמי שאינו מאמין שהקב״ה שומע בלחש.
+- **EN** — Raising one’s voice suggests doubt that Hashem hears a whisper.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שלא ישמיע אף לאוזניו. לרמב״ם ולשולחן ערוך משמיע לאוזניו בלחש, וכן עיקר. אם חיתך בשפתיו בלי להשמיע לאוזניו, יצא בדיעבד.**
+- **EN** — **Some say the worshipper should not hear the words even personally. The ruling follows Rambam and the Shulchan Aruch in whispering audibly to oneself. If one articulated the words without hearing them, the prayer counts after the fact.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו יכול לכוון בלחש רשאי להגביה מעט את קולו. בציבור מותר רק כשאינו מפריע לאחרים. בבית אפשר להשמיע מעט כדי ללמד את בני הבית את סדר התפילה, אף אם יכול לכוון בלחש. לט״ז יש היתר בבית גם כשיכול לכוון בלחש אבל מכוון יותר בקול.**
+- **EN** — **One unable to concentrate while whispering may speak a little louder. In a congregation this is permitted only when it does not disturb others. At home one may speak a little louder to teach the household how to pray even if one can concentrate quietly. The Taz also permits it at home when a raised voice improves concentration.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים בראש השנה וביום הכיפורים להשמיע את התפילה אף בציבור, ובלבד שלא יגביהו יותר מדי. עדיף להתפלל בלחש אם יכול לכוון, וכן נהגו גדולים, וכך ראוי לפי הזוהר.**
+- **EN** — **Some permit an audible prayer on Rosh Hashanah and Yom Kippur even in a congregation, provided the voice is not too loud. Quiet prayer is preferable if concentration is possible, as many authorities practiced and as the Zohar favors.**
+
+### טעם הדין / Rationale
+
+- **HE** — השמעת הקול הועילה ללמד זה את זה ולהגביר כוונה בתפילות שאינן שגורות ובימי תשובה.
+- **EN** — An audible voice helped people teach one another and concentrate on unfamiliar prayers during the days of repentance.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקפדת הלחש היא בשמונה עשרה. סליחות, פיוטים, תחנונים, שירות ותשבחות מותר לומר בקול, והדבר מעורר לבבות. גם תהלים ראוי לומר בקול ובנעימה.**
+- **EN** — **The restriction to a quiet voice applies to the Amidah. Selichot, liturgical poems, supplications, songs and praises may be voiced aloud to stir the heart. It is also proper to say Tehillim audibly and melodiously.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תחינות ובקשות בציבור אפשר לומר בכל לשון. לרי״ף יחיד יאמר בלשון הקודש, ויש מתירים ליחיד בכל לשון חוץ מארמית. יש מתירים ליחיד לומר בכל לשון גם נוסח תחנונים שנקבע לציבור.**
+- **EN** — **Communal supplications and requests may be said in any language. Rif requires an individual to use Hebrew, while others permit any language except Aramaic. Some permit an individual to say supplications established for the community in any language.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, ההיתרים אמורים בתחינות כגון סליחות ויוצרות. את נוסח תפילות הקבע של חול, שבת ומועדים אין לשנות או להחליף בלשון אחרת.
+- **EN** — In the author’s view, these allowances concern supplications such as Selichot and Yotzer poems. The prescribed prayers for weekdays, Shabbat and festivals must be retained in their original wording and language.
