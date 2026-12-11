@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 113
+- **Target:** Orach Chaim, Siman 114
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–112 passed editorial and structural review, totaling 1259 se’ifim.
+- **Review status:** Simanim 1–113 passed editorial and structural review, totaling 1268 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 113 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 114 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -259,3 +259,5 @@ Siman 110 is complete. All 17 se’ifim passed Hebrew source, bilingual, and str
 Siman 111 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the boundary between redemption and prayer, Amen and communal responses, Shabbat, and the leader's repetition. Next is Orach Chaim 112:1.
 
 Siman 112 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the exception for communal requests and the piyyut dispute, and preserved the chapter's account of the order and wording of the blessings. Next is Orach Chaim 113:1.
+
+Siman 113 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the form of Avot, where and how one bows, customary prostration, and the limits on adding descriptive praise. Next is Orach Chaim 114:1.

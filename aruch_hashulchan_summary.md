@@ -13458,3 +13458,78 @@
 
 - **HE** — מעלת אנשי כנסת הגדולה, ובהם נביאים, מלמדת על עומק הכוונות שבכל תיבה. על כל אדם לשים לב לפחות לפירוש המילים כפשוטן.
 - **EN** — The stature of the Men of the Great Assembly, who included prophets, reflects the depth of intent in every word. Everyone should at least attend to the plain meaning of the words.
+
+# Orach Chaim — סימן 113
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ברכות אבות, גבורות וקדושות נלמדו מפסוקי ״הבו לה׳״. מברכות אברהם למדו שמזכירים כל אחד משלושת האבות וחותמים רק מגן אברהם. כל אחד היה ראוי שייקרא עליו שם הקב״ה. באבות 42 תיבות, או 48 עם ״ה׳ שפתי תפתח״.
+- **EN** — The blessings of Avot, Gevurot and Kedushot are derived from the verses beginning ‘Ascribe to Hashem.’ The promises to Avraham teach that each patriarch is mentioned and the blessing closes with Magen Avraham alone. Each was worthy of bearing Hashem’s name. Avot has 42 words, or 48 including ‘Hashem, open my lips.’
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — אבות פותחת בברוך כי היא ראשונה בעמידה, וחותמת בברוך כי היא ארוכה. שאר הברכות חותמות בלי לפתוח, שהן סמוכות. הזכרת הקב״ה כמי שאברהם המליכו בעולם, או תואר הגדול הגבור והנורא, משמשת במקום מלכות.
+- **EN** — Avot opens with a blessing formula because it begins the Amidah and closes with one because it is long. Subsequent adjoining blessings have only the closing formula. Invoking Hashem as the One whose sovereignty Avraham made known, or as great, mighty and awesome, supplies the declaration of sovereignty.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כורעים בתחילת אבות והודאה ובסופן על ״ברוך אתה״ במקומו, וזוקפים בשם. הרוצה לכרוע בתחילה או בסוף של שאר הברכות מלמדים אותו שלא לעשות כן. כהן גדול כרע בתחילת כל ברכה, ומלך נשאר כפוף עד סוף התפילה.**
+- **EN** — **Bow at the beginning and end of Avot and thanksgiving, at Baruch Atah where present, and straighten at Hashem’s name. Teach someone wishing to bow at the beginning or end of other blessings to refrain. The High Priest bowed at each blessing’s start, and the king stayed bowed until the end of prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — כריעות יתרות במקומות קבועים נראות כיוהרה ומשנות מתקנת החכמים.
+- **EN** — Extra bows at set points appear presumptuous and alter the sages’ enactment.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באמצע ברכה אין מוחים במי ששוחה מעצמו, אף שאין מורים לו לעשות כן. הכורעים בראש השנה וביום הכיפורים יזדקפו בסופי הברכות, ובכריעה מחויבת יזדקפו תחילה מעט כדי לכרוע לשמה, יזקפו בשם, ואז רשאים לשחות שוב.**
+- **EN** — **One does not rebuke a spontaneous bow in the middle of a blessing, though one should not instruct someone to do it. Those who remain bowed on Rosh Hashanah and Yom Kippur straighten at blessing ends. Before a prescribed bow straighten briefly to bow for that duty, straighten at Hashem’s name and then resume bowing if desired.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כריעה על ״נודה לך״ בברכת המזון או על ״הודו לה׳״ בהלל מגונה. במקום שאין בו תקנת כריעה אין כל תוספת אסורה, ולכן יש שכורעים בברכו ובקדיש.**
+- **EN** — **Bowing at Nodeh Lecha in Birkat HaMazon or Hodu LaHashem in Hallel is improper. An added bow is not intrinsically prohibited where there is no prescribed bow, and some therefore bow at Barechu and Kaddish.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין כורעים מפני עצם לשון ברכה או הודאה, כגון בנשמת ובויברך דוד, או כשמספרים שבריות משתחוות. כריעה מתוך תחינה, התעוררות או מנהג ראויה, כגון ב״ואנחנו כורעים״ ובעבודת יום הכיפורים. בדרך כלל כורעים מעט, ובראש השנה וביום הכיפורים נופלים על פניהם לזכר המקדש.**
+- **EN** — **Do not bow simply because a text speaks of blessing or thanksgiving, such as in Nishmat or Vayevarech David, or recounts that others bow. A bow for supplication, devotion or custom is fitting, as at ‘we bow’ and the Yom Kippur service. Generally bow slightly. On Rosh Hashanah and Yom Kippur people prostrate in remembrance of the Temple.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכרע במהירות עד שיבלטו קשרי חוליותיו, ויכוף גם את ראשו. לא ישחה עד שחגורו כנגד פיו. לזקן או למי שמתקשה מחולשה די בהרכנת הראש. יזקוף בנחת ראשו ואחר כך גופו. על פי הזוהר כורע ברכיים בברוך, משתחווה באתה וזוקף בשם. אם עבודה זרה כנגדו, לא יכרע.**
+- **EN** — **Bow in one quick motion until the joints of the spine protrude, inclining the head as well. Do not bow so far that the mouth reaches the belt. An elderly or unwell person who finds this difficult may incline the head alone. Straighten slowly, head first and then body. According to the Zohar, bend the knees at Baruch, bend forward at Atah and straighten at Hashem’s name. If an idol is directly in front, omit the bow.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוסיפים בעמידה תוארי שבח על ״האל הגדול הגבור והנורא״. בתחינה פרטית מחוץ לעמידה מותר להוסיף לצורך הבקשה בלי להרבות בשבח. הרמב״ם מחמיר בכל עניין, וטוב לומר שבחים בפסוקים המותרים גם לדעתו.**
+- **EN** — **In the Amidah do not add titles beyond ‘the great, mighty and awesome.’ In personal supplication outside it one may add descriptions needed for the request without multiplying praises. Rambam is stringent in every case, so Scriptural verses are preferable and permitted even on his view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לומר שייזכר שמו על הטוב בלבד, שמברכים גם על הרעה. אין לבקש רחמים על סמך רחמי קן ציפור, שהמצוות גזירת מלך. תארים נוספים בעמידה נראים כאילו מגיעים לסוף שבחיו.
+- **EN** — Do not say His name should be remembered only for good, since one blesses for adversity too. Do not ask for mercy by appealing to the bird’s nest, because the commandments are decrees of the King. Adding titles in the Amidah suggests that His praises can be exhausted.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לטור ״וזוכר חסדי אבות ומביא גואל״ מלמד שגם אם תמה זכות אבות תבוא גאולה למען שמו. המחבר מוסיף שאף כשאין עושים רצונו והגאולה למען שמו, היא תבוא באהבה.
+- **EN** — For the Tur, remembering the patriarchs’ kindness and bringing a redeemer means that redemption will come for Hashem’s name even if their merit is exhausted. The author adds that even when the people do not do His will and redemption comes for His name, it will come in love.
