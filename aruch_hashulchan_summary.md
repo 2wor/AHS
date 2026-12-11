@@ -13963,3 +13963,26 @@
 
 - **HE** — **אומרים רצה בכל התפילות, לרבות מנחה. הטור הביא בשם הגאונים מנהג שאמרוה רק בשעת נשיאת כפיים, ובמנחה התחילו ״ואשי ישראל״. הבית יוסף פסק לאומרה בכל תפילה.**
 - **EN** — **Say Retzeh at every prayer, including Minchah. The Tur cites a custom of the Geonim to say it only when the priests gave their blessing, beginning at ‘the offerings of Israel’ at Minchah. The Beit Yosef rules to say it at every prayer.**
+
+# Orach Chaim — סימן 121
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — במודים 86 תיבות כמניין הקטע בתהלים ״למנצח על מות לבן״ עד ״הגידו בעמים עלילותיו״. מניינן רומז שההודאה לה׳ לבדו. מודים על נסים שבכל יום ונפלאות שבכל עת, גם כשבעל הנס אינו מכיר בנסו.
+- **EN** — Modim has 86 words, matching the opening of the psalm beginning ‘For the conductor, al mut labben’ through ‘Declare His deeds among the peoples.’ The count alludes to thanksgiving directed solely to Hashem. We thank Him for daily miracles and constant wonders even when their beneficiary does not recognize them.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כורע בתחילת מודים ובסופה. אם בא לו רוק, ימתין לכרוע עד שיוציאו כדי שלא ייראה כרוקק על מה שכורע לו. האומר ״מודים מודים״ משתקין אותו מפני שנראה כשתי רשויות. בכלל יימנע מלחזור על תיבה בתפילה.**
+- **EN** — **Bow at the beginning and end of Modim. If one must spit, wait to bow until afterward, so the spitting does not appear directed at the One before whom one bows. Silence anyone who says ‘Modim, Modim,’ because it appears to acknowledge two authorities. In general avoid repeating a word in prayer.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין יחיד אומר ברכת כהנים. הרמ״א הביא מנהג לומר אפילו ביחיד בשעה הראויה לנשיאת כפיים, אך בזמנו של המחבר לא נהגו כן. המתפלל מילה במילה עם שליח הציבור יאמרנה עמו. בבית האבל אין אומרים אותה, וכך המנהג אף שיש מפקפקים.**
+- **EN** — **The Beit Yosef rules that an individual does not say the priestly blessing. The Rema records a custom of saying it privately when the priests could bless, but the author knew no such practice in his time. A person praying word for word with the leader says it together with the leader. The custom omits it in a mourner’s house, though some question this.**

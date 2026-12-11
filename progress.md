@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 121
+- **Target:** Orach Chaim, Siman 122
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–120 passed editorial and structural review, totaling 1311 se’ifim.
+- **Review status:** Simanim 1–121 passed editorial and structural review, totaling 1314 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 121 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 122 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -279,3 +279,5 @@ Verified one continuation for 2026-12-11 14:39:34 UTC in the original Cloud work
 Siman 119 is complete. All 6 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the closing se’if’s rule for Aneinu against the distinctions between the order of the middle blessings and the correction of an optional insertion. Next is Orach Chaim 120:1.
 
 Siman 120 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the three closing blessings as a unit, the ordering of prayer and service, readings of the offerings clause, and saying Retzeh at Minchah. Next is Orach Chaim 121:1.
+
+Siman 121 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked daily thanksgiving, bending and repeated words in Modim, and when the individual or mourner’s house omits the priestly blessing. Next is Orach Chaim 122:1.
