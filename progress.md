@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 99
+- **Target:** Orach Chaim, Siman 100
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–98 passed editorial and structural review, totaling 1119 se’ifim.
+- **Review status:** Simanim 1–99 passed editorial and structural review, totaling 1128 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 99 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 100 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -227,3 +227,5 @@ Siman 96 is complete. All 2 se’ifim passed Hebrew source, bilingual, and struc
 Siman 97 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked unavoidable bodily actions, prayer interruptions and a displaced garment or tefillin, and the difference between a burden that can be put down and one that cannot. Next is Orach Chaim 98:1.
 
 Siman 98 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed meaning, distractions and their remedies, the limits of mystical intentions, prayer as an offering, and humility in petition. Next is Orach Chaim 99:1.
+
+Siman 99 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the thresholds for drinking and intoxication, repetition versus make-up, the author's concentration distinction, and wine dissipation and festival practice. Next is Orach Chaim 100:1.

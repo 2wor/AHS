@@ -12170,3 +12170,83 @@
 
 - **HE** — **בשמונה עשרה שלוש ראשונות שבח, אמצעיות בקשה ושלוש אחרונות כפרידה אחרי קבלת הבקשה. ישים עצמו כעני, וב״עוזר דלים״ ישתתף בצער השכינה. יעמוד ב״תהילות לאל עליון״, ולפני ״צור ישראל״ יפסע שלוש לאחור ויחזור למקומו להתפלל בעיניים סגורות ובכוונה.**
 - **EN** — **The first three blessings of the Amidah offer praise, the middle ones present requests and the last three are a parting after receiving what was asked for. Think of oneself as poor, and at Ozer Dalim share the sorrow of the Divine Presence. Stand at Tehillot Le’El Elyon and before Tzur Yisrael take three steps back, return to one’s place and pray with eyes closed and concentration.**
+
+# Orach Chaim — סימן 99
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיכור שאינו יכול לדבר לפני המלך לא יתפלל. אם התפלל, תפילתו תועבה ויחזור כשיפוג שכרותו. שתוי שיכול לדבר לפני המלך בלי להשתבש, אם שתה רביעית יין ימתין עד שיפוג, ואם התפלל יצא.**
+- **EN** — **An intoxicated person unable to speak before a king must not pray. If one prayed, the prayer is deemed an abomination and must be repeated once sober. Someone who has drunk a revi’it of wine but could still speak coherently before a king should wait until the effect wears off. A prayer already said counts.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם תולה איסור שיכור בחסרון כוונה. מלשון הטור והבית יוסף משתמע שהשכרות מאוסה כצואה, ולכן חוזר גם בזמננו. המחבר מקשה לרמב״ם, שהרי על חסרון כוונה רגיל אין חוזרים בזמננו.
+- **EN** — Rambam grounds the prohibition in lack of concentration. The Tur and Beit Yosef imply that intoxication is repugnant like feces, so the prayer must be repeated even nowadays. The author asks how this follows for Rambam, since ordinary lack of concentration no longer calls for repetition.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — השיכור הנידון עודנו בעל דעת לענייני מקח וממכר, שלא הגיע לשכרותו של לוט. הגמרא מדמה את קושי הכוונה בזמננו לשכרות, והמחבר שואל מדוע תפילת שיכור תועבה ומדוע לא נמנעים מתפילה בזמננו.
+- **EN** — The intoxication under discussion falls short of Lot’s. The person retains legal capacity to buy and sell. The Gemara compares our difficulty concentrating to intoxication, so the author asks why the drunk person’s prayer is deemed an abomination and why people still pray nowadays.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבחין בין מי שנכנס להתפלל בלי יכולת לכוון, כמי שנכנס בבלבול לפני המלך, לבין מי שהתכונן ואיבד כוונה במהלך התפילה. הראשון חייב לחזור, ואין חוזרים בזמננו מחמת המקרה השני. ההשוואה לעבודה זרה מלמדת עד כמה זלזל הראשון בעמידתו לפני הקב״ה.
+- **EN** — The author distinguishes someone who begins without the capacity to concentrate, like someone entering a king’s court in confusion, from someone who prepared and then lost concentration during prayer. The first must repeat the prayer. The second does not repeat it nowadays. The comparison to idolatry expresses the first person’s disregard for standing before Hashem.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתבונן לפני התפילה מעט לפי דרגתו ולא ייכנס ויתפלל בחטף. שלוש הפסיעות לאחור והחזרה למקום מכינות לעמידה לפני המלך.**
+- **EN** — **Pause briefly before prayer to reflect according to one’s ability, without rushing in and beginning at once. Taking three steps back and returning prepares one to stand before the King.**
+
+### טעם הדין / Rationale
+
+- **HE** — הפטור הנידון בגמרא הוא מדין כוונה ראויה, ולא מעצם התפילה. הנמנע מתפילה בשכרותו מראה שהוא מכבד את העמידה לפני המלך.
+- **EN** — The Gemara’s exemption concerns proper concentration, and the obligation to pray still applies. Refraining while intoxicated shows respect for standing before the King.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהחמיץ תפילה מפני שכרותו משלים בתפילה הבאה כשדינו כשוגג או אנוס. יש מקילים אף אם התחיל לשתות משהגיע הזמן וחשב שתישאר שהות, ויש מחמירים. המחבר מחלק: בשתיית מצוה משלים אף בהתחיל בתוך הזמן, ובשתיית רשות רק בהתחיל לפני הזמן.**
+- **EN** — **One who missed prayer due to intoxication makes it up at the next service if the omission was inadvertent or unavoidable. Some allow this even if one started drinking after prayer time began, expecting time to remain, and others are stringent. The author allows make-up prayer after drinking for a mitzvah even if begun during the prayer time. For ordinary drinking, it applies only if begun before that time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דין קריאת שמע כדין תפילה. ברכת המזון ושאר ברכות אומר אף בשכרותו.
+- **EN** — Shema follows the rule for prayer. One may say Birkat HaMazon and other blessings even while intoxicated.
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי הטור והבית יוסף, ברביעית יין דרך מיל או שינה מועטת מפיגות. ביותר מרביעית שינה מועטת משכרת והליכה מטרידה, וברכיבה הדרך מפיגה. למעשה נקטו ברכיבה מיל לרביעית ושלושה מילין ליותר. המחבר מציע שלרי״ף והרא״ש אין צורך לחלק בין רוכב להולך.
+- **EN** — According to the Tur and Beit Yosef, traveling a mil or sleeping briefly dispels the effect of a revi’it of wine. With more wine, short sleep increases intoxication and walking is unsettling, but riding dispels it. For riding, the practical measures given are one mil for a revi’it and three for more. The author suggests Rif and Rosh see no need to distinguish riding from walking.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתפילה, לדעת המחבר, די שירגיש בעצמו שפג יינו בלי לדקדק בכמות, באורך השינה או במרחק. שיעורים אלה נצרכים בהתרת נדרים ובביאת המקדש. בזה מבאר את השמטת השיעורים ברמב״ם ותמה על הבית יוסף שהביא את שני הדינים.**
+- **EN** — **For prayer, the author holds that it suffices to feel the wine’s effect has worn off, without exact measures of drink, sleep or distance. Those measures apply to annulling vows and entering the Temple. This explains Rambam’s omission of the measures, and the author questions why the Beit Yosef records both rules.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ביינות החלשים נהגו להתפלל אחרי רביעית ואף יותר, וכל שכן מתוך סידור כשאין אלא שכרות מעטה. ביום טוב יכול להתפלל מנחה לאחר שתייה מעטה כשאי אפשר להמתין. משקים משכרים בכלל יין, ויש להיזהר במיוחד ביין שרוף.**
+- **EN** — **The Rema records the custom with weaker wine to pray after a revi’it or more, especially from a siddur when the effect is slight. On a festival one may pray Minchah after a little drinking if there is no time to wait. Other intoxicating drinks follow the wine rules, and distilled spirits call for particular care.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציין שהיינות מזוגים ושיעור רביעית הוא בבת אחת. יין בתוך המזון אינו משכר באותה מידה, ויש מקילים גם לפני המזון. להורות אסור אף אחרי שתייה בתוך הסעודה.
+- **EN** — The author notes that wines are diluted and the revi’it measure is drunk at one time. Wine with food is less intoxicating, and some extend the leniency to wine before eating. One may not issue a halachic ruling even after drinking during the meal.
