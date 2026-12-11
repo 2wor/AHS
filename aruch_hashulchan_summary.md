@@ -13376,3 +13376,43 @@
 
 - **HE** — **גם הלומד ביחידות, ובייחוד המורה, ראוי שיבקש אור בתורה והצלה מטעות בהלכה, בין באיסור והיתר ובין בממונות, בלימוד ובהוראה. יבקש לעמוד על האמת גם במה שכבר שגה. העוסק בתורה כל היום יאמר בערב תפילת מודה אני של היציאה מבית המדרש.**
 - **EN** — **One who studies alone, especially when issuing rulings, should ask for illumination in Torah and protection from error in questions of prohibition and permission and in civil law, in study and in rulings. Ask to recognize the truth even where one has already erred. Someone studying throughout the day should say the study hall’s closing prayer of thanks in the evening.**
+
+# Orach Chaim — סימן 111
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יקפיד להתחיל שמונה עשרה מיד אחר ״גאל ישראל״, בלי שום הפסק.**
+- **EN** — **Begin the Amidah immediately after Ga’al Yisrael, without interruption.**
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי מסמיך את הגאולה לתפילה, ומדמה את המפסיק לאוהב שדפק על דלת המלך והלך לפני שנענה. חכמים הפליגו בשמירת מי שסומך גאולה לתפילה.
+- **EN** — The Yerushalmi joins redemption to prayer and compares an interruption to a friend who knocks at the king’s door and leaves before being answered. The sages describe the protection granted to one who joins redemption to prayer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרמ״א אמן אחר גאל ישראל אינו הפסק. לבית יוסף ולמנהג על פי הזוהר אין עונים אף אמן, וכל שכן קדיש, קדושה וברכו. כדי לענות ימתין בשירה חדשה. אין להוסיף פסוקים לפני העמידה, אך ״ה׳ שפתי תפתח״ חלק מתקנת התפילה. במוסף ומנחה יכול לומר פסוקים לפניו, ולא אחריו.**
+- **EN** — **The Tur and Rema allow Amen after Ga’al Yisrael. The Beit Yosef and the custom based on the Zohar omit even Amen there, and all the more Kaddish, Kedushah and Barechu. To respond, wait earlier at Shirah Chadashah. Do not add verses before the Amidah, but ‘Hashem, open my lips’ belongs to the instituted prayer. At Musaf and Minchah one may add verses before that verse, never after it.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא דעה שאין צריך לסמוך גאולה לתפילה בשבת, ומעדיף להחמיר כשאין צורך. המנהג לסמוך גם בשבת. בערבית הדין קל יותר מבשחרית.**
+- **EN** — **The Rema cites a view that joining redemption to prayer is unnecessary on Shabbat and prefers stringency when there is no need for leniency. The custom is to join them on Shabbat as well. Maariv is more lenient than Shacharit.**
+
+### טעם הדין / Rationale
+
+- **HE** — המקילים לומדים מ״ביום צרה״, ושבת אינה כן, אבל ביום טוב העולם נידון. לרבים הפסוק אסמכתא והסמיכה מעיקר דין תפילה.
+- **EN** — The lenient view reads ‘on a day of distress’ as excluding Shabbat, whereas festivals are times of judgment. Many treat that verse as support for a rule that belongs to prayer itself.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח הציבור אומר לפני החזרה ״ה׳ שפתי תפתח״ ובסופה ״יהיו לרצון״ בלחש. ראוי שלא להפסיק בין הלחש לחזרה ולא להוסיף פסוק אחר. בשחרית, מי שטרם קרא שמע ומצא ציבור בעמידה יתפלל כסדר, שסמיכת גאולה עדיפה. בערבית אינו כן.**
+- **EN** — **The prayer leader quietly says ‘Hashem, open my lips’ before the repetition and Yihyu LeRatzon at the end. It is proper to avoid interruption between the silent prayer and the repetition and to add no other verse. At Shacharit, someone who has not yet recited Shema and finds the congregation praying the Amidah follows the regular order, because joining redemption takes precedence. Maariv follows a different rule.**
