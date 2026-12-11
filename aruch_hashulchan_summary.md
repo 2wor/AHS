@@ -12651,3 +12651,36 @@
 
 - **HE** — **העומד בתפילה וקראוהו לתורה לא יפסיק. אם ענה בפה לקדיש, קדושה או ברכו דינו כשח שיחת רשות. כשסיים את ברכות העמידה, יכול לענות להם ולכל אמן אף לפני הפסיעות. לעלייה לתורה יאמר ״יהיו לרצון״ ויפסע ואחר כך יעלה.**
 - **EN** — **Do not interrupt the Amidah if called to the Torah. Answering Kaddish, Kedushah or Barechu aloud during it counts as ordinary speech. After the Amidah blessings, one may answer these and any amen even before the steps. For an aliyah, say Yihyu LeRatzon and take the steps before going up.**
+
+# Orach Chaim — סימן 105
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יעשה הפסק בין שתי תפילות עמידה רצופות, כגון חזרה על תפילה שטעה בה, שחרית ומוסף בלי אשרי ביניהן או תפילה ותשלומיה.**
+- **EN** — **Pause between successive Amidah prayers, such as a prayer repeated after an error, Shacharit and Musaf without Ashrei between them, or a prayer followed by a make-up prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — ההפסק מיישב את דעתו לסדר את דבריו בלשון תחינה.
+- **EN** — The pause settles the mind so one can frame the words as supplication.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ממתין כדי שתתחונן דעתו. למעשה לטור ולשולחן ערוך די בהמתנה כשיעור הילוך ארבע אמות, כבירושלמי, ואין צריך ללכת בפועל.**
+- **EN** — **Rambam requires waiting until one is ready to supplicate. The Tur and Shulchan Aruch rule that waiting the time to walk four cubits suffices, in accord with the Yerushalmi. No actual walking is required.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י שני הלשונות בגמרא שווים. המחבר מציע שלתוספות ״שתתחולל״ מצריך הליכה ו״שתתחונן״ מצריך רק המתנה.
+- **EN** — For Rashi, the two formulations in the Gemara have the same meaning. The author suggests that Tosafot may read one as requiring actual walking and the other as requiring only a pause.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מונים את ההמתנה אחרי שלוש הפסיעות לאחור, גם כשרוצה להתפלל במקום שאליו פסע. ההקפדה רק בשתי עמידות. בשאר תפילות אין צריך להמתין. אמירת אשרי בין שחרית למוסף מספיקה, וכל שכן עם קריאת התורה.**
+- **EN** — **Count the pause after taking three steps back, even if intending to pray again where the steps ended. This applies only between two Amidah prayers. Other prayers may follow immediately. Ashrei between Shacharit and Musaf provides sufficient time, all the more with the Torah reading.**
