@@ -16182,3 +16182,66 @@
 
 - **HE** — **לכתחילה מדייקים בטעמים, בשווא נע ונח ובדגש ורפה. במניין שאין בו קורא בקי קוראים בכל זאת בברכות ומפטירים, ומי שמביט בחומש מקריא בלחש לקורא מן הספר.**
 - **EN** — **Ideally observe cantillation, mobile and silent sheva, and hard and soft consonants. If a minyan lacks a proficient reader, still read with the blessings and say the haftarah. Someone looking at a printed Chumash should quietly prompt the person reading from the scroll.**
+
+# Orach Chaim — סימן 143
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לקריאה צריך עשרה ישראלים גדולים בני חורין. חציו עבד וחציו בן חורין אינו מצטרף עד שישוחרר. התחילו בעשרה ויצאו מקצתם, גומרים את העולים שבחובה בלי להוסיף. אין מתחילים מפטיר בלי עשרה, ויש אומרים שהשביעי מפטיר. אם המפטיר כבר קרא בתורה בעשרה, לדעת המחבר רשאי להפטיר בברכות גם לאחר שיצאו.**
+- **EN** — **Public reading requires ten free adult Israelites. Someone partly enslaved does not count until freed. If some leave after a reading began with ten, complete the required aliyot without adding any. Do not begin maftir without ten, though some let the seventh reader say the haftarah. The author allows the haftarah with its blessings if maftir already read from the Torah with ten.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים בברכות רק בספר תורה כשר של כל חמשת החומשים תפורים יחד. חומש מודפס או כתוב שלא בקדושת ספר תורה אינו מועיל, ואף חומש כשר בפני עצמו אינו מספיק לדעת המחבר. בלי ספר כשר יקראו את הסדרה בחומש בלי ברכה. אם יש ספר כשר אך חסר בקי, מקריאים בלחש מחומש מנוקד לקורא מן הספר.**
+- **EN** — **Read with blessings from a valid scroll containing all five books sewn together. A printed Chumash or one written without the requisite sanctity does not suffice. In the author’s view even a duly written individual book does not suffice. Without a valid scroll, read the portion from a Chumash without blessings. If a valid scroll is available but there is no proficient reader, use a vocalized Chumash to prompt the reader quietly.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרשב״א, לרא״ש ולטור קריאה בספר פסול אינה עולה, וחוזר וקורא בברכה. למעשה על מה שכבר נקרא סומכים על תשובת הרמב״ם והגאונים שהתירו לברך על פסול. להמשך הקריאה מוציאים כשר כשאפשר.
+- **EN** — Rashba, Rosh and the Tur invalidate reading from a defective scroll and require repeating with a blessing. For material already read, practice relies on Rambam’s responsum and the Geonim who permitted blessing over such a scroll. Use a valid scroll for the remaining reading if available.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, מצאו טעות בין העולים, משלימים בספר אחר ממקום הטעות ומונים את העולים שכבר קראו. אם נמצאה באמצע עלייה, מפסיק בלי ברכה אחרונה וממשיך בכשר בלי ברכה ראשונה. לרמ״א, כשכבר קרא שלושה פסוקים ויכול להפסיק שם, מברך לאחריה ועובר לספר אחר לעולה הבא.**
+- **EN** — **For the Beit Yosef, if the error is found between aliyot, continue from the error in another scroll and count prior readers. If found mid-aliyah, stop without a closing blessing and continue in the valid scroll without a new opening blessing. The Rema ends with a blessing when three verses were read and the stop is permitted, then changes scrolls for the next aliyah.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר פוסק כמנהגו לסיים את העלייה בספר הפסול בברכה אחרונה. אם צריך, קורא בו עד שלושה פסוקים או עד סוף הפרשה כשאי אפשר להפסיק, ואומר את התיבה המוטעית בעל פה. לאחר מכן משלימים את העולים בספר כשר.**
+- **EN** — **The author follows the custom of completing the aliyah with its closing blessing in the defective scroll. If necessary, continue to three verses or to the paragraph’s end where stopping is impermissible, and say the mistaken word from memory. Complete the remaining aliyot in a valid scroll.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין סומכים על הברכה הראשונה לספר אחר שלא היה בכוונתו, אף אם שניהם כשרים. במפטיר יש חילוק בין חזרה על קריאה קודמת לקריאה נוספת של היום.
+- **EN** — The first blessing cannot cover an unintended second scroll even if both are valid. For maftir, distinguish repeating what was already read from reading an additional passage for the day.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוציאים ספר אחר בטעות ברורה גם בלי שינוי משמעות, כגון כבש וכשב. בחסרות ויתרות סומכים על הספר שבידם, שאין ודאות שהאחר מדויק ממנו. טעות ודאית כזו מתקנים לאחר שבת.**
+- **EN** — **Replace the scroll for a definite error even without a change in meaning, such as keves and kesev. For plene and defective spellings, retain the scroll in use since another is not known to be more accurate. Correct a definite spelling error after Shabbat.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמצאו פסול באמצע ואין ספר אחר, אפשר להשלים את שבעת העולים. להתחיל בספר שידוע כפסול אין המחבר מתיר בברכות אף בשעת הדחק. אם חומש אחד שלם ונקי מטעות ושאר החומשים פגומים, מקל לקרוא בו באקראי בשעת הדחק.**
+- **EN** — **If a defect is found mid-reading and there is no other scroll, the seven aliyot may be completed. The author does not permit beginning with blessings in a scroll known to be defective even under pressure. If one of its books is complete and free of errors and other books are defective, he allows occasional reading from that book under pressing circumstances.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשכל עולה קורא לעצמו ורק אחד יודע לקרוא, קורא הוא שוב ושוב עם ברכות לפני ואחרי ככל מספר העולים. למנהג שיש קורא קבוע, הוא יקרא ויעלו אחרים כרגיל.**
+- **EN** — **Where each person called reads and only one person knows how, that person reads repeatedly with both blessings for the required number of aliyot. Where there is a designated reader, that person reads while others take their aliyot as usual.**
