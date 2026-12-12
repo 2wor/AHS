@@ -16245,3 +16245,64 @@
 
 - **HE** — **כשכל עולה קורא לעצמו ורק אחד יודע לקרוא, קורא הוא שוב ושוב עם ברכות לפני ואחרי ככל מספר העולים. למנהג שיש קורא קבוע, הוא יקרא ויעלו אחרים כרגיל.**
 - **EN** — **Where each person called reads and only one person knows how, that person reads repeatedly with both blessings for the required number of aliyot. Where there is a designated reader, that person reads while others take their aliyot as usual.**
+
+# Orach Chaim — סימן 144
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתורה אין מדלגים בין עניינים שונים. באותו עניין מותר, כגון קריאת אחרי מות ואך בעשור לכהן גדול ביום הכיפורים. בנביא אפשר לדלג גם בין עניינים באותו ספר.**
+- **EN** — **In the Torah do not skip between different subjects. Skipping within one subject is permitted, as when the High Priest read Acharei Mot and Ach BeAsor on Yom Kippur. In a prophetic book one may skip between subjects.**
+
+### טעם הדין / Rationale
+
+- **HE** — דילוג עלול לבלבל, ובדיני התורה הבלבול עלול להביא לטעות מעשית.
+- **EN** — Skipping can confuse listeners, and in Torah law such confusion can lead to mistaken practice.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנביא לנביא מדלגים רק באותו עניין, ובאותו נביא גם מענין לענין. תרי עשר נחשבים נביא אחד, ולכן מדלגים אף בין ספריהם ובשני עניינים.**
+- **EN** — **Skip between prophetic books only on the same subject, but within one book even between subjects. The Twelve count as one book, so one may skip between their constituent books even when the subject changes.**
+
+### טעם הדין / Rationale
+
+- **HE** — שינוי עניין וסגנון יחד מבלבל. ספרי תרי עשר קצרים ורגילים ללמוד אותם יחד.
+- **EN** — Changing both subject and style at once confuses listeners. The Twelve are short and customarily studied together.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדילוג מותר מתקדמים ואינם חוזרים לאחור. יש מתירים למפרע באותו נביא, אבל לא מנביא לנביא אף בתרי עשר. אין משהים את הציבור, ובזמן מתורגמן לא יאריך יותר מתרגום הפסוק. בזמננו מכינים סימן למעבר מהיר.**
+- **EN** — **Where skipping is allowed, go forward rather than back. Some allow going backward within one prophetic book, but not between books even within the Twelve. Avoid keeping the congregation waiting. When there was a translator, the skip could take no longer than the translation of one verse. Nowadays mark the place for a quick transition.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לקרוא מן התורה בעל פה אף תיבה אחת. לכהן גדול הותר ״ובעשור״ שבבמדבר מפני שלא היה אפשר אחרת. מפטיר הקורא עניין אחר בעלייה נפרדת אינו מדלג בקריאתו. בהפטרות יש דילוגים גם היום, כגון שובה מהושע, יואל ומיכה.**
+- **EN** — **Do not read even a word of the Torah from memory. The High Priest was allowed to read UveAsor from Numbers from memory because there was no alternative. A maftir reading a different subject in a separate aliyah is not skipping within the same reading. Haftarot still use skips, such as Shuvah with Hosea, Joel and Micah.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף אינו מוחה בהוספת כמה פסוקים משוש אשיש לחתן או ראשון ואחרון ממחר חודש בשבת ראש חודש כשגם יום ראשון ראש חודש. המחבר מקשה על מעבר מנביא לנביא ולמפרע, ומביא שלחתן התוספת כזמר. אין מנהגים אלו במקומו.
+- **EN** — The Beit Yosef tolerates adding a few verses from Sos Asis for a groom or the opening and closing verses of Machar Chodesh when Shabbat and Sunday are both Rosh Chodesh. The author questions changing books and going backward, and cites that the groom’s addition is like a song. His community did not follow these customs.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכינים את מקום הקריאה מראש ולא גוללים כשהקהל ממתין, מפני כבוד הציבור. אם צריכים לקרוא בעניינים נפרדים ויש רק ספר אחד, גוללים בציבור, ואין קוראים בעל פה.**
+- **EN** — **Prepare the reading place in advance rather than roll the scroll while the congregation waits. If separate readings are required and there is only one scroll, roll it in public instead of reading from memory.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לאדם אחד לקרוא ברצף בשני ספרים, שמא יחשבו שהראשון פסול. קוראים אנשים נפרדים לכמה ספרים. באותו ספר יכול לעלות ולברך שוב בשעת הדחק. המחבר מציע שאפשר גם בראשון ובשלישי כשעולה אחר מפסיק, ויש שמפקפקים.**
+- **EN** — **Do not call one person consecutively to two scrolls, lest the first be thought defective. Call separate readers for multiple scrolls. In need, a person may take a second aliyah with blessings from the same scroll. The author also allows that the same person could read from the first and third scrolls with another reader between, though some question this.**
