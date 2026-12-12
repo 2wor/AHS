@@ -16540,3 +16540,26 @@
 
 - **HE** — אין להטריח את הציבור להמתין עם הספר בשעת הסרת הבגדים.
 - **EN** — This avoids making the congregation wait with the scroll while the cloths are removed.
+
+# Orach Chaim — סימן 149
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יוצאים עד שיחזירו את הספר לארון. בספרד מחזירים אחרי קדיש שלם של ובא לציון, ובמקומו קודם אשרי ובא לציון. הרמ״א מקל ביציאה של יחידים בזה אחר זה בלי שרוב הציבור יצא, והמחבר אוסר לכל יחיד.**
+- **EN** — **Do not leave before the scroll is returned to the Ark. Sephardim return it after the full Kaddish of Uva LeTzion, and the author’s community returned it before Ashrei and Uva LeTzion. The Rema allows people to leave individually as long as most remain. The author applies the restriction to each individual.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהספר נשמר בבית אחר ויש פתח אחד, ממתינים עד שיצא ומלווים אותו. בשני פתחים מותר לצאת מהאחר קודם שיצא הספר, בתנאי שיצטרפו ללוותו עד מקום שמירתו.**
+- **EN** — **Where the scroll is stored elsewhere and there is one doorway, wait for the scroll to leave and accompany it. With two doors, one may leave through the other before the scroll, provided one then accompanies it to where it is kept.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהספר מוחזר לארון בבית הכנסת, מי שעובר לפניו מלווהו לארון. הגולל, ולמנהגנו המגביה, מלווה ועומד עד הכנסתו. מחנכים קטנים לנשקו. יש מלווים גם בהוצאה ויש נמנעים משום יוהרה. המחבר מתיר כמנהגו אם כוונתו לשמים.**
+- **EN** — **When the scroll returns to the synagogue Ark, anyone it passes accompanies it. The roller, or under the local custom the lifter, accompanies it and stays until it is put away. Train children to kiss it. Some also accompany it when it is taken out, while others avoid this as potentially ostentatious. The author leaves it to each person acting for the sake of Heaven.**
