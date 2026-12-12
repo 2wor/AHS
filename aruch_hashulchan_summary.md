@@ -16633,3 +16633,134 @@
 
 - **HE** — **מעמידים בימה באמצע כדי שישמעו את הקריאה או הדרשה. על פי הזוהר אין עושים יותר משש מדרגות. החזן עומד כנגד ההיכל, ואין לשבת בין הבימה לארון כשאחוריו לארון. הזקנים פניהם לקהל, והציבור בשורות מול הקודש והזקנים.**
 - **EN** — **Put the bimah in the center so all can hear the reading or address. According to the Zohar, use no more than six steps. The leader faces the Ark, and no one sits between the bimah and Ark with their back to the Ark. The elders face the people, and the people sit in rows facing the sacred area and elders.**
+
+# Orach Chaim — סימן 151
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתי כנסיות ובתי מדרשות הם מקדש מעט וקדושתם נמשכת גם בחורבנם. אין נוהגים בהם שחוק, היתול ושיחה בטלה. האר״י נזהר מלדבר בבית הכנסת אף בדברי מוסר מחשש שיימשך לחול.**
+- **EN** — **Synagogues and study halls are miniature sanctuaries and retain sanctity when in ruins. Avoid laughter, joking and idle conversation there. The Ari refrained even from moral instruction in the synagogue lest it lead to secular talk.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אוכלים או שותים בהם אף עראי, מתקשטים, מטיילים או נכנסים רק מפני מזג האוויר. תלמידי חכמים ותלמידיהם אוכלים מדוחק, ויש מתירים בבית המדרש אף בלא דוחק למנוע ביטול תורה. גם חכם אינו נכנס מפני מזג האוויר בלבד. בירושלמי התירו לתלמיד חכם להתאכסן בבית המדרש.**
+- **EN** — **Do not eat or drink there even casually, dress up, stroll, or enter solely for shelter from the weather. Scholars and their students may eat when necessary, and some allow it in a study hall even without necessity to avoid interrupting study. A scholar also may not enter solely for shelter. The Yerushalmi allows a scholar to lodge in a study hall.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים שם חשבונות אלא של מצוה, כגון צדקה ופדיון שבויים. מספידים אדם גדול או אחד מביתו כשהציבור נאסף לכבוד הגדול.**
+- **EN** — **Only accounts for a mitzvah, such as charity or redeeming captives, may be kept there. Give a eulogy for a prominent person or someone from that person’s household when the community gathers out of respect.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנכנס לקרוא לאדם יקרא קודם פסוק או הלכה. מי שאינו יודע יבקש מתינוק לקרוא לו פסוק, או ישהה לשם מצוה כשיעור כניסה בשני פתחים, אף בעמידה. המחבר מתיר כך גם למי שבא מפני מזג האוויר.**
+- **EN** — **Someone entering to call another person should first read a verse or a ruling. If unable, ask a child to read a verse or stay with intent to fulfill the mitzvah for the time it takes to enter two doorways. Standing suffices. The author allows this approach for someone seeking shelter as well.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מציע ללמד זכות על דיבורי חול נחוצים אחרי התפילה מכוח תנאי כשיטת הרמב״ן. עישון אסור משום קלות ראש ותנאי אינו מתירו. לתלמידים הלומדים יום או חצי יום בבית המדרש התירו כעין אכילה, ולא בבית הכנסת.**
+- **EN** — **The author suggests that necessary secular conversation after prayer may rely on Ramban’s view of conditional dedication. Smoking is prohibited as levity, and a condition does not permit it. A study hall allowance for students who study there all or half the day is analogous to eating and does not apply in the synagogue.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ישנים אפילו עראי בבית הכנסת. בבית המדרש מותר ללומדים שם. לצורך המקום או מצוה אפשר לאכול ולישון בלי להכניס מיטה, כגון שמירה על נרות יום הכיפורים. בסיום מותר לאכול מעט בבית המדרש. סעודה גדולה רק בדוחק רב, וסעודת ברית, פדיון הבן או נישואין אסורה שם.**
+- **EN** — **Do not sleep in a synagogue even briefly. Its students may sleep in a study hall. For the needs of the place or a mitzvah, one may eat or sleep without setting up a bed, as when watching the Yom Kippur lights. For a siyum, a small meal is allowed in the study hall. A large one needs compelling grounds. Meals for a circumcision, pidyon haben or wedding are prohibited there.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חדר שאדם ייחד בביתו ללימוד פרטי אינו מקבל קדושת בית מדרש של רבים. אין צורך בתנאי מפורש, שכן לא התכוון להקדישו.**
+- **EN** — **A room assigned for private study at home does not take on the sanctity of a public study hall. No express condition is needed because there was no intent to consecrate it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עוברים דרך שני פתחים בבית כנסת או בית מדרש לקיצור הדרך. הנכנס למצוה רשאי לצאת בפתח אחר, ובכניסה לתפילה אף מצוה לעשות כן. דרך שקדמה לבניין נשארת מותרת. לדעת המחבר מותר לקצר בחצר או במסדרון.**
+- **EN** — **Do not use the two doors of a synagogue or study hall as a shortcut. Someone who entered for a mitzvah may leave through the other door, and after entering for prayer it is even proper to do so. A path that predated construction remains permitted. The author allows taking a shortcut through the courtyard or passageway.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להיכנס לבית הכנסת במקל, תרמיל, כיס ומנעלים. רקיקה מותרת כשנצרך, בלי להשאיר דבר מאוס. ישפשף ברגלו, ובשבת יניח מנעל על הרוק עד שיתמעך, או ירוק במקום שיש חול, תבן או שאין הרוק נראה. המחבר אינו מקבל את המנהג לחלוץ מנעלים בכניסה.**
+- **EN** — **A staff, bag, purse and shoes are permitted in a synagogue. One may spit when necessary without leaving it visible. Rub it out with a foot, or on Shabbat place a shoe over it until it is flattened. Alternatively, spit into sand, straw or where it will not show. The author disapproves of the custom of removing shoes at the entrance.**
+
+### טעם הדין / Rationale
+
+- **HE** — קדושת המקדש יתרה, ובבית הכנסת לא אסרו מה שדרכו לעשות בביתו. האר״י נמנע מרקיקה.
+- **EN** — The Temple has greater sanctity. In the synagogue this restriction does not extend to ordinary actions done at home. The Ari avoided spitting.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים להיכנס בסכין ארוך מגולה, והמחבר מפרש שבכיס מותר. אין שוחטים בבית הכנסת או בבית המדרש. ינקו טיט מן הרגליים והמנעלים וייזהרו בנקיות בגדים. נוהגים לנקות את הרצפה והכתלים ולהדליק נרות לכבוד.**
+- **EN** — **Some prohibit bringing in a long exposed knife. The author permits it when sheathed. Do not slaughter in a synagogue or study hall. Remove mud from feet and shoes and keep clothing clean. The custom cleans the floor and walls and lights lamps in honor of the place.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברזל מקצר ימים, ותורה ותפילה מאריכות אותם.
+- **EN** — Iron shortens life, while Torah and prayer lengthen it.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם בחורבן מכבדים בית כנסת ובית מדרש בארץ ובחוץ לארץ. אין מספידים, עובדים בחבלים, שוטחים פירות או בגדים, מכבסים או מקצרים דרכם שם. משאירים עשבים לעורר לבנייה. אם לא יבנו שם עוד, מגדרים לשמור מביזיון, ואפשר למכור כפי הדינים.**
+- **EN** — **Honor a synagogue or study hall even in ruins, both in and outside the Land of Israel. Do not eulogize, work ropes, spread out fruit or clothing, wash clothes or pass through as a shortcut. Leave weeds to stir interest in rebuilding. If rebuilding there is no longer intended, fence it against degrading use. It may be sold in accordance with the applicable rules.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף תנאי מפורש בבניית בית כנסת בחוץ לארץ מתיר שימוש בחורבנו בלבד, ולא שימוש מגונה כגון זריעה או חשבונות רבים. בארץ ישראל אינו מועיל. בבבל היה תנאי מן הסתם, ויש מפקפקים בהבחנה. יש מגבילים את ההיתר כשאין מתכוונים לבנות שוב. קבעו בפירוש תפילה לזמן מוגדר בלבד, לאחריו מותר שימוש גם בבניין קיים.**
+- **EN** — **The Beit Yosef permits an express condition when building a synagogue outside the Land of Israel to allow use only after ruin, excluding degrading uses such as planting or public accounts. It is ineffective in the Land of Israel. Babylonia had an implicit condition, and some question the distinction. Some limit the allowance to when rebuilding is not intended. If the prayer designation was expressly temporary, use is allowed after it expires even while the building stands.**
+
+## סעיף 13 / Se’if 13
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות, לרא״ש ולטור תנאי מועיל רק לאחר החורבן. לרמב״ן ולר״ן תנאי מועיל גם ביישוב לשימוש הכרחי זמני, כגון אכילה ולינה לעניים. התוספות והרא״ש מפרשים שהאורחים אכלו בחדרים הסמוכים.
+- **EN** — For Tosafot, Rosh and the Tur, a condition works only after ruin. Ramban and Ran allow a condition for necessary temporary uses while the synagogue is active, such as meals and lodging for the poor. Tosafot and Rosh understand the guests to have eaten in adjacent rooms.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם לא הביא תנאי לשימוש, והמחבר מציע שלדעתו אין תנאי המתיר שימוש חול כל עוד נשארת קדושת המקום, גם בחורבן. התנאי הוא שיוכלו למכור ולהפקיע את הקדושה לגמרי, כהקדשה לזמן. ארון שאינו נדרש מעיקר הדין אפשר מלכתחילה שלא להקדיש.
+- **EN** — Rambam does not state a condition permitting use. The author suggests that no condition allows ordinary use while sanctity remains, even after ruin. A condition can instead permit sale ending the sanctity altogether, as with temporary dedication. An Ark, which is not inherently required, may be left unconsecrated from the start.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף נמנעים משימוש קבוע של גנאי בעלייה מעל בית הכנסת, כגון לינה, והוא מסתפק בשימושים אחרים. המחבר מסביר שהספק הוא אם ראוי לנהוג זכר לקדושת עליות ההיכל, אף שקדושת גג ועלייה אינה מתפשטת בדרך כלל מדין הבית.**
+- **EN** — **The Beit Yosef says to avoid a regular undignified use of space above a synagogue, such as sleeping, and leaves other uses open. The author explains the question as whether the Temple sanctuary’s upper rooms should have a counterpart here, even though a building’s sanctity does not generally extend to roofs and upper stories.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה מסימן ק״נ: לשיטה האוסרת שימוש בגג שמעל גובה בית הכנסת, כל שכן בגג בית הכנסת עצמו. הוא אינו מקבל את ההצעה לחלק בין שימוש קבוע בעיר לשימוש מזדמן בגג, ומשאיר את הסתירה לעיון.
+- **EN** — The author asks how this fits Siman 150: under the view forbidding use of rooftops higher than the synagogue, use of the synagogue’s own roof should certainly be barred. He does not accept distinguishing regular use elsewhere from occasional use on this roof, and leaves the difficulty open.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ההגבלה נאמרה בבית שנבנה לבית כנסת. בבית שהוסב לאחר בנייתו מותר לשכב למעלה, ויש שנזהרים. הט״ז מתיר כשבנו דירה למעלה מראש, חוץ משימוש מבזה כגון טינוף. המחבר חולק ואוסר מגורים קבועים מעל בית כנסת ממש מצד איסור שימוש בגובהו.**
+- **EN** — **The Rema applies the restriction to a purpose-built synagogue. Sleeping above a building later adapted for prayer is allowed, though some avoid it. The Taz permits an apartment planned above from the outset except for especially degrading use such as filth. The author disagrees and prohibits living regularly above a dedicated synagogue because of the rule against use above its height.**
