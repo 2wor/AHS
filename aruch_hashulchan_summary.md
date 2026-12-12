@@ -16563,3 +16563,73 @@
 
 - **HE** — **כשהספר מוחזר לארון בבית הכנסת, מי שעובר לפניו מלווהו לארון. הגולל, ולמנהגנו המגביה, מלווה ועומד עד הכנסתו. מחנכים קטנים לנשקו. יש מלווים גם בהוצאה ויש נמנעים משום יוהרה. המחבר מתיר כמנהגו אם כוונתו לשמים.**
 - **EN** — **When the scroll returns to the synagogue Ark, anyone it passes accompanies it. The roller, or under the local custom the lifter, accompanies it and stays until it is put away. Train children to kiss it. Some also accompany it when it is taken out, while others avoid this as potentially ostentatious. The author leaves it to each person acting for the sake of Heaven.**
+
+# Orach Chaim — סימן 150
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בני העיר כופים זה את זה לבנות בית כנסת ולקנות תורה נביאים וכתובים, ובזמננו גם משנה, גמרא, שולחן ערוך ושאר ספרים נחוצים. אפשר לחייב בנייה גם כשיש מקום שכור והקהילה יכולה לבנות, אבל לא בית כנסת שני כשהראשון צר. אפשר לחייב תיקון הכרחי ולא ייפוי בלבד. בית הדין קובע מה הכרחי כשנחלקו.**
+- **EN** — **Residents can require each other to build a synagogue and buy Torah, Nevi’im and Ketuvim, and nowadays Mishnah, Gemara, Shulchan Aruch and other needed books. They may require construction even if they rent space, provided the community can afford to build. They may not compel a second synagogue solely because the first is crowded. Necessary repairs can be compelled, while beautification alone cannot. The court settles disputes about necessity.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש גובים לבנייה לפי ממון ולשכירות לפי נפשות, ויש מחלקים חצי לפי ממון וחצי לפי נפשות. כשמוכרים מקומות, המחיר לפי ערך המקום וכן חיוב תיקונים. בית הדין פוסק כשאין הסכמה במחירים, מכירת עליות, שכר חזן והוצאות או הנהגה. במקום שאין מניין תמידי אפשר לכוף בקנסות, ובקהילה קטנה שוכרים להשלים רק בימים נוראים בכפייה.**
+- **EN** — **Some assess construction by wealth and rent per person. Others divide the assessment equally between wealth and population. Where seats are sold, charge by seat value, including for repairs. The court resolves disagreements over prices, selling aliyot, hiring a leader, expenses or governance. Attendance for a standing minyan can be enforced by fines. In a small community, hiring to complete a minyan can be compelled only for the High Holidays.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בונים את בית הכנסת במקום גבוה בעיר, כדי שיעלה על בתי העיר. לטור ולשולחן ערוך ההקפדה בבניינים שמשתמשים בגובהם, ומגדלים נאים שאין משתמשים בהם מותרים.**
+- **EN** — **Build the synagogue on high ground so it rises above the town’s houses. The Tur and Shulchan Aruch apply this to usable building heights and allow decorative towers that are not used.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — החשש הוא שיעמדו בשימושם גבוה מגג בית הכנסת, כדרך הגגות השטוחים שהיו בשימוש. בגג משופע מודדים רק עד המקום הראוי לשימוש, כגון עלייה מתחתיו. מכאן גם חשש בשימוש בעליית בית הכנסת.
+- **EN** — The concern is that someone using a roof would stand higher than the synagogue roof, as flat roofs were in use. On a sloped roof measure only up to the usable part, such as an attic beneath it. This also raises the issue of use directly above the synagogue.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שלרמב״ם הגובה משום כבוד, ולכן אף גג משופע ובניין שאינו בשימוש בכלל. את ההיתר בגמרא הוא מפרש לפי הערוך על חומת העיר ולא על מגדלים.
+- **EN** — The author suggests Rambam bases the height rule on honor, thus including sloped roofs and unused structures. He reads the Gemara’s exception according to Aruch as addressing the city wall, rather than towers.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש כופים להנמיך בית שנבנה גבוה מבית הכנסת. מרש״י משמע שמונעים לכתחילה בלבד. לרמ״א די בחלק גבוה מבניין בית הכנסת, כגון גג או עלייה, ולא בעמוד בלבד. בבית מדרש אין נוהגים דין גובה זה.**
+- **EN** — **Some compel lowering a house already built higher than the synagogue. Rashi implies preventing it initially without compelling a change afterward. The Rema accepts a raised structural portion, such as a roof or upper story, but not merely a post. This height rule is not practiced for a study hall.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשעת הדחק מותר לרמ״א להתפלל בבית שיש דירה מעליו אם שומרים נקיות למעלה.
+- **EN** — In pressing circumstances the Rema allows prayer in a building with people living above, provided the upper space is kept clean.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבונה מול חלונות בית כנסת או בית מדרש שהוחזקו ירחיק כדי שיישאר האור כמקודם, אף יותר מארבע אמות. יחיד יכול לפתוח חלון לחצר ציבורית של בית הכנסת, אך הציבור לא לחצר יחיד. בחצר שאינה גלויה ומשמשת לצניעות יכולים למחות אף ביחיד. הפתיחה המותרת אינה מקנה חזקה נגד בנייה עתידית, וירשמו זאת בפנקס.**
+- **EN** — **When building opposite established synagogue or study hall windows, leave enough space to preserve their light, even beyond four cubits. An individual may open a window onto a public synagogue courtyard, while the community may not open one onto a private courtyard. If its courtyard is private in use, it may also object. Permission for a window creates no easement against future community construction and should be recorded.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פתח בית הכנסת מול כיוון התפילה והארון, כדי שהנכנסים ישתחוו כנגדו. כשמתפללים מזרחה הפתח במערב, ובכיוון אחר פותחים מן הצד הנגדי. יש שמשמע מהם שאין הדבר מעכב.**
+- **EN** — **Place the synagogue entrance opposite the direction of prayer and the Ark, so entrants bow toward it. With eastward prayer the entrance is on the west. If prayer faces another direction, use its opposite side. Some authorities imply this is not essential.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעמידים בימה באמצע כדי שישמעו את הקריאה או הדרשה. על פי הזוהר אין עושים יותר משש מדרגות. החזן עומד כנגד ההיכל, ואין לשבת בין הבימה לארון כשאחוריו לארון. הזקנים פניהם לקהל, והציבור בשורות מול הקודש והזקנים.**
+- **EN** — **Put the bimah in the center so all can hear the reading or address. According to the Zohar, use no more than six steps. The leader faces the Ark, and no one sits between the bimah and Ark with their back to the Ark. The elders face the people, and the people sit in rows facing the sacred area and elders.**
