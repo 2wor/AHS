@@ -16145,3 +16145,40 @@
 
 - **HE** — **בקרי וכתיב קוראים לפי הקרי, אף שאינו כתוב כך בספר, שהמסורת מסיני קובעת את הקריאה. מי שסירב לתקן קריאתו לפי המסורת הוסר מן התיבה.**
 - **EN** — **Where the traditional reading differs from the written form, use the traditional reading even though the scroll spells it otherwise. The tradition from Sinai governs the reading. A reader who refused to correct it was removed from the bimah.**
+
+# Orach Chaim — סימן 142
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולבית יוסף מחזירים את הקורא אפילו על טעות באות אחת. הירושלמי דורש תיקון אף ב״אם״ ו״ואם״, ומתקן טעות גם בתרגום אף שאינו מעכב.**
+- **EN** — **Rambam and the Beit Yosef require correcting even a single letter. The Yerushalmi requires correction even between im and ve’im, and corrects errors in translation even though translation itself is dispensable.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המנהיג מעדיף שלא לתקן ברבים מפני הבושה, ומביא מדרש על מי שאמר הרן במקום אהרן ונתקבלה קריאתו. המחבר מקשה שהמדרש עוסק בילד או עם הארץ הקורא לעצמו ואינו יכול לדייק.
+- **EN** — HaManhig prefers avoiding a public correction that embarrasses the reader and cites a Midrash accepting Haran in place of Aharon. The author objects that it concerns a child or unlearned person reading privately and unable to pronounce correctly.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מחזיר על שינוי בגוף המילה אף בלי שינוי משמעות, כגון כבש וכשב. טעות בטעמים אינה מחייבת חזרה. הוא מיישב כך את הרמב״ם והמנהיג, ומביא מתרומת הדשן שגערו על טעויות בטעמים וניקוד בלי להחזיר.**
+- **EN** — **The author corrects a change to the word itself even without a change in meaning, such as keves and kesev. A cantillation error does not require repeating. He reconciles Rambam and HaManhig this way and cites Terumat HaDeshen on admonishing errors in melody or vowels without requiring repetition.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טעות בניקוד שמשנה משמעות, כגון חלב לשתייה וחלב האסור, מחייבת חזרה. בלי שינוי משמעות גוערים ואין מחזירים. כך לדעת המחבר כוונת הרמ״א, ואין הבדל בין העולה הקורא לחזן הקורא בעדו.**
+- **EN** — **A vowel error that changes meaning, such as milk versus forbidden fat, requires correction. If meaning is unchanged, one admonishes the reader without requiring repetition. This is the author’s reading of the Rema. The same rule applies when the person called reads and when the designated reader reads for them.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה מדייקים בטעמים, בשווא נע ונח ובדגש ורפה. במניין שאין בו קורא בקי קוראים בכל זאת בברכות ומפטירים, ומי שמביט בחומש מקריא בלחש לקורא מן הספר.**
+- **EN** — **Ideally observe cantillation, mobile and silent sheva, and hard and soft consonants. If a minyan lacks a proficient reader, still read with the blessings and say the haftarah. Someone looking at a printed Chumash should quietly prompt the person reading from the scroll.**
