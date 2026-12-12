@@ -15808,3 +15808,159 @@
 
 - **HE** — האליה רבה מבחין בין חשד בלבד למי שעבר בוודאות ולא שב, שלדעתו ראוי לקרוא לו כדי שיעשה תשובה.
 - **EN** — Eliyah Rabbah distinguishes suspicion from an established offense without repentance, in which case he considers calling the person to encourage repentance.
+
+# Orach Chaim — סימן 139
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקורא יסדר את הפרשה תחילה פעמיים ושלוש בינו לבין עצמו, גם כשנדמה לו שהיא שגורה בפיו. רבי עקיבא לא עלה בלי שחזר על הפרשה, וחכמים שיבחוהו.**
+- **EN** — **Before reading publicly, rehearse the passage privately two or three times even if it seems familiar. Rabbi Akiva declined to read without having reviewed it, and the sages praised him.**
+
+### טעם הדין / Rationale
+
+- **HE** — המדרש לומד הכנה לפני אמירה בציבור מ״אז ראה ויספרה, הכינה וגם חקרה״.
+- **EN** — The Midrash derives preparation before public teaching from ‘Then He saw and declared it, prepared and examined it.’
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהחזן קורא לכל העולים הוא צריך לחזור על הפרשה לפחות פעמיים גם אם הוא בקי. קריאת שנים מקרא בערב שבת מספיקה. יש אומרים שגם העולה יסדר מראש, ואין המנהג כן כי הוא קורא בלחש אחרי החזן.**
+- **EN** — **When a designated reader reads for all the aliyot, that reader must review the passage at least twice even if proficient. Saying Shnayim Mikra on Friday suffices. Some also recommend that the person called rehearse, but this is not customary because that person reads quietly after the reader.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב את שיעור ההכנה לפי חכמים במדרש, בניגוד לרבי אחא המונה ארבע פעמים.
+- **EN** — The author explains the rehearsal count by the sages’ view in the Midrash, while Rabbi Acha counts four.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מי שאינו יודע לקרוא לא יעלה. כהן או לוי שאין אחר במקומו יכול לעלות אם קורא מן הכתב מילה במילה בהקראת החזן. לרמ״א אין הכתב מעכב בזמננו, כמו בסומא. אחרונים מתירים גם למי שאינו יכול לומר אחרי הקורא, משום שומע כעונה, וכן המנהג ברוב המקומות.**
+- **EN** — **The Beit Yosef bars someone unable to read. A priest or Levite with no replacement may ascend if able to read from the text word for word with prompting. Under the Rema reading from the text is not essential nowadays, as in the case of a blind person. Later authorities allow even someone who cannot repeat after the reader, because listening counts as reciting. That is the custom in most communities.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכתחילה העולה קורא בלחש עם החזן, ויש שחששו לברכה לבטלה אם אינו קורא. המחבר מציין שהבית יוסף עצמו מביא מן הזוהר ששמיעה מועילה.
+- **EN** — Ideally the person called reads quietly with the reader. Some consider the blessing in vain without personal reading. The author notes that the Beit Yosef himself cites the Zohar that listening can suffice.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עולים לתורה בלי הזמנה, ואף הגבאי או החזן לא יעלו מעצמם. קוראים ״יעמוד פלוני בן פלוני״, ומי שקראוהו יעלה מיד. חז״ל הזהירו שקיצור ימים בא למי שנותנים לו ספר תורה לברך ואינו מברך.**
+- **EN** — **Do not take an aliyah uninvited, even as gabbai or prayer leader. The call is ‘Let so-and-so son of so-and-so rise,’ and the person called should ascend promptly. The sages warn of shortened life for declining to bless when offered the Torah scroll.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבית יוסף, מינוי שליח ציבור נחשב רשות לעלות ולקרוא בלי הזמנה נוספת. לרמ״א ולמנהג מקומו, החזן עולה רק בהוראת הסגן בלי קריאה בשמו, שכן הוא כבר עומד אצל הספר.
+- **EN** — The Beit Yosef treats appointment as prayer leader as permission to take an aliyah and read without a separate call. Under the Rema’s local custom, the gabbai tells the leader to take the aliyah without calling the leader by name, since the leader is already at the scroll.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאביו פרק עול כל התורה נקרא בשם סבו מצד האב, כדי שלא לביישו בקריאה בשמו בלבד. אם כבר הורגל לעלות בשם אביו, ממשיך כך, וכן כשיש חשש איבה. שתוקי ואסופי שנודע סבם מצד האם נקראים בשמו, ואם אינו ידוע בשם אברהם כגר.**
+- **EN** — **Call someone whose father abandoned Torah observance by the name of the paternal grandfather, avoiding the embarrassment of calling him by his own name alone. Retain his father’s name if he was already called that way or if changing it risks hostility. Someone of unknown paternity or a foundling is called by the maternal grandfather’s name if known, otherwise by Avraham’s name, as for a convert.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו חושש שהשם בקריאה יטעה בכתיבת גט, משום שבודקים את השמות בעת סידורו.
+- **EN** — The author trusts that the names will be checked when arranging a get, so the synagogue usage need not cause an error there.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף אוסר לסומא לקרוא מפני שאין קוראים בעל פה אף אות אחת. הרמ״א מביא את מנהג המהרי״ל להעלותו כשבעל הקריאה קורא עבורו, וכך הכריעו אחרונים. לפי המתירים בדרך זו על העולה לומר את התיבות אחר הקורא.**
+- **EN** — **The Beit Yosef bars a blind reader because even a single letter may not be read from memory. The Rema cites Maharil’s custom to call a blind person when the designated reader reads for him, as later authorities rule. On this approach the person called repeats the words after the reader.**
+
+### טעם הדין / Rationale
+
+- **HE** — ראיית הט״ז ממעשה רבי מאיר מוכיחה ששומע כקורא למי שראוי לקרוא; המחבר דוחה את ההשוואה לסומא שאינו יכול לקרוא מן הכתב.
+- **EN** — The Taz’s proof from Rabbi Meir shows that listening counts as reading for someone able to read. The author questions extending it to someone who cannot read from the scroll.
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מעיר שאיסור קריאה לסומא אינו בנוסח המשנה שלפנינו, אך מצאו ברי״ף. למעשה המנהג להעלות סומא. הוא מציע לסמוך על הסברה שקריאה מן הכתב היא מצוה מן המובחר, ולכן כשאי אפשר מותר אף לכתחילה.
+- **EN** — The author notes that the restriction on blind readers is absent from his text of the Mishnah but appears in Rif. The established custom calls a blind person. The author suggests relying on the view that reading from the text is preferred, so someone unable to do so may still be called.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל עולה מברך לפניה ולאחריה לכבוד התורה, גם אם בירך עכשיו ברכות התורה לעצמו. כשאפשר יאמר פסוק או משנה בין הברכות, ואף פסוק קצר בדרך לעלייה. אם עלה לפני ברכות התורה, ברכת אשר בחר בנו של העלייה פוטרת את זו של הבוקר, ומשלים לעסוק והערב נא.**
+- **EN** — **Each person called says both blessings in honor of the Torah even if they just said the personal Torah blessings. If possible say a verse or Mishnah between them, even a short verse while walking to the scroll. An aliyah before the personal Torah blessings discharges Asher Bachar Banu for the morning. Complete La’asok and VeHa’arev Na afterward.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפניה מברך אשר בחר בנו ולאחריה אשר נתן לנו. אם הפך את הסדר יצא.**
+- **EN** — **Say Asher Bachar Banu before reading and Asher Natan Lanu afterward. Reversing them counts after the fact.**
+
+### טעם הדין / Rationale
+
+- **HE** — הראשונה מודה לה׳ ומשבחת את ישראל והתורה. האחרונה רומזת לתורה שבכתב ולחיי עולם שניטעו בתורה שבעל פה, ונאה להודות עליה לאחר הלימוד.
+- **EN** — The first thanks Hashem and praises Israel and Torah. The latter alludes to Written Torah and eternal life planted through Oral Torah, appropriately giving thanks after study.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתחילה הראשון בירך לפני הקריאה והאחרון אחריה, וכולם יצאו בברכותיהם. חכמים תיקנו שכולם יברכו לפניה ולאחריה, שלא יחשבו הנכנסים או היוצאים שאין ברכה. בזמננו הברכות גם מציינות את עלייתו של כל עולה כשהחזן קורא.**
+- **EN** — **Originally the first reader said the opening blessing and the last the closing blessing for everyone. The sages required both blessings from each reader so that someone entering or leaving midway would not think a blessing is absent. Today the blessings also distinguish each aliyah when one reader reads for all.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העולה פותח את הספר ורואה את מקום הקריאה, ומברך כשהספר פתוח כדעת רבי יהודה. יש הסוגרים לפני הברכה כדעת התוספות, והמחבר מעדיף את המנהג שהספר פתוח. בסיום הקריאה גולל ומברך.**
+- **EN** — **Open the scroll, identify where to read and say the opening blessing with the scroll open, following Rabbi Yehudah. Some close it first following Tosafot, and the author favors the established open-scroll practice. After reading, close the scroll and say the closing blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבי מאיר חשש שיחשבו שהברכות כתובות בתורה. רבי יהודה לא חשש, והלכה כמותו.
+- **EN** — Rabbi Meir was concerned that people would think the blessings were written in the Torah. Rabbi Yehudah did not share the concern, and his view was accepted.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בברכה הראשונה פונה מעט לשמאל כדי שלא ייראה כמברך מן הכתב. המחבר מסביר שפונה אל הקורא, ומקיים גם את המנהג לפנות ימינה בברכה האחרונה. יש חולקים על עצם ההטיה, ויש שמביטים מחוץ לספר בלי להפנות פנים.**
+- **EN** — **The Rema turns slightly left for the opening blessing so it does not appear to be read from the scroll. The author explains that one turns toward the reader and approves the practice of turning right for the concluding blessing. Some dispute turning at all, and some simply look away from the writing.**
+
+## סעיף 14 / Se’if 14
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש כורעים בברכת התורה לכבודה, ויש מוחים מפני שלא תיקנו חכמים כריעה זו. במקומו לא כרעו. יש נוהגים להגביה מעט את הספר בעמודים כשהם מזכירים את נתינת התורה בשתי הברכות. אין הדבר מעכב.
+- **EN** — Some bow during the Torah blessing to honor the Torah, and others object because the sages did not prescribe this bow. The author’s community did not bow. Some lift the scroll slightly by its rollers when mentioning the giving of the Torah in either blessing. This custom is not essential.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוחזים בעמודי הספר בשעת הברכה והקריאה. נוהגים לנשקו דרך טלית או מפה לפני הברכה ואחרי הקריאה. יש מסירים את השמאל בשעת הברכה או אחריה, ויש שאוחזים ביריעות דרך כיסוי. אם צריך לרוק יעשה קודם הנשיקה. למסיים ספר אומרים ״חזק חזק ונתחזק״, ויש אומרים חזק שלוש פעמים כמניין משה.**
+- **EN** — **Hold the rollers while blessing and reading. The custom kisses the scroll through a tallit or cloth before the blessing and after reading. Some remove the left hand during or after the blessing, and some hold the parchment through cloth. If one must spit, do so before kissing. To someone completing a book say Chazak Chazak VeNitchazek. Some say Chazak three times, corresponding to the numerical value of Moshe.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף משאירים את הספר פתוח ומכסים את הכתב בין העולים. למנהג הרמ״א גוללים אותו, וכן עיקר למחבר.**
+- **EN** — **The Beit Yosef records leaving the scroll open and covering the writing between aliyot. Under the Rema’s custom the scroll is closed, which the author prefers.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ברכו והברכות בקול הנשמע לעשרה. יש מחייבים לחזור על ברכה שנאמרה בלחש. אחרי תשובת הציבור לברכו משיב גם העולה כדי לכלול עצמו. כשכל הציבור לא שמע את קריאת העולה, עונה רק אמן על תשובת החזן. בברכו שבתפילה, אם רוב שמעו, היחיד שלא שמע יכול לענות עם הציבור.**
+- **EN** — **Say Barechu and the blessings loud enough for ten to hear. Some require repeating a blessing said too quietly. After the congregation responds to Barechu, the person called responds too to be included. If the whole congregation missed the summons, answer only Amen to the leader’s response. At the service’s Barechu, if most heard the summons, an individual who missed it may join the congregation’s response.**

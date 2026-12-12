@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 139
+- **Target:** Orach Chaim, Siman 140
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–138 passed editorial and structural review, totaling 1523 se’ifim.
+- **Review status:** Simanim 1–139 passed editorial and structural review, totaling 1540 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 139 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 140 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -333,3 +333,9 @@ Siman 136 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 137 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the overall and per-reader verse counts, skipped verses, defective special readings, blessing timing and overlapping aliyot. Next is Orach Chaim 138:1.
 
 Siman 138 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked paragraph boundaries, the concerns of arriving and departing listeners, the sequence after an error, and maftir and other sensitive divisions. Next is Orach Chaim 139:1.
+
+Siman 139 se’ifim 1–5 passed Hebrew source, bilingual, and structural batch QA. Reviewed rehearsal, the qualifications for reading from the scroll or relying on the reader, and the effect of being called or appointed. The chapter remains pending at 139:6. This run reached 110 new se’ifim. Primary main was verified through Siman 138 at 8a7357d5026068d61efad44bd4aedb4f5f05fbb5. The private backup remains pending after automatic approval review rejected the mirror.
+
+Verified one continuation for 2026-12-12 01:04:26 UTC in the original Cloud workspace, to resume at 139:6.
+
+Siman 139 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the qualifications for receiving an aliyah, how callers identify the reader, the individual and public blessings, opening and handling the scroll, and audible Barechu. Next is Orach Chaim 140:1.
