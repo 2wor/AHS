@@ -16039,3 +16039,109 @@
 
 - **HE** — המחבר משאיר בצריך עיון את ההיתר כשהראו לו מעט אחרי מקומו. אף שהברכה חלה על ההמשך, קשה כיצד חלה על הפסוקים הראשונים שלא היו בכוונתו, כשהירושלמי מצריך שיתברכו כולם.
 - **EN** — The author leaves a question about the allowance when shown a place slightly after the correct start. Although the blessing covers the continuation, it is unclear how it covers the earlier verses outside the original intent when the Yerushalmi requires that all verses be blessed.
+
+# Orach Chaim — סימן 141
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורא בתורה בציבור בעמידה. אם קרא מיושב, הב״ח מחייב לחזור ואחרונים מכשירים בדיעבד. בלימוד ביחידות אין חיוב לעמוד.**
+- **EN** — **Stand for the public Torah reading. If it was read seated, Bach requires repeating, while later authorities count it after the fact. Private study does not require standing.**
+
+### טעם הדין / Rationale
+
+- **HE** — העמידה משקפת את האימה במתן תורה. הירושלמי מסתפק אם היא לכבוד התורה או הציבור. אפילו לכבוד התורה לא חייבו ביחיד שמא לא ילמד.
+- **EN** — Standing recalls the awe of revelation. The Yerushalmi asks whether it honors Torah or the community. Even on the first view it was not imposed on private study, lest one refrain from studying.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם העולה עומד אף כשהקורא קורא במקומו. הקהל אינו חייב לעמוד, והעומדים מהדרים כדרך שעמדו בסיני. בין העולים אין צורך לעמוד.**
+- **EN** — **The person called stands even when the designated reader reads on that person’s behalf. The congregation is not required to stand, though standing follows the example of Sinai. There is no need to stand between aliyot.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקורא והעולה לא יישענו על הכותל, השולחן או עמוד. מותר לכוף ראש לספר כדי לראות. מי שמתקשה מחמת כובד גופו רשאי להישען מעט, בשיעור שיישאר עומד אילו נטלו את המשען.**
+- **EN** — **The reader and person called should not lean on a wall, table or post. They may incline toward the scroll to see. Someone who has difficulty because of body weight may lean lightly enough to remain standing if the support were removed.**
+
+### טעם הדין / Rationale
+
+- **HE** — עמידה התלויה בסמיכה אינה עמידה ראויה לכבוד התורה, אף שאינה מחייבת חזרה בדיעבד.
+- **EN** — Standing that depends on support does not properly honor the Torah, though it does not require repeating afterward.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שניים קוראים בקול יחד. כשהעולה קורא בעצמו, החזן שותק. למנהג שהחזן קורא לכולם, העולה קורא עמו בלחש, לכתחילה בלי להשמיע לאוזניו. אין מוחים אם שומע את עצמו.**
+- **EN** — **Two people must not read aloud together. When the person called reads, the leader remains silent. Under the custom of a designated reader, the person called reads quietly along, preferably without hearing themselves, though audible recitation to oneself need not be stopped.**
+
+### טעם הדין / Rationale
+
+- **HE** — קורא קבוע מונע מחלוקת עם מי שאינו בקי בטעמים. שני קולות רמים אינם נשמעים היטב.
+- **EN** — A regular reader prevents disputes over proficiency with the cantillation. Two audible voices are difficult to follow.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך העולה צריך לקרוא בלחש כדי שלא תהא ברכתו לבטלה. כשאינו יכול אף לומר בלחש, אפשר לסמוך על שומע כעונה. המחבר מעיר שאין מהירושלמי ראיה מכרעת לסומא או לעולה ששותק לגמרי.**
+- **EN** — **The Tur and Shulchan Aruch require the person called to read quietly so that the blessing is not in vain. Someone unable even to read quietly may rely on the view that listening counts as reciting. The author notes that the Yerushalmi is not conclusive for a blind person or a wholly silent reader.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מקומות שכל עולה קורא ומעמידים מקריא האומר כל מילה לפניו. אם המקריא משמיע קול, יאמרו לסירוגין. כשאחד מסייע מתוך חומש ואי אפשר להמתין בכל מילה, יקריא בלחש.**
+- **EN** — **Some communities have every person called read, with a prompter supplying each word first. When prompting aloud, they speak in turn. Where someone assists from a printed Chumash and they cannot pause at every word, prompt quietly.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת הקריאה צריך מתווך. אצלנו הקורא ממלא תפקיד זה, וכשהוא העולה בעצמו יעמוד אחר אצלו. נוהגים שהקורא והסגן עומדים משני צדי העולה.**
+- **EN** — **An intermediary is required at the public reading. The designated reader serves in that role. When the reader takes the aliyah personally, someone else stands alongside. The custom places the reader and gabbai on either side of the person called.**
+
+### טעם הדין / Rationale
+
+- **HE** — התורה ניתנה על ידי משה בין הקב״ה לישראל, וכך משחזרים את סדר הנתינה.
+- **EN** — At Sinai, Moshe mediated between Hashem and Israel, and the reading recalls that arrangement.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הציבור יענה אמן רק אחר גמר הברכה, והקורא ימתין לכל העונים, גם למאריכים. מצד הדין אפשר לקרוא אחים או אב ובן ברצף, אך המנהג להימנע משום עין הרע גם בשביעי ומפטיר מאותו ספר. בספר אחר או באחרון והגבהה אין חוששים, ומי שאינו מקפיד רשאי להקל.**
+- **EN** — **The congregation answers Amen after the blessing ends. The reader waits for all responses, even long ones. Brothers, or a father and son, may technically be called consecutively, but custom avoids this because of the evil eye, even for seventh and maftir from the same scroll. The concern does not apply to separate scrolls or to the last aliyah and Hagbah. Someone who does not observe this precaution may be lenient.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העולה הולך בדרך הקצרה לבימה, ויורד בדרך האחרת הארוכה, להראות שקשה עליו להיפרד מהספר. בשתי דרכים שוות עולה לימין ויורד לשמאל.**
+- **EN** — **Approach the bimah by the shorter route and leave by the longer route on the other side, showing reluctance to part with the scroll. If the routes are equal, ascend on the right and leave on the left.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם בהולכת התורה קוראים בדרך הקצרה ומחזירים בארוכה. מוליכים צפונה ומחזירים דרומה כשהדרכים שוות, שהצפון הוא ימין המוליך בהליכה מן הארון לבימה.**
+- **EN** — **Carry the Torah to the reading by the shorter route and return it by the longer route. If the routes are equal, go north and return south, north being the bearer’s right when going from the Ark to the bimah.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין העולה יורד לפני שהבא עלה, כדי שלא להשאיר את הספר בלי עולה. יש ממתינים עד ברכו שלו, ובמקומו נוהגים להמתין עד גמר קריאתו ולרדת בין העולים.**
+- **EN** — **Do not leave the bimah until the next person arrives, so the scroll is not left without an oleh. Some wait for the next Barechu. In the author’s community one waits until the next reading is over and leaves between aliyot.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקרי וכתיב קוראים לפי הקרי, אף שאינו כתוב כך בספר, שהמסורת מסיני קובעת את הקריאה. מי שסירב לתקן קריאתו לפי המסורת הוסר מן התיבה.**
+- **EN** — **Where the traditional reading differs from the written form, use the traditional reading even though the scroll spells it otherwise. The tradition from Sinai governs the reading. A reader who refused to correct it was removed from the bimah.**
