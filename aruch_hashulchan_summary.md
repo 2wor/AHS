@@ -16385,3 +16385,144 @@
 
 - **HE** — **אין הציבור חייב לעמוד בזמן הקריאה, ויש מחמירים כמהר״ם. עומדים כשהספר נישא, אבל כשהוא מונח על הבימה ובין העולים מותר לשבת. לברכו ולתשובתו עומדים.**
 - **EN** — **The congregation need not stand during the reading, though some follow Maharam and stand. Stand when the scroll is being carried. One may sit when it rests on the bimah and between aliyot. Stand for Barechu and its response.**
+
+# Orach Chaim — סימן 147
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לאחוז ביריעות ספר תורה ביד חשופה, והעושה כן מפסיד שכר המצוה שעסק בה, כגון לימוד או גלילה.**
+- **EN** — **Do not touch the Torah scroll’s parchment with bare hands. Doing so forfeits the reward for the mitzvah then being performed, such as study or rolling.**
+
+### טעם הדין / Rationale
+
+- **HE** — תחילה גזרו שהנוגע בספר פוסל תרומה בידיו כדי למנוע נגיעה. אחר כך גזרו על כל סתם ידיים, ולפירוש המשנה לרמב״ם הגזרה הכללית החליפה את הראשונה.
+- **EN** — The first decree made hands that touched a scroll disqualify terumah to discourage contact. A later decree applied to ordinary hands. Rambam’s Mishnah commentary describes the broader decree as superseding the first.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — סתם ידיים פוסלות תרומה מחשש שנגעו בלכלוך, ולכן נטילה מועילה. לגזרה הראשונה, שנועדה למנוע נגיעה בספר, לשיטת התוספות גם נטילה אינה משנה. מלשון פירוש המשנה לרמב״ם אפשר שהגזרה החדשה שינתה את דין הטומאה גם לנוגע בספר.
+- **EN** — Ordinary hands disqualify terumah because of possible contact with filth, so washing helps. The first decree deterred touching the scroll, and Tosafot apply it even after washing. Rambam’s Mishnah commentary suggests the later decree also changed the impurity rule for hands that touched the scroll.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המרדכי מתיר אחיזה אחרי נטילה כשלא הסיח דעתו, והרמ״א חולק. כך עיקר שאסור אף לאחר נטילה, וכך משמע מהלכות ספר תורה לרמב״ם.**
+- **EN** — **Mordechai permits holding after washing while the hands are still guarded. The Rema disagrees. The author rules that washing does not permit bare contact, as Rambam’s laws of Torah scrolls also imply.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחילים איסור אחיזה גם על נביאים וכתובים הכתובים על קלף, ולא על ספרים מודפסים לדעת המחבר. אין ללמוד מטומאת ידיים לבדה, שהרי תפילין ורצועות מטמאות ומותר לאוחזן.
+- **EN** — Some extend the restriction to Nevi’im and Ketuvim written on parchment. The author excludes printed books. Hand impurity alone does not establish the restriction, because tefillin and their straps can impart hand impurity yet may be held.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א המנהג לאחוז גם נביאים וכתובים של קלף, אבל טוב להחמיר כשלא נטל ידיו. בספר תורה אסור אף בנטילה. לדברי המחבר, ביטול טעם הגזרה לעניין תרומה אינו מבטל את דין האחיזה בספר תורה.**
+- **EN** — **The Rema records handling even parchment copies of Nevi’im and Ketuvim, though stringency is appropriate before washing. For a Torah scroll, even washing does not permit bare contact. The author maintains that the change in the terumah decree leaves the rule of handling a Torah scroll in force.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לאחוז בעמודי הספר בלי מטפחת, והמחבר מתיר כמנהג מפני שהם תשמישי קדושה. הטומאה שגזרו עליהם אינה ראיה לאיסור נגיעה, כמו בתפילין ורצועות.**
+- **EN** — **Some prohibit holding the rollers without cloth. The author permits it, as is customary, because they are accessories of sacred objects. The decree about impurity does not prohibit contact, as with tefillin and straps.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לגעת בתפילין, מזוזות ושאר ספרים בידיים סתם. בידיים שידוע שהן מלוכלכות אין נוגעים אף בספר מודפס. לצורך טלטול משתמשים במטפחת.**
+- **EN** — **One may touch tefillin, mezuzot and other books with ordinary hands. If the hands are known to be dirty, do not touch even a printed sacred book. Use a cloth if the book needs to be moved.**
+
+### טעם הדין / Rationale
+
+- **HE** — גזרת טומאה על כתבי קודש ואביזריהם הרחיקה מהם מאכלי תרומה כדי שעכברים לא ישחיתו את הספרים. לא גזרו על חולין.
+- **EN** — The impurity decree kept terumah food away from sacred texts and their accessories so mice would not damage them. It did not apply to ordinary food.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף הגדול שבעולים גולל את הספר ונוטל שכר כנגד כולם. יש מפרשים הגדול שבבית הכנסת אף אם לא עלה. נוהגים לקנות את הכיבוד בדמים לחבב את המצוה.**
+- **EN** — **For the Beit Yosef the greatest among the readers rolls the scroll and receives reward corresponding to all. Some read this as the greatest person in the synagogue even without an aliyah. The honor is customarily bought to show love of the mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מפרשים שהשכר על הכנת הספר קודם הקריאה. המחבר מציע שבגלילה אחריה מכבד את הספר שלא יישאר פתוח.
+- **EN** — Some explain the reward as being for preparing the scroll before reading. The author suggests that closing it afterward honors the scroll by not leaving it open.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם הגדול יכול לעלות אחרון ולגלול, וזוכה בקריאה ובגלילה. המחבר תמה שבאשכנז מכבדים נכבד בהגבהה ואדם פשוט בגלילה, ומציע שהצגת הכתב לקהל חשובה יותר כשההגבהה אחר הקריאה. בבתי מדרש של חסידים המגביה חוזר וגולל בעצמו, ובספרד ההגבהה לפני הקריאה.
+- **EN** — For Rambam even the greatest person may read last and roll the scroll, gaining both mitzvot. The author asks why Ashkenaz gives lifting to a prominent person and rolling to another. He suggests displaying the writing may take priority where lifting follows reading. In Hasidic study halls the same person lifts and rolls. Sephardim lift before reading.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במעיל שיש בו משי ופשתן, יש מורים להפנות את המשי לספר, והמנהג כלפי חוץ לכבוד תורה. במפה הפנימית יש להפנות את המשי לספר, וטוב ששני צדדיה שווים. שומרים את הצד הקבוע כנגד הספר. אין משתמשים במפה קרועה אם יש אחרת, ואם אין, יתקנה.**
+- **EN** — **With a mantle of silk and linen, some put the silk toward the scroll. Custom displays it outward for the Torah’s honor. With the inner wrap put the silk toward the scroll, or preferably use matching sides. Keep the same side toward the scroll. Avoid a torn wrap if another is available, and repair it if there is no replacement.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין לעשות מפה מחומר ישן ששימש להדיוט. אם שינו אותו, כגון בתפירה חדשה, מותר. יש אומרים שזו הוראה לכתחילה בלבד, ויש מגבילים לתשמיש קדושה ישיר ולא לתשמיש של תשמיש.**
+- **EN** — **The Rema avoids making a scroll cloth from material previously used for ordinary purposes. A physical alteration, such as sewing it differently, permits it. Some treat this as initial guidance only, and others limit it to a direct sacred accessory.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לקנות הושטת המעיל בנפרד מן הגלילה, והגולל אינו יכול למחות. גם הוצאה והכנסה אינן שייכות לחזן מעצמן. אצל המחבר השמש מחלק כיבודים, ואין אדם נוטלם מעצמו.**
+- **EN** — **Handing over the mantle can be bought separately from rolling, and the roller cannot object. Taking out and returning the scroll do not automatically belong to the leader. In the author’s community the attendant allocates honors, and one does not take them uninvited.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסיום הגלילה יניח את התפר בין העמודים, כדי שקרע אם יארע יהיה במקום שקל לתקן. כורכים את המפה סביב הספר ולא את הספר סביבה. ספר שבתיק מוציאים לפני הגלילה כדי שלא ייקרע.**
+- **EN** — **Finish rolling with a seam between the rollers so any tear occurs where it can be repaired. Wind the cloth around the scroll, without winding the scroll around it. Remove a scroll from its case before rolling to avoid tearing it.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י, היחיד הגולל על ברכיו גולל בעמוד החיצוני פנימה כדי שלא ייפול העמוד, ומהדק באחיזה בפנימי כדי שלא יכסה הכתב בזרועותיו לעיני העם.
+- **EN** — For Rashi, someone rolling a scroll on the knees rolls the outer roller inward so it does not fall. Tighten using the inner roller so the arms do not cover the writing from view.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרמ״א הכתב כלפי הגולל, גולל מבחוץ ומהדק את קצה המפה מבפנים. כשאחד מגביה ואחד גולל, הכתב כלפי המגביה. מצוה לראות הגבהה וגלילה, ואין לצאת קודם לכן אלא למצוה אחרת.**
+- **EN** — **For the Tur and Rema, the writing faces the roller. Begin from the outside and secure the wrap on the inside. When lifting and rolling are separate honors, the writing faces the lifter. It is a mitzvah to see both acts. Do not leave before them except for another mitzvah.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפטיר ממתין עד גמר הגלילה, כדי שהגולל ישמע את הברכות וההפטרה. כן במנחת תענית ציבור. בשני ובחמישי אין צורך להמתין לאמירת ״יהי רצון״.**
+- **EN** — **Maftir waits until rolling is complete so the roller can hear the blessings and haftarah, including at public-fast Minchah. On Monday and Thursday there is no need to wait before the customary Yehi Ratzon.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוציאים את שני הספרים יחד ומחזיקים בשני עד גמר הראשון. מניחים את השני על השולחן לפני שמסלקים את הראשון, ופותחים רק לאחר גלילתו. בקדיש מניחים על השולחן את כל הספרים, גם כשיש שלושה. מחנכים ילדים לנשק את הספר כשהוא נישא.**
+- **EN** — **Take out both scrolls together and hold the second through the first reading. Set the second on the table before removing the first, and open it only once the first is rolled. Place all scrolls on the table for Kaddish, even when there are three. Train children to kiss the scroll while it is carried.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר קורא את הירושלמי על המעבר בין הקריאות, לא על אופן ההוצאה מן הארון. ספר אחד גוללים כשצריך, ובשניים קוראים מכל אחד במקומו.
+- **EN** — The author reads the Yerushalmi as addressing the transition between readings. With one scroll, roll when needed, and with two use each already prepared for its reading.
