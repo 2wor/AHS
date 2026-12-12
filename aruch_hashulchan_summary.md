@@ -15964,3 +15964,78 @@
 
 - **HE** — **אומרים ברכו והברכות בקול הנשמע לעשרה. יש מחייבים לחזור על ברכה שנאמרה בלחש. אחרי תשובת הציבור לברכו משיב גם העולה כדי לכלול עצמו. כשכל הציבור לא שמע את קריאת העולה, עונה רק אמן על תשובת החזן. בברכו שבתפילה, אם רוב שמעו, היחיד שלא שמע יכול לענות עם הציבור.**
 - **EN** — **Say Barechu and the blessings loud enough for ten to hear. Some require repeating a blessing said too quietly. After the congregation responds to Barechu, the person called responds too to be included. If the whole congregation missed the summons, answer only Amen to the leader’s response. At the service’s Barechu, if most heard the summons, an individual who missed it may join the congregation’s response.**
+
+# Orach Chaim — סימן 140
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשתתק העולה, מחליפו מברך לפניה, מתחיל מתחילת קריאת הראשון ומברך לאחריה. כן גם כשחזן קורא עבור העולים ואף אם לא שהה כדי לגמור הפרשה.**
+- **EN** — **If the person called becomes unable to speak, the replacement says the opening blessing, reads from the start of the previous reader’s aliyah and says the closing blessing. The same applies with a designated reader and even if the pause was shorter than the aliyah.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך כל הפסוקים מתברכים בתחילה ובסוף. בזמננו אין עולה מתכוון לצאת בברכת חברו, שלא כבזמן המשנה.
+- **EN** — This ensures that all verses have both blessings. Unlike in the Mishnah’s time, a person called today does not intend to rely on another reader’s blessing.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם המחליף מתחיל ממקום שהתחיל הראשון ומברך רק לאחריה, וסומך על ברכת הראשון לפניה. החזרה על הפסוקים מראה שקריאה אחת היא.
+- **EN** — For Rambam, the replacement starts where the first began and says only the closing blessing, relying on the first reader’s opening blessing. Repeating the verses shows that this is one reading.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם העולה קרא קצת ואחר כך הפסיק בדברי תורה או בחול, ממשיך בלי לברך מחדש.**
+- **EN** — **If the person called read some verses and then spoke about Torah or ordinary matters, resume without a new blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברכתו מתחילה חלה על מה שיקרא בעצמו גם אחרי ההפסק.
+- **EN** — The opening blessing covers what that same person will read even after the interruption.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם דיבר בין הברכה לתחילת הקריאה, חוזר ומברך. לדעת המחבר אינו חוזר על ברכו, שכבר ענו הציבור. ברכת העלייה חלה על פרשה מסוימת, בשונה מברכת התורה של שחרית.**
+- **EN** — **If one spoke between the blessing and the start of reading, repeat the blessing. In the author’s view Barechu need not be repeated because the congregation already answered. The aliyah blessing applies to a particular passage, unlike the morning Torah blessing.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הראו לעולה פרשה אחרת והוא בירך, ואז גללו למקום הנכון, יש פוטרים מברכה חדשה מפני שכל הספר לפניו. לבית יוסף חוזר ומברך כשמקום זה לא נכלל בכוונתו, בין שהתחיל לקרוא ובין שלא התחיל.**
+- **EN** — **If a reader was shown the wrong passage, blessed and then rolled to the correct place, some dispense with a new blessing because the whole scroll is present. The Beit Yosef requires one if the correct place was outside the original intent, whether or not reading had begun.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הראו לו כמה פסוקים אחרי ההתחלה הנכונה באותו עניין, אף בעמוד אחר, חוזר מעט וקורא בלי ברכה חדשה כי הברכה חלה גם על המשך קריאתו. אם הראו לו מקום מוקדם שכבר נקרא, או מקום רחוק שלא התכוון לקרוא בו, חוזר ומברך.**
+- **EN** — **If shown a spot a few verses after the proper start in the same passage, even in another column, go back and read without a new blessing because it includes the continuation. If shown a spot already read before the aliyah starts, or one far outside the intended reading, repeat the blessing.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שאם הראו לו לפני מקומו אבל באותה סדרה אינו מברך, משום שיכול לחזור על קריאת הקודם. המחבר מחייב, שלא היתה כוונתו כלל לאותו מקום.
+- **EN** — Some dispense with repeating the blessing if shown an earlier spot in the same weekly portion, since one can repeat the previous reader’s verses. The author requires it because that place was outside the reader’s actual intent.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש פוטרים מברכה חדשה אם התחיל לקרוא לפני שגילו את הטעות. לדעת המחבר גם אז יברך כשלא היה המקום הנכון בכוונתו. רק אם הראו לו מקום מעט אחר ההתחלה באותו עניין אינו חוזר. כשחוזר על הברכה, אינו אומר עוד ברכו.**
+- **EN** — **Some dispense with a new blessing once a reader began the wrong passage. The author requires a new blessing even then if the correct place was outside the original intent. The exception is being shown a spot a little later in the same passage. When repeating the blessing, omit Barechu.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר משאיר בצריך עיון את ההיתר כשהראו לו מעט אחרי מקומו. אף שהברכה חלה על ההמשך, קשה כיצד חלה על הפסוקים הראשונים שלא היו בכוונתו, כשהירושלמי מצריך שיתברכו כולם.
+- **EN** — The author leaves a question about the allowance when shown a place slightly after the correct start. Although the blessing covers the continuation, it is unclear how it covers the earlier verses outside the original intent when the Yerushalmi requires that all verses be blessed.

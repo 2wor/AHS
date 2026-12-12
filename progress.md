@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 140
+- **Target:** Orach Chaim, Siman 141
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–139 passed editorial and structural review, totaling 1540 se’ifim.
+- **Review status:** Simanim 1–140 passed editorial and structural review, totaling 1549 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 140 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 141 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -339,3 +339,5 @@ Siman 139 se’ifim 1–5 passed Hebrew source, bilingual, and structural batch 
 Verified one continuation for 2026-12-12 01:04:26 UTC in the original Cloud workspace, to resume at 139:6.
 
 Siman 139 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the qualifications for receiving an aliyah, how callers identify the reader, the individual and public blessings, opening and handling the scroll, and audible Barechu. Next is Orach Chaim 140:1.
+
+Siman 140 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked replacement during an aliyah, interruption before and after reading, the scope of the intended passage, and the unresolved question about skipped opening verses. Next is Orach Chaim 141:1.
