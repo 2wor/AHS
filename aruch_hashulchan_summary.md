@@ -16306,3 +16306,24 @@
 
 - **HE** — **אין לאדם אחד לקרוא ברצף בשני ספרים, שמא יחשבו שהראשון פסול. קוראים אנשים נפרדים לכמה ספרים. באותו ספר יכול לעלות ולברך שוב בשעת הדחק. המחבר מציע שאפשר גם בראשון ובשלישי כשעולה אחר מפסיק, ויש שמפקפקים.**
 - **EN** — **Do not call one person consecutively to two scrolls, lest the first be thought defective. Call separate readers for multiple scrolls. In need, a person may take a second aliyah with blessings from the same scroll. The author also allows that the same person could read from the first and third scrolls with another reader between, though some question this.**
+
+# Orach Chaim — סימן 145
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמתרגמים את הקריאה, הקורא אומר פסוק אחד והמתורגמן מתרגמו. כל אחד ממתין עד שיגמור חברו ואינו מגביה קולו מעליו. הקורא לא יסייע למתרגם, שלא יחשבו שהתרגום כתוב בתורה.**
+- **EN** — **When the reading is translated, the reader says one verse and the translator renders it. Each waits until the other finishes and neither raises their voice above the other. The reader should not help translate, lest people think the translation is written in the Torah.**
+
+### טעם הדין / Rationale
+
+- **HE** — תרגמו לארמית שהיתה לשון העם, ופסוק אחד בכל פעם מסייע להבנה.
+- **EN** — They translated into Aramaic, the language the people spoke. One verse at a time helps the listeners understand.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אדם פחות במעלה מתרגם לגדול ולא להיפך. אם גדול כבר התחיל לתרגם לקטן, יגמור ואין מחליפים באדם פחות ממנו. בזמננו אין מתרגמים מפני שאין הארמית מובנת, והמחבר מבחין בין תרגום שנתקן ברוח הקודש לתרגום ללשון אחרת. התרגום אינו מעכב, אבל אם תרגם וטעה מחזירים אותו.**
+- **EN** — **Someone of lesser standing translates for a greater reader, while the reverse is improper. If the greater person has begun translating for the lesser, let them finish without replacing them with someone of lower standing. Today the custom omits translation because Aramaic is no longer understood, and the author distinguishes the received sacred translation from a rendering into another language. Translation is dispensable, but errors must be corrected when it is used.**
