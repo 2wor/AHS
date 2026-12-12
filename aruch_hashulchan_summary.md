@@ -16526,3 +16526,17 @@
 
 - **HE** — המחבר קורא את הירושלמי על המעבר בין הקריאות, לא על אופן ההוצאה מן הארון. ספר אחד גוללים כשצריך, ובשניים קוראים מכל אחד במקומו.
 - **EN** — The author reads the Yerushalmi as addressing the transition between readings. With one scroll, roll when needed, and with two use each already prepared for its reading.
+
+# Orach Chaim — סימן 148
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שמביאים ספר תורה ממקום שמירתו ופורשים בגדים נאים על הבימה, אין מסירים את הבגדים כשהקהל עוד שם. מחזירים את הספר והציבור יוצא אחריו, ואז מפשיטים את הבימה.**
+- **EN** — **Where a Torah scroll is brought from its place of safekeeping and fine cloths are spread around the bimah, leave the cloths while the congregation is present. Return the scroll with the congregation following it out, and remove the cloths afterward.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין להטריח את הציבור להמתין עם הספר בשעת הסרת הבגדים.
+- **EN** — This avoids making the congregation wait with the scroll while the cloths are removed.
