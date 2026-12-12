@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 146
+- **Target:** Orach Chaim, Siman 147
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–145 passed editorial and structural review, totaling 1583 se’ifim.
+- **Review status:** Simanim 1–146 passed editorial and structural review, totaling 1591 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 146 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 147 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -351,3 +351,5 @@ Siman 143 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 144 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked skipping by topic and book, sequence and delay, scroll preparation, and the concern when one reader uses multiple scrolls. Next is Orach Chaim 145:1.
 
 Siman 145 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the reading and translation sequence, equal volume, precedence, and why the translation may be omitted but must be corrected if given. Next is Orach Chaim 146:1.
+
+Siman 146 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked presence and silence during reading, exceptions for urgent rulings and private study, portions requiring full attention, and standing. Next is Orach Chaim 147:1.

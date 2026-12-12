@@ -16327,3 +16327,61 @@
 
 - **HE** — **אדם פחות במעלה מתרגם לגדול ולא להיפך. אם גדול כבר התחיל לתרגם לקטן, יגמור ואין מחליפים באדם פחות ממנו. בזמננו אין מתרגמים מפני שאין הארמית מובנת, והמחבר מבחין בין תרגום שנתקן ברוח הקודש לתרגום ללשון אחרת. התרגום אינו מעכב, אבל אם תרגם וטעה מחזירים אותו.**
 - **EN** — **Someone of lesser standing translates for a greater reader, while the reverse is improper. If the greater person has begun translating for the lesser, let them finish without replacing them with someone of lower standing. Today the custom omits translation because Aramaic is no longer understood, and the author distinguishes the received sacred translation from a rendering into another language. Translation is dispensable, but errors must be corrected when it is used.**
+
+# Orach Chaim — סימן 146
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לצאת כשהספר פתוח לקריאה, אף בין הפסוקים בזמן תרגום. בין העולים, כשהוא סגור או מכוסה, מותר לצורך גדול. הנצרך לנקביו ימתין עד גמר העולה אם יכול.**
+- **EN** — **Do not leave while the scroll is open for reading, even between verses during translation. Between aliyot, when it is closed or covered, one may leave for a serious need. Someone needing the restroom should wait until the aliyah ends if possible.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משהתחילה הקריאה אין מדברים אף בהלכה. רב שנשאל שאלה נחוצה, כגון טעות בספר במניין אחר או חולי, ישיב מיד לפי העניין. בשאלה רגילה ירמוז להמתין לבין העולים.**
+- **EN** — **Once reading begins, do not speak even about Torah. A rabbi asked an urgent question, such as about a scroll error in another minyan or an illness, should answer immediately as appropriate. For routine questions signal to wait until between aliyot.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר האיסור מתחיל בקריאה, לא בפתיחת הספר לבדה. לבית יוסף נמנעים גם בין העולים, ויש מתירים אז. מחשש שיימשך, מותר רק עניין קצר. אין הבדל אם כבר קרא שנים מקרא ואחד תרגום.**
+- **EN** — **The author starts the prohibition at the reading, rather than the mere opening of the scroll. The Beit Yosef extends it between aliyot and some allow speaking then. To avoid conversation continuing into the reading, keep it brief. It makes no difference whether Shnayim Mikra VeEchad Targum was already done.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — רב ששת הפנה פניו ולמד. בה״ג מיישב שנשארו עשרה שומעים, הרי״ף והרמב״ם תולים בתורתו אומנתו, והתוספות בכך שלמד בלחש בלי לבלבל.
+- **EN** — Rav Sheshet turned away and studied. Behag explains that ten listeners remained. Rif and Rambam point to Torah as his occupation, and Tosafot to his studying quietly without distracting others.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים לרב ששת משום שהיה סומא, ויש מתירים למכין עצמו מראש ללימוד ופונה הצדה. המחבר מצרף תנאים: עשרה שומעים, לימוד בלחש, תורתו אומנתו והכנה מראש. במקומו אין לומדים בזמן הקריאה כדי שלא יקלו בה אחרים, אלא מי שכבר שמע ויושב מן הצד.**
+- **EN** — **Some explain Rav Sheshet’s allowance by his blindness. Others permit preparing to study beforehand and turning away. The author combines these conditions: ten listeners, quiet study, Torah as one’s occupation and preparation beforehand. In his region one avoids study during reading lest others take it lightly, except when one already heard the reading and sits aside.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מביא פירוש שרב ששת למד רק בזמן התרגום שלא נצרך לו, ולא בשעת הקריאה. כך מתיישב ״אנן בדידן ואינהו בדידהו״ עם המנהג להקשיב לקריאה.
+- **EN** — The author cites an explanation that Rav Sheshet studied only during the translation he did not need, while listening to the reading itself. This fits his explanation that each group was occupied in what it needed, and the custom to listen.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אפשר לקרוא שנים מקרא ואחד תרגום בזמן הקריאה מפני שהוא באותו עניין. יש מחמירים שלא לסייע מתוך החומש, ויש ממליצים לקרוא בלחש עם החזן לכוונה. בקריאות זכור ופרה, הנחשבות כאן מן התורה ובעשרה, צריך לשמוע ולכוון. נכון כך בכל הקריאות. גם בהפטרה אין לדבר.**
+- **EN** — **The Beit Yosef allows Shnayim Mikra VeEchad Targum during the reading because it is the same passage. Some avoid following aloud from a Chumash, while others favor reading quietly with the reader to concentrate. For Zachor and Parah, treated here as Torah readings requiring ten, listen attentively to the reader. This is proper for all readings. Do not speak during the haftarah either.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין הציבור חייב לעמוד בזמן הקריאה, ויש מחמירים כמהר״ם. עומדים כשהספר נישא, אבל כשהוא מונח על הבימה ובין העולים מותר לשבת. לברכו ולתשובתו עומדים.**
+- **EN** — **The congregation need not stand during the reading, though some follow Maharam and stand. Stand when the scroll is being carried. One may sit when it rests on the bimah and between aliyot. Stand for Barechu and its response.**
