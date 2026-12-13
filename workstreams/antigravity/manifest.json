@@ -5774,7 +5774,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5786,10 +5786,10 @@
       "completed_verified_seif_count": 9,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:438",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0438.md",
-      "output_sha256": "bbee6065853d39531802a26fecb824b70871fbc48bc0e679dc5139a0cae9f1c6",
+      "output_sha256": "65b1ed4ab41b7d48189076a08332d242d459bc12b4718b8a89506540bab62f50",
       "source_he_words": 1030,
-      "kitzur_he_words": 1129,
-      "he_compression_pct": 109.6,
+      "kitzur_he_words": 677,
+      "he_compression_pct": 65.7,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -5799,12 +5799,12 @@
       "documented_source_ambiguities": [
         "438:2 — Aruch HaShulchan leaves as tzarich iyun whether ein safek motzi midei vadai applies even after bitul (against Chok Yaakov s.k. 1).",
         "438:6 — Notes tension in Rambam wording regarding whether earlier Talmudic queries require bitul (tzarich iyun).",
-        "438:8 — Notes textual variant between our Gemara and Rambam regarding chametz in a pit, explaining why Beis Yosef followed Rambam stringently on ceiling beam but leniently on pit via Tur."
+        "438:8 — Notes textual variant between our Gemara and Rambam regarding chametz in a pit, explaining why Rav Yosef Karo (Beis Yosef/Shulchan Aruch) followed Rambam stringently on ceiling beam but leniently on pit via Tur."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
