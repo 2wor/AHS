@@ -6168,6 +6168,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 451,
+      "expected_source_seif_count": 52,
+      "completed_verified_seif_count": 52,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:451",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0451.md",
+      "output_sha256": "f29da6b35fcdc5a165d163b78993366487867ebb7a8ddafa23667607cfbad489",
+      "source_he_words": 6794,
+      "kitzur_he_words": 4604,
+      "he_compression_pct": 67.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "451:4 — Disputed Rambam ch. 5 reading on hot chametz in a keli sheni (Maggid Mishneh and Rav Yosef Karo in Beis Yosef forbid keli sheni vs. Tur permitting and Magen Avraham s.k. 3 reading Rambam as iruy from keli rishon), with custom following Rashba stringency against hag’alah.",
+        "451:15-16 — Aruch HaShulchan reconciles Tur, Rav Yosef Karo (Shulchan Aruch 451:5), and Levush writing keli rishon for pots and stirring spoons via his YD 68 and OC 318 principle subsuming on-fire and off-fire, ruling practically that on-fire use requires on-fire hag’alah (noting Bach doubt on glowing stones in Magen Avraham s.k. 18).",
+        "451:8, 451:38 & 451:47 — Aruch HaShulchan candidly notes unfamiliarity with kuvya/pidlia vessels (451:8), steam mills and their terminology (451:38), and barnis varnish (451:47).",
+        "451:40 — Aruch HaShulchan explains Apei Ravrevei intended the same as Eliyah Rabbah (nullification 1-in-2 when mixed with earlier matzos), resolving Magen Avraham s.k. 37 puzzlement.",
+        "451:46 — Printed Sefaria source preserves textual emendation כלי (זכוכית) [חרס] in quoting Rav Yosef Karo (Shulchan Aruch 451:23) that glass-glazed earthenware (paliva) has the law of earthenware.",
+        "451:50 — Aruch HaShulchan clarifies Rema (451:26) barring hag’alah/iruy for glass applies only to hot chametz use (consistent with YD 135 on cold yein nesech), permitting 3-day iruy for all glass drinking vessels including hot-drink glasses and yein saraf shot glasses while excluding long-term yein saraf storage bottles."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"

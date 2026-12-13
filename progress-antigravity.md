@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 451, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 451:1
-- **Completed simanim:** Orach Chaim 242–450 (209 / 456 simanim)
-- **Verified se’ifim total:** 3,056 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 1,233 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
+- **Current target:** Orach Chaim, Siman 452, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 452:1
+- **Completed simanim:** Orach Chaim 242–451 (210 / 456 simanim)
+- **Verified se’ifim total:** 3,108 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 1,285 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
 - **Last 100-se’if editorial consistency check:** Passed #31 (Session 5 Check #13) at 1,233 se’ifim (Simanim 447–450, 92 se’ifim: 40.1%–56.6% compression, 1.25–1.31 EN/HE parity, 0 Shemos/attribution/formatting defects; next check #32 due at <=1,333 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–450 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–450 verified identical (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–451 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–451 verified identical (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -244,6 +244,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0448.md` — Orach Chaim Siman 448 (28/28 se’ifim verified; SHA-256 `3d8882ffe751f534bae06749eaa09a26323417761ace6d84b11d93bf85090ca2`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0449.md` — Orach Chaim Siman 449 (4/4 se’ifim verified; SHA-256 `ca3d789b3885e1292ba117890fd72f609679e4b367aad7bac20258d3c64ee12e`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0450.md` — Orach Chaim Siman 450 (15/15 se’ifim verified; SHA-256 `a64fb1a15f1351b4256235c6322c881d7405fa4a06eca1fb5ab999d675308bc4`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0451.md` — Orach Chaim Siman 451 (52/52 se’ifim verified; SHA-256 `f29da6b35fcdc5a165d163b78993366487867ebb7a8ddafa23667607cfbad489`).
 
 ## Material source anomalies & open questions
 
@@ -521,8 +522,9 @@
 - **Siman 447 remediation (45 se’ifim):** Eliminated 40.1% over-compression and 100% bold-only subheadings (now 59.9%, parity 1.37, R+C 58.6%); unpacked explanatory-only 447:2–4, 12–13, 15, 25, 27, 29, 44; restored Rambam/Ran, Rosh vs Rashi, Arizal, Tur YD 105 & Magen Avraham s.k. 2 folded-matzah analysis (447:1–9), Rema 447/451/467 reconciliation, all four Aruch HaShulchan refutations of Ra’avyah + Gra s.k. 21 Nedarim 76a (447:12–17), Shabbos 62b aroma proof (447:20), herring/vinegar/boser/olives/R. Shimon disputes (447:23–45), and explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`7a0aa9c`).
 - **Siman 448 remediation (28 se’ifim):** Eliminated 41.8% over-compression and 100% bold-only subheadings (now 65.6%, parity 1.36, R+C 62.5%); explanatory-only 448:5, 7, 9, 12, 15–16, 24; fixed Tashbetz 2:197->2:199 typo and 448:13 brahe distillery mash; restored Sha’agas Aryeh §90 rebuttal (448:2), Or Zarua §246/Hagahos Asheri 13th vs 14th (448:6), Mekor Chaim s.k. 9 Nedarim ch. 4 (448:8), omitted post-Pesach feeding ban (448:10), Terumos shom vs socher & Shabbos 139b proofs (448:11–13), 448:18 Siman 440:14 note, full 448:21–28 sales/kinyanim/key/Radvaz/harsha’ah details, and explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`c98bfe8`).
 - **Siman 449 remediation (4 se’ifim):** Unpacked 0% R+C bold-only structure into clean Halacha/Rationale/Conditions (now 66.1%, parity 1.35, R+C 66.7%); explanatory-only 449:2–3; restored full Rabbeinu Chananel vs Rav Hai/Rashi shop analysis (449:1–2), Ra’avad Tamim De’im §245 & Chok Yaakov refutations (449:3), Siman 446 basar basra & road-found chametz sfek sfeika with Mekor Chaim (449:4), and explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`528f665`).
-- **Siman 450 remediation (15 se’ifim):** Eliminated 45.2% over-compression and 100% bold-only subheadings (now 62.3%, parity 1.40, R+C 53.3%); explanatory-only 450:13; fixed 450:6 garbled Hebrew/EN mismatch and aligned with 450:9; fixed 450:3 Shabbos daily operation & 450:11 wording; restored milveh le-hotza’ah & shevi’is AZ ch. 5 (450:1), chok ha-mesharesim & Taz (450:2), Siman 245/443/Taz s.k. 3 AZ 62a resolutions (450:3–5), literal ש״י (450:10), full infant sucharikes care & CM 209:16/siluk (450:14–15), and explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`PENDING`).
+- **Siman 450 remediation (15 se’ifim):** Eliminated 45.2% over-compression and 100% bold-only subheadings (now 62.3%, parity 1.40, R+C 53.3%); explanatory-only 450:13; fixed 450:6 garbled Hebrew/EN mismatch and aligned with 450:9; fixed 450:3 Shabbos daily operation & 450:11 wording; restored milveh le-hotza’ah & shevi’is AZ ch. 5 (450:1), chok ha-mesharesim & Taz (450:2), Siman 245/443/Taz s.k. 3 AZ 62a resolutions (450:3–5), literal ש״י (450:10), full infant sucharikes care & CM 209:16/siluk (450:14–15), and explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`16976fc`).
+- **Siman 451 (52 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 5: 1,285/1,500 (total workstream: 3,108/5,467; 210/456 simanim).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 451, Se’if 1 (52 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 452, Se’if 1 (20 se’ifim in the authoritative export).
