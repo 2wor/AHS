@@ -6414,6 +6414,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 459,
+      "expected_source_seif_count": 16,
+      "completed_verified_seif_count": 16,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:459",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0459.md",
+      "output_sha256": "f3112bb0630fd8ef64cf35e732a0c313a30fbfaec44f756ac7848ba42851d3db",
+      "source_he_words": 1901,
+      "kitzur_he_words": 1197,
+      "he_compression_pct": 63.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "459:1 — Pinned Sefaria export cites Yoma 28a (\"יומא כח א\"), whereas 455:5 and the standard Bavli print Yoma 28b; preserved literally without silent alteration, alongside Aruch HaShulchan's northern-climate bedi'eved leniency.",
+        "459:5 — Pinned Sefaria export prints duplicate folio \"מו מו א\" for Pesachim 46a and prints \"לשתים עשרה מינוטין שני אלפים אמה ושתים עשרה אמה\" (for 18 minutes / ~2,016 amos at ~112 amos/min); edition prints clean folio \"מ״ו ע״א\" while transparently documenting the pinned printed variants.",
+        "459:13 — Aruch HaShulchan explicitly notes unfamiliarity with Magen Avraham s.k. 13's mention of a sheet (\"ומה שכתב מסדין – לא ידענו מה הוא\"); preserved literally."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
