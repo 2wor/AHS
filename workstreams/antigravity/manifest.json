@@ -6109,7 +6109,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -6121,10 +6121,10 @@
       "completed_verified_seif_count": 4,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:449",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0449.md",
-      "output_sha256": "0d03adcddb4e23b51b92890588cae305c810eada110bcfc1ea1f054fe0459471",
+      "output_sha256": "ca3d789b3885e1292ba117890fd72f609679e4b367aad7bac20258d3c64ee12e",
       "source_he_words": 401,
-      "kitzur_he_words": 227,
-      "he_compression_pct": 56.6,
+      "kitzur_he_words": 265,
+      "he_compression_pct": 66.1,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -6132,12 +6132,12 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "449:2-4 — Aruch HaShulchan reconciles Rabbeinu Chananel vs Rashi/Rav Hai texts by distinguishing chametz merchandise from non-chametz merchandise, and explains Rif/Rambam/Rosh omission by following the last user (halachah ke-basra per Siman 446)."
+        "449:2–4 — Aruch HaShulchan reconciles Rabbeinu Chananel vs Rav Hai/Rashi texts by distinguishing non-chametz vs chametz merchandise, rejects both Ra’avad (Tamim De’im §245) and Chok Yaakov explanations of the Rif/Rambam/Rosh omission, and explains the omission via following the last user (halachah ke-basra per Siman 446), plus applying a sfek sfeika for road-found chametz."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }

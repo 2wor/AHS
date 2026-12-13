@@ -3,23 +3,31 @@
 ## סעיף 1 / Se’if 1
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **חנות של ישראל וסחורתה שלו ופועליה אינם יהודים, או להיפך, ונמצא בה חמץ אחר הפסח (פסחים ל׳ ע״ב, טור): נחלקו הגירסאות — לגירסת רבינו חננאל הולכים אחר הפועלים (אינם יהודים מותר אף באכילה, ישראלים אסור); ולגירסת רב האי גאון ורש״י הולכים אחר בעל החנות.**
-- **EN** — **Regarding a Jew’s shop with non-Jewish workers (or vice versa) where chametz is found after Pesach (Pesachim 30b; Tur), textual readings differ: Rabbeinu Chananel follows the workers (non-Jewish workers — permitted even to eat; Jewish workers — forbidden), whereas Rav Hai Gaon and Rashi follow the shopkeeper.**
+- **HE** — **חנות וסחורת ישראל עם פועלים אינם יהודים — חמץ שנמצא שם אחר הפסח מותר אף באכילה (תולים בפועלים); וחנות וסחורת אינו יהודי עם פועלים ישראלים — אסור (גירסת רבינו חננאל בפסחים ל׳ ע״ב וטור).**
+- **EN** — **In a Jew’s shop selling his merchandise with non-Jewish workers, *chametz* found there after Pesach is permitted even to eat (attributed to the workers); in a non-Jew’s shop and merchandise with Jewish workers, it is forbidden (per Rabbeinu Chananel’s reading in *Pesachim* 30b and the Tur).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — רב האי גאון ורש״י גורסים איפכא — שהולכים אחר בעל החנות.
+- **EN** — Rav Hai Gaon and Rashi preserve the opposite reading, following the shopkeeper rather than the workers.
 
 ## סעיף 2 / Se’if 2
 
-### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **מיישב בעל ערוך השולחן שאין הגירסאות חולקות בהכרח לדינא (כשאנו דנים שכולם אוכלים שם כל השנה): כשסחורת החנות עצמה אינה חמץ, הולכים אחר הפועלים שהם הרוב לעומת בעל החנות היחיד (גירסת רבינו חננאל); וכשסחורת החנות היא חמץ (פת ויין הנמכרים בה, כפירוש רש״י) הולכים אחר בעל החנות שסחורתו מרובה מאכילת הפועלים (גירסת רב האי ורש״י).**
-- **EN** — **The Aruch HaShulchan suggests the two readings need not conflict in law (assuming all eat there year-round): when the shop’s merchandise is not chametz, we follow the workers as the majority over the lone shopkeeper (Rabbeinu Chananel’s text); when the shop’s merchandise is chametz (bread and wine sold there, per Rashi), we follow the shopkeeper since his merchandise outweighs what workers eat (Rav Hai and Rashi’s text).**
+### טעם הדין / Rationale
+- **HE** — בעל ערוך השולחן מבאר שמיירי כשכולם אוכלים שם כל השנה (אלמלא כן הולכים אחר האוכל, ובאין אוכלים כלל אין אחר מי לילך). ואם כן, מאי חזית? לרבינו חננאל הולכים אחר הרוב (בעל החנות אחד והפועלים רבים). לרב האי ורש״י — שפירש פת ויין הנמכרים בתוכה — הולכים אחר סחורת החמץ, שמרובה מאכילת הפועלים. ומיישב שאין הגירסאות חולקות לדינא: לרבינו חננאל אין הסחורה חמץ, ולרש״י הסחורה חמץ (בית יוסף של רבי יוסף קארו, ב״ח וט״ז).
+- **EN** — The Aruch HaShulchan explains this assumes all eat there year-round (otherwise we would follow whoever eats there, and if none eat there neither could be followed). Why then prefer one side? On Rabbeinu Chananel’s reading we follow the majority, since the shopkeeper is one and the workers are many. On Rav Hai and Rashi’s reading—where Rashi specifies bread and wine sold inside—we follow the *chametz* merchandise, which exceeds what workers eat. He thus reconciles both readings in law: Rabbeinu Chananel addresses non-*chametz* merchandise, whereas Rashi addresses *chametz* merchandise (see Rav Yosef Karo’s *Beis Yosef*, *Bach*, and *Taz*).
 
 ## סעיף 3 / Se’if 3
 
-### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **הרי״ף, הרמב״ם והרא״ש השמיטו לגמרי דין זה; ובעל ערוך השולחן דוחה הן את פירוש הראב״ד (תמים דעים סימן רמ״ה) שהרי״ף החמיר מחמת חילופי הגירסאות (שאם כן היה פוסק כן להדיא), והן את דעת החוק יעקב ששתיהן לקולא (שאיך יחלקו מסברא על הברייתא), ומיישב בסעיף ד׳.**
-- **EN** — **The Rif, Rambam, and Rosh omitted this law entirely. The Aruch HaShulchan rejects both the Ra’avad’s explanation (Tamim De’im §245) that the Rif ruled stringently due to textual variants (had he done so, he would have stated it explicitly) and the Chok Yaakov’s view permitting both cases as a rabbinic doubt (since they would not arbitrarily reject a Baraisa), offering his own explanation in Se’if 4.**
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — הרי״ף, הרמב״ם והרא״ש השמיטו דין זה. הראב״ד (תמים דעים רמ״ה) פירש שהרי״ף החמיר מחמת חילופי הגירסאות — ובעל ערוך השולחן דוחהו שאם כן היה מביאו ופוסק לחומרא. חוק יעקב פירש להיפך ששתיהן לקולא כספק דרבנן — ונדחה, שאיך יחלקו מסברא על ברייתא שהביא הש״ס?
+- **EN** — The Rif, Rambam, and Rosh omitted this ruling entirely. The Ra’avad (*Tamim De’im* §245) explained the Rif ruled stringently due to the conflicting readings—which the Aruch HaShulchan rejects, as he would then have cited it and ruled stringently explicitly. *Chok Yaakov* explains conversely that both are lenient as a rabbinic doubt—also rejected, for how could they reject a Talmudic Baraisa purely by their own reasoning?
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **מבאר בעל ערוך השולחן שהרי״ף, הרמב״ם והרא״ש דחו ברייתא זו מהלכה לפי הכלל שבסימן תמ״ו שהולכים אחר האחרון, ולכן הולכים אחר האינו יהודי (בין כבעל חנות בין כפועל) שאכל חמץ כל ימי הפסח. המוצא חמץ בדרך אחר הפסח: אם יש לתלות שנעשה אחר הפסח — מותר אף באכילה, ואם לאו — אסור באכילה ומותר בהנאה (ב״ח ומג״א); ובעל ערוך השולחן מוסיף טעם דהוא ספק ספיקא (שמא של אינו יהודי, ושמא השליכו ישראל קודם הפסח והוי הפקר), דלא כחוק יעקב שתלה ברוב עוברי דרכים.**
-- **EN** — **The Aruch HaShulchan explains that the Rif, Rambam, and Rosh rejected that Baraisa as halacha because, per Siman 446, we follow the last user — here the non-Jew (whether owner or worker), who ate chametz throughout Pesach. If one finds chametz on the road after Pesach: if it can be attributed to post-Pesach baking, it is permitted even to eat; otherwise it is forbidden to eat yet permitted in benefit (Bach and Magen Avraham; against Chok Yaakov following majority of passersby, since there is a *sfek sfeika*: perhaps a non-Jew’s, and even if a Jew’s, perhaps discarded before Pesach as *hefker*; see Mekor Chaim).**
+- **HE** — **בעל ערוך השולחן מיישב שדחו ברייתא זו מהלכה לפי סימן תמ״ו (אזלינן בתר בתרא) — והולכים אחר האינו יהודי (בעל חנות או פועל), שאכל חמץ כל הפסח. המוצא חמץ בדרך אחר הפסח: אם יש לתלות שנעשה אחר הפסח — מותר אף באכילה, ואם לאו — אסור באכילה ומותר בהנאה (ב״ח ומגן אברהם).**
+- **EN** — **The Aruch HaShulchan explains they rejected that Baraisa as halacha per Siman 446 (following the last user)—so we follow the non-Jew (whether shopkeeper or worker), who ate *chametz* throughout Pesach. If one finds *chametz* on the road after Pesach: if it can be attributed to post-Pesach preparation, it is permitted even to eat; otherwise it is forbidden to eat yet permitted in benefit (*Bach* and *Magen Avraham*).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — חוק יעקב הולך אחר רוב עוברי דרכים; ותמה בעל ערוך השולחן דממה נפשך, אף אם של ישראל ודאי השליכו או איבדו קודם הפסח והווי הפקר, ואף בחשש שהשליך חמץ שעבר עליו הפסח יש ספק ספיקא — שמא של אינו יהודי ושמא השליכו ישראל קודם הפסח (מקור חיים שעורר מקצת מזה).
+- **EN** — *Chok Yaakov* follows the majority of passersby on the road; the Aruch HaShulchan questions this, as either way, even if a Jew’s, he surely discarded or lost it before Pesach making it *hefker*, and even fearing he discarded post-Pesach *chametz*, there is a double doubt (*sfek sfeika*)—perhaps a non-Jew’s, and even if a Jew’s, perhaps discarded before Pesach (see *Mekor Chaim*, who raised part of this).
