@@ -4,12 +4,12 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 452, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 452:1
-- **Completed simanim:** Orach Chaim 242–451 (210 / 456 simanim)
-- **Verified se’ifim total:** 3,108 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 1,285 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
-- **Last 100-se’if editorial consistency check:** Passed #31 (Session 5 Check #13) at 1,233 se’ifim (Simanim 447–450, 92 se’ifim: 40.1%–56.6% compression, 1.25–1.31 EN/HE parity, 0 Shemos/attribution/formatting defects; next check #32 due at <=1,333 se’ifim)
+- **Current target:** Orach Chaim, Siman 453, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 453:1
+- **Completed simanim:** Orach Chaim 242–452 (211 / 456 simanim)
+- **Verified se’ifim total:** 3,128 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 1,305 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
+- **Last 100-se’if editorial consistency check:** Passed #32 (Session 5 Check #14) at 1,305 se’ifim (Simanim 451–452, 72 se’ifim: 66.0%–67.8% HE compression, 1.40–1.43 EN/HE parity, 50.5%–68.3% R+C share [combined 55.5%], 0 Shemos/attribution/formatting defects; next check #33 due at <=1,405 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–451 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–451 verified identical (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–452 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–452 verified identical (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -245,6 +245,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0449.md` — Orach Chaim Siman 449 (4/4 se’ifim verified; SHA-256 `ca3d789b3885e1292ba117890fd72f609679e4b367aad7bac20258d3c64ee12e`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0450.md` — Orach Chaim Siman 450 (15/15 se’ifim verified; SHA-256 `a64fb1a15f1351b4256235c6322c881d7405fa4a06eca1fb5ab999d675308bc4`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0451.md` — Orach Chaim Siman 451 (52/52 se’ifim verified; SHA-256 `f29da6b35fcdc5a165d163b78993366487867ebb7a8ddafa23667607cfbad489`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0452.md` — Orach Chaim Siman 452 (20/20 se’ifim verified; SHA-256 `9de3da431a17ce869d402ec73d488043ad59c3b440edc4bdc1177d01f2f26533`).
 
 ## Material source anomalies & open questions
 
@@ -525,7 +526,8 @@
 - **Siman 450 remediation (15 se’ifim):** Eliminated 45.2% over-compression and 100% bold-only subheadings (now 62.3%, parity 1.40, R+C 53.3%); explanatory-only 450:13; fixed 450:6 garbled Hebrew/EN mismatch and aligned with 450:9; fixed 450:3 Shabbos daily operation & 450:11 wording; restored milveh le-hotza’ah & shevi’is AZ ch. 5 (450:1), chok ha-mesharesim & Taz (450:2), Siman 245/443/Taz s.k. 3 AZ 62a resolutions (450:3–5), literal ש״י (450:10), full infant sucharikes care & CM 209:16/siluk (450:14–15), and explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`16976fc`).
 - **Siman 451 (52 se’ifim):** Completed, QA passed, published and verified (`ec5e412`). Cumulative Session 5: 1,285/1,500 (total workstream: 3,108/5,467; 210/456 simanim).
 - **Dec. 12 Full Remediation QA Pass (Orach Chaim 436–451, 299 se’ifim; `pro`-tier):** Remediated 436–450 and drafted 451 from scratch against pinned Hebrew source (report in `workstreams/antigravity/qa/2026-12-12.md`). Combined metrics: `62.6%` HE compression (`58.2%–67.8%`), `1.39` EN/HE parity (`1.35–1.44`), `55.0%` `Rationale`+`Conditions` share (`82.6%` Rationale, `23.7%` Conditions), 0 meta-filler stubs, 0 bare `רבינו הבית יוסף` / `המחבר` usages, 0 Shemos/validator errors, 100% SHA-256 parity on primary and backup.
+- **Siman 452 (20 se’ifim):** Completed, QA passed, published and verified (`PENDING`). **Consistency Check #32 (Session 5 Check #14; Simanim 451–452, 72 se’ifim):** Passed (66.0%–67.8% HE compression, 1.40–1.43 EN/HE parity, 50.5%–68.3% R+C share [combined 55.5%], 0 Shemos/attribution/formatting defects, 100% cross-se’if & SHA-256 parity). Cumulative Session 5: 1,305/1,500 (total workstream: 3,128/5,467; 211/456 simanim).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 452, Se’if 1 (20 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 453, Se’if 1 (29 se’ifim in the authoritative export).

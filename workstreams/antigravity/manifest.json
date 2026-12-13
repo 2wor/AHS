@@ -6205,6 +6205,36 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 452,
+      "expected_source_seif_count": 20,
+      "completed_verified_seif_count": 20,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:452",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0452.md",
+      "output_sha256": "9de3da431a17ce869d402ec73d488043ad59c3b440edc4bdc1177d01f2f26533",
+      "source_he_words": 2623,
+      "kitzur_he_words": 1731,
+      "he_compression_pct": 66.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "452:1–3 — Aruch HaShulchan observes that Ran’s shem chametz explanation of Rif and Rambam is conceptually puzzling (yet binding), rejects Pri Chadash and Korban Nesanel (§38) requiring Avodah Zarah’s karid rationale, and resolves the apparent Rosh contradiction via Zevachim 97a and Siman 447:7 (mashehu vs. nosein ta’am bar nosein ta’am).",
+        "452:11–12 — Aruch HaShulchan defends Rema’s directive never to let boiling pause before the fifth hour against Magen Avraham s.k. 3, Chok Yaakov, Eliyah Rabbah, and Levush’s perplexing reading, explaining that continuous boiling prevents pre-prohibition re-absorption lechatchilah.",
+        "452:15 & 452:19 — Preserves both sides of the internal cross-reference nuance: Se’if 15 cites Taz s.k. 5 permitting a kosher pot and its water even for ben yomo while pointing to Se’if 19 barring ben yomo water use, whereas Se’if 19 cites Chok Yaakov s.k. 18 / Issur VeHeter and permits non-ben yomo water with sixty while noting Se’if 15 permitted even ben yomo."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
