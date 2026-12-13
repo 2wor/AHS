@@ -6264,6 +6264,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 454,
+      "expected_source_seif_count": 13,
+      "completed_verified_seif_count": 13,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:454",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0454.md",
+      "output_sha256": "12f0d6fe7d518b0b8b4dc905a1f8aef347dd84f36e7ac4a4b9d15398f6d42d87",
+      "source_he_words": 1503,
+      "kitzur_he_words": 973,
+      "he_compression_pct": 64.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "454:1–2 — Rashi interprets pas hadra'ah as pure subin (perplexing per Ran, as it is not bread for challah); Bach interprets Rashi as heavy subin fit for human consumption, while Rosh vs. Ran disagree on how to read Rif (pas hadra'ah pas subin).",
+        "454:3 — Pinned export lacks space in \"היא?ואפשר\"; Aruch HaShulchan notes Rishonim omitted the Baraisa excluding ashishah and Rema wrote only \"it is good\" because ashishah (1/6 eifah, ~two challah measures) cannot occur under Siman 456.",
+        "454:6 — Conflicting definitions of subin and mursan across Rashi (Shabbos ch. 7), Bartenura (Challah ch. 2), and Aruch/Rambam (Terumos 11:5)/Rosh, with common Pesach practice following the Aruch.",
+        "454:9 — Aruch HaShulchan expresses astonishment at Rav Yosef Karo ruling like Rambam in Siman 196 (no Birkas HaMazon on forbidden food) yet like Rosh here (validating matzah acquired by shinuy), while Maggid Mishneh implies Rambam also validates shinuy; left tzarich iyun (citing Magen Avraham ibid. s.k. 1).",
+        "454:10–11 — Yerushalmi Challah preserves bracketed halachah variant (הלכה ט [ה]) and three readings of ba-techilah vs. ba-sof (Rosh, Maggid Mishneh, and Aruch HaShulchan), plus Amoraim possibly disputing R. Oshaia via mitzvah ha-ba'ah ba-aveirah.",
+        "454:12 — Pinned Sefaria export contains raw unclosed wiki-link artifact \"[[שמות יב כ|שנאמר\" before Ex. 12:20 quote; edition preserves clean text and cites Ex. 12:20, while reconciling Rambam Ma'aser Sheni ch. 3 vs. Chametz U'Matzah ch. 6 via Lechem Mishneh."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
