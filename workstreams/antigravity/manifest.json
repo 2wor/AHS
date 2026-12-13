@@ -5927,7 +5927,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5939,10 +5939,10 @@
       "completed_verified_seif_count": 8,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:443",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0443.md",
-      "output_sha256": "28698d5dfe39424eb52f3b68e03e94288e4d827af09b6f6b55d42207b69d47e0",
+      "output_sha256": "02bad4ad2e301a54eecbd770adba81eb01676fe23be566758e2ca7c01bd76529",
       "source_he_words": 1111,
-      "kitzur_he_words": 529,
-      "he_compression_pct": 47.6,
+      "kitzur_he_words": 730,
+      "he_compression_pct": 65.7,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -5950,12 +5950,14 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "443:8 — Aruch HaShulchan critiques Beis Yosef 443:3 blanket leniency on proceeds of chametz after six hours, ruling like Rashi/Tosafos/Tur that proceeds are rabbinically forbidden to the seller, while permitting reliance on Beis Yosef/Pri Chadash in great financial loss per Grz."
+        "443:5 — Aruch HaShulchan explicitly rules halacha le-ma'aseh following Gra (Siman 459) and Gr\"z (Siddur) to calculate one-third of the day in sha'os zemaniyos from sunrise to sunset rather than dawn to nightfall, rejecting the yesh omerim fixed two-hour cutoff.",
+        "443:7 — Aruch HaShulchan rejects Magen Avraham s.k. 5 obligating custodian payment as non-primary (ve-eino ikar), ruling like Chok Yaakov s.k. 8 and Even HaOzer while noting Magen Avraham's uncertainty on an unsold mashkon.",
+        "443:8 — Aruch HaShulchan critiques Rav Yosef Karo (Shulchan Aruch 443:3 / Beis Yosef) permitting proceeds of chametz sold after six hours (suggesting he treated post-Pesach chametz lightly as a rabbinic knasa), rules primarily like Rashi, Tosafos (Chullin), and Tur that proceeds are rabbinically forbidden to the owner, rejects Chok Yaakov's money-vs-utensils distinction per Gr\"z, clarifies Magen Avraham s.k. 6 on prior meshichah against Mekor Chaim s.k. 7, and permits relying on Rav Yosef Karo and Pri Chadash solely in great financial loss (Gr\"z s. 12)."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
