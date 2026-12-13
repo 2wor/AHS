@@ -6137,7 +6137,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -6149,10 +6149,10 @@
       "completed_verified_seif_count": 15,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:450",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0450.md",
-      "output_sha256": "2b4b4acca40f127c494783e39e0099b8d250cdef4fea36a6e3ca3d5f17d6ecaf",
+      "output_sha256": "a64fb1a15f1351b4256235c6322c881d7405fa4a06eca1fb5ab999d675308bc4",
       "source_he_words": 2175,
-      "kitzur_he_words": 983,
-      "he_compression_pct": 45.2,
+      "kitzur_he_words": 1356,
+      "he_compression_pct": 62.3,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -6160,13 +6160,15 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "450:11 — Leaves as tzarich iyun Tur prohibition on renting chametz vessels unspecified vs. Rema custom to heat water in non-ben-yomo vessels, noting modern practice avoids all chametz vessels on Pesach even cold.",
-        "450:12-13 — Aruch HaShulchan defends Tur/Shulchan Aruch on servant credit meals (go eat and I pay) via rotzeh be-kiyumo, against Magen Avraham and Pri Chadash."
+        "450:6 & 450:9 — Se’if 6 (citing Chok Yaakov s.k. 8) permits renting an oven not for chametz even unspecified (and all the more so when stipulating non-chametz), whereas Se’if 9 (citing Magen Avraham s.k. 11) contrasts a general vessel with an oven requiring a matzah stipulation; both positions are preserved faithfully.",
+        "450:10 — Preserves Sha’arei Teshuvah s.k. 13 citation of ש״י (Sh”y) literally without unverified acronym expansion.",
+        "450:11 — Leaves as tzarich iyun Tur’s ban on renting chametz vessels unspecified vs. Rema’s custom to heat bathwater in non-ben-yomo vessels, noting modern practice avoids all chametz vessels on Pesach even cold (such as water pitchers).",
+        "450:12–13 — Aruch HaShulchan defends Tur/Shulchan Aruch on servant credit meals (go eat and I pay) via rotzeh be-kiyumo, against Magen Avraham, Pri Chadash, Chok Yaakov s.k. 11, Eliyah Rabbah, and Mekor Chaim s.k. 4."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
