@@ -6016,7 +6016,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -6028,10 +6028,10 @@
       "completed_verified_seif_count": 12,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:446",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0446.md",
-      "output_sha256": "ddb540def2672a91a48264df27c8033f807abc4e6f80e64b87c5df5b64e6119c",
+      "output_sha256": "c493cb3642f9b43780b06b26d52a35b228d0e82f83cbc5a7144e6cba5ba07374",
       "source_he_words": 1579,
-      "kitzur_he_words": 687,
-      "he_compression_pct": 43.5,
+      "kitzur_he_words": 986,
+      "he_compression_pct": 62.4,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -6039,13 +6039,13 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "446:5 — Aruch HaShulchan rejects muktzeh-only rationale for Rambam (Taz/Magen Avraham), explaining via biblical grinding/winnowing concerns.",
-        "446:9 — Records dispute on destroying chametz on second day Yom Tov (Magen Avraham/Taz lenient to cast in river/privy vs. Tur/Chok Yaakov/Eliyah Rabbah stringent)."
+        "446:5 — Aruch HaShulchan rejects Taz s.k. 3 and Magen Avraham s.k. 2 muktzeh-only rationale for Rambam (and shofar analogy), explaining via biblical grinding/winnowing/crumbling risks.",
+        "446:9 — Records dispute on destroying chametz on second day Yom Tov (Magen Avraham/Taz s.k. 4 lenient to cast in river, or privy per Aruch HaShulchan, vs. Tur/Chok Yaakov s.k. 5/Eliyah Rabbah s.k. 3 stringent)."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
