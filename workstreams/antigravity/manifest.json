@@ -5957,7 +5957,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5969,10 +5969,10 @@
       "completed_verified_seif_count": 17,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:444",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0444.md",
-      "output_sha256": "fb7b9a7727db995a218d8e569feae84dd7d65e6c15f33566f5df33f020ff8e18",
+      "output_sha256": "fb0d97e5268a139af005f89d54fc555de53b674ab45bd2621aa11bfad53a63b5",
       "source_he_words": 2298,
-      "kitzur_he_words": 1041,
-      "he_compression_pct": 45.3,
+      "kitzur_he_words": 1433,
+      "he_compression_pct": 62.4,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -5980,13 +5980,14 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "444:14 — Aruch HaShulchan leaves as tzarich iyun gadol Magen Avraham/Chok Yaakov/Mekor Chaim inferring from Rambam that guests other than the groom are included in betrothal meal.",
-        "444:17 — Notes as tzarich iyun why mental bitul suffices for dough before leavening rather than full hefker, suggesting it is treated like chametz since it is poised to leaven."
+        "444:2 — Aruch HaShulchan resolves Rif’s apparent contradiction between R. Elazar b. R. Tzadok and R. Elazar of Bartosa (puzzling to Ran, Rav Yosef Karo in Beis Yosef, and Taz s.k. 1) via terumah vs. chullin distinction as detailed in his Haggadah introduction.",
+        "444:14 — Aruch HaShulchan leaves as tzarich iyun gadol Magen Avraham s.k. 10, Chok Yaakov, and Mekor Chaim inferring from the Rambam that guests other than the groom are included in the betrothal meal exception.",
+        "444:17 — Aruch HaShulchan notes as tzarich iyun why mental bittul works before dough leavens instead of full hefker, suggesting it is treated like chametz since poised to leaven."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }

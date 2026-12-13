@@ -2,110 +2,162 @@
 
 ## סעיף 1 / Se’if 1
 
-### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **שנו במשנה (פסחים מ״ט ע״א) בי״ד שחל בשבת: לרבי מאיר מבערים הכול מלפני השבת, לחכמים בזמנן (בי״ד, בזרייה לרוח או השלכה לים), ולרבי אלעזר ברבי צדוק תרומה מלפני השבת וחולין בזמנן (דתרומה אין לה אוכלים הרבה — רש״י). ולכאורה הלכה כחכמים (רבים), אך ההלכה למעשה מתבארת בסעיף ב׳.**
-- **EN** — **Mishnah Pesachim 49a disputes the 14th falling on Shabbos: R. Meir says destroy everything before Shabbos; the Sages say at its regular time (on the 14th, by crumbling to the wind or casting into the sea); R. Elazar b. R. Tzadok says terumah before Shabbos and *chullin* at its regular time (terumah has few eaters; Rashi). Prima facie halacha would follow the Sages, but the actual ruling is explained in Se’if 2.**
+### טעם הדין / Rationale
+- **HE** — שנו במשנה (פסחים מ״ט ע״א) בי״ד שחל להיות בשבת: רבי מאיר אומר מבערים הכול מלפני השבת; חכמים אומרים בזמנן (בזרייה לרוח או הטלה לים, לא בשריפה שאסורה בשבת); רבי אלעזר ברבי צדוק אומר תרומה מלפני השבת וחולין בזמנן (לתרומה אין אוכלים הרבה, משא״כ חולין — רש״י — ומוטב לבער בי״ד). ולכאורה הלכה כחכמים, כיחיד ורבים הלכה כרבים.
+- **EN** — The Mishnah (*Pesachim* 49a) disputes the 14th falling on Shabbos: R. Meir says destroy everything before Shabbos; the Sages say at its regular time (by scattering to the wind or casting into the sea, not by burning which is forbidden on Shabbos); R. Elazar b. R. Tzadok says *terumah* before Shabbos and *chullin* at its regular time (*terumah* lacks many eaters unlike *chullin*—Rashi—and destroying on the 14th is preferable). Prima facie halacha should follow the Sages, as majority over an individual.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **להלכה (כהרמב״ם פ״ג ה״ג, הטור, השולחן ערוך והמנהג הפשוט): חל י״ד בשבת — בודקים החמץ בליל ערב שבת (ליל י״ג), מניחים במקום מוצנע רק כדי לאכול עד ארבע שעות בשבת, ומבערים השאר מלפני השבת; ואם נשאר חמץ אחר ארבע שעות — מבטלו וכופה עליו כלי עד מוצאי יום טוב הראשון ומבערו.**
-- **EN** — **In practice (Rambam 3:3, Tur, Shulchan Aruch, and universal custom): when the 14th falls on Shabbos, we search on Thursday night (night of the 13th), set aside in a concealed spot only enough chametz to eat until four hours on Shabbos, and destroy the rest before Shabbos; if chametz remains after four hours, one nullifies it, covers it with an inverted vessel until after the first day of Yom Tov, and destroys it then.**
+- **HE** — **להלכה (רמב״ם פ״ג ה״ג, טור, רבי יוסף קארו בשולחן ערוך והמנהג הפשוט) לא כמשנה: חל י״ד בשבת — בודקים בליל ערב שבת (ליל י״ג), מניחים במקום מוצנע רק כדי אכילה עד ד׳ שעות בשבת ומבערים השאר מלפני השבת; נשאר אחר ד׳ שעות — מבטלו וכופה כלי עד מוצאי יום טוב הראשון ומבערו.**
+- **EN** — **Halacha (Rambam 3:3, Tur, Rav Yosef Karo in the *Shulchan Aruch*, and universal custom) departs from the Mishnah: when the 14th falls on Shabbos, search on Thursday night (night of the 13th), conceal only enough to eat until four hours on Shabbos, and destroy the rest before Shabbos; if *chametz* remains after four hours, nullify it, invert a vessel until after the first day of Yom Tov, and destroy it then.**
 
 ### טעם הדין / Rationale
-- **HE** — סמכו על הברייתא (י״ג ע״א) ש״לא זזו משם עד שקבעו הלכה כן״ כרבי אלעזר בן יהודה איש ברתותא. (והרי״ף שפסק כראב״צ אף שפוסק כחכמים בחולין, מבאר בעל ערוך השולחן כבפתיחתו להגדה שעשה כן כי בתרומה הלכה כראב״צ וכרבי אלעזר איש ברתותא.)
-- **EN** — They relied on the Baraisa (13a) stating “they did not leave until they fixed the halacha thus” like R. Elazar of Bartosa. (As for the Rif ruling like R. Elazar b. R. Tzadok while following the Sages for *chullin*, the Aruch HaShulchan explains, as in his Haggadah introduction, that he did so because for terumah halacha follows R. Elazar b. R. Tzadok.)
+- **HE** — סמכו על הברייתא (י״ג ע״א) מרבי אלעזר בן יהודה איש ברתותא משום רבי יהושע ״לא זזו משם עד שקבעו הלכה כן״. ואף שאין למדים הלכה ממשנה וברייתא (נידה ז׳ ע״ב ורש״י; רשב״ם בבא בתרא ק״ל ע״ב; ירושלמי פאה פ״ב), כאן שהש״ס אמר ״עד שקבעו הלכה כן״ — הלכה ברורה היא.
+- **EN** — They relied on the Baraisa (13a) citing R. Elazar b. Yehudah of Bartosa in R. Yehoshua’s name: “they did not leave there until they established halacha accordingly.” Although one does not ordinarily decide halacha from a Mishnah or Baraisa (*Niddah* 7b and Rashi; *Rashbam*, *Bava Basra* 130b; *Yerushalmi Pe’ah* ch. 2), here the Talmud’s statement “until they established halacha accordingly” proves it is settled halacha.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — הרי״ף פסק כרבי אלעזר ברבי צדוק בחולין (שהוא כחכמים), וכתב משום שקאי רבי אלעזר איש ברתותא כוותיה — ונתקשו בו הר״ן, רבי יוסף קארו בבית יוסף והט״ז (סק״א). ובעל ערוך השולחן מיישב (כבפתיחתו להגדה): בחולין פוסק כחכמים, ונקט כרבי אלעזר ברבי צדוק כי בתרומה הלכה כמותו משום רבי אלעזר איש ברתותא; ואף שאין הרי״ף פוסק בתרומה, לא יכול לכתוב היפך הדין ולכן התחכם כן — וכן כוונת הר״ן.
+- **EN** — The Rif ruled like R. Elazar b. R. Tzadok for *chullin* (matching the Sages), explaining that R. Elazar of Bartosa aligns with him—which puzzled the Ran, Rav Yosef Karo in the *Beis Yosef*, and *Taz* (s.k. 1). The Aruch HaShulchan resolves (as in his Haggadah introduction): for *chullin* he rules like the Sages, yet phrased his ruling like R. Elazar b. R. Tzadok because for *terumah* halacha follows him via R. Elazar of Bartosa; though the Rif does not codify *terumah*, he could not write the opposite of the law and therefore ingeniously ruled thus—matching the Ran’s intent.
 
 ## סעיף 3 / Se’if 3
 
-### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **להטור יש טעם נוסף לדחות את המשנה: לשיטתו ברש״י (כדלקמן סימן תמ״ה, דלא כהרא״ש) שביעור חמץ הוא דווקא בשריפה אפילו קודם זמנו, ממילא אי אפשר לבער בשבת ומוכרח לבער בערב שבת בשריפה — וזהו שהביא הטור כאן ״וכן הורה רש״י לבער הכול מלפני השבת״ כראיה לשיטתו בסימן תמ״ה.**
-- **EN** — **For the Tur there is an additional reason to set aside the Mishnah: on his understanding of Rashi (Siman 445, against the Rosh) that bi’ur chametz requires burning even before its time, bi’ur is impossible on Shabbos and must be done by burning on Friday — which is why the Tur cites here “and so Rashi ruled to destroy everything before Shabbos” as proof for his view in Siman 445.**
+### טעם הדין / Rationale
+- **HE** — להטור טעם נוסף לדחיית המשנה: לרבי יהודה שאין ביעור אלא שריפה אי אפשר בשבת. אף שהרמב״ם כחכמים ורש״י כרבי יהודה, חלקו בהבנת רש״י (סימן תמ״ה): להרא״ש רק בערב פסח צריך שריפה ולא קודם, ולהטור אף קודם זמנו צריך שריפה דווקא ומוכרח לבער בערב שבת; לכן הביא ״וכן הורה רש״י לבער הכול מלפני השבת״ כראיה לשיטתו בסימן תמ״ה (אם כי המפרשים פירשוהו אדלקמן).
+- **EN** — The Tur has another reason forcing him to reject the Mishnah: for R. Yehudah, who requires burning for *bi’ur*, Shabbos destruction is impossible. While the Rambam follows the Sages and Rashi follows R. Yehudah, the Rosh and Tur dispute Rashi’s view (Siman 445): the Rosh holds Rashi requires burning only on Erev Pesach, whereas the Tur holds Rashi requires burning specifically even beforehand, forcing Friday destruction; hence the Tur cited “and so Rashi ruled to destroy everything before Shabbos” to support his reading in Siman 445 (though commentators referred it to what follows).
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **ערב פסח שחל בשבת: בודקים החמץ ביום חמישי בערב בברכה ואומרים ״כל חמירא״, ומשיירים לליל ששי, לערב שבת ולשתי סעודות של שבת. סעודה שלישית אי אפשר בחמץ (כי היא אחר חצות) ולא במצה (שאיסורה בערב פסח במצה שיוצאים בה בלילה); ולכן יכול לקיימה במצה עשירה (הנילושה במי פירות, שאין יוצאים בה בלילה) וייזהר לאוכלה קודם שעה עשירית כדי שיאכל כזית מצה לתיאבון בלילה (כדלקמן סימן תפ״א).**
-- **EN** — **When Erev Pesach falls on Shabbos, we search Thursday night with a blessing, recite *kol chamira*, and set aside chametz for Thursday night, Friday, and two Shabbos meals. *Se’udah shelishis* cannot be with chametz (it is after midday) nor with regular matzah (forbidden on Erev Pesach); one may therefore fulfill it with *matzah ashirah* (kneaded with fruit juice, which does not fulfill the Seder mitzvah), taking care to eat it before the tenth hour so as to eat the Seder matzah with appetite (Siman 481).**
+- **HE** — **ערב פסח שחל בשבת: בודקים ביום חמישי לעת ערב בברכה, אומרים ״כל חמירא״, ומשיירים לליל שישי, לערב שבת ולשתי סעודות שבת. סעודה שלישית מותרת במצה עשירה הנילושה במי פירות, וייזהר לאוכלה קודם שעה עשירית (כסימן תפ״א).**
+- **EN** — **When Erev Pesach falls on Shabbos, search Thursday evening with a blessing, recite *kol chamira*, and retain *chametz* for Thursday night, Friday, and two Shabbos meals. *Se’udah shelishis* is permitted with *matzah ashirah* kneaded with fruit juice, eaten carefully before the tenth hour (Siman 481).**
+
+### טעם הדין / Rationale
+- **HE** — סעודה שלישית היא אחר חצות שאז אסור בחמץ, וסתם מצה אסורה בערב פסח; ואילו איסור מצה אינו אלא במצה שיוצאים בה בלילה ראשונה, משא״כ מצה עשירה שאינה ״לחם עוני״. ומשעה עשירית אסור לאכול כדי לאכול הכזית מצה לתיאבון בלילה.
+- **EN** — *Se’udah shelishis* takes place after midday when *chametz* is forbidden, and regular *matzah* is forbidden on Erev Pesach; the *matzah* ban covers only *matzah* valid for the first night’s mitzvah, unlike *matzah ashirah* which is not *lechem oni*. Eating is forbidden from the tenth hour so one eats the night’s *kazayis* of *matzah* with appetite.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **במדינותינו שאין מכינים מצה עשירה (סימן תס״ב) — מקיימים סעודה שלישית במיני פירות או בבשר ודגים (רמ״א; והקדים פירות כי בערב פסח אינם משביעים הרבה, וכן רבים נוהגים אצלנו במצה מבושלת אם כי היא משביעה). ויש אומרים לחלק סעודת שחרית לשתיים (מגן אברהם).**
-- **EN** — **In our regions where *matzah ashirah* is not prepared (Siman 462), one fulfills *se’udah shelishis* with fruits or meat and fish (Rema — listing fruits first because on Erev Pesach they are less filling; many also use cooked matzah, though it is filling). Some suggest splitting the morning meal into two (Magen Avraham).**
+- **HE** — **במדינותינו שאין נוהגים לאכול מצה עשירה (סימן תס״ב) — מקיים סעודה שלישית במיני פירות או בבשר ודגים (רמ״א; ורבים נוהגים במצה מבושלת), ויש מפסיקים סעודת שחרית לשתיים (מגן אברהם).**
+- **EN** — **In our regions where *matzah ashirah* is not eaten (Siman 462), one fulfills *se’udah shelishis* with fruits or meat and fish (Rema; many also use cooked *matzah*), while some split the morning meal into two (*Magen Avraham*).**
+
+### טעם הדין / Rationale
+- **HE** — מבאר בעל ערוך השולחן שאין כוונת הרמ״א לאסור מצה עשירה בערב פסח לפי המנהג (דאין טעם בזה), אלא כיון שאין מכינים אותה לפסח אין טורחים להכינה רק למאכל קטן כזה. הרמ״א הקדים פירות לבשר ודגים (אף שבשבת בשר ודגים עדיפים כסימן רצ״א) כדי שלא ישבע ויאכל מצה לתיאבון; ואולי לכן השמיט מצה מבושלת, שמשביעה הרבה כידוע בחוש.
+- **EN** — The Aruch HaShulchan explains that the Rema does not mean custom forbids eating *matzah ashirah* on Erev Pesach (which makes no sense); rather, since it is not prepared for Pesach, people do not trouble themselves solely for such a small meal. The Rema listed fruits before meat and fish (contrary to ordinary Shabbos preference in Siman 291) lest one become sated and lack appetite for *matzah*; perhaps for that reason he also omitted cooked *matzah*, which is empirically very filling.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **בזוהר מובא שרשב״י עסק בתורה במקום סעודה שלישית (מגן אברהם סק״ב). ובעל ערוך השולחן מבאר בפשיטות שבשבת ערב פסח בטלה לגמרי מצוות סעודה שלישית (בדומה ליום הכיפורים שחל בשבת, וכשופר ולולב שנדחו בשב ואל תעשה מפני גזירת דרבנן, ועוד שמצווה לאכול מצה לתיאבון), ולכן אין צורך כלל למלאותה בפירות או בבשר ודגים.**
-- **EN** — **The Zohar states that R. Shimon bar Yochai engaged in Torah study in place of *se’udah shelishis* (Magen Avraham s.k. 2). The Aruch HaShulchan explains clearly that on Shabbos Erev Pesach the mitzvah of *se’udah shelishis* is completely suspended (like Yom Kippur on Shabbos, and like shofar/lulav overridden passively by rabbinic decree, plus the mitzvah to eat matzah with appetite), so there is no need at all to substitute fruit or meat and fish.**
+- **HE** — **בזוהר שרשב״י עסק בתורה במקום סעודה שלישית (מגן אברהם סק״ב); ולדעת בעל ערוך השולחן הכול מילתא יתירתא, שבשבת זו בטלה לגמרי סעודה שלישית ואין צורך בפירות או בבשר ודגים.**
+- **EN** — **The *Zohar* relates that R. Shimon bar Yochai studied Torah instead of *se’udah shelishis* (*Magen Avraham* s.k. 2); in the Aruch HaShulchan’s view, all substitutes are superfluous, as *se’udah shelishis* is completely suspended on this Shabbos with no need for fruits or meat and fish.**
+
+### טעם הדין / Rationale
+- **HE** — מקשה בעל ערוך השולחן: אטו רשב״י לא יכול היה לקיימה באחד מאלה? אלא שבשבת זו לא נצטווינו על שלוש סעודות כשאי אפשר, כיום הכיפורים בשבת: אף אם איסור מצה בערב פסח דרבנן, מצינו מצוות עשה דאורייתא שנדחו בשב ואל תעשה מגזירת דרבנן (שופר ולולב בשבת), וכל שכן סעודה שלישית; ומאחר שאי אפשר בסעודה גמורה אין שייך למלאותה בדברים אחרים, ועוד שמצווה מהתורה לאכול מצה לתיאבון — ולכן עסק רשב״י בתורה.
+- **EN** — The Aruch HaShulchan asks: could R. Shimon bar Yochai not have eaten one of those options? Rather, we were not commanded on three meals when impossible, like Yom Kippur on Shabbos: even if the Erev Pesach *matzah* ban is rabbinic, full biblical positive mitzvos (like *shofar* and *lulav* on Shabbos) are overridden passively (*shev ve-al ta’aseh*) by rabbinic decrees, and all the more so *se’udah shelishis*. Once a full meal is impossible, substituting other foods is irrelevant, and moreover eating *matzah* with appetite is a biblical mitzvah—which is why R. Shimon bar Yochai studied Torah.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **אף שניתן לשרוף החמץ בכל יום ערב שבת, טוב לשרפו קודם חצות כשאר השנים כדי שלא יבואו לטעות בשאר השנים; ואין מבטלים אז פעם שנייה (כי עדיין צריך לאכול ממנו), אלא מבטלים בשבת אחר סעודת שחרית (ואף שלא נשאר חמץ בבית צריך לבטל כשאר השנים).**
-- **EN** — **Although one may burn chametz anytime on Friday, it is good to burn it before midday as in other years so people do not err in other years. One does not recite the second bitul then (since one still needs to eat chametz); rather, one recites it on Shabbos after the morning meal (and must nullify even if no chametz remains in the house, as in other years).**
+- **HE** — **טוב לשרוף החמץ בערב שבת קודם חצות כשאר שנים (אף שמותר כל היום). אין מבטלים אז פעם שנייה, אלא מבטלים בשבת אחר סעודת שחרית אף כשלא נשאר חמץ בבית.**
+- **EN** — **It is good to burn the *chametz* on Friday before midday as in other years (though permitted all day). One does not nullify a second time then; rather, one nullifies on Shabbos after the morning meal even if no *chametz* remains.**
+
+### טעם הדין / Rationale
+- **HE** — השריפה קודם חצות כדי שלא יטעו בשאר שנים; ואינו מבטל בערב שבת כי אי אפשר לומר ״דחזיתיה ודלא חזיתיה״ כשעדיין צריך לאכול (כבליל הבדיקה, סימן תל״ד).
+- **EN** — Friday burning before midday prevents errors in other years; skipping *bittul* on Friday avoids declaring “what I have seen and not seen” while still needing to eat (as at the night search, Siman 434).
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **אין מבשלים לשבת זו דייסא או פת צנומה השרויה בחמין (סוחארע״ס) וכיוצא בזה ממאכלי חמץ המתדבקים בכלים ויצטרך לשפשפם בחמין בשבת (טירחה יתירה שלא לצורך שבת); והמנהג שלא לבשל שום עיסה אלא אורז, קטניות או תפוחי אדמה, והעיגול (קוגל) עושים מקמח מצה וטומנים בקדירות חדשות של פסח ומערים לקערות חמץ. ואם עבר ובישל ונדבק החמץ — מדיחו מעט להעביר החמץ, שזהו צורך שבת.**
-- **EN** — **One does not cook porridge, soaked rusks (*suchares*), or similar chametz dishes that stick to pots for this Shabbos, as scrubbing them in hot water on Shabbos is excessive unnecessary exertion; the custom is to cook no dough dishes, only rice, legumes, or potatoes, and to make *kugel* from matzah meal in new Pesach pots, pouring into chametz bowls. If one transgressed and cooked food that stuck, one rinses it slightly to remove the chametz, which counts as a Shabbos need.**
+- **HE** — **אין מבשלים לשבת זו דייסא, פת צנומה השרויה בחמין (סוחארע״ס) או שום עיסה הנדבקת לכלים; מבשלים אורז, קטניות או תפוחי אדמה, ועיגול (קוגל) עושים מקמח מצה בקדירות חדשות לפסח ומערים לקערות חמץ. עבר ובישל ונדבק ואי אפשר לקנחו — מדיחו מעט להעביר החמץ.**
+- **EN** — **One does not cook porridge, soaked toasted bread (*suchares*), or any dough that sticks to pots; instead cook rice, legumes, or potatoes, and make *kugel* from *matzah* meal in new Pesach pots poured into *chametz* bowls. If one transgressed and food stuck beyond wiping, rinse slightly to remove *chametz*.**
+
+### טעם הדין / Rationale
+- **HE** — הדחה בחמין ושפשוף בשבת הוו טירחה יתירה שלא לצורך שבת ואסורות; משנדבק, הדחה מועטת מקרי ״צורך שבת״ כי אסור להניחו כך.
+- **EN** — Hot-water washing and scrubbing on Shabbos are forbidden *tircha yeseira* (not a Shabbos need); once stuck, slight rinsing counts as a “Shabbos need” since leaving *chametz* thus is forbidden.
 
 ## סעיף 9 / Se’if 9
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **אחר סעודת שחרית מנערים המפה בחצר במקום שאינו נקי (אף שמדינא מותר בבית שהפירורים נדרסים ובטלים), מקנחים הקערות באצבעות ומטמינים אותן עם כלי החמץ. נשאר פת — נותנו לאינו יהודי: במקום שאין רשות הרבים (וכל שכן בעירוב) מותר לומר לו שיילך עמו; ברשות הרבים אסור לומר לו להוציא ואף בלא אמירה אסור ליתן לו כמות רבה, אלא נותן לו מעט מעט בהערמה (כסימן שכ״ה). ואין אינו יהודי — מבטלו בלבו וכופה עליו כלי עד מוצאי יום טוב הראשון ומבערו.**
-- **EN** — **After the morning meal, shake the tablecloth in an unclean area of the courtyard (though strictly permitted indoors since crumbs are trampled), wipe bowls with one’s fingers, and store them away with chametz utensils. Leftover bread is given to a non-Jew: where there is no *reshus ha-rabim* (certainly with an *eiruv*), one may tell him to take it out; in a *reshus ha-rabim*, one may neither tell him to carry it out nor hand him a large amount, instead giving small portions unobtrusively (Siman 325). If no non-Jew is available, nullify it in one’s heart, cover it with a vessel until after the first day of Yom Tov, and destroy it then.**
+- **HE** — **אחר סעודת שחרית מנערים המפה בחצר במקום שאינו נקי ואין הולכים שם (לא בבית), מקנחים הקערות באצבעות ומטמינים עם כלי חמץ. נשאר פת — נותנו לאינו יהודי: בלא רשות הרבים (וכן בעירוב) אומר לו שיילך עמו; ברשות הרבים אסור לומר להוציאו (סימן שכ״ה) ולא ליתן כמות רבה, אלא נותן מעט מעט בהערמה. אין אינו יהודי — מבטלו בלבו וכופה כלי עד מוצאי יום טוב הראשון ומבערו.**
+- **EN** — **After the morning meal, shake the tablecloth in an unclean courtyard spot where people do not walk (not indoors), wipe bowls with one’s fingers, and hide them with *chametz* utensils. Give leftover bread to a non-Jew: outside a *reshus ha-rabim* (likewise with an *eiruv*), tell him to take it away; in a *reshus ha-rabim*, neither instruct him (Siman 325) nor give a large quantity, instead giving little by little via *ha’aramah*. Absent a non-Jew, nullify mentally, cover with a vessel until after the first day of Yom Tov, and destroy it.**
+
+### טעם הדין / Rationale
+- **HE** — מדינא מותר בבית שהפירורים נדבקים ברגלים, נדרסים ובטלים בלא שיעור, אך אין עושים כן. קינוח קערות מפני הכיעור ואינו טירחה. במעט מעט נראה שאינו חושש שייאכל כאן, וכשהאינו יהודי מוציאו — אדעתא דנפשיה קעביד.
+- **EN** — Strictly speaking indoors is permitted because crumbs stick to feet, are trampled, lack a *shi’ur*, and are nullified, yet one refrains. Wiping bowls prevents unsightliness without exertion. Giving small portions makes one seem unconcerned if eaten inside, so if the non-Jew takes it out he acts on his own accord (*ada’ta de-nafshei*).
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **שכח ליטול חלה מערב שבת זו — אי אפשר להפריש אחר האכילה כבכל שבת בחו״ל כיון שאי אפשר להניח חמץ; לכן כתבו הגדולים שאסור לאכול הפת (מגן אברהם סימן תק״ו). ויש מתירים בשעת הדחק (כיון שאין תקנה אחרת, ובהכרח לסמוך על זה) לשייר מקצת פת במחשבה לחלה בלא ברכה ולקרוא לכהן קטן שלא ראה קרי לאוכלה (שערי תשובה בשם פנים מאירות ויעב״ץ). וכתבו שלא להאריך בתפילה בשבת זו כדי שלא לאחר זמן האכילה (חוק יעקב סק״ט בשם ספר חסידים).**
-- **EN** — **If one forgot to separate challah before this Shabbos, one cannot eat and separate afterward as on ordinary Shabbosos outside Israel since chametz cannot be left over; major authorities therefore forbid eating the bread (Magen Avraham Siman 506). Some permit in this predicament (and one must perforce rely on this) leaving a piece aside mentally as challah without a blessing and calling a minor Kohen who has not had a seminal emission to eat it (Sha’arei Teshuvah citing Panim Me’iros and Ya’avetz). One should not prolong prayers on this Shabbos so as not to miss the eating deadline (Chok Yaakov s.k. 9 citing Sefer Chasidim).**
+- **HE** — **שכח ליטול חלה מערב שבת זו — כתבו הגדולים שאסור לאכול הפת (מגן אברהם סימן תק״ו), אך לפסק בעל ערוך השולחן בהכרח לסמוך על המתירים לשייר מקצת במחשבה לחלה בלא ברכה ולקרוא לכהן קטן שלא ראה קרי ולאוכלה (שערי תשובה בשם פנים מאירות ויעב״ץ). ואין מאריכים בתפילה בשבת זו (חוק יעקב סק״ט בשם ספר חסידים).**
+- **EN** — **If one forgot to separate *challah* before this Shabbos, major authorities forbid eating the bread (*Magen Avraham* Siman 506), yet the Aruch HaShulchan rules one must perforce rely on those permitting setting aside a bit mentally as *challah* without a blessing and calling a minor Kohen who has not had a seminal emission to eat it (*Sha’arei Teshuvah* citing *Panim Me’iros* and *Ya’avetz*). Prayers are not prolonged on this Shabbos (*Chok Yaakov* s.k. 9 citing *Sefer Chasidim*).**
+
+### טעם הדין / Rationale
+- **HE** — בחלת חוץ לארץ אוכל ומפריש אחר כך, שכאן אי אפשר להניח חמץ ואין תקנה אחרת; ומקצרים בתפילה שלא לאחר זמן האכילה.
+- **EN** — Outside Israel one normally eats first and separates *challah* afterward, impossible here since *chametz* cannot remain and no other remedy exists; prayers are shortened not to miss the eating deadline.
 
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **לכשיבנה המקדש, בביעור תרומה בערב שבת ערב פסח (שגם הרי״ף מודה שמבער בי״ג): כתב הרמב״ם (פ״ג ה״ד) שלא יערב טהורה עם טמאה אלא שורף כל אחת לעצמה (טהורה, טמאה ותלויה). ומדייק בעל ערוך השולחן שלדעת הרמב״ם דווקא בי״ג קודם זמן איסורן שורף כל אחת לעצמה, אבל בכל ערב פסח בשעה שישית (שאיסורה מדרבנן כטומאת פיגול ונותר לבית הלל) נוטה דעתו ששורפים יחד (אלא שלא כתב זאת מפורש כיון שאינו מפורש בגמרא; עיין פסחים י״ד–ט״ו וכסף משנה).**
-- **EN** — **When the Temple is rebuilt, regarding burning terumah on Friday before Shabbos Erev Pesach (which even the Rif agrees is burned on the 13th): the Rambam (3:4) rules one must not mix pure and impure terumah, burning pure, impure, and doubtful separately. The Aruch HaShulchan infers that for the Rambam this separation applies specifically on the 13th before the prohibited hour, whereas on an ordinary Erev Pesach in the sixth hour (when its rabbinic prohibition parallels *piggul*/*nosar* for Beis Hillel) his view leans toward burning them together, though he did not state it explicitly as it is not explicit in the Gemara (see Pesachim 14a–15b and Kesef Mishneh).**
+- **HE** — **לכשיבנה המקדש, בביעור תרומה בערב שבת י״ג (שגם הרי״ף מודה שמבער בערב שבת ואינו משייר רק כדי שתי סעודות) — פוסק הרמב״ם (פ״ג ה״ד) שלא יערב טהורה בטמאה, אלא שורף טהורה, טמאה ותלויה כל אחת לעצמה.**
+- **EN** — **When the Temple is rebuilt, regarding destroying *terumah* on Friday the 13th (where even the Rif agrees one destroys on Friday, leaving only enough for two meals), the Rambam (3:4) rules one must not mix pure with impure, rather burns pure, impure, and doubtful (*teluyah*) separately.**
+
+### טעם הדין / Rationale
+- **HE** — מהגבלת הרמב״ם לי״ג משמע שבכל ערב פסח שורפים יחד — והניח רבי יוסף קארו בכסף משנה בצ״ע מהגמרא (י״ד ע״א), ועוד קשה למה לא פירש כן. מיישב בעל ערוך השולחן (וכבפתיחתו להגדה, ממחלוקת רבי אליעזר, רבי יהושע ורבי יוסי): אף שריהטא דסוגיא משמע שאף בכל ערב פסח שורפים בנפרד — אינו לדברי הכול, שהרי רבי יוחנן (ט״ו ע״ב) אומר שבשביעית שנאסרה מהתורה שורפים יחד שהאיסור כטומאה, ולבית הלל שם פיגול ונותר (טומאה דרבנן) נשרפים עם טמא דאורייתא — וממילא בשש שהאיסור דרבנן שורפים יחד; אלא שהרמב״ם אינו מביא מפורש דין שאינו מפורש בגמרא, אף שדעתו נוטה כן.
+- **EN** — Limiting this to the 13th implies pure and impure are burned together on an ordinary Erev Pesach—which Rav Yosef Karo in the *Kesef Mishneh* left *tzarich iyun* from the Gemara (14a), and why did the Rambam not state it explicitly? The Aruch HaShulchan resolves (as in his Haggadah introduction, via the dispute of R. Eliezer, R. Yehoshua, and R. Yose): although the *sugya*’s flow implies separate burning, that is not unanimous, for R. Yochanan (15b) states in the seventh hour (biblically forbidden) all agree they burn together as prohibition equals impurity, and for *Beis Hillel* there *piggul* and *nosar* (rabbinic impurity) burn with biblical impurity—so too in the sixth hour (rabbinic prohibition) they burn together; the Rambam refrained from stating explicitly what is not explicit in the Gemara, though his view leans thus.
 
 ## סעיף 12 / Se’if 12
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **היוצא מביתו ונזכר שיש לו חמץ בביתו (משנה פסחים מ״ט ע״א): א׳ הולך לדבר מצווה (לשחוט פסחו, למול בנו או לאכול סעודת אירוסין בבית חמיו) — אם יכול לחזור, לבער ולחזור למצוותו יחזור ויבער, ואם לאו מבטלו בלבו; ב׳ הולך להצלה מסכנת נפשות (מגייס, נהר, לסטים, דליקה או מפולת) — יבטל בלבו אפילו כשיש שהות; ג׳ הולך לשביתת הרשות — יחזור מיד אפילו כשאין שהות.**
-- **EN** — **One who left home and remembered he has chametz at home (Mishnah Pesachim 49a): (1) going for a mitzvah (slaying his Pesach offering, circumcising his son, or eating a betrothal meal at his father-in-law’s house) — if he has time to return, destroy it, and still fulfill the mitzvah, he returns; otherwise he nullifies it in his heart; (2) going to save lives (from troops, flood, bandits, fire, or collapse) — he nullifies in his heart even if he has time; (3) going for an optional matter — he returns immediately even without spare time.**
+- **HE** — **היוצא מביתו ונזכר בחמץ בביתו (משנה מ״ט ע״א) נחלק לשלושה: א׳ לדבר מצווה (לשחוט פסחו, למול בנו או לאכול סעודת אירוסין בבית חמיו) — יש שהות לחזור, לבער ולחזור למצוותו יחזור, ואין שהות יבטל בלבו; ב׳ להציל מסכנת נפשות (מגייס, נהר, לסטים, דליקה או מפולת) — אף ביש שהות לא יחזור ויבטל בלבו; ג׳ לשביתת הרשות — אף בדליכא שהות יחזור מיד.**
+- **EN** — **One who left home and remembered *chametz* at home (Mishnah 49a) falls into three categories: (1) for a mitzvah (slaying his Pesach offering, circumcising his son, or eating a betrothal meal at his father-in-law’s house) — if there is time to return, destroy it, and return to his mitzvah, he returns; otherwise he nullifies in his heart; (2) to save from mortal danger (troops, flood, bandits, fire, or collapse) — even with spare time he does not return, rather nullifies in his heart; (3) for an optional matter — even without spare time he returns immediately.**
 
 ## סעיף 13 / Se’if 13
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **בהולך לדבר מצווה אם כבר שעה שישית שאי אפשר לבטל — חייב לחזור ולבער אף שאין שהות כדי שלא יעבור ב״בל יראה״ (ואף לסוברים שאין ״בל יראה״ עד הלילה, עשה ד״תשביתו״ חמור שעובר בכל רגע, משא״כ מילה יכול למול עד הלילה; מגן אברהם סקי״ב). ובהולך להצלה ואי אפשר לבטל — אם ברי לו שיוכל להציל אחר כך יחזור, ואם יש ספק — ספק פיקוח נפש דוחה הכול, וכל שכן מת מצווה (שם).**
-- **EN** — **When going for a mitzvah and it is already the sixth hour when bitul is ineffective, he must return to destroy it even without spare time so as not to violate *bal yera’eh* (even on the view that *bal yera’eh* starts at night, the positive command of *tashbisu* is transgressed every moment, whereas circumcision can be performed until nightfall; Magen Avraham s.k. 12). When going to save lives and bitul is impossible, if he is certain he can still save afterward he returns, but if there is any doubt, even doubtful danger to life overrides everything, and all the more so a *meis mitzvah* (ibid.).**
+- **HE** — **בדבר מצווה בשעה שישית שאי אפשר לבטל — חוזר אף כשאין שהות שלא יעבור ב״בל יראה״ (מגן אברהם סקי״ב). ובהצלה כשאי אפשר לבטל — ברי לו שיציל אחר כך חוזר, ובספק — ספק פיקוח נפש דוחה כל המצוות, וכל שכן מת מצווה (שם).**
+- **EN** — **For a mitzvah in the sixth hour when *bittul* is impossible, he returns even without spare time lest he violate *bal yera’eh* (*Magen Avraham* s.k. 12). For rescue when *bittul* is impossible, if certain he can rescue afterward he returns; if doubtful, *safek pikuach nefesh* overrides all mitzvos, and all the more so a *meis mitzvah* (ibid.).**
+
+### טעם הדין / Rationale
+- **HE** — כשיכול לבטל אף שמדרבנן חייב לבער, בדבר מצווה אוקמוה אדאורייתא (שם). ואף למאן דאמר שעד הלילה אין ״בל יראה״ ורק עשה ד״תשביתו״, ״תשביתו״ חמור שעובר בכל רגע (שם), משא״כ מילה אף שעובר בכל יום, בהמשך היום אינו אלא זריזין מקדימים ויכול למול עד הלילה (ובהכרעת בעל ערוך השולחן, הדבר ברור ולא כמחצית השקל סקי״א שנדחק בזה).
+- **EN** — When *bittul* works, though rabbinically obligated to destroy, for a mitzvah they left it on Torah law (ibid.). Even on the view delaying *bal yera’eh* until night leaving only the positive command of *tashbisu*, *tashbisu* is stricter as a continuous moment-by-moment violation (ibid.), whereas circumcision—though violated each day—within this day involves only *zerizin makdimin* and can wait until nightfall (clear, as the Aruch HaShulchan notes, against *Machatzis HaShekel* s.k. 11’s strained explanation).
 
 ## סעיף 14 / Se’if 14
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **סעודת אירוסין שבמשנה (המותרת בערב שבת/יום טוב כשיש הכרח שאי אפשר לדחותה, כסימן רמ״ט סעיף ח׳) — מדובר דווקא בחתן ההולך לבית חמיו, אבל אחר צריך לחזור (ובעל ערוך השולחן מניח בצ״ע גדול על המגן אברהם סק״י, חוק יעקב ומקור חיים שהקלו מרמב״ם גם לאחר).**
-- **EN** — **The betrothal meal in the Mishnah (permitted on Erev Shabbos/Yom Tov when unavoidable, as in Siman 249:8) refers specifically to the groom going to his father-in-law’s house, whereas any other guest must return (the Aruch HaShulchan leaves as requiring great study the Magen Avraham s.k. 10, Chok Yaakov, and Mekor Chaim who inferred from the Rambam that others are included).**
+- **HE** — **סעודת אירוסין שבמשנה מיירי כשיש הכרח שאי אפשר לדחותה לאחר השבת (כסימן רמ״ט סעיף ח׳), ודווקא בחתן ההולך לבית חמיו (ושב לביתו); אבל אחר חייב לחזור.**
+- **EN** — **The betrothal meal in the Mishnah refers to an unavoidable meal that cannot be postponed until after Shabbos (Siman 249:8), and specifically to the groom going to his father-in-law’s house (and returning home); anyone else must return.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — בסימן רמ״ט נאסרה סעודת אירוסין בערב שבת מהירושלמי: המגן אברהם (סק״ט) תירץ שהאירוסין היו בו ביום, אך בעל ערוך השולחן מבאר שמיירי בהכרח כדקדוק ״בבית חמיו״. ומה שכתבו המגן אברהם (סק״י), חוק יעקב ומקור חיים שמרמב״ם משמע גם באחר — מעיר בעל ערוך השולחן שאינו רואה זאת ברמב״ם ופשיטא דאחתן קאי, ומניחו בצ״ע גדול.
+- **EN** — Siman 249 forbids Erev Shabbos betrothal meals from the *Yerushalmi*: *Magen Avraham* (s.k. 9) answered the betrothal occurred that day, whereas the Aruch HaShulchan explains it concerns necessity, matching “at his father-in-law’s house.” Regarding *Magen Avraham* (s.k. 10), *Chok Yaakov*, and *Mekor Chaim* inferring from the Rambam that others are included, the Aruch HaShulchan sees no such implication—it obviously refers to the groom—and leaves their view as *tzarich iyun gadol*.
 
 ## סעיף 15 / Se’if 15
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **אפילו ההולך ללמוד תורה אצל רבו נחשב לדבר הרשות לגבי ביעור חמץ וחייב לחזור מיד (טור וירושלמי: במצווה שאי אפשר לעשותה על ידי אחרים המעשה גדול מן התלמוד, וכסימן תל״א ויו״ד רמ״ו); אבל אם הניח במקומו מי שיבער החמץ — הולך ולומד. (ותמה בעל ערוך השולחן ומגן האלף על קושיית המגן אברהם סקי״ג מבית הפרס.)**
-- **EN** — **Even one going to study Torah with his teacher counts as optional relative to bi’ur chametz and must return immediately (Tur and Yerushalmi: for a mitzvah that cannot be performed by others, action takes precedence over study; see Siman 431 and Yoreh De’ah 246); if he left someone behind to destroy the chametz, he may go study. (The Aruch HaShulchan and Magen HaElef question Magen Avraham s.k. 13’s difficulty from passing through a *beis ha-peras*.)**
+- **HE** — **אפילו ההולך ללמוד תורה אצל רבו הוי דבר הרשות לגבי ביעור חמץ וחייב לחזור מיד (טור), אלא אם הניח במקומו מי שיבער.**
+- **EN** — **Even going to study Torah with one’s teacher counts as optional relative to *bi’ur chametz* and requires immediate return (Tur), unless one left someone behind to destroy it.**
+
+### טעם הדין / Rationale
+- **HE** — בירושלמי פירש ״שביתת הרשות״ כהולך לרבו או גדול ממנו, ושנה רבי: מצווה שאי אפשר על ידי אחרים — המעשה גדול מהתלמוד (ואפשר על ידי אחרים — התלמוד גדול), וכבר אסר הבבלי ללמוד בהגיע זמן הבדיקה (סימן תל״א; יורה דעה רמ״ו). ובעל ערוך השולחן מניח בצ״ע על המגן אברהם (סקי״ג) שהקשה ממעבר בית הפרס לתלמוד תורה — התם הותר ללימוד תמידי, לא ללימוד לשעה בזמן מצווה (וגם מגן האלף תמה עליו).
+- **EN** — The *Yerushalmi* defines *shevisas ha-reshus* as going to one’s teacher or superior, where Rebbi taught: for a mitzvah others cannot perform, action surpasses study (if others can, study surpasses action); likewise the Bavli forbids studying once *bedikas chametz* arrives (Siman 431; *Yoreh De’ah* 246). The Aruch HaShulchan questions (*tzarich iyun*) *Magen Avraham* s.k. 13’s difficulty from crossing a *beis ha-peras* to study—that permits ongoing study, not temporary study at a mitzvah’s hour (*Magen HaElef* also wondered at him).
 
 ## סעיף 16 / Se’if 16
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **כמה חמץ צריך להיות בבית כדי לחייבו לחזור? כביצה (שיעור חשוב); פחות מכביצה מבטלו בלבו ודיו (לא הטריחוהו חכמים). ופחות מכזית — אפילו לאחר זמן איסורו שאינו יכול לבטל אינו צריך לחזור, שאינו עובר עליו ב״בל יראה״ (מגן אברהם סקי״ד).**
-- **EN** — **How much chametz must be at home to obligate returning? An egg-volume (*kebeitzah*, a significant amount); for less than a *kebeitzah*, nullifying in his heart suffices (the Sages did not burden him). For less than a *kazayis*, even after the prohibited time when bitul is ineffective he need not return, as he does not violate *bal yera’eh* (Magen Avraham s.k. 14).**
+- **HE** — **השיעור המחייב לחזור הוא כביצה חמץ; פחות מכביצה מבטלו בלבו ודיו, ופחות מכזית אינו צריך לחזור אף לאחר זמן איסורו שאינו יכול לבטל (מגן אברהם סקי״ד).**
+- **EN** — **The quantity obligating return is a *kebeitzah* (egg-volume) of *chametz*; less than a *kebeitzah* is nullified mentally, and less than a *kazayis* requires no return even after the prohibited time when *bittul* fails (*Magen Avraham* s.k. 14).**
+
+### טעם הדין / Rationale
+- **HE** — כביצה שיעור חשוב ובפחות לא הטריחוהו חכמים; בפחות מכזית אינו עובר ב״בל יראה״.
+- **EN** — A *kebeitzah* is a significant measure below which the Sages did not burden him; less than a *kazayis* does not violate *bal yera’eh*.
 
 ## סעיף 17 / Se’if 17
 
 ### הלכה למעשה / Halacha L’Ma’aseh
-- **HE** — **הייתה לו עיסה בביתו והוא טרוד במקום אחר ומתיירא שמא תחמיץ — מבטלה בלבו קודם שתחמיץ (פסחים ז׳ ע״א, רש״י, רמב״ם פ״ג ה״י, טור ושולחן ערוך סעיף ח׳); אבל אם כבר החמיצה אין הביטול מועיל אלא קודם שעה שישית, ולאחר מכן חייב לילך ולבערה.**
-- **EN** — **If one has dough at home while occupied elsewhere and fears it may leaven, he nullifies it in his heart before it leavens (Pesachim 7a, Rashi, Rambam 3:10, Tur, and Shulchan Aruch 444:8); once it has leavened, bitul works only before the sixth hour, after which he must go destroy it.**
+- **HE** — **הייתה לו עיסה בביתו והוא טרוד ומתיירא שתחמיץ — מבטלה בלבו קודם שתחמיץ (ז׳ ע״א, רש״י, רמב״ם פ״ג ה״י, טור ורבי יוסף קארו בשולחן ערוך סעיף ח׳); החמיצה — מועיל ביטול רק קודם שש, ואחר כך ילך ויבער.**
+- **EN** — **If one had dough at home while occupied and fears it may leaven, he nullifies it mentally before it leavens (*Pesachim* 7a, Rashi, Rambam 3:10, Tur, and Rav Yosef Karo in the *Shulchan Aruch* 444:8); once leavened, *bittul* helps only before the sixth hour, after which he must go destroy it.**
 
 ### טעם הדין / Rationale
-- **HE** — בעל ערוך השולחן תמה בצ״ע מדוע מועיל ביטול בלב קודם שתחמיץ ולא בעי הפקר גמור (שהרי עדיין ברשותו היא), ומציע שאולי כיון שעומדת להחמיץ כחמץ דמי ומהני גילוי דעת.
-- **EN** — The Aruch HaShulchan notes as requiring study why mental bitul suffices before leavening rather than full *hefker* (since it is still his property), suggesting that because it is poised to leaven it is treated like chametz where mere disclosure of intent suffices.
+- **HE** — בעל ערוך השולחן תמה בצ״ע כסימן תל״א: ביטול חמץ מועיל מפני שאינו ברשותו, וקודם שתחמיץ היה צריך הפקר גמור! ומציין שבגמרא לא נאמר ביטול בלב אלא כך פירשו רש״י, הטור, רבי יוסף קארו והרמב״ם; ואולי כיון שעומדת להחמיץ כחמץ דמי ומהני גילוי דעת שלא יקנה אותו.
+- **EN** — The Aruch HaShulchan raises a *tzarich iyun* per Siman 431: *bittul* works for *chametz* because it is not in his ownership, so before leavening full *hefker* ought to be required! Noting the Gemara itself does not say “mental *bittul*” (that wording comes from Rashi, the Tur, Rav Yosef Karo, and the Rambam), he suggests perhaps since it stands poised to leaven it counts like *chametz*, where disclosure of intent suffices so he does not acquire it.
