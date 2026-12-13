@@ -5987,7 +5987,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5999,10 +5999,10 @@
       "completed_verified_seif_count": 11,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:445",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0445.md",
-      "output_sha256": "597b9a48c95dd733e77fb161b9ec93a1b360446e786d4a91c1c6efc62f68cd6b",
+      "output_sha256": "7c12c27210f99a5a5672157e9e779060ec8537f34dc3ebf65d52e435327ab289",
       "source_he_words": 1469,
-      "kitzur_he_words": 634,
-      "he_compression_pct": 43.2,
+      "kitzur_he_words": 940,
+      "he_compression_pct": 64.0,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -6010,12 +6010,13 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "445:6 — Notes differing interpretations of Rambam hard-chametz crumbling rule (Maggid Mishneh/Magen Avraham vs. Beis Yosef), advising crumbling for both."
+        "445:6 — Differing interpretations of Rambam hard-chametz crumbling rule (Maggid Mishneh/Magen Avraham s.k. 2 vs. Rav Yosef Karo in Beis Yosef), advising crumbling for both.",
+        "445:9 — Printed source cites Beitzah 31a and Chavos Yair s.k. 6 (expanding acronym ח״י) against ב״ה; context and Ba’er Heitev OC 445 s.k. 4 show this refers to Beitzah 39a and Chok Yaakov s.k. 6 disputing Ba’er Heitev (YD 142)."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }

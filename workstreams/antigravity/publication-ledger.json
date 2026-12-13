@@ -2633,15 +2633,15 @@
     {
       "section": "Orach Chaim",
       "siman": 444,
-      "commit_sha": "75e7099bee95d28e39b8ff19b46397e1858b31e1",
+      "commit_sha": "b635d3e63760185820c4c1ae94c0755d9f842ae4",
       "commit_message": "feat(orah-chaim): complete siman 444 [antigravity]",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0444.md",
-      "output_sha256": "fb7b9a7727db995a218d8e569feae84dd7d65e6c15f33566f5df33f020ff8e18",
+      "output_sha256": "fb0d97e5268a139af005f89d54fc555de53b674ab45bd2621aa11bfad53a63b5",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-11T06:12:39Z"
+      "verified_at_utc": "2026-12-13T03:36:24Z"
     },
     {
       "section": "Orach Chaim",
