@@ -6231,6 +6231,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 453,
+      "expected_source_seif_count": 29,
+      "completed_verified_seif_count": 29,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:453",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0453.md",
+      "output_sha256": "ce45d278fd253aef36c1217f90d0d56c9f06667d3c571707481e81786d1c1617",
+      "source_he_words": 3965,
+      "kitzur_he_words": 2374,
+      "he_compression_pct": 59.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "453:5 — Pinned export preserves variant brackets (ופולניא) [ופלוניא] for Poland (Polin); edition renders Poland cleanly.",
+        "453:8 — Rema cites aklizah seed, anis, and aliander, and Aruch HaShulchan explicitly notes unfamiliarity (\"ולא ידענו מה המה אלה\"), advising against excessive stringency per Chok Yaakov s.k. 9.",
+        "453:9 — Yerushalmi Challah contains disputed readings and divergent views on majority grain vs. ta'am dagan; Aruch HaShulchan also flags Pri Chadash as tzarich iyun per Mekor Chaim.",
+        "453:13–15 & 453:20–23 — Reconciles Rosh/Tur requiring lishmah shemirah from grinding (shifted from Gemara's kneading due to water mills, or viewing kneading-only as insufficient) with Rif/Rambam/Rav Hai Gaon reading Rava as guarding against chimutz for all seven days of Pesach, flagging tzarich iyun ketzas (453:22) on Tur/Ran quoting Rif as first-night-limited.",
+        "453:26 — Aruch HaShulchan reconciles animal sweat/mei peiros caution with Tur/Rabbeinu Peretz permitting mouse-bitten wheat (453:10) via drying prior to kneading, while maintaining lechatchilah prohibition.",
+        "453:29 — Pinned export cites Magen Avraham s.k. 23 alongside Chok Yaakov s.k. 26 and subsequently \"ibid. s.k. 14\" (corresponding to Magen Avraham s.k. 13–14); preserved literally without silent alteration, and reconciles Yerushalmi 3:1 (heating followed by water per Agur/Beis Yosef)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
