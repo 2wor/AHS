@@ -6557,6 +6557,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 464,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:464",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0464.md",
+      "output_sha256": "8afc82cc97a2c6b451614181fc8bf58f91754ce1e76005d4e7b2456637073bde",
+      "source_he_words": 202,
+      "kitzur_he_words": 125,
+      "he_compression_pct": 61.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "464:1 — Pinned Sefaria export prints \"כמו שפסקנו בשם בלישה\" (typo for \"שם בלישה\", referring to Siman 462); edition renders cleanly while preserving the exact cross-reference."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
