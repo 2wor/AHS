@@ -5804,7 +5804,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5816,10 +5816,10 @@
       "completed_verified_seif_count": 12,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:439",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0439.md",
-      "output_sha256": "e213490cc0faa68cebeffb4a44aa7f171ba07dd8ed3800c189ad8874bcf1e084",
+      "output_sha256": "9a498a1248e7d0bed03d2e970f9694b8a8359483f2db627afc002d8bc1c31041",
       "source_he_words": 1667,
-      "kitzur_he_words": 1738,
-      "he_compression_pct": 104.3,
+      "kitzur_he_words": 971,
+      "he_compression_pct": 58.2,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -5827,14 +5827,14 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "439:9 — Minor source typo in pinned export (ובאו שני בתים עכברים for ובאו שני עכברים); rendered faithfully as two mice.",
-        "439:11 — Aruch HaShulchan critiques Beis Yosef reading of Rambam on 10->9 loaves and aligns Rambam with Tur.",
-        "439:12 — Aruch HaShulchan advances novel reading of Rambam linking the entered-after-it clause to two searched houses to reconcile with safek al safek lo al."
+        "439:9 — Minor source typo in pinned export (ובאו שני בתים עכברים for ובאו שני עכברים); rendered faithfully as two mice; leaves as tzarich iyun what forced Rambam to read Pesachim 10a without bittul.",
+        "439:11 — Aruch HaShulchan critiques Rav Yosef Karo (Shulchan Aruch 439:3) reading of Rambam on 10->9 loaves and aligns Rambam with Tur.",
+        "439:12 — Aruch HaShulchan advances novel reading of Rambam linking entered-after-it clause to two searched houses to reconcile with safek al safek lo al."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
