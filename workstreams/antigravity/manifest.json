@@ -6385,6 +6385,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 458,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:458",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0458.md",
+      "output_sha256": "6d09bbb82ee66af1bacde03c82d5abc45a50c3b848b2ace182afd15e2bdafc22",
+      "source_he_words": 608,
+      "kitzur_he_words": 382,
+      "he_compression_pct": 62.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "458:1 — Pinned Sefaria export preserves ellipsis marks inside the Tur quotation; Mordechai (end of Pesachim ch. 1) and Or Zarua HaGadol (§250) conclude permissively.",
+        "458:3 — Pinned Sefaria export contains a misplaced period in \"אין טעם למנהג. זה ולכן באמת\"; edition renders the intended clause cleanly (\"אין טעם למנהג זה, ולכן באמת\")."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
