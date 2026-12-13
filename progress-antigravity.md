@@ -9,7 +9,7 @@
 - **Completed simanim:** Orach Chaim 242–450 (209 / 456 simanim)
 - **Verified se’ifim total:** 3,056 / 5,467 se’ifim
 - **Current session cumulative new se’ifim:** 1,233 / 1,500 (Session 5; planned clean stop at Siman 466 = 1,465/1,500)
-- **Last 100-se’if editorial consistency check:** Passed #30 (Session 5 Check #12) at 1,141 se’ifim (Simanim 442–446, 81 se’ifim: 43.2%–47.6% compression, 1.33–1.43 EN/HE parity, 0 Shemos/attribution/formatting defects; next check #31 due at <=1,241 se’ifim)
+- **Last 100-se’if editorial consistency check:** Passed #31 (Session 5 Check #13) at 1,233 se’ifim (Simanim 447–450, 92 se’ifim: 40.1%–56.6% compression, 1.25–1.31 EN/HE parity, 0 Shemos/attribution/formatting defects; next check #32 due at <=1,333 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
 
@@ -229,7 +229,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0433.md` — Orach Chaim Siman 433 (14/14 se’ifim verified; SHA-256 `7203e70c2a9f169d79e1b478d50f141b47ac9d7fd37dee7ebdcb0034e0b8ee91`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0434.md` — Orach Chaim Siman 434 (12/12 se’ifim verified; SHA-256 `2175e935f9eef0bd2cb0a7055bb404ceda11a7f2128f072eeaa9baae814379ee`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0435.md` — Orach Chaim Siman 435 (3/3 se’ifim verified; SHA-256 `5222efba4e486220cb734e03d35443d40cee6f60f948bb22a7711e7381ec30a9`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0436.md` — Orach Chaim Siman 436 (15/15 se’ifim verified; SHA-256 `92d73716ea8ada46b55509a28ba092f30caeb10e9aac3aa87c624183b85dacf2`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0436.md` — Orach Chaim Siman 436 (15/15 se’ifim verified; SHA-256 `6493448e8aba36a837b349a148c15e1e88e64dee82c1d519d4a4921efa593eec`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0437.md` — Orach Chaim Siman 437 (7/7 se’ifim verified; SHA-256 `02d7dc61056b25d4229a4de04754cf062604ea81986d8a72c2e633e7b75aaf14`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0438.md` — Orach Chaim Siman 438 (9/9 se’ifim verified; SHA-256 `bbee6065853d39531802a26fecb824b70871fbc48bc0e679dc5139a0cae9f1c6`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0439.md` — Orach Chaim Siman 439 (12/12 se’ifim verified; SHA-256 `e213490cc0faa68cebeffb4a44aa7f171ba07dd8ed3800c189ad8874bcf1e084`).
@@ -506,7 +506,8 @@
 - **Siman 447 (45 se’ifim):** Completed, QA passed, published and verified (`3f06a9e`). Cumulative Session 5: 1,186/1,500 (total workstream: 3,009/5,467; 206/456 simanim).
 - **Siman 448 (28 se’ifim):** Completed, QA passed, published and verified (`8d1cb84`). Cumulative Session 5: 1,214/1,500 (total workstream: 3,037/5,467; 207/456 simanim).
 - **Siman 449 (4 se’ifim):** Completed, QA passed, published and verified (`1b60899`). Cumulative Session 5: 1,218/1,500 (total workstream: 3,041/5,467; 208/456 simanim).
-- **Siman 450 (15 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 5: 1,233/1,500 (total workstream: 3,056/5,467; 209/456 simanim).
+- **Siman 450 (15 se’ifim):** Completed, QA passed, published and verified (`e4e42d4`). Cumulative Session 5: 1,233/1,500 (total workstream: 3,056/5,467; 209/456 simanim). **Consistency Check #31 (Simanim 447–450, 92 se’ifim):** Passed (40.1%–56.6% compression, 1.25–1.31 EN/HE parity, 0 defects).
+- **Siman 436 remediation (15 se’ifim):** Eliminated 103.8% bloat, meta-stubs, and duplicate subheadings (now 63.2%, parity 1.37); explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`PENDING`).
 
 ## Exact next action
 
