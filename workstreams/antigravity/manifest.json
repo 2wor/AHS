@@ -5867,7 +5867,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5879,10 +5879,10 @@
       "completed_verified_seif_count": 11,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:441",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0441.md",
-      "output_sha256": "28b1598c172e504f4778eb13a74bdf33e85f97fb4404b9ab065d4be766adf8a5",
+      "output_sha256": "a2b459d9d8e48cc54622165d183f7dcbe0ddc33f88390d33558f68da5f13fc35",
       "source_he_words": 1456,
-      "kitzur_he_words": 1529,
-      "he_compression_pct": 105.0,
+      "kitzur_he_words": 869,
+      "he_compression_pct": 59.7,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -5890,13 +5890,13 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "441:7 — Aruch HaShulchan leaves open Magen Avraham concern on repaying debt with issurei hanaah, citing Yerushalmi 2:2 that we do not compel financial loss.",
-        "441:11 — Aruch HaShulchan introduces tartei de-sasrei stringency for one relying on Rashi money-kinyan in mechirat chametz."
+        "441:7 — Aruch HaShulchan leaves open Magen Avraham concern on repaying debt with issurei hanaah, citing passive repayment and Yerushalmi 2:2 that we do not compel financial loss.",
+        "441:11 — Aruch HaShulchan introduces tartei de-sasrei stringency prohibiting taking mortgaged chametz for one relying on Rashi money-kinyan in mechirat chametz."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }

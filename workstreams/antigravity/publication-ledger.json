@@ -2581,15 +2581,15 @@
     {
       "section": "Orach Chaim",
       "siman": 440,
-      "commit_sha": "d8658bdd6b369610fcdd951d6ce4fdff1733f9a5",
+      "commit_sha": "55830cec1ca4473604b0529387dee754cc10773a",
       "commit_message": "feat(orah-chaim): complete siman 440 [antigravity]",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0440.md",
-      "output_sha256": "ab1e7049e34f82c4223081668fb45dd9263031fab2fd71f64627b24bbc0fb8f5",
+      "output_sha256": "b0e8ef07f3ea856bfe896d3eb237104e8305b5c2cde8a27ac23030aa7dbb084f",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-11T06:07:10Z"
+      "verified_at_utc": "2026-12-13T03:19:47Z"
     },
     {
       "section": "Orach Chaim",
