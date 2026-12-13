@@ -6076,7 +6076,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -6088,10 +6088,10 @@
       "completed_verified_seif_count": 28,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:448",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0448.md",
-      "output_sha256": "2570ffa71862e6f2200cd277329da8e65dc8709c15f16f5d5fb1f527aed2d8df",
+      "output_sha256": "3d8882ffe751f534bae06749eaa09a26323417761ace6d84b11d93bf85090ca2",
       "source_he_words": 4241,
-      "kitzur_he_words": 1772,
-      "he_compression_pct": 41.8,
+      "kitzur_he_words": 2780,
+      "he_compression_pct": 65.6,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -6099,17 +6099,17 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "448:2 — Rejects Shaagas Aryeh 90 leniency on Jew share in joint Jew/non-Jew chametz.",
-        "448:6 — Notes Yerushalmi 2:2 and Or Zarua 246 read abandoned on the 13th (versus Rosh 2:4 reading 14th), and rejects Or Zarua suggestion to abandon intending to reacquire.",
-        "448:8-9 — Rules combining bitul with shogeg/anus is permitted in benefit (supported by Tashbetz 2:197).",
-        "448:13 — Strictly forbids feeding chametz to animals on Jew premises via mechirat chametz as overt haaramah (haaramah de-muchacha).",
-        "448:18 — Cross-reference in source prints סימן תמה for the specific-corner rule actually treated in סימן תמ סעיף יד; preserved with accurate pointer.",
-        "448:25 — Advances original ship-Tosefta explanation of why matanah al menas lehachazir fails when recipient does not remove chametz home."
+        "448:2 — Rejects Sha’agas Aryeh §90 leniency on Jew share in joint Jew/non-Jew chametz.",
+        "448:6 — Notes Yerushalmi 2:2 and Or Zarua §246 read abandoned on the 13th (versus Rosh 2:4 reading 14th), and marks Or Zarua/Hagahos Asheri 7th-hour hefker suggestion tzarich iyun gadol before citing Or Zarua’s self-rejection from Chullin ch. 1.",
+        "448:8–9 — Rules combining bittul with shogeg/anus permits benefit (supported by Tashbetz 2:199, correcting prior draft typo 2:197).",
+        "448:13 — Strictly forbids feeding chametz to animals on Jew premises via mechirat chametz as overt ha’aramah (Shabbos 139b; CM 241:9), distinguishing cattle kept at non-Jew’s distillery mash (brahe).",
+        "448:18 — Cross-reference in source prints סימן תמה for the specific-corner rule actually treated in סימן תמ סעיף יד (440:14); preserved with transparent note.",
+        "448:24–25 — Rejects Radvaz and Mekor Chaim s.k. 6 on matanah al menas lehachazir and advances original ship-Tosefta pitumei mili explanation while upholding early authorities’ stringency in practice."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
