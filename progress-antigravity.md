@@ -233,7 +233,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0437.md` — Orach Chaim Siman 437 (7/7 se’ifim verified; SHA-256 `441192d8ba1ea6c535171813bbc2e7da9e0a5eec03901fb955086b576eed2892`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0438.md` — Orach Chaim Siman 438 (9/9 se’ifim verified; SHA-256 `65b1ed4ab41b7d48189076a08332d242d459bc12b4718b8a89506540bab62f50`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0439.md` — Orach Chaim Siman 439 (12/12 se’ifim verified; SHA-256 `9a498a1248e7d0bed03d2e970f9694b8a8359483f2db627afc002d8bc1c31041`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0440.md` — Orach Chaim Siman 440 (20/20 se’ifim verified; SHA-256 `ab1e7049e34f82c4223081668fb45dd9263031fab2fd71f64627b24bbc0fb8f5`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0440.md` — Orach Chaim Siman 440 (20/20 se’ifim verified; SHA-256 `b0e8ef07f3ea856bfe896d3eb237104e8305b5c2cde8a27ac23030aa7dbb084f`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0441.md` — Orach Chaim Siman 441 (11/11 se’ifim verified; SHA-256 `28b1598c172e504f4778eb13a74bdf33e85f97fb4404b9ab065d4be766adf8a5`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0442.md` — Orach Chaim Siman 442 (33/33 se’ifim verified; SHA-256 `ffb99c5ca6dbef8849152e12b78b49c725fbb679fd4ab5a4e1672cd847d53274`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0443.md` — Orach Chaim Siman 443 (8/8 se’ifim verified; SHA-256 `28698d5dfe39424eb52f3b68e03e94288e4d827af09b6f6b55d42207b69d47e0`).
@@ -510,7 +510,8 @@
 - **Siman 436 remediation (15 se’ifim):** Eliminated 103.8% bloat, meta-stubs, and duplicate subheadings (now 63.2%, parity 1.37); explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`ee4036b`).
 - **Siman 437 remediation (7 se’ifim):** Eliminated 105.9% bloat, meta-stubs, and duplicate subheadings (now 61.4%, parity 1.39); explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`2f441f0`).
 - **Siman 438 remediation (9 se’ifim):** Eliminated 109.6% bloat, meta-stubs, and duplicate subheadings (now 65.7%, parity 1.40); explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`26f3118`).
-- **Siman 439 remediation (12 se’ifim):** Eliminated 104.3% bloat, meta-stubs, and duplicate subheadings (now 58.2%, parity 1.44); explanatory-only 439:6; explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`PENDING`).
+- **Siman 439 remediation (12 se’ifim):** Eliminated 104.3% bloat, meta-stubs, and duplicate subheadings (now 58.2%, parity 1.44); explanatory-only 439:6; explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`32a2e4b`).
+- **Siman 440 remediation (20 se’ifim):** Eliminated 86.2% bloat, meta-stubs, and duplicate subheadings (now 59.1%, parity 1.38); explanatory-only 440:2–3, 5–6, 16; explicit Rav Yosef Karo & Aruch HaShulchan attributions. Published and verified (`PENDING`).
 
 ## Exact next action
 
