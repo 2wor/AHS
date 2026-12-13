@@ -5896,7 +5896,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -5908,10 +5908,10 @@
       "completed_verified_seif_count": 33,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:442",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0442.md",
-      "output_sha256": "ffb99c5ca6dbef8849152e12b78b49c725fbb679fd4ab5a4e1672cd847d53274",
+      "output_sha256": "529ca1c37c4232a9f71d0b2c31cf5de1727e951f454f3221c37ee8ce004ac41f",
       "source_he_words": 4738,
-      "kitzur_he_words": 2215,
-      "he_compression_pct": 46.7,
+      "kitzur_he_words": 2825,
+      "he_compression_pct": 59.6,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -5919,13 +5919,15 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "442:5-7 — Aruch HaShulchan resolves Rambam (as aligned with Rif and Sages) via biblical verses on machmetzes, rejecting views that Rambam ruled like R. Eliezer.",
-        "442:17 — Leaves as tzarich iyun whether bread molding after the prohibited hour requires biur on the view that bal yeraeh begins at night."
+        "442:5-7 — Aruch HaShulchan resolves Rambam (as aligned with Rif and Sages) via Shemos 12:15/19/20 and 13:3, Maachalos Asuros ch. 15, Avodah Zarah 67a, and Yerushalmi ch. 3, rejecting Tur/Ramach/Kesef Mishneh/Pri Chadash/Mekor Chaim claims that Rambam ruled like R. Eliezer, and questioning Ramban/Maggid Mishneh overlooking the Rif.",
+        "442:15 — Aruch HaShulchan questions listing muryas (absent from Mishnah Eilu Ovrin) and Median beer (compared by Rashi to barley beer yet full chametz in Shulchan Aruch 442:5), resolving Rashi meant ke-ein shelanu with other ingredients.",
+        "442:17 — Leaves as tzarich iyun whether bread molding after the prohibited hour requires biur on the view that bal yeraeh begins at night.",
+        "442:29 — Notes Rambam ch. 2 and Rav Yosef Karo (Shulchan Aruch 442:8) limit the two-room half-olive query to stuck pieces (devukim), unlike Rashi, Rosh, and Tur who include loose pieces."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
