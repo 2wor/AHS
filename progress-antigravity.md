@@ -554,7 +554,7 @@
 - **Siman 463 (4 se’ifim):** Completed, QA passed, published and verified (`9f254e7`). Cumulative Session 5: 1,439/1,500 (total workstream: 3,262/5,467; 222/456 simanim).
 - **Siman 464 (3 se’ifim):** Completed, QA passed, published and verified (`b43c419`). Cumulative Session 5: 1,442/1,500 (total workstream: 3,265/5,467; 223/456 simanim).
 - **Siman 465 (5 se’ifim):** Completed, QA passed, published and verified (`4727f19`). Cumulative Session 5: 1,447/1,500 (total workstream: 3,270/5,467; 224/456 simanim).
-- **Siman 466 (18 se’ifim):** Completed, QA passed, published and verified (`PENDING`). **Consistency Check #34 (Session 5 Check #16; Simanim 460–466, 66 se’ifim):** Passed (58.3%–65.0% HE compression [combined 60.6%], 1.34–1.44 EN/HE parity [combined 1.40], 50.0%–63.6% R+C share [combined 59.9%], 0 Shemos/attribution/formatting defects, 100% cross-se’if & SHA-256 parity; Session 5 clean stop before Siman 467 [49 se’ifim]). Cumulative Session 5: 1,465/1,500 (total workstream: 3,288/5,467; 225/456 simanim).
+- **Siman 466 (18 se’ifim):** Completed, QA passed, published and verified (`a259614`). **Consistency Check #34 (Session 5 Check #16; Simanim 460–466, 66 se’ifim):** Passed (58.3%–65.0% HE compression [combined 60.6%], 1.34–1.44 EN/HE parity [combined 1.40], 50.0%–63.6% R+C share [combined 59.9%], 0 Shemos/attribution/formatting defects, 100% cross-se’if & SHA-256 parity; Session 5 clean stop before Siman 467 [49 se’ifim]). Cumulative Session 5: 1,465/1,500 (total workstream: 3,288/5,467; 225/456 simanim).
 
 ## Exact next action
 
