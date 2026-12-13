@@ -6611,6 +6611,37 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 466,
+      "expected_source_seif_count": 18,
+      "completed_verified_seif_count": 18,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:466",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0466.md",
+      "output_sha256": "1382e65fcf002d4ed0c0a273583cac441f65a268c012f20ef18dd0b7785e40ea",
+      "source_he_words": 2228,
+      "kitzur_he_words": 1320,
+      "he_compression_pct": 59.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "466:3 — Pinned Sefaria export contains an unclosed wiki-link artifact (\"ב[[רמב\"ם הלכות יסודי התורה ה|פרק חמישי מיסודי התורה\"); edition renders cleanly and cites Rambam Hilchos Yesodei HaTorah ch. 5.",
+        "466:4–6, 10, 13 — Pinned export lacks spaces after punctuation (\"סק\"ג.)ומכל\", \"טיף?(עיין\", \"ניעור\"?(וזה\", \"ד)?ואם\") and appends \"(זיעת בשר – הוי כמים.)\" without spacing at end of 466:5; edition renders cleanly while preserving the climate distinction (northern lands vs. Spain) and meat-sweat rule.",
+        "466:7, 12, 17–18 — Pinned export preserves quotation ellipses in Rambam, HaGr\"z, Bach, and Maharam Lublin excerpts (\"במי פירות…\", \"בשעת הדחק…\", \"להשהותו…\", \"בקמח…\") and \"יחמיץ?!\" punctuation; edition renders cleanly and resolves Rambam's \"dagan\" terminology as flour.",
+        "466:12 & 466:15 — Preserves both sides of the internal progression: Se'if 12 initially limits baking dried dampened flour before Pesach under Rema to substantial loss / sha'as hadechak while pointing ahead to Se'if 15, where the Aruch HaShulchan explicitly revises that to permit kneading and baking before Pesach lechatchilah as lach be-lach."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
