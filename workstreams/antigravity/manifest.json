@@ -6817,6 +6817,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 473,
+      "expected_source_seif_count": 26,
+      "completed_verified_seif_count": 26,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:473",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0473.md",
+      "output_sha256": "82ccba759b7da14548b49efbc386136c1a3171a904ebc3785dab05104ed3e5f3",
+      "source_he_words": 3823,
+      "kitzur_he_words": 2241,
+      "he_compression_pct": 58.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "473:4 — Pinned export contains an ellipsis in the Havdalah quote (\"המבדיל… בין קדושת שבת\") and prints ה'; edition renders the full wording cleanly and normalizes Divine Names to ה׳ / Hashem.",
+        "473:10 & 473:12 — Aruch HaShulchan explicitly records unknown botanical/vernacular terms (petrizlin in 473:10; Aruch ein pflanza for tamcha, charchavina, Aruch vs. Rashi la’az on olshin, Rashi la’az on maror, and Bartenura’s kusbarta absent from Aruch in 473:12); preserved explicitly.",
+        "473:21 — Pinned export prints \"(כ)הא לחמא\" (bracketed kaf) while 473:20 rules \"הא לחמא\"; edition follows \"הא לחמא\".",
+        "473:23 — Pinned export invokes the gematria of Elokim (86 = \"הטבע\" and \"כוס\") and \"ה' הוא האלהים\"; edition preserves the full gematria and providence insight while strictly rendering Divine Names as ה׳ / Hashem.",
+        "473:25 — Pinned export writes \"ונאמר לפניו שירה חדשה\" with segol under the nun; English clarifies the passive past vocalization (ve-ne’emar)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
