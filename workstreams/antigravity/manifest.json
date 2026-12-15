@@ -6786,6 +6786,37 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 472,
+      "expected_source_seif_count": 15,
+      "completed_verified_seif_count": 15,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:472",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0472.md",
+      "output_sha256": "aead4e4a2ee3ff7c81863186554b978b0ba82593628ced9198527267d7488f97",
+      "source_he_words": 2364,
+      "kitzur_he_words": 1443,
+      "he_compression_pct": 61.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "472:2 — Pinned Sefaria export contains ellipses inside Talmudic/Torah excerpts (\"חוץ מערבי פסחים…\", \"כי ישאלך בנך…\"); edition renders cleanly.",
+        "472:4 — Pinned export preserves Aruch HaShulchan’s parenthetical emendation of the Rema text: \"יסב (כן צריך לומר) על הספסל\"; preserved explicitly.",
+        "472:12 — Pinned export prints transposed gematria \"סימן ער״ב סעיף ז\" (for Siman 272 / רע״ב); edition renders Siman 272 while preserving the printed variant.",
+        "472:13 — Pinned export cites Magen Avraham s.k. 11 concisely as \"אם שהה יותר מרביעית\" (meaning longer than the time to drink a revi’is); edition clarifies the temporal meaning while noting Siman 612’s primary halacha."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
