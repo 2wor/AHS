@@ -6875,6 +6875,37 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 475,
+      "expected_source_seif_count": 18,
+      "completed_verified_seif_count": 18,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:475",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0475.md",
+      "output_sha256": "a0ab25830de8fab546e844f2cc7247efaf64afa866c3dcea7828bf5442c1642b",
+      "source_he_words": 2754,
+      "kitzur_he_words": 1626,
+      "he_compression_pct": 59.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "475:6 — Pinned export contains a malformed citation \"([[פסחים קטו א קטו א]])\"; edition renders Pesachim 115a cleanly.",
+        "475:9 — Pinned export quotes Rambam ch. 8:6 with internal ellipses (\"על נטילת ידים\"…, \"ברוך… אשר קדשנו\", ואוכל…); edition preserves the operative content cleanly.",
+        "475:16 — Pinned export cites \"(עק״נ שם אות ק׳)\" (printed abbreviation for Korban Nesanel on Rosh ibid., §100); edition preserves עק״נ while clarifying the reference.",
+        "475:18 — Pinned export contains a stray opening quote before רשות (\"רשות קרו לה) and prints רצון ה'; edition fixes quotation pairing and normalizes Divine Names to ה׳ / Hashem."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
