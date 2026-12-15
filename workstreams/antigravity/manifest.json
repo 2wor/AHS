@@ -6906,6 +6906,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 476,
+      "expected_source_seif_count": 4,
+      "completed_verified_seif_count": 4,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:476",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0476.md",
+      "output_sha256": "54b685480fdd70e481b3051ff88400876ec84426577099a220dba4bd3a7389a9",
+      "source_he_words": 522,
+      "kitzur_he_words": 334,
+      "he_compression_pct": 64.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "476:1 — Pinned export contains a quotation ellipsis in \"שמע בני מוסר אביך…\" (Pesachim 50a); edition renders the verse cleanly.",
+        "476:2 — Pinned export cites Rav Yosef Karo as \"רבינו הבית יוסף בסעיף ב\" while quoting Shulchan Aruch OC 476:2; edition attributes explicitly to Rav Yosef Karo in the Shulchan Aruch."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
