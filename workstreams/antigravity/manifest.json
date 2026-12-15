@@ -6758,6 +6758,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 471,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:471",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0471.md",
+      "output_sha256": "4352e362bd073f547cb32f502a8f3016570d7bd1daa622b6c122e80bdc579245",
+      "source_he_words": 762,
+      "kitzur_he_words": 480,
+      "he_compression_pct": 63.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "471:4 — Pinned Sefaria export cites Rav Yosef Karo as \"רבינו הבית יוסף\" for his Shulchan Aruch OC 471:1 ruling (distinct from his Beis Yosef commentary defense of the Tur cited afterward), and lacks a space after the question mark in \"לומר כן?ונראה לי\"; edition renders both cleanly and attributes explicitly to Rav Yosef Karo in the Shulchan Aruch."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
