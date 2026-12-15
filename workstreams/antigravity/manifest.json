@@ -7365,7 +7365,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -7459,7 +7459,7 @@
       "completed_verified_seif_count": 5,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:496",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0496.md",
-      "output_sha256": "3404281008b99dc5933a6fd06769fe061731aea96c7c6235bdf4b6fbf81edcfa",
+      "output_sha256": "72a921cc8fc0ff2f9f2a48148a7dd2a51d53b7caed398e7fbe7ecc901a40e535",
       "source_he_words": 826,
       "kitzur_he_words": 554,
       "he_compression_pct": 67.1,
@@ -7470,8 +7470,8 @@
         "cross_entry": "passed"
       },
       "documented_source_ambiguities": [
-        "496:2 — Pinned Sefaria export (matching printed editions) reads \"(ומיושב קושית חדא\\\"ש)\"; exact referent of the printed acronym חדא\\\"ש (possibly a print variant of הרא\\\"ש or מהרש\\\"א) is unconfirmed and preserved explicitly.",
-        "496:3, 5 — Pinned Sefaria export prints cupping terms קעפפע\\\"ן / באנקע\\\"ס (496:3) and ellipsis \"יברכך…\" (496:5); edition preserves the cupping terms explicitly and renders the quotation cleanly."
+        "496:2 — Pinned Sefaria export (matching printed editions) reads \"(ומיושב קושית חדא״ש)\"; exact referent of the printed acronym חדא״ש (possibly a print variant of הרא״ש or מהרש״א) is unconfirmed and preserved explicitly.",
+        "496:3, 5 — Pinned Sefaria export prints cupping terms קעפפע״ן / באנקע״ס (496:3) and ellipsis \"יברכך…\" (496:5); edition preserves the cupping terms explicitly and renders the quotation cleanly."
       ],
       "outstanding_editorial_issues": [],
       "integration_ready": true,
