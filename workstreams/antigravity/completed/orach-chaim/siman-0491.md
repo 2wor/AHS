@@ -8,7 +8,7 @@
 
 ### טעם הדין / Rationale
 - **HE** — נר לא נאסר ביום טוב, ובשמים משום שאין בו נשמה יתרה; אכילת חמץ תלויה בלילה ובהבדלה, לא בתפילה.
-- **EN** — Flame was permitted on *Yom Tov*, and spices are omitted since *Yom Tov* lacks an *neshamah yeseirah*; eating *chametz* depends on nightfall and *Havdalah*, not prayer.
+- **EN** — Flame was permitted on *Yom Tov*, and spices are omitted since *Yom Tov* lacks a *neshamah yeseirah*; eating *chametz* depends on nightfall and *Havdalah*, not prayer.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 - **HE** — חול המועד נחשב כחול לגבי יום טוב; מונים סדר ההבדלה (כולל ״בין יום השביעי לששת ימי המעשה״) אף שאינו שייך; משבת ליום טוב אין בשמים מפני מאכלים טובים (מגן אברהם; תע״ג).
