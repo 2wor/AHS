@@ -6646,6 +6646,37 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 467,
+      "expected_source_seif_count": 49,
+      "completed_verified_seif_count": 49,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:467",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0467.md",
+      "output_sha256": "ff90d4218a418ef4633f1acd768dbd34aac12c2d78c388083bb528c2d8b86642",
+      "source_he_words": 7039,
+      "kitzur_he_words": 4400,
+      "he_compression_pct": 62.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "467:12 — Pinned Sefaria export contains an erroneous acronym expansion (\"ואצל ראש חודש היה סמוך לפסח\") expanding ר״ח (Rabbi Chanina, cited earlier in the same se’if) as Rosh Chodesh; edition renders cleanly as Rabbi Chanina while noting the print error.",
+        "467:20, 29, 33 — Pinned Sefaria export preserves quotation ellipses in Rif and Tur excerpts (\"עובדא…\", \"לבור…\"); edition renders cleanly without trailing ellipses and preserves Tur’s cistern (bor) vs. spring well (be’er) distinction in Se’if 33.",
+        "467:34 — Pinned Sefaria export contains a typographical error (\"שלקחו מהחבית ברוב בקערה\" — ברוב for כרוב, cabbage, confirmed immediately afterward by \"הכרוב שבחבית\" and \"הכרוב שבקערה\"); edition renders cleanly as cabbage (כרוב).",
+        "467:32 & 467:47 — Preserves the cross-se’if progression permitting doubtful twenty-four-hour cold soaking (safek kavush) in wells and beet dishes (borikes), while retaining Sha’arei Teshuvah s.k. 34’s exact citation initials (הבי״ע and המק״ש) without unverified expansion."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
