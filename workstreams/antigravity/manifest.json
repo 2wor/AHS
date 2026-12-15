@@ -7339,7 +7339,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -7351,10 +7351,10 @@
       "completed_verified_seif_count": 2,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:492",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0492.md",
-      "output_sha256": "05d347dd79077cb9ae8385607032780f8b63def61c00e0ea5118d037588b9cc8",
+      "output_sha256": "045059e54e208c49cd7731fd7213ca2112801996c5600723dd3185d9a8b1a008",
       "source_he_words": 202,
-      "kitzur_he_words": 123,
-      "he_compression_pct": 60.9,
+      "kitzur_he_words": 124,
+      "he_compression_pct": 61.4,
       "qa_status": {
         "source_fidelity": "passed",
         "bilingual_equivalence": "passed",
@@ -7365,7 +7365,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
