@@ -596,7 +596,7 @@
 - **Siman 484 (4 se’ifim):** Completed, QA passed, published and verified (`f0585b7`). Cumulative Session 6: 172/1,500 (total workstream: 3,460/5,467; 243/456 simanim).
 - **Siman 485 (2 se’ifim):** Completed, QA passed, published and verified (`64f4196`). Cumulative Session 6: 174/1,500 (total workstream: 3,462/5,467; 244/456 simanim).
 - **Siman 486 (2 se’ifim):** Completed, QA passed, published and verified (`5e520c2`). Cumulative Session 6: 176/1,500 (total workstream: 3,464/5,467; 245/456 simanim).
-- **Siman 487 (7 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 6: 183/1,500 (total workstream: 3,471/5,467; 246/456 simanim).
+- **Siman 487 (7 se’ifim):** Completed, QA passed, published and verified (`c41ea13`). Cumulative Session 6: 183/1,500 (total workstream: 3,471/5,467; 246/456 simanim).
 
 ## Exact next action
 

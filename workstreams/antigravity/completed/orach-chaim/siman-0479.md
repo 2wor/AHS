@@ -4,7 +4,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 - **HE** — **אחר האפיקומן מוזגים כוס שלישי ומברכים עליו ברכת המזון. כתבו שצריך שטיפה והדחה אף למקיל כל השנה, וכיום מנקים לכוס א׳ ושותים בו כולם. מהדרים אחר זימון להסדר, ובאין זימון עונים אשתו, בניו ובנותיו (טור).**
-- **EN** — **After *afikoman*, pour cup three and recite *Birchas HaMazon* over it. Authorities required rinsing (*shetifah ve-hadachah*) even for one lenient year-round, yet today we clean the cup before cup one and drink all four from it. Seek a *zimmun* for the Seder; lacking one, his wife, sons, and daughters respond (*Tur*).**
+- **EN** — **After the *afikoman*, pour the third cup and recite *Birchas HaMazon* over it. Authorities required internal and external rinsing (*shetifah ve-hadachah*) even for one lenient year-round, yet today we clean the cup before the first cup and drink all four cups from it. Seek a *zimmun* for the Seder; lacking one, his wife, sons, and daughters respond (*Tur*).**
 
 ### טעם הדין / Rationale
 - **HE** — החיזור אחר זימון אינו לברכת המזון אלא ל״הודו״ ו״אנא״ שבהלל, שיקרא אחד ושניים יענו (מדרש תהלים).
@@ -18,13 +18,13 @@
 
 ### טעם הדין / Rationale
 - **HE** — בעל הבית מברך כי הוא טוב העין שאמר ״כל דכפין ייתי ויכול״ (״טוב עין הוא יבורך״).
-- **EN** — The host leads as the generous one (*“tov ayin hu yevorach”*) saying *“let all who are hungry come and eat”*.
+- **EN** — The host leads because he is the generous person (*“tov ayin hu yevorach”*) who proclaimed *“let all who are hungry come and eat”*.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 - **HE** — **אחר ברכת המזון מברך ״הגפן״, שותה בהסיבה (דין שותה בלעדיה בסימן תע״ב) בלא ברכה אחרונה, ונמנע ממשקה משכר בין ג׳ לד׳ (שאינו משכר מותר; ט״ז). כוס ג׳ גדול שותהו אף בכמה הפסקות. יגמור הסדר בביתו ולא יצא לזמן או להלל בבית אחר ויחזור.**
-- **EN** — **After *Birchas HaMazon*, recite *Borei Pri HaGafen*, drink reclining (Siman 472 if not reclining) with no after-blessing, and avoid intoxicants between cups three and four (non-intoxicants allowed; *Taz*). A large third cup may be drunk in pauses. Finish the Seder at home without leaving for *zimmun* or *Hallel* elsewhere and returning.**
+- **EN** — **After *Birchas HaMazon*, recite *Borei Pri HaGafen*, drink reclining (see Siman 472 if drunk without reclining) with no after-blessing, and avoid intoxicating drinks between cups three and four (non-intoxicating beverages are permitted; *Taz*). A large third cup may be drunk in multiple pauses. Complete the entire Seder at home without leaving for *zimmun* or *Hallel* in another home and returning.**
 
 ### טעם הדין / Rationale
 - **HE** — איסור בין ג׳ לד׳ שמא ישתכר (ירושלמי); הפסקות בכוס גדול שתייה אחת הן (והמצרך דעתו במגן אברהם סק״א בצ״ע לבעל ערוך השולחן).
@@ -32,4 +32,4 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 - **HE** — אחר הסדר מותר לילך לענות ״הודו״ ו״אנא״ בבית אחר, דאינו מעכב; והיחיד אומר ״הודו״ פעם אחת ולא ד׳, וכן ביום טוב וראש חודש (ט״ז, מגן אברהם וב״ח).
-- **EN** — Post-Seder one may go elsewhere to answer *“Hodu”* and *“Ana”* (non-essential); an individual says *“Hodu”* once rather than four times, and likewise on *Yom Tov* and *Rosh Chodesh* (*Taz*, *Magen Avraham*, and *Bach*).
+- **EN** — After finishing the Seder one may go elsewhere to respond to *“Hodu”* and *“Ana”*, as it is non-essential; an individual recites *“Hodu”* once rather than four times, and likewise on *Yom Tov* and *Rosh Chodesh* (*Taz*, *Magen Avraham*, and *Bach*).
