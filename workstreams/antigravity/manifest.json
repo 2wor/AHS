@@ -7476,6 +7476,37 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 497,
+      "expected_source_seif_count": 25,
+      "completed_verified_seif_count": 25,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:497",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0497.md",
+      "output_sha256": "2dcbd1da30671ff405c7757aa68323e487474e0243294bc102b694cc59c3c74b",
+      "source_he_words": 2942,
+      "kitzur_he_words": 1822,
+      "he_compression_pct": 61.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "497:2 — Pinned Sefaria export prints \"והנה בשם בארנו\" (typographical error for שם, referring to Siman 316 cited at the end of Se’if 1); edition specifies Siman 316 cleanly.",
+        "497:5, 10, 15, 16, 18, 25 — Pinned Sefaria export contains minor typographical/formatting errors (\"אד כאן לשונו\" in 497:5; \"בצים\" and \"דירא אלקים\" in 497:10; missing spaces after question marks in 497:15–16; \"סימן קטן\" expansions of ס\"ק in 497:5, 18, 25; and \"רבינו הבית יוסף בספרו הגדול בסימן תצח\" in 497:16); edition normalizes Divine Names to ה׳ / Hashem, attributes Rav Yosef Karo in the Beis Yosef explicitly, and renders cleanly.",
+        "497:20 — Pinned Sefaria export prints \"(ס\"ז סעיף קטן ט)\" (a print/OCR error for ט\"ז סעיף קטן ט, Taz s.k. 9); edition renders ט״ז (Taz) s.k. 9 while preserving the printed variant (ס״ז) in brackets.",
+        "497:25 — Pinned Sefaria export prints \"ובמלא סכום דמים\" (a typographical error for \"ובלא סכום דמים\", without stating a sum of money); edition renders ובלא (without) while preserving the printed variant (ובמלא) in brackets."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
