@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 284
+- **Target:** Orach Chaim, Siman 285
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–283 passed editorial and structural review, totaling 3274 se’ifim.
+- **Review status:** Simanim 1–284 passed editorial and structural review, totaling 3289 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 284 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 285 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -645,3 +645,5 @@ Siman 281 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 282 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the reading cycle, required and added aliyos, eligibility and local rites, maftir and Kaddish, and missed text. Next is Orach Chaim 283:1.
 
 Siman 283 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the rationale for the ordinary Shabbat maftir and the customary orders of aliyah precedence. Next is Orach Chaim 284:1.
+
+Siman 284 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled haftarah texts and disputed scroll formats, reading and blessing requirements, omissions and replacement, and concluding customs. Next is Orach Chaim 285:1.

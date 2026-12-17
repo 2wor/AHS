@@ -30480,3 +30480,140 @@
 
 - **HE** — למנהג אחר חתן ביום החתונה קודם לכולם. בחור בשבת שלפני החתונה ובר מצוה שווים ומטילים גורל, ואחריהם בעל יולדת שבאה לבית הכנסת, ואחריו חתן בשבת שאחר החתונה כשנישאו מיום רביעי ואילך והוא בחור או היא בתולה. בבעלי ברית סנדק קודם לאבי הבן, ואבי הבן למוהל. לדעת המחבר כשאין המילה בשבת, בעל יולדת בת ובעל יארצייט קודמים לאבי הבן קודם המילה, וכל שכן למוהל. בעל יארצייט אחרון לשאר החיובים. יש מנהגים אחרים וכל מקום כמנהגו.
 - **EN** — Another custom gives the groom precedence on his wedding day. A first-time groom on the Shabbat before the wedding and a bar mitzvah draw lots. Next is the husband of a woman returning to synagogue after childbirth, then a groom on the Shabbat after a wedding held Wednesday or later when he was a bachelor or she was a virgin. For a circumcision the sandak precedes the father, who precedes the mohel. The author understands that if the circumcision is not on Shabbat, the father of a newborn daughter and a person observing a yahrzeit take precedence over the boy’s father before the circumcision, and all the more over the mohel. The yahrzeit otherwise ranks last. Each community follows its custom.
+
+# Orach Chaim — סימן 284
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפטירים בנביאים, ולא בכתובים, אחר קריאת התורה. המפטיר מברך שבע ברכות כנגד שבעה קרואים, שתיים על התורה, אחת לפני ההפטרה וארבע אחריה. אין עונים אמן אחר ״אמת וצדק״, שהוא באמצע ברכה. אם אין קריאת התורה אין מפטיר.**
+- **EN** — **Haftarah is read from the Prophets, rather than the Writings, following the Torah reading. Maftir recites seven blessings corresponding to the seven aliyos. Two are over Torah, one before the haftarah and four after it. Do not say Amen after Emes Vatzedek, which is in the middle of a blessing. Without a Torah reading there is no maftir.**
+
+### טעם הדין / Rationale
+
+- **HE** — הלבוש מפרש ״הפטרה״ על שם שנפטרו בה מקריאת התורה בשעת הגזירה, או ששבו לדבר אחר הקריאה. המחבר מעדיף לשון התחלה בדברי נביא. בזמנם תרגמו לעם והציבור אמר ״נאמן״ ואחר כך המפטיר, ומכאן ההפסק. כתובים לא קראו בשבת מפני ביטול בית המדרש.
+- **EN** — Levush takes “haftarah” to refer to discharging the Torah reading under the decree, or to resuming speech afterward. The author prefers the sense of beginning a reading from the Prophets. The reading was translated for the people, and the congregation said Ne’eman before the reader repeated it, accounting for the pause. Public reading from the Writings was restricted on Shabbat to avoid distracting people from the study hall.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלבוש והמחבר מצריכים לקרוא הפטרה מתוך ספר נביאים הכתוב כדין או ספר הפטרות הכתוב בקלף, בדיו ובגלילה כחוק. אין יוצאים לדעתם בחומשים מודפסים.**
+- **EN** — **Levush and the author require a duly written book of the Prophets or a haftarah scroll written on parchment, in ink and in scroll form. On their view printed chumashim do not suffice.**
+
+### טעם הדין / Rationale
+
+- **HE** — בגיטין היתר ״עת לעשות לה׳״ מכשיר לקהילה שאין בידה לכתוב נביא שלם קובץ הפטרות. אף אם דפוס נחשב כתב, החומשים המודפסים חסרים קלף ודיו וקיבוץ ההפטרות כספר בפני עצמו.
+- **EN** — Gittin allows a congregation unable to write a complete book of the Prophets to compile a haftarah scroll under “It is time to act for Hashem.” Even if printing counts as writing, printed chumashim lack parchment, ink of the prescribed kind and a collected haftarah scroll in its own right.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — יש מתירים בשעת הדחק אף על פה, ויש דוחים את הלבוש מפני שאין יכולת לכתוב נביא שלם וקובץ חלקי אינו מועיל. המחבר דוחה טענות אלו, שהלבוש מצריך לכתוב את ההפטרות בלבד כדין על קלף ובדיו, ממש כהיתר שבגמרא.
+- **EN** — Some permit even oral recitation in pressing circumstances. Others reject Levush’s position on the ground that full books are unaffordable and partial books do not help. The author replies that Levush requires only a duly written haftarah scroll on parchment and in ink, precisely as allowed by the Talmud.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם כתב שכיום ספרי נביאים מודפסים וזולים כתיבה מעלייתא הם, ואין היתר לקובץ הפטרות כשאפשר בספר שלם. הוא הסתמך על הכשר צבעים ונייר בשאר ספרים. המחבר משיב שמקורותיו דנים בהצלה מן הדליקה ולא בקריאה בציבור, ואף המגן אברהם עצמו אסר לקרוא שלא בדיו בסימן של״ד. אין ראיה מברכות המגילות המודפסות, שגם הן שנויות במחלוקת ובמקומו אין מברכים עליהן.
+- **EN** — Magen Avraham treats inexpensive printed books of the Prophets as proper writing. On his approach, the allowance for a partial haftarah collection no longer applies when complete books are available. He relies on sources allowing other sacred books in different pigments and on paper. The author answers that these sources address rescue from a fire, and that Magen Avraham himself disallows public reading of texts written without ink in Siman 334. Blessings over printed festival scrolls are disputed and were not recited in the author’s area, so they supply no proof.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א בתשובה אסר קריאה בציבור בתורה שלא נכתבה כהוגן והפטרה בברכה במקום שלא קראו בתורה. אין שם הכשר להפטרה שנכתבה שלא כדין. ״בלא ספר״ שהביא הכלבו בשמו מתפרש לדעת המחבר בלי ספר נביא שלם, ובלבד שההפטרה נכתבה כדין. לשיטה שספרי דפוס שלמים מבטלים את היתר הקובץ החלקי, קל וחומר שאין לקרוא בהפטרות המודפסות שבחומשים.
+- **EN** — Rashba’s responsum prohibits public reading from an improperly made Torah and haftarah with blessings where Torah was not read. It gives no permission for an improperly written haftarah. The author reads Rashba’s words “without a book,” quoted by Kol Bo, as meaning without a complete prophetic book when the haftarah is properly written. On the view that full printed editions eliminate the allowance for a partial scroll, printed excerpts in chumashim would all the more be inadequate.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מכריע לקרוא מנביא שלם הכתוב על קלף ובדיו, או מספר הפטרות הכתוב כן כתקנת הגמרא. בליטא נהגו בשני האופנים. בכתיבת נביאים כותבים בעמוד אחד ולא כשני עמודי ספר תורה.**
+- **EN** — **The author rules to read from a complete prophetic book written on parchment in ink, or from a haftarah scroll made that way under the Talmudic allowance. Both practices existed in Lithuania. A prophetic text is written on a single roller instead of the Torah scroll’s two.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגר״ז מתיר מודפס מפני שלדעתו לא הצריכו ספר כשר אלא שלא יקרא על פה, ואף ספר מודפס שלם נצרך להיתר ״עת לעשות״. המחבר משיב שדיני רווח ארבע שיטין בין נביאים ושלוש בתרי עשר וכתיבת כל נביא לעצמו מורים על כשרות לקריאת ציבור. גם כבוד הציבור, שבגללו אין קוראים בתורה מחומשים, מחייב ספר ראוי.
+- **EN** — Gra’z permits printed text on the view that only oral reading was excluded and even a complete printed book relies on the dispensation. The author argues that requiring four lines between Prophets, three between books of the Twelve, and separating prophetic books indicates formal requirements for public reading. Congregational dignity, which also bars public Torah reading from partial books, calls for a duly written prophetic text.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפטירין מענין הפרשה. בשבת קוראים לפחות כ״א פסוקים, ביום טוב די בט״ו, ובתשעה באב ובתענית די בתשעה לפי חשבון העולים. אם נשלם העניין, מותר פחות. במקום מתורגמן די בעשרה בשבת. אין מברכים על ההפטרה אלא בציבור לאחר קריאת התורה, ובלא ברכות מותר, ונכון לקרותה אחר שנים מקרא ואחד תרגום.**
+- **EN** — **Read a haftarah related to the portion. On Shabbat read at least twenty-one verses, on Yom Tov fifteen suffice, and on Tishah Be’Av and fasts nine suffice according to the number of aliyos. A completed subject may end sooner. Where there is an interpreter, ten suffice on Shabbat. Recite the blessings only after public Torah reading. Reading without blessings is permitted, and it is proper to read the haftarah after shnayim mikra ve’echad targum.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש חודש שחל בשבת אין המנהג להזכיר ראש חודש כלל בברכת ״על התורה ועל העבודה״, כדעת תוספות, שבראש חודש עצמו אין הפטרה. לרמב״ם ולדעה נוספת מזכיר בתוך הברכה ״ועל יום ראש החדש הזה״, ובחתימה מזכיר שבת בלבד.**
+- **EN** — **When Rosh Chodesh falls on Shabbat, the custom follows Tosafos and omits Rosh Chodesh from Al HaTorah Ve’al Ha’avodah entirely, since Rosh Chodesh on its own has no haftarah. Rambam and the other view include “and for this Rosh Chodesh” in the body, while mentioning only Shabbat in the conclusion.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — ״אשר בחר בנביאים טובים״ ברכה אחת. ״טובים״ מוציא נביאי שקר, ו״רצה בדבריהם״ מורה שגם מה שנראה כסיפור הוא דבר אמת שרצה בו ה׳. סמיכת התורה ומשה ל״ברוך אתה ה׳״ מקדימה כבודם לנביאים שבחתימה. ״אשר בחר״ לשון עבר ו״הבוחר״ בהווה, להורות שכל יום התורה חדשה ומתגלים בה חידושים לעמלים לשמה.
+- **EN** — Asher Bachar Binevi’im Tovim is one blessing. “Good prophets” excludes the false prophets, and “desired their words” means even narrative passages are true words Hashem desired. Placing Torah and Moshe close to “Blessed are You, Hashem” honors their precedence over the Prophets. The blessing moves from past to present tense to express that Torah is new every day and that new insights emerge for those who study for its own sake.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — אחר ההפטרה ארבע ברכות. הראשונה פותחת וחותמת בברוך מחמת ריבוי ענייניה. אף שהיא סמוכה לברכה שלפני ההפטרה, תיקנו פתיחה כברכת התורה שאחר הקריאה, שבה היה הפסק גדול כשבירכו רק הראשון והאחרון. עוד יש לומר שהתרגום הפחית את סמיכותן. שלוש הברכות שאחריה אינן פותחות בברוך משום סמיכות.
+- **EN** — Four blessings follow the haftarah. The first opens and concludes with Baruch because it has several themes. Although it follows the opening blessing, it was modeled on the Torah’s concluding blessing, once separated from the first by a long reading when only the first and last readers blessed. The translation may also have separated the haftarah blessings. The other three omit an opening Baruch because they immediately follow another blessing.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — ״אחור לא ישוב ריקם״ מורה לדעת המחבר שגם נבואות שכבר התקיימו פועלות לדורות, כיציאת מצרים שכל דור רואה עצמו כאילו יצא. הספרדים אומרים ״תושיע ותשמח״ סמוך לחתימת ״משמח ציון״, ואשכנזים מסתפקים ב״תושיע״ כי הישועה והשמחה עניין אחד. חותמים בהפטרה ״מגן דוד״ כהבטחת ה׳ לדוד, ובתפילה ״מצמיח קרן ישועה״ כלשון רחמים, שכבר חתמו בה ״מגן אברהם״.
+- **EN** — The author explains Achor Lo Yashuv Reikam to mean that fulfilled prophecies still act in later generations, as each generation sees itself as leaving Egypt. Sephardim say “save and gladden” near the conclusion “Who gladdens Zion.” Ashkenazim say “save,” since deliverance and joy belong together. The haftarah blessing concludes “Shield of David” in keeping with Hashem’s promise to David. The Amidah uses “Who causes the horn of salvation to flourish,” as a plea for mercy and because it already says “Shield of Avraham.”
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכוונים לברכות העולים והמפטיר ועונים אמן להשלמת מאה ברכות. חייבים לברך בקול רם וגוערים במברך בלחש. קטן יכול להפטיר ומלמדים אותו לומר בקול.**
+- **EN** — **Listen intentionally to the aliyah and maftir blessings and answer Amen to complete the hundred blessings. The readers must bless aloud, and one who whispers should be corrected. A child may read the haftarah and should learn to say it audibly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי שכבר קראו למפטיר ואינו יודע להפטיר, אחר יכול לקרוא עבורו. לכתחילה אין לקרוא למפטיר מי שאינו יכול אף לקרוא מחומש. במקום שקוראים מנביא שלם נהגו שהקורא קורא כבתורה.
+- **EN** — If the person already called cannot read the haftarah, another may read for them. Initially one should not call a person who cannot even read from a chumash. Where a complete prophetic scroll is read, the custom uses a designated reader as for Torah.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשתתק הקורא באמצע ההפטרה, השני חוזר למקום שהתחיל הראשון ומברך לפני ההפטרה ואחריה, כדין התורה אף כשיש קורא קבוע. לרמב״ם אינו חוזר לברך לפניה.**
+- **EN** — **If the haftarah reader becomes unable to continue, the replacement resumes at the original starting point and says both the opening and concluding blessings, as in Torah reading even with a designated reader. Under Rambam the replacement does not repeat the opening blessing.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתחילים ברכת ההפטרה עד שיגמור הגולל לגלול את התורה, שגם הוא ישמע ומשום כבוד התורה. אין מסלקים את הנביא עד לאחר הברכות. שניים אינם קוראים יחד כדי להוציא, שאין שני קולות נשמעים. כשכל הציבור קורא לעצמו מחומש, אין קפידא זו.**
+- **EN** — **Wait for the person rolling the Torah to finish before starting the haftarah blessing, so that person can hear it and to honor the Torah. Leave the prophetic text present through the concluding blessings. Two people should not read simultaneously on behalf of listeners because the voices are hard to distinguish. This does not apply when everyone reads their own copy.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשתי סדרות מחוברות מפטירים מן השנייה. אף באחרי וקדושים מפטירים לדעת המחבר ״הלא כבני כושיים״ של קדושים ולא ״התשפוט״.
+- **EN** — For two combined portions, use the haftarah of the second. For Acharei–Kedoshim the author likewise uses Kedoshim’s Halo Kivnei Kushiyim rather than Hatishpot.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר ההפטרה אומרים ״יקום פורקן״, ״מי שבירך״ וברכה למלך. מזכירים נשמות ונודרים צדקה בעדן, ואומרים ״אב הרחמים״, ״אשרי״ ו״יהללו״. הציבור אומר ״מזמור לדוד הבו״ שבו שבעה קולות כנגד שבע ברכות שבת.**
+- **EN** — **After the haftarah the custom is to recite Yekum Purkan, Mi Shebeirach and a blessing for the king, remember the dead and pledge charity for them, and say Av Harachamim, Ashrei and Yehalelu. The congregation says Mizmor LeDavid Havu, whose seven mentions of the voice correspond to the seven Shabbat blessings.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין אומרים אב הרחמים ואין מזכירים נשמות בשבת מברכים או בשבת שביום חול מקבילה ליום שאין בו תחנון. בשעת צורך אפשר להזכיר נשמות. בספירה ובמברכים אב אומרים אב הרחמים מפני הגזירות, אבל בראש חודש אייר או אב שחל בשבת, וכן בחתונה או מילה, אין אומרים, והכל לפי המנהג.
+- **EN** — Omit Av Harachamim and the memorial prayers on Shabbat Mevarchim or a Shabbat whose weekday equivalent would omit Tachanun. A needed memorial may still be said. During the Omer and on the Shabbat blessing the month of Av, say Av Harachamim because of the persecutions. Omit it when Rosh Chodesh Iyar or Av itself falls on Shabbat, or at a wedding or circumcision, subject to local custom.
