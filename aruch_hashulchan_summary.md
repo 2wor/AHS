@@ -22571,3 +22571,117 @@
 
 - **HE** — **לפת חיה בשהכל, ומבושלת או כבושה בחומץ או חרדל בהאדמה, אף בבישול עם בשר כשהלפת עיקר. על ריבין הנאכלים חיים במקומו מברך האדמה. שומשמין טחונים בהאדמה לדעת המחבר, ויש אומרים שהכל. כוסמת מרוסקת בהאדמה, ואף במרק כוסמת מרובה. כשהמים רוב והכוסמת מעטה, שהכל. גריסים מחמשת המינים ברכתם מזונות.**
 - **EN** — **Raw turnip takes shehakol. Cooked turnip or turnip pickled with vinegar or mustard takes ha’adamah, even cooked with meat if the turnip remains primary. Local ribin customarily eaten raw take ha’adamah. For the author, ground sesame takes ha’adamah, although some say shehakol. Mashed buckwheat takes ha’adamah, as does soup substantial in buckwheat. When mainly water with little buckwheat, say shehakol. Groats from the five grains take mezonot.**
+
+# Orach Chaim — סימן 206
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך האדמה על פרי העץ יצא, שהעץ מן האדמה. יש נוסח המיוחס לרמב״ם שלא יצא, ובנוסח שלפנינו יצא, וכן הלכה. בירך העץ על פרי האדמה לא יצא. בספק העץ או האדמה מברך האדמה.**
+- **EN** — **Ha’adamah suffices for tree fruit after the fact because the tree grows from the ground. A reading attributed to Rambam says it does not, but his text before the author says it does, which is the ruling. Ha’etz does not suffice for ground produce. If in doubt between the two, say ha’adamah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אין לפטור פרי עץ בהאדמה על ירק. כשיש לפניו זית וצנון ורוצה בשניהם, מברך תחילה העץ על הזית ואחר כך האדמה. הקדים האדמה בלי כוונה מפורשת לזית, מברך עליו העץ. כיוון לפוטרו, יצא ואסור לברך שוב. שהכל מועילה בדיעבד לכול, אף לפת וליין. על בוסר או קפריסין, שהברכה הקבועה האדמה, העץ מועילה בדיעבד מפני שגדלו באילן.**
+- **EN** — **Do not initially cover a tree fruit through ha’adamah on a vegetable. For an olive and radish intended for eating, say ha’etz over the olive and then ha’adamah. If ha’adamah came first without express intent for the olive, say ha’etz on it afterward. Expressly including the olive covers it, and a new blessing would be needless. Shehakol suffices after the fact even for bread and wine. Ha’etz suffices after the fact for unripe grapes or caper coverings, which grow on trees but normally take ha’adamah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך האדמה על פרי עץ, יצא במה שלפניו. הביאו עוד מאותו מין שלא כיוון עליו מפורש, למחבר מברך עליו העץ; כל שכן כשפטר זית בהאדמה על צנון ומביאים זיתים נוספים. הט״ז מרחיב את הפטור. המחבר מחיל את ההגבלה גם בשהכל ובשאר ברכה המועילה בדיעבד.**
+- **EN** — **Ha’adamah on tree fruit suffices for what is present. If more of the same kind is brought without having been expressly intended, the author requires ha’etz, all the more for olives brought after the original olives were included with a radish. The Taz extends the exemption. The author applies this restriction to shehakol and other substitute blessings.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יפסיק בין ברכה לאכילה יותר מכדי אמירת ״שלום עליך רבי ומורי״. שהה בשתיקה, יש מחייבים לחזור, והעיקר שאינו חוזר. דיבר בדבר זר חוזר ומברך. אין להפסיק לכבוד או ליראה, ויכול לטעום מעט מיד כדי שלא תתבטל ברכתו.**
+- **EN** — **Do not delay between blessing and eating longer than saying “Peace to you, my teacher and master.” After a silent delay some require repetition and the author rules against it. Unrelated speech requires a new blessing. Respect or fear does not license an interruption. One can immediately taste a little to give effect to the blessing.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך בנחת מילה במילה ומשמיע לאוזנו. אם לא שמע והוציא בשפתיו יצא. בהרהור בלבד לרוב הפוסקים לא יצא, והרמב״ם מיקל. אם כבר התחיל לאכול או לשתות על סמך הרהור, יברך בפיו על ההמשך. ברכות נאמרות בכל לשון בכפוף לכללים שבסימן קפ״ה.**
+- **EN** — **Recite distinctly, word by word, audibly enough to hear. Inaudible articulation suffices after the fact. Most authorities do not accept thought alone, while Rambam does. If one started eating or drinking relying on thought, verbally bless before continuing. Blessings may be recited in any language subject to Siman 185.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים כשערוותו גלויה, כשלבו רואה את הערווה או בראש מגולה. אישה יושבת כשפניה של מטה מכוסות בקרקע רשאית לברך. בירך כשלבו רואה את הערווה או בראש מגולה, אין צריך לחזור בדיעבד. ראיית הערווה בעיניו אסורה מן התורה.**
+- **EN** — **Do not bless with uncovered nakedness, with no required separation between heart and nakedness, or bareheaded. A woman may bless seated when her lower private parts are covered by the ground. A blessing already said without the required separation at the heart or with an uncovered head need not be repeated. Actual sight of nakedness is biblically prohibited.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכל, משקה או דבר של ריח אוחז בימין לכתחילה, ולא יתחוב בו סכין בשעת הברכה. בשמאל או כשמונח לפניו יצא בדיעבד. אם בירך לפני שהביאו דבר שלא היה לפניו, חוזר. למחבר, אם ראה דרך חלון והביאוהו מיד, או שהיה בחדר אחר והלך מיד לאוכלו בלי הפסק, יצא בדיעבד.**
+- **EN** — **Initially hold food, drink or a fragrant object in the right hand and avoid sticking a knife in it during the blessing. Holding it in the left or leaving it in front of oneself suffices after the fact. If the item was absent and brought after the blessing, repeat. For the author, an item seen through a window and brought immediately, or eaten immediately after going to another room without interruption, suffices after the fact.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיוון בעת הברכה על כל מה שיביאו, פוטר אף מין אחר שברכתו שווה. כיוון רק על מה שלפניו, חוזר אף באותו מין. כשאין כוונה מפורשת, לשון הטור נוטה לאותו מין בלבד, והבית יוסף כולל גם מין אחר שברכתו שווה.**
+- **EN** — **Explicit intent to include whatever is brought covers even another species with the same blessing. Intent limited to the food present requires a new blessing even for more of that species. Without express intent, the Tur’s wording points to the same species only, while the Beit Yosef includes another species with the same blessing.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שהבית יוסף מדבר כשכיוון מפורש, כשהוא אורח הסומך על בעל הבית, או כשעדיין נשאר מפרי הראשון. בדין האחרון יש חולקים במין אחר. הרמ״א ממליץ לכוון מראש על כל מה שיביאו, ומבאר שפסק הבית יוסף נאמר אף בסתם.
+- **EN** — The Beit Yosef can be read as addressing express intent, a guest relying on the host, or a case where some original fruit remains. The last case is disputed for a different species. The Rema recommends including future servings explicitly and reads the Beit Yosef as applying even without express intent.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נאכל כל הראשון ולא הייתה כוונה מפורשת לעוד, מברך על המובא מחדש אף מאותו מין. כיוון לעוד מינים באותה ברכה פוטרם, אבל דבר שונה לגמרי, כגון שכר אחר דגים, צריך ברכה אף ששניהם שהכל, אלא אם כיוון עליו מפורש או שהוא אורח הסומך על מה שיגיש בעל הבית.**
+- **EN** — **If all the original food is gone and more was not expressly intended, bless over the new serving even of the same species. Express intent covers additional similar foods with the same blessing. A wholly different item, such as beer after fish, requires a new blessing despite their shared shehakol unless specifically intended or served to a guest relying on the host.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשאר מן הראשון, פירות מאותו מין שהביאו בסתם נפטרים. במין אילן אחר שברכתו שווה, ספק ברכות להקל. מינים נפרדים לגמרי, כגון דגים ושכר, צריכים ברכה חדשה אף כשנשאר מן הראשון, אלא אם כיוון עליהם.**
+- **EN** — **While some of the original fruit remains, more of the same species is covered by default. For another tree fruit with the same blessing, omit a doubtful repetition. A wholly different item, such as beer after fish, still needs a separate blessing unless intended.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כמה מינים שלפניו שברכתם שווה, מברך אחת לכולם. אין לפצל בכוונה כדי להרבות בברכות, אף למאה ברכות בשבת ויום טוב. לצורך מאה ברכות יש לסמוך על הבאת מין אחד בכל פעם וכיוון שלא לפטור את הבא, ויש מפקפקים אף בזה.**
+- **EN** — **When several present foods share a blessing and all are intended, bless once for them. Do not intentionally divide them into separate blessings even to reach one hundred blessings on Shabbat or a festival. For that purpose one may rely on having one kind brought at a time and excluding the next from the blessing, though some question even this.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך על אוכל ונפל או אבד, מברך מחדש על אחר כשלא כיוון עליו, אף מאותו המין. על אמת מים מברך ושותה מהמים שבאים בזרם, שהכוונה מתחילה עליהם. כל שכן פרי אחר שהיה לפניו וכוונתו עליו.**
+- **EN** — **If the food one blessed over fell or was lost, say a new blessing over a replacement that was not intended, even of the same species. One may bless at a flowing channel and drink arriving water because the original intention included it, all the more another fruit already present and intended.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך מצריכים ברכה כשהפרי נפל אף אם היה מאותו מין לפניו. הרמ״א מגביל כשלא כיוון גם על השני. יש מפרשים בדברי הראשונים שצריך אפילו כיוון, והמחבר דוחה ומכריע שכוונה מפורשת לשני מועילה.**
+- **EN** — **The Tur and Shulchan Aruch require a new blessing after the fruit falls even if more of the same species was present. The Rema limits this to cases where the second was not included. Some read the early authorities as requiring repetition even with intent, which the author rejects. Express intent for the second fruit suffices.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשנפל הפרי ובסתם היו פירות אחרים לפניו, יש הפוטרים מברכה חדשה ויש המחייבים, וכן נוטה לשון הטור ושולחן ערוך. הרגיל לאכול יותר מאחד נחשב כמי שכיוון לאחרים ואין חוזר.**
+- **EN** — **If a fruit fell and other fruits were present without express intent, some omit another blessing and others require it, as the wording of the Tur and Shulchan Aruch suggests. A person who usually eats more than one is presumed to have intended the others and does not repeat.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמצאת ברכתו לבטלה, אומר ״ברוך שם כבוד מלכותו לעולם ועד״. אם אמר רק ״ברוך אתה ה׳״, ישלים ״למדני חוקיך״ כפסוק. בירך על מים ואחר כך נודע שצריכים לשופכם מחמת חשש של מת או תקופה, ישתה מעט למנוע ברכה לבטלה.**
+- **EN** — **If a blessing was said in vain, say Barukh shem kevod malkhuto le’olam va’ed. If one has said only “Blessed are You, Hashem,” complete the verse with “Teach me Your statutes.” If the water was blessed on and then found subject to a custom of discarding water because of a death or a seasonal turning point, drink a little to avoid a blessing in vain.**
