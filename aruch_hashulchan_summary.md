@@ -29396,3 +29396,74 @@
 
 - **HE** — המגן אברהם מצריך כוונה להוציא בקידוש בית הכנסת. המחבר מצדד שהשליח ציבור מכוון בסתם, והשומע האוכל בבית המדרש או סמוך לו יכול לסמוך עליו כשמקומו נחשב מקום סעודה.
 - **EN** — Magen Avraham requires intent to include a listener in synagogue Kiddush. The author is inclined to presume the prayer leader’s intent, and to allow someone eating in the study hall or nearby to rely on it when the location qualifies as the place of the meal.
+
+# Orach Chaim — סימן 274
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב לבצוע בשבת על לחם משנה. לדעת המחבר חיוב זה מן התורה, שנאמר במן ״לקטו לחם משנה, שני העומר לאחד״, ו״לחם משנה״ המיותר מלמד על לחם כפול בסעודות שבת.**
+- **EN** — **One must break bread over two loaves on Shabbat. The author considers this a Torah obligation, since the manna verse says the people gathered double bread, two omers per person. The extra phrase “double bread” teaches the requirement for Shabbat meals.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחזיק שתי ככרות ובוצע אחת, ומצוה לבצוע פרוסה גדולה שתספיק לכל הסעודה, כדעת רש״י, הרמב״ם, הטור והשולחן ערוך. לרשב״א רב זירא בצע שתיהן, ולרב האי גאון אפשר לנהוג כך או לבצוע אחת.**
+- **EN** — **Hold two loaves and cut one. Ideally cut a slice large enough for the whole meal, following Rashi, Rambam, Tur and Shulchan Aruch. Rashba reads the Talmud as saying Rav Zeira cut both loaves, and Rav Hai Gaon permits either practice.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״לקטו״ מורה על אחיזת השתיים ולא על בציעתן. פרוסה גדולה מראה חיבת סעודת שבת. הכלבו מביא מכילתא שלפיה שמרו במדבר ככר אחת לכל סעודה, אף שנוסח זה חסר במכילתא שלפנינו. רוב העולם נוהגים לבצוע אחת.
+- **EN** — “Gathered” indicates holding both loaves. A large slice shows appreciation for the Shabbat meal. Kol Bo cites a Mekhilta in which the people saved one loaf for each meal in the wilderness, though this version is absent from the text available to the author. Common practice is to cut one loaf.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המהרש״ל בצע אחת בלילה ושתיים ביום משום שכבוד היום קודם. בליטא, רייסין וזמוט יש מדקדקים על פי הגר״א לבצוע שתיים בכל סעודה. המחבר משאיר מנהג זה בצריך עיון, שכן פשט דברי רב כהנא ורב אשי מורה על בציעת אחת והמכילתא שהביא הכלבו מסייעת. המקובלים נהגו בי״ב חלות כנגד לחם הפנים, והפרי עץ חיים כתב לנשק ידי אמו.
+- **EN** — Maharshal cut one loaf at night and two by day because honoring the day takes priority. In Lithuania, Reissin and Zamut some scrupulous households follow Gra in cutting two at every meal. The author leaves that practice in question, since Rav Kahana and Rav Ashi indicate cutting one and the Mekhilta quoted by Kol Bo supports them. The kabbalists use twelve loaves corresponding to the showbread, and Pri Etz Chaim records kissing one’s mother’s hands.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים חייבות בלחם משנה כאנשים. מצוה מן המובחר שיהיה לחם משנה לבעל הבית, וימתין מלבצוע עד שכל המסובים, אנשים ונשים, יטלו ידיהם וישבו, ויוציא את כולם. אף כשיש לחם משנה לפני כל אחד מן האנשים, ימתין לנשים שאין לפניהן.**
+- **EN** — **Women are obligated in the two loaves just as men are. Ideally the host has the loaves and waits until all the men and women have washed and sat down before breaking bread on behalf of everyone. Even if individual men have their own paired loaves, the host should wait for women who do not have them.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחם משנה נוהג גם ביום טוב, שגם בו לא ירד המן. צריך ככרות שלמות, ואף חסרון מועט או נשיכת עכברים פוסלים משלמות. אם אין שלם, אפשר לחבר שני חצאים בקיסם שאינו מוקצה כך שייראו מבחוץ כככר שלמה. אם אין לו שלמים כלל, ייקח שתי פרוסות.**
+- **EN** — **The two-loaf requirement applies on Yom Tov as well, when manna did not fall. Use whole loaves. Even a small missing piece or mouse bite prevents a loaf from counting as whole. If no whole loaf is available, two halves may be pinned together with a non-muktzeh pick so that they look whole from the outside. If no whole loaves are available, use two slices.**
+
+### טעם הדין / Rationale
+
+- **HE** — שלמות הככר היא משום כבוד ואינה מפורשת בתורה, ולכן מועיל חיבור שלא היה מועיל באתרוג. המחבר דוחה את ההיתר בחסרון כשיעור חלה מעירוב, ששם ההיתר משום איבה ואינו עושה את הככר שלמה.
+- **EN** — A whole loaf honors the meal, and wholeness is not explicit in the Torah. Therefore joining can work here even though it would fail for an esrog. The author rejects allowing a challah-sized deficiency by analogy with an eruv. The rule there addresses ill feeling and does not confer wholeness.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוחז את שתי הככרות שלמות בברכת המוציא. יכול לסמן בסכין בלי לחתוך. בליל שבת בוצע את התחתונה, וביום השבת ובליל יום טוב וביומו את העליונה, על דרך הקבלה.**
+- **EN** — **Hold both loaves whole for Hamotzi. One may mark the spot with a knife without cutting. Cut the lower loaf on Friday night and the upper loaf at the Shabbat daytime meal and at night and by day on Yom Tov, following kabbalistic practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח בוצע תמיד עליונה משום שאין מעבירין על המצוות. המגן אברהם מציע להניח תחילה את התחתונה למעלה ולהעבירה למטה בשעת הברכה. מנהגנו כהט״ז לקרב את התחתונה אליו. יש אומרים שאין מעבירין שייך רק כשעושה את שתי המצוות.
+- **EN** — Bach calls for always cutting the upper loaf to avoid passing over a mitzvah. Magen Avraham suggests setting the intended lower loaf on top initially and moving it below for the blessing. The author’s custom follows Taz in positioning the lower loaf nearer to oneself. Some limit the rule against passing over a mitzvah to someone performing both mitzvos.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לבצוע פרוסה גדולה המספיקה לסעודה, והבוצעים את שתי הככרות אינם צריכים לנהוג כן. המסובים ממתינים לטעימת הבוצע, אלא אם יש לפניהם לחם משנה משלהם.**
+- **EN** — **Ideally cut a large slice sufficient for the meal. Those who cut both loaves need not do so. Participants wait until the leader tastes unless they have their own paired loaves.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — איש ואשה חייבים שלוש סעודות, אחת בלילה ושתיים ביום, כנגד שלוש פעמים ״היום״ בפרשת המן. בלילה ובבוקר צריך פת, ואף בשלישית עיקר הדין בפת ויש דעות. נאנס ולא אכל בלילה, יאכל שלוש ביום. לכתחילה יאכל בכל סעודה יותר מכביצה פת כדי שתהא קבע, ואם אינו יכול די בכזית ואף אז יסדר שולחנו.
+- **EN** — Men and women must eat three meals, one at night and two by day, corresponding to the three occurrences of “today” in the manna passage. Bread is required at night and in the morning. It is also the primary practice at the third meal, where opinions differ. If circumstances prevented the night meal, eat three by day. Ideally eat more than an egg’s volume of bread per meal so it is a regular meal. If unable, a kezayis suffices and one should still set the table.
