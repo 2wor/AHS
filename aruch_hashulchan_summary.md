@@ -17911,3 +17911,353 @@
 
 - **HE** — **המטביל ידיו רשאי מדינא לאכול בלא ניגוב, אלא אם דעתו קצה בלחות. לבית יוסף, רביעית אחת בבת אחת על שתיהן או רביעית על כל יד דינה כטבילה. גדולי אחרונים דורשים ניגוב בכל נטילה אף במים שאינם נטמאים, שתיקנו ניגוב בנטילה ולא בטבילה.**
 - **EN** — **Immersion permits eating without drying as a matter of law unless one finds the wetness unpleasant. For the Beit Yosef, pouring one revi’it at once over both hands or a revi’it over each hand is equivalent to immersion. Leading later authorities require drying after any pouring even when the water does not become impure, because the enactment of drying applies whenever water is poured.**
+
+# Orach Chaim — סימן 159
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטילת ידיים בכלי שלם. אף כלי גללים, אבן ואדמה כשרים, אף שאינם מקבלים טומאה.**
+- **EN** — **Wash from an intact vessel. Vessels made of dung, stone or earth qualify even though they do not contract impurity.**
+
+### טעם הדין / Rationale
+
+- **HE** — למדו מכלי למי חטאת ומן הכיור לקידוש ידיים ורגליים. שולחנו של אדם כמזבח, וכשם שקידשו ידיים בכלי קודם העבודה, כך לפני האכילה.
+- **EN** — The basis is the vessel for the purification water and the laver for sanctifying hands and feet. The table takes the place of the altar, and just as a vessel was used before the service, so it is used before eating.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רבא פסל כלי שניקב בכונס משקה. הרמב״ם לא הזכיר שיעור זה, ופסל כלי שנשבר שבירה המטהרתו. המחבר מבאר שלרמב״ם כונס משקה נאמר בכלי חרס המיוחד למשקים, והוא השיעור הראשון המבטל כלי חרס, כגון למי חטאת, שעדיין מועיל להכשר זרעים. גיסטרא נפסלת במוציא משקה שכבר הייתה שבר.
+- **EN** — Rava disqualifies a vessel with a hole that admits liquid. Rambam omits this measure and disqualifies a vessel broken enough to lose its susceptibility to impurity. The author reads Rambam as applying the measure of admitting liquid to earthenware designated for fluids. It is the smallest measure invalidating earthenware, as for the purification water, although the vessel can still prepare seeds to contract impurity. An earthenware fragment is disqualified by a hole that lets liquid out because it is already a fragment.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לפי ביאור הרמב״ם, בכלי חרס לאוכלים השיעור כמוציא זית, בכלי עץ כמוציא רימון, ובכלי מתכות לפי שיעוריהם. לסמ״ק, ייחדו לזיתים ומחזיק רביעית כשר עד נקב כמוציא זית. הטור מפקפק בהשוואה לטומאה וסובר שכונס משקה מבטל שם כלי לנטילה בכל הכלים.
+- **EN** — Under the reading of Rambam, the measure is a hole that lets an olive out for earthenware intended for food, one that lets a pomegranate out for wood, and the respective measures for metal. Semak permits an earthenware vessel designated for olives if it holds a revi’it, until the hole lets an olive out. The Tur questions importing the impurity rules and holds that a hole admitting liquid cancels vessel status for handwashing in any material.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לסמ״ג ולתוספות כונס משקה פוסל בכל הכלים אף כשהנקב למעלה מרביעית, ובכללם כלי שטף. המחבר מציע שכלי המיועד למים בטל בכך, כפי שייעוד משפיע על שיעור כלי חרס וכלי מתכת. אף לרמב״ם ולסמ״ק נזקקים לשיעור זה בכלי אדמה וכיוצא בהם שאינם מקבלים טומאה ואין בהם שיעור אחר.
+- **EN** — For Semag and Tosafot, a hole admitting liquid disqualifies any vessel, including a vessel susceptible to immersion purification, even when above the revi’it level. The author suggests that water vessels lose their status at this measure, just as intended use governs earthenware and metal measures. Even for Rambam and Semak, this measure applies to vessels such as earth that do not contract impurity and have no other measure.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולסמ״ג, כשנקב מבטל את הכלי, אין נוטלים לא דרך הפה ולא דרך הנקב אף כשיש רביעית מתחתיו. לסמ״ג בנקב קטן מכונס משקה, אם נשארת רביעית תחתיו נוטל דרך הנקב בלבד, שלמעלה ממנו אין תורת כלי. חומרה זו בנקב קטן לא נמצאה בשאר הפוסקים.**
+- **EN** — **For Rambam and Semag, when a hole invalidates the vessel, neither its mouth nor its hole can be used, even if it still holds a revi’it below the hole. For Semag, if the hole is smaller than one that admits liquid and there is a revi’it below it, pour only through the hole, because the area above it lacks vessel status. Other authorities do not state this stringency for a small hole.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולטור, ניקב בכונס משקה ומחזיק רביעית מתחת לנקב, נוטל דרך הנקב ולא דרך פיו. בפחות מכונס משקה כשר גם דרך פיו.**
+- **EN** — **For the Rosh and Tur, if a hole admits liquid and the vessel holds a revi’it below it, pour through the hole only. With a hole smaller than that measure, pouring through the mouth is valid too.**
+
+### טעם הדין / Rationale
+
+- **HE** — השיעור בדיני נטילה לעצמם, לפי שקילוח המים מן הנקב מבטל שם כלי מן החלק העליון בשיעור זה, אף כשהכלי עדיין מקבל טומאה.
+- **EN** — The washing rule has its own threshold. At this size the stream through the hole makes the upper portion lose vessel status for washing even where the vessel remains susceptible to impurity.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — גם הרא״ש והטור פוסלים שבר שניטהר בשבירתו, כגון דפנות כלי. בכלי שעדיין מקבל טומאה הם מחמירים בכונס משקה דרך פיו, ומקילים דרך הנקב כשיש רביעית למטה. בכלי חרס למשקים הרמב״ם, הסמ״ג והסמ״ק פוסלים גם בדרך זו.
+- **EN** — The Rosh and Tur also disqualify a fragment whose break removed susceptibility to impurity, such as vessel walls. With a vessel still susceptible to impurity they disallow pouring through the mouth if the hole admits liquid, and allow pouring through the hole if it holds a revi’it below. For liquid earthenware, Rambam, Semag and Semak disqualify even this way of pouring.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א מביא מספר התרומה שכלי שנשבר אף שמחזיק רביעית למטה, חלקו שלמעלה מן השבר כשבר כלי. דרך השבר מסתבר להתיר כעין ברז. הרשב״א מוסיף שמסתבר שכל שלא נטהר בשבירתו ומחזיק רביעית, כולו נידון ככלי אחד וכשר.
+- **EN** — Rashba cites Sefer HaTerumah that even if a broken vessel holds a revi’it below the break, its portion above the break is treated as a fragment. Pouring through the break itself is plausibly valid, like a spout. Rashba adds that if a break does not remove susceptibility to impurity and the vessel holds a revi’it, it plausibly still qualifies as one vessel.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שספר התרומה כרא״ש, שהחלק התחתון כשר דרך נקב כונס משקה כשיש בו רביעית, והעליון כשבר. הדמיון לברז מתייחס ליציאה דרך הפתח, אף שהברז נעשה לכך מתחילתו והנקב בא משבר. השיעור אינו תלוי בטומאה, ונלמד מדברי רבא.
+- **EN** — The author reads Sefer HaTerumah like the Rosh. The lower portion qualifies if it holds a revi’it and one pours through a hole admitting liquid. The upper portion is treated as a fragment. Comparison to a spout draws on pouring through the opening, although a spout was designed for this and the hole came from breakage. This threshold follows Rava and operates independently of impurity.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שהרשב״א חולק על ספר התרומה לקולא ולחומרא. כל שלא נטהר הכלי בשברו, כולו כשר כדעת הרמב״ם והסמ״ק, גם דרך הפה. כשהשבר מטהר, כולו פסול, אף החלק התחתון המכיל רביעית, כדעת הסמ״ג.
+- **EN** — The author reads Rashba as differing from Sefer HaTerumah in both directions. If the break does not remove susceptibility to impurity, the whole vessel remains valid, including its mouth, as for Rambam and Semak. If the break removes that susceptibility, the whole vessel is disqualified, including its lower portion even if it holds a revi’it, as for Semag.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם, לסמ״ק ולרשב״א, שיעור הנקב בדרך כלל כשיעור המטהר. כונס משקה נאמר בחרס למשקים. כשמייחדים לאוכלים, ובכלי עץ, מתכת, עצם וזכוכית המיוחדים לאוכלים, נקב כזית פוסל. בכלי גללים אותו חילוק בין ייעוד למשקים ולמאכל, אף שאינם מקבלים טומאה. נקב המטהר פוסל גם ליטול דרך הנקב.
+- **EN** — For Rambam, Semak and Rashba, the threshold generally follows loss of susceptibility to impurity. The measure of admitting liquid applies to earthenware for liquids. For earthenware, wood, metal, bone and glass specifically designated for food, the author gives the threshold as an olive-sized hole. The function likewise sets the measure for dung vessels even though they do not contract impurity. A hole that removes susceptibility to impurity disqualifies pouring even through the hole.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש, לטור ולספר התרומה, כונס משקה פוסל כל סוג כלי דרך פיו, ומותר דרך נקב כשהתחתון מחזיק רביעית. לסמ״ג השיעור בכל הכלים, ואף דרך הנקב פסול בכונס משקה, ובמוציא משקה מתיר דרך הנקב. שאר הפוסקים מתירים אף מן הפה כשפחות מכונס משקה. השולחן ערוך הביא שיטת הרא״ש והטור.
+- **EN** — For the Rosh, Tur and Sefer HaTerumah, a hole admitting liquid disqualifies using the mouth of any vessel, but they allow pouring through the hole if the lower portion holds a revi’it. Semag applies the same measure to all vessels and disallows even pouring through a hole that admits liquid. He allows pouring through a hole that merely lets liquid out. The other authorities permit even the mouth when the hole is smaller than one that admits liquid. The Shulchan Aruch records the position of the Rosh and Tur.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה כשנטהר הכלי בשבירתו פסול גם דרך הנקב, ולמחבר אף הטור מודה בכך, אף שמדברי הרא״ש וספר התרומה אין נראה כן.**
+- **EN** — **In practice, if the break removes susceptibility to impurity, washing is invalid even through the hole. The author reads the Tur as agreeing, though the Rosh and Sefer HaTerumah appear to differ.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שניקב מן הצד וסתמוהו אפילו בסמרטוט כשר לדעת הרמב״ם בקידוש מי חטאת, ומכאן לנטילת ידיים. לדעת הרא״ש הכשר הצד הוא רק במים שמתחת לנקב, אף בלי סתימה. המחבר סומך בנטילה על המקילים.**
+- **EN** — **For Rambam a side hole plugged even with a rag is valid for preparing the purification water, supplying a basis for handwashing. The Rosh limits the allowance to water below the side opening, which is valid even without plugging. The author relies on the lenient view for handwashing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סתימה בסמרטוט בתחתית פסולה במי חטאת. המגן אברהם מכשיר סתימת כלי שהיה שלם בלי לחלק, ולמחבר כוונתו כנראה לסתימה קבועה כגון בעץ או בברזל.
+- **EN** — Plugging a bottom hole with a rag is invalid for purification water. The Magen Avraham validates a plugged hole in an originally intact vessel without distinguishing its location. The author thinks he likely means a lasting repair, such as with wood or metal.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כונס משקה הוא נקב שמים נכנסים בו כשמעמידים את הכלי על מים, או שמים יוצאים בו טיפה אחר טיפה. נקב שמוציא משקה בלבד אינו פוסל לרוב הפוסקים, אף בתחתית, והסמ״ג מחמיר. הב״ח מחמיר בסדק לכל אורך הכלי אף במוציא משקה, והמחבר דוחה אלא אם אמנם נטהר הכלי.**
+- **EN** — **A hole admits liquid if water enters it when the vessel is placed on water, or if water comes out drop after drop. Most authorities do not disqualify a hole that merely lets liquid out, even in the base. Semag is stringent. The Bach disqualifies a full-length crack even if it only lets liquid out. The author rejects this unless the vessel actually loses susceptibility to impurity.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקב קטן מכונס משקה כשר, וכן פגימה בשפה או סדק לכל האורך שאין מים נכנסים דרכם. דרך נקב, פגם או סדק גדול שמחזיק רביעית מתחתיו מותר לרא״ש, לטור, לספר התרומה ולשולחן ערוך. כשסתמו את הפתח, לרמב״ם ולכמה גדולים מותר גם דרך הפה, ולרא״ש לא. בנטילה סומכים על המקילים.**
+- **EN** — **A hole smaller than one admitting liquid is valid, as is a lip chip or full-length crack that does not admit water. The Rosh, Tur, Sefer HaTerumah and Shulchan Aruch allow pouring through a large hole, chip or crack with a revi’it below it. If it is plugged, Rambam and several major authorities allow even pouring through the mouth, while the Rosh does not. For washing one may rely on the lenient views.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נוטלים מדפנות ומשולי כלי שבור או ממגופת חבית, אף כשעומדים לבדם ומחזיקים רביעית. הראשונים פסולים כשברים, והמגופה מפני שנועדה לכיסוי. ייחוד לשימוש בלבד אינו מועיל, ותיקון במעשה, כגון החלקה ושיוף היוצרים כלי, מכשיר.**
+- **EN** — **Do not use vessel sides, broken bases or a barrel lid even if they stand unsupported and hold a revi’it. The former are fragments, and the lid was made as a cover. Designation alone is insufficient. A physical modification that makes them vessels, such as smoothing and filing, qualifies them.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם למי חטאת פסולים. המחבר מתקשה בתוספתא המתירה שברי חרס המחזיקים רביעית.
+- **EN** — These pieces are also invalid for purification water. The author finds a Tosefta permitting earthenware fragments that hold a revi’it difficult to explain.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שאינו מחזיק רביעית בלי סמיכה אינו כלי. לבית יוסף מגופת חבית חדה פסולה משום כך, ואם הרחיב את תחתיתה ומחזיקה רביעית מעצמה כשרה. למחבר אף מגופה שעומדת ומחזיקה מעצמה צריכה תיקון במעשה מפני שיועדה לכיסוי.**
+- **EN** — **A vessel that cannot hold a revi’it without support is invalid. The Beit Yosef gives this reason for disqualifying a pointed barrel lid and permits it if its base was widened enough to hold a revi’it unsupported. For the author, even a lid that already stands and holds the measure needs physical modification because it was designed as a cover.**
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — השל״ה פוסל נטילה דרך זרבובית בולטת של קנקן שלא נעשתה לקבל. הקשו מדדי הכיור שדרכם קידשו. המגן אברהם מחלק בין שפופרת המקבלת מים לבין צינור פתוח מלמעלה כחצי עיגול. אליה רבה מחלק בין דדים היוצאים בצד הכלי במפלסו לבין בליטה העולה מעל גוף הכלי.
+- **EN** — The Shelah invalidates pouring from a jug’s protruding spout because it was not designed to hold water. The laver’s spouts, through which the priests washed, raise a difficulty. The Magen Avraham distinguishes a water-holding tube from a semicircular channel open at the top. Eliyah Rabbah distinguishes spouts level with the side from protrusions above the vessel.
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — אין צריך להכניס מים דרך הדד. צריך שהדד יחזיק מים כחלק מן הכלי. בליטה פתוחה העולה מעל הגוף אינה מחזיקה, אבל שפופרת מוקפת, או בליטה בגובה גוף הכלי, מחזיקה. כך מתבארים דדי הכיור.
+- **EN** — Water need not enter through the spout. The point is for the spout to hold water as part of the vessel. An open projection rising above the body cannot hold water, while an enclosed tube or a projection level with the vessel’s body can. This explains the laver’s spouts.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זרבובית שאינה עולה מעל גוף הכלי כשרה. מבליטה העולה מעליו אין נוטלים, אבל משפת הכלי מותר. מותר ליטול דרך דד סאמאוואר, כלי מים בעל דדים בתחתיתו, קומקום וברז חבית. בברז צריך לפתוח ולסגור מחדש בכל שפיכה כדי שהמים יבואו מכוח אדם.**
+- **EN** — **A spout that does not rise above the body of the vessel is valid. If it does rise above it, use the vessel’s rim and avoid that spout. Pouring through a samovar spout, a water dispenser with bottom spouts, a kettle or a barrel tap is valid. Reopen and close a tap for each pour so the water comes by human force.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נוטלים משק או סל שאינם עשויים לקבל משקה, אף שהתקינם לעמוד וזיפתם. גם לבדי כובעים ומנעלים פסולים מעיקר הדין. בשעת הדחק אפשר לסמוך על הבית יוסף בכובע לבד שדרך עוברי דרכים לשתות ממנו, ויש חולקים אף בדחק. היתר זה אינו לשק ולסל.**
+- **EN** — **A sack or basket not made to hold liquids is unsuitable even if made freestanding and sealed with pitch. Felt hats and shoes are likewise generally unsuitable. In pressing circumstances one may rely on the Beit Yosef for a felt hat of the kind travelers sometimes drink from, though some disagree even then. That allowance does not extend to sacks or baskets.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלי עור העשוי למשקה כשר. נאד שצריך לנפחו והוא ככיס ואינו עומד מעצמו פסול. עשו לו בית מושב שעומד בלא סמיכה, נוטלים ממנו.
+- **EN** — A leather vessel designed for liquid is valid. A skin that needs inflating and cannot stand on its own is treated as a pouch and is invalid. Giving it a base on which it stands unsupported permits its use.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שעיקר שימושו מתחילת עשייתו בסמיכה כשר אף שאינו עומד מעצמו. לפיכך כלי מים שדדיו תחתיו ותלוי בקיר כדרך שימושו כשר.**
+- **EN** — **A vessel designed from the outset for use with support qualifies even if it cannot stand on its own. A water dispenser with bottom spouts hung on the wall as designed is therefore valid.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שנעשה מתחילה לקבל בדרך זו כשר אף כשהוא נקוב. כגון תחתית מנוקבת ופיה העליון צר, שכיסויו באצבע עוצר את המים והסרתה מוציאה אותם, וכל שכן כלי שנקביו נסתמים בברזים. כלי שלם שניקב וסתמוהו בסתימה קבועה כשר.**
+- **EN** — **A vessel designed to hold water in its perforated form qualifies. This includes a vessel with a perforated bottom and narrow mouth, whose flow stops when a finger covers the mouth and resumes when removed. It all the more includes a vessel whose openings are sealed by taps. A vessel originally intact that developed a hole becomes valid with a permanent plug.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקב גדול סמוך לפי קנקן, אף שנעשה לנוי, פוסל נטילה דרך פיו ומתיר רק דרך הנקב כדינו. יש חולקים אף על כלי בעל נקבים דקים שנעשו מתחילתו, ושם סומכים על המקילים. משפך בעל נקבים גדולים משני צדדיו פסול לנטילה.**
+- **EN** — **A large hole near the mouth of a jug, even if decorative, precludes pouring through the mouth. Pouring through the hole is allowed subject to the ordinary requirements. Some disagree even about fine holes designed into a vessel, though one may rely on the lenient authorities there. A funnel with large openings at both ends is invalid.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אדם שופך מחופניו על ידי אחר. כשהמים הגיעו מן הכלי ליד אחת ושופך מחופנה על השנייה, יש מתירים וכן נהגו, אבל המחבר מחמיר לכתחילה ומצריך לחזור וליטול את השנייה כדעה ראשונה.**
+- **EN** — **One person may not pour from cupped hands onto another’s hands. If water came from a vessel onto one hand, some permit pouring from that cupped hand onto the other, and this is the custom. The author gives priority to the first view, which requires washing the second hand again, and therefore advises avoiding this initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף למקילים צריך לשפוך רביעית בבת אחת על כל היד הראשונה, על כפה ועל גבה, שלא ייטמאו המים ויטמאו את השנייה.
+- **EN** — Even the lenient view requires pouring a revi’it at once over the entire first hand, palm and back, so the water does not become impure and convey impurity to the other hand.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך כוח נותן. טבילת ידיים בכלי אינה נטילה לשיטה זו, ושפיכה מאליה מכלי אינה מועילה. טבילה כשרה במקווה בקרקע של ארבעים סאה הכשר לגוף. חרש, שוטה, קטן, אישה וכותי כשרים לשפוך.**
+- **EN** — **Water must come through the giver’s force. On this view, immersing the hands in a vessel does not qualify, and water spilling on its own from a vessel is ineffective. Immersion is valid in a forty-se’ah ground mikveh fit for bodily immersion. A person in the halakhic category of cheresh or shoteh, a minor, a woman or a Samaritan can pour the water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחיה כגון קוף נחלקו. המחבר מכשיר בדיעבד ומחמיר לכתחילה, שנטילה מדרבנן. יש מחמירים בכותי ובנידה, ולמחבר זו מידת חסידות בלבד. יש חוששים גם לחרש, שוטה וקטן פחות מבן שש, והעיקר להכשירם.
+- **EN** — Whether an animal such as a monkey can pour is disputed. The author validates it after the fact for rabbinic handwashing and prefers to avoid it initially. Some avoid a Samaritan or menstruant, which the author treats only as piety. Some also object to a person in the halakhic category of cheresh or shoteh, or a child under six, whom the author rules eligible.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השופך מן היאור או המעיין לצינור השקאה, המניח ידיו במרחק בצינור לא יצא, שפסק כוח השופך. סמוך למקום השפיכה יצא אף שאינו מתחת לשפיכה ממש, שעדיין באים המים מכוחו.**
+- **EN** — **If someone pours water from a river or spring into an irrigation channel, hands held far down the channel are not washed because the force of the pour has ceased. Near the point of pouring, the washing qualifies even outside the direct stream because the water is still driven by the pour.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפך מים שאובים לתוך צינור המחובר לקרקע, טבילת ידיים בתוכו פסולה, גם סמוך לשפיכה. אם שפכם מחוץ לצינור והמשיך אותם אליו, טבילת הידיים כשרה, אף לדעה שהמשכה זו אינה מועילה לטבילת הגוף.**
+- **EN** — **When drawn water is poured into a pipe attached to the ground, immersing the hands in the pipe is invalid even near the pour. If the water is poured outside the pipe and channeled into it, hand immersion is valid even according to the view that such channeling does not suffice for bodily immersion.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלי הנקוב מאחור בכונס משקה, שבשעת השפיכה לתוך הצינור מקלח מן הנקב לנהר או למעיין, יש מתירים לטבול ידיים בצינור, שהקילוח מחברו למקור. יש חולקים, ולכתחילה מחמירים. באין כלי סומכים על המקילים.**
+- **EN** — **If a bucket with a rear hole admitting liquid sends a stream back into the river or spring while pouring into a pipe, some permit immersing the hands in the pipe because that stream connects it to the water source. Others disagree. Be stringent initially, but in the absence of a vessel one may rely on the lenient view.**
+
+### טעם הדין / Rationale
+
+- **HE** — לטבילת הגוף חיבור כזה אינו מועיל עד נקב כשפופרת הנוד. בנטילת ידיים דרבנן יש להקל.
+- **EN** — For bodily immersion, such a connection is inadequate without a hole of the size of a waterskin tube. The rabbinic rules for handwashing allow leniency.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין נוטלים מאבן שחיברוה לכותל ועשו בה בית קיבול וברז. אם הייתה כלי ואחר כך חיברוה, נוטלים ממנה. הט״ז מתיר בכל אופן, והעיקר כרמ״א.**
+- **EN** — **For the Rema, one may not wash from a stone fixed in a wall and then hollowed out and fitted with a tap. If it was a vessel before attachment, it may be used. The Taz allows it either way, and the author follows the Rema.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחיבור גמור אין מועילים ברז או טבילה, ואף בארבעים סאה אינה כשרה לטבילת הגוף. הפרי מגדים מעלה אפשרות להקל בטבילת ידיים כשיש ארבעים סאה.
+- **EN** — For a receptacle integral to the wall, a tap or immersion is ineffective, and even forty se’ah is invalid for bodily immersion there. The Pri Megadim entertains leniency for hand immersion when it contains forty se’ah.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים המובאים מרחוק בקנים חלולים אינם כשרים לנטילה מן הקנים, שכבר פסק כוח אדם. אפשר לטבול בתיבת האבן שלפניהם כל זמן שהקילוח מחברה לנהר או למעיין. כשפסק, אין טובלים. אין נוטלים מן המשאבה, שאינה כלי.**
+- **EN** — **Water carried a distance through pipes is invalid for washing directly from the pipes because human force has ceased. One may immerse in the stone basin in front of the pipes while the stream connects it to a river or spring. After the flow stops, immersion is invalid. A pump is unsuitable because it is not a vessel.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכשך ידיו במים שאובים בכלי המחובר לקרקע, לא יצא אף בארבעים סאה. בכלי תלוש יש מחשיבים זאת נטילה, ולרוב הפוסקים לא יצא וכן עיקר. בשעת הדחק אפשר לסמוך על המתיר אף בפחות מארבעים סאה, ויש מחמירים אף בדחק.**
+- **EN** — **Agitating the hands in drawn water in a receptacle fixed to the ground is ineffective even with forty se’ah. In a detached vessel some treat it as handwashing, but most authorities and the author rule it ineffective. In pressing circumstances one may rely on the lenient view even with less than forty se’ah, though some are stringent even then.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא יברך על השכשוך, ויש חולק. נזדמנו לו אחר כך מים וכלי, ייטול בברכה אם עדיין לא בירך המוציא, ובלא ברכה אם כבר בירך המוציא.
+- **EN** — Omit the blessing over this immersion, though one view requires it. If water and a vessel subsequently become available, wash with the blessing before hamotzi or without it after hamotzi.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין כלי אחר או מסייע, חבית קטנה יניח על ברכיו ויטנה בכל קילוח. חבית שנתגלגלה מאליה וקילחה אינה מועילה. בפתיחת ברז יפתח ויסגור בכל קילוח, שרק הראשון בא מכוחו. יש מחשיבים אף כל הקילוח, ואין זו עיקר ההלכה.**
+- **EN** — **If there is no other vessel or helper, set a small barrel on the knees and tilt it anew for each pour. Flow from a barrel that rolled by itself is ineffective. Reopen and close a tap for each pour because only the initial flow comes by the person’s force. Some count the whole flow, which the author does not follow.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטה בעצמו חבית מלאה, כל הקילוח הסמוך לפתח בא מכוחו אף אם הלך וישב והמים נשפכים כל היום. לכן יטה חבית גדולה וייטול תחת הנקב.
+- **EN** — When a person tilts a full barrel, the entire flow at its opening comes by that person’s force, even if they sit down and the water spills all day. They may therefore tilt a large barrel and wash at its opening.
+
+### טעם הדין / Rationale
+
+- **HE** — הטיית החבית פועלת בגוף המים, ופתיחת הברז רק מסירה את המונע. בצינור רחוק נפסק כוח השפיכה.
+- **EN** — Tilting the barrel moves the water itself. Opening the tap only removes a barrier. At a distance in a channel the force of the pour ceases.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה יכוון הנוטל לנטילה המכשירה לאכילה. גם כוונת הנותן מספיקה לכתחילה אם הנוטל לא כיוון. המגן אברהם חושש להעדר כוונה אף בדיעבד, והמחבר משאירו בצריך עיון.**
+- **EN** — **Initially, the person washing should intend a washing that permits eating. The pourer’s intent suffices even initially if the recipient has no intention. The Magen Avraham is concerned about lack of intent even after the fact. The author leaves that stringency open.**
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא כוונה נצרכת לתרומה, והרשב״א למד מתוספתא שכוונת אחד מהם נצרכת בחולין לאכילה. כוונה לשם דבר אחר גרועה מהעדר כוונה סתם, כדין נטילה לטיבול בסימן קנ״ח.
+- **EN** — The Talmud requires intention for terumah. Rashba reads the Tosefta as requiring one participant’s intention to wash for eating ordinary food. Intending another purpose is worse than having no particular intention, as in washing for dipped food in Siman 158.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טבילת ידיים במעיין כשרה אף בפחות מארבעים סאה אם שתי הידיים מתכסות כולן בבת אחת. במקווה מי גשמים יש מצריכים ארבעים סאה ויש מתירים כשיעור מעיין. העיקר להקל בנטילה דרבנן, וראוי להחמיר לכתחילה. בדרך בלי כלי טובל ברקק או בגומה של מי גשמים אם שתי ידיו מתכסות.**
+- **EN** — **Immersing hands in a spring is valid even with less than forty se’ah if both hands are submerged entirely at once. For gathered rainwater some require forty se’ah, while others apply the spring rule. The author follows the lenient view for rabbinic handwashing and advises stringency initially. A traveler without a vessel may immerse in a rain puddle or small depression if both hands are submerged.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי גשמים צריכים להיות מכונסים ועומדים. הבית יוסף נשאר בספק כשטובלים ידיים במי גשמים זוחלים שיש בהם ארבעים סאה, שזוחלים פסולים אף לטבילת כלים.
+- **EN** — Rainwater must be gathered and still. The Beit Yosef leaves immersion in forty se’ah of flowing rainwater in doubt because flowing rainwater is invalid even for immersing utensils.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין טבילת ידיים בפחות משיעור מקווה או במים שאובים בקרקע, ששאובים כשרים רק לנטילה. בפחות משיעור מקווה נחלקו כמבואר בסעיף לה. הראב״ד מתיר בארבעים סאה שאובים שבקרקע, כמו לבעלי קרי. שאובים שהמשיכו את כולם כשרים אף לרמב״ם.**
+- **EN** — **Rambam disallows hand immersion with less than the mikveh measure or in drawn water in the ground, since drawn water qualifies only for pouring. The required measure is disputed as in se’if 35. Raavad permits immersion in forty se’ah of drawn water in the ground, as for one who had a seminal emission. If all the drawn water was channeled over the ground, even Rambam permits hand immersion.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נחלקו בנתינת שלג על כל יד ושפשופו עד שיימס. ר׳ אביגדור נמנע אף בשעת הדחק. לטבול ידיים בערימת שלג שיש בה ארבעים סאה מותר.**
+- **EN** — **The authorities dispute placing snow on each hand and rubbing it until it melts. R. Avigdor avoided this even under pressure. Immersing the hands in a snow pile containing forty se’ah is permitted.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ממלאים יד אחת מים מן הנהר ושופכים על השנייה, שאין זו טבילה או נטילה מכלי. כשר לטבול יד אחת וליטול את השנייה מכלי. בטבילה די בפעם אחת ואין צריך מעיקר הדין ניגוב או הגבהת ידיים, שהמים אינם נטמאים.**
+- **EN** — **Do not scoop river water in one hand and pour it over the other. This neither immerses the hand nor washes it from a vessel. One may immerse one hand and wash the other from a vessel. One immersion suffices. As a matter of law one need not dry or raise the hands because the water does not become impure.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטבילת ידיים יש מברכים על נטילת ידיים כעיקר התקנה ויש מברכים על טבילת ידיים כלשון המעשה. המחבר מעדיף על טבילת ידיים ומקיים את שתי הדעות. המגן אברהם מחלק, שבמים הכשרים לנטילה מברך על נטילת ידיים ובפסולים לה על טבילת ידיים. טבל יד אחת ונטל את השנייה, מברך על נטילת ידיים.**
+- **EN** — **For hand immersion, some say al netilat yadayim following the original enactment, and some say al tevilat yadayim to match the act. The author prefers al tevilat yadayim and accepts both practices. The Magen Avraham says al netilat yadayim when the water is fit for pouring and al tevilat yadayim when it is not. If one hand was immersed and the other washed by pouring, say al netilat yadayim.**
