@@ -27717,3 +27717,40 @@
 
 - **HE** — רש״י כתב שהעושה מלאכה בין השמשות חייב אשם תלוי. תוספות דנו בחיוב במוצאי שבת אף לדורש איסור קבוע, כי יום השבת כבר נקבע. בערב שבת בין השמשות אין איסור קבוע באותו אופן.
 - **EN** — Rashi assigns a provisional guilt offering to labor performed during twilight. Tosafot discuss liability after Shabbat even on the view requiring an established prohibition, because the preceding day was certainly Shabbat. Friday twilight lacks that established prohibition.
+
+# Orach Chaim — סימן 262
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יסדר את הבית מבעוד יום לקבל שבת: נרות דולקים, שולחן ערוך, כיסאות מוכנים ומיטות מוצעות, בית מטואטא, וכלי סעודה נקיים. חז״ל תיארו את שני המלאכים המלווים מבית הכנסת ומברכים שיהיו כך גם בשבת אחרת כשהבית מוכן.**
+- **EN** — **Prepare the home before dark to receive Shabbat: lamps lit, table set, chairs ready, beds made, floors swept and tableware clean. The Sages describe two angels accompanying a person home from synagogue and blessing a prepared home that it be this way on another Shabbat.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פורסים מפות על השולחנות ומשאירים עד מוצאי שבת, וכן ביום טוב. מהרש״ל פרס על שולחן הסעודה שתי מפות מלבד כיסוי הלחם, כדי שישאר מכוסה כשמנערים את העליונה. האריז״ל נהג בשולחן של ארבע רגליים, בשתי אגודות הדסים ובהשארת כוס ברכת המזון עם מעט יין ופתיתים בלילה, ולא לחם שלם.**
+- **EN** — **Cover the tables and leave the cloths in place until Shabbat ends, and likewise on a festival. Maharshal used two cloths besides the bread covering, so shaking off the upper one would not expose the table. Arizal used a four-legged table and two bundles of myrtle, and left the cup from Birkat Hamazon with some wine and crumbs overnight, without leaving a whole loaf.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ילבש לכבוד שבת בגדים נאים השונים מבגדי חול אף שאינם יקרים. טוב להחליף כל בגד אפילו חלוק, ולהישאר בבגדי שבת עד אחר הבדלה. מי שאין לו להחליף היה משלשל בגדו לפי צורת מלבושיהם, שאינה נוהגת בבגדי זמנו של המחבר.**
+- **EN** — **Wear fine clothing distinct from weekday clothes, without requiring expensive items. Prefer changing every garment, even the shirt, and remaining in Shabbat clothes through Havdalah. Those without a change once let their garments hang down, a practice the author says did not suit clothing of his time.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו הנשים לרחוץ ידיים ופנים וללבוש בגדי שבת לפני הדלקה. אם הזמן דוחק, בפרט בחורף, ידליקו תחילה, ואם ההדלקה מתעכבת ידליק הבעל. דברי הרמ״א על רחיצה סמוך לערב הם על פנים וידיים בבית. אין ללכת למרחץ סמוך לערב.**
+- **EN** — **Women customarily wash face and hands and change into Shabbat clothing before lighting. If time is short, especially in winter, light first. If lighting is being delayed, the husband should light. Rema’s washing close to evening refers to face and hands at home. Do not go to the bathhouse close to evening.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישמח בביאת שבת כבקבלת מלך או חתן וכלה. בסוף לכה דודי עומדים ופונים לפתח באמירת ״בואי בשלום״ ו״בואי כלה״. יש שנהגו לצאת לשדה או לחצר, ואין זה מנהג המחבר. ירבה לכבד שבת בגופו, בבגדיו ובמאכל ומשקה לפי יכולתו, ויישמר ממחלוקת בבית בכניסתה.**
+- **EN** — **Welcome Shabbat with the joy of receiving a king or a bride and groom. At the end of Lecha Dodi stand and face the entrance for “Come in peace” and “Come, bride.” Some went to a field or courtyard, which was not the author’s practice. Honor Shabbat through personal care, clothes, food and drink according to one’s means, and avoid household quarrels at its onset.**
