@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 160
+- **Target:** Orach Chaim, Siman 161
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–159 passed editorial and structural review, totaling 1786 se’ifim.
+- **Review status:** Simanim 1–160 passed editorial and structural review, totaling 1810 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 160 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 161 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -379,3 +379,5 @@ Siman 157 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 158 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled washing for bread and dipped foods, liquid status and common preparation cases, exceptions, intention, and the timing of the blessing and drying. Next is Orach Chaim 159:1.
 
 Siman 159 is complete. All 39 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled material and use, perforations and repairs, the mouth versus the lower opening, vessel status, force and intention, and the measures and blessings for immersion. Next is Orach Chaim 160:1.
+
+Siman 160 is complete. All 24 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled water quality, prior uses, change of appearance, alternative liquids, doubtful washing, and shared quantities and streams. Next is Orach Chaim 161:1.

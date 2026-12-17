@@ -18261,3 +18261,228 @@
 
 - **HE** — **בטבילת ידיים יש מברכים על נטילת ידיים כעיקר התקנה ויש מברכים על טבילת ידיים כלשון המעשה. המחבר מעדיף על טבילת ידיים ומקיים את שתי הדעות. המגן אברהם מחלק, שבמים הכשרים לנטילה מברך על נטילת ידיים ובפסולים לה על טבילת ידיים. טבל יד אחת ונטל את השנייה, מברך על נטילת ידיים.**
 - **EN** — **For hand immersion, some say al netilat yadayim following the original enactment, and some say al tevilat yadayim to match the act. The author prefers al tevilat yadayim and accepts both practices. The Magen Avraham says al netilat yadayim when the water is fit for pouring and al tevilat yadayim when it is not. If one hand was immersed and the other washed by pouring, say al netilat yadayim.**
+
+# Orach Chaim — סימן 160
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שינוי מראה, גילוי האוסר לשתות, עשיית מלאכה ומים שנפסלו משתיית בהמה פוסלים לנטילה. לטור, במקום שאין חוששים לגילוי, מים מגולים כשרים לנטילה. המחבר מציין שאין נחשים מצויים ביניהם.**
+- **EN** — **For Rambam, changed appearance, exposure that makes water unsafe to drink, use for a task, and becoming unfit for animals to drink all invalidate water for washing. The Tur permits uncovered water where there is no concern about exposure. The author notes that snakes are uncommon in his locale.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שינוי מראה פוסל בין בכלי ובין בשאובים שבקרקע. במקום שטבילת ידיים כשרה, שינוי מראה אינו פוסל מקווה שלם. הרמב״ם פוסל טבילת הידיים בשאובים בקרקע אף בארבעים סאה, ויש חולקים כמבואר בסימן קנ״ט.
+- **EN** — Changed appearance invalidates water in a vessel or drawn water in the ground. Where hand immersion is allowed, changed appearance does not invalidate a full mikveh. Rambam invalidates immersion in drawn water in the ground even with forty se’ah. Some disagree, as in Siman 159.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם שינוי מראה מחמת המקום כשינוי מחמת דבר שנפל למים, שהגורם חיצוני. שינוי מחמת המים עצמם אינו פוסל, כשם שאינו פוסל במי חטאת.
+- **EN** — For Rambam, a change caused by where the water stands is like a change caused by something falling into it, because the cause is external. A change intrinsic to the water does not invalidate it, just as it does not invalidate purification water.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך פוסלים אף כשנראה שנשתנו מחמת עצמם, והט״ז, המגן אברהם והב״ח מכשירים. המחבר פוסק להחמיר בשינוי כזה, כגון מים שהוריקו לאחר שעמדו ימים בכלי.**
+- **EN** — **The Tur and Shulchan Aruch disqualify water even when it appears to have changed on its own. The Taz, Magen Avraham and Bach permit it. The author rules stringently in this case, such as water that turned green after sitting in a vessel for days.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, בסתם מים שעמדו בכלי השינוי הנראה עצמי בא משרצים ותולעים, שלא כמי מעיין המשתנים מחמת עצמם.
+- **EN** — In the author’s explanation, insects and worms ordinarily account for apparently spontaneous change in stored water. This differs from spring water whose change comes from the water itself.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שנעשה בהם שימוש נצרך, כגון צינון משקים, שריית לחם, הדחת כלים שצריכים הדחה, ניקוי שיירי משקה ממידות או טבילת גלוסקאות, פסולים כמי שופכין. הדיח כלים חדשים או מודחים שאין צריכים הדחה, כשרים. נחתום שנטל מן הכלי מים בידיו לשימוש, המים שנשארו כשרים.**
+- **EN** — **Water used for a needed task is invalid as waste water. Examples include cooling beverages, soaking bread, cleaning utensils that need washing, rinsing drink residue from measures and dipping loaves. Water used to rinse new or already-clean utensils that do not need it remains valid. If a baker lifts water from the vessel for use with the hands, the water left behind remains valid.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפל לחם ונשרה שרייה הנצרכת, המים פסולים אף בלי כוונה ואף אם התכוון לכלי אחר. הוציאו מיד, המים כשרים. נחתום שחפן מים או טבל ידיו לטוח גלוסקאות, הנשאר כשר. רחץ ידיו בתוך הכלי, לרמב״ם, לטור ולשולחן ערוך הכול פסול, ויש מכשירים.**
+- **EN** — **Water is invalid if fallen bread soaks for a needed purpose, even without intention or when a different vessel was intended. If the bread is immediately removed, the water remains valid. Water left after a baker scoops some out or dips the hands to brush loaves remains valid. If the baker washes the hands in the vessel, all the water is invalid for Rambam, the Tur and Shulchan Aruch, while some permit it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הדחת ירקות הנצרכת פוסלת, והדחת ירקות נקיים אינה פוסלת. השרייתם שלא יכמשו, או שריית כלים סדוקים כדי שיתכווצו, פוסלת. החזקת דגים חיים במים כדי שלא ימותו אינה פוסלת, אף אם מתו שם.
+- **EN** — Washing vegetables that need washing invalidates the water, while washing clean ones does not. Soaking vegetables to prevent wilting, or soaking cracked utensils to make them contract, invalidates it. Keeping live fish in water so they stay alive does not, even if they die there.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שהנחתום רחץ בהם ידיו להסיר בצק דבוק פסולים להלכה לדעת המחבר. מקומה הנדפס של הגהת הרמ״א מורה היתר כדעת מקצת הראשונים, וחלקו עליו. המחבר מציע שנדפסה שלא במקומה וכוונתה לפסול, כדין טבילת הגלוסקאות.**
+- **EN** — **Water a baker used to wash dough off the hands is invalid in practice, according to the author. The printed placement of the Rema’s gloss suggests the lenient view of some early authorities, which others dispute. The author proposes that the gloss was displaced in printing and was meant to invalidate this water like water used to dip loaves.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדידת משקל בשר לפי עליית מפלס המים בכלי מסומן נחשבת מלאכה ופוסלת. הנותן דבר במים לשפר את ריחם, יש פוסל, והמחבר מכשיר שהרי התכוון להשביחם והשביחם.**
+- **EN** — **Measuring meat’s weight by its displacement of water in a marked vessel counts as a task and invalidates the water. One authority disqualifies water scented with an additive, but the author allows it when the intention was to improve the water and the scent actually improves it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העמדת בקבוק חם במים כדי לצננו פוסלת את המים. העמדת משקה צונן לשמר את צינתו אינה פוסלת, וכך המנהג. יש פוסל מים שבדק בהם אם כלי שלם, והמחבר מכשיר, שהבדיקה לצורך שימושו הרגיל של הכלי במים.**
+- **EN** — **Using water to cool a warm bottle disqualifies the water. Keeping an already cold drink cool does not, and that is the custom. One authority disqualifies water used to test whether a vessel leaks. The author permits it because the test serves the vessel’s ordinary function of holding water.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שלפני נפח פסולים אף בלי שינוי מראה, שידוע שכיבה בהם ברזל חם. מים שלפני ספר פסולים אם נשתנה מראם. אם לא נשתנו כשרים, שלדעת המחבר הספר נוטל מקצת בחופניו והנותר לא שימש למלאכה.**
+- **EN** — **A smith’s water is invalid even if its appearance is unchanged because it was used to quench hot iron. A barber’s water is invalid if its appearance changed. Otherwise the remaining water is valid, which the author explains by the barber scooping out portions for use.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים ששתו מהם בהמה, חיה או עוף כשרים. יש פוסלים משום הטיפות שחזרו לפנים, כדין מי חטאת. המחבר דוחה את ההשוואה, שאין זו מלאכה ואף הטיפות בטלות. נכון להחמיר במים ששתו מהם כלב או חזיר, שנמאסו כמי שופכין.**
+- **EN** — **Water from which a domestic animal, wild animal or bird drank is valid. One view invalidates it because of drops falling back in, as with purification water. The author rejects the comparison because drinking is not a task and the drops are nullified. It is advisable to avoid water drunk by a dog or pig because it has become repulsive like waste water.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים פסולים שנתערבו בפחות ממחצה במים כשרים ולא שינו מראם בטלים וכשרים לנטילה.**
+- **EN** — **Invalid water making up less than half of a mixture with valid water is nullified and may be used for washing if its appearance has not changed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם ורש״י, הוסיף מעט פסולים לרביעית מצומצמת כשרה ואחר כך הוציא כשיעור שהוסיף, הרביעית שנשארה פסולה, שהפסולים משלימים את שיעורה. ביותר מרביעית אינם חוזרים לפסול. תוספות מעמידים דין זה בטבילת כלים, ולא בנטילת ידיים, וכך משמע משאר הפוסקים.
+- **EN** — For Rambam as read with Rashi, if a little invalid water is added to precisely one valid revi’it and an equal quantity is then removed, the remaining revi’it is invalid because the invalid water supplies part of its measure. If the valid water initially exceeded a revi’it, the nullified water does not disqualify it on removal. Tosafot apply this rule to utensil immersion rather than handwashing, which also appears to be the position of the other authorities.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה פוסלת מים שאובים בכלי או בקרקע בפחות מארבעים סאה, אבל לא מקווה או מעיין המחוברים. הט״ז מחמיר בהם בשינוי מראה או כשנפסלו משתיית בהמה. המחבר מכשיר במקווה שלם, שכשר לטבילת הגוף.**
+- **EN** — **Use for a task invalidates drawn water in a vessel or less than forty se’ah of drawn water in the ground. A ground mikveh or spring is unaffected. The Taz disallows those sources if the appearance changes or animals can no longer drink the water. The author permits a full mikveh because it remains valid for bodily immersion.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שחוממו באש כשרים למים ראשונים אף כשהיד סולדת בהם, ויש אוסרים בדרגת חום זו. חמי טבריה ומי ים שאין כלב יכול לשתות מהם פסולים לנטילה. מים נובעים שכלב יכול לשתות כשרים. לרדב״ז מי ים שהורתחו וראויים לכלב כשרים.**
+- **EN** — **Water heated by fire is valid for the first washing even if hot enough for the hand to recoil, though some disallow it at that temperature. Water from the hot springs of Tiberias or the sea is invalid for pouring when a dog cannot drink it. Spring water that a dog can drink is valid. Radbaz allows boiled seawater if a dog can then drink it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רבינו יונה מצריך שיהיו בני אדם יכולים לשתות בשעת הדחק, והרמב״ם משער בשתיית בהמה. הסומך על המקל לא הפסיד. חמין במים אחרונים אינם כשרים משום שהחום מפעפע את הזוהמה שלאחר הסעודה.
+- **EN** — Rabbeinu Yonah requires water people could drink under pressure, and Rambam uses animals’ ability to drink. One may rely on the lenient view. Hot water is unsuitable for the final washing because the heat intensifies the meal’s residue on the hands.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחמי טבריה המרים אין נוטלים בכלי, אבל טובלים בהם. במעיין עצמו אין צריך ארבעים סאה. אם המשיכום בחריץ בקרקע והפסיקום מהמעיין, צריכים ארבעים סאה לדברי הכול. בחריץ המחובר למעיין, רש״י ורשב״א מצריכים ארבעים סאה שמא ייטול בכלי, ורבינו יונה מתיר אף בפחות כדין מעיין.**
+- **EN** — **Bitter Tiberias spring water is invalid for pouring from a vessel but valid for immersion. At the spring itself forty se’ah is unnecessary. If brought through a ground trench and cut off from its spring, forty se’ah is required by all views. In a connected trench, Rashi and Rashba require forty se’ah lest one use a vessel. Rabbeinu Yonah treats it as a spring and allows less.**
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י תולה את איסור הנטילה בחום הטבעי שלא הייתה לו שעת הכושר, ולפי זה אף מים מתוקים חמים מן המעיין אסורים בכלי. לרמב״ם ולרשב״א האיסור מחמת שאינם ראויים לשתייה.
+- **EN** — Rashi attributes the vessel prohibition to natural heat with no earlier stage of fitness, which would exclude even fresh hot spring water from pouring. Rambam and Rashba ground the prohibition in unfitness for drinking.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים מלוחים, סרוחים או מרים שאין כלב שותה מהם פסולים לנטילה וכשרים לטבילה במקווה. מים שנתערב בהם טיט כשרים לשניהם אם הכלב יכול לשתות, ואם לאו פסולים אף למקווה, שאין שם מים עליהם.**
+- **EN** — **Salty, foul or bitter water a dog cannot drink is invalid for pouring and still valid for mikveh immersion. Muddy water is valid for both uses if a dog can drink it. Otherwise it is invalid even for a mikveh because it is no longer classified as water.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שתחילתו מן המים, כגון תולעים אדומות או שמן דג, כשר לנטילה כשנרסק ונעשה כמים. שלג, ברד, כפור וקרח שנרסקו ונעשו מים כשרים לנטילה ולטבילה כשיש שיעור. לטבילת ידיים בארבעים סאה שלג שלא נתרסק יש להקל בשעת הדחק.**
+- **EN** — **Something originating in water, such as red aquatic worms or fish oil, is valid for pouring when crushed into waterlike liquid. Snow, hail, frost and ice made into water are valid for pouring and, with the required measure, immersion. In pressing circumstances one may immerse the hands in forty se’ah of snow that has not been crushed.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד ולרא״ש אין נטילה אלא במים, כבטבילה, ואף שינוי מראה פוסל במים עצמם. לרש״י מי פירות ושאר משקים כשרים. לרשב״א אין ליטול לכתחילה ביין חי או מזוג מפני חשיבותו, והמחבר חושש לבל תשחית בשאר משקים. בשעת הדחק בלא מים ייטול במי פירות, ואם אין לו, אף ביין. יש מתירים רק יין לבן ורוב הדעות מתירות אף אדום.**
+- **EN** — **Raavad and Rosh require water as for immersion, pointing out that even water is invalid when its appearance changes. Rashi allows fruit juice and other drinks. Rashba avoids washing with wine, diluted or undiluted, because of its value, and the author raises needless waste for other beverages. In pressing circumstances without water use fruit juice, or wine if needed. Some allow only white wine, and most opinions allow red as well.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל שכן שמותר בשעת הדחק שכר או מי דבש מבושלים, שעיקרם מים והשינוי בהם לשבח.
+- **EN** — All the more so in pressing circumstances, one may use beer or boiled mead, whose principal ingredient is water and whose change is an improvement.
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם אוסר ליטול ביין חי או מזוג בכלל ביזיון אוכלין. המחבר לומד שעצם הנטילה כשרה במשקים, וכשאין מים מותר מחמת ההכרח.
+- **EN** — Rambam prohibits washing with diluted or undiluted wine among the rules against degrading food. The author infers that the washing itself is valid with other beverages and permits it out of necessity when water is unavailable.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק נטילה להקל, כגון ספק אם נעשתה מלאכה במים, אם היה בהם רביעית, אם הם טהורים או אם נטל כלל. כשיש מים, הלבוש ממליץ ליטול בלא ברכה בספק על עיקר הנטילה. אם נטל כראוי ואחר כך נסתפק בטומאה, בהיסח הדעת או בנגיעה בטינופת, אין צריך לחזור אף לחומרא, שמעמידים על חזקתו.**
+- **EN** — **Resolve uncertainty about washing leniently, such as doubt whether the water was used for a task, whether there was a revi’it, whether the water was pure or whether washing occurred at all. When water is available, Levush advises washing without a blessing if the original washing is in doubt. After a valid washing, later doubt about impurity, diverted attention or touching filth requires no repetition, even as a stringency, because the prior status is presumed to continue.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נגיעה של מי שלא נטל אינה מטמאה את המים שבכלי. אף היוצא מבית הכיסא, אם רק חפן מעט והוציאם, הנשאר כשר. אם רחץ את ידיו בתוך המים והמים נשארו בכלי, הט״ז פוסל הכול. מי שכבר נטלו בהם, של עצמו או של חברו, פסולים לשימוש חוזר אף אם היו מרובים.**
+- **EN** — **For the Rema, someone who touches water before washing does not render the water in the vessel impure. Even after using a toilet, if the person merely scoops some out, the rest remains valid. If they wash their hands in the vessel and the water remains there, the Taz disqualifies all of it. Water already used for washing is invalid for reuse, whether by the original user or another person and even if ample.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטומאה הנדונה שייכת בשעת מעשה הרחיצה המטהרת, ולא בנגיעה קודם לכן.
+- **EN** — The impurity at issue applies during a cleansing wash. Prior incidental contact does not cause it.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תחילת נטילה ברביעית. רביעית מספיקה גם לשניים כשנשארת לשני חצי רביעית משיורי טהרה. לשלושה או ארבעה מתחילים בחצי לוג, ולחמישה וליותר בלוג כל זמן שמספיק לכולם. בדיעבד רביעית ומחצה מועילה לשלושה אם הראשון נטל חצי רביעית ונשארה רביעית לשניים, ואם נטל יותר לא יספיק הנשאר אלא לאחד.**
+- **EN** — **Washing starts with a revi’it. One revi’it also suffices for two people if half remains for the second as water remaining from a valid washing. Begin with half a log for three or four people, or one log for five or more as long as there is enough for all. After the fact, one and a half revi’it suffices for three if the first used half a revi’it and one full revi’it remains for the other two. If the first took more, the remainder suffices for only one.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברבים מצריכים יותר מחשש שלא ידקדקו להגיע עד הפרק.
+- **EN** — Larger groups need more water lest they fail to wash carefully up to the prescribed joint.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים שהתחילו על דעת ליטול יחד יכולים להניח ידיים זו תחת זו סמוך, בקילוח שאינו נפסק. פחות מרביעית המגיע לשני כשר משיורי טהרה. יש מתירים בזה אחר זה אף בקילוחים נפרדים אם בתחילה הייתה רביעית ונתכוונו ליטול יחד. אם השני הצטרף לאחר שהראשון התכוון לעצמו בלבד, ינגב השני וייטול מחדש.**
+- **EN** — **Two people who started intending to wash together can place their hands close, one below the other, under an uninterrupted stream. Less than a revi’it reaching the second person is valid as water remaining from a valid washing. Some allow separate, successive pours if the vessel initially held a revi’it and both meant to wash together. If the second joined after the first began intending to wash alone, the second must dry and wash again.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חצי לוג לשלושה או ארבעה ולוג למספר גדול יותר מועילים כל זמן שיש די לשפוך על יד כל אחד שלוש פעמים. ארבעה או חמישה יכולים להניח ידיים זו לצד זו או זו על גבי זו ברפיון, כדי שיגיעו המים לכולם.
+- **EN** — Half a log for three or four, or a log for more, suffices as long as there is enough for three pours over each hand. Four or five can place their hands side by side or above one another, keeping them loose so water reaches everyone.
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מצריך בשטיפה משותפת רביעית לכל אחד, ומפרש את הקלת המשנה במים שניים של תרומה, שאינם נצרכים בחולין לשיטתו. הטור והשולחן ערוך לא חששו לפירושו היחיד. המחבר אינו מצריך להחמיר, אבל המנהג הפשוט שאין שניים נוטלים מרביעית אחת.
+- **EN** — Rambam requires a revi’it per person in a joint pour. He reads the Mishnah’s allowance as concerning second water for terumah, which his view does not require for ordinary food. The Tur and Shulchan Aruch did not follow this interpretation. The author does not require the stringency, but the common practice is for two people not to wash from one revi’it.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רביעית צריכה להיות מכונסת בכלי אחד. נטל משמינית וחזר משמינית, ינגב קודם שייטול שוב מרביעית כדי שלא ייטמאו המים החדשים. רביעית נצרכת אף ליד אחת ואף לידיים קטנות.**
+- **EN** — **A revi’it must be gathered in one vessel. After pouring twice from separate half-revi’it quantities, dry before washing again from a revi’it so the new water does not become impure. A revi’it is required even for one hand or for small hands.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שניים שנטלו יד אחת כל אחד ואחר כך חזר השני ליטול את ידו השנייה, נחשבים שלושה. היד השנייה טהורה אם היה חצי לוג בתחילה.
+- **EN** — If two people each washed one hand and the second then comes back to wash the other hand, count them as three. The last hand is pure if the vessel initially held half a log.
