@@ -20937,3 +20937,53 @@
 
 - **HE** — **העיקר למחבר ששיכור מברך ברכת המזון אפילו אינו יכול לדבר כראוי או לפני מלך, אלא אם הגיע לשכרותו של לוט. בבית יוסף הובא ספק חזרה כשבירך כנגד צואה או בשכרות. המחבר מציע שבית יוסף מחלק בין דיבור לקוי להעדר יכולת לדבר. כנגד מי רגליים שכבר בירך, אינו חוזר.**
 - **EN** — **The author allows Birkat Hamazon even when intoxication prevents speaking properly or addressing a king, short of Lot’s level of intoxication. The Beit Yosef records a doubt about repeating a blessing said in front of excrement or while intoxicated. The author suggests the Beit Yosef distinguishes impaired speech from inability to speak at all. If one already blessed in front of urine, no repetition is required.**
+
+# Orach Chaim — סימן 186
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים חייבות בברכת המזון, שהיא מצוות עשה שלא הזמן גרמה. בגמרא נסתפקו אם חיובן מן התורה או מדרבנן בלבד.**
+- **EN** — **Women are obligated in Birkat Hamazon, which is a positive commandment not tied to a particular time. The Talmud asks whether their obligation is biblical or rabbinic.**
+
+### טעם הדין / Rationale
+
+- **HE** — צד הפטור מן התורה לפי רש״י משום שלא נטלו חלק בארץ, וכהנים ולויים קיבלו ערים ומתנות מן הארץ. לתוספות הספק משום ברית ותורה שבברכת הארץ. המחבר מציע שחיוב שלוש הברכות מן הכתוב אחד הוא, ואף שברכת הזן נתקנה בזמן המן שניתן גם לנשים.
+- **EN** — Rashi grounds the possible biblical exemption in women not receiving a share in the Land, unlike priests and Levites, who received towns and gifts from its produce. Tosafot link the doubt to covenant and Torah in the land blessing. The author treats the three scriptural blessings as one obligation, even though Hazan was instituted when women also received manna.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם חיוב נשים מן התורה יכולות להוציא אנשים שחיובם מן התורה, ואם מדרבנן אינן מוציאות אותם. להלכה מי שאכל כזית דגן יכול להוציא את מי ששבע, מפני שעיקר חיובו מן התורה וערבות מעיקר הדין. לרמב״ם ולבה״ג אין האוכל כזית מוציא את השבע.**
+- **EN** — **If women’s duty is biblical, they can discharge a man’s biblical obligation. If it is rabbinic, they cannot. In practice someone who ate an olive’s bulk of grain may discharge one who ate to satiety, because the speaker is subject to the biblical obligation in principle and mutual responsibility applies. Rambam and Behag bar this where the speaker ate only an olive’s bulk.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות בשם ר״י אף מי שלא אכל מוציא שלא בזימון, אבל הטור ורוב הפוסקים מצריכים כזית גם בלי זימון. בזימון צריך כזית כדי לומר ״שאכלנו משלו״.
+- **EN** — Tosafot cite Rabbeinu Yitzchak as allowing even someone who did not eat to lead without zimmun. Tur and most authorities require an olive’s bulk even then. For zimmun, an olive’s bulk is needed to say “of whose food we have eaten.”
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד ולרשב״א חיובן מן התורה ומוציאות אנשים, אך אינן מצטרפות לזימון עם אנשים. לרמב״ם, לתוספות, לרא״ש ולבית יוסף נשאר ספק, ולכן אינן מוציאות אדם שחיובו ודאי מן התורה. לרבינו יונה ולזוהר חיובן מדרבנן. עבד דינו כאישה.**
+- **EN** — **For Raavad and Rashba, women’s obligation is biblical and they may discharge men, though they do not join men for zimmun. Rambam, Tosafot, Rosh and the Beit Yosef treat the biblical obligation as doubtful and therefore do not allow women to discharge a definite biblical obligation. Rabbeinu Yonah and the Zohar treat it as rabbinic. A bondservant has the same status as a woman.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בטומטום ואנדרוגינוס מחמת ספק איש ואישה, אישה אינה מוציאה אותם, והם אינם מוציאים איש או זה את זה.
+- **EN** — Because a tumtum or androgynos is of uncertain male or female status for this ruling, a woman does not discharge their obligation, and they do not discharge a man or one another.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן שהגיע לחינוך אביו מחנכו אף בכזית. גם אישה חייבת בכזית. קטן או אישה שאכלו כדי שביעה יכולים לפי השיטה המקילה להוציא גדול שאכל כזית בלבד, אבל אם גם הם אכלו רק כזית, יש אומרים שאין מוציאים משום שני חיובים מדרבנן כנגד אחד. יש חולקים, וכן נוטה לשון הרמב״ם. קטן אינו מוציא אישה שחיובה ודאי או ספק מן התורה.**
+- **EN** — **A father trains a boy of education age to bless even after an olive’s bulk. A woman is likewise obligated at an olive’s bulk. On the lenient approach, a child or woman who ate to satiety may discharge an adult man whose consumption was only an olive’s bulk. Some bar this when the speaker also ate only that amount because the speaker then has two layers of rabbinic obligation versus the listener’s one. Others disagree, and Rambam’s wording leans that way. A child cannot discharge a woman with a definite or possible biblical duty.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לראב״ד כזית מן התורה, ולכן אינם מוציאים גדולים, והגדול שאינו בקי חוזר על דבריהם ומברך בעצמו. המחבר אינו מחייב חינוך בנות לברכה זו.
+- **EN** — For Raavad an olive’s bulk is a biblical quantity, so they cannot discharge adult men. An adult unable to recite independently repeats the text after them. The author does not apply the training duty here to daughters.

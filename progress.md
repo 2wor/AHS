@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 186
+- **Target:** Orach Chaim, Siman 187
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–185 passed editorial and structural review, totaling 2103 se’ifim.
+- **Review status:** Simanim 1–186 passed editorial and structural review, totaling 2107 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 186 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 187 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -435,3 +435,5 @@ Siman 183 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 184 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the place and timing of Birkat Hamazon, deliberate and accidental leaving, uncertain blessings and obligations, and satiety and digestion thresholds. Next is Orach Chaim 185:1.
 
 Siman 185 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled language and understanding, speaker and listener, formulation and silent thought, and distinctions between prayer and blessing while intoxicated. Next is Orach Chaim 186:1.
+
+Siman 186 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked women’s and minors’ obligations, responsibility for another diner, certainty and doubt about biblical status, and educational thresholds. Next is Orach Chaim 187:1.
