@@ -25052,3 +25052,59 @@
 
 - **HE** — **מי שיש לו חוק לימוד קבוע והחסיר ביום, ישלימו באותו לילה ולא ידחנו למחר. אין הכרח להתחיל מיד עם כניסת הלילה. קבלה ללמוד פרק או לנהוג בקביעות דבר טוב יכולה להיות כנדר, ולכן טוב לומר בלי נדר.**
 - **EN** — **If one missed a fixed daily study portion, make it up that night rather than leaving it for the next day. It need not be done at the very start of the night. A commitment to study a chapter or keep a regular good practice can have the force of a vow, so it is preferable to say bli neder.**
+
+# Orach Chaim — סימן 239
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שקרא שמע בבית הכנסת, מצווה לקרוא שמע על מיטתו לשמירה. תלמיד חכם שרגיל בלימודו פטור מקריאה זו, אבל אף הוא אומר פסוק של רחמים כגון ״בידך אפקיד רוחי״.**
+- **EN** — **Even after reciting Shema in synagogue, it is a mitzvah to say it at bedtime for protection. A Torah scholar accustomed to studying may omit the bedtime reading, but still says a verse asking for mercy, such as “Into Your hand I entrust my spirit.”**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטור ובשולחן ערוך קורא פרשה ראשונה של שמע ואחר כך מברך המפיל, כלשון הגמרא. הרמב״ם מקדים המפיל לשמע, וכן הלבוש. המחבר מבאר להלן את טעמו של הרמב״ם.**
+- **EN** — **Tur and Shulchan Aruch follow the Gemara’s order, saying the first paragraph of Shema before Hamapil. Rambam and Levush say Hamapil first. The author explains Rambam’s reason below.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך מביאים יושב בסתר, ה׳ מה רבו צרי עד לה׳ הישועה, ברוך ה׳ ביום ובלילה בשכבנו ובקומנו, ויאמר ה׳ אל השטן, ה׳ שומרך, בידך אפקיד רוחי, ברכת כהנים, והשכיבנו עד סמוך לחתימה. מותר לבריא לקרוא פסוקים לשם הגנה בזכות הקריאה. אסור להשתמש בדברי תורה כרפואת הגוף כשהוא חולה, שהם רפואת הנפש.**
+- **EN** — **Tur and Shulchan Aruch include Yoshev Beseter, Hashem Mah Rabu Tzarai through LaHashem Hayeshuah, blessing Hashem by day and night and when lying down and rising, Vayomer Hashem El Hasatan, Hashem Shomrecha, Beyadcha Afkid Ruchi, the priestly blessing, and Hashkiveinu up to its concluding blessing. A healthy person may read verses so the merit of reading protects them. One may not use Torah verses as a treatment for physical illness, since their remedy is for the soul.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם לא הזכיר את פסוקי השמירה. המחבר מבאר שפסק כרבים בירושלמי החולקים על רבי יהושע בן לוי, ואומרים לקרוא שמע ולחזור ולקרותה עד שישקע בשינה. רבי יהושע בן לוי נהג לומר מזמורים אחרי שמע.
+- **EN** — Rambam omits the protective verses. The author explains that he follows the majority view in the Yerushalmi, which disputes Rabbi Yehoshua ben Levi and calls for repeating Shema until one falls asleep. Rabbi Yehoshua ben Levi recited psalms after Shema.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מקדים המפיל כדי שיישן מתוך שמע. לדעתו אם אשתו ישנה עמו, או ששינה אוחזת בו, די בפסוק הראשון של שמע או פסוקי רחמים. מכאן למד המחבר שהפרשה כולה אינה מעכבת, כשם שתלמיד חכם יוצא בפסוקי רחמים. חזרה עד שיירדם יכולה להיות בשמע או בפסוקים, שהעיקר לישון מתוך דברי תורה.**
+- **EN** — **Rambam puts Hamapil first so one falls asleep from Shema. If one’s wife is sleeping beside him or sleep overcomes him, Rambam allows just the first verse of Shema or verses asking for mercy. The author infers that the whole paragraph is not indispensable, just as a scholar may say verses of mercy. One can repeat Shema or other verses until sleep, the aim being to go to sleep with words of Torah.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לקרוא פרשה ראשונה, ויש קוראים שלוש פרשיות משום רמ״ח תיבות לשמירת רמ״ח איברים. יקרא סמוך לשינה ולא יאכל, ישתה או ידבר אחר כך. אם אינו נרדם, יכול לחזור על שמע, פסוקים או דברי תורה, ודי אף בהרהור. אין ברכה מיוחדת על שמע שעל המיטה, וברכת המפיל נאמרת על השינה. המחבר מחייב גם נשים בהמפיל.**
+- **EN** — **The usual practice is the first paragraph. Some say all three because their 248 words correspond to the body’s 248 limbs. Read it close to sleep, and avoid eating, drinking or talking afterward. If unable to sleep, repeat Shema, verses or Torah study. Thinking about Torah also suffices. Bedtime Shema has no separate blessing. Hamapil is the blessing for sleep, and the author holds that it applies to women too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר המפיל יש לקרב את השינה ככל האפשר, אבל הפסק אינו ככל ברכת הנהנין, ששינה אינה בידו. אם צריך לשמש, יקרא אחר כך בנטילת ידיים וכשהוא נקי. אם יוצא בקריאה זו ידי שמע של ערבית, ינהג בדין שכיבה שבסימן ס״ג. אם כבר יצא, טוב יותר לקרוא בשכיבה כמנהג.
+- **EN** — After Hamapil, go to sleep as promptly as possible. An interruption is treated differently from one after an ordinary enjoyment blessing, since falling asleep is beyond one’s control. If marital intimacy is planned, read afterward, with hands washed and body clean. If using this reading to fulfill the evening Shema obligation, follow Siman 63 on reciting it when lying down. If already fulfilled, reading while lying down is preferable and customary.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הישן ערום יישכב ויתכסה תחילה, ויפשוט חלוקו דרך ראשו בהדרגה תחת הסדין, כדי שלא יתגלה. המגן אברהם אינו נוח מווידוי שכיב מרע בכל לילה, והביא שלא לישון בבית יחידי, שיש מפרשים בבית העומד לבדו.**
+- **EN** — **If sleeping unclothed, first lie down and cover oneself, then remove the garment gradually from under the sheet to stay covered. Magen Avraham discourages reciting the deathbed confession every night. He also cites avoiding sleep alone in a house, which some interpret as a house standing in isolation.**
