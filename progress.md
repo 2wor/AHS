@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 253
+- **Target:** Orach Chaim, Siman 254
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–252 passed editorial and structural review, totaling 2850 se’ifim.
+- **Review status:** Simanim 1–253 passed editorial and structural review, totaling 2889 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 253 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 254 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -577,3 +577,5 @@ Siman 250 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 251 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Friday work deadlines, temporary work and commerce, paid exceptions, and Shabbat preparations versus study. Next is Orach Chaim 252:1.
 
 Siman 252 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled work begun before Shabbat, equipment and noise, contracted work and protest, benefit from work and pockets before sunset. Next is Orach Chaim 253:1.
+
+Siman 253 is complete. All 39 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled shehiyah, chazarah and hatmanah; fuel, heat and food stages; after-the-fact benefit; and distinctions between a room stove and cookstove. Next is Orach Chaim 254:1.

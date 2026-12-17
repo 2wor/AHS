@@ -26740,3 +26740,278 @@
 
 - **HE** — **חייב למשמש בבגדיו ובכיסיו סמוך לחשיכה שמא נותר בהם דבר שיוציא, ואף כשאין רשות הרבים שמא נותר מוקצה. יבדוק גם חגורה, בתי יד וכיסוי הראש במקומות שדרכם להניח בהם חפצים.**
 - **EN** — **Check clothing and pockets near dark in case something remains that would be carried out. Even without a public domain, check for muktzeh. Also check belts, sleeves and headwear where items are customarily kept.**
+
+# Orach Chaim — סימן 253
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בישול המתחיל קודם שבת ונמשך מאליו מותר מעיקר הדין. חכמים הגבילו השארת תבשיל על האש, שמא ברצונו למהר לאכול יחתה בגחלים ברגע אחד ויעבור על מבשל.
+- **EN** — Cooking started before Shabbat may continue on its own as a matter of law. The Sages restricted leaving food on the fire lest eagerness to eat lead to a momentary stirring of the coals and violate the prohibition of cooking.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בכירה היו שתי קדרות, ורוחבה למעלה כלמטה והבלה מועט. כופח שווה ברוחבו אך לקדרה אחת, והבלה מרובה. תנור לקדרה אחת, רחב מלמטה וצר מלמעלה, שמר חום יותר משניהם והסיקוהו יותר. הפתחים היו למעלה והאש בתחתית, שלא כדרך תנורי המחבר הפתוחים בצד.
+- **EN** — A kirah held two pots, was equally wide at top and bottom and retained less heat. A kupach likewise had straight sides but held one pot and retained more heat. A tanur held one pot, was wider below and narrower above, and retained more heat than either. It was also fired more heavily. The openings were above and the fire below, unlike the side-opening ovens of the author’s time.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — קש וגבבא נותנים חום מועט ומעט גחלים. גפת זיתים, ובמידה פחותה גפת שומשמין, וכן עצים, נותנים חום חזק וגחלים. בנוסח הירושלמי גללי בהמה דקה כגפת ועצים ושל גסה כקש, והרמב״ם כתב להפך, כנראה לפי גרסתו.
+- **EN** — Straw and field stubble give low heat and few coals. Olive residue, sesame residue to a lesser degree, and wood burn hotter and leave coals. In the Yerushalmi’s wording, dung from small livestock is like olive residue and wood, and from large livestock like straw. Rambam gives the reverse, apparently reflecting his text.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — שהייה היא השארת קדרה על מקור החום מערב שבת. חזרה היא החזרתה בשבת אחרי שנטלה, וחמורה יותר. כיסוי הקדרה מכל צד לשמירת חומה הוא הטמנה, ודיניו בסימן רנ״ז.
+- **EN** — Shehiyah is leaving a pot on a heat source from before Shabbat. Chazarah is returning it on Shabbat after removal, a stricter case. Wrapping a pot on all sides to retain heat is hatmanah, discussed in Siman 257.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין משהין על האש תבשיל או מים שלא נגמרו, או תבשיל גמור שמצטמק ויפה לו, שמא יחתה. בכירה מותר אם גרף, כיסה באפר או בנעורת פשתן, הגחלים עממו, או הסיק בקש, גבבא או גללי בהמה דקה. די בקטימה כל שהיא. בגמרא מותר אף כשחזרה האש ובגחלי רותם. יש מפרשים גרופה גם בהזזת הגחלים לצד אחד, והרמב״ם והטור והשולחן ערוך מצריכים הוצאה.**
+- **EN** — **For Rambam, do not leave incompletely cooked food, insufficiently heated water, or fully cooked food improved by reduction on the fire, lest one stir the coals. A kirah is permitted if cleared, covered with ash or flax tow, its coals have dimmed, or it was fired with straw, stubble or dung of small livestock. A little covering suffices. The Gemara allows it even if the fire flares again and for hot broom coals. Some count sweeping the coals aside as clearing them, while Rambam, Tur and Shulchan Aruch require removal.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנור חם אין משהין בתוכו, מעליו או בצדו תבשיל שלא נגמר או המצטמק לטובה, אף אם גרף, קטם או הסיק בקש וגבבא. לרמב״ם אף לאחר גריפה נשארים ניצוצות העלולים להביא לחיתוי. יש מתירים בקטימה או בהיסק חלש, ורוב הפוסקים כרמב״ם.**
+- **EN** — **In a hot tanur do not leave incompletely cooked food or food improved by reduction inside, above or beside it, even if cleared, covered, or fired with straw or stubble. For Rambam, sparks may remain even after clearing, tempting one to stoke them. Some allow covering or weak fuel. Most authorities follow Rambam.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כופח שהוסק בגפת או בעצים כתנור אף בגרוף וקטום. אם הוסק בקש ובגבבא ככירה. לכירה מותר לסמוך בצדה מערב שבת אף שהוסקה בגפת ובעצים ואינה גרופה וקטומה. יש מתירים סמיכה גם לכופח כשגרוף וקטום. שהייה כוללת מעל התנור ובתוכו. כשאין החום יד סולדת בו מותר להניח בכל אלה אף בשבת אפילו יש גחלים.**
+- **EN** — **A kupach fired with olive residue or wood is like a tanur even after clearing or covering. Fired with straw or stubble, it is like a kirah. One may set a pot beside a kirah before Shabbat even if it was fired with olive residue or wood and remains uncleared and uncovered. Some also allow placing beside a cleared and covered kupach. Shehiyah includes leaving a pot on top or inside. If the heat is below yad soledet bo, placing is allowed even on Shabbat and with coals present.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוונה לאכול למחר אינה מתירה תבשיל שכבר ראוי לסעודת הלילה וזקוק להשלמה או לצימוק יפה, שמא יחליט לאכול אותו בערב. תבשיל חי שהונח סמוך לערב ואינו עשוי להיות מוכן בזמן הסעודה, מותר בהשהייה אף בתנור, שמסיח דעתו עד למחר.**
+- **EN** — **Intending to eat the next day does not permit food already fit for the evening meal that needs further cooking or benefits from reduction, since one might change plans. Raw food placed shortly before dark that cannot be ready by the evening meal may be left even in a tanur, because one sets it aside mentally until morning.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תבשיל חי לגמרי, או מבושל כל צורכו ומצטמק ורע לו, מותר להשהות אף בתנור שאינו גרוף וקטום. גם כשזורק בו סמוך לבין השמשות חתיכת בשר חי נעשה כולו כתבשיל חי, שמסיח ממנו דעתו עד למחר. ירק חי וכיוצא בו הממהר להתבשל אינו מועיל.**
+- **EN** — **Completely raw food, or fully cooked food made worse by reduction, may remain even in an uncleared and uncovered tanur. Adding a piece of raw meat just before twilight likewise makes the whole pot count as raw because it is set aside until the next day. An uncooked vegetable or other quick-cooking ingredient does not suffice.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתרי השהייה מבעוד יום אינם מתירים חזרה בשבת, שנראית כבישול. יש אוסרים חזרה גם קודם חשיכה כשאין שהות לבשל מבעוד יום, ואין זה משמע מהרמב״ם.**
+- **EN** — **Allowances for leaving food before Shabbat do not allow returning it on Shabbat, which looks like cooking. Some restrict returning even before dark when there would be insufficient time to cook before Shabbat, while Rambam’s wording does not suggest that restriction.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מחזירים רק לכירה גרופה או קטומה, או לכירה וכופח שהוסקו בקש וגבבא, כל עוד לא הניח על הקרקע. על הקרקע אין מחזירים אף לכירה מתוקנת. לתנור או לכופח בגפת ועצים אין מחזירים אף שגרפו או קטמו, גם כשהתבשיל חי או מצטמק ורע לו. במקום שאין מחזירים אין סומכים בשבת, ויש חולקים בסמיכה לכופח.**
+- **EN** — **For Rambam, return a pot only to a cleared or covered kirah, or to a kirah or kupach fired with straw or stubble, if it was not placed on the ground. If put down on the ground, do not return it even to a prepared kirah. Do not return it to a tanur or a kupach fueled by olive residue or wood even after clearing or covering, including raw food or food made worse by reduction. Where return is forbidden, placing beside the source on Shabbat is also forbidden. Some dispute the latter for a kupach.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, תוספות, הרא״ש, הרשב״א, רב האי ורבינו חננאל, ההגבלות העיקריות הן בחזרה. בהשהייה, כשכבר הגיע למאכל בן דרוסאי מותר אף במצטמק ויפה לו ובכירה שאינה גרופה וקטומה. שיעורו שליש בישול לרש״י וחצי לרמב״ם. הרמב״ם מתיר בשיעור זה בצלי, ולא בקדרה.**
+- **EN** — **Rashi, Tosafot, Rosh, Rashba, Rav Hai and Rabbeinu Chananel apply the principal restrictions to returning. Leaving food already cooked to the degree of ma’achal ben Derosai is permitted even when reduction improves it and the kirah was not cleared or covered. Rashi gives one third cooked and Rambam one half. Rambam uses that measure for roasting, while a pot follows a different rule.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעה המקילה בהשהייה, אם התחיל להתבשל ולא הגיע למאכל בן דרוסאי, המחבר מחיל את דיני הרמב״ם. בכירה שאינה גרופה וקטומה אסור, ובתנור אף בגרופה וקטומה ובהיסק חלש. כירה בקש או גבבא מותרת, כופח בהיסק כזה ככירה ובהיסק גפת ועצים כתנור. בכירה מותר לסמוך, בתנור אסור, ובכופח נחלקו.**
+- **EN** — **Under the lenient view on leaving food, the author follows Rambam’s distinctions once cooking starts but before it reaches ma’achal ben Derosai. An uncleared and uncovered kirah is forbidden, and a tanur even when cleared, covered or weakly fueled. A kirah with straw or stubble is permitted. A kupach with that fuel is like a kirah, and with olive residue or wood like a tanur. Placing a pot alongside is permitted for a kirah, forbidden for a tanur and disputed for a kupach.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהגיע למאכל בן דרוסאי, למקילים בשהייה מותר בכירה, כופח ותנור אפילו בהיסק גפת ועצים ובמצטמק ויפה לו. כל שכן כשהתבשיל חי לגמרי או מבושל כל צורכו ומצטמק ורע לו. בחזרה נשארו ההבדלים: כירה בהיסק חלש מותרת בלי גריפה, ובהיסק חזק צריכה גריפה או קטימה. תנור אסור גם בהיסק חלש ותיקון, ואסורה אף סמיכה. בכירה סמיכה מותרת, ובכופח נחלקו.**
+- **EN** — **At ma’achal ben Derosai, the lenient view allows leaving food on a kirah, kupach or tanur even with strong fuel and beneficial reduction, all the more so raw food or fully cooked food made worse by reduction. Returning keeps the distinctions. A weakly fueled kirah needs no clearing, while strong fuel requires clearing or covering. A tanur remains prohibited even when weakly fueled and prepared, including alongside it. Placing beside a kirah is permitted and beside a kupach disputed.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי כירות המחוברות בדופן חרס, אחת גרופה וקטומה והשנייה לא, מותר להעמיד על הראשונה אף שחום השנייה מוסיף לה הבל, שתוספת החום נחשבת סמיכה בלבד. המחבר תמה שהרמב״ם והטור השמיטו דין זה.**
+- **EN** — **If two adjacent cooking ranges share a clay wall, one cleared and covered and the other unprepared, one may put a pot on the prepared range. Heat reaching it from the second is treated as warmth from alongside. The author questions why Rambam and Tur omit this.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מחזירים קדרה רותחת לכירה גרופה וקטומה רק על גביה ולא לתוך חללה, כשהיא עדיין בידו והיתה דעתו להחזירה. הניח על הקרקע, המיטה, או תלאה במקל, או העביר לכלי אחר, אסור. הרמב״ם אינו מבדיל בין תוכה לעל גבה בהיתריו, ומחמיר בהנחה על הארץ בלי לדרוש שחשב להחזיר.**
+- **EN** — **Tur allows returning a hot pot to the top, rather than into the cavity, of a cleared and covered kirah only if it remains in hand and one intended to return it. Putting it on the ground or bed, hanging it on a pole, or transferring to another vessel prevents return. Rambam does not distinguish inside from above in his permitted cases. He prohibits return after placement on the ground without requiring prior intent to return.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדרה נקראת ״בתוך״ כשהתחתית נשענת על תחתית הכירה. אם היא תלויה משפת הכירה, אף שרובה בחלל, נקראת על גבה. בתנורי המחבר, שדינם ככירה ורק בתוכם מניחים, תוכם כעל גבם.**
+- **EN** — **A pot is “inside” when its base rests on the base of the range. If suspended from the rim, it counts as on top even when most is in the cavity. In the author’s ovens, which he treats as a kirah and which accept pots only inside, the inside counts as on top.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחזירים בשבת רק תבשיל המבושל כל צורכו שעדיין לא הצטנן. תבשיל שלא נגמר או שהצטנן אין מחזירים למקום שהיד סולדת בו, אף לא לכירה הראשונה. בגמור וחם מותר גם לכירה אחרת שחומה רב יותר, מכוח המשך ההשהייה. מהטמנה לכירה או מכירה להטמנה אסור.**
+- **EN** — **Returning on Shabbat applies to fully cooked food that has not cooled. Incompletely cooked or cooled food cannot be returned where the heat is yad soledet bo, even to the original range. Fully cooked hot food may go to another, hotter range as a continuation of leaving it on heat. One may not switch between insulating a pot and placing it on a range.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא דעה שהגבלות החזרה נאמרו כשנטל מבעוד יום והחזיר בשבת. נטל בשבת, לדעה זו מחזיר אפילו הניח על הקרקע, כשהתבשיל גמור וחם, ויש שנהגו כך בתנורים שאינם גרופים וקטומים. טוב להחמיר כדעת הרבים. אם הצטנן אסור לכל הדעות בדין הנידון. אסור להתחיל הטמנה בכרים וכסתות בשבת אף לאחר שהייה בכירה.**
+- **EN** — **Rema cites a view that return restrictions apply when the pot was removed before Shabbat and returned on Shabbat. If removed on Shabbat, that view allows return even after placing it on the ground when the food is fully cooked and hot. Some followed this in uncleared and uncovered ovens. It is better to follow the stringent majority. Once cooled, return in the case discussed is prohibited under all these views. Do not newly insulate the pot with pillows or blankets on Shabbat even after it was on the range.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור, בכירה שאינה גרופה וקטומה אסור להחזיר אף לפני שבת קדרה מבושלת שניטלה, אם אין שהות להרתיחה אילו היתה קרה. אם יש שהות, או טרם נגמר בישולה, דינה כשהייה. בתנור אסור אף בגרוף וקטום, וכופח בהיסק חלש ככירה ובהיסק חזק כתנור.**
+- **EN** — **Tur forbids returning a fully cooked pot to an uncleared and uncovered kirah even before Shabbat when too little time remains to heat it from cold. If there is time, or cooking is incomplete, treat it as leaving the pot. A tanur remains prohibited even after clearing and covering. A weakly fueled kupach follows a kirah and a strongly fueled one follows a tanur.**
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — הטור גוזר על חזרה סמוך לחשיכה שמא יחזיר בשבת, ואף למתירים כשנטל בשבת יש חשש שיטול ביום ויחזיר בלילה. כשיש שהות להרתיח זו שהייה. המחבר מסביר שגם תבשיל שלא נגמר בישולו אינו בכלל חזרה, אף שיש החולקים על ההיתר בו.
+- **EN** — Tur treats replacing the pot near dark as likely to lead to return on Shabbat. Even the view permitting return when removal was on Shabbat can object to removing by day and returning at night. With time to reheat it is classified as leaving the pot. The author also excludes incompletely cooked food from the definition of return, although some dispute the allowance.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא שבסמוך לחשיכה, כשאין שהות להרתיח, או סמוך לברכו שקובע קבלת שבת, יש מחמירים כחזרה בשבת. נהגו להקל וטוב להחמיר בלי צורך. בכירה סמיכה בצד מותרת סמוך לחשיכה אף כשהתבשיל קר ומקום הסמיכה יד סולדת בו. בתנור סמיכה כחזרה. כשאין יד סולדת מותר אף בשבת. יש מקילים סמוך לברכו בעוד היום גדול.**
+- **EN** — **Rema cites treating a return close to dark, when too little time remains to reheat, or close to Barechu as acceptance of Shabbat, like returning during Shabbat. Custom is lenient, but stringency is preferable without need. One may place cold food beside a kirah near dark even where the heat is yad soledet bo. Beside a tanur is like returning. Below yad soledet bo it is allowed even on Shabbat. Some are lenient near an early Barechu while it is still day.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף שהייה היא כשהקדרה עומדת על כיסא ברזל או אבנים ואינה נוגעת בגחלים. כשהיא נוגעת בהן רואה אותה כהטמנה האסורה. הרמ״א חולק ומתיר כשהקדרה מגולה מלמעלה.**
+- **EN** — **For Beit Yosef, leaving a pot means setting it on iron or stones without touching the coals. If it touches them, he regards it as prohibited insulation. Rema disagrees when the pot is uncovered above.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כל עוד הקדרה מגולה למעלה, אף שעומדת על האש היא שהייה ולא הטמנה. ינתקנה מעט קודם שבת. מצאה על האש בשבת, יסיר על ידי נכרי. אם אין נכרי ובדוחק, יסיר בנחת בלי לכוון לנענע גחלים. כשהגחלים מקיפות אותה, לא יסירנה בעצמו מחשש כיבוי והבערה. לנכרי אפשר לומר להסיר את הקדרה בלי לצוות להפך בגחלים.**
+- **EN** — **For Rema, a pot open above is left on heat rather than insulated even if directly over the fire. Move it slightly away before Shabbat. If found on the fire on Shabbat, have a non-Jew remove it. If none is available and there is need, remove gently without deliberately moving coals. When coals surround the pot, do not remove it personally because of extinguishing and kindling. One may ask a non-Jew to take the pot without instructing them to move the coals.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנורי זמנו של המחבר, הגדולים ופתוחים מן הצד, דינם ככירה לרמ״א. גם כירת ברזל העשויה לכמה קדרות ומחזיקה אותן מעליה ככירה. חלל חימום שבדופן התנור, מעל התנור מבחוץ או לפני פיו, דינם כסמיכה.**
+- **EN** — **The large side-opening ovens of the author’s day follow a kirah under Rema. An iron cooking surface made to hold several pots on top likewise counts as a kirah. Warming niches in the oven wall, on top outside, or before its mouth count as placing alongside.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו להוציא מבעוד יום את תבשילי הלילה ולהניחם במקום סמיכה, המותר בכירה אף בלי גריפה וקטימה. תבשילי מחר מניחים בתוך התנור במקום בלי גחלים לאחר שגורפים לצד אחד, ויש מכסים את הגחלים באפר. נהגו גם לחתום את פי התנור בטיט, אפר או סמרטוטים רטובים.**
+- **EN** — **The custom was to remove Friday night food before dark and set it alongside the oven, allowed with a kirah even without clearing or covering. The next day’s food was left where there were no coals after sweeping them aside. Some covered the coals with ash. People also sealed the oven mouth with clay, ash or wet rags.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנור חתום מותר אף לרמב״ם, שפתיחתו אורכת זמן ויזכור שבת. בלתי חתום, תבשיל חי שהוכנס סמוך לערב מותר, ואם החל להתבשל ולא הגיע למאכל בן דרוסאי אסור בכירה שאינה גרופה וקטומה. הגיע לשיעור, רש״י ותוספות מתירים והרי״ף והרמב״ם מצריכים גריפה או קטימה. כיסוי באפר קטימה לכולי עלמא, וגריפה לצד אחד מועילה רק ליש אומרים. לחזרה נוהגים דיניה המחמירים כשמקום החזרה יד סולדת בו.**
+- **EN** — **A sealed oven is permitted even for Rambam because opening takes long enough to remember Shabbat. In an unsealed oven, completely raw food put in shortly before dark is allowed. Once cooking has begun but is short of ma’achal ben Derosai, an uncleared and uncovered kirah is prohibited. Once it reaches that measure, Rashi and Tosafot permit, while Rif and Rambam require clearing or covering. Ash counts as covering under all views; sweeping aside counts as clearing only for some. Returning follows its stricter rules where the heat is yad soledet bo.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שהה באיסור במזיד, לרמב״ם אסור לכולם עד מוצאי שבת ובכדי שיעשו. בשכח, תבשיל שלא נגמר אסור עד מוצאי שבת, ומבושל כל צורכו מותר אף אם הצימוק טוב לו. הטור משווה את השכחה לעבר, והשולחן ערוך כרמב״ם. חזרת נכרי בעד ישראל כשכח, וחזרת ישראל באיסור אף בשוגג כעבר. במבושל שמצטמק לרעתו מותר, ויש מתירים לאחרים בחזרה בשוגג.**
+- **EN** — **For Rambam, deliberate prohibited shehiyah bars the food for everyone until after Shabbat and after waiting the time needed to do it. If forgotten, incompletely cooked food is barred until Shabbat ends, but fully cooked food is allowed even if reduced to its benefit. Tur treats forgetting like deliberate leaving, while Shulchan Aruch follows Rambam. Return by a non-Jew for a Jew is like forgetting. A Jew’s forbidden return, even inadvertent, is treated like deliberate leaving. Fully cooked food harmed by reduction is permitted. Some also permit it to others after an inadvertent return.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חושש שהתבשיל ייחרך, יכול להסירו ולהניח קדרה ריקה ישנה על הכירה ולהעמיד עליה את התבשיל החם, בכפוף לדיני חזרה. לא ישתמש בכלי ריק חדש מחשש ליבון, ולא יניח את התבשיל על הקרקע לדעה המחמירה בזה.**
+- **EN** — **If food is likely to scorch, one may remove it, set an old empty pot on the range and place the hot food on it subject to the rules of return. Avoid a new empty pot because of the concern about firing it, and do not put the food on the ground according to the stricter view.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף יש למחות במוסיפים מים שהוטמנו חמים קודם שבת לקדרה המצטמקת, שמא אחד מהם ירד מיד סולדת ויתבשל. המחבר קורא ברמ״א היתר כשהנוזל לא הצטנן לגמרי כדיני בישול אחר בישול בסימן שי״ח. כן נהגו לערות מרק על תבשיל מבושל שבקערה או להניח את התבשיל בקערת המרק.**
+- **EN** — **Beit Yosef requires protest against adding water kept hot from Friday to a reducing pot, lest one liquid have fallen below yad soledet bo and be cooked. The author reads Rema as allowing it when the liquid has not fully cooled under Siman 318’s rules of reheating. Similarly, people pour soup onto cooked food in a bowl or add the cooked food to the bowl of soup.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לחמם תבשיל יבש המבושל לגמרי על פי קדרה חמה בשבת אף כשהוא צונן לגמרי ואף שהקדרה אצל האש. כך בבשר יבש, דייסה יבשה או קוגל. כשיש בו הרבה שומן קרוש שיימס, אסור משום נולד כדיני סימן שי״ח.**
+- **EN** — **One may warm fully cooked dry food on top of a hot pot on Shabbat even if the food is completely cold and the pot stands beside the fire. This includes dry meat, dry porridge or kugel. Food containing much solidified fat that will melt is prohibited because of newly created substance, as in Siman 318.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר החימום מעל קדרה אינו היתר הנחה חדשה על כירה או בתנור שחומם יד סולדת, אפילו גרוף וקטום ובמאכל שאין בו בישול. במקומות סמיכה לכירה מותר, וכן בתוך תנור שאין בו יד סולדת. לא יניח את המאכל תחת הבגדים המכסים את הקדרה, שזו הטמנה חדשה.**
+- **EN** — **Warming atop a pot does not allow a new placement on a range or inside an oven at yad soledet bo, even when cleared and covered and the food cannot be cooked further. A place beside a kirah is allowed, as is an oven below yad soledet bo. Do not place the food beneath the cloth that covers the pot, since this is new insulation.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים בשבת בבוקר להכניס תבשיל שלא הצטנן לגמרי לתנור שאפו בו ביום שישי ולא השהו בו תבשילים, כי חומו כבר מועט. בלילה אסור כשהוא עדיין חם, ויש מחמירים גם בבוקר כל שהיד סולדת משום הנחה חדשה. באין יד סולדת מותר אף מאכל לח צונן להפיג צינתו.**
+- **EN** — **Some allow placing food that has not fully cooled in an oven on Shabbat morning if it was only used for baking on Friday and is now weakly warm. At night, while still hot, it is forbidden. Some are stringent even in the morning wherever the heat is yad soledet bo because this is a new placement. Below that heat, even a cold liquid may be placed to take off its chill.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שאסור לעשות אסור לומר לנכרי לעשות, אף באיסור דרבנן. באיסור דרבנן של שהייה, חזרה או הטמנה יש צד היתר לצורך מצוות עונג שבת כשצריך לתבשיל, כשבות דשבות לצורך מצווה. חשש בישול הוא של תורה.**
+- **EN** — **One may not instruct a non-Jew to do a forbidden act, including a rabbinic prohibition. For rabbinic restrictions on leaving, returning or insulating food, there is room to allow it when the food is needed for Shabbat enjoyment, as a double rabbinic restriction for a mitzvah. Actual cooking is a biblical concern.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אסור לומר לנכרי לחמם קדרה שהצטננה. אם עשה בציוויו, אסור לאכלה אף צוננת. אם לא נצטננה עד שאינה ראויה לאכילה, והנכרי חיממה, מותרת בדיעבד. נהגו להניח את הקדרות אצל תנור בית החורף לפני שהנכרי מסיקו לחימום הבית, כדלהלן. קדרה חמה ומבושלת כל צורכה מותר לסמוך אצל תנור כזה, שדינו ככירה.**
+- **EN** — **Rema forbids asking a non-Jew to warm a cooled pot. If done at the Jew’s instruction, the food may not be eaten even cold. If it had not cooled to the point of being unsuitable to eat, it may be eaten after the non-Jew warmed it. The practice was to place pots by the room-heating stove before the non-Jew lit it for the room, as detailed below. A fully cooked hot pot may be set beside such a stove, which follows the rules of a kirah.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר וציווה לחמם מאכל שנצטנן, ממתין לערב בכדי שיעשו, אפילו אינו צריך לחומו. עשה הנכרי בלי ציווי, מותר לאכול צונן. אם היה המאכל עדיין ראוי לאכילה, החימום אינו אוסרו בדיעבד אף שנעשה בציווי אסור. גם במאכל יבש יש איסור הנחה חדשה. כשרואה שעושה בעדו ימחה, ואם הנכרי עושה לעצמו אין צריך למחות והישראל יכול ליהנות.**
+- **EN** — **If one wrongly directed heating of food that had cooled, wait after Shabbat the time needed to heat it even if one does not need it hot. If the non-Jew did it without instruction, one may eat it cold. Food still suitable to eat is not prohibited after warming even if the instruction was forbidden. A new placement is prohibited even with dry food. Protest if the work is for the Jew. If the non-Jew acts for personal benefit, no protest is needed and the Jew may benefit.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנכרי רשאי מעצמו להעמיד קדרות על תנור בית החורף קודם שהוסק, ואם הסיק אחר כך לחימום הבית מפני הצינה, האוכל שהתחמם ממילא מותר, לח או יבש. אין לומר לו להעמיד את התבשיל. המחבר מעלה צד שאפשר לבקש הסקה לשם חימום הבית.**
+- **EN** — **The non-Jew may on their own set the pots on the room-heating stove while it is unlit. If they later light it to heat the room against the cold, the food that warms incidentally is permitted whether liquid or dry. Do not instruct them to set the food there. The author suggests that the stove may be requested for heating the room itself.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל לא יעמיד קדרות צוננות על תנור קר כדי שיתחממו בהסקת הנכרי, שקרוב לבישול מן התורה. כשהן חמות ומבושלות לגמרי, מותר לסמוך לתנור בית החורף שדינו ככירה, ולמנהג שהקל בחזרה אף כשהונחו על הארץ. דיני בישול עצמם בסימן שי״ח.**
+- **EN** — **A Jew may not set cold pots on a cold stove to warm when a non-Jew lights it, since this approaches biblical cooking. Fully cooked pots still hot may be set alongside the room-heating stove that follows a kirah’s rules, under the practice allowing return even after the pot was put down. See Siman 318 for cooking itself.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר הסמיכה בתנור בית החורף אינו חל על כירת בישול שהקדרות עומדות עליה כדרכן. אסור להעמיד שם כדי שהנכרי יסיק, ואף על ידי נכרי אין לעשות כן, בחם או בצונן, משום הנחה חדשה וכוונת הבישול. סאמעווא״ר שהועמד לפני שבת אין שותים ממנו בשבת כשיש בו גחלים בוערות, כדין מוליאר שאינו גרוף.**
+- **EN** — **The allowance for the room-heating stove does not extend to a cookstove on which pots normally cook. Do not place food there for a non-Jew to light the stove, or have a non-Jew do so, whether hot or cold, because this is a new placement and the operation is for cooking. Do not drink from a samovar set up before Shabbat while burning coals remain, as with an uncleared mulyar.**
