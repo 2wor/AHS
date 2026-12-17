@@ -23954,3 +23954,33 @@
 
 - **HE** — **הרמ״א מביא דעה שהשומע שירדו גשמים מברך הטוב והמטיב. המחבר מעמיד בבעל שדה יחיד: בראייה מברך שהחיינו, ובשמועה כולל את טובת האחרים. במצרים, הרואה עליית מפלס הנילוס מברך שהחיינו, כעל פרי חדש.**
 - **EN** — **Rema cites a view that hearing rain has fallen calls for Hatov Vehameitiv. The author applies this to a sole owner, who says Shehecheyanu when seeing the rain but includes the benefit to others when hearing about it. In Egypt, seeing the Nile rise calls for Shehecheyanu, as with a new fruit.**
+
+# Orach Chaim — סימן 222
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמע בשורה טובה מפי אדם נאמן, על טובה לו בלבד מברך שהחיינו, ועל טובה המשותפת לו ולאחרים הטוב והמטיב, בשם ומלכות. צריך טובה חשובה המשמחתו הרבה, בממון או בשאר דברים. חשיבות רווח כספי תלויה במצבו.**
+- **EN** — **On hearing good news from a reliable person, say Shehecheyanu for a benefit to oneself alone or Hatov Vehameitiv for a benefit shared with others, with Hashem’s name and kingship. The benefit must be substantial enough to bring real joy, whether financial or otherwise. The importance of a financial gain depends on one’s circumstances.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על בשורה רעה מברך דיין האמת בשם ומלכות, בין שהרעה לו בלבד ובין שנוגעת לאחרים, ובין שהיא בגופו או בממונו. חומרתה לפי ערכו, כשם שחשיבות הטובה נמדדת לפי האדם.**
+- **EN** — **On bad news, say Dayan Ha’emet with Hashem’s name and kingship whether the loss concerns oneself alone or others as well, and whether it is physical or financial. Its severity is judged by the person’s circumstances, as with good news.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — מברך על הרעה בלב שלם ומקבל באהבה את דין ה׳ כשם שמברך בשמחה על הטובה. המחבר מבאר שיראה בייסורים כפרה ובעצם קבלתם עבודת ה׳. ירגיל עצמו לומר ״כל דעביד רחמנא לטב עביד״.
+- **EN** — Bless over hardship wholeheartedly, accepting Hashem’s judgment with love just as one blesses good news with joy. The author describes suffering as atonement and its acceptance as service of Hashem. Accustom oneself to saying, “Whatever the Merciful One does is for good.”
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולכים אחר המצב כעת. מברך על טובה אף כשחושש שתגרור רעה, כגון מציאה החושש שאנסים יבואו בעקבותיה, אלא אם הרעה ודאית. מברך דיין האמת על נזק ודאי גם כשתצמח ממנו טובה, כגון שטף שהזיק לשדה אך גם ישקה אותו. אם השטף לא הזיק, אין דיין האמת, ועל השקאה רגילה אין הטוב והמטיב. על כמה רעות שבאו או נשמעו כאחת מברך ברכה אחת, וכן על כמה טובות כאחת.**
+- **EN** — **Follow the present circumstances. Bless on good news even if one fears it may lead to harm, as when a find might attract extortionists, unless the harm is certain. Say Dayan Ha’emet on actual damage even if benefit will follow, as when flooding damages a field but also waters it. If it caused no damage, there is no Dayan Ha’emet, and ordinary irrigation does not warrant Hatov Vehameitiv. Say one blessing for several misfortunes that occurred or were heard together, and likewise for several pieces of good news together.**
