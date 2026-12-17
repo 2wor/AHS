@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 227
+- **Target:** Orach Chaim, Siman 228
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–226 passed editorial and structural review, totaling 2520 se’ifim.
+- **Review status:** Simanim 1–227 passed editorial and structural review, totaling 2523 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 227 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 228 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -519,3 +519,5 @@ Siman 224 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 225 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fixed and optional Shehecheyanu, personal reunions, bar mitzvah, seasonal produce and unusual and beautiful sights. Next is Orach Chaim 226:1.
 
 Siman 226 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked qualifying blossoms, local timing, annual frequency, and the distinction before and after fruit has fully grown. Next is Orach Chaim 227:1.
+
+Siman 227 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked weather and celestial phenomena, alternate blessings, simultaneous thunder and lightning, and when a storm renews the obligation. Next is Orach Chaim 228:1.

@@ -24263,3 +24263,26 @@
 
 - **HE** — **הטור והשולחן ערוך פוטרים אחרי גידול הפירות, והמרדכי מחייב. הב״ח מחלק אם ראה את הפריחה והחסיר או שזו ראייתו הראשונה, והפרישה דוחה את החילוק. למעשה המחבר מציע לברך כל זמן שלא נגמר גידול הפרי, ולא אחר גמרו, שאז שייכת שהחיינו.**
 - **EN** — **Tur and Shulchan Aruch omit the blessing after fruit has grown, while Mordechai still requires it. Bach distinguishes missing the blessing upon seeing blossoms from seeing the trees first after fruit has grown. Perishah rejects that distinction. In practice the author suggests blessing until the fruit has finished growing, with Shehecheyanu applying once it is fully grown.**
+
+# Orach Chaim — סימן 227
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על זיקים, רעידת הארץ, ברקים, רעמים ורוחות בלתי מצויות הנושבות בזעף, מברך בשם ומלכות ״שכחו וגבורתו מלא עולם״. זיק הוא אור כוכב היורה כחץ או כוכב בעל זנב ארוך. ברקים בכלל זה הן המלווים רעם והן הנראים בלילות קיץ אחרי יום חם.**
+- **EN** — **For meteors or comets, earthquakes, lightning, thunder and unusually fierce winds, say “Whose power and might fill the world,” with Hashem’s name and kingship. A zik looks like a star shooting like an arrow or one with a long tail. Both lightning that accompanies thunder and lightning seen on summer nights after hot days are included.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכל אלה אפשר לברך גם ״עושה מעשה בראשית״. על ברק ומיד אחריו רעם מברך אחת משתי הברכות על שניהם. נהגו לברך עושה מעשה בראשית על ברק ושכחו וגבורתו על רעם. המחבר מזהיר שלא לנהוג כך כשהם באים יחד, שלרוב הפוסקים הברכה השנייה לבטלה.**
+- **EN** — **One may also say Oseh Ma’aseh Bereishit over any of these. When thunder follows lightning immediately, say either blessing once for both. People commonly say Oseh Ma’aseh Bereishit for lightning and Shekocho Ugevurato for thunder. The author warns against doing so when they occur together because most authorities consider the second blessing in vain.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חוזר ומברך על ברקים ורעמים כל זמן שהעננים מכונסים והגשם נמשך. נתפזרו העננים, פסק הגשם וזרחה השמש, מברך על ברק ורעם שלאחר מכן כאירוע חדש. השומע רעם או רואה ברק בבית הכיסא יברך רק אם יכול לצאת ולברך תוך כדי דיבור. המחבר מעמיד כשנכנס לצורך אחר ויכול לצאת מיד.**
+- **EN** — **Do not repeat the blessing on thunder or lightning while the sky remains cloudy and the rain continues. If the clouds dispersed, the rain stopped and the sun came out, bless for later thunder and lightning as a new event. If one hears thunder or sees lightning in a privy, bless only if one can leave and bless within kedei dibbur. The author understands this of someone who entered for another purpose and can leave at once.**
