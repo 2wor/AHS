@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 243
+- **Target:** Orach Chaim, Siman 244
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–242 passed editorial and structural review, totaling 2698 se’ifim.
+- **Review status:** Simanim 1–243 passed editorial and structural review, totaling 2715 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 243 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 244 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -557,3 +557,5 @@ Siman 240 is complete. All 18 se’ifim passed Hebrew source, bilingual, and str
 Siman 241 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked privacy and cleanliness, optional immersion or washing before prayer, and rising before dawn. Next is Orach Chaim 242:1.
 
 Siman 242 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the thirty-nine labors and derivatives, liability and awareness, labor and intention, Shabbat preparations, and honor and delight. Next is Orach Chaim 243:1.
+
+Siman 243 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled shevut and agency, distinction among leasing, sharecropping and hiring, appearances, and Shabbat income. Next is Orach Chaim 244:1.

@@ -25631,3 +25631,124 @@
 
 - **HE** — **לרמ״א נוהגים ללוש בבית כשיעור חלה ולאפות לחמים לבציעה בשבת ויום טוב, לכבודם ולקיום מצוות חלה. אין לשנות. הרגילים בפת נכרים בחול ישתמשו בשבת בפת כשרה. יש שנהגו מאפה ממולא בליל שבת זכר למן המכוסה מלמעלה ומלמטה, והרמ״א לא הצריך. יפה לשמור מאכל טוב לשבת כדרך שמאי, שאם מצא יפה ממנו שמר את היפה יותר. כשמעלים את מחיר הדגים, נכון לדברי המגן אברהם לתקן שלא יקנו.**
 - **EN** — **Rema records the custom to knead the challah threshold at home and bake bread to break on Shabbat and festivals, both to honor them and to fulfill separating challah. Keep the custom. Those who eat gentile bread on weekdays should use bread meeting the stricter standard for Shabbat. Some ate filled pastry Friday night to recall manna covered above and below. Rema did not require it. Reserve a good food for Shabbat, as Shammai did, replacing it if one finds something better. If fish prices are raised, Magen Avraham favors an agreement to stop buying.**
+
+# Orach Chaim — סימן 243
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — מלבד ל״ט מלאכות יש איסורי שבות, שהמכילתא סמכה ל״ובכל אשר אמרתי אליכם תשמרו״ ול״אך את שבתותי תשמורו״. המחבר מבחין בין שבות שאדם עושה בעצמו לבין שבות של אמירה לנכרי.
+- **EN** — Beyond the thirty-nine labors, there are shevut restrictions. The Mekhilta grounds them in “Observe all I have told you” and “You shall observe My Shabbatot.” The author distinguishes restrictions on a person’s own acts and on asking a non-Jew to act.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם ״תשבות״ מחייב שביתה אף בדברים שאינם מלאכה, וחכמים אסרו דברים רבים משום שבות. ישעיהו הזהיר על עשיית חפציו ודיבורו, ונחמיה קרא לקנייה בשבת חילול שבת.
+- **EN** — For Rambam, “You shall rest” requires refraining even from activities outside the defined labors, and the Sages prohibited many as shevut. Isaiah warned against pursuing one’s affairs and speech, and Nehemiah called buying on Shabbat a desecration.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לריטב״א בשם הרמב״ן לשבותי שבת תוקף כאיסורי תורה, בלי חיוב סקילה של מלאכה ממש. אילו הותרו מסחר וקנייה ומכירה, לא היתה זו שביתה.
+- **EN** — For Ritva in Ramban’s name, Shabbat shevut restrictions have the force of biblical prohibitions without the stoning penalty attaching to actual labor. If ordinary commerce were permitted, the day would cease to be a day of rest.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לומר לנכרי שיעשה מלאכה בעד ישראל בשבת, אף כשאומר קודם שבת או שאינו צריך לה בשבת. אסור אף לומר בשבת שיעשה לאחר שבת. לרמב״ם גזרו שלא תהא שבת קלה ויבוא לעשות בעצמו. לרש״י בדיבור בשבת משום ״ודבר דבר״, ובבקשה שלפני שבת משום שנראה כשלוחו בשבת.**
+- **EN** — **Do not ask a non-Jew to perform labor on Shabbat for a Jew, even before Shabbat or when it is not needed on Shabbat. One may not ask on Shabbat for labor afterward either. Rambam says the decree protects against taking Shabbat lightly and doing the work oneself. Rashi explains the restriction on Shabbat speech through “speaking of matters,” and the earlier request because the worker appears to be acting as one’s agent on Shabbat.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר ואמר לנכרי לעשות בשבת, מכין אותו מכת מרדות, ובמוצאי שבת מותר ליהנות לאחר שימתין בכדי שתיעשה. גם מלאכה דאורייתא שעשה הנכרי מעצמו בשביל ישראל אסורה ביום עצמו וטעונה המתנה בערב. ההמתנה מונעת רווח מן הקדמת המלאכה. פרטי הדין בסימן שכ״ה.**
+- **EN** — **One who instructed a non-Jew to work on Shabbat incurs disciplinary lashes. The benefit is permitted afterward once enough time has passed to do the work. Even if the non-Jew performed biblical labor independently for a Jew, its benefit is prohibited that day and requires waiting afterward. The wait removes the advantage of having it ready early. See Siman 325 for details.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשרואה נכרי עושה מלאכה בעדו בפרהסיה צריך למחות אף אם מצד הדין יש היתר לעבודה. בצנעה צריך למחות בעושה לטובת ישראל בלבד, כגון כובס בחינם. אם קצץ שכרו ועושה בשביל שכרו, אינו צריך למחות. בכיבוי דליקה יש צד היתר נוסף, כמבואר בסימן של״ד.**
+- **EN** — **If a non-Jew is working on a Jew’s behalf publicly, the Jew must protest even where the work itself is otherwise permitted. In private, protest is required when the work serves only the Jew, as with unpaid laundering. If a fee was fixed and the worker is doing the job for that fee, no protest is required. Fire extinguishing has further grounds for leniency, discussed in Siman 334.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין להשכיר מרחץ הקרוי על שם ישראל לנכרי העובד בו בשבת, מפני שהרואים מניחים ששכרו כשכיר יום והרווח כולו לישראל. שדה מותרת, שדרך למסרה באריסות והאריס עובד לעצמו. תנור כמרחץ וריחיים כשדה. לרמ״א באריסות מותר גם כשהנכרי נוטל רק שליש או רביע והרווח ליהודי גדל.**
+- **EN** — **Beit Yosef forbids leasing a bathhouse known to belong to a Jew to a non-Jew who works there on Shabbat. Observers assume the worker is hired by the day and all profits go to the Jewish owner. A field may be leased, since sharecropping is customary and the worker acts for personal benefit. An oven is like a bathhouse, and a mill like a field. Rema allows sharecropping even when the non-Jew takes only a third or a quarter and the Jewish owner’s share increases.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — שכירות לשנה או לשנתיים בסכום קצוב, כשהעסק והרווח לנכרי, מותרת מעיקר הדין כי אין לישראל רווח נוסף מעבודת שבת. גם באריסות למחצה, לשליש או לרביע הנכרי עובד לצורך עצמו, ותוספת רווח ישראל באה ממילא. מעיקר הדין אין הבדל בין מרחץ, שדה, תנור וריחיים, והחשד נידון בנפרד.
+- **EN** — A lease for a year or two at a fixed charge, with the business and profits belonging to the non-Jew, is intrinsically permitted because Shabbat work adds nothing to the owner’s income. In sharecropping for a half, third or quarter, the non-Jew also works for their own benefit, and the Jewish owner’s increased profit follows incidentally. This applies in principle to bathhouses, fields, ovens and mills. Appearances are a separate consideration.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כאשר כל רווח העסק ליהודי והנכרי נוטל שכר קצוב בעד טרחתו, אסור מעיקר הדין שיעבוד בשבת, בין ששכרו ליום, לשבוע או לשנה. עיקר העסק נעשה ליהודי כשליחותו, אף שהעובד מבקש את שכרו. כשיש לנכרי חלק בגוף הרווח, הוא עובד לעצמו.**
+- **EN** — **If all profits go to the Jew and the non-Jew receives a fixed wage for the work, Shabbat work is intrinsically forbidden whether the wage is daily, weekly or yearly. The business is conducted for the Jewish owner like an agency, even though the worker wants the wage. With a share in the actual proceeds, the worker acts for personal profit.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — מרחץ אסרו מפני החשד אף באריסות. הכנסתו תלויה במספר הרוחצים, ולכן נהגו שבעליו נוטל את ההכנסה ושוכר מי שיגבה אותה. תנור המספק אפייה בתשלום דומה לו. שדה וריחיים רגילים באריסות ולכן אין הרואים חושדים.
+- **EN** — The Sages forbade even sharecropping a bathhouse because of appearances. Its income depends on how many people come to bathe, so owners usually kept the proceeds and hired someone to collect the fees. An oven that charges for baking is similar. Fields and mills were commonly given out for a share, so they raise no comparable suspicion.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ן אריסות שדה שונה משותפות, כי כל העבודה מוטלת על האריס ואילו בשותפות מוטלת גם על ישראל. שכירות בסכום ידוע מותרת כל שכן. בקבלנות לכל מלאכת השדה יש מתירים, שיכול לעשות בחול בלי הפסד לישראל, ויש אוסרים כרמב״ם, שנראה כשכיר יום כשהפירות כולם לבעלים. השולחן ערוך בסימן רמ״ד סתם לאיסור.**
+- **EN** — **For Ran, sharecropping differs from partnership because all work is the sharecropper’s responsibility, while in partnership it also rests on the Jewish partner. A fixed lease is all the more permissible. Some permit contracting out all field work for a fixed price since it could be done on weekdays with no loss to the owner. Others, including Rambam, prohibit it because where all produce goes to the owner the worker appears to be a day laborer. Shulchan Aruch rules prohibitively in Siman 244.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם המתירים קבלנות בשדה אוסרים במרחץ, ריחיים ותנור: שבת מוסיפה לקוחות ורווח ליהודי בלבד כשהקבלן מקבל שכר קבוע. האחרונים הסכימו לאסור אף בשדה. לכן בעסק שנמסר לנכרי יש לתת לו חלק בעצם ההכנסה, כגון תשלום מכל מידה או כיכר שנמכרה.**
+- **EN** — **Even those permitting field contracts forbid them for bathhouses, mills and ovens. Shabbat brings additional customers and profit solely to the Jew when the contractor receives a fixed fee. Later authorities likewise prohibit such a field contract. For a business entrusted to a non-Jew, therefore give them a share in actual proceeds, such as an amount per measure or loaf sold.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם מרחץ ותנור מותרים בשכירות או באריסות אם נודע שהבעלים משכירם שנה אחר שנה, או שרוב בני המקום רגילים להשכירם או למסור באריסות. די באחד משני התנאים לסלק חשד.**
+- **EN** — **Even a bathhouse or oven may be leased or given out for a share if the owner is known to lease it year after year, or if most local people commonly lease or sharecrop such a business. Either condition suffices to remove suspicion.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א השוכר מרחץ או תנור מנכרי וחוזר ומשכירו לנכרי מותר אף במקום שהשכרה רגילה אסורה, שאין שם ישראל עליו. המחבר מתיר גם בקנייה חדשה כל עוד לא נקרא המקום על שם ישראל. אם נכנס למקום מיד, קנה בפומבי, או נודעה בעלותו עם הזמן, אסור. בשכירות יודעים שהנכס של הנכרי.**
+- **EN** — **Rema allows a Jew who rented a bathhouse or oven from a non-Jew to sublet it to a non-Jew even where a usual lease is barred, since it is not identified with the Jew. The author likewise allows a recent purchase while it is still not identified with the Jew. Taking possession immediately, purchasing publicly, or becoming known as the owner over time bars the arrangement. With a lease, the property remains known as the non-Jew’s.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרחץ בבית או בחצר המשמש רק את בני הבית היודעים שהוא מושכר לנכרי מותר. בחצרו כשבאים גם אחרים, או ברחוב אף שרק בני ביתו רוחצים, אסור מפני החשד. במקום נפרד, שאינו בחצרו ואינו נראה לרבים, המחבר מתיר כרמ״א גם כשאחרים רוחצים, שהשכנים המכירים יודעים שהושכר. יש מחמירים שם אם גם אחרים רוחצים.**
+- **EN** — **A bathhouse at home or in the courtyard used only by household members who know about the lease is permitted. If others use it in the courtyard, or it stands on the street even for household use alone, appearances bar it. In separate premises outside the courtyard and public view, the author follows Rema in permitting it even if others bathe there, because the neighbors who recognize it know of the lease. Some are stringent if others use it there.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר והשכיר במקום האסור, הרמ״א מביא מחלוקת על השכר ונוטה לאיסור. האחרונים חילקו: כשהשכירות אסורה מעיקר הדין השכר אסור, ואם נאסרה רק מפני מראית העין השכר מותר בדיעבד.**
+- **EN** — **If one leased in a prohibited case, Rema cites disagreement about the rent and favors forbidding it. Later authorities distinguish an intrinsically prohibited lease, whose rent is forbidden, from a lease barred only by appearances, whose rent is permitted after the fact.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם במקום שמותר להשכיר מרחץ, תנור או ריחיים, לא ישכיר בערב שבת, כמבואר בסימן רמ״ו. לא יקבע שכר לפי יום אף אם ההסכם לחודש או לשנה, שניכר שכר שבת. יקבע סכום לשבוע, לחודש או לשנה, ששכר שבת נבלע בשאר הימים. שכר שבת בפני עצמו אסור אף בדיעבד.**
+- **EN** — **Even where leasing a bathhouse, oven or mill is allowed, do not make the arrangement on Friday, as discussed in Siman 246. Do not price it by the day even for a month or year, since this identifies separate Shabbat rent. Set a weekly, monthly or yearly total so the Shabbat portion is absorbed. Separately stated Shabbat income is forbidden even after the fact.**
