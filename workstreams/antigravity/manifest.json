@@ -8940,6 +8940,39 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 551,
+      "expected_source_seif_count": 39,
+      "completed_verified_seif_count": 39,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:551",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0551.md",
+      "output_sha256": "efe9bb115dd94f4ac40d3fd93f8f2bd81477675983b86177ea1bb95c5c1ae28c",
+      "source_he_words": 5475,
+      "kitzur_he_words": 3255,
+      "he_compression_pct": 59.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "551:1, 11 — Pinned Sefaria export contains missing-space punctuation artifacts (עיין שם.)וסתמא in 551:1; ומנהגם?ולכן in 551:11) and Yiddish/German clothing terms (קלאפי״ן, שטריימי״ל, קיטאי״י in 551:11); edition renders cleanly while preserving all terms and rulings.",
+        "551:15, 25 — Pinned Sefaria export prints abbreviation ש״ת (Sha’arei Teshuvah, s.k. 16 and s.k. 28) and Yiddish/German term וויעלא״ך (infant swaddling cloths, 551:15); edition expands שערי תשובה / Sha’arei Teshuvah and preserves וויעלא״ך / vielach cleanly.",
+        "551:17, 19 — Pinned Sefaria export prints בתכבוס (for בתכבוסת, 551:17) and bracketed restoration (על) [עד] לאחר תשעה באב (551:19); edition renders the intended meaning cleanly.",
+        "551:21 — Author explicitly documents a textual variant: our Yerushalmi text (Pesachim ch. 4 beg.) omits עמרא (wool), reading simply לא למשתי, whereas עמרא appears only in Tur and Shulchan Aruch.",
+        "551:26, 33, 38, 39 — Pinned Sefaria export cites Shulchan Aruch OC 551:10, 17, 18 as רבותינו בעלי השולחן ערוך (551:26, 38, 39) and OC 551:15 as רבינו הבית יוסף (551:33); edition attributes explicitly to Rav Yosef Karo and Rema in the Shulchan Aruch (or Rav Yosef Karo in the Shulchan Aruch).",
+        "551:27, 29, 31 — Pinned Sefaria export prints מע״ד (mead, 551:27), retains סעודת אירוסין in the 551:27 Shulchan Aruch extract before reconciling/deleting it in 551:29, and prints יראת השם (551:31); edition preserves מע״ד, retains the cross-reference to 551:29, and normalizes Divine Names strictly to ה׳ / Hashem."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
