@@ -30617,3 +30617,121 @@
 
 - **HE** — אין אומרים אב הרחמים ואין מזכירים נשמות בשבת מברכים או בשבת שביום חול מקבילה ליום שאין בו תחנון. בשעת צורך אפשר להזכיר נשמות. בספירה ובמברכים אב אומרים אב הרחמים מפני הגזירות, אבל בראש חודש אייר או אב שחל בשבת, וכן בחתונה או מילה, אין אומרים, והכל לפי המנהג.
 - **EN** — Omit Av Harachamim and the memorial prayers on Shabbat Mevarchim or a Shabbat whose weekday equivalent would omit Tachanun. A needed memorial may still be said. During the Omer and on the Shabbat blessing the month of Av, say Av Harachamim because of the persecutions. Omit it when Rosh Chodesh Iyar or Av itself falls on Shabbat, or at a wedding or circumcision, subject to local custom.
+
+# Orach Chaim — סימן 285
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף השומע קריאת התורה בציבור חייב לקרות לעצמו בכל שבוע את הסדרה שנים מקרא ואחד תרגום. קוראה באותו שבוע, ובכלל זה בשבת בבוקר, ולא מקדים לשבוע אחר. יש נוהגים לקרוא מעט בכל יום ולהשלים בשבת.**
+- **EN** — **Even someone who hears the public Torah reading must read that week’s portion twice in Hebrew and once in Targum. Read during the week assigned to that portion, including Shabbat morning. Some read a little each day and finish on Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — חכמים אמרו שהמשלים פרשיותיו עם הציבור מאריכים לו ימיו ושנותיו. הלבוש מצא לכך רמז בראשי תיבות ״ואלה שמות״.
+- **EN** — The Sages say that one who completes the portions together with the congregation is granted length of days and years. Levush finds an allusion in the opening words Ve’eleh Shemos.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הלבוש כתב כדי שיהא בקי בתורה. המחבר מציע שלימוד בחומש מכין לשמיעה מספר תורה כשר, כנגד ״לשמוע ללמוד״. שלוש קריאות כנגד סיני, אוהל מועד וערבות מואב, ואף כשאין תרגום שונה. במקום שיש תרגום נבחר להבנה. תרגום אונקלוס קרוב ללשון הקודש, מסיני, וחזר ויסדו לאחר שנשכח. לראב״ן המניין כנגד שני קוראים ומתורגמן.
+- **EN** — Levush says the practice builds familiarity with Torah. The author explains that study from a chumash prepares for hearing a valid scroll, reflecting the liturgical words “to hear and to learn.” Three readings correspond to Sinai, the Tent of Meeting and the plains of Moav, even when the Targum does not differ. Where it differs, Targum aids understanding. Onkelos restored an Aramaic Targum close to Hebrew and traced to Sinai after it was forgotten. Ra’avan relates the count to two readers and an interpreter.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לקרוא מקרא, תרגום ושוב מקרא, ובכלל זה לקרוא את המקרא השני מילה במילה עם הקורא בציבור. יש אומרים שאף שמיעה עולה, ויש המתירים לשמוע את שלוש הקריאות בכוונה. המחבר מצריך לימוד ואינו סומך על שמיעה בלבד.**
+- **EN** — **One may read Scripture, then Targum, then Scripture again, including by saying the second Hebrew reading word for word with the public reader. Some count listening as a reading, and some allow listening with intent to all three. The author requires actual study and does not rely on listening alone.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש קוראים כל פרשה פתוחה או סתומה פעמיים ואחר כך תרגומה, ולא לפי חלוקת העליות. המחבר מוצא טעם בכך שכל פרשה נאמרה למשה כאחת וההפסק נועד להתבוננות. במדרש שתי חזרות קודם האמירה למשה רומזות לסדר הקריאה.
+- **EN** — Some read each open or closed paragraph twice and then its Targum, following paragraph breaks instead of the division into aliyos. Each such passage was transmitted to Moshe as a unit, with pauses for reflection. The Midrash’s two rehearsals before a passage was spoken to Moshe also suggest this reading pattern.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנוהג לפי פרשיות רשאי להפסיק ולחזור במקום פרשה פתוחה או סתומה שבאמצע פסוק, כגון ״ויהי אחר המגפה״ או בעשרת הדברות. הפסק זה נמסר ממשה ואינו בכלל איסור הפסק באמצע פסוק.
+- **EN** — Someone reading by paragraphs may stop and repeat at a paragraph break in midverse, as in Vayehi Achar Hamageifah or the Ten Commandments. That break was transmitted by Moshe and does not constitute an unauthorized midverse division.
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש קוראים כל פסוק פעמיים ואחר כך תרגומו, כסדר האריז״ל. בסוף הסדרה חוזרים על הפסוק אחר התרגום כדי לסיים בתורה. דרך זו מתאימה לטעם שכנגד שני קוראים ואחד מתרגם, והחלוקה לפרשיות מתאימה לטעמי מסירת התורה.
+- **EN** — Some read each verse twice and then its Targum, following Arizal. At the end, repeat the last Hebrew verse after the Targum so as to finish with Torah. The verse-by-verse method accords with the explanation of two readers and an interpreter. Reading by paragraphs accords with the explanations based on transmission of the Torah.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש קוראים את כל הסדרה פעמיים ואחר כך את כל התרגום. לדעת המחבר כל שלוש הדרכים כשרות, ואפשר לשנות דרך מפעם לפעם. אין איסור הפסק בדיבור הנצרך מצד שנים מקרא ואחד תרגום.**
+- **EN** — **Some read the entire portion twice and then the entire Targum. The author permits all three methods and allows changing methods between weeks. Shnayim mikra ve’echad targum imposes no special prohibition on interrupting for necessary speech.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קריאה מספר תורה לבקי בטעמים, קציצת צפרניים לפניה וטבילה לאחריה, הן מידת חסידות לקריאת כל הסדרה בערב שבת. קריאה בלי ברכה ובפרט קריאה המחולקת לימים אינה צריכה רצף אחד.
+- **EN** — Reading from a Torah scroll if proficient in the cantillation, cutting one’s nails beforehand and immersing afterward are pious practices for reading the whole portion on Friday. The reading has no blessing and need not be continuous, especially when divided among days.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מתחילת השבוע קורא עם הציבור, שכבר החלו בו במנחת שבת. מצוה מן המובחר להשלים קודם סעודת היום בשבת, ואם לא השלים קורא אחר האכילה קודם מנחה. משקראו במנחה בסדרה הבאה עבר הזמן העיקרי.**
+- **EN** — **Tur counts reading from the beginning of the week as reading with the congregation, since the portion began at the previous Shabbat Minchah. Ideally finish before the Shabbat daytime meal. If not, finish after the meal and before Minchah. The primary time passes once the next portion is read at Minchah.**
+
+### טעם הדין / Rationale
+
+- **HE** — האור זרוע חושש שמא ריבוי האכילה יביאנו לבטל את הקריאה.
+- **EN** — Or Zarua is concerned that a substantial meal might lead one to omit the reading entirely.
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת הטור והמרדכי ההידור הוא בשבת בבוקר קודם האכילה, ואינו תלוי בכך שיסיים קודם קריאת התורה. השלמה בערב שבת כשרה אבל אינה ההידור לשיטה זו.
+- **EN** — Under Tur and Mordechai, the preferred time is Shabbat morning before eating. It need not be completed before the Torah reading. Completing it Friday is valid but is not the preferred practice under that view.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מהדרים להשלים בערב שבת, יש לפני חצות ויש אחריו. האריז״ל קרא מספר תורה אחר התפילה בערב שבת. יש קוראים מעט בכל יום ומסיימים בערב שבת. איחר, יש מתירים להשלים עד יום רביעי, ויש מתירים עד השלמת התורה בשמיני עצרת בארץ ישראל ובשמחת תורה בחוץ לארץ. כך יש לנהוג ולהשלים את כל הסדרות שחסרו.**
+- **EN** — **Some prefer Friday, either before or after midday. Arizal read from a Torah scroll after Friday prayers. Some read a little each day and finish on Friday. For a missed reading, some allow completion through Wednesday. Others allow catching up through the completion of the annual cycle, on Shemini Atzeres in Eretz Yisrael or Simchas Torah elsewhere. The author follows the latter view and says to make up every missed portion.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוזרים גם על שמות שאין תרגומם שונה, כגון ראובן ושמעון, שצריך שלוש קריאות. קוראים גם תרגום ״עטרות ודיבון״ אף שלפי רבנו בחיי הוא מזכיר שמות עבודה זרה.**
+- **EN** — **Read even names such as Reuven and Shimon a third time when the Targum is identical, because three readings are required. Read the Targum even for Ataros and Divon, which Rabbeinu Bachya says contains names connected with idolatry.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור לימוד רש״י נחשב כתרגום, ושאר לעז אינו מועיל. השולחן ערוך כתב שירא שמים יקרא גם תרגום וגם רש״י. להכרעת הגדולים ולמנהג קוראים דווקא אונקלוס, ואין מחליפים אותו. לא היה תרגום בידו, יקרא פעמיים מקרא וישלים תרגום כשישיגנו. אם אינו מצפה להשיגו, לדעת המחבר קורא מקרא שלוש פעמים.**
+- **EN** — **Tur counts studying Rashi as Targum but does not accept other translations. Shulchan Aruch says a person who fears Hashem should read both Targum and Rashi. The later ruling and prevailing practice specifically require Onkelos, with no substitution. If Targum is unavailable, read the Hebrew twice and add Targum when obtainable. If there is no prospect of obtaining it, the author says to read Hebrew three times.**
+
+### טעם הדין / Rationale
+
+- **HE** — אונקלוס מוסר את התרגום שניתן בסיני, ורש״י מפרש על פי חז״ל ומוסיף הבנה. מעלת אונקלוס נזכרת גם בקבלה.
+- **EN** — Onkelos transmits the interpretation given at Sinai, and Rashi elucidates the text through the Sages. The preference for Onkelos also appears in kabbalistic sources.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לקרוא שנים מקרא ואחד תרגום בשעת קריאת התורה אף שלא בקצב הקורא, שעוסק באותו עניין. המחבר אינו מחשיב שמיעה בלבד. המלמד שקרא עם התלמידים פעמיים יוצא במקרא, ואם לימד תרגום או רש״י יוצא בדין התרגום לפי השיטות שנזכרו. כן מי שלמד פעמיים בשבוע אינו חוזר וקורא מקרא בשבת.**
+- **EN** — **One may read shnayim mikra ve’echad targum during Torah reading even at a different pace because one is engaged in the same subject. The author does not count listening alone. A teacher who read twice with students fulfills the Hebrew reading. Teaching Targum or Rashi counts for the Targum component under the respective opinions. Anyone who personally studied the portion twice during the week likewise need not repeat the Hebrew readings on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין חיוב לקרוא ביחיד הפטרות או קריאות ראש חודש, רגלים וימים נוראים. נהגו לקרוא ההפטרה אחר הסדרה. הרמ״א כתב שבשבת חתונה קורא את הפטרת השבת במקום ״שוש אשיש״ שנהגו אז לחתן. המחבר לא הכיר מנהג זה ונשאר בצריך עיון אם בארבע פרשיות קורא ביחידות דווקא הפטרת הסדרה.
+- **EN** — There is no individual duty to read haftaros or the readings for Rosh Chodesh, festivals and the High Holy Days. The custom reads the haftarah after the portion. Rema directs a person on a wedding Shabbat to read the usual haftarah instead of Sos Asis, then customary for the groom. The author did not know that local custom and leaves open whether individual study on the Four Parashiyos should specifically use the usual portion’s haftarah.
