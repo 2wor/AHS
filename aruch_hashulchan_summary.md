@@ -23127,3 +23127,149 @@
 
 - **HE** — המחבר מסתפק אם היתר טעימה מכמה קדרות כולל גם בליעה.
 - **EN** — The author questions whether permission to taste from several pots extends to swallowing.
+
+# Orach Chaim — סימן 211
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, היו לפניו כמה מינים שברכתם שווה, מברך על אחד ופוטר את השאר. ברכותיהם שונות, מברך על כל אחד ברכתו ומקדים את הרצוי לו יותר. בשווים ברצונו, מקדים משבעת המינים לפי סדר קרבתם ל״ארץ״ שבפסוק ״ארץ חטה ושעורה וגפן ותאנה ורמון, ארץ זית שמן ודבש״. הדבש בפסוק הוא דבש תמרים, ותמר שני ל״ארץ״ האחרונה, לפיכך קודם לענב שהוא שלישי ל״ארץ״ הראשונה.**
+- **EN** — **According to Rambam, when several foods share a blessing, one blessing over any of them covers the rest. If their blessings differ, say each food’s own blessing and begin with the one preferred. If equally preferred, give priority to the seven species according to their position after eretz in the verse, “A land of wheat, barley, grapes, figs and pomegranates, a land of oil olives and honey.” The verse’s honey is date honey. Dates come second after the second eretz and therefore precede grapes, which come third after the first.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במינים שברכתם שווה ורוצה לאכול את כולם, אסור לכוון שלא לפטור את השאר כדי לברך על כל אחד, משום ריבוי ברכות שלא לצורך. בברכות שונות צריך לברך על כל אחד ברכתו, ואסור לפטור לכתחילה פרי העץ בהאדמה או את כל המינים בשהכל. אם בירך כן והתכוון לפוטרם, אינו חוזר לברך.**
+- **EN** — **If one plans to eat several foods with the same blessing, one may not deliberately exclude the others to say a separate blessing over each. That multiplies blessings needlessly. When the blessings differ, say each food’s proper blessing. One may not deliberately cover tree fruit with Ha’adamah or all the foods with Shehakol. If one did so with intent to cover them, omit any additional blessing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מקדים את החביב עליו עכשיו, אף כנגד אחד משבעת המינים. בברכות שוות מברך עליו ופוטר את השאר, ובשונות מקדים את ברכתו. בחביבות שווה מקדים משבעת המינים לפי סדר הפסוק. מדברי המחבר עולה שרק כשאין חביב, העץ והאדמה קודמות לשהכל אף לשיטה זו.**
+- **EN** — **For Rambam, the food one wants most at present comes first, even ahead of one of the seven species. If the blessings are the same, its blessing covers the rest. If they differ, say its blessing first. If equally preferred, follow the order of the seven species in the verse. The author understands that even on this view Ha’etz and Ha’adamah precede Shehakol when neither food is preferred.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם והרי״ף פוסקים כחכמים, שאמרו מברך על איזה מהם שירצה. רבי יהודה נותן קדימה למין שבעה על פני החביב.
+- **EN** — Rambam and Rif follow the Sages, who allow choosing according to preference. Rabbi Yehudah gives priority to one of the seven species over the preferred food.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החולקים על הרמב״ם מקדימים מין שבעה לחביב כשברכותיהם שוות. העץ והאדמה קודמות לשהכל אף כשהשהכל חביב יותר. יש מקדימים אף העץ להאדמה, והרא״ש אינו נותן לה קדימה. כשהברכות שונות, לרא״ש אין מקדימים משום מין שבעה או חביבות, ואף אם שניהם במאכל אחד רשאי לברך תחילה על השני. עם זאת נשארת קדימת העץ והאדמה לשהכל.**
+- **EN** — **Authorities who dispute Rambam give one of the seven species priority over a preferred food when their blessings match. Ha’etz and Ha’adamah precede Shehakol even if the Shehakol food is preferred. Some also give Ha’etz priority over Ha’adamah, while Rosh does not. Where the blessings differ, Rosh gives neither the seven species nor preference priority. Even if both distinctions belong to one food, one may begin with the other. Ha’etz and Ha’adamah still precede Shehakol.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לסמ״ק ולרבינו שמעיה בשם הגאון, כשאין הברכות שוות אין קדימה למין שבעה, אבל החביב קודם. לשיטתם החביב הוא מה שרגיל להיות חביב עליו, אף אם עתה רוצה יותר במאכל אחר, שלא כרמב״ם שהולך אחר רצונו עתה.**
+- **EN** — **For Semak and Rabbeinu Shemayah in the name of the Gaon, when the blessings differ the seven species lose their priority, but the preferred food still comes first. They define preference by what one usually likes most, even if one presently wants a different food more. Rambam follows what one wants at the moment.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשיטות שאין למין שבעה קדימה בברכות שונות, זהו כשאחד בלבד משבעת המינים, כגון צנון וזית. כששניהם משבעת המינים, כגון כוסס חיטה שברכתה האדמה וזית שברכתו העץ, החיטה קודמת לפי סדר הפסוק.**
+- **EN** — **For the views that give no priority to the seven species when blessings differ, this applies when only one food belongs to the seven species, as with a radish and an olive. If both belong, as with raw wheat kernels that take Ha’adamah and an olive that takes Ha’etz, the wheat precedes the olive in the verse.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח, הט״ז והפרישה מפרשים שאין קדימה לחביב תמיד בברכות שונות, אבל חביב עכשיו קודם, ומין שבעה קודם אף לחביב עכשיו. אין זה משמע מן הרא״ש.
+- **EN** — Bach, Taz and Perishah understand that where blessings differ, one’s habitual favorite has no priority. One’s present favorite does, while one of the seven species precedes even the present favorite. Rosh’s wording suggests otherwise.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מקדים העץ או האדמה לשהכל, שהן ברכות מבוררות יותר. בהעץ והאדמה יחד, לדעה ראשונה מקדים איזו שירצה וליש אומרים העץ קודמת. המחבר נוטה להקדים העץ בשווים בחביבות אף לרא״ש, שלשונו משמיעה שיש לה קצת מעלה.**
+- **EN** — **Beit Yosef puts Ha’etz or Ha’adamah before Shehakol because each is more specific. Between Ha’etz and Ha’adamah, the first opinion permits either order and a second puts Ha’etz first. The author favors Ha’etz when the foods are equally preferred, even for Rosh, whose wording suggests it has some advantage.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העץ והאדמה קודמות לשהכל אפילו כשהמאכל שברכתו שהכל חביב או ממין שבעה. לבה״ג העץ קודמת תמיד להאדמה, אף כנגד מין שבעה או חביב. למעשה המחבר מקדים את החביב בין העץ והאדמה, כדעת הרמב״ם והסמ״ק במקרה זה. רש״י, הרא״ש והגאון מתירים להקדים איזה שירצה.**
+- **EN** — **Ha’etz and Ha’adamah come before Shehakol even when the food that takes Shehakol is preferred or belongs to the seven species. Behag always puts Ha’etz before Ha’adamah, even ahead of a preferred food or one of the seven species. In practice the author gives the preferred food priority between Ha’etz and Ha’adamah, as Rambam and Semak do here. Rashi, Rosh and the Gaon permit either order.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לט״ז, כשברכותיהם שוות ויש מין שבעה, יכול להקדימו כרוב הפוסקים, או להקדים את שאינו ממין שבעה אם חביב עליו, כרמב״ם. אין ביניהם מין שבעה, החביב קודם. בברכות שונות יש על מי לסמוך בסדרים המבוארים. בחביב עכשיו סומך על הרמב״ם, ובחביב תמיד על שאר פוסקים.**
+- **EN** — **For Taz, where blessings match and one food is from the seven species, one may begin with it as most authorities rule, or follow Rambam and start with a preferred food outside the seven species. If neither is of the seven species, the preferred food comes first. Where blessings differ, the orders discussed have authorities to rely on. Present preference follows Rambam and habitual preference follows other authorities.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין שבעת המינים, הסמוך ל״ארץ״ השנייה קודם למאוחר ל״ארץ״ הראשונה, ולכן תמרים לפני ענבים. סדר הפסוק נוהג לכל הדעות בשווים בחביבות. הבית יוסף נתן לחיטה ושעורה קדימה של ברכתן כשעשאן פת או תבשיל, ולא לכוסס חיטה לגבי העץ. אין בדבריו לומר שהעץ תמיד קודמת, שכן נחלקו בזה הפוסקים.**
+- **EN** — **Among the seven species, a food closer to the second eretz precedes one farther from the first. Dates therefore precede grapes. The verse’s order applies under all views where preference is equal. Beit Yosef gives wheat and barley priority as bread or cooked dishes, while raw wheat does not take precedence over Ha’etz in his formulation. His wording does not give Ha’etz categorical priority, which is disputed.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א תמרים קודמים לענבים כמות שהם, אבל הגפן על יין קודמת לתמרים. תבשיל מחמשת מיני דגן קודם ליין מפני ברכת מזונות וסדר הפסוק. מן הרמב״ם משמע שהחביב קודם גם כאן, ורוב הפוסקים חולקים.**
+- **EN** — **For Rema, dates precede grapes eaten as they are, but Hagefen over wine precedes dates. A cooked dish from the five grains precedes wine because it takes Mezonot and grain comes first in the verse. Rambam appears to prefer the favorite even here, and most authorities disagree.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מקדים את הקרוב ל״ארץ״ הראשונה כשהמרחק שווה, כגון חיטה לזית ושעורה לתמר. המחבר מעמיד את הצורך בכלל זה בגרעינים הכסוסים, לשיטת הרמב״ם כשחביבותם שווה. בתבשיל כבר קודמים מצד מזונות.
+- **EN** — When distances are equal, Rema puts the food beside the first eretz first, as with wheat before olives and barley before dates. The author finds the rule necessary for raw kernels eaten by crunching, on Rambam’s view when the foods are equally preferred. Cooked grain already has priority because it takes Mezonot.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא קודם למזונות ולשאר הברכות אף כשהמאכל השני חשוב או חביב יותר. המחבר מעמיד דין הקדימה בפת פחותה מכזית שאינה טעונה נטילה. בסעודה קבועה אחרי נטילה ממילא מברך המוציא מיד. הרוצה לאכול מאכל אחר קודם הנטילה רשאי לברך עליו, כגון מיני מתיקה בקידוש קודם סעודת שבת או יום טוב, וכן טעימת תבשיל בחול.**
+- **EN** — **Hamotzi precedes Mezonot and the other blessings even if the other food is more important or preferred. The author applies this order to less than a kezayit of bread, which does not require washing. At a regular meal, one must say Hamotzi promptly after washing in any event. One may bless food one wants to eat before washing, as with sweets at Kiddush before a Shabbat or Yom Tov meal, or tasting a cooked dish on a weekday.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזונות קודם לכל הברכות חוץ מהמוציא, ואף כוסמין, שיבולת שועל ושיפון קודמים ליין ולפירות שבעת המינים. הללו בכלל חיטה ושעורה וראויים לפת המחייבת המוציא וברכת המזון. אפילו שעורה ומיניה במזונות קודמים לזית הסמוך ל״ארץ״ השנייה, שלא כדעת המגן אברהם.**
+- **EN** — **Mezonot precedes all blessings except Hamotzi. Even spelt, oats and rye precede wine and fruits of the seven species. They belong to the wheat and barley groups and can make bread that takes Hamotzi and Birkat Hamazon. Even barley and its related grains taking Mezonot precede an olive, which occurs immediately after the second eretz, despite Magen Avraham’s ruling.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל דין קדימה כשמתכוון לאכול משניהם. רצה רק אחד, מברך עליו אף שהאחר לפניו. מין שבעה קודם אף כשהוא חצי פרי והאחר שלם. וכן בתוך שבעת המינים, כגון פרוסת פת חיטה קודם לפת שעורה שלמה. במעלת חביב בלבד נראה למחבר ששלם קודם כשמעלת שבעת המינים שווה או שאינם משבעת המינים.**
+- **EN** — **Precedence applies when one intends to eat both foods. If one wants only one, bless it even if the other is present. One of the seven species has priority even as half a fruit alongside a whole fruit. The same applies within the seven species: sliced wheat bread precedes a whole barley loaf. If only preference is at issue, the author considers a whole item preferable when both have equal standing among the seven species or neither is among them.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדימה לכתחילה. בדיעבד אם בירך על המאכל השני וברכותיהם שוות, פוטר את הראוי לקדימה אם התכוון אליו בפירוש, אף ששניהם לפניו. החשוב פוטר את שאינו חשוב בלי כוונה מפורשת כשהוא לפניו, אבל אם אינו לפניו צריך כוונה מפורשת גם בזה.**
+- **EN** — **Precedence governs the initial choice. After the fact, if one blessed the other food and both share a blessing, that blessing covers the food that should have come first if one explicitly intended to include it, even when both are present. A higher-priority food covers a lower-priority one that is present without explicit intent. If the second is absent, explicit intent is needed even then.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מסתפק בהוראת הרמ״א שאינו חשוב אינו פוטר את החשוב שבפניו בסתם, ואי אפשר להורות כן למעשה. אפשר שהדין שייך רק ביודע דין קדימה ובכל זאת הקדים, אבל מי שאינו יודע מסתמא התכוון לפטור גם את השני. אף תלמיד חכם אפשר שסמך על הרמב״ם והקדים את החביב לו.**
+- **EN** — **The author questions Rema’s ruling that the blessing over the lower-priority food does not automatically cover the higher-priority food before one, and says it cannot be applied in practice. It might apply only to someone who knew the rule and still chose the other food. Someone unaware of the rule presumably intended to cover both. Even a scholar may have followed Rambam and started with the preferred food.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדר הקדימה: המוציא, מזונות של חיטה, מזונות של שעורה, זיתים, תמרים, ענבים, תאנים ורימונים. המחבר חולק על מי שמקדים זית למזונות של שעורה. הגפן על יין קודמת לכל הברכות חוץ מהמוציא ומזונות. העץ והאדמה לפני שהכל, והעץ לפני האדמה. אם האדמה חביבה, מקדימה ומתכוון שלא לפטור בה את העץ.**
+- **EN** — **The order is Hamotzi, wheat Mezonot, barley Mezonot, olives, dates, grapes, figs and pomegranates. The author disagrees with giving olives priority over barley Mezonot. Hagefen over wine precedes all blessings except Hamotzi and Mezonot. Ha’etz and Ha’adamah precede Shehakol, and Ha’etz precedes Ha’adamah. If the Ha’adamah food is preferred, say its blessing first and intend to leave the Ha’etz food for its own blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מין שבעה קודם לשאינו ממין שבעה, וביניהם סדר הפסוק והקרבה ל״ארץ״. בכוסס חיטה שברכתה האדמה עם פרי העץ שאינו משבעת המינים, לבה״ג העץ קודם ושאר הפוסקים חולקים. לרמב״ם החביב עכשיו קודם, ולרא״ש חביב הוא מה שחביב תמיד.
+- **EN** — One of the seven species precedes food outside them. Within the seven species, follow the verse and proximity to eretz. When eating raw wheat, which takes Ha’adamah, with tree fruit outside the seven species, Behag puts Ha’etz first and others disagree. Rambam prioritizes one’s present favorite, while Rosh defines the favorite by habitual preference.
+
+### טעם הדין / Rationale
+
+- **HE** — אכילה ושתייה קודמות לריח. לדעת המחבר אכילה אף קודמת לשתייה, ולכן בשותה יי״ש עם עוגת דבש מברך מזונות תחילה גם אם היי״ש חביב, אף לדעת הרמב״ם, וכן יש להורות.
+- **EN** — Eating and drinking precede fragrance. For the author, food also precedes drink. When having spirits with honey cake, say Mezonot first even if the spirits are preferred. The author applies this ruling even on Rambam’s view.

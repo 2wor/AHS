@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 211
+- **Target:** Orach Chaim, Siman 212
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–210 passed editorial and structural review, totaling 2383 se’ifim.
+- **Review status:** Simanim 1–211 passed editorial and structural review, totaling 2400 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 211 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 212 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -485,3 +485,7 @@ Siman 208 is complete. All 29 se’ifim passed Hebrew source, bilingual, and str
 Siman 209 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Checked each interpretation of mistaken openings and endings, the correction window, a blessing shared with other drinkers, and the link to 208 on doubt about Me’ein Shalosh. Next is Orach Chaim 210:1.
 
 Siman 210 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked food and drink measures, joining portions, doubtful whole foods, and the tasting distinction for blessings and fasts. Next is Orach Chaim 211:1.
+
+Interim continuation checkpoint at Orach Chaim 211:6. This run checked 500 distinct new se’ifim from 167:28 through 211:5 against the pinned Sefaria Hebrew export (commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, blob `c9485f1b75d369b5cca43a0a97918d449de63f54`). Of these, 495 passed final siman QA and were published through 210:7. Both GitHub main heads were verified at `3591df8946bd0a161e9b66f62df723fce5a953de`. The five additional se’ifim 211:1–5 passed source, bilingual, and structural batch review and are saved in this checkout pending final siman QA. Reconcile the views on precedence and the meaning of preference at chapter close. Resume at the first undrafted entry, 211:6.
+
+Siman 211 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA, including the five retained from the interim run. Reconciled preference, verse order, differing blessings, precedence among broad and specific blessings, and the author’s reservation about intent. Next is Orach Chaim 212:1.
