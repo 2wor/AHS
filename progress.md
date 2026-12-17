@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 177
+- **Target:** Orach Chaim, Siman 178
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–176 passed editorial and structural review, totaling 2012 se’ifim.
+- **Review status:** Simanim 1–177 passed editorial and structural review, totaling 2024 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 177 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 178 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -417,3 +417,5 @@ Siman 174 is complete. All 16 se’ifim passed Hebrew source, bilingual, and str
 Siman 175 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled changing wines, superiority and uncertainty, timing and intent, the Seder, shared ownership, and separate barrels. Next is Orach Chaim 176:1.
 
 Siman 176 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked parperet and cooked grain dishes, initial blessings across the meal, and when pre-meal foods are covered by Birkat Hamazon. Next is Orach Chaim 177:1.
+
+Siman 177 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled Hamotzi and subordinate foods, fruit as accompaniment or dessert, the post-bread stage, unexpected dishes and continued pre-meal fruit. Next is Orach Chaim 178:1.

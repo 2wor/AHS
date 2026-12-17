@@ -20227,3 +20227,89 @@
 
 - **HE** — **למחבר פרפרת שהוכנה לעורר תיאבון פטורה מברכה אחרונה נפרדת. מי שהתחיל סולת לעצמה ורק בזמן אכילתה החליט על פת, מברך אחרונה על הסולת. המחבר מציע שאף הרשב״א מודה בפרפרת הנאכלת לעורר תיאבון. בשבת, מיני מתיקה שאחר קידוש ולפני נטילה וסעודת פת הסמוכה נפטרים בברכת המזון.**
 - **EN** — **For the author, a prepared appetizer needs no separate after-blessing. Someone who began eating semolina as a separate dish and decided while eating it to have bread must say the semolina’s after-blessing. The author suggests that even Rashba may accept the allowance for food specifically intended to stimulate appetite. On Shabbat, Birkat Hamazon covers sweets taken after Kiddush and before washing for a bread meal that follows shortly.**
+
+# Orach Chaim — סימן 177
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא פוטר מאכלי סעודה הבאים לאכילה ושביעה אפילו נאכלים בלי פת, כגון בשר, דגים, ביצים, ירקות, חמאה, גבינה, חלב, דייסה ומלוחים. ברכת המזון פוטרת את אחריתם. מאכל הנאכל עם פת פטור גם מטעם עיקר וטפל.**
+- **EN** — **Hamotzi covers meal foods eaten for nourishment and satiety even without bread, including meat, fish, eggs, vegetables, butter, cheese, milk, porridge and salted foods. Birkat Hamazon covers the after-blessing. Food eaten with bread is also covered when the bread is primary and the other food subordinate.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר פוטר את תבשילי הסעודה גם כשאין דעתו לאכול אלא מעט פת, אפילו כזית. זה מכוח ברכת המוציא, ולא רק משום שהפת עיקר לכל ביס. בכזית פת יכול לברך ברכת המזון, הנצרכת לפטור את הברכה האחרונה של שאר המאכלים.**
+- **EN** — **The author treats meal dishes as covered even if the diner intends to eat only a little bread, such as an olive’s bulk. Hamotzi covers the meal as a whole independently of whether bread is primary in each bite. An olive’s bulk of bread permits Birkat Hamazon and thus covers the other dishes’ after-blessing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות, רקיקים דקים ומיני עוגות הבאים לקינוח בתוך הסעודה, כשאוכלם בלי פת, טעונים ברכה לפניהם. ברכת המזון פוטרת אחריהם. אם אוכל אותם עם פת כשהפת עיקר, אין מברך עליהם, אף שאין דרך רוב האנשים לאכול מתיקה עם פת.**
+- **EN** — **Fruit, thin wafers and cakes served for dessert during a bread meal require an initial blessing when eaten without bread. Birkat Hamazon covers their after-blessing. When eaten with bread as the primary component, the bread covers them even if most people would not combine sweets with bread.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן הש״ס כשסילקו את הפת בסוף הסעודה וקבעו לפירות ושתייה קודם ברכת המזון, המאכל הבא אז טעון ברכה לפניו ולאחריו, אף אם רגילים להביאו מחמת הסעודה. פת כיסנין דינה כפת לעניין זה. לרש״י רק מאכל שדרכו לבוא אחר הסעודה מברכים עליו אז. למחבר נראה שהרמב״ם כתוספות והרא״ש, המחייבים גם במאכלי סעודה. אם התחיל לאכול ממנו תוך הסעודה, אין מברך אחריו בנפרד.**
+- **EN** — **In Talmudic practice, after diners removed the bread and sat for fruit and wine but before Birkat Hamazon, new foods required initial and after-blessings even if normally served as meal dishes. Pat haba’ah bekisnin is treated like bread here. Rashi applies the requirement only to foods normally served after the meal. The author reads Rambam as following Tosafot and Rosh, who also require blessings on meal foods served at that stage. If one began eating that food during the meal, it needs no separate after-blessing.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך וראשונים, בזמננו אין מושכים ידיים מן הפת עד ברכת המזון ולכן הכול בתוך הסעודה. הלבוש כתב שבסעודות גדולות עדיין מסלקים, והב״ח והמגן אברהם חולקים, שאין עוקרים את השולחן כבעבר. ספק ברכות להקל. המחבר מציין שפירות בסעודות גדולות רגילים לבוא אחרי ברכת המזון.**
+- **EN** — **For the Shulchan Aruch and early authorities, current practice does not set aside bread until Birkat Hamazon, so food before it is treated as within the meal. Levush sees an exception at large meals. The Bach and Magen Avraham disagree because people no longer remove the tables as in earlier times. Omit doubtful blessings. The author notes that fruit at large meals is customarily served after Birkat Hamazon.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הביאו פירות באמצע הסעודה ללפת את הפת, ואכל מהם תחילה עם פת ודעתו להמשיך כך, אינו מברך על מה שאוכל ביניהם בלי פת. אם נמלך להפסיק לאכול מהם עם פת, מה שכבר אכל פטור, ומכאן ואילך כשאוכל בלי פת מברך.**
+- **EN** — **If fruit is brought to accompany the bread and one eats some first with bread intending to continue that way, no blessing is needed on fruit eaten by itself in between. If one later decides to stop eating it with bread, the fruit already eaten stays covered. Bless before eating more without bread.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שהובאו לתענוג, מברכים על מה שאוכל בלי פת אף שאוכל מהם עם פת בתחילה ובסוף. אף כשהובאו ללפת, אם התחיל בהם בלי פת מברך. יש מחייבים ברכה על האמצעיים בלי פת אף כשהתחיל בפת והובאו ללפת. השולחן ערוך והמחבר פוטרים, וטוב לאכול תחילה מעט בלי פת ולברך כדי לצאת לכל הדעות.**
+- **EN** — **Fruit served as a treat requires a blessing when eaten on its own, even if eaten with bread at the beginning and end. Fruit brought to accompany bread also requires a blessing if first eaten alone. Some require a blessing for intermediate bites without bread even when the fruit was served as an accompaniment and first eaten with bread. The Shulchan Aruch and the author exempt these bites, but preferably eat a little by itself first and bless to satisfy both views.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קבע מתחילה סעודתו על פת ופירות, הפירות פטורים אף כשאוכל מהם תחילה בלי פת. יש מצריכים לכתחילה להתחיל עם פת, וטוב לעשות כן. אחר כך אוכל מהם גם בלי פת אף שלא יחזור לאוכלם עם פת. יש פוטרים תמרים תמיד מפני שמשביעים, והמחבר מסתפק. נכון לברך העץ תחילה על פרי אחר ולכוון לתמרים.**
+- **EN** — **If the meal was planned around bread and fruit, the fruit is covered even when first eaten without bread. Some require starting with bread, which is preferable. Later fruit may be eaten alone even if one will not return to combining them. Some always exempt dates because they are filling. The author leaves this open and advises saying ha’etz over a different fruit intending to cover the dates.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות הראויים להיפטר נפטרים אף שלא היו על השולחן כשדעתו להביאם. שאינם נפטרים טעונים ברכה אף שהיו לפניו. תבשיל בלתי צפוי שנשלח מאחרים אחר המוציא, לבית יוסף טעון ברכה כנמלך. הרמ״א כתב שלא נהגו להיזהר, והמחבר מעמיד במקום שרגילים לשלוח. בתבשיל בלתי רגיל מברך אלא כשאוכל עם פת. בפירות שנשלחו מברך אף כשציפה להם, אלא אם אוכל את כל המנה עם פת.**
+- **EN** — **Fruit eligible to be covered need not be on the table if it was intended. Fruit that is not covered needs a blessing even if present. For the Beit Yosef, an unexpected dish sent from elsewhere after hamotzi needs a new blessing. The Rema records the lenient practice, which the author limits to predictable gifts. Bless over an unexpected dish unless eating it with bread. Fruit sent over needs a blessing even if expected unless the entire portion is eaten with bread.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קרעפלא״ך, בלינצע״ס ושאר מיני קמח מטוגנים מצורכי הסעודה, אף במילוי פירות ואף למי שאוכלם לתענוג, שהם משביעים והקמח עיקר. שזיפים בטשימעס של תפוחי אדמה ובשר או שומן טפלים, אף כשאוכל מעט מהם בנפרד. בא לאכול רק את השזיפים, יברך העץ.**
+- **EN** — **Kreplach, blintzes and other fried flour dishes count as meal foods even with fruit filling or when eaten for pleasure, because they satisfy and the flour is primary. Plums in potato and meat or fat tzimmes are subordinate, even if one eats a few separately. Someone choosing to eat only the plums says ha’etz.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שבושלו לעצמם לקינוח בסוף האכילות טעונים ברכה. אין לפוטרם רק מפני שנתבשלו עם בשר או שומן, וטוב לאכול אותם עם פת. עוגות מתיקה טעונות ברכה אף שיש בהן שומן. פלאדין של עיסה ממש המשביעה בכלל הסעודה.**
+- **EN** — **Fruit cooked on its own for dessert requires a blessing. Cooking fruit with meat or fat does not itself exempt it, and it is preferable to eat such fruit with bread. Sweet cakes require a blessing even if made with fat. Substantial, filling dough pies are meal food.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל פירות קודם סעודה לשם עצמם, יברך אחרונה לפני הסעודה. אם מתכוון להמשיך לאכול מהם תוך הסעודה, אינו מברך אחרונה קודם, ואינו מברך שוב לפניהם בסעודה, שהברכה הראשונה ממשיכה לחול. ברכת המזון פוטרת את אחריתם.**
+- **EN** — **If fruit was eaten before a meal on its own account, say its after-blessing before the meal. If one intends to continue eating it during the meal, omit the after-blessing before the meal and do not repeat the initial blessing during it, since the original blessing still applies. Birkat Hamazon then covers the after-blessing.**
