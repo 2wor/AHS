@@ -24700,3 +24700,54 @@
 
 - **HE** — **יש מים מוכנים, ייטול ידיו לתפילה בלי ברכה, אף שאינו יודע לכלוך ואף אם בא מלימוד או מאכילה. בלי מים מנקה בעפר, בצרורות וכדומה. בדרך כלל צריך לחזר אחרי מים עד ארבעה מילין לפניו ומיל לאחריו, והמחבר מציע שבמנחה הקלו כשאין מים מזומנים. נטל לתפילה ואחר כך למד, או שהה בבית הכנסת בלא שיצא, אינו חוזר ליטול.**
 - **EN** — **If water is available, wash hands for prayer without a blessing even if unaware of dirt, including after study or eating. Without water, clean them with earth, pebbles or the like. The usual search for water extends up to four mil ahead or one mil back, though the author suggests greater leniency at Minchah if none is ready. If one washed for prayer and then studied or remained in the synagogue without leaving, no new washing is needed.**
+
+# Orach Chaim — סימן 234
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים אשרי קודם מנחה כדי להקדים שבח לבקשה, ואחריו השליח אומר חצי קדיש. יאמרו אשרי בעשרה כדי שיתחייבו בקדיש. המאחר שמצא ציבור עומד בתפילה מתפלל עמהם מיד. אחר התפילה אומרים תחנון, קדיש שלם, עלינו וקדיש יתום.**
+- **EN** — **Say Ashrei before Minchah to precede petition with praise, then the leader says half Kaddish. Say Ashrei with ten to establish the obligation for Kaddish. A latecomer who finds the congregation in the Amidah joins immediately. Afterward say Tachanun, full Kaddish, Aleinu and Mourner’s Kaddish.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג יפה לומר פרשת התמיד והקטורת לפני אשרי כנגד הקרבתם אחר הצהריים. אין אומרים אותן או אשרי כהשלמה אחרי תפילת מנחה. אם סמוך לשקיעה יתחיל בעמידה מיד וידלג על אשרי והפרשיות.**
+- **EN** — **It is a proper custom to say the daily offering and incense passages before Ashrei, corresponding to their afternoon service. Do not make them up, or say the missed Ashrei, after Minchah. If sunset is near, begin the Amidah immediately and omit those preliminary readings.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם והגאונים, הנוהג להתפלל שתי מנחות מוטב שיתפלל גדולה נדבה וקטנה חובה. אם התפלל גדולה חובה, יתפלל קטנה רק נדבה. המחבר מסביר שאין זו הקדמת נדבה לחובה, שעדיין לא הגיע הזמן העיקרי של החובה.**
+- **EN** — **For Rambam and the Geonim, someone who prays two Minchah services should preferably say Gedolah voluntarily and Ketanah as the obligation. If Gedolah was said as the obligation, Ketanah can only be voluntary. The author explains that this does not improperly put a voluntary prayer before the obligation, because the preferred time of the obligation has yet to arrive.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש אין להתפלל נדבה אלא אם יודע שיכול לכוון יפה מתחילה ועד סוף בלי היסח דעת, וכן פסק הבית יוסף. המחבר מורה להימנע מתפילת נדבה בזמנו.**
+- **EN** — **Rosh permits a voluntary Amidah only for someone who knows they can concentrate fully from beginning to end. Beit Yosef rules likewise. The author directs people in his time to avoid voluntary prayers.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לנוהגים כרי״ף ומתפללים שתי מנחות, הרא״ש מורה ראשונה חובה ושנייה נדבה, שכבר הגיע זמנה בשש ומחצה. אין מכאן ראיה שמנחה גדולה עדיפה, אלא שאין להקדים נדבה לחובה כשכבר אפשר לצאת. הטור לא העדיף קטנה כרמב״ם, ומשמע שלדעתו שתיהן שוות.
+- **EN** — For those following Rif and praying twice, Rosh makes the first Minchah obligatory and the second voluntary, since the prayer time has begun at six and a half hours. This does not prove he prefers Minchah Gedolah. It means a voluntary prayer should not precede an obligation one can already fulfill. Tur does not state Rambam’s preference for Ketanah, suggesting that he treats them as equal.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח מנחה, מתפלל שתי עמידות במעריב, ראשונה לחובת מעריב ושנייה לתשלומין. הפך את הסדר, לא יצא בתשלומין. אומר אשרי לפני השנייה. פרטי התשלומין בסימן ק״ח.**
+- **EN** — **If one forgot Minchah, say two Amidahs at Maariv, first for Maariv and then as a makeup. Reversing the order does not satisfy the makeup requirement. Say Ashrei before the second. See Siman 108 for details.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנוהגים לומר תמיד וקטורת מקדימים אותם לאשרי, שהוא שבח ולא עמידה, אף שיש חולקים בסדר. יש שאינם אומרים פרשת התמיד במנחה, מפני שבמקדש התפילה קדמה לתמיד. אומרים אשרי בעשרה לצורך הקדיש שאחריו, ואומרים קדיש גם אם התפילה נמשכה עד הלילה.**
+- **EN** — **Those who recite the offering and incense passages say them before Ashrei, which is praise rather than the Amidah, although some reverse the order. Some omit the afternoon offering passage because the prayer preceded the sacrifice in the Temple. Say Ashrei with ten for the Kaddish that follows, and say Kaddish even when the service continues into the night.**
