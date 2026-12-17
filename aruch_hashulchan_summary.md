@@ -21887,3 +21887,33 @@
 
 - **HE** — **בעשרה, שלושה המפסיקים לשבעה ממתינים רק עד ״ברוך אלקינו״, כי הצירוף נצרך רק להזכרת השם. אם חזרו לאכול יכולים לזמן לעצמם, ואף להצטרף לשבעה אחרים לזימון בשם.**
 - **EN** — **With ten, three diners pausing for the other seven need wait only through Barukh Elokeinu because they are needed just to invoke the Name. If they resume eating, they may make their own zimmun or join seven others for zimmun with the Name.**
+
+# Orach Chaim — סימן 201
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גדול המסובים מזמן ומברך אף אם בא בסוף הסעודה. רשאי לוותר מעצמו ולכבד אחר, והלה צריך לברך. למחבר אם כבר כיבדוהו המסובים אינו מעביר לאחר, אלא כשיש צורך, כגון שיעול וליחה שעלולים להמאיס.**
+- **EN** — **The most eminent diner leads zimmun and Birkat Hamazon even if arriving late. They may defer on their own to another, who should accept. For the author, once the diners have conferred the honor, the honoree should not pass it to someone else except for a need such as coughing and phlegm that may disgust the group.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשכל אחד אוכל משלו או בסעודת מצווה של רבים, הגדול קודם. כשכולם אוכלים משל בעל הבית, המחבר מקדימו, ורשאי לכבד כל אורח וטוב שיכבד גדול. דרך ארץ שבעל הבית בוצע והאורח מברך כדי לברכו, אך הבעלים רשאי למחול ולברך בעצמו. משלם באכסניה דינו כבעל הבית.**
+- **EN** — **When each eats their own food or at a public mitzvah meal, the most eminent leads. When all eat the host’s food, the author gives the host priority. The host may honor any guest and preferably the most eminent. Etiquette has the host break bread and a guest lead so the guest can bless the host, but the host may waive that benefit and lead. A paying lodger is treated as a host.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האורח מברך שהבעלים לא יבוש בעולם הזה ולא ייכלם לעולם הבא, שיצליח בנכסיו ויהיו נכסיהם קרובים לעיר, ושלא ישלוט שטן במעשי ידיהם ולא ייכשלו בהרהור חטא ועוון. למחבר כשכל אחד מברך, כל אורח אומר זאת אף שלא זימן, ומעלה ספק אם בזמננו עצם קדימות האורח למזמן עדיין נוהגת.**
+- **EN** — **The guest asks that the host avoid shame in this world and the next, prosper with property close to town, and that neither guest nor host encounter accusation in their work or thoughts of transgression. When each says Birkat Hamazon, the author requires every guest to say this even when not leading zimmun. He questions whether the preference for a guest to lead still applies in that practice.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין בעל בית, מצווה להקדים כהן. ישראל תלמיד חכם קודם לכהן עם הארץ ואינו מכבדו מדין כהונה, אבל יכול לתת לו רשות דרך כיבוד. כהן תלמיד חכם קודם ויכול לכבד אחר. ללוי אין דין קדימה. מי שכיבדוהו בכוס לברך ומסרב מקצר ימיו, ומצווה לראוי להשתדל לקבל כוס של ברכה.**
+- **EN** — **In the absence of a host, give a kohen precedence. A non-kohen scholar precedes an unlearned kohen and does not yield under a priestly claim, though the scholar may honor him voluntarily. A kohen who is a scholar precedes and may defer. A Levite has no special precedence. Refusing the honor of leading with a blessing cup is said to shorten life. A suitable person should seek the blessing cup.**
