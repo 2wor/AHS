@@ -18569,3 +18569,258 @@
 
 - **HE** — **עיקר הדין עד סוף האצבעות, וכן משמע ברמב״ם ובזוהר שמנה ארבעה עשר פרקים, שלושה לכל אצבע ושניים לאגודל. בשם הרי״ף פירשו עד שורש כף היד, וכן המנהג. יתנה מתחילה שאין המנהג עליו לחובה לעולם, שמא לא יהיו לו די מים.**
 - **EN** — **The underlying rule is to wash through the base of the fingers. This is implied by Rambam and the Zohar’s count of fourteen segments, three per finger and two for the thumb. The view attributed to the Rif requires washing to the wrist, which is the practice. When adopting it, stipulate that it will not become permanently obligatory in case too little water is available.**
+
+# Orach Chaim — סימן 162
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנטילה בשתי שפיכות יגביה את אצבעותיו במים ראשונים, שלא יחזרו מים שמחוץ לפרק ויטמאו. הראשונים נטמאים מן היד והשניים מטהרים אותם רק עד הפרק.**
+- **EN** — **When washing in two pours, raise the fingers during the first pour so water from beyond the joint does not run back and impart impurity. The first water contracts impurity from the hand and the second purifies it only up to the joint.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הראשונים הגיעו רק עד הפרק, והשניים יצאו חוצה לו וחזרו, היד טהורה. יצאו אף הראשונים חוץ לפרק וחזרו, היד טמאה.
+- **EN** — If only the second water passed the joint and then ran back, the hand is pure. If the first water also passed the joint and ran back, the hand is impure.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — היד מטמאה מים רק בתוך הפרק, והשניים מטהרים את הראשונים רק שם. כשתנן שנטל חוץ לפרק, הכוונה שהמים עברו מתוך הפרק לחוצה לו. הראשונים שיצאו לשם נשארים טמאים, ואם יוריד ידיו ויחזרו לתוך הפרק יטמאו.
+- **EN** — The hand imparts impurity to water only within the joint, and the second water purifies the first only in that area. Washing beyond the joint in the Mishnah means water reaching that area from within it. First water that ran beyond it remains impure and conveys impurity if the hands are lowered and the water runs back.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר גם להשפיל את קצות האצבעות מתחילת הנטילה עד סופה. אין להגביה תחילה ואחר כך להשפיל, שמים שיצאו חוץ לפרק יחזרו ויטמאו. המחבר מבאר שלדרך זו, לפי רוב הדעות ששיעור הנטילה עד חיבור האצבעות לכף, כף היד נחשבת חוץ לפרק.**
+- **EN** — **For the Rema, washing with fingertips downward from start to finish is valid. Do not first raise and then lower them, since water that ran beyond the joint would run back and impart impurity. On this reading, where the washing requirement extends to the base of the fingers as most authorities hold, the palm lies beyond the joint.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לראב״ד ולרא״ה, אף שנטילת חולין עד סוף האצבעות, עד שורש כף היד המים נטמאים ונטהרים. השיעור האחרון היה לקידוש ידיים במקדש. המחבר משער שגם הרא״ש והטור סוברים כן.
+- **EN** — For Raavad and Ra’ah, ordinary washing extends to the base of the fingers, while water can contract and shed impurity all the way to the wrist. The latter measure was used in the Temple sanctification of hands. The author suggests the Rosh and Tur share this view.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א סובר שנטילה עד שורש כף היד, ולשיטתו אין להלכה דין הגבהה. דין הגמרא נאמר לפי המצריך עד סוף האצבעות, שמים מכף היד חוזרים אליהן. מים שירדו לזרוע אינם בגדר טומאת ידיים אף כשחזרו. רוב הפוסקים מחמירים במים שחזרו מן הזרוע, שבאו מן היד.
+- **EN** — Rashba requires washing to the wrist and rules that the requirement to raise the hands does not apply in practice. He reads the Talmudic rule as following the view that stops at the base of the fingers, where water from the palm can return to them. Water that runs onto the forearm does not convey hand impurity even if it returns. Most authorities are stringent about water returning from the forearm because it came from the hand.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף צריך להגביה אם אינו נוטל עד שורש כף היד. הנוטל עד שם אינו צריך להגביה, ויש חולקים. המחבר מתקשה בשילוב היתר הרשב״א עם קבלת דין ההגבהה להלכה. בהשפלה מתחילה ועד סוף העיקר כרמ״א להתיר, אף שיש מחמירים.**
+- **EN** — **For the Beit Yosef, raise the hands if washing stops short of the wrist. Those washing to the wrist need not raise them, though some disagree. The author finds it difficult to combine Rashba’s allowance with acceptance of the requirement to raise the hands. He follows the Rema in permitting fingertips downward throughout, despite stricter views.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפך רביעית בבת אחת על ידיו או על יד אחת, אין צריך מים שניים או הגבהה מעיקר הדין. כך בטבילת ידיים במקווה, שאין כאן מים טמאים. אף על פי כן ראוי להגביה בכל אופן, וכן מנהג המחבר וכך הזהירו חכמי הקבלה.**
+- **EN** — **One revi’it poured at once on both hands or on one hand needs neither a second pour nor raising as a matter of law. The same applies to immersion in a mikveh because the water does not become impure. It is nevertheless proper to raise the hands in every case. The author follows this custom, also urged by Kabbalistic authorities.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים ״שאו ידיכם קודש״ בהגבהה. מנהג המחבר שלא לומר, כדי שלא להפסיק בין נטילה לברכה.
+- **EN** — Some say “Raise your hands in holiness” while raising them. The author’s custom is to omit it to avoid interruption between washing and the blessing.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש אומרים שבשלוש שפיכות אין צריך להיזהר בהגבהה, וכן נהגו להקל, שמים ראשונים כבר נשטפו לגמרי.**
+- **EN** — **The Rema cites the view, followed in practice, that three pours remove the need to take precautions with raising the hands because the first water has been washed away completely.**
+
+### טעם הדין / Rationale
+
+- **HE** — לראב״ד טומאת ידיים היא גזירה על לכלוך מחמת מגע בדברים כגון זיעה וזוהמה. לכן השניים מדיחים את המים שנתעכרו מן הלכלוך, ואין כאן העברת טומאה רגילה מראשונים לשניים ומשניים לשלישיים. רביעית בבת אחת מנקה לגמרי.
+- **EN** — For Raavad, hand impurity is a rabbinic enactment concerning dirt from contact with things such as sweat and filth. The second water removes the fouled water. Ordinary transmission of impurity from one pour to the next does not explain the rule. A revi’it at once cleans the hands completely.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה תיקנו שתי שפיכות מתוך הרביעית, המסירות את הלכלוך היטב. בשפיכת כל הרביעית בבת אחת אין צריך לחזור בשניים.**
+- **EN** — **The initial enactment calls for two pours out of the revi’it to rinse away the dirt thoroughly. Pouring the entire revi’it at once dispenses with the second pour.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם נוטלים בחולין רביעית בבת אחת, ובכל זאת מגביהים שמים שחזרו מחוץ לפרק מטמאים. המחבר מבאר שהרמב״ם הכריע כגמרא בסוטה נגד התוספתא, ואינו דוחה את דינה כהרשב״א. רוב הפוסקים חולקים, ולא הובא דין זה בטור ובשולחן ערוך.
+- **EN** — Rambam requires an entire revi’it at once for ordinary food and still requires raising because water returning from beyond the joint imparts impurity. The author reads Rambam as following Sotah against the Tosefta and keeping the Talmudic rule in force unlike Rashba. Most authorities disagree, and the Tur and Shulchan Aruch omit Rambam’s requirement.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לסמ״ג ולבית יוסף, בידיים מלוכלכות שופך מעט להסיר לכלוך וחציצה, ואחר כך ראשונים הנטמאים ושניים המטהרים אותם. בידיים נקיות די ברביעית אחת על שתיהן בבת אחת, או בשתי שפיכות. לרמ״א, כשיש מים מרובים מנקה במעט ואחר כך שופך רביעית בבת אחת ואינו צריך עוד.**
+- **EN** — **For Semag and the Beit Yosef, on dirty hands pour a little to remove dirt and barriers, then pour first water that becomes impure and second water to purify it. With clean hands, one revi’it poured at once over both hands suffices, as do two pours. For the Rema, when water is plentiful, clean with a little water and then pour a full revi’it at once without another pour.**
+
+### טעם הדין / Rationale
+
+- **HE** — המרדכי מונה שלוש שפיכות לשחרית, שתיים לסעודה ואחת למים אחרונים. הסמ״ג מונה שפיכת ניקוי מלבד השתיים לטהרה.
+- **EN** — Mordechai counts three pours for morning washing, two for the meal and one for final washing. Semag adds a cleansing pour before the two for purification.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתקשה בחובת שפיכת ניקוי נפרדת, שרוב הפוסקים הזכירו רק שתיים ואין המנהג כן. חלוקת רביעית לשלוש עלולה למנוע שטיפת כל היד. מכל מקום יש ליזהר כפסק השולחן ערוך, וברביעית בבת אחת אין צריך שפיכת טהרה נוספת.**
+- **EN** — **The author questions requiring a separate cleaning pour because most authorities mention only two and custom does not follow it. Dividing a revi’it into thirds may leave insufficient water to wash the entire hand. Nevertheless, take care to follow the Shulchan Aruch. A full revi’it poured at once needs no additional purifying pour.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א שטיפה גדולה אחת על יד אחת כשיעור שתי שטיפות עולה לשתיים. על שתי הידיים שטיפה אחת צריכה רביעית, ואין די בפחות אף משיורי טהרה. יש מחייבים שטיפה שנייה אף ברביעית, ולרמב״ם השנייה נצרכת רק לתרומה.**
+- **EN** — **For Rashba, one large pour over one hand that equals two pours counts as two. A single pour over both hands must contain a revi’it. A lesser quantity is insufficient even if left from a valid washing. Some require a second pour even after a revi’it. Rambam requires a second pour only for terumah.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרמ״א לשפשף הידיים זו בזו, אף כששפך רביעית על כל יד ואף בטבילה בנהר, ואינו מעכב בדיעבד. יש אומרים לשפשף אחרי השפיכה הראשונה, ואין כן המנהג.**
+- **EN** — **The Rema’s custom is to rub the hands together even after pouring a revi’it onto each hand or immersing in a river. Omitting this does not invalidate washing. Some require rubbing after the first pour, which is not the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מפרשים שפשוף כניגוב, ויש מפרשים שהותר כששתי הידיים נטולות. המחבר תולה בשארית זוהמה קשה. הרמב״ם הביא שפשוף בהלכות תרומה, ולראב״ד, לרא״ש ולטור נוהג גם בחולין.
+- **EN** — Some understand rubbing as drying. Others read it as permission once both hands are washed. The author explains it as removing dirt that water might have left behind. Rambam records rubbing for terumah, and Raavad, Rosh and Tur apply it to ordinary food.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נוטלים יד לחצאין. אם בעוד החלק הראשון לח כדי להרטיב דבר אחר השלים את היד, כשר בדיעבד לרמב״ם, ויש מחמירים אף בדיעבד. בכלי שפיו צר וקילוחו רצוף מותר לכתחילה, שאין ההדרגה הפסק.**
+- **EN** — **One may not wash a hand in sections. If the washing is completed while the first area is still wet enough to transfer moisture, Rambam validates it after the fact. Some are stringent even then. A narrow-mouthed vessel may be used initially if the stream is continuous because the gradual coverage does not interrupt the pour.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פסול חצאין במים ראשונים, ואף רביעית על כל מחצית אינה מועילה. במים שניים מותר לשפוך על מקצת היד, לנגב ולהשלים, ולראב״ד אף השניים אינם מטהרים לחצאין. שפך תחילה על כל האצבעות ואחר כך על כף היד, אינו לחצאין לדעת רוב הפוסקים שאינם מחייבים בכף.**
+- **EN** — **The rule against washing in sections applies to first water, even if one pours a revi’it over each half. With second water one may pour over part of the hand, dry it and finish the other part. Raavad disallows purification in sections even for second water. Washing all the fingers and then the palm does not count as partial washing for most authorities, who exempt the palm.**
+
+### טעם הדין / Rationale
+
+- **HE** — שניים מתקנים ראשונים שנטלו כדין. אם הראשונים לחצאין, השניים נטמאים מהם, ואף אין צורך בשניים אם נטל רביעית על כל היד בבת אחת.
+- **EN** — Second water repairs first water from a valid washing. If the first washing was partial, the second water contracts impurity from it. A revi’it poured at once over the entire hand dispenses with second water.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטל יד אחת, לא יגע בשנייה קודם נטילתה. נגע בה, ינגב את שתיהן ויחזור וייטול, אף אם נטל לבסוף את שתיהן יחד. נגע אדם שטרם נטל בידיו הרטובות אחר הנטילה, ינגב ויחזור וייטול. אם האחר כבר נטל אין חשש זה.**
+- **EN** — **After washing one hand, do not touch the other before it is washed. If they touch, dry both and wash again, even if both were subsequently washed together. If someone who has not washed touches the still-wet hands after washing, dry and wash again. This concern does not apply if the other person already washed.**
+
+### טעם הדין / Rationale
+
+- **HE** — שניים מטהרים רק את המים שנטמאו מאותה יד, ולא טומאה שהגיעה מן היד האחרת.
+- **EN** — Second water purifies only water that became impure from the same hand, and cannot remove impurity conveyed by another hand.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עדיף שאחר ישפוך. הנוטל בעצמו יאחז בראשי אצבעותיו בשפת הכלי וישפוך על שתיהן כאחת.**
+- **EN** — **Preferably have someone else pour. When washing without help, grip the rim with the fingertips and pour over both hands together.**
+
+### טעם הדין / Rationale
+
+- **HE** — בנטילה לעצמו עלול להוריד יד שהגביה ולהחזיר מים מחוץ לפרק. אחיזה באוזן הכלי ביד לחה עלולה לטמא את האוזן ולהחזיר טומאה ליד, שאין השניים מתקנים עד ניגוב ונטילה מחדש.
+- **EN** — Washing without help can require lowering a raised hand, letting water from beyond the joint run back. A wet hand might also impart impurity to the handle and pick it up again. Second water cannot repair that before drying and washing again.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר רביעית בבת אחת או שתי שפיכות על היד הראשונה, אין חשש למים החוזרים מחוץ לפרק או לאחיזה באוזן הכלי, כי המים טהורים. לפיכך אין מנהג להצריך שופך אחר או אחיזה בשפת הכלי כשנוטלים בדרכים אלו.**
+- **EN** — **After a revi’it poured at once or two pours over the first hand, water returning from beyond the joint and touching the vessel handle pose no problem because the water is pure. The custom therefore does not require another person to pour or grasping the rim when washing in these ways.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף אחרי רביעית או שתי שפיכות, אם נגעה היד הלחה בידו האחרת קודם נטילתה, היד האחרת מטמאה את המים. כן בנגיעת אדם אחר העומד ליטול ועוד לא נטל. באחר שאינו עומד לנטילה אין חשש זה.**
+- **EN** — **Even after a revi’it or two pours, if a wet hand touches the person’s other hand before it is washed, the other hand makes the water impure. The same applies when another person about to wash touches it before washing. The author does not apply this concern when the other person is not about to wash.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ייטול רביעית בבת אחת על כל יד, או שתי שפיכות על כל יד, וישפשף רק לאחר שנטלו שתיהן. במקום ששפך תחילה לניקוי, ״שלישיים״ שבשולחן ערוך הם המים השניים המטהרים, ואין מצמידים ידיים לפניהם.**
+- **EN** — **Use a revi’it at once or two pours for each hand, and rub the hands together only after both are washed. Where the first pour was for cleaning, the Shulchan Aruch’s “third water” is the purifying second water, and one should not join the hands before it.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם לאחר שהיד כבר נטהרה לגמרי נגעה בידו שטרם ניטלה, או נגע בה אחר שטרם נטל, יש מתירים לתקן בשפיכה נוספת בלי לנגב קודם. המחבר סומך על הקלה זו בנטילה אף שלא מצאה בראשונים.**
+- **EN** — **If a fully washed hand touched the person’s still-unwashed hand or another person who had not washed touched it, some allow repair by another pour without first drying. The author allows relying on this leniency in handwashing even though he did not find it in the early authorities.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר ליטול את שתי הידיים יחד מתחילת הנטילה. אף ארבעה או חמישה רשאים להצמיד ידיים זו לצד זו או זו מעל זו ברווח שהמים יגיעו לכולן, ונחשבות כיד אחת. אחר שכל הידיים ניטלו פעמיים או ברביעית בבת אחת, רשאים לגעת יד ביד ואף זה בזה קודם ניגוב.**
+- **EN** — **One may wash both hands together from the beginning. Even four or five people may hold their hands side by side or one above another with enough room for water to reach all of them, counting as one hand. After all hands have been washed twice or with a revi’it at once, they may touch one another even before drying.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפך ראשונים על כל יד בנפרד ואחר כך הצמידן לשפוך שניים יחד, אינו יוצא, שכל יד מטמאה את חברתה והשניים אינם מטהרים טומאה זו. ינגב וייטול מחדש. אף כשעל אחת שפך פעמיים ועל האחרת פעם אחת, אין לגעת זו בזו לפני השלמה. כל זה כשלא שפך רביעית בבת אחת.**
+- **EN** — **If first water was poured on each hand separately and then the hands were joined for the second water, the washing is invalid. Each hand imparts impurity to the other, which the second water cannot remove. Dry and wash again. If one hand was washed twice and the other only once, keep them apart until both are complete. These rules concern washing without a full revi’it at once.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשנוטל רק אצבעות, בשפשוף לא תיגע יד לחה בכף שלא ניטלה, שהיא עדיין בכלל טומאת ידיים. כשנטל עד שורש כף היד, מעבר לו אינו מקום טומאת ידיים.
+- **EN** — If washing only the fingers, do not touch the unwashed palm with a wet hand during rubbing, because the palm is still within the area susceptible to hand impurity. Where washing reached the wrist, the area beyond it is outside that rule.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יד לחה שנגעה בראש או בכותל אינה נטמאת מעצם הנגיעה. ראשון שנשפך בפחות מרביעית והועבר מן היד לראש או לכותל, אם חזר ונגע בו, נטמא אף לאחר שניים או ניגוב. לפי המחבר, מים שהועברו לראש או לכותל אחרי שניים או אחר רביעית בבת אחת אינם טמאים.**
+- **EN** — **A wet hand that touches the head or a wall does not contract impurity by that contact. If first water from a pour of less than a revi’it was transferred to the head or wall and touched again, it imparts impurity even after second water or drying. In the author’s reading, water transferred to the head or wall after second water or a revi’it at once is not impure.**
+
+## סעיף 26 / Se’if 26
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז, ר״ש והבית יוסף מפרשים שאף מים שניים כשנטל בפחות מרביעית נטמאים כשנפלו לראש או לכותל וחזר ונגע בהם. המחבר מתקשה ומעדיף את ביאורו בסעיף כה. הלבוש והמגן אברהם מפרשים שהשפשוף במקום שניים, והמחבר דוחה. נגיעה בראש אינה מחייבת נטילה מצד עצמה, אבל חיכוך בראש מחייב.
+- **EN** — The Taz, R. Shimshon and Beit Yosef explain that even second water from a washing with less than a revi’it conveys impurity if it fell onto the head or wall and is touched again. The author finds this difficult and prefers his explanation in se’if 25. Levush and Magen Avraham read rubbing as a substitute for second water, which the author rejects. Bare contact with the head does not itself require washing, but scratching or rubbing the head does.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ניגב כדרכו במפה אחרי ראשונים בלבד וחזר ונגע במים, יש מטהרים ויש מטמאים. לט״ז בליעה במפה מונעת נגיעה חוזרת. אחר שניים, וכל שכן אחר רביעית בבת אחת, אין לחוש לנגיעה במפה אף כשהמים עדיין לא נבלעו, וכן המנהג.**
+- **EN** — **If one dries normally on a towel after first water alone and then touches the water again, some deem the hands pure and others impure. The Taz reasons that absorption in the cloth prevents recontact. After second water, and all the more after a revi’it at once, touching the towel is no concern even if the water has not yet been absorbed. This is the practice.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראשונים יזהר שלא יישארו צרור או קיסם על היד, שאין שניים מטהרים מים שעליהם, והמים חוזרים ומטמאים את היד. אם נשארו, ינגב וייטול שוב. ברביעית בבת אחת אין חשש זה. יש מחמירים בשלג וברד שלא נתרסקו ובדבר שברייתו מן המים, והמחבר מקל בהם כרבן שמעון בן גמליאל.**
+- **EN** — **With first water, keep pebbles and splinters off the hand. Second water does not purify water on those objects, which can impart impurity to the hand. If they remain, dry and wash again. A revi’it at once avoids this problem. Some are stringent about unmelted snow or hail and matter originating in water. The author follows Rabban Shimon ben Gamliel in allowing these.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכה או כאב המקשים ליטול באצבע אחת או בכמה, ייטול את שאר היד ויצא. בשפיכות רגילות לא ישפוך על הרטייה, שהמים שעליה אינם נטהרים. ברביעית בבת אחת מותר, וכן נהגו. מים ראשונים ניטלים בכלי או על הקרקע.**
+- **EN** — **If a wound or pain makes washing one or more fingers difficult, wash the rest of the hand and the obligation is fulfilled. In ordinary multiple pours, avoid the dressing because second water does not purify water on it. With a revi’it at once one may pour over it, which is the custom. The water from the initial washing may drain into a receptacle or onto the ground.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשעת הקושי לא העמידו חכמים את שיעור הנטילה לעיכוב. חשש רוח רעה על הקרקע נאמר במים אחרונים.
+- **EN** — The Sages did not make complete coverage indispensable in this hardship. The concern about an evil spirit on water poured onto the ground concerns final washing.
