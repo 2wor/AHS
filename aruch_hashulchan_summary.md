@@ -28346,3 +28346,61 @@
 
 - **HE** — **מצא מעות בכיס בגדו במקום שאסור לטלטל, יבקש מנכרי להוציא ולהוליך. בלא נכרי ברשות הרבים ינער את הבגד שם. בכרמלית המחבר מתיר משום כבוד הבריות ללכת לביתו ולנער שם. לדעתו עדיף להיעזר בקטן, אף ברשות הרבים כשאי אפשר להשאירו, משום בהילות על ממונו. כיס תפור נידון בסימן ש״י.**
 - **EN** — **If money is discovered in a pocket where carrying is forbidden, ask a non-Jew to remove it and bring it home. Without one, shake the garment out in the public domain where one stands. In a karmelit the author permits proceeding home before shaking it out, for personal dignity. He prefers assistance from a child, even in the public domain if it cannot be left there, because of the concern for one’s money. A sewn-in pocket is discussed in Siman 310.**
+
+# Orach Chaim — סימן 267
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנחה בערב שבת כבחול בלי נפילת אפיים, אף במנחה גדולה, וכן במנחה שלפני שאר ימים שאין אומרים בהם תחינה. מנהג המחבר להדליק נרות בית הכנסת לפני מנחה אף אם מתחילים מוקדם. המוסיפים מזמור תודה, פתח אליהו, ידיד נפש ותמיד וקטורת יבואו מוקדם כדי שלא לאחר מנחה.**
+- **EN** — **Friday Minchah follows the weekday service without Tachanun, even at Minchah Gedolah. The same applies before other days when supplication is omitted. The author’s custom is to light synagogue lamps before Minchah even if the service is early. Those adding the thanksgiving psalm, Petach Eliyahu, Yedid Nefesh, and the sacrifice and incense passages should arrive early enough to pray on time.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר מנחה אומרים ששת המזמורים מלכו נרננה עד ״הבו לה׳ בני אלים״, כנגד ימי החול, ואנא בכוח על מעשה בראשית. בלכה דודי מסיימים בואי כלה, ואומרים מזמור שיר ליום השבת לקבלתה. אחר כך במה מדליקין, ויש הנוהגים כגוונא.**
+- **EN** — **After Minchah say the six psalms from Lechu Neranenah through Havu LaHashem Benei Elim, corresponding to the weekdays, and Ana Bekoach recalling Creation. End Lecha Dodi with Bo’i Chalah, then accept Shabbat with Mizmor Shir Leyom HaShabbat. Follow with Bameh Madlikin, while some say Kegavna.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקדימים מעריב של שבת מפלג המנחה, שעה ורביע לפני השקיעה, משום תוספת שבת, אף אם בחול מתפלל אז מנחה. באותו יום יקדים מנחה לפני פלג שלא יסתור את עצמו. יש מתירים לציבור אף אם התפללו מנחה אחרי פלג. כנגד מעריב, איברי תמיד של ערב שבת הוקרבו מבעוד יום.**
+- **EN** — **Pray Shabbat Maariv earlier than usual, from plag, one and a quarter hours before sunset, because Shabbat may be accepted early even if one normally prays Minchah then. On Friday pray Minchah before plag to avoid contradiction. Some permit a congregation to do both after plag. The afternoon offering’s limbs corresponding to Maariv were burned before Shabbat began.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על רב העיר והיראים להקדים מעריב מבעוד יום, שהציבור מכוון את ההדלקה לפי תפילת בית הכנסת ואיחורה גורם להדלקה לאחר השקיעה.**
+- **EN** — **The town rabbi and observant leaders should arrange Maariv while it is still day, because people time candle lighting by the synagogue service and delaying it can lead to lighting after sunset.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי שקיבל שבת מפלג יכול לקדש ולאכול מיד, ואף לצאת ידי סעודת שבת מבעוד יום, וכן עיקר. יש אוכלים כזית נוסף בלילה ממידת חסידות.**
+- **EN** — **After accepting Shabbat from plag, one may make Kiddush and eat immediately, fulfilling the Shabbat meal even before nightfall. Some eat an additional kezayit at night as a pious practice.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, קרא שמע מפלג בערב שבת מותר לו לאכול אף אם עליו לחזור על שמע בלילה. המחבר נהג לקרוא שוב לפני קידוש מפני שבמקומו אכלו בלילה.**
+- **EN** — **For Beit Yosef, one who read Shema from plag on Friday may eat even though Shema must be repeated at night. The author personally repeated Shema before Kiddush because his community ate at night.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהשכיבנו חותם ״הפורס סוכת שלום״ על ישראל וירושלים, ואומר קודם ״ופרוס עלינו סוכת שלומך״ מעין החתימה. אין מנהג להזכיר ירושלים בגוף הבקשה. אומרים ושמרו מפני שהשבת שומרת על שומריה ומביאה גאולה.**
+- **EN** — **Conclude Hashkiveinu with “Who spreads a shelter of peace” over Israel and Jerusalem, after asking Hashem to spread that shelter over us. The custom omits Jerusalem from the petition itself. Veshamru recalls that Shabbat protects its observers and leads to redemption.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הספרדים משמיטים ״כי אל שומרנו״ ו״ושמור צאתנו״ בשבת, והמחבר נוהג לאומרם, שהיחיד צריך שמירה. חתם ״שומר עמו ישראל״, יצא. נזכר אחר ״ברוך אתה ה׳״, יסיים ״הפורס סוכת שלום״ אף אם אמר ״ושמור צאתנו״ לפניו, שפריסת שלום היא גם שמירה.**
+- **EN** — **Sephardim omit “For You are our protector” and “Guard our going out” on Shabbat. The author says them because an individual still needs protection. Ending “Who guards His people Israel” suffices after the fact. If one remembers after “Blessed are You, Hashem,” end with the shelter of peace even if the preceding words requested protection, since spreading peace also protects.**

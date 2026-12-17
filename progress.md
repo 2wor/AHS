@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 267
+- **Target:** Orach Chaim, Siman 268
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–266 passed editorial and structural review, totaling 3069 se’ifim.
+- **Review status:** Simanim 1–267 passed editorial and structural review, totaling 3077 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 267 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 268 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -609,3 +609,5 @@ Siman 264 is complete. All 13 se’ifim passed Hebrew source, bilingual, and str
 Siman 265 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled separate fuel supplies, use of vessels for dripping oil or sparks, muktzeh and indirect extinguishing. Next is Orach Chaim 266:1.
 
 Siman 266 is complete. All 28 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled protocols for travelers at nightfall, animal rest and agency, transfer between domains, cargo and forgotten belongings. Next is Orach Chaim 267:1.
+
+Siman 267 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Friday Minchah, Shabbat acceptance and early Maariv, Kiddush and the meal, and the Shabbat conclusion of Hashkiveinu. Next is Orach Chaim 268:1.
