@@ -22960,3 +22960,94 @@
 
 - **HE** — בספק אם פרי העץ טעון על העץ או בורא נפשות, נכון לאכול פרי שחיובו על העץ ודאי ולפטור שניהם. כשאין דרך לצאת מן הספק, לא יברך כלל, שלא כלבוש המתיר בורא נפשות, שחוששים יותר לברכה לבטלה.
 - **EN** — When unsure whether a fruit takes Al Ha’etz or Borei Nefashot, preferably eat fruit that certainly requires Al Ha’etz and cover both. If the doubt cannot be resolved, omit the blessing. Levush allows Borei Nefashot, but the author gives greater weight to avoiding a blessing in vain.
+
+# Orach Chaim — סימן 209
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, האוחז מים או שכר וסבור שהוא יין, ופתח שם ומלכות על דעת הגפן ונזכר וסיים שהכל, ספק אם יצא. האוחז יין ופתח על דעת שהכל ונזכר וסיים הגפן ודאי יצא, שאף שהכל מועילה בדיעבד ליין.**
+- **EN** — **According to Rashi, if one holds water or beer, mistakes it for wine, begins with Hashem’s name and kingship intending Hagefen, then realizes the mistake and concludes Shehakol, it is uncertain whether one fulfilled the obligation. If one holds wine, begins intending Shehakol and then correctly concludes Hagefen, one certainly fulfilled it, since Shehakol itself suffices for wine after the fact.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד והרמב״ן תמהו על ספק זה: סוף סוף אמר את הברכה כראוי, ואף לדעה שמצוות צריכות כוונה, היינו כוונה לצאת, ומה בכך שחשב לומר נוסח אחר.
+- **EN** — Ra’avad and Ramban question the basis for doubt: the blessing was pronounced correctly, and even the view requiring intention for mitzvot requires intent to fulfill the obligation. An earlier plan to use a different text should make no difference.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שבמצווה שעיקרה דיבור הכוונה שייכת לעצם האמירה, אף לסוברים שמעשה מצווה אינו צריך כוונה. עקירת הכוונה בשעת עיקר הברכה חמורה מהעדר כוונה. אף במצווה שבמעשה, לדעת רשב״ם כוונה הפוכה מונעת יציאה.
+- **EN** — The author answers that in a mitzvah performed through speech, intention is part of the utterance itself, even for authorities who do not require intent for a mitzvah performed by action. Directing one’s intent elsewhere at the core of the blessing is worse than lacking intent. For Rashbam, even a mitzvah performed by action is ineffective if one intends the opposite.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, אם בשם ומלכות התכוון לברכה הראויה ונכשל בלשונו בסיום, יצא. כגון שאמר הגפן על שכר, העץ על פרי האדמה, או המוציא על תבשיל דגן, כאשר התכוון לשהכל, האדמה או מזונות, בהתאמה.**
+- **EN** — **For Rambam, if one intended the appropriate blessing while saying Hashem’s name and kingship but misspoke at the conclusion, one fulfilled the obligation. Examples include saying Hagefen over beer, Ha’etz over ground produce or Hamotzi over a grain dish, while intending Shehakol, Ha’adamah or Mezonot respectively.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הקדמונים השיגו על הרמב״ם, שהסיום מוטעה ושם ומלכות לבדם אינם ברכה. המחבר מיישבו לשיטתו שיוצאים בהרהור: בברכת הנהנין הקצרה כאילו סיים בלבו כהוגן. בברכות קריאת שמע הארוכות אין להניח שכיוון את כל הנוסח בלבו, ולכן הולכים אחר החתימה.
+- **EN** — Earlier authorities object that the conclusion was wrong and Hashem’s name and kingship alone form no blessing. The author explains Rambam in light of his ruling that mental recitation suffices. For a short food blessing, the person is treated as having completed it correctly in thought. For the longer blessings of Shema, one cannot assume the full text was intended, so the spoken conclusion determines the outcome.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, האומר על מים או שכר הגפן ומיד שהכל בלא שם ומלכות חדשים, ספק אם הסיום הנכון מצטרף, ולמעשה אינו חוזר מספק. הרמב״ן והרא״ש מסכימים לפירושו. אמר על יין שהכל ומיד הגפן, ודאי יצא משום שהכל.**
+- **EN** — **For Rif, if one says Hagefen over water or beer and immediately adds Shehakol without repeating Hashem’s name and kingship, it is uncertain whether the correct ending joins the blessing. In practice one does not repeat it because of the doubt. Ramban and Rosh agree with Rif’s reading. If one said Shehakol over wine and immediately added Hagefen, Shehakol certainly suffices.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א תמה כיצד מועיל דיבור לאחר גמר ברכה. המחבר מיישב שהסיום המוטעה נחשב הפסק בלבד, שאינו מבטל בדיעבד כשמתקן תוך כדי דיבור, ובפרט שההפסק עצמו שבח לה׳ על בריאה.
+- **EN** — Rashba asks how words spoken after the blessing has ended can help. The author treats the mistaken ending as an interruption that does not invalidate the blessing after the fact when corrected immediately, particularly because the interruption itself praises Hashem for creation.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר כך מתיישבים ר״י ור״ת בתוספות: ידע שהוא מים ורק טעה בלשונו, יכול לתקן תוך כדי דיבור. לא ידע שהוא מים וסבר שהוא יין, אין זו ברכה וחוזר. וכן ביום טוב, ידע שהוא יום טוב ואמר מקדש השבת ותיקן תוך כדי דיבור למקדש ישראל והזמנים, יצא.**
+- **EN** — **The author reconciles Ri and Rabbeinu Tam in Tosafot as follows. If one knew the drink was water and simply misspoke, an immediate correction can work. If one thought it was wine, on their view there was no blessing, so one repeats it. Likewise, if one knew it was Yom Tov, said Mekadesh HaShabbat and immediately corrected to Mekadesh Yisrael Vehazemanim, one fulfilled the obligation.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור פוסק שיצא אם נזכר וסיים כהוגן, אף שפתח במחשבה מוטעית, וכן אם אמר שני סיומים ותיקן כרי״ף. וכן בפרי העץ והאדמה כשהחל בדעת האחר וסיים כהוגן או אמר שניהם כדרך תיקון. הטור לא הביא את היתר הרמב״ם בסיום מוטעה בלבד. למחבר יש לחזור על שהכל כשאמר בפיו רק הגפן על מים, שכן הרהור אינו מוציא אף שהוצאה בשפתיו שלא לאוזנו מועילה.**
+- **EN** — **Tur rules that a correct spoken conclusion suffices even if one began with mistaken intent. So does using both conclusions to correct the wording as in Rif’s case. The same applies when interchanging tree fruit and ground produce. Tur omits Rambam’s allowance when one spoke only the incorrect ending. The author requires repeating Shehakol if one uttered only Hagefen over water. Silent thought does not suffice, though articulating the words without hearing them does.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף פסק להקל במקרים של רש״י, הרמב״ם והרי״ף. בתיקון סיום בפה כרי״ף עיקר הדין שצריך תוך כדי דיבור, כדבריו וכרמב״ן, אף שיש מתירים לאחר מכן. שיעור זה שייך כשאמר שני סיומים, ולא לפירושי רש״י והרמב״ם שאמר סיום אחד.**
+- **EN** — **Beit Yosef rules leniently in the cases described by Rashi, Rambam and Rif. For a spoken correction in Rif’s case, the author follows Beit Yosef and Ramban in requiring correction within kedei dibbur, despite a more lenient opinion. This time limit concerns two spoken endings, whereas the cases described by Rashi and Rambam have only one.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשיטת הרי״ף, אם סבר שהמים יין ואמר הגפן ואחר כך שהכל, לדעת המגן אברהם והפרישה לא יצא וחוזר ומברך שהכל. הלבוש מקל, אבל המחבר סובר שאין כאן ספק ברכות, שלא היתה המחשבה ולא הדיבור כראוי בשעת הברכה.**
+- **EN** — **In Rif’s case, if one thought the water was wine, said Hagefen and then corrected to Shehakol, Magen Avraham and Perishah require saying Shehakol again. Levush is lenient. The author sees no doubt here because both the intent and the original spoken blessing were mistaken.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך הגפן על כוס שסבר שהיא יין ונמצאה מים או שכר, והתכוון גם ליין אחר, אינו חוזר על היין האחר אם לא טעם מן הכוס. טעם כשהוא לבדו, שתיית המים הפסק וחוזר. אם הוציא אחרים ששתו יין בלי הפסק, ברכתו קיימת גם לו ליין האחר שהתכוון אליו אף שטעם מהמים.**
+- **EN** — **If one said Hagefen over a cup thought to contain wine which proved to be water or beer, and intended to drink other wine, no new blessing is needed for that wine if one did not taste from the cup. If drinking alone and one tasted from it, that drink interrupts the blessing and one must repeat it. If the blessing also covered others who drank wine without interruption, it remains effective for the other wine one intended to drink even if one tasted the water.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספק אם בירך, לבית יוסף אין חוזר בברכה ראשונה או אחרונה חוץ מברכת המזון שמן התורה. מעין שלוש על שבעת המינים ספק אם מן התורה כדעת הטור, ולכן ראוי לירא שמים לאכול עוד כזית מאותו המין ולברך בוודאי.**
+- **EN** — **When unsure whether one said a blessing, Beit Yosef rules against repeating either an initial or an after-blessing, except for Birkat Hamazon, which is biblical. Whether Me’ein Shalosh for the seven species is biblical as Tur holds remains disputed. A scrupulous person should eat another kezayit of the same kind and then say the now-certain blessing.**
