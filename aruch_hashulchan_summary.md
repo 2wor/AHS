@@ -20507,3 +20507,55 @@
 
 - **HE** — חז״ל ייחסו תועלת למים עם האוכל ולדגים קטנים, לעדשים ולחרדל אחת לשלושים יום אבל לא מדי יום, ולריח קצח שעל הפת לאחר הסרתו. הזהירו מאכילה ושתייה מעומד ומקימה מיד אחרי אכילה, שתייה, הקזת דם, שינה או תשמיש.
 - **EN** — The Sages ascribed benefits to water with food, small fish, lentils and mustard once in thirty days rather than daily, and the scent of ketzach baked onto bread and then removed. They cautioned against eating or drinking standing, and against getting up immediately after eating, drinking, bloodletting, sleeping or intercourse.
+
+# Orach Chaim — סימן 180
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסירים את המפה והלחם משולחן משותף קודם ברכת המזון. בזמן שהיו שולחנות קטנים נפרדים סילקו משל המסובים, והשאירו לפני המברך. יש מקומות שמניחים את הלחם והמפה לפני המברך כמנהג ההוא.**
+- **EN** — **Leave the tablecloth and bread on the common table until after Birkat Hamazon. When each diner had a small separate table, they cleared the other tables and left the leader’s. Some places keep the bread and cloth in front of the leader in memory of that practice.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישייר פירורי לחם לברכת המזון, ואם לא נשארו יביא פירורים ממקום אחר. לא יביא כיכר שלמה חדשה, משום שנראה כ״העורכים לגד שולחן״. כיכר שלמה שכבר הייתה שם, כגון השנייה של לחם משנה, אינו מסיר.**
+- **EN** — **Leave pieces of bread for Birkat Hamazon. If none remain, bring pieces from elsewhere. Do not bring a new whole loaf, since that resembles the condemned practice of setting a table for Gad. An existing whole loaf, such as the second Shabbat loaf, may remain.**
+
+### טעם הדין / Rationale
+
+- **HE** — הברכה שורה על מה שיש, כבשאלת אלישע לשונמית. לשון ״שריד״ באיוב מורה על שיור פירורים.
+- **EN** — Blessing rests on something present, as illustrated by Elisha’s question to the Shunammite woman. The reference to remnants in Job points to leaving pieces.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — משיירים פת כדי שתהא מוכנה לעני, להודות לה׳ על השובע והשפע ולהראות על מה מברכים, וכדי שתחול הברכה על השולחן והבית.
+- **EN** — Bread remains so there is food for a person in need, to thank Hashem for satiety and abundance and show what the blessing concerns, and so blessing may rest on the table and home.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשסילקו שולחנות ונטלו מים אחרונים במקומם, טאטאו תחילה שמא נפלו פירורים שיש בהם כזית והמים ימאיסום. כשנוטלים בכלי על שולחן בלי להרטיב את המפה והאוכל, אין צריך לטאטא תחילה. הב״ח מחמיר גם עכשיו כשנוטלים לפני השולחן, ואין כן מנהג המחבר.**
+- **EN** — **When people removed the tables and took final water in that area, they swept first in case pieces of an olive’s bulk had fallen and the washing would spoil them. When washing over the table into a vessel without wetting the cloth or food, prior sweeping is unnecessary. The Bach remains stringent when washing in front of the table. The author’s practice differs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לאבד פירורים שאין בהם כזית במים או באש, אבל אין להשליכם במקום דריסת רגליים, שחז״ל תלו בדבר עוני.
+- **EN** — Crumbs smaller than an olive’s bulk may be discarded in water or fire. Do not throw them where they will be trodden on, which the Sages associated with poverty.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לכסות את הסכין בברכת המזון בחול, ולא בשבת ויום טוב. המחבר מציין שבזמנו לא נהגו לכסות.**
+- **EN** — **The custom was to cover the knife during Birkat Hamazon on weekdays, with no covering on Shabbat and festivals. The author notes that by his time people no longer covered it.**
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן דומה למזבח, המאריך ימים, ואין מציגים עליו ברזל המקצר. עוד קשרו למאורע של פגיעה עצמית מתוך צער על חורבן ירושלים בעת הברכה. בשבת ויום טוב לא נהגה הגזירה, שהמעשה היה בחול ואין מצטערים בימים אלו.
+- **EN** — The table resembles the altar, which lengthens life, so iron, which shortens it, is covered. Another explanation recalls a death by self-harm from grief over Jerusalem’s destruction during the blessing. The restriction did not extend to Shabbat and festivals because the incident occurred on a weekday and these days exclude such grieving.

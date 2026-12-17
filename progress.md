@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 180
+- **Target:** Orach Chaim, Siman 181
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–179 passed editorial and structural review, totaling 2049 se’ifim.
+- **Review status:** Simanim 1–180 passed editorial and structural review, totaling 2054 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 180 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 181 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -423,3 +423,5 @@ Siman 177 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 178 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled change of location, return and shared groups, intent and line of sight, foods requiring an after-blessing in place, prayer and other interruptions. Next is Orach Chaim 179:1.
 
 Siman 179 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked final washing, intent and mistaken termination, the host’s and guest’s roles, successive servings, and traditional practices at the end of a meal. Next is Orach Chaim 180:1.
+
+Siman 180 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked leaving bread and cloth, the difference between a whole loaf and leftover pieces, sweeping before final washing, and knife-covering customs. Next is Orach Chaim 181:1.
