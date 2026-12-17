@@ -20634,3 +20634,68 @@
 
 - **HE** — **עד חמישה מסובים, המברך נוטל אחרונים ראשון. ביותר מחמישה מתחילים בשאר לפי סדר ישיבתם, בלי לכבד בנטילה, והמברך נוטל כשנשארים ארבעה אחריו. כך יעיין בארבע ברכות בלי הפסק מרובה. נוהגים לומר ״על נהרות בבל״ קודם אחרונים, ובשבת, יום טוב וראש חודש ״שיר המעלות בשוב״.**
 - **EN** — **With up to five diners, the leader washes first. With more than five, the others wash in seating order without offering precedence, and the leader washes when four remain after them. This allows review of the four blessings without an undue delay. The custom is to say Psalm 137 before final washing, and Psalm 126 on Shabbat, festivals and Rosh Chodesh.**
+
+# Orach Chaim — סימן 182
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, לרמב״ם, לרשב״א ולסמ״ג ברכת המזון אינה טעונה כוס. לרא״ש, לטור, לתוספות, לרשב״ם ולרבינו יונה טעונה אף ביחיד. יש מצריכים רק בזימון, וכן בזוהר. יש מעמידים כוס ליחיד על השולחן בלי לאחוז בה כמנהג הקבלה, והב״ח מסתפק בצורך בכך. במקומו של המחבר רובם אינם מברכים על כוס מחמת היוקר, ויש מדקדקים בזימון בשבת ויום טוב.**
+- **EN** — **For Rif, Rambam, Rashba and Semag, Birkat Hamazon needs no cup. For Rosh, Tur, Tosafot, Rashbam and Rabbeinu Yonah, even an individual requires one. Some require it only with zimmun, as in the Zohar. Some place a cup before an individual without holding it, following Kabbalistic practice. The Bach questions the need for that. In the author’s region most did not use a cup because of cost, and some observed it for zimmun on Shabbat and festivals.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למצריכים כוס אף ליחיד, יחזר אחריה, ואם מצפה שתימצא לא יאכל עד שתגיע אף שיעבור זמן ארוחה אחת. שניים האוכלים יחד צריכים לפי דעה זו כוס לכל אחד. המגן אברהם מקשה מן ההשוואה להבדלה, ואליה רבה מחזק את ההמתנה מן ההיתר לצרף הבדלה וברכת המזון על כוס אחת.**
+- **EN** — **On the view requiring a cup even for an individual, one should seek one. If one is expected, delay eating until it arrives even if that means missing one mealtime. Two diners each require a cup under this view. The Magen Avraham questions the analogy to Havdalah. Eliyah Rabbah defends the waiting rule from the allowance to combine Havdalah and Birkat Hamazon on one cup.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לדעה שאין חיוב כוס, זו מצווה מן המובחר, ובפרט בזימון ובמקום שיין מצוי ובזול. במקום שאין היד משגת היין והשכר, המחבר מורה למי שדרכו לשתות שכר בכל סעודה לנהוג בכוס.**
+- **EN** — **Even when a cup is not required, it enhances the mitzvah, especially with zimmun and where wine is readily affordable. Where wine and beer are generally out of reach, the author directs those who regularly drink beer with meals to use a cup.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר כוס ברכת המזון מיין. כשיין אינו מצוי, גם מחמת יוקר, מברכים על שכר או שאר חמר מדינה, חוץ ממים. אין למחות בנוהגים בשכר במקום כזה, ויין מן המובחר. יש מדקדקים ביחיד להניח כוס יין לפניו בלי לאחוז בה.**
+- **EN** — **Wine is the first choice for the Birkat Hamazon cup. Where it is not readily available, including because of expense, beer or another locally standard beverage may be used, excluding water. The beer custom in such a place is accepted, with wine preferable. Some individuals set a wine cup in front of them without holding it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בברכת המזון נאמר בגמרא כוס ולא יין, בשונה מקידוש שסמכוהו על זכירה ביין. יין היה משקה הרגיל בזמנם. במקומו של המחבר יין שרוף אפשר שנחשב חמר מדינה, אך הוא ביוקר ואינו יפה אחר אכילה. יש מקילים בקוואס ולא ראה כן. מי דבש ראויים, ולא לקריץ, לימונדה או סעלצר שדינם כמים. מנהג היחיד שלא לאחוז נאמר ביין בלבד.**
+- **EN** — **For Birkat Hamazon the Talmud specifies a cup, while for Kiddush Scripture connects remembrance to wine. Wine was the ordinary drink in the earlier setting. The author considers local spirits a possible standard beverage, though costly and considered unsuitable after eating. Some allow kvass, a practice he has not seen. Mead qualifies, while licorice drink, lemonade and seltzer are treated like water. The individual’s custom of leaving the cup on the table concerns wine alone.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתה מכוס של ברכה, כגון לברכת המזון, קידוש או הבדלה, נעשה פגום אף שנשאר בו רביעית ויותר. המחבר מסתפק אם גם לדעה שאין ברכת המזון טעונה כוס הדבר מעכב, ומשמע מן הרמב״ם שלא הקפיד בה כפגום בקידוש. הרי״ף השמיט דין פגום גם בקידוש והבדלה, והמחבר משאיר זאת בעיון.**
+- **EN** — **A cup for Birkat Hamazon, Kiddush or Havdalah from which someone drank becomes defective even if a revi’it or more remains. The author questions whether this disqualifies a Birkat Hamazon cup where no cup is required, and reads Rambam as treating it differently from Kiddush. Rif omits the defect even for Kiddush and Havdalah, which the author leaves unexplained.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפך מן הכוס לידו ושתה מידו, אינה פגומה. המחבר מציע ששפיכה לפיו בלי מגע בכוס אף היא אינה פוגמת, והגר״ז חולק. שתה מן הקנקן או מחבית קטנה פגם. חבית עץ גדולה אינה נפגמת לדעה ראשונה, ויש להיזהר לכתחילה כחולקים. יש אוסרים אף למזוג את הכוס במי מזיגה פגומים.**
+- **EN** — **A cup poured into the hand and drunk from the hand is not defective. The author suggests the same for pouring directly into the mouth without touching the cup, while Shulchan Aruch HaRav disagrees. Drinking from a pitcher or small barrel makes it defective. The first view exempts a large wooden barrel, while initially it is preferable to avoid reliance on that. Some also disallow diluting wine with water already made defective.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתקנים כוס פגומה בתוספת מעט יין, מים שאינם פגומים או משקה שאינו מקלקל את היין. מים עדיפים לצורך מזיגה אם לא יקלקלוהו. החזרת היין לקנקן מבטלת את הפגם, ולמחבר די ברוב כנגד מה שנגע בו הפה. יש מתירים החזרה רק בדיעבד. מנהג המחבר להוסיף תחילה מעט לכוס, לשפוך לקנקן ולמלא מחדש.**
+- **EN** — **Repair a defective cup with a little wine, untainted water or another liquid that does not spoil the wine. Water is preferable for dilution if it will not spoil it. Returning the wine to the pitcher nullifies the defect. The author requires a majority only against the portion the mouth affected. Some allow returning it only after the fact. The author’s practice is to add a little to the cup first, return it to the pitcher and refill.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הכוסות הפרטיות של המסובים פגומות, יש מצריכים לשפוך לתוכן מכוס הברכה קודם שיטעם המברך. יש מקילים שרק כוס המברך טעונה תיקון. כשאין דרך לתקן, כגון שהמים יקלקלו את היין, אפשר בשעת הדחק לסמוך על הרשב״ם שמברך אף על פגום, ויש חולקים.**
+- **EN** — **If the diners’ own cups are defective, some require pouring into them from the blessing cup before the leader tastes. Others hold that only the leader’s cup needs repair. If it cannot be repaired, for example when water would spoil the wine, in pressing circumstances one may follow Rashbam and bless over the defective cup, though others disagree.**
