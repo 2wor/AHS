@@ -24059,3 +24059,76 @@
 
 - **HE** — **המנהג לומר ללובש בגד חדש ״תבלה ותחדש״. רבים נמנעים מלומר זאת על מנעלים ובגדים מעור, מפני שחידושם מצריך מיתת בעל חיים אחר, אף שהרמ״א רואה טעם זה כחלש.**
 - **EN** — **The custom is to tell someone wearing a new garment, “May you wear it out and replace it.” Many omit this for leather shoes and clothes because replacing them entails another animal’s death, although Rema considers the reasoning weak.**
+
+# Orach Chaim — סימן 224
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה מרקוליס או עבודה זרה אחרת מברך בשם ומלכות ״שנתן ארך אפים לעוברי רצונו״. לא יחזור לברך על אותה ראייה בתוך שלושים יום. לרמ״א אין מברכים ברכה זו בזמן הזה.**
+- **EN** — **On seeing Mercurius or another object of idol worship, bless with Hashem’s name and kingship, “Who shows patience to those who transgress His will.” Do not repeat the blessing over the same sight within thirty days. Rema says the blessing is no longer recited in his time.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שנעקרה עבודה זרה, בארץ ישראל אומר בשם ומלכות ״שעקר עבודת כוכבים מארצנו״ ובחוץ לארץ ״שעקר ממקום הזה״. בשניהם מוסיף בקשה שיעקרנה מכל המקומות וישיב לב עובדיה לעבודתו. העבירוה למקום אחר, מברך על מקומה הראשון ״שעקר״ ובחדש ״שנתן ארך אפים״.**
+- **EN** — **At a place where idol worship was uprooted, bless with Hashem’s name and kingship, “Who uprooted idol worship from our land” in the Land of Israel, or “Who uprooted it from this place” elsewhere. In both cases ask that Hashem uproot it everywhere and turn the worshippers’ hearts to His service. If the object was moved, say the uprooting blessing at the first location and the blessing of patience at the second.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ילך לאיצטדינין, תיאטראות וקרקסאות של מושב לצים, ואף בעירו ישמור עצמו מראייתם. בשמיעת חגיגתם וכלי שיריהם, הב״ח בשם האשכול מביא תפילה על צער החורבן ובניין ירושלים במהרה.**
+- **EN** — **Avoid the arenas, theaters and circuses described as gatherings of scoffers, even when they are in one’s own city. On hearing their celebrations and instruments, Bach in the name of Eshkol gives a prayer mourning the destruction and asking that Jerusalem soon be rebuilt.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על ראיית בבל מברך ״שהחריב בבל הרשעה״, ועל בית נבוכדנצר ״שהחריב ביתו של נבוכדנצר הרשע״, אף מרחוק. על גוב האריות או כבשן האש מברך ״שעשה ניסים לצדיקים במקום הזה״, כמבואר בסימן רי״ח.**
+- **EN** — **On seeing Babylon say “Who destroyed wicked Babylon,” and for Nebuchadnezzar’s house “Who destroyed the house of the wicked Nebuchadnezzar,” even when viewed from afar. At the lions’ den or fiery furnace say “Who performed miracles for the righteous in this place,” as discussed in Siman 218.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום בבבל המתואר כמקום שאין בהמה עוברת בו בלי שישימו עליה מעפרו, אומר ״ברוך אומר ועושה, ברוך גוזר ומקיים״. המחבר נוטה בלא שם ומלכות, והלבוש כתב בשם ומלכות.
+- **EN** — At the place in Babylon described as impassable to an animal unless some of its dust is put on it, say “Blessed is He who speaks and acts, blessed is He who decrees and fulfills.” The author favors omitting Hashem’s name and kingship, while Levush includes them.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה שישים ריבוא מישראל יחד מברך בשם ומלכות ״חכם הרזים״, שה׳ יודע מחשבותיהם אף שדעותיהם ופניהם שונים. על אוכלוסיית עובדי כוכבים אומר ״בושה אמכם מאוד חפרה יולדתכם, הנה אחרית גוים מדבר ציה וערבה״.**
+- **EN** — **On seeing six hundred thousand Jews together say “Wise One of secrets” with Hashem’s name and kingship. Hashem knows their thoughts, though their minds and faces differ. On seeing a multitude of idol worshippers, recite “Your mother is deeply ashamed, she who bore you is confounded. The last of the nations is a desert, dry land and steppe.”**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על חכם ישראל גדול בתורה מברך ״שחלק מחכמתו ליריאיו״, ועל חכם מן האומות המופלג בשאר חכמות ״שנתן מחכמתו לבשר ודם״. שיעור הגדולה לא נתבאר, ולפיכך נהגו להימנע. על מלך ישראל בזמן המקדש בירכו ״שחלק מכבודו ליריאיו״, ועל מלך מן האומות ״שנתן מכבודו לבשר ודם״. בברכת מלך גם סומא מברך, וכן הרואה מבעד לחלון או מרחוק.**
+- **EN** — **For a distinguished Jewish Torah scholar say “Who apportioned His wisdom to those who fear Him,” and for a distinguished scholar of other disciplines from the nations, “Who gave of His wisdom to flesh and blood.” The required level of scholarship is undefined, so people refrain from these blessings. The blessing for a Jewish king in Temple times was “Who apportioned His honor to those who fear Him,” and for a king of the nations, “Who gave of His honor to flesh and blood.” Even a blind person says the blessing for a king, as does one seeing him through a window or from afar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצווה להשתדל לראות מלך. אחר שכבר ראה לא יבטל לימודו לראותו שוב אלא אם בא בכבוד וחיל מרובים יותר. לרמב״ם כהן רשאי להיטמא בטומאה דרבנן כדי לראות מלך. על מלך אחר מברך אף בתוך שלושים.
+- **EN** — Make an effort to see a king. After seeing him once, do not interrupt Torah study to see him again unless he comes with greater honor and entourage. Rambam allows a kohen to incur rabbinic impurity to see a king. A different king warrants another blessing even within thirty days.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על בתי ישראל ביישובם נאמר ״מציב גבול אלמנה״ ובחורבנם ״דיין האמת״. רש״י מעמיד ביישוב בארץ בזמן הבית, הרי״ף בבתי כנסת, ויש מפרשים בבתי עשירים יראי ה׳ המרבים צדקה. למעשה אין מברכים מספק. על בתי עובדי כוכבים ביישובם אומר ״בית גאים יסח ה׳״ ובחורבנם ״אל נקמות ה׳, אל נקמות הופיע״.**
+- **EN** — **Over Jewish homes standing in their settlement the prescribed blessing is “Who establishes the widow’s boundary,” and over their ruins Dayan Ha’emet. Rashi applies this to the Land of Israel in Temple times, Rif to synagogues, and others to the homes of pious wealthy people who give generously. In practice the blessing is omitted because of the doubt. For standing homes of idol worshippers say “Hashem uproots the house of the proud,” and at their ruins, “Hashem of retribution, Almighty of retribution, shine forth.”**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על קברי ישראל מברך בשם ומלכות ״אשר יצר אתכם בדין וזן אתכם בדין וכלכל אתכם בדין והמית אתכם בדין, ועתיד להקימכם בדין ויודע מספר כולכם בדין, והוא עתיד להחיותכם ולקיים אתכם״ וחותם ״מחיה המתים״. יש גורסים ״ואסף״ במקום ״והמית״, והירושלמי מוסיף ״הוא יגלה עפר מעיניכם״. על קברי עובדי כוכבים אומר ״בושה אמכם״.**
+- **EN** — **On seeing Jewish graves, bless with Hashem’s name and kingship, “Who formed you in judgment, nourished you in judgment, sustained you in judgment and brought you to death in judgment. He will raise you in judgment, knows the number of you all in judgment, and will restore you to life and sustain you.” Conclude “Who revives the dead.” Some read “gathered you” in place of “brought you to death,” and the Yerushalmi adds “He will clear the dust from your eyes.” For graves of idol worshippers recite “Your mother is deeply ashamed.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חוזר ומברך אחרי שלושים יום, ועל בית קברות אחר או קברים שנתוספו בו גם בתוך שלושים. אם ספק אם נתוספו, לא יברך. אין ברכה על קבר אחד. יברך תוך ארבע אמות מן הקברים, ולדעת המחבר כהן שאינו יכול להתקרב ועובר בדרך הרואה אותם יכולים לברך מרחוק.
+- **EN** — Repeat after thirty days, or within thirty days at another cemetery or if graves were added to this one. Do not bless if unsure whether graves were added or if seeing only one grave. Say it within four amot of the graves. The author allows a kohen who cannot approach and a traveler passing by to bless on seeing them from a distance.
