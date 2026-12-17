@@ -8012,6 +8012,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 516,
+      "expected_source_seif_count": 5,
+      "completed_verified_seif_count": 5,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:516",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0516.md",
+      "output_sha256": "16c506a0701e33a05faf13dcd9e5530f4a19f8749fe46f3e3fc3906ff668b4f7",
+      "source_he_words": 439,
+      "kitzur_he_words": 270,
+      "he_compression_pct": 61.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "516:2 — Pinned Sefaria export reads אם לא שהוא חולבת ושולח שיחליבנה (grammatical gender mismatch שהוא with feminine חולבת) and cites מגיד משנה פרק חמישי via Eliyah Rabbah; edition renders cleanly while preserving all citations and the milking-into-food cross-reference (siman 505)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
