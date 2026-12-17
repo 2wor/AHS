@@ -19918,3 +19918,26 @@
 
 - **HE** — לדעת הרמ״א ספק כיצד לנהוג בברכה אחרונה הסמוכה לראשונה. בשבעת המינים מברך גם אחרונה, מחמת חיובה מן התורה לשיטה זו.
 - **EN** — Under the Rema’s view, it is uncertain how to place an after-blessing immediately after the initial one. For the seven species say the after-blessing as well, on the view that it is a biblical duty.
+
+# Orach Chaim — סימן 173
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים אמצעיים בין תבשילים רשות, ובין תבשיל בשר לגבינה חובה. לרשב״ם הרשות בשני תבשילי בשר או בשני תבשילי גבינה, והחובה כשהגבינה קודמת לתבשיל הבשר, להעביר שייריה. לרבינו תם ולטור אף בין תבשיל גבינה לתבשיל בשר רשות, והחובה נוהגת בגבינה עצמה.**
+- **EN** — **Washing between dishes is optional, and between a meat dish and cheese it is required. For Rashbam, optional washing applies between two meat dishes or two dairy dishes. Required washing applies when cheese precedes the meat dish to remove traces of cheese. Rabbeinu Tam and Tur also allow omitting washing between a dairy dish and a meat dish and require it when actual cheese is involved.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים על מים אמצעיים המחויבים משום בשר בחלב, שהם כהכשר אוכל. הבית יוסף מחייב רחיצה גם בין בשר לדגים משום סכנה. הרמב״ם לא הביא זאת ויש אומרים שנשתנו הטבעים. במקומו של המחבר נוהגים לאכול בשר אחר דגים ולא להפך, ויש מקומות הנוהגים אף להפך.**
+- **EN** — **No blessing is said for washing required between meat and dairy because it is food preparation. The Beit Yosef also requires washing between meat and fish based on a danger concern. Rambam omitted this and some say conditions changed. In the author’s locality meat follows fish, while some places also serve fish after meat.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף דיני מים אחרונים נוהגים באמצעיים, חוץ מהיסח הדעת שפוסל באמצעיים וניגוב הנצרך כראשונים מפני מיאוס. הרמ״א מביא דעה שצריך דווקא מים להסרת השומן ושיירי האוכל, ויש חולקים. המחבר מתקשה מה שייך היסח הדעת לרחיצה שבין בשר לחלב.**
+- **EN** — **For the Beit Yosef, the rules of final washing govern intermediate washing, except that diverted attention invalidates the latter and the hands must be dried, as with first washing, to avoid unpleasantness. The Rema cites a view requiring water specifically to remove grease and food residue. Some disagree. The author questions how diverted attention applies to washing between meat and dairy.**
