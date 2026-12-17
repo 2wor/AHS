@@ -23437,3 +23437,50 @@
 
 - **HE** — **לרמב״ם, עשה מצווה בלי ברכה, מברך כל זמן שעשייתה נמשכת, כגון כשהוא מעוטף בציצית, מניח תפילין או יושב בסוכה. עברה המצווה, כגון שחיטה או כיסוי הדם, אינו מברך. יש חולקים ומתירים ברכת המצווה אף לאחר שעברה, ורק ברכת הנהנין אינה נאמרת לאחר מעשה. עיין יורה דעה י״ט.**
 - **EN** — **For Rambam, if one performed a mitzvah without its blessing, say the blessing while the mitzvah continues, as when still wearing tzitzit or tefillin or sitting in a sukkah. Once the act is over, as with slaughter or covering the blood, no blessing is said. Others allow the mitzvah blessing even after completion and limit this bar to blessings over enjoyment. See Yoreh De’ah 19.**
+
+# Orach Chaim — סימן 215
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השומע ברכה מישראל חייב לענות אמן אף אם שמע רק את סופה ואף שאינו חייב בברכה זו. נכון לענות אמן גם על מי שבירך ועל בקשות הרחמן, משום ״ואהבת לרעך כמוך״.**
+- **EN** — **On hearing a blessing from a Jew, answer Amen even if only the ending was heard and one has no obligation to say that blessing. It is proper to answer Amen to a Mi Sheberach and to the Harachaman requests as an expression of loving one’s fellow.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עונים אמן אחר כותי העובד להר גריזים, אפיקורס, קטן שאינו מבין כלל, או גדול ששינה ממטבע הברכות. עונים אחר קטן שהגיע לחינוך ומבין ומברך לעצמו, וכן כשהוא מפטיר בבית הכנסת. לדעת המחבר אין עונים אחר קטנה שאינה בת חינוך עד גיל שתים עשרה שנה ויום אחד.**
+- **EN** — **Do not answer Amen to a Samaritan who worships Mount Gerizim, a heretic, a child who does not understand what he is saying, or an adult who changed the established blessing formula. Answer when a boy has reached the age of training, understands and blesses for himself, or when he reads the haftarah in synagogue. The author says not to answer a girl who is not subject to this training until she is twelve years and one day old.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר ללמד קטן ברכות כתיקונן, ובשעת לימודו אין עונים אמן. גדול הלומד אומר ״השם״ ו״אלקינו״ במקום השמות. בדרשה ברבים, גם כשמצטט פסוק, מנהג המחבר לומר ״השם״, אף שיש מתירים לקרוא את השם.
+- **EN** — One may teach a child blessings in their full wording, but do not answer Amen during practice. An adult studying says “Hashem” and “Elokeinu” in place of the names. In public teaching, even when quoting a verse, the author’s practice is to say “Hashem,” though some allow reading the name as written.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א עונים אמן אחר ברכת נכרי ששמע מפיו כולה. יש חולקים, וכן משמע מהרמב״ם. המחבר מפרש את ההיתר כשבירך לאלקי ישראל וכיוצא בו.**
+- **EN** — **Rema allows answering Amen to a non-Jew if one heard the entire blessing. Others disagree, as Rambam appears to. The author understands the allowance as applying when the blessing is directed to the Almighty of Israel or in a similar case.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עניית אמן אחר ברכת עצמו מגונה, אלא שבסיום סדר של כמה ברכות מותר. מנהג המחבר לענות רק אחרי בונה ירושלים בברכת המזון, לסמן את גמר הברכות מן התורה קודם הטוב והמטיב. אין לשנות. במקומות העונים אחרי יהללוך וישתבח עונים גם אחרי שומר עמו ישראל לעד, ובשבת ויום טוב אחרי הפורס סוכת שלום.**
+- **EN** — **Answering Amen to one’s own blessing is improper, though it is allowed at the end of a series of blessings. The author’s custom is to answer only after Boneh Yerushalayim in Birkat Hamazon, marking the end of the biblical blessings before Hatov Vehameitiv. Keep the established custom. Communities that answer after Yehalelucha and Yishtabach also answer after Shomer Amo Yisrael La’ad, and after Haporeis Sukkat Shalom on Shabbat and Yom Tov.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה שאינה צריכה אסורה בחומרה ואין עונים אחריה אמן. לתוספות ולרא״ש האיסור מדרבנן ו״לא תשא״ אסמכתא, להבדיל מהזכרת השם בלא ברכה. יש שייחסו לרמב״ם איסור תורה והמחבר אומר שאין הכרח. אין להרבות בברכות חינם, והמקלל בשם עונשו חמור.**
+- **EN** — **An unnecessary blessing is a serious prohibition and one must not answer Amen to it. Tosafot and Rosh classify it as rabbinic, citing “lo tisa” as scriptural support, distinct from uttering Hashem’s name in vain outside a blessing. Some understand Rambam to treat it as biblical, but the author finds that inference inconclusive. Avoid needless blessings. Cursing with Hashem’s name carries severe consequences.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש שכתבו שאם הזכיר את השם לבטלה, יחלוץ מנעליו, ישב על הקרקע בהכנעה ויבקש משלושה שיתירו לו.
+- **EN** — Some write that one who uttered Hashem’s name in vain should remove their shoes, sit humbly on the ground and ask three people to release them.
