@@ -19941,3 +19941,147 @@
 
 - **HE** — **לבית יוסף דיני מים אחרונים נוהגים באמצעיים, חוץ מהיסח הדעת שפוסל באמצעיים וניגוב הנצרך כראשונים מפני מיאוס. הרמ״א מביא דעה שצריך דווקא מים להסרת השומן ושיירי האוכל, ויש חולקים. המחבר מתקשה מה שייך היסח הדעת לרחיצה שבין בשר לחלב.**
 - **EN** — **For the Beit Yosef, the rules of final washing govern intermediate washing, except that diverted attention invalidates the latter and the hands must be dried, as with first washing, to avoid unpleasantness. The Rema cites a view requiring water specifically to remove grease and food residue. Some disagree. The author questions how diverted attention applies to washing between meat and dairy.**
+
+# Orach Chaim — סימן 174
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין בסעודה טעון הגפן אף כשבא לשרות את המאכל ולהקל את עיכולו. ברכת המזון פוטרת את ברכתו האחרונה.**
+- **EN** — **Wine at a meal requires hagafen even when it is drunk to help digest the food. Birkat Hamazon covers its after-blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — חשיבות היין שקובע ברכה אף כשאין צורך בשתייתו, כגון קידוש והבדלה וברכות אירוסין ונישואין. ברכת המזון מקיפה אף מה שלא בא מחמת הסעודה, וחשיבות היין כאן נוגעת לברכה שלפניו.
+- **EN** — Wine has a distinct blessing even when the drinking itself was unneeded, as in Kiddush, Havdalah, betrothal and wedding blessings. Birkat Hamazon covers even items not occasioned by the meal, and wine’s special status here affects its initial blessing.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקביעות לשתיית יין ברכתו פוטרת משקים אחרים אף מחוץ לסעודה. יש מצריכים שהמשקים יהיו לפניו, ויש מסתפקים בכוונה להם. יש פוטרים בכוונה אף בשתיית יין מועט לשם מצווה. למחבר צריך קביעות, וקידוש והבדלה עצמם קביעות.**
+- **EN** — **When sitting down for wine, its blessing covers other drinks even outside a meal. Some require the other drinks to be present, and some accept intent to include them. Some allow intent even when drinking a little wine for a mitzvah. The author requires an established drinking occasion and treats Kiddush and Havdalah as such occasions.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף, הרא״ש ותלמידי רבינו יונה, וכן הבה״ג ואור זרוע, פוסקים שיין פוטר משקים. המחבר מציע שהרי״ף, הרמב״ם והטור השמיטו את הדין מפני שנדחתה שיטת ר׳ חייא, ותוספות דחו אותה גם ליין. למעשה ספק ברכות להקל. המחבר מסתפק בשומע הגפן שלא שתה מכוס הברכה אם נפטרים שאר משקיו.
+- **EN** — The Beit Yosef, Rosh, Rabbeinu Yonah’s students, Behag and Or Zarua rule that wine covers other drinks. The author suggests that Rif, Rambam and Tur omit the rule because R. Chiya’s position was rejected, and Tosafot reject it even for wine. In practice omit a doubtful blessing. The author leaves open whether someone who hears hagafen without drinking from the cup thereby covers other drinks.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש לו כוס יין אחת בסעודה, ישיירנה לברכת המזון אף שהגיעה קודם האכילה. אם הוא צמא ובמקומו אין מברכים ברכת המזון על הכוס, יש אומרים שמוטב לשתותה קודם ברכת המזון.**
+- **EN** — **If there is only one cup of wine available, save it for Birkat Hamazon even if it arrived before the meal. If one is thirsty and follows a practice that does not require a Birkat Hamazon cup, some prefer drinking it beforehand.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי הרמ״א צמא שלא שתה אינו מתחייב מן התורה בברכת המזון עד שתייתו.
+- **EN** — On the Rema’s view a thirsty diner who has not drunk does not become biblically obliged in Birkat Hamazon until drinking.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין שלפני המזון פוטר יין שבתוכו ושלאחר סילוק הפת קודם ברכת המזון. יין שבתוך המזון אינו פוטר יין שלאחר סילוק הפת. בזמנו של המחבר אין רגילים לסלק פת קודם ברכת המזון, ולכן הכול נחשב בתוך המזון.**
+- **EN** — **Wine before the meal covers wine during it and after setting aside the bread before Birkat Hamazon. Wine drunk during the meal does not cover wine after the bread has been put aside. In the author’s practice bread stays until Birkat Hamazon, so all the wine is treated as within the meal.**
+
+### טעם הדין / Rationale
+
+- **HE** — יין שלפני המזון ושאחריו לשתייה, ושבתוכו לשרות המאכל. החשוב פוטר את הפחות חשוב.
+- **EN** — Wine before or after the meal is for drinking, while wine within it serves the food. The first purpose has priority for the blessing.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין שלפני הסעודה פוטר יין שבתוכה ושלאחריה אם התכוון מתחילה לשתותם, אף בלי קביעות לשתייה קודם הסעודה. אם נמלך לשתות ולא חשב על כך, חוזר ומברך.**
+- **EN** — **Wine before the meal covers wine during and after it if one initially intended to drink it, even without an established wine session beforehand. If one later decided to drink without having intended to, say another blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין קידוש פוטר את היין שבסעודה. גם יין הבדלה פוטר כשדעתו לאכול מיד ולשתות בסעודה. יש אומרים שהבדלה פוטרת רק אם כבר נטל או קבע לסעודה בעריכת השולחן. המבדיל קודם נטילה וקביעות יתכוון שלא לפטור את יין הסעודה. אם לא התכוון, אינו חוזר ומברך מפני הספק.**
+- **EN** — **Kiddush wine covers wine at the meal. Havdalah wine also covers it if one intends to eat immediately and drink wine with the meal. Some say Havdalah covers only if one has washed or fixed the meal by setting the table. Before both washing and fixing the meal, intend for Havdalah to exclude meal wine. If one did not do so, omit a new blessing because of the dispute.**
+
+### טעם הדין / Rationale
+
+- **HE** — לקידוש זיקה לסעודה, ולהבדלה אין זיקה הכרחית. הבדלה אחרי נטילה אינה הפסק בנסיבות אלו.
+- **EN** — Kiddush is linked to the meal, whereas Havdalah need not be. Havdalah after washing does not interrupt in these circumstances.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא שתה קודם הסעודה, מברך על הכוס הראשונה ופוטר את כל מה שתכנן לשתות. אם התכוון לכוס אחת ונמלך להוסיף, חוזר ומברך בכל המלכה. בסתם, הרגיל בכמה כוסות פוטר, והבלתי רגיל חוזר ומברך. כן בפירות ובמי שקנה כיכר אחת ונמלך לקנות אחרת. בעל הבית בביתו מתכוון בדרך כלל לכל הפת שיאכל.**
+- **EN** — **If one did not drink wine before the meal, bless over the first cup and thereby cover all wine intended for the meal. If one planned only one cup and then wants another, bless anew at each change of mind. Without a stated intention, regular drinkers of several cups include them, while others need another blessing. Similar rules apply to fruit or a purchased loaf when one later decides to buy another. At home a householder ordinarily includes all the bread they will eat.**
+
+### טעם הדין / Rationale
+
+- **HE** — כוסות ליל הפסח אינן כולן שתיית סעודה, ולכן אין ללמוד מהן שצריך לברך על כל כוס בסעודה.
+- **EN** — The Seder cups are not all meal-time drinking and do not establish a requirement to bless over every cup of a meal.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורח שמושיטים לו כוסות בזו אחר זו בלי שציפה להן, מברך על כל אחת כנמלך. נתנו את כולן קודם שבירך, או ידע שיתנו עוד, ברכה אחת פוטרתן.**
+- **EN** — **A guest handed unexpected cups one after another blesses each time, as a new decision. If all are supplied before the first blessing, or the guest knows more are coming, one blessing covers them.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכוס קידוש, הבדלה וברכת המזון, המסובים והמקדש מכוונים להוציא ולצאת, אפילו כשכל אחד שותה מכוסו. בכוס שבע ברכות או אשר ברא, כשאין ידוע למי תגיע ואין כוונה מתחילה, כל טועם מברך. כשמסובים מעטים ויודעים שיטעמו ומתכוונים, יוצאים. מנהג המחבר שהסמוכים למברך טועמים בלי ברכה, שעל דעת כן נתכוונו.**
+- **EN** — **With a cup of Kiddush, Havdalah or Birkat Hamazon, speaker and diners intend a shared blessing even if each drinks from a separate cup. With a wedding-blessing cup, for Sheva Berachot or Asher Bara, each person who tastes blesses if the recipients were unknown and no shared intent existed. A small group expecting to taste may rely on the blessing when all so intend. In the author’s custom those near the speaker taste without a new blessing because the cup was intended for them.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת המזון פוטרת ברכה אחרונה על יין שלפני המזון, אף שלא שתה בסעודה, וכן על יין שבתוך המזון ושאחר סילוק הפת קודם ברכת המזון. בהבדלה אפילו אכל מיד נחלקו, שההבדלה אינה מצורכי הסעודה, כמבואר בסימן רצ״ט.**
+- **EN** — **Birkat Hamazon covers the after-blessing on pre-meal wine even if none was drunk during the meal, as well as wine during the meal and after setting aside the bread before Birkat Hamazon. The authorities dispute Havdalah wine even when a meal immediately follows, since Havdalah does not serve the meal, as in Siman 299.**
+
+### טעם הדין / Rationale
+
+- **HE** — יין ומשקה שלפני סעודה בימי חול באים לעורר תיאבון. ליין שלאחר הסעודה מצטרף כוחו לסעוד.
+- **EN** — Wine and other drinks before a weekday meal can stimulate appetite. Wine after the meal also has sustaining qualities.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים ושאר משקים שבתוך סעודה נפטרים בהמוציא אף שלא בירך עליהם קודם. יש מצריכים ברכה על יין שרוף שלדעתם אינו מצורכי הסעודה. המחבר דוחה זאת לפי מנהג זמנו שהיין השרוף בא לעורר תיאבון, ופוסק לפוטרו.**
+- **EN** — **Hamotzi covers water and other drinks during a meal even if no prior drink blessing was said. Some require a separate blessing on spirits because they see no meal-related purpose. The author exempts them in his setting because spirits are customarily drunk to stimulate appetite.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוב הפוסקים פוטרים מים בסעודה, ויש מחייבים שהכל. יש מחייבים אף בכל שתיית מים משום המלכה, ולא בשכר ובמי דבש. לצאת מן הספק אפשר לברך שהכל קודם הנטילה במקום הסעודה על מעט מים או יין שרוף בכוונה לשתייה בסעודה. להלכה ולמנהג אין צריך ברכה, אף כשצמא קודם האכילה ודוחה שתייתו לסעודה.**
+- **EN** — **Most authorities exempt water at a meal, while some require shehakol. Some require a new blessing for each drink of water, treating it as a new decision, without applying that rule to beer or mead. To cover both views, one may say shehakol before washing at the meal location over a little water or spirit, intending to include drinks during the meal. In law and practice no separate blessing is required, even when one was thirsty beforehand and delayed drinking until the meal.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מסתפקים בשותה רביעית לפני הסעודה אם צריך ברכה אחרונה, ולכן יש שותים פחות מרביעית כדי לפטור את השתייה בסעודה בלי הפסק. למחבר אף רביעית של משקה שנשתה לעורר תיאבון נפטרת בברכת המזון, ולא רק יין. קפה המפיג את המאכל שייך לסעודה, ותה טעון ברכה לדעתו.**
+- **EN** — **Some doubt whether a revi’it drunk before the meal needs an after-blessing, so they drink less to cover meal drinks without an intervening blessing. For the author, Birkat Hamazon covers even a revi’it of a drink taken to stimulate appetite, whether wine or another drink. He includes coffee that helps settle the food and requires a blessing over tea.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשצריך הגפן על יין שבתוך הסעודה, כל אחד מברך לעצמו, שמא לא ישמעו מחמת האכילה או יסתכנו בעניית אמן. לרמ״א אם אומר תחילה ״סברי רבותי״ וכולם מפסיקים לאכול, שומעים, מכוונים ועונים אמן, אחד מברך לכולם. לכן אומרים ״סברי״ על יין, ועל שאר משקים ״ברשות״ כשאחד מברך.**
+- **EN** — **When meal wine requires hagafen, each person blesses independently because eating may keep them from hearing or make answering Amen unsafe. The Rema allows one speaker to bless for all if the speaker first says “Savri rabbotai,” and everyone stops eating, listens with intent and answers Amen. The custom therefore uses savri for wine and birshut for other drinks when one blesses for all.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על מוגמר שלפני ברכת המזון מברך לרש״י ולטור המברך על היין שאחרי האוכל, ולגאונים מי שבירך המוציא. על מוגמר שאחר ברכת המזון מברך למאור המברך ברכת המזון, ולראב״ד הגדול אף שכיבד אחר בברכת המזון. מוגמר לא נהג במקומו של המחבר, אך סדר הקדימות נלמד לעניינים אחרים.**
+- **EN** — **For incense before Birkat Hamazon, Rashi and the Tur give the blessing to the one who blessed over the after-meal wine, and the Geonim to the one who said hamotzi. For incense after Birkat Hamazon, Ba’al HaMaor gives it to the one who led Birkat Hamazon, and Raavad to the senior person even if another was honored with leading. Incense was not used in the author’s locality, but the order of precedence can inform other cases.**
