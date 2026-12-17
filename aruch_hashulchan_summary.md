@@ -19850,3 +19850,45 @@
 
 - **HE** — **השותה יין ומשאיר לחברו, יקנח מקום מגע הפה ולא ישפוך יין משום בל תשחית, אלא אם חברו אינו רוצה לשתות אחרת. במים שופכים מעט דרך מקום המגע. לאחר אכילה יאכל מלח אם לא היה במאכל, ולאחר שתייה ישתה מים אם לא היו במשקה. במאכלים מלוחים ומשקים המכילים מים אין צריך להוסיף, ועל זה המנהג.**
 - **EN** — **When leaving wine for someone else, wipe the rim where the mouth touched. Pouring wine away is wasteful unless the other person will drink only after some is poured away. With water, spill a little over the contact point. After eating take salt if the food lacked it, and after drinking take water if the drink contained none. The custom dispenses with additions when food is salted and drinks already contain water.**
+
+# Orach Chaim — סימן 171
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להשתמש באוכל דרך ביזיון, כבועט בברכות ה׳. אף בפת מותר להשתמש לצורך שאין בו ביזיון או מיאוס. אין להניח עליה בשר חי, להעביר מעליה כוס מלאה שמא תישפך, או לסמוך בה קערה מלאה בדבר שימאיסנה. לסמוך בה דבר שאינו ממאיס מותר.**
+- **EN** — **Do not use food in a degrading way, which treats Hashem’s blessings with contempt. Even bread may serve a practical use that leaves it dignified and palatable. Do not put raw meat on it, pass a full cup over it lest it spill, or prop a bowl of contents that could spoil it. Propping something that will not spoil it is permitted.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שימוש לצורך אדם מותר אף אם המאכל נאבד, כשאין דרך ביזיון. כגון זילוף הבית ביין, סיכה בשמן, פת שרויה ביין לרפואת העין, שרייה וכביסה ביין. כשיש מים, אין נוטלים ביין אף שלא לסעודה, בין חי בין מזוג. באין מים מותר כדלעיל. מותר להעביר זוהמה ביין או בשמן, וכן ליטול מים אחרונים ביין.**
+- **EN** — **A practical human use is permitted even if it consumes the food, provided it is not degrading. The examples include sprinkling a house with wine, anointing with oil, using wine-soaked bread as an eye remedy, and soaking or laundering with wine. If water is available, do not wash with diluted or undiluted wine even outside a meal. When no water is available, the prior allowance applies. Wine or oil may remove grime, so wine may also be used for final washing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לזרוק פת אף כשהיא נשארת נקייה, שהזריקה ביזיונה משום חשיבות הלחם. בשאר אוכלין אין לזרוק כשהם מתלכלכים ונמאסים. אגוזים, שקדים, רימונים וחבושים המוגנים בקליפה קשה מותרים כשאינם נמאסים. יש מחמירים בכל האוכלין ואין הלכה כן.**
+- **EN** — **Do not throw bread even if it stays clean, because throwing it degrades a staple food. Other foods may not be thrown when they will become dirty and unpalatable. Nuts, almonds, pomegranates and quinces protected by hard skins may be thrown if they will remain presentable. Some extend the bread rule to all foods, which is not the ruling.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להשתמש בפת ככף למרק או לדייסה כשאוכלים את הפת, אף אם יאכלנה בהמשך. המדקדקים אוכלים בכל פעם מעט מן הפת כדי שלא תיראה ככלי בעלמא, ואוכלים את הנשאר אחר כך, שלא יישאר מאוס לאחרים.**
+- **EN** — **Bread may be used as a spoon for soup or porridge when one will eat the bread, even later. Careful diners eat a little bread with each mouthful so it does not serve merely as a utensil, and finish the rest rather than leaving it repulsive to others.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יושבים על סל רך של תאנים או גרוגרות שנמעכות, וכל שכן על פת. יושבים על עיגול דבילה או קופת קטניות שאינם נמאסים. יין שממשיכים לפני חתן וכלה לסימן טוב מקבלים בכלי שלא יאבד. קליות ואגוזים זורקים לפניהם כשהם נשארים נקיים, ולא בגשמים כשנמאסים בבוץ. גלוסקאות אין זורקים לעולם.**
+- **EN** — **Do not sit on a soft basket of figs or dried figs if it crushes them, and all the more so on bread. One may sit on a fig cake or a basket of legumes that will remain unaffected. When wine is sent flowing before a bride and groom as a good omen, collect it in a vessel so none is lost. Roasted grain and nuts may be thrown before them where they will stay clean, but not into rainy mud. Bread rolls may never be thrown.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חיטים לחתנים זורקים במקום נקי ומטאטאים שלא ידרסון. אוכל על הארץ יגביה, חוץ מחשש כשפים. אין מאכילים בהמה מאכל אדם. פציעת זיתים הממאיסה אותם לצורך ניקוי הידיים אסורה כשאפשר בבורית.
+- **EN** — Throw wedding wheat only in a clean place and sweep it up so it is not trodden on. Pick food up from the ground unless sorcery is suspected. Do not feed food meant for people to animals. Crushing olives in a way that spoils them to clean the hands is forbidden when a cleaning agent can be used.
