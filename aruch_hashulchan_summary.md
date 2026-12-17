@@ -19655,3 +19655,48 @@
 
 - **HE** — **יש אומרים שעיסה שנילושה במי ביצים בלא שומן ונאפית היא לחם גמור. המחבר פוסק שבפת ביצים מברכים מזונות, וכן מנהג קיכלא״ך הנילושים בביצים, ובקביעות מברכים המוציא. כך הדין בעיסה ניכרת שנילושה ביין או בשאר מי פירות.**
 - **EN** — **Some treat baked dough kneaded with egg liquid and no fat as ordinary bread. The author rules mezonot for egg bread, as is customary for egg cakes, and hamotzi when eaten as a meal. The same applies to visibly enriched dough kneaded with wine or other fruit liquids.**
+
+# Orach Chaim — סימן 169
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהשמש מגיש מאכל שריחו טוב או חמיצותו מרובה, והבעלים אוכל לפניו, נותן לו לטעום כדי שלא יצטער ויינזק. מעיקר הדין די ממין אחד ואחר תחילת אכילתו. ממידת חסידות נותן מכל מין קודם אכילתו. תנאי אינו מועיל לבטל חיוב זה משום צער, ובעניינים אחרים מועיל.**
+- **EN** — **When a server brings strongly fragrant or sour food and the host eats it in front of the server, give the server a taste to prevent distress or harm. The basic duty is to share one kind after beginning to eat. Pious practice is to offer every kind before eating. A stipulation cannot waive this duty because it prevents distress, though it can apply elsewhere.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר את מנהג זמנו, שהמשרתים טועמים במטבח, ובבתי עשירים אוכלים כרצונם.
+- **EN** — The author explains that servants in his time tasted food in the kitchen and in rich households ate as they wished.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוסרים פרוסה לשמש כשהכוס בידו או ביד בעל הבית, שמא תישפך מתוך טרדתו או הסתכלות הבעלים. לרש״י מדובר בכוס שביד אורח. בני הסעודה יכולים לתת זה לזה אף כשהבעלים מחזיק בכוס, בין אורחים ובין בני בית. מי שאינו מן המסיבה דינו כשמש.**
+- **EN** — **Do not hand a portion to the server while the server or host holds a cup, lest the server’s distraction or the host’s looking over cause a spill. On Rashi’s reading, the cup in the latter case is held by a guest. Invited diners, whether family or guests, may pass food to one another even while the host holds a cup. An outsider is treated like a server.**
+
+### טעם הדין / Rationale
+
+- **HE** — בזמן המחבר לא נהגו בזה, שאין קביעות יין בכל סעודה, ואף בשתייה מקרית לא חששו.
+- **EN** — In the author’s time people did not observe this practice because wine was no longer a regular part of every meal, and occasional drinking did not prompt the concern.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נותנים פרוסה לשמש עד שיודעים שנטל, שמא ישכח מחמת טרדתו. מרש״י משמע שאין חוששים באחר. לרבינו יונה כן הדין בכל אדם, וכן אין נותנים מאכל אלא למי שיודעים שיברך. הב״ח מחלק בין נטילה הנצרכת לפני הלקיחה לברכה שלאחר נתינה.**
+- **EN** — **Do not give the server bread until you know the server has washed, since work can make them forget. Rashi appears to presume washing for another diner. Rabbeinu Yonah applies the concern to everyone and also requires knowing the recipient will bless. The Bach distinguishes washing before receiving bread from blessing after receiving it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בצדקה אין מעכבים מפני ספק אם העני יברך, אבל אין היתר כשידוע שלא יברך, ואף לא במקום שצריך ליטול תחילה. במתנה שאינה צדקה אין נותנים כשאין יודעים שיברך.
+- **EN** — Do not withhold charity merely because it is uncertain whether the recipient will bless. The allowance does not apply if they certainly will not bless or where washing must precede receiving the food. For ordinary gifts, give only if you know the recipient will bless.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השמש מברך הגפן על כל כוס שניתנה לו בנפרד, שדינו כנמלך, וברכה אחרונה אחת בסוף. כן בכל פרוסה או מאכל, אלא אם אדם חשוב במסיבה ומובטח שיספק לו צורכו. יש אומרים שכוונה מתחילה לכל מה שיתנו מועילה בכוסות ובאוכל, והט״ז חולק כשאין בטוח שיתנו. הדין נשאר בעיון. לשניים האוכלים רשאי השמש להצטרף בלי רשות כדי לזמן.**
+- **EN** — **The server says hagafen for each successive cup because each is unexpected and says one after-blessing at the end. The same applies to portions of bread or food unless someone prominent at the meal ensures the server will receive enough. Some allow initial intent to include all later cups and food. The Taz disagrees where further servings are uncertain, and the practical question remains open. A server may join two diners without asking permission so they can make zimmun.**
