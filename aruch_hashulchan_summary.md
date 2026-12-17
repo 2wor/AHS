@@ -23849,3 +23849,71 @@
 
 - **HE** — **נחלקו אם החייב בברכת הנס צריך גם הגומל. לריב״ש מברך שתיהן, ודעת הבית יוסף נוטה לכך.**
 - **EN** — **Authorities dispute whether someone obligated in the miracle blessing must also say Hagomel. Rivash requires both, and Beit Yosef appears to agree.**
+
+# Orach Chaim — סימן 220
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — יש מייעצים שלא לספר חלום רע ולא לפרשו, שחלום שלא נפתר כאיגרת שלא נקראה, והחלומות הולכים אחר הפה. המחבר מייחס ממש לחלומו של אדם טהור העוסק בתורה וביראה ואינו ישן במילוי הכרס. חלומות שבאים מחמת אכילה יתירה או מהרהורי היום אין בהם ממש. שמואל ייחס חשיבות לחלום טוב ודחה חלום רע באומרו ״החלומות שוא ידברו״.
+- **EN** — Some advise leaving a bad dream untold and uninterpreted, since an uninterpreted dream is like an unread letter and dreams follow their interpretation. The author gives weight to dreams of a person devoted to Torah and reverence who does not sleep on a full stomach. Dreams from overeating or daytime thoughts have no significance. Shmuel took good dreams seriously and dismissed bad ones with “dreams speak falsely.”
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — פסוק הנופל בפיו בהשכמה נקרא נבואה קטנה. מתקיימים חלום של שחרית, חלום שחברו חלם עליו, וחלום שנפתר בתוך החלום, ויש אומרים גם חלום שנשנה. נהר, ציפור וקדרה סימני שלום. משקים טובים לחלום, ויין פעמים לטוב ופעמים לרע, ולתלמיד חכם תמיד לטוב.
+- **EN** — A verse that comes unbidden to one’s lips upon waking is termed a small prophecy. Three dreams are said to come true: a morning dream, one someone else dreamed about the person, and one interpreted within the dream. Some add a recurring dream. A river, bird and pot signify peace. Drinks signify good, but wine varies, except that it is always favorable for a Torah scholar.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דוד, תהילים ושיר השירים סימן לחסידות, מלכים לגדולה, שלמה, יחזקאל, משלי וקהלת לחכמה, אסתר לנס, וישעיה לנחמה. ירמיה, אחאב, איוב וקינות מעוררים חשש פורענות, וירבה בתפילה, במעשים טובים ובצדקה.
+- **EN** — David, Psalms and Song of Songs indicate piety, Kings indicates greatness, and Solomon, Ezekiel, Proverbs and Ecclesiastes indicate wisdom. Esther indicates a miracle and Isaiah consolation. Jeremiah, Ahab, Job and Lamentations suggest trouble. Increase prayer, good deeds and charity.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יפתור לטובה בהשכמה על ידי פסוק מתאים: נהר ״הנני נוטה אליה כנהר שלום״, ציפור ״כצפרים עפות״, קדרה ״ה׳ תשפות שלום לנו״, ענבים ״כענבים במדבר מצאתי ישראל״, הר ״מה נאוו על ההרים״, שופר ״יתקע בשופר גדול״, כלב ״ולכל בני ישראל לא יחרץ כלב לשונו״, ארי ״אריה שאג מי לא יירא״, גילוח ״ויגלח ויחלף שמלותיו״, באר ״באר מים חיים״, קנה ״קנה רצוץ לא ישבר״, ושור ״בכור שורו הדר לו״. שינה מתוך שמחת מצווה מביאה חלום טוב.**
+- **EN** — **Give the dream a favorable interpretation by saying a matching verse upon waking. For a river, “I will extend peace to her like a river”; for a bird, “Like birds hovering”; for a pot, “Hashem, You will set peace for us”; for grapes, “Like grapes in the wilderness I found Israel”; for a mountain, “How lovely upon the mountains”; for a shofar, “A great shofar will be sounded”; for a dog, “Against the children of Israel no dog will wag its tongue”; for a lion, “A lion has roared, who will not fear”; for shaving, “He shaved and changed his clothes”; for a well, “A well of living water”; for a reed, “A bruised reed He will not break”; for an ox, “Majesty is his like a firstborn ox.” Going to sleep with the joy of a mitzvah leads to a good dream.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוב להרגיל עצמו שלא להביט לחלומות, שרובם הבל והעיקר יראת ה׳. אם נפשו עגומה עליו, ייטיבנו בפני שלושה אוהבים ויאמר ״חלמא טבא חזאי״. על המנהג לבקש מרב העיר פתרון לטובה מציע המחבר שיחיד מומחה נחשב כשלושה ואוהב את בני עירו.**
+- **EN** — **It is best to take little notice of dreams because most have no substance, and to cultivate reverence for Hashem. If a dream distresses one, ask three friends to improve it, saying “Chalma tava chazai.” The author suggests that the custom of asking the town rabbi for a favorable interpretation rests on an expert counting as three and the rabbi caring for the townspeople.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר ״חלמא טבא חזאי״ בכוונה שחלומו יתהפך לטובה. נהגו לומר שלוש פעמים, ושלושת האוהבים משיבים ״חלמא טבא חזיתא, טבא הוא וטבא ליהוי, רחמנא לשוייה לטב, שבע זימנין יגזרו עליה מן שמיא דליהוי טבא, טבא הוא וטבא ליהוי״. שבע שבנוסח אינו מניין החזרות, אף שהטור הביא מנהג שבע פעמים.**
+- **EN** — **Say “Chalma tava chazai” intending that the dream turn out well. The custom is to say it three times. The three friends answer, “Chalma tava chazita, tava hu vetava lehevei, Rachamana leshavyei letav, sheva zimnin yigzeru aleih min shemaya delehevei tava, tava hu vetava lehevei.” The word “seven” in the response does not prescribe the repetitions, although Tur records a custom to repeat it seven times.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אומרים שלושה פסוקי הפיכה, ״הפכת מספדי״, ״אז תשמח בתולה״ ו״ולא אבה״, שלושה פסוקי פדיון, ״פדה בשלום״, ״ופדויי ה׳ ישובון״ ו״ויאמר העם אל שאול״, ושלושה פסוקי שלום, ״בורא ניב שפתים״, ״ורוח לבשה״ ו״ואמרתם כל לחי״. מסיימים ״לך אכול בשמחה לחמך״. יש משנים את סדר התיבות מחשש ראשי תיבות ״אבל״, ויש שנמנעים משינוי הפסוק. ייטיב לפני שחרית או אחריה ויזכור את החלום בשעת ההטבה. תפילת ״רבונו של עולם אני שלך״ בשעת ברכת כהנים או שים שלום כמבואר בסימן ק״ל.
+- **EN** — Say three verses of reversal beginning Hafachta Mispedi, Az Tismach Betulah and Velo Avah, three of redemption beginning Padah Veshalom, Ufduyei Hashem Yeshuvun and Vayomer Ha’am El Shaul, and three of peace beginning Borei Niv Sefatayim, Veruach Lavshah and Va’amartem Koh Lechai. End with “Go, eat your bread with joy.” Some change the word order because the Hebrew initials spell “mourning,” while others preserve the verse. Do this before or after Shacharit and recall the dream during the recitation. See Siman 130 for “Master of the universe, I am Yours” at the priestly blessing or Sim Shalom.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם כתב שכששניים מטיבים במעמד אחד, גם השלישי צריך להטיב לו אף שלא חלם בפעם זו. יש שפירשו שהשלישי צריך להצטרף לאוהבים המטיבים, ויש שפירשו שאין אחד משני החולמים יכול להצטרף למטיבים של חברו ויש להשיב לכל חולם בלשון יחיד. המחבר אינו מקבל פירושים אלו.
+- **EN** — Magen Avraham writes that when two have their dreams improved together, a third also has his improved even though he did not dream on that occasion. Some read this as requiring a third friend to join the responders. Others require the responders to address each dreamer in the singular and disallow either dreamer from serving among the three for the other. The author rejects these readings.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר הטבת חלום זמנה ביום שאחרי החלום, ואין המטיבים חייבים להזדקק לבקשה לאחר זמן, אף שאולי יועיל. כששני חולמים צריכים הטבה באותו יום ועונים להם ממילא בלשון רבים, אפשר לצרף שלישי שחלם בלילה אחר. אין לצרפו לחולם יחיד על ידי שינוי ללשון רבים, שמא ייפגם גם מענה החולם בזמנו.**
+- **EN** — **For the author, dreams are improved on the day after the dream. The friends need not respond to a later request, although it might still help. When two dreamers require the procedure that day and the response is already plural, a third person who dreamed on an earlier night may join. Do not change the response for a single eligible dreamer to the plural merely to include a late request, lest it compromise the timely response.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית חלום מועילה בו ביום ואפילו בשבת. עיין סימן רפ״ח בדעות על ספר תורה או תפילין שנשרפו, יום הכיפורים בנעילה, או נפילת קורות ביתו או שיניו. נכון שלא להתענות בשבת, ואף בחול אין להרגיל, שלדעת המחבר אין מחזיקים בחלום הבא ממילוי הכרס או ממחשבות חול. ראוי לפתור לטוב מעין החלום, כמו שפתרו נפילת קורות בלידת בן.**
+- **EN** — **A dream fast is effective on the same day, even on Shabbat. See Siman 288 for opinions about a Torah scroll or tefillin burning, the Ne’ilah service on Yom Kippur, and falling beams or teeth. It is preferable not to fast on Shabbat and not to make a habit of it even on weekdays, since the author gives no weight to dreams arising from a full stomach or mundane concerns. Find a favorable interpretation that fits the dream, as when falling beams were interpreted as the birth of a son.**
