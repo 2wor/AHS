@@ -24439,3 +24439,157 @@
 
 - **HE** — **ימנע לשון הרע וניבול פה, ואף בשיחת חכמים יכוון לעבודת ה׳ או למה שמביא אליה. ישקול את מעשיו ויבחר במה שמביא לעבודת הבורא. כך גם אכילה, הליכה, מנוחה ומסחר נעשים חלק מעבודתו בכל ימיו.**
 - **EN** — **Avoid harmful and obscene speech. Even in learned conversation, intend to serve Hashem or to further that service. Weigh each action and choose what leads to serving the Creator. Eating, walking, resting and business can thus form part of one’s service throughout life.**
+
+# Orach Chaim — סימן 232
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות נקראת מנחה מפני שאליהו נענה בשעת מנחת הערב. המחבר מבאר שמנחה עם ניסוך היין ושירת הלוויים היתה סוף עבודת היום, ומעלתה כעין נעילה ביום הכיפורים. ״משאת כפי מנחת ערב״ מציין עת רצון זו.
+- **EN** — Tosafot link the name Minchah to Elijah being answered at the evening offering. The author explains that the grain offering with the wine libation and Levites’ song closed the day’s Temple service, giving it a standing akin to Ne’ilah on Yom Kippur. “The lifting of my hands as the evening offering” points to this favorable time.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יזהר בתפילת מנחה, שאליהו נענה בה. זמנה באמצע עסקי היום, ולכן צריך לשום אותה על לבו ולפנות מעסקיו. משום כך אסרו להתחיל מלאכות קבועות כגון תספורת סמוך לה, ולא גזרו כעין זה בשחרית לפי שאינו שכיח.**
+- **EN** — **Take care to pray Minchah, at which Elijah was answered. It falls in the middle of the working day, so make time for it deliberately. The Sages therefore forbade starting regular activities such as a haircut near Minchah. They made no comparable decree for Shacharit, when such activities are uncommon.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר תקנת מנחה שהציבור והשליח מתפללים בלחש ואחר כך השליח חוזר בקול והציבור עונים אמן וקדושה. לבית יוסף בשעה דחוקה מתפללים תחילה בלחש, והשליח חוזר על שלוש הראשונות עם קדושה עד האל הקדוש אם אין שהות לחזרה שלמה. תפילת השליח בלחש עדיפה כשאפשר, אף שבמקום טורח ציבור יכול לצאת בקול.**
+- **EN** — **The ordinary Minchah begins with everyone, including the leader, praying the silent Amidah. The leader then repeats it aloud and the congregation answers Amen and Kedushah. For Beit Yosef, when time is short all pray silently, then the leader repeats through Ha’El Hakadosh with Kedushah if there is no time for a full repetition. The leader should pray silently when possible, although an audible Amidah can suffice to avoid burdening the congregation.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בשעה דחוקה הציבור בלחש והשליח מתחיל בקול. העומדים בתפילה עונים לקדושה ״קדוש״, ״ברוך״ ו״ימלוך״ בלי ״נקדש״, ואחרי האל הקדוש גם השליח ממשיך בלחש. בתענית ציבור השליח ממשיך את כל העמידה בקול ואומר עננו בין גואל לרופא. הציבור מתפלל בלחש ואומר עננו בשומע תפילה, ולכן אינם מתפללים עמו בשווה.**
+- **EN** — **For Rema, when time is short the congregation starts silently while the leader starts aloud. Those already praying answer Kadosh, Baruch and Yimloch in Kedushah, without Nakdish. After Ha’El Hakadosh the leader continues silently as well. On a public fast the leader continues the entire Amidah aloud with Aneinu between Go’el and Rofei. The congregation says its Amidah silently with Aneinu in Shome’a Tefillah, so its pace differs from the leader’s.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — בשיטת הרמ״א שהשליח מתפלל פעם אחת והציבור כבר עומדים בעמידה, אין חסרון בכך שאינם עונים אמן. חיוב עניית אמן המעכב שייך בחזרת שליח הציבור לאחר שכבר התפלל בלחש.
+- **EN** — For Rema, the congregation’s lack of Amen responses need not prevent the leader’s single Amidah while they are already praying. The indispensable Amen responses apply to the repetition following the leader’s silent prayer.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג המחבר בשעה דחוקה שהשליח אומר חצי קדיש אחר אשרי ושלוש ראשונות בקול. הציבור שותקים, עונים שלושה אמנים וקדושה, ואחרי האל הקדוש מתחילים בלחש והשליח ממשיך מאתה חונן בלחש. האריז״ל הקפיד על תפילה בלחש וחזרה מלאה אף לאחר שקיעה, וכן מנהג המחבר כשאפשר.**
+- **EN** — **In the author’s abbreviated practice the leader says half Kaddish after Ashrei and the first three blessings aloud. The congregation listens, answers three Amens and Kedushah, then starts the silent Amidah after Ha’El Hakadosh, while the leader continues silently from Atah Chonen. Arizal insisted on a silent prayer and full repetition even after sunset, which is also the author’s usual practice where feasible.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במניין מצומצם או שרבים משיחים בחזרה ואין עשרה שישגיחו לענות אמן, עדיפה הקדושה המקוצרת על חזרה שברכותיה בסכנה. במקום שמקפידים שכולם יענו, עדיפה חזרה שלמה כתקנתה, ואין לשנות את המנהג בלי צורך.**
+- **EN** — **With an exact minyan or where people talk during the repetition and ten attentive respondents cannot be assured, use the abbreviated Kedushah rather than risk a repetition without responses. Where all will answer Amen, prefer the full repetition as instituted and keep the established practice unless necessary.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המשנה אוסרת להתחיל סמוך למנחה תספורת, מרחץ, בורסקי, אכילה ודין קודם שיתפלל, ואם התחילו אין מפסיקים. סמוך למנחה גדולה הוא מחצות, חצי שעה לפני זמנה. לתירוץ הראשון מדובר בעיסוקים ממושכים, כגון תספורת כהן גדול, רחיצה שלמה, תחילת מלאכת עורות, סעודת נישואין או מילה, ותחילת דין, שמא יעבור זמן מנחה.**
+- **EN** — **The Mishnah forbids starting a haircut, bath, tannery work, meal or court hearing near Minchah before praying. If started, one need not interrupt. The period near Minchah Gedolah starts at midday, half an hour before the prayer time. On the first Talmudic reading this covers activities likely to run long, such as the High Priest’s haircut, a full bath, starting tannery work, a wedding or circumcision feast, or the opening of a court case, lest the prayer time pass.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לתירוץ השני אסרו מחצות אפילו תספורת פשוטה, הזעה במרחץ, עיון בעורות, סעודה קטנה וגמר דין. אף אלה עלולים להתארך אם יישברו המספריים, יתעלף מן החום, יתגלה הפסד בעורות, יימשך בבשר ויין, או יפתחו הדיינים את הדין מחדש.
+- **EN** — The second reading forbids even an ordinary haircut, a steam bath, inspecting hides, a small meal or the end of a court case from midday. These may run long if the scissors break, the bather faints from heat, a defect turns up in the hides, meat and wine extend the meal, or the judges reopen the case.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא לא העמידה את ״אין מפסיקין״ סמוך למנחה קטנה משום שלרבי יהושע בן לוי בהגיע זמנה אסורה אפילו טעימה, וכל שכן שצריך להפסיק. אף שאין הלכה כמותו בטעימה, לתוספות עדיין יש מקום לחייב הפסקה.
+- **EN** — The Gemara did not read “need not interrupt” as referring to the period near Minchah Ketanah because Rabbi Yehoshua ben Levi forbids even tasting when its time arrives, which would certainly require interruption. Although his ruling on tasting is rejected, Tosafot still see grounds to require interrupting.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרי״ף, הרמב״ם והבית יוסף פסקו כתירוץ המחמיר. אפילו סעודה קטנה, תספורת רגילה, מרחץ, בורסקי וגמר דין אסורים מתחילת זמן הסמוך למנחה גדולה. המחבר מציין שלא התקבלה חומרה זו למעשה, שרוב אכילת הציבור אחר חצות, ומביא צדדי היתר להלן.**
+- **EN** — **Rif, Rambam and Beit Yosef adopt the stricter reading. Even a small meal, ordinary haircut or bath, tannery work or the end of a court case may not be started from the period near Minchah Gedolah. The author says this stringency was not accepted in practice since people usually eat after midday, and later discusses grounds for leniency.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ת, ר״י והרא״ש, סמוך למנחה גדולה אסורים רק העיסוקים הגדולים, וסעודת בית קטנה מותרת אף בשבת ויום טוב. בחצי שעה הסמוכה למנחה קטנה, מתחילת שעה עשירית ביום, גם סעודה קטנה אסורה. לבעל המאור והרשב״א כל העיסוקים מותרים סמוך לגדולה, אבל סמוך לקטנה אפילו סעודה קטנה אסורה. שיטה אחרת בשם ר״י מתירה עיסוק קטן אף סמוך לקטנה, ואוסרת גדול כבר סמוך לגדולה.**
+- **EN** — **For Rabbeinu Tam, Ri and Rosh, only lengthy activities are barred near Minchah Gedolah. An ordinary household meal is allowed even on Shabbat or Yom Tov. In the half hour before Minchah Ketanah, beginning at the start of the tenth hour of the day, even a small meal is barred. Ba’al Hamaor and Rashba allow all these activities near Gedolah but forbid even a small meal near Ketanah. Another view in Ri’s name allows smaller activities even near Ketanah, while barring larger ones already near Gedolah.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — לב״ח ולמגן אברהם גם הדעה המקילה סמוך למנחה קטנה אוסרת להתחיל אחרי שהגיע זמנה. הובא בשם המרדכי היתר לסעודה קטנה אף אחרי הזמן, אבל המחבר מצא במרדכי שאסר משעה תשע ומחצה. מנהג אכילה, רחיצה, תספורת ותחילת דין אף אחרי זמן זה טעון אפוא טעם אחר.
+- **EN** — Bach and Magen Avraham say even the view that is lenient near Minchah Ketanah forbids beginning after its time arrives. Mordechai is cited as permitting a small meal even then, but the author finds that Mordechai forbids starting at nine and a half hours into the day. The practice of eating, bathing, taking haircuts and starting court cases even later needs a different explanation.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מנהג להקל בסעודה גדולה סמוך למנחה גדולה ובסעודה קטנה סמוך למנחה קטנה, מפני שקוראים לבית הכנסת ואין חשש שיפשע. בסעודה גדולה נכון להחמיר אפילו סמוך לגדולה. המחבר מפרש שלפי טעם הקריאה אפשר לסמוך עליה בסעודה קטנה גם אחרי שהגיע זמן קטנה, וכן המנהג.**
+- **EN** — **Rema records the custom to permit a large meal near Minchah Gedolah and a small one near Ketanah, because the summons to synagogue guards against forgetting prayer. For a large meal one should be stringent even near Gedolah. According to the author, the summons also permits a small meal after the time of Ketanah has arrived, as people practice.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — במקומות שאין קוראים למנחה, המחבר מבאר את המנהג על פי הירושלמי. לשיטת חכמים שזמן מנחה עד הערב, האיסור מתחיל סמוך לחשיכה, ורק לרבי יהודה שזמנה עד פלג אוסרת המשנה סמוך למנחה. עוד פירש הירושלמי שחברים מותרים עד סמוך לחשיכה, ועמי הארץ אסורים סמוך למנחה.
+- **EN** — Where people are no longer summoned to Minchah, the author explains the practice from the Yerushalmi. For the Sages, who allow Minchah until evening, the restriction begins near nightfall. For Rabbi Yehudah, whose deadline is plag, the Mishnah restricts activity earlier. Another reading allows learned people to begin until near nightfall and restricts the unlearned from the period near Minchah.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש סומכים על תפילה במניין קבוע שתזכיר לו להתפלל. לפיכך המתפלל ביחידות חייב להתפלל קודם אכילתו סמוך למנחה קטנה וכל שכן אחר שהגיע זמנה. המתפלל בציבור יכול לסמוך על ההיתרים שנתבארו.**
+- **EN** — **Some rely on the regular minyan to remind a person to pray. Someone who prays alone must pray before a meal near Minchah Ketanah, and certainly after its time arrives. A person who prays with a congregation may rely on the leniencies discussed.**
+
+## סעיף 17 / Se’if 17
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשינה בזמן מנחה קטנה מסתפק המחבר. בלילה חששו שיימשך כל הלילה, וביום אין זו הדרך ויכול למנות מי שיעירנו. סמוך לסוף הזמן אין לסמוך על כך. נהגו להקל בשינת היום, ונכון להתפלל קודם שיישן אחר זמן מנחה קטנה.
+- **EN** — The author is unsure about napping once Minchah Ketanah begins. Night sleep might continue until morning, while daytime sleep is usually shorter and one can arrange to be woken. Do not rely on this near the deadline. Common practice permits the nap, and one who wants to sleep after Minchah Ketanah should preferably pray first.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טעימה מותרת לפני מנחה אף לאחר שהגיע זמנה. מותר לאכול עד כביצה פת שלא בהכנת סעודה, אף בנטילה, המוציא וברכת המזון. יותר מכביצה פת אסור, וכן יותר מכביצה יין או יי״ש מחמת שכרות, אבל לא משקה כשכר שאינו בכלל זה. פירות ומאפה שברכתו מזונות מותרים אף ביותר מכביצה, שזו אכילת עראי.**
+- **EN** — **One may have a snack before Minchah even after its time arrives. Up to a kebeitzah of bread is permitted without a prepared meal, even with handwashing, Hamotzi and Birkat Hamazon. More bread is forbidden, as is more than a kebeitzah of wine or spirits because of intoxication. The author excludes beer and similar drinks from this rule. Fruit and Mezonot pastries may be eaten even in more than a kebeitzah because they count as snacks.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם התחיל סעודה, תספורת, מרחץ, בורסקי או דין, אינו מפסיק בדרך כלל אף כשהתחיל בזמן האסור, ובלבד שתישאר שהות להתפלל. כשיודע שלא תישאר שהות, מפסיק אף כשהתחיל בהיתר ואף שיש עוד הרבה יום.**
+- **EN** — **If one started a meal, haircut, bath, tannery work or court session, one generally need not interrupt even if it began at a prohibited time, provided time to pray will remain. If the activity will leave no time, interrupt even if it began permissibly and much of the day remains.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרא״ש והטור מחייבים להפסיק סעודה קטנה שהתחיל סמוך למנחה קטנה. לתוספות ולכמה פוסקים אינו מפסיק כשיש שהות. בחשש שכרות מפסיק אף שעוד היום גדול. זו חומרת הרמ״א בסעודה גדולה שהתחילה בהיתר והגיע זמן מנחה קטנה. בחתונה בשבת או בסעודת מילה אחר חצות יתפללו לפני הסעודה, ואף למקילים סמוך למנחה גדולה אין להתחיל משהגיע זמנה.**
+- **EN** — **Rosh and Tur require interrupting a small meal begun near Minchah Ketanah. Tosafot and several other authorities allow finishing if there will still be time. Where intoxication is a risk, interrupt even while much of the day remains. This is Rema’s stringency for a large meal begun permissibly when Minchah Ketanah arrives. For a Shabbat wedding meal or a circumcision feast after midday, pray before eating. Even those lenient near Minchah Gedolah forbid beginning once its actual time arrives.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תחילת תספורת בהנחת סינר הספר על ברכיו, מרחץ בפשיטת הלבוש העליון, ובורסקי בקשירת בגד בין כתפיו. בדין, אם כבר ישבו לדון, משפתחו בעלי הדין בטענות. ואם לא, מעיטוף הדיינים, ובזמננו משישבו לשם דין. בסעודה משנטל ידיו, ולרגיל להתיר חגורתו מתחילה כבר בהתרתה. משהתחיל כך אין מפסיק אף שאין טורח.**
+- **EN** — **A haircut starts when the barber’s cloth is laid across the knees, a bath when one removes the outer garment, and tannery work when one ties on the garment across the shoulders. If judges are already in session, a case begins with the parties’ arguments. Otherwise it begins when the judges wrap themselves, or nowadays when they sit to hear the case. A meal begins with handwashing, or with loosening the belt for someone accustomed to doing that first. These steps establish a start even though stopping would cause little trouble.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לירושלמי המפסיק כשפטור נקרא הדיוט. לדעת המחבר זהו במתחיל בהיתר, אבל המתחיל באיסור רשאי להפסיק.
+- **EN** — The Yerushalmi calls an unnecessary interruption improper. The author applies this only to someone who began permissibly. One who began when forbidden may interrupt.
