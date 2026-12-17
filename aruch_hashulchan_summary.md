@@ -23660,3 +23660,89 @@
 
 - **HE** — הריח מחוץ לעיר, אם רובה ישראל מברך, ואם רובה נכרים אינו מברך. בתערובת ריח שחייב בברכה עם ריח הפטור הולכים אחר הרוב.
 - **EN** — For scent encountered outside a city, bless if most residents are Jews and omit the blessing if most are gentiles. When a fragrance that takes a blessing mixes with one that does not, follow the majority.
+
+# Orach Chaim — סימן 218
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה מקום שנעשה בו נס גלוי לכל ישראל מברך בשם ומלכות ״שעשה ניסים לאבותינו במקום הזה״. נסים המלובשים בטבע, כטובות שבכל יום, אינם בכלל ברכה זו. לראב״ד אין שם ומלכות בברכות אלו, ורבותינו חולקים.**
+- **EN** — **On seeing a place where an open miracle was performed for Israel, say “Who performed miracles for our ancestors in this place,” with Hashem’s name and kingship. Everyday blessings brought through nature are outside this rule. Ra’avad omits the name and kingship in these blessings, and the other authorities disagree.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברכים בשם ומלכות על מעברות הים והירדן, מעברות נחלי ארנון שניצלו בהם מאורב האמוריים, אבני האלגביש בבית חורון, האבן שביקש עוג לזרוק על ישראל, האבן שישב עליה משה במלחמת עמלק, ומקום חומת יריחו שנפלה.**
+- **EN** — **Say the blessing with Hashem’s name and kingship over the crossings of the sea and Jordan, the Arnon ravines where Israel was saved from the Amorite ambush, the hailstones at Beit Choron, the stone Og meant to throw at Israel, the stone Moses sat on during the war with Amalek, and the site of the fallen wall of Jericho.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — במעברות הים והירדן מברכים על המקום אף שאין הנס עצמו נראה כעת. המחבר מניח בצריך עיון מדוע לא נמנה מקום מפלת סנחריב סביב ירושלים, ואם אפשר לחלק מצד זיהוי מקום הנס.
+- **EN** — At the sea and Jordan crossings, the blessing is for seeing the site even though the miracle is no longer visible. The author leaves open why the site of Sennacherib’s defeat around Jerusalem is absent from the list and whether uncertainty about its location explains the distinction.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת נס הציבור טעונה נס שנעשה לכל ישראל או לרובם. אין מברכים על נס למיעוטם, אפילו לכמה שבטים. דין שבט הקרוי קהל לעניין שגגת הוראה אינו עושהו ציבור לעניין זה.**
+- **EN** — **A communal miracle blessing requires a miracle for all Israel or a majority. A miracle for a minority, even several tribes, does not qualify. Counting a tribe as an assembly for an erroneous court ruling does not make it the public for this purpose.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך על ראייה חוזרת לאחר שלושים יום, לבד משני ימי הראייה. בתוך הזמן אינו חוזר לברך. לאחר שלושים חייב כבתחילה, כדרך שאר ברכות הראייה.**
+- **EN** — **Say the blessing on seeing the site again after thirty days, excluding the days of the two sightings. Do not repeat it within that interval. After thirty days it is required as at the first sighting, as with other blessings on sights.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על מקום נס ליחיד או לכמה יחידים אין אחרים מברכים. מי שנעשה לו הנס מברך בשם ומלכות ״שעשה לי נס במקום הזה״ אפילו אין סימן לנס במקום. לפי לשון בית יוסף בניו ובנותיו ויוצאי ירכו מברכים ״שעשה נס לאבי״ או ״לאבינו במקום הזה״, אף אלה שנולדו לפני הנס, ולהלן סייג המחבר.**
+- **EN** — **Others do not bless on seeing the site of a miracle for one person or several individuals. A person who experienced it says “Who performed a miracle for me in this place,” with Hashem’s name and kingship, even if the site bears no sign of it. As Beit Yosef formulates it, children and later descendants say “Who performed a miracle for my father” or “for our father in this place,” including descendants born before the miracle. The author qualifies the rule below.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרי״ף, הרמב״ם ורב האי גאון מנו את בעל הנס, בנו ובן בנו. יש מרחיבים לכל הדורות, וכך לשון השולחן ערוך. המחבר מכריע בספק ברכות שרק הבנים ובני הבנים מברכים בשם ומלכות, שמצוות כבוד אבות אינה מגיעה כאן מעבר להם.**
+- **EN** — **Rif, Rambam and Rav Hai Gaon list the person who experienced the miracle, his child and grandchild. Some extend it to all descendants, as the Shulchan Aruch’s wording implies. Because of the doubt about the blessing, the author limits recitation with Hashem’s name and kingship to children and grandchildren, the extent of honoring ancestors here.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שנעשו לו כמה נסים, בבואו לאחד המקומות מברך ברכה אחת ומזכיר תחילה ״במקום הזה״ ואחר כך ״ובמקום פלוני״ לכל שאר המקומות. אינו מפרט את מעשי הנסים.**
+- **EN** — **A person who experienced several miracles says one blessing on visiting one of the locations. Begin “in this place” and add “and in such-and-such a place” for each other location. Do not recount the details of the miracles.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה מקום נס של רבו המובהק מברך ״שעשה נס לרבי במקום הזה״ מפני כבוד רבו. החיוב על התלמיד עצמו ולא על זרעו. יש אומרים שבן או תלמיד החייב לברך על המקום מברך גם כשרואה את בעל הנס עצמו.**
+- **EN** — **On seeing the site of a miracle for one’s principal teacher, say “Who performed a miracle for my teacher in this place,” to honor the teacher. This obligation applies to the student personally rather than the student’s descendants. Some say that a child or student obligated to bless over the site also blesses on seeing the person who experienced the miracle.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על מקום נס לאדם חשוב ומסוים כיואב בן צרויה, או לאדם שנתקדש בו שם שמים, כגון גוב האריות של דניאל וכבשן חנניה מישאל ועזריה, מברך ״שעשה נס לצדיקים במקום הזה״. יש המפקפקים בחיוב זה ויש מקיימים אותו.**
+- **EN** — **At the site of a miracle for a distinguished person such as Yoav ben Tzeruyah, or one through whom Hashem’s name was sanctified, such as Daniel’s lions’ den or the furnace of Chananyah, Mishael and Azaryah, say “Who performed a miracle for the righteous in this place.” Authorities dispute the obligation.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה את אשת לוט מברך עליה דיין האמת, ועל לוט זוכר הצדיקים, שתיהן בשם ומלכות. הצדיק הוא אברהם שבזכותו ניצל לוט. לדעת המחבר, ברכת לוט נאמרת אגב הראייה המחייבת על אשתו.**
+- **EN** — **On seeing Lot’s wife say Dayan Ha’emet for her and Zocher Hatzaddikim for Lot, both with Hashem’s name and kingship. The righteous person is Abraham, in whose merit Lot was saved. The author understands Lot’s blessing to accompany the blessing prompted by seeing his wife.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מביא מחלוקת אם מברכים על הצלה בדרך הטבע, כגון סכנת גנבים, ומציע לברך עליה בלא שם ומלכות. למעשה ברכת הנס בשם ומלכות רק על נס החורג מדרך הטבע. על הצלה טבעית מברך הגומל כדיניו.**
+- **EN** — **Beit Yosef records disagreement over a natural rescue, such as escaping danger from thieves, and suggests saying the miracle blessing without Hashem’s name and kingship. In practice the miracle blessing with name and kingship applies to a rescue beyond the course of nature. A natural rescue calls for Hagomel under its own rules.**

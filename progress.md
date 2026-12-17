@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 218
+- **Target:** Orach Chaim, Siman 219
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–217 passed editorial and structural review, totaling 2445 se’ifim.
+- **Review status:** Simanim 1–218 passed editorial and structural review, totaling 2457 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 218 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 219 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -501,3 +501,5 @@ Siman 215 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 216 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked scent categories and wording, intent and timing, scented oil and incense, and disputed fragrant fruit and bread cases. Next is Orach Chaim 217:1.
 
 Siman 217 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked perfume shops and changes of place, necessary entry and intent, masking odors, residual fragrance, and prohibited uses. Next is Orach Chaim 218:1.
+
+Siman 218 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Checked communal and individual miracles, descendants and teachers, the repeated-sighting interval, and miraculous versus natural rescue. Next is Orach Chaim 219:1.
