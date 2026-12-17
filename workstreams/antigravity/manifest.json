@@ -8302,6 +8302,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 527,
+      "expected_source_seif_count": 39,
+      "completed_verified_seif_count": 39,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:527",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0527.md",
+      "output_sha256": "5b88e622b4239483f6840901a739e304663754ab606da79ccad514375b2889ea",
+      "source_he_words": 5347,
+      "kitzur_he_words": 3458,
+      "he_compression_pct": 64.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "527:25, 28 — Pinned Sefaria export cites Rav Yosef Karo as \"רבינו הבית יוסף\" when referencing Shulchan Aruch OC 527 (se’ifim 14 and 19) and \"רבינו הבית יוסף בספרו הגדול\" / \"בית יוסף\" (527:2, 8, 15, 16, 24, 28, 31) when referencing the Beis Yosef; edition attributes explicitly to Rav Yosef Karo in the Shulchan Aruch or Beis Yosef.",
+        "527:8, 9, 11, 19, 21, 27, 28, 32, 34 — Pinned Sefaria export contains minor typographical/orthographic variants and vernacular terms: \"ב סעיף ג\" (527:8 spacing artifact for בסעיף ג); Yiddish/Slavic food terms \"קס״א\" / \"קסע״ס\", \"צימע״ס\" (527:9), and \"הערינ״ג\" (527:11); preposition \"אל אחרים\" (527:19); \"מגן אברהם סעיף קטן א בשם ים של שלמה\" (527:21 printed s.k. 1 retained faithfully); unclosed quote and syntax artifact (527:27); \"כמו בשם\" (527:28 for כמו שם, siman 514); \"איפא\" (527:34); and quotation ellipses/missing spaces after question marks (527:1, 3, 5, 11, 14, 17, 18, 22, 24, 27, 31, 32, 36, 37, 39). Edition preserves all terms and citations while rendering cleanly."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
