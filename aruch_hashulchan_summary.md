@@ -22685,3 +22685,33 @@
 
 - **HE** — **נמצאת ברכתו לבטלה, אומר ״ברוך שם כבוד מלכותו לעולם ועד״. אם אמר רק ״ברוך אתה ה׳״, ישלים ״למדני חוקיך״ כפסוק. בירך על מים ואחר כך נודע שצריכים לשופכם מחמת חשש של מת או תקופה, ישתה מעט למנוע ברכה לבטלה.**
 - **EN** — **If a blessing was said in vain, say Barukh shem kevod malkhuto le’olam va’ed. If one has said only “Blessed are You, Hashem,” complete the verse with “Teach me Your statutes.” If the water was blessed on and then found subject to a custom of discarding water because of a death or a seasonal turning point, drink a little to avoid a blessing in vain.**
+
+# Orach Chaim — סימן 207
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה אחרונה על אוכל ומשקה שאינם טעונים ברכת המזון או מעין שלוש היא בורא נפשות, גם על ירקות ומים כשנצרכו בשיעור. אוכל צריך כזית בכדי אכילת פרס, ומשקה רביעית בכדי שתיית רביעית.**
+- **EN** — **Foods and drinks not requiring Birkat Hamazon or me’ein shalosh take Borei Nefashot afterward, including vegetables and water when the required quantity was consumed. Food requires an olive’s bulk within kedei achilat peras, and drink a revi’it within the usual drinking interval.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פותחים ״ברוך אתה ה׳ אלקינו מלך העולם בורא נפשות רבות וחסרונם״. יש גורסים ״וחסרונן״ משום שנפש לשון נקבה. המחבר מעדיף ״וחסרונם״ כנוסח הטור והסידורים, שהכינוי חוזר לאנשים.**
+- **EN** — **Begin “Blessed are You, Hashem our Sovereign, King of the world, Who creates many living beings and their needs.” Some pronounce vechesronan to match the feminine nefashot. The author prefers the Tur and prayer books’ vechesronam, referring the pronoun to the people themselves.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״על כל מה שברא״, ויש ״שבראת״ בלשון נוכח. העיקר ״על״ בלי וי״ו בתחילתו. מסיימים ״להחיות בהם נפש כל חי, ברוך חי העולמים״, ״חי״ בצירי. הטור חותם בשם על פי הירושלמי, והמנהג כבית יוסף לחתום בלא שם.**
+- **EN** — **Say al kol mah shebara, with some using the direct address shebarata. Prefer al without an initial vav. Conclude lehachayot bahem nefesh kol chai, barukh chei ha’olamim, with a tzere in chei. Following the Yerushalmi, the Tur uses the Divine Name at the close. Custom follows the Beit Yosef in omitting it.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — ״וחסרונם״ על צורכי קיום כגון לחם ומים. ״על כל מה שברא״ מודה גם על תוספת הבריאה לתענוג ולהחיות בה את הבריות.
+- **EN** — “And their needs” refers to necessities such as bread and water. “For all He created” gives thanks also for what was created for pleasure beyond bare subsistence.
