@@ -30457,3 +30457,26 @@
 
 - **HE** — **סיים בטעות בשישי ואמר קדיש, קורא למפטיר וחוזר עמו על קריאת השישי, ועולה לשביעי מעיקר הדין. בשבת שחרית אם דילגו פסוק או אפילו תיבה, חוזרים וקוראים את הפסוק עם עוד שני פסוקים וברכות לפניה ולאחריה, אף לאחר הפטרה ומוסף ואפילו במנחה. בדילוג בשבת במנחה או בשני וחמישי אין חוזרים, שיקראו בשבת.**
 - **EN** — **If the portion was mistakenly finished with the sixth reader and Kaddish was said, repeat the sixth aliyah’s reading for maftir, who counts as the seventh under the primary law. If a verse or even a word was skipped on Shabbat morning, reread that verse with two others and blessings before and after, even after haftarah and Musaf or as late as Minchah. If the omission was at Shabbat Minchah or on Monday or Thursday, do not repeat, since it will be read on Shabbat.**
+
+# Orach Chaim — סימן 283
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — אין מוציאים ספר שני בכל שבת לקריאת ״וביום השבת״, שיש בו שני פסוקים בלבד והקודם אינו מעניינו. ועוד שאין במוסף שבת חטאת, ואפיון קריאת הקרבנות ככפרה אינו מתקיים בעיקרו בעולות, שהן דורון אף שמכפרות על עשה. רק ביום טוב שכבר מפסיקים מסדר השבוע תיקנו הגאונים לקרוא מוספים. אילו קראו מוסף שבת למפטיר היתה הפטרה אחת כל השנה, שההפטרה מעין קריאתו.
+- **EN** — A second scroll is not taken out every Shabbat for Uvayom HaShabbat because the passage has only two verses and the preceding material is unrelated. Shabbat Musaf also lacks a sin offering. The atonement purpose of reading offerings does not primarily apply to burnt offerings, which are gifts even if they also atone for failing to perform positive commands. On Yom Tov the Geonim instituted reading Musaf when the weekly sequence was already interrupted. Reading the Shabbat Musaf for maftir would also yield the same haftarah every week, since the haftarah follows its subject.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חיובי העליות תלויים במנהג. בתקנות מהר״ל מפראג הסדר הוא חתן ביום חתונתו או בשבת שלאחריה, בר מצוה, שושבינים, מוהל, סנדק, בעל היולדת ובעל יארצייט.
+- **EN** — Precedence among those entitled to aliyos is customary. Maharal of Prague’s enactments put a groom on his wedding day or the Shabbat afterward first, followed by a bar mitzvah, wedding attendants, mohel, sandak, husband of a woman who gave birth, and a person observing a yahrzeit.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למנהג אחר חתן ביום החתונה קודם לכולם. בחור בשבת שלפני החתונה ובר מצוה שווים ומטילים גורל, ואחריהם בעל יולדת שבאה לבית הכנסת, ואחריו חתן בשבת שאחר החתונה כשנישאו מיום רביעי ואילך והוא בחור או היא בתולה. בבעלי ברית סנדק קודם לאבי הבן, ואבי הבן למוהל. לדעת המחבר כשאין המילה בשבת, בעל יולדת בת ובעל יארצייט קודמים לאבי הבן קודם המילה, וכל שכן למוהל. בעל יארצייט אחרון לשאר החיובים. יש מנהגים אחרים וכל מקום כמנהגו.
+- **EN** — Another custom gives the groom precedence on his wedding day. A first-time groom on the Shabbat before the wedding and a bar mitzvah draw lots. Next is the husband of a woman returning to synagogue after childbirth, then a groom on the Shabbat after a wedding held Wednesday or later when he was a bachelor or she was a virgin. For a circumcision the sandak precedes the father, who precedes the mohel. The author understands that if the circumcision is not on Shabbat, the father of a newborn daughter and a person observing a yahrzeit take precedence over the boy’s father before the circumcision, and all the more over the mohel. The yahrzeit otherwise ranks last. Each community follows its custom.
