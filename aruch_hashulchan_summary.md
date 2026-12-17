@@ -23746,3 +23746,106 @@
 
 - **HE** — **הבית יוסף מביא מחלוקת אם מברכים על הצלה בדרך הטבע, כגון סכנת גנבים, ומציע לברך עליה בלא שם ומלכות. למעשה ברכת הנס בשם ומלכות רק על נס החורג מדרך הטבע. על הצלה טבעית מברך הגומל כדיניו.**
 - **EN** — **Beit Yosef records disagreement over a natural rescue, such as escaping danger from thieves, and suggests saying the miracle blessing without Hashem’s name and kingship. In practice the miracle blessing with name and kingship applies to a rescue beyond the course of nature. A natural rescue calls for Hagomel under its own rules.**
+
+# Orach Chaim — סימן 219
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארבעה צריכים להודות: יורדי הים, הולכי מדבריות, חולה שהתרפא, וחבוש שיצא מבית האסורים. ארבעתם נזכרו בתהילים ק״ז, וההודאה בקהל.**
+- **EN** — **Four must give thanks: seafarers, desert travelers, a person who recovered from illness, and a prisoner who was released. Psalm 107 describes all four and calls for giving thanks publicly.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר רואה בקיום ישראל בגלות ובפיזור את השגחת ה׳ שאינה סרה מהם, אף בעת חטא וייסורים. על נסים אלו שבכל יום מודים בתפילה.
+- **EN** — The author sees Israel’s survival in exile and dispersion as Hashem’s continuing providence even amid wrongdoing and suffering. The daily prayers give thanks for these everyday wonders.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — על נס גלוי החורג מן הטבע, כגון ניסי מצרים, אומרים את ברכת הנסים כמבואר בסימן רי״ח. על ההשגחה המלובשת כולה בטבע, כגון פרנסה וקיום יומיומי, די בהודאת ״מודים אנחנו לך״, ואין ברכה מיוחדת.
+- **EN** — An open miracle outside the course of nature, such as those of the Exodus, calls for the miracle blessing in Siman 218. Ordinary livelihood and survival call for thanks in Modim and have no separate blessing.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הגומל נתקנה על יציאה מצרה ממשית כשההצלה עדיין בדרך הטבע, כגון סערה בים, סכנת מדבר, מאסר או חולי קשה. הברכה אינה קוראת לה נס, אלא מצדיקה את הדין ומודה לה׳ על טובה אף לחייבים.
+- **EN** — Hagomel was instituted for emerging from real danger by natural means, such as a storm at sea, danger in the desert, imprisonment or serious illness. It accepts the judgment and thanks Hashem for bestowing good even on those who are undeserving.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך בשם ומלכות ״הגומל לחייבים טובות שגמלני כל טוב״. השומעים עונים אמן ואומרים ״מי שגמלך כל טוב הוא יגמלך כל טוב סלה״. רמז לחייבים: חי״ים, חולה, ייסורים, ים ומדבר.**
+- **EN** — **Say Hagomel with Hashem’s name and kingship, thanking Him “Who bestows good upon the undeserving and has bestowed every good upon me.” The listeners answer Amen and say, “May the One who bestowed every good upon you continue to bestow every good upon you forever.” Chayim recalls illness, suffering, sea and desert.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מברך רק כשיצא מן הצרה לגמרי: בעולה מן הים ליבשה, בהגיע מן המדבר ליישוב, כשחזר החולה לצאת לשוק, וכשהחבוש נשתחרר ונפטר ממשפטו לגמרי ולא בערבות. אין חילוק בין חבוש על ממון לחבוש על נפשות.
+- **EN** — Bless only when the danger has fully passed: upon reaching dry land from the sea, reaching a settlement from the desert, recovering enough to go out in public, or being cleared and released from prison beyond a release on bail. Imprisonment over money and imprisonment on a capital charge follow the same rule.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה מברך מעומד בפני עשרה ובהם שני תלמידי חכמים, ככתוב על קהל וזקנים. לכן נוהגים אחרי עלייה לתורה. חסרו שני חכמים, יצא, וכן אם לא אמרו השומעים ״מי שגמלך״. בלי עשרה נחלקו אם יצא, וטוב לחזור בפני עשרה בלא שם ומלכות. נכון לברך בתוך שלושה ימים משיכול לברך.**
+- **EN** — **Stand to bless before ten people, ideally including two Torah scholars, as alluded to by the verse about an assembly and elders. It is customary after an aliyah. The absence of two scholars or the listeners’ response does not invalidate it. Authorities dispute whether one fulfills the obligation without ten. Preferably repeat it before ten without Hashem’s name and kingship in that case. Say it within three days of becoming able to bless.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קטן אינו מברך. נשים נהגו שלא לברך, אבל לדעת המחבר נכון שיברכו. הוא מציע שמנהג העלייה לתורה או הקושי לברך בפני קהל אנשים הביאו להימנעותן.
+- **EN** — A minor does not say it. Women customarily did not say it, but the author considers it proper for them to bless. He suggests the practice of blessing after an aliyah or reluctance to bless before a group of men as possible reasons for the custom.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המברך הגומל לצורך עצמו יכול להוציא חבר שחייב בה, אם התכוון להוציאו והלה שמע והתכוון לצאת, אף בלי אמן. איחר משלושה ימים, בדיעבד יכול לברך אחר כך. לדעת המחבר אם הפליג עד שנשכח הדבר, איבד את הברכה, ויש אומרים שזמנה עד חמישה ימים.**
+- **EN** — **One saying Hagomel for oneself can cover another person who is obligated if both intend this and the other person hears it, even without answering Amen. If three days have passed, one can still bless. The author holds that once so much time has passed that the event has been forgotten, the blessing is lost. Some limit it to five days.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השמח באמת בהצלת חברו יכול להודות עליה בברכה גם כשאינו חייב הגומל בעצמו. אם אמר בשם ומלכות ״אשר גמלך כל טוב״, או אמר ״בריך רחמנא מלכא דעלמא דיהביך לן״, והניצול ענה אמן, יצא. כאן אמן מעכב, שהמברך אינו חייב בברכה על עצמו.**
+- **EN** — **Someone genuinely rejoicing in another person’s rescue can say a blessing of thanks even without a personal obligation to say Hagomel. If that person said “Who bestowed every good upon you” with Hashem’s name and kingship, or the Aramaic “Blessed is the Merciful One, King of the universe, who gave you back to us,” the survivor fulfills the obligation by answering Amen. Amen is necessary here because the speaker has no personal obligation.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לב״ח ומגן אברהם, בעל יכול לברך על הצלת אשתו אחרי לידה ״שגמלך כל טוב״ והיא תענה אמן. יש מפקפקים, ואין המנהג כן. מי שאינו אוהב את הניצול אהבה ממש כקרוביו, ומברך רק להיראות כאוהבו, ברכתו לבטלה ואינו מוציאו.**
+- **EN** — **For Bach and Magen Avraham, a husband can say “Who bestowed every good upon you” after his wife’s safe childbirth, and she answers Amen. Some question this and common practice does not follow it. If one does not truly care for the survivor as for a close relative and blesses only to seem affectionate, the blessing is in vain and does not fulfill the survivor’s obligation.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באשכנז ובצרפת לא בירכו על דרך מעיר לעיר, אלא על מסע מסוכן כגון מדבר. בספרד נהגו לברך בחשש סכנת דרכים בשיעור פרסה, ובמקום מוחזק בסכנה רבה אף בפחות. מנהג זמנו של המחבר שלא לברך על דרך רגילה ביבשה וביישוב אף למרחק רב, חוץ ממסע ים או מדבר. תפילת הדרך נוהגת כדיניה בסימן ק״י.**
+- **EN** — **In Ashkenaz and France, Hagomel was reserved for hazardous journeys such as desert travel and was omitted when traveling between towns. In Spain travelers customarily blessed for road danger after a parsa, or even a shorter journey in an especially dangerous place. In the author’s time, ordinary overland travel through settled areas did not warrant Hagomel even over long distances, while sea and desert travel did. Tefillat Haderech follows its own rules in Siman 110.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף כל שעלה למיטה בחוליו והחלים מברך, אף בחולי שאינו מסוכן או במיחוש קבוע החוזר בזמנים. לרמ״א המנהג לברך בחולי מסוכן כגון מכה של חלל. הט״ז מצריך גם בחולה ששכב יותר משלושה ימים. יש מעדיפים את שיטת בית יוסף, והמנהג שמביא המחבר כרמ״א.**
+- **EN** — **For Beit Yosef, anyone who took to bed ill and recovered says Hagomel, even after a non-dangerous or recurring illness. Rema records the custom to bless after a dangerous illness, such as an internal injury. Taz also requires it after more than three days bedridden. Some favor Beit Yosef’s view, while the author records Rema’s practice.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מביא דעה שהגומל נוהגת בכל הצלה מסכנה, כגון נפילת כותל, דריסה או נגיחה, התקפת חיה ולסטים, ודעה המצמצמת לארבעה ומציעה לברך בשאר הצלות בלא שם ומלכות. המנהג למעשה כדעת האחרונים לברך בשם ומלכות בכל הצלה מסכנה, ואין לשנות.**
+- **EN** — **Beit Yosef records one view requiring Hagomel for any rescue from danger, such as a collapsing wall, being trampled or gored, or attack by an animal or robbers. The other limits it to the four categories and suggests blessing without Hashem’s name and kingship in other cases. Established practice follows the later authorities who require the full blessing after any rescue from danger.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נחלקו אם החייב בברכת הנס צריך גם הגומל. לריב״ש מברך שתיהן, ודעת הבית יוסף נוטה לכך.**
+- **EN** — **Authorities dispute whether someone obligated in the miracle blessing must also say Hagomel. Rivash requires both, and Beit Yosef appears to agree.**
