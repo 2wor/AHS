@@ -21455,3 +21455,138 @@
 
 - **HE** — **בעשרה ששכחו להזכיר אלקינו, אם כבר ענו יצאו ואין חוזרים לזמן בשם. קודם ענייתם חוזר המזמן ואומר בשם, והם עונים.**
 - **EN** — **If ten omitted Elokeinu and the group already responded, the zimmun was fulfilled and cannot be repeated with the name. Before the response the leader repeats with the name and the others answer.**
+
+# Orach Chaim — סימן 193
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת מצווה מוציא בה אף מי שכבר יצא, משום ערבות. בברכת הנהנין צריך שגם המברך ייהנה, ובברכה ראשונה של פת וכיוצא בה צריך קביעות משותפת. בשאר ברכות אחרונות אין מצטרפים, כי עומדים להיפרד.
+- **EN** — A person who has fulfilled a mitzvah may still say its blessing for another because of mutual responsibility. For a blessing over enjoyment, the speaker must also partake, and for an initial bread blessing or a comparable food they establish a meal together. Other after-blessings are individual because the participants are about to part.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים שאכלו כל אחד מברך לעצמו. שלושה מתחברים בזימון, ומעיקר הדין אחד יכול לברך כל ברכת המזון לכולם אף שהם בקיאים, בכוונת משמיע ושומעים ועניית אמן. מנהג המחבר שכל אחד מברך לעצמו, כדי שלא לסמוך על שמיעה שאינה מדויקת.**
+- **EN** — **Two diners each bless for themselves. Three form a group through zimmun. In principle one may recite all Birkat Hamazon for everyone even when all can recite, with mutual intent, attention and Amen. The author’s custom is for each to bless individually to avoid relying on imperfect listening.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משניים שאחד אינו יודע לברך, הבקי מברך והשני יוצא בשמיעת כל מילה בכוונה. לטור ולשולחן ערוך צריך שהשומע יבין לפחות קצת בלשון הקודש. כשאינו מבין, יכול לומר בעצמו מילה במילה אחרי הבקי אף בלי להבין. בתרגום צריך להבין את הלשון.**
+- **EN** — **When one of two diners cannot recite Birkat Hamazon, the competent one recites and the other listens attentively to every word. For the Tur and Shulchan Aruch, the listener must understand at least some Hebrew. A person who does not understand can repeat the Hebrew word for word after the speaker and fulfill the obligation. Reciting a translation requires understanding it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י יוצא אף בשמיעת לשון הקודש בלי הבנה. תוספות והרא״ש הסתפקו, והמנהג כרש״י, ואף נשים שאינן יודעות לברך יוצאות בשמיעה. כך אפילו בקידוש מן התורה. השומע מכוון לצאת והמברך להוציאו.**
+- **EN** — **For Rashi, listening to Hebrew fulfills the obligation even without understanding. Tosafot and Rosh leave doubt, but custom follows Rashi, including women unable to recite the blessing. The same applies even to biblical Kiddush. The listener must intend to fulfill the obligation and the speaker to discharge it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זימון בשלושה הוא על פת. על פירות או גלוסקאות משבעת המינים לא נהגו לזמן ואין צריך לחשוש להימנע מקביעות עליהם. במרדכי הובא בשם רב האי שחייבים בזימון בשבעת המינים, והמחבר מציע שצריך לגרוס ״אין חייבין״, שכן יתר הפוסקים והמנהג.**
+- **EN** — **Three form a zimmun over bread. Fruit or pastries of the seven species do not ordinarily have zimmun, and one need not avoid gathering over them. Mordechai quotes Rav Hai as requiring zimmun for the seven species. The author proposes reading “are not required,” consistent with the other authorities and practice.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שאכלו אינם נחלקים. לרא״ש, לטור ולשולחן ערוך מצווה על שניים לחזר אחר שלישי לזימון, והרשב״א מחייב להציע לו כשהוא בא. המחבר מלמד זכות על שאינם מקפידים בזה, שהרא״ש עצמו כתב שאין החיוב אלא בליל פסח, ושמש מקבל מאכל בלאו הכי. אין ללמוד מזה שחייב בעל הבית להזמין זר לסעודה שלא הכין לו.**
+- **EN** — **Three who ate may not split. Rosh, Tur and Shulchan Aruch regard seeking a third as a mitzvah for two diners, and Rashba requires offering food if a third arrives. The author explains the widespread omission. Rosh elsewhere limits the duty to the Seder night, and a server is entitled to food in any event. These rules do not establish that a host must invite a stranger to a meal not prepared for them.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה עד חמישה אינם מתחלקים. שישה עד תשעה יכולים להתחלק לחבורות שכל אחת תזמן. מעשרה ועד תשעה עשר אין מתחלקים, כדי לזמן בשם. בעשרים יכולים להתחלק לעשרות ואינם חייבים. מצווה לחזר אחר עשרה לזימון בשם.**
+- **EN** — **Three through five may not split. Six through nine may split into groups able to make zimmun. Ten through nineteen do not split because the group must invoke the Name. Twenty may divide into groups of ten but need not. It is a mitzvah to seek ten to make zimmun with the Name.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה מרובת מסובים כשאינם שומעים את הזימון ואינם רשאים להתחלק לעשרות בקול מפני קפידת בעל הבית, מזמנים בשלישיות בלחש במקום לבטל זימון. לט״ז אם שומעים זימון ואינם שומעים את ברכת המזון, מברכים לעצמם ואינם מתחלקים. למגן אברהם, אף כשלא ישמעו חתימות לעניית אמן עדיף להתחלק לשלישיות. לשון הטור והשולחן ערוך נוטה לט״ז.**
+- **EN** — **At a large meal where the diners cannot hear zimmun and cannot divide into tens aloud because the host would object, make quiet groups of three instead of missing zimmun. The Taz says those who can hear zimmun but not Birkat Hamazon should recite it themselves without splitting. For the Magen Avraham, if they cannot hear the ends of the blessings to answer Amen, it is preferable to split into threes. The Tur and Shulchan Aruch’s wording leans toward the Taz.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה גדולה המתארכת שעות, מי שקשה להם להישאר ואינם יכולים לאסוף עשרה, רשאים לזמן בשלושה ולילך.**
+- **EN** — **At a large meal lasting hours, diners who find it hard to remain and cannot gather ten may make zimmun with three and leave.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצריכים לצאת לדבר מצווה רשאים להתחלק לשלישיות. אבל יחיד שכבר נתחייב בזימון ואינו מוצא אפילו שלושה, למחבר אסור לו לברך לבדו משום עוסק במצווה, שהרי יבטל את הזימון לגמרי.**
+- **EN** — **Those leaving for a mitzvah may split into groups of three. A diner already obligated in zimmun who cannot gather even three may not bless individually under the author’s ruling merely because they are pursuing another mitzvah, since that would forgo zimmun entirely.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלישי שהצטרף לאכילת שניים אף בסוף סעודתם, או שניים שבאו אצל אחד, חייבים בזימון ואסור לחלק. הרא״ש והשולחן ערוך דוחים את הדעה שצריכים להתחיל שלושתם יחד.**
+- **EN** — **A third person joining two even near the end, or two joining one, creates a zimmun obligation and prevents splitting. Rosh and the Shulchan Aruch reject the view requiring all three to begin together.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים קבועים והשלישי אוכל בלי קבע כגון בעמידה או בהליכה, רשאים להיפרד. שמש שאוכל כך נחשב קבוע כדרכו. הרמ״א מעדיף שיצטרפו, והמחבר מפרש שישב השלישי עמהם לזימון. כשכולם אוכלים מפוזרים באופן שאין צירוף, אין מזמנים כלל.**
+- **EN** — **Two established diners may separate if a third eats casually, such as standing or walking. For a server, that manner counts as regular participation. The Rema prefers joining anyway, which the author understands as having the third sit with them for zimmun. If everyone ate dispersed with no basis to join, they cannot make zimmun.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה מצטרפים כשאוכלים בשולחן אחד או בשולחנות קטנים סמוכים כדרך הקדמונים. האוכלים בנפרד, כל אחד בשולחן בפני עצמו, אינם מצטרפים אפילו בחדר אחד. צירוף חבורות שבסימן קצ״ה נידון כשכבר יש שלושה בכל חבורה.**
+- **EN** — **Three join when eating at a common table or close small tables as in the earlier practice. Diners separated at individual tables do not join even in one room. Joining two groups in Siman 195 concerns groups that already have three each.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוכבים שעצרו ואמרו שיאכלו, מצטרפים אף בלי לרדת ואף כשכל אחד אוכל מכיכרו. בהליכה או בפיזור בשדה אין מצטרפים אף מכיכר אחת. בעגלה עומדת מצטרפים, והמחבר אינו מצרף באוכלים כשהעגלה נוסעת. בספינה מצטרפים אף בתנועה, שהיא מקום קבע.**
+- **EN** — **Riders who stop and agree to eat may join without dismounting, even with separate loaves. Those eating in motion or dispersed in a field cannot join even if they share one loaf. Diners in a stationary wagon can join. The author excludes a moving wagon and allows a moving ship, which is an established place.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, ישבו שלושה ובירכו המוציא אינם נחלקים אף מכיכרות נפרדות וקודם שאכלו כזית. יש מצריכים כזית כשכל אחד אוכל מכיכרו. יש מתירים למי שגומר לפני האחרים לחלק אם לא התחילו יחד, והמחבר פוסק שלא להקל.**
+- **EN** — **For the Beit Yosef three who sat and blessed hamotzi cannot split even with separate loaves and before eating an olive’s bulk. Some require an olive’s bulk when each eats from their own loaf. Some allow a diner to leave early if the three did not begin together. The author rules against that leniency.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שנפרדו משלוש חבורות שחייבות בזימון והתחברו לפני שחבורותיהם זימנו, מזמנים יחד אף אם לא אכלו יחד עתה, כל עוד מברכים במקום הכשר לברכת המזון, כגון זוויות חדר אחד. אם זימנו עם חבורותיהם והמתינו עד הזן או ברכת הארץ כדעות, שוב אין מצטרפים אף אם אכלו עוד יחד. אף אם רק אחד כבר יצא, נשארו שניים ואין כאן זימון.**
+- **EN** — **Three who leave three groups obligated in zimmun and join before those groups make zimmun may make it together even without eating together again, so long as the location is valid for Birkat Hamazon, as among corners of one room. If they already joined their original groups’ zimmun and paused for the required portion, through Hazan or the land blessing depending on the view, they do not rejoin even if they eat together afterward. If even one already discharged the duty, the remaining two cannot make zimmun.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם חבורתו הראשונה של כל נפרד זימנה לעצמה אחר יציאתו, פרח חיובו אף שלא השתתף, בין שנשארו שלושה ובין שנשארו שניים והצטרף אליהם אדם אחר שאכל וזימן עמהם. שלושת הנפרדים אינם מזמנים יחד אף אם אכלו שוב.**
+- **EN** — **If each departing diner’s original group made zimmun on its own after the departure, the departing diner’s obligation lapsed even without participating. This applies whether three remained or two remained and a replacement ate and joined them. The three who left cannot make another zimmun together even if they ate again.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אחד משלושה אינו נפרד להצטרף לשניים אחרים, שמבטל את הזימון מן הנשארים. אחד מארבעה יכול להצטרף לשניים החייבים, שהרי שלושה נשארים.**
+- **EN** — **Initially one of three may not leave to join two others, because that deprives the original remaining diners of zimmun. One of four may join two obligated diners elsewhere because three remain.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א נהג שלא לזמן בבית נכרי מפני שאין שם קביעות או מחשש לשינוי נוסח ברכת בעל הבית. כמה גדולים מחייבים שם ומתייחסים בברכה לבעל הסעודה. כך פוסק המחבר למעשה באכסניה וביתר המקומות כשאוכלים בקביעות. באכילת עראי אין מזמנים.**
+- **EN** — **The Rema records a custom against zimmun in a non-Jewish home because the meal might not be established there or the words blessing the host might cause offense if changed. Several authorities require zimmun there and take the host’s blessing to refer to the provider of the meal. The author follows that practice at an inn and elsewhere when there is an established meal. Casual eating does not qualify.**
