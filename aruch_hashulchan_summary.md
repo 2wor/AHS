@@ -30916,3 +30916,36 @@
 
 - **HE** — במקומו של המחבר לא נהגו להקדים מנחה אף במנחה קטנה, שסומכים לעניין אכילה על קריאת השמש. כשאין זמן לשתיהן לפני הערב, למגן אברהם מתפלל מוסף, שלמנחה יש תשלומין. בשבת ויום טוב אין אומרים ברכו אחר קדיש אחרון, ובמקומו אף בחול לא נהגו.
 - **EN** — In the author’s community Minchah was not moved ahead even at Minchah Ketanah, since one may eat while relying on the attendant’s call to prayer. If daylight remains for only one prayer, Magen Avraham prioritizes Musaf since Minchah has a makeup prayer. Barechu after the last Kaddish is omitted on Shabbat and Yom Tov, and the author’s community omitted it on weekdays too.
+
+# Orach Chaim — סימן 287
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כבית הלל מותר לנחם אבלים ולבקר חולים בשבת, ובקושי התירו. מי שיכול לילך בחול אינו עושה יפה אם מייחד ביקורים אלו לשבת. הטרוד בחול ואינו יכול לילך רשאי.**
+- **EN** — **Beis Hillel permits comforting mourners and visiting the sick on Shabbat, though the permission was granted reluctantly. Someone who can visit on weekdays should not reserve these visits for Shabbat. A person unable to go on a weekday because of obligations may do so.**
+
+### טעם הדין / Rationale
+
+- **HE** — בית שמאי חוששים לצער ולזעקה בשבת. בית הלל מתירים משום גמילות חסדים והקלה מצערם.
+- **EN** — Beis Shammai is concerned about distress and crying out on Shabbat. Beis Hillel permits these acts of kindness because they relieve the other person’s distress.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המבקר חולה שאין בו סכנת היום מנחמו ואומר ״שבת היא מלזעוק ורפואה קרובה לבא״. הטור והשולחן ערוך מוסיפים כנוסח שבנא ״ורחמיו מרובין ושבתו בשלום״, והמנהג אצל המחבר כרמב״ם בנוסח הקצר. בסכנת היום מותר לזעוק ולהתחנן.**
+- **EN** — **When visiting someone in no immediate danger that day, offer comfort and say, “It is Shabbat, when we refrain from crying out, and healing is near.” Tur and Shulchan Aruch add Shevna’s words, “His mercy is abundant, and rest in peace.” The author’s custom follows Rambam’s shorter formula. When the danger is immediate, one may cry out in prayer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נוסחים התולים רחמים בכבוד שבת או כוללים את החולה עם חולי ישראל לזכות הרבים. במי שבירך נכון לומר ״שבת היא מלזעוק״ במקום בקשת רפואה של חול. המחבר תמה על המנהג לשלב בקשת רפואה שלמה כשאין סכנת היום.
+- **EN** — Other versions invoke Shabbat observance as grounds for mercy or include the patient among the sick of Israel to invoke the merit of the many. A communal blessing should use the Shabbat formula in place of the weekday healing request. The author questions the custom of combining it with a request for complete recovery when there is no immediate danger.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בניחום אבלים בשבת אפשר לדעת המחבר לומר ״המקום ינחמך בתוך״ כבימות החול. יש אומרים ״שבת היא מלנחם ונחמה קרובה לבא, ורחמיו מרובין ושבתו בשלום״. במקומו לא נהגו לנחם אבלים בשבת.**
+- **EN** — **The author considers the ordinary weekday consolation “May the Omnipresent comfort you among” acceptable on Shabbat. Some say “It is Shabbat, when we refrain from offering consolation, and comfort is near. His mercy is abundant, and rest in peace.” The author’s community did not visit mourners on Shabbat.**
