@@ -28532,3 +28532,40 @@
 
 - **HE** — **מי שלא התפלל, או שהתפלל של חול בלי שבת, יוצא לבית יוסף בשמיעת כל מעין שבע מהשליח. טוב לאומרה עמו. אם לא שמע לא יאמר בעצמו, אבל אם אמר עלתה לו. כן בשבת ויום טוב כשאמר של יום טוב ושכח שבת.**
 - **EN** — **For Beit Yosef, someone who did not pray, or prayed weekday without Shabbat, can fulfill the obligation by hearing the leader’s entire Me’ein Sheva. It is preferable to recite along. If unable to hear it, do not recite it independently, though it suffices after the fact. The same applies when a festival coincides with Shabbat and one said the festival Amidah without Shabbat.**
+
+# Orach Chaim — סימן 269
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — קידוש בבית הכנסת היה בשביל אורחים שאכלו בחדרים סמוכים, ונחשב אצלם במקום סעודה. תוספות, הרא״ש והטור אוסרים לקדש כשאין אורחים כאלה משום ברכה לבטלה.
+- **EN** — Synagogue Kiddush was originally for guests who ate in adjacent rooms, so it was Kiddush at the meal. Tosafot, Rosh and Tur forbid saying it without such guests because the blessing would be in vain.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לר״ן, רמב״ם ורשב״א זו תקנה קבועה שאינה בטלה בלי אורחים, כמעין שבע. הב״ח רואה בה מנהג בלבד והמחבר חולק על סמך לשון הגמרא והרשב״א. הרשב״א כבר הביא מחלוקת הגאונים והעיד שהורו להתיר.
+- **EN** — For Ran, Rambam and Rashba this was a standing enactment that survives without guests, like Me’ein Sheva. Bach treats it as custom alone, and the author disagrees based on the Gemara and Rashba. Rashba records a Geonic dispute and reports a permissive practice.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — רבינו יונה רואה תועלת בכך למי שאינו יודע לקדש, שלדעתו קידוש במקום סעודה מדרבנן. המחבר מעיר שלרוב הפוסקים יוצא מן התורה בתפילה וקידוש על הכוס מדרבנן, ולפי זה אין תועלת למי שכבר התפלל.
+- **EN** — Rabbeinu Yonah sees a benefit for someone unable to recite Kiddush because he considers the meal requirement rabbinic. The author notes that most authorities fulfill the biblical obligation in prayer and treat Kiddush over a cup as rabbinic, so synagogue Kiddush does not help someone who already prayed.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מעדיף שלא לקדש בבית הכנסת, וכן מנהג ארץ ישראל. באשכנז ובמנהג המחבר מקדשים בבתי כנסת ובתי מדרש, ובנוסח ספרד לא נהגו. המקדש עומד לכבוד הציבור אף שמקדשים בבית מיושב. יש המעמידים את כל הציבור, ואין זה מנהג המחבר. נותנים את היין לקטן כשאין שם סעודה.**
+- **EN** — **Beit Yosef prefers omitting Kiddush in synagogue, as in the Land of Israel. Ashkenaz and the author’s community say it in synagogues and study halls, while Nusach Sefard does not. The leader stands in honor of the congregation even if home Kiddush is said seated. Some require everyone to stand, which is not the author’s practice. Give the wine to a child if there is no meal there.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת את היין לקטן קודם קידושו, שאין מחנכים אותו להימנע מאכילה עד קידוש. יש נותנים לקטנים שלא הגיעו לחינוך, כנהוג, ולרשב״א דווקא למי שהגיע. אין קטן, גדול ישתה את כל הכוס ויסמוך על הסוברים שזה מקום סעודה. המקדש יכול לכוון אז לצאת ולחזור ולקדש לבני ביתו. מנהג לכבד נדבת יין לקידוש ולהבדלה.**
+- **EN** — **A child may drink before their own Kiddush, since training does not require withholding food until Kiddush. Some give a little to children below the age of training, as is customary, while Rashba gives it to those already of training age. With no child, an adult drinks the whole cup relying on the view that it qualifies as a meal. The leader may intend to fulfill Kiddush then and repeat it for the household. Donating wine for Kiddush and Havdalah is customarily honored.**
