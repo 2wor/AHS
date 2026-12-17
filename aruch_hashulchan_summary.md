@@ -28143,3 +28143,206 @@
 
 - **HE** — **מותר לתת מים בתוך העששית מערב שבת תחת השמן כדי להגביהו. לרמ״א מותר אף כשמתכוון לכיבוי, שהשמן מפריד וזו גרמא בלבד. המחבר מתיר גם מים בערב שבת בתוך הכלי שנר שעווה או חלב עומד בו, להבדיל מכלי נפרד תחת ניצוצות.**
 - **EN** — **One may put water beneath the oil in the lamp before Shabbat to raise the oil. Rema permits even if intending that it later go out, because the oil intervenes and makes it indirect. The author also permits putting water before Shabbat in the vessel holding a wax or tallow candle, distinguishing this from a separate vessel under sparks.**
+
+# Orach Chaim — סימן 266
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהחשיך לו בדרך וכיסו עמו מוסרו לנכרי, לכתחילה מבעוד יום ואף משחשיכה אם לא הספיק. התירו אמירה ומוקצה מחשש שבהול על ממונו ויישא בעצמו ארבע אמות ברשות הרבים.**
+- **EN** — **A traveler overtaken by Shabbat with a purse may give it to a non-Jew, preferably before dark and even afterward if there was no time. The Sages allowed the request and handling muktzeh lest concern for money lead the traveler to carry four amot in the public domain.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נותן לנכרי לשאת את הכיס אף בלי שכר אחרי שחשיכה. בתוך התחום יכול הנכרי להביאו לביתו ולהניחו. אם מוכרח לשבות בדרך, לא ייטלו חזרה עד מוצאי שבת, שהוא מוקצה.**
+- **EN** — **After dark give the purse to a non-Jew even unpaid. Within the techum they may bring it to the owner’s home and set it down. If the traveler must spend Shabbat on the road, do not take it back until Shabbat ends, because it is muktzeh.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מצריך להבטיח שכר כשמוסר מבעוד יום, כדי שהנכרי יעשה לצורך שכרו. משחשיכה אין לשכור, וההיתר למסור בלי שכר עומד בעינו.**
+- **EN** — **The author requires promising payment when the purse is handed over before dark, so the non-Jew acts for the compensation. After dark one may not hire, and the allowance to hand it over unpaid still applies.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים מסירת הכיס כשאין רשות הרבים גמורה, שאין חשש לאיסור תורה. המחבר מתיר משום שאמירה בכרמלית היא שבות דשבות במקום הפסד, וקלה מנשיאה בעצמו.**
+- **EN** — **Some forbid handing over the purse where there is no true public domain because no biblical prohibition is at stake. The author allows it because directing carrying in a karmelit is a double rabbinic restriction in a case of loss, lighter than carrying personally.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוטב למסור לנכרי מלהטעין על בהמתו שלו, שמצווה על שביתתה. בבהמה של נכרי, אף ששכרה, המחבר מעדיף להטעין עליה כדין שיתבאר, ששכירות אינה קונה. ייזהר ממחמר, האסור גם בבהמת נכרי.**
+- **EN** — **Handing the purse to a non-Jew is preferable to loading one’s own animal, which must rest. For a non-Jew’s animal, even if rented, the author prefers loading it in the permitted manner below because renting does not transfer ownership. Avoid driving it with the load, which is forbidden even with a non-Jew’s animal.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נכרי, מניח את הכיס על הבהמה אחר שעקרה את כל רגליה והתחילה ללכת, ונוטלו בעומדה ומחזיר בעודה הולכת. אין הבהמה עושה עקירה והנחה שלמות, ולכן הותר כאן מה שבבני אדם אסור מדרבנן.**
+- **EN** — **If no non-Jew is available, place the purse on the animal once it has lifted all its feet and is moving. Remove it when it stops and replace it while it walks. The animal does not perform both lifting and setting down. This method is permitted here though a comparable division by people is rabbinically forbidden.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משתמשים בהיתר הבהמה כשנכרי נאמן עמו, שמא לא ייזהר ותעשה הבהמה עקירה והנחה. לטור, שולחן ערוך ורשב״א די בנתינה כשהולכת, והרמב״ם מוסיף תנאי.**
+- **EN** — **Do not use the animal method if a trustworthy non-Jew is present, lest the traveler fail to prevent a complete lifting and setting down. Tur, Shulchan Aruch and Rashba suffice with loading while it is moving. Rambam adds a condition.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם נוטל את הכיס לפני עצירת הבהמה, ואינו מנהיגה אפילו בקול כשהכיס עליה. לרשב״א בלי עקירה והנחה אין מחמר אף אם מנהיגה. הבית יוסף מביא את איסור ההנהגה כיש אומרים.**
+- **EN** — **Rambam requires removing the purse before the animal stops and forbids directing it even by voice while loaded. Rashba permits directing it without both lifting and setting down. Beit Yosef cites the ban on directing as a secondary opinion.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שהנטילה לפני העצירה מוכחת מהשוואת הגמרא לחברו, שאילו כבר נעשתה הנחה לא היה היתר לכתחילה באדם. כשמבחין שהיא מאיטה כדי לעמוד ייטול.
+- **EN** — The author infers removal before stopping from the Gemara’s comparison to a person, since setting down before removal would make the method impermissible for a person. Remove the purse when the animal slows to stop.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — שביתת בהמתו שייכת בשל עצמו אף כשהיא נושאת בלי בעליה, וצריכה עקירה והנחה. למחבר בדעת הרמב״ם, מחמר הוא הנהגתה בעודה נושאת אף בלי עקירה והנחה. לרשב״א ולטור שני הדינים דורשים עקירה והנחה, ומחמר שייך גם בבהמה שאינה שלו.
+- **EN** — The duty to rest one’s own animal applies even when it carries without the owner, and requires lifting and setting down. The author reads Rambam as forbidding directing a laden animal even without both acts. Rashba and Tur require both and apply the ban on driving even to someone else’s animal.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוסע בעגלה עם עגלון נכרי סמוך לשקיעה, ירד, ישאיר חפציו בעגלה וילך ברגל בתוך התחום. בסוס של ישראל ימצא מקום שביתה קודם שקיעה. אם אי אפשר להישאר בדרך והגיע לידי כך, המחבר מציע להפקיר את הסוס ולהניחו ללכת מעצמו, ולבקש מנכרי להכניס את החפצים ולהתירו.**
+- **EN** — **A wagon traveler with a non-Jewish driver near sunset should dismount, leave belongings in the wagon and walk within the techum. With a Jew’s horse arrange a place to stop before sunset. If stranded and unable to remain on the road, the author suggests declaring the horse ownerless, letting it proceed on its own and asking a non-Jew to bring in the belongings and unharness it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היורד מרכבת סמוך לשבת יבקש מנכרי להוליך גם את המעות והשעון במקום שאסור לשאת, והוא ילך ברגל. יש לתכנן שלא להגיע לידי כך.
+- **EN** — Someone disembarking from a train near Shabbat should ask a non-Jew to bring belongings, including money and a watch where carrying is forbidden, and walk. Plan to avoid this situation.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מורה ללכת ברגל ולא לרכוב. יש שמעדיפים רכיבה כשנאלץ לצאת חוץ לתחום, משום שרגליו מעל עשרה, חי נושא את עצמו והאוכף טפל. במקום סכנת ליסטים או סכנה אחרת מותר לרכוב גם בתוך התחום.**
+- **EN** — **Rema directs walking instead of riding. Some prefer riding if forced beyond the techum because the rider’s feet are above ten tefachim, a living person carries themselves, and the saddle is subordinate. When robbers or another danger threaten, riding is permitted even inside the techum.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מבאר שלרמ״א רכיבה שבות וגם אינה מוציאה מדין תחומין. כשאין סכנה ילך ברגל ויסיר אוכף מבהמתו, שלא תישא אותו. בסכנה ירכב אם צריך למהר, שפיקוח נפש דוחה את האיסור.**
+- **EN** — **The author explains that for Rema riding is a rabbinic prohibition and does not avoid the techum. Without danger walk and remove the saddle so one’s animal will not carry it. In danger ride if needed to reach safety faster, since saving life overrides the prohibition.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עגלה הגבוהה מעצמה עשרה ורחבה ארבעה היא רשות היחיד. לפני שירד משחשיכה ישאיר את החפצים שבתוך בגדיו בעגלה. כשאין גובה עשרה ואין הגלגלים מצטרפים משום הרווח שמתחת, העגלה מקום פטור ככלי, ואף אם כרמלית מותר להוציא לכרמלית. סוס ועגלה של ישראל נשארים בדין שביתת בהמתו, ותקנת הפקר כדלעיל.**
+- **EN** — **A wagon itself ten tefachim high and four wide is a private domain. Before getting down after dark leave belongings from one’s clothes inside the wagon. If it lacks ten tefachim and the wheel height cannot join because of the gap below, the wagon as a vessel is an exempt place. Even if treated as a karmelit, transfer to another karmelit is allowed. A Jew’s horse and wagon remain subject to the animal-rest rule, with the ownerlessness method above.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היו עמו חמור וחרש, שוטה או קטן שבדיני חז״ל, מעדיף את החמור. בין חרש לשוטה או קטן לשוטה מעדיף שוטה, שאין בו דעת לפי סיווג זה. בין חרש לקטן יכול לתת למי שירצה, שהראשון בעל דעת חלקית והקטן עתיד לגדול.**
+- **EN** — **With a donkey and someone whom the Sages classify as a cheresh, a shoteh or a minor, prefer the donkey. Between a cheresh and a shoteh, or a minor and a shoteh, prefer the shoteh, classified here as lacking legal capacity. Between a cheresh and a minor either suffices, since the former has partial capacity and the latter will grow into full capacity.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לגאונים נותן לנושאים אלה כשהם בהליכה ונוטל בעצירתם, שלא יאכילם איסור בידיים. לרמב״ם ולרמ״א זה כשנותן אחרי שחשיכה. מבעוד יום מותר לתת כרגיל, שהמשכת ההליכה מעצמם. לרשב״א גם אז צריך לנהוג כך.**
+- **EN** — **The Geonim require loading these carriers while moving and removing the load when they stop, to avoid directly causing prohibited conduct. Rambam and Rema apply this after dark. Before dark one may hand it over normally and later movement is on their own. Rashba requires the method even then.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין אדם או בהמה, מוליך בעצמו פחות פחות מארבע אמות ועומד לנוח קודם השלמת כל ארבע. די בעמידה ואין צריך לישב. המחבר מצריך כן גם במקום שאין רשות הרבים גמורה. עצירה אינה מועילה בהכנסה לרשות היחיד. אין משתמש בהיתר זה כשיש דרך קודמת.**
+- **EN** — **If no person or animal is available, carry in stretches shorter than four amot and stop to rest before each four are completed. Standing suffices without sitting. The author requires this even where there is no true public domain. Stopping does not permit transfer into a private domain. Do not use this method when an earlier option exists.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההיתרים הם בכיסו ובחפציו, אף במעט ממון. מציאה שטרם באה לידו יניח, שאין חשש שיפרוץ בשביל מה שלא קנה. כבר זכה בה, דינה כממונו.**
+- **EN** — **These allowances apply to the traveler’s purse and belongings, even of little value. Leave a find not yet acquired, since one can leave what one does not own. An already acquired find follows the rules of one’s money.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם במציאה מועילה הולכה פחות פחות מארבע אמות, ולא שאר ההיתרים. הטור והשולחן ערוך לא הביאו כן. המחבר מביא תמיכה מלשון הגמרא ״המוצא כיס״, ומפרש שיוליכו למקום שמור בלי להכניס לרשות היחיד.**
+- **EN** — **Rambam allows moving a find in stretches of less than four amot, but the other allowances do not apply. Tur and Shulchan Aruch omit this. The author finds support in the Gemara’s wording “one who finds a purse,” and understands moving it to a safe place without entering a private domain.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שההיתר למי שסבר שיש עוד שהות והחשיך בדרך. מי שיצא מביתו סמוך לחשיכה ושכח והוציא לרשות הרבים קרוב למזיד ולא התירו לו. יצא הרבה קודם, מותר. ״המוצא כיס״ בגמרא הוא מוצא מציאה, ולא מוציא מביתו.**
+- **EN** — **Some limit the allowance to a traveler who thought there was time before dark. Someone leaving home just before dark and mistakenly carrying into the public domain was too close to deliberate conduct and cannot rely on these methods. If leaving much earlier, they are available. The Gemara’s purse case concerns finding it rather than taking it out of the house.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגיע לחצר שמורה, פורק כלים הניטלים בשבת. בכלים המוקצים מתיר את החבלים והשקים נופלים מעצמם. המחבר מסתפק אם בהגיעו לעירו יכול להגיע עד ביתו או שיפרוק כבר בחצר הראשונה המשתמרת.**
+- **EN** — **At a secure courtyard, unload items that can be moved on Shabbat. For muktzeh untie the ropes and let the sacks fall. The author is unsure whether in one’s own town one may proceed home or must unload at the first secure courtyard.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר היתר הנסיעה בכיס עד חצר שמורה אינו היתר להכניס לרשות היחיד. יפרוק אצל החצר וישמור או יעמיד שומר עד מוצאי שבת. דין ריצה עם חבילה שעל כתפו והשלכתה כלאחר יד אינו היתר מקביל לבהמתו.**
+- **EN** — **For the author, taking the purse as far as a secure courtyard does not permit bringing it into the private domain. Set it down outside and guard it or appoint a guard until Shabbat ends. The rule for running with a shoulder load and tossing it unusually does not apply in the same way to an animal.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התרת חבלי השקים על בהמה מותרת משום צער בעלי חיים, גם במשא העולה על חמש עשרה סאה. משא שבעגלה אינו מצער את הבהמה באותו אופן, ואין לפורקו כרגיל, אף אם אינו מוקצה.**
+- **EN** — **Unfastening sacks from an animal is permitted to prevent suffering even with a load exceeding fifteen se’ah. Load in a wagon does not burden the animal in the same way, and should normally be left until afterward even if movable.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלים שבירים שאינם מוקצה פורק ביד. לכלים מוקצים קטנים מניח כרים וכסתות ויכול להשמיטם. בגדולים שאין הכרים נשמטים, לא יניחם אלא יפרוק בנחת משום צער הבהמה, ועדיף בנכרי אם אפשר. מן העגלה לא יפרוק, אבל מחשש גניבה יכול להיעזר בנכרי.**
+- **EN** — **Unload fragile items that are not muktzeh by hand. For small fragile muktzeh items, put down cushions that can be withdrawn afterward. For heavy items that would trap the cushions, unload gently to spare the animal, preferably through a non-Jew if available. Do not unload from a wagon unless theft is feared, when a non-Jew may help.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החשיך ותפילין עליו בדרך או בבית מדרש שבשדה, יכסה אותן בידו עד שיגיע לביתו. כך מתירין להביאן דרך מלבוש שלא יניחן בביזיון.**
+- **EN** — **If dark overtakes someone wearing tefillin on the road or in an outlying study house, cover them with a hand until reaching home. The Sages allowed wearing them to safety rather than leaving them exposed to indignity.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החשיך כשחבילה על כתפו, רץ עד ביתו שלא יעצור לנוח ויעשה עקירה והנחה בשבת. בפתח ישליך את החבילה מאחורי כתפו בשינוי. עמידה לתקן את המשא אינה כעמידה לנוח. יש מתירים כך רק בחבילה כבדה שריצתו היכר, ויש מתירים גם בכיס או בהולכה פחות מארבע אמות בכל פעם.**
+- **EN** — **If Shabbat starts with a load on one’s shoulder, run home as a reminder not to stop and then perform lifting and setting down during Shabbat. At the door toss it backward over the shoulder in an unusual way. Pausing to adjust the load differs from stopping to rest. Some allow this only with a heavy load that makes running conspicuous. Others permit it for a purse as well, or allow carrying it in stretches shorter than four amot.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח כיס על גופו בשבת בבית, יכול ללכת לחדר ולהפילו שם. בשוק לרמ״א יתיר את חגורו ויניח לו ליפול ויבקש מנכרי לשמור, ולא יביא לביתו. היתר ריצה לכיס נאמר לדעת המחבר כשהחשיך בהליכתו מבעוד יום. מצא ארנק לא ייטול ולא יבקש מנכרי ליטול, ולרמב״ם יש היתר פחות פחות מארבע אמות.**
+- **EN** — **If one discovers a purse on one’s person at home, one may walk to a room and drop it there. In the street, Rema says to loosen the belt, let the purse fall and ask a non-Jew to guard it. Do not carry it home. The author limits the running allowance for a purse to a journey begun before dark. Do not pick up a found purse or ask a non-Jew to do so. Rambam allows movement in stretches shorter than four amot.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצא מעות בכיס בגדו במקום שאסור לטלטל, יבקש מנכרי להוציא ולהוליך. בלא נכרי ברשות הרבים ינער את הבגד שם. בכרמלית המחבר מתיר משום כבוד הבריות ללכת לביתו ולנער שם. לדעתו עדיף להיעזר בקטן, אף ברשות הרבים כשאי אפשר להשאירו, משום בהילות על ממונו. כיס תפור נידון בסימן ש״י.**
+- **EN** — **If money is discovered in a pocket where carrying is forbidden, ask a non-Jew to remove it and bring it home. Without one, shake the garment out in the public domain where one stands. In a karmelit the author permits proceeding home before shaking it out, for personal dignity. He prefers assistance from a child, even in the public domain if it cannot be left there, because of the concern for one’s money. A sewn-in pocket is discussed in Siman 310.**
