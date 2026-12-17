@@ -24286,3 +24286,33 @@
 
 - **HE** — **אין חוזר ומברך על ברקים ורעמים כל זמן שהעננים מכונסים והגשם נמשך. נתפזרו העננים, פסק הגשם וזרחה השמש, מברך על ברק ורעם שלאחר מכן כאירוע חדש. השומע רעם או רואה ברק בבית הכיסא יברך רק אם יכול לצאת ולברך תוך כדי דיבור. המחבר מעמיד כשנכנס לצורך אחר ויכול לצאת מיד.**
 - **EN** — **Do not repeat the blessing on thunder or lightning while the sky remains cloudy and the rain continues. If the clouds dispersed, the rain stopped and the sun came out, bless for later thunder and lightning as a new event. If one hears thunder or sees lightning in a privy, bless only if one can leave and bless within kedei dibbur. The author understands this of someone who entered for another purpose and can leave at once.**
+
+# Orach Chaim — סימן 228
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על הרים וגבעות יוצאי דופן בגובהם, ימים, נהרות גדולים ומפורסמים ומדברות מברך עושה מעשה בראשית. רבי יהודה קבע על הים הגדול ״שעשה את הים הגדול״, והגדרת ים זה מבוארת להלן.**
+- **EN** — **Say Oseh Ma’aseh Bereishit over exceptionally high mountains and hills, seas, major rivers and deserts. Rabbi Yehudah gives the Great Sea a distinct blessing, “Who made the Great Sea.” Its identity is discussed below.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מזכיר את ארבעת הנהרות שבתורה, כגון חידקל ופרת, במקום שמסלולם לא שונה בידי אדם. המחבר מפרש שהכוונה לנהרות גדולים כמותם, כגון וולגה, דנובה וריין, ומברך עליהם. הרים וגבעות צריכים להיות משונים וניכרת בהם גבורת הבורא.**
+- **EN** — **Beit Yosef mentions the four biblical rivers, such as the Tigris and Euphrates, at stretches where their course has not been altered by people. The author understands this to include similarly great rivers such as the Volga, Danube and Rhine, and requires blessing on them. Mountains and hills must be remarkable manifestations of the Creator’s power.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לבית יוסף הים הגדול הוא הים התיכון, שמפליגים בו לארץ ישראל ומצרים, מיפו עד מערב ספרד. יש מפרשים שהוא האוקיינוס המקיף את העולם, ולדעתם התורה קראה לתיכון ״הים הגדול״ ביחס לימים שסביב לארץ ישראל.
+- **EN** — Beit Yosef identifies the Great Sea as the Mediterranean, by which one sails to the Land of Israel and Egypt, from Jaffa to western Spain. Others identify it as the ocean encircling the land. On their view, the Torah calls the Mediterranean the Great Sea relative to the other seas near the Land of Israel.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר נוטה לבית יוסף, שהאוקיינוס נקרא ״מים״ והימים שבתוך היבשה נקראו ״ימים״, והתיכון הגדול שבהם. מאחר שהמפרשים נחלקו, למעשה מברך עושה מעשה בראשית הן על התיכון הן על האוקיינוס.**
+- **EN** — **The author favors Beit Yosef because the ocean is called “waters” and the bodies within the land are termed “seas,” among which he counts the Mediterranean as the greatest. Given the conflicting identifications, in practice say Oseh Ma’aseh Bereishit over both the Mediterranean and the ocean.**
