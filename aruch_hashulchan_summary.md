@@ -22520,3 +22520,54 @@
 
 - **HE** — **פירות מסוכרים שניכרים כפרי נשארים בהעץ אף כשהסוכר מכסה אותם. בספק ברכת דבר יברך שהכל. למחבר, כשאין הדין ברור לו, כן גם אם דעות השהכל במיעוט.**
 - **EN** — **Recognizable candied fruit retains ha’etz even if sugar covers it. When the proper blessing is uncertain, say shehakol. For the author, this applies when one cannot determine the ruling even if fewer authorities favor shehakol.**
+
+# Orach Chaim — סימן 205
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על ירקות מברכים בורא פרי האדמה כחכמים, ולא בורא מיני דשאים כרבי יהודה. במצוות מרובות פסקו כרבי יהודה לברך לכל מצווה בנפרד, שצריך לכל אחת מעין ברכתה.**
+- **EN** — **Vegetables take borei peri ha’adamah under the Sages’ ruling, rather than Rabbi Yehudah’s borei minei desha’im. With several mitzvot, the ruling does follow Rabbi Yehudah in saying each mitzvah’s own blessing.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת האדמה עצמה היא ברכה מיוחדת מול העץ ושאר ברכות. אין להוציא דשאים לבדם, שבאותה מידה אפשר להוציא זרעים, וכן בתוספתא נתנו ברכות נפרדות לזרעים, לדשאים ולירקות. להלכה מיני הירקות בכלל האדמה.
+- **EN** — Ha’adamah is already a distinct blessing alongside ha’etz and the others. There is no basis to set grasses apart by themselves, since seeds could be distinguished as well. The Tosefta indeed assigns distinct blessings to seeds, grasses and vegetables. In practice vegetables remain under ha’adamah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ירק, קטנית או פרי שדרכם חיים ומבושלים שומרים על ברכתם בשתי הצורות, וכן בכבוש כשהוא דרך אכילתם. קטניות יבשות חיות שאינן יפות לאכילה בשהכל. מלפפונים חיים או כבושים בהאדמה, ובבישול כשהוא לגריעותא שהכל. כרוב וסלק הרגילים מבושלים, חיים בשהכל ומבושלים בהאדמה. כרוב כבוש בהאדמה, וסלק שאינו ראוי בכבישה בלי בישול אינו נידון כן.**
+- **EN** — **Vegetables, legumes or fruit eaten both raw and cooked retain their blessing in both forms, and when pickled if normally eaten that way. Dry raw legumes unsuitable for normal eating take shehakol. Raw or pickled cucumbers take ha’adamah, and when cooking makes them inferior they take shehakol. Cabbage and beets ordinarily eaten cooked take shehakol raw and ha’adamah cooked. Pickled cabbage takes ha’adamah, unlike beet pickles that require cooking to be edible.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קישוא, סלק וכרוב הטובים בבישול מחיים, חיים בשהכל ומבושלים בהאדמה. שום וכרתי לטור ושולחן ערוך חיים בהאדמה ומבושלים בשהכל כשנגרעו בעצמם, אף אם הבשר שהוסיפו השביחם והבשר עיקר. כשמטגנים ירקות עם שומן ובשר והירק עיקר, האדמה. הב״ח מברך שהכל בשום וכרתי חיים שאינם ראויים כרגיל. בצל טוב חי בהאדמה. כרוב כבוש או מליח בהאדמה כשהוא טוב בצורתו.**
+- **EN** — **Squash, beets and cabbage that improve with cooking take shehakol raw and ha’adamah cooked. For the Tur and Shulchan Aruch, garlic and leeks take ha’adamah raw and shehakol when cooking worsens them on their own, even if added meat improves the dish and is primary. Vegetables fried with fat and meat still take ha’adamah when the vegetables are primary. The Bach assigns shehakol to raw garlic and leeks not normally palatable alone. Good raw onions take ha’adamah. Pickled or salted cabbage takes ha’adamah when good in that form.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ירקות וקטניות שחתכן או ריסקן ונשארו בגדר אוכל, ברכתם נשארת. סחט ירקות, פסקו הטור והשולחן ערוך שהכל. רבינו יחיאל מברך האדמה, והמחבר מכריע שהכל, שיוצא בה לכל הדעות.**
+- **EN** — **Vegetables and legumes that are cut or mashed retain their blessing so long as they remain food. For expressed vegetable liquid, Tur and Shulchan Aruch say shehakol. Rabbeinu Yechiel says ha’adamah. The author follows shehakol, which works for both opinions.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מי בישול ירק מקבלים ברכת הירק כשבושל בלא בשר. למעשה המחבר מצריך שבישלו לצורך המים כדעת הרמב״ם, ובלא טעם בשר, חומץ או משקה אחר. דוגמה היא ראסיל סלק המבושל בשביל המרק.**
+- **EN** — **For the Beit Yosef, vegetable cooking water takes the vegetable’s blessing if cooked without meat. In practice the author requires that it was prepared for the broth, following Rambam, and without the flavor of meat, vinegar or another beverage. Beet rassil cooked for its broth is an example.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפת חיה בשהכל, ומבושלת או כבושה בחומץ או חרדל בהאדמה, אף בבישול עם בשר כשהלפת עיקר. על ריבין הנאכלים חיים במקומו מברך האדמה. שומשמין טחונים בהאדמה לדעת המחבר, ויש אומרים שהכל. כוסמת מרוסקת בהאדמה, ואף במרק כוסמת מרובה. כשהמים רוב והכוסמת מעטה, שהכל. גריסים מחמשת המינים ברכתם מזונות.**
+- **EN** — **Raw turnip takes shehakol. Cooked turnip or turnip pickled with vinegar or mustard takes ha’adamah, even cooked with meat if the turnip remains primary. Local ribin customarily eaten raw take ha’adamah. For the author, ground sesame takes ha’adamah, although some say shehakol. Mashed buckwheat takes ha’adamah, as does soup substantial in buckwheat. When mainly water with little buckwheat, say shehakol. Groats from the five grains take mezonot.**

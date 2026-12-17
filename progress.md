@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 205
+- **Target:** Orach Chaim, Siman 206
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–204 passed editorial and structural review, totaling 2308 se’ifim.
+- **Review status:** Simanim 1–205 passed editorial and structural review, totaling 2315 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 205 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 206 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -473,3 +473,5 @@ Siman 202 is complete. All 45 se’ifim passed Hebrew source, bilingual, and str
 Siman 203 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the distinction between tree and ground produce, persistent branches, doubtful berries, and vegetables and spices in common preparations. Next is Orach Chaim 204:1.
 
 Siman 204 is complete. All 28 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled Shehakol categories, deterioration, wine dilution and extracts, drinking for thirst or medication, and primary and subordinate ingredients. Next is Orach Chaim 205:1.
+
+Siman 205 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the classification of vegetables, common raw and cooked preparations, extraction and broth, and ground seeds and grain. Next is Orach Chaim 206:1.
