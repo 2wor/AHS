@@ -21657,3 +21657,68 @@
 
 - **HE** — **מקצתם בבית ומקצתם בחוץ, מזמן היושב על המפתן ורואה את כולם מצרפם. על שתי החבורות לשמוע זימון בבירור, ואת ברכת המזון יכולים לברך לעצמם. אם רוצים לצאת בברכתו, ישמעו את כולה. יש מצריכים שישמעו את כל ברכת המזון בכל צירוף.**
 - **EN** — **If some eat inside and others outside, a leader sitting on the threshold who sees both sides can join them. Both groups must hear the zimmun distinctly. They may recite their own Birkat Hamazon. To fulfill it through the leader, they must hear it all. Some require listening to the entire Birkat Hamazon for any such combination.**
+
+# Orach Chaim — סימן 196
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האוכל טבל, מעשר ראשון שלא ניטלה תרומתו, או מעשר שני והקדש שלא נפדו אינו מצטרף לזימון. לרמב״ם אין מברכים תחילה או סוף על מאכל אסור, גם מדרבנן ובשוגג. על דמאי וכיוצא בו מברכים. המחבר מציע לכלול בבחינה זו בישולי נכרי וחלב שחלב נכרי מצד קולתם, ולא סתם יינם.**
+- **EN** — **Someone who ate untithed produce, first tithe whose terumah was not removed, or unredeemed second tithe or consecrated food cannot join zimmun. Rambam bars initial and after-blessings on forbidden food, even rabbinically forbidden food eaten unknowingly. Demai and comparable cases receive blessings. The author proposes including the relatively lenient categories of food cooked by a non-Jew and milk milked by a non-Jew, but excludes ordinary non-Jewish wine from that allowance.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לראב״ד ולרא״ש מברך תחילה וסוף משום שנהנה, אבל אינו מצטרף לזימון שאין קביעות לדבר אסור. לרמב״ם החידוש שאפילו כשאחר מברך ואין האוכל אלא מצטרף, אינו מצטרף.
+- **EN** — For Raavad and Rosh, one blesses before and after because there was enjoyment, but does not join zimmun because forbidden eating does not establish a meal group. For Rambam, the disqualification applies even when someone else leads and the person only joins the group.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף פוסק כרמב״ם שאין מברכים על איסור, ובתוספתא אין אף עונים אמן על ברכה זו. לדמאי היתר מפורש. אכל פת היתר עם בשר אסור, למחבר מברך על הפת לפניה ולאחריה.**
+- **EN** — **The Beit Yosef rules with Rambam that forbidden food receives no blessing. The Tosefta also forbids answering Amen to such a blessing and specifically permits blessings for demai. The author requires blessings before and after permitted bread eaten with forbidden meat.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הט״ז מצריך ברכה אחרונה באיסור שנודע רק אחר האכילה, כדין חולה האוכל איסור בסכנה. המחבר חולק בשוגג, שאכל איסור, ומברך בסכנה בלבד, שהתורה התירה את האכילה.**
+- **EN** — **The Taz requires an after-blessing if the prohibition became known only after eating, comparing it to forbidden food eaten in danger. The author rules that inadvertence does not make the food permissible. Eating required in danger receives a blessing because the Torah permits it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גזל חיטים וטחנן ואפאן, לבית יוסף אינו מברך תחילה או סוף אף שקנאן בשינוי, שאין מזכירים שם שמים על מה שעיקרו בעבירה. המגן אברהם מחמיר לברך ברכת המזון כשחיובה מן התורה, כי מדינא הלחם שלו ויש ספק.**
+- **EN** — **If someone stole wheat, ground it and baked it, the Beit Yosef bars an initial or after-blessing even if the change acquired it, because the act originates in wrongdoing. The Magen Avraham requires Birkat Hamazon when the biblical obligation applies, since the bread now belongs to the eater and the law is doubtful.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **די שאחד מן האוכלים יכול לאכול משל חברו. כהן האוכל תרומה עם ישראל האוכל חולין מצטרף, וכן אוכל פת נכרי עם הנזהרים, שהוא יכול לאכול משלהם. כששניהם אינם יכולים לאכול מלחם האחר, כגון כהן בתרומה הנמנע מפת נכרי וישראל האוכל פת נכרי, אינם מצטרפים.**
+- **EN** — **It suffices that one diner can eat the other’s food. A kohen eating terumah can join an Israelite eating ordinary food. One eating non-Jewish bread can join those who abstain because that person can eat their bread. If neither may eat the other’s bread, as with a kohen eating terumah who abstains from the other diner’s non-Jewish bread, they cannot join.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כששניים מן השלושה מודרים הנאה זה מזה, אינם מזמנים כל עוד לא הותר נדרם אם כל אחד אוכל מכיכרו. מכיכר בעל הבית מצטרפים לרמ״א. המחבר מבאר שסתם בעל הבית נותן לחם הרבה, ואין חשש שאחד מהנה לחברו במיעוט אכילתו כמו מקערה משותפת.**
+- **EN** — **If two of three are bound by vows barring benefit from each other, they cannot join while the vows stand if each eats their own loaf. The Rema allows them to join from the host’s loaf. The author presumes the host supplies ample bread, avoiding the concern that one benefits the other by eating less from a shared dish.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכל בשר ואוכל חלב מצטרפים, שהאוכל חלב יכול להצטרף לבשר בקינוח ובהדחה. כשאינו יכול לאכול בשר עתה, כגון קודם תשעה באב או אחר גבינה קשה שממתין עליה, אין מצטרפים. האפשרות לאכול פת משותפת אינה מספיקה כשהם מוכרחים להפריד את מאכליהם. לכתחילה בעל החלב מזמן, ומפני הכבוד אפשר לכבד את בעל הבשר.**
+- **EN** — **Meat and dairy diners can join because the dairy diner can clean and rinse the mouth and proceed to meat. They cannot join when that diner cannot eat meat at the time, such as before Tisha B’Av or after hard cheese that requires waiting. Potential access to shared bread does not suffice when their meals must remain separate. Prefer that the dairy diner lead, although the meat diner may be honored on grounds of precedence.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאכל פחות מכזית אינו מצטרף לזימון, אף לשיטה שמצרפת אוכל ירק לשלושה.**
+- **EN** — **Someone who ate less than an olive’s bulk cannot join zimmun, even under the view that allows a vegetable eater to complete three.**
