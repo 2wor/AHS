@@ -26572,3 +26572,33 @@
 
 - **HE** — **מצווה לייחד צורכי שבת כבר במשך השבוע. נכון להשחיז סכין, לנקות קורי עכביש ולטעום מן התבשילים בערב שבת לכבודה. ירבה בבשר, יין ומגדנות לפי יכולתו, ויכוון לכבוד שבת.**
 - **EN** — **It is a mitzvah to set things aside for Shabbat during the week. Sharpen the knife, clear away cobwebs and taste the cooked dishes on Friday in its honor. Provide generously for meat, wine and delicacies within one’s means, intending to honor Shabbat.**
+
+# Orach Chaim — סימן 251
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העושה מלאכה בערב שבת מן המנחה אינו רואה בה סימן ברכה. מזהירים אותו אבל אין מענישים. יש מתחילים חצי שעה אחר חצות, ולמעשה משעה תשיעית לפי מנחה קטנה.**
+- **EN** — **One who performs labor on Friday from Minchah time sees no blessing in that work. One is warned but not punished. Some start half an hour after midday, but the author’s ruling follows Minchah Ketanah, from nine hours into the day.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסחר וישיבה בחנות מותרים, וכן מלאכה עראית כגון איגרת שלומים. תיקון בגדיו וכליו לשבת מותר כל היום, ושל חברו בחינם. עני המשתמש בשכר לכבוד שבת מותר. כותב ספרים לעצמו בלימודו וחידושי תורה מותר. כתיבה לחבר בשכר אסורה כמלאכה.**
+- **EN** — **Trade and keeping a shop open are allowed, as is incidental work such as writing a friendly letter. One may mend clothing or articles for Shabbat all day, including someone else’s if unpaid. A poor person earning money for Shabbat may charge. Copying books for one’s own study and writing Torah insights are permitted, while writing for another for pay is prohibited as labor.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תספורת לכבוד שבת מותרת כל היום אף מאומן ישראל ובשכר, וכן נטילת ציפורניים. האריז״ל נמנע מתספורת אחר זמן מנחה לפני שהתפלל. יש מחמירים מחצות משום מלאכת ערב שבת, ואין המנהג כן. לרמ״א ימעט מלימודו להכין שבת, ואם אשתו מכינה אין לו למעט.**
+- **EN** — **Haircuts for Shabbat are permitted all day even by a paid Jewish professional, as is nail clipping. Arizal avoided a haircut after Minchah time before praying. Some are stringent about work from midday, which is not the common practice. Rema calls for reducing study to prepare for Shabbat. If one’s wife is preparing, the author says not to curtail study.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — בעבודה עד סמוך לשקיעה לימד המחבר זכות מצד דוחק הפרנסה, דין פועל העובד אצל בעל הבית, גמר מלאכה קיימת, או כשהנשים מכינות את השבת. ראוי לירא ה׳ להפסיק כתקנת חכמים.
+- **EN** — The author explains the practice of working until near sunset by financial need, the rule for an employee working for an employer, finishing a job already begun, or household preparations being done by women. A person who fears Hashem should stop as the Sages prescribed.

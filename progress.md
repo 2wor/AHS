@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 251
+- **Target:** Orach Chaim, Siman 252
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–250 passed editorial and structural review, totaling 2828 se’ifim.
+- **Review status:** Simanim 1–251 passed editorial and structural review, totaling 2832 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 251 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 252 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -573,3 +573,5 @@ Siman 248 is complete. All 15 se’ifim passed Hebrew source, bilingual, and str
 Siman 249 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled Friday travel, feast timing and appetite, mitzvah meals, public and private fasts, and food between Kiddush and the meal. Next is Orach Chaim 250:1.
 
 Siman 250 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked timing and intention for Shabbat preparations, personal participation, and preparing according to means. Next is Orach Chaim 251:1.
+
+Siman 251 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Friday work deadlines, temporary work and commerce, paid exceptions, and Shabbat preparations versus study. Next is Orach Chaim 252:1.
