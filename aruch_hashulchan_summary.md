@@ -29467,3 +29467,169 @@
 
 - **HE** — איש ואשה חייבים שלוש סעודות, אחת בלילה ושתיים ביום, כנגד שלוש פעמים ״היום״ בפרשת המן. בלילה ובבוקר צריך פת, ואף בשלישית עיקר הדין בפת ויש דעות. נאנס ולא אכל בלילה, יאכל שלוש ביום. לכתחילה יאכל בכל סעודה יותר מכביצה פת כדי שתהא קבע, ואם אינו יכול די בכזית ואף אז יסדר שולחנו.
 - **EN** — Men and women must eat three meals, one at night and two by day, corresponding to the three occurrences of “today” in the manna passage. Bread is required at night and in the morning. It is also the primary practice at the third meal, where opinions differ. If circumstances prevented the night meal, eat three by day. Ideally eat more than an egg’s volume of bread per meal so it is a regular meal. If unable, a kezayis suffices and one should still set the table.
+
+# Orach Chaim — סימן 275
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לעיין לאור נר שמן, כגון לפלות בגדיו, לבדוק ציצית, להבחין בין כלים דומים או לקרוא בספר, אף בעיון במחשבה בלי להוציא בפיו.**
+- **EN** — **Do not examine things closely by an oil lamp on Shabbat, such as checking clothes for lice, inspecting tzitzis, distinguishing similar utensils, or reading a book, even silently.**
+
+### טעם הדין / Rationale
+
+- **HE** — מחמת טרדת העיון עלול לשכוח ששבת ולהטות את הכלי להביא שמן אל הפתילה ולהרבות את האור, ונמצא מבעיר.
+- **EN** — Absorption may lead one to forget Shabbat and tilt the lamp to bring oil to the wick and increase the flame, thereby kindling.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בנר הקדום האור נחלש עם מיעוט השמן, והטייה החזירה את השמן אל הפתילה. המחבר מלמד זכות על הלומדים לפני מנורות הנפט שבמקומו, שפתילתן רחבה וקבועה באמצע תחת זכוכית, והאור אינו נחלש עד שיכלה הנפט, ואז אף הגבהת הפתילה אינה מועילה. המשנה ברורה הביא היתר זה משם מסגרת השולחן בשם כמה גדולים.
+- **EN** — In an older lamp the light weakened as the oil dropped, and tilting brought oil back to the wick. The author defends studying by his local kerosene lamps. Their broad central wick sits under glass and the light stays steady until the fuel runs out, at which point raising the wick does not help. Mishnah Berurah cites several authorities allowing this, through Misgeres Hashulchan.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האיסור לקרוא ביחיד חל אף כשהנר גבוה מאוד ואינו בהישג יד. שניים הקוראים יחד מותרים כשאחד יזכיר לחבירו. אדם חשוב שאין דרכו להטות אף בחול מותר. לרש״י בנפט שריחו רע אין חשש הטייה, ולרמב״ם פירוש אחר.**
+- **EN** — **The ban on reading alone applies even if the lamp is high beyond reach. Two reading together may do so when either will remind the other. A person of standing who never adjusts a lamp even on weekdays is permitted to read. Rashi excludes foul-smelling naphtha because one will avoid adjusting it. Rambam interprets the passage differently.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לט״ז לא חילקו חכמים בהבדלים שבאותו נר, אבל חילקו מצד האדם, כגון יחיד לעומת שניים או אדם חשוב. המחבר מעדיף את דברי הר״ן שלא חילקו בתוך מין אחד, אבל לא גזרו מין על מין אחר, ובכך מתבאר גם חילוק שמן ונפט לרש״י.
+- **EN** — Taz says the Sages did not distinguish between circumstances involving the same lamp, but distinguished among users, such as one reader versus two or a person of standing. The author prefers Ran’s broader explanation. The decree is uniform within a kind, but does not extend from one kind to another. This also explains Rashi’s distinction between oil and naphtha.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך אסור לעיין לאור הנר גם אם הוא גבוה עשר קומות, בעששית או בחור שבכותל, שלא חילקו חכמים. גדולים התירו בעששית נעולה במפתח, ויש אוסרים. לפי טעם ״לא פלוג״ המחבר אוסר אף בנעולה.**
+- **EN** — **Shulchan Aruch disallows close inspection by a lamp even ten floors up, in a lantern, or in a wall recess, since the Sages applied the decree uniformly. Some authorities allow a lantern locked with a key, and others disallow it. Under the uniform-decree rationale, the author disallows even a locked lantern.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שלרמב״ם הגובה אסור משום שיש חשש ממש שיעלה ויטה, ולפי זה מובן היתר נעולה. נטילת המפתח תזכיר לו שלשם כך נעל. בעששית או בחור שאפשר להטות אין היכר זה, ואם ההטייה באמת אינה אפשרית מותר לשיטה זו. מראה מתכת הקבועה בכותל שונה, שהיא עצמה יכולה לגלח.
+- **EN** — The author explains that Rambam prohibits a high lamp because one might actually climb and tilt it. This explains the permission where it is locked. Fetching the key reminds one of why it was locked. A lantern or recess that still allows tilting provides no such reminder. If adjustment is genuinely impossible, this approach permits use. A fixed metal mirror differs because the mirror itself can cut hair.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך אוסר לעיין אף לאור נר שעוה, ויש מתירים. חששו בנר שעוה שימחוט ראש הפתילה, שלדעת המחבר מרבה את האור ונחשב מבעיר, נוסף על כיבוי חלק הפתילה.**
+- **EN** — **Shulchan Aruch disallows close inspection even by a wax candle, while some permit it. The concern is that one might trim the wick, which the author considers kindling because it increases the light, in addition to extinguishing the removed portion.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין זו גזירת שעוה משום שמן. בסימן תקי״ד הזכירו כיבוי מפני שביום טוב אין איסור מבעיר בעניין הנידון, אבל בשבת שייך כאן גם מבעיר.
+- **EN** — Wax is not barred merely by extension from oil. Siman 514 discusses extinguishing because kindling is permitted in the Yom Tov case at issue. On Shabbat the increase in light also raises the kindling prohibition.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר חלב דינו כנר שעוה, ויש בו צד היתר נוסף משום הלכלוך והריח בידיים. נהגו ללמוד לפני נר חלב, וכל שכן נר חלב מוקשה שאין פתילתו נעשית אפר ואינו צריך מחיטה, שמותר לכתחילה ללמוד ולעשות לפניו תשמיש מותר.**
+- **EN** — **Tallow candles follow wax candles, with a further basis for leniency because trimming dirties the fingers and leaves a bad smell. The custom allows study by tallow. All the more, hardened tallow candles whose wicks do not form ash and need no trimming may be used initially to study or perform otherwise permitted tasks.**
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז, המגן אברהם והאליה רבה מקילים במחיטה מפני שכיבוי שלא לשם פחמים הוא מלאכה שאינה צריכה לגופה ואין גוזרים משום איסור דרבנן זה. המחבר מקשה משום מבעיר, ומציע שלדעתם אין תוספת אש אלא סילוק מה שמסתיר את האור.
+- **EN** — Taz, Magen Avraham and Eliyah Rabbah are lenient because extinguishing without seeking charcoal is a labor not needed for its usual purpose, and they do not extend the decree on account of this rabbinic prohibition. The author questions this because of kindling. He suggests they may understand trimming as merely removing what obscured the existing light.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים הקוראים בעניין אחד מותרים אף בשני ספרים, ויש אוסרים בשני ספרים אף בעניין אחד. בשני עניינים אסור אף בספר אחד. אין אומרים פיוטי מערבית של יום טוב שחל בשבת כל אחד מתוך מחזורו, אף בבית הכנסת מרובה אנשים. תפילה השגורה בפיו מותרת מסידור אפילו ביחיד.**
+- **EN** — **Two may read the same subject even from separate books, though some disallow separate books even for one subject. Two different subjects are prohibited even in a single book. The custom omits Yom Tov Maariv piyyutim when Yom Tov falls on Shabbat, since each person reads independently, even in a crowded synagogue. Familiar prayers may be read from a siddur even alone.**
+
+### טעם הדין / Rationale
+
+- **HE** — ההיתר בשניים מבוסס על כך שכל אחד משגיח ויזכיר לחבירו. העוסק בעניין אחר, או לדעה המחמירה בספר אחר, אינו משגיח עליו. תפילה רגילה בפיו אינה צריכה עיון שיביא להטייה.
+- **EN** — The permission rests on each person noticing and reminding the other. Someone occupied with another subject, or in the stricter view another book, does not watch the other person. Familiar prayer requires no close inspection likely to lead to adjusting the lamp.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשאר עיון, כגון פליית בגדים והבחנת כלים, שני עוסקים אסורים אף באותו בגד. אם אחר יושב פנוי סמוך ומשגיח שלא יטה, מותר גם בשאר עיון וכל שכן בקריאה. יכול לבקש מאשתו להשגיח. לדעת המחבר אינו סומך על קטן אף שהבטיח לשמור, וכל שכן על נכרי.**
+- **EN** — **For other close inspection, such as removing lice or distinguishing utensils, two working people may not rely on each other, even if working on the same garment. If another person nearby is free to watch and prevent adjusting the lamp, both inspection and reading are permitted. One may ask one’s wife to watch. The author does not rely on a minor even if the child promises to watch, and all the more so does not rely on a non-Jew.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאדם חשוב שברור שאין דרכו להטות בחול, הטור והשולחן ערוך מתירים. מי שמשים עצמו כהדיוט בדברי תורה, כרבי ישמעאל בן אלישע, אסור לפי הגמרא. לט״ז אין לסמוך על חשיבותו בסתם.**
+- **EN** — **Tur and Shulchan Aruch permit a person of standing who clearly does not adjust a lamp on weekdays. The Talmud excludes a person who acts like a layperson when absorbed in Torah, as Rabbi Yishmael ben Elisha did. Taz requires evidence of the weekday habit and does not assume it based on status.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם השמיט את ההיתר. המחבר מציע שמא תלמידי חכמים בכלל חשש זה, או שאי אפשר לקבוע בבירור למי אין דרך להטות.
+- **EN** — Rambam omits the allowance. The author suggests that Torah scholars may all be subject to this concern, or that it is impracticable to establish with certainty whose habit excludes adjusting the lamp.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליד מדורה אסור לקרוא אף בעשרה, בין שרחוקים ובין שסמוכים, שאין מרגישים כשאחד מבעיר או חותה בקצה האוד שלידו. מותר לשבת להתחמם אף סמוך לאודים, ולדעת המחבר מותר לקרוא כשאחר יושב פנוי ומשגיח עליו.**
+- **EN** — **Reading by a fire is prohibited even for ten people, whether spread out or close together, since they may miss someone tending the nearby end of a log or stirring it. Sitting to warm oneself is permitted even near the logs. The author permits reading with a dedicated watcher.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הט״ז מחמיר בישיבה להתחמם סמוך לאודים, והתוספת שבת מחמיר גם במשגיח במדורה. המחבר דוחה את החומרות, שלחימום אין צריך להוסיף אור, ומשגיח פנוי שונה מקורא נוסף.
+- **EN** — Taz forbids sitting close to the logs even to warm oneself, and Tosefes Shabbat disallows relying on a watcher at a fire. The author rejects these restrictions. Warming oneself does not require more light, and a dedicated watcher differs from another reader.
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם לא הביא דין מדורה. המחבר מציע שהוא פירש את איסור המדורה כתירוץ חלופי לברייתא האוסרת בשניים, ולא כתוספת להבחנה בין שניים בעניין אחד לשני עניינים. לפי זה העדיף את תירוץ הגמרא הראשון ולא הביא איסור מדורה נפרד.
+- **EN** — Rambam omits the rule about a fire. The author suggests he read it as an alternative explanation of the baraita prohibiting two readers, instead of an additional rule alongside the distinction between one and two subjects. On that reading, Rambam followed the first Talmudic answer and did not codify a separate fire rule.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תינוקות קוראים לאור הנר מפני אימת רבם. לרמב״ם ולטור דווקא בפני הרב, ולרשב״א ולשון השולחן ערוך אף שלא בפניו. מותר לקרוא ״במה מדליקין״, שדיני ההדלקה עצמם מזכירים שלא להטות. שאר דיני שבת או זמירות שאינן שגורות אסור לקרוא.**
+- **EN** — **Children may read by lamplight out of deference to their teacher. Rambam and Tur require the teacher’s presence. Rashba and the wording of Shulchan Aruch permit it even in the teacher’s absence. One may read Bameh Madlikin because its lighting laws themselves warn against adjusting the lamp. Other Shabbat laws and unfamiliar zemiros do not allow reading by the lamp.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בליל יום הכיפורים מותר להתפלל מתוך מחזור לאור הנר מפני אימת היום בשעת תפילה. אחר התפילה לימוד מספר אסור כבכל שבת. בליל פסח שחל בשבת מותר לקרוא הגדה לאור הנר, שראשי פרקיה שגורים בפי הכל.
+- **EN** — On Yom Kippur night one may pray from a machzor by the lamp because the solemnity of the day is felt during prayer. After prayer, studying from a book follows the ordinary Shabbat prohibition. On Seder night that falls on Shabbat one may read the Haggadah by lamplight, because its outlines are familiar to all.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלמד רשאי לבדוק לאור הנר מהיכן יקראו התלמידים, לראות בספר ראשי הפרשיות ולומר את ההמשך שהוא יודע בעל פה. כן בכל דבר שהוא בקי בו, כגון משנה או גמרא, רשאי להסתכל מעט במקום הנצרך ואף להוציא אותו בפיו.**
+- **EN** — **A teacher may use lamplight to find the students’ place, check the opening of the passage in the book and recite the rest from memory. Likewise anyone familiar with the material, such as a Mishnah or Gemara passage, may consult the book briefly as needed and even read that part aloud.**
+
+### טעם הדין / Rationale
+
+- **HE** — עיון מועט לסירוגין אינו מטרידו להשכיח שבת ולהביאו להטייה.
+- **EN** — An occasional brief look does not absorb him enough to forget Shabbat and adjust the lamp.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להבחין לאור הנר בין כלים או בגדים דומים הטעונים עיון, אפילו בין בגדיו לבגדי אשתו. לרמב״ם שמש שאינו קבוע אסור לבדוק כוסות וקערות בשמן זית ואף בנפט שאורו רב, שאינו מכיר את הכלים. שמש קבוע מותר, ובשמן זית אין מורים לו היתר שמא יסתפק מהשמן.**
+- **EN** — **Do not distinguish similar utensils or garments by lamplight when they require scrutiny, even one’s own clothes from one’s wife’s. Rambam forbids a new attendant to inspect cups and bowls by olive oil or bright naphtha because he does not know the utensils. A regular attendant may inspect them, but should not be instructed that he may do so by olive oil, lest he take some of the oil.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י בנפט מותר לכל שמש מפני ריחו. בשמן אסור לשמש קבוע, המדקדק מאימת הבעלים, ולשמש ארעי מותר אם עושה מעצמו ואין מורים לו כן. לתוספות, לרי״ף ולרא״ש גם בנפט מותר לכולם, מפני אורו וריחו, אבל בשמן הארעי אסור מפני שמדקדק כדי שיקבעוהו, והקבוע מותר מעצמו ואין מורים לו. לרמב״ם ״אינו קבוע״ הוא השמש החדש שטרם הכיר את הכלים.**
+- **EN** — **Rashi permits all attendants to inspect by naphtha because of its smell. With oil he prohibits the regular attendant, who scrutinizes out of deference to the employer. The occasional attendant may inspect on his own, but should not be instructed to do so. Tosafos, Rif and Rosh likewise permit naphtha because of its brightness and smell. With oil they prohibit the occasional servant, who scrutinizes to earn a permanent position, and permit the regular one to act on his own without instructing him. Rambam reads “not regular” as a new employee unfamiliar with the utensils.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השמש מתקרב לנר ביותר, ולכן חששו שמא יסתפק מהשמן. הקילו לראות מה שבתוך כוס וקערה מפני הנקיות והסכנה או מפני קוצר העיון. לטעם הנקיות אפשר לברור ירק מפסולת בשעת אכילה, כדין בורר אוכל לאלתר. הרמ״א מביא מנהג לכסות הקטנים שלא יהיו ערומים בפני הנרות משום ביזוי מצוה, ונזכר גם חשש סכנה.
+- **EN** — The concern that the attendant may take oil reflects how close he comes to the lamp. Looking at what is in a cup or bowl is permitted for cleanliness and safety, or because it takes only a moment. The cleanliness rationale also permits taking edible greens from waste at mealtime under the rule allowing selection of food for immediate eating. Rema records covering small children so they are not naked before the lights, out of respect for the mitzvah. The author also notes a danger.

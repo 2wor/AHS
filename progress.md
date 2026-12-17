@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 275
+- **Target:** Orach Chaim, Siman 276
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–274 passed editorial and structural review, totaling 3179 se’ifim.
+- **Review status:** Simanim 1–275 passed editorial and structural review, totaling 3196 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 275 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 276 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -627,3 +627,5 @@ Siman 272 is complete. All 17 se’ifim passed Hebrew source, bilingual, and str
 Siman 273 is complete. All 10 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the location and timing of Kiddush, intent and mutual responsibility, what counts as a meal, and the role of candlelight. Next is Orach Chaim 274:1.
 
 Siman 274 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the two-loaf obligation, the competing cutting customs, whole loaves, household participation and the three meals. Next is Orach Chaim 275:1.
+
+Siman 275 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled lamp types and adjustments, supervision and familiarity, the bonfire distinction, and inspection by an attendant. Next is Orach Chaim 276:1.
