@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 156
+- **Target:** Orach Chaim, Siman 157
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–155 passed editorial and structural review, totaling 1710 se’ifim.
+- **Review status:** Simanim 1–156 passed editorial and structural review, totaling 1727 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 156 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 157 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -371,3 +371,5 @@ Siman 153 is complete. All 47 se’ifim passed Hebrew source, bilingual, and str
 Siman 154 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled temporary prayer spaces, direct and indirect sacred use, relative sanctity, genizah, and express and customary conditions on use. Next is Orach Chaim 155:1.
 
 Siman 155 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the regular study obligation, provision for urgent departure, and the timing and rationale of morning bread. Next is Orach Chaim 156:1.
+
+Siman 156 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the division of study and livelihood, business honesty, obligations to others, the bounds of rebuke, harmful speech, confidentiality, and revenge and grudges. Next is Orach Chaim 157:1.

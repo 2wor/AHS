@@ -17501,3 +17501,199 @@
 
 - **HE** — חז״ל מנו שלוש עשרה תועלות בפת שחרית, ובהן הצלה מן החום ומן הקור, ואמרו שמבטלת שמונים ושלוש מחלות התלויות במרה. דרשו שבבוקר לאחר שמע ותפילה אוכלים פת במלח ושותים קיתון מים. הגבלת פת שחרית לתבואה הרחוקה מן היישוב באה מטעות בקריאת ״פותא״.
 - **EN** — The Sages attributed thirteen benefits to morning bread, including protection from heat and cold, and said it counteracts eighty-three ailments associated with the gall. Their scriptural reading describes eating bread with salt and drinking a jug of water after the morning Shema and prayer. The supposed requirement that the grain grow far from settled areas came from a misreading of “puta.”
+
+# Orach Chaim — סימן 156
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר הלימוד ילך לעסקיו. חייב אדם ללמד את בנו אומנות, ומי שאינו מלמדו כאילו מלמדו לסטות. מעלה גדולה להתפרנס מיגיע כפיו.**
+- **EN** — **After study, go about your livelihood. A parent must teach their son a trade. Failing to do so is likened to teaching him to stray. Earning one’s livelihood by one’s own work is a great virtue.**
+
+### טעם הדין / Rationale
+
+- **HE** — תורה בלא מלאכה סופה בטלה וגוררת עוון מחמת העניות. כמה תנאים ואמוראים עסקו במלאכה. במדרש, זכות אבות הצילה ממונו של יעקב ויגיע כפיו הציל את נפשו.
+- **EN** — Torah without work is liable to lapse and lead to sin through poverty. Some Tannaim and Amoraim practiced trades. The Midrash credits ancestral merit with saving Jacob’s property and his own labor with saving his life.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תלמיד חכם שעיקר עסקו בתורה עושה תורתו קבע ומלאכתו עראי, ולומד ביום ובלילה חוץ מן ההכרח לפרנסתו. בעל בית רגיל חייב לקבוע עתים לתורה, ועל כך נשאל בדין.**
+- **EN** — **A scholar whose principal occupation is Torah should make study regular and work occasional, studying day and night except as required to earn a livelihood. An ordinary householder must set regular times for Torah, for which they are held to account.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לגנוב, לגזול או להונות יהודי או אינו יהודי, וגניבה וגזילה מאינו יהודי בלאו מן התורה. משא ומתן באמונה מחייב גם הן ולאו של צדק, דיוק גמור בתיאור טיב הסחורה ומחירה, ודיבור בנחת בלי צעקה, חירוף וכעס.**
+- **EN** — **It is forbidden to steal, rob or defraud a Jew or non-Jew. Theft and robbery from a non-Jew violate a biblical prohibition. Honest dealing also requires keeping one’s word, complete truthfulness about the quality of goods and what they cost, and speaking calmly without shouting, insults or anger.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך נודע מסחרו לשם טוב, מאמינים לו ופרנסתו מזומנת.
+- **EN** — This earns the business a good reputation, builds trust and helps secure a livelihood.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במשא ומתן יימנע אף משבועת אמת, קלה או חמורה, וייזהר בהזכרת שם שמים לבטלה. ייזהר משותפות עם נכרי שמא יביאו לשבועה בשם עבודה זרה, משום ״לא ישמע על פיך״. יש מקילים בזמן הזה כשמתכוונים לבורא ומשתפים אחר בשבועתם, שאין בני נח מוזהרים על שיתוף בשבועה. מסחר בלא שותפות מותר לדברי הכול שלא ביום אידם.**
+- **EN** — **In business, avoid even a truthful oath, whether minor or grave, and take care not to invoke the Divine Name in vain. Avoid a partnership with a non-Jew if it might cause the partner to swear by an idol, violating “it shall not be heard through you.” Some are lenient in their times when the oath is directed to the Creator in association with another being, since non-Jews are not forbidden such association in an oath. All permit ordinary trade without partnership outside their religious festival day.**
+
+### טעם הדין / Rationale
+
+- **HE** — מיעוט שבועות מחזק את אמינות הדיבור. המדרש תולה חורבן אלף עיירות של ינאי בהרגל לשבוע באמת, ותולה סכנה בהזכרת השם בחינם.
+- **EN** — Avoiding oaths builds trust in one’s word. The Midrash attributes the destruction of a thousand towns under King Yannai to habitual truthful oaths and associates needless invocation of the Divine Name with danger.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדרך הישרה היא דרך המיצוע במידות, חוץ מגאווה שמתרחקים ממנה עד קצה השפלות. יתגבר בשכלו על טבעו, ירגיל עצמו לדרכי התורה, וילך בדרכי ה׳ ברחמים ובחנינה. ירבה בשתיקה וידבר בדברי תורה ומצווה, עסקיו והכרחיו.**
+- **EN** — **Follow the middle course in character traits, except that pride calls for the utmost humility. Use reason to master natural impulses, cultivate the ways of Torah, and follow Hashem’s ways in mercy and graciousness. Prefer silence and speak for Torah, mitzvot, business and other necessary matters.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוות עשה להידבק בחכמים ובתלמידיהם כדי ללמוד ממעשיהם. ישתדל לשאת בת תלמיד חכם ולהשיא בתו לתלמיד חכם, לאכול ולשתות עמו ולעשות לו עסק.**
+- **EN** — **It is a positive mitzvah to associate with scholars and their students to learn from their conduct. One should seek to marry a scholar’s daughter, marry one’s daughter to a scholar, share meals with a scholar and conduct business on a scholar’s behalf.**
+
+### טעם הדין / Rationale
+
+- **HE** — הדבק בחכמים כאילו דבק בשכינה.
+- **EN** — Associating with scholars is likened to cleaving to the Divine Presence.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה לאהוב כל אחד מישראל, לספר בשבחו ולחוס על ממונו ועל כבודו כעל שלו. המתכבד בקלונו אין לו חלק לעולם הבא. למחבר חייב להימנע מלהרע לו כשאין הפסד ממון, ואין המצווה מחייבת לחלוק את ממונו. רשע שאינו מקבל תוכחה מצווה לשנאותו. האר״י כתב לקבל מצוות אהבת הרֵע קודם התפילה.**
+- **EN** — **It is a mitzvah to love every fellow Jew, speak well of them and protect their property and dignity as one’s own. Gaining honor through another’s humiliation costs one a share in the World to Come. The author reads the commandment as requiring one to refrain from harming another where it entails no financial loss, without requiring one to share one’s wealth. It is a mitzvah to hate a wrongdoer who refuses rebuke. The Ari says to accept the mitzvah of loving one’s fellow before prayer.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אהבת הגר היא שתי מצוות, אהבת הרֵע ואהבת הגר. השונא ישראל בלבו עובר בלאו שאין בו מעשה ואין לוקים עליו. מי שנפגע יאמר לחברו במה פגע בו ולא ישטמנו בלבו. חזר וביקש מחילה, חייב למחול ולא להתאכזר.**
+- **EN** — **Loving a convert fulfills two commandments, love of one’s fellow and love of the convert. Harboring hatred of another Jew violates a prohibition without an act, so it carries no lashes. Someone wronged should tell the other person what they did and avoid harboring resentment. If the offender comes back and asks forgiveness, one must forgive without cruelty.**
+
+### טעם הדין / Rationale
+
+- **HE** — אברהם מחל לאבימלך על הרעה שעשה לו ואף התפלל בעדו.
+- **EN** — Abraham forgave Abimelech for the wrong he did and even prayed on his behalf.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה חברו חוטא או הולך בדרך רעה, יוכיחנו ביחידות בנחת ובלשון רכה, ויחזור להוכיח עד שינזוף בו לסמ״ג, ועד הכאה לרמב״ם. מי שיכול למחות ואינו מוחה נתפס בעוונם. בספק אם ישמעו חייב להוכיח.**
+- **EN** — **On seeing someone sin or take a harmful path, rebuke them in private, calmly and gently. Repeat until they rebuff the rebuker, for Semag, or strike the rebuker, for Rambam. One who can protest and fails to do so shares responsibility for the wrongdoing. If it is doubtful whether people will listen, one must speak.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ודאי לא יקבלו, בשוגגים טוב לשתוק כדי שלא יהיו מזידים. ליראים אף במזידים שאינם מקבלים נשאר חיוב העשה, ולסמ״ג חייב לשתוק גם בהם. המחבר מחיל את השתיקה ביתר שאת בזמנו עם ריבוי הכפירה, ואוסר להתווכח עם פוקר ישראל שמוסיף בכפירתו.
+- **EN** — If people certainly will not listen and are acting unwittingly, silence is preferable so they do not become deliberate offenders. For Yere’im, the positive duty remains even for deliberate offenders who certainly will not listen. For Semag, one must remain silent in that case too. The author applies silence all the more in his time given the spread of unbelief, and bars argument with a Jewish apostate who would become more entrenched.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להכלים בתוכחה, וכל שכן ברבים, בין גדול ובין קטן. אין לכנות אדם בשם שהוא בוש בו אף שרגיל בו. אין מלקות על הלאו, והמלבין פני חברו ברבים אין לו חלק לעולם הבא.**
+- **EN** — **Do not shame someone in rebuke, especially in public, whether adult or child. Do not use a name that embarrasses the person even if they are accustomed to it. The prohibition carries no lashes, and one who humiliates another in public has no share in the World to Come.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדברי שמים, אם לא שב מתוכחה בסתר, מכלימים ומפרסמים אותו בגלוי, ומחרפים, מבזים ומקללים אותו עד שיחזור למוטב, כדרך הנביאים.
+- **EN** — For offenses against Heaven, if private rebuke fails to bring repentance, the prophets’ practice permits exposing and shaming the offender publicly and reproaching, disgracing and cursing them until they mend their ways.
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי שנפגע מאדם הדיוט ביותר או שדעתו משובשת, ומחל בלבו בלא משטמה ובלא תוכחה, זו מידת חסידות. עיקר הקפדת התורה על שמירת השנאה.
+- **EN** — If someone wronged by a very ignorant or mentally disturbed person forgives inwardly without harboring resentment or offering rebuke, this is a pious practice. The Torah’s concern is retained resentment.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לענות אלמנה או יתום מאב או מאם, אף עשירים. ידבר עמם רכות, יכבדם ויחוס על ממונם יותר משלו. הקנטה, הכעסה, הכאבת לב, רידוי או איבוד ממונם, וכל שכן הכאה וקללה, בכלל הלאו. אין עליו מלקות, והתורה מפרשת עונש חרב ומבטיחה לשמוע את צעקתם.**
+- **EN** — **Do not mistreat a widow or child orphaned of either parent, even if wealthy. Speak gently, treat them with honor and guard their property more carefully than your own. Taunting, provoking, distressing, harsh treatment or wasting their property, and all the more striking or cursing them, violate the prohibition. It carries no lashes. The Torah expressly describes punishment by the sword and promises to hear their cries.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לייסר לצורך לימוד תורה או אומנות והדרכה לדרך ישרה, וגם אז בנחת וברחמים. דין יתום נמשך עד שיכול לדאוג לכל צרכיו בלי להישען על גדול.
+- **EN** — Corrective discipline is allowed for teaching Torah or a trade or guiding proper conduct, even then gently and compassionately. The child retains orphan status until able to meet all their needs without relying on an adult.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רכילות היא להעביר דברי זה לזה, אף דברי אמת. לשון הרע היא לספר בגנות חברו אף באמת. שקר בגנותו הוא הוצאת שם רע. כולם בכלל איסור רכילות. לרמב״ם לשון הרע חמורה מרכילות ולראב״ד להפך.**
+- **EN** — **Tale-bearing means passing one person’s remarks to another, even truthfully. Lashon hara is speaking disparagingly about another person, even truthfully. False disparagement is defamation. These fall under the prohibition against tale-bearing. Rambam ranks lashon hara as more severe than tale-bearing, and Raavad reverses the ranking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי התירו לשון הרע על בעלי מחלוקת, והמחבר מחיל זאת כל שכן על פוקרי התורה.
+- **EN** — The Yerushalmi permits lashon hara about instigators of strife. The author applies the allowance all the more to those who repudiate Torah.
+
+### טעם הדין / Rationale
+
+- **HE** — אין מלקות על הלאו, והוא גורם לשפיכות דמים, כמקרה דואג.
+- **EN** — The prohibition carries no lashes and can cause bloodshed, as in the case of Doeg.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רמיזה המביאה לגנות או שבח בפני שונאים הם אבק לשון הרע. לרשב״ם אין להרבות בשבח אף שלא בפני שונאים. גנאי בדרך שחוק או בהעמדת פנים שמדבר לתומו הוא לשון הרע גמור. אין לקבל לשון הרע, ואם רואה דברים ניכרים ראוי לחוש.**
+- **EN** — **Hints that invite disparagement and praise before enemies are indirect lashon hara. Rashbam bars excessive praise even when enemies are absent. Disparagement as a joke or under a pretense of innocence is outright lashon hara. Do not accept lashon hara, though observable indications warrant taking the possibility into account.**
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל השוו לשון הרע לעבודה זרה, גילוי עריות ושפיכות דמים ולכפירה בעיקר, ואמרו שפוגע באומר, בשומע המקבל ובמי שמדברים עליו, ובמקבל יותר מבאומר.
+- **EN** — The Sages compare lashon hara to idolatry, forbidden relations and bloodshed, and liken it to denying a fundamental tenet of faith. They say it harms the speaker, the accepting listener and the subject, and that the listener who accepts it is affected more severely than the speaker.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמירה בין בפניו בין שלא בפניו העלולה להתגלגל ולגרום נזק בגוף או בממון, צער או פחד, היא לשון הרע. נאמרה בסתם בפני שלושה, לרמב״ם אחד מהם יכול לחזור עליה בלי כוונה לפרסם יותר. ביקש שלא לספר, אסור לחזור עליה.**
+- **EN** — **Speech made in a person’s presence or absence that may spread and cause bodily or financial harm, distress or fear is lashon hara. Rambam allows one of three listeners to repeat an unrestricted statement made before them if they do not intend to spread it further. An express request for confidentiality bars repetition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המספר לחברו דבר, אין הלה רשאי לגלותו עד שיאמר לו ״לך אמור״. אסור לדור בשכונת בעלי לשון הרע וכל שכן לשבת עמהם ולשמוע דבריהם.
+- **EN** — When someone shares something with a friend, the friend may disclose it only upon receiving permission. Do not live among habitual speakers of lashon hara, and all the more do not sit with them and listen.
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם נחתם גזר דינם של ישראל במדבר על לשון הרע.
+- **EN** — Rambam attributes the final decree against Israel in the wilderness to lashon hara.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקימה ונטירה כל אחת בלאו שאין בו מלקות. מנע השאלה מפני שחברו לא השאיל לו, זו נקימה. השאיל והזכיר לחברו שלא השאיל לו, זו נטירה. ישאיל בלב שלם, בלי להזכיר, וימחה את השנאה מלבו.**
+- **EN** — **Revenge and bearing a grudge each violate a prohibition without lashes. Refusing a loan because the other person previously refused one is revenge. Lending while reminding the other person of the earlier refusal is bearing a grudge. Lend wholeheartedly without bringing it up, and clear the resentment from your heart.**
+
+### טעם הדין / Rationale
+
+- **HE** — הנטירה עשויה להביא לנקימה, ודרכי התורה שלום.
+- **EN** — A grudge can lead to revenge, and the Torah’s ways foster peace.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יאחז במידות טובות, יעביר על מידותיו ולא ישיב עלבון. הנשאל עצה ייתן עצה נכונה בעסק ששואלים עליו, משום ״לפני עור״.**
+- **EN** — **Cultivate good traits, let offenses pass and refrain from answering an insult. When asked for advice, give sound advice about the matter in question, under the prohibition against placing a stumbling block before the blind.**
+
+### טעם הדין / Rationale
+
+- **HE** — המעביר על מידותיו מעבירים לו על פשעיו. המדרש משבח מצווה קבועה העומדת לדורות.
+- **EN** — For one who lets offenses pass, transgressions are passed over. The Midrash praises a lasting mitzvah that stands for generations.
