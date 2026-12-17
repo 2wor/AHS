@@ -30274,3 +30274,186 @@
 
 - **HE** — הספרדים אומרים שיר של יום אחר שחרית, והמחבר מעדיף כן משום שבמוסף היה שיר אחר בסדר הזי״ו ל״ך, ותמה שלא נקבע שיר מוסף לשבת כבשאר מועדים. במנהג המחבר מתחילים בשחרית ״עם מקדשי שביעי״ ובמוסף ״ישמחו במלכותך״. הספרדים אומרים ״ישמחו״ גם בשחרית בלי ״זכר למעשה בראשית״, וטעמו לא נודע. אין שוחים בנשמת ב״לך לבדך אנחנו מודים״. עלינו והגבהת התורה שונים מפני שהם מחוץ לתפילה.
 - **EN** — Sephardim say the daily psalm after Shacharis, which the author prefers because Musaf had a different song under the HaZIV Lach order. He asks why Shabbat has no established Musaf song in the liturgy as the festivals do. In his rite Shacharis starts with Am Mekadshei Shevi’i and Musaf with Yismechu Bemalchuscha. Sephardim say Yismechu also at Shacharis but omit Zecher Lema’aseh Bereishis there, for a reason unknown to the author. Do not bow in Nishmas at Lecha Levadcha Anachnu Modim. Aleinu and the lifting of the Torah differ because they are outside the prayer itself.
+
+# Orach Chaim — סימן 282
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוציאים ספר תורה אחר שחרית, ועומדים עד שיונח על שולחן הקריאה. אומרים ״ויהי בנסוע״ ו״בריך שמיה״. אחר מוציא ומוסר לשליח ציבור לכבוד התורה. השליח ציבור פונה לעם ואומר ״שמע ישראל״ ו״אחד הוא אלקינו גדול אדוננו קדוש שמו״, והציבור עונה. בראש השנה וביום הכיפורים מוסיפים ״ונורא״, ובמסכת סופרים מוסיפים תמיד כנגד שלושה אבות ושלוש קדושות.**
+- **EN** — **Take out the Torah after Shacharis and stand until it rests on the reading table. Recite Vayehi Binsoa and Berich Shemei. Another person takes it out and hands it to the prayer leader as a mark of honor. Facing the congregation, the leader says Shema Yisrael and Echad Hu Elokeinu, Gadol Adoneinu Kadosh Shemo, and the congregation responds. On Rosh Hashanah and Yom Kippur add Venora. Masseches Soferim always adds it, corresponding to the three patriarchs and three expressions of holiness.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השליח ציבור פונה להיכל, שוחה מעט ואומר ״גדלו לה׳ אתי״. הציבור עונה ״לך ה׳ הגדולה״ ו״על הכל יתגדל״. מוליך לימין ומניח על השולחן. יש הולכים אחר הספר לכבודו בהוצאה ובהחזרה, ויש נמנעים משום יוהרא. אין לשנות מנהגנו בגלל שינויי סדר ופסוקים במסכת סופרים, כגון הגבהה קודם הקריאה.
+- **EN** — The leader turns to the ark, bows slightly and says Gadlu Lashem Iti. The congregation responds Lecha Hashem Hagedulah and Al Hakol Yisgadal. The leader takes the right-hand route and places the scroll on the table. Some escort the scroll out and back to honor it, while others refrain to avoid appearing ostentatious. Retain the local rite despite differences in Masseches Soferim, such as lifting the scroll before the reading.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משה תיקן לקרוא כל סדרה בשבתה ואין להחליף. יש נ״ד סדרות, ונ״ג שייכות לשבתות. ״וזאת הברכה״ מיוחדת לשמיני עצרת בארץ ישראל ולשמחת תורה בחוץ לארץ. לפי מספר השבתות הפנויות בשנה מחברים סדרות. לא קראו סדרה בשבתה, מצרפים אותה לקריאת השבת הבאה אף אם כבר יש בה שתיים.**
+- **EN** — **Moshe instituted reading each portion on its appointed Shabbat, and the order must be preserved. Of the fifty-four portions, fifty-three belong to Shabbat mornings. Vezos Haberachah is assigned to Shemini Atzeres in Eretz Yisrael and Simchas Torah outside it. Portions are paired according to the number of available Shabbat mornings. If a portion was missed, read it the following Shabbat along with that week’s reading, even if two portions are already assigned.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קריאת שבת שחרית מסתיימת בדיוק בסוף הסדרה, בלי להקדים או לאחר אף תיבה. העולים היחידים רשאים להפסיק גם במקום שאין פרשה פתוחה או סתומה, אך לא באמצע פסוק. מנחת שבת ושני וחמישי אינם בכלל חשבון השלמת התורה.**
+- **EN** — **The Shabbat morning reading ends exactly at the end of the weekly portion, without shifting even one word. Individual aliyos may end away from an open or closed paragraph break, but not in midverse. Shabbat Minchah and Monday and Thursday readings do not count toward completing the Torah.**
+
+### טעם הדין / Rationale
+
+- **HE** — אזהרת הזוהר שלא לערב פרשיות מכוונת לסיום קריאת הסדרה, שהרי יש סדרות שאין בהן די הפסקי פרשיות לשבעה. קריאות הביניים חוזרות ונקראות בשלמות בשבת. מנהג מערבא להשלים בשלוש שנים לא נתפשט, וחלוקת האזינו במקדש היתה לשירת הלויים.
+- **EN** — The Zohar’s warning against mixing portions refers to the end of the full weekly reading, since some portions lack enough paragraph breaks for seven aliyos. The interim readings are read again as part of the full Shabbat portion. The Western three-year cycle did not spread, and Ha’azinu was divided in the Temple for the Levites’ song.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת קוראים לפחות שבעה, ומותר להוסיף לצורך, ואין ההוספה מעלה לעצמה. לרש״י ולרמב״ם מוסיפים גם ביום טוב שאין בו ביטול מלאכה, ולר״ן רק בשבת שקדושתה מרובה, וכן המנהג במדינות המחבר חוץ משמחת תורה. המפטיר אינו בכלל המניין במנהג זה אף כשקורא פרשה אחרת ביום טוב.**
+- **EN** — **On Shabbat call at least seven readers. Extra aliyos may be added when needed, without inherent merit in adding. Rashi and Rambam allow additions on Yom Tov as well because work is already suspended. Ran permits them only on Shabbat because of its greater sanctity. The author’s local custom follows Ran except on Simchas Torah. Maftir does not count toward the ordinary total in this practice even when reading a separate Yom Tov passage.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל עולה מברך לפני קריאתו ואחריה. במשנה רק הפותח בירך תחילה והחותם בסוף. בגמרא חייבו כל אחד משום הנכנסים והיוצאים, שלא יסברו שאין ברכה לפניה או לאחריה. כשהקורא קורא לכולם, הברכות גם ניכרות כמעשה העלייה.**
+- **EN** — **Each person called recites a blessing before and after the reading. In Mishnaic times only the opening reader blessed before the reading and the last afterward. The Talmud requires both blessings for each, so late arrivals and early departures do not conclude that a blessing is absent. With a designated reader, the blessings also mark each person’s aliyah.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוב הפוסקים והמנהג מתירים להוסיף בשבת אף שכל עולה מברך. יש מגבילים לעשרה לבד המפטיר. נכון שלא להוסיף על שבעה כשאין צורך, כגון חתונה או ברית מילה.**
+- **EN** — **Most authorities and common practice permit extra Shabbat aliyos even though each recites blessings. Some limit the total to ten besides maftir. It is proper to keep to seven absent a need such as a wedding or circumcision.**
+
+### טעם הדין / Rationale
+
+- **HE** — התשב״ץ חשש לברכות שאינן צריכות כשמוסיפים. המחבר מציין שכבר בגמרא כל עולה בירך, ואף על פי כן הראשונים התירו להוסיף.
+- **EN** — Tashbetz was concerned that extra aliyos generate unnecessary blessings. The author notes that each person already recited their own blessings in Talmudic times, yet early authorities allowed additions.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב וביום הכיפורים שחלו בשבת מותר להוסיף גם לדעה שאין מוסיפים ביום טוב. יש מקפידים ביום הכיפורים שלא להוסיף משום שראשי הפרשיות מכוונים לכפרה. במקום מחלוקת אין למחות במוסיפים, שהדבר מותר בעיקר הדין.**
+- **EN** — **Even those who ordinarily disallow extra Yom Tov aliyos permit them on Yom Tov or Yom Kippur that falls on Shabbat. Some avoid them on Yom Kippur so as to keep the opening verses aligned with themes of atonement. Where pressing the custom would create a dispute, one should not object to additions because the underlying law permits them.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מותר לחזור ולקרוא לעולה נוסף מה שקרא הראשון עם ברכות. הרמ״א אוסר וכן המנהג חוץ משמחת תורה. בחתונה יש מקילים, וטוב להימנע אף כשיש חיובים רבים. אף למתירים אין החוזר נמנה בכלל שבעה.**
+- **EN** — **Shulchan Aruch permits repeating a passage for an additional aliyah with blessings. Rema prohibits it, and that is the custom except on Simchas Torah. Some are lenient at a wedding, but it is preferable to avoid repetition even when many have claims to an aliyah. Even on the permissive view the repeated reading does not count toward the seven.**
+
+### טעם הדין / Rationale
+
+- **HE** — מן הגמרא בתענית יש ראיה לאוסרים לחזור למפרע, וההיתר שנאמר שם היה כשאין דרך אחרת. לחשיבות העליות משמע בגמרא שהשלישי עיקר, ובזוהר ובפרי עץ חיים השישי עדיף.
+- **EN** — The Talmud in Taanis supports the prohibition on going back. The allowance there addressed a case with no workable alternative. The Talmud appears to accord distinction to the third aliyah, while the Zohar and Pri Etz Chaim prefer the sixth.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשה וקטן היודע למי מברכים יכולים להצטרף לשבעה מעיקר הדין, ואין כולם נשים או קטנים. חכמים אסרו לאשה לקרוא בציבור מפני כבוד הציבור. קטן אינו קורא להוציא את הציבור עד שיביא שתי שערות, ואינו עולה למניין שלושה.**
+- **EN** — **In principle a woman or a child who understands to Whom the blessing is addressed may join the seven, but they may not all be women or children. The Sages ruled against a woman reading in public because of congregational dignity. A boy may not read on behalf of others until showing two hairs as signs of maturity, and a child does not count toward the three aliyos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין כהן גדול, יש מתירים לקרוא לכהן קטן, אבל כשאין לוי אין נכון שיקרא הקטן שוב במקום לוי. יש מפקפקים משום שאינו כשר להקרבה. המחבר דוחה ראיה זו, שהקטן יבוא להקרבה ואוכל בקדשי קדשים, ואף כהן בעל מום עולה ראשון.
+- **EN** — If no adult kohen is present, some permit calling a minor kohen. If no levi is present, the minor should not also be called in the levi’s place. Some object because the minor cannot perform sacrificial service. The author rejects that proof, since the minor will become eligible and may eat the most sacred offerings, and a kohen with a physical blemish also goes first.
+
+## סעיף 10 / Se’if 10
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מעיקר הדין קטן מצטרף לשבעה כשאחרים גדולים, ולאריז״ל עולה רק לשביעי. המנהג להעלותו רק למפטיר, ולריב״ש בשם רבנו תם לא כשקורא לבדו חובת היום בספר שני. אינו עולה למניין שלושה וכן לא למנייני ראש חודש, יום טוב ויום הכיפורים. עבד מצטרף מדינא לשבעה, אך לרמ״א אינו עולה לכתחילה מפני כבוד הציבור כאשה. מי שאמו מישראל רשאי לעלות לכתחילה, וממזר רשאי לעלות.
+- **EN** — In principle a child joins the seven when the others are adults. Arizal allows a child only for the seventh aliyah. The custom uses a child only for maftir, and Rivash in the name of Rabbeinu Tam excludes a maftir solely responsible for reading the day’s obligation from a second scroll. A child does not count toward the three or toward the totals on Rosh Chodesh, Yom Tov or Yom Kippur. An enslaved person can technically join the seven, but Rema applies the same concern for congregational dignity that limits calling a woman. A person with a Jewish mother may be called initially, and a mamzer may be called.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך לקרוא בכיסוי ראש גמור ככובע או טלית, ולא בכיסוי קל בלבד. כשההכרח מביא לכך, אפשר לקרוא לעם הארץ נכבד ועשיר לפני תלמיד חכם לכבוד התורה, וסדר העליות בסימן קל״ז.**
+- **EN** — **One must read with a full head covering such as a hat or tallis. A token covering does not suffice. When circumstances require it, a prominent non-scholar of standing and wealth may be called before a Torah scholar as an honor to the Torah. See Siman 137 for the order of aliyos.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין המחבר רואה חיוב גמור לנשים לשמוע קריאת התורה בכל שבת. דברי מסכת סופרים מכוונים להדרכה שנכון לתרגם לנשים ולקטנים את הסדר וההפטרה להשריש יראת ה׳ ואהבתו.**
+- **EN** — **The author does not read the sources as strictly requiring women to hear the Torah reading every Shabbat. Masseches Soferim encourages translating and explaining the portion and haftarah to women and children to instill fear and love of Hashem.**
+
+### טעם הדין / Rationale
+
+- **HE** — נשים פטורות מתלמוד תורה והקריאה תלויה בזמן. צירופן לשבעה אפשר כברכת מצוה שהזמן גרמא, או מתקופת המשנה שלא כל עולה בירך, וברכות אלו אינן משום תלמוד תורה. הקהל הוא מצוה מיוחדת פעם בשבע שנים, שבה המלך קרא דברים המעוררים את האנשים, הנשים והטף.
+- **EN** — Women are exempt from the Torah study obligation, and the reading is time-bound. Their eligibility among the seven can be explained like blessings over time-bound mitzvos, or by the Mishnaic practice in which not every reader blessed. These blessings are not for Torah study itself. Hakhel is a distinct command once in seven years, when the king read exhortations to men, women and children.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסדרות מחוברות עולה הרביעי בסוף הראשונה ותחילת השנייה גם כשיש מוסיפים. שבעת העולים העיקריים מתחלקים בשווה בין הסדרות. ללבוש, אם מוסיפים עד עשרה, קוראים חמישה בכל סדרה, ואין המנהג כן.**
+- **EN** — **In a double portion, the fourth aliyah spans the end of the first and the beginning of the second, even with extra aliyos. The seven required aliyos are thus balanced between the portions. Levush divides ten aliyos five and five, but common practice still uses the fourth to join the portions.**
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר החשבון בשבעה, ולכן גם מפטיר אינו משנה אותו. כך נוהגים בויקהל ופקודי המחוברות אף כשמפטירים בקריאת אחת מארבע הפרשיות.
+- **EN** — The ordinary seven determine the division, so maftir does not change it. This is also the practice for Vayakhel–Pekudei when maftir reads one of the Four Parashiyos.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפטיר קורא תחילה בתורה עם ברכות לכבודה, ואחר כך בנביא בברכות. מעיקר הדין עולה למניין, אך נוהגים להוסיף אותו על המניין בשבת, יום טוב ויום הכיפורים שחרית ולומר קדיש לפניו. במנחת יום הכיפורים ובמנחת תשעה באב ותעניות ציבור שאין מוסיפים, השלישי מפטיר ואין אומרים קדיש קודם ההפטרה.**
+- **EN** — **Maftir first reads Torah with blessings in its honor, then reads from the Prophets with blessings. Under the primary law maftir can count toward the total. The practice on Shabbat, Yom Tov and Yom Kippur morning is to call maftir in addition and say Kaddish first. At Yom Kippur Minchah and Minchah on Tishah Be’Av and other public fasts, no extra aliyah is added. The third reader is maftir and no Kaddish precedes the haftarah.**
+
+### טעם הדין / Rationale
+
+- **HE** — בזמן הגזירה שלא לקרוא בתורה תיקנו כ״א פסוקי נביא כנגד שבעה עולים הקוראים שלושה כל אחד. אחר ביטולה הותירו את ההפטרה והקדימו תורה לכבודה. החזרה על פסוקי האחרון והקדיש מסמנים שמפטיר נפרד מן המניין.
+- **EN** — When a decree forbade Torah reading, twenty-one verses of the Prophets replaced seven aliyos of three verses each. The haftarah remained after the decree and Torah reading was placed before it to honor the Torah. Repeating the last reader’s verses and saying Kaddish mark maftir as separate from the count.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמוציאים שני ספרים מפטיר קורא בשני, ואומרים קדיש אחר השלמת מניין העולים בספר הראשון. בשלושה ספרים כשהשביעי בשני, כגון ראש חודש טבת או אדר שחל בשבת, אומרים קדיש לאחר הספר השני, קודם מפטיר.**
+- **EN** — **With two scrolls, maftir reads from the second and Kaddish follows the required aliyos in the first. With three scrolls when the seventh aliyah is in the second, as on Shabbat Rosh Chodesh Teves or Adar, say Kaddish after the second scroll, before maftir.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — בשבת רגילה מפטיר חוזר על הקריאה כדי להשלים תחילה את הסדרה, שאין לומר קדיש באמצעה, ואחר כך להראות שהושלם המניין. כשמפטיר קורא בפרשה אחרת, אפשר לומר קדיש לאחר מניין הקרואים, ואין מטריחים את הציבור לשמוע גם פרשה זו פעמיים. אף הקריאות שמדין הגמרא, כגון ראש חודש, חנוכה וארבע פרשיות, בכלל זה. מקום שיש לו מנהג אחר ינהג כמנהגו.
+- **EN** — On an ordinary Shabbat, maftir repeats part of the reading so that the full portion can be finished before Kaddish marks completion of the required aliyos. When maftir has a different passage, Kaddish can follow the required aliyos, and the congregation need not hear that passage twice. This includes Talmudically prescribed readings for Rosh Chodesh, Chanukah and the Four Parashiyos. Places with another custom may follow it.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א התיר לקטן לקרוא למפטיר במוספין ובארבע פרשיות, ויש חולקים. בפרשת זכור יש אוסרים משום שחיובה מן התורה. המתירים סומכים על הקורא הגדול המוציא את הציבור. במקומו של המחבר אין מעלים קטן למפטיר בכל ארבע הפרשיות, וכן נכון ואין לשנות. במקום שנהגו להעלות, צריך קטן המבין היטב את העניין.**
+- **EN** — **Rema permits calling a child as maftir for the Musaf passages and the Four Parashiyos. Other authorities disagree. Some forbid a child for Zachor because its obligation is from the Torah. The permissive view relies on the adult reader to fulfill the congregation’s obligation. In the author’s locale a child is not called for maftir on any of the Four Parashiyos, and he rules to retain that practice. Where children do receive maftir, the child must understand the subject well.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נמנעים גם ביום ראשון של שבועות שקוראים במרכבה, בשביעי של פסח בשירת דוד ובשבת שובה מפני התעוררות לתשובה.
+- **EN** — Some also avoid calling a child on the first day of Shavuos for the chariot reading, on the seventh day of Pesach for David’s song, and on Shabbat Shuvah because the haftarah calls the congregation to repentance.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם רק מי שכבר עלה יודע להפטיר ואמרו קדיש, יעלה אחד מהם שוב, אפילו השביעי, ויברך לפני הקריאה ואחריה. אם עדיין לא אמרו קדיש, יפטיר השביעי בלי לחזור לקרוא, ויאמרו קדיש אחר ההפטרה וברכותיה. עדיף להשיג מפטיר שלא עלה עדיין.**
+- **EN** — **If only someone already called can read the haftarah and Kaddish was already said, call one of the earlier readers again, even the seventh, with new blessings before and after. If Kaddish has not yet been said, the seventh reader reads the haftarah without repeating the Torah reading. Say Kaddish after the haftarah and its blessings. Preferably find a maftir who has not yet had an aliyah.**
+
+### טעם הדין / Rationale
+
+- **HE** — קדיש מפריד את הקריאה הקודמת מן ההפטרה. בלעדיו השביעי כבר קרא בתורה לפניה, וההפטרה מחוברת לתקנת קריאת התורה. הברכות חוזרות משום כבוד התורה בכל עלייה, אף כשעולה בשני בתי כנסת או כהן העולה מיד גם במקום לוי.
+- **EN** — Kaddish separates the prior Torah reading from the haftarah. Without it, the seventh reader has already read Torah before the haftarah, which forms part of the same enactment. Blessings honor the Torah on every aliyah, even for a person called in two synagogues or a kohen called immediately again in a levi’s place.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיים בטעות בשישי ואמר קדיש, קורא למפטיר וחוזר עמו על קריאת השישי, ועולה לשביעי מעיקר הדין. בשבת שחרית אם דילגו פסוק או אפילו תיבה, חוזרים וקוראים את הפסוק עם עוד שני פסוקים וברכות לפניה ולאחריה, אף לאחר הפטרה ומוסף ואפילו במנחה. בדילוג בשבת במנחה או בשני וחמישי אין חוזרים, שיקראו בשבת.**
+- **EN** — **If the portion was mistakenly finished with the sixth reader and Kaddish was said, repeat the sixth aliyah’s reading for maftir, who counts as the seventh under the primary law. If a verse or even a word was skipped on Shabbat morning, reread that verse with two others and blessings before and after, even after haftarah and Musaf or as late as Minchah. If the omission was at Shabbat Minchah or on Monday or Thursday, do not repeat, since it will be read on Shabbat.**
