@@ -4,11 +4,11 @@
 - **Primary repository:** `https://github.com/2wor/AHS`
 - **Current branch:** `antigravity/orach-chaim` (branched from `origin/main` at `5ac2dd1e0e46decb39fdb023f2ba2d4417a3a20c`)
 - **Isolated local worktree:** `/home/antigravity/2wor/AHS-antigravity`
-- **Current target:** Orach Chaim, Siman 520, Se’if 1 (pending drafting)
-- **Earliest unverified checkpoint within assigned range:** Orach Chaim 520:1
-- **Completed simanim:** Orach Chaim 242–519 (278 / 456 simanim)
-- **Verified se’ifim total:** 3,864 / 5,467 se’ifim
-- **Current session cumulative new se’ifim:** 576 / 1,500 (Session 6; planned clean stop at Siman 628 = 1,483/1,500)
+- **Current target:** Orach Chaim, Siman 521, Se’if 1 (pending drafting)
+- **Earliest unverified checkpoint within assigned range:** Orach Chaim 521:1
+- **Completed simanim:** Orach Chaim 242–520 (279 / 456 simanim)
+- **Verified se’ifim total:** 3,865 / 5,467 se’ifim
+- **Current session cumulative new se’ifim:** 577 / 1,500 (Session 6; planned clean stop at Siman 628 = 1,483/1,500)
 - **Last 100-se’if editorial consistency check:** Passed #40 (Session 6 Check #6) at 551 se’ifim (Simanim 510–517, 95 se’ifim: 58.0%–66.6% HE compression [combined 61.8%], 1.36–1.44 EN/HE parity [combined 1.39], 54.5%–64.3% R+C share [combined 59.4%]; 0 Shemos/attribution/formatting/cross-se’if defects, 100% SHA-256 parity; next check #41 due at <=651 se’ifim)
 - **Pending chapter-level QA:** None
 - **Canonical edition integration status:** Not yet integrated (integration into `aruch_hashulchan_summary.md` and `main` is owned by ChatGPT)
@@ -29,8 +29,8 @@
 
 ## Publication & backup status
 
-- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–519 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
-- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–519 verified identical (`main` untouched).
+- **Primary repository (`2wor/AHS`, branch `antigravity/orach-chaim`):** Simanim 242–520 published and verified (all SHAs recorded in `workstreams/antigravity/publication-ledger.json`).
+- **Backup repository (`2wor/AHS-backup`, branch `antigravity/orach-chaim`):** Verified existing, private (`isPrivate: true`), and authorized (`ADMIN`). Simanim 242–520 verified identical (`main` untouched).
 - **Publication failures:** None.
 
 ## Integration-ready material
@@ -313,6 +313,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0517.md` — Orach Chaim Siman 517 (5/5 se’ifim verified; SHA-256 `a7eed14a42264647bd4b63624d37b9734a7592eb2a67487416d223872992d547`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0518.md` — Orach Chaim Siman 518 (18/18 se’ifim verified; SHA-256 `85e659a1b11a2460fd36bb4404ef435af74c2fa3d0ad920d216497dc599f5370`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0519.md` — Orach Chaim Siman 519 (7/7 se’ifim verified; SHA-256 `d65db3375495a1faca771146a56298c23265ac30b4561e2230f27ee654daad4a`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0520.md` — Orach Chaim Siman 520 (1/1 se’ifim verified; SHA-256 `def80fea0228cab3697d533a6daee21bdafd457b0aedb2dbc8adaf1208c6d4d8`).
 
 ## Material source anomalies & open questions
 
@@ -662,8 +663,9 @@
 - **Siman 516 (5 se’ifim):** Completed, QA passed, published and verified (`ebb9d4c`). Cumulative Session 6: 546/1,500 (total workstream: 3,834/5,467; 275/456 simanim).
 - **Siman 517 (5 se’ifim):** Completed, QA passed, published and verified (`c2d5c11`). Consistency Check #40 (Session 6 Check #6) passed across Simanim 510–517 (95 se’ifim: 58.0%–66.6% HE [combined 61.8%], 1.36–1.44 EN/HE parity [combined 1.39], 54.5%–64.3% R+C [combined 59.4%]; 0 Shemos/attribution/formatting/cross-se’if defects, 100% SHA-256 parity; next check #41 due at <=651 se’ifim). Cumulative Session 6: 551/1,500 (total workstream: 3,839/5,467; 276/456 simanim).
 - **Siman 518 (18 se’ifim):** Completed, QA passed, published and verified (`fefee1a`). Cumulative Session 6: 569/1,500 (total workstream: 3,857/5,467; 277/456 simanim).
-- **Siman 519 (7 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 6: 576/1,500 (total workstream: 3,864/5,467; 278/456 simanim).
+- **Siman 519 (7 se’ifim):** Completed, QA passed, published and verified (`47a16d6`). Cumulative Session 6: 576/1,500 (total workstream: 3,864/5,467; 278/456 simanim).
+- **Siman 520 (1 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 6: 577/1,500 (total workstream: 3,865/5,467; 279/456 simanim).
 
 ## Exact next action
 
-Draft Orach Chaim, Siman 520, Se’if 1 (1 se’ifim in the authoritative export).
+Draft Orach Chaim, Siman 521, Se’if 1 (2 se’ifim in the authoritative export).
