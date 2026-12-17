@@ -7861,6 +7861,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 511,
+      "expected_source_seif_count": 12,
+      "completed_verified_seif_count": 12,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:511",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0511.md",
+      "output_sha256": "8eed187b77afdcce82e7d183cc459e4a7f47e9d2dc49548817ea2e596ce29d4d",
+      "source_he_words": 1495,
+      "kitzur_he_words": 930,
+      "he_compression_pct": 62.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "511:1 — Pinned Sefaria export prints מה שאמר ה'; edition normalizes Divine Names strictly to ה׳ / Hashem.",
+        "511:5 — Pinned Sefaria export contains typographical error אפילי (for אפילו); edition renders cleanly.",
+        "511:7 — Pinned Sefaria export prints beverage terms הטי״י והקאוו״א (tea and coffee); edition preserves and glosses both terms.",
+        "511:10 — Pinned Sefaria export prints quotation ellipses inside Rambam ch. 4:6 (תחת הפירות…, על האש…); edition preserves the operative content cleanly.",
+        "511:11 — Pinned Sefaria export prints tobacco/cigarette terms טאבא״ק, טיטו״ן, הפאפעראסי״ן; edition preserves and glosses all terms cleanly."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
