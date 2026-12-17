@@ -23984,3 +23984,78 @@
 
 - **HE** — **הולכים אחר המצב כעת. מברך על טובה אף כשחושש שתגרור רעה, כגון מציאה החושש שאנסים יבואו בעקבותיה, אלא אם הרעה ודאית. מברך דיין האמת על נזק ודאי גם כשתצמח ממנו טובה, כגון שטף שהזיק לשדה אך גם ישקה אותו. אם השטף לא הזיק, אין דיין האמת, ועל השקאה רגילה אין הטוב והמטיב. על כמה רעות שבאו או נשמעו כאחת מברך ברכה אחת, וכן על כמה טובות כאחת.**
 - **EN** — **Follow the present circumstances. Bless on good news even if one fears it may lead to harm, as when a find might attract extortionists, unless the harm is certain. Say Dayan Ha’emet on actual damage even if benefit will follow, as when flooding damages a field but also waters it. If it caused no damage, there is no Dayan Ha’emet, and ordinary irrigation does not warrant Hatov Vehameitiv. Say one blessing for several misfortunes that occurred or were heard together, and likewise for several pieces of good news together.**
+
+# Orach Chaim — סימן 223
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדין הברייתא בלידת זכר האב והאם מברכים הטוב והמטיב, שטובה היא לשניהם, אף אם האב שמע בעיר אחרת. לפי פשט דין זה אין חילוק אם קיימו פרייה ורבייה או כמה שמחים בפועל. בלידת נקבה לא תיקנו ברכה זו. המחבר מביא להלן טעם למנהג להקל. יש שכתב להשתחוות למזרח בברכה והמחבר אינו יודע טעמו.**
+- **EN** — **Under the baraita’s rule, at a boy’s birth both parents say Hatov Vehameitiv because the benefit is shared, even if the father only hears the news from another town. On its plain reading, it applies irrespective of whether they already fulfilled the mitzvah of procreation or how joyful they feel. This blessing was not instituted for a girl’s birth. The author goes on to explain the lenient practice. One authority advises bowing eastward at the blessing, for which the author knows no reason.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, אם האם מתה בלידה או האב מת לפני הלידה, ההורה החי מברך שהחיינו, שטובתו אינה משותפת. רבים נהגו להקל בברכות אלה. המחבר אינו מקבל שהברכה רשות, ומסביר שהרי״ף והרמב״ם השמיטו את הדין, ולכן אין להיכנס בספק ברכה בלידה סתם. לדעתו הברייתא מדברת במי שהתאווה במיוחד שייוולד לו בן, והבשורה מילאה את משאלתו, שמסתמא משותפת לאשתו.**
+- **EN** — **For Rema, if the mother died in childbirth or the father died before the birth, the surviving parent says Shehecheyanu because the benefit is no longer shared. Many follow a lenient practice with these blessings. The author rejects calling the blessing optional, and explains that Rif and Rambam omit the ruling, leaving doubt in an ordinary birth. He reads the baraita as a case where the father particularly longed for a son and received news that this wish, presumably shared by his wife, was fulfilled.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על מיתת קרוב שמתאבל עליו, ובכלל זה אביו, מברך דיין האמת בשם ומלכות. לכתחילה ראוי לברך גם במיתת תלמיד חכם או אדם כשר, והמנהג אז בלי שם ומלכות. קיבל ירושה חשובה, מברך אחר דיין האמת שהחיינו כשהוא יורש יחיד, והטוב והמטיב כשיש עוד יורש. אשתו ובניו הנהנים ממנו אינם שותפים בירושה. דין זה בכל ירושה ולא רק מן האב.**
+- **EN** — **When a relative for whom one mourns dies, including one’s father, say Dayan Ha’emet with Hashem’s name and kingship. It is proper to say it when a Torah scholar or upright person dies, while the custom in that case omits name and kingship. If one received a substantial inheritance, after Dayan Ha’emet say Shehecheyanu for sole inheritance or Hatov Vehameitiv if there is another heir. A spouse and children who benefit indirectly are not co-heirs. This applies to any inheritance.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על בית מגורים חדש או כלים חדשים המשמחים מברך שהחיינו בשם ומלכות. דין בית שווה בבנייה, קנייה, ירושה ומתנה, אבל אינו כולל בית תבן, בקר או אוצר שאין בו שמחה זו. אין נוהגים לברך שהחיינו על נישואין או נטיעת כרם.**
+- **EN** — **Say Shehecheyanu with Hashem’s name and kingship for a new dwelling or new possessions that bring joy. A home qualifies whether built, bought, inherited or received as a gift, while a hay shed, cattle shed or storehouse does not bring that kind of joy. The custom is to omit Shehecheyanu for marriage or planting a vineyard.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שבאירוסין טרם נגמרה השמחה, ובנישואין עצם הקניין כבר נעשה, ואף כשהם כאחד נשאר המנהג. בנטיעה אין היתר לפרי בשלוש שנות ערלה, וכשהותר כבר נגמר מעשה הנטיעה. בבית השימוש בא מיד בגמרו.
+- **EN** — The author suggests that betrothal is too early for the full joy and by marriage the acquisition has already taken place. The custom persists even where the two occur together. Vineyard fruit is forbidden during the first three years, and the planting is long past when it becomes permitted. A house is usable as soon as it is finished.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך שהחיינו על בית או כלי חדש לו אף אם היו לו דומים, ואף אם כבר קנה בעבר דוגמתו. הרמב״ם הזכיר מי שהיו לו כאלה ולא פירש את הקנייה החוזרת. מיד שנייה גם כן מברך אם החפץ חדש אצלו, אבל על חפץ שלו שמכר וקנה שוב אינו מברך. כשהחשיבות והשמחה אינן ברורות יש נמנעים מן הברכה.**
+- **EN** — **Say Shehecheyanu over a home or article new to its owner even if the owner already had a similar one or purchased one like it before. Rambam mentions prior ownership of a similar article without expressly discussing a repeat purchase. A secondhand article also qualifies if new to its owner. An item sold and later bought back does not. Some omit the blessing if its importance and the joy it brings are uncertain.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך בשעת הקניין אף קודם שימוש, שהשמחה בשעת הקנייה. אם הבית, הכלי או הבגד צריכים השלמה או תיקון, ימתין עד שייגמרו. כשלובש בגד חדש לצאת בו מברך מלביש ערומים, ושהחיינו קודמת.**
+- **EN** — **Say the blessing at acquisition even before use, since that is when the purchase brings joy. If the house, article or garment still needs finishing or repair, wait until it is ready. On putting on a new garment to go out, say Malbish Arumim, with Shehecheyanu preceding it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנה כלים לשימושו ולשימוש ביתו יחד, מברך הטוב והמטיב. על מתנה מברך כן לדעת הבית יוסף, שהיא טובה לנותן ולמקבל. קנה כלים לחוד לעצמו וכלים לחוד לביתו שגם הוא משתמש בהם, על שלו שהחיינו ועל של ביתו הטוב והמטיב.**
+- **EN** — **For articles acquired for shared household use, say Hatov Vehameitiv. Beit Yosef gives that blessing for a gift because both giver and recipient benefit. If one bought some articles for personal use and others for the household, which one also uses, say Shehecheyanu over the personal articles and Hatov Vehameitiv over the shared ones.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חשיבות הכלי או הבגד לפי האדם: בגד פשוט יכול לשמח עני כפי שבגד יקר משמח עשיר. לבית יוסף כדעת הרא״ש, גם חלוק וכיוצא בו תלוי באדם. לרמ״א המנהג שאף עני אינו מברך על חלוק, מנעלים וגרביים, שמתחדשים תדיר ואין בהם שמחת דבר הבא מזמן לזמן.**
+- **EN** — **The importance of a garment or article depends on its owner. A plain garment may bring a poor person as much joy as a costly one brings a wealthy person. Beit Yosef follows Rosh in applying that distinction even to an undershirt and similar items. Rema’s custom omits the blessing even for a poor person over undershirts, shoes and stockings, which are replaced too regularly to mark an occasional joy.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נחלקו אם מברכים על ספרים. אין מנהג לברך על סיום חיבור. אין מברכים על בניין בית הכנסת של רבים, אף שיש שהורו ששליח הציבור יברך הטוב והמטיב. המסיים כתיבת ספר תורה יש המברכים שהחיינו על המצווה, והוא נכון לדעת המחבר, אף שלא ידע אם המנהג כללי.
+- **EN** — Authorities dispute blessing on books. There is no custom to bless upon completing a written work. The author omits a blessing for building a communal synagogue, though some would have the prayer leader say Hatov Vehameitiv. Some say Shehecheyanu at the completion of writing a Torah scroll. The author considers this proper and is unsure how widespread it is.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לומר ללובש בגד חדש ״תבלה ותחדש״. רבים נמנעים מלומר זאת על מנעלים ובגדים מעור, מפני שחידושם מצריך מיתת בעל חיים אחר, אף שהרמ״א רואה טעם זה כחלש.**
+- **EN** — **The custom is to tell someone wearing a new garment, “May you wear it out and replace it.” Many omit this for leather shoes and clothes because replacing them entails another animal’s death, although Rema considers the reasoning weak.**
