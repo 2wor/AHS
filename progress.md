@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 198
+- **Target:** Orach Chaim, Siman 199
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–197 passed editorial and structural review, totaling 2211 se’ifim.
+- **Review status:** Simanim 1–198 passed editorial and structural review, totaling 2213 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 198 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 199 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -459,3 +459,5 @@ Siman 195 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 196 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled blessings on forbidden food, inadvertence and necessity, stolen food, mutually restricted diners and the minimum to join zimmun. Next is Orach Chaim 197:1.
 
 Siman 197 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked a late third diner, the difference between three and ten, qualifying amounts, personal after-blessings and choosing the leader. Next is Orach Chaim 198:1.
+
+Siman 198 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the response of someone who did not eat, whether the invitation or answer was heard, the ten-person form, and when drinking permits the regular response. Next is Orach Chaim 199:1.

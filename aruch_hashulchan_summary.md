@@ -21787,3 +21787,19 @@
 
 - **HE** — **לרמ״א, אם מקצתם שתו ומקצתם צמאים ולא שתו, עדיף שיברך מי ששתה, שיש אומרים שאין הצמא חייב מן התורה עד שישתה. אם שותה אכל רק כזית ואחר שבע בלא שתייה, השבע קודם לפי רוב הפוסקים. בדיעבד אין החילוקים מעכבים.**
 - **EN** — **For the Rema, if some drank and others remain thirsty without drinking, prefer a leader who drank because some consider the thirsty diner’s obligation only rabbinic. If the drinker ate only an olive’s bulk and another reached satiety without drinking, the latter precedes under most authorities. These preferences do not invalidate the blessing after the fact.**
+
+# Orach Chaim — סימן 198
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא אכל ושמע את המזמן אומר ״נברך שאכלנו משלו״, עונה ״ברוך ומבורך שמו תמיד לעולם ועד״. בעשרה מוסיף ״ברוך אלקינו ומבורך שמו תמיד לעולם ועד״.**
+- **EN** — **Someone who did not eat and hears the invitation Nevarech she’achalnu mishelo answers Barukh umevorakh shemo tamid le’olam va’ed. With ten add Elokeinu after Barukh.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמע רק את תשובת המסובים או את חזרת המברך, עונה אמן. למחבר עונה אמן פעם אחת בסוף חזרת המברך, ואף אם כבר ענה ״ברוך ומבורך״ להזמנה, ויש חולקים. אין חילוק בין מי שנכנס עתה למי שישב עמהם בלי לאכול. שתה מים או משקה אחר ולא בירך אחרונה, יכול לענות ״ברוך שאכלנו משלו״, ששתייה בכלל אכילה.**
+- **EN** — **Someone who hears only the diners’ answer or the leader’s repetition answers Amen. For the author, Amen is said once after the leader’s repetition, even by someone who already answered Barukh umevorakh to the invitation. Some disagree. The rules apply to a person entering then or sitting with the diners without eating. Someone who drank water or another beverage and has not said its after-blessing can answer Barukh she’achalnu mishelo because drinking counts as eating for the response.**
