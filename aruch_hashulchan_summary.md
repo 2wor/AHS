@@ -21803,3 +21803,43 @@
 
 - **HE** — **שמע רק את תשובת המסובים או את חזרת המברך, עונה אמן. למחבר עונה אמן פעם אחת בסוף חזרת המברך, ואף אם כבר ענה ״ברוך ומבורך״ להזמנה, ויש חולקים. אין חילוק בין מי שנכנס עתה למי שישב עמהם בלי לאכול. שתה מים או משקה אחר ולא בירך אחרונה, יכול לענות ״ברוך שאכלנו משלו״, ששתייה בכלל אכילה.**
 - **EN** — **Someone who hears only the diners’ answer or the leader’s repetition answers Amen. For the author, Amen is said once after the leader’s repetition, even by someone who already answered Barukh umevorakh to the invitation. Some disagree. The rules apply to a person entering then or sitting with the diners without eating. Someone who drank water or another beverage and has not said its after-blessing can answer Barukh she’achalnu mishelo because drinking counts as eating for the response.**
+
+# Orach Chaim — סימן 199
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמש שאכל כזית מצטרף אף בעמידה או בהליכה, שכך דרך קביעותו. עמי הארץ בזמננו מצטרפים כדי שלא יפרשו, כל שקוראים שמע ומניחים תפילין. מי שאינו קורא או מניח, ומין ואפיקורס, אינם מצטרפים. כותי מן השומרונים נידון בזמנו כנכרי. נכרי אינו מצטרף אף כשמברך לה׳, וגר שמל ולא טבל אינו מצטרף.**
+- **EN** — **A server who ate an olive’s bulk joins even while standing or moving, since that is the server’s usual way of eating. In the author’s time the unlearned are included to avoid alienating them if they recite Shema and wear tefillin. Those who omit either, and sectarians or heretics, are excluded. Samaritans are treated in his time as non-Jews. A non-Jew does not join even if blessing Hashem, nor does a prospective convert who was circumcised but has not immersed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גר שמל וטבל מצטרף ויכול לומר ״לאבותינו״, שאברהם אב המתגיירים. אונן אינו מצטרף בזמן אנינות, ובשבת כשהיא אינה חלה מצטרף. אבל מצטרף בכל עת ומוסיף בברכה הרביעית.
+- **EN** — A convert who was circumcised and immersed joins and may say “our ancestors” because Abraham is the ancestor of converts. A bereaved person in aninut does not join until that status ceases, including when it does not apply on Shabbat. A mourner joins and adds the mourning text in the fourth blessing.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים מזמנות לעצמן ועבדים לעצמם. נשים מזמנות לרש״י ולתוספות ברשות, ולרא״ש ולתלמידי רבינו יונה בחובה. השולחן ערוך והמנהג נוקטים רשות, ונשים אינן מזמנות בשם אף בעשרה. נשים, עבדים וקטנים אינם עושים חבורה מעורבת. אישה אינה מצטרפת למניין הגברים אף במשפחה. כששלושה גברים אכלו ויש חובת זימון, הנשים חייבות לשמוע ולענות אף שאינן מבינות.**
+- **EN** — **Women may make zimmun among themselves, and bondservants separately. Rashi and Tosafot treat women’s own zimmun as optional and Rosh and Rabbeinu Yonah’s students as obligatory. The Shulchan Aruch and local practice treat it as optional, and women do not invoke the Divine Name even with ten. Women, bondservants and minors do not form a mixed group. A woman does not complete a men’s quorum even within a family. When three men ate and are obligated, women at the meal must hear and answer even if they do not understand.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אנדרוגינוס מזמן למינו ולא לאנשים או לנשים. טומטום אינו מזמן אף למינו, שמא אחד זכר ואחד נקבה. מי שנתרחק מחמת עבירה או עבר על התקנה באופן המבואר ביורה דעה של״ד אינו מצטרף.**
+- **EN** — **An androgynos makes zimmun with others of the same status, but not with men or women. A tumtum cannot join even those of the same designation since their underlying sex may differ. A person placed under communal distancing for wrongdoing or who violated an enactment as described in Yoreh De’ah 334 cannot join.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף קטן שהגיע לעונת הפעוטות, כבן תשע או עשר, ויודע למי מברכים, מצטרף לשלושה ולעשרה. לרמ״א ולמנהג אין מצרפים עד שלוש עשרה, שאז מחזיקים אותו כגדול. להוציא אחרים בברכת המזון צריך בדיקת סימנים. כשכולם מברכים לעצמם רשאי בן המצווה להוביל זימון.**
+- **EN** — **For the Beit Yosef, a child of discernment, about nine or ten, who knows whom one blesses can join three or ten. The Rema and custom exclude a child until thirteen, when adulthood is presumed for joining. To discharge another’s actual Birkat Hamazon, signs of maturity must be verified. A bar mitzvah boy may lead zimmun when all say their own Birkat Hamazon.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חרש או מי שדעתו לקויה אך מבינים ומכוונים מצטרפים לדעת הרמ״א, אף שאינו שומע. המחבר מוציא חרש ושוטה גמורים חסרי דעת, וכן מציע שאילם השומע ואינו מדבר אינו מצטרף מפני שאינו עונה.
+- **EN** — For the Rema, someone with impaired hearing or partial mental impairment who understands and intends may join even without hearing. The author excludes those lacking legal understanding in the full categories of cheresh or shoteh, and also suggests excluding someone who hears but cannot speak because they cannot respond.
