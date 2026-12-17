@@ -20427,3 +20427,83 @@
 
 - **HE** — **שינת עראי בתוך הסעודה אינה הפסק. אינו חוזר ליטול אם בטוח שלא נגע במקומות מכוסים. אף שהייה לצורך אחר כגון עשיית צרכים אינה מחייבת המוציא מחדש מעצמה. לצרכיו חוזר ונוטל בברכה.**
 - **EN** — **A brief nap during the meal does not interrupt. No new washing is needed if certain one did not touch covered areas. A pause for another need, such as relieving oneself, does not itself require a new hamotzi. After relieving oneself, wash again with a blessing.**
+
+# Orach Chaim — סימן 179
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור, נטל מים אחרונים או אמר ״הב לן ונברך״ ונמלך לאכול או לשתות, מברך ברכה ראשונה בלבד, וברכת המזון יברך בסוף. אם כבר נטל מים אחרונים, יחזור וייטול לפני ברכת המזון, שתיכף לנטילה ברכה.**
+- **EN** — **For the Tur, someone who took final water or said “Bring the cup and let us bless,” then decided to eat or drink, needs a new initial blessing and says Birkat Hamazon at the end. If final washing was already done, repeat it before Birkat Hamazon so the blessing follows washing immediately.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, אחר מים אחרונים אסור לאכול ולשתות עד ברכת המזון, כאילו התחיל בה. באמירת ״הב לן ונברך״ די בברכה ראשונה אם נמלך. מפרשי השולחן ערוך והמחבר מכריעים כטור שאין חילוק. מן הבה״ג משמע קצת שאינו חוזר למים אחרונים, אבל שאר הפוסקים לא כתבו כן.**
+- **EN** — **For the Beit Yosef, eating and drinking after final washing must wait until Birkat Hamazon, as though it had begun. After saying “Let us bless,” a new initial blessing suffices if the diner changes plans. The Shulchan Aruch’s commentators and the author follow the Tur, treating these alike. Behag may imply that final washing need not be repeated, but the other authorities do not say so.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבינו יונה, לר״ן ולדעת המחבר גם לראב״ד, סילוק מן האכילה, אף בהסרת שולחן או באמירת ״הב לן ונברך״, אינו מחייב ברכה חדשה על אכילה אלא אחר מים אחרונים. סילק עצמו משתייה חייב לברך על המשך שתייה. היושב בסעודה גם לשתות אינו בכלל סילוק כזה. המחבר נוקט ספק ברכות להקל.**
+- **EN** — **For Rabbeinu Yonah, Ran and, in the author’s reading, Raavad, deciding to stop eating does not require a new food blessing even if the table was removed or one said “Let us bless,” unless final washing took place. Deciding to stop drinking calls for a new blessing on further drinking. Someone still sitting at the meal also to drink has not made that decision. The author omits a doubtful blessing.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גמר בלבו שלא לאכול או לשתות ונמלך, מברך שוב אף במקומו. אם נשאר בדעתו להמשיך, אפילו שהה שם שעות אינו חוזר ומברך. מים אחרונים או ״הב לן ונברך״ אוסרים המשך עד ברכת המזון לשיטתו. להלכה כטור וראוי לחוש לרמב״ם.**
+- **EN** — **For Rambam, a decision to finish eating or drinking followed by a change of mind requires a new blessing even in the same place. If the intent to continue remained, even hours spent in place do not require repetition. After final washing or saying “Let us bless,” Rambam forbids continuing until Birkat Hamazon. The author follows the Tur in practice and advises accounting for Rambam.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הסיח דעתו משמירת ידיו ייטול שוב, ואפשר שאינו מברך אם לא ידוע שנגע במקומות המכוסים.
+- **EN** — If attention to the hands lapsed, wash again. The author suggests omitting the blessing if one does not know of contact with covered areas.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמירת ״הב לן ונברך״ מסלקת את בעל הבית ואת המסובים שהסכימו לו. אמירת אורח או בני בית הסמוכים לשולחנו כשהוא אוכל עמם אינה מסלקת. אוכלים בלעדיו, או אורח באכסניה בתשלום, דינם כבעל הבית. נטילת מים אחרונים או כוס ברכה מסלקת אף בלא אמירה, ובמים אחרונים אין חילוק בין בעל בית לאורח.**
+- **EN** — **“Let us bless” ends the host’s prior intention and that of diners who agree. A guest or supported family member dining with the host does not end it merely by saying this. When the family eat without the host, or a guest pays for lodging and food, they are treated like a host. Final washing or taking the blessing cup ends prior intention without a declaration. For final washing there is no distinction between host and guest.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אורח שגמר בדעתו שלא לאכול עוד אף אם בעל הבית ימשיך, ונמלך, למגן אברהם ואליה רבה מברך שוב. המחבר משאיר ספק.
+- **EN** — For Magen Avraham and Eliyah Rabbah, a guest who resolved to stop regardless of the host and then changed their mind needs a new blessing. The author leaves this in doubt.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר ״הב לן ונברך״ בחשבו שאין עוד אוכל והודיעוהו שיש, למחבר זה היסח דעת בטעות, בין בעל הבית ובין אורח באכסניה בתשלום. היסח הדעת חל כשגמר שלא להמשיך אף שיש עוד אוכל.**
+- **EN** — **If the host or a paying lodger said “Let us bless” because they mistakenly thought there was no more food, the author treats the withdrawal of intent as ineffective. It applies when one decided not to continue even if more food remains.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנכנס לבית חברו לעניין אחר ומקבל כוס מן החבורות בזו אחר זו, יש מצריכים הגפן לכל כוס כנמלך. כן במאכלים. נכנס לשתות עמם, ברכה אחת על הכול. הושיטו כוס שנייה קודם גמר הראשונה, נחלקו אם צריך לברך, כמבואר בסימן ר״ו.**
+- **EN** — **If a visitor came for another purpose and different groups offer successive cups, some require hagafen for each as a new decision. The same applies to food. If the visitor came to drink with them, one blessing covers all. If a second cup arrives before the first is finished, the need for repetition is disputed, as in Siman 206.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקרואים לאכול פירות בבית בעל הבית מברכים על הראשון ופוטרים את מה שיוגש אחר כך, שסומכים על שולחנו. הט״ז מחייב ברכה כשהאורח מסופק אם יקבל עוד, והמחבר פוסק כבית יוסף שאף בספק פטור. השמש אינו בכלל זה אלא כשיודע שיתנו לו כפי צורכו.**
+- **EN** — **Guests invited to eat fruit at someone’s home bless over the first serving and cover what is subsequently served, because they rely on the host. The Taz requires repetition when a guest doubts whether there will be more. The author follows the Beit Yosef that doubt alone does not require repetition. A server comes under this allowance when assured of adequate portions.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל אמרו לאכול מלח אחרי מאכל ולשתות מים אחרי משקה משום ריח הפה, ובלילה גם משום אסכרא. לפי הקבלה ייקח את המלח באמה ובקמיצה, לא בגודל, בזרת או באצבע. אין מברכים על אכילה זו כשהיא לרפואה בלבד. בזמנו של המחבר לא הקפידו, שמלח בפת ומים בתבשיל.
+- **EN** — The Sages associated salt after food and water after drink with avoiding bad breath and, at night, a throat ailment. The received practice uses the middle and ring fingers for the salt, avoiding thumb, little finger and index finger. No blessing is said when it is taken solely as a remedy. The author’s community relied on the salt in bread and water in cooked food.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חז״ל ייחסו תועלת למים עם האוכל ולדגים קטנים, לעדשים ולחרדל אחת לשלושים יום אבל לא מדי יום, ולריח קצח שעל הפת לאחר הסרתו. הזהירו מאכילה ושתייה מעומד ומקימה מיד אחרי אכילה, שתייה, הקזת דם, שינה או תשמיש.
+- **EN** — The Sages ascribed benefits to water with food, small fish, lentils and mustard once in thirty days rather than daily, and the scent of ketzach baked onto bread and then removed. They cautioned against eating or drinking standing, and against getting up immediately after eating, drinking, bloodletting, sleeping or intercourse.
