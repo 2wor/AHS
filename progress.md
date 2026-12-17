@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 213
+- **Target:** Orach Chaim, Siman 214
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–212 passed editorial and structural review, totaling 2408 se’ifim.
+- **Review status:** Simanim 1–213 passed editorial and structural review, totaling 2415 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 213 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 214 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -491,3 +491,5 @@ Interim continuation checkpoint at Orach Chaim 211:6. This run checked 500 disti
 Siman 211 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA, including the five retained from the interim run. Reconciled preference, verse order, differing blessings, precedence among broad and specific blessings, and the author’s reservation about intent. Next is Orach Chaim 212:1.
 
 Siman 212 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked mixed and separate subordinate foods, prior intent, circumstances when bread is subordinate, and food soaked in liquid, wafers carrying preserves, and grain in confectionery. Next is Orach Chaim 213:1.
+
+Siman 213 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked participation and intent, seating, custom and after-the-fact validity, and the exceptions of Kiddush, Havdalah and fragrance. Next is Orach Chaim 214:1.

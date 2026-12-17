@@ -23351,3 +23351,59 @@
 
 - **HE** — בממתק קינמון המטוגן עם אגוזים ושקדים, הולכים אחר העיקר. אם עירבו פארפיל לדיבוק בלבד, ברכתו האדמה, ואם הוסיפו לשם אכילה, מזונות.
 - **EN** — For a cinnamon confection fried with nuts and almonds, follow the main ingredient. When farfel is mixed in solely to bind it, say Ha’adamah. If the farfel was added as food, say Mezonot.
+
+# Orach Chaim — סימן 213
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת הנהנין אינה בכלל הערבות כברכת המצוות. אין אדם מוציא אחרים בה אלא כשגם הוא נהנה עמהם. הוא מתכוון להוציא והם לצאת, ושומעים מתחילה ועד סוף בלא הפסק דיבור. אף בלא אמן יוצאים משום שומע כעונה, ואמן אינו מועיל כשלא שמעו את כל הברכה.**
+- **EN** — **Blessings over enjoyment do not carry the mutual responsibility that applies to mitzvah blessings. One may bless on behalf of others only when one also partakes with them. The speaker must intend to cover them and they must intend to fulfill their obligation, hearing the whole blessing without interrupting by speaking. They fulfill the obligation by listening even without answering Amen. Amen cannot make up for missing any part.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירך בעדם בלי ליהנות, ברכתו לבטלה והם מברכים לעצמם, אלא אם אמרו את נוסח הברכה עמו.
+- **EN** — If one blessed on their behalf without partaking, the blessing was in vain and they must say their own blessings, unless they recited its wording along with the speaker.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, בפת ויין נדרשה הסיבה, ובפירות ובשאר דברים די בישיבה. אצלנו ישיבה קבועה סביב השולחן עומדת במקום הסיבה. בישיבה כזו אחד מברך לכולם אף על פת ויין. בלא ישיבה כל אחד מברך לעצמו גם על שאר דברים.**
+- **EN** — **For Tur and Shulchan Aruch, bread and wine once required reclining together, while sitting together sufficed for other foods. Where reclining is no longer customary, sitting together at the table takes its place. With such seating one person can bless for everyone even over bread and wine. Without sitting together, each person blesses individually even for other foods.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — יין הושווה לפת להלכה מפני חשיבותו וקביעות המשתאות עליו. שאר מאכלים אינם טעונים הסיבה, אבל טעונים ישיבה של קבע. ישבו על דעת לקום מיד, אין זו ישיבה וכל אחד מברך לעצמו.
+- **EN** — Wine is treated like bread because of its importance and its usual place at drinking gatherings. Other foods require settled seating but no reclining. If the diners sit intending to get up immediately, this does not establish a group and each blesses individually.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בברכה ראשונה הישיבה מצרפת את האוכלים או השותים. בברכה אחרונה עומדים להיפרד וכל אחד מברך לעצמו, חוץ מברכת המזון בזימון שמצרפם. לדעת המחבר גם פת הבאה בכיסנין בלא קביעות ושיעור סעודה דינה כפירות. אכלו כשיעור קביעות, צריך נטילה, המוציא וברכת המזון כדין פת.**
+- **EN** — **For the opening blessing, sitting down together forms a group of eaters or drinkers. For the after-blessing they are about to disperse and each blesses individually, except when zimun brings them together for Birkat Hamazon. The author treats pat haba’ah bekisnin eaten casually below meal quantity like fruit. At meal quantity it requires washing, Hamotzi and Birkat Hamazon like ordinary bread.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש אומרים שבשאר דברים חוץ מפת ויין אין ישיבה או הסיבה מצרפת, ולכן נהגו בפירות שכל אחד מברך לעצמו. יש שכתבו שאף ביין אין קביעות בזמננו. אבל ביין ופירות שבאים בתוך סעודת פת או בסופה, אחד יכול לברך לכולם, שקביעות הפת מצרפת גם להם.**
+- **EN** — **Rema cites the view that sitting or reclining does not form a group for foods other than bread and wine, so the custom with fruit is to bless individually. Some write that people no longer form such a group even for wine. If wine or fruit is brought during or at the end of a bread meal, one may bless for everyone because the bread meal already brings them together.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג המחבר שכל אחד מברך לעצמו, ואפילו בהמוציא וברכת המזון נדיר שאחד מוציא אחרים. בדיעבד בפירות ושאר דברים בישיבה, אם המברך התכוון להוציא והשומעים שמעו והתכוונו לצאת, יצאו אף בברכה אחרונה. בעמידה או בהליכה אינם יוצאים אף בברכה ראשונה.**
+- **EN** — **The author’s common practice is for each person to bless individually. Even for Hamotzi and Birkat Hamazon one person rarely blesses for others. If one did so over fruit or other foods while sitting together, the speaker intended to cover the listeners and they listened intending to fulfill their obligation, it works after the fact even for the after-blessing. If standing or walking, it does not work even for the opening blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף במקום שמעלת ״ברוב עם״ מצדדת שיברך אחד, המנהג לברך לעצמו מחשש שלא ישמעו כולם בכוונה. בקידוש והבדלה אחד מוציא את כולם אף בעמידה, שהכנתם לשמוע קובעת. במוגמר נאמר שאחד מברך לכולם, ומשמע אף בלא ישיבה, שהריח מגיע לכולם יחד ואינו אכילה.**
+- **EN** — **Even where “in a multitude” favors a shared blessing, the custom is to bless individually because some may not listen attentively. For Kiddush and Havdalah one may bless for all even when standing, since preparing to listen creates an established group. The Talmud allows one to bless for everyone over burning incense, apparently even without sitting, because the scent reaches them together and is not ingested as food.**
