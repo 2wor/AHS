@@ -25299,3 +25299,335 @@
 
 - **HE** — **טבילת בעל קרי לתפילה היא חומרה, ואף לדעה המחמירה שברי״ף די ברחיצת תשעה קבין. להלכה אין צריך טבילה או רחיצה, והמחמיר תבוא עליו ברכה. יקום בזריזות לעבודת הבורא קודם שיאיר הבוקר, כמבואר בסימן א׳.**
 - **EN** — **Immersion after a seminal emission before prayer is a stringency. Even the stringent view cited by Rif accepts washing with nine kav. Neither immersion nor washing is required in practice, though one who is stringent is commended. Rise promptly before dawn to serve the Creator, as discussed in Siman 1.**
+
+# Orach Chaim — סימן 242
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שבת מעידה על מעשה בראשית והיא אות בין ה׳ לישראל. כל הברואים שייכים למעשה בראשית, אבל קדושת השבת ניתנה לישראל במתנה, ככתוב ״לדעת כי אני ה׳ מקדשכם״. השבת וישראל הם תכלית הבריאה.
+- **EN** — Shabbat testifies to Creation and is a sign between Hashem and Israel. All creatures share in Creation, and the sanctity of Shabbat was given to Israel as a gift, as in “to know that I, Hashem, sanctify you.” The author sees Shabbat and Israel as the purpose of Creation.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — השבת נתקדשה ונתברכה מראשית הבריאה והיא מקור ברכת ימות החול. נצטוו עליה בשבע פרשיות, כנגד ימי השבוע התלויים בה, ומונים כל יום בשיר של יום ביחס לשבת.
+- **EN** — Shabbat was sanctified and blessed at Creation and is the source of blessing for the weekdays. The Torah commands it in seven portions, corresponding to the seven days that depend on it. Each day is numbered in relation to Shabbat when introducing its psalm.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — שמירת שבת מבטאת אמונה בבריאת העולם ובשביתת ה׳ ביום השביעי. לכן דימו חז״ל חילול שבת לעבודה זרה ולכפירה בכל התורה. שבת ניתנה במרה אחרי יציאת מצרים, לפני מתן תורה, ומחאת ״עד אנה מאנתם לשמור מצוותי ותורותי״ על ליקוט המן בשבת מורה שהיא כוללת את התורה והמצוות.
+- **EN** — Observing Shabbat affirms belief in Creation and Hashem’s cessation on the seventh day. The Sages therefore liken its desecration to idolatry and denial of the Torah. Shabbat was given at Marah after the Exodus before the Torah was given at Sinai. The rebuke over gathering manna on Shabbat, “How long have you refused to keep My commandments and teachings?” presents Shabbat as encompassing them.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — ישעיהו קושר שמירת שבת להימנעות מכל רע ולהחזקת הברית. המחבר למד מכך ששמירתה מגינה מן החטא, וחילולה הוא הפרת ברית התורה.
+- **EN** — Isaiah links observing Shabbat with avoiding evil and holding fast to the covenant. The author understands observance as guarding against wrongdoing and desecration as breaking the Torah covenant.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יקבל שבת וידליק נרות בעוד היום גדול, שריחוק מן השקיעה ימנע חילול שבת. רב העיר והיראים יקדימו במיוחד כדי שגם הציבור הנוהג בעקבותיהם לא יאחר עד לאחר השקיעה. ירמיהו ויחזקאל הוכיחו על חילול שבת, וחז״ל קשרוהו לדליקות.**
+- **EN** — **Accept Shabbat and light candles well before sunset to avoid desecrating Shabbat. The town rabbi and observant leaders should start especially early so those following their example do not delay past sunset. Jeremiah and Ezekiel rebuked desecration of Shabbat, and the Sages linked it with fires.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עונג שבת מצוות נביאים, ״וקראת לשבת עונג״, והכול מודים שצריך שיהיה בה גם עונג לכם. חז״ל תיארו את שכרו בנחלה בלי מצרים, הצלה משעבוד מלכויות ומילוי משאלות לבו.**
+- **EN** — **Taking delight in Shabbat is a prophetic command, “Call Shabbat a delight.” All agree that Shabbat includes enjoyment for oneself. The Sages describe its reward as a boundless inheritance, deliverance from foreign rule and fulfillment of one’s heartfelt wishes.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקדים להלכות שבת את אבות המלאכות ותולדותיהן, חיובי תורה ואיסורי חכמים, ואת המחלוקות בין הרמב״ם לשאר הראשונים בכללים אלה.
+- **EN** — The author introduces the laws of Shabbat with the primary and derivative labors, biblical liabilities and rabbinic prohibitions, and disagreements between Rambam and other early authorities about these principles.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שביתה ממלאכה ביום השביעי מצוות עשה. העושה מלאכה מבטל עשה ועובר על ״לא תעשה כל מלאכה״. בזדון חייב כרת, ועם עדים והתראה חייב סקילה. בשוגג חייב חטאת. בכל מקום שנאמר ״פטור״ בהלכות שבת, בדרך כלל פטור מן התורה ואסור מדרבנן, חוץ מן המקרים שהותרו. על איסור זה מכין מכת מרדות.**
+- **EN** — **For Rambam, ceasing from labor on the seventh day is a positive command. Performing labor neglects that command and violates “Do not perform any labor.” Intentional violation incurs karet, and with witnesses and prior warning it incurs stoning. Unintentional violation requires a sin offering. In the laws of Shabbat, “exempt” generally means no biblical liability while a rabbinic prohibition remains, except in cases expressly permitted. Violating that rabbinic prohibition incurs disciplinary lashes.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — מלאכת המשכן אינה דוחה שבת. מסמיכות העניינים בוויקהל למדו שחיובי שבת הם במלאכות שכיוצא בהן היו במשכן, כגון זריעה לסממנים. ל״ט המלאכות החשובות הן אבות, ואף זורה ברוח, בורר ביד ומרקד בנפה נחשבים אבות נפרדים. פעולות הדומות להם הן תולדות.
+- **EN** — Building the Mishkan does not override Shabbat. From their juxtaposition in Vayakhel the Sages derive liability for labors of the kinds done in the Mishkan, such as sowing for dyes. The thirty-nine principal labors are avot. Winnowing by wind, selecting by hand and sifting with a sieve count separately because each was significant there. Similar labors are derivatives.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אב ותולדה שווים בעונש ובחטאת. עשה אב ותולדתו בהעלם אחד, חטאת אחת. עשה שני אבות או פעולות משני אבות, שתי חטאות. תוספות מסתפקים אם התראה לתולדה צריכה להיות בשם האב או מועילה בשמה. התראה בשם תולדה אחרת, אף מאותו אב, אינה מועילה.**
+- **EN** — **A primary labor and a derivative carry the same penalties and sin offering. Doing an av and its derivative in one lapse incurs one offering. Two avot or labors from two different avot incur two. Tosafot are unsure whether a warning for a derivative must name its parent labor or can name the derivative itself. Naming another derivative, even of the same av, does not suffice.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבות המלאכות: זורע, חורש, קוצר, מעמר, דש, זורה, בורר, טוחן, מרקד, לש, אופה. גוזז, מלבן, מנפץ, צובע, טווה, מיסך, עושה שתי בתי נירין, אורג שני חוטין, פוצע שני חוטין, קושר, מתיר, תופר שתי תפירות וקורע על מנת לתפור שתיים.**
+- **EN** — **The primary labors include sowing, plowing, reaping, gathering, threshing, winnowing, selecting, grinding, sifting, kneading and baking. They also include shearing, laundering, carding, dyeing, spinning, setting up the warp, making two heddles, weaving two threads, separating two woven threads, tying, untying, sewing two stitches, and tearing to sew two stitches.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צד, שוחט, מפשיט, מולח ומעבד, ממחק, מחתך ומשרטט, כותב שתי אותיות ומוחק כדי לכתוב שתיים, בונה, סותר, מכבה, מבעיר, מכה בפטיש ומוציא מרשות לרשות. בגמרא מליחה ועיבוד אב אחד, ושירטוט אב בפני עצמו. בירושלמי שירטוט העורות משווה את צדדיהם.
+- **EN** — The rest are trapping, slaughtering, skinning, salting and tanning, smoothing, cutting to measure and scoring, writing two letters and erasing to write two, building, demolishing, extinguishing, kindling, finishing a work, and transferring between domains. The Gemara treats salting and tanning as one av and scoring as a separate av. The Yerushalmi describes scoring hides to make their edges even.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — פרטי האבות מפוזרים בסימנים: זורע, חורש וקוצר בשל״ו. מעמר, גוזז, מנפץ, טווה, מיסך, בתי נירין, אורג, פוצע, כותב ומוחק בש״מ. זורה, בורר ומרקד בשי״ט. לש, טוחן, מפשיט, מעבד, ממחק, מחתך ומשרטט בשכ״א. אופה ושוחט בשי״ח. דש, מלבן וצובע בש״כ. קושר, מתיר, תופר וקורע בשי״ז. צד בשט״ז, בונה, סותר ומכה בפטיש בשי״ג, מכבה ומבעיר בשל״ד, והוצאה בש״א.
+- **EN** — The detailed discussions are in the following simanim. Sowing, plowing and reaping are in 336. Gathering, shearing, carding, spinning, setting up the warp and heddles, weaving, separating threads, writing and erasing are in 340. Winnowing, selecting and sifting are in 319. Kneading, grinding, skinning, tanning, smoothing, cutting and scoring are in 321. Baking and slaughter are in 318. Threshing, laundering and dyeing are in 320. Tying, untying, sewing and tearing are in 317. Trapping is in 316. Building, demolishing and finishing are in 313, extinguishing and kindling in 334, and transferring in 301.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תולדה היא מלאכה הדומה לאב. לרמב״ם חיתוך הירק לחלקים קטנים כדי לבשלו תולדת טוחן, שמחלק גוף לחלקים רבים. בדוגמה זו מדובר בירק שאינו נאכל חי. רבי יוחנן וריש לקיש מנו בירושלמי ל״ט תולדות לכל אב.**
+- **EN** — **A derivative is a labor resembling an av. For Rambam, finely cutting vegetables to cook them is a derivative of grinding, which divides one object into many pieces. This example concerns a vegetable not eaten raw. In the Yerushalmi, Rabbi Yochanan and Reish Lakish identified thirty-nine derivatives for each av.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — בעשיית כל ל״ט האבות בשגגה אחת ייתכנו ל״ט חטאות, אחת לכל אב. ״לא תבערו אש״ הוציא הבערה מן הכלל ללמד שכל מלאכה מחייבת בפני עצמה, ואב ותולדתו בכלל אחד.
+- **EN** — Doing all thirty-nine primary labors in one lapse can incur thirty-nine sin offerings, one per av. Singling out kindling with “Do not kindle fire” teaches that each labor incurs separate liability, while a primary labor and its derivatives share one category.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחטאת צריך תחילה וסוף בשגגה, כגון עקירה והנחה בהוצאה. אם אחת מהן בזדון פטור, ואם שתיהן בשגגה חייב אף אם נזכר באמצע ושכח. לבבלי גם הזורק בשגגה ונזכר לפני שנחה הזריקה פטור, אף שאינו יכול להחזירה. המחבר מסביר שהרמב״ם נקט הוצאה משום שלירושלמי יש צד חיוב בזורק.**
+- **EN** — **A sin offering requires inadvertence at the beginning and end, such as lifting and setting down in a transfer. Deliberateness at either point exempts. If both were inadvertent, liability remains even if one remembered in between and then forgot. In the Bavli, one who threw inadvertently and remembered before it landed is exempt even though it cannot be retrieved. The author explains that Rambam chose carrying because the Yerushalmi has grounds for liability in throwing.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ידע מן הלאו ולא ידע שחייב כרת, שוגג לחטאת. ידע שחייב כרת ורק לא ידע חיוב קרבן, מזיד. בעבירה שעונשה מלקות בלבד, ידיעת הלאו מחייבת מלקות כשנתקיימו תנאיה. במחמר אחר בהמתו בשבת עובר בלאו בלי כרת. פטור מקרבן וממלקות אף במזיד, שהלאו משמש גם אזהרה על מלאכת האדם שעונשה מיתת בית דין.**
+- **EN** — **For Rambam, knowing the prohibition but not that it carries karet counts as inadvertence for a sin offering. Knowing it carries karet but being unaware of the offering counts as deliberate. For an offense carrying lashes only, knowing the prohibition suffices for liability when its conditions are met. Driving one’s animal to do labor on Shabbat violates a prohibition without karet. It entails neither an offering nor lashes even if deliberate, because the same prohibition warns against personally performing labor subject to a court-imposed death penalty.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידע ששבת ושגג באיסור מלאכות שונות, חייב חטאת לכל אב. ידע באיסור המלאכות ושכח ששבת, חייב אחת על כולן, שאותה שגגה הולידה את כולן. שכח הן את השבת הן את איסור המלאכות, חייב אחת, ששגגת השבת עיקר.**
+- **EN** — **One who knew it was Shabbat but was unaware that several labors were prohibited incurs one sin offering per primary labor. One who knew the labors were prohibited but forgot it was Shabbat incurs one for all, because they arose from one error. If unaware both of the day and of the prohibitions, only one is due because the error about Shabbat is primary.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אותו אב או תולדתו בשתי שבתות מחייבים שתי חטאות, אף כששגג בשבת וידע באיסור המלאכה. בשגגת מלאכה כל שבת נחשבת עניין נפרד. בשגגת שבת הימים שבינתיים נחשבים ידיעה המחלקת.**
+- **EN** — **The same primary labor or its derivative on two Shabbatot incurs two sin offerings, even when the person forgot it was Shabbat but knew the labor was forbidden. When unaware of the prohibition, each Shabbat is a separate occasion. When unaware of the day, the intervening weekdays are treated as awareness that divides the lapses.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשה אותה מלאכה פעמיים בשבת אחת, תחילה בשגגת מלאכה ואחר כך בשגגת שבת, ונודע לו על שתיהן כאחת, מביא חטאת אחת. מי שלא ידע כלל את עניין שבת, כגון תינוק שנשבה, או ששכח לגמרי שיש שבת, מביא אחת אף על מלאכות רבות בשבתות רבות.**
+- **EN** — **If one performed the same labor twice on one Shabbat, first unaware of the prohibition and then unaware of the day, and learned of both together, one offering suffices. Someone entirely unaware of Shabbat, such as a child taken captive, or who completely forgot there was a Shabbat, brings one offering even for many labors on many Shabbatot.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת צריך מלאכת מחשבת כעין מלאכת המשכן. המתכוון לזרוק שתי אמות וזרק ארבע, או שנפלה אבן מחיקו וחבלה בבעל חיים, פטור מפני שלא התכוון למלאכה, אף שבנזיקין וכיוצא בהם ייתכן חיוב.**
+- **EN** — **Shabbat liability requires deliberate workmanship like the Mishkan’s. One who meant to throw two amot and threw four, or whose stone fell and wounded an animal, is exempt because the labor was unintended, even though damages and similar obligations may still apply.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שאין מתכוון מותר לרבי שמעון, ולרבי יהודה אסור בשבת מדרבנן, אף שבשאר איסורים לתוספות דעתו שאסור מן התורה. גם לדעה המקילה בשאר איסורים ייתכן חיוב בלי כוונה בנזיקין ובגלות. מלשון הרמב״ם משמע חיוב בכלאיים אף בלא כוונה.**
+- **EN** — **Rabbi Shimon permits an unintended side effect. Rabbi Yehudah prohibits it on Shabbat by rabbinic law, although Tosafot read him to prohibit it biblically elsewhere. Even the lenient view on other prohibitions allows liability without intent for damages and exile. Rambam’s wording suggests liability for forbidden mixtures even without intent.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במלאכת מחשבת נכללת עשייה דרך אומנות. העושה ערימה של תבואה בלא מלאכה נוספת אינו חייב מן התורה, ואסור משום עובדין דחול ומוקצה. לרמב״ם אף בקושר אין חיוב אלא בקשר מעשה אומן, כמבואר בסימן שי״ז.**
+- **EN** — **Deliberate workmanship includes acting in the manner of a skilled worker. Merely piling grain without another labor incurs no biblical liability but is forbidden as weekday activity and because of muktzeh. Rambam likewise requires a craftsman’s knot for liability under tying, as explained in Siman 317.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המקלקל בלבד פטור, כגון סותר שלא על מנת לבנות, כי במלאכת המשכן קלקלו רק לתיקון. גם הפוטר מלאכה שאינה צריכה לגופה רואה בה חסרון במלאכת מחשבת. המתעסק בחיתוך תלוש וחתך מחובר פטור. כשהתכוון למחובר אחר נחלקו. לרמב״ם אף אם הפך את סדר שתי המלאכות מכפי שתכנן, פטור.**
+- **EN** — **Purely destructive work is exempt, such as demolishing without intending to build, since in the Mishkan destruction served repair. The view exempting labor done for a purpose other than its characteristic one likewise finds the requisite workmanship absent. One who meant to cut detached produce but cut attached produce is exempt. Authorities dispute intending another attached item. For Rambam, doing two labors in the opposite order from what was planned also exempts.**
+
+## סעיף 24 / Se’if 24
+
+### טעם הדין / Rationale
+
+- **HE** — בזורה ברוח מלאכת מחשבת מחייבת אף שעיקר הפעולה נעשית ברוח. זו דרך זרייה, והסיוע של הרוח רצוי לו ומקיים את מחשבתו, אף שלעניין נזיקין גרימה כזו פטורה.
+- **EN** — Winnowing with the wind incurs Shabbat liability even though the wind does most of the work. That is the usual method, and the wind’s desired help fulfills the plan, although this kind of causation is exempt in damages.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, התכוון למלאכה אחת ועלתה אחרת פטור, וכל שכן כשהתכוון לאיסור קל ונעשה חמור. רש״י מפרש נתכוון לחתוך תלוש וחתך מחובר בשני ירקות. תוספות פוטרים בשני ירקות גם כשהתכוון למחובר וחתך מחובר אחר, ומפרשים מתעסק בהיתר באותו ירק שחשב שהוא תלוש ונמצא מחובר.**
+- **EN** — **For Rambam, one who intended one labor and did another is exempt, all the more so if the unintended labor was more serious. Rashi reads the example of intending to cut detached produce and cutting attached produce as involving two vegetables. Tosafot exempt when one cuts a different vegetable even if one intended to cut attached produce. They explain inadvertent engagement in a permitted act as cutting the intended vegetable while mistakenly believing it was detached.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, ולפי המחבר גם לרש״י, אם התכוון לחתוך מחובר אחד וחתך אחר שאין ביניהם שינוי, חייב. הראב״ד חולק מכריתות. המחבר מפרש שגם שם למסקנת רבא חיוב בתאנים שוות, אבל שינוי ניכר פוטר, כגון שנתכוון לזרוק ארבע אמות וזרק שמונה.**
+- **EN** — **For Rambam, and on the author’s reading also Rashi, cutting a different attached item incurs liability when it is indistinguishable from the intended one. Ra’avad disagrees based on Keritot. The author reads Rava’s conclusion there as imposing liability for matching figs. A perceptible difference exempts, as when one intended to throw four amot and threw eight.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, התכוון לתאנים שחורות ולקט לבנות, או לתאנים ואחר כך ענבים ועשה להפך, פטור. התכוון לכבות נר אחד וכיבה אחר כמוהו, או להדליק אחד והדליק אחר, חייב. ביקש להדליק תחילה ואחר כך לכבות ועשה בסדר הפוך, פטור. עשה שניהם בנשימה אחת, חייב, שלא איחר את המעשה שהתכוון להקדים. במתעסק שלא נתכוון למלאכה פטור.**
+- **EN** — **For Rambam, one who meant to pick black figs and picked white ones, or picked grapes and figs in the reverse of the planned order, is exempt. Extinguishing or lighting an equivalent lamp instead of the intended one incurs liability. Reversing the intended order of lighting and extinguishing exempts. Doing both in a single breath incurs liability because the first intended act was not delayed. Someone who did the labor in the course of an unrelated act without intending it is exempt.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבי יהודה, דבר שאין מתכוון אסור מדרבנן, ומלאכה שאינה צריכה לגופה חייבים עליה חטאת. לרבי שמעון הראשון מותר לכתחילה והשנייה פטורה אבל אסורה, שבמשכן נצרכו לתכלית המלאכה גופה.**
+- **EN** — **Rabbi Yehudah forbids an unintended side effect by rabbinic law and requires a sin offering for labor performed for a different purpose. Rabbi Shimon permits the first and exempts the second from biblical liability while forbidding it rabbinically, since the Mishkan’s labors served their characteristic purposes.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה כרבי שמעון בדבר שאין מתכוון. במלאכה שאינה צריכה לגופה, תוספות, ראב״ד, רמב״ן ורשב״א פוטרים כרבי שמעון. הרמב״ם מחייב כרבי יהודה וכן משמע מהרי״ף. לשיטתם הכלל שהלכה כרבי שמעון בשבת נאמר במוקצה, ובמלאכה זו מצינו משנה סתומה כרבי יהודה.**
+- **EN** — **The law follows Rabbi Shimon on unintended side effects. For labor done for a different purpose, Tosafot, Ra’avad, Ramban and Rashba follow Rabbi Shimon in exempting it. Rambam follows Rabbi Yehudah in imposing liability, as Rif appears to do. On their reading, following Rabbi Shimon throughout Shabbat was said about muktzeh. An anonymous Mishnah supports Rabbi Yehudah on this labor.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה שאינה צריכה לגופה היא עשיית מלאכה במתכוון למטרה אחרת מתכליתה. כגון חופר לצורך העפר ולא הגומה, מכבה כדי לשמור שמן או פתילה ולא לעשות גחלת, מעביר קוץ ארבע אמות ברשות הרבים או מכבה גחלת למנוע נזק, וצד נחש שלא יישכנו.**
+- **EN** — **Labor done for a different purpose means intentionally doing the act for a result other than its characteristic one. Examples include digging for the earth rather than a hole, extinguishing to save oil or a wick rather than make charcoal, moving a thorn four amot in the public domain or extinguishing a coal to prevent injury, and trapping a snake to avoid being bitten.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שאין מתכוון מותר רק כשאפשר שהמלאכה לא תיעשה. גורר מיטה, כיסא או ספסל כשאינו מתכוון לחריץ, ואף אם נעשה חריץ אין חושש. בתוצאה ודאית, פסיק רישא, אף רבי שמעון מחייב, כגון החותך ראש עוף לצורך משחק, שאי אפשר שלא ימות.**
+- **EN** — **An unintended side effect is permitted only if the prohibited labor might not result. One may drag a bed, chair or bench without intending a furrow, even if one happens to form. When the effect is inevitable, a pesik reisha, even Rabbi Shimon imposes liability. The example is severing a bird’s head for play, since death is unavoidable.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות פסיק רישא שנוח לו בתוצאתו נחשב כמכוון וחייב. כשאין לו עניין בתוצאה דינו כמלאכה שאינה צריכה לגופה. לערוך פסיק רישא דלא ניחא ליה מותר אף לכתחילה. לרש״י אדישות לתוצאה עדיין מחייבת, ורק כשחפץ שלא תיעשה יש מקום לפטור.**
+- **EN** — **For Tosafot, an inevitable result that benefits the person is treated as intended and incurs liability. If the person has no interest in it, it is treated as labor done for a different purpose. Aruch permits an inevitable result one does not want even initially. For Rashi, indifference still incurs liability and exemption requires wanting the effect not to occur.**
+
+## סעיף 33 / Se’if 33
+
+### טעם הדין / Rationale
+
+- **HE** — בנו של הרמב״ם הסביר שפסיק רישא הוא מלאכה הנעשית בהכרח בלי כוונה אליה, כגון שסגר את ביתו ובו צבי בלי שהתכוון לשומרו. במלאכה שאינה צריכה לגופה מתכוון למעשה המלאכה לצורך תכלית אחרת.
+- **EN** — Rambam’s son explains that an inevitable consequence occurs without intending the labor, as when shutting the house traps a deer one did not intend to keep. In labor done for a different purpose, one intends the labor itself to achieve another end.
+
+## סעיף 34 / Se’if 34
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שמעשה שמלאכה נובעת ממנו בהכרח נחשב כמכוון אף שלא ייחד לה כוונה. בחופר לצורך העפר, לעומת זאת, התכוון לחפור אבל ייחד את כוונתו למטרה אחרת. משום כך העדר כוונה בצידת צבי הנלכד בסגירת הבית אינו דומה לחפירה זו.
+- **EN** — The author explains that an act which inevitably performs labor is treated as intentional even without a specific intention to perform it. One digging for earth, by contrast, intended to dig and directed the intention to a different result. Thus lacking intent to trap a deer when shutting a house differs from digging deliberately for earth.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצי שיעור במלאכות שבת אסור מן התורה בלי עונש או קרבן. בהוצאה, עקירה בלא הנחה או הנחה בלא עקירה אסורות מדרבנן בלבד, לפי שאין שני חלקי המעשה ראויים להצטרף באותו אופן. העברה פחות מארבע אמות ברשות הרבים והעמידה לאחריה מותרות, שהעמידה כהנחה ואין צירוף להעברה הבאה.**
+- **EN** — **Less than the minimum measure in Shabbat labor is biblically prohibited without penalty or offering. In transfer, lifting without setting down or setting down without lifting is only rabbinically forbidden, since the two parts cannot each be completed into the whole in the same way. Carrying less than four amot in a public domain and then stopping is permitted. Stopping counts as setting down, so it does not combine with later carrying.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מלאכה שיחיד יכול לעשותה ועשאוה שניים פטורים, בין שחלקוה ובין שעשאוה יחד מתחילה ועד סוף. אם אין אחד יכול לבדו, שניהם חייבים בשיעור אחד לשניהם. אם אחד יכול והשני אינו יכול, היכול חייב והשני מסייע שאינו חייב כלום.**
+- **EN** — **For Rambam, if one person could perform the labor but two do it, both are exempt whether they divide it or do it together from start to finish. If neither could do it alone, both are liable and one minimum measure suffices for both. If only one can do it alone, that person is liable and the other is merely assisting and has no liability.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החובל, הקורע, השורף או המשבר דרך השחתה פטור מן התורה ואסור מדרבנן. חבלה לתכלית, כגון תפיסת בעל חיים, עשויה לחייב. הקורע על מתו או בכעס וקריעתו מיישבת את כעסו חייב לרמב״ם, שמחייב מלאכה שאינה צריכה לגופה, ולרוב הפוסקים פטור.**
+- **EN** — **Wounding, tearing, burning or breaking solely to destroy is biblically exempt and rabbinically forbidden. Wounding for a purpose, such as capturing an animal, can incur liability. Tearing in mourning, or tearing in anger to settle it, incurs liability for Rambam because he imposes liability for labor done for a different purpose. Most authorities exempt it.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם החופר לצורך העפר בלבד פטור כשהגומה קלקול. בית הוא דוגמה רגילה לקלקול לעומת שדה, אבל הדבר תלוי אם החפירה מתקנת או מקלקלת. לדעת רוב הפוסקים בלאו הכי פטור משום מלאכה שאינה צריכה לגופה.**
+- **EN** — **For Rambam, one digging just for earth is exempt where the hole is destructive. A house is the usual example of damage compared with a field, but the test is whether the digging repairs or damages. Most authorities exempt in any event because the labor is done for a different purpose.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מקלקל על מנת לתקן חייב כשיעור מתקן, כגון סותר כדי לבנות במקומו, מוחק כדי לכתוב במקום המחק, או חופר ליסודות. לרבי שמעון נדרש בדרך כלל שהקלקול יועיל לתיקון, כגון שמכבה עצים לעשות פחמים. בסתירה על מנת לבנות יש חיוב אף לשיטתו, שכך היתה במלאכת המשכן.**
+- **EN** — **For Rambam, destroying in order to repair incurs liability at the same measure as constructive work. Examples include demolishing to build on the site, erasing to write in that spot, and digging for foundations. Rabbi Shimon generally requires that the destruction improve the result, as when extinguishing wood to make charcoal. Demolishing to build can incur liability even on his view because that labor was performed for the Mishkan.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם זכור ושמור מן התורה, וכבוד ועונג מדברי סופרים המפורשים בנביאים. מכבוד שבת לרחוץ פניו ידיו ורגליו בחמין בערב שבת, להתעטף בציצית ולהמתין בכובד ראש לקבלת שבת כמלך. חכמים היו אומרים ״בואו ונצא לקראת שבת מלכתא״.**
+- **EN** — **For Rambam, remembering and observing Shabbat are biblical, while honoring and enjoying it are duties taught by the prophets. Honor it by washing face, hands and feet in warm water on Friday, wrapping oneself in tzitzit and waiting solemnly as for a king. The early Sages said, “Come, let us go out to greet Queen Shabbat.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקבלת שבת אומרים חמישה מזמורים מלכו נרננה עד ה׳ מלך ירגזו עמים, ומוסיפים מזמור שבעת הקולות. ששת המזמורים כנגד ימי החול הניזונים מן השבת, ומרמזים ליום שכולו שבת. בסוף לכה דודי פונים מערבה ואומרים בעמידה ״בואי בשלום״ ו״בואי כלה״. מזמור שיר ליום השבת הוא עיקר הקבלה, ויקדים לאומרו לפני השקיעה.
+- **EN** — At Kabbalat Shabbat say the five psalms from Lechu Neranenah through Hashem Malach Yirgezu Amim, then the psalm of the seven voices. The six psalms correspond to the weekdays receiving blessing from Shabbat and allude to the day entirely Shabbat. At the end of Lecha Dodi face west and stand for “Come in peace” and “Come, bride.” Mizmor Shir Leyom HaShabbat marks the main acceptance and should be said before sunset.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכבוד שבת ללבוש בגדים נקיים המיוחדים לה. אם אין לו להחליף, ישלשל בגדו למטה כדרך לבוש מכובד. מתקנת עזרא לכבס ביום חמישי כדי להשאיר את ערב שבת פנוי להכנות. נהגו להחליף חולצה ועוד בגדים ואף כובע, ולרחוץ. רבים גם טובלים לכבוד קדושת שבת.**
+- **EN** — **Honor Shabbat with clean clothes set aside for it. If one has no change of garments, let the garment hang down in a dignified manner. Ezra instituted washing clothes on Thursday to keep Friday free for preparations. People customarily change the shirt and other clothing, including the hat, and bathe. Many also immerse in honor of Shabbat’s sanctity.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עונג שבת בתבשיל משובח ומשקה נעים לפי יכולתו. המרבה במאכלים טובים ובהוצאות שבת משובח. כשאין ידו משגת, אף תבשיל פשוט שהכין לכבוד שבת הוא עונג, ואינו חייב להידחק ולבקש מאחרים כדי להרבות.**
+- **EN** — **Delight in Shabbat with a rich dish and pleasant drink according to one’s means. Spending more on good foods is commendable. For someone of limited means, even a simple cooked dish prepared in honor of Shabbat counts. One need not strain or turn to others merely to provide more.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המאכל העיקרי לעונג הוא תבשיל החביב עליו, ואין חובה בדגים דווקא. יש מקפידים לאכול דגים בכל סעודת שבת מטעם נסתר. למגן אברהם לא יפחות משני תבשילין.**
+- **EN** — **Choose a dish one enjoys, without any specific requirement to serve fish. Some take care to eat fish at each Shabbat meal for a mystical reason. Magen Avraham calls for at least two cooked dishes.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שיש לו עסק או דרך להשתכר רשאי ללוות להוצאות שבת כשאין לו עתה, ולבטוח שירוויח לפרוע. מי שאין לו מקור הכנסה וחי כולו מן הצדקה אינו צריך לבקש תוספת, ועליו נאמר ״עשה שבתך חול ואל תצטרך לבריות״. מי שיש לו מעט משלו יצמצם בחול ויניח דבר מועט לכבוד שבת. גם העני צריך סעודה שלישית.**
+- **EN** — **Someone with a business or means of earning may borrow for Shabbat when short of funds, trusting in future earnings to repay it. One who has no source of income and lives entirely on charity need not ask for more, as in “Make your Shabbat like a weekday rather than depend on others.” Someone with a little of their own should spend less during the week and set aside something for Shabbat. Even a poor person should eat a third meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הלוואה שיש בה תשלום ריבית לצורך שבת אינה מותרת אלא בדרך המותרת, כגון עסקא. הוצאות שבת ויום טוב אינן בכלל המזונות הקצובים לאדם מראש השנה.
+- **EN** — A loan with interest for Shabbat is allowed only under a permitted arrangement, such as an iska. Shabbat and festival expenses are outside the livelihood fixed for a person at Rosh Hashanah.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נוהגים ללוש בבית כשיעור חלה ולאפות לחמים לבציעה בשבת ויום טוב, לכבודם ולקיום מצוות חלה. אין לשנות. הרגילים בפת נכרים בחול ישתמשו בשבת בפת כשרה. יש שנהגו מאפה ממולא בליל שבת זכר למן המכוסה מלמעלה ומלמטה, והרמ״א לא הצריך. יפה לשמור מאכל טוב לשבת כדרך שמאי, שאם מצא יפה ממנו שמר את היפה יותר. כשמעלים את מחיר הדגים, נכון לדברי המגן אברהם לתקן שלא יקנו.**
+- **EN** — **Rema records the custom to knead the challah threshold at home and bake bread to break on Shabbat and festivals, both to honor them and to fulfill separating challah. Keep the custom. Those who eat gentile bread on weekdays should use bread meeting the stricter standard for Shabbat. Some ate filled pastry Friday night to recall manna covered above and below. Rema did not require it. Reserve a good food for Shabbat, as Shammai did, replacing it if one finds something better. If fish prices are raised, Magen Avraham favors an agreement to stop buying.**
