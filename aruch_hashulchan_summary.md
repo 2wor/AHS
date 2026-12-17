@@ -28050,3 +28050,96 @@
 
 - **HE** — **ביום טוב שחל בערב שבת אין מדליקים בחתיכת בגד שלוש על שלוש אצבעות מצומצמות. היא כלי לעניין טומאה, וכשנשרף מעט נעשית שבר כלי תוך יום טוב. גלגלה לפתילה קודם יום טוב, אין לה עוד שם כלי ומותר.**
 - **EN** — **When Yom Tov falls on Friday, do not light with a strip of cloth measuring exactly three by three fingerbreadths. It is a vessel for impurity, and burning some makes it a broken vessel during Yom Tov. Rolling it into a wick before Yom Tov removes its vessel status and permits it.**
+
+# Orach Chaim — סימן 265
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מניחים כלי נפרד מנוקב עם שמן שיטפטף לנר, אף אם הוא של חרס, שמא ייטול ממנו. אם חיבר בסיד או בחרסית ונעשה כלי אחד עם הנר, מותר אף בחיבור של בעל הבית שאינו אומן.**
+- **EN** — **Do not put a separate perforated oil reservoir above a lamp to feed it, even if earthenware, lest one take oil from it. If joined with lime or clay into one vessel with the lamp, it is permitted even with a nonprofessional bond.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף ורש״י מתארים נטילת שמן מן השפופרת כמכבה. המחבר שואל כיצד, שהרי השמן נפרד והסרת מעט אינה ממעטת את האור, שלא כשיטת התוספות בנוטל מן הנר עצמו. מהרמב״ם והטור משמע איסור מוקצה בלבד.
+- **EN** — Beit Yosef and Rashi describe taking oil from the reservoir as extinguishing. The author asks how, since the oil is separate and removing some does not immediately diminish the flame, unlike Tosafot’s account of taking oil directly from a lamp. Rambam and Tur appear to treat it as muktzeh alone.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי נותן טעם הבערה: כל טיפה הנופלת בפני עצמה בשבת נידונה כהבערה חדשה, או שחוששים שיערה את השמן לנר בשבת. הרמב״ם והטור משמיעים איסור מוקצה.
+- **EN** — The Yerushalmi gives a kindling rationale. Each drop entering on Shabbat may count as new kindling, or one might pour oil directly into the lamp on Shabbat. Rambam and Tur imply a muktzeh restriction.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לים של שלמה החשש שיסיר את כל השפופרת תוך הטפטוף ויכבה הנר. לרא״ש גם נטילת שמן המקדימה כיבוי היא מכבה משום גרם כיבוי כזה, אף בלי מיעוט אור מיד. לתוספות החיוב מצד מיעוט האור.
+- **EN** — Yam Shel Shelomo says the concern is removing the whole reservoir during use and putting out the lamp. Rosh treats hastening its extinction by removing fuel as extinguishing by such causation, even without immediate dimming. Tosafot require diminishing the flame itself.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נותנים קערת שמן לצד הנר באופן שקצה הפתילה שואב ממנה, שמא ייטול ממנה. כן פתילה ששני ראשיה בשני כלים והדליק את שניהם. מהרמב״ם והטור משמע שגם בזה האיסור משום מוקצה כשהשמן בכלי לעצמו.**
+- **EN** — **Do not set a bowl of oil beside a lamp with one end of the wick drawing from it, lest one take oil from the bowl. The same applies to lighting both ends of a wick in two vessels. Rambam and Tur imply a muktzeh restriction here too when the oil is in its own vessel.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיש בנר כמה חתיכות חלב, הנוטל אחת אינו מכבה, שהחתיכות בפני עצמן. בשבת החלב מוקצה, אבל ביום טוב, כשהוא ראוי להדלקה, מותר ליטול חתיכה אחת.**
+- **EN** — **If a lamp contains several pieces of tallow, taking one is not extinguishing because the pieces are separate. On Shabbat the tallow is muktzeh. On Yom Tov, when it is usable for lighting, one piece may be taken.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מציבים בשבת כלי לקבל שמן נוטף מהנר, שמבטל כלי מהיכנו. מבעוד יום מותר. השמן שנפל מוקצה ואסור להשתמש בו, והכלי נעשה בסיס לו. אם לא נפל שמן, מותר לטלטל את הכלי, שמחשבה לבד אינה אוסרת.**
+- **EN** — **Do not place a vessel on Shabbat to catch oil dripping from the lamp, because doing so disables the vessel from ordinary use. Positioning it before Shabbat is allowed. Dripped oil is muktzeh and may not be used, and the vessel becomes its base. If none dripped, the vessel remains movable, since intention alone does not prohibit it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להניח בשבת כלי תחת נר שעווה או חלב שמא ייפול ויגרום דליקה. אפשר לנער את הנר מן הכלי בלי הפסדו, ואין רצונו שהנר ייפול. אין זה בסיס כמניח, ובפרט שלא היה בו בין השמשות.**
+- **EN** — **One may set a vessel under a wax or tallow candle on Shabbat in case it falls and causes a fire. The candle can be shaken out without loss, and its falling is unwanted. It is not deliberately placed muktzeh serving as a base, especially when it was absent at twilight.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרם ביטול כלי מהיכנו מותר, כגון כלי שהונח מראש מתחת לשולחן וכשמסלק את השולחן יטפטף נר תלוי לכלי. מותר גם להציב כלי לקבל שמן בשבת אם יש בו כבר דבר מותר חשוב שאינו יכול לנער, שהכלי נשאר מותר בטלטול. כשיכול לנער את ההיתר, אסור.**
+- **EN** — **Indirectly disabling a vessel is allowed, as with a vessel set under a table before Shabbat that catches the hanging lamp’s oil once the table is removed. One may also place the vessel directly if it already contains a significant permitted item that cannot be shaken out, since it remains movable. If the permitted item can be shaken out, do not position the vessel.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לגעת בנר תלוי דולק, שמא יתנדנד ויטה את השמן. בנר כבוי נגיעה מותרת כשאין וודאות שיתנדנד, ואם ודאי שיזוז אסור משום טלטול מוקצה. המחבר מיישב כך את דברי הבית יוסף והרמ״א.**
+- **EN** — **Do not touch a burning hanging lamp lest it sway and tilt the oil. An unlit lamp may be touched when movement is not inevitable. Certain movement is prohibited as moving muktzeh. The author reconciles Beit Yosef and Rema on that basis.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להעמיד כלי תחת הנר לקבל ניצוצות שאין בהם ממש וכבים מיד. אין להעמידו לקבל גחלים בוערות, שיש בהן ממש והכלי אינו ראוי לטלטול עד שיכבו. ניעור מיד עלול לכבותן.**
+- **EN** — **One may place a vessel under a lamp to catch insubstantial sparks that promptly go out. Do not place it to catch burning coals, which remain substantial and prevent moving the vessel until they go out. Shaking them off immediately could extinguish them.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להעמיד אפילו מערב שבת כלי מים ישירות תחת הניצוצות. זה קרוב לכיבוי משום שאין הפסק בין המים לאש אלא האוויר, ושמא בשבת יגביה את הכלי בזמן נפילתן. בהפסק ממש יש דין גרם כיבוי במקום הפסד כדיני סימן של״ד.**
+- **EN** — **Even before Shabbat do not place a bowl of water directly beneath falling sparks. This approaches extinguishing because only air separates water and fire, and one might raise the vessel as sparks fall on Shabbat. An actual barrier can make it indirect extinguishing in a case of loss under Siman 334.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת מים בתוך העששית מערב שבת תחת השמן כדי להגביהו. לרמ״א מותר אף כשמתכוון לכיבוי, שהשמן מפריד וזו גרמא בלבד. המחבר מתיר גם מים בערב שבת בתוך הכלי שנר שעווה או חלב עומד בו, להבדיל מכלי נפרד תחת ניצוצות.**
+- **EN** — **One may put water beneath the oil in the lamp before Shabbat to raise the oil. Rema permits even if intending that it later go out, because the oil intervenes and makes it indirect. The author also permits putting water before Shabbat in the vessel holding a wax or tallow candle, distinguishing this from a separate vessel under sparks.**

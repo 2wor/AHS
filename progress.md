@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 265
+- **Target:** Orach Chaim, Siman 266
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–264 passed editorial and structural review, totaling 3028 se’ifim.
+- **Review status:** Simanim 1–265 passed editorial and structural review, totaling 3041 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 265 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 266 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -605,3 +605,5 @@ Siman 262 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 263 is complete. All 28 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled obligations and locations for lighting, blessings, early acceptance and stipulations, communal acceptance and mistaken timing. Next is Orach Chaim 264:1.
 
 Siman 264 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked wick and fuel suitability, combined materials, permitted use of light, and preparing the wick. Next is Orach Chaim 265:1.
+
+Siman 265 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled separate fuel supplies, use of vessels for dripping oil or sparks, muktzeh and indirect extinguishing. Next is Orach Chaim 266:1.
