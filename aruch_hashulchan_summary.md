@@ -20169,3 +20169,61 @@
 
 - **HE** — **יין ממין אחד שנחלק לשתי חביות בתוך ארבעים יום מן הבציר, נחשב לשני מינים לעניין הטוב והמטיב. נחלק אחר כך, אינו שינוי, שטעמו כבר נתגבש. המחבר מציין שאינו בקי במציאות זו במקומו. הראב״ד מחיל ברכה זו גם על שני מיני פת, ויתר הפוסקים מגבילים ליין.**
 - **EN** — **Wine of one variety divided into two barrels within forty days of harvest counts as distinct for Hatov Vehameitiv. If divided after that, it is not a change because its taste is already established. The author lacks local experience with the case. Raavad extends the blessing to two types of bread, while the other authorities limit it to wine.**
+
+# Orach Chaim — סימן 176
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך על הפת פטר פרפרת השייכת לסעודה, ובירך על הפרפרת לא פטר את הפת. לרמ״א פרפרת פוטרת מעשה קדירה, כגון דייסה, ומעשה קדירה פוטר פרפרת. למחבר העיקר כרמב״ם, שהפרפרת אינה פוטרת מעשה קדירה, מכוח הירושלמי המכריע את ספק הבבלי.**
+- **EN** — **Bread’s blessing covers parperet served as part of the meal. A blessing on parperet does not cover bread. For the Rema, parperet and a cooked grain dish such as porridge cover one another. The author follows Rambam that parperet does not cover the cooked grain dish, on the strength of the Yerushalmi resolving the Bavli’s doubt.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם פרפרת היא ליפתן ומטעמים, ומעשה קדירה ריפות וגריסים. לרבינו חננאל פרפרת כגון פירורי פת שאיבדו תוארם ונבללו במתיקה וברכתם מזונות, ובכללה רקיקים דקים מאוד. רש״י מתאר דברים לעונג ולעורר תיאבון לפני האכילה או אחריה.
+- **EN** — For Rambam, parperet includes accompaniments and savory items, and ma’aseh kedeirah includes preparations of cracked grain and groats. Rabbeinu Chananel includes crumbs that have lost bread form and are combined with sweet ingredients, taking mezonot. Very thin wafers also fit this category. Rashi describes foods for enjoyment and appetite before or after the meal.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור פרפרת שלפני הסעודה פוטרת פרפרת שאחרי סילוק הפת וקודם ברכת המזון. פת פוטרת פרפרת שבתוך הסעודה. הבית יוסף לא הביא דין סילוק הפת, ואפשר מפני שבזמנו אין מושכים את הידיים מן הפת קודם ברכת המזון. השמטת דין זה ברמב״ם נשארת בעיון.**
+- **EN** — **For the Tur, parperet before the meal covers later parperet served after setting aside the bread and before Birkat Hamazon. Bread covers parperet within the meal. The Beit Yosef omits the post-meal case, possibly because diners no longer set aside the bread before Birkat Hamazon. Rambam’s omission remains unresolved.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם פת פוטרת ליפתן הנאכל עמה, גם מתבשילים ופירות. מעשה קדירה פוטר תבשיל של פרפרת, ולא להפך. המחבר מבאר שמעשה קדירה אכילה גמורה, ופרפרת קלה ממנה. הירושלמי מחמיר רק שלא לפטור מעשה קדירה בפרפרת, ובכיוון ההפוך ספק הבבלי להקל.**
+- **EN** — **For Rambam, bread covers accompaniments eaten with it, including cooked dishes and fruit. A cooked grain dish covers a parperet dish, and the converse fails. The author explains that the grain dish is substantial food while parperet is lighter. The Yerushalmi excludes only exemption of a cooked grain dish by parperet, leaving the reverse direction with the Bavli’s doubt and resulting leniency.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — משנת פרפרת שלפני המזון נאמרה לפני נטילה והמוציא. המחבר לומד שברכת המזון פוטרת אותה מברכה אחרונה. אילו סיים בברכה אחרונה קודם הסעודה, לא הייתה ברכתה פוטרת פרפרת שאחריה.
+- **EN** — The Mishnah’s pre-meal parperet is eaten before washing and hamotzi. The author infers that Birkat Hamazon covers it. An after-blessing before the meal would have prevented the initial blessing from covering the later parperet.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לגר״ז ולמחבר האוכל קודם סעודת פת מיני מתיקה או פירות לעורר תיאבון אינו מברך אחריהם, שנפטרים בברכת המזון. האוכל לתענוג בפני עצמו מברך אחריהם, כדוגמת יין של הבדלה. יין שרוף שבא להכין לסעודה כדין יין. הירושלמי מביא ענבים שנאכלו על דעת סעודת פת בלא ברכה אחרונה.**
+- **EN** — **For Shulchan Aruch HaRav and the author, sweets or fruit eaten before a bread meal to stimulate appetite are covered by Birkat Hamazon. Eating them purely for independent enjoyment requires an after-blessing, like Havdalah wine. Spirits drunk in preparation for the meal are like wine. The Yerushalmi describes grapes eaten in anticipation of bread without a separate after-blessing.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א מחייב ברכה אחרונה על הנאכל לפני הסעודה, ותולה את הדבר במחלוקת בירושלמי בין ענבים הנאכלים על דעת פת לסולת שלפני הפת. המחבר מקשה ממשנת פרפרת שלפני המזון.
+- **EN** — Rashba requires an after-blessing on food eaten before the meal. He reads the Yerushalmi as recording a dispute between grapes eaten with bread in mind and semolina eaten before bread. The author questions this from the Mishnah’s rule for pre-meal parperet.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר פרפרת שהוכנה לעורר תיאבון פטורה מברכה אחרונה נפרדת. מי שהתחיל סולת לעצמה ורק בזמן אכילתה החליט על פת, מברך אחרונה על הסולת. המחבר מציע שאף הרשב״א מודה בפרפרת הנאכלת לעורר תיאבון. בשבת, מיני מתיקה שאחר קידוש ולפני נטילה וסעודת פת הסמוכה נפטרים בברכת המזון.**
+- **EN** — **For the author, a prepared appetizer needs no separate after-blessing. Someone who began eating semolina as a separate dish and decided while eating it to have bread must say the semolina’s after-blessing. The author suggests that even Rashba may accept the allowance for food specifically intended to stimulate appetite. On Shabbat, Birkat Hamazon covers sweets taken after Kiddush and before washing for a bread meal that follows shortly.**
