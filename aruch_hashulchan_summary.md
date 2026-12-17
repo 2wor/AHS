@@ -29967,3 +29967,29 @@
 
 - **HE** — הקערה ניתנת להסרה ואינה מבוטלת מהיכנה. להלכה מותר לטלטל כלי היתר גם לצורך מוקצה.
 - **EN** — The bowl remains removable and is not rendered unusable. A permitted vessel may be moved even to serve a muktzeh object.
+
+# Orach Chaim — סימן 278
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לכבות נר לכתחילה במקום סכנה, כגון כדי שיישן חולה שיש בו סכנה. כשאין סכנה, כיבוי מחמת פחד מנכרים או מליסטים, הפרעה נפשית המחמירה באור או שנת חולה, אסור. לטור ולרוב הפוסקים פטור משום מלאכה שאינה צריכה לגופה, ולרמב״ם חייב.**
+- **EN** — **One may extinguish a lamp where there is danger, for example to let a dangerously ill person sleep. Without danger, extinguishing out of fear of hostile people or robbers, because a mental disturbance worsens in light, or to let a sick person sleep is prohibited. Tur and most authorities exempt it from Torah liability as labor not needed for its characteristic purpose. Rambam imposes liability.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם המשנה עוסקת בסכנה ומותר לכתחילה, ולשון ״פטור״ נגררת אחר הסיפא.
+- **EN** — Rambam reads the Mishnah as addressing danger and permitting the act initially. Its term “exempt” follows the wording of the latter clause.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור, כיבה לחוס על הנר, על השמן או על הפתילה, פטור אבל אסור. כיבה כדי להבהב את הפתילה שתידלק יפה אחר כך, חייב, שצריך לגוף הכיבוי ככיבוי לעשות פחמים.**
+- **EN** — **Under Tur, extinguishing to save the lamp, oil or wick is prohibited without Torah liability. Extinguishing to char the wick so it will catch readily later incurs liability. That is a use of the extinguishing itself, like extinguishing to make charcoal.**
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן ערוך כתב את ההיתר לכבות לשנת חולה שיש בו סכנה. בשאר המקרים הכיבוי אסור לכל הדעות, אף שנחלקו בחיוב מן התורה.
+- **EN** — Shulchan Aruch codifies the permission to extinguish so that a dangerously ill person can sleep. In the remaining cases all agree extinguishing is prohibited, though they differ concerning Torah liability.
