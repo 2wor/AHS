@@ -25029,3 +25029,26 @@
 
 - **HE** — **אין חזרת שליח הציבור בערבית. לפי הרמב״ם ערבית היתה רשות, ואף שקיבלוה כחובה לא קיבלו חזרה. אין קדושה בערבית. אחר העמידה השליח אומר קדיש שלם, ואומרים עלינו וקדיש יתום. אין נוהגים נפילת אפיים בערבית.**
 - **EN** — **There is no leader’s repetition at Maariv. For Rambam it was optional, and the later acceptance of the Amidah as obligatory did not extend to a repetition. There is no Kedushah at Maariv. After the Amidah the leader says full Kaddish, followed by Aleinu and Mourner’s Kaddish. The custom is to omit Nefilat Apayim.**
+
+# Orach Chaim — סימן 238
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה ללמוד תורה ביום ובלילה. לרמב״ם רוב החכמה נקנית בלילה, והמבקש כתר תורה ישמור את לילותיו ללימוד ולא יאבד לילה באכילה, שתייה, שינה או שיחה. נאמר ״קומי רוני בלילה״, וחוט של חסד נמשך ביום על הלומד בלילה. חכמים הזהירו על בית שאין בו דברי תורה בלילה.**
+- **EN** — **It is a mitzvah to study Torah by day and by night. For Rambam, most learning is acquired at night. Those seeking the crown of Torah guard their nights for study rather than losing an entire night to eating, drinking, sleep or conversation. “Rise, sing out at night” refers to Torah, and one who studies at night receives a thread of kindness by day. The Sages warned about a home without Torah at night.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יזהר במיוחד בלימוד הלילה. יש שיישבו את דברי חז״ל בשינה בלילות הקצרים של תקופת תמוז או בזמן שאין אור הלבנה, ובלילה מואר ילמד. יש שהעמידו את עיקר לימוד הלילה מתשעה באב עד שבועות, ואת הלילות הקצרים משבועות לתשעה באב לשינה. יש ששיערו שמונה שעות שינה ויש ארבע. המחבר מכריע שהשיעור לפי גילו וכוחו, ולשם שמים.**
+- **EN** — **Take particular care to study at night. Some reconcile the Sages’ statements by setting aside the short nights of summer or hours without moonlight for sleep, and using moonlit hours for study. Some place the main period of night study between Tishah Be’av and Shavuot and allow sleep on the short nights from Shavuot to Tishah Be’av. Some give eight hours of sleep and others four. The author makes it depend on age and strength, with intent for the sake of Heaven.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שיש לו חוק לימוד קבוע והחסיר ביום, ישלימו באותו לילה ולא ידחנו למחר. אין הכרח להתחיל מיד עם כניסת הלילה. קבלה ללמוד פרק או לנהוג בקביעות דבר טוב יכולה להיות כנדר, ולכן טוב לומר בלי נדר.**
+- **EN** — **If one missed a fixed daily study portion, make it up that night rather than leaving it for the next day. It need not be done at the very start of the night. A commitment to study a chapter or keep a regular good practice can have the force of a vow, so it is preferable to say bli neder.**
