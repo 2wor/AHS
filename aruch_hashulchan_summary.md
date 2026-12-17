@@ -21240,3 +21240,54 @@
 
 - **HE** — **סעודה שנמשכה עד הלילה, מזכירים לפי תחילת הסעודה אף אם אכל פת בלילה. לכן במוצאי שבת שהוא ראש חודש מזכיר שבת בלבד. אולם אם התפלל ערבית, הבדיל או אמר ״המבדיל בין קודש לחול״ קודם הברכה, אינו מזכיר שבת. אם התחיל ביום חול והתפלל ערבית של ראש חודש קודם ברכת המזון, מזכיר יעלה ויבוא. כן נוהגים לפי התחלה בחנוכה ובפורים, ושינוי היום בתפילה משפיע על ההזכרה.**
 - **EN** — **When a meal continues into the night, the author follows its start even if bread was eaten at night. Thus for a Shabbat meal continuing into Rosh Chodesh only Shabbat is normally mentioned. If one has already prayed Maariv, made Havdalah or said Hamavdil bein kodesh lechol, omit Shabbat. If a weekday meal began before Rosh Chodesh and one prayed Rosh Chodesh Maariv before blessing, include Ya’aleh Veyavo. Chanukah and Purim likewise follow the meal’s start, subject to a change of day established by prayer.**
+
+# Orach Chaim — סימן 189
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — הטוב והמטיב מדרבנן, ונקבעה ביבנה כשניתנו הרוגי ביתר לקבורה לאחר שנים שבהן לא התיר השלטון לקוברם. סמכוה לבונה ירושלים מפני שאבדן קרן ישראל בביתר עתיד להיתקן בביאת בן דוד. בתפילה אין מוסיפים ברכה באמצע, שכבר מבקשים אחר בניין ירושלים ״וקרנו תרום בישועתך״.
+- **EN** — Hatov Vehameitiv is rabbinic. It was instituted at Yavneh when those slain at Beitar were allowed burial after the authorities had withheld it for years. It follows the blessing for Jerusalem because Israel’s loss at Beitar is expected to be reversed with the arrival of David’s descendant. Prayer already asks for David’s horn to be raised after the Jerusalem blessing, without adding another blessing there.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ״הטוב״ שלא הסריחו הרוגי ביתר, ״והמטיב״ שניתנו לקבורה. הברכה מביעה חסד ה׳ גם בשעת פורענות, ומכאן בקשת ״ומכל טוב לעולם אל יחסרנו״, ובייחוד על המזון.
+- **EN** — “Who is good” refers to the dead of Beitar not decomposing, and “Who does good” to their burial being permitted. The blessing expresses Hashem’s kindness even amid catastrophe, leading to the request that no good, especially food, ever be lacking.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פותחת בברוך ואינה חותמת בברוך. אינה סמוכה לחברתה, שנתקנה לעניין בפני עצמו. עיקרה ברכה קצרה, ואף אחר הוספת הטבות וגמולות כל נוסחה עניין אחד. לרשב״א גם לא רצו לתת לה פתיחה וחתימה כששתי ברכות התורה הסמוכות חותמות בלבד.**
+- **EN** — **It opens with barukh and has no barukh conclusion. It is independent of the preceding blessing because it was instituted for a distinct occasion. Its original text was short, and even with added references to beneficence the text has one theme. Rashba also explains that it was not given both an opening and conclusion when the two preceding biblical blessings have only conclusions.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריכה שלוש מלכיות: ״מלך העולם״ לעצמה, ״האל אבינו מלכנו בוראנו״ כנגד בונה ירושלים שאין מזכירים בה מלכות שמים, ו״המלך הטוב והמטיב לכל״ כנגד ברכת הארץ. בהזן כבר יש מלכות בפתיחה.**
+- **EN** — **The blessing needs three mentions of kingship. Melech ha’olam is for this blessing itself. Ha’El Avinu Malkeinu Bore’enu represents Boneh Yerushalayim, where heavenly kingship is omitted. HaMelech Hatov Vehameitiv Lakol represents the blessing for the land. Hazan already includes kingship in its opening.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים שלוש הטבות ״הוא הטיב, הוא מטיב, הוא ייטיב לנו״ ושלוש גמולות ״הוא גמלנו, הוא גומלנו, הוא יגמלנו״, לעבר, להווה ולעתיד. הגרסאות משתנות, והמחבר מעדיף נוסח הסידורים שלו ובכללו ״שבכל יום ויום הוא הטיב״. הרמב״ם הזכיר רק שלוש מלכיות.**
+- **EN** — **Say three statements of goodness, “He did good, does good and will do good for us,” and three of beneficence, “He granted us, grants us and will grant us,” for past, present and future. Versions vary. The author prefers his local prayer-book wording, including shebechol yom vayom. Rambam records only the three mentions of kingship.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבל מוסיף בברכה ״קדוש יעקב, המלך החי הטוב והמטיב, אל אמת, דיין אמת, שופט צדק, לוקח נפשות במשפט״ ומצדיק עליו את הדין. מבקש ״גודר פרצות הוא יגדור פרצה זאת מעלינו לחיים ולשלום וכל טוב״. המסובים אומרים גם כן ומוסיפים ״ומעל האבל הזה״. דין שבת ביורה דעה סימן שע״ט.**
+- **EN** — **A mourner adds language calling Hashem the Holy One of Jacob, the living King, the true and righteous Judge who takes lives in justice, and acknowledges the judgment. The mourner asks that Hashem repair this breach and grant life, peace and goodness. The other diners join, adding “and from this mourner.” The Shabbat rule appears in Yoreh De’ah 379.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוף הברכה ״לעולם אל יחסרנו״, ושם עונים אמן. הרחמן תחינות שאחר הברכות, ואינן הפסק לפני הגפן על כוס ברכת המזון. האורח מברך לבעל הבית ומסיים ״ואמרו אמן״. בחול אומר ״מגדיל״, ובשבת, יום טוב וראש חודש ״מגדול״.**
+- **EN** — **The blessing ends at le’olam al yechasrenu, where Amen is answered. Harachaman consists of petitions after the blessings and does not interrupt before hagafen on the cup. The guest blesses the host and concludes “and say Amen.” Say magdil on weekdays and migdol on Shabbat, festivals and Rosh Chodesh.**
