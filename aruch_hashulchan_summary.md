@@ -26542,3 +26542,33 @@
 
 - **HE** — **מותר להקדים לשם מאה ברכות מאכלים שדרכם להיאכל לפני הסעודה, כגון מתיקה וגרימז״ל. אין להקדים לשם כך מאכלים שדרכם בתוך הסעודה, משום ברכות שאינן צריכות.**
 - **EN** — **To reach one hundred blessings, one may serve foods usually eaten before the meal, such as sweets and grimzel pastries. Do not move foods ordinarily eaten during the meal to before it merely to add blessings, since that creates unnecessary blessings.**
+
+# Orach Chaim — סימן 250
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישכים ביום שישי להכין את צורכי שבת מיד בבוקר, כדרך שהכינו את המן מיד לאחר שליקטוהו. אף שהכין והוציא בשחרית, מצווה להוסיף הכנה קודם הערב.**
+- **EN** — **Get up early on Friday to prepare for Shabbat, following the manna that was prepared as soon as it was gathered. Even after preparing and purchasing in the morning, it is a mitzvah to add preparations before evening.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עדיף לקנות מאכלים ביום שישי אף שיש יותר טרחה, שהכבוד ניכר. מה שלא יהיה מצוי אז יכין קודם לכן. אם מוכרים מוקדם, ילך אף קודם תפילה בלי להחמיץ זמן שמע. לא יקבע לימוד קודם ההכנה, ויאמר על קניותיו ״לכבוד שבת״.**
+- **EN** — **Prefer buying foods on Friday even if it is more effort, since it visibly honors Shabbat. Prepare earlier whatever will not be available then. If vendors sell early, shop even before prayer without missing the Shema deadline. Do not begin a scheduled study session before preparing. Say “in honor of Shabbat” when making the purchases.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף אדם חשוב יכין בעצמו דבר לשבת, כגון חטיבת עצים, בישול, הכנת פתילות או קניית מאכל. הרמב״ם כתב בלשון חיוב, והמחבר רואה בכך הידור מצווה. במנהגו הכנת אשתו בעצמה נחשבת כהכנתו.**
+- **EN** — **Even a person of high standing should personally prepare something for Shabbat, such as splitting wood, cooking, preparing wicks or buying food. Rambam calls it obligatory, and the author understands it as enhancing the mitzvah. In his custom a wife’s personal preparations count as her husband’s own.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה לייחד צורכי שבת כבר במשך השבוע. נכון להשחיז סכין, לנקות קורי עכביש ולטעום מן התבשילים בערב שבת לכבודה. ירבה בבשר, יין ומגדנות לפי יכולתו, ויכוון לכבוד שבת.**
+- **EN** — **It is a mitzvah to set things aside for Shabbat during the week. Sharpen the knife, clear away cobwebs and taste the cooked dishes on Friday in its honor. Provide generously for meat, wine and delicacies within one’s means, intending to honor Shabbat.**
