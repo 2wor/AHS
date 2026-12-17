@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 255
+- **Target:** Orach Chaim, Siman 256
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–254 passed editorial and structural review, totaling 2910 se’ifim.
+- **Review status:** Simanim 1–255 passed editorial and structural review, totaling 2914 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 255 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 256 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -581,3 +581,5 @@ Siman 252 is complete. All 18 se’ifim passed Hebrew source, bilingual, and str
 Siman 253 is complete. All 39 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled shehiyah, chazarah and hatmanah; fuel, heat and food stages; after-the-fact benefit; and distinctions between a room stove and cookstove. Next is Orach Chaim 254:1.
 
 Siman 254 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled roasting in open heat and sealed ovens, bread crusts and filled pastry, removal and after-the-fact benefit, pulses and water. Next is Orach Chaim 255:1.
+
+Siman 255 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fire thresholds, use after lighting before dark, and differing texts for fuel arrangements. Next is Orach Chaim 256:1.

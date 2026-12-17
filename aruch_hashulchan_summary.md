@@ -27174,3 +27174,33 @@
 
 - **HE** — **לרמב״ם הקטניות והמים ממהרים ומתכוון להם לאלתר, ולכן אף שלא נתבשלו כלל הם כתבשיל שלא נגמר. האיסור בתנור ובכופח שהוסק בגפת ועצים אף בגריפה, ובכירה כזו בלי גריפה וקטימה. כירה וכופח בקש וגבבא אינם צריכים גריפה. מים חיים אינם כפרי טוב חי כשצריך אותם חמים. גם בסאמעווא״ר סמוך לחשיכה יש חשש חיתוי, והחזרת קומקום עליו בשבת עלולה להיות בישול.**
 - **EN** — **Rambam says the pulses and water are needed soon and cook quickly, so even raw they count like incompletely cooked food. The restriction applies to a tanur or strongly fueled kupach even when cleared, and a strongly fueled kirah unless cleared or covered. A kirah or kupach fired with straw or stubble needs no clearing. Cold water is unlike good raw fruit where hot water is wanted. A samovar set just before dark raises a stoking concern, and putting the kettle back on it on Shabbat can be cooking.**
+
+# Orach Chaim — סימן 255
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדורת עצים צריכה להידלק לפני חשיכה עד שהשלהבת עולה מאליה בלי עצים מסייעים. בעץ יחיד צריך שתאחז ברוב עוביו וברוב היקפו. אם לא הגיע לשיעור, אסור להתחמם או להשתמש לאורה בשבת אף אם נדלקה אחר כך לגמרי, שמא יחתה. הגיעה לשיעור מותר ליהנות, אף מחומרים הפסולים לפתילת נר, שאין חשש הטיה במדורה שאורה רב.**
+- **EN** — **A wood fire must catch before dark so the flame rises on its own without additional wood. For a single log the fire must take hold in most of its thickness and circumference. If it did not reach the threshold, do not use its heat or light on Shabbat even if it later burns fully, lest one stoke it. A fire that reached the threshold may be used even if it contains material unsuitable for a lamp wick, because a bright fire does not give rise to the lamp-tilting concern.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים שלא לשבת סמוך לקצות האודים, שמא יהפכם. המחבר נוטה למתירים להתחמם כרגיל כשהשלהבת עולה מאליה, ולדעתם החשש המיוחד נאמר בלימוד המצריך עיון רב.**
+- **EN** — **Some require sitting away from the tips of the logs lest one turn them. The author favors allowing ordinary warming when the flame rises on its own. On this view the special concern applies to study requiring intense concentration.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור פחמים מותרים כשאחז בהם האור כל שהוא, שממשיכים לבעור מאליהם. הרמב״ם לא הביא דין זה. המחבר מוצא בירושלמי יסוד לפסיקת הטור כרבי יהודה.**
+- **EN** — **Tur permits charcoal once even a small part has caught, since it continues burning. Rambam omits this ruling. The author finds support in the Yerushalmi for Tur following Rabbi Yehudah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זפת, גפרית, קש וגבבא נדלקים והולכים משאחז בהם אור כל שהוא. בקנים דקים ובגרעיני תמרים, לרי״ף ולרמב״ם די בכל שהוא כשהם מפוזרים. בקנים אגודים או גרעינים בסל צריך שלהבת עולה מאליה. לרא״ש ולטור הדין הפוך. עצים דקים שלא אחז בהם אור אפשר להסיר כשאינם מוקצים.**
+- **EN** — **Pitch, sulfur, straw and stubble keep burning once even a small part catches. For Rif and Rambam, thin reeds and date pits need only begin to catch when scattered. Bundled reeds or pits in a basket require a self-sustaining flame. Rosh and Tur reverse that distinction. One may remove thin wood that has not caught when it is not muktzeh.**
