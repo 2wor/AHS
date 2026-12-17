@@ -29088,3 +29088,194 @@
 
 - **HE** — **לכתחילה מוזג המקדש מכוסו לכוסות הפגומות של המסובים קודם שישתה, ואינו מוזג לכוסות שלמות שאינן פגומות. אין למסובים כוסות, שותים מעט מכוסו. אם כבר שתה, יכולים לשתות משיורי כוסו, וסדר זה אינו מעכב בדיעבד.**
 - **EN** — **Ideally, before drinking, the person reciting Kiddush pours some from his cup into any impaired cups. Intact, unimpaired cups need no addition. Those without cups drink a little from his cup. If he already drank, they may drink from what remains. This order does not affect validity after the fact.**
+
+# Orach Chaim — סימן 272
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין מגתו, ואף מיץ שסחט עתה מאשכול, כשר לכתחילה לקידוש. מצוה מן המובחר ביין ישן. מותר לכתחילה לקדש ביין מפי החבית ומשוליה, אף שיש מעט קמחין למעלה ושמרים למטה, אבל לא כשיש עליו קרום לבן. יש אוסרים כל קמחין לכתחילה ומצריכים לסננם.**
+- **EN** — **Fresh grape juice, even just squeezed from a cluster, is valid initially for Kiddush. Aged wine is preferable. Wine from the top or bottom of a barrel may be used initially despite some surface particles or sediment, unless a white film covers it. Some initially disallow any surface particles and require straining them out.**
+
+### טעם הדין / Rationale
+
+- **HE** — דברים אלו כשרים לנסכים בדיעבד, ולפיכך לקידוש כשרים לכתחילה. לנסכים לכתחילה נוטלים מאמצע החבית, ואף סינון אינו מתיר לכתחילה.
+- **EN** — These wines are valid after the fact for altar libations, so they are valid initially for Kiddush. For libations one should take from the middle of the barrel. Straining does not make wine from the top or bottom initially acceptable for libations.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין שחור, לבן מאוד, מתוק וחלש מאוד, יין מרתף שיש בו מקצת חביות שריחן חומץ וטעמן יין, ויין צמוקים כשרים לכתחילה לקידוש, אף שבנסכים כשרים רק בדיעבד. מצוה לברור יין טוב. הרמב״ן פוסל יין לבן ממש לקידוש אף בדיעבד ומתיר להבדלה. המנהג לקדש עליו.**
+- **EN** — **Black wine, very white wine, very sweet weak wine, cellar wine where some barrels smell like vinegar but taste like wine, and raisin wine may all be used initially for Kiddush, though they qualify only after the fact for libations. Choose good wine when possible. Ramban disqualifies genuinely white wine for Kiddush even after the fact, interpreting the Talmud’s white wine as merely pale, but permits it for Havdalah. The custom permits white wine for Kiddush.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ריחו חומץ וטעמו יין, מברכים עליו הגפן ומקדשים עליו. טעמו חומץ עד שבני אדם נמנעים מלשתותו מחמת חמיצותו, אף שריחו יין, פסול לקידוש ולהבדלה גם בדיעבד, ואין מברכים עליו הגפן.**
+- **EN** — **Wine that smells like vinegar but tastes like wine takes the wine blessing and is valid for Kiddush. If its taste is so sour that people refrain from drinking it, even though it smells like wine, it is invalid for Kiddush and Havdalah even after the fact and does not take the wine blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — ריח חומץ פוסל לנסכים משום ״ריח ניחוח״, לא משום שחסר שם יין. יין מרתף סתם כשר בדיעבד לנסכים מפני שרוב החביות אינן כך.
+- **EN** — A vinegar smell disqualifies wine for libations because an offering requires a pleasing aroma. It retains the status of wine. Ordinary cellar wine qualifies after the fact for libations because most barrels have an acceptable smell.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין מזוג כשר לכתחילה לקידוש. אף יין חי החזק כדי לקבל שלושה חלקי מים כשר, וטוב למוזגו כראוי שלא להרבות מים כדי שיהא נוח לשתייה. ביינות החלשים שבזמן המחבר עדיף שלא למזוג, ומה שראוי למזיגה אפשר למזוג. יין הצמוקים שלו נעשה כמים אף במעט מזיגה, ומברכים עליו שהכל ואין מקדשים עליו.**
+- **EN** — **Diluted wine is initially valid for Kiddush. Undiluted wine is valid even if strong enough to take three parts water. Dilute it appropriately to make it drinkable without adding too much water. In the author’s time, weaker wines were generally preferable undiluted, though wine suited to dilution could still be diluted. His local raisin wine became watery even with a little dilution, took Shehakol, and was then invalid for Kiddush.**
+
+### טעם הדין / Rationale
+
+- **HE** — לנסכים צריך יין חי, שנאמר ״שכר״ ונדרש מידי דמשכר, ובקידוש עדיף יין הראוי לשתייה בנחת.
+- **EN** — Libations require undiluted wine, as the verse refers to an intoxicating drink. For Kiddush, wine that is pleasant to drink is preferable.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין שמסריח פסול לקידוש, להבדלה ולכוס ברכת המזון אף שטעמו טעם יין. יין שעמד מגולה כל הלילה או שעות הרבה פסול להם אף במקום שאין נחשים מצויים ומברכים עליו הגפן. גילוי לזמן מועט אינו פוסל, וסינון אינו מתקן יין שנפסל בגילוי.**
+- **EN** — **Foul-smelling wine is invalid for Kiddush, Havdalah and the cup of Bircas Hamazon even though it tastes like wine. Wine uncovered overnight or for many hours is invalid for those uses even in places where snakes are uncommon and it still takes the wine blessing. A brief exposure is acceptable. Straining does not restore wine disqualified by prolonged exposure.**
+
+### טעם הדין / Rationale
+
+- **HE** — לנסכים חששו בגילוי משום סכנה ומיאוס. אף במקום שאין נזהרים בגילוי, כוס של מצוה צריכה להיות ראויה לכבוד, כדברי הנביא ״הקריבהו נא לפחתך״.
+- **EN** — For libations, uncovered wine raises concerns of danger and repulsiveness. Even where uncovered wine is ordinarily permitted, a mitzvah cup should be presentable, as the prophet says, “Offer it to your governor.”
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שנתן על שמרי יין או חרצנים, מקדשים עליהם אם ברכתם הגפן כדין סימן ר״ד. יין צמוקים כשר בין שנתייבשו מאליהם, בשמש או על ידי חום ועשן, ובלבד שיוצאת מן הצמוקים לחלוחית בסחיטה. אם אין יוצא מהם אלא על ידי שרייה במים, הרי״ף והרמב״ם, הטור והרמ״א פוסלים.**
+- **EN** — **Water added to wine lees or grape pits may be used for Kiddush if the resulting drink takes the wine blessing under Siman 204. Raisin wine is valid whether the raisins dried naturally, in the sun or through heat or smoke, provided they yield some moisture when pressed. Rif, Rambam, Tur and Rema disallow it when liquid can be obtained solely by soaking the raisins in water.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מיישב את מנהג מקומו לקדש על יין שנעשה משריית צמוקים קטנים שאין יוצאת מהם לחלוחית בסחיטה, כשיש במשקה טעם יין.**
+- **EN** — **The author defends the local custom of using wine made by soaking small raisins that yield no liquid when pressed, provided the resulting drink tastes like wine.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרי״ף ולרמב״ם טעם כעיקר אינו מן התורה ולפיכך הצריכו מעט יין מן הצמוקים עצמם. למנהגנו קיי״ל כרבנו תם והראב״ד שטעם כעיקר מן התורה. עוד סמך בסימן ר״ד על מה שהעולם מחשיבים ליין ועל חסרון יין מצוי.
+- **EN** — Rif and Rambam do not treat imparted taste as substance under Torah law and therefore require some liquid from the raisins themselves. The author follows Rabbeinu Tam and Ra’avad, who hold that taste counts as substance under Torah law. In Siman 204 he also relies on what people recognize as wine, given the lack of available wine.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם פוסל לקידוש יין שנתערב בו דבש או שאור אפילו מעט מזער. רוב הפוסקים מתירים יין בדבש, ורבנו ירוחם מתיר אף כשנשתנה מריבוי דבש ופלפלין.**
+- **EN** — **Rambam disqualifies wine for Kiddush if even a trace of honey or leaven was added. Most authorities permit wine with honey. Rabbeinu Yerucham permits it even when substantial honey and pepper change it.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם תערובת זו פוגמת בו כיין מגולה. למתירים דבש ושאור הם איסור מיוחד למזבח, כדין יין מזוג שאינו ראוי לנסכים וכשר לקידוש. הרשב״א מביא ראיה מהירושלמי שמכשיר לארבע כוסות יין המעורב בדבש ובשמים.
+- **EN** — Rambam considers the mixture an impairment comparable to exposure. The permissive view treats honey and leaven as a specific altar prohibition, like wine diluted for drinking that is invalid for libations and valid for Kiddush. Rashba cites the Yerushalmi’s permission to use wine mixed with honey and spices for the four cups.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הדין שמקדשים על יין מבושל או מעורב בדבש ומברכים עליו הגפן. יש פוסלים, ומנהג הרמ״א לקדש עליהם אף כשיש יין אחר שאינו טוב כמותם. נפל מעט שאור ליין ולא נשתנה טעמו, כשר לדעת המחבר כדעת המתירים.**
+- **EN** — **The primary ruling allows cooked wine and wine mixed with honey for Kiddush and keeps the wine blessing. Some disallow them. Rema records using them even when other wine is available if it is inferior. The author likewise permits wine into which a little leaven fell if its taste did not change.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבנו תם, ר״י, העיטור והרא״ש מכשירים מבושל, שפסולו למזבח משום שנשתנה מברייתו, בדומה לזבח, אף שבמשנה נחשב משובח. לרמב״ם ולדעה שבשם רש״י וגאון נשתנה לגריעותא ואיבד שם יין, והשבח שבמשנה פירושו שמתקיים יותר זמן.
+- **EN** — Rabbeinu Tam, Ri, Ittur and Rosh allow cooked wine. The altar excludes it because its original state changed, by comparison with the sacrifice, even though the Mishnah calls it improved. Rambam and the view cited in the name of Rashi and a Gaon treat the change as a deterioration that removes its status as wine. They read the Mishnah’s improvement as longer keeping quality.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין מקדשים על שכר אף במדינה שהוא משקה הרוב, אבל מבדילים עליו כחמר מדינה. אם אין יין או שמתאווה יותר לפת, מקדש על הפת. המחבר מבין בדעת הרמב״ם שכך גם בקידוש היום.**
+- **EN** — **Rambam disallows beer for Kiddush even where it is the usual drink, but allows it for Havdalah as chamar medinah. If wine is unavailable, or one prefers bread, make Kiddush over bread. The author understands Rambam to apply this also to daytime Kiddush.**
+
+### טעם הדין / Rationale
+
+- **HE** — הקידוש נתקן על היין, והיכר קידוש היום כשעושהו על הפת הוא בלחם משנה ובכוונה לשם קידוש, אף שאין שם אלא ברכת המוציא.
+- **EN** — Kiddush was instituted over wine. When daytime Kiddush is over bread, the paired loaves and intention distinguish it even though one says only Hamotzi.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרי״ף, כמה גאונים קדמונים, ראבי״ה ומהר״ם מרוטנבורג מצריכים יין לקידוש, ומכשירים פת כשהיא חביבה עליו. הרא״ש, ר״י, ראב״ן ורוב הגאונים מתירים לקדש על שכר שהוא חמר מדינה.**
+- **EN** — **Rif, several early Geonim, Raavyah and Maharam of Rothenburg require wine for Kiddush and permit bread when preferred. Rosh, Ri, Ra’avan and most Geonim permit beer that qualifies as chamar medinah.**
+
+### טעם הדין / Rationale
+
+- **HE** — בבבלי הושוו קידוש והבדלה לעניין שכר, ומצינו שרב קידש על שכר, ויש לחלק בין מקום שהוא חמר מדינה למקום שאינו. בירושלמי מפורש שמבדילים על שכר ואין מקדשים עליו. המתירים נשענים על הבבלי, או מפרשים את הירושלמי בשכר שאינו חמר מדינה, והאוסרים דוחים פירוש זה משום דין הבדלה.
+- **EN** — The Bavli links Kiddush and Havdalah regarding beer and records Rav making Kiddush over beer. This allows distinguishing places where it qualifies as chamar medinah from those where it does not. The Yerushalmi permits beer for Havdalah and disallows it for Kiddush. The permissive view relies on the Bavli or interprets the Yerushalmi as speaking of beer that is not chamar medinah. The stricter view objects that the latter reading would affect Havdalah as well.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שאין יין מצוי נהגו כהרא״ש. בלילה לכתחילה מקדש על הפת ומניח ידיו עליה, וביום עדיף לקדש על שכר או משקה חשוב אחר חוץ ממים, בברכת שהכל קודם המוציא. כשיין מצוי בעיר לא יקדש על הפת.**
+- **EN** — **Where wine is unavailable, the custom follows Rosh. At night one should make Kiddush over bread, placing one’s hands upon it. By day it is preferable to use beer or another significant beverage other than water, saying Shehakol before Hamotzi. Where wine is available in town, one should not use bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — קידוש על שכר בלילה אינו כרי״ף והרמב״ם. ביום עדיף לעשות היכר לפני המוציא, אף שהדבר לשיטתם אסור. כשאפשר חוששים אף לרבנו תם הפוסל פת, אבל יותר מהדרים לצאת דעת הרמב״ם ששיטת רבנו תם יחידאית.
+- **EN** — Friday night Kiddush over beer would conflict with Rif and Rambam. By day a distinct act before Hamotzi is preferable, even though those authorities disallow using beer. Where possible one also accommodates Rabbeinu Tam, who disallows bread, but the author gives more weight to Rambam because Rabbeinu Tam’s position is isolated.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין מצוה מן המובחר גם ביום, ויש מגדולי הדור שקידשו ביום על שכר אף שהיה להם יין. במקומו של המחבר נוהגים לקדש ביום גם על יי״ש שהוא חמר מדינה. יש מצריכים שרוב שתיית ההמון בכל יום תהיה יי״ש ושיוכל לשתות מלא לוגמיו בבת אחת. המחבר מעיד שכן במקומו, שהיי״ש אינו חזק כל כך.**
+- **EN** — **Wine is preferable even by day. Some leading authorities nevertheless made daytime Kiddush over beer despite having wine. The author’s community also uses spirits that qualify as chamar medinah. Some require that spirits be the ordinary daily drink of most people and that the person be able to drink a cheekful at once. The author says those conditions were met locally, where the spirits were less strong.**
+
+### טעם הדין / Rationale
+
+- **HE** — הציעו שהשכר פוטר משקים שבסעודה, או שהיין ביוקר, או שהשכר חמר מדינה, או שהוא חביב עליהם. רבים מחבבים יי״ש קודם האכילה.
+- **EN** — Suggested reasons include covering other beverages during the meal, the price of wine, beer’s standing as chamar medinah, or personal preference. Many people prefer spirits before eating.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין עדיף לקידוש ולהבדלה ולכל כוס של ברכה. במקום המחבר סמכו ביום על יי״ש כשהיין המצוי הוא יין צמוקים שברכתו מסופקת. יש מצריכים שיהיו הצמוקים אחד מששה במים לפחות. בלחץ גדול ביותר, כשאין משקה ראוי להבדלה, מצינו גדולים שסמכו אף על חלב או תה מתוק, כגון כשחסר יין ושכר או שנזהר מחדש וקשה לו לשתות אז יי״ש.**
+- **EN** — **Wine is preferable for Kiddush, Havdalah and any cup of blessing. The author’s community relied on spirits by day because the wine locally available was raisin wine whose blessing was disputed. Some require raisins to be at least one part in six to the water. In extreme need, leading authorities relied even on milk or sweetened tea for Havdalah when no suitable beverage was available, such as when there was no wine or usable beer, including because of chadash, and spirits were difficult to drink then.**
+
+### טעם הדין / Rationale
+
+- **HE** — לטור חמר מדינה כשאין יין גדל בתוך מהלך יום, ולמרדכי כשלקו הכרמים. במדינות הצפון אין גפנים, יין מיובא יקר ויש נמנעים מפני ההכשר, ויין צמוקים בדוחק. זו לדעת המחבר סיבת מנהג הגדולים להסתפק בו בלילה ולהעדיף יי״ש ביום. אף ששאר משקאות אינם חמר מדינה ממש במקומו, בשעת דחק גדולה סמכו על עצם שם משקה להבדלה.
+- **EN** — Tur defines chamar medinah where no wine grows within a day’s journey, and Mordechai when vineyards have failed. In northern regions grapes do not grow, imported wine is costly, some avoid it over kosher certification, and raisin wine qualifies only with difficulty. The author takes this as the reason leading authorities reserved it for Friday night and preferred spirits by day. Although other beverages did not qualify as chamar medinah there, in extreme need they relied on a recognizable beverage for Havdalah.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, מי שנדר שלא לשתות יין יכול לקדש והמסובים ישתו. כשהוא לבדו מקדש על הפת או שומע מאחרים. יש מצריכים שאחרים היודעים לקדש יקדשו בעצמם. לדעת המחבר הרמ״א מדבר בקידוש הלילה כשאינם יודעים לקדש.**
+- **EN** — **Rema permits a person who vowed not to drink wine to recite Kiddush and have the others drink. When alone, use bread or hear Kiddush from others. One view requires participants who know how to recite Kiddush to do so themselves. The author reads Rema as addressing Friday night when the others cannot recite it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשפת חביבה עליו בלילה רשאי לקדש עליה או על היין. אין לעשות קידוש הלילה על יי״ש אף אם חביב עליו, אלא ישתהו אחר המוציא. ביום יכול לקדש עליו כשהוא חמר מדינה. טענת המדרש ששמן צף על המשקים אינה פוסלת יי״ש, שרק בחזק מאוד אין השמן צף, ואין למדים הלכה מן המדרש.
+- **EN** — If bread is preferred on Friday night, one may choose bread or wine. Do not make Friday night Kiddush over spirits even if preferred. They may be drunk after Hamotzi. By day they can be used when they qualify as chamar medinah. The Midrash about oil floating on liquids does not disqualify spirits. Oil fails to float only on especially strong spirits, and this Midrash does not determine the halacha.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת היין בקידוש פוטרת יין שבתוך הסעודה ועד ברכת המזון, וגם את שאר המשקים. ברכת המזון פוטרת את היין מברכה אחרונה, בכוס או בלא כוס. בשחרית כשאוכל מזונות אחר הקידוש ומיד נוטל ידיו לסעודה, אין צריך ברכה אחרונה על המזונות, כמבואר בסימן קע״ו.**
+- **EN** — **The wine blessing at Kiddush covers wine during the meal and afterward until Bircas Hamazon, as well as other drinks. Bircas Hamazon covers the wine’s concluding blessing whether recited with or without a cup. If one eats mezonos after daytime Kiddush and immediately washes for the meal, those foods need no separate concluding blessing, as explained in Siman 176.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שיש לו יין בערב שבת ויודע שלא יהיה לו בלילה, יכול לקדש ולשתות מבעוד יום אחר פלג המנחה ואסור אחר כך במלאכה. בלילה יכול לחזור ולקדש על הפת להוציא בני ביתו.**
+- **EN** — **If wine is available before Shabbat but will be unavailable at night, one may recite Kiddush and drink before nightfall, after plag haminchah. From then on melacha is forbidden. At night one can repeat Kiddush over bread for the household.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם הביא מן הבה״ג שאומר אז גם ״ויכולו״. הפרי מגדים נסתפק בקדימת קידוש על היין לתפילה בציבור כשאי אפשר שניהם. המחבר מעדיף תפילה בציבור וקידוש על הפת.
+- **EN** — Magen Avraham cites Behag for reciting Vayechulu at that early Kiddush as well. Pri Megadim considers whether Kiddush over wine takes priority over communal prayer when both are impossible. The author prefers communal prayer and Kiddush over bread.
