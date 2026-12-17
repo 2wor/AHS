@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 172
+- **Target:** Orach Chaim, Siman 173
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–171 passed editorial and structural review, totaling 1972 se’ifim.
+- **Review status:** Simanim 1–172 passed editorial and structural review, totaling 1974 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 172 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 173 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -407,3 +407,5 @@ Siman 169 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 170 is complete. All 19 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled conduct while eating, handwashing on returning, shared dishes, hospitality and serving obligations, zimmun, and etiquette for food and drink. Next is Orach Chaim 171:1.
 
 Siman 171 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked degradation versus practical use, bread and other foods, using bread at meals, and celebratory handling of food and wine. Next is Orach Chaim 172:1.
+
+Siman 172 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the difference between food and liquid, remembering before or after swallowing, and the competing blessing orders. Next is Orach Chaim 173:1.

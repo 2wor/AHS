@@ -19892,3 +19892,29 @@
 
 - **HE** — חיטים לחתנים זורקים במקום נקי ומטאטאים שלא ידרסון. אוכל על הארץ יגביה, חוץ מחשש כשפים. אין מאכילים בהמה מאכל אדם. פציעת זיתים הממאיסה אותם לצורך ניקוי הידיים אסורה כשאפשר בבורית.
 - **EN** — Throw wedding wheat only in a clean place and sweep it up so it is not trodden on. Pick food up from the ground unless sorcery is suspected. Do not feed food meant for people to animals. Crushing olives in a way that spoils them to clean the hands is forbidden when a cleaning agent can be used.
+
+# Orach Chaim — סימן 172
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכניס מאכל לפיו בלא ברכה, יפלטנו אם לא יימאס ויברך בפה פנוי. אם יימאס, יסלקו לצד אחד ויברך. בירך כשהוא בצד פיו יצא בדיעבד אף אם היה יכול לפולטו. נזכר רק לאחר שבלע, אין ברכה ראשונה, ומברך אחרונה אם אכל כזית.**
+- **EN** — **If one puts food in the mouth without blessing, spit it out if that will not spoil it and bless with the mouth empty. If spitting would spoil it, move it to one side of the mouth and bless. A blessing said with food to the side is valid after the fact even if the food could have been removed. If one remembers only after swallowing, say only the after-blessing if an olive’s bulk was eaten.**
+
+### טעם הדין / Rationale
+
+- **HE** — מברכים בפה פנוי משום ״ימלא פי תהילתך״.
+- **EN** — An empty mouth is preferred under “May my mouth be filled with Your praise.”
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכניס משקה לפיו בלא ברכה, לבית יוסף ולפשט הרמב״ם בולע בלי ברכה ראשונה ומברך אחרונה כשיש שיעור. לרמ״א ולרא״ש מברך ראשונה אחר הבליעה. המחבר מעדיף כראב״ד, שאם יש משקה אחר או אינו צריך לזה יפלטנו, ואם מוכרח ואין אחר יבלע בלא ברכה ראשונה.**
+- **EN** — **For the Beit Yosef and the plain reading of Rambam, one who took liquid into the mouth without blessing swallows without an initial blessing and says the after-blessing if the amount warrants it. The Rema and Rosh require the initial blessing after swallowing. The author prefers Raavad’s approach. Spit it out if another drink is available or it is unneeded. If necessary and nothing else is available, swallow without an initial blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת הרמ״א ספק כיצד לנהוג בברכה אחרונה הסמוכה לראשונה. בשבעת המינים מברך גם אחרונה, מחמת חיובה מן התורה לשיטה זו.
+- **EN** — Under the Rema’s view, it is uncertain how to place an after-blessing immediately after the initial one. For the seven species say the after-blessing as well, on the view that it is a biblical duty.
