@@ -23407,3 +23407,33 @@
 
 - **HE** — **אף במקום שמעלת ״ברוב עם״ מצדדת שיברך אחד, המנהג לברך לעצמו מחשש שלא ישמעו כולם בכוונה. בקידוש והבדלה אחד מוציא את כולם אף בעמידה, שהכנתם לשמוע קובעת. במוגמר נאמר שאחד מברך לכולם, ומשמע אף בלא ישיבה, שהריח מגיע לכולם יחד ואינו אכילה.**
 - **EN** — **Even where “in a multitude” favors a shared blessing, the custom is to bless individually because some may not listen attentively. For Kiddush and Havdalah one may bless for all even when standing, since preparing to listen creates an established group. The Talmud allows one to bless for everyone over burning incense, apparently even without sitting, because the scent reaches them together and is not ingested as food.**
+
+# Orach Chaim — סימן 214
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה טעונה שם ומלכות בנוסח ״ברוך אתה ה׳ אלקינו מלך העולם״. דילג שם או מלכות, אפילו רק ״העולם״, חוזר ומברך, ש״מלך״ לבדו אינו מלכות. אם דילג רק ״אלקינו״ משמע שאינו חוזר. בברכה שיש לה פתיחה וחתימה, המלכות שבפתיחה עולה גם לחתימה.**
+- **EN** — **A blessing requires Hashem’s name and kingship in the opening “Baruch atah Hashem Elokeinu melech ha’olam.” If one omitted the name or kingship, even just ha’olam, repeat the blessing because “King” alone does not express kingship over the world. If one omitted only Elokeinu, the author infers that one does not repeat it. Where a blessing has both an opening and a conclusion, the kingship in the opening serves for both.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ״אלקי אברהם״ בברכת אבות נחשב כמזכיר מלכות, שאברהם המליך את ה׳ בעולם. במגן אבות ״המלך הקדוש שאין כמוהו״ או ״האל הקדוש שאין כמוהו״ כנוסח מלכות. לדעה שאלקי נשמה אינה סמוכה לאשר יצר, התיאור שה׳ בורא את הנשמות, נוטלן ומחזירן הוא מלכות. ברכה הסמוכה לחברתה נסמכת על המלכות שבפתיחת הראשונה.
+- **EN** — “Elokei Avraham” in the blessing of the ancestors expresses kingship because Abraham proclaimed Hashem as King over the world. In Magen Avot, either “the holy King without equal” or “the holy Almighty without equal” expresses kingship. For the view that Elokei Neshamah does not join Asher Yatzar, Hashem’s creation, taking and restoration of souls expresses kingship. A blessing that follows as part of a series relies on the kingship in the first opening.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — יש אומרים שמלכות מעכבת בברכות ההודאה על הנאה, מצוות וראייה, אבל לא בתפילה שעיקרה בקשת צרכים. המחבר מבאר שהן פונות אל מלך כל העולם מצד טובת בריאתו, או מצד שקידש את ישראל מכל העמים במצוותיו. בתפילה המיוחדת לישראל אומרים ״אלקינו ואלקי אבותינו״.
+- **EN** — Some require kingship for blessings of thanks over enjoyment, mitzvot and sights, while prayer primarily asks for one’s needs and has no such requirement. The author explains that the former address the King of the whole world for the good of creation or for sanctifying Israel among the nations through mitzvot. In the prayer particular to Israel one says “our Almighty and the Almighty of our ancestors.”
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, עשה מצווה בלי ברכה, מברך כל זמן שעשייתה נמשכת, כגון כשהוא מעוטף בציצית, מניח תפילין או יושב בסוכה. עברה המצווה, כגון שחיטה או כיסוי הדם, אינו מברך. יש חולקים ומתירים ברכת המצווה אף לאחר שעברה, ורק ברכת הנהנין אינה נאמרת לאחר מעשה. עיין יורה דעה י״ט.**
+- **EN** — **For Rambam, if one performed a mitzvah without its blessing, say the blessing while the mitzvah continues, as when still wearing tzitzit or tefillin or sitting in a sukkah. Once the act is over, as with slaughter or covering the blood, no blessing is said. Others allow the mitzvah blessing even after completion and limit this bar to blessings over enjoyment. See Yoreh De’ah 19.**
