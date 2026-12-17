@@ -18486,3 +18486,86 @@
 
 - **HE** — שניים שנטלו יד אחת כל אחד ואחר כך חזר השני ליטול את ידו השנייה, נחשבים שלושה. היד השנייה טהורה אם היה חצי לוג בתחילה.
 - **EN** — If two people each washed one hand and the second then comes back to wash the other hand, count them as three. The last hand is pure if the vessel initially held half a log.
+
+# Orach Chaim — סימן 161
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל החוצץ בטבילת הגוף חוצץ בנטילת ידיים. צואה תחת הציפורן מעבר לבשר חוצצת, וכנגד הבשר אינה חוצצת, שהדרך בכך ואין מקפידים. בצק חוצץ גם כנגד הבשר כשהוא מקפיד, ובידוע שאינו מקפיד אינו חוצץ.**
+- **EN** — **Anything that intervenes in bodily immersion also intervenes in handwashing. Dirt under the part of a nail extending beyond the flesh is a barrier. Where the nail overlies flesh, such dirt is ordinary and people do not mind it. Dough can be a barrier even there when its presence is objectionable, but not when the person is known to be unbothered.**
+
+### טעם הדין / Rationale
+
+- **HE** — חכמים תיקנו כעין דין תורה. ההקלה בתוספתא לחולין נאמרה בנגיעה בחולין שנעשו על טהרת תרומה.
+- **EN** — The Sages patterned the enactment on biblical law. The Tosefta’s allowance for ordinary food concerns touching food prepared at terumah purity standards.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רטייה שאפשר להסירה, טיט היון וטיט היוצרים חוצצים. דבר שבמיעוט היד ואינו מקפיד עליו אינו חוצץ, וברוב היד חוצץ אף בלי הקפדה.**
+- **EN** — **A removable dressing, thick mud and potters’ clay are barriers. A substance covering a minority of the hand is not a barrier when one does not mind it. One covering most of the hand is a barrier even if the person is unbothered.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תולה את חילוק צואה ובצק בעיקר בהקפדה, והלבוש תלה בהידוק ומעבר המים. הרשב״א מזכיר שני הטעמים. טומאת מים בדבר שאינו בטל ליד נידונה בסימן קס״ב, ואינה שייכת כששפך רביעית.
+- **EN** — The author explains the distinction between dirt and dough mainly by whether its presence is objectionable. Levush explains it by adhesion and whether water penetrates, and Rashba mentions both. Water impurity where a substance has independent standing on the hand is discussed in Siman 162 and does not apply when a revi’it was poured.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מנהג לנקר טיט שתחת הציפורן כנגד הבשר כשאין מקפידים. המקפיד צריך לנקר אף כשאחרים אינם מקפידים, ומעבר לבשר צריך לנקר אף כשאינו מקפיד, שרוב מקפידים. בשבת לא ינקר משום ממחק אלא ירחץ במים.**
+- **EN** — **Custom does not require picking out mud beneath the part of a nail over the flesh if it is unobjectionable. Someone who minds it must remove it even if others do not. Beyond the flesh it must be removed even by someone who is unbothered, since most people mind it. On Shabbat wash it away with water. Picking it out raises the prohibition of smoothing.**
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שהמקילים סומכים על תוספות שסתם טיט או צואה שאינם מהודקים אינם חוצצים, ורק טיט יוצרים או בנאים הדבוק כבצק חוצץ. המחבר מכריע כדעה ראשונה, ומייחס את מנהג ההמון להעדר הקפדה.
+- **EN** — Lenient practice may rely on Tosafot, who exempt ordinary loose mud or dirt and count as barriers only potters’ or builders’ clay that adheres like dough. The author follows the first view and attributes widespread practice to people’s lack of concern.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ציפורן שפירשה קצת חוצצת וצריך לחותכה לפי פרטיה ביורה דעה. שיירי צבע שיש בהם ממש אינם חוצצים לצבע שמורגל בהם, וחוצצים לאחר. דיו לח אינו חוצץ, ויבש חוצץ חוץ מלכותב תדיר. דם ושומן אינם חוצצים לטבח ולמוכר שומן, ולאחר חוצצים אף שאינו מקפיד, שרוב שכמותו מקפידים.**
+- **EN** — **A partly detached nail is a barrier and must be trimmed, subject to the details in Yoreh De’ah. Substantial dye residue is not a barrier for a dyer accustomed to it, and is a barrier for others. Wet ink is not a barrier. Dry ink is a barrier except for a regular writer. Blood and fat are not barriers for a butcher or seller of fat. They obstruct washing for others even when the individual is unbothered, since most comparable people mind them.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טיט דבוק המונע חדירת מים, כגון של בורות או יוצרים, חוצץ אף כנגד הבשר ואף כשאינו מקפיד, שרוב מקפידים, אלא אם מועט ביותר שאין מקפידים. צבע נוי אינו חוצץ למי שדרכה בו במיעוט היד. ברוב היד כל דבר שיש בו ממש חוצץ.**
+- **EN** — **Adherent mud that blocks water, such as pit mud or potters’ clay, is a barrier even under the nail over the flesh and even for someone unbothered, because most people mind it. The exception is a trace too small to matter. Decorative dye on a minority of the hand does not intervene for someone accustomed to wearing it. A substantial coating over most of the hand is always a barrier.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גלד מהפרשה יבשה של פצע אינו חוצץ אם אינו מקפיד להסירו או שמצטער בהסרתו. בנטילה הקילו בזה יותר מבטבילה.
+- **EN** — A scab formed by dried discharge from a wound does not intervene if the person is unbothered by leaving it or removal is painful. For this purpose handwashing is more lenient than bodily immersion.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טבעת רפויה אינה חוצצת אם שפך רביעית בבת אחת, שהמים נכנסים תחתיה. לכתחילה יסיר אף רפויה, שאין בקיאים ברפיון. מהודקת שדרכו להסיר לפרקים חוצצת אף בדיעבד.**
+- **EN** — **A loose ring does not intervene when a revi’it is poured at once and water reaches underneath. Initially remove even a loose ring because the required looseness is uncertain. A tight ring that the wearer sometimes removes invalidates even after washing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במנהג המתואר, טבעת מהודקת באישה חוצצת אף בלי אבן, שהדרך להסירה ללישה. באיש בלא אבן אין דרך להסיר, אבל כשיודע שדרכו להסירה, או כשהוא מקפיד להסיר טבעת בעלת אבן ברחיצה, חוצצת. היתר טבעת שמקומה למעלה משני הפרקים תלוי בשיעור שאינו העיקר, והמחבר משאיר את הדבר בעיון.
+- **EN** — In the practice described, a woman’s tight ring intervenes even without a stone because it is normally removed for kneading. A man does not ordinarily remove a plain ring. If he knows he periodically removes it, or takes off a ring fitted with a stone when washing, it intervenes. An allowance for a ring beyond two finger joints depends on the minority view of the required reach of washing, and the author leaves the matter open.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ולרוקח משתמע שמספיקים שני פרקי אצבעות, הנוגעים במאכל, ולרבינו תם בפרק אחד. לראב״ד ולרא״ש עד חיבור כל האצבעות לכף היד, וכן רוב הפוסקים. המחבר מציע שגם רש״י ורבינו תם מודים בזה למסקנת הסוגיה, וכך פירשו תלמידי רבינו יונה ברש״י. מן הרוקח אין נראה כן.
+- **EN** — Rashi and Rokeach appear to require washing only the two finger segments that touch the food, and Rabbeinu Tam one segment. For Raavad, Rosh and most authorities, wash all the fingers to their junction with the palm. The author suggests Rashi and Rabbeinu Tam may agree under the Talmud’s conclusion, and Rabbeinu Yonah’s students so read Rashi. Rokeach appears to differ.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הדין עד סוף האצבעות, וכן משמע ברמב״ם ובזוהר שמנה ארבעה עשר פרקים, שלושה לכל אצבע ושניים לאגודל. בשם הרי״ף פירשו עד שורש כף היד, וכן המנהג. יתנה מתחילה שאין המנהג עליו לחובה לעולם, שמא לא יהיו לו די מים.**
+- **EN** — **The underlying rule is to wash through the base of the fingers. This is implied by Rambam and the Zohar’s count of fourteen segments, three per finger and two for the thumb. The view attributed to the Rif requires washing to the wrist, which is the practice. When adopting it, stipulate that it will not become permanently obligatory in case too little water is available.**
