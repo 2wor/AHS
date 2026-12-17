@@ -20699,3 +20699,76 @@
 
 - **HE** — **אם הכוסות הפרטיות של המסובים פגומות, יש מצריכים לשפוך לתוכן מכוס הברכה קודם שיטעם המברך. יש מקילים שרק כוס המברך טעונה תיקון. כשאין דרך לתקן, כגון שהמים יקלקלו את היין, אפשר בשעת הדחק לסמוך על הרשב״ם שמברך אף על פגום, ויש חולקים.**
 - **EN** — **If the diners’ own cups are defective, some require pouring into them from the blessing cup before the leader tastes. Others hold that only the leader’s cup needs repair. If it cannot be repaired, for example when water would spoil the wine, in pressing circumstances one may follow Rashbam and bless over the defective cup, though others disagree.**
+
+# Orach Chaim — סימן 183
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוס של ברכה צריכה הדחה מבפנים ושטיפה מבחוץ. די בקינוח יפה, ואם כבר נקייה אין צריך כלום. יסיר שיירי פת שנטבלה בכוס. בזוהר משמע שצריך מים בכל אופן. רבי יוחנן מצריך ארבעה דברים: הדחה ושטיפה, חי ומלא, ושאר המעלות מבוארות להלן.**
+- **EN** — **A blessing cup should be clean inside and out. Wiping it thoroughly suffices, and an already clean cup needs no further action. Remove traces of bread dipped in the cup. The Zohar implies one always rinses with water. R. Yohanan names four essentials: inner and outer cleaning, an unprepared or intact cup as explained below, and fullness.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי פירוש אחד ל״חי״ נותן מהחבית יין חזק בלא מזיגה, ומוסיף מים בברכת הארץ, להודיע שבח יינות הארץ. יין שלנו שאינו צריך מזיגה אינו חייב במים. יש נוהגים למזוג תמיד בדרך הקבלה, שהמים חסד הממתיק את היין.**
+- **EN** — **One interpretation of chai calls for strong wine straight from the barrel, adding water at the blessing for the land to commend the strength of its wines. Wine that needs no dilution need not have water added. Some always add water by Kabbalistic practice, in which water represents kindness tempering wine.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוסיף מים בתחילת ״נודה לך״. לרבינו תם מוזג מעט מתחילה ומוסיף מעט אז, וכן משמע ברמב״ם, שהכוס מלאה כבר מתחילתה. לרש״י מוזג בתוך הכוס ולא קודם בכלי אחר, ולפירוש נוסף שופך מן החבית או הקנקן סמוך לברכה. יש מפרשים חי בכוס שלמה, ואף שבירה בבסיס אינה ראויה אלא בדחק. מלא כפשוטו. ראוי לצאת בפירושים כשאפשר, ולא לקלקל יין שאינו סובל מים.**
+- **EN** — **Add water at the start of Nodeh Lecha. Rabbeinu Tam adds a little at the outset and a little then, as Rambam also implies, so the cup is already full when blessing begins. Rashi reads chai as mixing in the blessing cup itself, or pouring directly from the barrel or jug just before the blessing. Some take it to mean an intact cup, including its base except in pressing circumstances. The cup should be full. Satisfy the interpretations where possible without spoiling wine that cannot take water.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — עיטור הוא הקפת המברך בתלמידים או הכוס בכוסות. עיטוף הוא כיסוי הראש או עטיפה. נהגו לחבוש כובע מעל כיסוי דק, ובזוהר משמע שעיקרו שלא יהא ראשו מגולה. יש נוהגים להתעטף גם בבגד העליון, והמחבר לא ראה מנהג זה.
+- **EN** — Itur means surrounding the person blessing with students or the cup with cups. Ituf means head covering or wrapping. The customary practice is to wear a hat over a thin head covering. The Zohar emphasizes that the head should be covered. Some also wrap in an outer garment, a practice the author did not encounter.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקבל את הכוס בשתי ידיו לחיבוב המצווה, ומברך כשהיא בימינו. איטר אוחז בידו העיקרית. אין אוחזים בכפפות. השמאל לא תיגע בכוס. הרמ״א מתיר לסייע מתחת ליד ימין, והמחבר מעדיף בלי סיוע אלא כשצריך. יש מעמידים את הכוס על כף היד באצבעות זקופות סביבה, ויש על האצבעות.**
+- **EN** — **Receive the cup with both hands to show regard for the mitzvah, then hold it in the right hand when blessing. A left-handed person uses the dominant hand. Remove gloves. The left hand should not touch the cup. The Rema allows supporting the right hand from below, while the author prefers no support unless needed. Some rest the cup on the palm with upright fingers around it, and some on the fingers.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יגביה טפח מן הקרקע או השולחן לפי ישיבתו, וייתן עיניו בכוס. הרמ״א פוסל כלי צר שאין רואים בו את היין, או שאין שותים ממנו כאחת. יש חולקים בשני הטעמים, ובזוהר משמע שמסתכל ביין. משגר לאשתו מן הכוס אף כשאינה אוכלת עמו.
+- **EN** — Lift the cup a handbreadth above the floor or table based on where one is seated, and keep the eyes on it. The Rema rejects a narrow vessel where wine is hidden or impractical to drink at once. Some disagree with both grounds. The Zohar implies looking at the wine itself. Send some wine to one’s wife even if she is not dining with the person blessing.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבי יוחנן מצריך רק ארבעה. הטור בשם הגאונים מצריך את כל העשרה, שהאמוראים האחרונים נהגו בעיטוף. נוהגים בכולם חוץ מעיטור. אף לדעה שאינה מחייבת כוס לברכת המזון, כשמברך על כוס נוהג בדיניה.**
+- **EN** — **R. Yohanan requires only four qualities. The Tur cites the Geonim requiring all ten because later Amoraim practiced wrapping. The custom observes all except itur. Even for the view that Birkat Hamazon does not require a cup, using one calls for the relevant cup practices.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המברך לא ידבר משקיבל את הכוס. טוב שגם המסובים ישתקו אז, וחייבים משהתחיל לברך, אף בין ברכות. דיבר בין ברכות אינו חוזר. באמצע ברכה חוזר לברך. בשתיקה אפילו כשיעור גמר כולה, אינו חוזר לראש.**
+- **EN** — **The leader should not speak once holding the cup. It is preferable for the diners to be silent then too, and required once the blessing begins, even between blessings. Speech between blessings does not require restarting, but speech within a blessing requires repeating it. A silent pause even long enough to recite the whole blessing does not require restarting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למנהגנו כל אחד מברך בלחש עם המברך, אף את החתימות, ומסיים לפניו לעניית אמן. יש יוצאים בברכת המברך עד ״הזן את הכל״ כעיקר זימון, והמחבר אינו נוהג כן. מכבדים בכוס טוב עין, שונא בצע וגומל חסד בממונו, ואם אין, הגדול.
+- **EN** — In local practice each diner quietly says every blessing, including its conclusion, with the leader and finishes before the leader to answer Amen. Some rely on the leader through Hazan et Hakol as the core of zimmun, which the author’s community does not do. Honor a generous person who rejects unjust gain and spends their resources on kindness with the cup, or the most eminent if no such person is available.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת המזון בישיבה, אף שאכל בהליכה או בהסיבה, ובאימה ובכוונה, גם לכל המסובים. בדיעבד בירך מהלך יצא. הולך בדרך שאכל בהליכה מברך כך אף לכתחילה, שעצירתו תטרידו. לא יברך תוך מלאכתו. יש מצריכים ישיבה גם במעין שלוש.**
+- **EN** — **Say Birkat Hamazon seated, even after eating while walking or reclining. The leader and diners should maintain reverence and attention. Blessing while walking suffices after the fact. A traveler who ate while walking may bless while walking initially because stopping would distract them. Do not bless while working. Some require sitting for the abridged threefold blessing as well.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים בהפסק כברכת התפילה אף בין פרקים, חוץ מסכנה. המחבר מתקשה למה חמור מקריאת שמע, ומוציא הטוב והמטיב מדרישה זו שהוא מדרבנן. לפי ההשוואה לתפילה יש להימנע גם מרמיזה.
+- **EN** — Some treat interruption like that in the Amidah, allowing it only for danger even between blessings. The author questions treating this more strictly than Shema and excludes Hatov Vehameitiv because it is rabbinic. If applying the Amidah comparison, avoid signaling as well.
