@@ -28592,3 +28592,499 @@
 
 - **HE** — **יש משמיטים במה מדליקין ביום טוב בערב שבת, בחול המועד וביום טוב שחל בשבת, וכן משמיטים מזמורי קבלת שבת ולכה דודי מלבד מזמור שיר ליום השבת. הספרדים מתחילים ממזמור לדוד, והכול לפי המנהג. בשבת חנוכה מנהג המחבר לאומרו.**
 - **EN** — **Some omit Bameh Madlikin when Friday is Yom Tov, on Chol Hamoed and when Yom Tov coincides with Shabbat, and also omit the Kabbalat Shabbat psalms and Lecha Dodi apart from Mizmor Shir Leyom HaShabbat. Sephardim start at Mizmor LeDavid, and practice follows local custom. The author’s custom is to recite Bameh Madlikin on Shabbat Chanukah.**
+
+# Orach Chaim — סימן 271
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולסמ״ג מצות עשה מן התורה לקדש את השבת בדברים, ויוצאים בברכת ״מקדש השבת״ בתפילת ערבית. הקידוש על הכוס מדרבנן, וכן הכריעו המגן אברהם והשאגת אריה. לרמב״ם זכירת השבת בכניסתה בקידוש וביציאתה בהבדלה, ועל היין מדברי סופרים.**
+- **EN** — **Rambam and Semag hold that the Torah requires sanctifying Shabbat verbally. The blessing “Who sanctifies Shabbat” in Maariv fulfills that duty, and Kiddush over a cup is rabbinic, as Magen Avraham and Sha’agas Aryeh rule. Rambam includes Kiddush at the onset and Havdalah at the close in the Torah duty to remember Shabbat and makes wine a rabbinic requirement.**
+
+### טעם הדין / Rationale
+
+- **HE** — בפסחים דרשו ״זכרהו על היין בכניסתו״, שמצינו זכירה על היין. תוספות הסתפקו אם זו אסמכתא או דרשה גמורה, שאף אם היין מן התורה אפשר שטעימת המברך מדרבנן. במכילתא דרשו ״קדשהו בברכה״.
+- **EN** — Pesachim expounds “Remember it over wine as it begins,” drawing on verses linking remembrance and wine. Tosafos consider whether this is scriptural support for a rabbinic rule or a Torah derivation. Even if wine is required by Torah law, the duty of the person reciting Kiddush to taste it may be rabbinic. The Mekhilta expounds the verse as “Sanctify it with a blessing.”
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרש״י בברכות ומהמפרש בנזיר משמע שקידוש על היין מן התורה. לר״ן קידוש הלילה מצריך מן התורה יין או פת, וקידוש היום על הכוס מדרבנן. לראב״ן ולאור זרוע היין דווקא מן התורה.**
+- **EN** — **Rashi in Berachos and the commentary in Nazir imply that Kiddush over wine is a Torah obligation. Ran requires wine or bread for Friday night Kiddush by Torah law and considers the daytime cup rabbinic. Ra’avan and Or Zarua require wine specifically by Torah law.**
+
+### טעם הדין / Rationale
+
+- **HE** — הר״ן תמה איך נר חנוכה דרבנן קודם לקידוש מן התורה משום פרסום הנס, ותירץ שמקדש על הפת. אילו יצא בתפילה בלבד לא היתה קושיה זו.
+- **EN** — Ran asks how the rabbinic Chanukah lamp could take precedence over Torah-mandated Kiddush to publicize the miracle. He answers that Kiddush can be made over bread. If prayer alone fulfilled the duty, his question would not arise.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר יש ראיה שקידוש הלילה צריך דבר שמקדשים עליו גם מן התורה, ואילו בהבדלה די בתפילה מן התורה.**
+- **EN** — **The author finds support for requiring something over which to recite Friday night Kiddush even by Torah law. For Havdalah, prayer suffices by Torah law.**
+
+### טעם הדין / Rationale
+
+- **HE** — רב אחא בר יעקב למד בגזרה שווה שצריך להזכיר יציאת מצרים בקידוש. אילו עיקר קידוש של תורה היה בתפילה היו מתקנים להזכירה שם, אף אם הלימוד אסמכתא. בירושלמי רבי זירא אומר שמבדילים בלא יין ואין מקדשים בלא יין, אף שהוא עצמו מזכיר תקנת הבדלה בתפילה ועל הכוס. החילוק הוא בדין תורה, שבקידוש צריך על מה לקדש, כגון משקה אחר, ולכן החמירו חכמים ביין דווקא. בהבדלה הקלו במשקה אחר.
+- **EN** — Rav Acha bar Yaakov derives from matching verses that Kiddush must mention the Exodus. Had prayer been the main fulfillment of Torah Kiddush, the Sages would have included the Exodus there even if the verses merely support a rabbinic rule. In the Yerushalmi, Rabbi Zeira says that Havdalah may be made without wine but Kiddush may not, although he also records the enactment of Havdalah in prayer and over a cup. The author explains that the underlying difference is in Torah law. Kiddush requires something over which to recite it, which could be another beverage by Torah law, so the Sages insisted on wine. They were more lenient about using other beverages for Havdalah.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבה״ג מקדשים שבת ויום טוב בתפילה ועל כוס יין. אף שמזכיר את היום בקידוש, עדיין מזכירו בתפילה ובברכת המזון. קידוש יום טוב מדרבנן, וכן קידוש של יום השבת מדרבנן לכבוד היום, ואין בו נוסח קידוש מיוחד.**
+- **EN** — **Behag requires sanctifying Shabbat and Yom Tov in prayer and over a cup of wine. Mentioning the day in Kiddush leaves its mention in prayer and Bircas Hamazon obligatory. Yom Tov Kiddush is rabbinic. Shabbat daytime Kiddush is also rabbinic, in honor of the day, and has no distinct Kiddush formula.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבה״ג למד פסח, שבועות וסוכות מלשונות זכירה, ומשווה יום טוב לשבת. ראש השנה קרוי בפירוש ״זכרון תרועה״. לשון ״סמכו״ וההשוואה לקידוש יום טוב מורות שלדעתו הכוס מדרבנן. עיקר קידוש שבת בלילה בכניסתה, כדברי הראב״ד.
+- **EN** — Behag derives Pesach, Shavuos and Sukkos from verses about remembrance and compares Yom Tov with Shabbat. The Torah already calls Rosh Hashanah “a remembrance of sounding the shofar.” Behag’s language of scriptural support and his comparison with Yom Tov suggest that he considers the cup rabbinic. As Ra’avad explains, the principal Kiddush is at night when Shabbat begins.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים חייבות בקידוש מן התורה ומוציאות את האנשים. אף לסוברים שהכוס מדרבנן ושיוצאים מן התורה בתפילה, שווים איש ואשה בחיוב התפילה והכוס. הרש״ל והב״ח חולקים על הוצאת האנשים, ואין זו הדעה העיקרית.**
+- **EN** — **Women have the same Torah obligation in Kiddush as men and can fulfill men’s obligation for them. Even according to those who consider the cup rabbinic and prayer sufficient by Torah law, men and women have the same duties in prayer and over the cup. Maharshal and Bach disagree about women reciting Kiddush for men. The author follows the permissive ruling.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״זכור״ הוקש ל״שמור״, ונשים שישנן באיסורי שבת ישנן גם בזכירה. חכמים תיקנו את הכוס כעין חיוב התורה. בקריאת המגילה יש טעם מיוחד של זילותא בקריאה לרבים.
+- **EN** — The Torah links “remember” with “observe.” Women are subject to the Shabbat prohibitions and therefore share the duty to remember it. The rabbinic obligation over a cup follows the Torah obligation. Megillah reading has the separate concern of propriety in public reading.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איש ואשה מוציאים זה את זה בקידוש גם כשאחד התפלל והשני לא התפלל. הערבות חלה גם על אשה במצוה שהיא חייבת בה, כדברי רבי עקיבא איגר.**
+- **EN** — **A man and a woman can fulfill each other’s Kiddush obligation even if only one has already prayed. As Rabbi Akiva Eiger also rules, mutual responsibility applies to a woman for a mitzvah she is obligated to observe.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שלדעה שיוצאים בתפילה חיוב מי שלא התפלל עדיין מן התורה, בברכות המצוות מי שכבר יצא מוציא את חבירו מכוח ערבות. החילוק ברמת החיוב שייך בברכות הנהנין ובברכת המזון. דברי הרא״ש שהביא הדגול מרבבה אמורים במצוה שאין לאשה שייכות בה.
+- **EN** — On the view that prayer fulfills Kiddush, a person who has not prayed still has a Torah obligation. For blessings on mitzvos, however, someone who has already fulfilled the duty can recite the blessing for another under the rule of mutual responsibility. The difference in levels of obligation matters for blessings over enjoyment and Bircas Hamazon. The Rosh’s statement cited by Dagul Merevavah concerns a mitzvah in which a woman has no share.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן אינו מוציא איש או אשה בקידוש. בן י״ג שנה ויום אחד שלא נודע בבירור שהביא סימנים אינו מוציא אשה שלא התפללה. אם התפללה יכול להוציאה מכוח חזקת סימנים.**
+- **EN** — **A minor cannot recite Kiddush on behalf of an adult man or woman. A boy of thirteen years and one day whose signs of maturity have not been confirmed cannot recite Kiddush on behalf of a woman who has not prayed. If she has prayed, he can recite it for her on the presumption of maturity.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחיוב מן התורה אין סומכים על חזקת סימנים, כדין עדות. לאחר תפילה אפשר לסמוך על הדעה שהכוס מדרבנן ועל החזקה שנוהגת בדרבנן, בצירוף הפקפוק בעצם שלילת החזקה בדאורייתא.
+- **EN** — For a Torah obligation, signs of maturity are not presumed, as with testimony. Once she has prayed, one may rely on the view that the cup is rabbinic and use the presumption that applies in rabbinic law, also taking into account the doubt whether that presumption is indeed excluded in Torah law.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השומע קידוש בלשון הקודש יוצא להלכה אף שאינו מבין את הלשון, וכן המנהג. לדעה החולקת צריך לומר אחר המקדש מילה במילה, ובכך יוצא אף שאינו מבין.**
+- **EN** — **A person who hears Kiddush in Hebrew fulfills the obligation even without understanding Hebrew, as is customary. The dissenting view requires repeating Kiddush word for word after the person reciting it, which works even without understanding.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כבוד סעודת היום קודם לכבוד סעודת הלילה. כשאין די יין לשתייה או מיני מגדים לשתי הסעודות, מניחם ליום. מאכלים שטעמם נפגם עד מחר רשאים לאוכלם בלילה כשהם במיטבם.**
+- **EN** — **The daytime meal takes precedence in honoring Shabbat. If there is insufficient drinking wine or choice fruit for both meals, reserve it for the day. Foods whose taste would deteriorate by the next day may be eaten at night when they are at their best.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביום מצווים יותר על העונג. המהרש״ל שמר את הדגים ליום ותמה על המנהג לאוכלם בלילה בלבד. המחבר מצדיק אכילת דגים חמים ומרק בלילה, וכן פת שטובה כשהיא חמה, והטמנת תבשילים שצריכים להצטמק וקוגל ליום. אף כשאין מאכלי היום טובים כשל הלילה, מסדרים את השולחן ליום בכל מה שאפשר, וכך פירש את הזוהר.
+- **EN** — The greater duty of enjoyment applies during the day. Maharshal saved fish for the daytime meal and objected to serving it only at night. The author justifies serving hot fish, soup and bread that is best hot at night, while keeping slow-cooked dishes and kugel for the day. Even if the daytime foods are less choice, one should set the daytime table with whatever one can prepare. The author reads the Zohar in this light.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחם לשלוש הסעודות קודם לכל. אחריו יין לקידוש הלילה קודם ליין לקידוש היום ולשאר צורכי הסעודות. להלכה אף קידוש היום קודם לשאר מאכלי היום חוץ מלחם.**
+- **EN** — **Bread for the three meals takes precedence over everything else. Next, wine for Friday night Kiddush takes precedence over wine for daytime Kiddush and other meal provisions. The ruling the author follows gives daytime Kiddush priority over other daytime foods except bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר הקידוש בלילה. יש שנסתפק אם מאכלי היום קודמים לקידוש היום מפני שהקידוש לכבוד היום, אבל בירושלמי מבואר שברכת הגפן עצמה היא מכבוד היום.
+- **EN** — The principal Kiddush is at night. One view considers whether daytime foods should come before daytime Kiddush, since that Kiddush serves to honor the day. The Yerushalmi identifies the blessing over wine itself as part of honoring the day.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא לביתו ימהר לקדש ולאכול, כדי לזכור שבת בכניסתה, ואפשר לקדש ולאכול אף קודם חשיכה. אם אינו יכול לאכול עדיין, רשאי להמתין כמה שעות בלילה.**
+- **EN** — **On arriving home, recite Kiddush and eat promptly to remember Shabbat as it begins. Kiddush and the meal may take place even before dark. If one cannot yet eat, one may wait several hours into the night.**
+
+### טעם הדין / Rationale
+
+- **HE** — קידוש צריך להיות במקום סעודה. המחבר דוחה את ההקפדה לקדש בעוד יום מחמת מזלות צדק ומאדים, שהשבת ניתנה לישראל להאיר ולהתענג ואינם כפופים למזלות. הזמן שמצינו בירושלמי קשור גם לריחוק בתי הכנסת.
+- **EN** — Kiddush must be recited where one eats. The author rejects insisting on Kiddush before dark because of the influence of Jupiter and Mars. Israel was commanded to light up and enjoy Shabbat and is not subject to the constellations. The timing mentioned in the Yerushalmi also reflects the distance to the synagogues.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משחשיכה או משקיבל שבת מבעוד יום אסור לאכול או לשתות, אפילו מים או טעימה כלשהי, עד הקידוש. מותר להדיח את הפה בלי כוונת טעימה. כוס יין יחידה לקידוש, אף לדעה שברכת המזון צריכה כוס ואף אם יכול לקדש על הפת.**
+- **EN** — **Once it is dark or one has accepted Shabbat early, no food or drink may be consumed before Kiddush, including water or a mere taste. One may rinse the mouth without intending to taste. A single cup of wine goes to Kiddush, even according to the view that Bircas Hamazon requires a cup and even if one could make Kiddush over bread.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יכול לקדש ולאכול קודם ערבית כשיש יותר מחצי שעה עד זמן קריאת שמע. בתוך חצי שעה אסור להתחיל מצד קריאת שמע. בברכת המזון יברך בלא כוס, ודין הבדלה שונה כמבואר בסימן רצ״ו.
+- **EN** — One may recite Kiddush and eat before Maariv when more than half an hour remains before the time for evening Shema. Within that half hour the rules of Shema prohibit starting. Recite Bircas Hamazon without a cup in this case. Havdalah follows a different rule, as explained in Siman 296.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל סעודה מבעוד יום והגיע זמן קידוש, מפסיק, מביא לחם משנה, פורס עליו מפה ומקדש, ואחר כך ממשיך בסעודתו בלי עקירת שולחן וברכת המזון תחילה.**
+- **EN** — **If a meal began before dark and the time for Kiddush arrives, pause, bring two loaves, spread a cover over them and recite Kiddush. Then continue the meal without clearing the table or first reciting Bircas Hamazon.**
+
+### טעם הדין / Rationale
+
+- **HE** — לכבוד שבת מפסיקים לקידוש. בהבדלה אמנם אסור להתחיל כשמגיע זמנה, אבל סעודת שבת שהתחילה מבעוד יום יכולה להימשך אף כמה שעות בלילה.
+- **EN** — One interrupts for Kiddush out of respect for Shabbat. The arrival of Havdalah time also bars starting a meal, but a Shabbat meal that began before dark may continue even for several hours into the night.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, לבה״ג ולרא״ש, וכן פסק השולחן ערוך, אם כבר בירך הגפן בסעודה, מקדש בלא ברכת הגפן, ואחר הקידוש מברך המוציא וממשיך בסעודתו. אם מקדש על הפת, אינו חוזר ומברך המוציא לפני הקידוש. למאור, לסמ״ג ולדעת המחבר גם לרמב״ם, אין חוזרים לברך אף המוציא אחר קידוש על היין. השולחן ערוך הביא דעה זו בשם יש אומרים.**
+- **EN** — **Rif, Behag and Rosh rule, as does Shulchan Aruch, that if one already said the wine blessing during the meal, one recites Kiddush without repeating it, then says Hamotzi and continues eating. If making Kiddush over bread, one does not repeat Hamotzi before Kiddush. Maor, Semag and, in the author’s reading, Rambam also dispense with repeating Hamotzi after Kiddush over wine. Shulchan Aruch records this as a second opinion.**
+
+### טעם הדין / Rationale
+
+- **HE** — איסור האכילה והקידוש יחד נחשבים הפסק להמוציא כאדם שנמלך לאכול עוד, אבל אינם מסיימים את הסעודה לברכת המזון. לפני הקידוש עדיין לא הפסיק בו, ולכן אין מברך שוב הגפן כדברי הירושלמי. המחבר דוחה את הדעה שהביא הטור שאיסור השתייה לבדו מחייב לברך שוב הגפן.
+- **EN** — The prohibition on eating combined with reciting Kiddush constitutes an interruption for Hamotzi, like someone who has finished eating and decides to eat more. It leaves the meal open for Bircas Hamazon. Before Kiddush the act of reciting it has yet to interrupt the meal, so the wine blessing is not repeated, as the Yerushalmi teaches. The author rejects the view cited by Tur that the drinking prohibition alone requires a new blessing over wine.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם שתה יין בתוך הסעודה מבעוד יום, אינו חוזר לברך על היין שבתוך המשך הסעודה, ואף אם קידש על הפת. אם לא שתה יין מבעוד יום, מברך על היין.
+- **EN** — If one drank wine during the meal while it was still day, no new blessing is needed for wine during the remainder of the meal, even if Kiddush was over bread. If one had not drunk wine before dark, the wine requires a blessing.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, גמר סעודתו עם כניסת השבת, מברך ברכת המזון על כוס תחילה ומקדש על כוס שנייה. אין מאחדים את שתי המצוות בכוס אחת.**
+- **EN** — **According to Rambam, if a person finished the meal as Shabbat began, he recites Bircas Hamazon over one cup and Kiddush over a second. He may not combine the two mitzvos over one cup.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מלשון הרמב״ם אפשר להבין שהאיסור בשתי מצוות של תורה בלבד. לפי זה אם כבר קידש בדברים אפשר לשתיהן בכוס אחת, וכל שכן בברכות אירוסין ונישואין. התוספות והרא״ש חולקים, ואפשר שגם הרמב״ם מודה שאף מצוות דרבנן אין עושים חבילות חבילות, שלא ייראו כמשא. הדבר טעון עיון.
+- **EN** — Rambam’s wording may limit the prohibition to two Torah mitzvos. On that reading, if one already fulfilled Kiddush verbally, one could use one cup for both, and all the more so for the blessings of betrothal and marriage. Tosafos and Rosh disagree. Rambam, too, may forbid grouping rabbinic mitzvos together, lest they appear a burden. The question remains open.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ן, אם מברך ברכת המזון ומקדש מיד אחריה, הסעודה הקודמת נחשבת לקידוש במקום סעודה. לטור ולשולחן ערוך מזכיר שבת בברכת המזון קודם קידוש אף אם לא אכל בלילה.**
+- **EN** — **According to Ran, if one recites Kiddush immediately after Bircas Hamazon, the preceding meal counts as the meal for Kiddush. Tur and Shulchan Aruch require mentioning Shabbat in Bircas Hamazon before Kiddush even if one ate nothing after dark.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שבדרך כלל הולכים אחר התחלת הסעודה, השבת קובעת את עצמה בהגיע זמנה. כשהוא עומד לקדש מיד כבר חלו עליו חיובי שבת.
+- **EN** — Though one ordinarily follows the time the meal began, Shabbat establishes its presence when its time arrives. Since he will recite Kiddush immediately, the duties of Shabbat have already taken effect.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בגמר סעודתו מבעוד יום אין מזכיר שבת בברכת המזון, שהולכים אחר תחילת הסעודה. אם אכל גם משחשיכה, חייב להזכירה.**
+- **EN** — **Rema rules that if the meal ended while it was still day, one follows the start of the meal and omits the Shabbat insertion in Bircas Hamazon. If one also ate after dark, the insertion is required.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המברך ברכת המזון על הכוס קודם קידוש, יש אומרים שלא ישתה ממנה עד לאחר קידוש, ויש אומרים שמברך עליה ושותה מיד ואינו חוזר לברך הגפן על כוס הקידוש.
+- **EN** — If one recites Bircas Hamazon over a cup before Kiddush, one view delays drinking from it until after Kiddush. The other says to bless and drink from it immediately and omit the wine blessing over the Kiddush cup.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש, גם כשגמר סעודתו פורס מפה ומקדש, מברך המוציא ואוכל מעט, ואחר כך מברך ברכת המזון. כך ראוי לעשות לצאת מן המחלוקת.**
+- **EN** — **According to Rosh, even if one finished eating, one should spread a cover, recite Kiddush, say Hamotzi and eat a little before reciting Bircas Hamazon. This is the practice the author advises to avoid the dispute.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם ברכת המזון קודמת רק אם כבר נטל מים אחרונים. קודם לכן פורס מפה ומקדש, אפילו אמר ״הב לן ונברך״. לחולקים מקדש תחילה אף אחר מים אחרונים, ואז מברך הגפן לקידוש, ונוטל ידיו ומברך על נטילת ידים והמוציא, שכבר הופסקה הסעודה. אף לשיטת הרמב״ם יש מצריכים לאכול מעט קודם הקידוש לקידוש במקום סעודה, ואין סומכים על הסעודה הקודמת.
+- **EN** — According to Rambam, Bircas Hamazon comes first only after washing mayim acharonim. Before that, spread a cover and recite Kiddush even if one already called to recite Bircas Hamazon. The dissenting view makes Kiddush first even after mayim acharonim. In that case one recites the wine blessing for Kiddush, then washes and says the blessing on washing and Hamotzi, since the earlier meal was interrupted. Even within Rambam’s approach, some require eating a little before Kiddush to make it Kiddush in connection with a meal, without relying on the previous meal.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היו שותים מבעוד יום ואמרו ״בואו ונקדש״, נאסרו בשתייה עד שיקדשו. אם חזרו לשתות באיסור צריכים לברך הגפן. על כוס הקידוש עצמה אינם חוזרים לברך, אך לכתחילה יימנע ממצב זה מפני המחלוקת, ואין המנהג כן. בספק חשיכה כל שכן בחשיכה מפסיקים גם בלא אמירה.**
+- **EN** — **If people drinking while it is still day say “Let us recite Kiddush,” they may drink only after Kiddush. If they drink anyway, they need a new wine blessing. They do not repeat the wine blessing over the Kiddush cup itself. Ideally avoid this situation because the ruling is disputed and the practice is unfamiliar. Once nightfall is in doubt, and certainly after dark, they must stop even without saying anything.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם גם ״בואו ונברך ברכת המזון״ אוסר להמשיך לשתות ומצריך ברכה אם חזרו ושתו. לשולחן ערוך בסימן קע״ט האמירה מצריכה ברכה חדשה אך אינה אוסרת לשתות. לרמב״ם ״בואו ונבדיל״ אינו מצריך לחזור ולברך, ודיני הבדלה בסימן רצ״ט.
+- **EN** — According to Rambam, saying “Let us recite Bircas Hamazon” likewise prohibits further drinking and requires a new blessing if they drink anyway. Shulchan Aruch in Siman 179 requires a new blessing but permits further drinking. According to Rambam, saying “Let us recite Havdalah” does not require a new blessing. See Siman 299 for Havdalah.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך המוציא ושכח לקדש, אם נזכר קודם שטעם מקדש על הפת ואוכל. אם כבר טעם, מפסיק ומקדש על היין, ואם יש לו רק פת מקדש על לחם משנה שלם בלי לחזור ולברך המוציא.**
+- **EN** — **If one forgot Kiddush and said Hamotzi, upon remembering before tasting one makes Kiddush over the bread and eats. If one already tasted, pause the meal and make Kiddush over wine. If bread is all one has, make Kiddush over two whole loaves without repeating Hamotzi.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם לא טעם אך חתך חלה אחת, מצרף חלה שלמה אחרת לשנייה. חתך שתיהן, מביא שתיים שלמות, ולדעת המחבר חוזר ומברך המוציא אם לא היו לפניו ולא היתה דעתו עליהן.
+- **EN** — If he has not tasted but cut one loaf, add another whole loaf to the remaining whole one. If he cut both, bring two whole loaves. The author would repeat Hamotzi when neither was present nor in mind at the original blessing.
+
+### טעם הדין / Rationale
+
+- **HE** — קידוש על היין קודם שטעם מפסיק ועושה את ברכת המוציא לבטלה. בהבדלה שאינה על הפת פסק הרמ״א שיטעם מעט מן הפרוסה ואחר כך יבדיל, למנוע ברכה לבטלה. הריצב״א אוסר לטעום עד שיבדיל, ואחר כך מברך המוציא שוב.
+- **EN** — Kiddush over wine before tasting interrupts and leaves Hamotzi in vain. Havdalah cannot be recited over bread, so Rema rules that one should taste a little of the bread and then make Havdalah to avoid a blessing in vain. Ritzva prohibits tasting until after Havdalah and requires a new Hamotzi afterward.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר וטעם או אכל קודם קידוש או הבדלה, עושה אותם מיד כשנזכר, ולדעת המחבר אף אם עבר במזיד. מי שלא קידש בלילה, בשוגג או במזיד, מקדש למחר בנוסח הלילה חוץ מ״ויכולו״. נראה למחבר שקידוש זה עולה גם ליום.**
+- **EN** — **If one tasted or ate before Kiddush or Havdalah, recite it immediately upon remembering, even after a deliberate violation according to the author. A person who missed Friday night Kiddush, accidentally or deliberately, makes Kiddush the next day with the night formula and omits Vayechulu. The author considers this Kiddush sufficient for the daytime obligation as well.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״ויכולו״ שייך לכל הלילה מכוח כניסת שבת, שבה נשלמה מלאכת הבריאה.
+- **EN** — Vayechulu belongs to Friday night because it marks the onset of Shabbat, when the work of creation was completed. All of Friday night qualifies.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכינים מבעוד יום מפה תחת הפת ומפה מעליה. משאירים את הפת מכוסה עד אחר המוציא. נכון שהחלות יהיו על השולחן בקידוש, וגם כשמקדשים על הפת מכסים אותה.**
+- **EN** — **Set a cloth under the bread and another over it before Shabbat. Keep it covered until after Hamotzi. The loaves should be on the table during Kiddush, and one covers them even when making Kiddush over bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — בזמן הגמרא הביאו את השולחנות הקטנים הערוכים לאחר קידוש. בשולחן הקבוע עורכים קודם כדי שהסעודה תהיה לפניו בשעת קידוש לכבוד שבת, ומכסים שלא תיראה בושת הפת כשהיין קודם לה. לטעם זה די בכיסוי עד אחר קידוש, והטור מוסיף זכר למן שהיה מכוסה משני צדדיו. הבאת החלות אחר הקידוש מספיקה רק לטעם הבושה.
+- **EN** — In Talmudic times the small set tables were brought in after Kiddush. At a fixed table the meal should be ready during Kiddush in honor of Shabbat. The cover shields the bread from the apparent slight of being passed over for wine. That reason requires a cover only through Kiddush, while Tur also recalls the manna covered above and below. Bringing in the loaves after Kiddush addresses only the concern about passing over the bread.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קידוש הלילה והיום, קידוש יום טוב והבדלה טעונים כל דיני כוס ברכת המזון. הכוס שלמה ושטופה מבחוץ ומודחת מבפנים, מלאה יין שאינו פגום. מקבלה בשתי ידיו, אוחזה בימין לבדה, מגביהה טפח ונותן בה עיניו.**
+- **EN** — **Friday night and daytime Kiddush, Yom Tov Kiddush and Havdalah follow the cup requirements of Bircas Hamazon. Use an intact cup rinsed outside and inside and filled with unimpaired wine. Take it with both hands, hold it in the right hand alone, raise it a tefach from the table and look at it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בליל שבת אומר ״ויכולו״ על הכוס אף אם כבר אמרו בבית הכנסת, להוציא בני ביתו שלא אמרוהו בעדות על מעשה בראשית. אחר כך מברך הגפן וקידוש.
+- **EN** — On Friday night recite Vayechulu over the cup even if already recited in the synagogue, so that household members who missed it can fulfill the obligation to testify to creation. Then recite the blessing over wine and the Kiddush blessing.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין יוצאים בקידוש בישיבה או בעמידה. בעמידה על כולם להכין עצמם לשמוע. נכון לעמוד ב״ויכולו״ משום עדות, ויש עומדים רק בתחילת ״יום הששי ויכולו השמים״ לכבוד השם הרמוז בראשי התיבות.**
+- **EN** — **Kiddush is valid seated or standing. When standing, everyone must be ready to listen. Standing for Vayechulu is fitting because it is testimony. Some stand only at the opening words “Yom hashishi vayechulu hashamayim,” honoring the divine name formed by their initials.**
+
+### טעם הדין / Rationale
+
+- **HE** — ישיבה עולה מדברי הרמב״ם והראב״ד בסוכה ומתוספות בברכות. הרמב״ם הצריך עמידה בליל ראשון של סוכות כדי לברך לישב בסוכה קודם ישיבה, והראב״ד חלק גם שם. האריז״ל נהג לעמוד ולהחזיק הכוס כנגד החזה, שברכות הכלה בעמידה והשבת נקראת כלה.
+- **EN** — Sitting is reflected in Rambam and Ra’avad on Sukkah and Tosafos in Berachos. Rambam required standing on the first night of Sukkos so the sukkah blessing would precede sitting. Ra’avad disagreed even there. Arizal stood and held the cup opposite his chest because blessings for a bride are said standing and Shabbat is called a bride.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך כתב לומר ״ויכולו״ בעמידה ומשמע שאחר כך יושב. לרמ״א מותר לעמוד בקידוש ועדיף לישב. נהגו לישב אף ב״ויכולו״ ולעמוד מעט בפתיחת ״יום הששי ויכולו השמים״ לכבוד השם.**
+- **EN** — **Shulchan Aruch directs one to stand for Vayechulu, implying that one then sits. Rema permits standing for Kiddush and prefers sitting. The custom he records is to sit even for Vayechulu and rise briefly at the opening words “Yom hashishi vayechulu hashamayim” in honor of the divine name.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתחילה נותן עיניו בנרות משום עניין נסתר של רפואת העיניים, ובקידוש בכוס כדין כוס של ברכה. שכח ״ויכולו״, אומרו תוך הסעודה על הכוס. נכון מנהג האומרים בלחש את הפסוק המסתיים ב״יום הששי״ ואומרים תיבות אלה בקול, שלא להתחיל באמצע פסוק.
+- **EN** — At the start look at the candles, a practice associated with a mystical teaching about healing the eyes. During Kiddush look at the cup as required for a cup of blessing. If one forgot Vayechulu, recite it over a cup during the meal. The author approves saying the preceding verse quietly and raising one’s voice at its last words, “Yom hashishi,” to avoid starting in the middle of a verse.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשנות את נוסח הקידוש שנהגו בו, ובמנהגנו אומרים ״כי הוא יום״ ו״כי בנו בחרת ואותנו קדשת מכל העמים״.**
+- **EN** — **Preserve the customary Kiddush formula. In the author’s rite it includes “Ki hu yom” and “Ki vanu vacharta ve’osanu kidashta mikol ha’amim.”**
+
+### טעם הדין / Rationale
+
+- **HE** — לחשבון המקובלים ל״ה תיבות ב״ויכולו״ ול״ה בברכת הקידוש, וע״ב עם ״יום הששי״, כנגד השם בן ע״ב. ברכת הגפן מחוץ לחשבון. לחשבון זה משמיטים את שני הלשונות, אבל ״כי הוא יום״ נזכר ברש״י ותוספות. המחבר מציע שלמנהגנו אין מונים פתיחת הברכה וחתימתה ומתקבלות ע״א תיבות כנגד הסנהדרין ומשה בראשם.
+- **EN** — The kabbalistic reckoning has thirty-five words in Vayechulu and thirty-five in the Kiddush blessing, or seventy-two with “Yom hashishi,” corresponding to the seventy-two-letter divine name. The blessing over wine is outside the count. This reckoning omits the two phrases, but Rashi and Tosafos mention “Ki hu yom.” The author suggests that his rite yields seventy-one words if the opening and closing of the blessing are excluded, corresponding to the Sanhedrin with Moshe at its head.
+
+## סעיף 27 / Se’if 27
+
+### טעם הדין / Rationale
+
+- **HE** — ״זכר ליציאת מצרים״ שבקידוש מתפרש לטור על מקראי הקודש ששבת תחילה להם. בשם הרמב״ם הביא שגם שבת עצמה זכר ליציאה, ששתיהן מורות שה׳ קדמון, מחדש, חפץ ויכול. לאבן עזרא עצם השבת זכר למעשה בראשית, ושביתת העבד והאמה היא זכר לשעבוד מצרים וליציאה, כמפורש בדברות האחרונות.
+- **EN** — Tur reads “a remembrance of the Exodus from Egypt” in Kiddush as referring to the sacred gatherings, of which Shabbat is the first. He also cites Rambam’s explanation that Shabbat itself recalls the Exodus. Both teach that Hashem is eternal, creates, wills and acts with power. Ibn Ezra takes Shabbat itself to recall creation and the rest of servants to recall Egyptian slavery and the Exodus, as the second account of the Ten Commandments makes explicit.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוסח ״כי בנו בחרת״ ראוי לקידוש שבת. בתפילת שבת יש פתיחות המיוחדות לשבת, כגון ״אתה קדשת״, וביום טוב פותחים בלשון הבחירה הכללית ״אתה בחרתנו״.**
+- **EN** — **“Ki vanu vacharta” belongs in Shabbat Kiddush. The Shabbat prayers have introductions particular to Shabbat, such as “Atah kidashta.” On Yom Tov the prayer opens with the more general “Atah vechartanu.”**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר דוחה את הטענה שבמרה עדיין לא נבחרו ישראל ולכן אין לומר לשון בחירה בשבת. אף הפסח נצטוו עליו קודם מרה וביציאת מצרים כבר נאמר ״ולקחתי אתכם לי לעם״, וברכת התורה מזכירה בחירה בכל יום. בקידוש שבת לשון זו מסבירה למה ניתנה שבת דווקא לישראל אף שבריאת העולם נוגעת לכל הברואים. בקידוש יום טוב היא מסבירה את ״וקדשנו במצותיו״.
+- **EN** — The author rejects the claim that the language of election is unsuitable because Israel received Shabbat at Marah before being chosen. Pesach was commanded even before Marah, the promise “I will take you as My people” already accompanied the Exodus, and the daily Torah blessing mentions election. In Shabbat Kiddush the phrase explains why Shabbat was given specifically to Israel although creation concerns all creatures. In Yom Tov Kiddush it explains “and sanctified us through His commandments.”
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך, אם יש לו כוס אחת לשני הקידושים, מקדש בלילה על הכוס הראשונה ושופך ממנה לכוס שנייה לטעום, כדי שהראשונה לא תיפגם. מקדש עליה למחר, ואם היתה בה רביעית מצומצמת משלים אותה במזיגה. לחולקים טועם מן הראשונה שיש בה רביעית, ואחר כך מוסיף אליה מן השנייה לתקן את הפגם.**
+- **EN** — **According to Shulchan Aruch, if one has only one cup for both Kiddush recitations, say Friday night Kiddush over the first cup and pour some into a second cup for tasting. The first remains unimpaired for daytime Kiddush. If it held exactly a revi’is, add water the next day to restore the measure. The dissenting view says to taste from the first cup, which holds a revi’is, then add from the second to repair the impairment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אין כוס אחרת להבדלה, לשולחן ערוך שומר את היין להבדלה שאינה על הפת. יש חולקים ומקדימים קידוש הלילה. אם שתי כוסות מצומצמות אחר מזיגה, אחת לקידוש הלילה ואחת להבדלה. הבדלה קודמת לקידוש היום כשאי אפשר להבדיל על שכר. כשיש שכר להבדלה, אפילו קידוש היום קודם ליין, שאין אדם חפץ בשכר בשחרית. אם אין לו אלא שכר, מקדש עליו כשהוא חמר מדינה.
+- **EN** — If there is no other cup for Havdalah, Shulchan Aruch reserves the wine for Havdalah because it cannot be said over bread. A dissenting view gives Friday night Kiddush priority. If dilution yields two cups of exactly the required measure, use one for Friday night Kiddush and one for Havdalah. Havdalah takes priority over daytime Kiddush when beer is unavailable for Havdalah. If beer is available for Havdalah, reserve the wine even for daytime Kiddush, since beer is unappealing in the morning. If beer is all one has, it can be used for Kiddush when it qualifies as chamar medinah, a locally significant beverage.
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי מבדילים על שכר ואין מקדשים בלא יין, ואף שנראה שמדובר בקידוש הלילה, יש מכאן סיוע להקדמת קידוש היום כשאפשר להבדיל על שכר.
+- **EN** — The Yerushalmi allows beer for Havdalah and requires wine for Kiddush. Although it appears to discuss Friday night Kiddush, it supports giving daytime Kiddush priority for the wine when beer is available for Havdalah.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוס שאינה מלאה כשרה לקידוש בשעת הצורך אם יש בה רביעית. לכתחילה שותה מלא לוגמיו, שהוא רוב רביעית באדם בינוני. בשעת הדחק, כגון שלא תישאר רביעית לקידוש היום או להבדלה, יכול לסמוך על טעימה כלשהי.**
+- **EN** — **When necessary, Kiddush can be recited over a cup that is less than full if it contains a revi’is. Ideally one drinks a cheekful, which for an average person is most of a revi’is. In a pressing situation, such as when doing so would leave less than a revi’is for daytime Kiddush or Havdalah, one may rely on a mere taste.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מפרשים שבמקרה השולחן ערוך היה יותר מרביעית בכדי מלא לוגמיו. המחבר מוצא סיוע לדין טעימה כלשהי בלשון הש״ס, רש״י, רשב״ם ומרדכי, אף שמדברי התוספות משמע אחרת והדבר צריך עיון. השלמה במזיגה אינה שייכת ביינות שלנו.
+- **EN** — Some explain that Shulchan Aruch’s case assumes a cheekful in excess of the revi’is. The author finds support for a mere taste in the wording of the Talmud, Rashi, Rashbam and Mordechai, while Tosafos suggest the opposite and the matter requires further study. Restoring the measure by diluting does not apply to the wines in the author’s time.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, כשמתאווה לפת יותר מן היין או שאין לו יין, נוטל ידיו, מברך המוציא, מקדש, ואחר כך בוצע ואוכל. התכוון לקדש בליל שבת על היין ושכח ונטל ידיו, מקדש על הפת.**
+- **EN** — **According to Rambam, if one wants bread more than wine or has no wine, wash, say Hamotzi, recite Kiddush and then break and eat the bread. If one meant to use wine on Friday night but forgot and washed first, make Kiddush over bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — הר״ן והכסף משנה פירשו שהנטילה מראה שהפת חביבה עליו. המחבר תמה שהרי הנטילה היתה בשכחה, ומציע שקידוש על היין יפסיק בין הנטילה לאכילה, או שייראה כנוטל ידיו לפירות דרך גסות הרוח.
+- **EN** — Ran and Kesef Mishneh explain that washing indicates a preference for bread. The author questions that inference when one washed by mistake. He suggests that Kiddush over wine would interrupt between washing and eating, or give the appearance of pretentiously washing for fruit.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך ולמנהגנו מקדשים על היין קודם נטילת ידים ומברכים על נטילת ידים אחר כך. נטל קודם קידוש, מקדש על הפת. בקידוש על הפת נוטל תחילה, ו״ויכולו״ והקידוש אינם הפסק. רבנו תם חולק על קידוש על הפת, ורוב הפוסקים והמנהג מכשירים.**
+- **EN** — **Under Shulchan Aruch and the author’s custom, make Kiddush over wine before washing and say the blessing on washing afterward. If one already washed, make Kiddush over bread. For Kiddush over bread, wash first. Vayechulu and Kiddush do not constitute an interruption. Rabbeinu Tam rejects Kiddush over bread, while most authorities and common practice permit it.**
+
+### טעם הדין / Rationale
+
+- **HE** — בלשון השולחן ערוך והרי״ף אפשר שהנטילה מכוונת ומגלה שחפץ בפת, מה שאין כן בשכחה שכתב הרמב״ם. נוסח קידוש על הפת הוא מצורכי האכילה, וכל שכן מהזמנת מלח ולפתן, שהרי הקידוש מעכב את האכילה.
+- **EN** — The wording of Shulchan Aruch and Rif allows that washing was deliberate and signaled a preference for bread, unlike Rambam’s case of forgetting. The order of Kiddush over bread is part of making the meal possible, all the more so than asking for salt or a condiment, since Kiddush is required before eating at all.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א כתב שהמנהג במדינותיו ליטול ידים לכתחילה קודם קידוש על היין, חוץ מליל פסח שההגדה הפסק גדול. לדברי המחבר כבר כמה דורות שאין נוהגים כך, והלכה כמנהג לקדש על היין ואחר כך ליטול.**
+- **EN** — **Rema records the local practice of washing before Kiddush over wine, except at the Seder because the Haggadah is a substantial interruption. The author says the practice had fallen out of use generations earlier and rules to follow the custom of making Kiddush over wine and then washing.**
+
+### טעם הדין / Rationale
+
+- **HE** — מנהג הרמ״א בנוי על רבנו תם, שאין קידוש על הפת, והנטילה קודם היין ראויה משום קידוש במקום סעודה. הטור תמה על המנהג, וגדולי הפוסקים לא הסכימו לו.
+- **EN** — Rema’s practice follows Rabbeinu Tam, who rules out Kiddush over bread. On this view washing before Kiddush over wine is appropriate because Kiddush must be where the meal takes place. Tur questions the practice, and leading authorities disagreed with it.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שותה מכוס קידוש כמלא לוגמיו, היינו שיעור שנראה כלחי אחת מלאה כשמסלקו לצד אחד, והוא רוב רביעית. אם לא שתה המקדש ושתה אחד מהמסובים כשיעור, יצאו. מצוה מן המובחר שיטעמו כולם.**
+- **EN** — **Drink a cheekful from the Kiddush cup, enough to look like one cheek is full when moved to one side. This is most of a revi’is. If the person reciting Kiddush did not drink but one participant drank the required amount, everyone fulfills the obligation. Ideally everyone tastes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לסתם השולחן ערוך אין שתיית כמה מסובים מצטרפת לשיעור, ויש אומרים שמצטרפת. הגאונים מצריכים שהמקדש עצמו ישתה, וראוי לחוש לדבריהם בקידוש. בשאר כוסות של ברכה גם הם מודים שיכול אחר לטעום.
+- **EN** — Under the primary ruling in Shulchan Aruch, several participants’ drinks do not combine to reach the measure. A second opinion allows combining them. The Geonim require the person reciting Kiddush to drink himself, and it is proper to heed that view for Kiddush. They allow someone else to drink from other cups of blessing.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשאר כוסות של ברכה אפשר שאחר יטעם במקום המברך. אף בקידוש די לרשב״ם ולרוב הפוסקים שאחד מן המסובים ישתה מלא לוגמיו וכולם יוצאים אף בלא טעימה.**
+- **EN** — **For other cups of blessing, someone other than the person reciting the blessing may drink. Even for Kiddush, Rashbam and most authorities permit one participant to drink a cheekful, fulfilling the obligation for everyone even if the others do not taste.**
+
+### טעם הדין / Rationale
+
+- **HE** — בעירובין מוכח מעצם ההצעה לתת כוס של ברכה ביום הכיפורים לקטן שאין השתייה דווקא במברך. לרש״י צריך שמישהו ייהנה מן הכוס מיד כדי שלא תהא הברכה שלא לצורך. הגאונים דייקו ״המקדש וטעם״, והמחבר תמה שהרי גם בסתם כוס אמרו ״המברך צריך שיטעום״. גם הטעם המבדיל משום שקידוש מן התורה אינו ברור לו, שהרי אף ברכה לבטלה חמורה.
+- **EN** — Eruvin’s proposal to give the cup of blessing on Yom Kippur to a child shows that someone other than the person reciting the blessing can drink. Rashi explains that someone must enjoy the cup immediately so the blessing serves its purpose. The Geonim draw a distinction from the wording “the person who recited Kiddush and tasted.” The author questions it because the Talmud likewise says that “the person who recited the blessing must taste” for an ordinary cup. He also questions distinguishing Kiddush as a Torah obligation, since a blessing in vain is itself treated with Torah-level severity.
+
+## סעיף 36 / Se’if 36
+
+### טעם הדין / Rationale
+
+- **HE** — לדעה שאין שתיית כמה מסובים מצטרפת, צריך שאחד ייהנה הנאה גמורה של מלא לוגמיו. לריטב״א בשם תוספות מצטרפת, שגם במעט יין יש הנאה המחייבת ברכה. המחבר מביא ראיה מלחם הפנים, שכמה כהנים אכלו כל אחד פחות מכזית ואכילותיהם הצטרפו. הצנועים משכו ידיהם, ומכאן שאין כל מסוב חייב לטעום, כשם שמצות אכילת הלחם מסורה לכלל הכהנים ומתקיימת באכילת מקצתם. כל שכן בקידוש על הכוס, שלרוב הפוסקים הוא מדרבנן ואף לדעה שהוא מן התורה אין שתייתו מצוה מפורשת בכתוב.
+- **EN** — The view that several participants’ drinks cannot combine requires one person to enjoy a full cheekful. Ritva cites Tosafos in favor of combining, since even a little wine gives enough enjoyment to require a blessing. The author cites the showbread, for which the priests’ portions of less than a kezayis combined. Some priests abstained altogether, which supports allowing some at Kiddush to forgo tasting. The duty of eating the bread rested on the priests collectively and was fulfilled when some ate. This applies all the more to the Kiddush cup, which most authorities consider rabbinic and whose consumption the Torah does not expressly command even on the stricter view.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפסיק בדיבור קודם שטעם מכוס הקידוש, חוזר ומברך הגפן ואינו חוזר לקדש. דיבור לצורך הקידוש או הסעודה אינו הפסק. נשפך הכוס קודם טעימה, יביא כוס אחרת ויברך עליה הגפן, בלי לחזור על הקידוש. טעם מעט ונשפך, אין צריך כלום.**
+- **EN** — **If one spoke before tasting from the Kiddush cup, repeat the wine blessing and keep the original Kiddush. Speech needed for Kiddush or the meal does not interrupt. If the cup spills before tasting, bring another cup and say the wine blessing over it without repeating Kiddush. If one tasted a little before it spilled, nothing further is required.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, מן הבה״ג ומדברי הבית יוסף מוכח שבלא שתייה יצא בדיעבד אלא שלא קיים את המצוה כתיקונה, ומשלים את השתייה כשאפשר. כל שכן שבשעת הדחק די בטעימה פחות ממלא לוגמיו.
+- **EN** — The author reads Behag and Beis Yosef as holding that Kiddush is valid after the fact without drinking, although the mitzvah was performed incompletely. One therefore drinks when possible. It follows that in pressing circumstances less than a cheekful suffices.
+
+## סעיף 38 / Se’if 38
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם סובר שבפחות ממלא לוגמיו אין יוצאים אף בדיעבד, והשולחן ערוך חזר בו מדבריו בבית יוסף וסמך את הקידוש על הכוס השנייה. המחבר חולק, שהבית יוסף עצמו הביא ראיה מן הבה״ג לברך על הכוס האחרת ולשתות לתיקון המצוה. כוס חדשה לא היתה שם בשעת קידוש, שלא ככוסות המסובים, והדעה המחמירה שהביא בשם ארחות חיים תלויה בשיטת הגאונים שלא נפסקה לעיקר.
+- **EN** — Magen Avraham holds that less than a cheekful does not suffice even after the fact, and that Shulchan Aruch reversed its earlier position in Beis Yosef by making the second cup count for the original Kiddush. The author disagrees. Beis Yosef itself cites Behag for blessing and drinking from the new cup to complete the mitzvah. The new cup was absent during Kiddush, unlike the participants’ cups, and the stricter opinion cited from Orchos Chaim follows the Geonim, whose position is secondary in the ruling.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קידש על כוס שסבר שהיא יין ונמצאת מים, חוזר ומקדש. נמצאת שכר או יי״ש שהם חמר מדינה, לדעת המחבר יצא ידי קידוש ומברך עליהם שהכל. בקידש על מים, אם היה יין אחר על השולחן ודעתו לשתותו בסעודה, אינו מברך עליו שוב, ולמעשה גם אינו חוזר ומקדש, אף שדעת המחבר נוטה להצריך קידוש.**
+- **EN** — **If one made Kiddush over what proved to be water, repeat Kiddush. If it proved to be beer or spirits that qualify as chamar medinah, the author considers Kiddush fulfilled and requires Shehakol over the drink. If he made Kiddush over water and other wine was on the table and intended for the meal, omit a new wine blessing. In practice omit a second Kiddush as well, although the author is inclined to require it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנשפך אחר הקידוש היה לפניו יין בשעת קידוש. מי שיש לו יין מעט מדקדק לשתות רק מלא לוגמיו כדי לשייר יין לקידוש היום או להבדלה.
+- **EN** — A spill differs because valid wine was present during Kiddush. If wine is scarce, drink only a cheekful to leave wine for daytime Kiddush or Havdalah.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קידש ביום על שכר ונשפך, יש אומרים שאין צריך להביא אחר וסומך על הדעה שיוצא בפת, ויש מחייבים להביא אחר מפני שרוב הפוסקים אינם מקדשים ביום על הפת. אם מביא שכר אחר אינו חוזר לברך, שברכתו פוטרת אף משקה שבתוך הסעודה. כן הדין ביין כשדעתו לשתות עוד ממנו, ובלא דעת חוזר לברך הגפן.**
+- **EN** — **If beer used for daytime Kiddush spills, one view allows relying on bread without bringing another cup. Another requires replacing it because most authorities disallow daytime Kiddush over bread. If bringing more beer, omit a new blessing, since the first covers even beverages during the meal. The same applies to wine when one intended to drink more. If one did not, repeat the wine blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נשפך יין ויש יין אחר, מביאו ואין סומכים על הפת. בלילה אין קידוש על השכר לפי האמור כאן, ובכל אופן אין ברכת המשקה על כוס חלופית נחשבת לברכת הקידוש של לילה, ואין חוזרים על הקידוש כשנשפך. דין שכר כולל יי״ש ומי דבש.
+- **EN** — If wine spills and more is available, bring it instead of relying on bread. In the case discussed here, beer is not used for Friday night Kiddush. In any event the beverage blessing on a replacement cup is not the Friday night Kiddush blessing, and a spill does not require repeating Kiddush. The beer rules also include spirits and mead.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המסובים התלויים בכוס המקדש אינם טועמים לפניו, כגון שאין להם כוסות או שכוסותיהם ריקות או פגומות. בעלי כוסות שלמות ובלתי פגומות יכולים לשתות תחילה.**
+- **EN** — **Participants who depend on the leader’s cup may not taste before the leader. This includes those without cups and those whose cups are empty or impaired. Participants with intact, unimpaired cups may drink first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שניים המברכים כל אחד לעצמו, הראשון מברך והשני עונה אמן, ואז השני מברך והראשון אינו עונה אמן קודם שישתה, מפני ההפסק. עדיף שיברך אחד ויכוונו להוציא ולצאת, והשני יענה אמן וישתה.
+- **EN** — If two people make Kiddush separately, the second answers Amen to the first. When the second recites Kiddush, the first should not answer Amen before drinking, because that would interrupt. Preferably one recites Kiddush with intent to include the other, who intends to fulfill the obligation, answers Amen and drinks.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה מוזג המקדש מכוסו לכוסות הפגומות של המסובים קודם שישתה, ואינו מוזג לכוסות שלמות שאינן פגומות. אין למסובים כוסות, שותים מעט מכוסו. אם כבר שתה, יכולים לשתות משיורי כוסו, וסדר זה אינו מעכב בדיעבד.**
+- **EN** — **Ideally, before drinking, the person reciting Kiddush pours some from his cup into any impaired cups. Intact, unimpaired cups need no addition. Those without cups drink a little from his cup. If he already drank, they may drink from what remains. This order does not affect validity after the fact.**

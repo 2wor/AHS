@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 271
+- **Target:** Orach Chaim, Siman 272
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–270 passed editorial and structural review, totaling 3103 se’ifim.
+- **Review status:** Simanim 1–271 passed editorial and structural review, totaling 3145 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 271 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 272 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -617,3 +617,7 @@ Siman 268 is complete. All 18 se’ifim passed Hebrew source, bilingual, and str
 Siman 269 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked synagogue Kiddush without guests, divergent customs, who stands, and who drinks when there is no meal. Next is Orach Chaim 270:1.
 
 Siman 270 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the purpose and timing of Bameh Madlikin and customs on festivals and Chanukah. Next is Orach Chaim 271:1.
+
+The interim session added 200 distinct new se’ifim, from Orach Chaim 257:22 through 271:35. Of these, 165 passed final siman QA and are published through 270:3. Both GitHub main branches were verified at `e4ce3d658fae1729af499303a0be72ced6adad8f`. The other 35, Siman 271:1–35, passed batch editorial and structural review and are saved locally. Se’ifim 271:36–42 and final siman QA remain pending. Resume at 271:36. Source is the pinned official Sefaria Hebrew export at commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, blob `c9485f1b75d369b5cca43a0a97918d449de63f54`.
+
+Siman 271 is complete. The scheduled continuation added se’ifim 36–42, and all 42 passed Hebrew source, bilingual, and structural QA. Reconciled the obligation and eligibility to recite Kiddush, meal timing, priority and cup size in pressing circumstances, interruption and spillage, and the drinking requirements and practices of the leader and participants. Next is Orach Chaim 272:1.
