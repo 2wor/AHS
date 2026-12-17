@@ -26602,3 +26602,141 @@
 
 - **HE** — בעבודה עד סמוך לשקיעה לימד המחבר זכות מצד דוחק הפרנסה, דין פועל העובד אצל בעל הבית, גמר מלאכה קיימת, או כשהנשים מכינות את השבת. ראוי לירא ה׳ להפסיק כתקנת חכמים.
 - **EN** — The author explains the practice of working until near sunset by financial need, the rule for an employee working for an employer, finishing a job already begun, or household preparations being done by women. A person who fears Hashem should stop as the Sages prescribed.
+
+# Orach Chaim — סימן 252
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית הלל, וכן הלכה, מותר להתחיל מלאכה בידיים לפני שבת אף שתיגמר מאליה בשבת. כגון שהכניס פת לתנור או תבשיל לקדרה קודם שבת, והאפייה או הבישול מסתיימים אחר כך. חשש חיתוי נידון בנפרד.**
+- **EN** — **The law follows Beit Hillel in allowing a person to begin labor before Shabbat even if it completes by itself on Shabbat. Examples include putting bread in the oven or food in a pot beforehand, with baking or cooking finishing later. The risk of stirring coals has separate rules.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה: המכניס עיסה לתנור בשבת מתחייב כשנאפתה, אף שהאפייה נגמרה מאליה. אם הגמר מיוחס למתחיל, צריך לבאר מדוע כשהתחיל מבעוד יום אינו מחויב על הגמר בשבת.
+- **EN** — The author asks why someone who puts dough in an oven on Shabbat is liable once it bakes on its own, while the person who began before Shabbat is exempt even though it finishes on Shabbat. Both appear to attribute completion to the initiator.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הגמר נגרר אחר התחלת המעשה. התחיל בשבת ונגמר מאליו, נחשב כגמר בידיו בשבת. התחיל קודם שבת, נחשב שהגמר נגרר להיתר. לפיכך זורע בשבת חייב אף שהזרע ייקלט לאחר ימים, והזורע בחול אינו עובר אף שנקלט בשבת.
+- **EN** — Completion follows the act that started the process. If the act began on Shabbat and completed itself, it counts as if completed by the person on Shabbat. If begun earlier, completion follows the permitted start. Thus sowing on Shabbat incurs liability although germination may take days. Sowing on a weekday does not violate Shabbat even if germination begins then.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המכניס תבשיל או פת בסוף שבת כשיהיו ראויים לאכילה רק במוצאי שבת, המחבר מסתפק אם חייב. זריעה הושלמה כדרך הזורעים מיד, ואילו אפייה ובישול ניכרים רק כשנעשים ראויים לאכילה. מצד אחר יש לומר שהגמר נגרר אחר ההתחלה כמו בערב שבת.
+- **EN** — The author leaves liability unresolved for putting dough or food in the oven at the end of Shabbat if it becomes edible only afterward. Sowing is done when the seed is planted, whereas baking and cooking reach their result only when edible. Still, completion might follow the initial act as when beginning on Friday.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשרות דיו וסממנים, להלבין פשתן או לייבשו בתנור סמוך לחשיכה. בפשתן אין חשש חיתוי כי פתיחת התנור מזיקה לו. מותר לתת צמר ביורת צבע שהוסרה מן האש, ויכסה ויטוח את הכיסוי בטיט שמא יגיס. הגסה מזרזת בישול, ובצבע גם לאחר בישולו מסייעת לקליטת הצבע. מותר גם לפרוס מצודות לפני שבת אף שילכדו בשבת.**
+- **EN** — **One may start soaking ink and dye materials and put flax in an oven to bleach or dry shortly before dark. With flax, opening the oven would spoil it, so stirring the coals is not a concern. One may put wool in a dye vat removed from the fire, covering and sealing it with clay to prevent stirring. Stirring hastens cooking and helps wool absorb even fully cooked dye. Traps may be set before Shabbat even if they catch animals on Shabbat.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לפתוח מים לגינה לפני שבת והם ימשיכו להשקות, ולהניח רטייה עבה על העין אף כשעשייתה בשבת אסורה בחולי שאין בו סכנה. מותר להניח מוגמר לכלים או לבגדים וגופרית לכלי כסף שיפעלו בשבת, אף כשהחומר מונח בכלי, שאין שביתת כלים.**
+- **EN** — **One may start irrigating a garden before Shabbat and let the water continue, and apply a thick eye dressing even when applying it on Shabbat would be prohibited for a non-dangerous condition. One may place incense to scent clothes or sulfur to darken designs on silver before Shabbat, even if the material sits in a vessel. Vessels need not rest.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להתחיל שריית שעורים לשכר והכנת יי״ש לפני שבת. מותר לטעון קורות בית הבד והגת על זיתים וענבים סמוך לשבת. אם נשארו שלמים בכניסת שבת המשקה היוצא אסור שמא יסחוט ביד. נתרסקו מבעוד יום, המשקה מותר כי סחיטתם אז אינה אלא מדרבנן. לטור צריך לרסקם לפני הטענת הקורות.**
+- **EN** — **One may start soaking barley for beer or preparing spirits before Shabbat. One may also load the press beams onto olives or grapes shortly before Shabbat. If they remained whole at nightfall, the liquid that runs out is forbidden lest one squeeze by hand. If crushed before dark, the liquid is allowed because further squeezing would be only rabbinically forbidden. Tur requires crushing before loading the beams.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם בוסר ומלילות טעונים ריסוק מבעוד יום להתיר את היוצא, מפני איסור סחיטה או דישה. במשקה היוצא משאר פירות ושום שאינם עומדים למשקה יש מתירים בלא ריסוק ויש חולקים. פרטי סחיטה לאחר ריסוק בסימן שכ״א.
+- **EN** — Unripe grapes and grain ears must likewise be crushed before Shabbat for their runoff to be permitted, because squeezing or threshing may be biblical. Some permit runoff from other fruits and garlic not intended for juice even without prior crushing, and others disagree. See Siman 321 on squeezing after crushing.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת חיטים ושעורים לריחיים של מים או רוח לפני שבת, ולא לריחיים של בהמתו, עבדו, אמתו או שכיר יום. קבלנות כדיניה מותרת. יש אוסרים השמעת קול הריחיים משום זילות שבת, וכן מנהג לכתחילה. בהפסד מקילים וכן מותר להשכיר לנכרי. שעון מצלצל מותר, שידוע שמעמידים אותו מאתמול.**
+- **EN** — **One may load wheat or barley into a watermill or windmill before Shabbat, but not a mill run by one’s own animal, servant or day laborer. A valid contract is permitted. Some forbid audible milling out of regard for Shabbat’s dignity, and that is the initial practice. In case of loss one may be lenient, and renting the mill to a non-Jew is allowed. A striking clock is allowed because people know it was set earlier.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בריחיים של נכרי, אם נתן לו חיטים בערב שבת, הנכרי רשאי להכניסן לטחינה בשבת, שעושה לעצמו. לא יעמוד אצלו ישראל כשנראה כשלוחו. לצורך מצווה כגון חיטי פסח אפשר להשגיח על הכשרות מרחוק בלי להתערב בעבודה.**
+- **EN** — **When wheat is given before Shabbat to the owner of a non-Jewish mill, the miller can put it in the mill on Shabbat, acting independently. The Jew should not stand alongside as if directing the work. For a mitzvah such as wheat for Pesach, one may supervise the kashrut from a distance without interfering.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למכור לנכרי סמוך לחשיכה ולהטעין על כתפו או חמורו, בתנאי שיצא מן הבית מבעוד יום. משיצא יכול לשאת את שלו אף ברשות הרבים וחוץ לתחום. יציאה בשבת אסורה אף בעירוב מפני הקניין והחשד. יש מתירים בייחוד מקום בעת המכירה, והמחבר חושש לחשד ומקל רק בצורך גדול או כשיד הקונה תקיפה, אף בלי ייחוד.**
+- **EN** — **One may sell to a non-Jew near dark on Friday and load the item onto their shoulder or donkey before they leave, provided they leave before Shabbat. Their own item may then be taken through a public domain or beyond the techum. Leaving on Shabbat is prohibited even within an eruv because of acquisition and appearances. Some permit if a place in the house was assigned at the sale. The author is concerned about appearances and allows leniency only for great need or when the buyer is coercive, even without assigning a place.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למסור לכובס בגדים ולעבדן עורות סמוך לחשיכה כשיצא מבעוד יום, יקצוץ במחיר לפי בגד או עור ולא יצווה לעשות בשבת, והאומן עושה בביתו. מחיר מקובל או מחיר שנקבע עם אומן קבוע נחשב קציצה ואין צורך לחזור עליו בכל פעם.**
+- **EN** — **One may give clothes to a launderer or hides to a tanner near dark if the worker leaves before Shabbat, there is a fixed price per article or hide without an instruction to work on Shabbat, and the work is done at the artisan’s home. An established price or a prior agreement with a regular artisan counts without renewing it every time.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **די בהבטחת תשלום אף בלי סכום, או כשהנכרי עובד להכיר טובה שקיבל. כשהוא מצפה לשכר ולא הובטח לו, אסור אף שהישראל מתכוון לשלם, שאז עושה על דעת ישראל.**
+- **EN** — **A promise to pay suffices even without an amount, as does work done in return for a favor. If the worker expects pay but no promise was made, it is forbidden even if the Jew plans to pay, since the worker acts for the Jew.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלא קציצה אין למסור בערב שבת אלא אם אפשר לסיים מבעוד יום. לרמב״ם כשאין שהות אסור אפילו בראשון. לרמ״א ברביעי וחמישי מותר אף כשאין שהות, ובעבודה בבית האומן אין צריך צורך מיוחד כאיגרת, שלא ניכר שמצווה לעבוד בשבת.**
+- **EN** — **Without an agreed fee, Friday delivery requires enough time to finish before Shabbat. Rambam forbids even Sunday delivery if there is too little time. Rema permits Wednesday or Thursday regardless, and work in the artisan’s home does not require the special need stated for a letter because it does not appear to direct Shabbat work.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראה בשבת את הכובס או העבדן עושה בביתו, אם קצץ אינו צריך למחות. בלי קציצה, וכן בעושה חינם מפני טובה, צריך לומר שלא יעשה בשבת אף אם מסר באמצע השבוע. אם אינו שומע לאחר שמיחה, עשה הישראל את המוטל עליו.**
+- **EN** — **If one sees the launderer or tanner at work privately on Shabbat, an agreed fee removes the need to protest. Without a fixed fee, and likewise for free work repaying a favor, tell the worker to stop even if the job was delivered midweek. If the worker carries on after the protest, the Jew has fulfilled the requirement.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במלאכה בפרהסיה מוחה אף כשקצץ. אפשר למסור לכתחילה אם אינו מצווה לעשות בשבת ואין להניח שיעשה אז. כשעדיין לא נודע שהחפץ של ישראל, די במחאה אם אינו שומע. כשהוא מפורסם כשלו, חייב לעשות כל שביכולתו להפסיק את העבודה.**
+- **EN** — **Protest against public work even with a fixed fee. One may submit the job initially if no Shabbat work is requested and there is no reason to assume it will occur then. If the article is not yet known as the Jew’s, a protest suffices even if the worker ignores it. If ownership is public, do everything possible to stop the work.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הביא האומן כלי שעשה בשבת, בלי קציצה אסור להשתמש בו. בקציצה עיקר שמותר, שאין כאן מוקצה או נולד, ויש מחמירים עד מוצאי שבת בכדי שיעשו. כשצריך לו מותר, וכשאינו נחוץ יחמיר. אם ספק אם נגמר בשבת, או שכבר נגמר ורק ליטשו או תיקנו בשבת, מותר.**
+- **EN** — **If the artisan delivers an article worked on during Shabbat, do not use it without an agreed fee. With a fee the principal view permits, and there is no muktzeh or newly created status. Some require waiting after Shabbat enough time to do the work. Use it if needed and be stringent otherwise. If its completion on Shabbat is uncertain, or the finished article was only polished or repaired then, it is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין להביא מבית האומן אף על ידי נכרי. לרמ״א מנעלים שעשה משלו למכירה בעיר שרובה נכרים מותר לקחת ולנעול בלי לפסוק מחיר, אבל המחבר מעדיף את האוסרים ללכת לבית האומן אף בזה. אם הביא לבית ישראל אין אותו איסור. בעיר שרובה ישראל נעשו בשביל ישראל ואסור.
+- **EN** — Do not collect it from the artisan’s home, even through a non-Jew. Rema allows taking shoes made from the artisan’s material for general sale in a mostly non-Jewish town and wearing them without setting a price. The author prefers the ruling against going to the artisan even then. Delivery to the Jewish home avoids that restriction. In a mostly Jewish town such articles are made for Jews and are prohibited.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יצא סמוך לחשיכה בחפץ בידו לרשות הרבים, שמא ישכח עד הלילה ואז ייזכר בחפץ וישכח ששבת. מחט תחובה בבגד מותרת אז אף לחייט, שאין זו הוצאה המחייבת. לפי הנוהגים שאין אצלם רשות הרבים גמורה אין גזירה זו. תפילין בראשו מותרות סמוך לחשיכה אף ברשות הרבים, שיזכור להסירן, אבל בשבת לא יצא בהן שמא יסירן לצרכיו ויטלטלן.**
+- **EN** — **Do not go into the public domain near dark carrying an article, lest one forget it until night and then remember it but forget Shabbat. A needle stuck in clothing is allowed then even for a tailor because carrying that way does not incur biblical liability. Where there is held to be no true public domain, the decree does not apply. Head tefillin may be worn before dark even in the public domain, since one will remember to take them off. Do not wear them out on Shabbat lest one remove and carry them when needing the privy.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב למשמש בבגדיו ובכיסיו סמוך לחשיכה שמא נותר בהם דבר שיוציא, ואף כשאין רשות הרבים שמא נותר מוקצה. יבדוק גם חגורה, בתי יד וכיסוי הראש במקומות שדרכם להניח בהם חפצים.**
+- **EN** — **Check clothing and pockets near dark in case something remains that would be carried out. Even without a public domain, check for muktzeh. Also check belts, sleeves and headwear where items are customarily kept.**
