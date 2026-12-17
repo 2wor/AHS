@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 229
+- **Target:** Orach Chaim, Siman 230
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–228 passed editorial and structural review, totaling 2527 se’ifim.
+- **Review status:** Simanim 1–229 passed editorial and structural review, totaling 2531 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 229 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 230 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -523,3 +523,5 @@ Siman 226 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 227 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked weather and celestial phenomena, alternate blessings, simultaneous thunder and lightning, and when a storm renews the obligation. Next is Orach Chaim 228:1.
 
 Siman 228 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked prominent landforms and rivers, natural courses, and identification of the Great Sea and practical wording. Next is Orach Chaim 229:1.
+
+Siman 229 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the rainbow blessing and conduct, the twenty-eight-year solar cycle, cloud timing and the unwonted celestial blessings. Next is Orach Chaim 230:1.

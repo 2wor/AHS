@@ -24316,3 +24316,33 @@
 
 - **HE** — **המחבר נוטה לבית יוסף, שהאוקיינוס נקרא ״מים״ והימים שבתוך היבשה נקראו ״ימים״, והתיכון הגדול שבהם. מאחר שהמפרשים נחלקו, למעשה מברך עושה מעשה בראשית הן על התיכון הן על האוקיינוס.**
 - **EN** — **The author favors Beit Yosef because the ocean is called “waters” and the bodies within the land are termed “seas,” among which he counts the Mediterranean as the greatest. Given the conflicting identifications, in practice say Oseh Ma’aseh Bereishit over both the Mediterranean and the ocean.**
+
+# Orach Chaim — סימן 229
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה קשת מברך בשם ומלכות ״זוכר הברית, נאמן בבריתו וקיים במאמרו״. הברית היא עם נח שלא יביא עוד מבול לעולם. ״קיים במאמרו״ על הקשת שנבראה בין השמשות בששת ימי בראשית ועתה נראית.**
+- **EN** — **On seeing a rainbow, say “Who remembers the covenant, is faithful to His covenant, and fulfills His word,” with Hashem’s name and kingship. This recalls the covenant with Noah that the world would suffer no further flood. “Fulfills His word” refers to the rainbow created at twilight in the first week, which now becomes visible.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לראות את הקשת ראייה בעלמא, אבל אסור להסתכל בה הרבה מפני שהיא דמות כבוד ה׳. אין נופלים על פניהם בראייתה, שנראה כמשתחווה לקשת.**
+- **EN** — **One may glance at the rainbow but not gaze at it lengthily because it resembles Hashem’s glory. Do not prostrate on seeing it, since this looks like bowing to the rainbow.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש מחזור החמה של עשרים ושמונה שנה, כשחלה תקופת ניסן בתחילת ליל רביעי, הרואה את החמה בבוקר יום רביעי מברך עושה מעשה בראשית בשם ומלכות. זמנה עד שלוש שעות ביום. אם כיסו העננים, יכול לברך עד חצות כשהיא נראית. אם לא נראתה עד חצות, לא יברך עוד.**
+- **EN** — **At the opening of the twenty-eight-year solar cycle, when the Nisan equinox falls at the start of Tuesday night under the traditional reckoning, say Oseh Ma’aseh Bereishit with Hashem’s name and kingship on seeing the sun Wednesday morning. The usual time is within the first three hours of the day. If cloud obscures it, bless upon seeing it by midday. Once midday has passed, do not bless.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולרמב״ם מברך עושה מעשה בראשית כשבראש החודש חוזרת הלבנה לראש מזל טלה בלי נטייה לצפון או לדרום, וכן כשחוזר לשם שבתאי, צדק, מאדים, כוכב או נוגה, או כשרואה את טלה עולה ממקצת המזרח. הטעם שזו עמידתם כבתחילת הבריאה. למעשה אין מברכים על הלבנה והכוכבים מחוסר בקיאות.**
+- **EN** — **For Rashi and Rambam, say Oseh Ma’aseh Bereishit when the moon returns at the start of the month to the beginning of Aries without declination north or south, or when Saturn, Jupiter, Mars, Mercury or Venus returns there in the same manner. Also say it when Aries appears rising in the east. This recalls their initial position at Creation. In practice the blessings over the moon and planets are omitted for lack of expertise.**
