@@ -18909,3 +18909,48 @@
 
 - **HE** — המגן אברהם מחמיר אם נגע והפת עדיין בפיו שלא יבלע עד שייטול, והמחבר דוחה חומרה זו.
 - **EN** — The Magen Avraham would prohibit swallowing bread already in the mouth until rewashing if one touched such an area. The author rejects the stringency.
+
+# Orach Chaim — סימן 165
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העושה צרכיו קטנים או גדולים ורוצה לאכול, לרבינו יעקב בן יקר נוטל פעמיים, תחילה לאשר יצר ואחר כך לעל נטילת ידיים. לרש״י די בנטילה אחת ומברך את שתיהן בכל סדר. לטור ולשולחן ערוך, בנוטל פעם אחת מברך אשר יצר אחר שפיכה אחת ושפשוף, ועל נטילת ידיים בשעת הניגוב.**
+- **EN** — **One who relieves either bodily need and wants to eat washes twice according to Rabbeinu Yaakov ben Yakar, first for Asher Yatzar and again for al netilat yadayim. Rashi allows one washing and both blessings in either order. For the Tur and Shulchan Aruch, if washing once, say Asher Yatzar after the first pour and rubbing, and al netilat yadayim while drying.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבינו יעקב חושש להפסק בין נטילה לברכתה או בין ברכתה להמוציא. לרש״י ברכה נצרכת אינה הפסק, ונטילה חוזרת בידיים נקיות קרובה לברכה לבטלה. יש שהציעו ליטול בפעם הראשונה שלא כדין נטילת סעודה או לגעת במקום מטונף בין הנטילות.
+- **EN** — Rabbeinu Yaakov is concerned about interruption between washing and its blessing or between that blessing and hamotzi. Rashi treats both required blessings as compatible and considers a new blessing over clean hands close to being in vain. Some propose an initial rinse that does not qualify for a meal, or touching a soiled area between washings.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מעדיף נטילה אחת כרש״י, ולהקדים על נטילת ידיים לאשר יצר, וכן מנהגו. כך כשיצא לנקביו באמצע סעודת פת. אם יצא לנקביו קודם ברכה אחרונה, כגון בורא נפשות, מעין שלוש או ברכת המזון, ירחץ ויברך אשר יצר קודם הברכה האחרונה.**
+- **EN** — **The author prefers one washing as Rashi does and says al netilat yadayim before Asher Yatzar, his own practice. Use the same order if one relieves oneself during a bread meal. If one relieves oneself before an after-blessing, such as Borei Nefashot, the threefold abridged blessing or Birkat Hamazon, wash and say Asher Yatzar first.**
+
+### טעם הדין / Rationale
+
+- **HE** — אשר יצר אינו הפסק, שהוא צורך באותה שעה. לגבי ברכה אחרונה הוא תדיר ממנה ואין לו שיעור אכילה. יש שהזהירו לבדוק עצמו קודם אכילה.
+- **EN** — Asher Yatzar does not interrupt because it is required at that moment. It is more frequent than the after-blessing and does not depend on consuming a set quantity. Some advise checking whether one needs to relieve oneself before eating.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה של רבים הגדול נוטל תחילה. הרא״ש נטל אחרון כשצריך להמתין לאחרים, כגון בעל הבית בשבת המוציאם בלחם משנה. יש חולקים ומצריכים להתחיל בגדול אף כשימתין, וכן מנהג המחבר.**
+- **EN** — **At a group meal the most honored person washes first. The Rosh washed last when the honored person would have to wait for others, as when a Shabbat host fulfills the others’ obligation of lechem mishneh. Some require starting with the honored person even if they must wait, and this is the author’s custom.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — בשתי מיטות הסבה הגדול בראש והשני למטה ממנו. בשלוש הגדול בראש, השני למעלה ממנו והשלישי למטה. בשולחן תלמיד חכם שני שלישים הסמוכים לאוכלים מכוסים במפה לניגוב ולפת ומאכלים, והשליש החיצון מגולה לקערות וכוסות.
+- **EN** — With two dining couches, the most honored person reclines at the head and the second below them. With three couches, the most honored is at the head, the second above and the third below. A scholar’s table has the two-thirds nearest the diners covered for wiping and for bread and food, and the outer third uncovered for bowls and cups.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תחת מיטת תלמיד חכם מניחים רק סנדלים בקיץ ומנעלים בחורף. אין לאחסן שם מאכלים ומשקים, שרוח רעה שורה עליהם.**
+- **EN** — **Under a scholar’s bed there are only sandals in summer or shoes in winter. Do not store food and drink under the bed, because an evil spirit rests upon them.**
