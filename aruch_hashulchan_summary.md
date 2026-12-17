@@ -25271,3 +25271,31 @@
 
 - **HE** — אחר היציאה מבית הכיסא ימתין שעה, ואחר תשמיש ייטול ידיו. המחבר משבח הרהור בצדיקים כשעשוי להיוולד ולד מן הביאה. ראש המיטה ומרגלותיה לצפון ולדרום, ויש פירושים שונים.
 - **EN** — Wait an hour after leaving the privy, and wash hands after intercourse. The author commends thinking about righteous people when conception may result. Orient the head and foot of the bed north and south, a rule with differing interpretations.
+
+# Orach Chaim — סימן 241
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חז״ל גינו כניסה פתאומית אפילו לביתו וכל שכן לבית חברו, אחיזה באיבר בשעת השתנה, השתנה על הקרקע לפני המיטה, ותשמיש בפני כל חי. המשתין לפני המיטה בכלל זה אף כשהוא לבוש.**
+- **EN** — **The Sages condemn entering even one’s own home unexpectedly, all the more so another person’s, holding the penis while urinating, urinating on the floor in front of the bed, and marital intimacy in the presence of another living being. The rule about urinating in front of the bed applies even when clothed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האזהרה מהשתנה סמוך למיטה היא כשפניו למיטה ומשתין על הארץ, ולא כשפונה החוצה או משתין בכלי. תלמיד חכם יכסה את הכלי או יוסיף בו מים כדי שיוכל להרהר בתורה.**
+- **EN** — **The warning about urinating by the bed applies when facing it and urinating on the floor. It does not apply when facing outward or using a vessel. A Torah scholar should cover the vessel or add water to it so they can think about Torah.**
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל קשרו את ההשתנה על הקרקע לפני המיטה לעניות, מפני הלכלוך. יש שהביאו כן גם על נטילת ציפורניים כסדרן.
+- **EN** — The Sages associate urinating on the floor before the bed with poverty because it soils the place. Some make the same association with clipping the nails in sequence.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טבילת בעל קרי לתפילה היא חומרה, ואף לדעה המחמירה שברי״ף די ברחיצת תשעה קבין. להלכה אין צריך טבילה או רחיצה, והמחמיר תבוא עליו ברכה. יקום בזריזות לעבודת הבורא קודם שיאיר הבוקר, כמבואר בסימן א׳.**
+- **EN** — **Immersion after a seminal emission before prayer is a stringency. Even the stringent view cited by Rif accepts washing with nine kav. Neither immersion nor washing is required in practice, though one who is stringent is commended. Rise promptly before dawn to serve the Creator, as discussed in Siman 1.**

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 241
+- **Target:** Orach Chaim, Siman 242
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–240 passed editorial and structural review, totaling 2650 se’ifim.
+- **Review status:** Simanim 1–241 passed editorial and structural review, totaling 2653 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 241 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 242 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -553,3 +553,5 @@ Siman 212’s first publication omitted se’if 8. All eight entries passed fina
 The existing continuation was verified active for December 17, 2026 at 18:23:23 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 240:7.
 
 Siman 240 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA, including the six retained from the preceding run. Reconciled onah and exceptions, willing participation, privacy, sacred objects, and safeguards. Medical and mystical accounts are attributed to the sources that report them. Next is Orach Chaim 241:1.
+
+Siman 241 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked privacy and cleanliness, optional immersion or washing before prayer, and rising before dawn. Next is Orach Chaim 242:1.
