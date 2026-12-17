@@ -20085,3 +20085,87 @@
 
 - **HE** — **על מוגמר שלפני ברכת המזון מברך לרש״י ולטור המברך על היין שאחרי האוכל, ולגאונים מי שבירך המוציא. על מוגמר שאחר ברכת המזון מברך למאור המברך ברכת המזון, ולראב״ד הגדול אף שכיבד אחר בברכת המזון. מוגמר לא נהג במקומו של המחבר, אך סדר הקדימות נלמד לעניינים אחרים.**
 - **EN** — **For incense before Birkat Hamazon, Rashi and the Tur give the blessing to the one who blessed over the after-meal wine, and the Geonim to the one who said hamotzi. For incense after Birkat Hamazon, Ba’al HaMaor gives it to the one who led Birkat Hamazon, and Raavad to the senior person even if another was honored with leading. Incense was not used in the author’s locality, but the order of precedence can inform other cases.**
+
+# Orach Chaim — סימן 175
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשינוי יין אין מברכים הגפן שנית כשברכת הראשון חלה עליו, אלא ״הטוב והמטיב״. רש״י מפרש ביין טוב מהראשון, והרמב״ם מזכיר מין אחר כגון מאדום לשחור או מישן לחדש. המחבר רואה את שני הפירושים כמשלימים.**
+- **EN** — **When switching wines covered by the original hagafen, say Hatov Vehameitiv rather than repeating hagafen. Rashi describes a better wine, and Rambam names a different type, such as black after red or new after aged. The author understands the cases to complement one another.**
+
+### טעם הדין / Rationale
+
+- **HE** — יין חשוב, משמח ואומרים עליו שירה. הברכה נקשרת גם לכרמים ולהרוגי ביתר, אך כאן עניינה שה׳ טוב ומטיב לברואיו בשפע היין.
+- **EN** — Wine has particular importance, brings joy and accompanies song. The blessing is also associated with the vineyards and those slain at Beitar, but here it praises Hashem’s goodness to people through the wine.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבה״ג ולרשב״ם, וכן לרש״י לפי פירושו, ההטבה נאמרת על יין משובח מן הראשון. לרבינו תם ולרשב״א מברכים על ריבוי אף כשגרוע מעט. לתוספות ולרא״ש מברכים כשספק אם טוב ממנו, אבל לא כשוודאי גרוע. הטור הביא דעות, והמחבר מתקשה למה לא יברר בטעימה.**
+- **EN** — **Behag and Rashbam require the second wine to be superior, as does Rashi’s explanation. Rabbeinu Tam and Rashba bless for the abundance even if it is slightly worse. Tosafot and Rosh allow the blessing if its relative quality is unknown and omit it if certainly worse. The Tur records the dispute. The author asks why tasting first is unnecessary.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מברכים על שינוי יין כל שלא נודע שהשני גרוע, בין חדשים ובין חדש וישן, ואף אם שתה ממנו בתוך שלושים יום. למחבר, כששתה לאחרונה ומכירו, מדובר ביודע שהוא טוב מן הראשון. ביין חדש אחר ישן צריך שהחדש משובח, כגון ממין טוב יותר.**
+- **EN** — **The Shulchan Aruch requires the blessing for a change of wine unless the second is known to be worse, whether both are new or one new and the other aged, and even if tasted in the past thirty days. The author reads the recent-tasting case as one where the drinker knows the second is superior. If new wine follows aged wine, the new wine should be superior, for example of a finer variety.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על השמטת רש״י, רמב״ם, בה״ג ורשב״ם מפסק השולחן ערוך. הוא מציע שספק ספיקא מצדיק לברך כשאין דרגת השני ידועה, שמא הוא טוב יותר, ואף אם לאו שמא הלכה כרבינו תם ורשב״א שמברכים גם על גרוע. לפי זה אין חייבים לטעום קודם.
+- **EN** — The author questions why the Shulchan Aruch omits Rashi, Rambam, Behag and Rashbam. He suggests a double doubt warrants blessing when the second wine’s quality is unknown. It may be better, and even if it is not, Rabbeinu Tam and Rashba may be right that inferior wine also qualifies. On this view no prior taste is required.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כאשר יין טוב וגרוע באים יחד, יברך הגפן על הטוב ויפטור את הגרוע, ולא יקדים את הגרוע כדי להרבות בברכות. הביאו את השני אחרי הברכה, מברך הטוב והמטיב בראוי לכך אף ששניהם היו ברשותו מתחילה.**
+- **EN** — **When better and worse wines arrive together, say hagafen over the better and cover the other. Do not start with the inferior wine to increase the number of blessings. If the second arrives after hagafen, say Hatov Vehameitiv if it otherwise qualifies, even if both wines were owned from the outset.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כששני היינות לפניו בשעת הגפן די בהגפן. המחבר מציע שבשני מינים טובים, כגון שחור ואדום, אפשר לברך הגפן על הראשון והטוב והמטיב על השני אף שבאו יחד. כשהאיכות אינה ידועה, מברך על אחד הגפן ועל השני הטוב והמטיב כדעה שנפסקה. אין להקדים יין גרוע ידוע לשם ברכה נוספת.**
+- **EN** — **For the Rema, if both wines were present at hagafen, that blessing suffices. The author suggests that two good wines of different kinds, such as black and red, may take hagafen on the first and Hatov Vehameitiv on the second even if both are present. If their quality is unknown, use hagafen on one and Hatov Vehameitiv on the other under the accepted view. Avoid putting a known inferior wine first to create a further blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מברכים על השני אף כשכלה הראשון, אם היה השני בכלל דעתם ובכלל הגפן הראשונה. לראב״ד ולרדב״ז אין מברכים הטוב והמטיב כשבא רק מפני שכבר כלה הראשון, והמגן אברהם חושש להם. לא חשב כלל על השני, צריך הגפן חדשה.**
+- **EN** — **The Rema allows the blessing even if the first wine is gone, provided the second was intended and covered by the original hagafen. Raavad and Radbaz omit Hatov Vehameitiv when the second came only because the first ran out, and the Magen Avraham accounts for their view. A wine wholly outside the original intention requires another hagafen.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למהרי״ל יש אומרים שלא לברך הטוב והמטיב על שינוי יין בתוך סעודת ליל פסח, שלא ייראה כמוסיף על הכוסות. יש מציעים להביא מאותו יין, ואם הביאו מין אחר לברך כדין. ארבע הכוסות עצמן אינן מקרה זה.**
+- **EN** — **For Maharil, some omit Hatov Vehameitiv when wine changes during the Seder meal, lest the blessing appear to add to the prescribed cups. Others advise bringing the same wine and require the blessing if another kind was brought. The four prescribed cups themselves are outside this case.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים הטוב והמטיב ביחיד, אלא כשיש אחר השותה עמו, אף אשתו או בניו. כשבעל הבית ואורח שותים, יש אומרים שבעל הבית מברך ולא האורח מפני בעלות היין, ושני אורחים בלא הבעלים מברכים. למגן אברהם בעל הבית עם אורח רגיל אינו מברך בלא חלק לאורח. בני בית נחשבים שותפים, וכן אורחים שהעמיד להם קנקן לשתייתם.**
+- **EN** — **Hatov Vehameitiv requires another person sharing the wine, including a spouse or children. When host and guest drink together, one view has the host bless because the wine is theirs, and two guests without the host bless. For the Magen Avraham, a host with an ordinary guest does not bless unless the guest has a share. Household members are treated as sharing, as are guests given a pitcher for themselves.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקבועים לשתיית יין, אחד מברך הטוב והמטיב לכולם משום ברוב עם. בסעודה כל אחד מברך לעצמו, כדי שלא יענו אמן תוך אכילה או יחמיצו שמיעת הברכה. אפשר להוציא בהטוב והמטיב בשתייה יחד אף לשיטה שאין קביעות להוציא בהגפן, שאינה עיקר ברכת היין.**
+- **EN** — **When a group sits down for wine, one says Hatov Vehameitiv for all because a larger assembly honors Hashem. At a meal each blesses individually to avoid answering Amen while eating or missing the blessing. Shared drinking suffices for Hatov Vehameitiv even on the view that it does not establish a group for hagafen, because this is not wine’s primary blessing.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין ממין אחד שנחלק לשתי חביות בתוך ארבעים יום מן הבציר, נחשב לשני מינים לעניין הטוב והמטיב. נחלק אחר כך, אינו שינוי, שטעמו כבר נתגבש. המחבר מציין שאינו בקי במציאות זו במקומו. הראב״ד מחיל ברכה זו גם על שני מיני פת, ויתר הפוסקים מגבילים ליין.**
+- **EN** — **Wine of one variety divided into two barrels within forty days of harvest counts as distinct for Hatov Vehameitiv. If divided after that, it is not a change because its taste is already established. The author lacks local experience with the case. Raavad extends the blessing to two types of bread, while the other authorities limit it to wine.**
