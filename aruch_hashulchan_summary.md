@@ -24247,3 +24247,19 @@
 
 - **HE** — **הרואה אילנות נדירים נאים או בריות מצוינות ביופיין, אדם או בעל חיים, מברך בשם ומלכות ״שככה לו בעולמו״. בראיית אדם מדובר בראייה בעלמא, בין איש בין אשה ובלי הבדל בין ישראל לנכרי. מברך בפעם הראשונה בלבד, גם אם אחר כך רואה אחרים, אלא אם הם נאים מן הראשונים.**
 - **EN** — **On seeing rare beautiful trees or exceptionally beautiful beings, human or animal, say “Who has such in His world” with Hashem’s name and kingship. For a person this means an ordinary sight rather than a prolonged gaze, and applies to a man or woman, Jew or gentile. Say it on the first occasion only, even when seeing others later, unless those later seen are more beautiful.**
+
+# Orach Chaim — סימן 226
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה פריחת אילני פרי אומר בשם ומלכות ״שלא חיסר בעולמו כלום, וברא בו בריות טובות ואילנות טובות ליהנות בהן בני אדם״. מברך על פריחת אילנות ולא על זרעים וירקות, מפני שזו הודאה על ההנאה הנוספת שבפירות. במקום שהפריחה באייר או בתחילת סיוון מברך אז, אף שנקטו ניסן. ברכה אחת בשנה אף כשרואה אילנות אחרים.**
+- **EN** — **On seeing fruit trees in blossom, bless with Hashem’s name and kingship, “Who left nothing lacking in His world and created in it good creatures and good trees for people to enjoy.” The blessing over blossoms gives thanks for the extra enjoyment of fruit rather than for crops or vegetables. Where trees blossom in Iyar or early Sivan, bless then, although the rule speaks of Nisan. Say the blessing only once each year even on seeing other trees.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך פוטרים אחרי גידול הפירות, והמרדכי מחייב. הב״ח מחלק אם ראה את הפריחה והחסיר או שזו ראייתו הראשונה, והפרישה דוחה את החילוק. למעשה המחבר מציע לברך כל זמן שלא נגמר גידול הפרי, ולא אחר גמרו, שאז שייכת שהחיינו.**
+- **EN** — **Tur and Shulchan Aruch omit the blessing after fruit has grown, while Mordechai still requires it. Bach distinguishes missing the blessing upon seeing blossoms from seeing the trees first after fruit has grown. Perishah rejects that distinction. In practice the author suggests blessing until the fruit has finished growing, with Shehecheyanu applying once it is fully grown.**
