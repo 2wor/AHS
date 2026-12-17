@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 166
+- **Target:** Orach Chaim, Siman 167
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–165 passed editorial and structural review, totaling 1859 se’ifim.
+- **Review status:** Simanim 1–166 passed editorial and structural review, totaling 1861 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 166 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 167 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -391,3 +391,5 @@ Siman 163 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 164 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the scope, wording and duration of the condition, guarding the hands, and when a meal requires washing again. Next is Orach Chaim 165:1.
 
 Siman 165 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked single and double washing, blessing order, the precedence of the honored diner, and meal arrangements. Next is Orach Chaim 166:1.
+
+Siman 166 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked timing and speech, silence and other activity, necessary delays, and the Rema’s twenty-two cubit measure. Next is Orach Chaim 167:1.

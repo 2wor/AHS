@@ -18954,3 +18954,29 @@
 
 - **HE** — **תחת מיטת תלמיד חכם מניחים רק סנדלים בקיץ ומנעלים בחורף. אין לאחסן שם מאכלים ומשקים, שרוח רעה שורה עליהם.**
 - **EN** — **Under a scholar’s bed there are only sandals in summer or shoes in winter. Do not store food and drink under the bed, because an evil spirit rests upon them.**
+
+# Orach Chaim — סימן 166
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר ניגוב היטב יברך המוציא מיד. יש אוסרים שהייה מרובה אף בשתיקה, ולרי״ף ולרמב״ם לפי הטור מותר לשהות בשתיקה כשאינו מסיח דעתו. הבית יוסף נוטה להקל וטוב להיזהר. אסור לדבר אפילו תורה, חוץ מצורך הסעודה כגון בקשת מלח, וכן אין לעשות מעשה אחר, כגון מזיגת הכוס בחמין.**
+- **EN** — **After drying well, say hamotzi promptly. Some forbid a substantial delay even in silence. On the Tur’s reading of Rif and Rambam, one may wait silently while remaining attentive. The Beit Yosef leans toward leniency and recommends avoiding delay. Do not speak even about Torah unless the speech serves the meal, such as asking for salt. Avoid other activities, such as diluting a cup with hot water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחלקים שבחול גם שתיקה ממושכת אינה ראויה, שמא יימלך שלא לאכול, ובשבת שחייב לאכול מותר אף לקדש לאחר הנטילה. בירושלמי משמע שאין חילוק.
+- **EN** — Some advise against prolonged silence on weekdays lest one decide to forgo the meal, and allow even Kiddush after washing on Shabbat because the meal is obligatory. The Yerushalmi appears to apply one rule to both.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שהייה כדי הילוך עשרים ושתיים אמה ודאי הפסק כשאינה נצרכת, ואפשר שאף פחות מכך אינו תיכף. שהייה הנצרכת לסעודה אינה הפסק, כגון הליכה ממקום נטילה מרוחק או המתנת הגדול לנטילת המסובים. אין לומר ״ה׳ רועי״ בין נטילה להמוציא.**
+- **EN** — **For the Rema, an unnecessary delay long enough to walk twenty-two cubits is certainly an interruption, and even less may fail to be immediate. Time needed for the meal does not interrupt, such as walking from a distant washing place or waiting for the other diners after the honored person washes. Do not recite “Hashem is my shepherd” between washing and hamotzi.**
+
+### טעם הדין / Rationale
+
+- **HE** — שיעור עשרים ושתיים אמה נלמד מן המרחק שבין סמיכה לשחיטת אשם מצורע, שבגללו לא יכלו להיות תכופות.
+- **EN** — The twenty-two cubit measure comes from the distance between laying hands on the metzora’s guilt offering and slaughtering it, which prevented the acts from being immediate.
