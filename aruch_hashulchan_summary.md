@@ -20313,3 +20313,117 @@
 
 - **HE** — **אכל פירות קודם סעודה לשם עצמם, יברך אחרונה לפני הסעודה. אם מתכוון להמשיך לאכול מהם תוך הסעודה, אינו מברך אחרונה קודם, ואינו מברך שוב לפניהם בסעודה, שהברכה הראשונה ממשיכה לחול. ברכת המזון פוטרת את אחריתם.**
 - **EN** — **If fruit was eaten before a meal on its own account, say its after-blessing before the meal. If one intends to continue eating it during the meal, omit the after-blessing before the meal and do not repeat the initial blessing during it, since the original blessing still applies. Birkat Hamazon then covers the after-blessing.**
+
+# Orach Chaim — סימן 178
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם העובר לבית אחר, או היוצא לפתח ביתו לשוחח וחוזר, מברך על מה שאכל ואחר כך המוציא להמשך, ונוטל שוב, ולמחבר בלי ברכה כשידיו נקיות. הראב״ד חולק שפתח ביתו אינו עקירה, וכל שכן כשרואה את מקומו.
+- **EN** — For Rambam, someone who moves to another location or goes to the doorway to speak and returns says an after-blessing on what was eaten, then hamotzi to continue, and washes again. The author would omit the washing blessing if the hands are clean. Raavad disagrees that going to the doorway ends the meal, especially if the original place remains visible.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — התוספתא מבחינה בין קריאת חבר ובין הפליג. יש מפרשים ברמב״ם שהיציאה לפתח היא הפלגה, והמחבר מציע שהכוונה לשהייה כגון כחצי שעה, ומקשה מדוע הבית יוסף החמיר בברכות נגד רוב הפוסקים, ואף הרי״ף משמע שהצריך הליכה למקום אחר.
+- **EN** — The Tosefta distinguishes stepping out when called from a substantial departure. Some read Rambam as treating going to the doorway as substantial. The author suggests a delay such as half an hour, and questions the Beit Yosef’s stringency on rabbinic blessings against most authorities, since even Rif appears to require going to another place.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם חבורה שיצאה לקראת חתן או כלה והשאירה אחד מהם, כגון זקן או חולה, חוזרת בלי ברכה חדשה. לא נשאר אדם, מברכים אחרונה לפני יציאה שידוע שיפליגו, וברכה ראשונה בחזרה. כשהיציאה לא תוכננה והתברר שהפליג, מברך אחרונה בחזרה קודם הברכה הראשונה.**
+- **EN** — **For Rambam a group leaving to greet a bride or groom that leaves a diner behind, such as an elderly or sick person, returns without a new blessing. If no one remains, say the after-blessing before a departure expected to be substantial and a new initial blessing on returning. If an unplanned departure proves substantial, say the after-blessing on returning before the new initial blessing.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גם בשתייה ובפירות שינוי מקום מחייב ברכה אחרונה על הקודם וראשונה על ההמשך. מעבר מפינה לפינה באותו בית אינו מחייב. המחבר מציע שלרמב״ם בשתייה ובפירות אין השארת מקצת המסובים מועילה, והמגן אברהם סובר שמועילה.**
+- **EN** — **For Rambam a change of location even while drinking or eating fruit requires an after-blessing for what preceded and a new initial blessing for what follows. Moving from corner to corner within one room does not require repetition. The author suggests that for Rambam leaving some diners behind might not preserve fruit or drink consumption, whereas the Magen Avraham says it does.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, לרשב״ם ולרא״ש, במאכלים שטעונים ברכה אחרונה במקומם, שינוי מקום אינו מחייב ברכה אחרת כל עוד לא הסיח דעתו מלאכול, אף כשלא תכנן את המעבר. יכול לגמור ולברך במקום השני או לחזור לראשון. למחבר כשחוזר יאכל שם מעט לפני ברכת המזון. אינו נוטל שוב אלא אם הסיח דעתו משמירת ידיו, שאז נוטל בברכה.**
+- **EN** — **For Tosafot, Rashbam and Rosh, food whose after-blessing belongs at its place of eating needs no new blessing after a change of place so long as the person still intends to eat, even if the move was unplanned. One may finish and bless at the second location or return to the first. The author says to eat a little there if returning before Birkat Hamazon. There is no new washing unless attention to the hands was lost, in which case wash with a blessing.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במאכל שאינו טעון ברכה אחרונה במקומו, לתוספות, לרשב״ם ולרא״ש שינוי מקום מחייב רק ברכה ראשונה חדשה, והאחרונה בסוף פוטרת גם מה שכבר אכל. לדעה הראשונה מברך גם אחרונה על האכילה הראשונה, ששינוי מקום חמור מהיסח הדעת במקום אחד.**
+- **EN** — **For food whose after-blessing need not be said in its original place, Tosafot, Rashbam and Rosh require a new initial blessing after moving, with the eventual after-blessing covering prior consumption too. The first view requires an after-blessing on the earlier food as well, treating a change of location more strictly than merely diverting attention.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, אף בשתייה ופירות, אם אחד יצא והשאיר מקצת החבורה, כשחוזר אינו מברך מחדש. הב״ח והט״ז מחייבים כי אין בזה קביעות, והמחבר נוקט להקל. כשנשאר במקום השני ואינו חוזר, מברך לפניה ולאחריה.**
+- **EN** — **For the Rema, even with drinks or fruit, a person who leaves part of the group in place need not bless anew on returning. The Bach and Taz disagree because such consumption lacks meal status. The author is lenient. Someone who stays at the second site instead of returning says the initial and after-blessings.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג כדעה השנייה, וממשיכים סעודה במקום אחר בחתונה, פורים ורגלים. לכתחילה אין לעקור בלי ברכה מחשש שלא יחזור ויאכל, אלא למצווה עוברת כגון זמן תפילה, ולמחבר גם שמחת מצווה כזו או צורך שאי אפשר לדחות. למגן אברהם, הוזמן לאכול במקום אחר והתכוון לכך בהמוציא, מותר מתחילה, ואליה רבה מסתפק מעט.**
+- **EN** — **Custom follows the second view, and people continue a meal elsewhere on occasions such as weddings, Purim and festivals. Ordinarily one should avoid leaving without the after-blessing lest one forget to return and eat. A time-sensitive mitzvah such as prayer permits leaving, and the author includes occasions of mitzvah joy and urgent needs. The Magen Avraham allows leaving initially if invited to eat elsewhere and that was intended at hamotzi, while Eliyah Rabbah expresses some doubt.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שרק פת טעונה ברכה במקומה, יש כוללים כל מיני דגן אף במזונות, ויש כוללים את שבעת המינים. לעניין מקום אמירת ברכה אחרונה יחמיר בשבעת המינים. לעניין היתר עקירת מקום בלא ברכה חדשה יחמיר להחיל את ההיתר על פת בלבד.**
+- **EN** — **Some limit the requirement to say an after-blessing in place to bread. Others include all grain foods, even those taking mezonot, and others include all seven species. For where to say an after-blessing, be stringent for all seven. For the allowance to change place without a new blessing, restrict the allowance to bread.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חדר אחד כולו מקום אחד אף כשהוא גדול. מחדר לחדר, או מן הבית לחצר, אין שינוי מקום אם רואה מקצת מקומו הראשון. כך גם מבית לסוכה בתנאים שבסימן רע״ג. חדרים הפתוחים לבית האוכל נחשבים בדרך כלל כמקום אחד כשנראה מקצת מקומו.**
+- **EN** — **A single room counts as one place however large. Moving between rooms or from house to courtyard does not change place if part of the original spot is visible. The same applies from house to sukkah under the conditions in Siman 273. Rooms opening onto the dining space generally qualify when part of the original spot can be seen.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התכוון בברכה לשתות או לאכול במקום אחר שבבית אחד, מועיל אף כשאין המקום הראשון נראה. כך בקומה אחרת ואף ביחידות תחת גג אחד המופרדות בבית שער. לבית אחר לגמרי אין הכוונה מועילה לרמ״א, והלבוש מקל והמחבר מתקשה. לכן נכון לכוון מראש כששותה חמין או אוכל פירות בכמה חדרים.**
+- **EN** — **Intent at the blessing to eat or drink elsewhere in the same house suffices even when the first place is out of sight. This includes a different floor or separate units under one roof divided by an entrance hall. For the Rema, intent does not extend to a separate house. Levush allows it, and the author questions that ruling. It is preferable to intend this beforehand when drinking a hot beverage or eating fruit in several rooms.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולבית יוסף, מעבר מצד תאנה גדולה ועבה שאין רואים מעבר לה לצדה האחר מחייב ברכה. אם התכוון לכך מראש, או שרואה את הצד האחר, אינו חוזר. בחדר מוקף מחיצות אינו חוזר אף כשיש דבר החוסם ראייה. המחבר מציע שהטור חולק, ומעלה אפשרות שהדין דווקא בתאנים שאינן מבשילות כולן בבת אחת.**
+- **EN** — **For Rambam and the Beit Yosef, going around a thick fig tree so the starting spot is hidden requires another blessing. Prior intent or being able to see the other side suffices. In a room with walls, an obstacle blocking sight does not divide the space. The author suggests the Tur may disagree and that this rule may specifically reflect figs not ripening all at once.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך על פרי מאילן אחד ודעתו על שאר אילני אותו גן, אינו מברך שוב אף בגן גדול שאין רואים בו מצד לצד. מגן לגן חוזר אפילו היו סמוכים והתכוון לשניהם. יש פוטרים גם בלי כוונה במעבר מאילן לאילן כשרואה את הראשון, ויש מחמירים.**
+- **EN** — **An initial blessing over fruit from one tree covers other trees in the same garden if intended, even in a garden too large to see across. Moving to a second garden requires a new blessing even if adjacent and originally intended. Some dispense with prior intent when the first tree remains visible from the second, while others are stringent.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל פת בשני מקומות וגמר לאכול, מברך ברכת המזון במקום השני והיא פוטרת גם את הראשון. כן הולכי דרכים האוכלים דרך הילוכם מברכים במקום הסיום. לבית יוסף כך בדיעבד כשעקר בלי ברכה. לרמ״א אין בזה חידוש, שהמשך סעודה בשני מקומות מותר לצורך מצווה.**
+- **EN** — **If one ate bread in two places and finished, say Birkat Hamazon in the second place, covering the first as well. Travelers eating along the way bless where they finish. For the Beit Yosef this applies after the fact to a diner who left without blessing. For the Rema it follows from the allowance to continue a meal elsewhere for a mitzvah.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התפלל במקומו בתוך סעודה, אף אם לא היה זמן לאחרה, אינו מפסיק לברך ברכת המזון והמוציא מחדש. למגן אברהם יחזור וייטול מחמת היסח הדעת, ולאליה רבה וים של שלמה אין צריך. ללכת לבית הכנסת לבית יוסף אסור בלא ברכה, ולרמ״א מותר לפי תנאי עקירה למצווה. במאכל שאינו טעון ברכה במקומו, תפילה מפסקת.**
+- **EN** — **Praying at the meal location, even when there would be no time afterward, does not require Birkat Hamazon before it or a new hamotzi after it. The Magen Avraham requires washing again because attention was diverted, while Eliyah Rabbah and Yam Shel Shlomo do not. The Beit Yosef prohibits leaving for synagogue without blessing. The Rema permits it under the conditions for leaving for a mitzvah. Prayer interrupts consumption of food whose after-blessing need not be said in place.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שינת עראי בתוך הסעודה אינה הפסק. אינו חוזר ליטול אם בטוח שלא נגע במקומות מכוסים. אף שהייה לצורך אחר כגון עשיית צרכים אינה מחייבת המוציא מחדש מעצמה. לצרכיו חוזר ונוטל בברכה.**
+- **EN** — **A brief nap during the meal does not interrupt. No new washing is needed if certain one did not touch covered areas. A pause for another need, such as relieving oneself, does not itself require a new hamotzi. After relieving oneself, wash again with a blessing.**
