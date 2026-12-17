@@ -20559,3 +20559,78 @@
 
 - **HE** — השולחן דומה למזבח, המאריך ימים, ואין מציגים עליו ברזל המקצר. עוד קשרו למאורע של פגיעה עצמית מתוך צער על חורבן ירושלים בעת הברכה. בשבת ויום טוב לא נהגה הגזירה, שהמעשה היה בחול ואין מצטערים בימים אלו.
 - **EN** — The table resembles the altar, which lengthens life, so iron, which shortens it, is covered. Another explanation recalls a death by self-harm from grief over Jerusalem’s destruction during the blessing. The restriction did not extend to Shabbat and festivals because the incident occurred on a weekday and these days exclude such grieving.
+
+# Orach Chaim — סימן 181
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תיכף למים אחרונים ברכת המזון. אין לאכול או לשתות ביניהם, אף מים. לדעת המחבר דיבור בלבד אינו הפסק, שכן אין מברכים על מים אחרונים. איסור לשוחח על כוס של ברכה משום כבוד הכוס.**
+- **EN** — **Say Birkat Hamazon immediately after final washing. Do not eat or drink between them, even water. For the author, speech alone does not interrupt because there is no blessing over the final washing. The ban on speaking over a blessing cup is out of respect for the cup.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — סמכו מים אחרונים על ״והייתם קדושים״. ראשונים מצווה ואחרונים חובה מחמת סכנת מלח סדומית לעיניים. לפיכך אף במחנה פטורים מראשונים ולא מאחרונים. לרמב״ם לא תיקנו ברכה על חיוב מפני סכנה.
+- **EN** — The Sages link final washing to “you shall be holy.” Initial washing is a mitzvah, and final washing obligatory because Sodomite salt endangers eyesight. Even a military camp exempt from initial washing remains obligated in final washing. Rambam explains that an obligation based on danger was given no blessing.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות תלו את המנהג שלא ליטול בזמן הזה בכך שאין מלח סדומית מצוי. הרא״ש, תוספות ר״י והגר״א רואים בסכנה טעם נוסף לקדושת סילוק הזוהמה מן הידיים קודם ברכה. בשם גאון חילקו שהמברך נוטל משום קדושה, והמסובים משום סכנה.
+- **EN** — Tosafot explain the later custom of omitting final washing by the absence of Sodomite salt. The Rosh, Tosafot Ri and Vilna Gaon treat danger as an additional reason for removing meal grime before a blessing. A Gaon distinguishes the leader’s washing for sanctity from the other diners’ washing for safety.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים על מים אחרונים. הראב״ד בשם הגאונים מחייב ברכת ״על רחיצת ידיים״ אחר אוכל לח ומזהם, כגון בשר ודגים, ולא אחר יבש. המחבר מציע שברכת נטילת ידיים בתחילה פוטרת את רחיצות הסעודה.**
+- **EN** — **The rule is to omit a blessing for final washing. Raavad cites the Geonim as requiring al rechitzat yadayim after moist, soiling foods such as meat and fish, but not after dry foods. The author suggests that the initial handwashing blessing covers subsequent washing during the meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור ולבית יוסף, אף למנהג המקל איסטניס שרגיל לרחוץ ידיו אחר סעודה חייב ליטלן לפני ברכת המזון בלי ברכה. אם ידיו מלוכלכות ורוצה לברך על יין, יקנחן תחילה.
+- **EN** — For the Tur and Beit Yosef, even where people generally omit final washing, one accustomed to clean hands after a meal must wash before Birkat Hamazon without a blessing. Someone with dirty hands about to bless over wine should wipe them first.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מחייב להיזהר במים אחרונים גם בזמן הזה, ומורה לבעל הבית להזהיר את בני ביתו. הוא רואה חשש מלח סדומית במלח מי הים, ומפרש את הקלת תוספות במקומות שנהגו במלח הרים. הזוהר והמקובלים הזהירו על המנהג.**
+- **EN** — **The author urges observance of final washing in his own time and instructing the household in it. He considers sea salt a possible concern and associates Tosafot’s leniency with places using mined salt. The Zohar and Kabbalistic authorities urge the practice.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מים גם לראשונים וגם לאחרונים, הראשונים קודמים. בסעודה שנייה בשבת, אם האחרונים ישאירוהו בלי נטילה לסעודה שלישית, ייטול עתה לאחרונים, שכבר נתחייב, אף שתתבטל השלישית. כשיש כוס לברכה, מוזגים אותה קודם המים האחרונים.**
+- **EN** — **If water is insufficient for both washings, initial washing takes priority. At the second Shabbat meal, wash at the end even if this leaves no water for washing at the third meal, because the duty has already arisen, even at the cost of the third meal. When there is a cup for the blessing, pour it before final washing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישפוך על הידיים ויקבל את המים בכלי, ולא יטביל את ידיו בכלי. בלי כלי ישפוך על הרצפה, ובהעדרה על עצים דקים וכדומה, ואם אין הפסק אפשר על קרקע במקום שאין הולכים בו, כגון תחת השולחן.**
+- **EN** — **Pour water over the hands into a vessel and avoid immersing the hands in the vessel. Without a vessel, let the water fall on a finished floor, or place thin wood or a similar barrier over bare ground. If nothing can be interposed, use a spot people do not walk on, such as under the table.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יטול עד הפרק השני ויכופף קצות האצבעות למטה להוריד את הזוהמה. עדיף בצונן, וחמין שהיד נכווית בהם פסולים. גם משקים ומים שנעשה בהם מלאכה או שאינם נקיים כשרים. אין ברכה. יש מצריכים ניגוב, וביארו שרק המברך מנגב.
+- **EN** — Wash to the second finger joint and point the fingertips down so grime runs off. Cold water is preferable. Water hot enough to scald is unsuitable. Other liquids and water used for a task or no longer clean are valid. No blessing is said. Some require drying, understood as a requirement only for the person leading Birkat Hamazon.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחרונים די בכמות המנקה את הידיים. אין צריך כלי לשפיכה או כוח אדם, חציצה אינה פוסלת ומותר לחצאין. כשרים אף מים עכורים, משומשים, שאינם ראויים לפרה או חמי טבריה מרים. שפשף בגופו או בכותל אינו חוזר. אין צורך להקפיד שיהיו פחות מרביעית.**
+- **EN** — **For final washing, use enough liquid to cleanse the hands. The pouring need not come from a vessel or by human force. Barriers do not invalidate it and washing in sections is allowed. Murky or used water, water a cow would not drink, and bitter Tiberias spring water are suitable. Rubbing against the body or a wall does not require rewashing. There is no requirement to use less than a revi’it.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עד חמישה מסובים, המברך נוטל אחרונים ראשון. ביותר מחמישה מתחילים בשאר לפי סדר ישיבתם, בלי לכבד בנטילה, והמברך נוטל כשנשארים ארבעה אחריו. כך יעיין בארבע ברכות בלי הפסק מרובה. נוהגים לומר ״על נהרות בבל״ קודם אחרונים, ובשבת, יום טוב וראש חודש ״שיר המעלות בשוב״.**
+- **EN** — **With up to five diners, the leader washes first. With more than five, the others wash in seating order without offering precedence, and the leader washes when four remain after them. This allows review of the four blessings without an undue delay. The custom is to say Psalm 137 before final washing, and Psalm 126 on Shabbat, festivals and Rosh Chodesh.**
