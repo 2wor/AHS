@@ -27754,3 +27754,201 @@
 
 - **HE** — **ישמח בביאת שבת כבקבלת מלך או חתן וכלה. בסוף לכה דודי עומדים ופונים לפתח באמירת ״בואי בשלום״ ו״בואי כלה״. יש שנהגו לצאת לשדה או לחצר, ואין זה מנהג המחבר. ירבה לכבד שבת בגופו, בבגדיו ובמאכל ומשקה לפי יכולתו, ויישמר ממחלוקת בבית בכניסתה.**
 - **EN** — **Welcome Shabbat with the joy of receiving a king or a bride and groom. At the end of Lecha Dodi stand and face the entrance for “Come in peace” and “Come, bride.” Some went to a field or courtyard, which was not the author’s practice. Honor Shabbat through personal care, clothes, food and drink according to one’s means, and avoid household quarrels at its onset.**
+
+# Orach Chaim — סימן 263
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדלקת נר שבת חובה על אנשים ונשים שיהיה נר דולק בביתם, ואף עני מחזר לקנות שמן. לרמב״ם מברך לפני ההדלקה ״אשר קדשנו במצוותיו וציוונו להדליק נר של שבת״, שזו תקנה בפני עצמה בכלל עונג שבת. רש״י מטעים כבוד הסעודה באור.**
+- **EN** — **Men and women must have a lamp burning at home for Shabbat. Even someone poor seeks assistance to buy oil. Rambam directs blessing before lighting, “Who sanctified us with His commandments and commanded us to light the Shabbat lamp.” This is a distinct enactment within Shabbat enjoyment. Rashi emphasizes honoring the meal with light.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר אור במקום הסעודה מכבוד שבת, ואור בשאר חדרים מעונג שבת ושלום הבית, שלא ייכשלו. שני הטעמים יחד מסבירים את התקנה והברכה המיוחדת.
+- **EN** — For the author, light where one eats honors Shabbat, and light in other rooms contributes to enjoyment and peace in the home by preventing stumbling. These purposes explain the independent enactment and blessing.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — אין הברכה מוגבלת למקום הסעודה. גם לרש״י הנר מונע הליכה בחושך, ולר״י השימוש באור להכנות הבית והבאת כלים לשולחן הוא קיום המצווה, בלי להמתין לאכילה.
+- **EN** — The blessing is not limited to the dining room. Rashi also treats the lamp as protection from walking in darkness. For Ri, using the light for household preparations and bringing dishes to the table fulfills the mitzvah even before eating.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עדיף לברך במקום אכילה, ואם אחרת בירכה שם אפשר לברך בחדר אחר שיש צורך באור. אורח בחדר מיוחד מברך שם אף שאוכל במקום אחר. אוכלים בחצר והנרות בבית, צריכים לדלוק עד הלילה כדי שתהיה מהם תועלת. אם הבית חשוך מעט ונהנים מהם כבר קודם הלילה, יצא.**
+- **EN** — **Prefer lighting with a blessing where the meal is eaten. If another woman blessed there, one may bless in a different room needing light. A guest with a private room may bless there even if eating elsewhere. When eating in the courtyard, indoor lamps must burn long enough to be useful at night. If already useful before night because the room is somewhat dark, the obligation is fulfilled.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החובה למשפחה. הבעל שבביתו נכלל בברכת אשתו אף שיש לו חדר משלו, אך מדליק בו לצורך האור. באכסניה בחדר מיוחד מדליק ומברך, ובלי חדר סומך על הדלקת אשתו. מי שאין אשה המדליקה עליו ונמצא מחוץ לבית הוריו, מדליק ומברך בחדר מיוחד אף שהוריו מדליקים בביתם. בלי חדר משתתף בפרוטה עם בעל הבית. על נרות בית הכנסת שנעשו לכבודו ולא להאיר אין מברכים.**
+- **EN** — **The obligation is on the household. At home a husband is covered by his wife’s blessing even with a separate room, but lights it if needed. Away at an inn, he lights with a blessing in a private room. Without one he relies on his wife’s lighting. An adult away from the parental household with no wife lighting for him must bless in a private room even if his parents light at home. Without a room, contribute a small coin to the host’s lighting. Synagogue lights used for honor rather than illumination take no blessing.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כמה בעלי בתים אוכלים יחד: הבית יוסף מעדיף ברכה אחת משום ספק, והרמ״א נוהג שכל אחד מברך על מנורה נפרדת. המחבר מסביר שבהדלקה בבת אחת הכול מודים, ובזה אחר זה יש חולקים מפני שכבר יש אור. למנהג הרמ״א תוספת האור היא תוספת מצווה ושמחה. אין שניים מברכים על זרועות שונות של אותה מנורה.**
+- **EN** — **If several households eat together, Beit Yosef prefers one blessing because of doubt, while Rema allows each to bless on a separate lamp. The author understands concurrent lighting to be agreed upon. When one lights after another, some object because the room is already lit. Rema’s custom recognizes added light and joy as part of the mitzvah. Two people should not bless on different branches of a single lamp.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנשים קודמות בהדלקה מפני שעוסקות בצורכי הבית. יכולה האשה להדליק ולברך אף בנידתה, ויש לה קדימה גם אם בעלה רוצה להדליק. בשבת הראשונה ליולדת, כשמסתמא אינה נקייה, יברך הבעל. בנות נוהגות לברך בעצמן גם בבית אמן, ועדיף כל אחת בחדר אחר, ולא שתיים במנורה אחת.**
+- **EN** — **Women take precedence in lighting because they attend to household needs. A woman may light and bless even as a niddah and takes precedence if her husband wishes to light. On the first Shabbat after childbirth, when she is presumed not to be clean, the husband blesses. Daughters customarily bless even in their mother’s house, preferably in separate rooms and never two on a single lamp.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת קודמת לנר, אבל כשיש פת נר שבת קודם לשאר מאכלים, ליין קידוש ולנר חנוכה מפני שלום הבית. אפשר לקדש על הפת. נר אחד מספיק לשבת, ובמותר קונה יין או נר חנוכה. נר אחד אינו עולה לשניהם, שהשימוש לאור נר חנוכה אסור.**
+- **EN** — **Bread takes precedence over a lamp. Once there is bread, a Shabbat lamp comes before other foods, Kiddush wine or a Chanukah lamp because of peace at home. Kiddush may be said over bread. One lamp suffices for Shabbat, and remaining funds may buy wine or a Chanukah lamp. A single lamp cannot serve both, since Chanukah light may not be used.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שסומא מברכת על נר שבת. המחבר חולק, שהמצווה כאן היא השימוש באור בבית, שלא כנר חנוכה שההדלקה עצמה מצוותו, ושלא כברכת יוצר על תועלת אור העולם.**
+- **EN** — **Some allow a blind woman to bless over Shabbat lights. The author disagrees because this mitzvah depends on using light in the home. Chanukah centers on the lighting itself, and Yotzer Hame’orot addresses the broader benefit of the world’s light.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדליקים את הנר במקום שבו יעמוד ולשם שבת. נר שדלק שלא לשם שבת יכבה וידליק לשמה. לא יקדים באופן שאין ניכר שעושה לשבת, ולא יאחר לספק שקיעה. אם מקבל שבת מיד, יכול להדליק מפלג המנחה, שעה ורביע לפני השקיעה בימים השווים.**
+- **EN** — **Light in the place the lamp will remain and for Shabbat. A lamp already burning for another purpose should be extinguished and relit for Shabbat. Do not light so early that its purpose is unrecognizable or so late that sunset is in doubt. With immediate acceptance of Shabbat one may light from plag haminchah, an hour and a quarter before sunset on days of equal length.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יהדר בנר יפה. יש מדליקים שתיים כנגד זכור ושמור, ויש כרוכים, ומנהג המחבר נרות נפרדים, ואפשר להוסיף שלושה, ארבעה ויותר. השוכחת להדליק מוסיפה מכאן ואילך נר אחד לכל פעם ששכחה. אם נאנסה, אינה מוסיפה.**
+- **EN** — **Use an attractive lamp. Some light two for Zachor and Shamor, with some joining the wicks. The author’s practice is separate candles, and three, four or more may be lit. A woman who forgot to light adds one candle thereafter for each occurrence. She need not add if prevented.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדליקים גם ביום טוב ומברכים ״להדליק נר של יום טוב״, שאין שמחה בלי אור. הנוהגות לברך גם שהחיינו בהדלקת יום טוב אין מוחים בהן, אף שיש מפקפקים. ביום הכיפורים נחלקו והמחבר נוהג לברך כדיני סימן תר״י.**
+- **EN** — **Light for Yom Tov and bless “to light the Yom Tov lamp,” since joy calls for light. Do not oppose the custom of saying Shehecheyanu at lighting even though some question it. Authorities dispute the blessing on Yom Kippur, and the author’s practice is to bless as in Siman 610.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים נוהגות בערב שבת להדליק את כל הנרות, לכסות את עיניהן, לברך ולהסיר ידיהן כדי שהברכה תקדם להנאה. הקדמת הברכה עלולה להיחשב קבלת שבת קודם ההדלקה. ביום טוב לדעת המחבר תברך לפני ההדלקה, שהדלקה מותרת בו, ויש חולקים. איש המדליק יברך לפני ויכוון שלא לקבל שבת.**
+- **EN** — **On Friday women customarily light all the candles, cover their eyes, bless and uncover, so the blessing precedes use of the light. Blessing first might accept Shabbat before lighting. For the author, bless before lighting on Yom Tov when lighting is permitted, though some disagree. A man lighting on Friday blesses first and intends not to accept Shabbat then.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבה״ג הדלקת הנר מקבלת שבת, שנקבעה כמלאכה האחרונה. המדליקה כמה נרות דעתה לגמור את כולם. יש שמשליכות את פתילת ההדלקה בלי לכבות אחר הברכה. במנהג שהברכה בסוף, המחבר מתיר לכבות את אמצעי ההדלקה קודם הברכה.**
+- **EN** — **For Behag, lighting accepts Shabbat because it was instituted as the last labor. A woman lighting several candles intends to complete them all. Some drop the lighting wick after the blessing without extinguishing it. Where the blessing is said last, the author allows extinguishing the lighting wick beforehand.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שתנאי קודם הדלקה לדחות קבלת שבת עד ברכו מועיל ויש חולקים. החולקים על בה״ג אינם תולים קבלה בהדלקה אלא בתפילת הציבור, בברכו, במזמור שיר או בלכה דודי כמנהג המקום. לרמ״א המדליקה מקבלת, אלא אם התנתה אפילו בלב, ושאר הבית אינו מקבל בכך. עיקר נר השולחן, וידליק במקום הנחתו.**
+- **EN** — **Some allow a stipulation before lighting to delay acceptance until Barechu, and others disagree. Those disputing Behag attach acceptance to the public service at Barechu, Mizmor Shir or Lecha Dodi according to custom. For Rema, the woman accepts through lighting unless she stipulated even mentally, while the household does not accept with her. The main lamp is the one at the table. Light it where it will stand.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבין שלבה״ג ההדלקה עשויה לקבל שבת לכל הבית. יש דוחים תנאי משום שהברכה מזכירה שבת, או משום שקבעו את ההדלקה כמלאכה אחרונה ואין היחיד משנה תקנתם.
+- **EN** — The author understands Behag to treat lighting as acceptance for the whole household. Some reject a condition because the blessing invokes Shabbat, or because lighting was fixed as the final labor and individuals cannot change that enactment.
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות ורמב״ן חולקים על בה״ג: מצינו שהטמינו או סילקו תפילין לאחר ההדלקה. ההדלקה הכנה לשבת, והברכה עליה מצד התקנה להדליק ואינה כשלעצמה קבלת שבת.
+- **EN** — Tosafot and Ramban dispute Behag, citing insulation and removal of tefillin after lighting. Lighting prepares for Shabbat, and its blessing is for the enactment without constituting acceptance by itself.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג הרמ״א רק המדליקה מקבלת בסתם, ויכולה להתנות בלב. עיקר ההדלקה והברכה בנרות שיאירו לסעודה במקום שיעמדו בלילה. בתוך אותו חדר שינוי המקום אינו נחשב שינוי לדעת המחבר. לאחר קבלתה תזיזם על ידי אחר, או בעצמה אם התנתה.**
+- **EN** — **Under Rema’s custom only the woman lighting accepts by default, and she can make a mental stipulation. The principal blessing is on the lights that will illuminate the meal, lit where they will remain. Moving within one room does not count as relocation for the author. After acceptance someone else may move them, or she may if she stipulated.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתפלל ערבית של שבת מבעוד יום מקבל שבת אף אם הציבור לא קיבלו ואף בניגוד לתנאו, שכבר בירך מקדש השבת. המחבר סובר שבדיעבד כך גם קודם פלג, אף שאין לעשות כן. באמירת מזמור שיר או לכה דודי בלבד, בסתם מקבל, אך תנאי מפורש מועיל, וקודם פלג אפשר שאינה קבלה.**
+- **EN** — **An individual praying the Shabbat Amidah early accepts Shabbat even if the congregation has not and despite a stipulation, having said Mekadesh HaShabbat. The author applies this after the fact even before plag, although one should not do so. Mizmor Shir or Lecha Dodi accepts by default, but an express condition works, and before plag it may not constitute acceptance.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קיבל רוב קהל בית הכנסת שבת אחרי פלג, המיעוט נמשך אחריהם אף שאינו שם, אבל בית כנסת אחר הוא ציבור בפני עצמו. לא התפלל מנחה והציבור מקבלים, יתפלל מנחה מחוץ לבית הכנסת, שכן הקבלה הציבורית אוסרת מלאכה ואינה פוטרת חובת מנחה. אם קיבל עמהם בעצמו, לא יתפלל חול אלא שתי עמידות של שבת במעריב.**
+- **EN** — **If most of a synagogue congregation accepts Shabbat after plag, its minority follows even in their absence, while another synagogue is independent. Someone who has not prayed Minchah should pray outside the synagogue once the congregation accepts. Communal acceptance prohibits labor without removing Minchah. If the person personally joined the acceptance, say two Shabbat Amidahs at Maariv instead of a weekday prayer.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם עדיין אומרים את המזמורים שלפני לכה דודי, רשאי להתחיל מנחה בבית הכנסת אף שיודע שלא יסיים לפני הקבלה. יש מחמירים כשידע מראש, והמחבר מתיר, ואם ירצה יתפלל בחוץ.**
+- **EN** — **If the congregation is still reciting the psalms before Lecha Dodi, one may begin Minchah inside even if it will extend past acceptance. Some are stringent where this was known in advance. The author permits it but allows choosing to pray outside.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאדם נמשך אחר קבלת בית הכנסת שלו בעודו בביתו, המחבר מסתפק אם גם משפחתו נמשכת אחריו. אם רוב העיר קיבל, ברור שגם המיעוט, אנשים ונשים, אסורים במלאכה. אם טרם הדליקו, יבקשו מנכרי להדליק.**
+- **EN** — **If a person at home is bound by acceptance at their synagogue, the author is unsure whether the household is bound through them. If most of the town accepted, the minority, men and women alike, are bound. If the lights were not lit, ask a non-Jew.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורח הנכנס לעיר שקיבלה שבת אחרי פלג נאסר במלאכה אף בעוד יום. כשמוקצה עליו, נכנס לחדר ומניחו ליפול בטלטול מן הצד. מותר עדיין להתפלל מנחה של חול כל שלא קיבל בעצמו.**
+- **EN** — **A guest entering a town that accepted Shabbat after plag is barred from labor even before night. If carrying muktzeh on their person, enter a room and let it fall indirectly. One may still pray weekday Minchah absent personal acceptance.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ציבור שהתפלל ערבית בטעות ביום מעונן ואחר כך התברר שעוד יום, אם היה אחרי פלג אין חוזרים משום טורח ציבור. יחיד שטעה חוזר. לדעה ראשונה מותרים במלאכה כי הקבלה בטעות. יש אומרים שקבלת הציבור חלה על אלו שהדליקו והתפללו, אבל אינה גוררת את המיעוט שלא קיבל.**
+- **EN** — **If a congregation prayed Maariv mistakenly on an overcast day and daylight then became apparent, it does not repeat if the service came after plag, to spare communal burden. An individual who erred repeats it. The first view allows labor because acceptance was mistaken. Others bind those who lit and prayed with the congregation but do not bind those who did neither.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לגעת בנר שהודלק בטעות לשבת, להוסיף שמן או לטלטלו אף לאחר שכבה. המחבר מפרש שהאיסור הוא להשתמש בו לצורך חול, משום שהוקצה למצווה. כן במדליק לשבת והתנה שלא לקבל עדיין, הנרות מיועדים למצווה ואסורים בשימוש חול לו ולאחרים עד מוצאי שבת.**
+- **EN** — **Some forbid touching a lamp lit for Shabbat in error, adding oil or moving it even after it goes out. The author understands this as a restriction on weekday use because the lamp was designated for the mitzvah. Likewise, if one lit for Shabbat but stipulated against accepting it yet, the lights remain reserved for the mitzvah and barred from weekday use until afterward.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שקיבל שבת כשהאחר עוד לא קיבל יכול לבקש ממנו מלאכה וליהנות. במוצאי שבת, מי שממשיך בסעודה או טרם הבדיל יכול לבקש ממי שכבר הבדיל להדליק או לבשל וליהנות. האומר ״המבדיל״ בסעודה יכול לעשות מלאכה, והמחבר מסתפק אם יאמר רצה בברכת המזון.**
+- **EN** — **Someone who accepted Shabbat early may ask another Jew who has yet to accept to perform permitted work and benefit from it. After Shabbat, someone still at the meal or who has not made Havdalah may ask someone who has made Havdalah to light or cook and may benefit. Saying Hamavdil during the meal permits work. The author is unsure whether Retzei may then be said in Birkat Hamazon.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי שבת אין היחיד נגרר אחר הציבור. כשהגיע זמן חול, יכול להתפלל, להבדיל ולעשות מלאכה גם כשהעיר מוסיפה על השבת.**
+- **EN** — **At Shabbat’s end an individual does not follow the congregation’s delay. Once weekday time arrives, one may pray, make Havdalah and work even if the town prolongs Shabbat.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר לבקש ממתפלל בבית כנסת אחר שטרם קיבל שבת, גם כשהמבקש כבר קיבל עם קהלו. אין לסמוך על התרת קבלת שבת כנדר. אין להמתין בקבלת שבת למי שלא הגיע או שטרם הכין מאכלו, אפילו אינו סמוך לבין השמשות.**
+- **EN** — **The author permits asking someone from another synagogue who has not accepted Shabbat even when the requester already accepted with their own congregation. Do not rely on annulling Shabbat acceptance as a vow. Do not delay communal acceptance for someone absent or still preparing food, even before twilight is near.**

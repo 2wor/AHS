@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 263
+- **Target:** Orach Chaim, Siman 264
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–262 passed editorial and structural review, totaling 2987 se’ifim.
+- **Review status:** Simanim 1–263 passed editorial and structural review, totaling 3015 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 263 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 264 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -601,3 +601,5 @@ Siman 260 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 261 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled twilight and sunset calculations, communal acceptance, rabbinic restrictions and exceptions for need. Next is Orach Chaim 262:1.
 
 Siman 262 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked preparation of the home, table and clothing, priority of timely candle lighting, and welcoming Shabbat. Next is Orach Chaim 263:1.
+
+Siman 263 is complete. All 28 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled obligations and locations for lighting, blessings, early acceptance and stipulations, communal acceptance and mistaken timing. Next is Orach Chaim 264:1.
