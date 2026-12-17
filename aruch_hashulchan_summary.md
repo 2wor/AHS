@@ -21590,3 +21590,33 @@
 
 - **HE** — **הרמ״א נהג שלא לזמן בבית נכרי מפני שאין שם קביעות או מחשש לשינוי נוסח ברכת בעל הבית. כמה גדולים מחייבים שם ומתייחסים בברכה לבעל הסעודה. כך פוסק המחבר למעשה באכסניה וביתר המקומות כשאוכלים בקביעות. באכילת עראי אין מזמנים.**
 - **EN** — **The Rema records a custom against zimmun in a non-Jewish home because the meal might not be established there or the words blessing the host might cause offense if changed. Several authorities require zimmun there and take the host’s blessing to refer to the provider of the meal. The author follows that practice at an inn and elsewhere when there is an established meal. Casual eating does not qualify.**
+
+# Orach Chaim — סימן 194
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שאכלו, ובירכו שניים או כולם לעצמם בלי זימון, הפסידו זימון, שאין זימון למפרע. בירך רק אחד, השניים מזמנים עמו והוא עונה ״ברוך שאכלנו משלו״, אך הוא עצמו לא קיים מצוות זימון. אם האחד כבר זימן עם אחרים, אינו מצטרף לשניים.**
+- **EN** — **If three ate and two or all said Birkat Hamazon individually without zimmun, they have lost zimmun because it cannot be made retroactively. If only one blessed, the other two may make zimmun with that diner, who answers Barukh she’achalnu mishelo but does not personally fulfill zimmun. One who already joined another group’s zimmun cannot join the two.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שאכלו ואחד יצא, קוראים לו ומודיעים שרוצים לזמן. אם עונה בכוונה מצטרף אף כשהוא עומד בפתח ואינו יושב עמהם, וגם הוא יוצא. בעשרה המזכירים את השם צריך לישב עם החבורה עד סוף הזימון.**
+- **EN** — **If one of three diners stepped outside, call and tell that person the group wishes to make zimmun. An intentional response joins the diner to the group and fulfills the diner’s own obligation even if standing in the doorway. With ten invoking Hashem, the returning diner must sit with the group through the end of zimmun.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין בַשלושה מי שיודע את כל הברכות, אבל יחד יודעים את שלוש הראשונות ואת הזימון, מזמנים. כל אחד מברך את הברכה השלמה שיודע, והשאר מקשיבים ועונים אמן. הטוב והמטיב אינה מעכבת. אין מחלקים ברכה בין שניים. גם בשניים שאחד יודע ברכות מסוימות והשני את האחרות, כל אחד מברך את מה שיודע להוציא חברו.**
+- **EN** — **If no one among the three knows all the blessings but together they know zimmun and the first three blessings, they make zimmun. Each recites the complete blessings they know and the others listen and answer Amen. Hatov Vehameitiv is not indispensable. Do not divide one blessing between speakers. Two diners who know different blessings can also each recite the blessings they know for the other.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם חסרה להם אחת משלוש הברכות הראשונות, אומרים את מה שיודעים אבל אין מזמנים. המחבר לומד מכאן ששלוש הברכות מעכבות את הזימון, ולא מכאן שהן מעכבות זו את זו בברכת המזון.**
+- **EN** — **If the group lacks one of the first three blessings, they say the blessings they know without zimmun. The author treats all three as prerequisites for zimmun without inferring that one blessing is invalidated by the omission of another.**
