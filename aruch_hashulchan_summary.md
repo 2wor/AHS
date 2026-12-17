@@ -27540,3 +27540,59 @@
 
 - **HE** — לא יפתח בערב אם טרם נגמר הבישול כאשר יסגור שוב. לא יעטוף בשבת קדרה או כלי מים ותה, ולא יתמוך בדלת בעץ או באבן בלי ייחוד קבוע. יזהיר את בני הבית על כך.
 - **EN** — Do not open the oven in the evening while food is still cooking if it will be closed again. Do not wrap a pot, water vessel or teapot on Shabbat, or prop up the door with wood or stones without permanent designation. Make sure the household knows these rules.
+
+# Orach Chaim — סימן 260
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — רחיצה בחמין בערב שבת מכבוד השבת. חז״ל דרשו ״נשיתי טובה״ על בית המרחץ או רחיצת ידיים ורגליים בחמין. נהגו גם ללבוש כתונת לבנה, ויש הטובלים במקווה לכבוד קדושת שבת.
+- **EN** — Bathing in warm water on Friday honors Shabbat. The Sages read “I have forgotten goodness” as referring to bathing or washing hands and feet in warm water. People customarily wear a clean white shirt, and some immerse in a mikveh in honor of Shabbat’s sanctity.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה לרחוץ כל גופו בחמין בערב שבת. אם אי אפשר, ירחץ פניו, ידיו ורגליו. רחיצת פנים נכללת אף שלא הזכירוה בדרשת ״נשיתי טובה״.**
+- **EN** — **It is a mitzvah to wash the whole body in warm water on Friday. If this is not possible, wash face, hands and feet. The face is included even though not named in the exposition of “I have forgotten goodness.”**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברחיצה ובסיכה מקדים ימין לשמאל. המחבר מורה שלא באמבטי לרחוץ תחילה ראש ופנים, אחר כך אזור הלב, יד ימין ושמאל, ורגל ימין ושמאל. כן בסיכה בסבון.**
+- **EN** — **When washing or applying oil, give precedence to the right side. Outside a bath, the author directs washing the head and face first, then the chest, right and left hands, and right and left feet. The same order applies when soaping.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל הפליגו בחשיבות ניקיון הראש, הבגדים והגוף. מנהג ישראל לפי המחבר לרחוץ את הגוף בערב שבת, לסרק אחר רחיצה וללבוש כתונת נקייה, משום עונג שבת.
+- **EN** — The Sages stressed keeping hair, clothing and the body clean. The author records the practice of bathing on Friday, combing after washing and putting on a clean shirt as part of Shabbat enjoyment.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכון לקוץ ציפורניים ולהסתפר בערב שבת כשצריך. מן המנחה לא יסתפר לפני תפילה כדיני סימן רל״ב. במרחץ נהגו להקל, הן מפני שהמרחצאות שונים והן לפי ההיתר שבירושלמי שהמחבר ביאר שם.**
+- **EN** — **Prefer clipping nails and getting a haircut when needed on Friday. From Minchah time avoid a haircut before prayer under Siman 232. People are lenient about bathing because bathhouses differ and based on the Yerushalmi allowance the author explained there.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש נמנעים מתספורת וקיצוץ בראש חודש אף בערב שבת, או מקיצוץ ידיים ורגליים ביום אחד. אין איסור להסתפר ולקוץ בחמישי כשלא יספיק בשישי. יש קוצצים שלא כסדר, דבהג״א בשמאל ובדאג״ה בימין. האריז״ל לא הקפיד, והמחבר רואה בזה מנהג בלבד. יש מקדימים יד ימין ויש שמאל.**
+- **EN** — **Some avoid haircuts and nail clipping on Rosh Chodesh even on Friday, or clipping both fingernails and toenails on one day. When Friday is unavailable, Thursday is permitted. Some clip out of finger order, counting from the thumb, 4–2–5–3–1 on the left and 2–4–1–3–5 on the right. Arizal did not observe this, and the author treats it as custom. Some begin with the right hand, others with the left.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא ישליך ציפורניים במקום שנשים מצויות, מחשש שהזכירו חז״ל. במקום שאינן מצויות, או כשהציפורניים הוזזו ממקומן, אין הקפדה. לכתחילה רחיצה, תספורת וקיצוץ אחר חצות כדי שייכרו לכבוד שבת, אך כל יום שישי מתאים. אין להשהות רחיצה וטבילה עד סמוך לשבת.
+- **EN** — Do not discard nail clippings on the ground where women commonly pass, because of the concern the Sages reported. It does not apply where women do not ordinarily pass or once the clippings were moved. Prefer washing, cutting hair and clipping nails after midday so their purpose is evident, though all Friday is suitable. Do not delay bathing or immersion until close to Shabbat.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סמוך לחשיכה יאמר בביתו בנחת ״עשרתם, ערבתם, הדליקו את הנר״, ובמקומו גם ״הפרשתם חלה״. יזהיר להפסיק מלאכה. כשצריך עירובי חצרות יעשה בעצמו ולא יסמוך על אחרים.**
+- **EN** — **Near dark, ask the household gently whether tithes and the eruv were prepared and tell them to light the lamp. Where applicable also ask if challah was separated, and remind them to stop work. Arrange an eruv chatzerot personally when needed rather than relying on others.**
