@@ -7983,6 +7983,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 515,
+      "expected_source_seif_count": 17,
+      "completed_verified_seif_count": 17,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:515",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0515.md",
+      "output_sha256": "49fc5cbed242a1a44920cb3e6ecfa7ce1c3386d439d343ee970144819f2765ff",
+      "source_he_words": 2608,
+      "kitzur_he_words": 1549,
+      "he_compression_pct": 59.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "515:4, 5, 12, 13, 16 — Pinned Sefaria export cites Rav Yosef Karo as רבינו הבית יוסף when quoting Shulchan Aruch OC 515 (se’ifim 1, 5, 7, 8, 9) and בית יוסף (515:12, citing Terumas HaDeshen); edition attributes explicitly to Rav Yosef Karo in the Shulchan Aruch or Beis Yosef.",
+        "515:1, 4, 10, 12 — Pinned Sefaria export contains minor grammatical/typographical artifacts: מוקצה גמורה (515:1), שכמסתפק in Magen Avraham s.k. 6 reference (515:4), unclosed wikilink [[ערוך השולחן אורח חיים רעו|סימן רעו and בשביל הישראל או בשבילו (515:10), and ובחוץ לתחום מודים (515:12); edition renders cleanly while preserving all citations and legal substance."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
