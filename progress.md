@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 225
+- **Target:** Orach Chaim, Siman 226
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–224 passed editorial and structural review, totaling 2504 se’ifim.
+- **Review status:** Simanim 1–225 passed editorial and structural review, totaling 2518 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 225 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 226 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -515,3 +515,5 @@ Siman 222 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 223 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked birth and bereavement blessings, personal versus shared acquisitions, timing, garment customs, and doubtful cases. Next is Orach Chaim 224:1.
 
 Siman 224 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked blessings on sites, dignitaries, crowds, homes, and graves, including competing identifications and repeat sightings. Next is Orach Chaim 225:1.
+
+Siman 225 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fixed and optional Shehecheyanu, personal reunions, bar mitzvah, seasonal produce and unusual and beautiful sights. Next is Orach Chaim 226:1.

@@ -24132,3 +24132,118 @@
 
 - **HE** — חוזר ומברך אחרי שלושים יום, ועל בית קברות אחר או קברים שנתוספו בו גם בתוך שלושים. אם ספק אם נתוספו, לא יברך. אין ברכה על קבר אחד. יברך תוך ארבע אמות מן הקברים, ולדעת המחבר כהן שאינו יכול להתקרב ועובר בדרך הרואה אותם יכולים לברך מרחוק.
 - **EN** — Repeat after thirty days, or within thirty days at another cemetery or if graves were added to this one. Do not bless if unsure whether graves were added or if seeing only one grave. Say it within four amot of the graves. The author allows a kohen who cannot approach and a traveler passing by to bless on seeing them from a distance.
+
+# Orach Chaim — סימן 225
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שהחיינו של מועדים הבאים מזמן לזמן חובה. לדעת המחבר גם בזמנים קבועים כחנוכה ופורים חובה, ושאר ברכות שהחיינו רשות. על פרי חדש אף שהיא רשות מן הדין קיבלוה כחובה. בירושלמי שיבחו את הטועם מכל פרי חדש.**
+- **EN** — **Shehecheyanu on recurring festivals is obligatory. The author includes fixed occasions such as Chanukah and Purim, and regards other Shehecheyanu blessings as optional. People accepted the initially optional blessing on new fruit as an obligation. The Yerushalmi commends tasting each new fruit.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה חבר חביב ששמח מאוד בראייתו אחרי שלושים יום מברך שהחיינו בשם ומלכות. אחרי שנים עשר חודש בלא ידיעה שהוא חי, מברך מחיה המתים במקום שהחיינו. אם קיבל מכתב או שמע שהוא חי, אינו מברך מחיה המתים, אבל הידיעה אינה מונעת שהחיינו על שמחת המפגש. מי שלא ראהו מעולם, אף שהכירו ממכתבים ושמח בו, אינו מברך.**
+- **EN** — **On seeing a beloved friend again after thirty days, if deeply pleased to see them, say Shehecheyanu with Hashem’s name and kingship. After twelve months without news that the friend is alive, say Mechayeh Hametim in place of Shehecheyanu. Learning by letter or word of mouth that the friend is alive precludes Mechayeh Hametim but does not diminish the blessing on the joy of seeing the friend in person. There is no blessing at a first meeting, even with a beloved correspondent.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דין שהחיינו על ראייה בין בזכר בין בנקבה, ובאשה המחבר מדבר על אשתו, אמו, בתו, אחותו וכיוצא בהן. אף שרבים מקילים, היודע בעצמו ששמח מאוד בראייה צריך לברך, ובפרט בין הורה לבן או בין אחים.**
+- **EN** — **Shehecheyanu for a reunion applies whether the person seen is male or female. The author gives the examples of seeing one’s wife, mother, daughter, sister or a similar relation. Although many are lenient, one who knows the reunion brings great joy should bless, especially between parent and child or siblings.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשנעשה בנו בן שלוש עשרה שנה ויום אחד, הרמ״א מביא לברך ״שפטרני מעונשו של זה״, וטוב בלי שם ומלכות. הברכה במדרש ולא בגמרא, ורבים מברכים בשם ומלכות בעליית הבן לתורה ביום שנעשה בר מצווה או למחרתו. מברך על שנפטר מאחריות חינוך הקטן. מצווה לעשות סעודה ביום בר המצווה. אם הנער דורש, אף סעודה ביום אחר היא סעודת מצווה.**
+- **EN** — **When a son reaches thirteen years and one day, Rema cites saying “Who released me from punishment for this one,” preferably without Hashem’s name and kingship. The blessing appears in the Midrash and does not appear in the Gemara. Many say it with name and kingship when the boy receives an aliyah on the day he becomes bar mitzvah or the next day. It marks the father’s release from responsibility for the minor’s training. A feast on the day is a mitzvah, and if the boy delivers a Torah discourse, a feast on another day also qualifies.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה לטעום פרי חדש ולהודות לה׳ על חידושו בשהחיינו. המנהג להקדים את ברכת הפרי לשהחיינו משום תדיר. המחבר נוהג להקדים שהחיינו, שחיובה מתחיל בראייה קודם חיוב ברכת האכילה, וגם כדי שלא להפסיק בין ברכת הפרי לטעימתו.**
+- **EN** — **It is a mitzvah to taste new fruit and thank Hashem for its renewal with Shehecheyanu. The prevailing practice puts the fruit’s blessing first because it is more frequent. The author says Shehecheyanu first because it originally falls due on seeing the fruit before the food blessing applies, and to avoid interrupting between the food blessing and tasting.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר שהחיינו על ראייה ראשונה של פרי עונתי שנגמר גידולו, אף ביד אחר או על העץ. המנהג לברך בשעת אכילה. בירך בעת ראייה יצא. לטור ולשולחן ערוך, אם לא בירך בראייה ראשונה יכול לברך בראייה שנייה.**
+- **EN** — **Shehecheyanu originally belongs to the first sight of fully grown seasonal fruit, even on the tree or in someone else’s hand. Custom delays it until eating. Saying it on sight still suffices. Tur and Shulchan Aruch allow saying it at a second sighting if it was omitted at the first.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — המנהג לברך באכילה אפשר מפני שאין בקיאים בגמר הגידול, או מפני ששמחת החידוש ניכרת לנו בעיקר בטעימה. יש אומרים שמברך משהגיע הפרי לגודל פול הלבן, ויש אומרים שהמברך קודם גמרו חוזר ומברך לאחר גמרו.
+- **EN** — The custom to bless when eating may reflect uncertainty about full growth, or that the joy of renewal is now felt mainly through tasting. Some permit the blessing once the fruit reaches the size of a white bean, while others require repeating a blessing said before full growth once the fruit is mature.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדין ראייה שנייה יש צד לברך באכילה שנייה כששכח בראשונה. רבים חולקים, וכן יש לנהוג שלא לברך אחר שהחסיר בפעם הראשונה, בפרט ששהחיינו זו רשות.**
+- **EN** — **The allowance for a second sighting suggests one could bless when eating the fruit a second time after omitting the blessing initially. Many disagree. The author follows the practice of omitting it after the first occasion, particularly because this Shehecheyanu is optional.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מצריך שהחיינו נפרדת לשני מיני גודגדניות. יש מרחיבים לזנים הנבדלים בטעם בלבד, כגון תאנים שחורות ולבנות, ואף למראה בלבד, ויש כוללים זני אגסים, תפוחים או אגוזים. אין המנהג להרבות בברכות על הזנים השונים.**
+- **EN** — **Shulchan Aruch requires separate blessings for two sorts of cherry. Some extend this to varieties differing only by taste, such as black and white figs, or even by appearance alone. Some include varieties of pear, apple or nut. The custom is not to multiply blessings over individual varieties.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לברך שהחיינו על מין הפרי הכללי ולא על כל אחד מזניו. אין ראיה להפרדה מדין ביטול תרומה בתאנים שחורות ולבנות, שהדין שם תלוי אם נודע מה נפל, ושלא נכנס לספק האיסור אינו מצטרף לבטלו אף במין אחד.**
+- **EN** — **The custom is to say Shehecheyanu over the fruit kind as a whole, with no new blessing for each variety. The rules of nullifying terumah among black and white figs do not prove these are distinct kinds. Nullification there depends on knowing which fell in. Produce never in doubt cannot help nullify the prohibited portion even if of the same kind.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך שהחיינו על ענבים, אינו חוזר על יין חדש, ששמחתם אחת. לא אכל ענבים, מברך על תירוש חדש שניכר חידושו, ולא על יין גמור שאין בו היכר בין חדש לישן. המחבר מציין שבמקומו אינם בקיאים בהבחנה בפועל.**
+- **EN** — **Shehecheyanu over grapes also covers new wine because the joy is the same. If one has not eaten the grapes, new must is eligible when recognizably new, while finished wine is not if new and old are indistinguishable. The author says people in his region lacked practical knowledge of the distinction.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרי שאינו מתחדש בזמן קבוע אינו טעון שהחיינו אף שלא אכלו זמן רב. כך בעופות ודגים. פרי המתחדש פעמיים בשנה מברך בכל עונה. על ריח עונתי נחלקו, ועיקר שלא לברך. הרמ״א פוטר ירק חדש העומד בקרקע כל השנה, והמחבר לא הכיר ירק כזה במקומו.**
+- **EN** — **Fruit with no fixed season of renewal takes no Shehecheyanu even after a long absence, as with newly available poultry or fish. A fruit with two seasons a year takes the blessing each season. Authorities dispute seasonal fragrance, and the author omits the blessing. Rema exempts new vegetables that remain in the ground all year, a case the author did not recognize in his region.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום המחבר מברכים על ירק עונתי חשוב, כגון מלפפונים ואבטיחים שאינם נשמרים טריים עד העונה הבאה. כבישה אינה פוטרת שהטעם משתנה. על ירק פשוט, ירקות שורש הנשמרים, קטניות, תפוחי אדמה, כרוב וסלק אין מברכים, מפני חוסר חשיבות, קיום משנה לשנה או חוסר היכר. על ריב״ן המתוקים שאינם מתקיימים נהגו לברך. גם פת ומין החיטה הטורקית המקומי פטורים.**
+- **EN** — **In the author’s region people bless on valued seasonal produce such as cucumbers and watermelons that do not keep fresh until the next season. Pickling does not change the rule because it changes the flavor. Ordinary vegetables, storable roots, legumes, potatoes, cabbage and beets are exempt because they lack distinction, keep year to year, or are indistinguishable from the old crop. The custom is to bless on sweet, perishable riben. Bread and the local Turkish wheat are also exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — על פירות אילן ורוב פירות היער מברכים, חוץ ממינים מקומיים שאינם חשובים ומתקיימים כמו ברוסניצע״ס וזוראלינע״ס. אין מברכים על בוסר, אלא על ענבים ושאר פירות אחר גמר גידולם.
+- **EN** — Bless on tree fruit and most berries, except local varieties such as brusnitses and zoralines that are of little importance and keep from year to year. Do not bless over immature fruit. Wait until the grapes or other fruit have completed their growth.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה ברייה משונה, כגון שינוי גופני בולט מלידה, או פיל או קוף, מברך בשם ומלכות משנה הבריות. על מום שבא לאחר הלידה, כגון עיוורון, קטיעת יד, צליעה, שחין או בוהק, מברך דיין האמת. יש אומרים שרק המצטער עליו הרבה מברך דיין האמת.**
+- **EN** — **On seeing an unusual creature, such as a person with a conspicuous congenital difference or an elephant or monkey, say Meshaneh Habriyot with Hashem’s name and kingship. For a condition acquired after birth such as blindness, a lost hand, impaired walking, sores or skin discoloration, say Dayan Ha’emet. Some require Dayan Ha’emet only if one is deeply distressed for the person.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משנה הבריות על אותו מראה בפעם הראשונה בלבד. יש אומרים שחוזר אחרי שלושים אם לא ראה כיוצא בו בתוך הזמן. על פרט אחר מברך אף בתוך שלושים.
+- **EN** — Say Meshaneh Habriyot for the same sight at the first encounter. Some require repeating after thirty days if one has seen nothing similar in the interval. For another individual, say it even within thirty days.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה אילנות נדירים נאים או בריות מצוינות ביופיין, אדם או בעל חיים, מברך בשם ומלכות ״שככה לו בעולמו״. בראיית אדם מדובר בראייה בעלמא, בין איש בין אשה ובלי הבדל בין ישראל לנכרי. מברך בפעם הראשונה בלבד, גם אם אחר כך רואה אחרים, אלא אם הם נאים מן הראשונים.**
+- **EN** — **On seeing rare beautiful trees or exceptionally beautiful beings, human or animal, say “Who has such in His world” with Hashem’s name and kingship. For a person this means an ordinary sight rather than a prolonged gaze, and applies to a man or woman, Jew or gentile. Say it on the first occasion only, even when seeing others later, unless those later seen are more beautiful.**
