@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 257
+- **Target:** Orach Chaim, Siman 258
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–256 passed editorial and structural review, totaling 2917 se’ifim.
+- **Review status:** Simanim 1–257 passed editorial and structural review, totaling 2939 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 257 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 258 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -585,3 +585,9 @@ Siman 254 is complete. All 21 se’ifim passed Hebrew source, bilingual, and str
 Siman 255 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fire thresholds, use after lighting before dark, and differing texts for fuel arrangements. Next is Orach Chaim 256:1.
 
 Siman 256 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the Friday blasts and their signals, festival transitions, and practices for timely Shabbat acceptance. Next is Orach Chaim 257:1.
+
+Scheduled continuation checkpoint at Orach Chaim 257:22. This run checked 300 distinct new se’ifim from 240:7 through 257:21 against the pinned Sefaria Hebrew export (commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, blob `c9485f1b75d369b5cca43a0a97918d449de63f54`). Of these, 279 passed final siman QA and were published through 256:3, alongside 240:1–6 retained from the preceding run. Both GitHub main heads were verified at `47b5c62f6bdb9726625946394340c3546bb30b02`. The 21 new se’ifim 257:1–21 passed source, bilingual and structural batch review and are saved in this checkout pending 257:22 and final siman QA.
+
+The existing continuation was verified active for December 17, 2026 at 23:44:40 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 257:22 and uses the 300-entry checkpoint.
+
+Siman 257 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA, including the 21 retained from the preceding run. Reconciled heat-adding and heat-retaining materials, placement and wrapping, after-the-fact rules, covering again, and cold or transferred foods. Next is Orach Chaim 258:1.

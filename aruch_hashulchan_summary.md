@@ -27232,3 +27232,169 @@
 
 - **HE** — **לרמ״א ראוי להכריז שעה סמוך לשבת שיכינו עצמם, במקום התקיעות. במנהג המחבר שולחים ממונה לסגור את השוק והחנויות. מקדימים קבלת שבת ומעריב בעוד יום ואין מעכבים את הציבור לכבוד מי שטרם בא, שהאיחור עלול להביא לחילול שבת.**
 - **EN** — **Rema commends announcing an hour before Shabbat that people should prepare, in place of the blasts. In the author’s community an official was sent to clear the market and close shops. Begin Kabbalat Shabbat and Maariv while it is still day, without delaying for a late dignitary, because delay may lead to desecrating Shabbat.**
+
+# Orach Chaim — סימן 257
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — הטמנה היא הוצאת הקדרה מן הכירה או התנור ועטיפתה בחומר שמוסיף חום או שומר על הקיים. בדרך כלל הטמינו לצורך מחר כדי שלא תתקרר כשהיא גלויה כל הלילה. נהגו להטמין בבין השמשות בגדרי ההיתר.
+- **EN** — Hatmanah is removing a pot from the range or oven and surrounding it with material that adds heat or maintains its warmth. It generally kept food from cooling uncovered overnight for the next day. People insulated at twilight within the applicable limits.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת עצמה אין מתחילים הטמנה אף בדבר שאינו מוסיף הבל, ומותר בבין השמשות שבו סתם קדרות רותחות. בדבר המוסיף הבל אסור אף מבעוד יום. באינו מוסיף הבל החשש שמא ימצא הקדרה צוננת וירתיחנה, והמחבר מפרש שיחתה בגחלים הסמוכות לה.**
+- **EN** — **Do not begin insulating on Shabbat even in material that merely retains heat. At twilight that is permitted because pots are normally still hot then. Material that adds heat is prohibited even before Shabbat. With heat-retaining material the concern is that one will find the pot too cool and reheat it, which the author understands as stoking nearby coals.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — שהיית תבשיל חי למחר מותרת כשהאש החזקה מספיקה לבשלו במשך הלילה. המוציא קדרה להטמינה עושה כן כשחושש שתצטנן, ועלול לחתות בגחלים המעטות שנשארו. לכן איסור הטמנה בשבת אינו תלוי אם מכין ללילה או למחר.
+- **EN** — Leaving raw food for morning is permitted when a strong fire will cook it overnight. Someone removing a pot to insulate it anticipates cooling and might stoke what coals remain. Thus the restriction on insulating on Shabbat does not depend on whether it is for that evening or the next day.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — אסרו הטמנה במוסיף הבל מבעוד יום, שמא יטמין ברמץ, אפר מעורב בגחלים, ויחתה אם יחשוש שיצטנן. הכול גזירה אחת. לרי״ף ולרמב״ם גרסה הפוכה בטעמי שתי הגזירות, והמחבר נוקט למעשה כרוב הפוסקים על פי גרסת רש״י.
+- **EN** — Insulation with heat-adding material was prohibited before Shabbat lest one use remetz, ashes mixed with coals, and stoke them over concern about cooling. The Sages treated this as one decree. Rif and Rambam had a text reversing the reasons of the two decrees. In practice the author follows the majority based on Rashi’s text.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת רוב הראשונים, איסור הטמנה חל בין קודם מאכל בן דרוסאי בין אחריו, אף במבושל כל צורכו ומצטמק ורע לו. כאן החיתוי בא לשמור על החום ולא להשלים בישול, ובקדרה טמונה גם חיתוי מועט מועיל.**
+- **EN** — **For most early authorities the restriction on insulating applies both before and after ma’achal ben Derosai, even to fully cooked food whose reduction is undesirable. The stoking concern here is maintaining heat rather than completing cooking, and even a little stoking helps an insulated pot.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״ם משווה הטמנה לשהייה ומתיר בחי ובמאכל בן דרוסאי כשם שמותר בשהייה לשיטתו, והמחבר מוצא כן גם ברש״י. לרוב הפוסקים אין להשוות, שהטמנה באינה מוסיפה הבל אינה מקום בישול.
+- **EN** — Rashbam applies the rules of leaving food on heat to insulating, permitting it for raw food or at ma’achal ben Derosai under his view of shehiyah. The author finds this approach in Rashi as well. Most authorities distinguish them, since insulation without adding heat does not cook the food.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך אוסר הטמנה במקום הגזירה אף במבושל כל צורכו ומצטמק לרעתו. הרמ״א מביא דעה המקילה בחי לגמרי או במבושל כל צורכו, כשהייה. אין למחות במקום שנהגו כן, אבל אין להתחיל לנהוג כך במקום אחר.**
+- **EN** — **Shulchan Aruch applies the insulation prohibition even to fully cooked food made worse by reduction. Rema cites a view permitting completely raw or fully cooked food by analogy with shehiyah. Do not oppose an established lenient practice, but do not adopt it elsewhere.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא שמותר לדעה מקילה להטמין מבעוד יום במוסיף הבל לצורך מחר, וסומך עליה בדיעבד כשאינו רגיל. המחבר מפקפק בייחוס היתר זה, שהראשונים ראו דווקא בהטמנה למחר את עיקר הגזירה, ואף במקורות לדעה זו אין ראיה ברורה.**
+- **EN** — **Rema cites a lenient view allowing heat-adding insulation before Shabbat for the next day and relies on it after the fact when it is not a regular practice. The author questions the basis for the allowance, since earlier authorities treated next-day insulation as the main case of the decree and the cited sources are inconclusive.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, הרמ״א סומך על צורך מחר רק כדי שלא לאסור את התבשיל בדיעבד, ולא כהיתר להטמין שוב. שונה המנהג המקומי להקל בשלב הבישול כדעת הרשב״ם, שעליו נאמר שאין למחות במקום שנהגו כן.**
+- **EN** — **For the author, Rema uses the next-day consideration only to permit the food after the fact, with no license to repeat the insulation. This differs from the existing local custom to assess the cooking stage under Rashbam’s view, which need not be opposed where it was already adopted.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטמנה היא כיסוי הנוגע בקדרה מלמעלה ומן הצדדים. סגירת פי תנור כשהקדרה אינה נוגעת בדפנות אינה הטמנה, ואף קִרבה לדופן אחת אינה אוסרת לדעת המחבר כשרוב הקדרה מגולה. גם כיסוי לשמירה מן העכברים, לכלוך או אבק מותר בשבת, שזו שמירה ולא חימום.**
+- **EN** — **Insulation is a covering that touches the pot above and along the sides. Closing an oven mouth where the pot does not touch the walls is not insulation. The author also permits proximity to one wall with most of the pot uncovered. A cover to protect against mice, dirt or dust is allowed on Shabbat because it serves protection rather than heating.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדרה העומדת על אש בהשהייה מותרת, אבל אסור לעטפה בבגדים אף מבעוד יום. אף שבגדים לבדם אינם מוסיפים הבל, האש שמתחת מוסיפה חום ולכן זו הטמנה במוסיף הבל.**
+- **EN** — **A pot may be left over a fire under the shehiyah rules, but it may not be wrapped in cloth even before Shabbat. The cloth alone does not add heat, but the fire underneath makes the wrapping heat-adding insulation.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הבגדים אינם נוגעים בקדרה, אין זו הטמנה אף כשהאש תחתיה. כיסוי כלי רחב שאינו נוגע בכל דפנות הקדרה בבגדים מותר. קדרה מעל גחלים בלי שתחתיתה נוגעת בהן היא שהייה כדיניה. לרמ״א אף אם נוגעת, כל עוד אינה מכוסה כולה, אין זו הטמנה.**
+- **EN** — **If the cloth does not touch the pot, there is no insulation even with heat beneath. One may cover a wide outer vessel that does not touch all the pot’s sides. A pot above coals without its base touching them follows shehiyah. For Rema even contact does not make it insulation as long as the pot is not entirely covered.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להשאיר קדרה בתנור בזמנו של המחבר עם חתיכה חיה אף לרי״ף ולרמב״ם, כשאינה נוגעת בגחלים. לרש״י ותוספות אפשר גם בלי חתיכה חיה לפי שיעור הבישול, ולרמ״א אף בנגיעה. סגירת פי התנור בבגד שאינו נוגע בקדרה אינה הטמנה, וטיח התנור מועיל אף לדברים שממהרים להתבשל. בלי טיח, בצק, קטניות, דייסה ותפוחי אדמה צריכים מאכל בן דרוסאי מבעוד יום או כיסוי גחלים באפר, לפי דיני שהייה.**
+- **EN** — **In the author’s ovens one may leave a pot containing a raw piece even for Rif and Rambam if the pot does not touch the coals. Rashi and Tosafot allow without a raw piece according to the cooking stage, and Rema allows even contact. A cloth sealing the mouth without touching the pot is not insulation. Sealing with clay also addresses food that cooks quickly. Without sealing, dough, legumes, porridge and potatoes require ma’achal ben Derosai before Shabbat or covering the coals with ash, under the shehiyah rules.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצווה להכין חמין לכבוד ועונג שבת. המחבר מבחין בין שלילת חמין בשבת, כמנהג הצדוקים, לבין מי שאוכל צונן לבריאותו, שישמע להוראת רופאיו.
+- **EN** — Preparing hot food honors and delights Shabbat. The author distinguishes denying the permissibility of hot food on Shabbat, as the Sadducees did, from eating cold food for health and following medical advice.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש מצרף להיתר התנור שהקדרה בושלה שם ולא הונחה תחילה לשם הטמנה, ושהתנור מחובר כקרקע ולא כדבר תלוש שמטמינים בו. הנוטל קדרה מהתנור ומכסה בכרים וכסתות לשימור חומה, יעשה כן רק מבעוד יום, שהם אינם מוסיפים הבל.
+- **EN** — Rosh also explains the oven allowance by the pot having cooked there and not having been placed there initially for insulation, and by the oven being attached like the ground rather than movable insulation. Removing a pot and wrapping it in pillows and blankets to hold heat must be done before Shabbat, since these only retain heat.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו מוסיף הבל מותר בבין השמשות ואסור בשבת. מוסיף הבל אסור אף מבעוד יום. בדיעבד אם הצונן התחמם או שהצימוק יפה לו, אסור אף בשוגג לדעת ראשונה. אם רק עמד בחומו, מותר, וכן תבשיל שהוטמן בשבת באינו מוסיף הבל מותר בדיעבד. יש מתירים הטמנה בשוגג במוסיף הבל אם כבר נתבשל כל צורכו, אבל אם נגמר בישולו בשבת אסור.**
+- **EN** — **Insulation that only retains heat is permitted at twilight but not on Shabbat. Heat-adding insulation is forbidden even earlier. After the fact, the first view prohibits food warmed from cold or improved by reduction even if the insulation was inadvertent. If it merely retained its warmth, it remains permitted, as does food insulated on Shabbat with material that only retains heat. Some permit inadvertent insulation in heat-adding material for fully cooked food, while food that finished cooking on Shabbat is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטמנה לצורך מוצאי שבת נידונה בסימן תר״ט, ושונה דין פת שנתבאר בסימן רנ״ד.
+- **EN** — Insulating for after Shabbat is discussed in Siman 609. Bread follows the separate rule in Siman 254.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גפת שומשמין וגפת זיתים מוסיפות הבל. קופה שהטמינו בה בדבר שאינו מוסיף, מותר להניח על גפת שומשמין אבל לא על גפת זיתים, שחומה עולה לקופה. המחבר מסתפק אם חומרים חזקים אחרים דומים לגפת זיתים. משמע מירושלמי שגפת בת שנים עשר חודש אינה מוסיפה הבל.**
+- **EN** — **Residue from sesame and olives adds heat. A basket holding a pot insulated in heat-retaining material may be placed on sesame residue but not olive residue, whose heat reaches the basket. The author is unsure whether other strongly heating materials are like olive residue. The Yerushalmi suggests that residue a year old no longer adds heat.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זבל, מלח, סיד וחול מוסיפים הבל בין לחים בין יבשים. תבן, זגי ענבים, מוכין ועשבים מוסיפים כשהם לחים. הרא״ש מקל בלחות הבאה מבחוץ, והרמב״ם רואה בה חום יתר ואוסר גם בלחות שמעצמם. סתימת הטור והשולחן ערוך כוללת את שני מיני הלחות.**
+- **EN** — **Manure, salt, lime and sand add heat whether wet or dry. Straw, grape skins, soft stuffing and grass add heat when damp. Rosh is lenient when they became damp from an outside source. Rambam treats externally dampened material as hotter and also forbids natural dampness. Tur and Shulchan Aruch’s general wording includes both.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כסות, פירות, נוצות, כרים וכסתות, נעורת פשתן ונסורת אינם מוסיפים הבל. המחבר כולל גם פשתן עצמו. תבן, זגים, מוכין ועשבים כשהם יבשים גם אינם מוסיפים.**
+- **EN** — **Cloth, fruit, feathers, pillows and blankets, flax tow and sawdust do not add heat. The author includes flax itself. Dry straw, grape skins, soft stuffing and grass likewise do not add heat.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא היתר הטמנה בסלעים אף שמוסיפים הבל, מפני שאין הדרך להטמין בהם שמא ישברו את הקדרה, ולא גזרו בשאינו שכיח. אפר חם שאין בו גחלים אינו מוסיף הבל.**
+- **EN** — **Rema cites an allowance for insulating with rocks even though they add heat. Rocks can break the pot, so their use is uncommon and the decree was not applied. Hot ashes without coals do not add heat.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טמן בדבר שאינו מוסיף הבל מבעוד יום ונתגלה בשבת, מותר לכסותו שוב וגם לגלות ולכסות לצורך. גילה בידיו מבעוד יום, לא יכסה בשבת. כשנתגלה מאליו מבעוד יום, תוספות והרא״ש מתירים לחזור ולכסות והבית יוסף אוסר. המחבר אינו מחלק בכוונת המגלה בשעת גילויו.**
+- **EN** — **If insulation in heat-retaining material was in place before Shabbat and the pot became uncovered on Shabbat, it may be covered again. One may also uncover and re-cover it when needed. If one personally uncovered it before dark, do not cover it on Shabbat. If it came uncovered on its own before dark, Tosafot and Rosh allow re-covering and Beit Yosef forbids it. The author does not distinguish based on one’s intent when uncovering.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להוסיף כיסוי שאינו מוסיף הבל על הטמנה קיימת בשבת, או להסיר את כולו ולהחליפו אף בכיסוי עבה יותר כגון בגד עבה במקום סדין. זו אינה הטמנה חדשה. היתר זה במבושל כל צורכו אף שמצטמק ויפה לו. לא נגמר בישולו, אין מוסיפים כיסוי שמא יזרז את הבישול.**
+- **EN** — **On Shabbat one may add heat-retaining cover to an existing insulation or remove it entirely and replace it, even with a thicker cover such as a heavy garment in place of a sheet. This is not new insulation. It applies to fully cooked food even when reduction improves it. If not fully cooked, do not add cover, since this may accelerate cooking.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת מותר להטמין צונן בדבר שאינו מוסיף הבל, כדי שלא יתקרר יותר או כדי שתפוג צינתו. גם תבשיל שפינה מכלי ראשון לכלי אחר מותר להטמין כך, שהעברתו מראה שרוצה לצננו ואין חשש שירתיחנו. המחבר מציע שאף בכלי ראשון שהניחו זמן מה כדי שיצטנן מעט אפשר להקל. בדבר המוסיף הבל אסור להטמין אפילו צונן גמור ואף מבעוד יום.**
+- **EN** — **On Shabbat one may insulate cold food in material that does not add heat, to keep it from cooling further or to take off the chill. Food transferred from its original cooking pot to another vessel may also be insulated this way, since transferring it shows an intention to cool it and removes the concern that one might reheat it first. The author suggests the same may apply if the original pot was left to cool a little. Heat-adding insulation is forbidden even for completely cold food and even before Shabbat.**
