@@ -25927,3 +25927,131 @@
 
 - **HE** — יעשה שטר מכירה אצל רב הקהילה לפי דיני חושן משפט. מכירת הבהמות מועילה לקיימות בלבד, ועל אלו שיקנה אחר כך צריך מכירה חדשה.
 - **EN** — Arrange the sale document with the community rabbi under the applicable financial law. Selling the animals covers only those already owned. Later purchases need a separate sale.
+
+# Orach Chaim — סימן 245
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שותפות שונה מקבלן העובד לעצמו. כששניהם חייבים במלאכה והנכרי עושה בשבת כנגד יום שהישראל יעבוד לבדו בחול, הוא כשלוחו בשבת. כך בין שהעסק שלהם בין שחכרוהו מאחר.
+- **EN** — Partnership differs from a contractor working for personal benefit. When both partners owe labor and the non-Jew works on Shabbat in exchange for the Jew working alone on a weekday, the non-Jew acts like the Jew’s agent on Shabbat. The rule applies to an owned or leased business.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר שנשתתפו בסתם לא יאמר ״טול חלקך בשבת ואני בחול״. אם התנו קודם קבלת העסק שהשבת לנכרי ויום ראשון לישראל, מותר, כי הישראל לא קיבל חלק בשבת. בלי תנאי, אסור גם אחר מעשה לחשב כמה שבתות נטל הנכרי ולזקוף כנגדן ימים לישראל.**
+- **EN** — **After forming an unconditional partnership do not assign “your portion on Shabbat and mine on a weekday.” Stipulating before acceptance that Shabbat belongs to the non-Jew and Sunday to the Jew is allowed, since the Jew never took a Shabbat share. Without the stipulation, one cannot later count the Shabbatot the non-Jew took and claim offsetting weekdays.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד, אף בהתנו מתחילה, אם מחלקים בפועל את הרווח הכולל בשווה במקום שכל אחד ייטול את שכר יומו, נראה שהתנאי הערמה. המחבר מציע שאפשר שגם רש״י והרמב״ם מסכימים, אף שפירשו את איסור החשבון בעיקר בלא התנו. יש שמדייקים מדבריהם להקל, וההכרעה להלן.**
+- **EN** — **For Ra’avad, even if they stipulated at the start, splitting the aggregate profits evenly instead of each keeping the proceeds of their own day reveals an apparent evasion. The author suggests that Rashi and Rambam could agree, although they explain the prohibition of reckoning as chiefly a case without a stipulation. Others read them more leniently. The practical ruling follows below.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולבית יוסף, בהתנו, הנכרי נוטל שכר שבת בפועל, רב או מעט, וישראל שכר היום שכנגדו. בלי תנאי, הנכרי נוטל את כל שכר השבתות וחולקים את השאר בלי להוסיף לישראל יום כנגדם. אם השכר אינו ידוע והימים שווים, נוטל שביעית. יום שוק המרוויח יותר מוציאים מן האומדן, ומשערים שבת כשישית הרווח של ששת הימים האחרים.**
+- **EN** — **For Rambam and Beit Yosef, a stipulation gives the non-Jew actual Shabbat proceeds whether high or low and the Jew the offsetting day’s proceeds. Without it, the non-Jew takes all Shabbat earnings and they divide the rest without compensating the Jew with another day. If earnings are unknown and days are comparable, the non-Jew takes a seventh. Exclude a more profitable market day from the estimate and assign one sixth of the other six days’ earnings to Shabbat.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התנו מתחילה ואחר כך נתרצה הנכרי בשעת חלוקה לחלוק בשווה, לבית יוסף מותר, שנחשב מתנה. כך עולה מהיתר תוספות, ואין הכרע ברש״י וברמב״ם נגדו.**
+- **EN** — **If they stipulated initially and the non-Jew later agreed at distribution to divide equally, Beit Yosef permits it as a gift. This accords with Tosafot’s leniency, and Rashi and Rambam do not clearly reject it.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא לא פשטה דין סתם. לרש״י קיבלו בסתם ועבד הנכרי בשבת והישראל ביום חול בלי שביקש שיחליפו ימים. יש צד לחלוק בשווה בלי להזכיר שבת, שהנכרי עובד לעצמו, ושותפים אינם מדקדקים בחשבון כל יום.
+- **EN** — The Gemara leaves an unstipulated case unresolved. For Rashi, the partners made no stipulation and the non-Jew worked on Shabbat and the Jew on a weekday without any request to exchange days. One view would let them split equally without identifying Shabbat, since the non-Jew acts independently and partners do not reckon each day exactly.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרא״ש מקל בסתם מפני שהוא ספק דרבנן. לרמ״א בדיעבד כשחלקו סתם בלי שהתנו אפשר לסמוך עליו בהפסד גדול. בלי הפסד גדול אסור, שהרי״ף והרמב״ם לא הביאו היתר זה, וכן דעת בית יוסף.**
+- **EN** — **Rosh is lenient when they made no stipulation or assignment because the unresolved question is rabbinic. Rema allows reliance on this after the fact if they divided without specifying days and face substantial loss. Without such loss the author forbids it, reading Rif and Rambam as withholding the allowance, as does Beit Yosef.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הדין שווה בשדה ובכרם שמלאכת שבת משביחה את גוף העסק, ובתנור, חנות ומרחץ שרווח כל יום לעצמו. בכולם עלולה העבודה להיחשב שליחות.
+- **EN** — The rule applies equally to fields and vineyards, where Shabbat work improves the property, and ovens, stores and bathhouses, where each day yields distinct receipts. In all of them the work can constitute agency.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ן ולרמ״א, אם עובדים יחד בחול והנכרי עובד לבדו בשבת בלי לדרוש יום חלופי, מותר לישראל לקבל מה שנתן לו הנכרי מעצמו מן הרווח, בהבלעה עם שאר הימים. בפני עצמו אסור משום שכר שבת. הנכרי עובד לצורכו והשותפות ידועה.**
+- **EN** — **For Ran and Rema, if both work together on weekdays and the non-Jew works alone on Shabbat without demanding an offsetting day, the Jew may accept a share given voluntarily by the non-Jew, combined with the other days’ proceeds. Taking it separately is forbidden as Shabbat income. The non-Jew acts for personal benefit and the partnership is known.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהשותפים אינם עובדים בעצמם, כגון תנור או ריחיים שהלקוחות משתמשים בהם ומשלמים, חולקים בשווה בהבלעת שכר שבת. אין כאן שליחות, וידוע שהנכרי שותף ומאפשר את השימוש לצורכו.**
+- **EN** — **If the partners do no work themselves, as with an oven or mill that customers use and pay for, they may divide the proceeds equally with Shabbat included in the aggregate. No agency is involved. The known non-Jewish partner allows customers to use it for personal benefit.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אף כששוכרים פועלים, ואפילו שכירי יום, אם השותפים אינם עובדים בעצמם והנכרי אינו מניח למנוע את עבודת שבת, מותר לישראל לקבל חלקו בהבלעה. אם יכול למנוע את העבודה, חייב לעשות כן.**
+- **EN** — **For the author, this can also apply when employing workers, including day laborers, if neither partner works personally and the non-Jewish partner prevents stopping the Shabbat work. The Jew may receive the share in aggregate. If the Jew can stop the labor, there is an obligation to do so.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנור של ישראל שהנכרי מפעיל תמיד תמורת מחצה, שליש או רביע, ושום עבודה אינה מוטלת על ישראל, אפשר לחלוק את רווח כל השבוע בהבלעה. לא יאמר ״טול אתה בשבת ואני ביום אחד״, שזה כשכר שבת. ההיתר במקום שנהגו למסור תנור בקבלנות או כשידוע שכך דרכו, כדיני חשד בסימן רמ״ג.**
+- **EN** — **For a Jewish-owned oven always operated by the non-Jew for a half, third or quarter of profits, with no work incumbent on the Jew, the entire week’s earnings may be divided in aggregate. Do not designate “You take Shabbat and I take another day,” since that is separate Shabbat income. This operates where contracting out ovens is customary or this owner’s practice is known, under Siman 243.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנור משותף יכול הישראל למסור לנכרי את חלקו בקבלנות לכל השבוע בהבלעה. הרמ״א מתיר אף את חלק השבת, והט״ז מפקפק. המחבר מפרש שאחרי שהשתתפו אומר לפני שבת סכום ליום בלי להזכיר שבת בפירוש. קודם השיתוף יכול להתנות שהשבת כולה של הנכרי כנגד התחייבות כספית, שהיא תנאי לעצם השותפות.**
+- **EN** — **For a jointly owned oven the Jew can contract out their share for the entire week with Shabbat absorbed. Rema allows even the Shabbat share, and Taz questions this. The author explains that after partnership the Jew states a daily sum before Shabbat without expressly naming Shabbat. Before partnership, one can stipulate that the non-Jew takes all Shabbat rights against a financial undertaking as a condition of the partnership itself.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא התנו מתחילה, יכולים לבטל באמת את השותפות ולחזור ולהשתתף בתנאי. בקנייה מחזיר המוכר את הכסף ומבטלים את שטר המכר ואחר כך קונים מחדש. בעסק מבטלים ומוחלים את התנאים, קורעים את השטר אם ישנו, ומחזירים את המעות או הסחורה קודם השיתוף החדש.**
+- **EN** — **If no stipulation was made initially, the parties may actually dissolve the partnership and form a new one with a stipulation. In a purchase the seller returns the money, they cancel the deed, and then purchase anew. In a business they end the partnership and waive its conditions, tear up any partnership document, and withdraw contributed money or goods before forming it again.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם והגאונים הנותן לנכרי מעות או סחורה להתעסק, בלי הוראה על שבת, יכול לחלוק עמו רווח אף אם עסק בשבת. צריך חלק לנכרי ברווח או שכר קצוב לפי פדיון, ולא שכיר יום, וישראל מקבל בהבלעה. אם המקום קבוע וידוע כעסק ישראל, אסור מפני החשד.**
+- **EN** — **For Rambam and the Geonim, one who gives a non-Jew money or merchandise to trade, without instructing Shabbat work, may share the profit even if the non-Jew trades then. The trader must have a profit share or a fixed amount per sale rather than daily wages, and the Jew receives the share in aggregate. If the fixed premises are known as the Jew’s business, appearances prohibit it.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהנכרי עוסק לבדו מותר כנתבאר. כשכל אחד עובד ביומו והישראל חייב לעבוד יום חול כנגד עבודת השבת, הנכרי כשלוחו. בלי דרישה ליום חלופי מותר. בהפסד גדול אפשר לסמוך על הרא״ש שיעשו ויחלקו סתם, כפי שנתבאר.**
+- **EN** — **When the non-Jew trades alone the allowance above applies. If each works on an assigned day and the Jew owes a weekday in exchange for Shabbat, the non-Jew acts as agent. Without an obligation to work an offsetting day it is allowed. In substantial loss, one may rely on Rosh for work and distribution without specifying days.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנור של נכרי המשועבד לישראל על הלוואה ונשאר ברשות הנכרי, מותר לישראל לקבל ממנו תשלום מן ההכנסה אף על שבת לבדה. גוף התנור לנכרי, והוא עושה לעצמו לשלם על ההלוואה בלי שהישראל הורה לעבוד בשבת. כן בכל משכון דומה.**
+- **EN** — **If a non-Jew’s oven is collateral for a Jew’s loan and remains under the non-Jew’s control, the Jew may receive a payment out of its proceeds even separately for Shabbat. The oven belongs to the non-Jew, who operates it to meet the debt without an instruction to work on Shabbat. The same applies to similar collateral.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפו נכרים בתנור ישראל בשבת בניגוד לרצונו, ונתנו לו פת או כסף כשכר התנור, אסור ליהנות אף בדיעבד משום שכר שבת. אפו גם בחול, יכול לקבל שכר בהבלעה. יש מקילים בדיעבד בהבלעה אף כשהניחם לאפות באיסור, והמחבר דוחה היתר זה כאן.**
+- **EN** — **If non-Jews baked in the Jew’s oven on Shabbat against the owner’s wishes and gave bread or money as the fee, the owner may not benefit from it even after the fact because it is separate Shabbat income. If they also baked on weekdays, the fee may be accepted in aggregate. Some allow the aggregate fee even where the owner wrongly allowed the baking, but the author rejects that allowance here.**
