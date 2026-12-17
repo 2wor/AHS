@@ -30138,3 +30138,41 @@
 
 - **HE** — כלים שאין דרכם להתפרק בנפילה מותרים בטלטול. פרקים שדרכם להיות רפויים מותרים בטלטול ומותר להחזירם אם נפלו, כדין סימן שי״ג.
 - **EN** — Vessels that do not normally come apart when dropped may be moved. Vessels whose sections normally fit loosely may also be moved and the sections replaced if they fell apart, under Siman 313.
+
+# Orach Chaim — סימן 280
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורא קריאת שמע שעל המיטה בליל שבת כבכל לילה, אף שבערבית אין חותמים ״שומר עמו ישראל לעד״.**
+- **EN** — **Recite the bedtime Shema on Friday night as on other nights, even though Maariv omits the conclusion “Who guards His people Israel forever.”**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שהשבת שומרת, אין אנו מוחזקים כשומרי שבת כראוי, ויש הבדל בין יחיד לציבור.
+- **EN** — Although Shabbat provides protection, we are not presumed to observe it fully, and an individual differs from a congregation.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשמיש המטה מעונג שבת, ועונת תלמידי חכמים הבריאים מליל שבת לליל שבת, שעוסקים בתורה כל השבוע. מי שחלוש בבריאותו אינו מחויב לכך. מצוה לאכול שום בערב שבת או בליל שבת, ואין המנהג כן.**
+- **EN** — **Marital intimacy is part of Shabbat enjoyment. For healthy Torah scholars occupied with Torah during the week, the conjugal obligation falls on Friday night each week. A person of frail health is not bound to that schedule. There is a mitzvah to eat garlic before Shabbat or on Friday night, though that was no longer the author’s practice.**
+
+### טעם הדין / Rationale
+
+- **HE** — אכילת שום נזכרה משום שהיא מרבה זרע. המחבר מציע שלא נהגו בה מפני שספר חסידים ייחס מעלה זו לשום צלוי בלבד, ואין בקיאים בצלייתו. הוא מציין גם את דברי המקורות על השפעת מאכלים מלוחים, קטניות ועדשים לא מלוחות ושאר מאכלים.
+- **EN** — Garlic is mentioned because it was held to increase semen. The author suggests that the practice lapsed because Sefer Chasidim attributed this property specifically to roasted garlic and people lacked expertise in roasting it. He also notes the sources’ discussion of salty foods, unsalted legumes and lentils, and other foods.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לכתחילה לבני זוג לקיים ביאה ראשונה בשבת, וכן המנהג. יש מחמירים והמחבר דוחה חומרתם.**
+- **EN** — **A married couple may have first intercourse on Shabbat, as is customary. The author rejects the stringent opinion.**
+
+### טעם הדין / Rationale
+
+- **HE** — הצער אינו אוסר. דם בתולים נידון בסוגיה כדם כנוס, ולכן יציאתו אינה חבלה. לעניין פתח, זו מלאכה שאינה צריכה לגופה ויש בה קלקול. עונת שבת חלה על מי שיכול לקיימה, ואין לתמוה על מי שנמנע מטעמי טהרת תרומה וקודש.
+- **EN** — The discomfort does not prohibit it. The Talmud treats the blood as already collected, so its release is not wounding. As to creating an opening, the act is not needed for that purpose and is considered detrimental in this analysis. The Shabbat schedule applies to someone able to observe it, allowing for those who abstained for reasons connected with the purity of terumah and sacrificial food.
