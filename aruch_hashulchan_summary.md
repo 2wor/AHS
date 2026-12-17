@@ -29993,3 +29993,148 @@
 
 - **HE** — השולחן ערוך כתב את ההיתר לכבות לשנת חולה שיש בו סכנה. בשאר המקרים הכיבוי אסור לכל הדעות, אף שנחלקו בחיוב מן התורה.
 - **EN** — Shulchan Aruch codifies the permission to extinguish so that a dangerously ill person can sleep. In the remaining cases all agree extinguishing is prohibited, though they differ concerning Torah liability.
+
+# Orach Chaim — סימן 279
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דין היתר טלטול נר שלא הודלק או אחר תנאי נאמר בכלי נר קדום הראוי לשימוש היתר. פמוטים ומנורות המיוחדים להדלקה ואינם ראויים לשום תשמיש היתר, לדעת המחבר מוקצה אף אם לא הדליקו בהם.**
+- **EN** — **The rules permitting movement of an unlit lamp or one subject to a stipulation concern older lamp vessels usable for permitted purposes. In the author’s ruling, candlesticks and lamps devoted solely to lighting with no permissible use are muktzeh even if never lit that Shabbat.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שדלק בין השמשות אסור בטלטול לכל השבת אף אם עמד להיכבות וכבה. משנעשה בסיס לשלהבת בכניסת שבת, מיגו דאיתקצאי לבין השמשות איתקצאי לכולי יומא.**
+- **EN** — **A lamp burning at twilight may not be moved throughout Shabbat even if it was expected to go out and did. Since it became a base for the flame at the onset of Shabbat, its twilight muktzeh status lasts all day.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף לדעה שבשולחן או בחבית צריך להניח על דעת שיישאר כל היום, בנר אין יכול להפריד את הנר מן השלהבת בעודו דולק. על כן בין השמשות קובע לכל הדעות, בדומה לקניית שביתה.
+- **EN** — Even the view that a table or barrel becomes a base only if the object is meant to remain all day agrees here. One cannot separate the lamp from the flame while it burns. Twilight determines its status, as with establishing one’s place of rest.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר הראוי לשימוש היתר שהודלק באמצע שבת על ידי נכרי או לצורך יולדת או חולה מסוכן, מותר לטלטלו לאחר שכבה, שאין מוקצה לחצי שבת. המחבר מתיר טלטול אחר כיבוי גם מחשש עונש. כשאור הנר מזיק לחולי העיניים, עדיף לסלקו על ידי נכרי או קטן אם אפשר, ולדעתו כשאין אפשרות מותר בעצמו, שחולי העין קרוב לסכנה.**
+- **EN** — **A lamp fit for permitted uses that was lit during Shabbat by a non-Jew or for childbirth or dangerous illness may be moved once it goes out, because temporary muktzeh status during Shabbat does not last the day. The author also permits moving it after extinguishment where there is fear of punishment. If the light harms someone with an eye ailment, removal by a non-Jew or child is preferable when possible. Otherwise the author permits doing so oneself, because eye disease can approach danger.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמן שנשאר מנר שדלק בכניסת שבת אסור בטלטול ובהנאה אף לאחר שכבה, משום שהוקצה למצוה ומשום שנאסר בין השמשות להסתפק ממנו מפני הכיבוי.**
+- **EN** — **Oil left in a lamp burning at the onset of Shabbat may neither be moved nor used even after the lamp goes out. The oil was set aside for the mitzvah, and using it at twilight would have amounted to extinguishing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טעם ההקצאה למצוה לבדו אינו אוסר טלטול ביום טוב שמותר להדליק בו, אבל משום איסור כיבוי והקצאת בין השמשות אסור אף ביום טוב. בדין שעוה וחלב עיין בסימן תקי״ד.
+- **EN** — The mitzvah designation alone would not prohibit movement on Yom Tov, when lighting is allowed. The twilight restriction due to extinguishing applies even on Yom Tov. See Siman 514 for wax and tallow.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שהוקצה בבין השמשות אסור גם לצורך גופו או מקומו לאחר שכבה. המרדכי מתיר לצרכים אלו, והשולחן ערוך דחה דעתו.**
+- **EN** — **A lamp that became muktzeh at twilight remains prohibited after it goes out even when needed for a permitted use or for its place. Mordechai permits these uses, and Shulchan Aruch rejects his view.**
+
+### טעם הדין / Rationale
+
+- **HE** — כלי שמלאכתו לאיסור מותר לצרכים אלו גם בין השמשות. הנר הדולק הוא בסיס לשלהבת ואסור אף אז, ולכן איסורו נמשך. המחבר דוחה שהיתר המרדכי נובע מהעדר כוונה לכל השבת, ומייחסו לשיטתו בהיתר טלטול כלי לצורך גופו ומקומו.
+- **EN** — An implement ordinarily used for prohibited work can be moved for these needs even at twilight. A burning lamp is a base for the flame and is prohibited even then, so the restriction continues. The author rejects explaining Mordechai by lack of intent to leave the lamp there all day and relates it instead to Mordechai’s broader allowance of moving utensils for permitted use or their space.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א הביא היתר להוציא נר מאוס לאסטניס מצד גרף של רעי. המחבר חולק שאין נר בכלל זה. גרף של רעי הוא דבר המאוס לכל, כגון צואה, ולא כל מוקצה שאדם קץ בו.**
+- **EN** — **Rema records permission for a particularly sensitive person to remove an offensive lamp under the rule for removing refuse. The author disagrees with applying it to a lamp. That rule covers things generally repulsive, such as excrement, rather than any muktzeh a particular person finds offensive.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין לזה גבול אם כל אדם יקבע מה מאוס לו. בגמרא אף אפר אינו כגרף, ונר אינו מאוס ממנו. יש שהגיהו בלשון הרמ״א ״והמיקל לא הפסיד״, ויש פירשו שהמחמיר לא הפסיד מצות עונג.
+- **EN** — The rule would have no sound limit if everyone defined personal repulsiveness. The Talmud excludes even ash from the refuse exception, and a lamp is no more offensive. Some emend Rema to say “the lenient person loses nothing,” while others read it as saying the stringent person has not lost the mitzvah of Shabbat enjoyment.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שהמרדכי דחה היתר גרף של רעי לכל אדם, וגם באסטניס אמיתי אין בידינו להכריע מי בכלל זה בדבר איסור. לכן יש להחמיר אף לאסטניס, וזהו ״והמחמיר לא הפסיד״.
+- **EN** — The author reads Mordechai as rejecting a general permission under the refuse rule. Even if an exceptionally sensitive person could qualify in theory, one cannot reliably establish that status where a prohibition is at stake. Thus the author advises stringency even for the sensitive person, explaining “the stringent person loses nothing.”
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן ולרשב״א אפשר להתנות מבעוד יום שאינו מסתלק מן הנר ויטלנו משיכבה. הריב״ש פקפק, שהנר בהכרח מוקצה בין השמשות בעודו דולק.**
+- **EN** — **Ramban and Rashba allow stipulating before Shabbat that one does not set the lamp aside and will move it after it goes out. Rivash questions this because the burning lamp is necessarily muktzeh at twilight.**
+
+### טעם הדין / Rationale
+
+- **HE** — התשב״ץ מסביר שהנר עצמו אינו מוקצה, אלא בסיס לשלהבת העומדת בהכרח לכבות, ובהצטרף שני התנאים מועילה ההתניה. במוקצה עצמו אין זה מועיל, אלא אם באמת אינו בודל ממנו בין השמשות, כגון נוי סוכה.
+- **EN** — Tashbetz explains that the lamp itself is not muktzeh, serving only as a base for a flame that must go out. Both conditions allow the stipulation. It does not work for intrinsically muktzeh objects unless one can genuinely retain use throughout twilight, as with sukkah decorations.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מתיר לטלטל נר לאחר כיבוי אם התנה מבעוד יום, והרמ״א כתב שאין תנאי מועיל וכן המנהג במדינותיו.**
+- **EN** — **Shulchan Aruch permits moving a lamp after it goes out if one stipulated before Shabbat. Rema says the stipulation is ineffective and records that as the local custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן ערוך סמך על הרמב״ן והרשב״א באיסור דרבנן ואף הריב״ש לא הכריע נגדם. לרמ״א ההדלקה דוחה את הנר בידים בין השמשות להיות בסיס, ואינה דומה אפילו לסוכה רעועה שכבר עומדת ומצפים שתיפול.
+- **EN** — Shulchan Aruch relies on Ramban and Rashba in a rabbinic matter, and Rivash did not conclusively reject them. For Rema, lighting actively sets the lamp aside at twilight as a base, unlike even an unsafe sukkah already standing whose fall is anticipated.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א התיר מנהג טלטול אחר כיבוי על ידי נכרי, שהמנהג כאילו התנה מתחילה. אפילו כשמבקש להצניע מגניבה בלבד יש לסמוך על התנאי בטלטול על ידי נכרי.**
+- **EN** — **Rema allows the custom of having a non-Jew move the lamp after it goes out, because the custom is treated as an advance stipulation. Even if moving it solely to secure it against theft, one may rely on that stipulation for movement by a non-Jew.**
+
+### טעם הדין / Rationale
+
+- **HE** — כאן אין צורך של הנכרי, וגם היתר רבנו תם משום טלטול מן הצד אינו מספיק כשמטלטל לשמור את המוקצה ולא לשימוש המותר. לכן צריך את טעם התנאי, המועיל בכך אף לשיטת המחמירים בטלטול בידי ישראל.
+- **EN** — Here the non-Jew has no personal need. Rabbeinu Tam’s allowance based on indirect movement is also insufficient if the purpose is merely to safeguard the muktzeh object. The stipulation is therefore necessary and helps for movement by a non-Jew even under the view prohibiting direct Jewish handling.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להניח לחם על הנר בשבת כדי להתיר טלטולו, שבסיס לאסור ולמותר נקבע מבעוד יום. כיכר או תינוק התירו בשבת למת המוטל בחמה בלבד משום כבוד הבריות.**
+- **EN** — **Do not place bread on a lamp during Shabbat to permit moving it. A base for both permitted and prohibited objects must be established before Shabbat. Placing a loaf or child on a body during Shabbat was permitted only for a body lying in the sun, out of human dignity.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הניח לחם על הנר מבעוד יום, יש צד להתיר אם הלחם חשוב לפחות כשמן ובשלהבת. המחבר מפקפק שהשמן והאור חשובים יותר מפני צורכי הלילה, אך מצרף שעצם הנחת הלחם כתנאי שאינו מסיח דעתו. אף לרמ״א שאין תנאי לבדו מועיל, יש לצרף חשיבות הלחם, שאפשר שהולכים אחר ערכו בעצם ולא אחר הצורך באותה שעה.
+- **EN** — When bread was placed on the lamp before Shabbat, there is a basis for permission if the bread is at least as important as the oil and flame. The author questions whether those are now more important because the household needs light, but adds that putting bread there resembles stipulating continued use. Even under Rema, who rejects a stipulation alone, the bread’s importance can contribute to leniency, since intrinsic value may govern rather than immediate need.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שנדלק בשבת ליולדת או לחולה, וילדה או נתרפא, מותר לטלטלו לאחר שכבה, כיון שהודלק בהיתר ואין מוקצה לחצי שבת. אף נר שהודלק בשבת בשוגג או במזיד אינו מוקצה אחרי כיבוי מטעם זה. נר שהודלק בשבילם קודם בין השמשות מוקצה לכל השבת.**
+- **EN** — **A lamp lit during Shabbat for a woman giving birth or a sick person may be moved after it goes out when she has delivered or the person has recovered. Lighting was permitted and temporary muktzeh does not persist all day. A lamp lit during Shabbat accidentally or deliberately likewise does not retain muktzeh status after going out. A lamp lit for them before twilight is muktzeh throughout Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — היתר הדלקה לחולה כשצריך אינו מפקיע את הקצאת הנר בבין השמשות, שכשהנר כבר דולק אין להדליק עוד עבורו.
+- **EN** — Permission to light for a patient when necessary does not undo the existing lamp’s twilight status. When there is already light, additional lighting for the patient is not authorized.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי נר ישן הראוי לשימוש היתר שלא הודלק באותה שבת מותר לצורך גופו ומקומו, אף אם הוא מאוס כגון חרס או נפט מסריח. מנורה של חוליות אסור לטלטל בין גדולה בין קטנה שמא תיפול ויחזיר פרקיה, והרי זו עשיית כלי. אף מנורה שאינה של חוליות אסורה אם חריציה עושים אותה דומה לה.**
+- **EN** — **An old-style lamp vessel fit for permitted use that was not lit that Shabbat may be moved for such use or for its place, even if unpleasant, such as earthenware or a vessel smelling of naphtha. A sectional lamp of any size may not be moved, lest it fall apart and be rebuilt, which would constitute making a vessel. A nonsectional lamp with grooves resembling a sectional one is likewise prohibited.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלים שאין דרכם להתפרק בנפילה מותרים בטלטול. פרקים שדרכם להיות רפויים מותרים בטלטול ומותר להחזירם אם נפלו, כדין סימן שי״ג.
+- **EN** — Vessels that do not normally come apart when dropped may be moved. Vessels whose sections normally fit loosely may also be moved and the sections replaced if they fell apart, under Siman 313.
