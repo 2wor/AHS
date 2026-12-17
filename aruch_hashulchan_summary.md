@@ -28404,3 +28404,131 @@
 
 - **HE** — **הספרדים משמיטים ״כי אל שומרנו״ ו״ושמור צאתנו״ בשבת, והמחבר נוהג לאומרם, שהיחיד צריך שמירה. חתם ״שומר עמו ישראל״, יצא. נזכר אחר ״ברוך אתה ה׳״, יסיים ״הפורס סוכת שלום״ אף אם אמר ״ושמור צאתנו״ לפניו, שפריסת שלום היא גם שמירה.**
 - **EN** — **Sephardim omit “For You are our protector” and “Guard our going out” on Shabbat. The author says them because an individual still needs protection. Ending “Who guards His people Israel” suffices after the fact. If one remembers after “Blessed are You, Hashem,” end with the shelter of peace even if the preceding words requested protection, since spreading peace also protects.**
+
+# Orach Chaim — סימן 268
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — אחר חצי קדיש מתפללים שבע ברכות. שלוש הראשונות שבח כבחול, ובקשות החול אינן נאמרות. רב עמרם הביא נוסח שבת באבות במקום ״ומביא גואל לבני בניהם״, שהמחבר מפרש כשבח על הגאולה שבזכות שבת, ואין מנהגנו כן.
+- **EN** — After half Kaddish pray seven blessings. The first three are praises as on weekdays, while weekday requests are omitted. Rav Amram gave a Shabbat text substituting for “and brings a redeemer to their descendants,” which the author interprets as praise for redemption through Shabbat. This is not the local custom.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הברכה האמצעית ״אלקינו… רצה במנוחתנו״ עד ״מקדש השבת״. בלילה מוסיפים אתה קדשת ויכולו, והספרדים גם ישמחו במלכותך. לדברי המחבר, השמיט אתה קדשת או אפילו אמר רק חתימת מקדש השבת, יצא, אבל אם לא חתם בה חוזר. במוסף נדרש גם עניין המוספים. שלוש אחרונות כבכל יום. אומרים יהיו לרצון לפני אלקי נצור.**
+- **EN** — **The central blessing runs from Elokeinu and Retzeh Vimnuchateinu through Mekadesh HaShabbat. At night add Atah Kidashta and Vayechulu, and Sephardim also say Yismechu Bemalchutecha. For the author, omission of Atah Kidashta, or saying only the concluding blessing Mekadesh HaShabbat, suffices. Without that conclusion one repeats. Musaf also requires mention of its offerings. The last three blessings are as usual. Say Yihyu Leratzon before Elokei Netzor.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל בטעות ברכת חול, גומר אותה וחוזר לשל שבת, גם אם כבר אמר כמה ברכות, כי מצד סדר התפילה היה אפשר לומר שמונה עשרה בשבת וקיצרו משום טורח. במוסף לדעת הטור כן, ולרמב״ם מפסיק באמצע הברכה, וכן המחבר חושש למעשה לברכה לבטלה.**
+- **EN** — **If one mistakenly began a weekday blessing, finish that blessing and return to the Shabbat text even after several weekday blessings. The ordinary Amidah could in principle have been said on Shabbat and was shortened to spare the burden. Tur extends this to Musaf. Rambam requires stopping mid-blessing in Musaf, which the author follows to avoid an unnecessary blessing.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, סבר שהוא חול והתחיל ״אתה״ על דעת אתה חונן, גומר את הברכה אף שנזכר קודם ״חונן״. ידע ששבת ומעד בלשונו ב״אתה״, אינו גומר של חול אף בשחרית, שניתן להמשיכו בנוסח של שבת בדיעבד.**
+- **EN** — **For Beit Yosef, if one thought it was a weekday and said Atah intending Atah Chonen, complete the blessing even if one remembered before Chonen. If aware that it is Shabbat and Atah slipped out, do not finish the weekday blessing even at Shacharit, since one can continue with a Shabbat text that suffices after the fact.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש את הבית יוסף בכל תפילות שבת, כי הוא מחשיב את הכוונה הראשונית. למעשה המחבר חולק כשאמר רק ״אתה״, גם אם חשב שהוא חול, שאינו גוף הברכה וממשיך בשל שבת.**
+- **EN** — **The author reads Beit Yosef as applying to all Shabbat services because initial intent matters on his approach. In practice the author disagrees when only Atah was spoken, even if the person thought it was a weekday, since that word alone is not the substance of the blessing. Continue with the Shabbat text.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידע ששבת ורק שגרת הלשון הביאה לומר ״אתה חונן״ או כמה מתיבות חול, המחבר מורה להפסיק ולעבור לשל שבת. החליף בין אתה קדשת, ישמח משה ואתה אחד, יצא בדיעבד, שהם כולם של שבת.**
+- **EN** — **If one knew it was Shabbat and habit led to saying Atah Chonen or several weekday words, the author directs stopping and continuing with the Shabbat text. Confusing Atah Kidashta, Yismach Moshe and Atah Echad suffices after the fact because each is a Shabbat text.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח ערבית, מתפלל בשחרית שתיים בישמח משה. שכח שחרית, מתפלל במנחה שתיים באתה אחד. בדיעבד נוסח שבת אחר אינו מעכב. אם בשחרית אמר בראשונה אתה קדשת ובשנייה ישמח משה, המחבר רואה בכך גילוי שהקדים תשלומין לחובה, וצריך עוד תפילה לתשלומין.**
+- **EN** — **If one missed Maariv, say two Shacharit Amidahs with Yismach Moshe. If one missed Shacharit, say two Minchah Amidahs with Atah Echad. Other Shabbat texts suffice after the fact. Saying Atah Kidashta first and Yismach Moshe second at Shacharit reveals that the makeup was put before the obligation, according to the author. Say another Amidah as the makeup.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל ברכת חול והפסיקה באמצע ועבר לשל שבת, יצא ואינו חוזר להשלים את ברכת החול. אף אם השלים מברך השנים בלי טל ומטר לפני שחזר לשל שבת, אינו חוזר לנוסח חול.**
+- **EN** — **If one stopped a weekday blessing midway and continued with the Shabbat Amidah, it suffices without going back to finish the weekday blessing. Even if one completed Mevarech Hashanim without Tal Umatar before turning to the Shabbat text, do not return to the weekday prayer.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התפלל תפילת חול בשבת בלי להזכירה, לא יצא. לשולחן ערוך אם הזכיר שבת בתוך שמונה עשרה יצא אף בלי ברכה מיוחדת. במוסף די בדיעבד ב״ונעשה לפניך את חובותינו בתמידי יום ובקרבן מוסף״. המחבר מפקפק בהזכרת שבת בלבד בלי עיקר ברכתה, ומבאר להלן.**
+- **EN** — **A weekday Amidah on Shabbat without mentioning Shabbat does not suffice. Shulchan Aruch accepts mentioning Shabbat within that Amidah even without a dedicated blessing. At Musaf, “Let us perform before You our obligation with the daily offerings and the additional offering” suffices after the fact. The author questions merely mentioning Shabbat without its blessing and explains below.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מניח בצריך עיון אם הזכרת שבת בתפילת חול מספיקה. לא מצא כן בגמרא וברמב״ם, ותיקנו ברכה מיוחדת והכל הולך אחר החיתום. מפרשי השולחן ערוך לא חלקו עליו למעשה בזה.
+- **EN** — The author leaves open whether mentioning Shabbat in a weekday Amidah suffices. He finds no such rule in the Gemara or Rambam, and the Sages instituted a dedicated blessing whose conclusion ordinarily determines its identity. The Shulchan Aruch’s commentators do not overturn its ruling in practice.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק אם הזכיר שבת, לרמ״א אינו חוזר ויש מחייבים משום שגרת חול. עיקר למחבר כדעת הט״ז: אם זכר שהוא שבת קודם תפילתו אינו חוזר. אם לא חשב על שבת מראש, חוזר.**
+- **EN** — **If unsure whether Shabbat was mentioned, Rema does not require repetition and others presume a weekday habit. The author follows Taz: if mindful of Shabbat before praying, do not repeat. If it was not in mind beforehand, repeat.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התפלל של חול בלי שבת, כל עוד לא סיים יהיו לרצון והתחנונים שנוהג לומר, חוזר לברכת שבת. גמר את כולם, חוזר לראש אף שלא עקר רגליו בפועל. שליח ציבור שטעה בלחש יכול לצאת בחזרתו כשהיא נוהגת.**
+- **EN** — **If one prayed the weekday Amidah without Shabbat, return to the Shabbat blessing while Yihyu Leratzon and customary concluding supplications are unfinished. After completing them, return to the beginning even without stepping back. A prayer leader who erred silently may rely on the repetition when there is one.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החליף נוסחי ערבית, שחרית או מנחה של שבת, אינו חוזר. נזכר באמצע, מפסיק ועובר לנוסח הראוי. בהחלפת מוסף באחת מהן או להפך, יש מחייבים לחזור וכן עיקר למחבר, מפני הזכרת קרבן מוסף שלא במקומו או חסרונו במוסף. גם יום טוב ויום טוב שני כדין זה.**
+- **EN** — **Interchanging the Shabbat texts of Maariv, Shacharit and Minchah does not require repetition. If one remembers midway, switch to the appropriate text. Some require repeating if Musaf and another service were confused, which the author favors because the offering was misplaced or missing from Musaf. Yom Tov, including the second day, follows the same prayer rule.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — יש נוהגים לומר וינוחו בה בערבית, בו בשחרית ובם במנחה. המחבר תולה זאת בלשון נקבה בלילה, זכר ביום ושניהם סמוך לערב. אומרים ״ישראל מקדשי שמך״ מעין החתימה, ולא ״אוהבי שמך״.
+- **EN** — Some say Veyanuchu vah at night, vo at Shacharit and vam at Minchah. The author links these to feminine language at night, masculine by day, and both toward evening. Say “Israel who sanctify Your name” to echo the conclusion, as is customary.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוזרים על ויכולו בציבור בקול ובעמידה כעדות יחד, גם מפני יום טוב שחל בשבת שאינו נאמר בעמידה, ולהוציא מי שאינו יודע. אמירתו בלחש מועילה בדיעבד. יחיד אינו חוזר עליו לשם עדות, ויכול לקרוא בו כקריאת תורה.**
+- **EN** — **Repeat Vayechulu aloud and standing together as testimony. This also provides it when a festival coincides with Shabbat and the Amidah omits it, and for those who cannot say it. Silent recitation suffices after the fact. Someone praying alone does not repeat it as testimony, but may read it as Torah.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השליח אומר מעין שבע, שנתקנה כדי שהמאחרים לא יישארו לבדם בבית הכנסת שבשדה. כל חלק רומז לאחת משבע ברכות שבת. אין מזכירים בה יום טוב שחל בשבת, ואומרים אותה גם כשיום טוב חל בערב שבת והציבור פנוי, שלא בטלה התקנה.**
+- **EN** — **The leader says Me’ein Sheva, instituted so late arrivals would not be left alone in an outlying synagogue. Its clauses parallel the seven Shabbat blessings. Do not add a coincident Yom Tov. The enactment also remains when Yom Tov falls on Friday and people are free to arrive early.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הציבור מקשיבים לכל הברכה ואינם מדברים, וכן בשעת ויכולו. יחיד אינו מברך, ויש אומרים את הקטע מגן אבות עד זכר למעשה בראשית בלי שם ומלכות. במניין אקראי בבית חתן או אבל אין מברכים. אומרים במניין קבוע, גם שנקבע לזמן מה ויש בו ספר תורה. גם ברכו שלאחר קדיש שלם כמנהג מקצת המקומות נאמר במניין קבוע.**
+- **EN** — **The congregation listens without speaking, as during Vayechulu. An individual does not say the full blessing, though some recite the passage from Magen Avot through Zecher Lema’aseh Bereishit without name and kingship. Omit the blessing at an incidental gathering in a wedding or mourning house. Say it in an established minyan, including one set up temporarily with a Torah scroll. The additional Barechu some say after full Kaddish likewise requires a regular minyan.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא התפלל, או שהתפלל של חול בלי שבת, יוצא לבית יוסף בשמיעת כל מעין שבע מהשליח. טוב לאומרה עמו. אם לא שמע לא יאמר בעצמו, אבל אם אמר עלתה לו. כן בשבת ויום טוב כשאמר של יום טוב ושכח שבת.**
+- **EN** — **For Beit Yosef, someone who did not pray, or prayed weekday without Shabbat, can fulfill the obligation by hearing the leader’s entire Me’ein Sheva. It is preferable to recite along. If unable to hear it, do not recite it independently, though it suffices after the fact. The same applies when a festival coincides with Shabbat and one said the festival Amidah without Shabbat.**
