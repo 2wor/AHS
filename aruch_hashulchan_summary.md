@@ -20837,3 +20837,103 @@
 
 - **HE** — **שיעור ברכת המזון מדרבנן כזית בינוני, ומן התורה לרוב הפוסקים כדי שביעה. ללבוש ולכמה ראשונים כביצה מן התורה. בדין ספק אם בירכה לאחר שביעה אף אישה חוזרת ומברכת לדעת המחבר.**
 - **EN** — **The rabbinic threshold for Birkat Hamazon is a medium olive’s bulk. For most authorities the biblical threshold is satiety. Levush and some early authorities set the biblical threshold at an egg’s bulk. In the author’s view, a woman who has eaten to satiety repeats Birkat Hamazon if unsure whether she said it.**
+
+# Orach Chaim — סימן 185
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת המזון נאמרת בכל לשון. למחבר ההיתר לכתחילה הוא למי שאינו מבין לשון הקודש, בלשון שהוא מבין. הוא למד מן הירושלמי שההיתר כדי שידע למי הוא מברך, וכן בתפילה כדי שידע לתבוע צרכיו. לשון רש״י משמעה רחבה יותר.**
+- **EN** — **Birkat Hamazon may be said in any language. The author limits the initial permission to someone who does not understand Hebrew, using a language the person understands. The Yerushalmi explains that one should know whom one blesses and, in prayer, understand what one asks for. Rashi’s wording suggests broader permission.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — גדולי הדור הקודם למחבר התנגדו לקביעת תפילה וברכת המזון בלעז. המחבר מקשה למה דרשו פסוקים הן למה שנאמר בכל לשון והן למה שצריך לשון הקודש, ומבאר שהראשונים מתירים לכתחילה למי שאינו מבין, והאחרונים מעכבים אף בדיעבד.
+- **EN** — Leading authorities before the author opposed instituting prayer and Birkat Hamazon in the vernacular. He asks why the Talmud derives both permissions for other languages and requirements for Hebrew. He explains that the former grant initial permission to someone lacking Hebrew, while the latter make Hebrew indispensable even after the fact.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליודע לשון הקודש, המחבר מחייב להתפלל ולברך בה לכתחילה. אם עבר ואמר בלעז יצא מן התורה בדברים שנאמרים בכל לשון. תרגום צריך להיות מדויק מילה במילה כמבואר בסימן ק״א.**
+- **EN** — **The author requires someone who knows Hebrew to use it initially for prayer and blessings. If that person used another language, the biblical obligation is fulfilled for texts permitted in any language. The translation must be exact, word for word, as in Siman 101.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתרגום צריך להבין את הלשון. לרש״י אמירה או שמיעה בלשון הקודש מועילה גם בלי להבין, כדין מקרא מגילה. כך מפרש המחבר גם שסופר מברך ובור יוצא.**
+- **EN** — **A translated text must be understood. For Rashi, reciting or hearing the Hebrew fulfills the obligation even without comprehension, as in Megillah. The author likewise understands the rule that a learned person can bless for someone unlearned.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות והרא״ש מסתפקים אם שומעות שאינן מבינות יוצאות בזימון, שאפשר שהבור מבין מעט ורק אינו יודע לברך, ומגילה שאני משום פרסום הנס. כך הטור והשולחן ערוך בסימן קצ״ג. המחבר משיג שהברייתא לא חילקה בין בורים, ובמגילה נזכרה גם מצוות הקריאה.
+- **EN** — Tosafot and Rosh question whether women who do not understand fulfill their obligation by hearing men’s zimmun. The unlearned person might understand some Hebrew but be unable to recite the blessing, and Megillah might differ because it publicizes the miracle. The Tur and Shulchan Aruch record the stricter approach in Siman 193. The author objects that the baraita makes no distinction among unlearned listeners and the Megillah discussion also cites the reading itself.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לפי המחמירים בשמיעה, לדעת הלבוש ואחרונים המברך או המתפלל בעצמו בלשון הקודש יוצא בלי הבנה. במנהג השמיעה נוהגים כרש״י, ונשים יוצאות אף בלי להבין. המחבר מייחס כך גם לבה״ג, לרי״ף ולרמב״ם.**
+- **EN** — **Even for the stricter view of hearing, Levush and later authorities hold that someone personally reciting the Hebrew blessing or prayer fulfills the obligation without comprehension. The customary practice for listening follows Rashi, so women can fulfill their obligation even without understanding. The author reads Behag, Rif and Rambam likewise.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגר״ז פוסל אף ברכת עצמו בלשון הקודש כשאינו מבין את התיבות. המחבר חולק ומכשיר בדיעבד, וכל שכן כשידוע לו למי מברך. לכתחילה צריך להבין ולהקשיב בשום לב. היוצא בשמיעה צריך להתכוון לצאת והמברך להוציאו, אף בדיעבד.**
+- **EN** — **Shulchan Aruch HaRav invalidates even personal recitation in Hebrew when the person does not understand the words. The author accepts it after the fact, all the more when the person knows whom they are blessing. Initially, understand the text and attend to it. A listener relying on another must intend to fulfill the obligation, and the speaker must intend to discharge it, even after the fact.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוסח הברכות תקנו עזרא ובית דינו, ואין לשנות, להוסיף או לגרוע. ברכה צריכה אזכרת ה׳ ומלכות, חוץ מסמוכה לחברתה. למחבר בדעת הרמב״ם המשנה טועה אך בדיעבד יוצא, גם בתרגום, כשהזכיר אזכרה ומלכות ועניין הברכה.**
+- **EN** — **Ezra and his court instituted the blessing texts. Do not alter, add to or subtract from them. A blessing requires Hashem’s name and kingship unless it follows as part of a linked sequence. The author reads Rambam as accepting an altered blessing after the fact, even in translation, if the required invocation, kingship and subject were preserved.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם צריך להשמיע את הברכה לאוזניו לכתחילה. בדיעבד יוצא אף בהרהור בלבד. לדעתו בברכות הרהור כדיבור, אף שבקריאת שמע שכתוב בה ״ודיברת בם״ אינו כן.**
+- **EN** — **For Rambam, one should recite a blessing audibly enough to hear it. After the fact, even silent thought suffices. On his view thought counts as speech for blessings, while Shema expressly requires speaking.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולרוב הראשונים, וכן לטור ולשולחן ערוך, מי שלא השמיע לאוזנו יצא רק כשהוציא בשפתיו. בהרהור בלבד אינו יוצא בדרך כלל. בחולי או באונס, וכן במקום שאינו נקי לגמרי כמבואר בסימן ס״ב, יהרהר בלבו. בספק ברכה אחרונה דרבנן המחבר מציע להרהר בלא אמירה, לצאת לדעת הרמב״ם.**
+- **EN** — **For Rashi, most early authorities, the Tur and Shulchan Aruch, inaudible recitation suffices after the fact if the lips formed the words. Thought alone ordinarily does not. In illness or other unavoidable difficulty, or in a place not fully clean as described in Siman 62, use silent thought. When unsure about a rabbinic after-blessing, the author suggests thinking it without speech to satisfy Rambam’s view.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אשתו ובניו אינם יכולים לברך, יש אומרים שבעל הבית יברך בקול להוציאם. המחבר מבין את לשון ״יש מי שאומר״ מחמת הספק של רבותינו בשמיעה בלי הבנה.**
+- **EN** — **If a host’s wife and children cannot recite the blessing, one view has the host bless aloud to fulfill their obligation. The author attributes the Beit Yosef’s reservation in citing this view to the dispute about listening without comprehending.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לירושלמי אפשר לברך ברכת המזון אפילו שיכור שאינו יכול לדבר לפני המלך, והוא הדין לשאר ברכות לדעת המחבר. בתפילה שתוי הראוי לדבר לפני המלך לא יתפלל לכתחילה, ובדיעבד יצא. שיכור שאינו ראוי לדבר לפני המלך אינו יוצא בתפילה אף בדיעבד.**
+- **EN** — **The Yerushalmi allows Birkat Hamazon even for an intoxicated person unable to address a king. The author applies this to other blessings too. For prayer, someone who has drunk but could still address a king should wait initially, though prayer already said is valid. Someone too drunk to address a king does not fulfill the prayer obligation even after the fact.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — מתוספות והרא״ש בעירובין משמע שהירושלמי התיר רק לשתוי, והם מסתפקים בשיכור. בברכות הביאו בעצמם את ירושלמי תרומות המתיר לשיכור. המחבר מכריע להיתר כסמ״ג, תלמידי רבינו יונה ומרדכי.
+- **EN** — In Eruvin, Tosafot and the Rosh appear to read the Yerushalmi as allowing the merely tipsy and leave the more intoxicated in doubt. In Berakhot they themselves cite the Yerushalmi in Terumot permitting the intoxicated. The author rules leniently with Semag, Rabbeinu Yonah’s students and Mordechai.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר למחבר ששיכור מברך ברכת המזון אפילו אינו יכול לדבר כראוי או לפני מלך, אלא אם הגיע לשכרותו של לוט. בבית יוסף הובא ספק חזרה כשבירך כנגד צואה או בשכרות. המחבר מציע שבית יוסף מחלק בין דיבור לקוי להעדר יכולת לדבר. כנגד מי רגליים שכבר בירך, אינו חוזר.**
+- **EN** — **The author allows Birkat Hamazon even when intoxication prevents speaking properly or addressing a king, short of Lot’s level of intoxication. The Beit Yosef records a doubt about repeating a blessing said in front of excrement or while intoxicated. The author suggests the Beit Yosef distinguishes impaired speech from inability to speak at all. If one already blessed in front of urine, no repetition is required.**
