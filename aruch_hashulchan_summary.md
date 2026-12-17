@@ -30176,3 +30176,101 @@
 
 - **HE** — הצער אינו אוסר. דם בתולים נידון בסוגיה כדם כנוס, ולכן יציאתו אינה חבלה. לעניין פתח, זו מלאכה שאינה צריכה לגופה ויש בה קלקול. עונת שבת חלה על מי שיכול לקיימה, ואין לתמוה על מי שנמנע מטעמי טהרת תרומה וקודש.
 - **EN** — The discomfort does not prohibit it. The Talmud treats the blood as already collected, so its release is not wounding. As to creating an opening, the act is not needed for that purpose and is considered detrimental in this analysis. The Shabbat schedule applies to someone able to observe it, allowing for those who abstained for reasons connected with the purity of terumah and sacrificial food.
+
+# Orach Chaim — סימן 281
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגמרא מקדימים לבוא בשבת לבית הכנסת כדי לקרוא שמע כוותיקין וממהרים לצאת לעונג שבת. במסכת סופרים מאחרים לצאת לשמוע פירוש הסדרה. הרמ״א מביא מנהג לבוא בשבת מאוחר מעט מבחול.**
+- **EN** — **The Talmud calls for arriving at synagogue early on Shabbat to read Shema at the time of vasikin and leaving promptly for Shabbat enjoyment. Masseches Soferim calls for leaving later to hear the exposition of the portion. Rema records the custom of arriving somewhat later than on weekdays.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שההקדמה בגמרא היא ביחס ליום טוב, שאז מכינים את הסעודה בבוקר. ״וביום השבת״ שבמוסף הוא רמז למנהג הרמ״א מכוח סמיכותו לתמיד, ועיקר הטעם ששינה בשבת תענוג.
+- **EN** — The author suggests that Talmudic early arrival is relative to Yom Tov, when the meal can be prepared in the morning. The Musaf verse “on the day of Shabbat” hints at Rema’s custom because it links Musaf to the daily offering. The main reason is that extra sleep is part of Shabbat enjoyment.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ברכות השחר, עקידה, קרבנות ואיזהו מקומן כבימות החול, ומוסיפים ״וביום השבת״ קודם שחרית עם התמיד והקטורת.**
+- **EN** — **Recite the morning blessings, the Akeidah, the offerings and Eizehu Mekoman as on weekdays. Add “Uvayom HaShabbat” before Shacharis alongside the daily offering and incense.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשבת אין קוראים בתורה את פרשת המוסף, שלא כביום טוב. בראש חודש מזכירים מוסף גם כשקוראים אותו בתורה, שאפשר שמי שלא הגיע לבית הכנסת לא שמע.
+- **EN** — The Shabbat Musaf passage is not read from the Torah, unlike that of Yom Tov. On Rosh Chodesh it is said despite the Torah reading, since some people may not attend synagogue to hear it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אין לומר פרשת לחם הפנים והבזיכים בשחרית או לפני קידוש היום שקודם חצות.**
+- **EN** — **The author disallows reciting the passage of the showbread and frankincense bowls at Shacharis or before daytime Kiddush taking place before midday.**
+
+### טעם הדין / Rationale
+
+- **HE** — מוסף קודם לבזיכים, ולדעה זו המוסף בשעה השישית והבזיכים בשביעית, אחר חצות. אמירתם קודם זמנם דומה לאמירת הקרבנות קודם היום. אף אין להמתין עם קידוש עד חצות, שאסור להתענות בשבת עד אז.
+- **EN** — The Musaf offering precedes the bowls. On this view Musaf was offered in the sixth hour and the bowls in the seventh, after midday. Reciting the passage early resembles reciting offerings before daybreak. One also should not delay Kiddush until midday, since fasting until then on Shabbat is prohibited.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוסיפים בפסוקי דזמרה ״השמים מספרים״, ״לדוד בשנותו״, ״תפילה למשה״, ״יושב בסתר״, ״הללו את שם ה׳״, הלל הגדול, ״רננו צדיקים״, ״מזמור שיר ליום השבת״ ו״ה׳ מלך גאות לבש״. הספרדים מוסיפים ״שירו לה׳ שיר חדש״, ״שיר המעלות״ ו״האדרת והאמונה״, אף שמהרי״ל לא אמרו בציבור אלא ביום הכיפורים.**
+- **EN** — **Pesukei Dezimrah adds Hashamayim Mesaprim, LeDavid Beshanoso, Tefillah LeMoshe, Yoshev Beseser, Hallelu Es Shem Hashem, Hallel Hagadol, Ranenu Tzaddikim, Mizmor Shir Leyom HaShabbat and Hashem Malach Ge’us Lavesh. Sephardim add Shiru Lashem Shir Chadash, Shir Hama’alos and Ha’aderes Veha’emunah, though Maharil reserved the last for public recitation on Yom Kippur.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אשכנזים אומרים מזמורים אלה אחר ברוך שאמר כסדר הודו בחול. ספרדים אומרים אותם לפניו, חוץ ממזמור שיר ליום השבת, הנאמר מיד אחריו במקום מזמור לתודה. אין אומרים מזמור לתודה בשבת, שאין התודה קריבה בו. הטור העיר שהוא לשם הודאה, אך אין לשנות את המנהג.
+- **EN** — Ashkenazim place these psalms after Baruch She’amar, following the weekday placement of Hodu. Sephardim place them before it, except Mizmor Shir Leyom HaShabbat, which comes just after it in the place of Mizmor Lesodah. Mizmor Lesodah is omitted because the thanksgiving offering was not offered on Shabbat. Tur objects that it is recited as thanksgiving, but the custom should remain.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר שירת הים אומרים נשמת, שבה נסי יציאת מצרים, וכן ״שוכן עד״ ו״ובמקהלות״. ראוי להאריך ולהנעים בזמירות ואין למחות בכך משום ביטול תורה, אבל אריכות יתירה של חזנים אינה רצויה. אומרים ״הכל יודוך״ ו״אל אדון״ ושומרים על מניין תיבותיו, חמש בכל אחד משני החרוזים הראשונים, ארבע בשאר ושש בסוף.**
+- **EN** — **After the Song at the Sea, recite Nishmas, which recounts the Exodus miracles, as well as Shochen Ad and Uvemakhalos. It is proper to sing the psalms at some length, and concern for lost study time does not warrant rebuke. Excessively prolonged cantorial singing is disfavored. Recite Hakol Yoducha and El Adon, retaining the latter’s word counts of five in each of the first two lines, four in the rest, and six at the end.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ספרדים גורסים ״שרפים וחיות ואופני הקדש״, כסדר מעלתם בתיקוני זוהר ובמרכבת יחזקאל. אשכנזים גורסים ״שרפים ואופנים וחיות הקדש״ על פי הזוהר, ומקדימים להזכיר האופנים שתנועתם תלויה בחיות.
+- **EN** — Sephardim say “seraphim, chayos and holy ofanim,” in order of rank as reflected in Tikkunei Zohar and Yechezkel’s chariot. Ashkenazim say “seraphim, ofanim and holy chayos,” following the Zohar. The author explains that this wording names the ofanim first as their movement depends on the chayos.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״לאל אשר שבת״. השוכח אומרו במקום שעומד כדברי הרמ״א, ואינו חוזר לראש הברכה. שאר תוספות השבח שנשמטו אין משלימים לאחר שעבר מקומן.**
+- **EN** — **Recite La’El Asher Shavas. If omitted, say it where one is, as Rema directs, without returning to the start of the blessing. Other omitted additions of praise are not made up after their place has passed.**
+
+### טעם הדין / Rationale
+
+- **HE** — כאן נזכרת קדושת שבת בפירוש. המגן אברהם תמה על החזרה מאחר שלא נזכרה בגמרא ובטוליטולא לא אמרו פיוט זה.
+- **EN** — This passage explicitly mentions the sanctity of Shabbat. Magen Avraham questions the instruction to go back, since the Talmud does not mention it and Toledo’s rite omitted the passage.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר שלוש ברכות ראשונות אומר ברכה אמצעית של שבת. עיקרה ״רצה במנוחתנו״ וחתימת ״מקדש השבת״, ובשחרית מקדימים ״ישמח משה״ כדרך שמקדימים בערבית ״אתה קדשת״.**
+- **EN** — **After the first three blessings, recite the central Shabbat blessing. Its main text begins Retzeh Vimnuchaseinu and ends Mekadesh HaShabbat. At Shacharis the introduction is Yismach Moshe, just as Atah Kidashta introduces the Maariv blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — משה בחר בשבת למנוחה במצרים, ושמח כשבחר ה׳ ביום זה. בנוסח נ״ה תיבות כנגד נ״ה תיבות מ״אך את שבתתי תשמרו״ עד ״ויתן אל משה״.
+- **EN** — Moshe chose Shabbat as a rest day in Egypt and rejoiced when Hashem chose that day. The formula has fifty-five words, corresponding to the fifty-five words from Ach es Shabbsosai Tishmoru up to Vayiten el Moshe.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא הזכיר שבת, אם עקר רגליו חוזר לראש התפילה, ואם לא עקר חוזר לברכת שבת. השליח ציבור חוזר התפילה, מוסיף בקדושה ״אז בקול״ ו״ממקומך״, ואומר ברכת כהנים וקדיש שלם. באשכנז אומרים ״אין כמוך״ ובספרד ״אתה הראית״ לזכר מתן תורה בשבת.**
+- **EN** — **If one omitted mention of Shabbat, return to the start of the Amidah if one has stepped back, and to the Shabbat blessing otherwise. The prayer leader repeats the Amidah, adds Az Bekol and Mimekomcha in Kedushah, and says Bircas Kohanim and the full Kaddish. Ashkenazim say Ein Kamocha and Sephardim Atah Horeisa, recalling the giving of the Torah on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הספרדים אומרים שיר של יום אחר שחרית, והמחבר מעדיף כן משום שבמוסף היה שיר אחר בסדר הזי״ו ל״ך, ותמה שלא נקבע שיר מוסף לשבת כבשאר מועדים. במנהג המחבר מתחילים בשחרית ״עם מקדשי שביעי״ ובמוסף ״ישמחו במלכותך״. הספרדים אומרים ״ישמחו״ גם בשחרית בלי ״זכר למעשה בראשית״, וטעמו לא נודע. אין שוחים בנשמת ב״לך לבדך אנחנו מודים״. עלינו והגבהת התורה שונים מפני שהם מחוץ לתפילה.
+- **EN** — Sephardim say the daily psalm after Shacharis, which the author prefers because Musaf had a different song under the HaZIV Lach order. He asks why Shabbat has no established Musaf song in the liturgy as the festivals do. In his rite Shacharis starts with Am Mekadshei Shevi’i and Musaf with Yismechu Bemalchuscha. Sephardim say Yismechu also at Shacharis but omit Zecher Lema’aseh Bereishis there, for a reason unknown to the author. Do not bow in Nishmas at Lecha Levadcha Anachnu Modim. Aleinu and the lifting of the Torah differ because they are outside the prayer itself.
