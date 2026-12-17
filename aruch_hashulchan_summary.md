@@ -24346,3 +24346,45 @@
 
 - **HE** — **לרש״י ולרמב״ם מברך עושה מעשה בראשית כשבראש החודש חוזרת הלבנה לראש מזל טלה בלי נטייה לצפון או לדרום, וכן כשחוזר לשם שבתאי, צדק, מאדים, כוכב או נוגה, או כשרואה את טלה עולה ממקצת המזרח. הטעם שזו עמידתם כבתחילת הבריאה. למעשה אין מברכים על הלבנה והכוכבים מחוסר בקיאות.**
 - **EN** — **For Rashi and Rambam, say Oseh Ma’aseh Bereishit when the moon returns at the start of the month to the beginning of Aries without declination north or south, or when Saturn, Jupiter, Mars, Mercury or Venus returns there in the same manner. Also say it when Aries appears rising in the east. This recalls their initial position at Creation. In practice the blessings over the moon and planets are omitted for lack of expertise.**
+
+# Orach Chaim — סימן 230
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — על העתיד מבקשים בתפילה, ועל הטובה שכבר באה נותנים הודאה. אין תפילה משנה את העבר.
+- **EN** — Pray for what is yet to come and give thanks for good already received. Prayer cannot change the past.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השומע צווחה בעיר לא יתפלל שלא אירעה הצרה בביתו, שכבר אירעה ותפילתו שווא. הלל הזקן אמר ״מובטחני שאין זה בתוך ביתי״ מתוך ביטחון, או מפני שלימד את ביתו לקבל גם צרה באהבה בלא צעקה.**
+- **EN** — **On hearing a cry of distress in town, do not pray that the trouble did not happen at home, since it has already occurred and the prayer is vain. Hillel the Elder said “I am sure this is not in my home,” either out of trust or because he had taught his household to accept even trouble lovingly without crying out.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאשתו מעוברת ורוצה בזכר, יכול להתפלל על כך עד ארבעים יום. לאחר שנרקמה צורת הוולד תפילה לשנותה היא תפילת שווא. מעשה דינה נתפרש בתוך ארבעים, ואם היה לאחריהם אין סומכים על מעשה ניסים.**
+- **EN** — **If one’s wife is pregnant and one wants a boy, one may pray for it up to forty days. Once the fetus has taken form, a prayer to change this is in vain. Dinah’s case is explained as occurring within forty days. If it occurred later, a miracle is no precedent.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכניסה לכרך מבקש ״יהי רצון מלפניך ה׳ אלקינו ואלקי אבותינו שתכניסני לכרך הזה לשלום״, ולאחר שנכנס מודה שהכניסו לשלום. לפני היציאה מבקש שיוציאו לשלום, ולאחר שיצא מודה ומוסיף שידריכו לשלום בנוסח תפילת הדרך שבסימן ק״י. כיום אין רגילים בבקשות הכרך כשאין סכנת העלילות, אך נכון לאומרן שאין בהן נוסח ברכה.**
+- **EN** — **Before entering a city ask, “May it be Your will, Hashem, our Almighty and the Almighty of our ancestors, to bring me into this city safely,” and give thanks once safely inside. Before leaving, ask for safe departure. After leaving, give thanks and ask to be led safely, as in Tefillat Haderech in Siman 110. People no longer commonly say the city prayers where the risk of false accusations is absent. Still, saying them is proper because they are requests without a blessing formula.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפני שמודד את תבואתו מבקש ״יהי רצון מלפניך ה׳ אלקי שתשלח ברכה בכרי הזה״. בתחילת המדידה אומר ״ברוך השולח ברכה בכרי הזה״. אחרי המדידה בקשה זו תפילת שווא, שאין הברכה מצויה אלא בדבר הנעלם מן העין.**
+- **EN** — **Before measuring one’s grain, ask, “May it be Your will, Hashem my Almighty, to send blessing into this heap.” At the start of measuring say, “Blessed is He who sends blessing into this heap.” After it has been measured, this request is vain because such blessing rests only on what is still unobserved.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במרחץ שהוסק מלמטה ובו סכנה היו מבקשים כניסה ויציאה בשלום והצלה מן האש, וביציאה הודו. כשהתנור מן הצד ואין הסכנה, לא נהגו בזה. לפני הקזת דם מבקש שתהא לרפואה ואומר ״כי רופא חינם אתה״, ואחריה אומר ״ברוך רופא חולים״, ויש אומרים בשם ומלכות. נכון לבקש רפואה לפני נטילת כל תרופה, ולהרגיל עצמו לומר ״כל מה דעביד רחמנא לטב עביד״.
+- **EN** — Before entering a dangerous bathhouse heated from below, people prayed for safe entry and exit and protection from fire, then gave thanks upon leaving. The custom ceased where side-mounted furnaces removed the danger. Before bloodletting, ask that it bring healing and add, “For You heal freely.” Afterwards say, “Blessed is He who heals the sick,” with Hashem’s name and kingship according to some. It is proper to pray for healing before taking any medicine, and to accustom oneself to saying, “Whatever the Merciful One does is for good.”
