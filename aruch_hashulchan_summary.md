@@ -17718,3 +17718,196 @@
 
 - **HE** — למגן אברהם יפנה קודם הסעודה. אם אינו יכול, ילך ארבע פעמים עשר אמות או עשר פעמים ארבע אמות. יכין דבר לנקות ידיו כשנוגע בחֵלב. עוד כתב שלא להכין תבשיל מיום ליום, ואין נזהרים בזה.
 - **EN** — The Magen Avraham says to relieve oneself before eating. If unable to do so, walk ten cubits four times or four cubits ten times. Have something ready to clean the hands when touching animal fat. He also advises against preparing cooked food from one day for the next, a practice people are not particular about.
+
+# Orach Chaim — סימן 158
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חכמים תיקנו נטילת ידיים במים לחולין ולמעשר באכילה, ובתרומה אף לנגיעה. בחולין החיוב לאכילת פת.**
+- **EN** — **The Sages instituted washing with water for eating ordinary food or tithe, and even for touching terumah. For ordinary food, the obligation applies to eating bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — סתם ידיים שניות לטומאה ועושות שלישי בתרומה. הרגל הנטילה באכילת חולין שומר על נטילת תרומה, ואף בזמן הזה עומד כהכנה לבניין המקדש.
+- **EN** — Hands ordinarily have second-degree impurity and convey third-degree impurity to terumah. Washing for ordinary food builds the habit required for terumah. The practice continues in preparation for the Temple’s rebuilding.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הנטילה גם משום קדושה ונקיות, וסמכוה על ״והתקדשתם״ ועל ״וידיו לא שטף במים״. אמרו שהאוכל בלא ניגוב כאוכל לחם טמא מפני המיאוס, וכל שכן בלא נטילה, שהידיים עסקניות. נקיות מביאה לטהרה ולקדושה.
+- **EN** — Handwashing also serves holiness and cleanliness, with scriptural support from “sanctify yourselves” and “he did not rinse his hands in water.” The Sages liken eating bread with undried hands to eating impure bread because of the unpleasantness, all the more if one did not wash hands that readily touch things. Cleanliness leads to purity and holiness.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על פת שברכתה המוציא נוטל בברכת על נטילת ידיים אף כשלא ידועה טומאה. על פת הבאה בכיסנין שברכתה מזונות אינו נוטל, ואם קבע עליה סעודה ומברך המוציא נוטל בברכה. מכזית עד פחות מכביצה נוטל בלא ברכה מחמת הספק, אף שרוב רבותינו מחייבים בברכה. בפחות מכזית יש מחמירים ליטול בלא ברכה, ואין נראה שכן המנהג.**
+- **EN** — **Wash with the handwashing blessing for bread that requires hamotzi, even if no impurity is known. Pastry that takes mezonot requires no washing. If it constitutes the meal and calls for hamotzi, wash with the blessing. For an olive’s bulk up to less than an egg’s bulk, wash without a blessing because of the dispute, although most authorities require the blessing. Some require unblessed washing below an olive’s bulk, which does not appear to be the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — תיקנו בעיקר לאכילת קבע הניכרת בהמוציא ובברכת המזון. הפוטרים בפחות מכביצה תולים בשיעור טומאת אוכלין. ״וציוונו״ מכוח ״לא תסור״, ו״אשר קידשנו״ מכוח ״והתקדשתם״. חז״ל הזהירו שהזלזול בנטילה מביא לידי עוני ועקירה מן העולם.
+- **EN** — The enactment principally concerns a settled meal marked by hamotzi and Birkat Hamazon. Those exempting less than an egg’s bulk link it to the minimum for food impurity. “Commanded us” rests on the duty to follow rabbinic rulings, and “sanctified us” on “sanctify yourselves.” The Sages warn that neglecting washing leads to poverty and removal from the world.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל שטיבולו במשקה צריך נטילה לדעת המחייבים מפני סרך תרומה, ולדעתם טעון ברכה כפת. לתוספות ולכמה ראשונים הנטילה רק למנוע טומאת המשקה והגוף, ולכן אין מברכים, ובזמן הזה שאין אוכלים בטהרה אין חיוב כלל. על זה סומכים המקילים.**
+- **EN** — **Food dipped in liquid requires washing according to the view that extends the terumah safeguard, and on that view one blesses as for bread. For Tosafot and several early authorities, this washing serves solely to prevent impurity of the liquid and the person. They omit the blessing and find no obligation nowadays when food is not eaten in ritual purity. This is the basis for the lenient practice.**
+
+### טעם הדין / Rationale
+
+- **HE** — ידיים שניות עושות משקה ראשון, וממנו האוכל נעשה שני אף בחולין. כאן חסרה קדושת סעודת פת, ולמחבר אין יסוד לתלות את שיטת התוספות בנקיות.
+- **EN** — Second-degree hands can make liquid first-degree, and the liquid can make even ordinary food second-degree. The sanctity of a bread meal is absent. The author rejects attributing Tosafot’s position to cleanliness.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטיבול במשקה נוטל בלא ברכה אף כשמטבל רק קצה המאכל ואינו נוגע במשקה, שמא יגע. הגר״א מחייב ברכה כשיטת הגאונים והרמב״ם, ואין כן המנהג אף אצל הנזהרים, שספק ברכות להקל.**
+- **EN** — **Wash without a blessing for dipped food even if dipping only its tip and avoiding the liquid, since one might touch it. The Vilna Gaon requires a blessing, following the Geonim and Rambam. Even those who observe the washing omit the blessing in practice because doubtful blessings are omitted.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבעת המשקים הם יין, דבש דבורים, שמן, חלב, טל, דם ומים. צריכים להיות לחים כדי להרטיב דבר אחר, ופחות מכך כיבשים. זיעה, מי פירות, דבש תמרים או צרעות ושומן אינם בכלל. דם רגיל אסור באכילה, ודם דגים וחגבים אינו משקה לעניין זה.**
+- **EN** — **The seven liquids are wine, bee honey, oil, milk, dew, blood and water. They must be wet enough to transfer moisture to something else. Sweat, fruit juice, date honey, wasp honey and fat are excluded. Ordinary blood may not be eaten, and fish and locust blood do not qualify for this purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חומץ יין בכלל יין וחומץ מים בכלל מים. שכר, יין שרוף ואף ספירט חזק בכלל מים, וכן משקאות המרתף הנידונים.
+- **EN** — Wine vinegar counts as wine and water-based vinegar as water. Beer, distilled liquor and even strong spirits count as water, as do the cellar drinks under discussion.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נטילה בשתייה, אף בטבל אצבע ומצץ, או כשהטיבול עצמו אינו בדרך בני אדם. מאכל שדרך לטובלו חייב אף אם טובלו במזלג או בכף. מה שדרכו להיאכל בכף או במזלג, כגון מרק או דגים ובשר, דינו כשתייה.**
+- **EN** — **No washing is needed for drinking, even by dipping and sucking a finger, or for dipping food in an unusual way. Food customarily dipped requires washing even if dipped using a fork or spoon. Food customarily eaten with a spoon or fork, such as soup, fish or meat, is treated like a drink.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פירות שרחצום להסרת לכלוך ואוכלם עודם רטובים צריכים נטילה. קינחם, אין צריך אף שנשארה לחות מועטת.
+- **EN** — Fruit rinsed to remove dirt requires washing if eaten while still wet. Once wiped, a little remaining moisture does not require washing.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי ביצים כמי פירות. שומן בהמה ועוף ומים שקפאו אינם משקה במצב הקרוש, וחזרו ונימוחו נעשים משקה. שלג אינו משקה אלא אם יעדו למשקה או שהפשיר. שמן קרוש לדעת הרמב״ם אינו אוכל או משקה ואין מחשבה מועילה. בחלב קרוש מחשבה למשקה אינה מועילה. שמן, חלב, יין ודבש שנימוחו חוזרים להיות משקה.**
+- **EN** — **Egg liquid is like fruit juice. Congealed animal or bird fat and frozen water are not liquids while solid, and regain liquid status upon melting. Snow is not liquid unless designated as such or melted. For Rambam, congealed oil is neither food nor liquid and intended use does not change its status. Designating curdled milk as liquid has no effect. Oil, milk, wine and honey regain liquid status when liquefied.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חלב שבקיבה ובכחל אינו משקה. חמאה שאינה נימוחה אינה מחייבת נטילה אף שמורח בידיו. דין קרוש שווה בחום ובקור. מה שהתעבה מעט בלבד ועדיין זורם ומרטיב כדי להרטיב, טעון נטילה.
+- **EN** — Milk in the stomach or udder does not count as liquid. Unmelted butter does not require washing even if spread by hand. The law of congealed matter applies whether it thickened through cooking or cold. A slightly thickened liquid that still flows and transfers moisture requires washing.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבש המטגן מיני מרקחת, למגן אברהם נחשב אוכל מחמת ייעודו. לט״ז מחשבה אינה מבטלת דין משקה מדבש שרדו מן הכוורת, והיתר מחשבה בדבש הזב מאליו. המחבר מקבל הבחנה זו, אבל פוטר מנטילה כשהדבש נתערב באוכל לתקנו, שמשקה הבא לאוכל כאוכל אף אם היה משקה מתחילה. הטובל עתה לתוך משקה צריך נטילה.**
+- **EN** — **For the Magen Avraham, honey used to fry sweets counts as food because it is intended for eating. The Taz holds that intention cannot remove liquid status from harvested honey, and limits that allowance to honey that drained on its own. The author accepts the distinction yet exempts honey mixed into food to prepare it, since liquid used as part of the food counts as food even if initially liquid. Food now dipped into a liquid requires washing.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרקחת שהרוטב עיקרה, העשויה מסוכר ומי פירות או מפירות שלמים ברוטב סוכר, אינה צריכה נטילה כשמי הפירות רוב כנגד המים, שהם מבטלים אותם. וכן במשקאות חמוצים כאלו. אם הרוטב נעשה בדבש, יש בו דין משקה.**
+- **EN** — **A preserve made chiefly for its sauce, with sugar and fruit juice or whole fruit in sugar syrup, requires no washing when fruit juice predominates and nullifies the water. The same applies to such sour drinks. A sauce made with honey counts as liquid.**
+
+### טעם הדין / Rationale
+
+- **HE** — מפירוש הרמב״ם בציר משמע אחרת, והמחבר מכריע למעשה על פי הסוגיה בבכורות.
+- **EN** — The author notes that Rambam’s reading about brine appears to differ and rules in practice according to the discussion in Bekhorot.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צלי על השפוד שמוהל הבשר מרטיבו דינו כפירות, שמי ההדחה מסתמא נתייבשו. תבשיל חיטים נגוב פטור. יש פוטרים אף כשלחות מים טופחת על המאכל המבושל, שגזרו על טיבול, או שהנוזל המבושל נחשב אוכל. יש מחמירים מכוח הרשב״א במאכל שיש בו משקה, והמחבר דוחה את הראיה במבושל.**
+- **EN** — **Spit-roasted meat wet with its own juices has the status of fruit, as any rinse water is presumed to have dried. A dry wheat dish is exempt. Some exempt cooked food even if visibly wet with water, since the enactment concerned dipping or because cooked liquid counts as food. Some cite Rashba’s stricter rule for food with liquid on it. The author finds that citation inconclusive for cooked food.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטילה לפירות בתורת חיוב היא מגסות הרוח. לנקיות, בפרט כשידיו מלוכלכות, מותר. אין נטילה לשתייה אפילו ביד אחת או בשותה מים מנהר בידיו באקראי.**
+- **EN** — **Washing for fruit as a religious obligation is presumptuous. One may wash for cleanliness, especially with dirty hands. Drinking requires no washing even of one hand, including an occasional drink taken by hand from a river.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עיסה מבושלת במים נאכלת בכף ואינה צריכה נטילה. למחבר אף אם אוכלה בידו, שאינו שכיח. עיסה מטוגנת בשומן פטורה. בחמאה צריך נטילה כשהיא נוזלית ומרטיבה כדי להרטיב, וכן בתפוחי אדמה בחמאה נמוחה. בשר שדרכו להיאכל במזלג מן המרק ותפוחי אדמה שבתבשיל פטורים.
+- **EN** — Dough boiled in water is eaten with a spoon and requires no washing. The author exempts it even if eaten by hand, since that is unusual. Dough fried in animal fat is exempt. If fried in butter, wash when the butter is liquid and can transfer moisture, as for potatoes in melted butter. Meat normally lifted from broth with a fork and potatoes in a cooked dish are exempt.
+
+### טעם הדין / Rationale
+
+- **HE** — הגזירה לאכילת פת הקבועה. גם אם תרומת פירות מן התורה כדמשמע ברמב״ם, אין גוזרים באכילת עראי.
+- **EN** — The enactment concerns regular consumption of bread. Even if fruit terumah is biblical, as Rambam seems to hold, casual eating was excluded.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטל לטיבול במשקה או לנקיות ואחר כך בא לאכול לחם בלי היסח הדעת, למעשה ייטול בלא ברכה. למצריך כוונה לנטילת פת חוזר ונוטל בברכה, ולמי שאינו מצריך כוונה אינו חוזר ונוטל. אי אפשר לברך כעת על הראשונה שלא הייתה לשם פת.**
+- **EN** — **Someone who washed for dipped food or cleanliness and then decides to eat bread without diverting attention from the washing should wash again without a blessing. For those requiring intent for bread, wash again with the blessing. For those dispensing with intent, no further washing is needed. The first washing cannot now receive a blessing because it was not intended for bread.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נגע באמצע הסעודה במקומות המטונפים בגופו, וכל שכן אם יצא לנקביו, חוזר ונוטל בברכה.
+- **EN** — If one touches soiled body areas during the meal, and all the more if one relieves oneself, wash again with the blessing.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במחנה מלחמה פטורים בנסיעה למחנה ובחזרה, אף כשיש מים בתוך ארבעה מילין. כן בהולכי מדבריות או בדרך במקום סכנה בלא מים, ובאסיר שאין לו מים. למחבר אין צריך לכרוך ידיו במפה, ויש מחייבים. רבי עקיבא החמיר על עצמו במאסר.**
+- **EN** — **A military camp is exempt both on the way to camp and on the return, even when water is within four mil. The same exemption applies to desert travelers, a traveler in danger without water, and a prisoner without water. The author requires no cloth around the hands, though some do. Rabbi Akiva adopted a personal stringency in prison.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור המים רביעית, אבל מצווה ליטול בשפע.**
+- **EN** — **A revi’it is the requisite measure, but use ample water.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבי חנינא אמר שנטל במלוא חופניו ונתנו לו שפע מן השמים. ראשי תיבות ״על נטילת ידיים״ הם עני, כרמז שהנטילה מצילה מעוני.
+- **EN** — R. Chanina said he washed with full handfuls and received abundance from Heaven. The initials of the Hebrew blessing form “poor,” hinting that washing guards against poverty.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ייטול את הכלי בימין, יעבירו לשמאל ויטול ימין תחילה. מברכים אחרי תחילת הנטילה גם כשידיו היו נקיות, ומברך קודם השפשוף, קודם מים שניים כשבראשונים לא הייתה רביעית, או לכל המאוחר לפני הניגוב.**
+- **EN** — **Take the vessel in the right hand, pass it to the left and wash the right hand first. Bless once washing has begun even if the hands were clean. Preferably bless before rubbing the hands together or before the second water when the first was less than a revi’it, and at least before drying.**
+
+### טעם הדין / Rationale
+
+- **HE** — מכבדים את הימין. פעמים שאין הידיים נקיות לברכה קודם נטילה, ולא חילקו. שפשוף, מים שניים הנצרכים לטהרה וניגוב משלימים את המצווה.
+- **EN** — The right hand is honored. The hands often lack the cleanliness required to bless before washing, and the practice applies uniformly. Rubbing, any second water needed for purification, and drying complete the mitzvah.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ינגב היטב ויברך לפני ניגוב. גם במים מרובים בראשונה או בטבילה שאין בהם טומאת מים, נהגו לנגב מפני המיאוס. שכח, יברך אחר ניגוב לדעת המגן אברהם ואליה רבה וכך העיקר, והט״ז חולק. אחר המוציא לא יברך. אין לנגב בבגד מפני השכחה.**
+- **EN** — **Dry well and bless before drying. Even with ample water in the first pour or after immersion, where the water is not impure, custom calls for drying because wet hands at a meal are unpleasant. If one forgot, the Magen Avraham and Eliyah Rabbah allow the blessing after drying, and the author agrees. The Taz disagrees. After hamotzi, omit the handwashing blessing. Avoid drying on clothing because it is associated with forgetfulness.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לברכי יוסף, הביאו דבר שטיבולו במשקה מיד אחר ברכת המזון, אינו צריך ליטול.
+- **EN** — For Birkei Yosef, no new washing is needed if dipped food is served immediately after Birkat Hamazon.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המטביל ידיו רשאי מדינא לאכול בלא ניגוב, אלא אם דעתו קצה בלחות. לבית יוסף, רביעית אחת בבת אחת על שתיהן או רביעית על כל יד דינה כטבילה. גדולי אחרונים דורשים ניגוב בכל נטילה אף במים שאינם נטמאים, שתיקנו ניגוב בנטילה ולא בטבילה.**
+- **EN** — **Immersion permits eating without drying as a matter of law unless one finds the wetness unpleasant. For the Beit Yosef, pouring one revi’it at once over both hands or a revi’it over each hand is equivalent to immersion. Leading later authorities require drying after any pouring even when the water does not become impure, because the enactment of drying applies whenever water is poured.**
