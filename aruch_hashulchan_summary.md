@@ -27952,3 +27952,101 @@
 
 - **HE** — **המחבר מתיר לבקש ממתפלל בבית כנסת אחר שטרם קיבל שבת, גם כשהמבקש כבר קיבל עם קהלו. אין לסמוך על התרת קבלת שבת כנדר. אין להמתין בקבלת שבת למי שלא הגיע או שטרם הכין מאכלו, אפילו אינו סמוך לבין השמשות.**
 - **EN** — **The author permits asking someone from another synagogue who has not accepted Shabbat even when the requester already accepted with their own congregation. Do not rely on annulling Shabbat acceptance as a vow. Do not delay communal acceptance for someone absent or still preparing food, even before twilight is near.**
+
+# Orach Chaim — סימן 264
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — פתילה פסולה כשהאור קופץ או שאוחז רק מבחוץ, שמא יתקנה בשבת. שמן פסול כשאינו נמשך אחר הפתילה, שמא יטה את הנר.
+- **EN** — A wick is unsuitable if its flame jumps or only catches on the outside, lest one adjust it on Shabbat. Oil is unsuitable if it does not feed the wick, lest one tilt the lamp.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מדליקים בפתילות מלכש, פשתן שלא נופץ, פסולת משי, מוך האידן או עשב המדבר, ירוקת שעל המים, צמר או שיער. רש״י אוסר קנבוס וצמר גפן, ורבינו תם מכשיר, וכן המנהג.**
+- **EN** — **Do not use wicks of lechesh fiber, uncombed flax, silk waste, fiber from idan or desert grass, growth from the water, wool or hair. Rashi forbids hemp and cotton, while Rabbeinu Tam permits them, as is customary.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מדליקים בזפת, בשעווה מותכת הנתונה ככלי שמן, או בשמן קיק, שזוהה בדרכים שונות. נר שעווה מוצק מותר. בשמן תרומה טמאה נחלקו אם האיסור משום חשש שיטה כדי לשורפו, או בערב שבת שחל ביום טוב משום שאין שורפים קדשים ביום טוב, וכן משמע מהרמב״ם.**
+- **EN** — **Do not light with pitch, wax melted as lamp fuel, or kik oil, which has several identifications. A solid wax candle is permitted. For impure terumah oil, one explanation fears tilting the lamp to burn it quickly. Another applies on Friday that is a festival, when sacred substances may not be burned, which Rambam appears to follow.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מדליקים בשומן אליה או בחלב הניתן כשמן, ונרות חלב מוצקים מותרים. עטרן פסול שריחו רע ועלול לעזוב את הסעודה. נפט שבמנורה סגורה בזכוכית מותר במנהג המחבר. מותר לאכול בחצר כשהיא נעימה יותר, אך הנר עצמו לא יגרום צער.**
+- **EN** — **Do not use tail fat or tallow as liquid lamp fuel. Solid tallow candles are permitted. Tar residue is unsuitable because its odor might drive one away from the meal. The author allows kerosene enclosed in a glass lamp. One may eat outdoors when it is more pleasant, but the lamp itself should not cause distress.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צרי פסול שמא יסתפק מן השמן הריחני, או שמא יתעופף ויבעיר. הוספת שמן לנר דולק משום הבערה והוצאתו משום כיבוי. משום חשש אש יש להימנע מכיסוי תנור בעץ כשקרוב לגחלים.
+- **EN** — Balsam resin is unsuitable lest one take some of the fragrant fuel, or because it may flare and cause a fire. Adding oil to a burning lamp is kindling and taking it out is extinguishing. For the same fire concern, do not cover an oven with wood near the coals.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להשתמש בשמן פסול אף לאחר עירוב מעט שמן טוב המושכו לפתילה, שמא ידליק בשמן הפסול לבדו ויטה.**
+- **EN** — **Do not use unsuitable oil even mixed with a little good oil that makes it feed the wick, lest one later use the unsuitable oil by itself and tilt the lamp.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמן דגים מותר. קרבי דגים שנימוחו וחלב מהותך אסורים, שמא ידליק בקרביים שלמים או בחלב שאינו מהותך. הוסיף בהם מעט שמן טוב, מותר, שאין גוזרים גזירה נוספת זו.**
+- **EN** — **Fish oil is permitted. Melted fish innards and rendered tallow are prohibited lest one substitute unmelted innards or unrendered tallow. Adding a little good oil permits them because the additional safeguard was not imposed.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כרך פתילה כשרה בפסולה כדי ששתיהן ידלקו, אסור אף שהאור יפה. הוסיף פסולה כדי לעבות את הכשרה או לתמכה שלא תשקע, מותר אף אם שתיהן בוערות. יש מחמירים בדעת רש״י כשהן נכרכו ושתיהן דולקות, והמחבר נוטה שגם רש״י מתיר בכוונת תמיכה.**
+- **EN** — **If a suitable wick is wound around an unsuitable one intending both to burn, it is prohibited even if the flame is steady. One may add the unsuitable material merely to thicken or support the suitable wick, even if both burn. Some read Rashi more strictly when the two are wound together and burn, but the author understands Rashi to allow it when the intent is support.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לכרוך פתילה כשרה על גמי או קש כתמיכה, ולהניח מלח או גריס פול בפי הנר מבעוד יום כדי שידלק יפה. צמר גפן פתילה טובה, ושמן זית מצווה מן המובחר. בדרך כלל שמנים קודמים לשעווה ושעווה לחלב, ובמקומו חלב מזוקק עדיף מנר שעווה. שעווה, חלב או זפת כרוכים סביב פתילה מותרים, אבל שמן פסול עם פתילה פסולה אסור, וכן שמרי שמן.**
+- **EN** — **One may wind a suitable wick on reed or straw for support and add salt or a split bean to the lamp before Shabbat so it burns well. Cotton makes a good wick, and olive oil is preferred. Oils generally precede wax and wax precedes tallow, while the author's refined tallow burned better than wax. Wax, tallow or pitch wrapped around a wick are permitted. Unsuitable oil with an unsuitable wick, and oil sediment, are forbidden.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פתילות ושמנים פסולים אסורים בכל נר העשוי לשימוש, בשולחן ובשאר הבית. עבר והדליק, אין משתמשים לאורו אף בתשמיש שאינו צריך עיון ואף כששניים יחד, שמא יטו מפני חולשת האור.**
+- **EN** — **Unsuitable wicks and fuels are prohibited for any lamp lit for use, at the table or elsewhere. If lit, do not use its light even for a simple task or with two people present, lest they tilt it because it is dim.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא היתר כשיש גם נר כשר, או כשאפשר לעשות את המעשה בלי נר, ומקל בדיעבד לצורך שבת. יש מפרשים שנר כשר מועיל גם כשהוא בחדר אחר.**
+- **EN** — **Rema cites leniency when a suitable lamp is also lit, or for something that could be done without a lamp. He allows reliance after the fact for Shabbat needs. Some read the suitable lamp as sufficing even in another room.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר שימוש כשהנר הכשר עומד באותו חדר, שאורו מספיק ואין חשש שיטה. נר כשר בחדר אחר אינו מתיר. דבר שאפשר לעשות בלא נר מותר אף בלי נר כשר.**
+- **EN** — **The author permits use when a suitable lamp stands in the same room and supplies adequate light. A suitable lamp elsewhere does not permit it. Work possible without light can be done even with no suitable lamp.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדליק רוב הפתילה הבולטת, גם בנר שעווה או חלב. אין חיוב להבהב קודם. הבה״ג מצריך חירוך מעט, ונהגו להדליק ולכבות להכנה. אין מדליקים על השולחן בכלי חרס ישן ומאוס, אבל מצופה או זכוכית מותר.**
+- **EN** — **Light most of the exposed wick, including in wax or tallow candles. Prior singeing is not required, though Behag requires slight charring and the custom was to light and extinguish the wick in advance. Do not use a soiled old earthenware lamp at the table. Glazed ware or glass is permitted.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב שחל בערב שבת אין מדליקים בחתיכת בגד שלוש על שלוש אצבעות מצומצמות. היא כלי לעניין טומאה, וכשנשרף מעט נעשית שבר כלי תוך יום טוב. גלגלה לפתילה קודם יום טוב, אין לה עוד שם כלי ומותר.**
+- **EN** — **When Yom Tov falls on Friday, do not light with a strip of cloth measuring exactly three by three fingerbreadths. It is a vessel for impurity, and burning some makes it a broken vessel during Yom Tov. Rolling it into a wick before Yom Tov removes its vessel status and permits it.**
