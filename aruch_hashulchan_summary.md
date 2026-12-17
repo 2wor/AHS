@@ -21917,3 +21917,340 @@
 
 - **HE** — **כשאין בעל בית, מצווה להקדים כהן. ישראל תלמיד חכם קודם לכהן עם הארץ ואינו מכבדו מדין כהונה, אבל יכול לתת לו רשות דרך כיבוד. כהן תלמיד חכם קודם ויכול לכבד אחר. ללוי אין דין קדימה. מי שכיבדוהו בכוס לברך ומסרב מקצר ימיו, ומצווה לראוי להשתדל לקבל כוס של ברכה.**
 - **EN** — **In the absence of a host, give a kohen precedence. A non-kohen scholar precedes an unlearned kohen and does not yield under a priestly claim, though the scholar may honor him voluntarily. A kohen who is a scholar precedes and may defer. A Levite has no special precedence. Refusing the honor of leading with a blessing cup is said to shorten life. A suitable person should seek the blessing cup.**
+
+# Orach Chaim — סימן 202
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה שקבעו חכמים למין אינה מתחלפת אף בברכה כללית השייכת בו, חוץ ממה שהתירו בפירוש בדיעבד, כגון האדמה על פרי עץ ושהכל על הכול. למחבר העץ על יין, האדמה על פת ובורא מיני דשאים על ירקות אינן מועילות וחוזר ומברך כדין. יש מכשירים האדמה על פת ויש מסתפקים.**
+- **EN** — **A blessing instituted for a food cannot ordinarily be replaced even by a related general blessing. Explicit exceptions after the fact include ha’adamah for tree fruit and shehakol for any food. The author requires a new blessing after ha’etz for wine, ha’adamah for bread, or borei minei desha’im for vegetables. Some accept ha’adamah for bread, and some leave it in doubt.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק ברכות להקל. מן החסידות לצאת מן הספק על ידי אכילה או שתייה שתחייב ברכה אחרונה בודאי, או לברך העץ והאדמה על דברים שברכתם ודאית ולכוון על הפרי המסופק. בספק אם נאכל כזית בתוך כדי אכילת פרס ישלים בדרך שתיצור שיעור ודאי. אין להרגיל עצמו לפטור כל דבר בשהכל.**
+- **EN** — **Omit a doubtful blessing. A scrupulous person resolves doubt by eating or drinking a quantity that definitely requires an after-blessing, or by saying ha’etz and ha’adamah over foods whose blessings are known, intending to cover the questionable fruit. If unsure whether an olive’s bulk was eaten within kedei achilat peras, consume a definite qualifying amount. Do not routinely use shehakol for everything.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר בספק ברכה אחרונה אפשר לומר בארמית ״בריך רחמנא מרא מלכא דעלמא בורא נפשות״ וכיוצא בזה, ולהתכוון שאם חייב הרי זו ברכה ואם לאו אמירה. למד מנוסח ארמי שיצא בו בהמוציא, וסובר שאין בכך הזכרת השם לבטלה. יש חולקים.**
+- **EN** — **The author permits saying a doubtful after-blessing with the Aramaic opening berikh Rachamana mara malka de’alma, followed by Borei Nefashot or the relevant text. Intend it as a blessing if obligated and as an ordinary statement otherwise. He derives this from the Aramaic formula that can fulfill hamotzi and sees no needless invocation of the Divine Name. Some disagree.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה ראשונה אפילו בכל שהוא שאוכל או שותה בכוונה. טעימת תבשיל לבדיקה פטורה לפי הדעה המבוארת בסימן ר״י. מאכל לרפואה שטעמו טוב חייב, וכשטעמו רע פטור. אנסוהו אחרים לאכול או לשתות בעל כורחו, לרמ״א פטור אף כשנהנה, ויש חולקים.**
+- **EN** — **An initial blessing applies to any amount deliberately eaten or drunk. Sampling a dish to test it is exempt under the view explained in Siman 210. Something taken as a remedy requires a blessing if palatable, and none if unpleasant. For the Rema, a person forced by others to eat or drink omits the blessing even if there was enjoyment, though some disagree.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה אחרונה על אוכל מכזית, ועיקר שיעורו חצי ביצה. יש משערים שליש, והמהדר אוכל פחות משליש או לפחות חצי. ברכה אחרונה על שתייה ברביעית כרמב״ם, ותוספות והרא״ש מסתפקים אם די בכזית. המנהג לפסוק ברביעית, וטוב להימנע מן השיעור המסופק.**
+- **EN** — **An after-blessing on food requires an olive’s bulk, principally measured as half an egg. Some measure a third of an egg, so one can avoid doubt by eating under a third or at least half. For drinks, practice follows Rambam in requiring a revi’it. Tosafot and Rosh doubt whether an olive’s bulk suffices, so it is preferable to avoid the doubtful range.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כזית מצטרף בתוך כדי אכילת פרס, שלוש ביצים לרמב״ם וארבע לרש״י. בברייה שלמה בפחות מכזית יש ספק. לרמב״ם צירוף רביעית מן השתייה בתוך כדי שתיית רביעית, שהוא הזמן הרגיל לשתותה בנחת, כגון בשתי גמיעות עם הפסק מועט.**
+- **EN** — **An olive’s bulk must be eaten within kedei achilat peras, the time to eat three eggs’ bulk for Rambam or four for Rashi. A whole specimen smaller than an olive’s bulk is disputed. For Rambam, a revi’it must be drunk within the usual time to drink a revi’it at ease, such as two swallows separated by a brief pause.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי שיעור הרמב״ם, השותה תה או קפה חמים לאט יותר מכדי שתיית רביעית אינו מברך אחריהם. המהדר ישתה רביעית בזמן הקצר כשאפשר כדי לברך בלי ספק. אין מחלקים בין שתייה חמה או חריפה לאחרת, ואין ברכה אחרונה על יין שרוף פחות מרביעית.**
+- **EN** — **On Rambam’s measure, hot tea or coffee sipped over more than the usual time for a revi’it does not receive an after-blessing. Someone avoiding the doubt should drink a revi’it within the shorter interval when possible. The threshold applies uniformly to hot, strong and ordinary drinks, so even spirits below a revi’it receive no after-blessing.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לראב״ד ולרבים שיעור צירוף שתייה הוא כדי אכילת פרס, כמפורש לעניין טומאת גוויה, והרמב״ם מחלק מטומאה לאיסורים. המחבר מעריך כדי אכילת פרס בשלוש או ארבע דקות, וכדי שתיית רביעית בפחות ממחצית או משליש מכך. המהדר ישתה בזמן הקצר או יברך בנוסח הארמי שבסעיף ג בשעת ספק.
+- **EN** — For Raavad and many others, drinks combine within kedei achilat peras, as in the rule for bodily impurity. Rambam distinguishes impurity from prohibitions. The author estimates the eating interval at three or four minutes and the drinking interval at less than half or a third of that. To avoid doubt, drink within the shorter interval or use the Aramaic wording of se’if 3.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שבין השיניים אינו מצטרף לכזית, ומה שבין החניכיים מצטרף. מאכל שהיה כזית ונתמעט אינו טעון ברכה אחרונה, ואם חזר לגודלו מברך. פחות מכזית מתחילה שנתפח, אינו מברך. נקבי מאכל ספוגי אינם מצטרפים. משקה שקרש ונאכל כמות שהוא דינו בכזית, וכן שלג, ברד, כפור וקרח כשנהנה מאכילתם.**
+- **EN** — **Food lodged between the teeth does not count toward an olive’s bulk, though food lodged by the gums does. An olive’s bulk that shrank requires no after-blessing unless it regained its size. A portion originally too small that later expanded remains exempt. Air gaps in spongy food do not count. A congealed drink eaten solid takes the food threshold, as do snow, hail, frost and ice when eaten with enjoyment.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל אוכלין מצטרפים לכזית וכל משקים לרביעית. חצי שיעור ממין שמברכים אחריו מעין שלוש וחצי ממין שמברכים אחריו בורא נפשות מצטרפים לבורא נפשות. כן יין עם שאר משקים. אוכל ומשקה העומדים לעצמם אינם מצטרפים. ציר שעל ירק, משקה בלוע ושמן, דבש, חמאה או שומן המשמשים לטיגון ונבלעים באוכל מצטרפים לכזית.**
+- **EN** — **Foods combine to an olive’s bulk and drinks to a revi’it. Half a measure of me’ein shalosh food and half of Borei Nefashot food combine for Borei Nefashot, as do wine and other beverages. Separate food and drink do not combine. Brine on vegetables, absorbed liquid and frying oil, honey, butter or fat absorbed into the food count toward its food measure.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מילוי עצמאי של בשר, ביצים או גבינה אינו מצטרף לקמח לחיוב על המחיה. אם בכולם כזית ובקמח לבדו לא, מברך בורא נפשות. חמאה המרוחה כגוש אינה מצטרפת, אבל שמן או שומן נבלע מצטרף.
+- **EN** — A distinct filling of meat, eggs or cheese does not join the flour for Al Hamichyah. If the combined serving has an olive’s bulk but the flour portion does not, say Borei Nefashot. Solid butter spread on bread does not combine, while absorbed oil or fat does.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יברך עד שיהא לפניו דבר מוכן לאכילה או לשתייה. יפתח אגוז או שקד, יקלף פרי אם מתכוון לקלפו, ימזוג לכוס, וימתין למה שחם או קר מכדי לאוכלו. אין להקדים ברכה לשבירה לשם שלמות, שהמאכל מכוסה והשבירה מפסקת, שלא כגמר חיתוך גלוי של הפת.**
+- **EN** — **Wait to bless until the food or drink is present and ready. Crack the first nut, peel fruit if one means to peel it, pour the drink into the cup, and wait until something extremely hot or cold is fit to consume. Preserving wholeness does not warrant blessing before cracking a shell because the food is hidden and the preparation interrupts. This differs from completing a cut in exposed bread.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת פרי אילן בורא פרי העץ, בין משבעת המינים ובין לא. האדמה מועילה בדיעבד. אומרים ״בורא״ בלא ה״א, כלשון ברורה המשמשת גם לעבר. המוציא יוצא מן הכלל, בין השאר כדי שלא יתערבו אותיות.**
+- **EN** — **Say borei peri ha’etz over tree fruit, whether among the seven species or not. Ha’adamah suffices after the fact. Say borei without a definite article, a clear form that can also refer to the past. Hamotzi is exceptional, in part to separate adjoining sounds.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברכה פרטית הולמת פרי חשוב. לשון בורא בהווה מורה גם על השגחת ה׳ המתמדת.
+- **EN** — A specific blessing expresses the importance of tree fruit. The present form borei also points to Hashem’s continuous providence.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין חי ומבושל ברכתו הגפן, ורש״י חולק במבושל ורוב הפוסקים מכשירים. כך יין מזוג כשעדיין טעמו יין. ביינות חלשים של המחבר אף מעט מים עשויים לבטל את הטעם ומברך שהכל, לפי היין. העץ אינה מועילה על יין. קונדיטון, יין עם דבש ופלפל, ברכתו הגפן.**
+- **EN** — **Raw and cooked wine take hagafen. Rashi disagrees about cooked wine, and most authorities accept it. Diluted wine likewise takes hagafen while retaining its wine taste. Even a little water could eliminate the taste of the weaker local wines, leading to shehakol depending on the wine. Ha’etz does not suffice for wine. Conditum, wine with honey and pepper, takes hagafen.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין שהתערב בשכר, לרמ״א הולכים אחר הרוב. רוב יין והטעם נשאר, הגפן, ורוב שכר, שהכל אף שיש טעם יין. המחבר מעמיד בשכר תאנים שמתיקותו דומה ליין. אם השכר המקומי או משקה אחר ביטלו את טעם היין, שהכל אף ברוב יין.**
+- **EN** — **For the Rema, when wine is mixed with another fermented drink, the majority determines its blessing. If wine predominates and its taste remains, say hagafen. If beer predominates, say shehakol even with wine flavor. The author applies the majority rule here to sweet fig beer. If local beer or another beverage obliterates wine flavor, say shehakol even with a majority of wine.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — יין צימוקים נידון כיין להגפן, קידוש והבדלה, ואף לנסכים כשר בדיעבד. הרי״ף, הרמב״ם והטור והשולחן ערוך דורשים שיצא מעט יין מהצימוקים עצמם בלי מים. המחבר מתקשה במנהג הוותיק לברך על יין מצימוקים יבשים שמקבלים טעם רק בשרייה במים.
+- **EN** — Raisin wine qualifies for hagafen, Kiddush and Havdalah, and even for libations after the fact. Rif, Rambam, Tur and Shulchan Aruch require that the raisins yield some wine before any water is added. The author questions the longstanding custom of using dried raisins that yield flavor only after soaking in water.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מצדיק יין צימוקים מקומי להגפן משום שלרבינו תם ולראב״ד טעם כעיקר מן התורה, והמים קולטים את טעם היין הטמון בענבים. אם הוספת אף מעט מים או משקה מבטלת את הטעם, שהכל. תערובת שכר ותיבול בדבש שביין חזק אינם מתאימים ליין צימוקים חלש זה.**
+- **EN** — **The author justifies hagafen for local raisin wine under Rabbeinu Tam and Raavad’s biblical principle that extracted flavor counts like the substance, since the water takes the grapes’ wine flavor. If any further liquid even in a small amount removes that flavor, say shehakol. The rules for mixing strong wine with beer or honey do not apply to this weak raisin wine.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרי אילן שגדל מעט וראוי לאכילה אף בדוחק, ברכתו העץ גם בטרם הבשיל, כגון תפוחים, אגסים ודובדבנים. כשהוא מר או עפוץ כל כך שאינו ראוי כלל, אין ברכה. תיקנו באש, מברך שהכל כל עוד אינו בכלל פרי העץ.**
+- **EN** — **Tree fruit that has grown and can be eaten even with difficulty takes ha’etz before full ripeness, as with apples, pears and cherries. If too bitter or astringent to be edible, no blessing is said. If made edible through cooking, say shehakol while it lacks the status of tree fruit.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענבי בוסר קודם פול הלבן ברכתם האדמה, שאין ראויים ליין. מאחר ששיעור זה אינו ידוע למחבר, מברך האדמה עד שניכר שגמרו בישולם. לרמ״א חרובין קודם שנראים כמין שרשראות, וזיתים קודם שגדל הנץ סביבם, בהאדמה. יש חולקים, והמחבר לא הכירם במקומו.**
+- **EN** — **Unripe grapes below the size of a white bean take ha’adamah because they are unsuitable for wine. Since the author does not know that measure, say ha’adamah until maturity is visible. The Rema gives the same blessing to carobs before their pods appear like chains and olives before the surrounding bud develops. Some disagree, and the author had no local familiarity with these crops.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף גרעיני פירות מתוקים ברכתם העץ, מרים אין ברכה, והמתוקנים באש שהכל. לתוספות ולרא״ש חיוב הגרעינים בערלה מעיד שהם כפרי. הרשב״א אומר שדרשת ערלה כוללת טפל לפרי, וברכת הגרעינים האדמה. המחבר מעדיף האדמה גם כדי לצאת בדיעבד לדעה הראשונה, ויש אומרים שהכל.**
+- **EN** — **For the Beit Yosef, sweet fruit kernels take ha’etz, bitter ones receive no blessing, and those made edible by heat take shehakol. Tosafot and Rosh infer fruit status from the orlah rule. Rashba holds that orlah specifically includes what is ancillary to the fruit and gives the kernels ha’adamah. The author prefers ha’adamah, which also suffices after the fact on the first view. Some favor shehakol.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיץ פירות סחוט ברכתו שהכל, שאין נוטעים לשם זה, חוץ מזיתים לשמן וענבים ליין. שמן זית ברכתו העץ כשעיקר כוונתו לשמן ונהנה ממנו בלי נזק, כגון שמעורב בפת מועטה או במשקה לצורך זה. בשותה שמן לבדו שמזיקו אין ברכה, ובאוכל עם פת שהיא עיקר מברך על הפת. לרמב״ם השותה שמן מברך שהכל, והטור חולק.**
+- **EN** — **Pressed fruit juice takes shehakol because the fruit is not ordinarily planted for the juice. Olives planted for oil and grapes for wine are exceptions. Olive oil takes ha’etz when the oil is sought and enjoyable without harm, such as when taken with a little bread or another liquid to make it tolerable. Harmful oil drunk alone receives no blessing. If bread is primary, its blessing covers the oil. Rambam gives shehakol to oil drunk as such, and the Tur disagrees.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמן המעורב באניגרון לצורך הגרון, כשהשמן עיקר כוונתו ונהנה ממנו, ברכתו העץ אף במיעוט שמן. השותה לתענוג ולא לרפואה, האניגרון עיקר אף במיעוט ומברך עליו שהכל. המחבר מציין שאין שתיית שמן להנאה מצויה במקומו.**
+- **EN** — **Oil mixed with beet liquid for the throat takes ha’etz if the oil is what the drinker seeks and enjoys, even when the oil is the minority. When drunk as food for enjoyment without seeking the oil as a remedy, the beet liquid is primary even as the minority and takes shehakol. The author notes that drinking oil for enjoyment was unfamiliar in his region.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שקדים מתוקים דינם כפרי רגיל. מרים גדולים שאינם ראויים אין ברכה עליהם. בקטנותם, כשאוכלים את הקליפה המתוקה שהנטיעה גם בשבילה, העץ. גם גדולים שהוכשרו באש או בדרך אחרת העץ, שכן השקד עצמו עיקר הפרי והכשרו זו דרך אכילתו, שלא כגרעין טפל.**
+- **EN** — **Sweet almonds are ordinary tree fruit. Mature bitter almonds too bitter to eat take no blessing. Young bitter almonds eaten for their sweet outer covering, for which they are also grown, take ha’etz. Mature ones made edible by heating or another process also take ha’etz because the almond is the principal fruit and this is how it is prepared, unlike an incidental kernel.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצלף מברכים העץ על האביונות שהן עיקר הנטיעה, והאדמה על הקפריסין, העלים והתמרות. המין הניטע בשביל חלקו הנאכל מברך עליו העץ, ובספק על ייעוד הנטיעה האדמה. למחבר גרעינים הנאכלים כרגיל עם צימוקים, תאנים ורימונים בכלל העץ. גרעיני תפוחים ואגסים שאין אוכלים כרגיל עם הפרי, בהאדמה או שהכל.**
+- **EN** — **Caper berries, the principal object of planting, take ha’etz. The coverings, leaves and shoots take ha’adamah. An edible tree part planted for its own sake takes ha’etz. If the purpose of planting is doubtful, say ha’adamah. The author includes seeds customarily eaten with raisins, figs and pomegranates under ha’etz. Apple and pear seeds, ordinarily left uneaten, take ha’adamah or shehakol.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תמרים שמיעכן והסיר גרעיניהם ועשה מהם עיסה, לרמב״ם מברך העץ ומעין שלוש, שהפרי קיים במהותו. כן בשאר פירות. למחבר ולרמ״א לפי שיטה זו, מרקחת פירות מעוכים שהתייבשה ונחתכה, כגון פאווידלא, דינה העץ.**
+- **EN** — **For Rambam, dates pitted and mashed into a paste take ha’etz and the abridged after-blessing because the fruit remains substantially present. Other fruits follow the same rule. The author and Rema on this reasoning give ha’etz to dried, sliceable mashed fruit preserve such as powidla.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא אומרים שהכל במרקחת, וראוי לחוש להם לכתחילה. אם בירך העץ יצא, שכך עיקר הדין לשיטתו. המחבר סובר שתרומת הדשן, מקור ההחמרה, עוסק באופן אחר כדלהלן.**
+- **EN** — **The Rema cites a view that thick preserve takes shehakol and advises observing it initially. Ha’etz suffices after the fact and is the stronger underlying view in his ruling. The author understands Terumat HaDeshen, the source of the stringency, as discussing a different case.**
+
+## סעיף 26 / Se’if 26
+
+### טעם הדין / Rationale
+
+- **HE** — הטור כתב שתמרים שנכתשו קצת ולא נתרסקו לגמרי מברך העץ, ודבש הזב מהם שהכל. הבה״ג מחלק בין דבש תמרים מעורב במים לבין דבש בעינו, ור״י אינו מחלק. הרמב״ם מחלק בין דבש לשהכל לבין עיסת תמרים להעץ. המחבר מתקשה שלשון הטור בשם רש״י נראית מגבילה לכתישה מועטת, ואילו בסוף השווה לרמב״ם.
+- **EN** — The Tur prescribes ha’etz for dates partly pounded and shehakol for the syrup that flows from them. Behag distinguishes pure date syrup from syrup mixed with water, while Rabbeinu Yitzchak does not. Rambam says shehakol for syrup and ha’etz for date paste. The author asks how the Tur’s opening, reflecting Rashi’s apparent limit to partial crushing, fits his later agreement with Rambam.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר, כדברי הדרישה, פרי הנמעך עד שנעשה עיסה ועדיין מאכל, מברך העץ אף שאין ניכרת צורת הפרי. לשון ריסוק גמור בטור משמעה שנעשה משקה או דבש, ובזה גם לרמב״ם אינו בהעץ.**
+- **EN** — **Following the Derishah, the author gives ha’etz to fruit mashed into a paste that is still food even when the original shape disappears. The Tur’s exclusion of fully crushed fruit concerns liquefaction or syrup, which does not take ha’etz even for Rambam.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תרומת הדשן פסק שהכל בגודגדניות שנימוחו בבישול לגמרי עם תבלין ודבש. למחבר מדובר בנוזל כעין סירופ, שבו מודים גם הרמב״ם והבית יוסף, ולא בעיסת פרי הנשארת מאכל.**
+- **EN** — **Terumat HaDeshen prescribed shehakol for cherries cooked until completely dissolved with spice and honey. The author identifies the case as a syrup, which even Rambam and the Beit Yosef would classify as liquid rather than a fruit paste remaining edible as food.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מהרי״ק פסק שהכל בענבים מבושלים לנוזל עבה שאין לו טעם או מראה ענבים, שנשתנו לגריעותא ולא ניטעו לשם זה. פאווידלא שנשאר מאכל, השתבח וניכר טעמו, למחבר העץ, אף שבטל מראה הפרי. העיקר אם נימוח לנוזל, ולא אם בושל.**
+- **EN** — **Maharik ruled shehakol for grapes cooked into a thick liquid lacking grape flavor and appearance, an inferior and unintended transformation. The author rules ha’etz for powidla that remains food, improves and retains fruit flavor even when the original shape is gone. The distinction is liquefaction, irrespective of cooking itself.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקליפות הדר מסוכרות יש אומרים העץ, יש האדמה, ויש שהכל. המקילים בהעץ מדמים את הקליפות לגרעינים החייבים בערלה, והחולקים רואים אותן כשומר לפרי שאין נוטעים בשבילו. המחבר לא הכריע בקליפות, אך בירך העץ על המרנצי״ן מיובאים שנמסר לו שהם פרי שגידולו כקליפה ואינם קליפות שנפרדו.**
+- **EN** — **Authorities give candied citrus peel ha’etz, ha’adamah or shehakol. Those favoring ha’etz compare it to kernels subject to orlah. Others distinguish a protective peel not itself the object of planting. The author leaves actual peel unresolved, but used ha’etz for imported marantzin identified to him as cut fruit grown in a rindlike form rather than separated peel.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבש תמרים ברכתו שהכל כרוב הפוסקים, והבה״ג מברך העץ. ענבים שלא יבשילו לעולם ושמשמשים רק לחומץ, וכן תמרים שנשרפו בחום והתייבשו עד שאינם ראויים לדבש, ברכתם שהכל. בוסר שעתיד להבשיל נשאר בהאדמה.**
+- **EN** — **Date syrup takes shehakol according to most authorities, and ha’etz for Behag. Grapes that will never ripen and are useful only for vinegar, and dates scorched and dried so they cannot make syrup, take shehakol. Unripe grapes capable of maturing remain ha’adamah.**
+
+## סעיף 32 / Se’if 32
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא מי שלקות כירק המבושל. לרא״ש טעם הפרי או הירק עובר בבישול למים כטעמו עצמו, שלא כמיץ סחוט הנחשב זיעה. לפיכך לפי שיטתו מי בישול שזיפים וצימוקים בהעץ, ומי כרוב או סלק בהאדמה.
+- **EN** — The Talmud equates vegetable cooking water with the cooked vegetable. For Rosh, cooking carries the food’s flavor into the broth itself, unlike extracted juice. Under this approach cooking water from plums or raisins takes ha’etz, and cabbage or beet broth takes ha’adamah.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי ירקות שנבשלו במים בלבד בלי טעם אחר, לטור ולשולחן ערוך בהאדמה. מרק שיש בו גם טעם בשר, חומץ, קוואס, מחמצת סלק, חלב או שמנת, בשהכל אף שנותר בו טעם הירק.**
+- **EN** — **For the Tur and Shulchan Aruch, broth from vegetables cooked in water with no other flavor takes ha’adamah. Broth also flavored with meat, vinegar, kvass, fermented beet liquid, milk or sour cream takes shehakol even when it retains vegetable flavor.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפירות שנשרו או נתבשלו במים, לשולחן ערוך כהרשב״א מברך על המים שהכל, ולרא״ש אם קלטו טעם הפרי אפשר העץ. לרשב״א ירקות שעיקר אכילתם בבישול שונים מפירות הנאכלים חיים. יש מכשירים העץ אף לשיטתו במי פירות יבשים שאינם נאכלים בלי בישול, כגון שזיפים, תפוחים, אגסים וצימוקים יבשים.**
+- **EN** — **For fruit soaked or cooked in water, the Shulchan Aruch follows Rashba in giving the liquid shehakol. The Rosh considers ha’etz possible if the fruit flavor was transferred. Rashba distinguishes vegetables chiefly eaten cooked from fruit chiefly eaten raw. Some allow ha’etz even on Rashba’s view for cooking liquid from dried fruit ordinarily requiring cooking, such as dried plums, apples, pears or raisins.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים ברשב״א שצריך שיהיה נטוע מלכתחילה לבישול, וייבוש פרי שניטע לאכילה חיה אינו משנה. לכן במרק פירות אף מיובשים פוסק המחבר שהכל מספק, שהרי זו מועילה אף לרא״ש בדיעבד.**
+- **EN** — **Some read Rashba as requiring produce originally planted for cooking. Drying fruit planted to be eaten raw does not qualify on that reading. The author rules shehakol even for dried-fruit broth because of the doubt, since that blessing also suffices after the fact for Rosh.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מברכים האדמה על מי שלק רק כשדרך הירק בבישול ובישל לשתות את מימיו, ודרך לשתותם. לפיכך למחבר למעשה שהכל במי בישול רגילים, והאדמה במי ירק שבושל לשם המרק בלי טעם בשר או חלב, כגון ראסיל מסלק. ביצה או שתיים שאינן ניכרות אינן משנות, אבל ביצים רבות או בשר, חלב ושמנת הנותנים טעם מחייבים שהכל.**
+- **EN** — **For Rambam, vegetable cooking water takes ha’adamah only when that vegetable is normally cooked and was cooked for its broth, which is ordinarily drunk. In practice the author uses shehakol for ordinary cooking liquid and ha’adamah for vegetables cooked for broth without meat or dairy flavor, as in beet rassil. One or two eggs that are undetectable do not alter it. Abundant eggs or meat, milk or sour cream that add flavor make it shehakol.**
+
+## סעיף 37 / Se’if 37
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מביא ראיה לרמב״ם מכך שאניגרון ומי השלקות נזכרו כמשקה. רבינו יונה השווה מי שלקות לשכר שעורים והבדיל בכך שדרך לאכול פת במי שלקות. למחבר עצם ההשוואה מלמדת שבישלו מתחילה בשביל המים, כשכר.
+- **EN** — The author supports Rambam from the Talmud’s treatment of anigron and cooking water as drinks. Rabbeinu Yonah compares cooking water with barley beer, distinguishing the custom of eating bread with the cooking water. For the author, the comparison itself suggests cooking for the liquid from the outset, as with beer.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי כבישת כרוב ומלפפונים דומים למי בישול, שהירק ניטע לכך וטעמם כירק. לרא״ש ולרשב״א האדמה. לשיטת הרמב״ם כשהכבישה אינה בשביל המים בלבד, שהכל. במחמצת כרוב בלי תוספת מים המחבר מכשיר האדמה גם לרמב״ם, שהרוטב יוצא מגוף הכרוב. מי סלק חיים שאין דרך לשתותם בלי בישול, וקוואס פירות שאין טעם הפרי בו, בשהכל.**
+- **EN** — **Cabbage and cucumber brine resembles cooking liquid because the vegetables are grown for pickling and flavor the liquid. For Rosh and Rashba it takes ha’adamah. On Rambam’s reasoning it takes shehakol when the pickling was not solely for its liquid. The author permits ha’adamah even for Rambam on undiluted cabbage brine, which comes from the cabbage itself. Raw beet broth not normally drunk without cooking, and fruit kvass lacking the fruit’s taste, take shehakol.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שריית צימוקים ותאנים או בישולם, ברכתם הראשונה שהכל אף לרא״ש בדיעבד. באחרונה ספק בין בורא נפשות לרשב״א ובין מעין שלוש לרא״ש, ולכן יחפש תקנה. באין תקנה המחבר מכריע בורא נפשות, שרבים מן הראשונים כרשב״א.**
+- **EN** — **Water in which raisins or figs were soaked or cooked takes shehakol, which suffices even for Rosh after the fact. Its after-blessing is disputed between Borei Nefashot for Rashba and me’ein shalosh for Rosh, so avoid relying on a doubtful blessing. When no workaround is available, the author rules Borei Nefashot because several early authorities support Rashba.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצאת מהספק ישתה מי השרייה בסעודת פת, או יאכל פרי משבעת המינים וישתה גם מים ויברך מעין שלוש ובורא נפשות בכל סדר. משך יין מן הצימוקים, מברך הגפן ומעין שלוש בראוי ליין. לבית יוסף צריך צימוקים שבלחיצה מוציאים לחלוחית דבש, ובמנהג המקומי דן המחבר בסעיף טז.**
+- **EN** — **To avoid the doubt, drink the soaking liquid during a bread meal, or eat a fruit of the seven species and also drink water, then say me’ein shalosh and Borei Nefashot in either order. Wine drawn away from the raisins takes hagafen and me’ein shalosh if it qualifies as wine. For the Beit Yosef the raisins must yield some syrup when pressed. The author addresses local practice in se’if 16.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לט״ז אחר שלושה ימים היין נידון כיין אף כשהצימוקים עדיין מעורבים. המגן אברהם מפרש שדי שמשך לכוס את המים לבדם, אף שבכלי המקור הצימוקים נשארו מעורבים.
+- **EN** — For the Taz, after three days the liquid counts as wine even while mixed with raisins. The Magen Avraham reads the Beit Yosef as requiring only that the serving cup contain liquid drawn without raisins, even if raisins remain mixed in the source vessel.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתה מי תאנים ואכל תאנים, מעין שלוש על התאנים פוטרת את המים לרא״ש בלבד. לצאת גם לרשב״א ישתה מים או יאכל דבר שברכתו האחרונה בורא נפשות, ויברך שתי הברכות.**
+- **EN** — **If one drank fig liquid and ate figs, me’ein shalosh on the figs covers the liquid for Rosh alone. To satisfy Rashba as well, also drink water or eat a Borei Nefashot food and say both after-blessings.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרי שטוב חי ומבושל, כגון תפוח ואגס, נשאר בהעץ אף בכבישה טובה. מה שעיקרו חי ומפסיד טעמו בבישול, חי בהעץ ומבושל בהאדמה, ובכבישה כפי טעמו. מה שדרכו מבושל בלבד, חי בשהכל, ומבושל או כבוש כדרכו בהעץ.**
+- **EN** — **Fruit good raw or cooked, such as apples and pears, retains ha’etz, including when pickled to good effect. Fruit principally eaten raw that suffers from cooking takes ha’etz raw and ha’adamah cooked. If pickled, judge the result by taste. Fruit normally eaten only after cooking takes shehakol raw and ha’etz when cooked or appropriately pickled.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אגוז בוגר המטוגן בדבש, העץ, מפני שהיה ראוי חי והאגוז עיקר אף שהדבש משביחו. אגוז רך או ירוק שאינו ראוי חי ומבושל בדבש, שהכל, שהדבש מכשירו ואין רגילים לנטוע על דעת אכילה זו. יש אומרים שאגוז רך וירוק הם אותו מין.**
+- **EN** — **A mature nut fried in honey retains ha’etz because it was edible raw and remains primary even though honey improves it. A soft or green nut inedible raw and cooked in honey takes shehakol, because honey makes it edible and the tree is not planted for this use. Some take the soft and green examples to be the same.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכר קנים נחלקו. לתוספות, לרא״ש ולטור העץ, שעיקר גידולו לדבש. לרבינו יונה ולבה״ג האדמה, וכן במוצץ קנים לדעת הגאונים. לרמב״ם הסוכר שהכל, שהקנה אינו פרי והדבש נסחט ונתבשל. למעשה פוסק הבית יוסף שהכל, שמועיל לכל הדעות.**
+- **EN** — **Cane sugar is disputed. Tosafot, Rosh and Tur say ha’etz because the cane is grown for its sweetness. Rabbeinu Yonah and Behag say ha’adamah, which the Geonim also assign to sucking the canes. Rambam says shehakol for sugar because the cane is not fruit and the syrup was pressed and boiled. In practice the Beit Yosef says shehakol, which suffices on all views.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פלפל, זנגביל יבש, ציפורן ותבלינים הדומים להם שאין דרך לאוכלם לבדם, אינם טעונים ברכה כשאוכלם כך. אגוז מוסקט נאכל גם בפני עצמו וברכתו העץ. הכניסו לשכר לתרופה, מברך העץ כשהמוסקט עיקר כוונתו, ושהכל כשהשכר עיקר משום צמא. קינמון יבש שטעמו ראוי לבדו האדמה, וכן פלפל וזנגביל לחים, שאכילתם לחים אינה עיקר הנטיעה.**
+- **EN** — **Dried pepper, ginger, cloves and similar spices not normally eaten alone need no blessing if eaten by themselves. Nutmeg can be eaten alone and takes ha’etz. If put in beer for a remedy, say ha’etz when the nutmeg is primary and shehakol when thirst makes the beer primary. Dry cinnamon with a palatable taste alone takes ha’adamah, as do fresh pepper and ginger because the crop is mainly intended for drying.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יודע שהוא עיקר פרי העץ, מברך העץ. חלק אחר או ספק אם הוא עיקר הפרי, האדמה. אינו יודע כלל מהו, שהכל. מי שלא למד ילמד דיני ברכות מפי חכם.
+- **EN** — For a known principal tree fruit, say ha’etz. An ancillary part or one of uncertain status takes ha’adamah. If the food itself is unknown, say shehakol. Someone unfamiliar with the law should learn the blessings from a scholar.
