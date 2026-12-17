@@ -20987,3 +20987,78 @@
 
 - **HE** — לראב״ד כזית מן התורה, ולכן אינם מוציאים גדולים, והגדול שאינו בקי חוזר על דבריהם ומברך בעצמו. המחבר אינו מחייב חינוך בנות לברכה זו.
 - **EN** — For Raavad an olive’s bulk is a biblical quantity, so they cannot discharge adult men. An adult unable to recite independently repeats the text after them. The author does not apply the training duty here to daughters.
+
+# Orach Chaim — סימן 187
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שלוש הברכות הראשונות נלמדות מן התורה: ״וברכת״ להזן, ״את ה׳ אלקיך״ לזימון, ״על הארץ״ לברכת הארץ, ו״הטובה״ לבונה ירושלים. משה, יהושע, דוד ושלמה סידרו נוסחי הברכות. הטוב והמטיב תיקנו ביבנה.
+- **EN** — The first three blessings are derived from Scripture. “You shall bless” refers to Hazan, “Hashem” in the following phrase to zimmun, “for the land” to the blessing for the land, and “the good” to the rebuilding of Jerusalem. Moses, Joshua, David and Solomon arranged their texts. Hatov Vehameitiv was instituted at Yavneh.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת הזן פותחת וחותמת בברוך, שהיא ברכה ארוכה של שבח ובקשה. אין מוסיפים ״עמנו״ ל״כי לעולם חסדו״, שחסדו לכל חי. אין מקדימים ״ברוך משביע לרעבים״, ״ברוך משקה לצמאים״ או ״ברוך הוא וברוך שמו״. שינוי נוסח אינו ראוי אף כשיצא.**
+- **EN** — **Hazan opens and closes with barukh because it is a long blessing with praise and petition. Do not add imanu to ki le’olam chasdo, since Hashem’s kindness extends to all living creatures. Do not prefix barukh masbia lare’evim, barukh mashkeh latzme’im or barukh Hu uvarukh shemo. Altering the text is improper even when the obligation is fulfilled.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בנוסח ספרד מוסיפים ״כאמור פותח את ידיך״ לפני החתימה. הכלבו מקשה מה צורך בראיה מדוד לדברי משה. המחבר מסביר שהפסוק מפרש שכל בעל חי הוכן בטבעו לשבוע ברצון ממזונותיו.
+- **EN** — The Sephardic text adds “As it says, You open Your hand” before the conclusion. Kol Bo questions the need to support Moses’ blessing with David’s verse. The author reads the verse as explaining that every creature’s nature is fitted to find satisfaction in its own food.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — נאמר ״בחן ובחסד וברחמים״, או ״בחן בחסד וברחמים״. יש משמיטים ״הוא״ מ״הוא נותן לחם לכל בשר״. המחבר מעדיף לקיימו, שה׳ זן את הכול, לזה בשפע, לזה בפרנסה בנקל ולזה ברחמים, וגם מזין את שאר הברואים.
+- **EN** — The variants “with grace, with kindness and with mercy” differ in a conjunction only. Some omit “He” from “He gives bread to all flesh.” The author prefers keeping it because the same Hashem feeds all, some with abundance, some with an easy livelihood and some with mercy, and also sustains other creatures.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עדיף ״לא חָסַר לנו ואל יֶחְסַר לנו״, ויש גורסים ״לא חִסַּר לנו ואל יְחַסֵּר לנו״. יש אומרים ״כי הוא אל זן״ ויש ״כי הוא זן״. ״זן ומפרנס לכֹל ומטיב לכֹל״ בחולם, ו״מכין מזון לכָל בריותיו״ בקמץ. עדיף ״ובטובו הגדול תמיד״ בלי ״עמנו״. ב״בִרְיותיו״ יש גם נוסח בבי״ת שווא ורי״ש חיריק.**
+- **EN** — **The preferred reading is lo chasar lanu ve’al yechsar lanu, and another reading uses lo chiser and ve’al yechaser. Some say ki Hu El zan and others ki Hu zan. Pronounce lakol with cholam when independent, and lechol with kamatz before beriyotav. Prefer uvetuvo hagadol tamid without imanu because the goodness extends to all. Beriyotav has another vocalization with sheva under bet and chirik under resh.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״זן״ במאכל, ו״מפרנס״ גם בשאר צרכים.
+- **EN** — Zan concerns food and mefarnes includes other needs.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולבית יוסף לשון ״בריך רחמנא מלכא דעלמא מאריה דהאי פיתא״ יכולה לפטור את ברכת הזן בדיעבד. המחבר מצריך ״דעלמא״ להבאת מלכות העולם, ומציע בדעת הטור שאולי די במלכא. לרשב״א צריך פתיחה וחתימה בברוך אף בלשון ארמית, וכן עניין שלא חסר ולא יחסר מזון.**
+- **EN** — **For the Tur and Beit Yosef, the Aramaic formula “Blessed is the Merciful One, King of the world, Master of this bread” can fulfill Hazan after the fact. The author requires “of the world” to express kingship over the world, while suggesting the Tur might accept “King” alone. Rashba requires opening and closing with “Blessed” even in Aramaic and retaining the theme of food never lacking.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכת הארץ אינה פותחת בברוך מפני שסמוכה להזָן. מהר״ם מרוטנבורג אמר ״נודך ה׳ אלקינו״, והמנהג לומר ״נודה לך״ כלשון הפסוק.**
+- **EN** — **The blessing for the land does not open with barukh because it follows Hazan. Maharam of Rothenburg said “Nodecha Hashem Elokeinu.” The custom is “Nodeh lecha,” following the verse.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מזכירים ״ברית ותורה״ סמוך ל״ארץ חמדה טובה ורחבה״. לרא״ש די בהזכרתן ב״על בריתך״ ו״על תורתך״, וכן נוהגים. השמיט ברית או תורה, חוזר. הרמ״א פוטר נשים ועבדים מהזכרתן. נשים אינן מדלגות במנהג, ולמחבר אינן חייבות אך רשאיות לאומרן עבור כלל ישראל.**
+- **EN** — **Rambam mentions covenant and Torah immediately after “a desirable, good and spacious land.” For the Rosh, the later mentions in “for Your covenant” and “for Your Torah” suffice, which is the custom. If either was omitted, repeat. The Rema exempts women and bondservants from these mentions. Women customarily retain them. For the author they are permitted to say them on behalf of all Israel despite their exemption.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בברכת הארץ צריך הודאה בתחילה ובסוף, והמשמיט חוזר. עדיף ״אנחנו מודים לך״ מ״אנו״, ויאמר ״בפי כל חי״ ולא ״בפה כל חי״, ו״שָאתה״ בקמץ גדול. בחנוכה ופורים אומר על הנסים לפני ״ועל הכל״. השמיט אינו חוזר, ויכול לומר בבקשת הרחמן ״יעשה לנו נסים ונפלאות כמו שעשית לאבותינו״.**
+- **EN** — **The blessing for the land requires thanksgiving at the beginning and end. If either is omitted, repeat. Prefer anachnu modim lach to anu, say befi kol chai instead of befeh kol chai, and pronounce sha’atah with a full kamatz. On Chanukah and Purim say Al Hanissim before Ve’al Hakol. If omitted, do not repeat, but one can ask in Harachaman for miracles and wonders like those done for our ancestors.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מפרשים ״בכל עת״ ברבע יום של שש שעות, והמחבר מציע עונה של שתים עשרה שעות, או עתות חום וקור.
+- **EN** — Some take et to mean one of the four six-hour periods of the day and night. The author suggests a twelve-hour period or the seasons of heat and cold.
