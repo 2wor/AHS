@@ -22254,3 +22254,66 @@
 
 - **HE** — יודע שהוא עיקר פרי העץ, מברך העץ. חלק אחר או ספק אם הוא עיקר הפרי, האדמה. אינו יודע כלל מהו, שהכל. מי שלא למד ילמד דיני ברכות מפי חכם.
 - **EN** — For a known principal tree fruit, say ha’etz. An ancillary part or one of uncertain status takes ha’adamah. If the food itself is unknown, say shehakol. Someone unfamiliar with the law should learn the blessings from a scholar.
+
+# Orach Chaim — סימן 203
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על פרי הקרקע מברך בורא פרי האדמה. למחבר אם אמר ״בורא פרי הארץ״ לא יצא. ״אדמה״ היא הקרקע, ו״ארץ״ הארץ או המדינה. בביכורים ״פרי האדמה״ כולל גם פרי עץ, ולכן האדמה על פרי עץ מועילה בדיעבד. במעין שלוש ״על הארץ״ מכוון לארץ ישראל.**
+- **EN** — **Produce from the ground takes borei peri ha’adamah. For the author, borei peri ha’aretz does not suffice. Adamah refers to the soil and eretz to the land or country. In the first-fruits passage, “produce of the soil” includes tree fruit, so ha’adamah on tree fruit suffices after the fact. In me’ein shalosh, “for the land” means the Land of Israel.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילן גמור אף קטן ברכתו העץ. דבר שזורעים כל שנה ברכתו האדמה. בפירות בר או שיחים שספק אם דינם כעץ, כגון מיני גרגרים, מברך האדמה.**
+- **EN** — **Fruit of a true tree takes ha’etz even if the tree is small. Annually sown plants take ha’adamah. Use ha’adamah where the tree status of wild fruit or shrub fruit such as berries is doubtful.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולגאונים, העץ כשענף שהוציא פרי נשאר ויכול להוציא שוב. אם כל הענפים והעלים כולים בחורף והצמח חוזר מן השורש, האדמה אף שהשורש מתקיים.**
+- **EN** — **For Rashi and the Geonim, ha’etz applies when the fruit-bearing branch survives and can bear again. If all branches and leaves die back in winter and the plant regrows from the root, say ha’adamah even though the root persists.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על גרגרי בר שהענפים שלהם כולים בחורף מברך האדמה אף אם השורש או שיח קטן מתקיימים. המגן אברהם מברך העץ על השחורים, והמחבר חולק לפי רש״י והגאונים. הוא מציע שלרי״ף ולרמב״ם צריך אילן גמור, שקנה שם אילן לכלאים אינו בהכרח עץ לעניין ברכה.**
+- **EN** — **Wild berries whose branches die in winter take ha’adamah even if the root or a small shrub survives. The Magen Avraham gives black berries ha’etz, which the author disputes under Rashi and the Geonim. He suggests that Rif and Rambam require a true tree, since tree status for mixed planting does not necessarily govern blessings.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרגרי הבר המקומיים, שחורים ואדומים, מתוקים וחמוצים, בהאדמה. קאלינעס שאין אוכלין ורק מוצצים את מיצם, שהכל. וויינפערלאך, סמאראדינעש, אגרעסין ומאליענעס, שענפיהם מתקיימים בחורף, בהעץ, וכן מנהג המחבר במאליענעס. ראבינעס הניתנים למשקה ואינם ראויים בדרך כלל, האוכלם וטועם בהם יברך שהכל.**
+- **EN** — **Local wild berries, black or red and sweet or sour, take ha’adamah. Kalines that are not eaten and are only sucked for juice take shehakol. Weinperlach, smorodines, agresin and malienes, whose branches survive winter, take ha’etz. The author follows this for malienes. Ravines usually used in drinks and otherwise unfit take shehakol if actually eaten and enjoyed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מאזינוש, ברומבער וערפערט הובאו בדין העץ, והמחבר לא זיהה אותם במקומו.
+- **EN** — Mazinosh, bromber and erpert are listed under ha’etz, though the author did not identify them locally.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות אילן סרק גרועים ברכתם שהכל. אם טובים, כגון אגוזי יער קטנים הראויים לאכילה, מברך העץ. בני אסא שנתבשלו ונעשו ראויים עדיין בשהכל לדעה ראשונה, והמחבר מסביר את ברכת העץ המובאת בשם האר״י כשהם טובים ממש.**
+- **EN** — **Poor fruits from trees not tended for food take shehakol. If good to eat, as with small edible forest nuts, they take ha’etz. Myrtle berries made edible by cooking still take shehakol under the first view. The author explains the Ari’s reported ha’etz as applying when they are genuinely good.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זנגביל ממותק ברטיבותו, ואף יבש שהוכשר במרקחת לדברי המחבר, בהאדמה, שהזנגביל עיקר. כך זנגביל צלוי שאוכל לרפואה וראוי לאכילה. בתבלין המשמש לטעם בלבד אפשר שהכל כשהוא נאכל. פלפלין הראויים במרקחת בהאדמה, והמחבר לא ראה שימוש כזה במקומו. תבלינים טחונים בסוכר, אם התבלין עיקר מברך את ברכתו.**
+- **EN** — **Ginger preserved while fresh takes ha’adamah, as does dried ginger made edible in a preserve on the author’s view, because the ginger is primary. Roasted ginger eaten as a remedy takes the same blessing if edible. A spice used only for flavor may take shehakol when eaten. Peppers that become edible in a preserve take ha’adamah, though the author did not know this practice locally. Ground spices mixed with sugar take the spice’s own blessing when it is primary.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צנון, בצלים, שום, ריבין וסלטא הראויים חיים בהאדמה. ברוסקא שדרכה בבישול, ולמחבר גם מערין, באכילה חיה בשהכל. תמכא עם בשר או דגים טפילה להם, ואם אוכלה לבדה ונהנה מברך שהכל. צנון מטוגן בדבש בהאדמה אף עם אגוזים כשהצנון עיקר. כשהאגוזים רוב, העץ. כן בתערובת פרי עץ ואדמה המטוגנת בדבש הולכים אחר הרוב. שומשמין בדבש בהאדמה.**
+- **EN** — **Edible raw radish, onions, garlic, ribin and salad greens take ha’adamah. Bruska, normally cooked, and for the author merin too, take shehakol if eaten raw. Horseradish with meat or fish is subordinate, and eaten alone with enjoyment takes shehakol. Radish fried in honey takes ha’adamah even with nuts if radish is primary. If nuts predominate, say ha’etz. The same majority rule applies to mixtures of tree and ground produce fried in honey. Sesame in honey takes ha’adamah.**

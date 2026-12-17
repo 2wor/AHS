@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 203
+- **Target:** Orach Chaim, Siman 204
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–202 passed editorial and structural review, totaling 2272 se’ifim.
+- **Review status:** Simanim 1–203 passed editorial and structural review, totaling 2280 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 203 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 204 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -469,3 +469,5 @@ Siman 200 is complete. All 6 se’ifim passed Hebrew source, bilingual, and stru
 Siman 201 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked precedence, delegation, the host and guest, and the guest’s blessing. Next is Orach Chaim 202:1.
 
 Siman 202 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the general blessing rules and quantities, mixtures, wine, tree fruit and its parts, puree versus extracted liquid, cooking and brines, and sugar and spices. Next is Orach Chaim 203:1.
+
+Siman 203 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the distinction between tree and ground produce, persistent branches, doubtful berries, and vegetables and spices in common preparations. Next is Orach Chaim 204:1.
