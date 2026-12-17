@@ -18824,3 +18824,31 @@
 
 - **HE** — בשעת הקושי לא העמידו חכמים את שיעור הנטילה לעיכוב. חשש רוח רעה על הקרקע נאמר במים אחרונים.
 - **EN** — The Sages did not make complete coverage indispensable in this hardship. The concern about an evil spirit on water poured onto the ground concerns final washing.
+
+# Orach Chaim — סימן 163
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — התירו לאוכלי תרומה לכרוך ידיהם במפה ולאכול בלא נטילה, שזריזים הם שלא לגעת בפת. לא התירו לאוכלי חולין בטהרה. הרמב״ם מגביל איסור זה לשומרי טהרות ומתיר מפה בפת חולין רגילה.
+- **EN** — Terumah eaters were allowed to wrap their hands in a cloth and eat without washing because they take particular care not to touch the bread. People eating ordinary food in ritual purity were denied this allowance. Rambam limits the restriction to purity observers and allows wrapping the hands for ordinary bread.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך כשאר הראשונים אוסרים לאכול חולין במפה, חוץ מהולך בדרך שאין מים בתוך ארבעה מילין לפניו או מיל לאחוריו. היושב בבית צריך לילך ארבעה מילין, ושומר גינה או פרדס מיל. בספק אם ימצא מים במרחק האמור, או כשהולך בחבורה ומתיירא להישאר יחידי, סומך על הרמב״ם.**
+- **EN** — **The Tur and Shulchan Aruch follow the other early authorities in prohibiting a cloth for ordinary food, with an exception for a traveler without water within four mil ahead or one mil behind. Someone at home must travel four mil for water, and a garden or orchard keeper one mil. One may rely on Rambam if uncertain whether water exists within the relevant distance or if traveling with a party and afraid to remain alone.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכה המקשה ליטול אף מחוץ למקום המכה מתירה מפה. אם יד אחת בריאה, ייטול אותה ויכרוך את השנייה, בלא ברכה. יש לו רק מים פסולים, ייטול בלא ברכה. אכילה בכף או במזלג אינה פוטרת מנטילה, אף בדבר שטיבולו במשקה כשהוא חייב בה.
+- **EN** — A wound that makes it hard to wash even beyond the wound permits using a cloth. If one hand is healthy, wash it and wrap the other without a blessing. If only invalid water is available, wash without a blessing. Using a spoon or fork does not waive a washing obligation, including for dipped food when it requires washing.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המאכיל אחרים אינו נוטל אף שנוגע בפת. האוכל נוטל בברכה אף כשאחר נותן לתוך פיו או כשאוכל במזלג. אין להאכיל מי שלא נטל, משום לפני עור, ואף אם הפת שלו אין לקרבה אליו. אם ספק אם ייטול מותר לתת לו ולומר שייטול. אם אינו שומע, אין הנותן נושא בעוונו.**
+- **EN** — **A person feeding someone else need not wash even if touching the bread. The eater washes with a blessing even when fed directly or using a fork. Do not feed someone who has not washed, under the prohibition against placing a stumbling block before the blind. Do not even move that person’s own bread closer. If it is uncertain whether they will wash, one may give them bread and tell them to wash. If they disregard the instruction, the giver does not bear their wrongdoing.**
