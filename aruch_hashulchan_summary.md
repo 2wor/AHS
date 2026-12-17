@@ -23484,3 +23484,118 @@
 
 - **HE** — יש שכתבו שאם הזכיר את השם לבטלה, יחלוץ מנעליו, ישב על הקרקע בהכנעה ויבקש משלושה שיתירו לו.
 - **EN** — Some write that one who uttered Hashem’s name in vain should remove their shoes, sit humbly on the ground and ask three people to release them.
+
+# Orach Chaim — סימן 216
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — מברכים אף על ריח טוב, שנאמר ״כל הנשמה תהלל ה׳״. חכמים קראו לריח הנאת הנשמה מפני שהיא רוחנית לעומת אכילה ושתייה.
+- **EN** — A pleasant fragrance requires a blessing, as derived from “Let every soul praise Hashem.” The Sages call fragrance an enjoyment of the soul because its enjoyment is less bodily than that of eating and drinking.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור ליהנות מריח טוב בלי ברכה, ומברך קודם שמריח. אם כבר הריח, יברך ויריח שוב. אין ברכה אחרונה על ריח, שאין בו שיעור אכילה או שתייה.**
+- **EN** — **Bless before enjoying a pleasant fragrance. If one has already smelled it, say the blessing and smell it again. Fragrance has no after-blessing because there is no applicable food or drink measure.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באו יחד מאכל או משקה וריח, האכילה והשתייה קודמות. הביאו יין ושמן ריחני, אוחז היין בימינו ומברך עליו ואחר כך נוטל את השמן בימינו ומברך. אין שהחיינו על ריח, שהנאתו מועטת והוא מתקיים משנה לשנה.**
+- **EN** — **If food or drink and a fragrance arrive together, the food or drink comes first. For wine and fragrant oil, hold the wine in the right hand and bless it first, then hold the oil in the right hand and bless it. Fragrance takes no Shehecheyanu because its enjoyment is slight and it lasts from year to year.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין ברכה על רחיצה, סיכה, זמר ערב או הנאת אור הנר בעלמא, שההנאה אינה נכנסת לגוף. הריח נכנס ומשפיע על הגוף אף שהנאתו רוחנית.
+- **EN** — There is no ordinary enjoyment blessing for bathing, anointing, pleasant music or enjoying candlelight, since that pleasure does not enter the body. Scent enters and affects the body although its enjoyment is less bodily.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים על עשן טבק בשאיפתו בפה או בנחיריים, שעיקר השימוש אינו לריח טוב. תוספת בושם לסלק את ריחו המר דינה כבושם הבא להעברת ריח רע.**
+- **EN** — **Tobacco smoke taken through the mouth or nostrils requires no fragrance blessing, since its main purpose is not the scent. Fragrance added to mask its harsh smell is treated like fragrance used to dispel a bad odor.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על ריח הבא מעץ או ממין עץ מברך בורא עצי בשמים, מעשב בורא עשבי בשמים, ומפרי מאכל הנותן ריח כמו אתרוג או תפוח, הנותן ריח טוב בפירות. על ריח שאינו מהם, כגון מור מן החי, בורא מיני בשמים. מיני בשמים מועילה לכולם בדיעבד ונאמרת בספק, ולכך מברכים אותה במוצאי שבת. החליף בין עצי, עשבי וברכת פירות, לא יצא וחוזר לברך.**
+- **EN** — **For fragrance from wood or a woody plant say Borei Atzei Vesamim, for an herb Borei Isvei Vesamim, and for an edible fruit such as an etrog or fragrant apple, Hanoten Rei’ach Tov Bapeirot. For any other source, such as animal musk, say Borei Minei Vesamim. Minei Vesamim covers all categories after the fact and is used when in doubt, so it is customary on Saturday night. Substituting one of the specific blessings for another does not fulfill the obligation, and one blesses again.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על פרי מברך ברכת ריח כשנטלו להריח, לבדו או עם כוונת אכילה. נטלו לאכילה בלבד, אינו מברך על ריח העולה מאליו. בדבר העשוי לריח משמעות הפוסקים שמברך אף כשנטלו להעבירו בלבד. המחבר מסתפק ומציע שאם יכול להימנע מלטלטלו מברך, ואם הטלטול נחוץ ואינו מתכוון לריח, אינו מברך.**
+- **EN** — **A fruit takes a fragrance blessing when picked up to smell, whether for fragrance alone or also to eat. If picked up only to eat, no fragrance blessing is said for the incidental scent. The authorities imply that something designated for scent takes a blessing even when picked up just to move it. The author questions this and proposes blessing if one could leave it in place, but omitting the blessing if moving it is necessary and one does not seek the scent.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטל פרי לאכול ולהריח, יש מקדימים ברכת אכילה. עיקר לדעת המחבר להקדים את הריח, שבא מיד. לפרי הראוי לאכילה רק בתערובת עדיין ברכת הנותן ריח טוב בפירות.**
+- **EN** — **When picking up a fruit to eat and smell, some say the food blessing first. The author favors the fragrance blessing first, since the scent comes immediately. A fruit edible only in a mixture still takes Hanoten Rei’ach Tov Bapeirot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באתרוג המצווה בסוכות נחלקו אם הוקצה גם מריח או רק מאכילה. נכון שלא להריח בו, ואם מריח אינו מברך מספק.
+- **EN** — Authorities dispute whether the mitzvah etrog on Sukkot is set aside from use for fragrance or only from eating. It is proper to avoid smelling it, and if one does, omit the blessing because of the doubt.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על אגוז מוסקט, קניל״א הנקראת צימרינ״ג וציפורן, ושאר בשמים שעיקרם לאכילה אף שצריכים הכנה, מברך הנותן ריח טוב בפירות. על ורד, מי ורדים, קנמון הנקרא עץ אינדי״א, לבונה ומסטיק שרף וכיוצא בהם שעיקרם לריח, מברך בורא עצי בשמים אף אם אפשר לאכלם במרקחת. קלח קשה בכלל עץ.**
+- **EN** — **Nutmeg, kanela called tsimering, cloves and other spices mainly used as food take Hanoten Rei’ach Tov Bapeirot even if they need preparation. Roses, rose water, the cinnamon identified as Indian wood, frankincense, mastic resin and similar woody fragrances mainly used for scent take Borei Atzei Vesamim even if edible when prepared as preserves. A woody stalk belongs to Atzei.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על שמן אפרסמון מארץ ישראל מברך בורא שמן ערב, לכבוד הארץ. שמן זית שריחו נודף לאחר כתישה או טחינה, עצי בשמים. שמן שאינו מעץ וריחו מעצמו, מיני בשמים. כל זמן שהבושם בשמן, מברך עצי או עשבי לפי הבושם, ובתערובת של שניהם מיני בשמים.**
+- **EN** — **Balsam oil from the Land of Israel takes Borei Shemen Arev in honor of the Land. Olive oil made fragrant by pounding or grinding takes Atzei Vesamim. Oil from a non-woody source with its own fragrance takes Minei Vesamim. While the fragrant material remains in the oil, say Atzei or Isvei according to the material, or Minei if both are present.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סינן את הבושם מן השמן, יש אומרים בורא שמן ערב ויש אומרים שאין מברכים על ריח שקלט ממקור שאינו בו. נכון להימנע מלהריח, ואם הריח אינו מברך מספק. לב״ח מברך מיני בשמים, שהשמן קלט מעיקר הבושם ואינו ככלי מוגמר.
+- **EN** — If the fragrant material has been strained out of the oil, some say Borei Shemen Arev, while others omit the blessing because the source of the absorbed scent is gone. Preferably avoid smelling it. If one has smelled it, omit the blessing because of the doubt. Bach says Minei Vesamim because the oil absorbed the fragrance from its source, unlike a scented vessel.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף סימלק וחילפי דימא, שבולת נרד, ברכתם עצי בשמים, וסיגלי המזוהות כסיגליות, עשבי בשמים. סימלק זוהה כרוזמרין, יסמין או עשב בעל שלוש שורות של שלושה עלים. בנרגיס המזוהה כחבצלת או ליריי״א, בגינה עצי ובשדה עשבי, שבגינה משקים ושומרים את הגבעול גם כשמתייבש. המחבר מציין שאין מכירים את המינים הללו. ״עִשְׂבֵי״ בחיריק, שווא וצירי.**
+- **EN** — **For Beit Yosef, simlak and chilfei de-yama take Atzei Vesamim. He identifies chilfei de-yama as spikenard, and gives Isvei Vesamim for siglei, identified as violets. Simlak has been identified as rosemary, jasmine or an herb with three rows of three leaves. Nargis, identified as a lily or liryia, takes Atzei if grown in a garden and Isvei if grown in the field, because gardeners water and preserve even a dried stalk. The author says these plants were unfamiliar locally. Pronounce the word isvei with chirik, sheva and tzeirei.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היו לפניו עצי, עשבי ושאר מיני בשמים, מברך לכל מין ברכתו בסדר עצי, עשבי, מיני. מן הטור נראה שיכול לכלול הכול במיני בשמים, שהריחות באים כאחד. המחבר מפרש שכך כוונת הרמ״א להתיר לכתחילה.**
+- **EN** — **When woody, herbal and other fragrances are present, say their blessings in the order Atzei, Isvei, Minei. Tur appears to allow saying Minei alone because the fragrances reach one together. The author reads Rema as permitting this even initially.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הביאו הדס ושמן להריח וברכותיהם שוות, לרי״ף ורמב״ם מברך על ההדס ופוטר את השמן, ולרש״י ותוספות מברך על השמן ופוטר את ההדס. ברכותיהם שונות, נוטל הדס בימינו ומברך עצי תחילה מפני חשיבות הברכה.**
+- **EN** — **If myrtle and fragrant oil have the same blessing, Rif and Rambam put myrtle first and its blessing covers the oil. For Rashi and Tosafot, the oil’s blessing covers the myrtle. If their blessings differ, hold the myrtle in the right hand and say Atzei first because it is the more specific blessing.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוגמר מברך משעלה עשנו קודם שהגיע אליו הריח, ולא קודם עליית העשן, שתהא הברכה סמוכה להנאה. ברכתו עצי, עשבי או מיני לפי החומר הנשרף. על כדורי מוגמר של רוקחים שמדליקים לריח מברך מיני בשמים. אם נעשו להעברת ריח רע אינו מברך.**
+- **EN** — **Bless burning incense once its smoke rises and before the scent reaches one. Do not bless before smoke rises, so the blessing immediately precedes enjoyment. Say Atzei, Isvei or Minei according to what is burned. Apothecaries’ incense pellets lit for fragrance take Minei Vesamim. If used to dispel a bad odor, omit the blessing.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נחלקו על המריח בפת חמה אם מברך שנתן ריח טוב בפת, ולכן לא יריח לשם כך. המחבר לא שמע מנהג לברך, וריחות תבשילים חמים שלא נועדו להנאת הריח אינם טעונים ברכה. המריח לשם ריח בקליפות פרי ריחניות כגון תפוז, מברך הנותן ריח טוב בפירות.**
+- **EN** — **Rema cites a dispute about saying Shenatan Rei’ach Tov Bapat over hot bread and advises against smelling it for that purpose. The author never heard of a custom to bless it. Hot dishes whose aroma is not sought for its own sake require no fragrance blessing. Deliberately smelling fragrant fruit peels, such as orange peel, takes Hanoten Rei’ach Tov Bapeirot.**
