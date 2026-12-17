@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 236
+- **Target:** Orach Chaim, Siman 237
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–235 passed editorial and structural review, totaling 2605 se’ifim.
+- **Review status:** Simanim 1–236 passed editorial and structural review, totaling 2619 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 236 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 237 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -537,3 +537,5 @@ Siman 233 is complete. All 15 se’ifim passed Hebrew source, bilingual, and str
 Siman 234 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked introductory readings, time pressure, required versus voluntary prayer, the makeup Amidah and Kaddish. Next is Orach Chaim 235:1.
 
 Siman 235 is complete. All 19 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled early congregational Maariv with nighttime Shema, meals and interruption, and deadlines and unavoidable delay. Next is Orach Chaim 236:1.
+
+Siman 236 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the text and order of the Shema blessings, redemption and Amidah, communal timing, and customs around the interposed verses. Next is Orach Chaim 237:1.

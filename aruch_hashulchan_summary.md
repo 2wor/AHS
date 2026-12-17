@@ -24896,3 +24896,113 @@
 
 - **HE** — **אחרי עלות השחר אין יוצאים בשמע של ערבית, חוץ מאונס כגון חולי או שכרות שלא מרצון. לט״ז המתחיל לשתות אחרי זמן שמע כדי להשתכר נחשב פושע, ויש מפקפק. אם שתה בלי כוונה להשתכר ונשתכר, נחשב אנוס אף שהתחיל אחרי הזמן. הקורא אז אומר המעריב ערבים, אהבת עולם ואמת ואמונה עד גאל ישראל, ומתפלל עמידה, אבל אינו אומר השכיבנו שאינו זמן שכיבה.**
 - **EN** — **After dawn, evening Shema does not suffice except if one was prevented, for example by illness or unintended intoxication. Taz treats someone who began drinking to become intoxicated after Shema time as negligent, a ruling some question. One who did not intend intoxication and became intoxicated is considered prevented even if the drinking began after the time. In that case say Hama’ariv Aravim, Ahavat Olam and Emet Ve’emunah through Ga’al Yisrael and pray the Amidah. Omit Hashkiveinu because it is no longer bedtime.**
+
+# Orach Chaim — סימן 236
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בשחרית שתי ברכות לפני שמע ואחת לאחריה. בערבית שתיים לפניה ושתיים לאחריה, שנוספה השכיבנו. בירושלמי דרשו את שבע הברכות מ״שבע ביום הללתיך״. הברכות נתקנו בפני עצמן ונסמכו לשמע, שיש בה קבלת מלכות שמים ועול מצוות.
+- **EN** — Morning Shema has two blessings before it and one after. Evening Shema has two before and two after, including Hashkiveinu. The Yerushalmi associates the seven blessings with “Seven times a day I praise You.” The blessings were instituted independently and placed around Shema, which accepts Hashem’s kingship and the mitzvot.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעריב ערבים ברכה ארוכה הפותחת וחותמת בברוך. מזכירים בה יום ולילה ב״גולל אור מפני חושך וחושך מפני אור״, כשם שמזכירים חושך ביוצר אור, להורות שבורא אחד בראם. מפסיקים בין ״כרצונו״ שבסוף תיאור סדר הכוכבים ובין ״בורא יום ולילה״.**
+- **EN** — **Hama’ariv Aravim is a long blessing that opens and closes with Baruch. It mentions day and night in “Rolling away light before darkness and darkness before light,” as Yotzer Or mentions darkness, to affirm that one Creator made both. Pause after “according to His will,” which ends the description of the stars’ arrangement, before “Creator of day and night.”**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר ״גולל״ בכך שעל כדור הארץ האור והחושך מתחלפים תמיד ממקום למקום, ו״ה׳ צבאות שמו״ מייחס את סדרם לה׳.
+- **EN** — The author explains “rolling away” by the constant succession of light and darkness from place to place on the globe. “Hashem of Hosts is His name” attributes that order to Hashem.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — האשכנזים מוסיפים לפני החתימה ״אל חי וקיים תמיד ימלוך עלינו לעולם ועד״. הרא״ש מבאר שזו מעין החתימה: כשמלכות ה׳ תתגלה, יאיר גם לעת ערב. המחבר מקשר זאת לאמונת הגאולה בגלות הדומה ללילה.
+- **EN** — Ashkenazim add “May the living and enduring Almighty always reign over us forever” before the conclusion. Rosh connects this with the blessing’s theme because when Hashem’s kingship is manifest, even evening will be light. The author links it to faith in redemption during the night of exile.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה שנייה בערבית אהבת עולם, גם למי שאומר אהבה רבה בשחרית. עיקר הנוסח ״ואהבתך אל תסיר״. ברכה זו והברכות שאחר שמע אינן פותחות בברוך, שהן סמוכות ושמע אינו הפסק. אמת ואמונה חותם גאל ישראל על העבר, ולא גואל ישראל שבעמידה. במערבית יום טוב נכון לחתום גאל ישראל כמנהג הרווח, ולא ״מלך צור ישראל וגואלו״.**
+- **EN** — **The second evening blessing is Ahavat Olam even in communities that say Ahavah Rabbah in the morning. Use “Ve’ahavatcha al tasir.” This blessing and those after Shema do not open with Baruch because they are adjacent and Shema does not break the series. Emet Ve’emunah ends Ga’al Yisrael, referring to past redemption, as distinct from Go’el Yisrael in the Amidah. In festival Maariv follow the widespread conclusion Ga’al Yisrael rather than “Melech Tzur Yisrael Vego’alo.”**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השכיבנו חותמת ״שומר את עמו ישראל לעד״ מפני שבלילה צריך שימור. אף שצריך לסמוך גאולה לתפילה בערבית, השכיבנו כגאולה ארוכה, כנגד תפילת ישראל במצרים שלא יבוא המשחית לבתיהם. קודם החתימה אומרים ״ושמור צאתנו״ מעין החתימה. הנוסח הספרדי ״כי אל שומרנו ומצילנו אתה״ מקביל יותר ללשון ההבטחה שבחתימה.**
+- **EN** — **Hashkiveinu concludes “Who guards His people Israel forever,” because the night requires protection. Although redemption must immediately precede the evening Amidah, Hashkiveinu extends the theme of redemption. It recalls Israel’s prayer in Egypt for the destroyer not to enter their homes. Before concluding, say “Guard our going out” to echo the close. The Sephardic “For You are the Almighty who guards and rescues us” more closely matches its assurance.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות, פסוקי ״ברוך ה׳ לעולם״ וחתימת יראו עינינו נתקנו להשהות את הציבור כדי שהמאחר יסיים ולא יצא לבדו. יש בפסוקים שמונה עשרה אזכרות כנגד ברכות העמידה. משנתקנו הם בכלל גאולה ארוכה.
+- **EN** — For Tosafot, the verses of Baruch Hashem Le’olam and their Yir’u Eineinu conclusion were instituted to keep the congregation there long enough for a slower worshipper to finish and avoid leaving alone. The verses have eighteen mentions of Hashem’s name corresponding to the Amidah’s blessings. Their institution makes them part of the extended redemption.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש, כשהיו בתי הכנסת בשדות חששו להישאר לעמידה, ותיקנו פסוקים, יראו עינינו וקדיש. המנהג נמשך גם כשהתפללו בבית הכנסת בלא חשש. לתלמידי רבינו יונה, הפסוקים שימשו סיום התפילה כשערבית היתה רשות, וכשקיבלוה כחובה קיבלוה עם הפסוקים ואינם הפסק.
+- **EN** — For Rosh, when synagogues stood in fields, people feared staying for the Amidah, so the verses, Yir’u Eineinu and Kaddish took its place. The custom persisted once the danger ceased. For Rabbeinu Yonah’s students, the verses ended the service when Maariv was optional and were retained as part of its accepted obligatory form, so they do not interrupt.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הטעמים מצטרפים: מפני שערבית היתה רשות ובתי הכנסת היו בשדות, רבים אמרו פסוקים ויראו עינינו במקום עמידה, ובינתיים יכלו אחרים לגמור תפילתם. משנקבע המנהג, הפסוקים והברכה שעניינם גאולה הם כגאולה ארוכה. הקדיש מכוון לגאולה העתידה, ולכן גם הספרדים שאינם אומרים פסוקים אלו אומרים קדיש לפני העמידה.
+- **EN** — For the author, the reasons work together. Since Maariv was optional and synagogues were in fields, many recited the verses and Yir’u Eineinu in place of the Amidah, during which others could finish praying. Once established, these redemption-themed verses and their blessing count as extended redemption. Kaddish looks to future redemption, so Sephardim retain the Kaddish before the Amidah even without these verses.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת וביום טוב אין אומרים פסוקי ברוך ה׳ לעולם, שאין בהם שמונה עשרה ברכות ואף פחת החשש להתעכב, וגם משום טורח הציבור. קדיש נשאר משום גאולה. פסוקי ושמרו, וידבר משה, תקעו וכי ביום הזה, לשבת, יום טוב, ראש השנה ויום הכיפורים, מבוארים בסימן רס״ו.**
+- **EN** — **On Shabbat and festivals omit Baruch Hashem Le’olam. The Amidah then lacks eighteen blessings, there was less reason to fear staying, and the verses would burden the congregation. Kaddish remains because of its redemption theme. See Siman 266 on Veshamru, Vayedaber Moshe, Tik’u and Ki Vayom Hazeh for Shabbat, festivals, Rosh Hashanah and Yom Kippur respectively.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א משבח את העומדים בפסוקי ברוך ה׳ לעולם שנתקנו במקום העמידה. רבים מעדיפים לשבת עד חצי קדיש כדי שלא ייראה שיוצאים בהם ידי עמידה. למגן אברהם אם כבר התפלל עם הציבור ועתה קורא שמע וברכותיה, יכול לומר את הפסוקים מעומד.**
+- **EN** — **Rema praises standing for Baruch Hashem Le’olam because the verses were instituted in place of the Amidah. Many prefer to sit until half Kaddish to avoid implying that they fulfill the Amidah obligation with these verses. Magen Avraham allows standing if one has already prayed with the congregation and is now reciting Shema and its blessings.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסמיכים גאולה לעמידה בערבית אף בשבת ויום טוב. הרמב״ם מתיר מעריב של שבת או מוצאי שבת מבעוד יום וקורא שמע בזמנה. הראב״ד מצמצם לצורך שעה. המחבר מסביר שלרמב״ם חובת הסמיכה חלה משהגיע זמן שמע.**
+- **EN** — **At Maariv, join the redemption blessing to the Amidah even on Shabbat and festivals. Rambam permits the Shabbat or post-Shabbat Maariv before night and Shema at its proper time. Ra’avad limits this to special need. The author understands Rambam to require joining redemption to prayer only once Shema time has arrived.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ידבר בין שומר עמו ישראל לעד לבין העמידה, ולאומרים יראו עינינו בין המלך בכבודו לבין העמידה. הכרזת יעלה ויבוא, טל ומטר או על הנסים מותרת לצורך תפילה. דיני הפסק כמו בשחרית. למחבר בין פסוקי ברוך ה׳ לעולם דינו כבין הפרקים, ומיראו עינינו עד החתימה כאמצע הפרק.**
+- **EN** — **Do not speak between Shomer Amo Yisrael La’ad and the Amidah, or between Hamelech Bichvodo and the Amidah where Yir’u Eineinu is said. Announcing Ya’aleh Veyavo, Tal Umatar or Al Hanissim is allowed because it serves the prayer. The usual rules of interruption are as at Shacharit. For the author, breaks between verses of Baruch Hashem Le’olam are like breaks between sections, while Yir’u Eineinu through its conclusion is like the middle of a section.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצא ציבור עומד להתחיל עמידה, יתפלל עמהם אפילו מבעוד יום, ואחר כך יקרא שמע בברכותיה. תפילת ציבור עדיפה מסמיכת גאולה. אם יספיק לקרוא שמע וברכותיה ולסמוך גאולה על ידי דילוג ברוך ה׳ לעולם ויראו עינינו, ידלג ולא ישלימם אחר כך.**
+- **EN** — **If the congregation is about to start the Amidah, join them even before night, then say Shema with its blessings. Congregational prayer takes priority over joining redemption to the Amidah. If omitting Baruch Hashem Le’olam and Yir’u Eineinu leaves enough time for Shema, its blessings and joining redemption to the communal Amidah, skip those passages and do not make them up.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בא בברכו ולא התפלל מנחה, יתפלל מנחה תחילה ואחר כך מעריב עמהם כשיגיעו לעמידה, ואז שמע וברכותיה. מנחה יחד עם עמידת מעריב של הציבור אינה נחשבת תפילה בציבור.
+- **EN** — If one arrives at Barechu without having prayed Minchah, pray Minchah first, join the congregation when it starts the Maariv Amidah, then say Shema with its blessings. Saying Minchah while the congregation says the Maariv Amidah does not count as congregational prayer.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף עונה אמן אחר ברכת עצמו בשומר עמו ישראל ולא בהמלך בכבודו. מנהג המחבר שאין עונים אחר ברכת עצמו חוץ מבונה ירושלים בברכת המזון. בחתימת המלך בכבודו עיקר לדעתו לחבר ״תמיד״ ל״ימלוך עלינו״, ויש אומרים למעלה.**
+- **EN** — **Beit Yosef answers Amen to one’s own blessing at Shomer Amo Yisrael and not at Hamelech Bichvodo. The author’s custom is to answer one’s own blessing only at Boneh Yerushalayim in Birkat Hamazon. At the end of Hamelech Bichvodo he connects tamid with the following yimloch aleinu, while some connect it with the preceding words.**
