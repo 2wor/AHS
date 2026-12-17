@@ -29279,3 +29279,120 @@
 
 - **HE** — המגן אברהם הביא מן הבה״ג שאומר אז גם ״ויכולו״. הפרי מגדים נסתפק בקדימת קידוש על היין לתפילה בציבור כשאי אפשר שניהם. המחבר מעדיף תפילה בציבור וקידוש על הפת.
 - **EN** — Magen Avraham cites Behag for reciting Vayechulu at that early Kiddush as well. Pri Megadim considers whether Kiddush over wine takes priority over communal prayer when both are impossible. The author prefers communal prayer and Kiddush over bread.
+
+# Orach Chaim — סימן 273
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קידוש הלילה והיום צריך להיות במקום הסעודה ובסמוך לה. שהייה או הליכה מועטת, כגון לחצר, אינה מעכבת. לא יפליג בזמן או בהליכה לשוק.**
+- **EN** — **Recite both Friday night and daytime Kiddush where the meal will be eaten and close to the meal. A short delay or walk, such as into the courtyard, is acceptable. Avoid a long interval or a long trip away.**
+
+### טעם הדין / Rationale
+
+- **HE** — דורשים ״וקראת לשבת ענג״ שבמקום קריאת השבת יהא עונג הסעודה. היין ושאר משקאות נקבעו לקידוש בסעודה, ששם שתייתם חשובה, ואף קידוש היום שאין בו הזכרת שבת הוא לכבודה. בהפסק גדול אין הסעודה ניכרת כקשורה לקידוש.
+- **EN** — The verse links declaring Shabbat with its enjoyment, so the meal belongs where Kiddush is recited. Wine and other beverages were instituted for Kiddush in connection with a meal, where drinking has significance. Even daytime Kiddush, which does not mention Shabbat, honors it. A long interruption obscures the connection to the meal.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפינה לפינה באותו חדר, אף טרקלין גדול, מותר לשנות גם בלא כוונה תחילה. כך גם מן הבית לסוכה כשאין חדר מפסיק. יש לסמוך למעשה על ראיית מקצת מקום הסעודה ממקום הקידוש, אף מחדר לחדר או מבית לחצר, ואף דרך חלון.**
+- **EN** — **One may move between corners of the same room, even a large hall, without prior intent. The same applies from a house to its sukkah if no room intervenes. In practice one may rely on seeing part of the meal location from the Kiddush location, even between rooms or from house to courtyard and even through a window.**
+
+### טעם הדין / Rationale
+
+- **HE** — המרדכי מצריך כוונה מוקדמת אף מפינה לפינה, ואין הלכה כן. הסוכה טפלה לבית כדירת עראי, ומחיצתה למצוה אינה מפסקת לעניין זה.
+- **EN** — Mordechai requires prior intent even between corners, but the ruling permits the move. A sukkah is a temporary dwelling subordinate to the house, and its mitzvah partition does not separate the locations for this purpose.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחדר לחדר בלי ראייה, או בין קומות באותו בניין, צריך שיכוון בשעת הקידוש לאכול במקום האחר. לדעת המחבר אף פרוזדור מפסיק אינו עושה אותם שני בניינים. בין שני בתים אין כוונה מועילה.**
+- **EN** — **Between rooms without a line of sight, or between floors in the same building, one must intend at Kiddush to eat in the other location. The author considers even rooms separated by an intervening corridor part of one building. Prior intent does not suffice between separate buildings.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום שהכוונה חסרה או אינה מועילה, יאכל במקום הקידוש לפחות כזית מזונות או יחזור ויקדש במקום הסעודה. אף כוונה סתמית אינה מועילה מחדר לחדר, ואם לא אכל כלום לא יצא.
+- **EN** — Where intent was absent or ineffective, eat at least a kezayis of mezonos where Kiddush was said or repeat Kiddush where the meal will take place. Unspecified intent does not suffice between rooms. If one ate nothing, one did not fulfill Kiddush.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יוצא כשכיוון לאכול שם מיד אף שנתעכב מחמת סיבה, וכן כשאכל שם מיד אף שבתחילה לא התכוון לאכול שם או לאכול מיד. כשלא התכוון לאכול מיד וגם לא אכל מיד, אינו יוצא.**
+- **EN** — **According to Rema, one fulfills Kiddush when one intended to eat there promptly despite an unforeseen delay. One also fulfills it by eating there promptly even if one had planned to eat elsewhere or later. If one neither intended to eat promptly nor did so, one does not fulfill Kiddush.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ״מיד״ מאפשר זמן מועט לעלות לעלייה או להחליף בגדים. לדעת המחבר, היציאה המחייבת קידוש שני היא יציאה ארוכה לשוק, ולא יציאה קצרה לחצר או לרחוב סמוך.
+- **EN** — “Promptly” allows time to go upstairs or change clothes. In the author’s view, a prolonged outing to the marketplace requires repeating Kiddush. A brief move into the courtyard or nearby street does not.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכול לקדש לאנשים, נשים וקטנים כשהם אוכלים שם אף שהוא עצמו אינו סועד שם, בין שכבר יצא בין שעדיין לא יצא. יכול לברך בעדם הגפן אף בקידוש היום, או המוציא בקידוש על הפת, והם שותים או אוכלים. בשאר סעודות שבת לא יברך להם המוציא אם אינו אוכל עמהם.**
+- **EN** — **One may recite Kiddush for men, women and children who eat there while the speaker does not, whether or not the speaker already fulfilled Kiddush. This includes the wine blessing even for daytime Kiddush, or Hamotzi when Kiddush is over bread. The listeners drink or eat. At other Shabbat meals one may not recite Hamotzi for others without eating with them.**
+
+### טעם הדין / Rationale
+
+- **HE** — ערבות מועילה בברכת מצוה, ואף ברכת הנהנין שנקבעה לקידוש דינה כברכת המצוה. המוציא של שאר הסעודות נשאר בעיקרו ברכת הנהנין.
+- **EN** — Mutual responsibility permits reciting a mitzvah blessing for others. A blessing over food or drink that forms part of Kiddush shares that status. Hamotzi at other meals remains primarily a blessing over enjoyment.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאינו יוצא בקידוש זה, יקדש לאחרים רק אם אינם יודעים לקדש. כשגם הוא יוצא, עדיף שאחד יקדש לכולם משום ״ברוב עם הדרת מלך״, אף שכל אחד יודע לקדש. המקדש והמסובים מכוונים להוציא ולצאת, והשומעים מקשיבים מתחילה ועד סוף ועונים אמן. לא יענו ״ברוך הוא וברוך שמו״ משום הפסק.**
+- **EN** — **If the speaker is not fulfilling Kiddush, he should recite it for others only if they cannot recite it themselves. When he also fulfills Kiddush, it is preferable that one person recite for all even if each could do so individually, because a larger assembly honors the King. Speaker and listeners intend to discharge and fulfill the obligation. Listeners hear the entire Kiddush and answer Amen. “Baruch Hu uvaruch Shemo” would interrupt the blessing and invalidate their fulfillment.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השכן השומע קידוש בביתו יוצא כששניהם מכוונים להוציא ולצאת, שזהו מקום סעודת השומע. אם שמע בבית המקדש, אינו יכול ללכת לאכול בבית נפרד ולסמוך על הקידוש. בשני חדרים בבניין אחד מועילה הכוונה כדלעיל.**
+- **EN** — **A neighbor who hears Kiddush in their own home fulfills the obligation if both parties have the necessary intent, because that is where the listener will eat. If the neighbor heard in the speaker’s home, they may not rely on it and move to a separate house to eat. Between rooms in one building, prior intent works as above.**
+
+### טעם הדין / Rationale
+
+- **HE** — שמיעה כדיבור, והשומע בביתו נחשב כמקדש במקום סעודתו, אף אם אין זה מקום סעודת המקדש.
+- **EN** — Listening counts as speaking. The neighbor hearing Kiddush at home is treated as reciting it where the meal will be, even if the speaker does not eat there.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת הגאונים די בכזית פת או מזונות או בשתיית רביעית יין שלמה לקידוש במקום סעודה, ויכול להשלים סעודתו במקום אחר. פירות אינם מספיקים. מלא לוגמיו פחות מרביעית, או שתייה שחולקה בלי ששתה אחד רביעית, אינם מספיקים מצד יין. טוב יותר לסעוד שם מיד סעודת שבת שלמה.**
+- **EN** — **The Geonim count a kezayis of bread or mezonos, or drinking a full revi’is of wine, as a meal for Kiddush. One can then finish the meal elsewhere. Fruit does not suffice. A cheekful smaller than a revi’is, or shared drinking with no person taking a full revi’is, does not qualify as a meal by way of wine. Ideally eat the full Shabbat meal there promptly.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר די ברביעית מכוס הקידוש עצמה, כדעת הבית יוסף והרמ״א. ללבוש ולכמה אחרונים צריך רביעית נוסף לכוס הקידוש. על יסוד השיעור התיר הרמ״א מעיקר הדין למוהל ולסנדק לשתות מכוס המילה בשבת בבוקר כששותים כשיעור, אך נהגו ליתנה לתינוק.**
+- **EN** — **The author follows Beis Yosef and Rema in counting a revi’is from the Kiddush cup itself. Levush and several later authorities require a revi’is in addition to the Kiddush cup. Based on the required measure, Rema allows the mohel or sandak to drink from the circumcision cup on Shabbat morning if drinking the requisite quantity, though the custom gives it to the infant.**
+
+### טעם הדין / Rationale
+
+- **HE** — רביעית מחייבת ברכה אחרונה ונחשבת שתייה חשובה לעונג. כשיין מועיל לסעודה אין הבדל אם בא מכוס אחת או משתיים.
+- **EN** — A revi’is requires a concluding blessing and counts as significant drinking for enjoyment. If wine qualifies as a meal, the number of cups from which it comes is immaterial.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים קידוש לאור נרות. המחבר מכריע שאם מצטער הרבה במקום הנרות, כגון מחמת זבובים או אוויר גרוע, מקדש ואוכל במקום שנוח לו אף שאינו רואה אותם. כשאין צער ניכר, נכון ומצוה לאכול אצל הנרות. בכל מקרה יכין נרות או שמן שידלקו לתוך הלילה.**
+- **EN** — **Some require Kiddush by candlelight. The author rules that if eating near the candles is significantly uncomfortable, for example because of flies or poor air, one may make Kiddush and eat where comfortable even out of sight of the candles. With no substantial discomfort, eating near them is proper and a mitzvah. In either case, use candles or oil that will burn into the night.**
+
+### טעם הדין / Rationale
+
+- **HE** — נרות נתקנו לכבוד ולעונג שבת. אורם מועיל גם כשאין אוכלים אצלם, להליכה ולשימוש בלילה. אם כבו מבעוד יום, ברכתם לבטלה.
+- **EN** — The lights honor Shabbat and help people enjoy it. Even away from the meal they enable people to move about and use the space at night. If they go out before dark, their blessing is in vain.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מצריך כוונה להוציא בקידוש בית הכנסת. המחבר מצדד שהשליח ציבור מכוון בסתם, והשומע האוכל בבית המדרש או סמוך לו יכול לסמוך עליו כשמקומו נחשב מקום סעודה.
+- **EN** — Magen Avraham requires intent to include a listener in synagogue Kiddush. The author is inclined to presume the prayer leader’s intent, and to allow someone eating in the study hall or nearby to rely on it when the location qualifies as the place of the meal.

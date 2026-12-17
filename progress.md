@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 273
+- **Target:** Orach Chaim, Siman 274
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–272 passed editorial and structural review, totaling 3162 se’ifim.
+- **Review status:** Simanim 1–273 passed editorial and structural review, totaling 3172 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 273 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 274 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -623,3 +623,5 @@ The interim session added 200 distinct new se’ifim, from Orach Chaim 257:22 th
 Siman 271 is complete. The scheduled continuation added se’ifim 36–42, and all 42 passed Hebrew source, bilingual, and structural QA. Reconciled the obligation and eligibility to recite Kiddush, meal timing, priority and cup size in pressing circumstances, interruption and spillage, and the drinking requirements and practices of the leader and participants. Next is Orach Chaim 272:1.
 
 Siman 272 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled wine suitability for the mitzvah cup, raisin wine and dilution, local beverages, day and night practice, and the blessing and timing rules. Next is Orach Chaim 273:1.
+
+Siman 273 is complete. All 10 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the location and timing of Kiddush, intent and mutual responsibility, what counts as a meal, and the role of candlelight. Next is Orach Chaim 274:1.
