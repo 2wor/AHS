@@ -17697,3 +17697,24 @@
 
 - **HE** — המעביר על מידותיו מעבירים לו על פשעיו. המדרש משבח מצווה קבועה העומדת לדורות.
 - **EN** — For one who lets offenses pass, transgressions are passed over. The Midrash praises a lasting mitzvah that stands for generations.
+
+# Orach Chaim — סימן 157
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לאכול כזולל ולשתות כסובא, ולרמב״ם הוא לאו גמור. יאכל בדרך ארץ, ולא בשוק או בעמידה.**
+- **EN** — **Gluttonous eating and drinking are forbidden. Rambam counts this as a full biblical prohibition. Eat with proper manners, avoiding eating in the marketplace or while standing.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמן הסעודה בשעה הרביעית משקם ממיטתו. תלמיד חכם העוסק בתורה ימתין לשעה השישית כדי שלא לבטל לימודו, ויאכל בתחילתה או בסופה. אם לא טעם בבוקר, לא יאחר יותר.**
+- **EN** — **Mealtime is the fourth hour after rising. A scholar occupied with study should delay until the sixth hour to avoid interrupting study, and eat at either its beginning or its end. Someone who has eaten nothing in the morning should delay no further.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למגן אברהם יפנה קודם הסעודה. אם אינו יכול, ילך ארבע פעמים עשר אמות או עשר פעמים ארבע אמות. יכין דבר לנקות ידיו כשנוגע בחֵלב. עוד כתב שלא להכין תבשיל מיום ליום, ואין נזהרים בזה.
+- **EN** — The Magen Avraham says to relieve oneself before eating. If unable to do so, walk ten cubits four times or four cubits ten times. Have something ready to clean the hands when touching animal fat. He also advises against preparing cooked food from one day for the next, a practice people are not particular about.
