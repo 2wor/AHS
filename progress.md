@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 192
+- **Target:** Orach Chaim, Siman 193
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–191 passed editorial and structural review, totaling 2158 se’ifim.
+- **Review status:** Simanim 1–192 passed editorial and structural review, totaling 2165 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 192 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 193 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -447,3 +447,5 @@ Siman 189 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 190 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the timing of Hagafen, which diners may taste and when, the measures and combination of drinking, and handling the cup through the petitions. Next is Orach Chaim 191:1.
 
 Siman 191 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the earlier abbreviated text for workers, compensation and the employer’s presence, later full practice, and attention to blessings. Next is Orach Chaim 192:1.
+
+Siman 192 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the quorum and invitation, the leader and responses, when to mention the Divine Name, and correction of an omission. Next is Orach Chaim 193:1.

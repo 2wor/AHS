@@ -21389,3 +21389,69 @@
 
 - **HE** — **אין עוסקים במלאכה או בדבר אחר בזמן ברכה או עשיית מצווה. אפילו הרהור בדברי תורה אסור בעת הברכה, שצריכה כוונה.**
 - **EN** — **Do not work or occupy yourself with something else while blessing or performing a mitzvah. Even thinking about another Torah matter during a blessing is forbidden, since the blessing requires attention.**
+
+# Orach Chaim — סימן 192
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שאכלו יחד חייבים בזימון. אין בו שם ומלכות בפחות מעשרה, שהוא הכנה לברכות ואינו קבוע לכל אכילה. בעשרה מזכירים ״אלקינו״, מן ״במקהלות ברכו אלקים״, שאין עדה פחות מעשרה.**
+- **EN** — **Three who eat together must make zimmun. Below ten it omits the Divine Name and kingship because it is an introduction to the blessings and does not apply at every meal. At ten, add Elokeinu, based on “Bless in assemblies,” a congregation of at least ten.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחד מזמין את השניים כדברי הכתובים ״גדלו לה׳ אתי״ ו״כי שם ה׳ אקרא הבו גודל לאלקינו״.
+- **EN** — One invites the other two, following the verses “Magnify Hashem with me” and “When I call Hashem’s name, ascribe greatness to our Sovereign.”
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — מנהג הזמנה הוא לומר ״רבותי מיר ווילין בענטשין״, ועונים ״יהי שם ה׳ מבורך מעתה ועד עולם״. אפשר שמקורו ב״הב לן ונברך״ ובזוהר בלק. ברכה שלפני מצווה מכינה אליה, וכשברכת המזון היא עצם המצווה מזמינים קודם הברכה.
+- **EN** — The customary invitation is “Rabbotai, let us say Birkat Hamazon,” with the response “May Hashem’s name be blessed from now and forever.” The author connects it to the Talmudic invitation and the Zohar in Balak. A preliminary blessing prepares for a mitzvah. When the blessing is itself the mitzvah, the invitation comes before it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המזמן אומר ״נברך שאכלנו משלו״. עונים ״ברוך שאכלנו משלו ובטובו חיינו״, והמזמן חוזר על תשובתם והם עונים אמן, ויש מפקפקים בענייה זו. אומר ״נברך״ אף בארבעה ויותר לכלול עצמו. אמר ״ברכו״ בארבעה ויותר יצא בדיעבד.**
+- **EN** — **The leader says Nevarech she’achalnu mishelo. The diners respond Barukh she’achalnu mishelo uvetuvo chayinu. The leader repeats their response and they answer Amen, which some question. Say nevarech even with four or more to include oneself. With four or more, barechu suffices after the fact.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המזמן אינו מוסיף ״ובטובו חיינו״ להזמנה, אלא אומרו בחזרה אחר המסובים. בעשרה אומר ״נברך אלקינו״ בלא למ״ד, והם עונים ״ברוך אלקינו שאכלנו משלו ובטובו חיינו״, והוא חוזר כן.**
+- **EN** — **The leader omits uvetuvo chayinu from the invitation and says it when repeating the diners’ response. With ten, say Nevarech Elokeinu without a preposition, and the diners and leader say Barukh Elokeinu she’achalnu mishelo uvetuvo chayinu.**
+
+### טעם הדין / Rationale
+
+- **HE** — ההזמנה רק על הסעודה הזאת והתשובה מודה על החיים תמיד בטובו של ה׳.
+- **EN** — The invitation refers to the present meal. The response thanks Hashem for sustaining life continually.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר הזימון מתחילים מיד הזן. יש מוסיפים ״ברוך הוא וברוך שמו״, ויש מתירים רק בעשרה, אך המחבר מעדיף שלא להפסיק וכן המנהג. אין מוסיפים נוסח על נברך אלקינו אפילו במאה או אלף.**
+- **EN** — **Begin Hazan immediately after zimmun. Some add barukh Hu uvarukh shemo, with some limiting it to ten. The author prefers avoiding the interruption, which is the local custom. There is no expansion beyond Nevarech Elokeinu even with a hundred or a thousand.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשם שבזימון נרמז דין מזונות הברואים שנתייסד בבריאה, והשכינה שורה בעשרה, נוסף לדרשת ״במקהלות״.
+- **EN** — The invocation at zimmun evokes the divine provision of sustenance established at creation. Ten also constitute a group in which the Divine Presence dwells, besides the scriptural reference to assemblies.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אומרים ״נברך על המזון שאכלנו״, שמשמע שמברך למזון, אלא בעשרה שמזכיר את השם. אין אומרים ״למי שאכלנו משלו״ אף בעשרה. אומרים ״ובטובו״ ולא ״ומטובו״, שחסדו אינו מקצת, ו״חיינו״ ולא ״חיים״, שלא יוציא עצמו.**
+- **EN** — **Avoid “Let us bless for the food we ate,” which could sound like blessing the food, except with ten when Hashem is expressly invoked. Avoid “the one from whom we ate” even with ten. Say uvetuvo, “by His goodness,” without implying a mere share of it, and chayinu, “we live,” to include oneself.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעשרה ששכחו להזכיר אלקינו, אם כבר ענו יצאו ואין חוזרים לזמן בשם. קודם ענייתם חוזר המזמן ואומר בשם, והם עונים.**
+- **EN** — **If ten omitted Elokeinu and the group already responded, the zimmun was fulfilled and cannot be repeated with the name. Before the response the leader repeats with the name and the others answer.**
