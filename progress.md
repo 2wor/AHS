@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 168
+- **Target:** Orach Chaim, Siman 169
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–167 passed editorial and structural review, totaling 1893 se’ifim.
+- **Review status:** Simanim 1–168 passed editorial and structural review, totaling 1944 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 168 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 169 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -399,3 +399,5 @@ This session reached 250 distinct new se’ifim, from Orach Chaim 152:1 through 
 The one-time continuation was verified active for December 17, 2026 at 08:16:23 UTC, five hours after scheduling. It uses the existing chat and inherits the current Cloud environment. Resume at Orach Chaim 167:28 in `/workspace/AHS` with the checked local portion of Siman 167 in place. At the next 250-entry checkpoint, reschedule the same task and verify its next run.
 
 Siman 167 is complete. All 32 se’ifim passed Hebrew source, bilingual and structural QA. Reconciled loaf integrity and breaking, who blesses and who relies on the blessing, meal grouping, timing of Amen and tasting, distribution, and ritual exceptions for one who is not eating. This interim session added se’ifim 28–32 (5 new). Next is Orach Chaim 168:1.
+
+Siman 168 is complete. All 51 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled precedence among breads, whole-loaf integrity, meal quantities, the three categories of pat haba’ah bekisnin and their blessings, and how cooking, frying, soaking and fillings affect bread status. Next is Orach Chaim 169:1.

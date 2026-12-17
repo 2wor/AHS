@@ -19266,3 +19266,392 @@
 
 - **HE** — בברכת המצוות ערבות מחייבת זה בזה, אבל ברכת הנהנין על הנאתו של המברך.
 - **EN** — Mutual responsibility allows one person to say a mitzvah blessing for another. A blessing over enjoyment ordinarily requires the speaker to partake.
+
+# Orach Chaim — סימן 168
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשרוצה לאכול משני לחמים, חיטה קודמת לשעורה. במין אחד, שלם קטן ופחות נקי קודם לפרוסה גדולה מסולת. בשתי פרוסות או בשני שלמים, נקי קודם לגדול, ובשווים בנקיות הגדול קודם. לבית יוסף כששניהם נקיים הלבן יותר קודם. אם השני גדול ממנו, רשאי לבחור מחמת הספק. בפת המחבר הלובן מורה על נקיות יתרה.**
+- **EN** — **When intending to eat both breads, wheat precedes barley. Within one species, a small whole loaf of less refined flour precedes a large slice of finely sifted bread. Between two slices or two whole loaves, the more refined takes priority, then the larger if equally refined. The Beit Yosef gives priority to the whiter of two refined loaves. If the other is larger, either may be chosen because of the doubt. In the author’s bread, greater whiteness itself indicates greater refinement.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרוסת חיטה קטנה ופחות נקייה קודמת אף לכיכר שעורה שלמה, גדולה ונקייה, כי חיטה קודמת בכתוב. למעשה ירא שמים מניח פרוסת חיטה בתוך כיכר השעורה ובוצע יחד, ויעשה כן כשאפשר. בשיפון, שאינו מפורש בכתוב, אין צריך לצרפו, אף שהוא ממין שעורה. בפת המקומית גם אין דרך להכניס את הפרוסה בכיכר.**
+- **EN** — **A small, less refined wheat slice precedes even a large, whole, refined barley loaf because Scripture lists wheat first. In practice a person seeking to satisfy both priorities places the wheat slice inside the barley loaf and breaks both together, and should do so when possible. Rye is not named explicitly in Scripture and need not be included, although classed with barley. With local bread, inserting the slice into the loaf is also impracticable.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים היושבים יחד ומברכים כל אחד לעצמו רשאים, בפרוסת חיטה וכיכר שעורה שלמה, לברך זה על החיטה וזה על השעורה, בלי להמתין לגמר ברכת הראשון, לכבוד השלמה. כשהם יוצאים בברכה אחת אין היתר זה. שתי שלמות או שתי פרוסות מחיטה ומשעורה, שניהם יברכו על החיטה זה אחר זה. בשתיהן ממין אחד יברכו כל אחד על אחת בלי להעדיף את הפחותה כשהיתרון עדיין לפניו.**
+- **EN** — **Two people eating together and blessing individually may divide a wheat slice and a whole barley loaf between them, one blessing over each without waiting for the first blessing to end, to honor the whole loaf. This does not apply when one blesses for both. If both breads are whole or both sliced, one wheat and one barley, both bless over wheat in turn. For two of one species each may take one, subject to the usual priorities while the preferred bread is still available.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת שעורה קודמת לפת כוסמין אף שכוסמין ממין חיטה והפת יפה יותר, משום ששעורה נזכרה בפירוש בשבעת המינים. פת כוסמין קודמת לשיפון, שאף שהוא ממין שעורה אינו מפורש בכתוב.**
+- **EN** — **Barley bread precedes spelt even if the spelt bread is finer and classed with wheat, because barley is named explicitly among the seven species. Spelt precedes rye, which is classed with barley but is not listed explicitly.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו רוצה אלא באחת, יברך עליה אף שהשנייה חשובה או חביבה יותר. רוצה בשתיהן, ינהג לפי הקדימות אף כשהאחרת חביבה. המחבר דוחה את דעת המגן אברהם שגם ברמב״ם הולכים אחר חביב, שהרמב״ם העדיפו בפירות ולא בקביעות סעודה.**
+- **EN** — **If intending to eat only one bread, bless over it even if another has higher status or is preferred. If intending to eat both, follow the order of precedence even if the other is more appealing. The author rejects the Magen Avraham’s extension of Rambam’s preference rule from fruit to an established meal.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת נכרי נקייה ופת ישראל פחות נקייה, מי שאוכל פת נכרי מברך על איזה שירצה, שלכל אחת מעלה. הנזהר מברך על פת ישראל. לשולחן ערוך יסלק פת נכרי הנקייה עד אחר הברכה. לב״ח ולט״ז דווקא הנזהר אינו צריך לסלקה, ושאינו נזהר יסלקנה ויברך על הישראל. המחבר נוטה לכך, שהנזהר אינו מתכוון לאוכלה.**
+- **EN** — **When non-Jewish bread is more refined than Jewish bread, one who eats non-Jewish bread may choose either, because each has an advantage. One who abstains blesses over Jewish bread. The Shulchan Aruch says to remove the more refined loaf until after the blessing. The Bach and Taz exempt someone who abstains and require someone who does not to remove it and bless over the Jewish loaf. The author inclines to this view because the person who abstains does not intend to eat it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש שוקלים מספר המעלות, ופת ישראל מעלה אחת. לשיטתם, מי שאוכל פת נכרי מברך עליה כשהיא שלמה ונקייה והישראל פרוסה ופשוטה. כשהישראל פרוסה ונקייה והנכרי שלמה ופשוטה, מברך על הישראל. כשמעלותיהן שוות, שני מברכים יכולים לברך אחד על כל פת, ויחיד יצמידן. הנזהר מפת נכרי אינו צריך לכל זה.**
+- **EN** — **Some count each bread’s advantages, with Jewish bread counting as one. On this view, someone who eats non-Jewish bread takes it when whole and refined against a sliced, less refined Jewish loaf. A refined Jewish slice prevails over a whole, less refined non-Jewish loaf. When the advantages balance, two people blessing individually can take one bread each, and one diner can bring both together. This arrangement is unnecessary for someone who abstains.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל בית הנזהר מפת נכרי בוצע על פת ישראל אף שבני הבית אוכלים מהפת הנקייה של נכרי. הבית יוסף מתיר לבצוע מן היפה כשסועד עמו אורח שאינו נזהר, ואחר שהותר לבצוע הותר לכל הסעודה. הב״ח חולק. המחבר מגביל את ההיתר לאורח ממש משום הכנסת אורחים.**
+- **EN** — **A host who abstains from non-Jewish bread breaks Jewish bread even if the household eats the finer non-Jewish loaf. The Beit Yosef allows breaking the finer loaf when a guest who eats it is dining with the host, and the allowance extends through that meal. The Bach disagrees. The author limits the allowance to an actual guest for the mitzvah of hospitality.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א היתר בעל הבית הנזהר נאמר כשפת האורח חביבה עליו, ולמחבר פירושו שרוצה לאכול ממנה לכבוד האורח. אם אינו רוצה לאוכלה, אין מקדימה. בעל בית שאינו נזהר ומתכוון לאכול רק מפת הנכרי מברך עליה גם כשהמסובים הנזהרים אוכלים פת ישראל, ואין צריך לסלק פת שאינו מתכוון לאכול.**
+- **EN** — **The Rema allows the abstaining host to choose the guest’s bread if it appeals to him. The author explains this as willingness to eat it in honor of the guest. If he has no intention of eating it, it has no priority. A host who does not abstain and intends to eat only non-Jewish bread blesses over it even if the other diners abstain and eat Jewish bread. He need not remove bread he does not intend to eat.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני מאפים שנדבקו באפייה ונחתך קצת מאחד, טוב להפרידו מן השלם כדי שהשלם ייראה שלם. בוצע ממקום שלא היה דבוק, ששפת החיבור נראית כחתך. בפרוסה גמורה בוצע מן הצד כרגיל.**
+- **EN** — **If two rolls baked together and part of one was cut away, preferably separate it from the intact roll so the latter appears whole. Break the intact roll away from the former seam, which looks like a cut. A slice may be broken from its side as usual.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך, מי שיש לו רק שני חצאים יכול לחברם בעץ או בדבר אחר כשהחיבור אינו נראה, אף בשבת, ונחשבים שלם. חיבור נראה אינו מועיל. בשבת יכין את העץ מראש משום מוקצה. יש משמע בתוספות שחיבור אינו מועיל, ואפשר שנאמר רק באתרוג. המחבר לא ראה שנוהגים כן אף בשבת.**
+- **EN** — **For the Shulchan Aruch, someone who has only two halves may join them with wood or another object if the join cannot be seen, even on Shabbat, and they count as whole. A visible join does not qualify. For Shabbat, prepare the wood in advance because of muktzeh. Tosafot imply that joining may be ineffective, possibly only for an etrog. The author has not seen this practice even on Shabbat.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא ושאר ברכות ראשונות נאמרות אף על כל שהוא, וברכה אחרונה על אוכל רק מכזית. אכל חצי זית בלא כוונה להוסיף, ונמלך ובירך תחילה על חצי נוסף, למחבר חייב ברכה אחרונה אם אכל שניהם בכדי אכילת פרס. יש מסתפקים.**
+- **EN** — **Hamotzi and other initial food blessings apply to even the smallest quantity. An after-blessing on food requires an olive’s bulk. If someone ate half without intending more, then changed their mind and said an initial blessing over another half, the author requires an after-blessing if both were eaten within kedei achilat peras. Some are unsure.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר שיעור כזית, אף בזמן המחבר, כחצי ביצה בינונית. הנודע ביהודה, הגר״א והגר״ז החמירו להכפיל שיעורים מדין ביצים שנתקטנו, ולשיטתם כזית כביצה שלנו ורביעית כשלוש ביצים באופן מדידתם. נהגו יראים להדר כן בכוס קידוש והבדלה. החתם סופר והמחבר חולקים על הכפלת השיעור.**
+- **EN** — **The author retains half a medium egg as the principal measure of an olive’s bulk. The Noda BiYehudah, Vilna Gaon and Shulchan Aruch HaRav doubled volume measures on the premise that eggs had shrunk. On their approach, an olive’s bulk equals a contemporary egg, and a revi’it equals three eggs by their method of measurement. The scrupulous custom uses that stricter measure for Kiddush and Havdalah cups. Chatam Sofer and the author dispute doubling.**
+
+### טעם הדין / Rationale
+
+- **HE** — מקור ההכפלה בפער בין שיעור חלה באצבעות ובביצים. התשב״ץ כתב שמידות אצבעות יציבות יותר מביצים המשתנות ממדינה למדינה. המחבר מביא את שיעור בית הבליעה של ביצת תרנגולת, שלשיטת ההכפלה היה כשתי ביצים שלנו והחוש מכחישו.
+- **EN** — Doubling arose from disagreement between challah measures calculated in fingerbreadths and eggs. Tashbetz regards fingerbreadths as more consistent than eggs, which vary by region. The author cites the swallowing capacity set at one hen’s egg, which on the doubled measure would equal two contemporary eggs, contrary to observation.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת הבאה בכיסנין באכילת עראי ברכתה מזונות. בקביעות סעודה נוטלים, מברכים המוציא וברכת המזון. התחיל במזונות ואכל בסך הכול שיעור קביעות, מברך ברכת המזון. נמלך להוסיף כשעדיין יאכל מכאן ולהבא שיעור קביעות, נוטל ומברך המוציא. אם אין בשארית שיעור קביעות אינו חוזר לברכה ראשונה ולנטילה.**
+- **EN** — **Casual eating of pat haba’ah bekisnin takes mezonot. As a meal, it requires washing, hamotzi and Birkat Hamazon. Someone who started with mezonot and ate a full meal quantity in total says Birkat Hamazon. If the person changes plans while a full meal quantity still remains to be eaten, they wash and say hamotzi. If the remaining portion is below that threshold, they need no new initial blessing or washing.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קביעות סעודה נמדדת במה שאנשים רגילים לאכול כסעודה. כשאכל שיעור כזה נוטל ומברך המוציא וברכת המזון. בפחות ממנו מברך מזונות ועל המחיה, אף אם שבע או קבע לעצמו.**
+- **EN** — **Meal status depends on the amount people normally eat as a meal. At that amount, wash and say hamotzi and Birkat Hamazon. Below it, say mezonot and Al Hamichyah even if personally satisfied or treating it as a meal.**
+
+### טעם הדין / Rationale
+
+- **HE** — מדין תורה ברכת המזון אחרי שביעה. חכמים קבעו ארבע ברכות בכזית פת גמורה, ובמאפה זה הגבילו לקביעות כדרך העולם.
+- **EN** — The biblical duty to say Birkat Hamazon follows satiety. The Sages instituted its four blessings for an olive’s bulk of regular bread and limited their application to pastries to amounts ordinarily taken as a meal.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש משערים קביעות בארבע ביצים. יש משערים בחצי עומר, חצי שיעור חלה, ליטרא וחצי, שהמן ירד עומר לאדם לשתי סעודות. המחבר מצדד בשיעור הגדול, שארבע ביצים הן שיעור סעודת עניים לעירוב ואינן כדי שביעה רגילה.**
+- **EN** — **Some set a meal at four eggs’ bulk. Others require half an omer, half the challah measure or one and a half litra, since a person received an omer of manna for two meals. The author favors the larger measure because four eggs were used for an indigent person’s eruv meal and ordinarily do not satisfy.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם ואליה רבה מצרפים בשר ותבשילים כשכך רגילים לקבוע סעודה, אף אם הוא עצמו שבע מן הפת לבדה ורוב העולם צריכים ליפתן. יש מצריכים בכל זאת לפחות ארבע ביצים מהפת. המחבר משער בפת בלבד ואינו מצרף תבשילים, שאכילתם אינה קובעת שיעור אחיד לפת.**
+- **EN** — **For the Magen Avraham and Eliyah Rabbah, meat and other dishes count when that combination constitutes a normal meal. This also applies when the person is satisfied by the pastry alone but others need accompaniments. Some still require at least four eggs’ bulk of the pastry. The author measures the pastry alone because counting other dishes provides no consistent bread threshold.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמחות שעורכים דגים ובשר ואוכלים הרבה פת הבאה בכיסנין או חלת שמן, אין להסתפק במזונות ועל המחיה כשזו סעודה. יש ליטול ולברך המוציא וברכת המזון. אף הממעט במאפה צריך לחוש לדעת המצרפים את הלפתן. הנזהרים ממעטים באכילה או נוטלים ומברכים על פת גמורה.**
+- **EN** — **At a celebration with fish, meat and substantial amounts of pat haba’ah bekisnin or oil-enriched challah, a meal requires washing, hamotzi and Birkat Hamazon. Even someone who eats little pastry should account for the view that includes accompaniments. Those careful about the rule eat sparingly or wash and bless over ordinary bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע לימוד זכות מלשון הרי״ף, שאפשר שקביעות תלויה גם בהכנה ובדרך האכילה, ויש שאוכלים בשמחה בלי הכנה ואף בעמידה ובהליכה. למעשה הוא מורה להתרחק מן הקולא.
+- **EN** — The author suggests a possible defense based on Rif’s wording. Meal status may depend on preparation and manner of eating, and some eat at such events without preparation, even standing or walking. In practice he advises against relying on this.
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י כיסנין הן קליות שהביאו אחר האכילה עם פת שתבלינים, אגוזים ושקדים מרובים מעורבים בה. לרבינו חננאל, לטור ולערוך זו פת ככיסים ממולאים סוכר, אגוזים, שקדים או תבלינים, ולרשב״א גם דבש. לרב האי גאון אלו כעכים יבשים, מתובלים או לא, שכוססים מעט בבית המשתה. לשיטות אלו עיקר העיסה נילוש במים.
+- **EN** — For Rashi, kisnin are roasted grain served after the meal with bread mixed with abundant spices, nuts and almonds. For Rabbeinu Chananel, the Tur and Arukh, it is bread shaped as pockets filled with sugar, nuts, almonds or spices, and for Rashba also honey. Rav Hai Gaon defines it as dry rings, seasoned or plain, eaten a little at a time at gatherings. On these readings the basic dough is kneaded with water.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכיס ממולא שעיקר אכילתו המילוי, הדגן החשוב אינו בטל ומברכים מזונות, בין שממולא בפירות ובין בבשר או דגים. האוכל רק את המילוי מברך ברכתו. יש כוללים פת שומשמין של פורים, והמחבר פוסק המוציא כמנהג, שעיקרה הפת.**
+- **EN** — **For a filled pocket eaten chiefly for its filling, the grain retains its significance and the blessing is mezonot, whether the filling is fruit, meat or fish. If eating only the filling, say its own blessing. Some include Purim sesame bread in this category. The author follows the common practice of hamotzi because the bread is primary.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י תבלינים רבים המעורבים בעיסה פועלים כעין מילוי, כי בגללם אין הפת העיקר.
+- **EN** — For Rashi, abundant spices mixed into dough work like a filling because the bread ceases to be primary.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — רב האי כולל כעכים וביסקונ״ש יבשים שכוססים אף כשנילושו במים בלא תבלין. הט״ז מדמה לקיכלא״ך הערוכים יפה ונאכלים לתיאבון. המחבר מקשה שקיכלא״ך שלו נילושים בביצים, ומציע שהיובש והקושי המופלגים קובעים, ומשאיר בעיון.
+- **EN** — Rav Hai includes dry, crunchy rings and biscuits even when made with water and no seasoning. The Taz compares nicely shaped cakes eaten for appetite. The author notes that local cakes use eggs, and suggests extreme dryness and hardness as the deciding feature, leaving the explanation open.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם עיסה אפויה שנילושה בדבש, בשמן או בחלב, או שנתערבו בה תבלינים, ברכתה מזונות כשאין קובעים עליה. הבית יוסף מצריך שטעם מי הפירות או התבלין ניכר בעיסה. למחבר אין די בטעם קל כשהמים עיקר, אלא צריך שהשינוי ניכר בעיסה עצמה.**
+- **EN** — **For Rambam, baked dough kneaded with honey, oil or milk, or mixed with spices, takes mezonot when not eaten as a meal. The Beit Yosef requires the fruit liquid or seasoning to be noticeable in the dough. The author requires a visible distinction in the dough itself rather than a slight flavor while water remains primary.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א פת נשארת פת גמורה אלא אם הדבש או התבלין מרובים וכמעט עיקר כעוגת דבש, וכן נוהגים. המחבר מפרש כך גם בבית יוסף, אף כשיש מעט מים. לדינא כל שלושת סוגי כיסנין שהובאו בבית יוסף דינם כמזונות באכילת עראי.**
+- **EN** — **For the Rema, bread remains ordinary bread unless abundant honey or spices are almost primary, as in honey cake, and this is the custom. The author reads the Beit Yosef similarly, allowing for some water. In practice all three categories of pat haba’ah bekisnin recorded by the Beit Yosef take mezonot when eaten casually.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש תולים את ההיתר בספק דרבנן, שכן מזונות פוטרת פת מן התורה ולכמה פוסקים גם על המחיה פוטרת מן התורה. המחבר מציע שהפירושים חלוקים בהגדרה מילולית ודיניהם מתקיימים יחד.
+- **EN** — Some base the rule on leniency in rabbinic doubt, because mezonot covers bread at the biblical level, as does Al Hamichyah according to several authorities. The author suggests that the explanations differ over the term and their practical categories can coexist.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאפים שנילושו בהרבה ביצים, חלב, חמאה או שמן דינם כמזונות באכילת עראי אף עם מים, אם ניכר לעין שאינם פת סתם. אין לשער ברוב נפח בלבד, שהחומרים השמנים משפיעים הרבה אף כשהם מיעוט בכמות.**
+- **EN** — **Pastries kneaded with substantial egg, milk, butter or oil take mezonot when eaten casually even if they also contain water, provided they visibly differ from ordinary bread. Volume alone does not settle which component is primary. Rich ingredients can predominate in effect even when smaller in quantity.**
+
+## סעיף 25 / Se’if 25
+
+### טעם הדין / Rationale
+
+- **HE** — ללבוש, חכמים קבעו המוציא וברכת המזון אף בכזית בפת שרגילים לקבוע עליה, שעיקרה מים וקמח ונאפתה כדרכה. מה שנשתנה מן הדרך, כגון כעכים יבשים מאוד לרב האי, טעון קביעות בשיעור שאנשים רגילים לקבוע עליו.
+- **EN** — Levush explains that the Sages required hamotzi and Birkat Hamazon even for an olive’s bulk of ordinary bread, made mainly of flour and water and baked normally. An atypical product, such as Rav Hai’s very dry biscuits, needs the quantity people ordinarily eat as a meal.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו ברייסין ללוש במי בישול גריסי שעורה ולברך מזונות ועל המחיה, משום שמי בישול כדבר שנתבשל בהם כשהדרך לבשלו לאכילה, אף אם הכינו את המים לשמם. למחבר אין ראיה שדינם לכל דבר כמי פירות, וקשה לסמוך עליהם לבדם. יוסיף שמן, חלב או חמאה באופן שטעמם ניכר.**
+- **EN** — **In the author’s region, bakers kneaded dough with strained barley cooking water and used mezonot and Al Hamichyah. Cooking liquid can take the classification of the food normally cooked for eating, even when prepared for the liquid itself. The author finds no conclusive basis to treat it as fruit liquid for this purpose. He advises adding enough oil, milk or butter to taste it.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה שנילושה במי חלב הנפרשים מן הגבינה, יש נוהגים לברך עליה מזונות ועל המחיה. המחבר מסכים שמי חלב אינם כמים לעניין המוציא, אף שאינם כחלב לעניין בשר בחלב ונדרים.**
+- **EN** — **Some add whey separated from cheese to dough and bless mezonot and Al Hamichyah. The author agrees that whey does not count as water for hamotzi, though it is not treated as milk for the relevant meat-and-milk rules or for vows.**
+
+### טעם הדין / Rationale
+
+- **HE** — לעניין הכשר זרעים דינם כחלב, ואילו היו כמים היה הכשרם מובן מאליו. איסור בשר בחלב ונדרים נידונים לפי כללים אחרים, ובנדרים הלשון הנהוגה קובעת.
+- **EN** — Whey is treated as milk for making seeds susceptible to impurity. If it were water, that susceptibility would be obvious. Meat-and-milk law and vows have their own rules, with prevailing speech governing vows.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף לחמניות אובליא״ש בעיסה עבה שנלושה במים הן לחם גמור, בהמוציא וברכת המזון. ניבלא״ש מבלילה רכה ודקה מאוד, מזונות ומעין שלוש, ובקביעות המוציא וברכת המזון. רש״י פירש לחמניות אובליא״ש, ותוספות ורא״ש פירשו נילי״ש מפני שאובליא״ש לחם גמור. המאפים עצמם לא היו ידועים למחבר.**
+- **EN** — **For the Beit Yosef, oublies made of thick water dough are ordinary bread, requiring hamotzi and Birkat Hamazon. Very thin pastries made from soft batter take mezonot and the abridged after-blessing, and hamotzi and Birkat Hamazon at a meal quantity. Rashi identifies the Talmudic rolls as oublies. Tosafot and Rosh identify them as niles because oublies are ordinary bread. The author did not know the products firsthand.**
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שאובליא״ש נקראו על שם גלגולם הדק ולא על שם תבלינים. רש״י דימה להם את עריכת פת הכיסנין המתובלת, ואפשר שהחשיב לחמניות עצמן מפני צורתן או קשיותן ככיסני רב האי. לתוספות ולרא״ש אובליא״ש לחם גמור. לבית יוסף אין סתירה, שסתם אובליא״ש אינם מתובלים ואינם קשים ככעכי הקינוח של רב האי. המחבר דוחה פירוש הט״ז שנאפים בלי גלגול.
+- **EN** — The author takes the name oublies from the thin rolling of the dough. Rashi compares the shaping of seasoned pat haba’ah bekisnin to them. He may also classify the rolls themselves by their shape or hardness, as Rav Hai does biscuits. Tosafot and Rosh count oublies as ordinary bread. The author reconciles the Beit Yosef because ordinary oublies are neither seasoned nor as hard as Rav Hai’s dessert rings. He rejects the Taz’s suggestion that they are baked without rolling.
+
+## סעיף 30 / Se’if 30
+
+### טעם הדין / Rationale
+
+- **HE** — יש מזהים נילי״ש עם בלילה כעין דייסה הנשפכת על עלי ירקות ונאפית עליהם. הרשב״א דחה פירוש זה שאין זה בגדר לחם. המחבר מציע שאם עריכתה דקה מאוד אפשר שגם תוספות והרא״ש קרובים לרש״י, ומשאיר את זיהוי המאפים בלתי מבורר.
+- **EN** — Some identify niles as a porridge-like batter poured onto broad vegetable leaves and baked on them. Rashba rejects that identification because the result is outside the category of bread. The author suggests that with very thin shaping Tosafot and Rosh might be closer to Rashi, and leaves the products’ identity unsettled.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחמניות הנאכלות בתוך סעודה לתענוג טעונות ברכה לפניהן, וברכת המזון פוטרת אחריהן. רקיק הנושא מרקחת רק כדי שלא יתלכלכו הידיים טפל לה, וברכת המרקחת פוטרתו אף כשאוכלם יחד. כשאוכל רקיק זה לבדו מברך מזונות.**
+- **EN** — **Pastries eaten during a meal purely for pleasure require an initial blessing. Birkat Hamazon covers their after-blessing. A wafer used to hold preserves and keep hands clean is subordinate to the preserves, whose blessing covers it even when eaten together. Eaten alone, the wafer takes mezonot.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת הבאה בכיסנין שבתוך סעודת פת נאכלת למזון ולשביעה, המוציא פוטרתה. אם נאכלת לקינוח ולתענוג צריכה ברכה לפניה. הט״ז חולק, ורוב האחרונים והמחבר מכריעים בחילוק זה.**
+- **EN** — **During a bread meal, hamotzi covers pat haba’ah bekisnin eaten for nourishment and satiety. When eaten solely as a dessert or treat, it needs an initial blessing. The Taz differs, and most later authorities and the author adopt this distinction.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתוך הסעודה עוגות חמאה, קיכלא״ך עבים, מאפים ממולאים המשמשים לשביעה, וכן קרעפלא״ך ובלינצע״ס, בכלל הסעודה. לקח, טארט, עוגות סוכר ושקדים, מיני תופינים מתוקים ורקיקים דקים מאוד שדרכם לקינוח טעונים ברכה לפניהם, אף אם אדם יחיד מתכוון לשביעה.**
+- **EN** — **Butter cakes, thick cakes, filling pastries customarily eaten for satiety, kreplach and blintzes are covered when served as part of the meal. Honey cakes, tarts, sugar or almond sweets, other sweet confections and very thin wafers customarily eaten as dessert require an initial blessing even if an individual intends them for satiety.**
+
+## סעיף 34 / Se’if 34
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא מחייבת המוציא בחביצא אף בפחות מכזית כשנשאר תואר לחם. בלחם מבושל הברייתא מחלקת בין פרוסות קיימות למתבטלות, והירושלמי מפרש שיעור כזית. לחם מפורר שלא בושל יכול להישאר בהמוציא אף כשהפירורים כסולת. רבינו יונה, הטור והשולחן ערוך מחלקים בין שלושת האופנים.
+- **EN** — The Talmud requires hamotzi for a mixture of bread pieces even below an olive’s bulk when they retain the appearance of bread. For cooked bread a baraita distinguishes intact pieces from ones that lose their form. The Yerushalmi sets that division at an olive’s bulk. Crumbled, uncooked bread can still require hamotzi even if reduced to flourlike crumbs. Rabbeinu Yonah, the Tur and Shulchan Aruch distinguish these three cases.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרוסות שנתבשלו ברותחין בכלי ראשון, בכזית לכל פרוסה מברך המוציא וברכת המזון אף שאבד תואר לחם, ובפחות מכזית מזונות ומעין שלוש אף אם תוארו נשאר. אין חילוק אם נתדבקו. אם רק דיבקן במרק, דבש, חלב או משקה בלי בישול, כזית או תואר לחם מחייבים המוציא וברכת המזון. בהעדר שניהם מברך מזונות ומעין שלוש. פירורים יבשים בלי בישול או דיבוק, אפילו קמח מצה מנופה, נשארים בהמוציא וברכת המזון כשאוכלם כך.**
+- **EN** — **Bread pieces cooked in boiling liquid in the primary vessel take hamotzi and Birkat Hamazon if each is at least an olive’s bulk even if no longer recognizable as bread, and mezonot and the abridged after-blessing below that measure even if recognizable. Sticking together does not change this rule. If broth, honey, milk or another liquid merely binds them without cooking, either an olive’s bulk or recognizable bread form suffices for hamotzi and Birkat Hamazon. Without either, say mezonot and the abridged after-blessing. Dry, unbound and uncooked crumbs, even sifted matzah meal, retain hamotzi and Birkat Hamazon when eaten that way.**
+
+## סעיף 36 / Se’if 36
+
+### טעם הדין / Rationale
+
+- **HE** — למגן אברהם פירורי לחם שחזר וגיבל ואפה נחשבים בעלי כזית אף בלא תואר לחם. מן הסוגיה למד כן גם כשמטוגנים תחילה, ולפיכך מורה המוציא בחרעמזלא״ך מפירורי לחם או לחם שרוי שיש כזית בכל יחידה מחוברת.
+- **EN** — For the Magen Avraham, bread crumbs kneaded back together and baked count as pieces of an olive’s bulk even without a bread appearance. He infers this even when they are first fried, and accordingly rules hamotzi for fritters made of crumbled or soaked bread where each reconstituted piece has an olive’s bulk.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר דיבוק בבישול או בטיגון אינו מצרף לכזית. קניידלא״ך וחרעמזלא״ך שהפירורים שבהם היו פחות מכזית ואיבדו בטיגון או בבישול צורת פת טעונים מזונות. כל שכן כשערב ביצים ושומן, כגון מצה מפוררת המטוגנת עמהם. כך המנהג. גיבול ואפייה מחדש הם דין אחר.**
+- **EN** — **For the author, adhesion in cooking or frying does not combine pieces into an olive’s bulk. Dumplings and fritters made from smaller crumbs that lose their bread form in cooking or frying take mezonot. This applies especially with added eggs and fat, as with broken matzah fried with them, which is the custom. Rekneading and baking is a separate case.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל שלחמו איבד שם לחם בבישול, בדיבוק או בטיגון, נשאר במזונות ומעין שלוש גם בשיעור קביעות סעודה. כך בטיגוני קמח כקרעפלא״ך, בלינצע״ס ופאמפוסקע״ס שאין להם שם לחם. דין קביעות שייך במאפה שיש בו תואר פת, כגון קיכלא״ך ועוגות חמאה.**
+- **EN** — **Food made from bread that loses bread status by cooking, binding or frying takes mezonot and the abridged after-blessing even at meal quantity. The same applies to flour preparations such as kreplach, blintzes and pampusky that lack bread status. Meal quantity changes the blessing for a baked product retaining bread form, such as cakes or butter pastries.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפירורין פחותים מכזית שנשרו עד שהמים הלבינו ואבד תואר לחם, מברכים מזונות ומעין שלוש, אף במים קרים ובפחות ממעת לעת. בחמים הצורה אובדת מהר. יש מחילים דין זה על פת מיובשת בגחלים השרויה בשכר, והמחבר מתקשה כי פת מיובשת בתנור שבמקומו היא פת גמורה. במצה שרויה יוצאים אם הפרוסות כזית או שלא איבדה צורתה.**
+- **EN** — **Crumbs below an olive’s bulk soaked until the water whitens and they lose bread form take mezonot and the abridged after-blessing even in cold water and before twenty-four hours. Heat can alter their form more quickly. Some extend this to bread dried over coals and soaked in beer. The author finds the comparison difficult because his local oven-dried bread remains ordinary bread. Soaked matzah may fulfill the mitzvah if the pieces are an olive’s bulk or retain their form.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שפירורים או חתיכות פת פחותות מכזית שנשרו ביין אדום עד שהאדימו נעשו ככיסנין, מזונות ומעין שלוש אלא בקביעות. חתיכות כזית נשארות פת. כשהפת עיקר ברכתה פוטרת את היין הבלוע, וכן בשאר משקים. אם כוונתו למצוץ את היין, מברך הגפן. אם שניהם עיקר, מברך על שניהם. פירורים הניתנים רק לטעם המשקה טפלים לו.**
+- **EN** — **Some treat crumbs or bread pieces smaller than an olive’s bulk that turn red from soaking in wine as pat haba’ah bekisnin, with mezonot and the abridged after-blessing unless eaten as a meal. Pieces of an olive’s bulk remain bread. If bread is primary, its blessing covers the absorbed wine, and the same applies to other liquids. If the intent is only to suck out wine, say hagafen. If both are primary, bless for both. Crumbs supplied only to flavor a drink are subordinate to it.**
+
+## סעיף 41 / Se’if 41
+
+### טעם הדין / Rationale
+
+- **HE** — לשון הרמב״ם בפת מבושלת או שנילושה במרק סותרת לכאורה אם די בכזית או בתואר לחם. המחבר מעדיף לתקן ״או״ שבסיפא ל״ו״, ואז הרמב״ם אינו מחלק בין בישול לדיבוק במרק. יש מחלקים בין רישא בדיבוק לסיפא בבישול, בין צורה שלא נשתנתה כלל לצורה שאבדה לגמרי, או בין כזית לפני הבישול לכזית שנתדבק אחריו. בפועל פוסקים כרבינו יונה והטור והשולחן ערוך.
+- **EN** — Rambam’s clauses about bread cooked or mixed with broth appear to contradict each other over whether an olive’s bulk or bread appearance suffices. The author prefers reading “and” for “or” in the latter clause. Rambam then applies the same rule to cooking and binding with broth. Other readings distinguish broth from cooking, completely unchanged form from complete loss of form, or the original piece size from a size reached through adhesion after cooking. In practice the author follows Rabbeinu Yonah, the Tur and Shulchan Aruch.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף עיסה שבלילתה עבה שבישלה או טיגנה אינה בהמוציא, אף אם נתחייבה בחלה ויש בה תואר לחם, שהברכה תלויה באפייה. יש מחייבים המוציא בעיסה שהתחילה עבה אף אם ריככה ועשאה סופגנין מבושלים או מטוגנים. נהגו להקל, וירא שמים יאכלנה אחרי המוציא על לחם אחר.**
+- **EN** — **For the Beit Yosef, thick dough that is boiled or fried does not take hamotzi, even if it had a challah obligation and resembles bread, because the blessing depends on baking. Some require hamotzi for originally thick dough even if later thinned and made into boiled or fried fritters. Custom is lenient. Someone seeking to satisfy both views should first bless hamotzi over other bread.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מחלוקת זו בתואר לחם, כגון פשטידא וקרעפלא״ך, שיש לאוכלם אחרי ברכה על פת אחרת. אטריות שאין להן תואר לחם אינן בהמוציא ובברכת המזון לדברי הכול. זה כשהשמן והדבש לטיגון בלבד. בנילוש בהם דינו לפי כללי פת הבאה בכיסנין.**
+- **EN** — **The Rema limits the dispute to products resembling bread, such as filled pies and dumplings, which should be eaten after blessing over ordinary bread. Noodles, which lack bread form, do not take hamotzi or Birkat Hamazon on either view. This addresses oil or honey used for frying. If kneaded into the dough, the rules of pat haba’ah bekisnin apply.**
+
+## סעיף 44 / Se’if 44
+
+### טעם הדין / Rationale
+
+- **HE** — מחלוקת סעיף מב היא בעיסה עבה שנילושה כפת במים, ונאפתה באילפס במעט מים או טוגנה במעט שומן או חמאה, ותואר לחם נשאר. חלה תלויה בשעת לישה ולכן חייבת. לבית יוסף המוציא תלוי בדרך האפייה ולכן פטורה. לרבינו תם המוציא כחלה, והמנהג להקל.
+- **EN** — The dispute in se’if 42 concerns thick dough kneaded like bread with water, then pan-cooked with a little water, fat or butter so it retains bread form. It incurs challah because challah depends on kneading. For the Beit Yosef it is exempt from hamotzi because that blessing depends on the baking method. Rabbeinu Tam links hamotzi to challah. Custom is lenient.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בישול ממש וטיגון ממש המבטלים תואר פת פוטרים מהמוציא לכל הדעות. רבינו תם מחייב בתואר פת אף בכיסנין שנילושו במשקים, והשולחן ערוך לא חשש לכך בלישה שאינה של לחם רגיל. בעיסה שנילושה כרגיל ונאפתה במעט משקה המנהג להקל, והחושש יאכל אחרי המוציא על לחם אחר.**
+- **EN** — **Full boiling or frying that removes bread form exempts the dish from hamotzi on all views. Rabbeinu Tam requires hamotzi for bread-shaped pat haba’ah bekisnin even when kneaded with other liquids. The Shulchan Aruch does not accommodate that view where kneading differs from ordinary bread. With ordinary dough pan-cooked in a little liquid, custom is lenient, and someone wishing to satisfy both opinions should first eat other bread with hamotzi.**
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פשטידא וקרעפלא״ך של הרמ״א הם עיסה האפויה בתנור סביב בשר או גבינה, כשהפת עיקר. אינם כקרעפלא״ך המבושלים של המחבר, ואינם ככיסנין שהמילוי עיקרם. אם נילוש בשמן או בדבש דינו ככיסנין. למחבר בטיגון קל של עיסה כזאת מברך המוציא בקביעות, והמגן אברהם מסתפק.**
+- **EN** — **The Rema’s pies and dumplings are dough baked in an oven around meat or cheese with bread as the principal component. They differ from the author’s boiled dumplings and from pat haba’ah bekisnin in which the filling predominates. Dough kneaded with oil or honey falls under the pat haba’ah bekisnin rules. For the author, lightly frying that dough still allows hamotzi when eaten as a meal. The Magen Avraham is unsure.**
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה או קמח שחלטו ברותחין ואפו בתנור, וכן עיגולים שטבלו ברותחין קודם אפייה, פת גמורה. אף בלילה רכה שנאפתה בתנור, או באילפס בלי משקה לטיגון, בהמוציא וברכת המזון. מריחת מעט משקה שלא יישרף הפת אינה טיגון. מעט משקה לשם טיגון, בעיסה עבה נחלקו ובבלילה רכה פטורה לכל הדעות.**
+- **EN** — **Dough or flour scalded with boiling water and then oven-baked remains ordinary bread, as do rings dipped in boiling water before baking. Even soft batter baked in an oven or a pan without frying liquid takes hamotzi and Birkat Hamazon. A thin coating to prevent scorching does not count as frying. A little liquid deliberately used for frying creates a dispute for thick dough and exempts soft batter on all views.**
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טרוקנין, קמח ומים המתכנסים ונאפים בגומת הכירה, לטור חייבים בחלה ובהמוציא ויוצאים בהם בפסח. לבית יוסף ברכתם מזונות ובקביעות המוציא. טריתא, בלילה רכה הנשפכת ומתפשטת בכירה, ברכתה מזונות. בקביעות הטור מחייב המוציא והבית יוסף פוטר, שאין זה לחם. יש מכריעים כטור בטריתא, והמחבר מציין שבמקומו לא היו מינים אלו.**
+- **EN** — **For the Tur, teroknin, flour and water collected and baked in a recess in the stove, requires challah and hamotzi and can fulfill the Pesach matzah obligation. The Beit Yosef says mezonot unless eaten as a meal, when it takes hamotzi. Terita, thin batter poured to spread on the stove, takes mezonot. For a meal quantity the Tur requires hamotzi, while the Beit Yosef holds it is outside the category of bread. Some follow the Tur for terita. The author notes that neither product was found locally.**
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה האפויה בשפוד ומשוחה בשמן או במי ביצים, וכן לחם לכותח שנאפה בחמה, ברכתם מזונות. לטור, עשו את הלחם לכותח כעכים נאים כגלוסקה, חייב בחלה ומברך המוציא. הבית יוסף השמיט חילוק זה והמחבר תמה.**
+- **EN** — **Dough baked on a spit and brushed with oil or egg, and bread prepared for kutach by sun-baking, take mezonot. The Tur requires challah and hamotzi for kutach bread shaped into attractive rolls. The author questions the Beit Yosef’s omission of this distinction.**
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פשטידא בתנור בלי משקה ובה בשר, דגים או גבינה, כשהפת עיקר, טעונה המוציא וברכת המזון. טיגנה במחבת במעט משקה, יאכל בתוך סעודת פת מחמת הספק. טיגון בהרבה משקה מבטל תורת לחם. למחבר ההבדל מכיסנין אינו סוג המילוי אלא ריבויו. במילוי מרובה שהוא עיקר, דינה ככיסנין.**
+- **EN** — **An oven-baked pie with meat, fish or cheese, baked without added liquid and with bread as the principal component, takes hamotzi and Birkat Hamazon. If pan-fried in a little liquid, eat it with a bread meal because of the doubt. Frying in substantial liquid removes bread status. For the author, the distinction from pat haba’ah bekisnin depends on how much filling there is, irrespective of its type. If the abundant filling is primary, use the pat haba’ah bekisnin rules.**
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שעיסה שנילושה במי ביצים בלא שומן ונאפית היא לחם גמור. המחבר פוסק שבפת ביצים מברכים מזונות, וכן מנהג קיכלא״ך הנילושים בביצים, ובקביעות מברכים המוציא. כך הדין בעיסה ניכרת שנילושה ביין או בשאר מי פירות.**
+- **EN** — **Some treat baked dough kneaded with egg liquid and no fat as ordinary bread. The author rules mezonot for egg bread, as is customary for egg cakes, and hamotzi when eaten as a meal. The same applies to visibly enriched dough kneaded with wine or other fruit liquids.**
