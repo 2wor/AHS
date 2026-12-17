@@ -27428,3 +27428,115 @@
 
 - **HE** — **כשמוציאים בשבת בבוקר כלי מים או תה מן התנור, אין לעוטפם במטפחת או בכיסוי אחר לשמירת חומם. זו הטמנה חדשה בשבת בדבר שאינו מוסיף הבל.**
 - **EN** — **When removing a water or tea vessel from the oven on Shabbat morning, do not wrap it in a towel or other covering to retain heat. That is new insulation on Shabbat in material that does not add heat.**
+
+# Orach Chaim — סימן 259
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוכין, כגון צמר גפן או צמר רך תלוש, מוקצים כל עוד לא ייחדם להטמנה. שימוש פעם אחת אינו ייחוד, ויש אומרים ששתי פעמים נחשבות ייחוד.**
+- **EN** — **Soft stuffing, such as cotton wool or loose fleece, remains muktzeh without designation for insulation. One use does not establish designation. Some say two uses suffice.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ולרמב״ם גיזי צמר שלא ייחדם מוקצים אף אם טמן בהם, אבל עורות מותרים לאחר שימוש אף של אומן, שאינו מקפיד עליהם. לרוב הפוסקים ולטור ושולחן ערוך גם גיזים רגילים מותרים לאחר פעם אחת. גיזים שהניח באוצר לסחורה אסורים בלי ייחוד או שתי הטמנות.**
+- **EN** — **Rif and Rambam retain the muktzeh status of undesignated wool after one use, while hides become permitted even if owned by an artisan who does not reserve them. Most authorities, including Tur and Shulchan Aruch, likewise permit ordinary wool after one use. Wool reserved for sale needs designation or two uses.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זבל, סיד, חול, תבן, אבנים ולבנים צריכים ייחוד קבוע להטמנה. אבנים הקבועות לשימוש הכירה מותרות. עצים המיועדים להסקה ותומכים בדלת התנור, וכן סמרטוטים לשריקת התנור, טעונים ייחוד. בפתיחה מניח למוקצה ליפול ואינו נוגע בו.**
+- **EN** — **Manure, lime, sand, straw, stones and bricks need permanent designation for insulation. Stones set aside for use with the range are permitted. Firewood used to prop up the oven door, and rags used to seal it, also need designation. On opening, let the muktzeh fall without handling it directly.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהכיסוי מגולה במקצתו, אוחז בו ומנער את המוכין המוקצים. הכיסוי אינו בסיס להם, שהם משמשים לקדרה. זהו טלטול מן הצד לצורך המותר. אם כולו מכוסה, יגביה את הכיסוי במזלג, בסכין או בכלי אחר.**
+- **EN** — **When part of the lid is exposed, grasp it and shake off the muktzeh stuffing. The lid is not its base, since the material serves the pot. This is indirect movement for a permitted purpose. If entirely covered, raise the lid with a fork, knife or another implement.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדרה שהוצאה מקופה עם גיזים מוקצים מותר להחזירה כשהשקע נשאר במקומו ואינו מזיז את הגיזים. נתקלקל השקע, אין מחזירים כשצריך להזיזם הרבה, שזה כטלטול ביד. מותר להוציאה אף שחושש שיתקלקל השקע.**
+- **EN** — **A pot removed from a basket with muktzeh fleece may be returned while the hollow remains and the fleece need not be shifted. If the hollow collapsed, do not return it when that would substantially shift the fleece, which counts like directly handling it. Removing the pot is allowed even if the hollow may collapse.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ותוספות, אם החומר אינו מוקצה מותר להחזיר אף כשנתקלקל השקע. לרמב״ם אסור גם בחומר המותר בטלטול, משום שנראה כמטמין לכתחילה בשבת.**
+- **EN** — **For Rashi and Tosafot, if the material is movable the pot may be returned even after the hollow collapses. Rambam prohibits even with movable material, because forming the hollow again looks like new insulation on Shabbat.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טמן בחומר מוקצה וכיסה בכיסוי המותר, מגלה ונוטל את הקדרה. כיסה במוקצה וטמן בחומר המותר, מפנה סביבותיה ונוטלה, שאין הקדרה בסיס לכיסוי. כששניהם מוקצים, נוטל ומחזיר אם מקצת הקדרה מגולה. בכולה מכוסה מגביה את הכיסוי בכלי כדלעיל.**
+- **EN** — **If only the insulation is muktzeh, remove the permitted lid and take the pot. If only the lid is muktzeh, clear the material around the pot and lift it, since the pot is not the lid’s base. If both are muktzeh, remove and return the pot if part is exposed. If entirely covered, lift the lid with an implement as above.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לפתוח בשבת תנור שסגרו בדף וטיט לפתיחה בשחרית, שאין זו סתירת בניין של קבע. אפשר לשוב ולסגור אם אין גחלים לוחשות. בגחלים שנתלהטו בפתיחה אין לסגור לגמרי, שצמצום האוויר מכבה בהכרח. עדיף לבקש מנכרי לסגור בלא הוראת כיבוי. אם אין, משאיר מקצתו פתוח או מעמיד את הכיסוי באלכסון.**
+- **EN** — **One may open an oven sealed with a board and clay for opening in the morning, since it is not demolishing a lasting structure. It may be shut again if no coals are glowing. If opening fanned coals, do not close it completely, because cutting off air inevitably diminishes the fire. Prefer asking a non-Jew to close it without instructing extinguishment. Otherwise leave an opening or place the cover diagonally.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם גם פתיחה אסורה כשיש גחלים לוחשות, שמא האוויר יבעירן בהכרח. המחבר מתיר כמנהגו בפתיחה אל פנים הבית, כשהתלהטות מאוחרת היא גרמא. פתיחה לרוח החצר נידונה בדיני סימן רע״ז.**
+- **EN** — **Magen Avraham also prohibits opening when coals glow because incoming air will inevitably fan them. The author follows his local custom permitting opening into the house, where later flaring is only indirect. Opening into a courtyard wind follows Siman 277.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש חוששים להבערה בסגירה המשאירה נקב קטן, משום שהאוויר פועל כמפוח. המחבר דוחה טעם זה ופוסק שהחשש הוא כיבוי. באש בוערת אין לסגור כליל, אבל מותר להשאיר פתח שיש בו ממש.**
+- **EN** — **Some worry that closing to a small opening can fan the fire like bellows. The author rejects this and treats extinguishment as the concern. Do not close a burning oven completely, but leaving a meaningful opening is permitted.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא לפתוח חותם טיט על ידי נכרי, ואם אין, על ידי קטן, ואם גם זה אי אפשר, על ידי גדול בשינוי מעט. במנהג המחבר פותחים לכתחילה כרגיל.**
+- **EN** — **Rema cites a preference to open a clay seal through a non-Jew, failing that through a child, and otherwise through an adult using a slight change. The author’s community opens it normally.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלילה כשהתבשילים אולי לא נגמרו, אסור לסגור את התנור אף על ידי נכרי, שהסגירה ממהרת בישול. כשידוע שנגמרו יש להתיר על ידי נכרי, בכפוף לדין הגחלים. עבר ישראל וסגר בלא גמר בישול, אסור המאכל עד מוצאי שבת בכדי שיעשו. על ידי נכרי מותר בדיעבד, שהיה מתבשל גם בלי הסגירה.**
+- **EN** — **At night when the food may not be fully cooked, do not close the oven even through a non-Jew, since closing hastens cooking. If known to be fully cooked, a non-Jew may close it subject to the rule about coals. If a Jew closed it before cooking finished, the food is prohibited until after Shabbat and enough time to do it. If a non-Jew did so, the food is permitted after the fact because it would have cooked without the closing.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם הוצרך לפתוח את התנור לחולה, בעצמו בסכנה או על ידי נכרי בחולי שאין בו סכנה, המחבר מתיר לבקש מנכרי לשוב ולסגור, בפרט כשאחרת לא יהיה לו אוכל לשבת בבוקר.**
+- **EN** — **If the oven had to be opened for someone ill, personally in danger or through a non-Jew for illness without danger, the author allows asking a non-Jew to close it again, especially if otherwise there would be no food for Shabbat morning.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב שחל בערב שבת יש אוסרים לערום אבנים סביב קדרה, שנראה כבניין, ויש מתירים לכבוד שבת. כשיכול להטמין בעניין אחר, לא יטמין כך.**
+- **EN** — **When a festival falls on Friday, some forbid stacking stones around the pot because it looks like building, and others allow it in honor of Shabbat. When another form of insulation is available, do not use stones this way.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנורי המחבר יש דין שהייה בכירה, לא הטמנה. בטיח התנור, או כשגרף לצד אחד וכיסה את הגחלים באפר, מותר לכל הדעות. בלא אלה המנהג לסמוך על רש״י ותוספות בהגיע למאכל בן דרוסאי מבעוד יום. מקום מעל התנור, לפניו או בגומתו הצדדית הוא סמיכה.**
+- **EN** — **The author’s ovens follow the rules of leaving food on a kirah rather than insulation. Sealing the opening, or sweeping coals aside and covering with ash, allows it under all views. Otherwise the custom follows Rashi and Tosafot when the food has reached ma’achal ben Derosai before Shabbat. The top or front of the oven and its side niche count as placing alongside.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא יפתח בערב אם טרם נגמר הבישול כאשר יסגור שוב. לא יעטוף בשבת קדרה או כלי מים ותה, ולא יתמוך בדלת בעץ או באבן בלי ייחוד קבוע. יזהיר את בני הבית על כך.
+- **EN** — Do not open the oven in the evening while food is still cooking if it will be closed again. Do not wrap a pot, water vessel or teapot on Shabbat, or prop up the door with wood or stones without permanent designation. Make sure the household knows these rules.
