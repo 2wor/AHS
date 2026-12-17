@@ -20772,3 +20772,68 @@
 
 - **HE** — יש מחמירים בהפסק כברכת התפילה אף בין פרקים, חוץ מסכנה. המחבר מתקשה למה חמור מקריאת שמע, ומוציא הטוב והמטיב מדרישה זו שהוא מדרבנן. לפי ההשוואה לתפילה יש להימנע גם מרמיזה.
 - **EN** — Some treat interruption like that in the Amidah, allowing it only for danger even between blessings. The author questions treating this more strictly than Shema and excludes Hatov Vehameitiv because it is rabbinic. If applying the Amidah comparison, avoid signaling as well.
+
+# Orach Chaim — סימן 184
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יברך ברכת המזון מיד אחר האכילה במקומה. יש מחייבים מקום בכל שבעת המינים ויש רק בחמשת מיני דגן אף בברכת מזונות. באותו חדר מברך בכל פינה. מחדר לחדר כשר כשרואה מקצת מקום אכילתו או שהתכוון לכך בתחילה, כמבואר בסימן קע״ח.**
+- **EN** — **Say Birkat Hamazon promptly at the place of eating. Some require the original location for all seven species. Others require it only for the five grain species, including foods taking mezonot. Any corner of the same room qualifies. In another room, visibility of part of the original spot or prior intent suffices under Siman 178.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם יצא במזיד בלי לברך, חוזר למקומו, ובשוגג מברך היכן שנזכר. אף במזיד, אם כבר בירך שם יצא. לטור אפילו שוגג חוזר, ובדיעבד יצא בשוגג אבל לא במזיד, וחוזר ומברך במקומו.**
+- **EN** — **For Rambam, someone who deliberately left without blessing must return, while someone who forgot blesses where they remember. Even after deliberately leaving, a blessing already said elsewhere suffices. For the Tur, even a person who forgot must return. A blessing elsewhere suffices after the fact only after an inadvertent departure. A deliberate departure calls for repeating the blessing in place.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר בפת לחזור אף בשוגג. אם כבר בירך במקום שנזכר יצא אף במזיד ואסור לחזור ולברך. בשאר מאכלים שיש דעה שטעונים ברכה במקומם, המחבר מתיר בשוגג לברך במקום שנזכר, מספק ספיקא.**
+- **EN** — **For bread, return even after leaving inadvertently. If already blessed where one remembered, the blessing suffices even after a deliberate departure, and repeating is forbidden. For foods disputed as to whether their after-blessing must be in place, the author permits blessing where one remembers after inadvertent departure because of the double doubt.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדין החוזר למקום הראשון, אם יש בידו לאכול מעט פת במקום השני יכול לברך שם אף בפחות מכזית נוסף, לדעת הרא״ש, כל עוד לא נעשה רעב מן האכילה הראשונה. אם בחזרתו יתעכל המזון, לדברי הכול יברך במקום שנזכר.**
+- **EN** — **On the view requiring return, if bread is available at the second place, one may eat a little there and bless there, even less than an additional olive’s bulk, according to the Rosh. This holds while one has not become hungry again from the first eating. If returning would take until digestion, all agree to bless where one remembers.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק אם בירך אחר שאכל כדי שביעה, חוזר ומברך את כל ברכת המזון, לרבות הטוב והמטיב, מפני החיוב מן התורה והתקנה לברך בשלמות. בפחות משביעה אינו חוזר מספק. המברך מספק אינו מוציא אדם שבוודאי חייב ולא בירך.**
+- **EN** — **If unsure whether Birkat Hamazon was said after eating to satiety, repeat it in full, including Hatov Vehameitiv, because of the biblical obligation and the prescribed complete form. Below satiety, do not repeat for doubt. Someone blessing because of doubt cannot discharge another’s definite obligation.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק אם אכל כלל או אם אכל פת אינו מברך, אף על פי שספק אם בירך על אכילת פת ודאית מחייב כששבע. בספק בעיקר החיוב אין מטילים עליו ברכה העלולה להיות לבטלה.**
+- **EN** — **If unsure whether one ate at all or whether it was bread, omit Birkat Hamazon. The requirement to repeat after doubt about the blessing applies only after a definite bread meal to satiety. Doubt about the obligation itself does not justify a potentially needless blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך עד התחלת העיכול, כל עוד אינו רעב מחמת אותה אכילה. משהתחיל להיות רעב שוב אינו מברך. כן בפירות ובשתייה, כל עוד אינו רעב לאותם פירות או צמא, אף אם מתאווה לפרי אחר, כשאינו יודע לשער עיכול. באכילה מועטת קשה לשער כך, שתאוותו יכולה להישאר מתחילה.**
+- **EN** — **Bless until digestion begins, measured by whether hunger from that eating has returned. Once it returns, omit the blessing. For fruit and drink, use hunger for the same fruit or thirst if unable to judge digestion. Desire for different fruit does not matter. Hunger is difficult to use for a small portion because appetite may have remained from the start.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש משערים באכילה מועטת כדי הילוך ארבעה מילין, שעה ושנים עשר חלקי שעה, ובמרובה עד שירעב. למחבר עד ארבעה מילין יברך. בשהה יותר וחושש לעיכול, יאכל עתה כזית ויברך אחרונה, ואם הסיח דעתו יברך גם לפניה. בספק עיכול עצמו, בפת מברך ובשאר דברים אינו מברך מספק.**
+- **EN** — **Some give a small meal the time to walk four mil, seventy-two minutes, and a large meal until hunger returns. The author requires blessing within four mil. If longer has elapsed and digestion is a concern, eat another olive’s bulk and say the after-blessing, making a new initial blessing if attention had lapsed. For direct doubt whether digestion began, the author says Birkat Hamazon for bread and omits a doubtful after-blessing for other foods.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור ברכת המזון מדרבנן כזית בינוני, ומן התורה לרוב הפוסקים כדי שביעה. ללבוש ולכמה ראשונים כביצה מן התורה. בדין ספק אם בירכה לאחר שביעה אף אישה חוזרת ומברכת לדעת המחבר.**
+- **EN** — **The rabbinic threshold for Birkat Hamazon is a medium olive’s bulk. For most authorities the biblical threshold is satiety. Levush and some early authorities set the biblical threshold at an egg’s bulk. In the author’s view, a woman who has eaten to satiety repeats Birkat Hamazon if unsure whether she said it.**
