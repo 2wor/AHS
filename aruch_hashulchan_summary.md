@@ -30735,3 +30735,184 @@
 
 - **HE** — אין חיוב לקרוא ביחיד הפטרות או קריאות ראש חודש, רגלים וימים נוראים. נהגו לקרוא ההפטרה אחר הסדרה. הרמ״א כתב שבשבת חתונה קורא את הפטרת השבת במקום ״שוש אשיש״ שנהגו אז לחתן. המחבר לא הכיר מנהג זה ונשאר בצריך עיון אם בארבע פרשיות קורא ביחידות דווקא הפטרת הסדרה.
 - **EN** — There is no individual duty to read haftaros or the readings for Rosh Chodesh, festivals and the High Holy Days. The custom reads the haftarah after the portion. Rema directs a person on a wedding Shabbat to read the usual haftarah instead of Sos Asis, then customary for the groom. The author did not know that local custom and leaves open whether individual study on the Four Parashiyos should specifically use the usual portion’s haftarah.
+
+# Orach Chaim — סימן 286
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים קדיש קודם מוסף על אשרי ושאר הדברים שנאמרו, שאין קדיש בלא דבר לפניו. במוסף שלוש ראשונות ושלוש אחרונות, ובאמצע קדושת היום וקרבן מוסף. העיקר ״וביום השבת שני כבשים״ ו״רצה במנוחתנו״, ומקדימים ״תכנת שבת״.**
+- **EN** — **Say Kaddish before Musaf in connection with Ashrei and the preceding recitations, since Kaddish follows liturgical text. Musaf has three opening and three closing blessings and a central blessing for the day and its offering. Its main texts are Uvayom HaShabbat Shenei Kevasim and Retzeh Vimnuchaseinu, introduced by Tikanta Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — קדושת המוסף גדולה משל שחרית, ולכן מזכירים בו את הגאולה העתידה, כבכל המוספים.
+- **EN** — Musaf has greater sanctity than Shacharis, so it mentions the coming redemption, as do the other Musaf prayers.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ״תכנת שבת״ מיוסד על האלפבית למפרע, ורומז לקיבוץ הגלויות, שפע, מלכות ה׳, עבודתו בשכם אחד, ראיית הגאולה ולויתן. בנוסח ספרד ״אז מסיני נצטוו צוויי פעליה כראוי״ רומז לאותיות מנצפ״ך שמסיני. גורסים ״תקנת״ מלשון תיקון או ״תכנת״ מלשון הכנה. ״רצית קרבנותיה״ על היתר ההקרבה בשבת, או על שאין במוסף שבת חטאת.
+- **EN** — Tikanta Shabbat uses the alphabet in reverse, alluding to the ingathering, abundance, Hashem’s kingship, united service, witnessing redemption and Leviathan. The Sephardic Az MiSinai formula alludes to the five final letter forms transmitted at Sinai. The two spellings of Tikanta suggest instituting or preparing. “You desired its offerings” refers to permitting offerings on Shabbat or to the absence of a sin offering from its Musaf.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ״פירושיה וסידורי נסכיה״ מתפרשים על פרשת הקרבן וסדרי לחם הפנים, והמחבר מציע ״פרושיה״ בשי״ן שמאלית, פריסת הלחם וסידור הבזיכים. ״מענגיה״ על שכר המענגים, ו״טועמיה״ על מאכלי שבת ואף טעימת תבשיל מבעוד יום לכבוד המלך. ״האוהבים דבריה״ על הכבוד והעושר המוזכרים בשומרי שבת. ״אז מסיני״ מלמד שפרטי שבת והקרבנות נצטוו בסיני אף שעיקר שבת נצטווה במרה.
+- **EN** — The reference to its explanations and libation arrangements is read as the offering passage and the arrangement of the showbread. The author proposes reading the former as spreading out the bread, with the frankincense bowls alongside. The passage speaks of reward for delighting in Shabbat, of its delicacies, and supports tasting dishes on Friday as one would before hosting a king. It also recalls the honor and wealth associated with observing Shabbat. “Then at Sinai” refers to the details and offerings commanded at Sinai although Shabbat itself was commanded at Marah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הספרדים אומרים בקדושת מוסף ״כתר״ והאשכנזים ״נעריצך״, שלמנהגם אין חוץ לארץ ראויה לכתר. אומרים ״איה מקום כבודו״ ו״שמע ישראל״.**
+- **EN** — **Sephardim say Keser in the Musaf Kedushah. Ashkenazim say Naaritzcha, holding that Keser is not suited to the diaspora. The Kedushah includes Ayeh Mekom Kevodo and Shema Yisrael.**
+
+### טעם הדין / Rationale
+
+- **HE** — במוסף יכולים המלאכים לקדש עם ישראל אחר שהקדימו ישראל בשחרית. ״איה״ נרמז ב״זכור את יום השבת״ ומורה שאף כשמרגישים קדושה גדולה אין משיגים את מקומה. בשעת הגזירה על קריאת שמע אמרוה בכל קדושה, ואחר ביטולה השאירוה במוסף לזכר הנס, שהרי אין בו קריאת שמע לעצמה.
+- **EN** — At Musaf the angels may recite Kedushah with Israel because Israel already preceded them at Shacharis. Ayeh alludes to “Remember the Shabbat day.” Even those who sense great holiness cannot grasp its place. During a ban on Shema it was said in every Kedushah. Once the ban ended it remained in Musaf to recall the deliverance, since Musaf has no separate Shema.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר ״שמע ישראל״ אומרים ״הוא אלקינו״ בלי ״אחד״, כדי שלא לכפול ״אחד״ כמו ״שמע שמע״ ו״מודים מודים״. יש שאינם מפסיקים בין ״להיות לכם לאלקים״ ל״אני ה׳ אלקיכם״.**
+- **EN** — **After Shema Yisrael say Hu Elokeinu without Echad, to avoid repeating “one” like repeating Shema or Modim. Some do not pause between “to be your Elokeinu” and “I am Hashem your Elokeinu.”**
+
+### טעם הדין / Rationale
+
+- **HE** — ״הוא אלקינו״ קבלת מלכותו, ״הוא אבינו״ רצונו להיטיב כבעל רחמי אב, ו״הוא מלכנו״ יכולתו להושיע. ההבטחה להישמע שנית לעיני כל חי היא לגאולה בפרסום כיציאת מצרים, ונוסח ספרד מפרשה. שבת וגאולה נסמכו בדברי חז״ל ובנביא.
+- **EN** — “Hu Elokeinu” accepts Hashem’s kingship. “Hu Avinu” recalls a father’s desire to help his children, and “Hu Malkeinu” His power to save. The promise of being heard again before all refers to a public redemption like the Exodus, made explicit in the Sephardic wording. The Sages and the prophet connect Shabbat observance to redemption.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אשכנזים אומרים במוסף ״נעריצך ונקדישך״ כסדר מסכת סופרים, וספרדים בשחרית ״נקדישך ונעריצך״ כסדר ישעיהו. בשחרית לשון שבת זכר, ובתכנת שבת נקבה, וב״ובשביעי״ שבמוסף שוב זכר שהוא לשון יום. המחבר מציע קשר בין לשון נקבה במוסף לקבלת תוספת קדושה, ובין האלפבית ההפוך בתכנת שבת למידת הגבורה.
+- **EN** — Ashkenazim say Naaritzcha Venakdishecha at Musaf, in Masseches Soferim’s order. Sephardim say Nakdishecha Venaaritzcha at Shacharis, following Yeshayahu’s order. Shabbat is masculine in Shacharis and feminine in Tikanta Shabbat, then masculine again in Uvashvi’i, which refers to the day. The author suggests linking Musaf’s feminine wording to receiving added sanctity, and its reversed alphabet to gevurah.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר חזרת מוסף אומרים קדיש שלם, ״אין כאלקינו״, פיטום הקטורת ומשנת השיר של הלויים. מוסיפים ״כל השונה הלכות״ ו״תלמידי חכמים מרבים שלום״. יש אומרים שם קדיש דרבנן, ובמקומו של המחבר לא הפסיקו. אומרים עלינו וקדיש יתום ואחר כך ״אנעים זמירות״, ויש מוסיפים שיר היחוד, שיר של יום ואדון עולם כמנהגם. אין להרבות בקדישים.**
+- **EN** — **After the repetition of Musaf, say full Kaddish, Ein Kelokeinu, the incense passage and the Mishnah of the Levites’ songs. Add Kol Hashoneh Halachos and Talmidei Chachamim Marbim Shalom. Some say Kaddish DeRabbanan there, but the author’s community did not interrupt. After Aleinu and Mourner’s Kaddish say Anim Zemiros. Some add Shir Hayichud, the daily psalm and Adon Olam by local practice. Avoid multiplying Kaddish recitations.**
+
+### טעם הדין / Rationale
+
+- **HE** — משנת השיר מלמדת שימי השבוע מקבלים מן השבת וששבת רומזת ליום שכולו שבת, ששומריה זוכים לו.
+- **EN** — The songs Mishnah teaches that the days of the week draw blessing from Shabbat, and that those who observe it merit the day that is entirely Shabbat.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמן מוסף בבוקר, וטוב להתפלל מיד אחר שחרית. לרמ״א אם התפלל מוסף קודם שחרית יצא. המחבר להלן מפקפק בדין הקדמה.**
+- **EN** — **Musaf can be said in the morning, preferably immediately after Shacharis. Rema deems Musaf valid after the fact if said before Shacharis. The author questions this below.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור למד שהמוסף ראוי בבוקר מכך שנזקקו לפסוק להקדים נסכי התמיד, אף שכתוב בהם ״בבוקר״ ובמוסף ״ביום״.
+- **EN** — Tur derives that Musaf is fit to be offered in the morning because Scripture is needed to give the daily libations precedence, though they are called “morning” and Musaf is called “daytime.”
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות מצריכים פסוק רק לדעה שבזיכים קודמים למוספים ואינה דורשת ״ביום״ לאחר. להלכה שמוספים קודמים לבזיכים, ״בבוקר״ קודם ל״ביום״. המחבר מוצא בזה ראיה נגד הקדמת מוסף לשחרית אף בדיעבד.
+- **EN** — Tosafos require the verse only according to the view that the frankincense bowls precede Musaf and that “daytime” does not imply later. The accepted order puts Musaf before the bowls and gives “morning” precedence over “daytime.” The author sees this as evidence against Musaf before Shacharis even after the fact.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר ש״זבח ונסכים״ נצרך לקידוש הנסכים בשחיטת הזבח, ולא להוכיח שמוסף ראוי לפני התמיד. המחבר לא מצא ברשב״א את ההיתר שהביא הבית יוסף בשמו, ולשון תוספות מלמדת שמוסף ראוי מן הבוקר אחר התמיד, לא לפניו. תוספות ר״י כתבו בפירוש להקדים תפילת יוצר.
+- **EN** — “Sacrifice and libations” may be needed to teach that the slaughter sanctifies the libations, without proving Musaf fit before the daily offering. The author did not find the permissive statement Beis Yosef quotes from Rashba. Tosafos speak of Musaf from morning after the daily offering. Tosafos Ri explicitly puts the morning prayer first.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מכשיר כשמוסף קדם לשחרית. המחבר נוטה להצריך לחזור ולהתפלל מוסף אחר שחרית, אך מסיים שלמעשה יש להתיישב כי לא מצא מגדולי הפוסקים החולקים בפירוש.**
+- **EN** — **Rema validates Musaf before Shacharis after the fact. The author leans toward requiring Musaf to be repeated after Shacharis, but reserves practical judgment because he found no major authority explicitly disagreeing with Rema.**
+
+### טעם הדין / Rationale
+
+- **HE** — דין תדיר בדרך כלל אינו מעכב, אבל בתמיד של שחר יש לימוד מיוחד ״העולה״ ו״מלבד עולת הבוקר״. בתוספתא קרבנות שהוקדמו לתמיד פסולים, ויש מתוספות שדנו אם הפסול מדרבנן לפחות. מכאן ספק גם בשלבי התפילה שנקבעו כנגד הקרבנות.
+- **EN** — The precedence of the more frequent duty ordinarily does not affect validity. The morning daily offering, however, has special scriptural grounds for precedence. The Tosefta disqualifies offerings that preceded it, and Tosafos considers at least a rabbinic disqualification. This raises the same issue for the prayer modeled on the offering.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר מצות מוסף עד סוף שבע שעות ביום, ואין לאחר לכתחילה. לאחר שבע יצא כל היום, אבל נקרא פושע על האיחור. עבר היום בלא מוסף, אין לו תשלומין.**
+- **EN** — **Musaf should be said by the end of the seventh hour of the day. A later prayer fulfills the obligation throughout the day, but the delay is termed negligent. If the entire day passed, Musaf has no makeup prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — לכתחילה חוששים לרבי יהודה המגביל לשבע שעות, אף שבדיעבד הלכה כחכמים שזמנו כל היום.
+- **EN** — Initially accommodate Rabbi Yehudah’s seven-hour deadline, though the Sages’ all-day period governs validity after the fact.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל יחיד חייב במוסף בין שיש ציבור בעיר ובין שאין. בציבור השליח ציבור חוזר את התפילה ויש נשיאת כפים. במנהג המחבר נושאים כפים רק במוספי יום טוב.**
+- **EN** — **Each individual must pray Musaf whether or not there is a congregation in town. In congregational prayer the leader repeats the Amidah and Bircas Kohanim is performed. The author’s custom limits Bircas Kohanim to Yom Tov Musaf.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שמותרת טעימה קודם מוסף, שכרות אינה מצויה אז כמו במנחה.
+- **EN** — Although a snack may precede Musaf, drunkenness is less common then than at Minchah.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מותר לטעום קודם מוסף פירות או מעט פת כדי לסעוד את הלב, ואסור לקבוע סעודה. הב״ח והמגן אברהם מתירים מעיקר הדין אף סעודה. המנהג להימנע מסעודה, וחלוש שקשה לו להתפלל בלא סעודה יכול לסמוך בפשיטות על המתירים.**
+- **EN** — **Shulchan Aruch permits a snack before Musaf, including fruit or some bread for sustenance, and prohibits a regular meal. Bach and Magen Avraham allow even a meal under the underlying law. The custom avoids a meal, but someone too weak to pray without one may rely on the permissive view.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור למד מנשיאת כפים במוסף שאין שכרות מצויה. למתירים אין רגילות בסעודה אז, וממילא אין שכרות מצויה. המחבר מוסיף שאיסור האכילה קודם תפילה שייך לקבלת מלכות שמים של שחרית שכבר התפלל.
+- **EN** — Tur infers from Bircas Kohanim at Musaf that drunkenness is uncommon. On the permissive view regular meals are simply unusual then. The author adds that the prohibition before prayer relates to accepting Hashem’s kingship at Shacharis, which has already taken place.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לאכול לפני מוסף בלא קידוש כשהתחייב בו. לדעת המחבר אוכל תחילה כזית מזונות לקידוש במקום סעודה, ואפשר להוסיף פירות הרבה או אף פת כדי לסעוד את הלב, יותר מכביצה, כל שאינו קובע סעודה.**
+- **EN** — **One may not eat before Musaf without Kiddush once its obligation applies. The author requires first eating a kezayis of mezonos for Kiddush in connection with a meal. One may then add substantial fruit or enough bread for sustenance, more than an egg’s volume, without establishing a regular meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם הציע לסמוך על כוס יין לקידוש במקום סעודה או לאכול פת אחר מוסף. המחבר דוחה את האפשרות האחרונה מפני שהתפילה מפסקת.
+- **EN** — Magen Avraham proposes relying on a cup of wine as the Kiddush meal or eating bread after Musaf. The author rejects the latter because the prayer interrupts.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגיע זמן מנחה גדולה, חצי שעה אחר חצות, מנחה קודמת למוסף משום תדיר כשצריך להתפלל שתיהן עתה, כגון לפני אכילה לדעה האוסרת. אם אינו צריך מנחה עתה יכול להקדים מוסף. משהגיע זמן מנחה קטנה, מנחה קודמת בכל עניין לפי הפסק המובא. הקדים מוסף יצא בדיעבד. יש מורים שלא להקדים מנחה בציבור כדי שלא יטעו.**
+- **EN** — **Once Minchah Gedolah arrives, half an hour after midday, Minchah precedes Musaf because it is more frequent when both are due immediately, such as before eating on the view requiring Minchah first. If Minchah is not needed now, Musaf may come first. From Minchah Ketanah, the cited ruling gives Minchah priority in all cases. Musaf said first is valid after the fact. Some instruct congregations to keep Musaf first to avoid confusion.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל כיצד מנחה קודמת מחמת תדיר, שהרי במקדש אין מוספים קרבים לאחר תמיד של בין הערבים, שעליו משלימים את כל הקרבנות.
+- **EN** — The author asks how frequency can give Minchah precedence when the Temple’s Musaf offerings could never follow the afternoon daily offering, which concludes the full order of sacrifices.
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — כששתי תפילות מוטלות עליו עתה הריהן כשני קרבנות שכבר נשחטו, ותדיר קודם. כשמנחה אינה מוטלת עליו עתה, ובציבור, הסדר דומה למקדש שמוסף קודם לתמיד שטרם נשחט. במנחה קטנה לפי הפסק הנזכר נחשבות שתיהן כמוטלות עתה.
+- **EN** — When both prayers are pressing, the analogy is to two animals already slaughtered, where the more frequent offering comes first. When Minchah is not pressing, or for a congregation, the order resembles the Temple before slaughter, when Musaf came first. From Minchah Ketanah the cited ruling treats both as pressing.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקומו של המחבר לא נהגו להקדים מנחה אף במנחה קטנה, שסומכים לעניין אכילה על קריאת השמש. כשאין זמן לשתיהן לפני הערב, למגן אברהם מתפלל מוסף, שלמנחה יש תשלומין. בשבת ויום טוב אין אומרים ברכו אחר קדיש אחרון, ובמקומו אף בחול לא נהגו.
+- **EN** — In the author’s community Minchah was not moved ahead even at Minchah Ketanah, since one may eat while relying on the attendant’s call to prayer. If daylight remains for only one prayer, Magen Avraham prioritizes Musaf since Minchah has a makeup prayer. Barechu after the last Kaddish is omitted on Shabbat and Yom Tov, and the author’s community omitted it on weekdays too.
