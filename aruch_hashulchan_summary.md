@@ -23273,3 +23273,69 @@
 
 - **HE** — אכילה ושתייה קודמות לריח. לדעת המחבר אכילה אף קודמת לשתייה, ולכן בשותה יי״ש עם עוגת דבש מברך מזונות תחילה גם אם היי״ש חביב, אף לדעת הרמב״ם, וכן יש להורות.
 - **EN** — Eating and drinking precede fragrance. For the author, food also precedes drink. When having spirits with honey cake, say Mezonot first even if the spirits are preferred. The author applies this ruling even on Rambam’s view.
+
+# Orach Chaim — סימן 212
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך על העיקר ופוטר את הטפל, בין במעורבים בין בשאינם מעורבים. בתערובת הנאכלת יחד, אחד מחמשת מיני דגן שברכתו מזונות נעשה עיקר אף כשהוא מיעוט, כגון אטריות או גריסים עם קטניות או תפוחי אדמה. אם נתנו לדיבוק בלבד בטל, וקמח שנתערב במים ונעשה משקה ברכתו שהכל. בשאר מינים הולכים אחר הרוב, ואף אורז שברכתו מזונות בכלל זה.**
+- **EN** — **The main food’s blessing covers the subordinate food, whether mixed with it or served separately. In a mixture eaten together, any of the five grains that takes Mezonot is primary even as a minority, as with noodles or grain groats with legumes or potatoes. Grain added only to bind stays subordinate. Flour diluted into a drink takes Shehakol. For other ingredients follow the majority, including rice even though it takes Mezonot.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תערובת שדרכה להיאכל יחד מחשיבה את הטפל אף כשבכף זו עלה לבדו. בשר שבושל עם התבשיל ונאכל בנפרד קודם לו או אחריו טעון שהכל. חתכו דק ואכלו יחד עם התבשיל, נטפל אליו. וכן אם בורר תפוחי אדמה לאוכלם בנפרד מתבשיל שברכתו מזונות או שהכל, מברך האדמה. בתוך סעודת פת, המוציא פוטר את התבשיל והבשר כדין דברים הבאים מחמת הסעודה.**
+- **EN** — **In a mixture ordinarily eaten together, the subordinate ingredient remains so even when a particular spoonful contains only it. Meat cooked with a dish but eaten separately before or after it requires Shehakol. If cut small and eaten with the dish, it is subordinate. Likewise, if one picks out potatoes from a dish that takes Mezonot or Shehakol and eats them separately, say Ha’adamah. At a bread meal, Hamotzi covers the dish and meat as foods eaten as part of the meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעיסה הממולאת פרי, ביצים או גבינה, העיסה עיקר אף אם אוכל מעט מהמילוי בפני עצמו. אם מוציא את המילוי ואינו אוכל מן העיסה כלל עתה, מברך על המילוי כברכתו.
+- **EN** — In dough filled with fruit, eggs or cheese, the dough is primary even if one eats a little filling on its own. If one removes the filling and is eating none of the dough at that time, say the filling’s own blessing.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטפל שאינו מעורב, כגון בצל להפיג מליחות דג, ברכת העיקר פוטרתו כשהעיקר נאכל תחילה והיתה דעתו על הטפל. הקדים את הבצל, מברך עליו האדמה. אם לא חשב על הטפל והוצרך לו אחר כך, מברך עליו בנפרד אף כשברכתם שווה, כגון גבינה לחזק את הלב לאחר שתיית יי״ש.**
+- **EN** — **For a separate accompaniment, such as an onion eaten to temper salty fish, the main food’s blessing covers it when the main food comes first and one intended to eat the accompaniment. If the onion is eaten first, say Ha’adamah. If one had no plans to eat the accompaniment and only needed it later, bless it separately even if the two blessings match, as with cheese eaten to settle oneself after spirits.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, האוכל טפל קודם שתייה, כדי שלא לשתות על קיבה ריקה או כדי למתק את השתייה, צריך ברכה תחילה. כשהעיקר בשהכל, מברך שהכל על הטפל ופוטר את העיקר. לתרומת הדשן גם כשברכת העיקר אחרת מברך שהכל על הטפל ואחר כך את ברכת העיקר, והמחבר אינו מקבל זאת.**
+- **EN** — **For Rema, one who eats an accompaniment first to avoid drinking on an empty stomach or to temper the drink must first say a blessing. If the main item takes Shehakol, say Shehakol over the accompaniment and cover the main item. Terumat Hadeshen requires Shehakol on the accompaniment even if the main item has a different blessing, then its own blessing on the main item. The author rejects that extension.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש אומרים שאם הטפל חביב עליו תמיד מברך עליו בכל עניין. המחבר מפקפק בשם טפל כאשר הוא חביב, ולהלן מבאר את המקרה שבו חביבותו קבועה בלבד.
+- **EN** — Some require a separate blessing whenever the accompaniment is one’s habitual favorite. The author questions describing a preferred food as subordinate and later explains the case where preference is only habitual.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף פת טפלה אם אינו רוצה בה אלא להגן על גרונו מדג מלוח. מברך על הדג ופוטר את הפת. וכן מעט פת או עוגה קטנה שנועדו רק להשיב את הלב בשתיית יי״ש, שהכל על היי״ש פוטרתם. בטפל מועט אין ברכה לפניו ולא לאחריו. באכילה מרובה אינו טפל, ולכן יראי שמים נמנעים מלסמוך על כך אפילו במעט פת או עוגה לאחר מעט יי״ש, שקשה לשער.**
+- **EN** — **Even bread is subordinate when eaten only to protect the throat from salted fish. The fish’s blessing covers the bread. Likewise, Shehakol over spirits covers a little bread or a small pastry eaten only to steady oneself. A small subordinate portion requires neither an opening blessing nor an after-blessing. A large portion is not subordinate. Since it is hard to judge, scrupulous people avoid relying on this even for a little bread or pastry after a little spirits.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליש אומרים ברמ״א טפל חביב טעון ברכה בפני עצמו לפני ברכת העיקר. המחבר מפרש כחביב של הרא״ש: רגיל לחבבו אף שאינו חביב עליו עכשיו ונאכל כטפל. אם ברכתו שונה משל העיקר, אין ברכת העיקר פוטרת אותו.**
+- **EN** — **An opinion in Rema gives a preferred accompaniment its own blessing before the blessing on the main item. The author reads preference in Rosh’s sense: one habitually likes it, though one does not prefer it now and eats it as an accompaniment. If its blessing differs from that of the main food, the latter’s blessing does not cover it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השורה פת, עוגה או מאפה ביי״ש, יין או שאר משקים, מברך לפי המאפה, המוציא עם נטילה בפת או מזונות במאפה, והמשקה הבלוע טפל אף כשמתכוון אליו.**
+- **EN** — **When dipping bread, cake or pastry in spirits, wine or another liquid, bless according to the baked food: Hamotzi with handwashing for bread, or Mezonot for cake or pastry. The absorbed liquid is subordinate even if one wanted it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחלקים בין לפני האכילה ולאחריה. למחבר בתוך סעודה אין צריך ברכה, ואף לאחר ברכת המזון נראה לו שהפת עיקר, והניח בצריך עיון וראוי להימנע מזה. הרוצה במשקה לאחר ברכת המזון ישתהו בפני עצמו ויברך עליו.
+- **EN** — Some distinguish between before and after the meal. During a bread meal the author requires no additional blessing. Even after Birkat Hamazon he is inclined to treat the bread as primary, but leaves the case open and advises avoiding it. If one wants a drink after Birkat Hamazon, drink it separately and say its blessing.
