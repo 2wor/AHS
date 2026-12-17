@@ -24751,3 +24751,148 @@
 
 - **HE** — **הנוהגים לומר תמיד וקטורת מקדימים אותם לאשרי, שהוא שבח ולא עמידה, אף שיש חולקים בסדר. יש שאינם אומרים פרשת התמיד במנחה, מפני שבמקדש התפילה קדמה לתמיד. אומרים אשרי בעשרה לצורך הקדיש שאחריו, ואומרים קדיש גם אם התפילה נמשכה עד הלילה.**
 - **EN** — **Those who recite the offering and incense passages say them before Ashrei, which is praise rather than the Amidah, although some reverse the order. Some omit the afternoon offering passage because the prayer preceded the sacrifice in the Temple. Say Ashrei with ten for the Kaddish that follows, and say Kaddish even when the service continues into the night.**
+
+# Orach Chaim — סימן 235
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — הקדמונים הקדימו מעריב מבעוד יום. לרמב״ם זמנה מתחילת הלילה, ולר״ת ושאר ראשונים מפלג למי שאינו מתפלל מנחה אחר פלג. הראשונים יישבו את המנהג בטורח כינוס הציבור בלילה. המחבר מוצא לו יסוד בעיקר הדין.
+- **EN** — Earlier communities prayed Maariv before night. Rambam places its time at night, while Rabbeinu Tam and others permit it from plag for those who do not pray Minchah after plag. Earlier authorities justified the custom by the difficulty of gathering at night. The author finds a basis for it in the law itself.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ״תפילת ערבית אין לה קבע״ נאמר בגמרא על היותה רשות, ובברייתא על זמנה כל הלילה כנגד איברים ופדרים שלא נתעכלו. המחבר מפרש את שני העניינים כאחד.
+- **EN** — The Gemara reads “Maariv has no fixed time” as teaching that it is optional. A baraita uses it to explain that it can be said all night, corresponding to sacrificial parts not yet consumed. The author takes the statement to teach both.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי המחבר, תפילת ערבית כנגד הקטרת האיברים המתחילה ביום אחר האימורים ונמשכת כל הלילה. לפיכך אף לחכמים שזמן מנחה עד הערב, אפשר להתפלל מעריב בערך מפלג המנחה. כל שכן בערב שבת, שאיברי תמיד של חול אינם קרבים בשבת בלילה. זמן קריאת שמע נידון בנפרד.**
+- **EN** — **For the author, Maariv corresponds to burning sacrificial limbs, which began by day after the designated portions and could continue all night. Thus even for the Sages who allow Minchah until evening, Maariv can be said from about plag. The point is stronger on Friday, since the limbs of a weekday offering cannot be burned on Friday night. Shema has its own schedule.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — גם אם יעקב תיקן מעריב, תפילתו מבעוד יום מובנת. התוספות יישבו כרבי יהודה שזמנה מפלג, והמחבר מיישב כן גם לחכמים. בכך הוא מבאר היתר הרמב״ם להקדים במקרים מסוימים אף שעיקר זמנה בלילה.
+- **EN** — This also accounts for Jacob, who instituted Maariv, praying before nightfall. Tosafot explain it by Rabbi Yehudah’s allowance from plag. The author extends that explanation to the Sages, and uses it to explain Rambam’s allowance of early prayer in some cases despite the usual nighttime schedule.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי רבי ורבי חייא הורו לציבור להתפלל מעריב מבעוד יום. המחבר למד שאין מכאן הכרעה כרבי יהודה, כי גם חכמים מתירים זאת. דיוקי הבבלי ממעריב של שבת או מתפילה בלילה אינם מכריעים, שאף המקדים רשאי להתפלל בלילה.
+- **EN** — In the Yerushalmi, Rabbi Yehudah Hanasi and Rabbi Chiya directed the congregation to pray Maariv while it was still day. The author infers this cannot establish Rabbi Yehudah’s position on Minchah as law, since the Sages also allow early Maariv. Neither early Shabbat prayer nor waiting until night settles that dispute, since even those who allow early Maariv also permit it at night.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמן קריאת שמע של ערבית בלילה משיצאו שלושה כוכבים בינוניים, הוא זמן כניסת הכהנים לאכול בתרומה. לפיכך כדי לסמוך גאולה לתפילה כראוי, מתפלל מעריב בלילה אף אם זמן העמידה מתחיל קודם.**
+- **EN** — **Evening Shema begins at night upon the appearance of three medium stars, when kohanim may eat terumah. To join the blessing of redemption to the Amidah properly, pray Maariv at night even if the Amidah could begin earlier.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ת אפשר לקרוא שמע מפלג לשיטת רבי יהודה, אבל הרא״ש ורוב הפוסקים מצריכים זמן שכיבה ממש. גם בין השמשות חוזר וקורא בלילה, שספק יום ספק לילה וקריאת שמע מן התורה. אין להקל בה כדין תפילה דרבנן.**
+- **EN** — **Rabbeinu Tam allows Shema from plag under Rabbi Yehudah’s view. Rosh and most authorities require the actual time people go to bed. If Shema was read even during twilight, repeat it at night because it is uncertain whether twilight counts as night and the obligation is biblical. The leniency for the rabbinic Amidah does not extend to it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב האי גאון, כשהציבור מקדים מעריב, יקרא עמהם שמע וברכותיה ויתפלל עמהם משום מעלת תפילה בציבור. בלילה יחזור על שלוש פרשיות שמע בלא ברכות, שנתקנו בפני עצמן ואינן מעכבות את שמע. כך נוהגים בשבת כשמתפללים מבעוד יום אחרי פלג: ממתינים בבית עד הלילה, קוראים שלוש פרשיות, ואחר כך מקדשים ואוכלים.**
+- **EN** — **For Rav Hai Gaon, when the congregation prays early, say Shema and its blessings with them and join the Amidah, because praying with the congregation is important. At night repeat all three paragraphs of Shema without the blessings, which were instituted independently and are not indispensable to Shema. This is the practice after an early Friday Maariv prayed after plag: at home wait until night, read all three paragraphs, then make Kiddush and eat.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך כתב שלושה כוכבים קטנים, והמחבר מבאר שהכוונה להוציא את הגדולים. במעונן ממתין עד שיצא הספק. הקדים שמע, חוזר בלא ברכות ואינו חוזר על העמידה. במקום שהציבור הקדימו הרבה יש היתר למי שרגיל בפרישות לחזור להתפלל, אבל המחבר מזהיר שלא לחזור על מעריב מוקדם רגיל של שבת אחרי פלג. לא יסמוך לכתחילה על שמע שעל המיטה.**
+- **EN** — **Shulchan Aruch says three small stars, which the author understands as excluding large ones. If cloudy, wait until certain. Repeat an early Shema without its blessings and do not repeat the Amidah. If the congregation prayed much earlier, one known for habitual piety may pray again, but the author warns against repeating an ordinary early Friday Maariv after plag. Do not rely initially on bedtime Shema.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף שערבית נקראת רשות, קיבלוה כחובה. הרגיל להתפלל בלילה והתחיל בטעות ברכות עם הציבור ביום, למגן אברהם יגמרן ויקרא שמע ויתפלל בלילה. המחבר מעדיף שגם הוא יתפלל עמהם ויסמוך גאולה לתפילה.
+- **EN** — Although Maariv is termed optional, it was accepted as obligatory. Magen Avraham says someone who usually prays at night but accidentally began the blessings with the early congregation should finish them, then read Shema and pray at night. The author prefers that this person also pray with the congregation and join redemption to prayer.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י הקוראים שמע ביום יוצאים בפרשה ראשונה שעל המיטה אם כיוונו לחובה. לשיטה זו, לאחר שקרא והתפלל עם הציבור הקלו לאכול אף שטרם יצא בשמע. עדיף לקרוא בלילה את שלוש הפרשיות, או לפחות גם והיה אם שמוע. המחבר מעדיף לחזור על כולן בזמן ולפני האכילה.**
+- **EN** — **For Rashi, those who read Shema during the day fulfill the obligation with the first paragraph of bedtime Shema if they intend to do so. On this view one may eat after the earlier communal service even before fulfilling Shema. It is preferable to read all three paragraphs at night, or at least also Vehayah Im Shamo’a. The author favors repeating all three at the proper time before eating.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יתחיל לאכול בחצי שעה שלפני זמן שמע עד שיקרא שמע ויתפלל. בהתחלה אסורה ערבית חמורה ממנחה לעניין הפסקה, בעיקר משום ששמע מן התורה. בלילה גם שכיחה שכרות ועלול לסמוך על אריכות הזמן ולשכוח.**
+- **EN** — **Do not start a meal in the half hour before evening Shema until saying Shema and praying. If it was begun when forbidden, Maariv is stricter than Minchah as to interruption, chiefly because Shema is biblical. Intoxication is also more likely at night, and reliance on having all night may lead to forgetting.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל סעודה בהיתר, קודם חצי השעה, אינו מפסיק אף לשמע כל עוד ישאר זמן. התחיל באיסור, קורא שמע בלא ברכות ומסיים סעודתו, ואחר כך קורא בברכותיה ומתפלל. כשאין שהות עד אור היום מפסיק גם לעמידה אף בהתחלה מותרת. לעניין הפסקה אין חצות כסוף הזמן.**
+- **EN** — **If a meal began permissibly before the half hour, one need not break it even for Shema while enough time will remain. If it began at a prohibited time, pause to read Shema without its blessings, finish the meal, then say Shema with the blessings and pray. If waiting would leave no time before dawn, interrupt for the Amidah too, even after a permitted start. For interruption purposes, midnight is not the final deadline.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נטילה בלא התחלת אכילה אינה נחשבת כאן להתחלה, וצריך להפסיק גם לתפילה. לדעת המחבר, אם כבר בירך על נטילת ידיים יאכל תחילה כדי שלא להפסיק עד המוציא. יש מחמירים גם אז, ויש מחמיר אף אחר ברכת המוציא, והמחבר דוחה זאת.
+- **EN** — Washing without beginning to eat does not count as a start here, so one must stop for prayer. The author says that if one already blessed over washing, eat first to avoid a break before Hamotzi. Some require stopping even then, and some even after saying Hamotzi. The author rejects that stringency.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שאיסור התחלה חל רק מעט לפני הזמן ולא חצי שעה ממש, ויש מהראשונים שמשמע מדבריהם רק משעת הזמן. המתחיל לאכול בחצי השעה שלפניה יש לו על מה לסמוך.**
+- **EN** — **Some apply the restriction only shortly before the time rather than a full half hour, and some earlier authorities appear to start it when the time arrives. One who begins eating in the preceding half hour has a view to rely on.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — איסור האכילה בערבית הוא בסעודה קבועה, ולשון הראשונים מורה שטעימה בעלמא מותרת. לשון הברייתא ״אוכל קימעא ואשתה קימעא״ נראית תחילה מחמירה אף במעט, והמחבר מפרשה להלן על החשש להימשך בסעודה ובשינה.
+- **EN** — The restriction before Maariv applies to a regular meal. The early authorities’ wording allows a mere snack. The baraita’s “I will eat a little and drink a little” initially seems to restrict even a little. The author explains below that the concern is the meal and sleep running long.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טעימה שלא בסעודה קבועה מותרת גם אחרי שהגיע זמן מעריב, וכן המנהג. המחבר מפרש שהברייתא עוסקת במי שמתכנן לאכול, לשתות ולישון מעט, וחוששים שיימשך ויישן הרבה. סופה ״ואוכל פיתו ומברך״ מוכיח שמדובר בסעודה.**
+- **EN** — **A snack outside a regular meal is permitted even after Maariv time arrives, as people commonly practice. The author reads the baraita as describing someone who plans to eat, drink and sleep just a little and may get carried away and sleep too long. Its conclusion, “then eats his bread and blesses,” shows it concerns a meal.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א אסורים לפני ערבית גם תספורת, מרחץ, בורסקי ודין כמו במנחה. המחבר פוסק כלשון הרמב״ם, הטור והשולחן ערוך שהגזירה בערבית רק באכילה קבועה, שממשיכה לידי שינה. שאר המלאכות אינן בכלל הגזירה.**
+- **EN** — **Rashba extends the Minchah restrictions on haircuts, baths, tannery work and court sessions to Maariv. The author follows the wording of Rambam, Tur and Shulchan Aruch in limiting the Maariv decree to a regular meal, which can lead to extended sleep. The other activities are outside the restriction.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרא״ש אפשר לכתחילה לקרוא שמע עד עלות השחר כרבן גמליאל, אף שאסור להתחיל בסעודה. לרשב״א אפשר ללמוד ולעסוק במלאכות המותרות עד שעה לפני עלות השחר, אבל אוסר גם מלאכות האסורות במנחה. המחבר אומר ששאר פוסקים מצמצמים את האיסור לסעודה.**
+- **EN** — **Tur and Rosh follow Rabban Gamliel in allowing Shema until dawn initially, while forbidding starting a meal. Rashba allows study and permissible work until an hour before dawn but also bars work restricted before Minchah. The author says other authorities confine the restriction to a meal.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם וסמ״ג קוראים שמע מצאת הכוכבים עד חצות, להרחיק מן הפשיעה, ובדיעבד יוצא עד עלות השחר. כן פסק הבית יוסף והוסיף שלכתחילה יקרא מיד בצאת הכוכבים, כדעת תלמידי רבינו יונה. המחבר משאיר תוספת זו בצריך עיון, שהיא חומרה שמעבר לדברי הרמב״ם והסמ״ג וחולקים עליה ראשונים רבים.**
+- **EN** — **For Rambam and Semag, Shema should be read between nightfall and midnight to prevent neglect. After the fact it is valid until dawn. Beit Yosef rules this way and adds that one should initially read it immediately at nightfall, following Rabbeinu Yonah’s students. The author questions that addition because it goes beyond Rambam and Semag and many earlier authorities disagree.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי עלות השחר אין יוצאים בשמע של ערבית, חוץ מאונס כגון חולי או שכרות שלא מרצון. לט״ז המתחיל לשתות אחרי זמן שמע כדי להשתכר נחשב פושע, ויש מפקפק. אם שתה בלי כוונה להשתכר ונשתכר, נחשב אנוס אף שהתחיל אחרי הזמן. הקורא אז אומר המעריב ערבים, אהבת עולם ואמת ואמונה עד גאל ישראל, ומתפלל עמידה, אבל אינו אומר השכיבנו שאינו זמן שכיבה.**
+- **EN** — **After dawn, evening Shema does not suffice except if one was prevented, for example by illness or unintended intoxication. Taz treats someone who began drinking to become intoxicated after Shema time as negligent, a ruling some question. One who did not intend intoxication and became intoxicated is considered prevented even if the drinking began after the time. In that case say Hama’ariv Aravim, Ahavat Olam and Emet Ve’emunah through Ga’al Yisrael and pray the Amidah. Omit Hashkiveinu because it is no longer bedtime.**
