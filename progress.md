@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 258
+- **Target:** Orach Chaim, Siman 259
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–257 passed editorial and structural review, totaling 2939 se’ifim.
+- **Review status:** Simanim 1–258 passed editorial and structural review, totaling 2943 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 258 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 259 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -591,3 +591,5 @@ Scheduled continuation checkpoint at Orach Chaim 257:22. This run checked 300 di
 The existing continuation was verified active for December 17, 2026 at 23:44:40 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 257:22 and uses the 300-entry checkpoint.
 
 Siman 257 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA, including the 21 retained from the preceding run. Reconciled heat-adding and heat-retaining materials, placement and wrapping, after-the-fact rules, covering again, and cold or transferred foods. Next is Orach Chaim 258:1.
+
+Siman 258 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked stacking hot vessels, cold contents, temporary sealing, immersion and wrapping. Next is Orach Chaim 259:1.

@@ -27398,3 +27398,33 @@
 
 - **HE** — **בשבת מותר להטמין צונן בדבר שאינו מוסיף הבל, כדי שלא יתקרר יותר או כדי שתפוג צינתו. גם תבשיל שפינה מכלי ראשון לכלי אחר מותר להטמין כך, שהעברתו מראה שרוצה לצננו ואין חשש שירתיחנו. המחבר מציע שאף בכלי ראשון שהניחו זמן מה כדי שיצטנן מעט אפשר להקל. בדבר המוסיף הבל אסור להטמין אפילו צונן גמור ואף מבעוד יום.**
 - **EN** — **On Shabbat one may insulate cold food in material that does not add heat, to keep it from cooling further or to take off the chill. Food transferred from its original cooking pot to another vessel may also be insulated this way, since transferring it shows an intention to cool it and removes the concern that one might reheat it first. The author suggests the same may apply if the original pot was left to cool a little. Heat-adding insulation is forbidden even for completely cold food and even before Shabbat.**
+
+# Orach Chaim — סימן 258
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מניחים בשבת מיחם חם על מיחם או קדרה חמה, וכן קדרה על קדרה או מיחם, וטחים פיהם בבצק, כדי לשמור חומם. כלי שיש בו צונן אין מניחים בשבת על כלי חם, שמוליד בו חום. מבעוד יום מותר ואין זו הטמנה במוסיף הבל.**
+- **EN** — **Rambam allows setting a hot water vessel on another or on a hot pot, and a hot pot on either, and sealing their mouths with dough on Shabbat to retain heat. Do not place a vessel of cold contents on a hot one on Shabbat, since it creates heat in the cold contents. Before Shabbat this is permitted and does not count as heat-adding insulation.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכלים השווים בחומם אין בישול, והעליון מגולה ולכן אין הטמנה. הבצק צריך להיות נילוש מערב שבת, והטיחה היא רק לשעה. אם הקדרה התחתונה על האש, אסור להעמיד עליה כלי אחר באופן זה משום השהייה. כשחומם שונה עיין סימן שי״ח.**
+- **EN** — **When the vessels are equally hot, there is no cooking, and the uncovered upper vessel is not insulated. Use dough kneaded before Shabbat, since the seal is temporary. If the lower vessel is on the fire, stacking another vessel on it in this manner is prohibited as a new placement. For different temperatures see Siman 318.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפקפקים בהכנסת כלי משקה קר לתוך מים חמים להפיג צינתו, משום הטמנה. הכנסת כל כלי הקוגל לתוך קדרת חמין שבתנור עם גחלים היא הטמנה במוסיף הבל. המחבר מביא צד להקל מטעמי הרא״ש בתנור המחובר שכבר הונחה בו הקדרה, או בתנור טוח, ומעדיף להימנע.**
+- **EN** — **Some question immersing a vessel of cold drink in hot water to remove the chill because it is insulation. Sinking the whole kugel vessel in the hot stew pot in an oven with coals is heat-adding insulation. The author identifies possible grounds for leniency based on Rosh’s treatment of a fixed oven already holding the pot, or on a sealed oven, and prefers to avoid the practice.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמוציאים בשבת בבוקר כלי מים או תה מן התנור, אין לעוטפם במטפחת או בכיסוי אחר לשמירת חומם. זו הטמנה חדשה בשבת בדבר שאינו מוסיף הבל.**
+- **EN** — **When removing a water or tea vessel from the oven on Shabbat morning, do not wrap it in a towel or other covering to retain heat. That is new insulation on Shabbat in material that does not add heat.**
