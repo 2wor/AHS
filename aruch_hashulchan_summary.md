@@ -26055,3 +26055,173 @@
 
 - **HE** — **אפו נכרים בתנור ישראל בשבת בניגוד לרצונו, ונתנו לו פת או כסף כשכר התנור, אסור ליהנות אף בדיעבד משום שכר שבת. אפו גם בחול, יכול לקבל שכר בהבלעה. יש מקילים בדיעבד בהבלעה אף כשהניחם לאפות באיסור, והמחבר דוחה היתר זה כאן.**
 - **EN** — **If non-Jews baked in the Jew’s oven on Shabbat against the owner’s wishes and gave bread or money as the fee, the owner may not benefit from it even after the fact because it is separate Shabbat income. If they also baked on weekdays, the fee may be accepted in aggregate. Some allow the aggregate fee even where the owner wrongly allowed the baking, but the author rejects that allowance here.**
+
+# Orach Chaim — סימן 246
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מותר להשאיל ולהשכיר כלים לנכרי אף שיעשה בהם מלאכה בשבת, שאין חיוב שביתת כלים. משמע שאף בערב שבת מותר, וכן דעת הרי״ף. בהמה ועבד בכלל חיוב שביתה ואסור להשכירם למלאכת שבת.**
+- **EN** — **Rambam allows lending or renting tools to a non-Jew even if used for labor on Shabbat, since equipment need not rest. This implies permission even on Friday, as Rif also holds. An animal and a servant are subject to rest and may not be hired out for Shabbat work.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ורוב הפוסקים אין משכירים כלים בערב שבת, אף ששכר שבת בהבלעה, שנראה כנוטל שכר שבת כשהשכירות מתחילה בה. ברביעי וחמישי מותר בהבלעה. שכר נפרד לכל יום אסור אף כשהשכיר קודם לכן. לשיטה זו אין חילוק בין כלי מלאכה לשאר כלים.**
+- **EN** — **Tosafot and most authorities forbid renting out any equipment on Friday even if Shabbat rent is absorbed, because a lease beginning on Shabbat appears to yield Shabbat income. Wednesday and Thursday are permissible with aggregate rent. A separately assessed daily charge is forbidden even if arranged earlier. This view applies to work tools and other equipment alike.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבינו יונה ערב שבת אסור רק בכלי מלאכה כגון קרדום ומחרישה, שנראה שהנכרי שלוחו למלאכה כשהוא מתחיל בשבת. כלי שאינו למלאכה מותר בשכירות שבועית או חודשית בהבלעה, שאין בזה מראית שכר שבת.**
+- **EN** — **Rabbeinu Yonah’s Friday restriction applies to work tools such as axes and plows, because the non-Jew appears to act for the Jew when beginning work on Shabbat. Equipment not used for labor may be rented with weekly or monthly aggregate rent, which does not look like Shabbat income.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להשאיל כלי מותר אף בערב שבת. אין מקבל שכר או טובה מעבודת שבת, ולכן אין מראית שכר שבת או שליחות, אף בכלי מלאכה.**
+- **EN** — **One may lend tools even on Friday. The lender receives no pay or benefit from Shabbat work, so it does not appear to generate Shabbat income or to be done by an agent, even for work tools.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א פוסק כרבינו יונה, שמתיר להשכיר בערב שבת כלים שאין עושים בהם מלאכה ואוסר כלי מלאכה. מותר להשאיל אפילו בתנאי שהנכרי ישאיל לו כלי בתמורה, שאין זו דרך שכירות ממש.**
+- **EN** — **Rema follows Rabbeinu Yonah, allowing Friday rental of equipment not used for labor and forbidding work tools. One may lend even on condition the non-Jew lend something in return, since that does not take the ordinary form of a rental.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להשאיל לנכרי בשבת כדי שיוציא, ואף בערב שבת לא ימסור כשאין שהות להוציא מן הבית קודם חשיכה. לרמב״ם נראה כמכר או משכון וכדומה בשבת, גם במקום עירוב. לבית יוסף החשד הוא אמירה להוציא, ולכן בעירוב אין חשש, ובכרמלית נחלקו אם גזרו על שבות דשבות. המחבר חושש לרמב״ם ומקל בעת הצורך או כשההשאלה ניכרת.**
+- **EN** — **Do not lend an item to a non-Jew to carry away on Shabbat, or hand it over on Friday too late to leave the house before dark. Rambam says it may look like a Shabbat sale, pledge or similar dealing, even within an eruv. Beit Yosef cites suspicion of directing forbidden carrying, which does not apply within an eruv. Authorities dispute a karmelit, where the suspicion concerns a double rabbinic restriction. The author takes Rambam into account, allowing leniency when needed or when it is visibly a loan.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במכר, משכון, מסירה למלאכה או הלוואה ליותר משלושים יום, יצא מבית ישראל בעוד יום אף במקום עירוב, שמא יחשדו שנעשה העסק בשבת. בחפצים של הנכרי המופקדים אצל ישראל, יכול הנכרי ליטלם בשבת אף אם יוציא לרשות הרבים.**
+- **EN** — **For a sale, pledge, delivery for work or loan for more than thirty days, the recipient must leave the Jewish home before dark even within an eruv, lest the transaction be thought to have occurred on Shabbat. A non-Jew may retrieve personal property deposited with a Jew on Shabbat even when taking it into the public domain.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להשאיל לנכרי בהמה העומדת למלאכה אם יעבוד בה בשבת, אף באמצע השבוע, משום שביתת בהמה. וכן בעבד ואמה שבבעלותו, אלא שאותם יכול להזהיר. הבטחת השואל לבדה אינה נאמנת. המחבר מתיר אם משאיר משכון שיפסיד לגמרי אם יתברר שעבד בה בשבת, שמתיירא להפסידו.**
+- **EN** — **Do not lend a working animal to a non-Jew even midweek if it will be put to work on Shabbat, because the animal must rest. Owned servants are likewise subject to rest, though they can be instructed directly. The borrower’s promise alone is insufficient. The author allows it if the borrower leaves collateral to be forfeited outright if the animal is found to have worked on Shabbat, because fear of that loss deters the work.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם שכירות בהמת ישראל למלאכה בשבת אסורה, ששכירות כמכר רק לענייני קניינים ואונאה, וגוף הבהמה למשכיר. יש האוסרים משום כך לחומרא גם כשישראל שוכר בהמת נכרי, והמחבר דוחה זאת כי שכירות אינה קניין הגוף אף לחומרא.**
+- **EN** — **Renting out a Jew’s animal for Shabbat labor is also forbidden. Rental resembles sale for certain transactions and price rules, but the lessor retains the animal itself. Some therefore also impose stringency when a Jew rents a non-Jew’s animal. The author rejects this because rental does not transfer title even for stringency.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנאי שלא יעבוד בה בשבת או ויתור על שכר שבת אינם מועילים בלי חשש הפסד המרתיעו. אפשר להשאיל או להשכיר בתנאי שיחזירנה קודם שבת. אם לא החזירה, לבית יוסף יפקירנה בינו לבין עצמו קודם שבת או יקנה אותה לנכרי, להינצל מחיוב תורה. הרמ״א מתיר גם הפקר בפני שלושה.**
+- **EN** — **A promise not to work it on Shabbat or waiving Shabbat rent does not suffice without an enforceable loss that deters him. One may lend or rent on condition that the animal be returned before Shabbat. If it is not returned, Beit Yosef says to declare it ownerless privately before Shabbat or transfer it to the non-Jew, to avoid biblical violation. Rema also permits declaring it ownerless before three.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות ולרא״ש הפקר בינו לבין עצמו מועיל מן התורה. מדרבנן צריך שלושה, כדי שאחד יזכה ושניים יעידו. כשלא הוחזרה הבהמה יכול לדעתם להפקירה בפרטיות, ולמחבר הטעם שלא יסתכן שאחר יזכה בה.
+- **EN** — For Tosafot and Rosh, a private declaration of ownerlessness is biblically effective. Rabbinically three are required, so one can acquire and two testify. If the animal was not returned, they permit a private declaration, which the author attributes to avoiding the risk of another person taking it.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות בשבת צריך שלושה, גם כדי לסלק את החשד. לבית יוסף הפקר פרטי מציל מאיסור תורה ומשאיר חשד. לרמ״א יכול להפקיר בפני שלושה בלי שאחר יזכה. המחבר מפרש הפקר לזמן השבת בלבד, אף אם לא פירש כן, ובשבת הבהמה ברשות השוכר ואין אחר יכול ליטלה, ובמוצאי שבת חוזרת.**
+- **EN** — **Tosafot on Shabbat require three, in part to remove suspicion. Beit Yosef’s private declaration avoids biblical violation but leaves appearances. Rema allows declaring it ownerless before three without another person acquiring it. The author understands the declaration as limited to Shabbat, even without an express time limit. The animal remains in the renter’s possession during Shabbat so another cannot take it, and it returns afterward.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להשאיל או להשכיר מתחילה על סמך הפקר בערב שבת. יש מתירים, ואין לסמוך אלא בהכרח גדול כגון פקודת השר. לכתחילה אף מכירה ליום השבת בלבד אינה מועילה, אלא ימכור לגמרי.**
+- **EN** — **Do not lend or rent initially in reliance on a Friday declaration of ownerlessness. Some permit it, but the author limits reliance to great necessity such as an official order. Initially even a sale just for Shabbat does not suffice, and a full sale is required.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהקנאה לנכרי, יש מצריכים לומר בפניו ״בהמתי קנויה לך״, ואינה נקנית בזיכוי על ידי אחר. רשות הנכרי שבה הבהמה עומדת קונה לו. המחבר מציע שבמקרה שנמנע מהחזרתה אפשר להקנות אף שלא בפניו. ההקנאה במתנה.**
+- **EN** — **Some require saying “My animal is transferred to you” in the non-Jew’s presence, without acquiring it on their behalf through another person. The non-Jew’s premises where the animal stands give effect to the transfer. The author suggests that when the renter has wrongfully withheld return, it can be transferred without their presence. The transfer is a gift.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש אומרים שביתת בהמתו נאמרה בשבת ולא ביום טוב. המחבר מבין שלשיטתם כן גם בעבד ואמה. הרש״ל והמגן אברהם מחמירים ביום טוב כשבת, ובין האחרונים נחלקו.**
+- **EN** — **Rema cites a view that an owner’s animal must rest on Shabbat but not on Yom Tov. The author understands this to extend to servants. Maharshal and Magen Avraham apply the Shabbat obligation on Yom Tov as well, and later authorities divide.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם למחמירים ביום טוב האיסור הוא במלאכה האסורה אז, כגון חרישה. הוצאת משא על הבהמה אינה אסורה מן התורה ביום טוב, שהוצאה לא נאסרה בו כבַשבת. גם מחמר אינו נוהג ביום טוב לר״ן, ריב״ש ורמב״ן, ואפשר שלרשב״א שמחמר שייך אף בחצר יש צד איסור.**
+- **EN** — **Even for the stringent view on Yom Tov the rule concerns labor forbidden that day, such as plowing. Letting an animal carry a load is not biblically forbidden on Yom Tov because carrying is not prohibited as it is on Shabbat. Ran, Rivash and Ramban also exclude driving a laden animal on Yom Tov. Rashba, who applies that prohibition even in a courtyard, may be more stringent.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להעמיד בהמה על עשבים שתתלוש ותאכל לעצמה, שזו מנוחתה וכליאתה צער. איסור מלאכת הבהמה מוטל על בעליה כשמלאכתה לצורכו. עבד ואמה בני דעת אסורים במלאכות, ועל הבעלים להשגיח על שביתתם.**
+- **EN** — **One may let an animal graze and pull up grass for itself. This is its rest, whereas confining it causes distress. The obligation concerning animal labor rests on the owner when the work serves the owner. Servants capable of understanding are themselves prohibited from labor, and the owner must oversee their rest.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים לנכרי לרכוב על בהמת ישראל בתוך התחום מצד ״חי נושא את עצמו״, אם אין אוכף נישא. המחבר אוסר מפני צער הבהמה. שביתת בהמה רק בשלו, אבל מחמר אסור אף בבהמת אחר או נכרי אם היא הולכת מכוח קולו.**
+- **EN** — **Some allow a non-Jew to ride a Jew’s animal within the techum, on the principle that a living rider carries themselves, provided the animal carries no saddle. The author forbids this because the animal suffers. The obligation to rest an animal concerns one’s own animal, while driving it by one’s voice is forbidden even if it belongs to someone else or to a non-Jew.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המשכיר שוורים לחרישה, יש מתירים כשקיבל הנכרי אחריות מיתה, גניבה וגזילה וגם יוקרא וזולא. יש אוסרים כי אינו יכול למכרם. המחבר מכריע להיתר בקבלת כל האחריות, וצריך לסלק חשד בפרסום התנאי, כשאין בעלות ישראל ידועה, או בעבודה חוץ לתחום.**
+- **EN** — **When oxen are rented for plowing, some permit if the non-Jew assumes liability for death, theft, robbery and changes in value. Others forbid it because the renter cannot sell them. The author permits with all these liabilities assumed, while requiring removal of suspicion by publicizing the agreement, using oxen not known to be Jewish-owned, or working beyond the techum.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה משותפת לישראל ונכרי חייבת בשביתת שבת. אם יכול למחות בשותף חייב למחות. אם אינו יכול, לא ישתתף אלא בהסדר מותר. בהעדר יכולת למנוע, אין המלאכה בעל כורחו עצמה עבירתו, אבל השתתפות כזו היתה אסורה מתחילה.**
+- **EN** — **An animal owned by a Jew and a non-Jew must rest on Shabbat. The Jew must protest if able, and otherwise must enter only a permissible arrangement. When the labor occurs against the Jew’s will and cannot be prevented, the prior decision to enter the partnership was prohibited.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתנה בשעת הקנייה שהבהמה ושכרה בשבת לנכרי ויום חול כנגדו לישראל, ובחשבון כל אחד נוטל את יומו. בהפסד אפשר לחלק בשווה כדין השותפות. התנאי מועיל אף כשאחריות שניהם שווה בכל השבוע. בלי תנאי לא יחליפו ימים לאחר מכן. הנכרי נוטל שכר שבת וחולקים רווחי החול, ועדיין לא היה ראוי להשתתף באופן זה.**
+- **EN** — **At purchase, stipulate that the non-Jew takes the animal and its proceeds on Shabbat and the Jew a corresponding weekday. At distribution each takes their day’s receipts. In a case of loss they may divide equally under the partnership rule. The stipulation works even if their liabilities are the same all week. Without it, do not exchange days later. The non-Jew takes Shabbat income and they share weekday income, although entering the partnership that way was improper.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלי תנאי מתחילה אפשר לבטל ולחדש את השיתוף בתנאי, או למסור את הבהמה לנכרי בהלוואה גמורה, שיכול להוציאה כרצונו, ודמיה עליו בחוב עם אחריות. יש מתירים גם בלי רשות מכירה אם זוקף את הדמים בחוב וקובע את הבהמה אפותיקי יחיד או משכון. לא יתנה שאם לא ישלם תהיה לישראל מעכשיו, שאם לא שילם תתברר בעלות ישראל למפרע.**
+- **EN** — **Without an initial stipulation, the partners may dissolve and renew the partnership with one. Alternatively transfer the animal on a genuine loan, with the non-Jew able to dispose of it freely and owing its value while assuming liability. Some allow it even without power of sale if the value is made a debt and the animal is designated as the sole source of payment or pledged. Do not stipulate that default makes it the Jew’s from now, which would establish Jewish ownership retroactively.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף יש מתירים כשמזהירו שלא יעבוד בשבת ומתנה שאם יעבוד יקבל אפילו אחריות אונסים, ויפרסם את התנאי, כגון בכתיבה בערכאות. יש מצריכים גם יוקרא וזולא, והמחבר למד שבבהמה משותפת די באונסים כשהעבודה בניגוד לתנאי.**
+- **EN** — **Beit Yosef cites permission where the Jew forbids Shabbat work and stipulates that if the non-Jew works the animal, liability extends even to unavoidable accidents. Publicize the condition, as by writing it before civil authorities. Some also require assuming changes in value, but the author infers that for a jointly held animal liability for accidents suffices when the work violates the agreement.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מקבל את דרכי ההיתר אף כשהבהמה כולה של ישראל, ובלבד שיפרסם את ההסדר. יש מצריכים לומר ״מעכשיו״ בתנאי האחריות כדי שלא יהא אסמכתא. כל זה למלאכת הנכרי עצמו. למלאכת ישראל אין היתר אלא במכירה גמורה של העסק ופרסומה, כמבואר בסימן רמ״ד.**
+- **EN** — **Rema accepts the permissible arrangements even when the Jew owns the whole animal, provided the arrangement is publicized. Some require making the liability stipulation effective “from now” to avoid an unenforceable conditional undertaking. These allowances concern work for the non-Jew. Work for the Jew requires a genuine, publicized sale of the business, as in Siman 244.**
