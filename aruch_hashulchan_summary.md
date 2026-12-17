@@ -26437,3 +26437,108 @@
 
 - **HE** — בדיני המצור שבזמן שישראל ישבו על אדמתם, אין מתחילים מצור של רשות בתוך שלושה ימים לשבת, ואם התחילו אין מפסיקים, ״עד רדתה״ אפילו בשבת. הטור מתיר התחלה לדבר מצווה. המחבר מקביל את הטעם לעונג שבת בהפלגה, שתחילת המערכה מטרידה את הדעת.
 - **EN** — In the historical rules for a siege when Israel dwelt in its land, an optional siege was not begun within three days of Shabbat. Once begun it was not interrupted, based on “until it falls,” even on Shabbat. Tur permits beginning for a mitzvah. The author compares the unsettled first days to the loss of Shabbat enjoyment in the first days at sea.
+
+# Orach Chaim — סימן 249
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב שבת לא יהלך יותר משלוש פרסאות כשצריך שיכינו לו סעודה, כדי שיגיע מוקדם. כן לביתו וכן לאורחים, שמא יחסרו צורכי שבת או יאחרו לבשל. אם הודיע מראש, או הולך לאכסניה הרגילה להכין לאורחים, מותר להמשיך.**
+- **EN** — **On Friday do not walk more than three parsas when others need to prepare for one’s arrival. Arrive early whether returning home or visiting, lest provisions be short or cooking run late. If the hosts were notified in advance, or an inn normally prepares for guests, one may go farther.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אין מקום בטוח אחרי שלוש פרסאות, או שאי אפשר להכין שם צרכי שבת, ימשיך לביתו או למכיריו וייזהר שלא יכינו בשבת. וכן מותר להכין את צורכי שבת במקום שהוא בו ולקחתם עמו.**
+- **EN** — **If there is no safe place after three parsas, or Shabbat needs cannot be prepared there, continue to one’s home or acquaintances and see that they do not prepare on Shabbat. One may also prepare where one is and take the provisions along.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעגלה או ברכיבה מותר יותר משלוש פרסאות מפני המהירות, אבל יגיע בעוד היום גדול. בנסיעה ברכבת יחשב גם את הנסיעה מן התחנה לבית. אם ההגעה קרובה לשקיעה, ישבות במקום הקודם.**
+- **EN** — **A wagon or mounted traveler can go farther than three parsas because travel is faster, but should still arrive well before dark. For a train journey include the time from the station to the house. If arrival would be near sunset, spend Shabbat at the preceding stop.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם סעודה גדולה ומשתה שאינם רגילים בחול אסורים בערב שבת כל היום. טעימה ושתייה עראית מותרות עד החשיכה. סעודה רגילה מותרת מן הדין, אבל לכבוד שבת יימנע ממנה משעה תשיעית ואילך כדי לאכול בלילה לתיאבון.**
+- **EN** — **For Rambam, a feast with drinking beyond the ordinary weekday meal is forbidden throughout Friday. Casual eating and drinking are permitted until dark. An ordinary meal is allowed as a matter of law, but in honor of Shabbat avoid it after nine hours of the day have elapsed, to eat the evening meal with appetite.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לשון הטור משמיעה שקביעת סעודה אסורה כל היום. המחבר נוקט כפירוש הבית יוסף שמדובר בסעודה גדולה שאינה רגילה, ולא בסעודה קטנה רגילה. אכילת עראי מותרת עד שתחשך.
+- **EN** — Tur’s wording suggests that sitting down to a meal is forbidden all Friday. The author follows Beit Yosef in applying it to an unusually large meal rather than an ordinary small one. Casual eating remains permitted until dark.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר ההידור לאכול בלילה לתיאבון. יש שהתענו בערב שבת מפני שמעט אכילה מבטלת את תיאבונם. המחבר ממליץ בימי החורף הקצרים על טעימות בלבד, ובקיץ על סעודה קטנה בבוקר. לראב״ד אין לקבוע סעודה אחרי חצות.**
+- **EN** — **The preferred observance is to eat the Friday night meal with appetite. Some fasted on Friday because even a small amount would spoil their appetite. The author recommends only snacks on short winter days and a small morning meal in summer. Ra’avad disallows a fixed meal after midday.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סעודת מצווה שזמנה בערב שבת, כגון פורים, ברית אף שלא בזמנה, פדיון הבן בזמנו, בר מצווה בזמנה ויום טוב אף שני, מותרת אף גדולה. יקדימו לחצות ולפחות לשעה עשירית, ואם לא הקדימו מותר להתחיל גם אחריה. ישאירו תיאבון לשבת. גם סעודת הבראה מותרת.**
+- **EN** — **A mitzvah feast due on Friday is allowed even if large, including Purim, circumcision even when delayed, a timely redemption of a firstborn or bar mitzvah, and a festival even on its second day. Start before midday if possible, or at least before the tenth hour. A later start is permitted if necessary. Leave room for the Shabbat meal. The meal of consolation after burial is also allowed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פדיון שנדחה אפשר לדחותו לראשון. ראש חודש וחול המועד כחול לעניין זה. המחבר אינו מוצא היתר לסעודה גדולה בהושענא רבה בערב שבת או ערב יום טוב, ומניח את המנהג בצריך עיון. דיני אכילה אלה חלים גם בערב יום טוב.
+- **EN** — A delayed redemption of the firstborn can be put off until Sunday. Rosh Chodesh and Chol Hamoed are weekdays for this rule. The author finds no allowance for the large Hoshana Rabbah meal before Shabbat or a festival and leaves the practice open to question. These rules also apply on festival eve.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף אוסר סעודת אירוסין גדולה בערב שבת. למחבר נישואין שנערכו בבוקר מצדיקים סעודה באותו יום משום שבע ברכות. אירוסין אינם מחייבים סעודה באותו יום וידחוה לראשון. אם אי אפשר לדחות, כגון שהחתן או הכלה נוסעים, מותר לעשותה ביום האירוסין.**
+- **EN** — **Beit Yosef forbids a large betrothal feast on Friday. In the author’s view a wedding held Friday morning warrants the meal that day because of the seven blessings. Betrothal carries no same-day meal obligation and it should be delayed to Sunday. If it cannot be delayed, as when the bride or groom is leaving, it may be held on the betrothal day.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית ערב שבת של אנשי מעשה שייכת למי שאכילת היום תמנע ממנו תיאבון בלילה, ושוב יאכל היטב אחרי הצום. לשאר אדם עדיף שיטעם בעוד יום כדי שלא ייכנס מעונה. מי שנחלש ואינו אוכל אחרי צום אסור לו להתענות. הכול לפי האדם ואורך היום.**
+- **EN** — **The custom of fasting on Friday applies to those whose appetite at night would be spoiled by daytime food and who will eat well after a fast. Others should preferably taste something by day so they do not enter Shabbat afflicted. Someone weakened by fasting who then cannot eat should not fast. Consider the individual and length of day.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעשרה בטבת ובתענית ציבור בערב שבת משלים לצאת הכוכבים, וכן בתענית חלום. בתענית יחיד לדעת ראשונה משלים אלא אם קיבל בפירוש עד סוף תפילת הציבור. יש אומרים שקבלה סתם מסתיימת אחר קבלת שבת ותפילת הציבור. נכון לפרש כך בעת הקבלה.**
+- **EN** — **On a Friday public fast such as the Tenth of Tevet, complete the fast until nightfall. The same applies to a dream fast. For a private fast the first view requires continuing until nightfall unless it was expressly accepted only until the communal service ends. Some understand an unspecified acceptance to end after accepting Shabbat and the communal prayers. It is proper to specify this when accepting the fast.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתעניות שנהג בקביעות, כגון ערב ראש חודש, עשרת ימי תשובה ויארצייט, אם השלים בראשונה לצאת הכוכבים על דעת להמשיך בכך, משלים גם בערב שבת. לט״ז רק השלמה קודמת בערב שבת מחייבת כך בערב שבת, ויש לסמוך עליו. אם נהג מתחילה בלי נדר, אין הדבר מחייב אפילו בחול.**
+- **EN** — **For habitual fasts, such as Rosh Chodesh eve, the Ten Days of Repentance or a death anniversary, if the first fast was completed until nightfall with intent to keep the practice, complete it on Friday too. For Taz only a prior completion on Friday binds one on Friday, and one may rely on him. If undertaken without a vow, it is not binding even on a weekday.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבינו אליעזר ממיץ אוסר לאכול גרימז״ל לפני עיקר סעודת שבת שבפת, שממעט את תיאבונו. אור זרוע למד מן הרשב״ם שאפשר, והביא שרבינו קלונימוס והזקנים אכלום אחר קידוש לפני הפת, בירכו מזונות ומעין שלוש, להשלים מאה ברכות.**
+- **EN** — **Rabbeinu Eliezer of Metz forbids eating grimzel pastries before the main Shabbat meal with bread because it reduces appetite. Or Zarua infers permission from Rashbam and records that Rabbeinu Kalonymus and the elders ate them after Kiddush before bread, saying Mezonot and Me’ein Shalosh to reach one hundred blessings.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לרשב״ם מצווה לאכול סעודת שבת לתיאבון, ועדיף לגשת לפת ולתבשילים מיד אחר קידוש. נוהגים כן בלילה, וביום רבים אוכלים מתיקה קודם הסעודה. נוטל ידיו מיד, אינו מברך אחרונה על מה שטעם. אם מתעכב, מברך אחרונה, כמבואר בסימן קע״ו.**
+- **EN** — **Even for Rashbam it is a mitzvah to eat the Shabbat meal with appetite, and it is better to proceed to bread and the cooked dishes immediately after Kiddush, as is usual at night. In the morning many eat sweets before the meal. If washing immediately, omit the after-blessing on that food. If there is a delay, say it, as discussed in Siman 176.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להקדים לשם מאה ברכות מאכלים שדרכם להיאכל לפני הסעודה, כגון מתיקה וגרימז״ל. אין להקדים לשם כך מאכלים שדרכם בתוך הסעודה, משום ברכות שאינן צריכות.**
+- **EN** — **To reach one hundred blessings, one may serve foods usually eaten before the meal, such as sweets and grimzel pastries. Do not move foods ordinarily eaten during the meal to before it merely to add blessings, since that creates unnecessary blessings.**
