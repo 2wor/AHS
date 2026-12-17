@@ -23917,3 +23917,40 @@
 
 - **HE** — **תענית חלום מועילה בו ביום ואפילו בשבת. עיין סימן רפ״ח בדעות על ספר תורה או תפילין שנשרפו, יום הכיפורים בנעילה, או נפילת קורות ביתו או שיניו. נכון שלא להתענות בשבת, ואף בחול אין להרגיל, שלדעת המחבר אין מחזיקים בחלום הבא ממילוי הכרס או ממחשבות חול. ראוי לפתור לטוב מעין החלום, כמו שפתרו נפילת קורות בלידת בן.**
 - **EN** — **A dream fast is effective on the same day, even on Shabbat. See Siman 288 for opinions about a Torah scroll or tefillin burning, the Ne’ilah service on Yom Kippur, and falling beams or teeth. It is preferable not to fast on Shabbat and not to make a habit of it even on weekdays, since the author gives no weight to dreams arising from a full stomach or mundane concerns. Find a favorable interpretation that fits the dream, as when falling beams were interpreted as the birth of a son.**
+
+# Orach Chaim — סימן 221
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף וללבוש מברכים על גשם שבא לאחר צער של עצירת גשמים. המחבר מסתפק מדוע בהלכות תענית גשמים הוזכר הלל ולא ברכה זו, ומציע שכאן מדובר אפילו בעצירה מועטת.**
+- **EN** — **For Beit Yosef and Levush, the rain blessing is said when rain ends a distressing dry spell. The author asks why the rules for fasts over drought mention Hallel but omit this blessing, and suggests that the blessing might apply even after a short dry spell.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — מלשון הרמב״ם למד המחבר שמברכים על ריבוי גשמים המביא ברכה, ולא על גשם רגיל. כך בארץ ישראל, ואילו במדינתו ריבוי גשמים מזיק לתבואה ולכן אין שם מנהג הברכה. הרמ״א ביאר שבמדינותיו גשמים תדירים ואין עצירה רבה, והמחבר התקשה שהרי יש בהן גם שנות עצירה.
+- **EN** — The author infers from Rambam that the blessing is said for beneficial abundant rain, rather than ordinary rain. That is how he describes the Land of Israel, whereas in his region excessive rain damaged crops, accounting for the absence of the practice there. Rema attributes the custom to frequent rain and infrequent drought, which the author questions in light of local dry years.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמן הברכה כשהמים מצטברים על הארץ ובועות המטר נעות זו לקראת זו. שדה שלו בלבד, מברך שהחיינו. שדה משותפת, הטוב והמטיב. שדות נפרדים של אחרים אינם שיתוף באותה טובה.**
+- **EN** — **The time to bless is when water accumulates on the ground and bubbles from the rain move toward each other. If one owns the field alone, say Shehecheyanu. If it is co-owned, say Hatov Vehameitiv. Other people’s gains from their separate fields do not constitute sharing in the same benefit.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לו שדה, מודה בנוסח ״מודים אנחנו לך ה׳ אלקינו על כל טיפה וטיפה שהורדת לנו״ וממשיך מנשמת ״ואילו פינו מלא שירה כים״ עד ״הן הם יודו ויברכו את שמך מלכנו״. לרמב״ם חותם ״ברוך אתה ה׳, אל רוב ההודאות והתשבחות״, ולטור ולשולחן ערוך ״רוב ההודאות ואל ההודאות״ בלי ״והתשבחות״. הרא״ש מברך הטוב והמטיב אף בשדה שלו בלבד משום שדות האחרים, ודעתו לא הובאה בבית יוסף להלכה זו.**
+- **EN** — **If one owns no field, say “We thank You, Hashem our Almighty, for every drop You have brought us,” and continue from Nishmat, beginning “Were our mouths filled with song like the sea” through “Those shall thank and bless Your name, our King.” Rambam’s ending is “Blessed are You, Hashem, Almighty of abundant thanks and praises.” Tur and Shulchan Aruch give “abundant thanks and Almighty of thanksgiving” without “and praises.” Rosh says Hatov Vehameitiv even for a sole owner because other fields benefit, but Beit Yosef does not cite his position on this point.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא דעה שהשומע שירדו גשמים מברך הטוב והמטיב. המחבר מעמיד בבעל שדה יחיד: בראייה מברך שהחיינו, ובשמועה כולל את טובת האחרים. במצרים, הרואה עליית מפלס הנילוס מברך שהחיינו, כעל פרי חדש.**
+- **EN** — **Rema cites a view that hearing rain has fallen calls for Hatov Vehameitiv. The author applies this to a sole owner, who says Shehecheyanu when seeing the rain but includes the benefit to others when hearing about it. In Egypt, seeing the Nile rise calls for Shehecheyanu, as with a new fruit.**
