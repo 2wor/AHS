@@ -23051,3 +23051,79 @@
 
 - **HE** — **בספק אם בירך, לבית יוסף אין חוזר בברכה ראשונה או אחרונה חוץ מברכת המזון שמן התורה. מעין שלוש על שבעת המינים ספק אם מן התורה כדעת הטור, ולכן ראוי לירא שמים לאכול עוד כזית מאותו המין ולברך בוודאי.**
 - **EN** — **When unsure whether one said a blessing, Beit Yosef rules against repeating either an initial or an after-blessing, except for Birkat Hamazon, which is biblical. Whether Me’ein Shalosh for the seven species is biblical as Tur holds remains disputed. A scrupulous person should eat another kezayit of the same kind and then say the now-certain blessing.**
+
+# Orach Chaim — סימן 210
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה ראשונה מברך אפילו על כל שהוא, כל מין בברכתו. לאחרונה אוכלין מצטרפים לכזית בכדי אכילת פרס ומשקים לרביעית, ושיעורי זמן הצירוף שנויים במחלוקת. משקה שעל האוכל מצטרף כאוכל. המידה לפי הנפח בפועל, ולפיכך כזית שנצטמק פטור ופחות מכזית שתפח לכזית חייב, והחללים אינם מצטרפים.**
+- **EN** — **Say the usual opening blessing for the food or drink even in the smallest amount. For an after-blessing, foods combine to a kezayit within kedei achilat peras, and drinks to a revi’it. The time windows for combining are disputed. Liquid on food counts as food. Measure the actual volume eaten. A kezayit that shrank below the threshold is exempt, food that expanded to a kezayit qualifies, and air pockets do not count.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המנהג כרמב״ם שיין ושאר משקים, אפילו יי״ש, שיעורם רביעית. תוספות מסתפקים אם ביין די בכזית, ולכן יש להיזהר לשתות פחות מכזית או רביעית. יש אומרים כמלא לוגמיו, כמבואר בסימן ק״ץ. רביעית כנפח ביצה בינונית ומחצה, המשוער במים הנדחים מכלי מלא, ויש משערים בשתי קליפות ביצה. אין להכפיל את השיעורים מפני שינוי גודל הביצים. מנהג מקומו לשער במאית הין, הנקראת קוואטיר״ל או צווערטק״א.
+- **EN** — Common practice follows Rambam in requiring a revi’it for wine and all other drinks, even strong spirits. Tosafot question whether a kezayit suffices for wine, so take care to drink less than a kezayit or a full revi’it. Some give a cheekful as the measure, as discussed in Siman 190. A revi’it is the volume of one and a half medium eggs, measured by the water they displace from a full vessel. Some measure by the contents of two eggshells. Do not double the measures on account of variation in egg size. The local measure was one hundredth of a hin, called a kvartirl or tsvertka.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל פחות מכזית פת, יצא וחזר, למגן אברהם חוזר ומברך המוציא ונראה לו ששתי האכילות מצטרפות. לדעת המחבר, אם נטל ידיו ניכר שהתכוון לשיעור, אינו חוזר לברך והן מצטרפות. לא נטל, חוזר ומברך ואינן מצטרפות.**
+- **EN** — **If one ate less than a kezayit of bread, went out and returned, Magen Avraham requires a new Hamotzi and is inclined to combine the two eatings for the threshold. The author rules that if one washed beforehand, indicating intent to eat the requisite quantity, one does not repeat Hamotzi and the eatings combine. Without prior washing, one repeats Hamotzi and the eatings do not combine.**
+
+### טעם הדין / Rationale
+
+- **HE** — פחות מכזית פת אינו טעון נטילה, ויש פוטרים עד כביצה. אם יצרפו בלא נטילה, אפשר שיאכל שיעור שלם בלא נטילה.
+- **EN** — Less than a kezayit of bread requires no washing, and some exempt amounts below a kebeitzah. If unwashed portions were combined, one could eat the full amount in successive portions without washing.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת הירושלמי בריה שלמה כגון ענב או קטנית אחת עשויה לחייב ברכה אחרונה אף בפחות מכזית. הטור והשולחן ערוך פוסקים שהוא ספק, ולכן ימנע מלאכול בריה בודדת פחות מכזית ויאכל מהן שיעור. הרמב״ם השמיט את דין בריה.**
+- **EN** — **In the Yerushalmi, a whole item such as a grape or a single legume can require an after-blessing even below a kezayit. Tur and Shulchan Aruch treat the issue as doubtful, so avoid eating a single whole item below the threshold. Eat enough of them to reach it. Rambam omits this rule.**
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי מפרש ברכת רבי יוחנן על זית משום בריה. הבבלי מפרש שהיה זית גדול ונשאר כזית בינוני אחר הסרת הגרעין. תוספות מסתפקים אם הבבלי חולק, או שמעשה אחר היה בזית מלוח שכבר הוציאו גרעינו ואינו בריה.
+- **EN** — The Yerushalmi explains Rabbi Yochanan’s blessing over an olive on the basis of its wholeness. The Bavli explains that the olive was large enough to leave the volume of a medium olive after removal of the pit. Tosafot are unsure whether the Bavli disagrees or describes a different incident involving a salted olive already pitted and thus no longer whole.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת רבינו יונה בריה היא פרי הנאכל עם גרעיניו, כענב, תאנה, רימון ופירות יער, ולא פרי שדרכו להסיר גרעינו הקשה כזית או שזיף. לרמ״א צריך לאוכלו כמות שהוא, ואם הסיר גרעינו אינו בריה. אכל את האוכל שבתוך גרעינו הקשה, יש אומרים שנחשב בריה.**
+- **EN** — **For Rabbeinu Yonah, a whole item is a fruit eaten together with its seeds, such as a grape, fig, pomegranate or berry. This excludes fruit whose hard pit is normally removed, such as an olive or plum. Rema requires eating it as it is. Removing the seed or pit takes away its status as whole. Some count it as whole if one ate the edible kernel inside the hard pit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חסר או השאיר אפילו מעט אינו בריה, אבל מה שדרכו ליפול בבישול אינו פוגם. קליפה חיצונית שאינה נאכלת אינה מעכבת, ולכן האוכל כל תוכן אגוז שבור אכל בריה. הסרת קליפה רכה הראויה לאכילה באגוז או קטנית מעכבת. באכילת גרעינים קלופים זעירים שקשה לצרף מהם כזית בכדי אכילת פרס, ראוי לירא שמים לאכול גם דבר שיש בו כזית ודאי או לשתות רביעית כדי לברך אחריהם בוודאי.
+- **EN** — If any part is missing or left uneaten, the item does not count as whole. Ordinary loss during cooking does not impair that status. An inedible outer shell is irrelevant, so eating all the contents of a cracked nut counts as eating a whole item. Removing an edible soft skin from a nut or legume does disqualify it. With tiny shelled seeds that are difficult to eat in the quantity of a kezayit within kedei achilat peras, a scrupulous person should also eat a definite kezayit of food or drink a revi’it to establish an after-blessing.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפחות מכזית משבעת המינים, ר״י מצריך בורא נפשות. הרא״ש חולק, שאין חסרון שיעור מחליף ברכה. כך עולה מהרמב״ם: פחות מכזית פת או שאר אוכל, ופחות מרביעית יין או שאר משקים, טעונים ברכה ראשונה הראויה וללא ברכה אחרונה, בלא הבחנה בבריה או בשבעת המינים.**
+- **EN** — **Ri requires Borei Nefashot after less than a kezayit of the seven species. Rosh disagrees because falling below the threshold does not change the assigned blessing. Rambam’s ruling follows this approach. Below a kezayit of bread or other food or a revi’it of wine or other drink, say the usual opening blessing and no after-blessing. He gives no separate rule for a whole item or the seven species.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטועם בלבד פטור מברכה עד רביעית, ואף השרוי בתענית רשאי לטעום בשיעור האמור. לרמב״ם פטור מברכה אף בולע. לרבינו חננאל אם בולע צריך ברכה בכל שהוא, ואם פולט פטור מברכה אף ביותר מרביעית, ששיעור רביעית נאמר לתענית ומעיו לא נהנו.**
+- **EN** — **The Talmud exempts mere tasting from a blessing up to a revi’it and permits tasting within that amount on a fast. Rambam exempts a taster from a blessing even if they swallow. Rabbeinu Chananel requires a blessing for any amount swallowed. If one spits it out, no blessing is required even above a revi’it, since that limit concerns fasting and the body received no benefit.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בטעימה שלא להנאה פטור מברכה אף כשבולע, אבל רביעית כבר אינה טעימה. בתענית טועם ופולט. הבית יוסף מביא את שתי הדעות ופוסק ספק ברכות להקל. כשטועם דבר מאכל לפלוט, לועס ופולט. המגן אברהם מחייב בברכה בכל בליעה, והמחבר תמה שהרי הרמב״ם חולק.**
+- **EN** — **For Rambam, tasting without intent to enjoy is exempt even when swallowed, but a full revi’it exceeds mere tasting. On a fast one must spit it out. Beit Yosef records both opinions and rules leniently in the doubt about a blessing. When tasting solid food and spitting it out, chew it first. Magen Avraham requires a blessing whenever any is swallowed, and the author questions this in light of Rambam’s ruling.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם היתר טעימה מכמה קדרות כולל גם בליעה.
+- **EN** — The author questions whether permission to taste from several pots extends to swallowing.
