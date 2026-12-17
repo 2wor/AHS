@@ -26225,3 +26225,103 @@
 
 - **HE** — **הרמ״א מקבל את דרכי ההיתר אף כשהבהמה כולה של ישראל, ובלבד שיפרסם את ההסדר. יש מצריכים לומר ״מעכשיו״ בתנאי האחריות כדי שלא יהא אסמכתא. כל זה למלאכת הנכרי עצמו. למלאכת ישראל אין היתר אלא במכירה גמורה של העסק ופרסומה, כמבואר בסימן רמ״ד.**
 - **EN** — **Rema accepts the permissible arrangements even when the Jew owns the whole animal, provided the arrangement is publicized. Some require making the liability stipulation effective “from now” to avoid an unenforceable conditional undertaking. These allowances concern work for the non-Jew. Work for the Jew requires a genuine, publicized sale of the business, as in Siman 244.**
+
+# Orach Chaim — סימן 247
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, קצץ שכר הולכת איגרת, מותר למסרה לנכרי אף בערב שבת סמוך לחשיכה אם יצא מפתח ביתו לפני שבת. בלא קציצה, אם יש בעיר היעד ממונה קבוע לאיסוף ולשילוח איגרות, צריך שהות להגיע לבית הסמוך לחומה לפני שבת, שמא הממונה גר שם. בלי ממונה קבוע אסור בלא קציצה.**
+- **EN** — **For Rambam, with a fixed delivery fee one may hand a letter to a non-Jew shortly before dark on Friday if the courier can leave the house before Shabbat. Without a fee, if the destination has a regular postal official, there must be time to reach a house by the city wall before Shabbat, where the official may live. Without such an official a fee is required.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם מכתב הניכר כשל ישראל טעון קציצה אף כשאפשר להגיע קודם שבת, כי אם ישאנו אז יחשדו שמסרו בשבת. בשאר מלאכות בלא קציצה די כשאפשר לסיימן לפני שבת. אם הכתב אינו של ישראל, החשד המיוחד אינו שייך.
+- **EN** — For Rambam, a letter identifiable as the Jew’s requires a fixed fee even if delivery before Shabbat is possible, since carrying it then might suggest it was handed over on Shabbat. Other tasks without a fixed price are allowed when they can be finished beforehand. The special concern does not apply where the writing is not the Jew’s.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקציצה הנכרי עושה לשכרו ואינו מפרסם שהולך בשליחות ישראל. יש מצריכים באיגרת לקצוב סכום מדויק להולכה, אף שבשאר מלאכות מתירים קבלנות כשהבטיח שכר הוגן בלי לקבוע סכום. יש חולקים גם באיגרת.**
+- **EN** — **A courier paid a fixed fee acts for that fee without publicizing the Jew’s commission. Some require the specific delivery price for a letter even though for other work a promise of fair pay, without setting an amount, suffices as a contract. Others also dispute this requirement for letters.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — מסירת איגרת, מעות או כלים בקציצה מעוררת לכאורה שאלת תחום, שהרי כליו של אדם כרגליו וידוע שהם עשויים לצאת מתחומו. כך גם במשלוח חפצים בדואר, שאינם ככתב שאין לו עוד צורך בו.
+- **EN** — Sending a letter, money or goods for a price raises a question of the travel boundary, since one’s possessions ordinarily share one’s own techum and may now go beyond it. That includes goods sent by post, which retain value to their owner unlike a dispatched letter.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שבמסירה קודם בין השמשות כדי להוליכם לעיר אחרת, הוציאם בכוונה מתחום שביתתו ואין קונים את תחומו. מסירת בהמה לרועה שונה, כי הבעלים לא התכוון להוציאה משביתתו.
+- **EN** — The author explains that delivering objects before twilight expressly to take them to another town removes them from the owner’s place of rest, so they do not acquire that techum. Giving an animal to a shepherd differs, because the owner did not intend to remove it from the place of rest.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף בקציצה לא יאמר שילך בשבת, ולא יקבע מועד הגעה שאי אפשר לעמוד בו בלי ללכת בשבת. ימסור בסתם ויניח לו לבחור מתי ילך, אף שמהירותו בשבת מועילה למשלח מאליה.**
+- **EN** — **Even with a fixed fee, do not instruct the courier to travel on Shabbat or require arrival by a deadline that makes Shabbat travel necessary. Give the letter without a schedule and let the courier choose when to travel, even if progress on Shabbat incidentally benefits the sender.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ושאר חולקים מותר למסור איגרת בלי קציצה ברביעי וחמישי, שאינו נראה כמצווה ללכת בשבת. הרמ״א סומך על כך לצורך אף כשלא יגיע לפני שבת, שאפשר שימתין לראשון. לדעת המחבר, גם לרמב״ם אפשר למסור בשני או שלישי אם יכול להגיע ברווח לפני שבת.**
+- **EN** — **Rosh and others allow handing over a letter without a fixed fee on Wednesday or Thursday, since it does not appear to direct Shabbat travel. Rema relies on this when needed even if it cannot arrive before Shabbat, since the courier may wait until Sunday. The author allows Monday or Tuesday even for Rambam if delivery can easily be completed before Shabbat.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א ולבית יוסף הבטחת שכר מועילה כקציצה אף שלא נקב בסכום, שהנכרי סומך שישלם כראוי. דעת הישראל לשלם בלא הבטחה אינה מועילה, גם כשהנכרי מצפה לשכר.**
+- **EN** — **For Rashba and Beit Yosef, promising payment counts as fixing a fee even without an amount, since the courier relies on fair payment. Intending to pay without promising does not suffice even if the courier expects payment.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קצב שכר לכל יום הליכה וחזרה ופירש שאינו מקפיד מתי ילך, מותר ברביעי וחמישי אף לרמב״ם, אבל אסור בערב שבת, כשהיום הראשון נראה כחלק משליחותו בשבת. קציצה כוללת בעד ההולכה מותרת אף בערב שבת.**
+- **EN** — **If the fee is set per day of travel including return, and no schedule is required, Wednesday or Thursday is permitted even for Rambam. Friday is barred because the first day of work then appears commissioned for Shabbat. A fixed fee for the entire delivery permits Friday as well.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוליך בחינם מרצונו להכיר טובה לישראל נחשב כעושה לעצמו, ומותר למסור לו אף בערב שבת. אם הישראל ביקש תחילה והנכרי הסכים בחינם, יש מתירים מטעם זה ויש אוסרים כי נראה שעושה בשבילו. כשהנכרי הציע מעצמו מותר.**
+- **EN** — **A courier who offers free delivery in gratitude acts for personal reasons and may receive the letter even on Friday. If the Jew requested first and the non-Jew agreed without payment, some permit on the same reasoning while others prohibit because the courier appears to act for the Jew. If the courier made the offer, it is permitted.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף, אם הנכרי הולך למקום מעצמו, מותר למסור לו איגרת אף בחינם. יש מקשים על ההוצאה וההעברה, והמחבר מסביר שבמסירה מבעוד יום הוציאה הישראל מרשות שביתתו. למעשה, מפני החולקים טוב לקצוב לו אפילו סכום מועט.**
+- **EN** — **Beit Yosef allows giving a letter even without payment to someone already traveling there independently. Authorities question the carrying and transfer between domains. The author answers that handing it over before Shabbat removes it from the sender’s place of rest. Given the dissent, he prefers arranging even a small fee.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכיר נכרי לשנה או שנתיים לכל מלאכותיו, אין שולחים באיגרת בערב שבת, אבל ברביעי וחמישי מותר בצירוף הדעות המקילות. אם נשכר רק להולכת איגרות, מותר אף בערב שבת, שדינו כקציצה.**
+- **EN** — **A non-Jew hired for a year or two for all tasks may not be sent with a letter on Friday. Wednesday or Thursday is allowed by combining the lenient views. Someone hired exclusively for mail delivery may be given the letter on Friday as under a fixed fee.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת אין למסור מכתב לדואר אפילו הוכן מאתמול, ואף אסור לקצוב מערב שבת שימסרנו בשבת. יש מקילים בהפסד גדול, והמחבר חושש שהאיגרת כבר קנתה תחום. בצורך גדול יש צד היתר כשהדואר יוצא רק במוצאי שבת, או כשהחפץ או המכתב נמסרו והוקנו לו במתנה לפני שבת.**
+- **EN** — **Do not give a letter to the post on Shabbat even if prepared earlier, or pay someone before Shabbat to post it on Shabbat. Some permit where substantial loss is at stake, but the author is concerned that the letter has already acquired a travel boundary. In great need there is room for leniency if the post departs only after Shabbat or if the letter or goods were handed over as a gift before Shabbat.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ״בי דואר״ הוא שלטון העיר שאליו נשלחת האיגרת. בלי נמען קבוע חוששים שהמוליך לא ימצאנו וילך אחריו בשבת. לרמב״ם הוא ממונה קבוע על משלוחים. בדואר ממשלתי קבוע מותר להניח איגרות, חפצים ומעות בערב שבת לפני חשיכה, ואסור בשבת. מברק אסור בשבת משום הוראה לכתוב.**
+- **EN** — **For Rashi, the be do’ar is the town official to whom the letter is addressed. Without a regular recipient, the courier may fail to find them and follow them on Shabbat. Rambam takes it to be a permanent postal official. One may deposit letters, objects or money at a permanent government post before dark on Friday, but not on Shabbat. A telegram on Shabbat is forbidden because it directs writing.**
