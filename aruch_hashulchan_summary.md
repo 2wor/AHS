@@ -19700,3 +19700,153 @@
 
 - **HE** — **השמש מברך הגפן על כל כוס שניתנה לו בנפרד, שדינו כנמלך, וברכה אחרונה אחת בסוף. כן בכל פרוסה או מאכל, אלא אם אדם חשוב במסיבה ומובטח שיספק לו צורכו. יש אומרים שכוונה מתחילה לכל מה שיתנו מועילה בכוסות ובאוכל, והט״ז חולק כשאין בטוח שיתנו. הדין נשאר בעיון. לשניים האוכלים רשאי השמש להצטרף בלי רשות כדי לזמן.**
 - **EN** — **The server says hagafen for each successive cup because each is unexpected and says one after-blessing at the end. The same applies to portions of bread or food unless someone prominent at the meal ensures the server will receive enough. Some allow initial intent to include all later cups and food. The Taz disagrees where further servings are uncertain, and the practical question remains open. A server may join two diners without asking permission so they can make zimmun.**
+
+# Orach Chaim — סימן 170
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מדברים באמצע האכילה אף בדברי תורה, שמא ייכנס המאכל לקנה. למחבר בין מאכל למאכל מותר, ויש אוסרים כל זמן שדעתו עוד לאכול.**
+- **EN** — **Do not speak while eating, even about Torah, lest food enter the windpipe. The author permits speech between foods. Some prohibit it as long as more eating is intended.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצווה לומר תורה על השולחן, ולרבים ברכת המזון לבדה אינה מספיקה. אפשר קודם הנטילה, אחר טעימת המוציא ולפני המשך האכילה, או אחר האכילה. למנהג המחבר יוצאים במזמור ״על נהרות בבל״, ובשבת, יום טוב וראש חודש ב״שיר המעלות בשוב״. עדיף ללמוד ממש כשאפשר.
+- **EN** — Say Torah at the table. Many hold that Birkat Hamazon alone is insufficient. One can study before washing, after tasting the opening slice and before continuing, or after eating. In the author’s custom, Psalm 137 suffices, or Psalm 126 on Shabbat, festivals and Rosh Chodesh. Prefer actual study when possible.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — יש מסבירים את ההקלה בדיבור בזמן המחבר בכך שאוכלים בישיבה ולא בהסיבה, או שמדברים רק מעט באמצע אכילה ועניין שלם בין התבשילים. המחבר מתקשה בהסברים, שהירושלמי אוסר אף לומר ״אסוותא״ למתעטש. עיקר לימוד הזכות אצלו משום ״שומר פתאים ה׳״ כשהרבים הורגלו בכך.
+- **EN** — Some explain contemporary leniency because people sit instead of reclining, or speak only a few words while eating and converse between dishes. The author questions these explanations because the Yerushalmi forbids even wishing someone well after a sneeze. He mainly explains the custom through Hashem’s protection of the unwary once the practice is widespread.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יצא להשתין באמצע סעודה ושפשף ניצוצות, ייטול בברכה את היד ששפשף בה. אם לא שפשף ולא נגע במקום המכוסה, פטור. עשה צרכים גדולים, חייב בנטילה בכל אופן. אם חוזר לשתייה בלבד, שנוהגים לאכול עמה מעט, ייטול בפרסום שלא יחשדוהו. אם חוזר לאכילה, יכול ליטול מבחוץ.**
+- **EN** — **Someone who leaves a meal to urinate and wipes off droplets washes the hand used, with a blessing. If there was no wiping or touching of a covered area, no washing is needed. After defecating, washing is required in any case. If returning only to drink, when a little food is ordinarily eaten alongside it, wash where others will notice and avoid suspicion. If returning to eat, one can wash outside.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יצא ודיבר זמן רב מחוץ לשולחן והסיח דעתו, ייטול שתי ידיו בפרסום, והמחבר פוטר מברכת הנטילה ומהמוציא נוספת. בשתייה מחוץ לסעודה אין דיני נטילה, וידיים מלוכלכות ירחץ בלי ברכה.
+- **EN** — Someone who leaves and converses at length away from the table, losing attention to the meal, washes both hands visibly. The author requires neither a washing blessing nor a new hamotzi. Drinking outside a meal carries no washing requirement. Wash visibly dirty hands without a blessing.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים האוכלים מקערה אחת ממתינים זה לזה. הבוצע מתחיל, אבל אם השני עדיין אינו מוכן אין הראשון מתחיל. לפי הבית יוסף, אם אחד מפסיק לשתות או לצורך אחר, חברו ממתין לו. בשלושה אין השניים ממתינים לאחד. בקערות נפרדות אין דין ההמתנה באמצע האכילה.**
+- **EN** — **Two people eating from a common bowl wait for one another. The person who broke bread reaches first, but waits if the second is not ready. For the Beit Yosef, if one pauses to drink or for another matter, the other waits. In a group of three, two need not wait for one. When diners have separate bowls, this rule of pausing during the meal does not apply.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמערים מן האילפס לקערה אין משיירים באילפס לשמש, אלא משיירים לו בקערה מכל מאכל מנה ראויה, בנוסף לטעימה קטנה בתחילה במאכל המחייב. אף המבשל שאינו משמש בשולחן ואין מזונותיו עליהם בכלל.**
+- **EN** — **When transferring food from the pot to a serving bowl, do not reserve the server’s portion in the pot. Leave a substantial portion of every food in the bowl, in addition to the initial taste for foods that require it. This includes the cook even if not serving at the table and not entitled to meals.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדרך ארץ משיירים ממעשה אילפס, ותוספות גורסים שמשיירים ממעשה קדירה, שבאותו תבשיל גמר הכול נראה כרעבתנות. המחבר מבאר שזה דרך ארץ גם בלי צורך השמש. במנהגו אורח שאינו משלם משייר מעט, ובעל הבית בביתו אינו משייר.**
+- **EN** — **Derekh Eretz calls for leaving some pan-cooked food. Tosafot give the reverse reading, leaving some pot-cooked food because finishing it looks gluttonous. The author explains this as etiquette regardless of feeding the server. In his practice a nonpaying guest leaves a little, while the host at home does not.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסתכלים בפני האוכל או במנתו כדי לא לביישו, ובפרט באורח האוכל בחינם. תלמיד חכם ניכר בדרך ארץ בחבורה, אינו אוכל בעמידה או מלקק באצבעותיו, ונותן דעתו עם מי יושב ומדבר.**
+- **EN** — **Do not stare at a diner’s face or portion, especially a guest eating without paying, to avoid embarrassing them. A scholar shows courtesy in company, avoids eating standing or licking the fingers, and is mindful of whom they sit with and address.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האורח עושה מה שיאמר בעל הבית, חוץ מ״צא״ מן האכסניה, שאין משנים אכסניה. לא יכעס אדם בסעודתו, שבני הבית והאורחים חוששים שהוא כועס על אכילתם.**
+- **EN** — **A guest follows the host’s instructions, with the stated exception of being told to leave the lodging, because lodgings should not be changed. Avoid anger at the meal because family and guests may think their eating caused it.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתיית כוס רגילה בשתי פעמים דרך ארץ, בבת אחת נראה כגרגרן, ובשלוש נראה כגס רוח. בכוס קטנה מותר בבת אחת, ובגדולה או חריפה אף בארבע או חמש פעמים. הכול לפי הכוס, המשקה והאדם. השותה מים ברבים יפנה פניו. לאישה אין ראוי לשתות משקה משכר אלא מעט כשהיא רגילה בו.**
+- **EN** — **For an ordinary cup, two draughts are proper. One looks greedy and three pretentious. A small cup may be drunk at once, and a very large or strong one in four or five draughts. Consider the cup, the drink and the person. Turn aside when drinking water in public. The author records that a woman accustomed to intoxicating drink should have only a little.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נאמר שלא ישתה שתי כוסות בבת אחת ויברך ברכת המזון, מפני שנראה כגרגרן. המחבר אינו מוצא ביאור מספיק לקשר לברכת המזון. ראוי לסרב מעט כשמציעים אוכל או שתייה, ולגדול אין מסרבים.**
+- **EN** — **The stated rule bars drinking two cups together and saying Birkat Hamazon because it looks greedy. The author leaves the connection to Birkat Hamazon unexplained. It is polite to decline food or drink briefly when offered, except when a person of higher standing offers it.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שום, בצל וצנון יאכל מצד העלים. לא יחזיק וינשוך פרוסה גדולה כביצה כדרך רעבתן, חוץ מבציעת המוציא בשבת. לא יחזיר לשולחן פרוסה שנשך או כיכר שתלש ממנה בשיניו. בוצע במקום הקשה שנאפה, ולא יסב בפני גדול ממנו.**
+- **EN** — **Eat garlic, onion and radish from the leaf end. Avoid holding and biting a piece as large as an egg, which looks gluttonous, except the opening slice on Shabbat. Do not put back a bitten slice or a loaf from which one tore bread with the teeth. Break bread at the firm baked part, and avoid reclining before someone of higher standing.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יעשה על השולחן מה שמאוס לאחרים, כגון יריקה בכוח מן הפה או האף, חיטוט בשיניים וגיהוק. דבר המאוס אסור בפני חברו גם מחוץ לסעודה. חז״ל החמירו במיוחד בכיח ורק בפני רבו.**
+- **EN** — **Avoid conduct at the table that disgusts others, such as forceful spitting or nose-clearing, picking teeth and belching. The rule applies in another person’s presence even outside a meal. The Sages are especially severe about expectorating before one’s teacher.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשניים על שולחן אחד הגדול שולח יד תחילה אף בקערות או בפירות נפרדים. אורח האוכל בחינם לא יבקש שיגישו לו קודם שיזמינוהו, ואם הניחו לפניו אוכל אין צריך אמירה נוספת. באכסניה בתשלום רשאי לבקש. מזגו לו כוס, ישהה מעט קודם שתייה.**
+- **EN** — **When two dine at one table, the more senior person reaches first even if they have separate dishes or fruit. A guest eating for free should wait for an invitation before asking to be served. Having food set before the guest is sufficient invitation. A paying lodger may ask to be served. After a cup is poured, pause briefly before drinking.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יאמר לחברו ״בא ואכול מה שהאכלתני״, שנראה כפירעון חוב ועודף נראה כריבית. מותר להזמין בדרך רעות ולומר שיאכל אצלו בפעם אחרת, ואף אם תהיה הסעודה השנייה גדולה יותר.**
+- **EN** — **Do not say, “Come and eat what you fed me,” which presents the meal as repaying a debt and can make any extra resemble interest. One may extend a friendly invitation and mention eating together at the other person’s home another time, even if the later meal is larger.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל מנו לב בהמה, חיה ועוף וזיתים בין המאכלים הקשים לשכחה. יש שכתבו שאכילת זיתים בכוונה מוסיפה זיכרון. האר״י אכל עשבי בר שלא נזרעו בידי אדם לקיים ״ואכלת את עשב השדה״.
+- **EN** — The Sages list the hearts of domestic animals, wild animals and birds, and olives, among foods associated with forgetfulness. Some write that eating olives with the proper intention aids memory. The Ari ate wild vegetation that no one had planted to fulfill “you shall eat the plants of the field.”
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין פורסים לחם מעל קערה שמא ייפול וימאיס, אבל בסוף האכילה אפשר לקנח את הקערה בפת. לא יצבור פירורים על השולחן ולא יתן פרוסה נשוכה לחברו או בקערה. לא יציע לחברו כוס ששתה ממנה, שמא ישתה מחמת בושה אף שמאוס עליו ויסתכן. הנוטל מעצמו שונה, ובצוואת ר׳ אליעזר הזהירו גם מכוסו של חולה.**
+- **EN** — **Do not cut bread over a bowl lest a piece fall in and spoil the dish. At the end one may wipe the bowl with bread. Do not pile crumbs on the table or offer a bitten slice to another person or put it in the bowl. Avoid offering a cup one has drunk from, lest someone drink despite aversion out of embarrassment and be harmed. Voluntary sharing differs, though R. Eliezer’s testament also warns about a sick person’s cup.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין להניח כוס ששתה ממנה על השולחן אם הדבר מאוס לאחרים, אלא יחזיקנה עד שימסרנה לשמש. בזמנו של המחבר לא נהגו להמתין לשמש.
+- **EN** — Hold a used cup until handing it to the server rather than leaving it on the table where it may disgust someone. In the author’s time it was not customary to wait for the server.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האורח ימתין שיחלקו את כל המנות לפני שנותן מחלקו לשמש, שמא יארע קלקול ולא יספיק האוכל. לשמש שבסעודה יכול לתת בלא רשות, ולבן או לעבד של בעל הבית צריך רשות. נקיי הדעת בירושלים ידעו מראש מי מסב עמם, מפני כבוד תלמיד חכם.**
+- **EN** — **A guest should wait until everyone is served before giving the server some of their portion, in case spoilage creates a shortage. Giving to the meal server needs no permission, but giving to the host’s child or servant does. People of fastidious judgment in Jerusalem knew their dining companions in advance out of respect for scholarly dignity.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמש המשרת שניים רשאי לאכול עמם בלא רשות כשיכול להשלים לזימון. המשרת שלושה, או בסעודה שאין בה זימון, צריך רשות. אדם מן השוק אינו מצטרף באכילה בלי רשות אף לשניים.**
+- **EN** — **A server waiting on two may eat with them without permission when that completes a zimmun. A server waiting on three, or at a meal where zimmun does not apply, needs permission. A stranger cannot join even two diners without permission.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השותה יין ומשאיר לחברו, יקנח מקום מגע הפה ולא ישפוך יין משום בל תשחית, אלא אם חברו אינו רוצה לשתות אחרת. במים שופכים מעט דרך מקום המגע. לאחר אכילה יאכל מלח אם לא היה במאכל, ולאחר שתייה ישתה מים אם לא היו במשקה. במאכלים מלוחים ומשקים המכילים מים אין צריך להוסיף, ועל זה המנהג.**
+- **EN** — **When leaving wine for someone else, wipe the rim where the mouth touched. Pouring wine away is wasteful unless the other person will drink only after some is poured away. With water, spill a little over the contact point. After eating take salt if the food lacked it, and after drinking take water if the drink contained none. The custom dispenses with additions when food is salted and drinks already contain water.**
