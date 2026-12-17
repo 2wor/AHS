@@ -27015,3 +27015,162 @@
 
 - **HE** — **היתר הסמיכה בתנור בית החורף אינו חל על כירת בישול שהקדרות עומדות עליה כדרכן. אסור להעמיד שם כדי שהנכרי יסיק, ואף על ידי נכרי אין לעשות כן, בחם או בצונן, משום הנחה חדשה וכוונת הבישול. סאמעווא״ר שהועמד לפני שבת אין שותים ממנו בשבת כשיש בו גחלים בוערות, כדין מוליאר שאינו גרוף.**
 - **EN** — **The allowance for the room-heating stove does not extend to a cookstove on which pots normally cook. Do not place food there for a non-Jew to light the stove, or have a non-Jew do so, whether hot or cold, because this is a new placement and the operation is for cooking. Do not drink from a samovar set up before Shabbat while burning coals remain, as with an uncleared mulyar.**
+
+# Orach Chaim — סימן 254
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר תבשיל חי סמוך לשבת נאמר בקדרה, אף בצלי קדר בלי מים, שמתבשל לאט ומסיח דעתו עד למחר. בשר, בצל וביצה הנצלים על האש או אצלה ממהרים, ולכן אין להתחיל אלא כשיגיעו מבעוד יום למאכל בן דרוסאי, שליש בישול או חציו. אף הרמב״ם, המחמיר בקדרה, מקבל שיעור זה בצלי.**
+- **EN** — **The allowance for raw food shortly before Shabbat applies to slow pot cooking, even a pot roast without water, since it is intended for the next day. Meat, onions and eggs roasted over or near the fire cook quickly. Start only with time to reach ma’achal ben Derosai before Shabbat, one third or one half cooked. Even Rambam, who is stricter with a pot, uses that measure for roasting.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור אין מניחים צלי חי אצל האש סמוך לחשיכה בלי ההיתרים הבאים, שמא יחתה כדי שייצלה ללילה. בתנור טוח בטיט מותר אף בשר עז. בתנור סגור בלי טיח מותר גדי מנותח לאיברים, שהרוח מזיקה לו ולא יפתח. גדי שלם או עז אף מנותחת אסורים בלי טיח.**
+- **EN** — **Tur prohibits setting raw roast by the fire shortly before dark absent the following allowances, lest one stoke it for that evening. In a clay-sealed oven even mature goat meat is allowed. In a closed oven without a seal, a cut-up kid is allowed since opening it would admit air that harms the meat. A whole kid or mature goat even cut up requires a seal.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לטור טיח התנור מועיל אף לקדרות, שיזכור שבת עד שיפתח. היתר גדי מצד הרוח שייך רק בתוך תנור מכוסה, ולא בצלייה גלויה או על גחלים לפניו. ברמב״ם טעמי ההיתרים שונים.
+- **EN** — For Tur, sealing the oven also helps for pots because opening allows time to remember Shabbat. The allowance for kid because it is harmed by air applies only inside a closed oven, not to open roasting or coals in front of it. Rambam reasons differently.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גדי מנותח וכיוצא בו נצלה בחום קל ומותר, שחיתוי יחרכו. בעז, שור או גדי שלם חוששים לחיתוי, אלא בטח את פי התנור, שאז פתיחתו תכניס רוח ותפסיד את הבשר. לפי טעמו, המחבר מציע שאין טיח מועיל לתבשיל בקדרה שאינו מתקלקל ברוח, ושבגדי עשוי ההיתר לחול גם בתנור פתוח.**
+- **EN** — **For Rambam, a cut-up kid and similar meat roast in mild heat and may be left, since stoking would scorch them. For mature goat, beef or a whole kid there is concern about stoking unless the oven was clay-sealed, since opening would admit air and spoil the meat. On this reasoning the author suggests sealing will not help a pot unaffected by air and the allowance for kid could apply even in an open oven.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כמנהג הטור, טיח מתיר הכול, על האש מגולה מחמירים, ובתנור מכוסה בלי טיח מחלקים בין גדי מנותח או עוף לבין שאר בשר. גוף שלם נקרא שלם גם בלי ראש ורגליים. ההבחנה בין צלייה מגולה למכוסה נשארת גם בתבשיל שכבר התחיל להיצלות.**
+- **EN** — **Rema follows the custom based on Tur. A seal permits all, open fire is treated stringently, and a closed unsealed oven distinguishes a cut-up kid or poultry from other meat. A body is whole even without head and legs. The distinction between open and covered roasting still matters when roasting has already begun.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מתיר להשאיר בשר, בצל וביצה על האש לאחר שהגיעו מבעוד יום למאכל בן דרוסאי, שהמשך חיתוי יחרכם. המחבר נוטה בתחילה להבין שסתם בשר כאן אינו גדי מנותח, שהרמב״ם כבר התיר בו משום שאינו צריך אלא חום מועט.
+- **EN** — Rambam allows leaving meat, onion or egg over the fire after it reaches ma’achal ben Derosai before Shabbat, since stoking would then scorch it. The author initially understands “meat” here to exclude cut-up kid, which Rambam had already allowed because it needs little heat.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף על גחלים או סמוך להן ממש צריך שייצלה משני צדדיו כחצי בישול, אף בגדי. בשיעור זה מותר אף בשר שור, שמכאן החיתוי יפסידו. גדי המותר בלי שיעור הוא בתוך תנור שלא על הגחלים. בבשר אחר בחום חלש בתנור יש עדיין חשש חיתוי אף בשיעור. אין להסיר מן הגחלים באופן שיכבה אותן.**
+- **EN** — **For Beit Yosef, over or very near coals the food must be half roasted on both sides before Shabbat, even kid. At that stage even beef is permitted because stoking would harm it. The allowance for kid before that stage is inside the oven apart from the coals. Other meat in weaker oven heat can still present concern even at that measure. Do not lift food from coals in a way that extinguishes them.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי פירוש המחבר בטור אין לחלק בין צלי בתנור לאצל האש כשכבר הגיע למאכל בן דרוסאי. הרמ״א לא הזכיר קולא זו, ואפשר שהסכים לבית יוסף. בעת הצורך הסומך על הטור לא הפסיד.**
+- **EN** — **On the author’s reading of Tur, there is no distinction between oven roasting and roasting near the fire once the food reaches ma’achal ben Derosai. Rema does not state this allowance and may agree with Beit Yosef. In need, one may rely on Tur.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר או שכח והצלי נצלה בשבת באיסור, אסור לבית יוסף. המחבר מפרש שהכוונה לבשר, בצל וביצה סמוך לאש שלא הגיעו מבעוד יום למאכל בן דרוסאי. בתנור מכוסה שאינו חתום יש מקילים בדיעבד אף כשעבר, כי יש מתירים בתחילה.**
+- **EN** — **Beit Yosef forbids roast that was left to cook improperly on Shabbat, whether deliberately or through forgetting. The author applies this to meat, onions and eggs near the fire that had not reached ma’achal ben Derosai before dark. Some permit afterward in a closed unsealed oven because some allow it initially.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שטובים חיים מותר להניחם סביב קדרה סמוך לגחלים לפני שבת, שכבר נאכלים כמות שהם. פירות שאינם טובים חיים, כגון תפוחי יער, ובצל, צריכים להגיע למאכל בן דרוסאי. משחשיכה לא יוסיף כיסוי ואף לא יחזיר כיסוי שנגלה כשהדבר ממהר בישולם. אין להניח בשבת על תנור שיסיק הנכרי אחר כך, ובהעמדת הנכרי עצמו שייך ההיתר שבסימן רנ״ג.**
+- **EN** — **Fruit that is good raw may be set around a pot near coals before Shabbat even if not cooked by dark. Fruit not good raw, such as wild apples, and onions must reach ma’achal ben Derosai. After dark do not add or replace a cover when it speeds cooking. Do not place the food on a stove a non-Jew will later light. The non-Jew’s own placement can come under Siman 253’s allowance.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נותנים פת לתנור או חררה אצל הגחלים סמוך לשבת אלא שתיקרם פניה מבעוד יום. די בקרום זה אף שלא הגיעה למאכל בן דרוסאי, שנזהרים בפת שלא תיחרך ולא יבואו לחתות.**
+- **EN** — **Do not put bread in an oven or a flat cake by the coals so near Shabbat that it will not form a crust before dark. That crust suffices even before ma’achal ben Derosai, because bakers take care not to scorch the bread and so do not stoke.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — אף שמותר להניח פת קודם שבת אם תיקרם מבעוד יום, רדייתה אסורה בדרך כלל. המחבר מציע שאם תשחיר או תיפסד עד מוצאי שבת, אפשר לבקש מנכרי להוציאה, שרדייה אינה מלאכה, ושבות דשבות מותרת במקום הפסד.
+- **EN** — Even when starting before Shabbat is permitted because a crust will form, removing bread is ordinarily restricted. The author suggests asking a non-Jew to take it out if it will burn or spoil before Shabbat ends, since removing bread is not labor and a double rabbinic restriction may be waived to avoid loss.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפת דקה די שיקרום הצד הדבוק בתנור או הפונה לאש. אם פורסה ואין חוטי עיסה נמשכים, ודאי נקרמה, אבל קרימה יכולה להקדים את המבחן הזה.**
+- **EN** — **For thin bread it suffices to have a crust on the side against the oven or facing the fire. If slicing it no longer pulls strands of dough, crust has certainly formed, although it can form before this test is met.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפשטידה או מאפה ממולא צריך קרימת שני הצדדים, ותוכו צריך להגיע למאכל בן דרוסאי. למילוי דין בפני עצמו. המחבר מחיל את דרישת שני הצדדים גם בפת עבה.**
+- **EN** — **A stuffed pie or pastry requires a crust above and below, and its filling must reach ma’achal ben Derosai. The filling is assessed separately. The author applies the requirement for both sides to thick bread as well.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת וחררה חיות אינן כדין קדרה חיה, וצריכות קרימת פנים לפני שבת. נתן במזיד בלי שתיקרמנה, אסורות עד הערב בכדי שיעשו אפילו אין לו אוכל. בשוגג כשאין לו מה יאכל, רודה לו ולבני ביתו כדי שלוש סעודות ויכול להזמין אחרים שאין להם אוכל לרדות לעצמם כשיעור זה. ירדה ביד או בסכין בשינוי, ואם אי אפשר, במרדה.**
+- **EN** — **Raw bread and flat cakes need a crust before Shabbat, unlike a raw pot. If deliberately placed too late, they are forbidden until after Shabbat plus baking time even without other food. If it was inadvertent and there is no food, remove enough for three meals for the household and allow others in need to remove the same amount for themselves. Use a hand or knife rather than the usual baker’s peel unless no change is possible.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נתן בהיתר כשאפשר שתיקרם, לצורך שבת רודה כדרכו, ושלא לצורך שבת אסור אפילו בשינוי.
+- **EN** — If the bread was placed permissibly with time for crust to form, it may be removed normally when needed for Shabbat. For a weekday purpose even removal in an altered manner is prohibited.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכירה גרופה או קטומה, ובתנור שדינו ככירה ותוקן כך, מותר לתת פת סמוך לחשיכה, והוצאתה כפופה לצורך שבת. עוגה בקדרה דינה כפת אלא אם היא ממולאת בשר, ביצים או פירות, שדינה כתבשיל בקדרה. במאפה ממולא שאינו בקדרה חלים דיני קרימה ומילוי.**
+- **EN** — **Bread may go into a cleared or covered kirah, or an oven treated as such and similarly prepared, near dark. Its removal still requires a Shabbat need. Cake baked in a pot counts as bread unless filled with meat, eggs or fruit, when it counts as a cooked dish in a pot. A filled pastry outside a pot follows the crust and filling rules.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טיח תנור מתיר כפי שנתבאר. המחבר מתיר כשהאפייה מיועדת למוצאי שבת, שאין טעם לחתות, ויש מחמירים בתנורים שקל להוציא מהם.
+- **EN** — A sealed oven is permitted as described above. The author also allows baking intended only for after Shabbat, since there is no reason to stoke. Some are stricter in ovens from which it is easy to remove the bread.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנורי המחבר שאין בהם רדייה ממש, אם הפת ניתנה בהיתר מותר להוציא לשבת אף יותר משלוש סעודות ביד או בסכין, אך לא ברחת שנראית כדרך חול. אם ניתנה באיסור נשאר גבול שלוש סעודות, ויש ספק אם יותר בשביל לחם משנה. גם תבשיל מותר להוציא כשאין לו אוכל אחר. בהפסד אפשר להוציא את כל הפת על ידי נכרי, ויש מתירים בעצמו בתנורים אלו, ועדיף על ידי נכרי.**
+- **EN** — **In the author’s ovens, where removal is not actual peeling, bread placed permissibly may be taken out for Shabbat even beyond three meals, by hand or knife rather than a baker’s paddle that resembles weekday work. If placed impermissibly, the three-meal limit remains, with doubt about taking more for two loaves. Other food can also be removed if there is nothing else to eat. To avoid loss, have a non-Jew remove all the bread. Some allow personal removal in these ovens, but a non-Jew is preferable.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכניס פת לתנור בשבת, בשוגג או במזיד, מותר לו להוציאה מיד לפני התחלת קרימת פניה, כדי למנוע עשיית אב מלאכה. אף שנזכר ואינו מחויב חטאת בלי שגגה בתחילה ובסוף, מוטב לעבור שבות קלה מהשלמת אפייה בשבת.**
+- **EN** — **If someone put bread into an oven on Shabbat inadvertently or deliberately, they may remove it promptly before a crust begins to form, to prevent completing a primary labor. Even if remembering eliminates sin-offering liability, the minor rabbinic prohibition is preferable to completing Shabbat baking.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אפשר יוציא בשינוי. יכול לעשות כן בעצמו, או על ידי נכרי אם יימצא בלי שתתחיל הקרימה, וזה עדיף. ישראל אחר אינו רשאי לעבור שבות הרדייה כדי להצילו, כשהאחר לא גרם למעשה והראשון פשע.**
+- **EN** — **Remove it in an altered manner if possible. The person who placed it can act, or use a non-Jew if available before crusting starts, which is preferable. Another Jew may not transgress the removal restriction to save the first, where the other did not cause the act and the first acted negligently.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יניח בסוף יום שישי קדרת עססיות ותורמוסים או חבית מים לתנור באופן המעורר חשש חיתוי. עבר, אסורים עד הערב בכדי שיעשו. לרש״י הקטניות צריכות יותר מלילה ויום, והמים רגילים להתחמם באש רפה וחושש לצינונם.**
+- **EN** — **Do not place a pot of pulses or lupines or a barrel of water in an oven late Friday in a manner that raises a risk of stoking. If done, they are forbidden until after Shabbat and the time needed to prepare them. For Rashi the pulses require more than a night and day, while water is normally heated over a low fire and one may fear it cooling.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הקטניות והמים ממהרים ומתכוון להם לאלתר, ולכן אף שלא נתבשלו כלל הם כתבשיל שלא נגמר. האיסור בתנור ובכופח שהוסק בגפת ועצים אף בגריפה, ובכירה כזו בלי גריפה וקטימה. כירה וכופח בקש וגבבא אינם צריכים גריפה. מים חיים אינם כפרי טוב חי כשצריך אותם חמים. גם בסאמעווא״ר סמוך לחשיכה יש חשש חיתוי, והחזרת קומקום עליו בשבת עלולה להיות בישול.**
+- **EN** — **Rambam says the pulses and water are needed soon and cook quickly, so even raw they count like incompletely cooked food. The restriction applies to a tanur or strongly fueled kupach even when cleared, and a strongly fueled kirah unless cleared or covered. A kirah or kupach fired with straw or stubble needs no clearing. Cold water is unlike good raw fruit where hot water is wanted. A samovar set just before dark raises a stoking concern, and putting the kettle back on it on Shabbat can be cooking.**
