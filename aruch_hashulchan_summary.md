@@ -28569,3 +28569,26 @@
 
 - **HE** — **מותר לתת את היין לקטן קודם קידושו, שאין מחנכים אותו להימנע מאכילה עד קידוש. יש נותנים לקטנים שלא הגיעו לחינוך, כנהוג, ולרשב״א דווקא למי שהגיע. אין קטן, גדול ישתה את כל הכוס ויסמוך על הסוברים שזה מקום סעודה. המקדש יכול לכוון אז לצאת ולחזור ולקדש לבני ביתו. מנהג לכבד נדבת יין לקידוש ולהבדלה.**
 - **EN** — **A child may drink before their own Kiddush, since training does not require withholding food until Kiddush. Some give a little to children below the age of training, as is customary, while Rashba gives it to those already of training age. With no child, an adult drinks the whole cup relying on the view that it qualifies as a meal. The leader may intend to fulfill Kiddush then and repeat it for the household. Donating wine for Kiddush and Havdalah is customarily honored.**
+
+# Orach Chaim — סימן 270
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — אומרים במה מדליקין להזכיר את דיני הפתילות והשמנים כדי שיוכל לתקן טעות בהדלקה, ואת שאלות ערב שבת ״עשרתם, ערבתם, הדליקו את הנר״.
+- **EN** — Bameh Madlikin recalls the rules for wicks and oils so mistaken lighting can be corrected, and the Friday reminders about tithing, the eruv and lighting.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצד טעם התיקון ראוי לומר קודם ערבית, לפני קבלת שבת בברכו. יש אומרים אחרי ערבית ואין המחבר מעדיף כן, אך במקומו לפני ברכו כבר קיבלו בלכה דודי ומזמור שיר, ולפעמים כבר שקעה החמה, ולכן אין מדקדקים. יש אומרים כגוונא במקום במה מדליקין.**
+- **EN** — **Its purpose of correction favors reciting it before Maariv, when Shabbat was accepted at Barechu. Some recite it after Maariv and the author does not prefer this. In his community Lecha Dodi and Mizmor Shir already accepted Shabbat before Barechu, sometimes after sunset, so the distinction received less attention. Some say Kegavna instead.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש משמיטים במה מדליקין ביום טוב בערב שבת, בחול המועד וביום טוב שחל בשבת, וכן משמיטים מזמורי קבלת שבת ולכה דודי מלבד מזמור שיר ליום השבת. הספרדים מתחילים ממזמור לדוד, והכול לפי המנהג. בשבת חנוכה מנהג המחבר לאומרו.**
+- **EN** — **Some omit Bameh Madlikin when Friday is Yom Tov, on Chol Hamoed and when Yom Tov coincides with Shabbat, and also omit the Kabbalat Shabbat psalms and Lecha Dodi apart from Mizmor Shir Leyom HaShabbat. Sephardim start at Mizmor LeDavid, and practice follows local custom. The author’s custom is to recite Bameh Madlikin on Shabbat Chanukah.**

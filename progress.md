@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 270
+- **Target:** Orach Chaim, Siman 271
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–269 passed editorial and structural review, totaling 3100 se’ifim.
+- **Review status:** Simanim 1–270 passed editorial and structural review, totaling 3103 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 270 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 271 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -615,3 +615,5 @@ Siman 267 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 268 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the Friday night Amidah and prayer mistakes, makeup prayer, Vayechulu and the setting and scope of Me’ein Sheva. Next is Orach Chaim 269:1.
 
 Siman 269 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked synagogue Kiddush without guests, divergent customs, who stands, and who drinks when there is no meal. Next is Orach Chaim 270:1.
+
+Siman 270 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the purpose and timing of Bameh Madlikin and customs on festivals and Chanukah. Next is Orach Chaim 271:1.
