@@ -22317,3 +22317,206 @@
 
 - **HE** — **צנון, בצלים, שום, ריבין וסלטא הראויים חיים בהאדמה. ברוסקא שדרכה בבישול, ולמחבר גם מערין, באכילה חיה בשהכל. תמכא עם בשר או דגים טפילה להם, ואם אוכלה לבדה ונהנה מברך שהכל. צנון מטוגן בדבש בהאדמה אף עם אגוזים כשהצנון עיקר. כשהאגוזים רוב, העץ. כן בתערובת פרי עץ ואדמה המטוגנת בדבש הולכים אחר הרוב. שומשמין בדבש בהאדמה.**
 - **EN** — **Edible raw radish, onions, garlic, ribin and salad greens take ha’adamah. Bruska, normally cooked, and for the author merin too, take shehakol if eaten raw. Horseradish with meat or fish is subordinate, and eaten alone with enjoyment takes shehakol. Radish fried in honey takes ha’adamah even with nuts if radish is primary. If nuts predominate, say ha’etz. The same majority rule applies to mixtures of tree and ground produce fried in honey. Sesame in honey takes ha’adamah.**
+
+# Orach Chaim — סימן 204
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על מה שאין גידולו מן האדמה, כגון בשר, דגים, ביצים, חלב וגבינה, מברך ״שהכל נִהְיֶה בדברו״, בסגול תחת היו״ד. אף שבעלי חיים ניזונים מן הקרקע, אינם גדלים ממנה. שהכל ברכה כוללת, ולשון ״נהיה״ מורה על קיום הבריאה המתמיד בדבר ה׳.**
+- **EN** — **Meat, fish, eggs, milk, cheese and other things not produced by the soil take shehakol nihyeh bidvaro, with a segol under the yod. Animals can feed from the ground without growing from it. Shehakol is the comprehensive blessing, and nihyeh expresses creation’s ongoing existence by Hashem’s word.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת שעיפשה, תבשיל שנתקלקל, ויין שריחו יין וטעמו חומץ, טעונים שהכל כל עוד ראויים בדוחק. נתקלקלו עד שאינם ראויים כלל, אין ברכה.**
+- **EN** — **Moldy bread, a deteriorated cooked dish, and wine smelling like wine but tasting like vinegar take shehakol if still edible or drinkable with difficulty. If entirely unfit, say no blessing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נובלות שנופלות כדרכן לפני בישולן מפני שאינן מבשילות, או תמרים שהבשילו והחום שרפם וייבשם, ברכתם שהכל. פרי שדרכו להבשיל באילן ורק נפל קודם זמנו, אם ראוי לאכול מברך העץ, חוץ מדין ענבי בוסר.**
+- **EN** — **Fruit that naturally falls without ever ripening, or dates ripened then scorched and dried by heat, takes shehakol. Fruit normally ripening on the tree that happened to fall early retains ha’etz if edible, subject to the separate rule for unripe grapes.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חגבים טהורים, מלח ומי מלח, ומרק בשר כשלעצמו טעונים שהכל. אוכל חשוב שבתוך המרק עיקר כשהם נאכלים יחד, וברכתו פוטרת את המרק. מאכל מועט שניתן רק לטעם טפל למרק וברכתו שהכל.**
+- **EN** — **Kosher locusts, salt, salt water and meat broth on its own take shehakol. A substantial solid food eaten with the broth is primary and its blessing covers the broth. A little food added merely as seasoning is subordinate to the soup, which takes shehakol.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כמהין ופטריות הנאכלות לעצמן מברכים שהכל, שגידולן מיוחס לאוויר אף שיונקות מן הארץ. למחבר, בירך האדמה יצא בדיעבד. כשהן טפלות לתבשיל אין מברכים עליהן בפני עצמן.**
+- **EN** — **Truffles and mushrooms eaten separately take shehakol. Their growth is attributed to the air even though they draw nourishment from the ground. The author accepts ha’adamah after the fact. When subordinate to a dish they receive no independent blessing.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורא, ראש הדקל הרך או הענף הרך שיוקשה, ברכתו שהכל, שאין נוטעים את הדקל לאכילתו. אינו כקפריסין שבצלף שנאכלים אף שאינם עיקר הנטיעה.**
+- **EN** — **The tender palm crown or young shoot that will harden takes shehakol because the palm is not planted for eating it. Caper coverings differ because their use as food is expected even though it is secondary.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לולבי גפן רכים וקליפות חיצונות של שקדים רכים ברכתם שהכל, שאין נוטעים בשבילם. תרמילי קטניות שדה ירוקים בפני עצמם בשהכל. בתרמילי גינה שנזרעו לאכילה כשהם רכים יש אומרים האדמה, והמחבר מעדיף שהכל כשאוכלם לבד. עם הקטניות, האדמה פוטרת את התרמיל כטפל.**
+- **EN** — **Tender vine shoots and soft outer almond skins take shehakol because the plants are not grown for them. Green field-legume pods eaten alone take shehakol. Some say ha’adamah for garden pods grown for use when tender. The author favors shehakol for a pod eaten alone. When eaten with the legumes the pod is subordinate to their ha’adamah.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזיז, שחת תבואה שלא הביאה שליש, ברכתו שהכל. יצאה מגדר שחת ונעשית ראויה לאכילה, למחבר האדמה אף שלא הבשילה, והוא חולק על המגן אברהם שמוריד פרי אדמה שלא הבשיל לשהכל. חזיז של גינה מברך האדמה.**
+- **EN** — **Chaziz, early grain growth below one-third maturity, takes shehakol. Once beyond the fodder stage and edible, it takes ha’adamah for the author even if unripe. He disagrees with the Magen Avraham’s general rule assigning shehakol to unripe ground produce. Garden-grown chaziz takes ha’adamah.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קרא חיה, שדרך לאוכלה מבושלת בלבד, בשהכל. קמח חיטה או שעורה שאוכלו ונהנה, בשהכל אף שגרעינים שלמים בהאדמה, שנשתנו ועדיין לא באו לעילוי פת.**
+- **EN** — **Raw squash normally eaten only cooked takes shehakol. Wheat or barley flour eaten with enjoyment takes shehakol even though the whole kernels take ha’adamah. The milling changed their form without bringing them to the superior state of bread.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכר תמרים ושעורים ברכתו שהכל, שטעמם נשתנה למשקה ואינו כטעם מאכל המקור. במי שעורים לחולה או לבריא, כשהמים עיקר והשעורים רק לטעם, שהכל. כשהשעורים גופן עיקר, אף לחולה, מזונות.**
+- **EN** — **Date or barley beer takes shehakol because its flavor has changed from the original food. Barley water for a sick or healthy person takes shehakol when the liquid is primary and the barley only flavors it. When the barley itself is primary, even for a patient, say mezonot.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשבי בר שאינם נזרעים ואין בהם חשיבות, כגון שצאוויי, ברכתם שהכל. פרי בר חשוב, כגון אגוזים או גרגרים, ברכתו לפי מינו. האר״י היה מברך על פרי בר לפי מינו, ואפשר שמדובר בחשובים. עלי סלק שאין זורעים את הסלק לשמם, בשהכל.**
+- **EN** — **Uncultivated, insignificant herbs such as wild sorrel take shehakol. Significant wild fruit, such as nuts or berries, takes the blessing of its kind. The Ari reportedly used the specific blessing for wild produce, perhaps for significant kinds. Beet leaves take shehakol where the crop is not sown for its leaves.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבתא, שבלילתא, כמון וכוסברתא טעונים שהכל כשנאכלים, שהם ראויים וטעימים אבל עיקרם לתיבול. תבלינים שאינם ראויים לאכילה כלל אין מברכים כשאוכלם לבדם.**
+- **EN** — **The herbs listed as shabta, shablalta, cumin and kusbarta take shehakol when eaten. They are palatable but intended as seasoning. Spices unfit to eat alone receive no blessing if eaten alone.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חומץ חזק המזיק כשהוא לבדו אינו טעון ברכה. אם מהלו במים ונעשה ראוי, או שהיה חומץ מקומי הראוי לשתייה כמות שהוא, מברך שהכל. יין שטעמו יין וריחו חומץ בהגפן. טעמו חומץ או שאנשים נמנעים ממנו מחמיצותו, בשהכל. ביין צימוקים המקומי די בקלקול מועט להורידו לשהכל.**
+- **EN** — **Strong vinegar that is harmful undiluted receives no blessing. If diluted until drinkable, or of a local kind fit to drink as is, say shehakol. Wine tasting like wine but smelling of vinegar takes hagafen. If it tastes of vinegar or people avoid it for sourness, say shehakol. For local raisin wine even slight deterioration reduces it to shehakol.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמרי יין הראויים לשתייה בהגפן. ביינות חזקים, נתן שלוש מידות מים לשמרים וקיבל ארבע, ברכתם הגפן כדין יין מזוג. קיבל פחות, שהכל אף בטעם יין. ביינות חלשים אין די גם בתוספת זו, ומשערים כמזיגה של אותו מקום. לרמ״א ביין אחד בשישה מים ודאי בטל. היינות החלשים של המחבר מתקלקלים אף במעט מים.**
+- **EN** — **Drinkable wine lees take hagafen. For strong wine, adding three measures of water to the lees and recovering four makes a diluted wine taking hagafen. If less is recovered, say shehakol despite wine flavor. Weak wines may fail even with that yield, and the local ratio for dilution matters. The Rema treats one part wine in six parts water as nullified. The author’s weak local wines spoil with even a little water.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על שיעור השישה, שהגמרא הצריכה אף ביין חזק לפחות רביעית מן התערובת. למהרי״ל כל שיש יותר מאחד בשישה ונוהגים לשתות את המזיגה כיין, הולכים אחר הטעם. המחבר מבאר להלן שאין הכוונה לכוונת היחיד בלבד.
+- **EN** — The author questions the six-part limit because the Talmud appears to require at least a quarter of the mixture even for strong wine. Maharil follows taste above the limit of one in six when people drink the mixture as wine. The author explains below that personal intent alone is insufficient.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר, שם יין תלוי גם במנהג המקום, כל שיש טעם יין. בזמן הש״ס נהגו עד שלושה חלקי מים, ובמקומות אחרים עד שיעור שישה, ומחמירים עד הקצה הזה לעניין יין נסך. מעבר לו אין מנהג המעמיד שם יין. כך המחבר מצדיק גם את יין הצימוקים המקובל במדינתו להגפן ולקידוש.**
+- **EN** — **For the author, wine status depends in part on local practice, provided wine flavor survives. Talmudic practice used up to three parts water, while other places used up to the six-part limit, which governs stringency for forbidden libation wine. Beyond that, no custom regards the mixture as wine. The author also uses local acceptance to justify hagafen and Kiddush over his region’s raisin wine.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תמד שמחרצנים וזגים שנעצרו בקורה דינו כשמרים. נדרכו ברגל בלבד, אף שנתן שלוש מידות מים וקיבל שלוש או פחות, מברך הגפן, שהזגים בולעים מים ומשחררים יין. הוסיף תאנים לחזק הטעם, אין מברך הגפן אף כשהזגים רוב אם כוח התאנים במשקה, ובספק שהכל.**
+- **EN** — **Temed made by adding water to mechanically pressed grape residues follows the wine-lees rule. If only trodden by foot, say hagafen even when three measures of water yielded three or fewer because the skins absorb water and release wine. If figs were added for flavor, do not say hagafen even with a majority of skins when the figs dominate the drink. In doubt say shehakol.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לעניין ברכה אחרונה בספק, טוב לשתות גם יין ודאי ולאכול תאנים כדי לכלול על הגפן ועל העץ. בורא נפשות אינה נצרכת אם היין פוטר את שאר המשקה.
+- **EN** — To cover the doubtful after-blessing, preferably drink definite wine and eat figs so the after-blessing includes Al Hagefen and Al Ha’etz. Borei Nefashot is unnecessary if the wine covers the other drink.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השותה מים לצמאו מברך שהכל ובורא נפשות כששתה כשיעור. השותה רק להעביר דבר שנתקע או טעם תרופה, בלא הנאת החיך, אינו מברך על מים תחילה או סוף. במשקה אחר או במאכל לרפואה, אם טעמו טוב והחיך נהנה מברך תחילה וסוף כשיש שיעור, ובלא הנאה אינו מברך.**
+- **EN** — **Water for thirst requires shehakol and, at the required measure, Borei Nefashot. Water merely to clear a lodged bite or rinse away medicine, without enjoyment, receives neither blessing. With another drink or food taken medicinally, pleasant taste and enjoyment require an initial blessing and, at the required measure, an after-blessing. Without enjoyment, omit them.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, מי שכפוהו לאכול או לשתות נגד רצונו אינו מברך אף שהחיך נהנה. הט״ז והמגן אברהם משווים לאוכל איסור בסכנה שמברך תחילה וסוף. המחבר מכריע כרמ״א, שבסכנה התורה התירה וחייבה את האכילה, ובכפייה בלא רצון אין הנאה חשובה. מצה בכפייה שונה, שעשה מצווה.**
+- **EN** — **For the Rema, one forced to eat or drink against their will omits a blessing even if there is pleasant taste. The Taz and Magen Avraham compare this to otherwise forbidden food eaten in danger, which takes blessings before and after. The author supports the Rema because the Torah permits and requires eating in danger, whereas forced consumption lacks halakhic enjoyment. Forced matzah consumption differs because a mitzvah was performed.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבש דבורים בשהכל. חבושים ושאר פירות ועשבים המרוקחים בדבש, אף כתושים, הפירות או העשבים עיקר וברכתם העצמית, והדבש טפל. כתשם עד שנעשו משקה עבה, או סינן מהם סירופ, שהכל. כך משקה שהעמידו בו פירות במים עם סוכר או דבש.**
+- **EN** — **Bee honey takes shehakol. In honey preserves of quince, other fruit or herbs, the fruit or herbs remain primary even when crushed and keep their own blessing. Honey is subordinate. If crushed into a thick liquid or strained into syrup, say shehakol. The same applies to a drink made by steeping fruit in water with sugar or honey.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ורדים המרוקחים בדבש ברכתם האדמה אף שהם מן האילן, שעלי הכותרת אינם עיקר הפרי. הדבש רק מכשירם לאכילה, בדומה לירק שדרך לאוכלו רק בבישול.**
+- **EN** — **Rose petals preserved with honey take ha’adamah even though they grow on a woody plant, because the petals are not the principal fruit. Honey only makes them edible, as cooking does for vegetables normally eaten cooked.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מרקחת שטעמה טוב אך נעשתה לשימוש חולים בלבד בשהכל אף כשמרכיביה היו טעונים ברכה פרטית. מה שגם בריאים אוכלים, מברך ברכתו הרגילה אף כשאוכלו לרפואה. יש חולקים, והמחבר מכריע כרמ״א. כשאין הנאת חיך כלל אין ברכה.**
+- **EN** — **A palatable preparation used only as a remedy takes shehakol for the Rema even when its ingredients normally have specific blessings. Something also eaten by healthy people keeps its ordinary blessing even when taken medicinally. Some disagree, and the author follows the Rema. Without any enjoyment of taste, no blessing applies.**
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מחלק בין טפל שאינו מעורב, כגון בצל עם מליח, ובין טפל המעורב. קמח דגן שנתערב בלפת או בכרוב לדבק אינו מחייב מזונות. כך דבר הבא לדבק, לריח או לצבע טפל, ודגן הבא למאכל ולטעם יכול להיות עיקר.
+- **EN** — Rambam distinguishes a separate subordinate item, such as onion eaten with salted food, from a subordinate ingredient in a mixture. Grain flour solely binding turnips or cabbage does not require mezonot. An addition for binding, aroma or color is subordinate, and grain added for eating and flavor can be primary.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחד מחמשת מיני דגן הבא לטעם אכילה, אף שהוא מיעוט ובין שבא כקמח ובין כלחם, קובע ברכת מזונות בתבשיל. בשני מינים אחרים הולכים בדרך כלל אחר הרוב.**
+- **EN** — **One of the five grains added for food flavor sets the blessing at mezonot even as a minority, whether in flour or bread form. For other pairs of foods, the majority ordinarily determines the blessing.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דגן הבא רק לדיבוק טפל אף לדבש, כגון מיני מתיקה שנותנים בהם חלב חיטה לדבק. אינו מחייב מזונות. מה שנאמר שנתינת טעם עושה אותו עיקר מתייחס לדגן המיועד לאכילה.**
+- **EN** — **Grain used solely as binder is subordinate even to honey, such as in sweets bound with wheat starch. It does not require mezonot. The rule making a flavoring ingredient primary in this passage concerns grain intended as food.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף למד מכאן גם למרקחת. עשבים שכוונתו להם באכילה עיקר מול הדבש. אם נותנו רק לתיקון המראה, הריח או הדיבוק, הדבש עיקר וברכתו שהכל.**
+- **EN** — **The Beit Yosef applies the principle to preserves. When herbs are the intended food, they are primary over the honey. When added only for appearance, scent or binding, the honey is primary and takes shehakol.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מרכיב שאינו דגן הבא ליתן טעם אינו קובע ברכה בלי ממשות וחשיבות. בשמים מעטים במרקחת טפלים אף שנותנים טעם, ומברך על המרקחת בלבד. למגן אברהם צריך רוב, ולמחבר טעם חשוב בממשות יכול לקבוע אף במיעוט.**
+- **EN** — **For the Rema, a non-grain flavoring does not determine the blessing unless it is both tangible and significant. Trace spices in preserves remain subordinate despite lending flavor, so bless only on the preserve. The Magen Avraham requires a majority. The author gives weight to a substantial, distinctive flavor even when the ingredient is a minority.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות מסוכרים שניכרים כפרי נשארים בהעץ אף כשהסוכר מכסה אותם. בספק ברכת דבר יברך שהכל. למחבר, כשאין הדין ברור לו, כן גם אם דעות השהכל במיעוט.**
+- **EN** — **Recognizable candied fruit retains ha’etz even if sugar covers it. When the proper blessing is uncertain, say shehakol. For the author, this applies when one cannot determine the ruling even if fewer authorities favor shehakol.**
