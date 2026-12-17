@@ -29633,3 +29633,201 @@
 
 - **HE** — השמש מתקרב לנר ביותר, ולכן חששו שמא יסתפק מהשמן. הקילו לראות מה שבתוך כוס וקערה מפני הנקיות והסכנה או מפני קוצר העיון. לטעם הנקיות אפשר לברור ירק מפסולת בשעת אכילה, כדין בורר אוכל לאלתר. הרמ״א מביא מנהג לכסות הקטנים שלא יהיו ערומים בפני הנרות משום ביזוי מצוה, ונזכר גם חשש סכנה.
 - **EN** — The concern that the attendant may take oil reflects how close he comes to the lamp. Looking at what is in a cup or bowl is permitted for cleanliness and safety, or because it takes only a moment. The cleanliness rationale also permits taking edible greens from waste at mealtime under the rule allowing selection of food for immediate eating. Rema records covering small children so they are not naked before the lights, out of respect for the mitzvah. The author also notes a danger.
+
+# Orach Chaim — סימן 276
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה שעשה נכרי בשבת לעצמו מותרת בהנאה לישראל כשאין חשש שירבה בשבילו. עשאה בשביל ישראל, אסור לכל ישראל ליהנות ממנה בשבת.**
+- **EN** — **A Jew may benefit from labor a non-Jew did on Shabbat for personal use if there is no concern that more will be done for the Jew. If it was done for a Jew, all Jews are barred from benefiting on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דבר שהובא מחוץ לתחום מותר לישראל אחר. לר״ן יש שני טעמים, שתחומין מדרבנן, או שתחום יחסי לכל אדם. לפי הראשון גם במלאכה דרבנן אסור רק למי שנעשתה בשבילו, ולשני אסור לכל. בסימן שכ״ה משמע כראשון.
+- **EN** — Something brought from beyond the Shabbat boundary is permitted to another Jew. Ran offers two explanations, that the boundary restriction is rabbinic or that its location varies by person. Under the first, other rabbinically prohibited labor also bars only the intended beneficiary. Under the second, it bars everyone. Siman 325 appears to follow the first.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור ליהנות בשבת עצמה ממלאכה שנכרי עשה לצורך ישראל, אף כשעשה מעצמו או תמורת שכר קבלנות.**
+- **EN** — **One may not benefit on Shabbat itself from labor a non-Jew did for a Jew, even if done on the worker’s own initiative or for a contractual payment.**
+
+### טעם הדין / Rationale
+
+- **HE** — היתר קציצה שלא בשכר יום בסימן רמ״ד עניינו הנאה בחול. כשעובד לשכרו אינו נראה שלוחו של ישראל. בשבת עצמה אסורה ההנאה מגוף המלאכה שנעשתה בשבילו.
+- **EN** — Siman 244 permits certain fixed-price work, outside a day-wage arrangement, where the Jew benefits on a weekday. The worker pursuing the fee does not appear to act as the Jew’s agent. On Shabbat itself the direct benefit of labor done for the Jew is prohibited.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שהדליק נכרי בשביל ישראל אסור לכל ישראל אף אם לא הודלק בשבילם, בין בקבלנות, בשכירות או בלי קציצת שכר. הדליק לצרכו, או בהיתר בשביל חולה שאין בו סכנה או לצורך קטנים שדינם כחולה, מותר לכל ישראל להשתמש באורו.**
+- **EN** — **If a non-Jew lit a lamp for a Jew, all Jews are barred from using it even if they were not the intended beneficiaries, whether the lighting was contractual, hired or done without an agreed fee. If the non-Jew lit for personal use or with permission for a person ill without danger, including children treated as such, all Jews may use the light.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שהדליק מעצמו נר או מדורה בשביל ישראל בבית ישראל, אין הישראל צריך לצאת מביתו, אבל לא יסתכל בספר או ישתמש באור לשאר דברים שאינו יכול לעשות בחושך. לדעת המחבר מותר לשתות חמין שאפשר לשתותם בחושך. חייב למחות לעתיד ולהודיע שיסלקו אם יחזור ויעשה כן.**
+- **EN** — **If a non-Jew lights a lamp or fire on their own initiative for a Jew in the Jew’s home, the Jew need not leave the home. The Jew may not use the light for reading or other tasks that require it. The author permits drinking a hot beverage that could be drunk in the dark. One must object for the future and say that the person will be sent away if it happens again.**
+
+### טעם הדין / Rationale
+
+- **HE** — אור וחום המגיעים בעל כורחו בלי כוונה מותרים כשאי אפשר להסתלק בלי לצאת מביתו. שתייה שאפשר לעשותה גם בחושך נהנית מן האור מאליה בלבד.
+- **EN** — Unintended light and heat received involuntarily are permitted when avoiding them would require leaving one’s home. Drinking that is possible in darkness derives only incidental convenience from the light.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר נכרי שהדליק גם לעצמו וגם לישראל, מותר להשתמש בנר אם צורכו שלו ממשי. אם עיקר הכוונה לישראל והוא רק טפל, אסור. לכן שלוחיו שהדליקו ללכת עמו בציוויו אינם נחשבים כמדליקים לעצמם, אף שגם הם צריכים אור.**
+- **EN** — **The author permits using a lamp lit by a non-Jew both for personal use and for a Jew when the non-Jew has a genuine personal need. If the Jew is the main beneficiary and the non-Jew’s need incidental, use is prohibited. Thus an attendant who lights to accompany a Jew at the Jew’s request is not lighting for personal use even if the attendant also needs light.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור, בנר שהדליק נכרי לעצמו מותר ליהנות, אבל במדורת עצים שהדליק לעצמו או לחולה שאין בו סכנה אסור לישראל להתחמם, שמא יוסיף עצים בשבילו.**
+- **EN** — **Tur permits using a lamp that a non-Jew lit for personal use, but forbids a Jew to warm by a wood fire lit by a non-Jew for personal use or for someone ill without danger, lest the non-Jew add wood for the Jew.**
+
+### טעם הדין / Rationale
+
+- **HE** — במדורה קטנה יש צורך ביותר עצים לשניים מאשר לאחד. יש חוששים אף כשאינו מכיר את הישראל, שהרגילות להוסיף ליושב עמו עושה אותו כמכירו לעניין זה, ויש חולקים.
+- **EN** — A small fire may need more wood to warm two than to warm one. Some apply the concern even to a stranger because people commonly add wood for anyone seated beside them. Others disagree.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך הביא תחילה את המתירים להתחמם במדורה שעשה נכרי לצרכו או לחולה ונוטה להיתר, והביא גם את האוסרים מחשש ריבוי. תנור המחמם את הבית שהוסק לצורך מותר מותר לכל הדעות כשאין דרכו להרבות עבור הנוסף, כנר לאחד נר למאה.**
+- **EN** — **Shulchan Aruch first gives the permissive view on warming by a fire the non-Jew made for personal use or for an ill person, and inclines to it. It also cites the stricter view based on the risk of adding fuel. All allow benefiting from a room heater fired for a permitted purpose where an additional person does not call for additional fuel, just as one lamp serves many.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח מחלק בין מדורה שהודלקה מערב שבת והוסיף עליה עצים בשבת, שלדבריו בה התירו, לבין מדורה חדשה. המחבר סובר שדעות אלו חולקות אף במדורה חדשה.
+- **EN** — Bach distinguishes a fire lit before Shabbat and replenished on Shabbat, which he says is the case the permissive authorities allow, from a newly built fire. The author reads the opinions as differing even over a new fire.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם אוסר כשהדליק לשניהם ולומד מליקוט פירות או הבאה מחוץ לתחום לשניהם. המחבר והאליה רבה דוחים, שהוספת פירות מרבה את המלאכה, ואילו נר לאחד נר למאה. המחבר מפרש אף את הרמב״ם בפירוש המשנה באיסור כשעיקר הכוונה לישראל, וכך עולה מהרע״ב ומהכרעת הרשב״א בירושלמי.
+- **EN** — Magen Avraham disallows a lamp lit for both, by analogy with fruit gathered or brought from beyond the boundary for both. The author and Eliyah Rabbah reject the comparison. Gathering additional fruit increases the work, while the same lamp serves many. The author reads Rambam’s prohibition in his Mishnah commentary as applying when the main intent is to benefit the Jew, consistent with Rav Ovadiah of Bartenura and Rashba’s resolution of the Yerushalmi.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שהדליק במסיבה מעורבת, ברוב נכרים מותר ליהנות, ברוב ישראל או במחצה על מחצה אסור. אם הוכח שהדליק לעצמו, כגון שהשתמש מיד, מותר אף ברוב ישראל, ובלבד שאין שימושו הערמה להאיר בעיקר לישראל.**
+- **EN** — **If a non-Jew lights at a mixed gathering, use is permitted if most are non-Jews and prohibited if most or exactly half are Jews. If there is evidence of personal use, such as immediately using the lamp, benefit is permitted even with a Jewish majority, provided the use is not a pretext for lighting principally for Jews.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מתיר להציע לנכרי משקה שאינו נמצא בחושך אם הוא מדליק באמת לצורך שתייתו, אף שהישראל ביקש בכך ליהנות מן האור. אפילו בן בית מותר כשהוא מדליק באמת לעצמו, ואפילו זר אסור כשמערים להדליק בשביל ישראל.
+- **EN** — The author allows offering a non-Jew a drink that cannot be found in the dark if the non-Jew lights genuinely to obtain it, even when the Jew hoped to benefit from the light. A household member’s lighting can qualify if truly personal. Even a stranger’s lighting is prohibited when personal use is a pretext for serving the Jew.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדליק נכרי נר שני בבית ישראל המואר כבר, לשולחן ערוך משתמשים בעוד הראשון דולק ולא אחר שכבה. נתן שמן לנר דולק, משתמשים עד הזמן שבו היה כלה השמן הראשון. יש מתירים גם אחר כך, מפני שבשעת ההדלקה או התוספת לא נצרך לו האור. אם כיוון להאיר לאחר כלות הראשון יש צד לאסור, ויש שמניחים כך בסתם.**
+- **EN** — **If a non-Jew lit a second lamp in an already lit Jewish home, Shulchan Aruch permits use while the first is burning and prohibits it after the first goes out. If oil was added to a burning lamp, use is allowed only until the original oil would have run out. Some permit continued use because the extra light was unneeded when the work took place. There is reason to prohibit if the intent was to provide light after the first lamp died, and some presume that intent when unspecified.**
+
+### טעם הדין / Rationale
+
+- **HE** — לבית יוסף אף המתיר במדורה מודה שהנר השני התחיל באיסור בשביל ישראל. לב״ח אפשר שאף האוסר במדורה מודה להתיר כאן, שאין האיסור חל למפרע על תוספת שלא הועילה בשעת המלאכה. הט״ז מתיר לשיטת המתירים במדורה.
+- **EN** — Beis Yosef says that even those lenient about warming at a fire concede that the second lamp was first lit for the Jew. Bach suggests that even the stricter view on warming may permit here, since the benefit cannot become prohibited retroactively if it was unneeded when the work was done. Taz permits here under the lenient view about the fire.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המהר״ם מרוטנבורג התיר להמשיך להתחמם כשעבדים הוסיפו בשבת עצים למדורה שהוכנה מערב שבת ואף אמרו שעשו כן עבור היושבים. המחבר מצדד שלא הפסיד המיקל אף בנר לאחר שכבה הראשון, ואין לגעור בסומכים על המקילים בדין דרבנן זה.**
+- **EN** — **Maharam of Rothenburg allowed people to keep warming themselves when servants added wood on Shabbat to a fire set before Shabbat, even though they said they had done so for the people seated there. The author allows reliance on the lenient view even after the first lamp goes out and says not to rebuke those who follow it in this rabbinic matter.**
+
+### טעם הדין / Rationale
+
+- **HE** — ממעשה מהר״ם משמע שההיתר היה מחמת המדורה הקיימת מערב שבת, בלי להיזקק להיתר חימום בצינה גדולה. יש מקום לחלק למעשה בין נר למדורה.
+- **EN** — Maharam’s case attributes the allowance to the existing fire set before Shabbat, without relying on the permission to heat in severe cold. There is still room to distinguish a lamp from a fire in practice.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצינה גדולה הכל כחולים ומותר לומר לנכרי להסיק או לתקן את האש ולהתחמם בה. כשאין צינה גדולה אסור לבקש הסקה ואף מוחים אם בא להסיק מעצמו. אם יש קטנים שצריכים חימום, מותר לבקש בשבילם אף בקור פחות, והגדולים מתחממים עמהם.**
+- **EN** — **In severe cold everyone is treated as ill. One may ask a non-Jew to light or tend the fire and may use the heat. In milder conditions one may not request heating and must object if the non-Jew starts it independently. If young children need heat, one may request it for them even in less severe cold, and adults may share the warmth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין שיעור ברור לצינה גדולה והאנשים שונים ברגישותם. המחבר אינו סומך על המנהג להקל למבוגרים המצטערים בלבד, שההלכה מתירה לצער שבות דשבות ולא אמירה לעשות מלאכה גמורה.
+- **EN** — There is no fixed threshold for severe cold, and people differ in sensitivity. The author does not rely on the custom of heating solely to relieve adults’ discomfort, since discomfort permits a double rabbinic restriction, while asking for full-fledged labor has only one rabbinic layer.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתעד שנוהגים לבקש מנכרי להדליק לצורך סעודת שבת, ובייחוד בסעודת חתונה או מילה, ואין מוחים בהם. במקום שאין צורך גדול יש להחמיר, שרוב הפוסקים חולקים על היתר אמירה במלאכה גמורה אף במקום מצוה.**
+- **EN** — **Rema records that some ask a non-Jew to light for a Shabbat meal, particularly a wedding or circumcision feast, and that people did not rebuke them. He urges stringency without great need because most authorities disallow asking for full-fledged labor even for a mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — מעירובין למד הרמב״ם היתר אמירה בשבות דרבנן לצורך מצוה או קצת חולי. תוספות והטור מייחדים את ההיתר האמור לצורך מילה הדוחה שבת. בעל העיטור מפרש שהביאו חמין דרך רשות הרבים ומתיר אף מלאכה דאורייתא לכל מצוה.
+- **EN** — Rambam learns from Eruvin that asking for a rabbinically prohibited act is allowed for a mitzvah or a degree of illness. Tosafos and Tur limit the cited allowance to circumcision, which overrides Shabbat. Ittur reads the case as carrying hot water through a public domain and permits even Torah-prohibited labor for any mitzvah.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מורה שלא לסמוך על בעל העיטור להתיר אמירה במלאכה גמורה לצורך מצוה. די לסמוך על הרמב״ם בשבות דרבנן. כשאפשר להועיל במחאה חייבים למחות, ובמקומו לא נשמע מנהג היתר.**
+- **EN** — **The author rules against relying on Ittur to request full-fledged labor for a mitzvah. He relies on Rambam for a rabbinically prohibited act. When an objection will be effective, one must object. The author knew of no local permissive custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א בא ליישב את מנהג המקילים ולא להעדיפו. הב״ח והמגן אברהם הסבירו שאם לא ישמעו, מוטב שיהיו שוגגים.
+- **EN** — The author reads Rema as accounting for the lenient custom without endorsing it. Bach and Magen Avraham explain that when an objection would go unheeded, it is better for people to err unwittingly.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר ליהנות מנר שנכרי הדליק לצורך עבודתו שלו, גם אם העבודה היא בעסקו של ישראל, כגון עובדת שהדליקה מעצמה כדי לנקות את כלי ישראל. כשהישראל קורא לו לילך עמו ועיקר ההליכה עבורו, האור אסור אם הדליק בשביל ההליכה.**
+- **EN** — **One may benefit from a lamp a non-Jew lit for the work they themselves needed to do, even in the Jew’s affairs, such as a household worker lighting on their own to wash the Jew’s utensils. If the Jew called an attendant to accompany them and is the main reason for the trip, light kindled for that trip is prohibited.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר לומר לנכרי לילך עמו וליטול נר שכבר דולק אם גם הנכרי צריך אותו, שהטלטול משום מוקצה בלבד ונחשב שעושה לצרכו. כשאין לנכרי צורך כלל, היתר זה אינו חל. אמירה בשבות לצורך מצוה או קצת חולי נידונה לעיל.**
+- **EN** — **Rema permits asking a non-Jew to accompany one and carry an already lit lamp when the non-Jew also needs it. The act is only muktzeh handling and counts as serving the non-Jew’s own need. This permission does not apply when the non-Jew has no use for it. Requests involving a rabbinic act for a mitzvah or some illness follow the previously stated rules.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לומר לנכרי שיעשה לעצמו. תנועת השמן אינה אוסרת כשאינו מתכוון לכך. הרדב״ז הגביל את ההיתר לבני תורה, מחשש שיתרגלו להקל.
+- **EN** — One may ask a non-Jew to do work for personal use. Movement of the oil does not prohibit carrying when unintended. Radbaz limited this permission to those versed in the law, lest others grow accustomed to leniency.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם יש היתר נוסף לומר לנכרי להביא נר דולק אף לצורך ישראל, משום שישראל עצמו יכול לטלטלו מן הצד. כך נהגו. המחבר מוסיף שבדרך כלל יכול ישראל להשתמש שם או ליקח את הדבר בדוחק בלא הנר.**
+- **EN** — **Rabbeinu Tam provides a further basis to ask a non-Jew to bring a lit lamp even for the Jew, since the Jew could move it indirectly. This is the custom. The author adds that one can generally manage to reach the item or use the place without the lamp, albeit with difficulty.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א התיר מטעם דומה להביא משקה דרך כרמלית כשיכול ללכת לשתות שם, רק לצורך שבת ובשעת הדחק. המחבר מחלק שבהוצאה לחוץ הדבר מתפרסם, וגם אין שם הטעם הנוסף האמור בנר.
+- **EN** — Rema similarly allows bringing a beverage through a karmelis when one could go there and drink, only for a Shabbat need in pressing circumstances. The author distinguishes outside carrying because it is conspicuous and lacks the additional basis applicable to the lamp.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למנוע מנכרי להדליק נר או להוסיף שמן, ובנר של ישראל חייב למחות. היתר דליקה משום הפסד מבואר בסימן של״ד. יש מתירים ליהנות אם מיחה באמת והנכרי הדליק, כאילו הדליק לעצמו. לדעת המחבר אין להשתמש באור אם עדיין הדליק בשביל ישראל, אך אין חיוב לצאת מהבית.**
+- **EN** — **One may stop a non-Jew from lighting a lamp or adding oil, and must object when it is a Jew’s lamp. Siman 334 discusses the allowance in a fire emergency because of loss. Some allow benefiting if the Jew genuinely objected and the non-Jew lit anyway, treating the act as personal. The author disallows active use if the non-Jew still lit for the Jew, though one need not leave the house.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מחאה מן השפה ולחוץ שהנכרי מבין שאינה רצינית אינה מתירה לכל הדעות.
+- **EN** — A merely verbal objection that the non-Jew understands to be insincere does not permit using the light under any view.
