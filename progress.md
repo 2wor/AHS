@@ -490,4 +490,4 @@ Interim continuation checkpoint at Orach Chaim 211:6. This run checked 500 disti
 
 Siman 211 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA, including the five retained from the interim run. Reconciled preference, verse order, differing blessings, precedence among broad and specific blessings, and the author’s reservation about intent. Next is Orach Chaim 212:1.
 
-Siman 212 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked mixed and separate subordinate foods, prior intent, circumstances when bread is subordinate, and food soaked in liquid. Next is Orach Chaim 213:1.
+Siman 212 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked mixed and separate subordinate foods, prior intent, circumstances when bread is subordinate, and food soaked in liquid, wafers carrying preserves, and grain in confectionery. Next is Orach Chaim 213:1.

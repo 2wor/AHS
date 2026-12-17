@@ -23339,3 +23339,15 @@
 
 - **HE** — יש מחלקים בין לפני האכילה ולאחריה. למחבר בתוך סעודה אין צריך ברכה, ואף לאחר ברכת המזון נראה לו שהפת עיקר, והניח בצריך עיון וראוי להימנע מזה. הרוצה במשקה לאחר ברכת המזון ישתהו בפני עצמו ויברך עליו.
 - **EN** — Some distinguish between before and after the meal. During a bread meal the author requires no additional blessing. Even after Birkat Hamazon he is inclined to treat the bread as primary, but leaves the case open and advises avoiding it. If one wants a drink after Birkat Hamazon, drink it separately and say its blessing.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרקחת המונחת על רקיק דק רק כדי שלא ילכלך את הידיים, הרקיק טפל. אכל את המרקחת לבדה ואחר כך אכל את הרקיק בפני עצמו, מברך עליו מזונות. במנהג זמנו שנותנים מרקחת להטעים את הרקיקים או עוגת דבש, המאפה עיקר ומברך מזונות בלבד.**
+- **EN** — **When a preserve is set on a thin wafer merely to keep it off the hands, the wafer is subordinate. If one eats the preserve alone and then the wafer separately, say Mezonot over the wafer. In the practice of the author’s day, where preserves were added to flavor wafers or honey cake, the baked food is primary and Mezonot alone suffices.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בממתק קינמון המטוגן עם אגוזים ושקדים, הולכים אחר העיקר. אם עירבו פארפיל לדיבוק בלבד, ברכתו האדמה, ואם הוסיפו לשם אכילה, מזונות.
+- **EN** — For a cinnamon confection fried with nuts and almonds, follow the main ingredient. When farfel is mixed in solely to bind it, say Ha’adamah. If the farfel was added as food, say Mezonot.
