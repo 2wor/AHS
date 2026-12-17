@@ -24593,3 +24593,110 @@
 
 - **HE** — לירושלמי המפסיק כשפטור נקרא הדיוט. לדעת המחבר זהו במתחיל בהיתר, אבל המתחיל באיסור רשאי להפסיק.
 - **EN** — The Yerushalmi calls an unnecessary interruption improper. The author applies this only to someone who began permissibly. One who began when forbidden may interrupt.
+
+# Orach Chaim — סימן 233
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחכמים מנחה עד הערב ומעריב מתחיל אז. לרבי יהודה מנחה עד פלג המנחה, שעה ורביע לפני הלילה, ומשם מתחיל מעריב. מנחה קטנה מתחילה בתשע שעות ומחצה, שתי שעות ומחצה לפני הלילה, ופלג הוא מחצית שיעור זה.**
+- **EN** — **For the Sages, Minchah lasts until evening and Maariv begins then. For Rabbi Yehudah, Minchah ends at plag haminchah, one and a quarter seasonal hours before night, and Maariv starts then. Minchah Ketanah begins at nine and a half hours into the day, two and a half before night. Plag divides that period in half.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לנהוג כחכמים או כרבי יהודה, אבל לשיטת רוב הפוסקים צריך לנקוט שיטה אחת בעקביות. הנוהג כחכמים מתפלל מנחה עד הערב ואינו מקדים מעריב ללילה. הנוהג כרבי יהודה מתפלל מעריב מפלג ואינו מתפלל מנחה לאחריו.**
+- **EN** — **One may follow the Sages or Rabbi Yehudah, but most authorities require adopting one approach consistently. Those following the Sages can pray Minchah until evening and wait until night for Maariv. Those following Rabbi Yehudah can pray Maariv from plag and avoid praying Minchah after it.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקדמונים נהגו מעריב לפני הלילה כרבי יהודה, וברוב המקומות בזמנו נהגו מנחה עד הערב כחכמים. בדיעבד שהתפלל מעריב מפלג בכוונה לצאת, יצא. בערב שבת אפשר לכתחילה להתפלל של שבת מפלג ומעלה לאחר קבלת שבת, משום תוספת שבת.**
+- **EN** — **Earlier communities prayed Maariv before night in accordance with Rabbi Yehudah. Most communities in the author’s time followed the Sages and allowed Minchah until evening. Maariv prayed from plag with intent to fulfill the obligation suffices after the fact. On Friday evening one may initially pray the Shabbat service from plag after accepting Shabbat early, under the practice of adding to Shabbat.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם נתן מנחה גדולה משש ומחצה עד תשע ומחצה, מנחה קטנה מתשע ומחצה עד פלג, והתיר להתפלל עד שקיעה. הכסף משנה קורא זאת כברירה בין רבי יהודה לחכמים. המחבר מקשה שהרמב״ם נותן למעריב זמן מתחילת הלילה, ולא מפלג גם לנוהג כרבי יהודה.
+- **EN** — Rambam gives Minchah Gedolah as six and a half to nine and a half hours into the day and Minchah Ketanah from nine and a half hours to plag, while allowing Minchah until sunset. Kesef Mishneh reads this as offering a choice between Rabbi Yehudah and the Sages. The author objects that Rambam begins Maariv at nightfall, without an earlier start from plag under Rabbi Yehudah’s approach.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שלרמב״ם אין סוף מנחה קובע את תחילת מעריב. שאלותיו הן מדוע הגמרא מאפשרת שתי השיטות במקום לפסוק כרבים, ואיך כל צד מביא ראיה מזמן הקרבת אותו תמיד.
+- **EN** — The author proposes that Rambam does not derive the start of Maariv from the end of Minchah. This addresses why the Gemara allows both views instead of following the majority and how both sides cite the offering schedule of the same daily sacrifice.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — מנחה כנגד תמיד של בין הערביים, שנקרב ברגיל בתשע ומחצה ונגמר לפני פלג, כדי להספיק קטורת, מנחה, ניסוך ושיר. רבי יהודה נותן את סוף שעת ההקרבה הקבועה. חכמים מודים שזו העדיפות לכתחילה, אבל התמיד כשר עד ערב אם התאחר, וכן התפילה.
+- **EN** — Minchah corresponds to the afternoon offering, ordinarily brought at nine and a half hours and completed before plag to leave time for incense, the grain offering, libation and song. Rabbi Yehudah gives the end of the ordinary offering period. The author understands the Sages to agree that this is preferred, while both the offering and the prayer remain valid until evening if delayed.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי פירוש המחבר ברמב״ם, עיקר מנחה קטנה מתשע ומחצה עד פלג, ואם איחר מתפלל עד שקיעה, בלי קשר לזמן מעריב. קושי לקבץ מניין מוקדם מבאר את המנהג לאחר, אבל היכול לקבץ מניין או המתפלל ביחידות צריך להתפלל לפני פלג.**
+- **EN** — **On the author’s reading of Rambam, the preferred Minchah Ketanah is from nine and a half hours until plag. If delayed, pray until sunset, independently of Maariv’s start. Difficulty gathering an early minyan explains the later practice. One who can gather a minyan or prays alone should pray before plag.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לאחר מנחה עד סמוך לשקיעה ממש, שחכמי ארץ ישראל גינו תפילה עם דמדומי החמה. המחבר מסביר את האיחור במנהג מקומו בטרדת הפרנסה, אבל ירא ה׳ יתאמץ להקדים, ובפרט לפני פלג לפי פירושו ברמב״ם.**
+- **EN** — **Avoid delaying Minchah until the sun is setting, a practice the Sages of the Land of Israel condemned. The author accounts for delays in his community by the demands of earning a living, but urges praying earlier, especially before plag on his reading of Rambam.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מסיים זמן מנחה בשקיעה, כשם שדם התמיד נפסל בשקיעה. הטור והבית יוסף כתבו עד הלילה. המחבר מציע שקלו בספק בין השמשות של תפילה דרבנן, או שדימו להקטרה המאוחרת או לסוף השקיעה, אך מצריך לחוש לרמב״ם ולא להתפלל מנחה לאחר השקיעה.**
+- **EN** — **Rambam ends Minchah at sunset, when the daily offering’s blood could no longer be applied. Tur and Beit Yosef say until night. The author suggests leniency for a rabbinic obligation during twilight, a comparison to the later burning of the offering, or a reckoning from the end of sunset. In practice he requires taking Rambam’s view into account and praying before sunset.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנוהגים מנחה עד הערב יתפללו מעריב בזמן הלילה, ובדיעבד או בשעת הדחק יוצאים במעריב מפלג. הנוהגים מעריב מפלג לא יתפללו מנחה לאחר פלג, ובדיעבד או בדוחק לפי השולחן ערוך יצאו במנחה עד צאת הכוכבים. דעת המחבר שבאותו יום מנחה ומעריב שניהם אחרי פלג סותרים זה את זה ואינם יוצאים כראוי, ויש נוהגים כך משום קושי לכנס את הציבור שוב. עיין סימן רל״ה.**
+- **EN** — **Those who follow the later Minchah pray Maariv at night. From plag, Maariv suffices after the fact and is allowed when necessary. Those who pray Maariv from plag avoid Minchah after plag, although Shulchan Aruch permits the later Minchah after the fact or in need until the stars appear. The author treats praying both Minchah and Maariv after plag on one day as contradictory and ineffective. Some do so because it is difficult to gather the congregation again. See Siman 235.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם עיקר הזמן מנחה קטנה מתשע ומחצה, כזמן התמיד ברוב השנה. מנחה גדולה משש ומחצה מועילה, כזמן התמיד בערב פסח שחל בערב שבת. ״זמן חובה״ ברמב״ם פירושו שלשיטתו נאסרו אז אכילה, תספורת, מרחץ, בורסקי ודין עד שיתפלל.
+- **EN** — For Rambam, Minchah Ketanah from nine and a half hours is preferred because the offering was usually brought then. Minchah Gedolah from six and a half hours suffices, as the offering was then brought when Passover eve fell on Friday. Rambam’s “time of obligation” means that in his view the restrictions on eating, haircuts, bathing, tannery work and hearings now apply until one prays.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהיעדר סיבה עדיף לרמב״ם להתפלל מנחה קטנה. לצורך כגון אכילה, ואפילו סיבה קלה, יכול לכתחילה להתפלל מנחה גדולה. בימי הסליחות נהגו כן כשמתענים עד חצי היום. מן הרא״ש והטור משמע שמנחה גדולה אף עדיפה לכתחילה.**
+- **EN** — **Absent a reason to pray earlier, Rambam prefers Minchah Ketanah. One may choose Minchah Gedolah for a need such as eating, even for a minor reason. This is the custom during Selichot when fasting to midday. Rosh and Tur appear to favor Minchah Gedolah initially.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמן מנחה גדולה הקבוע משש ומחצה, שהרחיקו חצי שעה מפני שקשה לכוון חצות, וכן לא הקריבו תמיד לפניה. התפלל אחר חצות ולפני שש ומחצה, למגן אברהם לא יצא. המחבר מסכים לפרי חדש שבדיעבד יצא, שמעיקר הדין חצות תחילת בין הערביים.**
+- **EN** — **The established start of Minchah Gedolah is six and a half hours into the day, a half hour added because exact midday is hard to determine, as with the daily offering. Magen Avraham holds that prayer after midday but before six and a half hours does not suffice. The author agrees with Pri Chadash that it suffices after the fact, since midday is the underlying beginning of afternoon.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שעות הזמנים הן שעות זמניות, שאורך היום מנץ החמה עד השקיעה נחלק לשנים עשר חלקים. בחורף הן קצרות ובקיץ ארוכות. מנחה קטנה תשע ומחצה שעות כאלה, ולא לפי שעה קבועה בשעון, וחצות באמצע היום.**
+- **EN** — **The hours in these rules are seasonal hours, calculated by dividing the period from sunrise to sunset into twelve. They are shorter in winter and longer in summer. Minchah Ketanah is at nine and a half of these hours rather than a fixed clock time. Chatzot is the midpoint of the day.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מים מוכנים, ייטול ידיו לתפילה בלי ברכה, אף שאינו יודע לכלוך ואף אם בא מלימוד או מאכילה. בלי מים מנקה בעפר, בצרורות וכדומה. בדרך כלל צריך לחזר אחרי מים עד ארבעה מילין לפניו ומיל לאחריו, והמחבר מציע שבמנחה הקלו כשאין מים מזומנים. נטל לתפילה ואחר כך למד, או שהה בבית הכנסת בלא שיצא, אינו חוזר ליטול.**
+- **EN** — **If water is available, wash hands for prayer without a blessing even if unaware of dirt, including after study or eating. Without water, clean them with earth, pebbles or the like. The usual search for water extends up to four mil ahead or one mil back, though the author suggests greater leniency at Minchah if none is ready. If one washed for prayer and then studied or remained in the synagogue without leaving, no new washing is needed.**

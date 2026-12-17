@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 233
+- **Target:** Orach Chaim, Siman 234
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–232 passed editorial and structural review, totaling 2564 se’ifim.
+- **Review status:** Simanim 1–233 passed editorial and structural review, totaling 2579 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 233 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 234 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -531,3 +531,5 @@ Siman 230 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 231 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the limits and purposes of daytime sleep, personal need, and directing ordinary activities toward serving Hashem. Next is Orach Chaim 232:1.
 
 Siman 232 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the full and abbreviated Amidah, Minchah cutoffs and meal types, customary leniencies, and definitions and rules of interruption. Next is Orach Chaim 233:1.
+
+Siman 233 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the conflicting Minchah and Maariv time systems, Rambam’s preferred period, twilight, seasonal hours and handwashing. Next is Orach Chaim 234:1.
