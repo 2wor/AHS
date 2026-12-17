@@ -22715,3 +22715,248 @@
 
 - **HE** — ״וחסרונם״ על צורכי קיום כגון לחם ומים. ״על כל מה שברא״ מודה גם על תוספת הבריאה לתענוג ולהחיות בה את הבריות.
 - **EN** — “And their needs” refers to necessities such as bread and water. “For all He created” gives thanks also for what was created for pleasure beyond bare subsistence.
+
+# Orach Chaim — סימן 208
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעין שלוש נאמרת על חמשת מיני דגן, על חמשת פירות שבעת המינים ועל יין. בדגן פותח ״על המחיה ועל הכלכלה״, בפירות ״על העץ ועל פרי העץ״, וביין ״על הגפן ועל פרי הגפן״. גוף הברכה כולל תנובת השדה, הארץ, ירושלים והמקדש ובקשת הבניין והשמחה. בדגן חותם ״על הארץ ועל המחיה״ בלי ״ועל הכלכלה״. אומרים ״ונודה לך״ מעין החתימה לפניה.**
+- **EN** — **Me’ein shalosh follows the five grain species, the five fruits of the seven species, and wine. For grain begin Al Hamichyah Ve’al Hakalkalah, for fruit Al Ha’etz Ve’al Peri Ha’etz, and for wine Al Hagefen Ve’al Peri Hagefen. The main text includes produce, the Land, Jerusalem and the Temple, and requests rebuilding and rejoicing. For grain conclude “for the land and the sustenance,” omitting ve’al hakalkalah. Venodeh lecha immediately before the conclusion echoes it.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הפתיחה על המחיה, העץ או הגפן מעין הזן, ״ארץ חמדה״ מעין ברכת הארץ, ו״רחם״ מעין בונה ירושלים. ״כי אתה ה׳ טוב ומטיב לכל״ מעין הטוב והמטיב. הרמב״ם מזכיר מנהג להשמיטו, והמנהג הרווח לאומרו. השם מעין שלוש על שלוש ברכות התורה.
+- **EN** — The opening about sustenance, fruit or wine corresponds to Hazan. The desirable land corresponds to the land blessing, and Rachem to Boneh Yerushalayim. “For You, Hashem, are good and do good to all” corresponds to Hatov Vehameitiv. Rambam records its omission in some communities, but the widespread practice includes it. The name “abridged three” refers to the three biblical blessings.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם ולסמ״ג מעין שלוש מדרבנן, ולפי זה אין חוזרים עליה מספק. לטור, לרשב״א ולרא״ש היא מן התורה. לדעת המחבר נשאר ספק בין הראשונים, ודין חזרה מבואר בסימן ר״ט.
+- **EN** — Rambam and Semag consider me’ein shalosh rabbinic, so on that view one does not repeat it when unsure. The Tur, Rashba and Rosh consider it biblical. The author leaves the dispute unresolved and discusses repetition in Siman 209.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — גם לדעה שמעין שלוש מדרבנן, חמשת פירות שבח הארץ זכו לברכה אחרונה חשובה. ברכה ראשונה שלהם העץ ככל פרי עץ. בחמשת מיני הדגן אפשר היה לקבוע מזונות מפני שהם מזינים.
+- **EN** — Even if me’ein shalosh is rabbinic, the five fruits for which the Land is praised merit a distinctive after-blessing. Their initial blessing is ha’etz like other tree fruit. The five grain species can instead take the distinctive initial mezonot because they nourish.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״ועל תנובת השדה״ אף במעין שלוש של פירות ויין, כנוסח הגמרא, הרי״ף והרמב״ם וכן המנהג. ר״י משמיטה מחוץ לדגן. המחבר מפרש שתנובה כוללת צמיחת פירות בכלל.**
+- **EN** — **Include ve’al tenuvat hasadeh even for fruit and wine, as in the Talmud, Rif, Rambam and common practice. Rabbeinu Yitzchak omits it except for grain. The author understands tenuvah to encompass the growth of fruit generally.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חותם ״על הארץ ועל פירותיה״ בפירות ארץ ישראל גם בחוץ לארץ, ו״ועל הפירות״ בפירות חוץ לארץ אף בארץ. ביין המנהג ״על הארץ ועל פרי הגפן״, ו״על הגפן ועל פרי הגפן״ מועיל בדיעבד. לפני חתימת היין אומר ״ונודה לך על הארץ ועל פרי הגפן״. בפירות אומר שם ״על הפירות״, ו״פירותיה״ נצרך רק בחתימה.**
+- **EN** — **Conclude “for the land and its fruit” for Land of Israel produce even abroad, and “for the land and the fruit” for produce grown abroad even within Israel. For wine the customary close is “for the land and the fruit of the vine.” “For the vine and the fruit of the vine” suffices after the fact. Before the wine conclusion say “We thank You for the land and the fruit of the vine.” In the fruit text, use “the fruit” there. “Its fruit” is needed only in the conclusion.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפני ״ונודה לך״ מוסיף מעין שבת, יום טוב או ראש חודש: ״ורצה והחליצנו ביום השבת הזה״, ״וזכרנו לטובה״ או ״ושמחנו לטובה״ בחג פלוני, ו״וזכרנו לטובה ביום ראש חודש הזה״. בראש השנה ״ביום הזכרון הזה״. השמיט אינו חוזר. חנוכה ופורים אין מזכירים.**
+- **EN** — **Before Venodeh Lecha, insert the occasion for Shabbat, festivals or Rosh Chodesh. Say “Favor and strengthen us on this Shabbat,” “Remember us for good” or “Gladden us for good” naming the festival, or “Remember us for good on this Rosh Chodesh.” For Rosh Hashanah say “on this Day of Remembrance.” Omission does not require repeating. Chanukah and Purim are not mentioned here.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל דגן ופירות ושתה יין, כולל הכול בברכה אחת ומקדים מחיה, גפן, ועץ. ב״ונודה לך״ ובחתימה כולל אותם באותו סדר. יש מתירים להשמיט את הגפן בחתימה כשכבר אומר ״ועל הפירות״. החתימה עיקרה על הארץ וכוללת את כולם.**
+- **EN** — **After grain, wine and fruit, combine them in one blessing in the order sustenance, vine and fruit. Keep the same order in Venodeh Lecha and the conclusion. Some allow leaving out the vine in the conclusion when fruit is already mentioned. The main subject of the conclusion is the land, which encompasses them all.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת מחמשת מיני דגן בהמוציא. פת שנילושה במי פירות או ביצים שלא בקביעות במזונות ועל המחיה. דגן חי, קלוי, או מבושל כשהגרעינים שלמים וקליפתם לא הוסרה, בהאדמה ובורא נפשות. תוספות מסתפקים באחרונה, ולכן עדיף לאכול בתוך סעודת פת, או עם מזונות ודבר שברכתו בורא נפשות. אכלו לבדו, בורא נפשות כרוב הפוסקים.**
+- **EN** — **Bread of the five grains takes hamotzi. Fruit- or egg-enriched bread eaten casually takes mezonot and Al Hamichyah. Raw or roasted grain, or kernels cooked whole with their husks, take ha’adamah and Borei Nefashot. Tosafot question the after-blessing, so preferably eat it at a bread meal or with a mezonot food and a Borei Nefashot food. If eaten alone, say Borei Nefashot as most authorities rule.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א האדמה על גרעינים הראויים כך, אבל שעורה שלמה שאינה נאכלת אלא בדוחק, אף קלויה, בשהכל. המחבר מסתפק גם בחיטה המקומית שאין דרכה להיאכל כך. קמח יבש או קלוי הנאכל, אף גס וטעמו חיטה, בשהכל ובורא נפשות, שעברה צורת הדגן ולא נעשה מזון.**
+- **EN** — **For the Rema, ha’adamah applies to kernels fit to eat as they are. Whole barley eaten only with difficulty takes shehakol even if roasted. The author also questions local wheat people did not eat that way. Edible dry or roasted flour, even coarse and still tasting of wheat, takes shehakol and Borei Nefashot because it lost kernel form without becoming a grain dish.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה מבושלת או מטוגנת במזונות ועל המחיה גם בקביעות, חוץ מסוגי הטיגון שבסימן קס״ח. קמח מחמשת המינים מבושל במשקה, אם עב בגדר אוכל אפילו רך שאינו צריך לעיסה, במזונות ועל המחיה. אם ראוי לשתייה, בשהכל ובורא נפשות. קמח בתבשיל שקדים לחולה שבא להזין והוא עב, מזונות, וטוב לאוכלו בתוך סעודת פת. קמח לדבק בממתקים אינו קובע, אבל עוגת דבש שבה הקמח למאכל ברכתה מזונות.**
+- **EN** — **Boiled or fried dough takes mezonot and Al Hamichyah even at meal quantity, subject to the frying distinctions in Siman 168. Grain flour boiled in liquid takes mezonot and Al Hamichyah when thick enough to be food even if soft enough to swallow without chewing. If drinkable, say shehakol and Borei Nefashot. Thick almond preparation with flour for nourishment takes mezonot, and is preferably eaten at a bread meal. Flour used to bind candy does not determine its blessing. In honey cake the flour is food and the blessing is mezonot.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעשה קדירה לרמב״ם כולל קמח מחמשת המינים שנתבשל לבדו או בתערובת, דגן שחלקו או כתשו ובישלו, ותבשיל שעירבו בו דגן כקמח או כלחם. ברכתם הראשונה מזונות.**
+- **EN** — **For Rambam, a cooked grain dish includes flour of the five grains cooked alone or with other ingredients, grain split or pounded and cooked, and a dish mixed with grain in flour or bread form. Its initial blessing is mezonot.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קמח דגן עב הבא לאכילה עיקר גם כששאר המרכיבים רוב. מזונות לפניו, ועל המחיה כשאכל שיעור דגן. דגן הבא רק לדבק או להקפות בטל לתבשיל.**
+- **EN** — **Thick grain flour intended as food is primary even when other ingredients outnumber it. Say mezonot first and Al Hamichyah if the grain threshold was eaten. Grain added only to bind or thicken is subordinate to the dish.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תערובת קמח דגן וקטניות או דוחן, כשיש כזית דגן בכדי אכילת פרס, בתבשיל מזונות ועל המחיה ובפת המוציא וברכת המזון. בפחות משיעור זה, פסק הבית יוסף שבתבשיל מזונות ובורא נפשות, ובפת שטעם הדגן ניכר המוציא ועל המחיה.**
+- **EN** — **In a mixture of grain flour with millet or legumes containing an olive’s bulk of grain within kedei achilat peras, a cooked dish takes mezonot and Al Hamichyah, and bread takes hamotzi and Birkat Hamazon. Below that threshold, the Beit Yosef gives a cooked dish mezonot and Borei Nefashot, and bread with discernible grain flavor hamotzi and Al Hamichyah.**
+
+### טעם הדין / Rationale
+
+- **HE** — לאליה רבה, בפחות מן השיעור יורדים דרגה אחת בברכה האחרונה: בפת מברכת המזון לעל המחיה, ובתבשיל מעל המחיה לבורא נפשות.
+- **EN** — Eliyah Rabbah explains that below the threshold the after-blessing falls one level: from Birkat Hamazon to Al Hamichyah for bread, and from Al Hamichyah to Borei Nefashot for a cooked dish.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דגן שבישלו אחרי חלוקת הגרעינים או כתישתם, כגון גריסי שעורה ושיבולת שועל או גריסי פנינה שהוסרו קליפתם וחלק מגופם, דינו כמזונות אף במיעוט. כשאכל דגן כזית בכדי אכילת פרס מברך על המחיה, ובפחות בורא נפשות.**
+- **EN** — **Grain cooked after splitting or pounding the kernels, as with barley or oat groats or pearl barley from which the husk and some of the kernel were removed, takes mezonot even as a minority. Say Al Hamichyah if an olive’s bulk of grain was consumed within kedei achilat peras, otherwise Borei Nefashot.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — לשון הבית יוסף ״ששלקן״ נראית כוללת גרעינים שלמים. המפרשים מעמידים כשנתמעכו ונדבקו בבישול, שלכן ברכתם מזונות. דגן הבא לדבק או להקפות בטל, ואילו הבא לאכילה עיקר אף כנגד יותר דבש.
+- **EN** — The Beit Yosef’s “boiled them” appears to include whole kernels. Commentators read it as boiling until they soften into a mass, which takes mezonot. Grain added to bind or thicken is subordinate, while grain intended to be eaten is primary even with more honey.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גריסים חלוקים או כתושים ברכתם מזונות גם אם אינם נדבקים. המחבר מציע להגיה בבית יוסף ״שחלקן״ במקום ״ששלקן״. גם גרעינים שלמים שנתמעכו ונדבקו בבישול ברכתם מזונות.**
+- **EN** — **Split or pounded groats take mezonot even if they do not stick. The author proposes reading “split them” instead of “boiled them” in the Beit Yosef. Whole kernels also take mezonot if they softened and stuck together through cooking.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אטריות, פארפיל, כיסנים וגריסים מחמשת המינים מזונות אף כשרוב התבשיל קטניות או תפוחי אדמה. אחריהם על המחיה בכזית דגן בכדי אכילת פרס, כשבכמות של שלוש או ארבע ביצים מן התערובת שאכל יש כזית דגן, ובפחות בורא נפשות. כוסמת אינה מחמשת המינים וברכתה האדמה. דגן לדיבוק בלבד בטל.**
+- **EN** — **Noodles, farfel, dumplings and groats of the five grains take mezonot even if legumes or potatoes form most of the dish. Say Al Hamichyah for an olive’s bulk of grain in the time to eat a peras, with a kezayit of grain in the three or four eggs’ bulk of mixture consumed, otherwise Borei Nefashot. Buckwheat is outside the five grains and takes ha’adamah. Grain used solely to bind remains subordinate.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרק לחולה או לבריא שעיקרו הנוזל ונתנו מעט גריסים לדבק, להמתיק או לרפואה, בשהכל אף כשהם עולים בכף. בוררם ואוכלם לבדם, בהאדמה. תבשיל שיש בו כוסמת מרובה ועיקרו לגריסים, ובוודאי דייסת כוסמת, בהאדמה. גם בקטניות ותפוחי אדמה תלוי אם המרק עיקר או המאכל.**
+- **EN** — **Broth for a sick or healthy person takes shehakol if the liquid is primary and a little grain is added to bind, sweeten or serve as a remedy, even if some comes up on the spoon. If the grain is picked out and eaten alone, say ha’adamah. A dish primarily of buckwheat groats, and certainly buckwheat porridge, takes ha’adamah. With legumes and potatoes too, determine whether the liquid or the solid food is primary.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גריסים זעירים הנקראים מנ״א, אם הם מחיטה ברכתם מזונות ואם מגריק״א ברכתם האדמה. יש לברר מינם, שמראיהם שווה. על מין ה״מן״ הנלקט מן הטל ומיובש מברך שהכל, שאינו זרע. טיבו של סאג״א העשוי בבתי חרושת לא נתברר למחבר.**
+- **EN** — **Tiny grains called manna groats take Mezonot if made from wheat and Ha’adamah if made from buckwheat. Check which they are, since they look alike. The substance called man, gathered from dew and dried, takes Shehakol because it is not a seed. The author could not determine what factory-made sago was made of.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א שאר קטניות השלמות הטובות בבישולן כבחיותן ברכתן האדמה. אם אינן טובות כן, או שנתמעכו לגמרי בסינון ונשאר מרק סמיך, או שנטחנו לקמח ונעשו כמרק סמיך, מברך שהכל. במיעוך בכף שדרכו בכך וממשן קיים, וכן בתפוחי אדמה המעוכים או המטוגנים אחר מיעוכם, מברך האדמה, כדין פרי מעוך לרמב״ם.
+- **EN** — For Rema, other legumes take Ha’adamah when whole and as good cooked as raw. If cooking makes them inferior, or they are completely mashed and strained into a thick soup or ground to flour and made into a thick soup, say Shehakol. If mashed with a spoon in the usual manner and their substance remains, say Ha’adamah. The same applies to mashed potatoes, including those fried after mashing, following Rambam’s rule for mashed fruit.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורז הוא ריי״ז ודוחן הוא היר״ז. על תבשיל אורז או פת אורז מברכים מזונות ואחריו בורא נפשות, שכן האורז משביע וסועד. הרא״ש משווה דוחן לאורז, אבל המנהג כרי״ף ורמב״ם שדוחן כשאר זרעים.**
+- **EN** — **Orez is rice and dochan is millet. Cooked rice and rice bread take Mezonot and then Borei Nefashot because rice is filling and sustaining. Rosh treats millet like rice, but common practice follows Rif and Rambam, who treat millet like other seeds.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכוסס אורז מברך האדמה ובורא נפשות. בישלו היטב או טחנו ועשה ממנו פת, מברך מזונות ובורא נפשות. עיקר הדין והמנהג לברך מזונות בבישול יפה אף כשהגרגרים נפרדים.**
+- **EN** — **Raw rice eaten by crunching takes Ha’adamah and Borei Nefashot. Rice cooked thoroughly, or ground and made into bread, takes Mezonot and Borei Nefashot. The accepted ruling and apparent practice are to say Mezonot after thorough cooking even when the grains remain separate.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א כתב שנתמעך. נראה למחבר שכוונתו להתנפחות בבישול גמור, שאין אורז כחיטה שלמה שהרי כך דרך אכילתו. הכלבו בשם ר״י ובית יוסף משמע שמזונות בכל אורז מבושל.
+- **EN** — Rema requires the rice to soften. The author understands this as swelling through thorough cooking, since cooked rice is normally eaten this way, unlike whole wheat. Kol Bo in the name of Ri and Beit Yosef indicate that cooked rice takes Mezonot without this restriction.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורז המעורב בתבשיל ורוב התבשיל ממין אחר בטל ומברכים כברכת הרוב, שלא כחמשת מיני דגן. בעיסת חיטה ואורז שיש בה טעם דגן, לרמב״ן ולמגיד משנה האורז נגרר אחר החיטה אף בלא כזית חיטה בכדי אכילת פרס, לעניין חלה ומצה ולפי זה גם על המחיה. הראב״ד והרשב״א חולקים ואין לסמוך על הגרירה למעשה.**
+- **EN** — **Rice mixed into a dish whose majority is another food is subordinate and takes the majority food’s blessing, unlike the five grains. In wheat-and-rice dough with a grain taste, Ramban and Maggid Mishneh treat the rice as wheat for challah and matzah even below a kezayit of wheat per kedei achilat peras. This would also apply to Al Hamichyah. Ra’avad and Rashba disagree, so do not rely on this principle in practice.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת דוחן ושאר קטניות ברכתה שהכל ובורא נפשות. אין דרך בני אדם לאפות מהן פת, ובאפייה יצאו מכלל פרי האדמה, שלא כפת אורז.**
+- **EN** — **Bread made from millet or other legumes takes Shehakol and Borei Nefashot. People do not ordinarily make bread from them, so baking removes their status as produce, unlike rice bread.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף ברכת המזון אינה פוטרת דייסא שאחריה על המחיה. בדיעבד פוטרת יין ותמרים אפילו בברכת הזן לבדה. נזכר קודם חתימת הזן, ימשיך מ״ועל שהנחלת לאבותינו ארץ חמדה טובה ורחבה״ ויסיים מעין שלוש.**
+- **EN** — **Beit Yosef rules that Birkat Hamazon does not cover porridge, which requires Al Hamichyah. After wine or dates, even the first blessing of Birkat Hamazon, Hazan, suffices after the fact. If one remembers before concluding Hazan, continue from “Ve’al shehinchalta la’avoteinu eretz chemdah tovah urechavah” and finish with Me’ein Shalosh.**
+
+### טעם הדין / Rationale
+
+- **HE** — דברים הבאים לאחר הסעודה שלא מחמתה צריכים ברכה לפניהם ולאחריהם, שברכת המזון נתייחדה למזון של לחם.
+- **EN** — Foods brought after the meal for their own sake require blessings before and after. Birkat Hamazon was instituted for bread as sustenance.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שרבינו יונה ובית יוסף אינם פוטרים דייסא בברכת המזון, מדברי הרא״ש בשם בה״ג והרשב״א בפת הבאה בכיסנין עולה צד לפטור. לכן אם כבר בירך ברכת המזון על דייסא או פת הבאה בכיסנין, אין להורות שיחזור לברך על המחיה, והדין צריך עיון.**
+- **EN** — **Although Rabbeinu Yonah and Beit Yosef do not consider Birkat Hamazon sufficient for porridge, Rosh’s citation of Behag and Rashba’s ruling on pat haba’ah bekisnin suggest otherwise. If one already said Birkat Hamazon over porridge or pat haba’ah bekisnin, one cannot direct them to say Al Hamichyah afterward. The matter remains unresolved.**
+
+### טעם הדין / Rationale
+
+- **HE** — יין ותמרים פוטרת ברכת המזון מפני שהם זנים, אבל התמיהה עומדת שהדייסא זנה יותר. הטעם שיש לדייסא עילוי בפת לא נתיישב למחבר.
+- **EN** — Birkat Hamazon covers wine and dates because they sustain. This leaves the difficulty that porridge sustains even more. The author finds it unclear why grain’s greater standing as bread would account for the distinction.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל מפרי שבעת המינים וגם תפוחים, על העץ פוטרת את התפוחים. שתה יין ואכל תפוחים, מברך בורא נפשות לתפוחים. על הגפן או על העץ אינן פוטרות בשר או פרי האדמה, ועל המחיה אינה פוטרת בשר ודגים או ליפתן, כדעת הרא״ש כנגד הטור בליפתן.**
+- **EN** — **After fruit of the seven species and apples, Al Ha’etz covers the apples. After wine and apples, say Borei Nefashot for the apples. Al Hagefen and Al Ha’etz do not cover meat or produce that takes Ha’adamah. Al Hamichyah does not cover meat, fish or cooked fruit, following Rosh against Tur on cooked fruit.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אין די בכך שמאכל נקרא מזון. צריך לברך כפי שנתקן למינו. יין ותמרים יוצאים מן הכלל, לפי שהגמרא השוותם ללחם לעניין סעד וזינה.
+- **EN** — In the author’s view, calling a food sustenance does not suffice. Its blessing must be the one instituted for its category. Wine and dates are exceptions because the Gemara compares their sustaining qualities to bread’s.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתה יין ואכל ענבים, מברך על הענבים העץ ומזכיר לאחריהם על העץ ועל פרי העץ. בדיעבד יצא בהגפן או בעל הגפן על הענבים, וכן אם התכוון לפטור ענבים בברכת היין, שעיקר הענבים עומד ליין. בירך העץ על יין, לדעת המחבר חוזר ומברך הגפן אף שיש חולקים.**
+- **EN** — **After drinking wine and eating grapes, say Ha’etz over the grapes and include Al Ha’etz Ve’al Peri Ha’etz in the after-blessing. Hagefen or Al Hagefen said for the grapes suffices after the fact, as does intending to cover the grapes with the wine’s blessing, since grapes are principally used for wine. If one said Ha’etz over wine, the author requires saying Hagefen despite disagreement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יין פוטר שאר משקים מברכה ראשונה ומבורא נפשות. בשתיית עראי צריך שהמשקים יהיו לפניו בשעת ברכת היין. בשתייה דרך קביעות פוטר אף כשלא היו לפניו.
+- **EN** — Wine covers other drinks both for their opening blessing and for Borei Nefashot. When drinking casually, the drinks must be present when the wine blessing is said. In a settled drinking session, the wine covers them even if they were absent.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להוסיף מספק נוסח למעין שלוש, אף בלא תוספת שם ומלכות. כגון שספק אם חיוב המשקה על הגפן או בורא נפשות, אין לאכול מאכלים המחייבים בורא נפשות ועל העץ כדי להוסיף על הגפן מספק, שמא מפסיק בברכה. לט״ז ואליה רבה מותר בשעת הדחק כשאין דרך אחרת.**
+- **EN** — **Do not add a clause to Me’ein Shalosh because of doubt, even without adding Hashem’s name or kingship. If uncertain whether a drink requires Al Hagefen or Borei Nefashot, do not eat foods that require Borei Nefashot and Al Ha’etz in order to insert Al Hagefen just in case. It may be an interruption. Taz and Eliyah Rabbah allow this as a fallback if no other solution exists.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בספק אם פרי העץ טעון על העץ או בורא נפשות, נכון לאכול פרי שחיובו על העץ ודאי ולפטור שניהם. כשאין דרך לצאת מן הספק, לא יברך כלל, שלא כלבוש המתיר בורא נפשות, שחוששים יותר לברכה לבטלה.
+- **EN** — When unsure whether a fruit takes Al Ha’etz or Borei Nefashot, preferably eat fruit that certainly requires Al Ha’etz and cover both. If the doubt cannot be resolved, omit the blessing. Levush allows Borei Nefashot, but the author gives greater weight to avoiding a blessing in vain.

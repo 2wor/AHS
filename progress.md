@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 208
+- **Target:** Orach Chaim, Siman 209
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–207 passed editorial and structural review, totaling 2335 se’ifim.
+- **Review status:** Simanim 1–208 passed editorial and structural review, totaling 2364 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 208 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 209 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -479,3 +479,5 @@ Siman 205 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 206 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled substitute blessings, order and intent, interruption and articulation, presentation of food, later servings, and replacement after loss. Next is Orach Chaim 207:1.
 
 Siman 207 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the foods and quantities requiring Borei Nefashot and its wording, ending and meaning. Next is Orach Chaim 208:1.
+
+Siman 208 is complete. All 29 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Me’ein Shalosh wording and substitutions, grain thresholds and mixtures, rice and legumes, and disputed after-blessings across the siman. Next is Orach Chaim 209:1.
