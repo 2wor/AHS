@@ -18852,3 +18852,60 @@
 
 - **HE** — **המאכיל אחרים אינו נוטל אף שנוגע בפת. האוכל נוטל בברכה אף כשאחר נותן לתוך פיו או כשאוכל במזלג. אין להאכיל מי שלא נטל, משום לפני עור, ואף אם הפת שלו אין לקרבה אליו. אם ספק אם ייטול מותר לתת לו ולומר שייטול. אם אינו שומע, אין הנותן נושא בעוונו.**
 - **EN** — **A person feeding someone else need not wash even if touching the bread. The eater washes with a blessing even when fed directly or using a fork. Do not feed someone who has not washed, under the prohibition against placing a stumbling block before the blind. Do not even move that person’s own bread closer. If it is uncertain whether they will wash, one may give them bread and tell them to wash. If they disregard the instruction, the giver does not bear their wrongdoing.**
+
+# Orach Chaim — סימן 164
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנוטל בבוקר יכול להתנות שתעלה הנטילה לאכילת כל היום, אם שומר ידיו מלכלוך ומטומאה. בלי תנאי אינו מועיל אף ששמר עליהן. יש מסתפקים אם צריך לומר בפה, יש אומרים שמחשבה מספיקה, ולמחבר יאמר בפירוש: ״בנטילה זו אהיה מותר לאכול כל היום״. התנאי מועיל עד הלילה בלבד.**
+- **EN** — **A person washing in the morning can stipulate that the washing will serve for eating throughout the day if the hands are protected from dirt and impurity. Guarding the hands without a condition is insufficient. Authorities question whether the condition must be spoken. Some accept silent intent, but the author requires saying, “With this washing I may eat throughout the day.” It lasts only until night.**
+
+### טעם הדין / Rationale
+
+- **HE** — חייבים בנטילה לאכילה גם כשהידיים טהורות. התנאי עושה את הנטילה בבוקר לשם סעודה אף שאינה סמוכה לה.
+- **EN** — A washing for eating is required even when the hands are pure. The condition makes the morning washing serve the meal even though it takes place well before it.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר התנאי לא יסיח דעתו ולא יטנף ידיו, כגון שישמור עליהן בבתי ידיים.**
+- **EN** — **After stipulating, keep the hands in mind and protect them from dirt, for example by wearing gloves.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין דרישת שמירה ראיה שכוונה מעכבת. צריך היכר שנטל לאכילה, ובהיסח הדעת אחר זמן רב אבד ההיכר.
+- **EN** — The duty to guard the hands does not prove intention is indispensable. The washing must be identifiable as serving the meal. Diverted attention over a long interval defeats that connection.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מתיר להתנות אף שלא בשעת הדחק, וכמה ראשונים ואחרונים מתירים רק בשעת הדחק, כגון בדרך כשקשה להשיג מים. בזמנו של המחבר לא נהגו להתנות, אבל בשעת הדחק יכול להתנות.**
+- **EN** — **The Beit Yosef permits the condition even in ordinary circumstances. Several early and later authorities limit it to pressing circumstances, such as traveling where water is hard to obtain. In the author’s time people did not usually stipulate, but they may do so in pressing circumstances.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם כשהתנה, אם מצא מים בשעת האכילה ייטול בלא ברכה. לטור התנאי רק בנטילת שחרית. לרמ״א מועיל גם בנטילה לצורך אחר, כגון אחרי בית הכיסא, לנקיות או לטיבול במשקה. נטילה שמתחיל רק לשם אכילה לאחר זמן אינה מועילה, שצריך לסמוך נטילה לסעודה.**
+- **EN** — **Even after stipulating, wash without a blessing if water becomes available at the meal. The Tur limits the arrangement to morning washing. The Rema also allows it at a washing for another current purpose, such as after using the toilet, for cleanliness or for dipped food. A washing begun solely for a later meal is ineffective because washing for a meal must be close to eating.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנוטל לאכילה עתה יכול להתנות לכל האכילות שבאותו יום. למגן אברהם אפשר שאף בלי תנאי מועיל אם שמר ידיו.
+- **EN** — Someone washing to eat immediately may stipulate for subsequent meals that day. For the Magen Avraham, guarding the hands may suffice even without a condition.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נגע אחר הנטילה בשוק, בירך, במקומות מכוסים או מלוכלכים שיש בהם זיעה, חיכך בראשו, הסיח דעתו או יצא לנקביו בסעודה, חוזר ונוטל בברכה. יש אומרים שאינו מברך אלא אם התרחק ושהה, אבל ביצא לנקביו הכול מודים שמברך.**
+- **EN** — **If after washing one touches the lower leg, thigh, a covered or sweaty soiled area, scratches the head, stops guarding the hands or relieves oneself during a meal, wash again with a blessing. Some omit the blessing unless the person went away for a substantial interval. All require it after relieving oneself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מחמיר אם נגע והפת עדיין בפיו שלא יבלע עד שייטול, והמחבר דוחה חומרה זו.
+- **EN** — The Magen Avraham would prohibit swallowing bread already in the mouth until rewashing if one touched such an area. The author rejects the stringency.
