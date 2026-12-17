@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 167
+- **Target:** Orach Chaim, Siman 168
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–166 passed editorial and structural review, totaling 1861 se’ifim.
+- **Review status:** Simanim 1–167 passed editorial and structural review, totaling 1893 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 167 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 168 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -393,3 +393,9 @@ Siman 164 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 165 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked single and double washing, blessing order, the precedence of the honored diner, and meal arrangements. Next is Orach Chaim 166:1.
 
 Siman 166 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked timing and speech, silence and other activity, necessary delays, and the Rema’s twenty-two cubit measure. Next is Orach Chaim 167:1.
+
+This session reached 250 distinct new se’ifim, from Orach Chaim 152:1 through 167:27. Simanim 152–166 (223 entries) passed final Hebrew source, bilingual and structural QA and were published individually. Primary and private backup main were verified through Siman 166 at 1a68a50b7056c94da332ea823b2ef6fabb39ddd6. Siman 167:1–27 (27 entries) passed Hebrew source, bilingual and structural batch QA and is saved in the edition in the original checkout, pending final siman QA. Reviewed loaf integrity and breaking, blessing wording and eligibility, meal interruptions and the Rema’s listener dispute, and how diners establish a group. Source is the pinned merged Hebrew Sefaria export above (Git blob c9485f1b75d369b5cca43a0a97918d449de63f54). Next is Orach Chaim 167:28.
+
+The one-time continuation was verified active for December 17, 2026 at 08:16:23 UTC, five hours after scheduling. It uses the existing chat and inherits the current Cloud environment. Resume at Orach Chaim 167:28 in `/workspace/AHS` with the checked local portion of Siman 167 in place. At the next 250-entry checkpoint, reschedule the same task and verify its next run.
+
+Siman 167 is complete. All 32 se’ifim passed Hebrew source, bilingual and structural QA. Reconciled loaf integrity and breaking, who blesses and who relies on the blessing, meal grouping, timing of Amen and tasting, distribution, and ritual exceptions for one who is not eating. This interim session added se’ifim 28–32 (5 new). Next is Orach Chaim 168:1.

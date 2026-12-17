@@ -18980,3 +18980,289 @@
 
 - **HE** — שיעור עשרים ושתיים אמה נלמד מן המרחק שבין סמיכה לשחיטת אשם מצורע, שבגללו לא יכלו להיות תכופות.
 - **EN** — The twenty-two cubit measure comes from the distance between laying hands on the metzora’s guilt offering and slaughtering it, which prevented the acts from being immediate.
+
+# Orach Chaim — סימן 167
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בוצעים להמוציא ממקום קרימת הפת, או מהמקום שנאפה יפה לפי פירוש הרמב״ם והטור. בפת שלנו זה למעלה או סביב הכיכר, אף כשבוצע מפרוסה. לרמ״א בוצע מן הצד וקצת מן העליון והתחתון, לחוש שהאפייה מתחילה למטה. יש אומרים כנגד הבקע כשהדבר שייך. לא יבצע מן הרך שבאמצע אלא כשאין לו שיניים. בבייגל ובפת דקה שכל חלקיה שווים בוצע בכל מקום.**
+- **EN** — **For hamotzi, break the loaf where the crust forms, or where the bread is well baked according to Rambam and the Tur. In our bread this means the top or outer edge, even when starting with a slice. The Rema cuts from the side and includes a little of the top and bottom, allowing for baking first from below. Some cut opposite the split when applicable. Avoid the soft center unless the eater has no teeth. A bagel or evenly baked thin bread may be broken anywhere.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת המזון אחר שביעה מן התורה. המוציא ושאר ברכות הנהנין מדרבנן. אין ללמוד בקל וחומר משובע לרעב, שהברכה לאחר שביעה כהודאה. חז״ל אסרו הנאה מן העולם בלא ברכה, ואחריה הותרה. לחם קובע המוציא מפני שסועד את הלב, כשם שיין קובע ברכת הגפן מפני שמשמח.
+- **EN** — Birkat Hamazon after satiety is biblical. Hamotzi and the other blessings before enjoyment are rabbinic. The obligation after satiety is thanksgiving and does not establish by inference an obligation while hungry. The Sages forbade enjoyment of the world before blessing and allowed it afterward. Bread merits hamotzi because it sustains the heart, just as wine merits its own blessing because it brings joy.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה מן המובחר לברך על כיכר שלמה. אם מברך על פרוסה, ישאירנה שלמה עד סוף הברכה. המוציא אחרים ידי חובתם ממתין לבציעה עד שרוב העונים יסיימו אמן. אם אינם יוצאים בברכתו, אינו ממתין לתשובתם.**
+- **EN** — **It is preferable to bless over a whole loaf. If blessing over a slice, keep it intact until the end of the blessing. A person reciting the blessing for others waits for most respondents to finish Amen before breaking the bread. If they are not relying on that blessing, there is no need to wait for their response.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא מברך ואחר כך בוצע, וברמב״ם משלים את הברכה ואז בוצע. לתוספות, לרא״ש ולטור מותר להתחיל לחתוך לפני הברכה ולהשאיר את הפרוסה מחוברת עד סופה, שלא לשהות בחיתוך שלם לאחר המוציא.
+- **EN** — The Talmud puts the blessing before breaking the bread, and Rambam says to complete the blessing before breaking. Tosafot, Rosh and Tur allow starting the cut before blessing and leaving the slice attached until the end, to avoid the delay of making the whole cut after hamotzi.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול יחתוך רק כדי שאם יגביה את הפרוסה תעלה הכיכר עמה, ויפריד אותה אחר גמר הברכה. בפת דקה שנחתכת מיד יגמור תחילה את הברכה ויחתוך או ישבור מיד. בשבת לא יתחיל לחתוך, שמא יפריד יותר מדי ותיפגם שלמות לחם משנה. אם עשה כבחול, החיתוך המותר אינו מזיק.**
+- **EN** — **On a weekday make only a cut that leaves enough attachment to lift the whole loaf by the slice. Separate it after finishing the blessing. For thin bread that cuts instantly, finish the blessing and cut or break immediately. On Shabbat, do not start cutting, lest the cut compromise the wholeness of lechem mishneh. If one made the permissible weekday cut, it does not invalidate the blessing.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול לא יבצע פרוסה זעירה שנראית כצרות עין, או יותר מכביצה שנראית כרעבתנות. בשבת מצווה לבצוע פרוסה גדולה לכל סעודתו. אף בחול כשמוציא אחרים ומחלק להם, יבצע די ליתן לכל אחד מאותה פרוסה. יש מצריכים לאדם כזית ולאוכלו כאחת, ויש מסתפקים בכחצי זית, וכן נוהגים.**
+- **EN** — **On weekdays avoid an extremely small slice that looks miserly and a slice larger than an egg’s bulk that looks gluttonous. On Shabbat it is a mitzvah to cut a large slice sufficient for the meal. Even on weekdays, when one recites the blessing for others and serves them, cut enough for each to receive a share of that slice. Some require an olive’s bulk for one person, eaten together, while others accept about half an olive’s bulk, which is the custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בכיכרות גדולות נוהגים לחתוך חלק גדול וממנו את פרוסת המוציא. בכיכרות קטנות ינהג כדין הרגיל.
+- **EN** — With large loaves the custom is to cut off a large section and take the hamotzi slice from it. With small loaves follow the ordinary rule.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — ברכות הנהנין נאמרות בלשון עבר על מה שכבר נברא. ״בורא״ כולל עבר והווה, כלשון הכתוב, ולמחבר מבטא גם את חידוש הבריאה והשגחת ה׳ בכל עת.
+- **EN** — Blessings before enjoyment use past sense for what has already been created. Borei can express both past and present, as in Scripture. The author reads it also as expressing Hashem’s ongoing renewal and care of creation.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשהכל אומרים ״נִהְיֶה״ בסגול תחת היו״ד, כלשון בינוני, ולא בקמץ המורה על עבר בלבד.**
+- **EN** — **In shehakol pronounce nihyeh with a segol under the yod, giving the participial sense. Some use a kamatz for the past alone, and the author prefers the segol.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוסח הברכה ״המוציא לחם מן הארץ״, ויפריד בין ״לחם״ ל״מן״. היוצאים בברכת הבוצע יכוונו לשמוע ויענו אמן, והוא יכוון לאמנם. כשכל אחד מברך לעצמו, יענה אמן לפני ברכתו שלו, אבל לא אחרי ברכתו קודם אכילתו, שלא ייראה כעונה לעצמו.**
+- **EN** — **Say hamotzi lechem min ha’aretz and leave a pause between lechem and min. Those relying on the person breaking the bread should listen with intent and answer Amen. The speaker attends to their Amen. When each blesses individually, one may answer Amen before one’s own blessing. Once one has blessed and before eating, one should avoid answering, lest it appear to answer one’s own blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״מוציא״ משמע עבר, וב״המוציא״ נחלקו אם משמעו עבר או להבא והלכה כהמוציא. הירושלמי מסביר שהה״א מונעת חיבור המ״ם של ״העולם״ למ״ם של ״מוציא״. יש שראו רמז ללחם שתוציא הארץ לעתיד. המחבר מבאר לשון הווה הכוללת עבר ועתיד ומורה על השגחת ה׳ המתמדת גם בגידול הלחם ובאפייתו.
+- **EN** — Motzi denotes the past. The authorities dispute whether hamotzi denotes past or future, and the ruling is to use hamotzi. The Yerushalmi explains that the initial heh separates the final mem of ha’olam from the mem of motzi. Some see an allusion to the bread the earth will produce in the future. The author reads it as a present form embracing past and future, expressing Hashem’s ongoing providence in growing and baking bread.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יאחז בפת קודם הברכה בשתי ידיו, יסיר בית יד, ויגביה כשמזכיר את שם ה׳. בשבת יגביה שתי הכיכרות. המהרי״ל חתך סביב הכיכר והשאיר את אמצעה מחובר, ובפת דקה הניח שמונה אצבעות למעלה ושני אגודלים למטה.**
+- **EN** — **Hold the bread in both hands before blessing, remove gloves, and lift it when saying Hashem’s name. On Shabbat lift both loaves. Maharil cut around a loaf while leaving its center attached. With thin bread he put eight fingers above and two thumbs below.**
+
+### טעם הדין / Rationale
+
+- **HE** — עשר אצבעות כנגד עשר מצוות שבירושלמי: חרישה בשור וחמור, זריעת כלאיים, חסימת שור, לקט, שכחה, פאה, תרומה, מעשר ראשון, מעשר שני וחלה. המחבר שואל על השמטת ביכורים. ועשר האצבעות גם כנגד עשר תיבות בברכה ובפסוקים ״מצמיח חציר״, ״עיני כל״, ״ארץ חיטה״ ו״ויתן לך״. ״מן הארץ״ כלשון הכתוב ״להוציא לחם מן הארץ״. השל״ה מעורר לכוון בברכת השולחן כדי להפנות את הלב לה׳.
+- **EN** — The ten fingers correspond to ten mitzvot counted in the Yerushalmi: the prohibitions on plowing with an ox and donkey together, sowing mixed seeds and muzzling an ox, plus leket, shikhechah, pe’ah, terumah, first tithe, second tithe and challah. The author asks why first fruits were omitted. The ten fingers also correspond to ten words in the blessing and the verses beginning Matzmiach Chatzir, Einei Chol, Eretz Chittah and Veyiten Lecha. Min ha’aretz follows Scripture’s wording about bringing bread from the earth. Shelah calls for concentration on the meal blessings as a way of directing the heart toward Hashem.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יבצע קודם שהביאו מלח או ליפתן לפרוסת הבציעה. פת נקייה, מתובלת או מלוחה כפת שלנו אינה צריכה המתנה לטור ולשולחן ערוך. השולחן ערוך מתיר גם כשנתכוון לאכול פת חריבה.**
+- **EN** — **Wait for salt or an accompaniment for the opening slice before breaking bread. For the Tur and Shulchan Aruch there is no wait for refined, seasoned or salted bread such as ours. The Shulchan Aruch also allows proceeding if one intends to eat plain bread.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לטור ורש״י מביאים משום כבוד פרוסת המוציא, ולכן פת יפה אינה צריכה. לרמב״ם מביאים לפני כל אחד את המלח או הליפתן שיאכל, כדי שיהא לפניו מה שברכת המוציא פוטרת, ואם כוונתו לפת חריבה אין צריך. למחבר בשיטתו יש להעמיד את התבשיל הראשון על השולחן בשעת המוציא. המחבר מקשה על הבית יוסף ששילב את התנאים משתי השיטות.
+- **EN** — For the Tur and Rashi, the accompaniment honors the opening slice, so fine bread needs none. For Rambam, each diner should have the salt or accompaniment they will eat because hamotzi covers it. Only an intention to eat plain bread dispenses with waiting. On the author’s reading of Rambam, the first dish should be on the table at hamotzi. He questions the Beit Yosef’s combination of conditions from the two approaches.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מצווה להביא מלח לשולחן קודם הבציעה גם כשאין צריך לו מצד הפת. המקובלים הזהירו לטבול בו פרוסת המוציא, וכן נוהגים. אין להרוג כינה על שולחן האכילה או לעשות עליו דבר מאוס.**
+- **EN** — **The Rema considers it a mitzvah to bring salt to the table before cutting the bread even when the bread itself needs none. Kabbalistic authorities instruct dipping the opening slice in the salt, which is customary. Do not kill a louse or do anything repulsive on the dining table.**
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן כמזבח והאכילה כקרבן הטעון מלח. ברית מלח מגינה מן הפורענות ומקטרוג בהמתנת המסובים.
+- **EN** — The table resembles an altar and eating an offering that requires salt. The covenant of salt protects from calamity and accusation while diners wait for each other.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר המוציא יאכל מיד ולא ידבר עד שיבלע. אם דיבר קודם האכילה, חוזר ומברך. אם דיבר תוך לעיסה, אינו חוזר. דיבור לצורך הפרוסה או הסעודה, כגון בקשת מלח או ליפתן, נתינה לאחר או האכלת בהמתו, אינו הפסק בדיעבד, ואסור לכתחילה.**
+- **EN** — **Eat immediately after hamotzi and refrain from speaking until swallowing. Speech before eating requires another blessing, but speech while chewing does not. Speech needed for the slice or the meal, such as asking for salt or an accompaniment, directing that another be served or that one’s animal be fed, does not interrupt after the fact and should be avoided initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יאכיל את בהמתו קודם אכילתו. בשתייה האדם קודם לבהמה, כדברי רבקה.
+- **EN** — Feed your animal before eating. A person may drink before the animal, following Rebecca’s example.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרוקח ולרמ״א, מי שיוצא בברכת הבוצע ודיבר קודם שהבוצע טעם חוזר ומברך. אם דיבר אחר שטעם הבוצע, אינו חוזר אף שטרם טעם בעצמו. אכילה מפרוסת הבוצע היא חיבוב מצווה.**
+- **EN** — **For Rokeach and the Rema, someone relying on the blessing who speaks before the person breaking the bread tastes must bless again. Speech after the leader tastes does not require repetition, even before the listener tastes. All eating from the opening slice expresses love of the mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — טעימת הבוצע נחשבת להם כטעימתם, בדומה לשתיית כוס קידוש בידי המקדש.
+- **EN** — The leader’s tasting counts as theirs, like the person making Kiddush drinking its cup.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבים חולקים על הרמ״א ומצריכים כל שומע שלא להפסיק בדיבור בין עניית אמן לאכילתו אף כשטעם הבוצע. הפסיק, חוזר ומברך. כך דעת הבית יוסף.**
+- **EN** — **Many disagree with the Rema and require every listener to abstain from speaking between answering Amen and eating, even after the leader tastes. A listener who interrupts must bless again. The Beit Yosef follows this view.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעתם בקידוש ברכת מצווה ודי בדיעבד בשתיית המקדש. בהמוציא זו ברכת הנהנין, וכל מסוב חייב לסמוך את הנאתו לברכה שיצא בה.
+- **EN** — In their view Kiddush is a mitzvah blessing, for which the leader’s drinking suffices after the fact. Hamotzi is a blessing on enjoyment, so each participant must begin their own enjoyment without interrupting after the blessing they relied on.
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מצדד ברוקח וברמ״א. כשם ששתיית המקדש או המבדיל מועילה למסובים, ואף טעימת אחר מועילה בקידוש לדעה העיקרית, כך טעימת הבוצע עולה לכולם לעניין ההפסק. אף הגאונים החולקים בקידוש מודים בשאר דברים.
+- **EN** — The author defends Rokeach and the Rema. Just as the leader’s drinking for Kiddush or Havdalah serves the group, and even another participant’s tasting works for Kiddush under the principal view, the tasting of the person breaking bread counts for everyone regarding interruption. Even the Geonim who dispute the Kiddush case agree in other cases.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמע המוציא בעודו נוטל ידיו, ואחר כך ניגב ובירך על נטילת ידיים, יוצא ואינו מברך שוב המוציא. למחבר אף מי שבירך בעצמו המוציא קודם ברכת הנטילה אינו חוזר, שברכת הנטילה מצורכי הסעודה. המברך יכוון להוציא והשומעים יכוונו לצאת ויענו אמן.**
+- **EN** — **One who hears hamotzi while washing, then dries and says al netilat yadayim, fulfills the obligation without repeating hamotzi. The author also dispenses with repetition if a person said hamotzi before their own handwashing blessing, which serves the meal. The speaker must intend to fulfill the listeners’ obligation, and the listeners must intend to fulfill it and answer Amen.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח המוציא והסעודה נמשכת, יברך על מה שיאכל עוד. גמר, אינו מברך למפרע. נכון קודם ברכת המזון לברך ולאכול כזית נוסף, לחשוש לראב״ד המחייב גם אחר כך. בספק אם בירך, אינו מברך, שספק ברכה דרבנן להקל.**
+- **EN** — **If one forgot hamotzi and the meal continues, bless before eating more. Once finished, do not say it retrospectively. Before Birkat Hamazon it is preferable to bless and eat another olive’s bulk, in deference to Raavad, who requires a blessing even afterward. If unsure whether hamotzi was said, omit it because the blessing is rabbinic.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירך שהכל על הפת יצא, שהיא ברכה כוללת. באדמה לא יצא. במזונות יש אומרים שיצא, והמחבר נוטה שלא יצא, שאין זו הברכה שקבעו לפת, ומשאיר בצריך עיון.**
+- **EN** — **Shehakol suffices after the fact for bread because it covers all foods. Ha’adamah does not. Some hold that mezonot suffices. The author inclines against this because it is not the blessing established for bread and leaves the question open.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכות נאמרות בכל לשון. בירך על הפת ״בריך רחמנא מלכא דעלמא מארי דהאי פיתא״, אף אם לא סיים ״פיתא״, יצא. סיום המתאים לעיקר העניין מועיל אף שאינו תרגום מדויק של המוציא, אבל צריך הזכרת ה׳ ומלכות. אמר ״כמה נאה פת זה, ברוך המקום שבראה״ לא יצא למחבר לפי הבבלי, אף שהירושלמי מכשיר.**
+- **EN** — **Blessings may be said in any language. Saying the Aramaic berikh Rachamana malka de’alma marei dehai pita over bread suffices even without the final word pita. A conclusion that expresses the substance suffices without translating hamotzi exactly, but it must invoke Hashem and divine kingship. According to the author’s reading of the Bavli, “How fine this bread is, blessed be the Omnipresent who created it” does not suffice, though the Yerushalmi allows it.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישבו ואכלו כל אחד לעצמו בלי הזמנה והסכמה לאכול יחד, כל אחד מברך לעצמו. הסבו בקביעות, אחד מברך לכולם. בזמן שהסבו על מיטות נדרשה הסיבה, ואצלנו הישיבה יחד על שולחן אחד היא הקביעות.**
+- **EN** — **When people sit and start eating independently without an invitation or agreement to eat together, each blesses for themselves. When they recline as an established group, one blesses for all. Reclining on couches established a meal in earlier practice. Joint seating at one table does so in ours.**
+
+### טעם הדין / Rationale
+
+- **HE** — רב האי גאון מפרש הסיבה כלשון סיבוב, שישיבה סביב מורה על קביעות.
+- **EN** — Rav Hai Gaon connects heseibah with sitting in a circle, which indicates an established gathering.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמרו ״נלך לאכול לחם במקום פלוני״ וישבו שם, יש קביעות אף בלי הסיבה ואף שכל אחד אוכל מכיכר שלו, ואחד מברך לכולם. האוכלים תוך כדי הליכה מברכים כל אחד לעצמו גם כשאוכלים מכיכר אחת.**
+- **EN** — **If people say, “Let us go eat bread at a specified place,” and sit there, they form a group even without reclining and even if each eats from their own loaf. One person blesses for all. Those eating while walking each bless for themselves even if they share a loaf.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמוציא אף שניים מצטרפים, שלא כברכת המזון הטעונה שלושה לזימון. בעל הבית עם בני ביתו נחשבו קבועים בישיבה אף בזמן שנהגו אורחים להסב. בזמננו ישיבה מספיקה אף לאורחים, ולמחבר גם בני הבית צריכים ישיבה.**
+- **EN** — **Even two people can join for hamotzi. Zimmun for Birkat Hamazon requires three. A host and family formed a group by sitting even when guests ordinarily reclined. Today seated guests can also form a group. The author still requires family members to sit.**
+
+### טעם הדין / Rationale
+
+- **HE** — בהמוציא מתחברים לסעודה, ובברכת המזון עומדים להיפרד. המחבר מתקשה מדוע הטור והרמ״א הביאו הבדל שכבר אינו למעשה.
+- **EN** — Hamotzi marks joining for a meal, while Birkat Hamazon is said as the diners prepare to part. The author questions why the Tur and Rema retain a distinction that appears to have no practical effect in current practice.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שמקצת המסובים קובעים אף למי שלא הסב. למחבר, אף אם כך בהסיבה, כיום צריכים כולם לישב. העומד אינו יוצא בברכת הבוצע אף בביתו ובין בני ביתו, שעמידה אכילת עראי.**
+- **EN** — **Some allow part of a group reclining to establish the meal for those who did not recline. The author requires everyone to sit under current practice even if the reclining rule is accepted. A standing diner does not fulfill hamotzi through the leader even within a household, since standing is casual for a meal.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך בזמננו קביעות בישיבה בשולחן אחד או במפה אחת גם בלי שולחן. קביעת מקום בפה או סעודת בעל הבית עם בני ביתו אינן מועילות בלי ישיבה משותפת כזו. המחבר מגביל מפה בלי שולחן למדינות שאוכלים על הקרקע. במקומו צריך שולחן משותף.**
+- **EN** — **For the Shulchan Aruch a common table or a shared cloth even without a table establishes the meal today. Agreeing on the place or dining with one’s family is insufficient without such joint seating. The author limits a cloth without a table to places where people eat on the ground. Local practice requires a common table.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוכבים שעצרו במקום אחד ואמרו שיאכלו יחד, מצטרפים בלי לרדת ואף מכיכרות נפרדות. אוכלים תוך כדי הליכה או מפוזרים בשדה אינם מצטרפים אף באמירה ובכיכר אחת. בעגלה המחבר מתיר אמירה רק כשהסוס עומד. בספינה וברכבת מועילה אמירה אף בתנועה, כשישובים סמוכים ואינם מפוזרים.**
+- **EN** — **Riders who stop in one place and agree to eat together may join without dismounting even with separate loaves. People eating while moving or scattered in a field cannot join even by agreement and with one loaf. In a wagon the author accepts a verbal agreement only when the horse is stopped. On a ship or train, agreement works even in motion when the diners are seated together and not scattered.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלא קביעות כל אחד מברך לעצמו. בדיעבד, לדעת הבית יוסף, אם המברך נתכוון להוציא והם לצאת, יצאו. למחבר בלא קביעות צריכים הכנה מפורשת בפה, שהשומעים אומרים שיתכוונו לצאת והמברך שיכוון להוציא. בקביעות רגילה כוונה זו מובנת בסתם.**
+- **EN** — **Without an established group each blesses individually. For the Beit Yosef the blessing suffices after the fact if the speaker and listeners intended to fulfill the listeners’ obligation. The author requires explicit verbal preparation without a fixed meal: the listeners state they intend to rely on the blessing and the speaker states the intent to cover them. In a settled group this mutual intention is normally understood.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם דוחה מן הרא״ש ורש״י ששמיעה ואמן בלי קביעות אינן מספיקות. המחבר מיישב שהכנה מפורשת בעצמה עושה קביעות. דיני שאר ברכות הנהנין מבוארים בסימנים קע״ד ורי״ג.
+- **EN** — The Magen Avraham objects that, for Rosh and Rashi, hearing and answering Amen without a fixed meal is insufficient. The author answers that explicit preparation itself establishes the group. The rules for other food and drink blessings appear in Simanim 174 and 213.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג המחבר שכל אחד מברך המוציא לעצמו, מפני שאין ממתינים עד שכולם ייטלו וישבו יחד. במקום שהכול נוטלים ויושבים לפני הברכה, עדיף שבעל הבית יברך לכולם משום ״ברוב עם הדרת מלך״. הוא יכוון להוציאם והם יתכוונו לצאת ויענו אמן.**
+- **EN** — **In the author’s practice each person says hamotzi individually because people do not wait until everyone has washed and sat down together. Where all have washed and are seated before the blessing, it is preferable for the host to bless for everyone, because a larger assembly honors the King. The host intends to fulfill their obligation, and they intend to fulfill it and answer Amen.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל הבית בוצע אף בפני גדול ממנו, שיבצע בעין יפה. יש מתירים לכבד אורח גדול, והמחבר חולק. כשכולם אורחים באכסניה, הגדול בוצע. כהן השווה במעלה או פחות מעט מצווה להקדימו, אך אין זו חובה. כהן עם הארץ נדחה מפני תלמיד חכם, ואסור לחכם להקדימו. הבוצע אומר ״ברשות מורי ורבותי״, ואין מנהג זה במקום שכל אחד מברך לעצמו.**
+- **EN** — **The host breaks bread even in the presence of a more eminent diner so the portions will be generous. Some allow honoring an eminent guest with this role, and the author disagrees. At an inn where all are guests, the most eminent breaks bread. It is a mitzvah, though voluntary, to give precedence to a kohen of equal or slightly lesser standing. A scholar takes precedence over an unlearned kohen and may not defer to him. The person breaking bread says, “With the permission of my teachers and colleagues.” This is not customary where each blesses individually.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ימתין לבציעה עד שרוב העונים יסיימו אמן, ואין ממתינים למאריכים יותר מדי. הזקוקים לכיכרו לא יטעמו עד שיטעום הבוצע. מותר לחלק להם קודם טעימתו, שאין החלוקה הפסק. כשכל אחד אוכל מכיכר שלפניו, רשאים לבצוע קודם טעימתו. בשבת אין טועמים לפניו אלא אם יש לכל אחד לחם משנה, שאם לא כן הם יוצאים בשלו.**
+- **EN** — **Wait to break bread until most respondents finish Amen. No wait is required for anyone who prolongs it excessively. Diners relying on the leader’s loaf wait for the leader to taste. The leader may serve them first because distributing the bread does not interrupt. Diners with their own loaves may break bread before the leader tastes. On Shabbat they wait to taste unless each has lechem mishneh, since otherwise they rely on the leader’s pair.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יניח פרוסה לפני כל אחד ולא יזרוק או ימסור מיד ליד. מסירה ליד אינה איסור אלא סימן לא טוב. לאבל נותן לידו, ובשבת לא, שאין אבלות בשבת. הבוצע נוטל ראשון מן הקערה ורשאי לכבד גדול ממנו. לרמ״א יאכל כל פרוסת המוציא לתיאבון לפני שיאכל פת אחרת, וכן מנהג המחבר, ויש שמשאירים ממנה לסוף. אין נותנים ממנה לנכרי או לבהמה.**
+- **EN** — **Place a slice before each diner. Do not throw it or hand it directly to them. Handing it over is a bad sign rather than a prohibition. Give it directly to a mourner except on Shabbat, when mourning is not observed. The person breaking bread takes first from the serving dish and may defer to someone more eminent. The Rema says to eat the entire opening slice with appetite before other bread, which is the author’s practice. Some leave a piece for the end. Do not feed any of that slice to a non-Jew or an animal.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו אוכל אינו מברך המוציא בשביל אחר, אף בשבת, וכן בשאר ברכות הנהנין. לקטנים שאינם יודעים לברך רשאי לברך כדי לחנכם. יכול לברך לאחר ברכת הגפן של קידוש היום או הלילה, וכן המוציא ועל אכילת מצה בליל ראשון של פסח, אף שאינו אוכל או שותה עמו, שחובות גמורות הן.**
+- **EN** — **Someone who is not eating may not say hamotzi for another, even on Shabbat. The same applies to the other blessings over enjoyment. One may bless for children who cannot yet say the blessing, to train them. One may say the wine blessing for another person’s Kiddush by day or night, or hamotzi and the matzah blessing on the first night of Pesach, without joining in the eating or drinking. These blessings serve obligatory acts.**
+
+### טעם הדין / Rationale
+
+- **HE** — בברכת המצוות ערבות מחייבת זה בזה, אבל ברכת הנהנין על הנאתו של המברך.
+- **EN** — Mutual responsibility allows one person to say a mitzvah blessing for another. A blessing over enjoyment ordinarily requires the speaker to partake.
