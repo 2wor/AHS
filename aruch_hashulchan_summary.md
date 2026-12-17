@@ -17475,3 +17475,29 @@
 
 - **HE** — תורם לבית הכנסת או למצווה רשאי לכתוב שמו. מצווה של רבים עדיפה, והמעכב אחרים מלהשתתף נענש. יש מחייבים את המציע הנמוך במכירת מצווה לקיים הצעתו אם הגבוה חזר בו. אין המנהג כן, שאין למדים צדקה מהקדש.
 - **EN** — A donor to a synagogue or mitzvah may inscribe their name. Joint participation is preferable, and someone who prevents others from sharing the mitzvah is subject to punishment. Some obligate a lower bidder for a mitzvah honor to honor the bid if the higher bidder withdraws. Custom differs, since the rules of consecrated property do not govern charity.
+
+# Orach Chaim — סימן 155
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר התפילה יקבע עת קבועה לתורה ולא יבטלנה אף לשם רווח גדול. מי שאינו יודע ללמוד ילך לבית המדרש ושכר הליכה בידו, או יקבע מקום וילמד מעט במה שיודע, ויבדוק את מעשיו לפרוש מחשש עבירה.**
+- **EN** — **After prayer, set a regular time for Torah study and keep it even when substantial earnings are at stake. Someone unable to study should go to the study hall and earn the reward for going, or establish a place and study a little of what they know. They should examine their conduct and withdraw from anything potentially sinful.**
+
+### טעם הדין / Rationale
+
+- **HE** — העובר מתפילה לתורה זוכה לקבל פני שכינה. יבטח בה׳ שאין הלימוד מפסיד את הרווח שנגזר לו. על קביעות הלימוד נשאל בדין, והתורה מביאה ליראת שמים.
+- **EN** — Going from prayer to Torah study brings one into the Divine Presence. Trust Hashem that study will not cost the income allotted to you. A fixed time for Torah study is a question in divine judgment, and Torah fosters fear of Heaven.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף כשמוכרח לצאת לצורך דחוף מאוד ילמד פסוק אחד או הלכה אחת. הרגיל בפת שחרית רשאי לאוכלה קודם שילך לבית המדרש, וטוב להתרגל בה.**
+- **EN** — **Even someone who must leave for a very urgent matter should first study one verse or one law. A person accustomed to eating bread in the morning may do so before going to the study hall, and it is good to develop the habit.**
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל מנו שלוש עשרה תועלות בפת שחרית, ובהן הצלה מן החום ומן הקור, ואמרו שמבטלת שמונים ושלוש מחלות התלויות במרה. דרשו שבבוקר לאחר שמע ותפילה אוכלים פת במלח ושותים קיתון מים. הגבלת פת שחרית לתבואה הרחוקה מן היישוב באה מטעות בקריאת ״פותא״.
+- **EN** — The Sages attributed thirteen benefits to morning bread, including protection from heat and cold, and said it counteracts eighty-three ailments associated with the gall. Their scriptural reading describes eating bread with salt and drinking a jug of water after the morning Shema and prayer. The supposed requirement that the grain grow far from settled areas came from a misreading of “puta.”
