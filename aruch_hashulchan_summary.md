@@ -21062,3 +21062,181 @@
 
 - **HE** — יש מפרשים ״בכל עת״ ברבע יום של שש שעות, והמחבר מציע עונה של שתים עשרה שעות, או עתות חום וקור.
 - **EN** — Some take et to mean one of the four six-hour periods of the day and night. The author suggests a twelve-hour period or the seasons of heat and cold.
+
+# Orach Chaim — סימן 188
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר ברכת בניין ירושלים מן התורה. דוד הוסיף ירושלים ומלכות ביתו, ושלמה את הבית הגדול והקדוש. המחבר מציע שלפני הכיבוש חתמו ״מנחיל ארצות״ בברכת הארץ ו״מושיע ישראל״ בשלישית, ובזמן הבית ביקשו המשך שלוה ומלכות. אחר החורבן נקבע נוסח הבקשה להחזרת המלכות ולבניין העיר והבית.
+- **EN** — The third blessing has a biblical basis. David added Jerusalem and his dynasty, and Solomon the great and holy Temple. The author suggests that before conquest the blessings ended with “Who grants lands” and “Who saves Israel.” During the Temple period the prayer sought continued peace and sovereignty. After the destruction the wording became a request to restore the kingdom and rebuild the city and Temple.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״רחֵם ה׳ אלקינו״ בצירי, ויש ״רחם נא״. רוב העולם חותמים ״בונה ברחמיו ירושלים״, ויש ״בונה ירושלים״. רחמים בחתימה כדרך הכתובים בנחמת ירושלים ומתאימים לפתיחת ״רחם״.**
+- **EN** — **Say rachem with a tzere. Some say rachem na. Most end Boneh verachamav Yerushalayim, while some use Boneh Yerushalayim. The mention of mercy follows Scripture’s description of Jerusalem’s consolation and matches the opening request.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר ״בונה ירושלים״ עונה אמן על ברכת עצמו, שהיא סוף שלוש הברכות מן התורה. מדינא דגמרא בלחש, שלא יזלזלו בהטוב והמטיב. העם עונים בקול ויש אומרים שכבר אין חשש זלזול. המחבר מעדיף בלחש.**
+- **EN** — **Answer Amen to one’s own conclusion of Boneh Yerushalayim, where the three biblical blessings end. The Talmud calls for a quiet Amen lest the fourth blessing be disparaged. People answer aloud and some see no remaining concern. The author prefers saying it quietly.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בלחש כשמברך לבדו, ובזימון גם המברך יכול לענות בקול עם המסובים, וכן המנהג. המחבר מקיים את מנהג הקול אף ביחיד, שלהלכה יכול לענות בקול או בלחש.**
+- **EN** — **For the Rema, answer quietly when blessing alone. At zimmun even the leader may answer aloud with others, as is customary. The author also upholds answering aloud when alone, since either volume is valid.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך להזכיר ״מלכות בית דוד״, ואם השמיט חוזר. אין להזכיר מלכות שמים בברכה זו, שלא להשוות מלכות שמים למלכות בשר ודם. לפיכך לא יאמר ״ועל מלכותך ומלכות בית דוד״ או ״מלכנו״.**
+- **EN** — **Mention the kingdom of David’s house. If omitted, repeat. Avoid mentioning heavenly kingship in this blessing so as not to put human and heavenly kingship on the same plane. Thus omit “Your kingdom and the kingdom of David’s house” and “our King.”**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם הנחמה הגמורה תלויה בהחזרת מלכות בית דוד.
+- **EN** — For Rambam, full consolation depends on restoring the kingdom of David’s house.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים רְעינו וזוּנינו בלשון בקשה גם בשבת, שהוא נוסח קבוע. יש נוסח ״הקדושה״ או ״הגדושה״, ויש מוסיפים ״ולא נכשל״. חותמים בונה ירושלים או בונה ברחמיו ירושלים, ויש ״בונה ירושלים ברחמיו״ או ״מנחם ציון בבניין ירושלים״. מנהג המחבר לפתוח ״רחם״ גם בשבת ויום טוב. לרמב״ם אפשר לפתוח ״רחם״ או ״נחמנו״ בחול ובשבת.**
+- **EN** — **Say re’einu and zuneinu as requests even on Shabbat, because they are part of the fixed text. Some read hakedoshah and others hagedushah, and some add “and may we not stumble.” Closings include Boneh Yerushalayim, Boneh verachamav Yerushalayim, Boneh Yerushalayim verachamav and Menachem Tzion bevinyan Yerushalayim. The author’s custom opens with Rachem even on Shabbat and festivals. Rambam allows Rachem or Nachamenu both on weekdays and Shabbat.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת אומר רצה קודם ובנה, ו״הָנִיח לנו״ בלשון עבר. ביום טוב ובראש חודש אומר יעלה ויבוא. כשחלים בשבת, רצה קודם משום תדיר ומקודש, וההופך אינו חוזר. אין מזכירים שבת ביעלה ויבוא, או יום טוב וראש חודש ברצה.**
+- **EN** — **On Shabbat insert Retzeh before Uveneh, pronouncing heniach lanu as past tense. On festivals and Rosh Chodesh say Ya’aleh Veyavo. On a Shabbat that is also one of these days, Retzeh comes first because Shabbat is more frequent and sacred. Reversing the order does not require repetition. Do not mention Shabbat in Ya’aleh Veyavo or the other occasion in Retzeh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים ביעלה ויבוא ״כי אל חנון״ בלי ״מלך״, כדי להימנע ממלכות שמים בברכה זו. הרמ״א מוצא זאת נכון אף שלא היה המנהג כן, ובזמן המחבר רבים נהגו כך.
+- **EN** — Some say ki El chanun in Ya’aleh Veyavo without melech to avoid mentioning heavenly kingship in this blessing. The Rema considers this proper even though it was not his local custom. Many in the author’s time followed it.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזכיר רצה בברכה אחרת ולא בבונה ירושלים, למחבר לא יצא כחכמים. כך מוכח מחזרת מי שכבר התחיל הטוב והמטיב ולא הזכיר שבת במקומה.**
+- **EN** — **For the author, following the Sages, mentioning Retzeh in another blessing does not fulfill the requirement. This follows from the rule to repeat when Hatov Vehameitiv has begun after omitting Shabbat in its proper place.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקדים אחת משלוש ברכות המזון כגון ברכת הארץ להזָן, למחבר יצא בדיעבד, שאין הסדר מעכב. בברייתא המונה מקומות שהקורא בהם למפרע לא יצא לא נמנתה ברכת המזון.**
+- **EN** — **If one reversed any of the first three blessings, such as saying the land blessing before Hazan, the author holds that the order does not invalidate it after the fact. The baraita listing recitations that fail out of order leaves out Birkat Hamazon.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח שבת ונזכר לאחר בונה ירושלים ולפני הטוב והמטיב, אומר ״ברוך אתה ה׳ אלקינו מלך העולם שנתן שבתות למנוחה לעמו ישראל באהבה לאות ולברית. ברוך אתה ה׳ מקדש השבת״.**
+- **EN** — **If Shabbat was omitted and recalled after Boneh Yerushalayim and before Hatov Vehameitiv, say: “Blessed are You, Hashem, our Lord, King of the world, Who gave Sabbaths for rest to His people Israel with love, as a sign and a covenant. Blessed are You, Hashem, Who sanctifies Shabbat.”**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד ברכת התשלומין לשבת בלא שם ומלכות מפני שאינה קבועה, כדוגמת זימון. לרמב״ם, לטור ולשולחן ערוך צריך פתיחה בשם ומלכות וחתימה בברוך. מי שאינו יודע את הנוסח חוזר לראש.**
+- **EN** — **Raavad omits the Divine Name and kingship from the compensatory Shabbat blessing because it is occasional, like zimmun. Rambam, Tur and Shulchan Aruch require an opening with the name and kingship and a barukh conclusion. Someone who does not know the formula restarts Birkat Hamazon.**
+
+### טעם הדין / Rationale
+
+- **HE** — רצה כלולה בשלישית הסמוכה לראשונות שיש בהן שם ומלכות. ברכה נפרדת טעונה אותם וחותמת מפני שהיא במקום ברכה ארוכה.
+- **EN** — Retzeh ordinarily belongs within the third blessing, linked to the opening blessings with the name and kingship. Its independent substitute needs these elements and a conclusion because it replaces a passage in a long blessing.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח יעלה ויבוא ביום טוב ונזכר לפני הטוב והמטיב, אומר ״ברוך אתה… אשר נתן ימים טובים לעמו ישראל לששון ולשמחה, את יום חג פלוני הזה. ברוך אתה ה׳, מקדש ישראל והזמנים״. ביום טוב שחל בשבת כולל ״שבתות למנוחה לעמו ישראל באהבה לאות ולברית, וימים טובים לששון ולשמחה, את יום חג פלוני הזה״, וחותם ״מקדש השבת וישראל והזמנים״.**
+- **EN** — **If Ya’aleh Veyavo was omitted on a festival and recalled before Hatov Vehameitiv, say the blessing acknowledging festivals given to Israel for joy, naming the specific festival, and close Mekadesh Yisrael Vehazemanim. When the festival is on Shabbat, include Sabbaths given to Israel for loving rest, sign and covenant, and the festival for joy, and close Mekadesh HaShabbat Veyisrael Vehazemanim.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נזכר אחר שהתחיל הטוב והמטיב, ברכת התשלומין אינה מועילה. חוזר לברכת הזן, ששלוש הראשונות נחשבות יחידה אחת. הראב״ד מחזיר לבונה ירושלים בלבד ואין כן ההלכה.**
+- **EN** — **If one remembers after beginning Hatov Vehameitiv, the substitute blessing no longer works. Return to Hazan because the first three blessings form one unit. Raavad would return only to Boneh Yerushalayim, which is not the ruling.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — לפני הטוב והמטיב תיקנו ברכה נפרדת בשם ומלכות, שלא יאמר רצה או יעלה ויבוא מחוץ לברכה בלא שם ומלכות. בתפילה אומרים יעלה ויבוא לפני מודים כשהתאפשר, שלא להוסיף רביעית לשלוש אחרונות. בברכת המזון נגמרו ברכות התורה והברכה הנפרדת בכלל ״וברכת״.
+- **EN** — Before Hatov Vehameitiv the Sages enacted an independent blessing with the Divine Name and kingship in place of saying Retzeh or Ya’aleh Veyavo outside a blessing. In prayer Ya’aleh Veyavo can be inserted before Modim when there is still time, avoiding a fourth blessing among the closing three. In Birkat Hamazon the biblical blessings have ended and the substitute falls under “you shall bless.”
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש חודש ובחול המועד אין חיוב לאכול פת. אם שכח יעלה ויבוא ונזכר אחר שהתחיל הטוב והמטיב, אינו חוזר. בתפילה שהיא חובה חוזר כדינה.**
+- **EN** — **Rosh Chodesh and Chol Hamoed do not require bread. If one forgot Ya’aleh Veyavo and remembered after beginning Hatov Vehameitiv, do not repeat Birkat Hamazon. Prayer is obligatory and follows its own repetition rules.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש חודש, נזכר לפני הטוב והמטיב, אומר ״ברוך שנתן ראשי חדשים לעמו ישראל לזכרון״ בלא חתימה. הלבוש ואחרים פותחים בשם ומלכות, והמחבר מעדיף בלא שם ומלכות אף בפתיחה, כלשון הטור והשולחן ערוך וכסברת הראב״ד, שספק ברכות להקל.**
+- **EN** — **On Rosh Chodesh, remembering before Hatov Vehameitiv, say “Blessed is He Who gave new moons to His people Israel for remembrance,” without a concluding blessing. Levush and others use the Divine Name and kingship in the opening. The author prefers omitting them there too, following the Tur and Shulchan Aruch’s wording and Raavad’s rationale for avoiding a doubtful blessing.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח על הנסים בחנוכה או בפורים אינו חוזר, וטוב לאומרו כבקשה בהרחמן. הרמ״א אינו נוהג להשלים יעלה ויבוא בהרחמן מפני הזכרת שמות, אף שהמגן אברהם מקשה משאר תחינות. בראש חודש אין חילוק בין לילה ליום בברכת המזון, וקודם הטוב והמטיב אומר את ההשלמה.**
+- **EN** — **Omitting Al Hanissim on Chanukah or Purim does not require repetition. It is preferable to include it as a request in Harachaman. The Rema’s custom does not insert Ya’aleh Veyavo in Harachaman because it contains divine names, although the Magen Avraham questions this given other supplications. Rosh Chodesh has the same Birkat Hamazon rule by night and day, including the substitute before Hatov Vehameitiv.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש חודש שחל בשבת, הזכיר שבת ושכח ראש חודש, והתחיל הטוב והמטיב, למרדכי ולבית יוסף אינו חוזר. הרשב״א מחייב משום שחיוב פת של אותו יום מחייב הזכרת שניהם. להלכה ספק ברכות להקל.**
+- **EN** — **On Shabbat Rosh Chodesh, if Shabbat was mentioned but Rosh Chodesh omitted and Hatov Vehameitiv begun, Mordechai and the Beit Yosef do not require repetition. Rashba requires it because the day’s bread obligation makes both mentions obligatory. In practice omit a doubtful repetition.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח בשבת ראש חודש את שתי ההזכרות ונזכר לפני הטוב והמטיב, כולל ״שבתות למנוחה וראשי חודשים לזכרון״ וחותם ״מקדש השבת וישראל וראשי חודשים״. יש אומרים לחתום רק בשבת, והמחבר דוחה. אחר תחילת הטוב והמטיב חוזר להזָן ומזכיר את שניהם.**
+- **EN** — **If both mentions were omitted on Shabbat Rosh Chodesh and remembered before Hatov Vehameitiv, include Sabbaths for rest and new moons for remembrance, closing Mekadesh HaShabbat Veyisrael Verashei Chodashim. Some close for Shabbat alone, which the author rejects. After beginning Hatov Vehameitiv, restart at Hazan and mention both.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה רביעית של שבת או שלישית של יום טוב אין חוזרים אחרי הטוב והמטיב כשהשמיט הזכרת היום, שאין חיוב בסעודה הנוספת. לבית יוסף סעודה שלישית בשבת כראש חודש, משום שיש מתירים במיני תרגימא. לרמב״ם ולמחייבים בה פת חוזר. למחבר מי שקיבל עליו פת כחובה בשלישית חוזר.**
+- **EN** — **In an additional fourth Shabbat meal or third festival meal, omission of the occasion does not require repeating after Hatov Vehameitiv begins, because the added meal is optional. The Beit Yosef treats the third Shabbat meal like Rosh Chodesh, since some allow other foods. Rambam and those requiring bread mandate repetition. For the author, someone who accepted bread at the third meal as obligatory repeats.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות פת ביום טוב חובה רק בליל ראשון של פסח וסוכות, ולפיכך בשאר הסעודות אין חוזרים על השמטה. לרא״ש ולרוב הפוסקים פת חובה בכל יום טוב, והמחבר חוזר אף בראש השנה. בכל סעודה שאין חוזרים בה אחר הטוב והמטיב, לפניו אומר את ברכת ההשלמה.**
+- **EN** — **For Tosafot, festival bread is obligatory only on the first nights of Pesach and Sukkot, so omission at other festival meals does not require repeating. Rosh and most authorities require bread on all festivals, and the author repeats even on Rosh Hashanah. For meals that do not require restarting after Hatov Vehameitiv, the substitute blessing is still used before it.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שכבר זימנו ונצרכים לחזור לראש ברכת המזון מפני מעין המאורע, מברך כל אחד לעצמו. הזימון כבר יצא, שהוא ברכה בפני עצמה, וחוזרים להזָן.**
+- **EN** — **When three already made zimmun and must restart Birkat Hamazon because of a missed occasion, each blesses separately. The zimmun has already fulfilled its distinct obligation, and the restart is at Hazan.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סעודה שנמשכה עד הלילה, מזכירים לפי תחילת הסעודה אף אם אכל פת בלילה. לכן במוצאי שבת שהוא ראש חודש מזכיר שבת בלבד. אולם אם התפלל ערבית, הבדיל או אמר ״המבדיל בין קודש לחול״ קודם הברכה, אינו מזכיר שבת. אם התחיל ביום חול והתפלל ערבית של ראש חודש קודם ברכת המזון, מזכיר יעלה ויבוא. כן נוהגים לפי התחלה בחנוכה ובפורים, ושינוי היום בתפילה משפיע על ההזכרה.**
+- **EN** — **When a meal continues into the night, the author follows its start even if bread was eaten at night. Thus for a Shabbat meal continuing into Rosh Chodesh only Shabbat is normally mentioned. If one has already prayed Maariv, made Havdalah or said Hamavdil bein kodesh lechol, omit Shabbat. If a weekday meal began before Rosh Chodesh and one prayed Rosh Chodesh Maariv before blessing, include Ya’aleh Veyavo. Chanukah and Purim likewise follow the meal’s start, subject to a change of day established by prayer.**
