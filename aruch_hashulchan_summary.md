@@ -21843,3 +21843,47 @@
 
 - **HE** — חרש או מי שדעתו לקויה אך מבינים ומכוונים מצטרפים לדעת הרמ״א, אף שאינו שומע. המחבר מוציא חרש ושוטה גמורים חסרי דעת, וכן מציע שאילם השומע ואינו מדבר אינו מצטרף מפני שאינו עונה.
 - **EN** — For the Rema, someone with impaired hearing or partial mental impairment who understands and intends may join even without hearing. The author excludes those lacking legal understanding in the full categories of cheresh or shoteh, and also suggests excluding someone who hears but cannot speak because they cannot respond.
+
+# Orach Chaim — סימן 200
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחד משלושה מפסיק לשניים שרוצים לזמן. אם מסרב להפסיק, מזמנים עליו כל שהוא שם אף שאינו עונה. שניים אינם חייבים להפסיק ליחיד, ואם לא הסכימו וזימן עליהם לא עשה כלום. מעיקר פסק הבית יוסף היחיד ממתין להם ואינו מברך לבדו.**
+- **EN** — **One of three must pause when two want to make zimmun. If he refuses to pause, they may include him while present even if he does not answer. Two need not pause for one. If he makes zimmun over their refusal, it is ineffective. Under the Beit Yosef’s basic ruling he waits for the two and does not bless alone.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצורך נחוץ, הבית יוסף בספרו וגדולי האחרונים מתירים ליחיד לברך ולילך כל עוד השניים לא גמרו, כרב האי שזימון חל בגמר האכילה. בלא צורך לא יעשה כן. הט״ז אוסר כשהתחילו יחד, וחילוקו אינו מוסכם.**
+- **EN** — **In an urgent need, the Beit Yosef in his commentary and later authorities allow the individual to bless and leave while the other two are still eating, following Rav Hai that the obligation takes hold when eating ends. Do not do so without a need. The Taz bars this when they began together, which is disputed.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליחיד המפסיק לשניים, לבית יוסף די עד ״ברוך שאכלנו משלו ובטובו חיינו״. לרמ״א ולמנהג צריך להפסיק עד ״הזן את הכל״, שברכת הזימון בלא שם ומלכות מצטרפת אל הזן.**
+- **EN** — **For one diner pausing for two, the Beit Yosef requires waiting through Barukh she’achalnu mishelo uvetuvo chayinu. The Rema and custom require waiting through Hazan et Hakol, because the invitation blessing, without the Divine Name and kingship, is joined to Hazan.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפסיק על דעת להמשיך חוזר לאכול בלי ברכה. לא התכוון להמשיך ונמלך, מברך תחילה. בגמר אכילתו מתחיל בהזן אף ששמע אותה, גם כשלא אכל עוד אם לא כיוון לצאת. אם התכוון לצאת בהזן ולא לאכול עוד, מתחיל בנודה לך.**
+- **EN** — **Someone who paused intending to continue may resume without blessing. If the pause was intended as the end of eating and the diner changed their mind, say a new initial blessing. When finally blessing, start with Hazan despite hearing it, even if no more food was eaten when there was no intention to fulfill it. If one intended to fulfill Hazan and not eat more, start at Nodeh Lecha.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפסיק לשניים ואכל אחר כך עם שניים חדשים מצטרף לזימונם. אם כולם הפסיקו למברכים הראשונים, כבר יצאו מזימון ואינם מצטרפים שוב אף אם חזרו לאכול. בתשעה, אחד שהפסיק לשניים יכול להצטרף שוב לקבוצות מן הנשארים שעוד חייבים. בחמישה, לאחר שהפסיק לשניים לא יצטרף לשניים שנשארו אלא אם חזרו כולם לאכול ונוצר חיוב חדש.**
+- **EN** — **One who paused for two and then ate with two new diners may join their zimmun. If all paused for the first leaders, they already discharged their obligation and cannot join again even if they ate more. In a group of nine, one who paused for two can join further pairs among those still obligated. In a group of five, after pausing for two, that diner cannot complete the remaining two unless all three eat more and establish a new obligation.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעשרה, שלושה המפסיקים לשבעה ממתינים רק עד ״ברוך אלקינו״, כי הצירוף נצרך רק להזכרת השם. אם חזרו לאכול יכולים לזמן לעצמם, ואף להצטרף לשבעה אחרים לזימון בשם.**
+- **EN** — **With ten, three diners pausing for the other seven need wait only through Barukh Elokeinu because they are needed just to invoke the Name. If they resume eating, they may make their own zimmun or join seven others for zimmun with the Name.**
