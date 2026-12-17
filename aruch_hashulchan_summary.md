@@ -25752,3 +25752,178 @@
 
 - **HE** — **גם במקום שמותר להשכיר מרחץ, תנור או ריחיים, לא ישכיר בערב שבת, כמבואר בסימן רמ״ו. לא יקבע שכר לפי יום אף אם ההסכם לחודש או לשנה, שניכר שכר שבת. יקבע סכום לשבוע, לחודש או לשנה, ששכר שבת נבלע בשאר הימים. שכר שבת בפני עצמו אסור אף בדיעבד.**
 - **EN** — **Even where leasing a bathhouse, oven or mill is allowed, do not make the arrangement on Friday, as discussed in Siman 246. Do not price it by the day even for a month or year, since this identifies separate Shabbat rent. Set a weekly, monthly or yearly total so the Shabbat portion is absorbed. Separately stated Shabbat income is forbidden even after the fact.**
+
+# Orach Chaim — סימן 244
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בעסק העומד לרווח, כגון שדה, מרחץ, תנור וריחיים, ההיתר שבסימן הקודם הוא אריסות או שכירות גמורה בסכום קצוב. בקבלנות שמשאירה את כל הרווח לישראל, עיקר להחמיר, ואף המתירים לא התירו אלא בשדה.
+- **EN** — For a profit-making business such as a field, bathhouse, oven or mill, the preceding siman permits a profit share or outright lease at a fixed price. A contract leaving all profit to the Jewish owner is generally prohibited. Those permitting it do so only for a field.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתפירת בגד או עשיית מנעלים לישראל אסור להעסיק נכרי בשכר יומי בשבת אף בבית הנכרי ובחומריו. בקבלנות מותר במטלטלין אם קצץ את המחיר קודם שבת, העבודה בבית הנכרי ואינו אומר שיעשה בשבת. אף שהישראל רוצה שיהיה המוצר מוכן במוצאי שבת, הנכרי מזדרז כדי להשלים ולקבל שכרו.**
+- **EN** — **For sewing clothes or making shoes for a Jew, employing a non-Jew on Shabbat for a daily wage is forbidden even in the worker’s home and with the worker’s materials. For movable goods a fixed-price contract is permitted if arranged before Shabbat, the work takes place at the non-Jew’s home, and no Shabbat work is requested. Even if the Jew wants the item ready immediately afterward, the worker is hurrying to finish and collect the fee.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תלוש שעושה הנכרי בביתו בצנעה מותר בקבלנות גם אם מיעוט יודעים שהוא של ישראל. מלאכת בניין במחובר אסורה כדעת רוב הראשונים אף בקבלנות, שרוב בניינים נעשים בשכירי יום. שדה העומדת לאריסות שונה.**
+- **EN** — **Contracted work on a movable item in the non-Jew’s home is permitted privately even if a few know it belongs to a Jew. Most early authorities forbid building attached to the ground even by contract, since building is ordinarily done by day laborers. A field commonly sharecropped differs.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר החילוק בין צנעה לפרהסיה. ספינה שידוע שהיא של ישראל ועושים אותה במקום מפורסם אסורה אף שהיא תלושה, ובמקום שאינו מפורסם מותרת. אף מלאכת מחובר עשויה להיות מותרת מחוץ לתחום כשאין רואים.**
+- **EN** — **The distinction turns on whether the work is private or public. Building a boat known to belong to a Jew is prohibited in a public place even though it is movable, and permitted out of public view. Even work attached to the ground can be permitted beyond the techum where there are no observers.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קצץ דמים על מלאכה בצנעה, הנכרי עובד לעצמו. במלאכה הידועה, כגון בניין חצר או כותל וקצירת שדה בתוך העיר או תחומה, אינו מניח לעשותה בשבת, שיחשדו שהעסיקו ליום. שדה באריסות מותרת כשהנכרי נוטל חלק בפירות. אפילו למתירים קבלנות בכל מלאכת השדה, המחבר אוסר קצירה לבדה כי רגילים לשכור לה שכירי יום.**
+- **EN** — **A fixed fee lets the non-Jew work for their own benefit privately. Public work such as building a courtyard or wall or reaping a field in town or in its techum may not proceed on Shabbat because observers may assume day labor. A field given out for a share is different when the worker takes produce. Even for those permitting a contract for all field work, the author forbids reaping alone because day laborers are commonly hired for it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א חוששים בבניין לאורחים או לבני ביתו אף כשהוא דר בין נכרים, שמא יסברו שהם שכירי יום. אפילו כשהוא יהודי יחיד בעיר ואין בעלותו מפורסמת, שכנים היודעים עלולים לחשוד. המחבר משאיר צד להקל במקרה אחרון זה.**
+- **EN** — **Rema takes visitors and household members into account even where the Jew lives among non-Jews, since they might assume the builders are hired by the day. Even if the owner is the town’s only Jew and the ownership is not widely known, neighbors who know may suspect it. The author leaves room for leniency in that last case.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בניין חוץ לתחום מותר כשאין עיר אחרת או אפילו יהודי יחיד בתחום מקום המלאכה. בתוך התחום חוששים אף ליחיד, ומחוץ לו מותר גם כשאפשר לראות משם, שלא חילקו. נכרי המביא זבל לשדה מעצמו בלי שכר אין צריך למחות, שאינה מלאכה גמורה. במלאכה גמורה צריך למחות.**
+- **EN** — **Building beyond the town’s techum is permitted if no other town or even a single Jew is within the worksite’s techum. Within it, even a single potential observer matters. Beyond it, the rule permits the work even if it can be seen. If a non-Jew independently brings manure to a field without pay, no protest is needed because it is not a full-fledged labor. Actual labor requires protest.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להתיר בניין בית כנסת או בית מדרש בקבלנות בשבת גם בשעת הדחק. הממונה שוכר בעצמו, ואין לסמוך על העדר חשד ברבים, וגם יש בזה חילול השם. אסור לישראל לשכור ניקוי רחוב בשבת. אם שר העיר שוכרם בציוויו, מותר אף כשמשלמים מחשבון היהודים.**
+- **EN** — **Do not permit synagogue or study hall construction by contract on Shabbat even in pressing need. The official hires on the community’s behalf, and public ownership does not remove suspicion. It also desecrates Hashem’s name. Jews may not commission street cleaning on Shabbat, but if the city officer orders and hires the cleaners it is permitted even when the cost is charged to the Jews.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לעשות בבית הנכרי קורות, דלתות, חלונות או אבנים המיוחדים לבניין ישראל, אף שהם תלושים ונעשו בקבלנות, שמא יקלו גם בבניין. אם הקבלן רשאי לשלבם בבניין אחר, מותר אף אם לבסוף שילבם בזה. הטור והשולחן ערוך אוסרים לשקעם בדיעבד כשנעשו באיסור. האחרונים סומכים בדיעבד בקבלנות על רבינו תם, ולמחבר אם הזהירוהו ולא שמע, אסור גם בדיעבד.**
+- **EN** — **Even in the non-Jew’s home and for a fixed price, one may not prepare beams, doors, windows or stones designated for the Jew’s building, lest this lead to permitting the construction itself. If the contractor can use them elsewhere, it is permitted even if they end up in this building. Tur and Shulchan Aruch forbid using components made in violation. Later authorities rely on Rabbeinu Tam after the fact for contracted work, but the author forbids using it if the owner ignored a ruling to stop.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים שהיתר הירושלמי בעיר אחרת נוגע להכנת קורות ואבנים שאינן מפורסמות כשל ישראל, וכך מפרש המחבר ברמ״א. יש מפרשים שאף הבניין עצמו מותר בעיר אחרת כשאין בעלותו מפורסמת שם, והמחבר מניח את הדין בצריך עיון.**
+- **EN** — **Some read the Yerushalmi’s allowance in another town as permitting preparation of beams and stones that are not publicly identified with the Jew. The author understands Rema accordingly. Others allow construction itself in another town where the ownership is not known. The author leaves that ruling unresolved.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתלוש ידוע כשל ישראל אסורה עבודה בפרהסיה. בכלים חדשים שטרם הגיעו לרשותו, ידיעה שעושים אותם בעדו אינה כשמו עליהם, ובפרסום שאינו כספינה מותר מעיקר הדין. ראוי לבעל נפש להחמיר בפרהסיה, אבל בבית הנכרי בצנעה מותר לכתחילה.**
+- **EN** — **Public work on a movable item known to belong to a Jew is prohibited. For new articles not yet in the Jew’s possession, knowing who ordered them is distinct from identifying them as that person’s property. With less publicity than a boat, the work is technically allowed. A scrupulous person should be stringent in public, while private work in the worker’s home is permitted initially.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנו לישראל בית בשבת באיסור, נכון שלא להיכנס בו. אם התנה שלא לעבוד בשבת והנכרי עבד בניגוד לרצונו כדי למהר לסיים, מותר. בקבלנות האחרונים התירו בדיעבד, בכפוף לסייג שנתבאר.**
+- **EN** — **If a house was built for a Jew in violation of Shabbat, it is proper to avoid using it. If the Jew stipulated no work on Shabbat and the contractor went against that instruction to finish sooner, it is permitted. Later authorities allow contracted construction after the fact subject to the qualification above.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכת שכיר יום אסורה גם בדיעבד. למגן אברהם אפילו התנה שלא יעשה והנכרי עשה מעצמו לטובת ישראל אסור, אף אם מיחה. המחבר מקל בדיעבד כשמיחה, שאין עליו חובה לשלם כדי שיעצור.**
+- **EN** — **A day laborer’s work is prohibited even after the fact. Magen Avraham prohibits it even if the Jew stipulated against the work and protested when the non-Jew did it independently for the Jew. The author permits it after the fact if the Jew protested, since one need not pay the worker to stop.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולטור ושולחן ערוך, השוכר נכרי לשנה או לשנתיים לסוג מלאכה מסוים, כגון כתיבה או אריגה מזדמנת, יכול להניח לו לעשות מתי שירצה בלי חשבון לכל יום, כשאפשר להשלים בחול ואין לישראל תוספת מעבודת שבת. הראב״ד אוסר מחשש שיצטרך גם בחול. אם שכרו לכל צרכיו או לאותה מלאכה בתמידות, אסור אף לרמב״ם.**
+- **EN** — **Rambam, Tur and Shulchan Aruch allow hiring a non-Jew for a year or two for a particular type of occasional work, such as writing or weaving, on their own schedule without a daily reckoning, when weekdays suffice and Shabbat adds no benefit for the Jew. Ra’avad objects because more of the same work might be needed on a weekday. Hiring for every need or for continuous work of one kind is forbidden even for Rambam.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פועלי בית מלאכה שנשכרו לשנה לעבודה מסוימת אינם רשאים לעבוד בו בשבת, שעבודתם רצופה ותוספת שבת מועילה לבעלים. העברת העסק במכירה נידונה להלן. משרתים בבית ישראל אסורים במלאכה לצורכו אף מחוץ לבית. לצורכם מותר אף בבית ישראל לדעת המחבר, והט״ז חושש שם לחשד.**
+- **EN** — **Workshop employees hired for a year for one kind of labor may not work there on Shabbat, since work is continuous and an extra day benefits the owner. Transferring the business by sale is discussed below. Household staff may not work for the Jewish employer even away from the home. The author permits their own work even in that home, while Taz is concerned about appearances there.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקונה זכות גביית מכס ושבת תגרום לו הפסד גדול מכיסו, רשאי למסור את הגבייה לנכרי בקבלנות בסכום לכל מאה דינרים שיגבה. הנכרי מרוויח לפי הגבייה. כאן הותר אף כשהגבייה מיועדת לשבת בפרהסיה, בין שגובים בלי כתיבה ובין שנדרשת כתיבת המכס.**
+- **EN** — **Someone who bought customs collection rights and would incur substantial out-of-pocket loss on Shabbat may contract with a non-Jew to collect, paying a fixed amount per hundred dinars collected. The collector earns according to collections. In this case the work is permitted even though assigned publicly for Shabbat, both for collection without writing and when recording customs is required.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — היתר הפסד מרובה במכס הוא כששילם מכיסו גם בעד שבת. במרחץ או תנור שלו, מה שאינו מרוויח בשבת אינו הפסד מכיסו. כל שכן שאין להתיר בניין או עשיית ספינה משום כך.
+- **EN** — The substantial-loss allowance for customs applies when the holder paid out of pocket for the Shabbat rights as well. Forgone Shabbat profits from one’s own bathhouse or oven do not count as out-of-pocket loss. The allowance all the more so does not justify construction or shipbuilding.
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — זכות המכס שכורה מן הממשלה, ויכול הישראל להעביר לנכרי את כל זכותו לשבת. אין בזה קושי של דבר שלא בא לעולם, כי הוא מקנה את זכות החכירה הקיימת. נכס השייך לישראל בעצם אינו דומה לכך.
+- **EN** — The customs concession is leased from the government, and the Jewish holder can transfer the entire Shabbat right to the non-Jew. The problem of assigning something not yet in existence does not arise because the existing concession right is transferred. Property actually owned by the Jew is different.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יכול להשכיר את המכס לכל השבתות, והנכרי מקבל את כל רווחיהן. במקום הפסד זה אין חוששים למראית עין. למחבר זה שונה מקבלנות בשכר לפי גבייה, שבה נשאר חלק לישראל. כאן הנכרי נוטל את כל זכות העסק בשבתות.**
+- **EN** — **Rema allows transferring the customs concession for all Shabbatot, with all profit on those days going to the non-Jew. In this case of loss, appearances are set aside. For the author this differs from a collection contract paid per quantity, where the Jew retains a share. Here the non-Jew receives the entire right to the Shabbat business.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם זכות מטבע המלך כמכס, ומותרת בקבלנות לפי כמות או במסירת כל רווח השבתות, אף שקול ההכאה מפרסם את המלאכה. בלי הפסד גדול, כלי כסף מותר למסור לאומן בקבלנות רק שיעשה בביתו ובצנעה, אף שקול עבודתו נשמע כשאין יודעים של מי היא.**
+- **EN** — **A royal minting concession follows the customs rule. One may contract by quantity or assign all Shabbat profits even though hammering publicizes the labor. Without substantial loss, silver articles may be contracted to an artisan only for private work in the artisan’s home. Audible work is permitted in that case if ownership is not known.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ישב ישראל אצל העוסק בגביית מכס או במטבע בשבת. למגן אברהם אף כשהשכיר את כל השבתות, מפני החשד. הט״ז מתיר ישיבה לשמירה מגניבה בלי לעיין בעסק, ובשעת הדחק אפשר לסמוך עליו. אין ישראל מקבל מכס בעצמו אף במאכל מותר שלא בא מחוץ לתחום, שהקבלה לשם מכס היא כמשא ומתן.**
+- **EN** — **A Jew should not sit alongside the non-Jew collecting customs or minting on Shabbat. Magen Avraham forbids this even after assigning all Shabbatot because of appearances. Taz permits sitting only to prevent theft without overseeing the work, a view one may rely on in pressing need. A Jew may not receive customs directly, even as permitted food from within the techum, since accepting it as customs is conducting business.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השוכר זכות בישול מלח מן הממשלה רשאי לשלם לנכרים לפי כמות המלח. מותר שיעשו בכלי ישראל ובעציו, שאינו מצווה על שביתת הכלים, ויכין אותם מבעוד יום כדי שלא ייטלו מביתו בשבת. יש אוסרים להשכיר את השבתות בלבד, והמחבר מתיר כבמכס במקום הפסד מרובה.**
+- **EN** — **A government salt-boiling concession may be worked by non-Jews paid by quantity of salt. They may use the Jew’s tools and fuel because the tools need not rest. Set them out before Shabbat so workers will not take them from the house on Shabbat. Some forbid leasing only the Shabbat rights, while the author allows it as with customs where the loss is substantial.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כן בזכויות מן הממשלה או האדון, כשאפשר לשלם בקבלנות לפי תפוקה, כגון חפירה או מדידה. כשאין דרך קבלנות ויש הפסד מרובה, אפשר להחכיר את כל זכות העסק לימי השבתות כהיתר הרמ״א.**
+- **EN** — **The same applies to concessions from governments or landowners where contractors can be paid by output, as by each excavation or measure. Where no such contract is possible and the loss is substantial, the entire business right for Shabbat may be leased under Rema’s allowance.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עסק התלוי בשכירי יום, כגון מבשלה או בית חרושת, או עסק דואר שסוסי ישראל עובדים בו, אינו מותר אלא במכירה גמורה של העסק בקניין המועיל. גם הבהמות צריכות להימכר משום שביתת בהמתו. בהפסד מרובה אין חוששים לפרסום, ובלבד שלא יעשו בבית מגורי ישראל.**
+- **EN** — **A business that requires day laborers, such as a brewery or factory, or a postal concession using the Jew’s horses, can operate only by an actual sale of the business through a valid transfer. The animals must be sold as well because a Jew’s animals must rest. Substantial loss overrides appearances, provided the work is outside the Jew’s residence.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יעשה שטר מכירה אצל רב הקהילה לפי דיני חושן משפט. מכירת הבהמות מועילה לקיימות בלבד, ועל אלו שיקנה אחר כך צריך מכירה חדשה.
+- **EN** — Arrange the sale document with the community rabbi under the applicable financial law. Selling the animals covers only those already owned. Later purchases need a separate sale.
