@@ -21347,3 +21347,45 @@
 
 - **HE** — **אוחזים את הכוס בשעת ברכת המזון. מנהג המחבר להעמידה בתחילת הרחמן, ואחר הרחמן לשוב ולאחוז ולברך הגפן. יש מצריכים אחיזה עד השתייה. אם לא אחז כלל, לגר״ז אינו מעכב בדיעבד, והמחבר משאיר ספק ממשמעות הגמרא שמגביה את הכוס.**
 - **EN** — **Hold the cup during Birkat Hamazon. The author’s custom sets it down at Harachaman and lifts it again afterward for hagafen. Some require holding it until drinking. Shulchan Aruch HaRav accepts the blessing after the fact if it was not held at all. The author leaves a doubt from the Talmud’s emphasis on lifting it.**
+
+# Orach Chaim — סימן 191
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדין הקדום הקלו לפועלים המקבלים שכר לקצר משום ביטול מלאכת בעל הבית. ברכת הזן כתיקונה. בשנייה פותחים בברכת הארץ וכוללים ירושלים: ״נודה לך ה׳ אלקינו על שהנחלת לאבותינו ארץ חמדה טובה ורחבה, וירושלים עירך שתבנה במהרה בימינו, ועל בריתך שחתמת בבשרנו, ועל תורתך שלמדתנו, אנו מודים לך״. חותמים ״על הארץ ועל המזון״.**
+- **EN** — **Under the earlier rule, paid workers abbreviated Birkat Hamazon to avoid loss of the employer’s work time. They said Hazan in full, then began the land blessing, included Jerusalem and its rebuilding, covenant and Torah, and concluded with thanksgiving and al ha’aretz ve’al hamazon.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת הארץ וברכת ירושלים קרובות בעניין. אף שהחיוב מן התורה, צורת הברכות הנפרדות נתקנה והקלו לפועלים.
+- **EN** — The land and Jerusalem blessings are closely related. Even though the duty is biblical, their separation was instituted and could be relaxed for workers.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם בעל הבית מיסב עם הפועלים מברכים כתיקונם, שיודע ומוחל. גם בלעדיו, אם עובדים רק בשביל מזונותיהם או מקבלים כסף למזונות בלבד, אינם מקצרים. הקיצור היה בשכר עבודה נוסף על המזון.**
+- **EN** — **If the employer eats with the workers, they say the complete blessings because the employer knows and consents. Even in the employer’s absence, they use the full text if working only for meals or receiving only money for meals. Abbreviation applied when a wage was paid in addition to food.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנוסח המקוצר אין הטוב והמטיב. אין ממתינים לזימון, ולמחבר אם הוא כבר מזומן מברכים בזימון. לפי גירסת הרמב״ם אין המוציא, והרי״ף, הרא״ש והטור מחייבים, וכן העיקר, שברכות קצרות שאין בהן ביטול מלאכה. כך ברכות אכילה ושתייה לפניהן ולאחריהן.**
+- **EN** — **The shortened form omits Hatov Vehameitiv. The workers do not wait for zimmun, though the author would make zimmun if a group is already available. Rambam’s textual reading omits hamotzi. Rif, Rosh and Tur require it and the author follows them because the brief blessing does not significantly interrupt work. The same applies to brief blessings before and after food and drink.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן המחבר פועלים אומרים ארבע ברכות כתיקונן, ועל דעת כן נשכרים. כשם שבתפילה אין מקצרים, אין שומעים לבעל בית המקפיד אחר כך. למחבר אף תנאי מתחילה לקצר אינו מועיל, שכבר קיבלו את הנוסח השלם לחובה.**
+- **EN** — **In the author’s time workers recite all four blessings in full, on the prevailing terms of employment. As with prayer, a later employer objection does not shorten the text. The author also rejects an advance condition requiring abbreviation because the full text has been accepted as obligatory.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עוסקים במלאכה או בדבר אחר בזמן ברכה או עשיית מצווה. אפילו הרהור בדברי תורה אסור בעת הברכה, שצריכה כוונה.**
+- **EN** — **Do not work or occupy yourself with something else while blessing or performing a mitzvah. Even thinking about another Torah matter during a blessing is forbidden, since the blessing requires attention.**
