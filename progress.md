@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 248
+- **Target:** Orach Chaim, Siman 249
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–247 passed editorial and structural review, totaling 2795 se’ifim.
+- **Review status:** Simanim 1–248 passed editorial and structural review, totaling 2810 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 248 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 249 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -567,3 +567,5 @@ Siman 245 is complete. All 18 se’ifim passed Hebrew source, bilingual, and str
 Siman 246 is complete. All 24 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled equipment negotiations and carrying, animal rest and ownership, Yom Tov and partnership, and enforceable conditions. Next is Orach Chaim 247:1.
 
 Siman 247 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked compensated and free couriers, postal officials, deadlines, travel limits, and sending on Shabbat itself. Next is Orach Chaim 248:1.
+
+Siman 248 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled reasons for travel restrictions, mitzvah journeys, depth and travel limits, danger, and establishing the ship as one’s place of rest. Next is Orach Chaim 249:1.

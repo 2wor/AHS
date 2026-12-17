@@ -26325,3 +26325,115 @@
 
 - **HE** — **לרש״י ״בי דואר״ הוא שלטון העיר שאליו נשלחת האיגרת. בלי נמען קבוע חוששים שהמוליך לא ימצאנו וילך אחריו בשבת. לרמב״ם הוא ממונה קבוע על משלוחים. בדואר ממשלתי קבוע מותר להניח איגרות, חפצים ומעות בערב שבת לפני חשיכה, ואסור בשבת. מברק אסור בשבת משום הוראה לכתוב.**
 - **EN** — **For Rashi, the be do’ar is the town official to whom the letter is addressed. Without a regular recipient, the courier may fail to find them and follow them on Shabbat. Rambam takes it to be a permanent postal official. One may deposit letters, objects or money at a permanent government post before dark on Friday, but not on Shabbat. A telegram on Shabbat is forbidden because it directs writing.**
+
+# Orach Chaim — סימן 248
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתחילים הפלגה של רשות תוך שלושה ימים לשבת. לדבר מצווה מותר, ומצור לצידון הפלגה קצרה מותרת אף בערב שבת. לתוספות האיסור משום שיטה וגזירת חבית של שייטין, ולכן שייך בים ובנהר ואף בתוך התחום ובעומק עשרה. כשהפליג קודם שלושה ימים יש היכר, ולמצווה לא גזרו.**
+- **EN** — **Do not start discretionary sailing within three days of Shabbat. For a mitzvah it is permitted, and the short passage from Tyre to Sidon is permitted even on Friday. Tosafot attribute the rule to the decree against swimming or floating lest one make a flotation device. Thus it applies at sea and in rivers, even within the techum and at ten tefachim of depth. Starting earlier creates a distinction, and the decree was waived for a mitzvah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבינו חננאל החשש הוא יציאה חוץ לתחום בספינה במים שעומקם פחות מעשרה. בספינה גדולה במים העמוקים מעשרה אין תחומין באופן זה. קודם שלושה ימים יציאה מאוחרת נחשבת כאונס, ובדבר מצווה לא גזרו תחומין במים.**
+- **EN** — **For Rabbeinu Chananel the concern is crossing the techum by vessel in water less than ten tefachim deep. A large vessel in water deeper than ten has no such boundary restriction. Starting earlier makes a later boundary crossing unavoidable rather than planned, and for a mitzvah the Sages did not impose the waterborne boundary restriction.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרי״ף ולרמב״ם הטעם ביטול עונג שבת, שיורדי הים סובלים בשלושת הימים הראשונים. לכן הדין בימים אף כשאינם הים הגדול, ולא בנהרות אף גדולים. לדבר מצווה מותר משום שהעוסק במצווה פטור מן המצווה.
+- **EN** — Rif and Rambam ground the rule in Shabbat enjoyment because seafarers often suffer during the first three days. It therefore applies to seas beyond the Great Sea, while even large rivers are excluded. A mitzvah journey is allowed because someone engaged in one mitzvah is exempt from another.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבעל המאור אין מתחילים תוך שלושה ימים מסע בים, במדבר או בכל מקום סכנה שבו צפוי צורך לחלל שבת לפיקוח נפש, שנראה כנכנס לכך בכוונה. נהרות אינם בחזקת סכנת הים לעניין זה.**
+- **EN** — **For Ba’al Hamaor, do not start within three days of Shabbat a sea or desert journey or any other dangerous trip likely to require overriding Shabbat to save life. Starting then looks like deliberately entering that situation. Rivers do not share the sea’s presumed danger for this purpose.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן האיסור בספינה הנוסעת בשביל ישראל בלבד, שמלאכות המוליך נראות כשליחותו. קודם שלושה ימים המוליך עושה על דעת עצמו. בספינה שאינה יוצאת בשבילו מותר, ומזה סמך להפלגה בערב שבת ואף לכניסה בשבת על ידי קניית שביתה כדיניה. גם שיטת רבינו חננאל מסבירה את המנהג במים עמוקים.**
+- **EN** — **For Ramban the restriction applies to a vessel going solely for the Jew because the operator’s labor appears done on the Jew’s behalf. When commissioned earlier, the operator acts independently. A regular vessel not sailing for the Jew is permitted, supporting the custom of boarding on Friday or even on Shabbat if the vessel was established as one’s place of rest as required. Rabbeinu Chananel also accounts for the custom in deep water.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היוצא לדבר מצווה תוך שלושה ימים, לרמב״ם ולשולחן ערוך יתנה עם בעל הספינה לשבות בשבת, ואם לא שבת אין צריך למחות. הטור פוסק כרשב״ג שאין צריך להתנות. המחבר רואה בתנאי ראיה שמדובר בספינה שהושכרה לצורכו.**
+- **EN** — **For Rambam and Shulchan Aruch, a person leaving for a mitzvah within the three days should stipulate that the operator stop on Shabbat, but need not protest if the operator continues. Tur follows Rabban Shimon ben Gamliel in omitting the stipulation. The author sees the condition as evidence that the vessel was engaged for the traveler.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ת נסיעה לסחורה אף להרווחה או לראות חבר נחשבת דבר מצווה, וכל שכן לגבות חוב העומד להיאבד או למניין. הרמ״א אינו מוחה במנהג להפליג או לצאת בשיירה סמוך לשבת לצרכים אלה. טיול בלבד הוא רשות. במעבורת או ספינה קטנה במים רדודים נחלקו, ובאשכנז הקלו בתוך התחום. חוץ לתחום אסור.**
+- **EN** — **For Rabbeinu Tam, travel for trade even beyond subsistence, or to see a friend, counts as a mitzvah purpose, all the more so collecting endangered debts or reaching a minyan. Rema does not oppose the custom to sail or join a caravan close to Shabbat for these purposes. A pleasure outing alone is discretionary. Authorities dispute a ferry or small boat on shallow water, and Ashkenaz was lenient within the techum. Outside it the author forbids.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום ראשון, שני או שלישי מותר להפליג אף במים רדודים ובספינה שבהמות נכרי מושכות בחבלים מן החוף. אינן סמוכות לו ואין חשש שיחתוך זמורה כביושב בקרון. אם יארע אחר כך פיקוח נפש, מותר לחלל שבת אף בעצמו להולכת הספינה, שהתחיל בהיתר.**
+- **EN** — **On Sunday, Monday or Tuesday one may embark even in shallow water or on a boat pulled by non-Jewish animals with ropes from the bank. The animals are distant, so the concern of cutting a switch, as when riding in a wagon, does not apply. If a life-threatening danger later arises, the traveler may do necessary Shabbat labor even personally to operate the boat, since departure was permitted.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפלגה קצרה מותרת בערב שבת כשברוח טובה יספיק להגיע מבעוד יום, אף שאין רוח טובה כעת. אם לאחר כך לא הצליח, התחיל בהיתר. אם גם ברוח טובה אין שהות, אסור. במקום שקיבלו שלא להפליג בערב שבת אף דרך קצרה, אין הבנים משנים גם בדוחק.**
+- **EN** — **A short Friday voyage is permitted if a favorable wind would get the vessel there before Shabbat, even if the wind is not favorable yet. If arrival is delayed, the departure was still permitted. If even good wind would be insufficient, do not embark. Where the community undertook to avoid all Friday sailing, descendants retain the custom even in need.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף איסור עונג שבת בהפלגה בים, ובנהרות מותר, אלא אם ידוע שבין תחתית הספינה לקרקעית פחות מעשרה טפחים ויוצא חוץ לתחום. בתוך התחום מותר, וגם בספק עומק אין חוששים. יש משערים לפי עומק הנהר כולו, והמחבר פוסק כבית יוסף למדוד מתחתית הספינה.**
+- **EN** — **Beit Yosef’s Shabbat enjoyment restriction applies to sea travel. River travel is permitted unless it is known that there is less than ten tefachim below the hull and the boat will cross the techum. Within the techum it is allowed, as is uncertain depth. Some measure from the water surface to the riverbed. The author follows Beit Yosef in measuring clearance below the hull.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אם קרוב שיצטרך לעשות מלאכה בשבת, אסור להיכנס תוך שלושה ימים אף בנהר עמוק. קודם שלושה ימים מותר, ואם נולדה סכנה עושה מה שנצרך לפיקוח נפש. כשידוע בוודאות שיצטרך לחלל שבת אין לצאת אפילו בראשון.**
+- **EN** — **Rema forbids boarding within three days of Shabbat when the Jew will likely need to perform labor, even on a deep river. Earlier departure is permitted, and if danger arises, do whatever is necessary to save life. Where the need to perform prohibited labor on Shabbat is certain, do not depart even on Sunday.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שמותר להפליג בערב שבת, קונה שביתה בספינה ואפשר שתפליג בשבת. לדעה ראשונה יישאר בה מכאן ואילך, ויש מתירים לצאת ולחזור בשבת. יש נוהגים לקדש בה, ללון בבית ולחזור בבוקר, ואין למחות.**
+- **EN** — **Where Friday departure is permitted, establish the boat as the place of rest before Shabbat and it may sail on Shabbat. The first view requires remaining aboard, and others permit leaving and returning on Shabbat. Some make Kiddush aboard, sleep at home and return in the morning. Do not object to this practice.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — קניית שביתה בספינה בין השמשות משווה אותה למקומו ומסלקת מראית יציאה ממקום שביתה ביבשה. הקידוש מפרסם את השביתה ואינו מעכב. לרשב״א, מפני שאין תחום למעלה מעשרה במים, יציאה לעיר קובעת לו שביתה בעיר, ולכן עליו להישאר בספינה. המנהג מקל לחזור. בהגעה לנמל, היתר הירידה תלוי אם נשאר בספינה ובפרטי סימנים ת״ד ות״ה. בספינה עצמה מהלך כולה.
+- **EN** — Being aboard at twilight establishes the boat as one’s place and removes the appearance of departing from a Shabbat base on land. Kiddush publicizes this and is not indispensable. For Rashba, since the techum does not apply above ten tefachim in water, leaving for the town establishes one’s base there. One must therefore remain aboard. Custom permits returning. Disembarking at port depends on having remained aboard and the rules in Simanim 404 and 405. One may walk throughout the boat itself.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיירה למדבר שקרוב שתצריך חילול שבת מפני סכנה, אף באיסור דרבנן, אין יוצאים עמה מיום רביעי. יצא קודם לכן, או לדבר מצווה אף בערב שבת, ומוכרחים ללכת מפני סכנה, מצטרף אליה. גם סכנת ליסטים, חיות או אובדן ציוד ובגד שישאירוהו בסכנה מחייבת פיקוח נפש. עלייה לארץ ישראל מצווה אף כשמתכוון לחזור. יתנה עם ראש השיירה שתשבות.**
+- **EN** — **Do not join a desert caravan from Wednesday if danger will likely require even a rabbinically prohibited act on Shabbat. If one departed earlier, or left for a mitzvah even on Friday, continue with it when required for safety. Robbers, animals, or loss of transport or clothing that would leave one endangered create a life-saving necessity. Visiting the Land of Israel counts as a mitzvah even if one plans to return. Stipulate with the caravan leader that it stop for Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגיע עם השיירה לעיר בשבת, מהלך בכולה. אם הניחוהו בחוץ, יש לו אלפיים אמה לכל רוח כשיצא למצווה או לרשות בזמן המותר. גם מי שטעה וסבר שמותר לצאת ברביעי או חמישי דינו כשוגג.
+- **EN** — If the caravan reached a town on Shabbat, one may walk throughout it. If left outside, one has two thousand amot in each direction after leaving for a mitzvah or leaving permissibly for an ordinary trip. Someone who mistakenly thought Wednesday or Thursday departure was permitted is treated as inadvertent.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — בדיני המצור שבזמן שישראל ישבו על אדמתם, אין מתחילים מצור של רשות בתוך שלושה ימים לשבת, ואם התחילו אין מפסיקים, ״עד רדתה״ אפילו בשבת. הטור מתיר התחלה לדבר מצווה. המחבר מקביל את הטעם לעונג שבת בהפלגה, שתחילת המערכה מטרידה את הדעת.
+- **EN** — In the historical rules for a siege when Israel dwelt in its land, an optional siege was not begun within three days of Shabbat. Once begun it was not interrupted, based on “until it falls,” even on Shabbat. Tur permits beginning for a mitzvah. The author compares the unsettled first days to the loss of Shabbat enjoyment in the first days at sea.
