@@ -25006,3 +25006,26 @@
 
 - **HE** — **לבית יוסף עונה אמן אחר ברכת עצמו בשומר עמו ישראל ולא בהמלך בכבודו. מנהג המחבר שאין עונים אחר ברכת עצמו חוץ מבונה ירושלים בברכת המזון. בחתימת המלך בכבודו עיקר לדעתו לחבר ״תמיד״ ל״ימלוך עלינו״, ויש אומרים למעלה.**
 - **EN** — **Beit Yosef answers Amen to one’s own blessing at Shomer Amo Yisrael and not at Hamelech Bichvodo. The author’s custom is to answer one’s own blessing only at Boneh Yerushalayim in Birkat Hamazon. At the end of Hamelech Bichvodo he connects tamid with the following yimloch aleinu, while some connect it with the preceding words.**
+
+# Orach Chaim — סימן 237
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפני ברכו בערבית נוהגים לומר ״והוא רחום יכפר עוון״, לבקש כפרה לפי שאין בערבית תמיד המכפר כבבוקר ובמנחה. לפי הקבלה הפסוק מכוון גם למשחית, אף וחימה, ובשבת אין אומרים אותו, מפני מנוחת השבת אף לנידונים.**
+- **EN** — **Before Barechu at Maariv, the custom is to say “He is compassionate and atones for sin,” asking forgiveness because no evening sacrifice atones as at Shacharit and Minchah. The kabbalistic explanation also connects the verse with three forms of judgment, and omits it on Shabbat because Shabbat provides relief even to those undergoing judgment.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים קודם ברכו גם ״שיר המעלות הנה ברכו״, לפני ״והוא רחום״ או אחריו, על העומדים בבית ה׳ בלילות. יש מוסיפים ״יומם יצוה ה׳ חסדו״, ״ותשועת צדיקים מה׳״ ושלושת פסוקי ביטחון ״ה׳ צבאות״. כשעשרה אמרו את הפסוקים אומרים חצי קדיש, ואחריו ברכו.**
+- **EN** — **Some also say “A Song of Ascents, behold, bless” before Barechu, either before or after Vehu Rachum, for those who stand in Hashem’s house at night. Some add “By day Hashem commands His kindness,” “The salvation of the righteous is from Hashem,” and the three verses of trust beginning “Hashem of Hosts.” When ten have recited the verses, say half Kaddish followed by Barechu.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חזרת שליח הציבור בערבית. לפי הרמב״ם ערבית היתה רשות, ואף שקיבלוה כחובה לא קיבלו חזרה. אין קדושה בערבית. אחר העמידה השליח אומר קדיש שלם, ואומרים עלינו וקדיש יתום. אין נוהגים נפילת אפיים בערבית.**
+- **EN** — **There is no leader’s repetition at Maariv. For Rambam it was optional, and the later acceptance of the Amidah as obligatory did not extend to a repetition. There is no Kedushah at Maariv. After the Amidah the leader says full Kaddish, followed by Aleinu and Mourner’s Kaddish. The custom is to omit Nefilat Apayim.**
