@@ -7923,6 +7923,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 513,
+      "expected_source_seif_count": 12,
+      "completed_verified_seif_count": 12,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:513",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0513.md",
+      "output_sha256": "aace5d58da50ae76f22a34cd61cabf7f1b0e978bc6626da896c170de58ada317",
+      "source_he_words": 1624,
+      "kitzur_he_words": 942,
+      "he_compression_pct": 58.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "513:6 — Pinned Sefaria export cites Rav Yosef Karo as רבינו הבית יוסף בסעיף ג while referencing Shulchan Aruch OC 513:3; edition attributes explicitly to Rav Yosef Karo in the Shulchan Aruch.",
+        "513:8 — Pinned Sefaria export prints a quotation ellipsis (מיגו דאתקצאי לבין השמשות…) when citing siman 638:5; edition preserves the cross-reference cleanly.",
+        "513:12 — Pinned Sefaria export prints grammatical gender mismatches (והתרנגולת בקליפתה אינו ראויה אף לכלב, מוקצה גמורה); edition preserves the substantive ruling cleanly."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
