@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 256
+- **Target:** Orach Chaim, Siman 257
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–255 passed editorial and structural review, totaling 2914 se’ifim.
+- **Review status:** Simanim 1–256 passed editorial and structural review, totaling 2917 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 256 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 257 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -583,3 +583,5 @@ Siman 253 is complete. All 39 se’ifim passed Hebrew source, bilingual, and str
 Siman 254 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled roasting in open heat and sealed ovens, bread crusts and filled pastry, removal and after-the-fact benefit, pulses and water. Next is Orach Chaim 255:1.
 
 Siman 255 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fire thresholds, use after lighting before dark, and differing texts for fuel arrangements. Next is Orach Chaim 256:1.
+
+Siman 256 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the Friday blasts and their signals, festival transitions, and practices for timely Shabbat acceptance. Next is Orach Chaim 257:1.

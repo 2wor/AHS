@@ -27204,3 +27204,31 @@
 
 - **HE** — **זפת, גפרית, קש וגבבא נדלקים והולכים משאחז בהם אור כל שהוא. בקנים דקים ובגרעיני תמרים, לרי״ף ולרמב״ם די בכל שהוא כשהם מפוזרים. בקנים אגודים או גרעינים בסל צריך שלהבת עולה מאליה. לרא״ש ולטור הדין הפוך. עצים דקים שלא אחז בהם אור אפשר להסיר כשאינם מוקצים.**
 - **EN** — **Pitch, sulfur, straw and stubble keep burning once even a small part catches. For Rif and Rambam, thin reeds and date pits need only begin to catch when scattered. Bundled reeds or pits in a basket require a self-sustaining flame. Rosh and Tur reverse that distinction. One may remove thin wood that has not caught when it is not muktzeh.**
+
+# Orach Chaim — סימן 256
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — כשהיו ישראל על מכונם תקעו בערב שבת שש תקיעות, שתי סדרות תקיעה, תרועה ותקיעה, להכנת השבת. לרמב״ם תקעו פעם אחת גם במוצאי שבת אחר צאת הכוכבים להתיר מלאכה, והרמב״ן והרשב״א חולקים.
+- **EN** — When Israel dwelt in its land, six Friday blasts prepared people for Shabbat, two sets of tekiah, teruah and tekiah. Rambam also gives one blast after the stars appear at Shabbat’s end to announce that labor is permitted. Ramban and Rashba disagree.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקעו ממקום גבוה כדי שישמעו בעיר ובשדות. בראשונה אחר מנחה גדולה פסקו עובדי השדה, והקרובים המתינו לרחוקים להיכנס יחד מפני החשד. בשנייה במנחה קטנה, שעתיים ומחצה לפני הלילה, סגרו חנויות ובעלי מלאכה פסקו. בשלישית סילקו קדרות הלילה, הטמינו למחר והדליקו נרות. אחר זמן צליית דג קטן תקעו תקיעה תרועה תקיעה וקיבלו שבת. התוקע השאיר את השופר במקומו.**
+- **EN** — **The blasts were sounded from a high place to be heard in town and fields. At the first, after Minchah Gedolah, field work stopped and those nearby waited for distant workers to enter together to avoid suspicion. At the second, at Minchah Ketanah two and a half hours before night, shops closed and trades stopped. At the third, people removed the evening pots, insulated the next day’s food and lit lamps. After the time to roast a small fish, three final blasts marked Shabbat’s acceptance. The blower left the shofar there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם כשיום טוב חל בערב שבת היו תוקעים מפני קדושת שבת החמורה. לדעת המחבר השמיטו אז שתי ראשונות, שאין מלאכה ומסחר ביום טוב. אין תקיעה במוצאי שבת לצורך כניסת יום טוב.
+- **EN** — They sounded blasts even when Friday was a festival because of Shabbat’s greater sanctity. The author infers that the first two were omitted then, since work and trade were already forbidden. No blast announces a festival entering at the end of Shabbat.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ראוי להכריז שעה סמוך לשבת שיכינו עצמם, במקום התקיעות. במנהג המחבר שולחים ממונה לסגור את השוק והחנויות. מקדימים קבלת שבת ומעריב בעוד יום ואין מעכבים את הציבור לכבוד מי שטרם בא, שהאיחור עלול להביא לחילול שבת.**
+- **EN** — **Rema commends announcing an hour before Shabbat that people should prepare, in place of the blasts. In the author’s community an official was sent to clear the market and close shops. Begin Kabbalat Shabbat and Maariv while it is still day, without delaying for a late dignitary, because delay may lead to desecrating Shabbat.**
