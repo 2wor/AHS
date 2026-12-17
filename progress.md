@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 154
+- **Target:** Orach Chaim, Siman 155
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–153 passed editorial and structural review, totaling 1690 se’ifim.
+- **Review status:** Simanim 1–154 passed editorial and structural review, totaling 1708 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 154 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 155 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -367,3 +367,5 @@ Siman 151 is complete. All 17 se’ifim passed Hebrew source, bilingual, and str
 Siman 152 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled construction before demolition, alternate prayer space, unsafe buildings, reuse of materials, and permissible alterations. Next is Orach Chaim 153:1.
 
 Siman 153 is complete. All 47 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the hierarchy of sanctity, collection and sale proceeds, village and city rules, permissible changes of use, the conditions for donations and individual ownership, and established rights to mitzvah honors. Next is Orach Chaim 154:1.
+
+Siman 154 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled temporary prayer spaces, direct and indirect sacred use, relative sanctity, genizah, and express and customary conditions on use. Next is Orach Chaim 155:1.

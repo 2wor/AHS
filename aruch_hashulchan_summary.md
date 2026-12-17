@@ -17282,3 +17282,196 @@
 
 - **HE** — **הרגיל בגלילה או במצווה אחרת, שנתנוה לאחר כשנאנס או לא יכול לשלם כהרגלו, חוזר למצוותו כשבידו לשלם כמקודם ורוצה בכך. כך אף אם היה בדרך כמה שנים, ואין משנים אפילו מעם הארץ לתלמיד חכם. אם יכול היה לשלם ובחר להסכים למסירה לאחר, או שיש ראיה שנתייאש, איבד חזקתו.**
 - **EN** — **Someone accustomed to rolling the Torah scroll or performing another mitzvah who lost the role because of circumstances beyond their control or inability to make their usual payment regains it when able and willing to pay as before. This applies even after years away, and the congregation may not replace even an unlearned holder with a scholar. The right is lost if the holder could pay but consented to the transfer, or if there is evidence they relinquished the claim.**
+
+# Orach Chaim — סימן 154
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רחוב שמתפללים בו בתענית ובית או חצר שמתפללים בהם באקראי אינם מתקדשים. בית שכור לתפילה, אף לשנה ויותר, אין לו דיני בית כנסת קבוע מפני שאין גוף הבית קנוי להם, אבל לשעתו קדוש ואין מבזים אותו.**
+- **EN** — **A street used for fast-day prayers or a house or courtyard used for occasional prayer acquires no sanctity. A house rented for prayer, even for a year or longer, has temporary sanctity and must not be treated disrespectfully. The rules of a permanent synagogue do not apply because the renters do not own the building.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דיני הקומה מעל בית כנסת חלים בקבוע. ראוי לשמור בנקיות גם על מקום שמעל בית תפילה שכור ממידת חסידות.
+- **EN** — The rules for a floor above a synagogue apply to a permanent synagogue. As a pious practice, keep the space above rented prayer quarters clean too.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשמישי מצווה, כגון סוכה, לולב, שופר וציצית, נזרקים לאחר מצוותם. תשמישי קדושה, כגון תיבות ספרים, תפילין ומזוזות, תיק ספר תורה, נרתיק תפילין ורצועותיהן, נגנזים.**
+- **EN** — **Mitzvah articles such as a sukkah, lulav, shofar and tzitzit may be discarded after their mitzvah use. Sacred accessories, such as cases for books, tefillin and mezuzot, a Torah scroll case, and tefillin pouches and straps, require genizah.**
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות קשרי היו״ד והדל״ת אינם אותיות גמורות ואין דינם הלכה למשה מסיני. לרש״י הקשרים הלכה למשה מסיני, והמחבר מציע ששם תשמיש קדושה חל על שאר הרצועה או שנאמר לעניין גניזה הנוהגת אף בספר תורה פסול.
+- **EN** — For Tosafot, the yod and dalet knots are not full letters and their form is not a law transmitted to Moses at Sinai. Rashi holds that the knots are such a law. The author suggests the Talmud either classifies the rest of the strap or speaks for purposes of genizah, which applies even to an invalid Torah scroll.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרוכת שפורסים על השולחן ומניחים עליה ספר תורה טעונה גניזה כתשמיש קדושה, כמנהגם בזמן הגמרא. פרוכת שתולים לפני הארון בלבד, כמנהג המחבר, היא תשמיש דתשמיש ודינה כבית הכנסת.**
+- **EN** — **A curtain spread on the table to support the Torah scroll, as in Talmudic practice, requires genizah as a sacred accessory. A curtain hung only in front of the Ark, as in the author’s practice, serves the Ark and has synagogue-level sanctity.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספרים שאכלום תולעים ומטפחות שנתלעו וקרובות לריקבון טעונים גניזה. כסא או שולחן שהספר מונח עליו לפעמים בלא מטפחת הוא תשמיש קדושה. כשמניחים רק על מטפחת, המטפחת תשמיש קדושה והכסא או השולחן בקדושת בית הכנסת בלבד.**
+- **EN** — **Worm-eaten books and worm-eaten cloths nearing decay require genizah. A stand or table that directly supports the Torah scroll at least sometimes is a sacred accessory. When a cloth is always used, the cloth is a sacred accessory and the stand or table has synagogue-level sanctity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבימה, הפרוכת הרגילה וכפורתה, מוטות תלייתה, מדרגות הארון ובניינן והעמוד בקדושת בית הכנסת.
+- **EN** — The bimah, ordinary Ark curtain and valance, their suspension rods, the Ark steps and surrounding structure, and the prayer lectern have synagogue-level sanctity.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שמחזיק את הקדושה עצמה או מונח עליה אף לכבודה בלבד הוא תשמיש קדושה, כגון ארון, מטפחת, מעיל ותפוחי ספר תורה. כיסוי נוסף העשוי רק לשמור על הכיסוי הראשון הוא תשמיש דתשמיש.**
+- **EN** — **An object that directly holds a sacred object or is placed on it even solely for honor is a sacred accessory, such as an Ark, wrapper, mantle or Torah finials. An outer covering solely protecting the first cover is an accessory to an accessory.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יד העשויה רק להראות מקום הקריאה אין בה אף קדושת בית הכנסת, ואין עושים אותה ממוטות הפרוכת. כשנוהגים לתלותה על הספר לנוי, אפשר שהיא תשמיש קדושה וקדושתה גדולה מן המוטות.
+- **EN** — A pointer used only to mark the reading place has no synagogue-level sanctity and may not be fashioned from Ark curtain rods. Where it is hung on the scroll as an ornament, it may be a sacred accessory with higher sanctity than the rods.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארגז העשוי לכבוד התורה הוא ארון קודש. גומחה הבנויה בכותל אבן או עץ לשמירה, ואף לוחות המחוברים בתוכה לכותל, קדושתה כבית הכנסת בלבד. ארגז נפרד שהכניסוהו לגומחה הוא תשמיש קדושה.**
+- **EN** — **A box made to honor the Torah is an Ark. A storage recess built into a stone or wooden wall, including shelves fastened to that wall, has only synagogue-level sanctity. A self-contained box fitted into the recess is a sacred accessory.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הספרים מתקלקלים בארון מותר להוציאם, שאין חלה קדושת תשמיש על מה שלא היה ראוי לכך מתחילתו.
+- **EN** — Books may be removed from a cabinet that damages them because a storage space unfit for sacred use from the start does not acquire sacred-accessory status.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לעזרת בית הכנסת אין קדושת בית הכנסת בתפילה אקראית, ויש לה כשמתפללים שם בקביעות. גם בית תפילת נשים קדוש. חצר, גן, פרדס ואיצטבאות סביב בית הכנסת אינם קדושים אף כשפתוחים אליו, אבל אין משתמשים בהם בביזיון. אין לכבס מטפחות ספר תורה במי רגליים.**
+- **EN** — **A synagogue anteroom acquires synagogue sanctity through regular prayer there, and occasional prayer is insufficient. A women’s prayer room also has sanctity. Surrounding courtyards, gardens, orchards and platforms have no sanctity even with direct access to the synagogue, but must not be put to degrading use. Do not wash Torah scroll cloths in urine.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שורפים תשמישי קדושה שבלו, וכל שכן כתבי קודש, שאיבודם לרמב״ם בלאו. ספר תורה שבלה גונזים בכלי חרס אצל קבר תלמיד חכם, אף שלמד משניות בלבד. כלי חרס מתקיים ימים רבים. למחבר עדיפה גניזה מוצנעת בכבוד בבית או בבית הכנסת, והקבורה כשאין מקום כזה. יש מחייבים קבורה.**
+- **EN** — **Do not burn worn sacred accessories, and all the more so sacred writings, whose destruction Rambam holds is prohibited by a negative commandment. Put a worn Torah scroll in a durable earthenware vessel and inter it by a scholar’s grave, even if the scholar studied only Mishnah. The author prefers protected, dignified storage at home or in a synagogue and allows burial when unavailable. Some require burial.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תפילין, מזוזות ומטפחות שבלו גניזתם גם בתכריכי מת מצווה, היינו עני שאין לו תכריכים. המחבר מציע לעשות מארון ושולחן שבלו ארון קבורה לתלמיד חכם.
+- **EN** — Worn tefillin, mezuzot and Torah cloths may receive genizah through use as shrouds for a deceased person too poor to have shrouds. The author suggests using a worn Ark or reading table to make a scholar’s coffin.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מורידים קדושה, ואף בשווה אין משנים מתשמיש קבוע למזדמן. אין עושים מארון כסא לספר תורה, ולא מכסא שרפרף שמתחתיו. מותר להקטין ארון או כסא לאותו שימוש.**
+- **EN** — **Do not lower sanctity or convert an article for permanent use to occasional use even within the same sanctity. Turning an Ark into a Torah stand or a stand into a footrest below it is forbidden. An Ark or stand may be made smaller for the same use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מפרוכת ששימשה את הספר במישרין עושים פרוכת קטנה או תיק לספר תורה, ולא תיק לחומש. מפרוכת שלנו מותר לעשות תיק לחומש, שלדעת המחבר תשמיש דתשמיש של קדושה חמורה מותר לתשמיש של קלה. אין כורכים נביאים, כתובים או הפטרות במפת ספר תורה, ואין פורסים מפת שולחן הקריאה על העמוד. מפות הפרוסות על הספר מותר לתלות על כתלי בית הכנסת, וכלי כסף שעל הספר מותר להניח על עמודיו. מותר לעשות מפרוכת מפת שולחן הקריאה, ומשלנו אף מפת עמוד, אבל לא חופה.
+- **EN** — A curtain that directly served a scroll may be made into a smaller such curtain or Torah scroll case, but not a Pentateuch case. Today’s Ark curtain may be made into a Pentateuch case. The author suggests that an accessory to an accessory for greater sanctity may directly serve lesser sanctity. Do not wrap Prophets, Writings or haftarot in a Torah scroll cloth, or move a reading-table cloth to the prayer lectern. Cloths laid over the Torah scroll may be hung on synagogue walls, and silver ornaments from the scroll may be placed on synagogue pillars. An Ark curtain may be made into a reading-table cloth. Today’s curtain may even be made into a prayer lectern cloth, but not a wedding canopy.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנאי בארון וכל מה שעושים לספר תורה מתיר אף שימוש חול. בשימושים המקובלים שקשה להיזהר מהם, כגון במטפחות ספרים, שולחן ומעילים, לב בית דין מתנה מתחילה אף שלא פירשו.**
+- **EN** — **A condition on dedicating an Ark or anything made for a Torah scroll can permit even ordinary use. For customary uses that are hard to prevent, such as uses of book wrappers, tables and mantles, the court is presumed to stipulate for them from the start even without an express condition.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשונה מבית הכנסת, שמתקדש מדברי קדושה בתפילה קבועה ולרוב הפוסקים אין תנאי שימוש מועיל בו ביישובו, כלים שלא יוחדו לתשמיש קדושה בלבד אינם מקבלים מלכתחילה אותה קדושה בשלמות.
+- **EN** — Regular prayer with sacred passages sanctifies the synagogue itself, and most authorities do not allow a use condition during its active life. Accessories never designated exclusively for sacred use do not acquire that full status in the first place.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עדיף להתנות בפירוש בשעת עשייה. המחבר דן את המנהג כתנאי משתמע בהנחת ספרי תורה פסולים, יריעות ושאר ספרים בארון, בנר בארון בהושענא רבה, בחופה מפרוכת ובקשירת דגלי הילדים במפות בשמחת תורה, שלולא התנאי אסורים. ארון שנעשה לזמן אינו מתקדש.**
+- **EN** — **Prefer an express condition when making the article. The author treats established custom as an implied condition for keeping invalid scrolls, parchment sheets and other books in the Ark, placing a lamp there on Hoshana Rabbah, using a curtain as a wedding canopy and tying children’s Simchat Torah flags with Torah cloths. These uses require the condition. An Ark made for temporary use does not become sacred.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כריכת ספרים בדפים מכתבי קודש אסורה גמורה, ויש למחות בעושים כן.
+- **EN** — Using leaves of sacred writings to bind books is prohibited. Those who do it should be reproved.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי ר׳ אמי תולה הנחת חפץ חול בארון בתנאי מתחילה אף שלא נודע תנאי מפורש. כלי בית הכנסת כבית הכנסת, ועל כן ההיתר שנהגו לשאול ספסלים, שולחנות ומנורות לבית שמחה נשען על תנאי משתמע.
+- **EN** — In the Yerushalmi, R. Ami attributes the placement of an ordinary object in an Ark to an initial condition, even though no express condition was known. Synagogue furnishings have synagogue status, so the custom of borrowing benches, tables and lamps for a celebration relies on an implied condition.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוחים בנוהגים להניח עטרות ספר תורה בראש הקורא בסיום התורה, לכבוד התורה. בראש חתנים רגילים מוחים כשאין תנאי. תנאי מפורש מועיל, ולמחבר במקום שנהגו כן תולים בתנאי משתמע אף לצורך חול, כדין כלי בית הכנסת לבית שמחה.**
+- **EN** — **Allow the custom of placing Torah crowns on the reader at the Torah’s conclusion, in honor of the Torah. Object to placing them on ordinary bridegrooms where there is no condition. An express condition works, and the author presumes a condition even for ordinary use where an established custom exists, as for synagogue furnishings loaned for a celebration.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מטפחות שהניחו מתנדבי ספר תורה בבית הכנסת מיועדות לכל הספרים. מטפחת שנשארה תחילה בבית בעליה ואחר כך הוקדשה, ושימשה את הספר שנעשתה לו,, יש אוסרים להעבירה לספר אחר ויש מתירים. המנהג להחליף מפות ומעילים בין הספרים, שעל דעת כן הקדישו ולב בית דין מתנה.**
+- **EN** — **Wrappers left in the synagogue by a Torah scroll’s donors are designated for all scrolls. If a wrapper was initially kept at home and later dedicated, and it was used for the scroll for which it was made, the authorities dispute whether it may be moved to another scroll. The custom allows sharing wrappers and mantles, since donors dedicate on that understanding and the court is presumed to stipulate for it.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נרות עבודה זרה שכיבה השמש מותרים להדיוט אחר הביטול, אבל אין מדליקים אותם בבית הכנסת אף שמכרם או נתנם לישראל. כן שעווה או נרות שנתן עובד עבודה זרה או מחלל שבת בפרהסיא, כקרבן שאין מקבלים ממנו. כל דבר עבודה זרה אסור לצורך מצווה.**
+- **EN** — **Idolatrous lamps extinguished by their attendant may be used ordinarily after annulment but may not be lit in a synagogue even after sale or gift to a Jew. Likewise, do not light wax or lamps donated by an idolater or public Shabbat violator, by analogy with an offering that is not accepted from them. An idolatrous article may not serve a mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים להתפלל בבית שעבדו בו אם לא עבדו לבית עצמו, משום שהוא מחובר. העמידו עבודה זרה בבית כנסת קיים, אינה אוסרת אותו אף בעודה שם. שמן שנפל בו עכבר ומאוס פסול להדלקה אף כשיש שישים להתירו להדיוט. יש מתירים כשיש שישים, שאינו מאוס אז.
+- **EN** — Some permit prayer in a building used for idolatrous worship if the building itself was not worshipped because it is attached to the ground. An idol placed in an existing synagogue does not render the building forbidden even while it remains there. Lamp oil made repulsive by a mouse is unfit for synagogue lighting, even with sixty times its volume to permit ordinary use. Some allow it at a ratio of sixty because they no longer consider it repulsive.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין אין קוראים דברי חול לאור נר בית הכנסת ואין מדליקים ממנו נר חול. יש מתירים כשעומדים לכבותו. הרמ״א מביא מנהג להדליק לצורך גדול משום תנאי בית דין, ויש מחשיבים נר לדרך הביתה במוצאי שבת כמצווה.**
+- **EN** — **A synagogue lamp may be used to read sacred material. The baseline rule forbids reading ordinary material by it or kindling an ordinary light from it. Some permit this when the lamp is about to be extinguished. The Rema records the custom of kindling from it for a substantial need, possibly under an implied court condition. Some treat lighting the way home after Shabbat as a mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם אוסר להדליק נר הבדלה מנר שנידר, ומתיר מנרות שקנה הגזבר משום תנאי. הוא אוסר בנרות שלפני המנורה וכל שכן לפני העמוד. המחבר תולה מנהג זמנו להשתמש אף באלו לצורכי חול קלים בדעת הנותנים, ומשבח את הנזהר. לנר הבדלה עצמו אין קדושה.
+- **EN** — The Magen Avraham prohibits kindling a Havdalah lamp from a pledged light but allows it from lights bought by the treasurer under an implied condition. He forbids ordinary use of lights before the menorah and, all the more, before the lectern. The author attributes his contemporaries’ use of even those lights for minor ordinary needs to the donors’ intent, and praises restraint. The Havdalah light itself has no sanctity.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שותפים שהתנו להחזיר ליוצא מן הכרך את חלקו בספר תורה, והוקר הספר, נותנים מה שנתן. לטעם שהתכוונו לסכום קצוב משלמים סכום זה אף אם הוזל. לטעם ספק ומוציא מחברו עליו הראיה, בהוזלה משלמים כשווי עתה.**
+- **EN** — **If partners agreed to pay a departing city resident his share of their Torah scroll and its value rose, pay his original contribution. If the rationale is a presumed fixed amount, that amount also applies when the value falls. If the rationale is uncertainty with the burden on the claimant, pay the current lower value when it falls.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם התנו שהיוצא רשאי לשלם להם ולקחת את הספר, הוא המוחזק, אף אם התרצה לאחר מכן לקבל כסף ולהשאיר אצלם את הספר.
+- **EN** — If the agreement allowed the departing partner to pay the others and take the scroll, he has presumptive possession. This holds even if he later agrees to take payment and leave the scroll with them.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוצא בחצר בית הכנסת זוכה כדין מציאה במקום שרבים מצויים. יש שתלו בכך שאין יד להקדש לקנות בחצר. המחבר מקשה שהקדשות שלנו דינם כהדיוט בחושן משפט, ומביא שרב האי גאון נתן להם דין הקדש לעניין אמירה לגבוה.**
+- **EN** — **A finder in a synagogue courtyard acquires the find under the rule for places frequented by the public. Some explain it by saying that consecrated property cannot acquire through a courtyard. The author questions this because the financial laws treat contemporary dedications as ordinary property. He cites Rav Hai Gaon, who treats them as consecrated property for the effect of a verbal pledge.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תורם לבית הכנסת או למצווה רשאי לכתוב שמו. מצווה של רבים עדיפה, והמעכב אחרים מלהשתתף נענש. יש מחייבים את המציע הנמוך במכירת מצווה לקיים הצעתו אם הגבוה חזר בו. אין המנהג כן, שאין למדים צדקה מהקדש.
+- **EN** — A donor to a synagogue or mitzvah may inscribe their name. Joint participation is preferable, and someone who prevents others from sharing the mitzvah is subject to punishment. Some obligate a lower bidder for a mitzvah honor to honor the bid if the higher bidder withdraws. Custom differs, since the rules of consecrated property do not govern charity.
