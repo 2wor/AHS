@@ -7829,6 +7829,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 510,
+      "expected_source_seif_count": 14,
+      "completed_verified_seif_count": 14,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:510",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0510.md",
+      "output_sha256": "f94fd8bc1287c62e918d73ac72e20f25abd1a131ebcd58ca35531c68586a69b6",
+      "source_he_words": 1924,
+      "kitzur_he_words": 1282,
+      "he_compression_pct": 66.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "510:1 — Pinned Sefaria export prints both מפרכסין and מפרכין within the same se’if; edition preserves both forms clearly.",
+        "510:5 — Pinned Sefaria export refers to Shulchan Aruch OC 510:2 as רבותינו בעלי השולחן ערוך; edition specifies Rav Yosef Karo and Rema in the Shulchan Aruch explicitly.",
+        "510:6 — Pinned Sefaria export prints ירא אלקים; edition normalizes Divine Names strictly to ה׳ / Hashem.",
+        "510:7 — Pinned Sefaria export quotes Rema’s לוזים ובוטנים and shifts to לוזים ושקדים in the author’s exposition; edition preserves both terms cleanly.",
+        "510:11 — Pinned Sefaria export prints Yiddish/German dairy terms (סמעטענ״א, זויע״ר מיל״ך, שוואייצע״ר קע״ז, ההאלענדע״ר קע״ז); edition preserves and glosses all terms."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
