@@ -21722,3 +21722,68 @@
 
 - **HE** — **מי שאכל פחות מכזית אינו מצטרף לזימון, אף לשיטה שמצרפת אוכל ירק לשלושה.**
 - **EN** — **Someone who ate less than an olive’s bulk cannot join zimmun, even under the view that allows a vegetable eater to complete three.**
+
+# Orach Chaim — סימן 197
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש ולטור שלישי שאכל לאחר ששניים סיימו, ולפני ברכת המזון, מים אחרונים או ״הב לן ונברך״, מצטרף. לפי קריאתם, גם שבעים היו אוכלים אילו הביאו מאכל ערב במיוחד.
+- **EN** — For Rosh and Tur, a third who eats after two finish can join them before Birkat Hamazon, final washing or a declaration to bless. On their reading, even full diners would eat if an especially appealing food were brought.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, לסמ״ג ולבה״ג בודקים אם השניים עדיין מסוגלים לאכול דבר חביב. אם אינם יכולים, אין השלישי מצטרף. לרמב״ם די באפשרות לאכול כל שהוא אף ממאכל אחר, ובה״ג משמע שצריך ממאכלי הסעודה.**
+- **EN** — **Rambam, Semag and Behag require assessing whether the two would still eat some appealing food. If unable, a third cannot join. Rambam accepts willingness to eat even a little of a different food. Behag’s wording points to food of the kind eaten at the meal.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף פוסק כרמב״ם: לפני ״הב לן ונברך״, אם השניים יכולים עוד לאכול, מצטרף השלישי וצריכים ליתן לו מאכל לצירוף. אחרי שאמרו, אינו מצטרף במצב זה. המחבר דן במידת חיוב ההזמנה בסימן קצ״ג.**
+- **EN** — **The Beit Yosef follows Rambam. Before declaring readiness to bless, if the two can still eat, a third can join and they should give that person something to eat. After the declaration no joining occurs as things stand. The author discusses the extent of the duty to invite a third in Siman 193.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מים אחרונים מסיימים לעניין צירוף כ״הב לן ונברך״. אמירה זו תלויה בבעל הבית ויש חולקים אם מפסיקה, ובמים אחרונים אין חילוק באדם. אפשר לברך ולאכול מחדש עם השלישי כדי להצטרף. יש רואים בזה מצווה ליטול ולהמוציא, והמחבר דוחה שהיא קרובה לאכילה גסה ואין כן המנהג.**
+- **EN** — **The Rema treats final washing like declaring readiness to bless for joining a third. The declaration depends on the host and its effect is disputed. Final washing applies regardless of who washed. One may establish a new period of eating with the third by blessing and eating again. Some call doing so a mitzvah, but the author rejects making it a duty and considers it close to overeating.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לזימון בשם צריך שבעה שאכלו פת, ועד שלושה מצטרפים בכזית מאכל אחר או ברביעית יין, משקה או ציר, לפני ברכה אחרונה. שישה שאכלו פת וארבעה שלא אכלו פת אין מצטרפים לעשרה, שאין רוב ניכר. המזמן מאוכלי הפת. מים סתם אינם מצרפים לדעת הבית יוסף וכן העיקר. המחבר מכשיר משקה מים מתוקן כגון סעלצר, לימונדה או קוואס.**
+- **EN** — **For zimmun with the Divine Name, seven must eat bread. Up to three may join after an olive’s bulk of other food or a revi’it of wine, another drink or brine, before their after-blessing. Six bread eaters plus four others do not constitute ten because there is no pronounced majority. A bread eater leads. Plain water does not qualify under the Beit Yosef, which is the ruling. The author allows prepared water-based drinks such as seltzer, lemonade or kvass.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המצטרף על ידי מאכל או משקה ממתין לסוף ברכת הזימון ומברך לעצמו ברכה אחרונה, אף אם אכל מזונות. אין ברכת המזון פוטרתו. יש מסתפקים ביין ותמרים המשביעים, וטוב שיכוון שלא לצאת בברכת המברך.**
+- **EN** — **Someone joining through other food or drink waits until zimmun concludes and says their own after-blessing, even for a mezonot food. Birkat Hamazon does not replace it. Some allow an exception for sustaining wine and dates, so it is preferable to intend not to rely on the leader’s blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם רק אוכל כזית פת מצטרף לשלושה. יש מפרשים ברי״ף שגם מזונות מדגן מספיקים, ולרא״ש ולר״י מצטרף אף אוכל ירק. הבית יוסף מעדיף לתת לשלישי פת לכתחילה, ואם כבר נתנו לו מאכל אחר או משקה, מזמנים עמו אף שאינו רוצה פת. גדולי האחרונים מתירים לצרף כך אף לכתחילה.**
+- **EN** — **For Rambam, only someone eating an olive’s bulk of bread can complete three. Some read Rif as allowing mezonot from grain, while Rosh and Rabbeinu Yitzchak allow even vegetables. The Beit Yosef prefers giving the third bread initially. If given other food or a drink, the third joins even if unwilling to eat bread. Leading later authorities allow joining this way from the outset.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהיו מהם שאכלו לשובע, לכתחילה אחד מהם מברך, שחיובו מן התורה לרוב הפוסקים. בדיעבד או כשאינם יודעים לברך, האוכל כזית יכול להוציאם משום ערבות. יש מצריכים מן התורה כזית או כביצה. אין מי שלא אכל כלל יכול לומר בזימון ״שאכלנו משלו״.**
+- **EN** — **When some diners ate to satiety, one of them preferably leads, since most authorities regard that obligation as biblical. After the fact, or when none knows how, one who ate an olive’s bulk may discharge their obligation through mutual responsibility. Some place the biblical threshold at an olive’s or egg’s bulk. Someone who ate nothing cannot say “of whose food we ate” in zimmun.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, אם מקצתם שתו ומקצתם צמאים ולא שתו, עדיף שיברך מי ששתה, שיש אומרים שאין הצמא חייב מן התורה עד שישתה. אם שותה אכל רק כזית ואחר שבע בלא שתייה, השבע קודם לפי רוב הפוסקים. בדיעבד אין החילוקים מעכבים.**
+- **EN** — **For the Rema, if some drank and others remain thirsty without drinking, prefer a leader who drank because some consider the thirsty diner’s obligation only rabbinic. If the drinker ate only an olive’s bulk and another reached satiety without drinking, the latter precedes under most authorities. These preferences do not invalidate the blessing after the fact.**
