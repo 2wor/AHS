@@ -16821,3 +16821,464 @@
 
 - **HE** — בית הכנסת מקדש מעט, ואיסור נתיצה נלמד מדין המקדש. הרמב״ם תולה את איסור הנתיצה במקדש בדרך השחתה. המחבר מעיר שממכות כב ע״א מוכח איסור גם בתלוש.
 - **EN** — A synagogue is a miniature sanctuary, and the Temple’s prohibition against demolition supplies the basis for the rule. Rambam limits the Temple prohibition to destructive acts. The author notes that Makkot 22a indicates a prohibition even with detached objects.
+
+# Orach Chaim — סימן 153
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להפוך בית כנסת לבית מדרש של רבים, אף בכרך, ואסור להפוך בית מדרש לבית כנסת. המגן אברהם מסתפק בבית מדרש של יחיד, והמחבר אוסר כאליה רבה.**
+- **EN** — **A synagogue may be converted into a public study hall even in a major city. A study hall may not be converted into a synagogue. The Magen Avraham is unsure about conversion to a private study hall, which the author prohibits with the Eliyah Rabbah.**
+
+### טעם הדין / Rationale
+
+- **HE** — תורה גדולה מתפילה ומעלין בקודש. לימוד היחיד קל מן העבודה, שהתפילה במקומה. בכרך הכול מסכימים להעלאת קדושת הבניין עצמו, אף שאולי יתנגדו למכירה המוציאה אותו לחולין.
+- **EN** — Torah study ranks above prayer, and sanctity is raised. An individual’s study ranks below the Temple service, which prayer replaces. In a major city, everyone is presumed to favor raising the building’s own sanctity, though people might object to selling it for ordinary use.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בני העיר יכולים בתנאים המבוארים למכור בית כנסת או דבר קדושה להדיוט לשימוש מגורים, ולהעלות את הדמים לקדושה חמורה יותר. בקדושה שווה נחלקו. מתנה מותרת בהנחה שכבר נהנו מן המקבל. המחבר שואל כיצד הקדושה פוקעת, שכן פדיון על הנאה קודמת אינו מסביר מתנה.
+- **EN** — Subject to the conditions explained below, the townspeople can sell a synagogue or sacred article to a private buyer for residential use and use the proceeds for greater sanctity. Using them for equal sanctity is disputed. A gift is allowed on the premise that the recipient already benefited the town. The author asks how the sanctity lapses, since redemption against a past benefit cannot explain a gift.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ן בית הכנסת כתשמיש מצווה, הנוהג בכבוד כל זמן מצוותו וקדושתו פוקעת כשמפסיקים להתפלל בו. חכמים הגבילו את המכירה וחילקו בין אנשי העיר לשבעת טובי העיר. לר״ן זו קדושה מדברי חכמים והם קבעו מתי תפקע.
+- **EN** — For Ramban, a synagogue resembles an article used for a mitzvah. It receives respect during its use, and its sanctity lapses when prayer there ceases. The Sages regulated sales and distinguished the townspeople from the seven town trustees. For Ran, the sanctity is rabbinic, and the Sages determined when it lapses.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע בדעת הרמב״ם שקדושת בית הכנסת אפשר שהיא מן התורה, כלשון מקדש מעט והקדש בירושלמי. בונים מסתמא בתנאי שיוכלו למכור או לתת, כהקדש לזמן, וחכמים קבעו את פרטי המכירה. בבבל אף בכרכים בנו על דעת הגדול שבעיר, כבית הכנסת של רב אשי במתא מחסיא. הרמב״ם הביא את הדין בלי להגביל למקומות אלו, והמחבר מפנה לסעיף טז.
+- **EN** — The author suggests that for Rambam synagogue sanctity may be biblical, as implied by “miniature sanctuary” and the Yerushalmi’s term hekdesh. The customary building condition permits sale or gift as with time-limited consecration, and the Sages set the details. In Babylonia even major cities built subject to the local leading scholar’s authority, as in Rav Ashi’s synagogue in Mata Mechasya. Rambam gives the rule without limiting it to those places, and the author refers to se’if 16.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכרו בני העיר בית כנסת, לוקחים בדמיו ארון קודש שספר התורה מונח בו. שולחן שהספר מונח עליו בלא מפה כדין הארון. כשהספר מונח עליו רק על גבי מפה, וכן הבימה עצמה, קדושתם כבית הכנסת.**
+- **EN** — **If the townspeople sell a synagogue, they may use the proceeds to buy an Ark that houses a Torah scroll. A reading table that directly supports the scroll has the Ark’s status. If it supports the scroll only with a cloth in between, it has the synagogue’s level of sanctity, as does the bimah itself.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעלים מדמי ארון למטפחת או למעיל השווים בקדושתם, מהם לחומשים, לנביאים או לכתובים שנכתבו על קלף בהכשר ספר תורה, ומהם לספר תורה. אין מורידים, אף משיירי הדמים לאחר קניית קדושה חמורה יותר.**
+- **EN** — **Use Ark proceeds for a scroll wrapper or mantle, which are equal in sanctity, their proceeds for Pentateuch, Prophets or Writings written on parchment to Torah scroll standards, and those proceeds for a Torah scroll. Proceeds may not be spent on lower sanctity, including money left after buying something of greater sanctity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חומשים חמורים מנביאים וכתובים. נביאים חמורים מכתובים, ויש משווים. המודפסים קלים מהם ושווים ביניהם, ולמחבר אף הם חמורים מתשמישי קדושה, כי יש בהם קדושה עצמית. ספר תורה שנמצא בו טעות דינו כחומש עד תיקונו, אף כשראוי לתיקון.
+- **EN** — The Pentateuch ranks above Prophets and Writings. Prophets rank above Writings, though some rank them equally. Printed texts have lower, equal sanctity among themselves. The author still ranks them above sacred accessories because the texts have intrinsic sanctity. A Torah scroll found to contain an error has the status of a Pentateuch until repaired, even if repairable.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אין מוכרים ספר תורה לקנות אחר, ובדיעבד קונים אחר שאין קדושה למעלה ממנו. לדעת המחבר, הבית יוסף בשאר קדושות אוסר למכור לכתחילה לקנות כמותן, ונחלקו אם לאחר שמכרו מותר לקנות כמותן או שחייבים להעלות. הב״ח והדרישה משווים לספר תורה ומתירים בדיעבד.**
+- **EN** — **One may not initially sell a Torah scroll to buy another, but after a sale one may buy another scroll because no higher sanctity exists. As the author reads the Beit Yosef, other sacred articles also may not initially be sold to buy an equivalent, while after a sale there is a dispute whether one may buy an equivalent or must buy something higher. The Bach and Derishah treat these like a Torah scroll and permit buying an equivalent after the sale.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, הרמב״ם מתיר לכתחילה למכור בית כנסת או שאר קדושות לקנות כמותן, חוץ מספר תורה שיש גנאי במסחרו. כך נוהגים למכור ספרים לקנות אחרים, ונראה שהעולם תופס כשיטת הרמב״ם.**
+- **EN** — **As the author reads Rambam, a synagogue or other sacred article may be sold from the outset to buy an equivalent. A Torah scroll is excepted because trading in it is undignified. The local custom allows selling books to buy others, and general practice appears to follow Rambam.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעות שגבו לבית כנסת, בית מדרש, ארון, מטפחת או ספר תורה, משנים רק לקדושה חמורה יותר. לאחר שקיימו את מטרת הגבייה מותר לשנות את המותר, שלא כמותר דמי מכירת גוף הקדושה.**
+- **EN** — **Money collected for a synagogue, study hall, Ark, wrapper or Torah scroll may be reassigned only to greater sanctity. Once the collection’s purpose is fulfilled, the surplus may be reassigned. Surplus from selling a sacred object itself remains restricted.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״ך מקשה שהזמנה אינה מחילה קדושה, ואף בניין שטרם התפללו בו מותר לשנות.
+- **EN** — The Ramach asks why the funds are restricted when designation alone confers no sanctity. Even a building may be reassigned before it has been used for prayer.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז תולה את האיסור בנדר ומתיר החלפה בממון אחר לקיום הנדר. הפרי מגדים מניח שהנודרים מתרצים בקדושה חמורה. המחבר דוחה זאת, שהנודר למצווה מסוימת אינו יוצא באחרת אף אם גדולה ממנה, כקרבן ממין אחר.
+- **EN** — The Taz grounds the restriction in a vow and allows using substitute funds to fulfill it. The Pri Megadim presumes donors agree to a higher level of sanctity. The author rejects this explanation because a vow for a specified mitzvah is unfulfilled by a different mitzvah even of greater rank, as with an offering of a different species.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — למגן אברהם אין משנים את ייעוד התרומה בלי דעת הנותנים, אבל נתנו על דעת הציבור, ושבעת טובי העיר במעמד אנשי העיר רשאים לשנות. העלאה בקדושה אינה שינוי. לש״ך מסירה לגבאי היא מעשה, והיתר שינוי בניין קודם תפילה נובע מכוונה שלא תחול הקדושה עד התפילה.
+- **EN** — For the Magen Avraham, a gift’s purpose cannot be changed without the donors’ assent. Since they gave subject to the community’s authority, the seven town trustees may reassign it with the townspeople present. Raising sanctity does not count as a change of purpose. For the Shach, delivery to the collector constitutes an act of dedication. A building can be reassigned before prayer because the dedicators intend its sanctity to begin only with prayer.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התנו בשעת גבייה להשתמש במותר כרצונם, מותר להורידו אף כשקנו תחילה בכל הכסף, מכרו וקנו קדושה במקצת דמי המכירה. תנאי בשעת המכירה בלבד אינו מועיל, שכבר חלה קדושה על כל הדמים בקנייה הראשונה.**
+- **EN** — **If at collection they stipulated that the surplus could be used as they pleased, they may spend it on lesser sanctity even after spending the whole fund, selling the purchase and using part of the proceeds for sanctity. A condition first made at sale is ineffective because the initial purchase has already made all proceeds sacred.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להשתמש במותר הגבייה אף לצורכי ציבור של רשות, כדעת המגן אברהם ואליה רבה. הט״ז מתיר רק לקדושה קלה.**
+- **EN** — **Collection surplus may be used even for ordinary communal needs, following the Magen Avraham and Eliyah Rabbah. The Taz allows only a use of lesser sanctity.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצים ואבנים שנקנו ממעות שכבר נמסרו לגבאי מקבלים דין המעות אף לפני שנמסרו לו. עצים ואבנים שנתרמו, משבאו לגבאי משנים רק לקדושה חמורה, בכפוף לסמכות שבעת טובי העיר. לפני כן מותר ללוותם ולהחליפם, אבל אין לבטל את הנדבה שהיא כנדר.**
+- **EN** — **Wood and stone bought with funds already delivered to the collector take on the status of the funds even before delivery. Donated wood and stone may be reassigned only to greater sanctity once delivered, subject to the authority of the seven town trustees. Before delivery they may be borrowed and replaced, but the donation is binding as a vow.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוכרים דברי קדושה, אף ספר תורה, ללימוד תורה ולהספקת תלמידים, וכן להשאת יתומים ויתומות. יש מגבילים ליתומים מפני מצוות פרייה ורבייה. המחבר פוסק שיתומה קודמת ליתום, שכולם מצווים על יישוב העולם ובושתה גדולה יותר.**
+- **EN** — **Sacred objects, even a Torah scroll, may be sold to fund Torah study and support students, or to marry off orphans of either sex. Some allow sale only for male orphans because they have the commandment to procreate. The author gives a female orphan priority because settling the world is incumbent on all and her distress from remaining unmarried is greater.**
+
+### טעם הדין / Rationale
+
+- **HE** — תכלית הספרים שילמדו בהם, ומעלת הלומד גדולה.
+- **EN** — The books exist for study, and the person who studies has greater standing.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוכרים בית כנסת של כפר. של כרך שבאים אליו מן החוץ אין בני העיר יכולים למכור, לפי שלכל ישראל חלק בו.**
+- **EN** — **A village synagogue may be sold. The residents cannot sell a major-city synagogue that draws outsiders because all Israel has a share in it.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי ביאור המחבר ברמב״ם, אנשי הכפר בונים מן הסתם בתנאי שיוכלו למכור, כי ייתכן שיצטרכו לכך. בכרך אין תנאי המקומיים מועיל על חלק הרבים, שאינם מתנים לצורכי העיר. המחבר מתקשה בטעם החילוק לשיטות הרמב״ן והר״ן.
+- **EN** — On the author’s reading of Rambam, village residents are presumed to build subject to a right of sale because they may need it. City residents cannot impose such a condition on the public’s share, since outsiders do not stipulate for local needs. The author finds the distinction hard to explain under Ramban and Ran.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית כנסת של כפר נמכר אפילו נבנה מנדבות חוץ, שנתנו על דעת בני המקום. של כלל הכרך אינו נמכר אף שנבנה מכספי העיר, שעשוי גם לבאים מבחוץ. אבל בית כנסת בכרך שיחידים, בעלי אומנות או מיעוט הציבור ייחדו לעצמם נמכר כשל כפר.**
+- **EN** — **A village synagogue may be sold even if built with outside donations, which were given subject to the residents’ authority. A major-city synagogue serving the whole city may not be sold even if locally funded, since it is also for visitors. A major-city synagogue reserved for private individuals, members of a trade or a smaller group may be sold like a village synagogue.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכרו שבעת טובי העיר בהסכמת בני העיר, דמי המכירה יוצאים לחולין ומותר להוציאם לכל צורך. מכרו בני העיר בלי דעת טובי העיר, או טובי העיר בלי הסכמת בני העיר, אין מוציאים את הדמים אלא לקדושה חמורה.**
+- **EN** — **If the seven town trustees sell with the townspeople’s consent, the proceeds lose their sanctity and may be spent for any purpose. If the townspeople sell without the trustees, or the trustees sell without the townspeople’s consent, the money may be spent only on greater sanctity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכירה מפורסמת שאין מוחים בה נחשבת כמעמד אנשי העיר. אם מקצתם מוחים, אין הדמים יוצאים לחולין. אם בני העיר הסמיכו בשעת המכירה יחיד לעשות בדמים כרצונו, רשאי להוציאם לחולין.
+- **EN** — A publicized sale without objection counts as having the townspeople present. If some object, the proceeds retain their sanctity. If at sale the townspeople authorize one person to use the proceeds as he wishes, he may spend them for ordinary purposes.
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ן ולר״ן כך תיקנו חכמים. למחבר בדעת הרמב״ם כך היה תנאי ההקדשה מתחילתה.
+- **EN** — For Ramban and Ran, this is what the Sages ordained. On the author’s reading of Rambam, the dedication was subject to this condition from the outset.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף בכרך, אם הציבור תלה מתחילה את כל הבניין בדעת יחיד שיבנה על דעתו ויתעסק בהוצאות, רשאי היחיד בהסכמת הציבור למכור ולהוציא את הדמים לחולין. כך בשאר דברי קדושה.**
+- **EN** — **Even in a major city, if the community initially entrusts the entire construction to one person to direct the work and handle its costs, that person may sell with the community’s consent and spend the proceeds for ordinary purposes. The same applies to the other sacred articles.**
+
+### טעם הדין / Rationale
+
+- **HE** — תליית הבניין בו כמסירת רשות אף בלא תנאי מפורש. כשם שנתמנה בהסכמת הציבור, צריך הסכמתו במעשה הסופי.
+- **EN** — Entrusting the building to him delegates authority even without an express stipulation. Community consent is required for the final act just as it was for his original appointment.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגן אברהם מגביל להיכן שבנו מכספם, משום שמא תורמי החוץ אינם מסכימים. למחבר אם הודיעו בגבייה שהבניין תלוי בפלוני, אף תורמי החוץ נתנו על דעת כן. בלי הודעה אין למכור אפילו בא מקצת הכסף מבחוץ.**
+- **EN** — **The Magen Avraham limits the arrangement to local funding, since outside donors might disagree. The author permits it if the appeal stated that the building was entrusted to the named person, so outsiders donated on those terms. Without disclosure, sale is prohibited even if only part of the funding came from outside.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חילוק כפר וכרך והיתר הדמים במכירת שבעת טובי העיר בהסכמת העיר חלים גם על שאר הקדושות, כלי בית הכנסת, ספסלים ויריעות. יריעות שעל הארון כארון. בית הכנסת ותשמישי מצווה נמכרים אף לשימוש חול. ארון, פרוכת ושאר תשמישי קדושה נשארים בקדושתם ונמכרים לשימוש קודש בלבד, כספר תורה.**
+- **EN** — **The village and major-city distinction and the trustees’ power to release proceeds with town consent also apply to sacred articles, synagogue equipment, benches and hangings. Coverings over the Ark have the Ark’s status. A synagogue or an article used for a mitzvah may be sold for ordinary use. An Ark curtain, an Ark and other sacred accessories retain their sanctity and may be sold only for sacred use, like a Torah scroll.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למכור בית כנסת בכפר כשיש אחר להתפלל בו, ולמחבר אף אם האחר לא נבנה עכשיו. כשאין אחר אין מוכרים אף לקדושה חמורה, אבל מותר למכור כדי לקנות בית כנסת אחר במקום שאין חשש פשיעה. בכרך אין היתר מכירה זה.**
+- **EN** — **A village may sell a synagogue when another is available for prayer, even if the other one was not newly built, according to the author. With no other synagogue, they may not sell even to acquire something of greater sanctity. They may sell to buy another synagogue where there is no risk of failing to follow through. A major city has no such allowance to sell.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר חולק על השוואת המגן אברהם לסתירה. חז״ל התירו מכירה נצרכת, ובסתירה לשם בנייה חוששים שלא יבנו.
+- **EN** — The author disputes the Magen Avraham’s comparison to demolition. The Sages allowed sale when needed, whereas demolition for rebuilding raises the concern that construction will never take place.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית כנסת של כרך אינו נמכר אף לאחר בניין אחר. איסור סתירה שבסימן קנ״ב שווה בכפר ובכרך כשבונים אחר במקומו. למגן אברהם הקרקע, העצים והאבנים עומדים בקדושתם ואין להשתמש בהם או למוכרם. למשאת בנימין ואליה רבה מותר, ויש להחמיר.**
+- **EN** — **A major-city synagogue cannot be sold even after another is built. The demolition rules of Siman 152 apply alike to villages and major cities when replacing a synagogue on its site. For the Magen Avraham, the land, wood and stones retain their sanctity and may not be used or sold. Masat Binyamin and Eliyah Rabbah permit this, but one should be stringent.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרחוקים מתרצים בבניין חלופי, ואפשר שיתנגדו להפקעת קדושת החומרים והקרקע.
+- **EN** — The presumed assent of people from elsewhere extends to a replacement building, while some may object to ending the sanctity of the materials and land.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כרך הוא מקום שמתקבצים בו בקביעות למסחר או לצורך אחר, כגון עיר מחוז. עוברים ושבים בלבד אינם קובעים דין כרך. כשברור שלא בנו על דעת הכול דינו ככפר, ולפי זה מעטים בתי הכנסת שבזמן המחבר כדין כרך.**
+- **EN** — **A major city here has regular gatherings for trade or another purpose, as a district center does. Passing traffic alone does not establish major-city status. A synagogue clearly built without intending to serve everyone may be sold as a village synagogue. By this definition few synagogues in the author’s time have major-city status.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יחיד שמסר בית כנסת לציבור אינו בעל דעה במכירתו. שייר זכות, צריך הסכמת הציבור והסכמתו או הסכמת יורשיו. אם מסר כל כוחו לציבור קודם מותו, אין צריכים ליורשים.
+- **EN** — A person who gives a synagogue to the community has no say in its sale. If he reserves a right, sale needs both community consent and his consent or, after his death, his heirs’ consent. The heirs’ consent is unnecessary if he transferred all his rights to the community before death.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר קדושה שמותר לשנותו נמכר בלא הכרזה אף בקרקע, ולדעה ראשונה אין בו אונאה אף במטלטלים. דבר שאסור לשנותו צריך הכרזה, ולדעה זו יש אונאה במטלטלים ולא בקרקע.**
+- **EN** — **Sacred property that may be reassigned can be sold without public notice, even if it is land. Under the first view, even movable property in this category is exempt from price-discrepancy rules. Property that cannot be reassigned requires public notice. Under this view, movable property in that category is subject to price-discrepancy rules, and land is exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שיש אונאה במטלטלים אף כשמותר לשנותם, אלא אם ידעו מראש את פער המחיר. בדבר שאסור לשנותו דינם כשליחים ומכר בטעות כלשהי בטל אף בקרקע.
+- **EN** — Some apply the rules to movable property even when it may be reassigned, unless the price discrepancy was known in advance. When reassignment is forbidden, the sellers are treated as agents, and any pricing error invalidates the sale, even for land.
+
+### טעם הדין / Rationale
+
+- **HE** — הכרזה נועדה למנוע הפסד או שייכת בגבייה לאחרים. כשיכולים גם לתת במתנה, ההכרזה מיותרת והם כמוכר כליו שלו.
+- **EN** — Public notice protects against loss or applies to selling property to collect for others. If the owners could give it away, they need no notice and are treated like an owner selling their own personal articles.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזמנה בפה לבדה אינה מקדשת. בית שנבנה או יועד לתפילה מתקדש כשמתפללים בו, אף יחידים או אורחים שהתפללו שם לפי שעה. הקדשה לזמן חלה כפי תנאה. מעות התרומה ששימשו לבניין מוגבלות כדלעיל, ויחיד שבנה בנדבה משלו, על קרקע שלו או של אחרים, אינו חוזר בו אף קודם תפילה, מפני הנדר.**
+- **EN** — **Verbal designation alone does not confer sanctity. A building erected or designated for prayer becomes sacred once used for prayer, even by individuals or short-term guests. A temporary dedication follows its terms. Donated construction funds remain subject to the above limits. A person who funds the building as a donation on their own or someone else’s land cannot retract even before prayer takes place, because the pledge is binding as a vow.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית כנסת של כפר אפשר למכור לצמיתות. הקונה רשאי להשתמש בו לכל דבר חוץ ממרחץ, בורסקי, בית טבילה ובית הכיסא. מכרו שבעת טובי העיר במעמד העיר, אף ארבעה אלו מותרים והדמים לחולין.**
+- **EN** — **A village synagogue may be sold in perpetuity. Its buyer may use it for anything except a bathhouse, tannery, immersion facility or toilet. If the seven town trustees sell with the townspeople present, even these four uses are allowed and the proceeds become ordinary funds.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כוח הפקעת קדושת הדמים חל גם במכירת ספר תורה וספרים, אף שהם עצמם נשארים בקדושתם.
+- **EN** — This authority to release sale proceeds applies even to a Torah scroll or sacred books, which themselves remain sacred.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולטור יחיד מוכר אף ספר תורה שלו ומשתמש בדמיו כרצונו אם לא הקדישו לקריאה ברבים. כך בבית כנסת או בית מדרש שבנה לעצמו, אחר שכבר התפלל או למד וקיים נדרו. יש אוסרים בספר תורה חוץ מלימוד תורה או נשיאת אישה. נראה שהבית יוסף פוסק כמקילים, וכן המנהג.**
+- **EN** — **For the Rosh and Tur, an individual may sell even a personal Torah scroll and spend the proceeds freely if it was not dedicated to public reading. The same applies to a privately built synagogue or study hall after the owner prays or studies there and fulfills the pledge. Some prohibit selling a Torah scroll except to fund Torah study or marriage. The Beit Yosef appears to follow the lenient view, as does custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסופק בייחוס האיסור לרמב״ם ומציע שאף הוא אוסר בספר התורה שאדם חייב לכתוב, ומודה בספר נוסף כל עוד לא נמסר לרבים.
+- **EN** — The author questions attributing the prohibition to Rambam and suggests that Rambam too may prohibit sale of the scroll a person is obligated to write and allow sale of an additional scroll if it was never given to the public.
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם מקשה מהספק אם ספר תורה נכלל במתנת ״נכסיי״ מאחר שאסור למוכרו, ומעמיד בספר שניתן לקריאת הרבים בלא מסירה גמורה. המחבר מעמיד בספר היחיד שחייב לכתוב, ומסביר שהמנהג להקל נשען על הרא״ש, שלזמננו מצוות הכתיבה בספרי לימוד.
+- **EN** — The Magen Avraham cites the doubt whether a Torah scroll is included in a gift of “my property” because its sale is forbidden. He takes the case to involve a scroll made available for communal reading without an outright transfer. The author applies the doubt to the one scroll a person is obligated to write. He explains that the lenient custom relies on the Rosh, who applies the modern writing obligation to books for study.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המוכר אינו רואה סימן ברכה בדמים. מצד ביזיון מכירת ספר תורה כחפץ בעלמא ביורה דעה, האיסור שייך אף כשיש לו כמה ספרי תורה.
+- **EN** — The seller sees no sign of blessing from the money. The separate Yoreh De’ah rule against the indignity of trading a Torah scroll like ordinary property applies even to someone who owns several scrolls.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבעת טובי העיר במעמד בני העיר רשאים לתת בית כנסת של כפר במתנה למי שהועיל להם בענייני בית הכנסת, והמקבל רשאי להשתמש בו כקונה. בכרך אסור, וכן אסור לתת לעיר רחוקה שוודאי לא נהנו ממנה. עצים ולבנים מבית כנסת שנסתר בהיתר דינם לעניין מכר ומתנה כבית הכנסת.**
+- **EN** — **The seven town trustees with the townspeople present may give a village synagogue to someone who previously helped the synagogue, and the recipient may use it on the same terms as a buyer. This gift is prohibited in a major city, and a gift to a distant town that certainly gave no benefit is also prohibited. Wood and bricks from a synagogue lawfully demolished follow the synagogue’s rules for sale and gift.**
+
+### טעם הדין / Rationale
+
+- **HE** — ההנאה הקודמת עושה את המתנה כמכר.
+- **EN** — The prior benefit makes the gift equivalent to a sale.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להחליף בית כנסת או עצים ואבנים בחלופה שתתפוס את קדושתם. אסור להשאיל, להשכיר או למשכן לשימוש חול אף בשבעת טובי העיר במעמד העיר.**
+- **EN** — **A synagogue or its wood and stones may be exchanged for a substitute that takes on their sanctity. Lending, renting or pledging them for ordinary use is forbidden even by the seven town trustees with the townspeople present.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשאלה, שכירות ומשכון גוף הדבר נשאר קדוש ואחר אינו יכול לתפוס את קדושתו. במכר הדמים נתפסים תחילה, ואז טובי העיר במעמד העיר יכולים להוציאם לחולין. במתנה ההנאה הקודמת כחליפין.
+- **EN** — With a loan, rental or pledge, the original remains sacred and nothing can replace it in sanctity. Sale proceeds first take on the sanctity and the trustees can then release them with the townspeople present. For a gift, the prior benefit counts as an exchange.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למכור בית כנסת אף בכרך אם נשאר בקדושתו, ואין צריך להחיל קדושה על התמורה. התוספות אוסרים מרבים ליחיד מפני ירידת כבודו, ורוב הפוסקים והרמ״א מתירים. כך מותר להשאיל, להשכיר או למשכן בית כנסת, בית מדרש ושאר תשמישי קודש לשימושם הקדוש, ואף להשאיל ספר תורה לקריאה מרבים ליחיד.**
+- **EN** — **A synagogue may be sold even in a major city if it retains its sanctity; the payment need not take on sanctity. Tosafot bar a transfer from the public to an individual because it lowers the synagogue’s dignity. Most authorities and the Rema permit it. Likewise, synagogues, study halls and sacred accessories may be lent, rented or pledged for sacred use, and the community may even lend a Torah scroll to an individual for reading.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יחיד שמסר דבר קדושה לציבור הרי הוא של ציבור. אם לא מסרו, או שנהגו שהציבור משתמש עד שייטול וימכור, הולכים אחר המנהג.
+- **EN** — A sacred item given to the community becomes communal property. If it was not given outright or the custom is for communal use only until the owner reclaims or sells it, follow the custom.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למשאת בנימין, כשבנו בית כנסת חדש וסתרו את הישן על פי שבעת טובי העיר במעמד העיר, הקדושה חלה על החדש ומשתמשים בישן כרצונם. בלי חלופה אין טובי העיר מפקיעים את קדושת הישן, אף שמנורה אפשר לשנות לדבר הרשות.**
+- **EN** — **For Masat Binyamin, if a new synagogue was built and the old one demolished by the seven town trustees with the townspeople present, sanctity passes to the new synagogue and the old property can be used freely. Without a substitute the trustees cannot release the synagogue’s sanctity, although they can reassign a lamp to ordinary use.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש התיר בתשובה להשכיר לדירות עליות שיועדו לבית מדרש לאחר שעבר הלימוד לבית הכנסת. המחבר דוחה את ההסבר שהייתה חלופה שנבנתה תחתיהן, ומתקשה ליישב את ההיתר עם איסור שכירות כשהקדושה אינה נתפסת בדבר אחר. למעשה אוסר ואינו למד מן התשובה.
+- **EN** — The Rosh permitted renting upper rooms designated for study as apartments after Torah study moved to the synagogue. The author rejects the reading that a replacement was built, and finds it difficult to reconcile the responsum with the prohibition on rental when sanctity cannot pass to something else. In practice he rules stringently and declines to rely on the responsum.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהקהל התנה עמו שרק הוא וזרעו רשאים לבנות בית כנסת, אינו מוכר זכות זו לאחר. הט״ז ואליה רבה מחלקים בין זכות כבוד לזכות שנקנתה, והט״ז דורש קונה הגון כמוהו. המחבר דורש רשות הקהל אף בזכות שקנה, שמא ימכור למי שאינו הגון.**
+- **EN** — **A person given the exclusive right, for himself and his descendants, to build a synagogue may not sell that right to someone else. The Taz and Eliyah Rabbah distinguish a right granted as an honor from one acquired by purchase, and the Taz requires a buyer as suitable as the seller. The author requires communal permission even for a purchased right, since the proposed buyer might be unsuitable.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מוציאים מעות שנגבו לבניין למצווה שנזדמנה. המחבר מפרש שבמצווה אחרת לווים ומחזירים, או שמשנים בהסכמת שבעת טובי העיר במעמד העיר. לפדיון שבויים משנים בהסכמתם אף אם כבר קנו אבנים וקורות ואף הכינו אותן לבניין.**
+- **EN** — **Rambam allows using collected synagogue building funds for a mitzvah that arises. The author reads this for an ordinary mitzvah as borrowing and repaying the funds, or reassigning them with the seven town trustees and the townspeople in agreement. For redeeming captives, their consent allows reassignment even after buying stones and beams and preparing them for construction.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משבנו אין מוכרים את הבניין לפדיון אלא גובים מהציבור, אף שטרם התפללו בו ולמחבר אף כשלא נגמר. זהו מפני שאין דרך למכור את דירתו, ולא איסור מכירה לפדיון מצד הקדושה.
+- **EN** — Once they have built the synagogue, they collect ransom from the community instead of selling the building, even before prayer there and, for the author, even if building is unfinished. This reflects the ordinary reluctance to sell one’s dwelling. The building’s sanctity does not itself forbid a sale for ransom.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקדיש קרקע לבית כנסת והשלטון מנע את הבנייה, אין הנודר חוזר בו אם לא התנה שיוכלו לבנות מיד. תורם חוץ נתן על דעת בני העיר, ומותר להם להעלות לבית תלמוד תורה. אם התורם מקומי ומוחה, אין משנים אף לקדושה חמורה, אלא כשיש חבר עיר שעל דעתו נתן.**
+- **EN** — **If a donor dedicates land for a synagogue and the authorities prevent construction, the donor cannot withdraw unless the gift was conditioned on immediate permission to build. An outside donor gives subject to the townspeople’s authority, so they may upgrade the dedication to a Torah study building. A local donor’s objection bars even an upgrade unless there is a recognized city authority on whose judgment the gift depended.**
+
+### טעם הדין / Rationale
+
+- **HE** — ייתכן שיניחו לבנות לאחר זמן. תורם מקומי שומר בדרך כלל על זכותו במחאתו, ואילו לחבר העיר תולים שמסר דעתו.
+- **EN** — Permission to build may come later. A local donor is normally presumed to retain a say through objection, but to defer to the recognized city authority where one exists.
+
+## סעיף 37 / Se’if 37
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א משווה שבעה טובי העיר לחבר עיר. המחבר מקשה שהטובים צריכים הסכמת אנשי העיר והנותן מוחה. אליה רבה חולק על הרמ״א. המגן אברהם מקשה שבהלכות צדקה משנים תרומה מבית כנסת לבית מדרש אף כשהבעלים מעכבים. המחבר מתקשה בהעמדה שם בתורם חוץ.
+- **EN** — The Rema equates the seven town trustees with a recognized city authority. The author raises the question that the trustees require town consent and the donor objects. Eliyah Rabbah disagrees with the Rema. The Magen Avraham asks why the charity laws allow upgrading a synagogue gift to a study hall over the donor’s objection. The author finds it difficult to read that rule as limited to an outside donor.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להעלות בקדושה אין צריך שבעה טובי העיר בדרך כלל. להוריד לקדושה קלה או לחול צריך אותם. בתרומת קבע של כסף או קרקע, אף מקומי שמוחה נדחה מפני חבר עיר או שבעת טובי העיר בהסכמת רוב העיר, כל שלא שייר זכות זו בפירוש בשעת ההקדש. טענה מאוחרת שכך התכוון אינה נאמנת.**
+- **EN** — **Raising sanctity ordinarily needs no trustees. Lowering it or moving to ordinary use requires them. For a lasting gift of funds or land, even a local donor’s objection yields to the recognized city authority or to the seven town trustees with majority consent, unless the donor expressly reserved this right at dedication. A later claim that the donor intended a reservation is insufficient.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב את הדין ביורה דעה במעשה על פי שבעת טובי העיר, ומזכיר גם אפשרות שהתורם אינו מבני בית הכנסת שלו תרם.
+- **EN** — The author reconciles the Yoreh De’ah rule by reading it as a decision by the seven town trustees. He also mentions a case where the donor does not belong to the synagogue receiving the gift.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין טובי עיר אחת אינם יכולים למכור בית כנסת של כרך שחלק אחרים בו. יש מן הגדולים שהתירו בזמן הזה לטובי העיר למכור אפילו בכרך כשבנוהו משלהם. מהר״ם מלובלין התיר למכור קרקע בכרך אף במימון מבחוץ כשאנסים מונעים בנייה בה, שוודאי נוח הדבר לכול. דנים לפי הזמן והנסיבות, ובתי כנסיות שדינם ככרך נתמעטו כמבואר בסעיף כד.**
+- **EN** — **Ordinarily one town’s trustees cannot sell a major-city synagogue in which others have a share. Some authorities now allow the trustees to sell even such a synagogue if locally funded. Maharam of Lublin authorized sale of land in a major city even with outside funding when coercion made construction there impossible, presuming everyone would agree. Apply the ruling in light of the circumstances and time. Few synagogues now have major-city status, as in se’if 24.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שמעיקר דיני שותפים יכול שותף לאסור חלקו על חברו, תקנת הקדמונים מבטלת איסור של אדם על חלקו בבית הכנסת או בספרים, מכוח הפקר בית דין ולמניעת מחלוקת. בכיס צדקה ובמעות מעשר אין אדם אוסר על אחר מעיקר הדין, שכבר אינם שלו.**
+- **EN** — **Ordinary partnership law allows a partner to bar another from using their share. The early authorities used the court’s power over property to nullify such a prohibition on one’s share of the synagogue or books and prevent disputes. A person has no underlying authority to bar another from a charity fund or tithe money because the funds are no longer theirs.**
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השאיל ביתו לתפילה לזמן, אין המשאיל אוסר על הכול או על מקצתם בתוך הזמן, שהבית ברשות השואל לעניין זה. השאיל סתם או עבר הזמן, יכול לאסור על הכול, אבל כל עוד מתרצה לרוב אינו אוסר על יחידים. אם שייר מתחילה זכות למחות כרצונו, או רק הניח להם להיכנס בלי השאלה מפורשת, יכול למחות כרצונו.**
+- **EN** — **If someone lends a home for prayer for a fixed term, the lender cannot bar any or all worshippers during that term because the house is treated as the borrower’s for this purpose. With an indefinite loan or after the term ends, the lender may bar everyone, but cannot bar individuals while continuing to lend to the majority. The lender may object as desired if this right was reserved from the start or people were merely allowed to enter without an express loan.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ציבור שהתפלל שם זמן רב לא יעבור אף בטעם מועט, מפני דרכי שלום וחשד כלפי בני הבית. כשבנו בית כנסת קבוע מותר, שהטעם ניכר.
+- **EN** — A congregation that has prayed there for a long time should not move even if it has some reason, to preserve peace and avoid casting suspicion on the household. It may move to a newly built permanent synagogue, since the reason is apparent.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מביא דעה שכלי כסף שהובאו בקביעות בחגים אינם נמכרים לחולין, והציבור יכול לתפסם אחר מות המקדיש. כיום המנהג שהם ברשות בעליהם ונחשב כתנאי אף בסתם. המחבר שואל מן הדין שאין הציבור מחזיק בספר תורה שהוחזק של אבות יחיד, אף שהספר קדוש יותר ומונח שם תמיד.**
+- **EN** — **The Beit Yosef cites a view that silver articles regularly brought on festivals may not be sold for ordinary use, and the congregation may retain them upon the dedicator’s death. Current custom leaves them in the owners’ possession and operates as an implicit condition. The author asks how the view fits the rule that a congregation cannot claim a Torah scroll known to have belonged to someone’s ancestors, even though the scroll has greater sanctity and remains there throughout the year.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכלי הכסף שבמהרי״ק הציבור טען שהאבות נתנום לחלוטין. בספר התורה היה ידוע שניתן לקריאה בלבד, ואין השימוש מקנה חזקה לציבור ועדות הנוגעים בדבר אינה מועילה. אם לא ידוע שלא מסרו לחלוטין, על הבעלים או היורשים להביא ראיה, ואם לא הביאו הפסידו. כך מיישב המחבר גם את דברי המהרש״ל.**
+- **EN** — **In Maharik’s case of silver vessels the congregation claimed the ancestors had given them outright. The Torah scroll was known to have been provided for reading only, so use conferred no possessory claim, and testimony from interested parties was ineffective. If it is unknown whether the gift was limited, the owner or heirs must furnish proof or lose the claim. The author reconciles Maharshal’s ruling on this basis.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כתב שנמצא אחר המיתה ובו הקדשת כלים מועיל אף בלי עדים ובלי מסירה לקהל.**
+- **EN** — **A written dedication of articles found after the dedicator’s death is effective even without witnesses or delivery to the congregation.**
+
+### טעם הדין / Rationale
+
+- **HE** — לעניין הקדש כתיבה עדיפה מאמירה שאדם עשוי לומר כדי שלא יחשיבוהו לעשיר. בכתיבה לעצמו לעניין חול חוששים גם לכך.
+- **EN** — For dedication, a written statement carries more weight than an oral statement someone might make to avoid appearing wealthy. For ordinary property the same concern can apply even to a private written statement.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קונים מעיל שכבר שימש הדיוט לתשמיש קדושה בלא שינוי, אבל מותר אם תפרוהו מחדש באופן אחר. אין עושים דבר מצווה, כגון בית כנסת או ספר תורה, מגוף אתנן זונה או מחיר כלב. מעות שניתנו באתנן מותרות לקניית מצווה, וכן אתנן שנשתנה.**
+- **EN** — **A cloak already used for ordinary purposes may be acquired for sacred use after alteration, such as resewing it in a different form. An object given as payment for prohibited intercourse or received in exchange for a dog may not be used for a mitzvah, such as a synagogue or Torah scroll. Money given as payment for intercourse may be used to buy a mitzvah object, and a payment object that has changed form may also be used.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אתנן זה נאמר באיסורי ערווה, לרבות חייבי לאוין, שפחה וכותית, ויש מוציאים כותית בפעם הראשונה. הרמ״א מתיר לקבל נדבה מפנויות העוסקות בזנות. המחבר מעיר שהיתר זה נסמך על החולקים על הרמב״ם, האוסר ייחוד פנויה לזנות בלאו. נתן אחרי הביאה, או נתנה היא לו, מותר. האיסור כשנתן לה ואחר כך בא עליה.
+- **EN** — The rule covers forbidden relations, including those barred by a negative commandment, and relations with a slave woman or a Samaritan woman. Some exclude the first encounter with a Samaritan woman. The Rema permits accepting donations from unmarried prostitutes. The author observes that this follows those who dispute Rambam’s view that setting aside an unmarried woman for prostitution breaches a negative commandment. Payment after intercourse, or payment by her to him, is allowed. The prohibition applies when he pays and then has intercourse.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהחזיק במצווה דרך חזקה, אף פעם אחת, אין נוטלים אותה ממנו. כן בזכות של כבוד. יש אומרים שהמחזיק במצווה שנים ומת, בנו הראוי למלא מקומו יורש את הזכות. המחבר תמה להשוות כבוד למינוי, וכמדומה לו שאין המנהג כן.**
+- **EN** — **Someone who received a mitzvah role as an established right retains it even if they performed it only once. The same applies to an honor. Some award the role to a qualified son if the holder dies after several years. The author questions treating an honor like an office and believes custom differs.**
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרגיל בגלילה או במצווה אחרת, שנתנוה לאחר כשנאנס או לא יכול לשלם כהרגלו, חוזר למצוותו כשבידו לשלם כמקודם ורוצה בכך. כך אף אם היה בדרך כמה שנים, ואין משנים אפילו מעם הארץ לתלמיד חכם. אם יכול היה לשלם ובחר להסכים למסירה לאחר, או שיש ראיה שנתייאש, איבד חזקתו.**
+- **EN** — **Someone accustomed to rolling the Torah scroll or performing another mitzvah who lost the role because of circumstances beyond their control or inability to make their usual payment regains it when able and willing to pay as before. This applies even after years away, and the congregation may not replace even an unlearned holder with a scholar. The right is lost if the holder could pay but consented to the transfer, or if there is evidence they relinquished the claim.**
