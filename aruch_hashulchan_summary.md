@@ -21291,3 +21291,59 @@
 
 - **HE** — **סוף הברכה ״לעולם אל יחסרנו״, ושם עונים אמן. הרחמן תחינות שאחר הברכות, ואינן הפסק לפני הגפן על כוס ברכת המזון. האורח מברך לבעל הבית ומסיים ״ואמרו אמן״. בחול אומר ״מגדיל״, ובשבת, יום טוב וראש חודש ״מגדול״.**
 - **EN** — **The blessing ends at le’olam al yechasrenu, where Amen is answered. Harachaman consists of petitions after the blessings and does not interrupt before hagafen on the cup. The guest blesses the host and concludes “and say Amen.” Say magdil on weekdays and migdol on Shabbat, festivals and Rosh Chodesh.**
+
+# Orach Chaim — סימן 190
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך הגפן על הכוס לאחר גמר ברכת המזון. יש אומרים ״סברי מרנן״ ואין המנהג כן, שהמסובים מוכנים לשמוע. בקידוש ובהבדלה ברכת היין קודמת משום שהכוס מעיקר התחלת העניין. בברכת המזון הכוס עניין אחר בסיום הסעודה, וברכת המזון הייתה מפסקת אילו הקדים הגפן.**
+- **EN** — **Say hagafen over the cup after Birkat Hamazon. Some add savri maranan, but this was not the author’s custom because diners are ready to hear. Hagafen precedes Kiddush and Havdalah because the cup belongs to the opening of those acts. The Birkat Hamazon cup follows the meal, and saying hagafen before Birkat Hamazon would interrupt before drinking.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר הגפן המברך טועם בגמיעה גסה לחיבוב מצווה. המסובים אינם חייבים לטעום. כששותים מכוסו או מיין שהוא שופך לכוסם ימתינו לטעימתו. בכוסות משלהם אפשר להקדים. בכוסות פגומות יש מצריכים שייתן משלו קודם טעימתו, ויש הפוסלים פגום רק למברך. הפסיק המברך בין ברכה לשתייה, חוזר ומברך.**
+- **EN** — **After hagafen the leader takes an ample swallow to honor the mitzvah. The other diners need not taste. If drinking from the leader’s cup or receiving wine poured from it, they wait until the leader tastes. With independent cups they can drink first. Some require adding wine to their defective cups before the leader drinks, while others apply the defect only to the leader’s cup. If the leader interrupts between blessing and drinking, repeat the blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שתה כשיעור מברך אחרונה לאחר גמר שתייתו. לאחר שברך אחרונה, אם רוצה להמשיך מברך שוב לפניה. המגן אברהם מתיר כשכיוון מראש לשתות מיד, והמחבר דוחה.
+- **EN** — After drinking the required quantity, say the after-blessing when finished. If one decides to drink more after saying it, repeat the initial blessing. The Magen Avraham dispenses with repetition when immediate further drinking was intended. The author disagrees.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוס של ברכה טעונה כמלוא לוגמיו, שהמשקה נראה כממלא צד אחד של פיו, בדרך כלל רוב רביעית. לרמב״ם ברכה אחרונה על שתייה רק ברביעית שלמה, ולתוספות ולרא״ש ספק אם די בכזית. לכן בכוס של ברכה ראוי לשתות רביעית, ולא להסתפק בכמלוא לוגמיו כשאפשר.**
+- **EN** — **A blessing cup requires kemelo lugmav, enough liquid to appear to fill one side of the mouth, generally most of a revi’it. Rambam requires a full revi’it for a drink’s after-blessing. Tosafot and Rosh are unsure whether an olive’s bulk suffices. Preferably drink a full revi’it from a blessing cup to avoid that doubt.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשאר שתייה ישתה פחות מכזית או רביעית שלמה להסתלק מהספק. המחבר פוסק שאין ברכה אחרונה בפחות מרביעית, אף ברוב רביעית ואף ביין שרוף חריף. מנהגו בכוס ברכה להסתפק ברוב רביעית מפני היוקר. בעל פה גדול שכמלוא לוגמיו יותר מכך שותה רביעית.**
+- **EN** — **For other drinks, aim for less than an olive’s bulk or a full revi’it to avoid doubt. The author omits the after-blessing below a full revi’it even for most of a revi’it or for strong spirits. His local practice uses most of a revi’it for a blessing cup because of cost. Someone with a large mouth for whom that is less than kemelo lugmav drinks a full revi’it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם המברך אינו טועם, אחד המסובים ישתה כשיעור. לבית יוסף שתיית שניים אינה מצטרפת, ומצווה מן המובחר שכולם יטעמו. המחבר מקל לסמוך על צירוף שתיות במקום יוקר היין והמשקים, כדעה שהובאה בקידוש. הגאונים המצריכים בקידוש טעימת המקדש מודים שבכוס ברכת המזון אחר יכול לשתות.**
+- **EN** — **If the leader does not taste, another diner drinks the required amount. For the Beit Yosef two drinkers’ amounts do not combine, and preferably everyone tastes. The author allows relying on combining amounts when wine and other drinks are expensive, following a view recorded for Kiddush. Even the Geonim who require the leader to drink for Kiddush allow another diner to drink the Birkat Hamazon cup.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה גדולה כשאין יודעים למי תגיע הכוס, לבית יוסף כל מסופק מברך לעצמו. אם המברך כיוון לכל המסובים והם כיוונו לצאת אם תגיע להם, אינם חוזרים ומברכים, וכן נוהגים. המחבר מפרש בסימן קע״ד שהחשש הזה מיוחד למעשה לכוס נישואין, שבקידוש, הבדלה וברכת המזון מסתמא מתכוונים.**
+- **EN** — **At a large meal where it is unknown who will receive the cup, the Beit Yosef has each uncertain person bless. If the leader intended all diners and they intended to fulfill their obligation if offered wine, no new blessing is needed, as in practice. The author explains in Siman 174 that the concern chiefly applies to the wedding cup. With Kiddush, Havdalah or Birkat Hamazon shared intent is ordinarily understood.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוחזים את הכוס בשעת ברכת המזון. מנהג המחבר להעמידה בתחילת הרחמן, ואחר הרחמן לשוב ולאחוז ולברך הגפן. יש מצריכים אחיזה עד השתייה. אם לא אחז כלל, לגר״ז אינו מעכב בדיעבד, והמחבר משאיר ספק ממשמעות הגמרא שמגביה את הכוס.**
+- **EN** — **Hold the cup during Birkat Hamazon. The author’s custom sets it down at Harachaman and lifts it again afterward for hagafen. Some require holding it until drinking. Shulchan Aruch HaRav accepts the blessing after the fact if it was not held at all. The author leaves a doubt from the Talmud’s emphasis on lifting it.**

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 190
+- **Target:** Orach Chaim, Siman 191
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–189 passed editorial and structural review, totaling 2146 se’ifim.
+- **Review status:** Simanim 1–190 passed editorial and structural review, totaling 2153 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 190 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 191 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -443,3 +443,5 @@ Siman 187 is complete. All 9 se’ifim passed Hebrew source, bilingual, and stru
 Siman 188 is complete. All 23 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the Jerusalem blessing, essential references, Shabbat and festival additions, compensatory blessings, repetition and zimmun, and meals crossing nightfall. Next is Orach Chaim 189:1.
 
 Siman 189 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the institution and structure of Hatov Vehameitiv, its formulations, mourning additions, the answer of Amen and the supplementary petitions. Next is Orach Chaim 190:1.
+
+Siman 190 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the timing of Hagafen, which diners may taste and when, the measures and combination of drinking, and handling the cup through the petitions. Next is Orach Chaim 191:1.
