@@ -23599,3 +23599,64 @@
 
 - **HE** — **לרמ״א נחלקו על המריח בפת חמה אם מברך שנתן ריח טוב בפת, ולכן לא יריח לשם כך. המחבר לא שמע מנהג לברך, וריחות תבשילים חמים שלא נועדו להנאת הריח אינם טעונים ברכה. המריח לשם ריח בקליפות פרי ריחניות כגון תפוז, מברך הנותן ריח טוב בפירות.**
 - **EN** — **Rema cites a dispute about saying Shenatan Rei’ach Tov Bapat over hot bread and advises against smelling it for that purpose. The author never heard of a custom to bless it. Hot dishes whose aroma is not sought for its own sake require no fragrance blessing. Deliberately smelling fragrant fruit peels, such as orange peel, takes Hanoten Rei’ach Tov Bapeirot.**
+
+# Orach Chaim — סימן 217
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנכנס לחנות בשמים ליהנות מריחה מברך בורא מיני בשמים, ואף אם יושב שם כל היום אינו מברך אלא פעם אחת. יצא ולא התכוון לחזור מיד, מברך בכניסה חוזרת לשם ריח. התכוון לחזור מיד, אינו חוזר על אותם בשמים, ויש ספק בבשמים אחרים בחנות. בחנות אחרת מברך מחדש.**
+- **EN** — **On entering a perfumer’s shop to enjoy the smell, say Borei Minei Vesamim. One blessing suffices even if staying all day. If one left without intending to return immediately, bless again upon reentering to enjoy the scent. If one intended to return immediately, do not repeat the blessing on the same fragrances. Different fragrances in the same shop are doubtful, and a different shop requires a new blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח ואליה רבה מחייבים בחנות אפילו בלא כוונה להריח. המחבר נוקט כט״ז שבכניסה נחוצה, כגון לבית מרקחת, הריח הבא שלא בכוונה פטור.
+- **EN** — Bach and Eliyah Rabbah require a blessing in a shop even without intent to smell. The author follows Taz that if entry is necessary for another reason, as with a pharmacy, the incidental scent requires no blessing.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בחנות המוכר רוצה שהריח יגיע ללקוחות ויבואו לקנות, ולכן נחשבת עשויה לריח. בבשמים המאוחסנים בחדר אין מברכים על ריח העולה מאליו. בכוונה להריח יש צד לחייב כמו בפרי, אף שהריח אינו עיקר ייעודו.
+- **EN** — In a shop the merchant wants the scent to reach customers and draw them in, so it is intended for smelling. Spices stored in a room require no blessing for incidental scent. Deliberately smelling them can require a blessing on the same reasoning as fruit, even though scent is not their primary use.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, הנכנס לחנות לצורך אחר מברך רק בכוונה להריח. נכנס בלא צורך רק לשהות שם, מברך אף בלא כוונה מפורשת. בבשמים המאוחסנים בחדר צריך תמיד כוונה.**
+- **EN** — **For the author, a needed visit to a shop calls for a fragrance blessing only when one deliberately smells. If there is no need to go in and one enters just to linger, bless even without express intent. Stored fragrances in a room always require intent.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרי הניטל להריח טעון ברכה אף שעיקרו לאכילה. ריח שהוכן לבטל סירחון, להעביר זוהמה, להוליך את הריח למקום אחר או לתכלית אסורה אינו טעון ברכה.**
+- **EN** — **A fruit taken to smell requires a blessing even though it is primarily food. Fragrance prepared to mask a bad smell, remove an offensive residue, carry scent somewhere else, or serve a forbidden purpose requires no blessing.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמים מעל מיטת המת להעברת סירחונו פטורים, ומתחתיה העשויים לכבוד החיים שיריחו טעונים ברכה. אין מברכים על בשמים לבית הכיסא, על שמן הניתן על הידיים אחרי האכילה להעברת זוהמה, או על סבון ריחני שעיקרו לניקוי.**
+- **EN** — **Fragrance over a bier to mask the body’s odor requires no blessing. Fragrance placed below the bier so those attending can enjoy it does. Do not bless fragrances brought into a privy, oil used after a meal to remove residue from the hands, or scented soap used primarily for cleaning.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים על מוגמר שנועד להכניס ריח בבגדים. אין מברכים גם על ריח הבגדים לאחר שהוגמרו, או על כלי שהחזיקו או כתשו בו בשמים וקלט את ריחם, לפי שנשאר ריח בלי מקורו.**
+- **EN** — **Do not bless incense burned to perfume clothing. Do not bless the scent of the clothing afterward or of a vessel that absorbed a fragrance from spices held or crushed in it, since only the scent remains and its source is absent.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להריח או לברך על בושם שאישה נושאת עליה כדי שיתקרבו אליה, אף בפנויה, מחשש שיבואו לקירוב אסור. וכן אין להריח או לברך על בשמים של עבודה זרה. מסיבת עובדי עבודה זרה בחזקת מסיבה לפולחנם לעניין זה.**
+- **EN** — **Do not smell or bless perfume a woman carries to attract people to her, even if unmarried, because it could lead to prohibited physical intimacy. Likewise, do not smell or bless incense of idol worship. For this purpose the gathering of idol worshippers is presumed to be for their worship.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הריח מחוץ לעיר, אם רובה ישראל מברך, ואם רובה נכרים אינו מברך. בתערובת ריח שחייב בברכה עם ריח הפטור הולכים אחר הרוב.
+- **EN** — For scent encountered outside a city, bless if most residents are Jews and omit the blessing if most are gentiles. When a fragrance that takes a blessing mixes with one that does not, follow the majority.
