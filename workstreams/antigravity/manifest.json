@@ -8412,6 +8412,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 531,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:531",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0531.md",
+      "output_sha256": "d4efdff9532211e2db33702cdd559dfd17f813740ace7ba3f8c18527d6c49185",
+      "source_he_words": 806,
+      "kitzur_he_words": 489,
+      "he_compression_pct": 60.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se'if 5 source prints garbled negation 'שלא בא בנסיעתו זאת מארץ ישראל לחוץ לארץ לשם עסק... אלא לטיול בעלמא' (reversing business vs. pleasure), immediately clarified by the next sentence 'דבטיול בעלמא מארץ ישראל לחוץ לארץ לא התירו לו לגלח'."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
