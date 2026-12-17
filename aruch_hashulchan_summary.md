@@ -24388,3 +24388,54 @@
 
 - **HE** — במרחץ שהוסק מלמטה ובו סכנה היו מבקשים כניסה ויציאה בשלום והצלה מן האש, וביציאה הודו. כשהתנור מן הצד ואין הסכנה, לא נהגו בזה. לפני הקזת דם מבקש שתהא לרפואה ואומר ״כי רופא חינם אתה״, ואחריה אומר ״ברוך רופא חולים״, ויש אומרים בשם ומלכות. נכון לבקש רפואה לפני נטילת כל תרופה, ולהרגיל עצמו לומר ״כל מה דעביד רחמנא לטב עביד״.
 - **EN** — Before entering a dangerous bathhouse heated from below, people prayed for safe entry and exit and protection from fire, then gave thanks upon leaving. The custom ceased where side-mounted furnaces removed the danger. Before bloodletting, ask that it bring healing and add, “For You heal freely.” Afterwards say, “Blessed is He who heals the sick,” with Hashem’s name and kingship according to some. It is proper to pray for healing before taking any medicine, and to accustom oneself to saying, “Whatever the Merciful One does is for good.”
+
+# Orach Chaim — סימן 231
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא נאמר שלא לישן ביום יותר משינת הסוס, שישים נשימות. הרמב״ם השמיט דין זה, ונראה למחבר שלמד מאביי שישן יותר, והכול לפי צורך האדם. שנת שחרית עלולה להעביר זמן קריאת שמע, אבל ראינו גדולים ישנים בצהריים שעה או שתיים לפי חולשתם וצורכם.
+- **EN** — The Gemara gives sixty breaths, a horse’s sleep, as the limit for daytime sleep. Rambam omits this rule. The author infers from Abaye sleeping longer that it depends on the person’s needs. Morning sleep can cause one to miss the time for Shema, but leading scholars have slept an hour or two in the afternoon according to their weakness and needs.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר סעודתו יחזור ללמוד. אם אינו יכול ללמוד בלא שינת צהריים, יישן ולא יאריך. המחבר קורא בטור ששישים נשימות הן מידה של מחמירים, ולא איסור קבוע, אבל אין לישן ביום שעות רבות כבלילה על חשבון התורה.**
+- **EN** — **Return to study after the meal. If one cannot study without a nap, sleep briefly. The author reads Tur as citing sixty breaths as a stringent measure rather than a fixed prohibition, while forbidding many hours of daytime sleep like a night’s sleep at the expense of Torah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך כתב שאין לישון ביום יותר משישים נשימות. המחבר מציע שהכוונה לבריא המסוגל להסתפק בזה, ומניח לשונו בצריך עיון. אין אומרים אלקי נשמה לאחר שנת יום. יש שקוראים ״ויהי נועם״ קודם השינה מפני מזיקים, ואין מנהג המחבר כן.**
+- **EN** — **Shulchan Aruch limits daytime sleep to sixty breaths. The author suggests this addresses a healthy person for whom that suffices and leaves the wording open to question. Do not say Elokei Neshamah after daytime sleep. Some recite Vayehi Noam first for protection from harmful forces, but the author’s custom does not.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישן ביום כדי להתחזק לתורה ולמצוות, או כדי שיוכל לעמול לפרנס את משפחתו. וכן אכילה, שתייה, הליכה, ישיבה, קימה, תשמיש, שיחה ושאר דברי רשות, יכוון בהם לשם שמים או לדבר המסייע לעבודת ה׳, ככתוב ״בכל דרכיך דעהו״.**
+- **EN** — **Nap to restore strength for Torah and mitzvot or to earn a livelihood for one’s family. Likewise direct eating, drinking, walking, sitting, rising, marital intimacy, conversation and other discretionary activities toward serving Hashem or something that supports it, as in “In all your ways know Him.”**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — גם אכילה ושתייה מותרות בשעת רעב וצמא ראוי לכוון לבריאות הדרושה לעבודת ה׳ ולא לעונג בלבד. אף כשהוא יושב עם ישרים והולך בעצת תמימים, מעשיו משובחים כשעושה אותם לשם שמים, מעבר למילוי רצונו.
+- **EN** — Even permitted food and drink taken when hungry or thirsty should be directed toward the health needed to serve Hashem beyond immediate enjoyment. Even sitting with upright people and following their counsel are praiseworthy when done for the sake of Heaven beyond gratifying one’s wishes.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיכול ללמוד ולעשות מצוות, לא יישן לשם תענוג. בשעת עייפות יישן לצורך הבריאות ויישוב הדעת בלימוד ובעבודה. בתשמיש המותר יכוון לקיום מצוות עונה כחובתו, או להוליד בנים לעבודת ה׳, מעבר לתאוותו או לשם ילדים שישמשוהו וימלאו מקומו.**
+- **EN** — **Do not sleep for pleasure when one could study Torah or perform mitzvot. When tired, sleep for health and a settled mind for study and service. In permitted marital intimacy, intend to fulfill the obligation of onah or to raise children who serve Hashem, beyond satisfying desire or having children to serve or succeed oneself.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ימנע לשון הרע וניבול פה, ואף בשיחת חכמים יכוון לעבודת ה׳ או למה שמביא אליה. ישקול את מעשיו ויבחר במה שמביא לעבודת הבורא. כך גם אכילה, הליכה, מנוחה ומסחר נעשים חלק מעבודתו בכל ימיו.**
+- **EN** — **Avoid harmful and obscene speech. Even in learned conversation, intend to serve Hashem or to further that service. Weigh each action and choose what leads to serving the Creator. Eating, walking, resting and business can thus form part of one’s service throughout life.**

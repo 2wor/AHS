@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 231
+- **Target:** Orach Chaim, Siman 232
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–230 passed editorial and structural review, totaling 2536 se’ifim.
+- **Review status:** Simanim 1–231 passed editorial and structural review, totaling 2543 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 231 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 232 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -527,3 +527,5 @@ Siman 228 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 229 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the rainbow blessing and conduct, the twenty-eight-year solar cycle, cloud timing and the unwonted celestial blessings. Next is Orach Chaim 230:1.
 
 Siman 230 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked future-directed prayers, thanks after danger, timing of grain measurement, and requests before medical treatment. Next is Orach Chaim 231:1.
+
+Siman 231 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the limits and purposes of daytime sleep, personal need, and directing ordinary activities toward serving Hashem. Next is Orach Chaim 232:1.
