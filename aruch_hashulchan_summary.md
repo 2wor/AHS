@@ -27596,3 +27596,124 @@
 
 - **HE** — **סמוך לחשיכה יאמר בביתו בנחת ״עשרתם, ערבתם, הדליקו את הנר״, ובמקומו גם ״הפרשתם חלה״. יזהיר להפסיק מלאכה. כשצריך עירובי חצרות יעשה בעצמו ולא יסמוך על אחרים.**
 - **EN** — **Near dark, ask the household gently whether tithes and the eruv were prepared and tell them to light the lamp. Where applicable also ask if challah was separated, and remind them to stop work. Arrange an eruv chatzerot personally when needed rather than relying on others.**
+
+# Orach Chaim — סימן 261
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — במכילתא דרשו ״זכור ושמור״ להוסיף מחול על הקודש לפני שבת ואחריה. המדרש תולה זאת בחוסר יכולת לכוון את הרגע בדיוק, וביומא למדו מ״תשבתו שבתכם״ גם לשבת ויום טוב.
+- **EN** — The Mekhilta reads “remember and observe” as adding weekday time to Shabbat before and after it. The Midrash connects this to the inability to determine the exact instant. Yoma extends the rule from “You shall observe your rest” to Shabbat and Yom Tov.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוב הראשונים מחייבים תוספת שבת ויום טוב מן התורה, והרמב״ם והטור הזכירו תוספת בעינוי יום הכיפורים בלבד. למעשה צריך להפסיק מעט לפני השקיעה, שאי אפשר לצמצם ובין השמשות ספק תורה. אין לתוספת שיעור קבוע.**
+- **EN** — **Most early authorities require adding to Shabbat and Yom Tov by biblical law. Rambam and Tur only expressly require adding to the Yom Kippur fast. In practice stop slightly before sunset, since exact timing is impossible and twilight involves biblical doubt. There is no set minimum for the addition.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור בין השמשות בגמרא שלושה רבעי מיל, שהם שלוש עשרה דקות ומחצה בחשבון מיל של שמונה עשרה דקות. כוכב בינוני אחד יום, שניים בין השמשות ושלושה לילה. לרמב״ם מן השקיעה עד שלושה כוכבים בינוניים ספק יום ספק לילה ולחומרא.**
+- **EN** — **The Gemara gives twilight as three quarters of a mil, or thirteen and a half minutes using an eighteen-minute mil. One medium star denotes day, two twilight, and three night. Rambam treats sunset through the appearance of three medium stars as doubtful and rules stringently.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל מדוע הרמב״ם לא הזכיר שלושה רבעי מיל והתחיל מיד בשקיעה אף שבגמרא כוכב אחד יום. הוא מציע שהרמב״ם נתן סימן מוכר לרבים להפסיק בשקיעה. במוצאי שבת יבדוק כוכבים בינוניים שאינם גדולים הנראים ביום, ולירושלמי שיהיו שלושה מקובצים.
+- **EN** — The author asks why Rambam omits three quarters of a mil and starts at sunset although one star is termed daylight. He suggests using sunset as a readily recognizable public deadline. At Shabbat’s end look for medium stars rather than large ones visible by day. The Yerushalmi requires three grouped together.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לגאונים, לרי״ף ולרמב״ם בין השמשות מתחיל מיד בשקיעה. לרבינו תם יש שתי שקיעות: מראשונה עד הלילה ארבעה מילין, ושלושה מילין ורביע ראשונים יום הראוי לתוספת. משקיעה שנייה, שפני הרקיע מאדימים כנגד מקומה, שלושה רבעי מיל של בין השמשות.**
+- **EN** — **For the Geonim, Rif and Rambam, twilight starts immediately at sunset. Rabbeinu Tam distinguishes two sunsets. Night is four mil after the first. The first three and a quarter mil are day and available for the addition to Shabbat. Twilight lasts three quarters of a mil from the second sunset, marked by red sky opposite the sun’s place.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ן ולרבי אליעזר ממיץ שלושה רבעי מיל של בין השמשות הם לפני שקיעה, כשהחמה עוד נראית. לשיטתם מפסיקים ומדליקים הרבה לפני השקיעה. לא התקבלה השיטה, והב״ח כתב לחוש לה.**
+- **EN** — **For Ra’avan and Rabbi Eliezer of Metz, twilight’s three quarters of a mil fall before sunset while the sun is visible. On their view stop work and light well beforehand. This view was not adopted, though Bach urges taking it into account.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף נוקט כרבינו תם. אפשר לעשות תוספת שבת בכל שלושת המילין ורביע שמתחילת השקיעה או במקצתם, ובלבד שיוסיף בזמן שהוא ודאי יום. בין השמשות אחריהם שלושה רבעי מיל, מהלך אלף וחמש מאות אמות.**
+- **EN** — **Beit Yosef adopts Rabbeinu Tam’s approach. The addition may use all or part of the first three and a quarter mil after initial sunset, provided some definite daylight is added. Twilight then lasts three quarters of a mil, the walking distance of 1,500 amot.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגר״א והגר״ז בסידורו דחו את שיטת רבינו תם ונקטו בין השמשות מיד בשקיעה ולילה לאחר שלושה רבעי מיל. ארבעת המילין בפסחים הם עד מילוי הרקיע בכוכבים. המחבר מביא כן כמנהג הכניסה, וביציאה נהגו כרבינו תם. השיעורים הם לפי ארץ ישראל ובבל בניסן ותשרי, ויש להקדים בארצות הצפון בחורף. המחבר מורה להדליק לפחות חצי שעה לפני הזמן שבלוח.**
+- **EN** — **Gra and Rabbi Shneur Zalman in his siddur reject Rabbeinu Tam, beginning twilight at sunset and night after three quarters of a mil. They read the four mil in Pesachim as the time until the sky fills with stars. The author records this at Shabbat’s entry and Rabbeinu Tam at its exit. The measures relate to the Land of Israel and Babylonia in Nisan and Tishrei. Start earlier in northern winters. The author directs lighting at least half an hour before the calendar’s sunset time.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו בקי בזמן מדליק כשהשמש בראשי האילנות. במעונן כשהתרנגולים, ובשדה העורבים, יושבים מבעוד יום, או לפי הצמח שנוטה בערב למערב. במקום שיש שעון ולוח, יבדוק שהשעון מדויק וידליק לפחות חצי שעה קודם זמן השקיעה שבלוח.**
+- **EN** — **Someone uncertain about the time should light when the sun is at the treetops. On an overcast day, use the roosting of chickens, or crows in fields, while it is still day, or the plant that bends west at evening. Where a clock and calendar are available, check the clock and light at least half an hour before the calendar’s sunset time.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אפשר לקבל שבת מפלג המנחה. המחבר מחשב אותו כשעה ורביע זמניות לפני השקיעה, שחשבון היום מנץ החמה ועד השקיעה, וכן עיקר לדעתו.**
+- **EN** — **Rema allows accepting Shabbat from plag haminchah. The author calculates it as one and a quarter seasonal hours before sunset, using sunrise to sunset as the day, and favors that calculation.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין השמשות אין מעשרים טבל ודאי, אף במעשר דרבנן. אם אין לו מה לאכול, יש היתר משום צורך גדול. אין מפרישים חלה בחוץ לארץ אף לצורך אכילה, שאוכל ומשייר להפרשה אחר כך. בארץ ישראל מותר כשאין לו מה לאכול, וכן בערב פסח שחל בשבת כשאי אפשר לשייר חמץ.**
+- **EN** — **Do not tithe definite tevel during twilight, even when the tithe is rabbinic. If there is nothing to eat, great need permits it. Outside the Land of Israel one may eat while leaving a portion for later challah separation. In the Land of Israel separate when needed for the meal. One may also separate when Pesach eve falls on Shabbat and keeping back chametz is impossible.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מטבילים כלים בין השמשות, משום תיקון. אם אין לו כלים לאכול, המחבר מתיר לטבול בברכה אף בכלי מתכת. יש אוסרים וסומכים על נתינת הכלי במתנה לנכרי, או מחמירים במתכת שטבילתה מן התורה.**
+- **EN** — **Do not immerse vessels during twilight because it renders them fit for use. If no dishes are available for the meal, the author allows immersion with a blessing, even for metal. Some prefer giving the vessel to a non-Jew, and others are stringent for metal whose immersion is biblically required.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל לא ידליק נרות בין השמשות. כשאין לו נר, מותר לבקש מנכרי להדליק. כן מותרת אמירה לצורך מצווה, צורך גדול או הפסד מרובה. מנהג נר יארצייט נחשב צורך מצווה. עסק חול רגיל אינו מותר משום צער בלבד.**
+- **EN** — **A Jew may not light during twilight. If no lamp is available, one may ask a non-Jew to light it. Requests for a mitzvah, a substantial need or major loss are also allowed. A customary yahrzeit candle counts as a mitzvah need. Distress over ordinary weekday business does not itself justify a request.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין השמשות מעשרים דמאי ומערבים עירובי חצרות, אבל לא עירובי תחומין. עבר ועירב תחומין, עירובו חל. מותר להטמין חמין באינו מוסיף הבל, ועדיף מבעוד יום. איסורי בין השמשות חלים אף בספק אם כבר הגיע הזמן, וכן בין השמשות במוצאי שבת.**
+- **EN** — **During twilight one may tithe demai and make an eruv chatzerot. Do not make an eruv techumin, although it takes effect after the fact. One may insulate in heat-retaining material, though earlier is preferable. Twilight restrictions apply even when unsure whether twilight has begun, and also at Shabbat’s end.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שקיבל שבת מוקדם מפלג יכול לבקש להדליק ולעשות צרכיו כשעדיין יום. קיבלו רוב העיר, היחיד נמשך אחריהם, וגם הבא לעיר כדיניו. לפי המחבר אפשר לבקש מנכרי כל עוד יש מקומות שטרם קיבלו. כשהגיע הזמן שכולם מקבלים, בערך חצי שעה לפני השקיעה במקומו, אין לבקש אלא לצורך מצווה.**
+- **EN** — **Someone who accepted Shabbat early from plag may ask for a lamp or other needs while it is still day. Acceptance by most of the town binds an individual, including an entrant under the applicable rules. The author allows requesting a non-Jew while other places have yet to accept it. Once all ordinarily accept it, about half an hour before sunset locally, this is limited to a mitzvah.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי קבלת הציבור בברכו, במזמור שיר ליום השבת, או בלכה דודי במנהג המחבר, אין מערבים ואין מטמינים אף בעוד יום. תוספת שקיבל יחיד שונה ונידונה בסימן שצ״ג. לצורך מצווה מותרת אמירה לנכרי כבבין השמשות.**
+- **EN** — **After the congregation accepts Shabbat at Barechu, at Mizmor Shir Leyom HaShabbat, or at Lecha Dodi in the author’s custom, do not establish an eruv or insulate even while it is day. Personal early acceptance is a separate case discussed in Siman 393. Requests to a non-Jew for a mitzvah remain permitted as at twilight.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י כתב שהעושה מלאכה בין השמשות חייב אשם תלוי. תוספות דנו בחיוב במוצאי שבת אף לדורש איסור קבוע, כי יום השבת כבר נקבע. בערב שבת בין השמשות אין איסור קבוע באותו אופן.
+- **EN** — Rashi assigns a provisional guilt offering to labor performed during twilight. Tosafot discuss liability after Shabbat even on the view requiring an established prohibition, because the preceding day was certainly Shabbat. Friday twilight lacks that established prohibition.
