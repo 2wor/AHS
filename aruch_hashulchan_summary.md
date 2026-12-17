@@ -21620,3 +21620,40 @@
 
 - **HE** — **אם חסרה להם אחת משלוש הברכות הראשונות, אומרים את מה שיודעים אבל אין מזמנים. המחבר לומד מכאן ששלוש הברכות מעכבות את הזימון, ולא מכאן שהן מעכבות זו את זו בברכת המזון.**
 - **EN** — **If the group lacks one of the first three blessings, they say the blessings they know without zimmun. The author treats all three as prerequisites for zimmun without inferring that one blessing is invalidated by the omission of another.**
+
+# Orach Chaim — סימן 195
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי חבורות שמקצתן רואות אלו את אלו מצטרפות לזימון אף בשני בתים. כשאין קשר ביניהן, כל חבורה מזמנת לעצמה. אף בבית אחד רשאים לזמן לחוד כשבכל חבורה עשרה, או כשאין עשרה אף בצירוף. כולם צריכים לשמוע את המזמן.**
+- **EN** — **Two groups can join for zimmun if some diners in each can see one another, even in separate houses. Without that connection each group makes its own zimmun. Even in one house, they may bless separately if each has ten or if together they still have fewer than ten. Everyone must hear the leader.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמש אחד המשמש שתי החבורות מצרפן אף בלי ראייה ובשני בתים. רשות הרבים, ואף שביל היחיד לט״ז, מפסיקים אף כשיש ראייה ושמש אחד. בסעודת נישואין אין הרשות מפסקת, ולרא״ש אף בלי ראייה ושמש מצטרפים מצד סעודה אחת.**
+- **EN** — **One server serving both groups joins them even without sight of one another and across separate houses. A public thoroughfare, and for the Taz even a private path, separates them despite visibility and a shared server. At a wedding meal the thoroughfare does not divide the groups, and for the Rosh the common wedding meal can join them even without sight or a shared server.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך צירוף שתי חבורות מחייב שנכנסו מתחילה על דעת להצטרף. אז מועילה הכוונה אף בשולחנות נפרדים, וכשעדיין יש זימון לכל חלק לפי מניינו רשאים לחלק.**
+- **EN** — **The Tur and Shulchan Aruch require the two groups to have begun intending to join. That intention can link diners at different tables. They may still split where each part retains the relevant zimmun quorum.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר כשישבו מתחילה על דעת צירוף, מצטרפים אף כשאין שלושה בכל שולחן, וכן המנהג, ומשאיר מקום לעיון. הבית יוסף בספרו מגביל צורך בכוונה מוקדמת לשני בתים. לפי זה בבית אחד כשאין כוונה מתחילה, יש מקום לצירוף כשיש זימון בכל שולחן.**
+- **EN** — **For the author, initial intent to join can establish a zimmun even if neither table has three, as in practice, though he leaves room for further consideration. In his commentary the Beit Yosef limits the need for prior intention to two houses. On that reading, in one house without prior intent, the tables can join if each already has a zimmun.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקצתם בבית ומקצתם בחוץ, מזמן היושב על המפתן ורואה את כולם מצרפם. על שתי החבורות לשמוע זימון בבירור, ואת ברכת המזון יכולים לברך לעצמם. אם רוצים לצאת בברכתו, ישמעו את כולה. יש מצריכים שישמעו את כל ברכת המזון בכל צירוף.**
+- **EN** — **If some eat inside and others outside, a leader sitting on the threshold who sees both sides can join them. Both groups must hear the zimmun distinctly. They may recite their own Birkat Hamazon. To fulfill it through the leader, they must hear it all. Some require listening to the entire Birkat Hamazon for any such combination.**
