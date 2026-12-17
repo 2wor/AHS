@@ -16764,3 +16764,60 @@
 
 - **HE** — **לרמ״א ההגבלה נאמרה בבית שנבנה לבית כנסת. בבית שהוסב לאחר בנייתו מותר לשכב למעלה, ויש שנזהרים. הט״ז מתיר כשבנו דירה למעלה מראש, חוץ משימוש מבזה כגון טינוף. המחבר חולק ואוסר מגורים קבועים מעל בית כנסת ממש מצד איסור שימוש בגובהו.**
 - **EN** — **The Rema applies the restriction to a purpose-built synagogue. Sleeping above a building later adapted for prayer is allowed, though some avoid it. The Taz permits an apartment planned above from the outset except for especially degrading use such as filth. The author disagrees and prohibits living regularly above a dedicated synagogue because of the rule against use above its height.**
+
+# Orach Chaim — סימן 152
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בונים בית כנסת חדש קודם שסותרים את הישן, בין באותו מקום ובין במקום אחר, אף כשרוצים להשתמש בחומרי הישן. בהרחבה בונים תחילה את הכותל החדש ואחר כך סותרים את הישן. כך גם בכרך.**
+- **EN** — **Build the new synagogue before demolishing the old one, whether on the same site or elsewhere, even when the plan is to reuse the old materials. For an extension, build the new wall before taking down the old one. This applies in a major city as well.**
+
+### טעם הדין / Rationale
+
+- **HE** — חוששים שמא אונס ימנע את הבנייה. בכרך חוששים במכירה גמורה שלא יסכימו כולם, אבל בניין חדש ודאי נוח להם.
+- **EN** — An unforeseen obstacle might prevent construction. In a major city, outright sale raises a concern that some may object, while a new synagogue is assumed to suit everyone.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיש בעיר בית כנסת אחר שאפשר להתפלל בו, המגן אברהם אוסר לסתור קודם הבנייה, והט״ז, הב״ח ואליה רבה מתירים. יש להקל כרוב הפוסקים.**
+- **EN** — **If there is another synagogue in town where people can pray, the Magen Avraham still prohibits demolition before construction. The Taz, Bach and Eliyah Rabbah permit it. One may follow the majority and be lenient.**
+
+### טעם הדין / Rationale
+
+- **HE** — למתירים אין חוששים לביטול הבנייה לעולם, שאינו מצוי, אלא לעיכוב ממושך בלא מקום תפילה.
+- **EN** — The lenient authorities are concerned about a lengthy delay that leaves the congregation without a place to pray. Permanent abandonment of construction is too uncommon to govern the ruling.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם נהרסו היסודות, נטו הכתלים ליפול או שיש סכנה בגג או בקורות, סותרים מיד. מתחילים בבנייה וממהרים בה ביום ובלילה אם אפשר.**
+- **EN** — **Demolish immediately if the foundations have failed, the walls are in danger of falling, or the roof or beams are unsafe. Begin rebuilding promptly and work day and night if possible.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחד החכמים הכניס מיטתו לשם לזרז את הבנייה. למגן אברהם הייתה סמוכה לבית הכנסת, ולדעת אליה רבה מותר להכניסה גם לתוכו לצורכו, והמחבר מקבל את האפשרות.
+- **EN** — One sage moved his bed there to speed the rebuilding. The Magen Avraham places it beside the synagogue. The Eliyah Rabbah permits even bringing it inside for the synagogue’s needs, a reading the author allows.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אסור לקחת אבנים מן הישן לצורך החדש אף באמצע בניינו. היתר הב״ח באמצע הבנייה הוא כשיש בית כנסת אחר, כמבואר בסעיף ב.**
+- **EN** — **The Rema’s prohibition against taking stones from the old synagogue for the new one applies even after construction has begun. The Bach’s allowance during construction applies when there is another synagogue, as in se’if 2.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להרוס דבר המחובר לבית הכנסת, אלא אם כן סותר על מנת לבנות ויש תיקון בסתירה. הט״ז אוסר לחצוב שקע למדף, ואליה רבה מתיר כשאין דרך השחתה. כן עיקר וכן המנהג. כל דיני סימן זה חלים גם בבית המדרש.**
+- **EN** — **Do not tear out anything attached to a synagogue unless the removal is for rebuilding and itself serves an improvement. The Taz prohibits cutting a recess for a shelf. The Eliyah Rabbah permits work that is not destructive. The author follows this view, as does common practice. All the rules of this siman also apply to a study hall.**
+
+### טעם הדין / Rationale
+
+- **HE** — בית הכנסת מקדש מעט, ואיסור נתיצה נלמד מדין המקדש. הרמב״ם תולה את איסור הנתיצה במקדש בדרך השחתה. המחבר מעיר שממכות כב ע״א מוכח איסור גם בתלוש.
+- **EN** — A synagogue is a miniature sanctuary, and the Temple’s prohibition against demolition supplies the basis for the rule. Rambam limits the Temple prohibition to destructive acts. The author notes that Makkot 22a indicates a prohibition even with detached objects.
