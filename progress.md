@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 240
+- **Target:** Orach Chaim, Siman 241
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–239 passed editorial and structural review, totaling 2632 se’ifim.
+- **Review status:** Simanim 1–240 passed editorial and structural review, totaling 2650 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 240 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 241 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -545,3 +545,11 @@ Siman 237 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 238 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked nighttime study, individual need and disputed sleep measures, and making up a fixed quota the same night. Next is Orach Chaim 239:1.
 
 Siman 239 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked bedside Shema and Hamapil order, protection versus treatment, brief and extended forms, and timing around sleep. Next is Orach Chaim 240:1.
+
+Scheduled continuation checkpoint at Orach Chaim 240:7. This run checked 250 distinct new se’ifim from 211:6 through 240:6 against the pinned Sefaria Hebrew export (commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, blob `c9485f1b75d369b5cca43a0a97918d449de63f54`). Of these, 244 passed final siman QA and were published through 239:7, alongside 211:1–5 retained from the interim run. Both GitHub main heads were verified at `76c6b522fdfd29fa2488645dd44f261c82b8c6cf`. The six new se’ifim 240:1–6 passed source, bilingual and structural batch review and are saved in this checkout pending completion of 240:7–18 and final siman QA.
+
+Siman 212’s first publication omitted se’if 8. All eight entries passed final review and the correction was verified on both remotes at `c2012bd8c918e17b6e7b485415187f804aca0c63`. Later publications required the full heading sequence and count from the pinned source.
+
+The existing continuation was verified active for December 17, 2026 at 18:23:23 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 240:7.
+
+Siman 240 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA, including the six retained from the preceding run. Reconciled onah and exceptions, willing participation, privacy, sacred objects, and safeguards. Medical and mystical accounts are attributed to the sources that report them. Next is Orach Chaim 241:1.

@@ -25108,3 +25108,166 @@
 
 - **HE** — **הישן ערום יישכב ויתכסה תחילה, ויפשוט חלוקו דרך ראשו בהדרגה תחת הסדין, כדי שלא יתגלה. המגן אברהם אינו נוח מווידוי שכיב מרע בכל לילה, והביא שלא לישון בבית יחידי, שיש מפרשים בבית העומד לבדו.**
 - **EN** — **If sleeping unclothed, first lie down and cover oneself, then remove the garment gradually from under the sheet to stay covered. Magen Avraham discourages reciting the deathbed confession every night. He also cites avoiding sleep alone in a house, which some interpret as a house standing in isolation.**
+
+# Orach Chaim — סימן 240
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מזהיר מריבוי תשמיש ומייחס לו תשישות ופגעי בריאות. בדבריו, תשמיש מצד בריאות הגוף כשהוא בריא וחזק, והקישוי נמשך בלא כוונה אף לאחר היסח הדעת, עם כובד במתניים ומטה, משיכה באשכים וחום הבשר. לא ישמש כשהוא שבע או רעב אלא אחר עיכול המזון, ויבדוק נקביו לפניו ולאחריו. לא ישמש מעומד, מיושב או במרחץ, ולא ביום מרחץ, הקזת דם, יציאה לדרך או חזרה ממנה, לפניהם או לאחריהם.**
+- **EN** — **Rambam warns against excessive intercourse and attributes weakness and other ailments to it. In his account of bodily health, intercourse is appropriate when a man is healthy and strong, and an involuntary erection persists even after distracting himself, with heaviness below the waist, a pulling sensation in the testicles and bodily warmth. Avoid intercourse when hungry or full; wait until digestion, and attend to bodily needs before and after. Avoid it standing, sitting or in the bathhouse, or on a day of bathing, bloodletting, departure or return from a journey, before or after the activity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חיוב לפקוד את אשתו קודם נסיעה מתיישב אם נוסע בעגלה, שהאזהרה במסע רגלי המייגע. אפשר גם לפוקדה בלילה שלפני היציאה.
+- **EN** — The obligation of intimacy with one’s wife before a journey applies when traveling by wagon, since the caution concerns tiring travel on foot. Intimacy on the preceding night is also a possibility.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר רואה בתאווה אמצעי לקיום המין ולא מטרה לעצמה. הוא מביא דברי חז״ל ״כי הוא אמר ויהי, הוא צוה ויעמוד״ לבאר שהמשיכה עומדת מכוח רצון הבורא ליישוב העולם, ומקשר את הריסון והכוונה בתחום זה לקדושת ישראל.
+- **EN** — The author understands sexual desire as serving the continuation of human life. He cites the Sages on “He spoke and it came to be; He commanded and it stood” to explain attraction as part of the Creator’s purpose for an inhabited world. He connects restraint and purpose in intimacy to Israel’s holiness.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ינהג בצניעות עם אשתו גם כשאין אדם רואה, ולא ירבה מעבר לעונה האמורה בתורה. עונת הטיילים שפרנסתם מצויה ואין פורעים מס בכל יום. הרמב״ם מתארם כבריאים ומעונגים. פועלים בעיר אחרת הלנים בביתם בכל לילה, עונתם פעם בשבוע, ופועלים בעירם פעמיים בשבוע, ויש מחלוקת באבן העזר ע״ו. חמרים אחת לשבוע, גמלים אחת לשלושים יום, ספנים אחת לשישה חודשים, ותלמידי חכמים משבת לשבת.**
+- **EN** — **Observe modesty with one’s wife even when no one can see, and do not make intercourse more frequent than the Torah’s onah schedule. Men at leisure with a ready livelihood who pay no tax have a daily obligation. Rambam describes them as healthy and living comfortably. Laborers who work in another town but sleep at home each night have a weekly obligation, and local laborers twice a week, a distinction disputed in Even Ha’ezer 76. Donkey drivers have a weekly obligation, camel drivers once every thirty days, seafarers once every six months, and Torah scholars from Shabbat to Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר לא יישן בחדר שבני הזוג ישנים בו אף כשהאשה נידה, מפני שנוכחותו מונעת ממנה את השיחה והנוחות שבפרטיות עם בעלה.
+- **EN** — A third person should not sleep in a couple’s room even when the wife is a niddah. The person’s presence deprives her of the comfort and conversation of privacy with her husband.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב לפקוד את אשתו בליל טבילתה ולפני יציאה לדרך, אלא אם יוצא לדבר מצווה. אם היא משדלתו בדברים ומתקשטת לפניו כדי שייתן דעתו עליה, חייב אף שלא בעונתה, ואף כשהיא מינקת. יכוון לקיום חיוב עונתה ולמצוות בוראו שיהיו לו בנים העוסקים בתורה ומצוות, מעבר להנאתו.**
+- **EN** — **Intimacy is obligatory on the night of the wife’s immersion and before departure on a journey unless leaving for a mitzvah. If she expresses interest through speech and adorns herself to attract his attention, he is obligated even outside the regular schedule and while she is nursing. He should intend to fulfill her onah and the Creator’s commandment of having children who practice Torah and mitzvot, beyond his own enjoyment.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר כוונה לתועלת הוולד ומביא את החלוקה שנמסרה בזמנו: בשלושת החודשים הראשונים התשמיש קשה לאם ולוולד, באמצעיים קשה לאם ויפה לוולד, ובאחרונים יפה לשניהם. המתכוון להינצל מעבירה כשהיצר גובר יש לו שכר, אך עדיף לכבוש את היצר. שלא בשעת חיוב עונה לא יעורר את תאוותו כדי לספקה בלבד.**
+- **EN** — **The author permits intending to benefit the fetus and cites the received account that intercourse was hard on both mother and fetus in the first three months, hard on the mother and good for the fetus in the middle three, and good for both in the last three. One who intends to avoid wrongdoing when desire is strong is credited for it, though restraining the impulse is preferable. Outside the obligation of onah, do not deliberately arouse desire merely to satisfy it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב בעונה גם בעיבור ובהנקה. לאריז״ל, הקושי לטבול מחמת קרי בחורף אינו פוטר. כשהיא מעוברת או מינקת צריך מחילתה כדי להימנע, שאם לא מחלה חייב אף כשאינו יכול לטבול, שטבילת קרי בטלה מדין הגמרא. עונת תלמיד חכם גם ביום טוב ובראש חודש כשם שהיא בשבת.**
+- **EN** — **Onah applies during pregnancy and nursing. For Arizal, difficulty immersing after a seminal emission in winter does not excuse it. During pregnancy or nursing one needs the wife’s waiver to refrain. Without it, the obligation remains even when immersion is not possible, since the Talmudic immersion requirement was abolished. A Torah scholar’s onah applies on festivals and Rosh Chodesh as on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מידת חסידות להימנע בלילה הראשון של פסח ושבועות, בליל שמיני עצרת ובראש השנה, חוץ מליל טבילה. זו אינה חובה, ומי שקשה לו מותר, שהאיסור מן הדין כאן רק ביום הכיפורים ובתשעה באב. בשעת תשמיש לא יחשוב על אשה אחרת אפילו היא אשתו.
+- **EN** — A pious practice is to abstain on the first night of Pesach and Shavuot, on Shemini Atzeret night and on Rosh Hashanah, except on the night of immersion. This is voluntary, and those who find it difficult need not keep it. Of the days discussed here, the prohibition applies only on Yom Kippur and Tishah Be’av. During intimacy one should not think of another woman even if she is also his wife.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בני אנוסה ראשונים מתשע המידות שמנו חז״ל. אסור לכפות את אשתו לתשמיש, ואף כשאין אונס ממש והיא אינה מרוצה לא ישמש עד שתתרצה. חז״ל למדו דרך ארץ מתרנגול שמפייס תחילה, צניעות מחתול, הימנעות מגזל מנמלה ונאמנות לבת הזוג מיונה.**
+- **EN** — **The first of the nine cases the Sages list is intimacy under coercion. A man may not force his wife. Even without force, if she is unwilling he must wait until she is willing. The Sages point to the rooster for courtship first, the cat for modesty, the ant for avoiding theft, and the dove for fidelity to its mate.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בני שנואה כשהיא שנואה עליו בשעת מעשה. אם עתה אוהבה מותר אף ששנאה קודם. בני ריחוק כשהוא או היא מורחקים מבית דין. בני תמורה כשנתכוון לאשה אחרת, אפילו שתיהן נשיו. אם נתכוון אליה עצמה ורק טעה בשמה, מותר.**
+- **EN** — **The case of a hated wife concerns his feeling toward her at the time. If he now loves her, earlier hatred does not bar intimacy. Estrangement applies when either spouse has been placed under a court ban. Mistaken identity means intending another woman, even when both are his wives. A mistake only about her name is permissible if he intended the woman herself.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אמרה שאינה רוצה בו ועומדת להתגרש, לא ישמש אף שהיא מסכימה עתה עד שתחזור בה לגמרי. גם כשאחד מהם שכור, או כשגמר בדעתו לגרשה אף שהוא אוהבה, אסור. לא ייתן דעתו באשה אחרת בשעת מעשה.**
+- **EN** — **If she has said she wants to leave him and still intends to divorce, he may not be intimate with her even if she is presently willing, until she fully withdraws that intention. Intimacy is also forbidden when either spouse is drunk, or when he has resolved to divorce her even if he loves her. He must not think of another woman during intimacy.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חז״ל מנו גם תביעה מפורשת בפה, והבחינו בינה לבין קירוב בדברים וקישוט כדי לעורר את תשומת לבו.
+- **EN** — The Sages also list an explicit verbal demand, distinguishing it from drawing his attention through affectionate words or adornment.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להסתכל באותו מקום משום ״והצנע לכת״ וגירוי היצר, וכל שכן לנשק שם, שיש בו גם משום ״בל תשקצו״. המחבר מורה שהאיש יהיה למעלה והאשה למטה, ומגנה תנוחה הפוכה או כששניהם כאחד.**
+- **EN** — **Looking at the genitals is forbidden under the duty of modesty and because it stirs desire. Kissing there is treated more strictly and also comes under Bal Teshaktzu. The author directs that the man be above and the woman below and disapproves the reverse or when both are level.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשמש בפני אדם ער אף מאחורי מחיצה של עשרה טפחים. בפני תינוק שאינו יודע לדבר מותר, ואם יודע לדבר אסור אף שאינו מבין, שמא יספר. בספר תורה או חומשים בגלילה לא די בכלי תוך כלי. אם יש חדר אחר מעבירים אליו את הספר. אם אין, צריך מחיצה של עשרה. וילון המתנועע אינו מחיצה, ואם עומד בקביעות מועיל.**
+- **EN** — **Do not have intercourse in the presence of anyone awake even behind a ten-tefach partition. An infant who cannot speak is an exception. A child who can speak may repeat what was seen even without understanding it. A Torah scroll or Pentateuch in scroll form cannot remain there merely in nested covers. Move it to another room if possible. Otherwise use a ten-tefach partition. A moving curtain does not count, though a stable one does.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחדר שיש בו תפילין או ספרי קודש מודפסים צריך כלי תוך כלי, והשני אינו מיוחד להם. כלים המיוחדים להם אפילו רבים כאחד. בגד הפרוש על ארגז מצטרף לכיסוי שני. ארגז המחזיק ארבעים סאה, אמה על אמה ברום שלוש, חולק רשות לעצמו. יש מצריכים שני כיסויים למזוזה, והמחבר מתיר בכיסוי אחד מפני שמקומה שם, כגון נייר או זכוכית.**
+- **EN** — **Tefillin or printed sacred books in the room need two nested coverings, with the outer one not designated for them. Any number of designated containers count as one. A cloth over a chest counts as the second covering. A chest holding forty se’ah, one amah square by three high, is a separate domain. Some require two covers for a mezuzah. The author allows one, such as paper or glass, because the mezuzah belongs there.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עדיף אמצע הלילה כדי שקולות אחרים לא יפנו את מחשבתו לאשה אחרת. אם אינו יכול אין קפידא. ישמש באימה ויראה. דברי רבי אליעזר ״מגלה טפח ומכסה טפח״ נתפרשו כמיעוט תנועה לתענוג, או כגילוי לצורך וכיסוי תכוף בלי להאריך.**
+- **EN** — **The middle of the night is preferable so hearing others does not turn his thoughts to another woman. If that is impracticable, the timing is not required. Approach intimacy with reverence. Rabbi Eliezer’s “uncovering a tefach and covering a tefach” is read as minimizing movement for pleasure, or uncovering as needed and covering promptly without prolonging the act.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד מיישב שלשם שמים יש מקום הן להשהות כדי שתיהנה אשתו ותזריע תחילה, אם בטוח שמחשבתו לא תסטה, והן למהר אם חושש שיחשוב באחרת. בשניהם מייחס שכר לכוונה הטובה.
+- **EN** — Ra’avad reconciles the sources by saying that either course can serve a sacred purpose. One may prolong intimacy for one’s wife’s pleasure and to let her emit seed first if confident one’s thoughts will not stray, or finish sooner if concerned about thinking of another woman. He ascribes reward to the good intention in either case.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש שפירשו גילוי טפח בסינר שכיסה את אשתו. אין לכפות עליה לשמש בבגדיה, וסינר אינו נחשב בגד לענין זה, ובהסכמה מותר. המחבר רואה בפירושים דרכי צניעות למי שיכול לנהוג בהם.
+- **EN** — Some read the tefach as an opening in the apron that covered his wife. She may not be compelled to have intercourse in her clothing. The apron is not treated as clothing for this rule, and with mutual agreement covering is permitted. The author treats these interpretations as forms of modesty for those able to practice them.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ידבר עמה לפני תשמיש או בשעתו בדברים שאינם מעניינו, שמא יחשוב באשה אחרת. דיבור מעניינו מותר במידה. אם היה כעס ביניהם, לא ישמש עד שיפייסנה, ומותר לדבר עמה קודם לכן כדי שתתרצה.**
+- **EN** — **Avoid unrelated conversation before or during intercourse lest his thoughts turn to another woman. Conversation relating to intimacy is allowed in moderation. If there was anger between them, wait until they reconcile. He may talk with her beforehand to make peace.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשמש לאור הנר גם בהאפלה בטלית. מחיצה של עשרה לפני הנר מתירה כשאורו נראה דרכה או מעליה, ויאפיל בטליתו. גם כילה שיריעותיה עבות מועילה אף שאינן מחשיכות לגמרי. אור לבנה הפוגע בהם ממש אסור, ואור הנופל בחדר בלבד קל יותר.**
+- **EN** — **Do not have intercourse by candlelight even under a covering. A ten-tefach partition before the candle permits it even when light passes through or over the partition, with an additional covering. A canopy with thick curtains also suffices without complete darkness. Direct moonlight on the couple precludes intercourse, while moonlight in the room alone is treated more leniently.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום מותר בבית אפל, ולתלמיד חכם גם בהאפלה בטלית. הרמב״ם מצמצם היתר זה לצורך גדול. המקובלים החמירו שלא ייראה אור כלל אף בעיבור. על עשיית מחיצה בשבת עיין סימן שט״ו.
+- **EN** — In daytime a dark room permits it, and a Torah scholar may also darken the area with a covering. Rambam limits this allowance to great need. Kabbalists require no visible light even during pregnancy. See Siman 315 on putting up a partition on Shabbat.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשנות רעב ובצרות דומות אסור לשמש משום צער הציבור, אלא למי שעדיין לא קיים פרייה ורבייה. באכסניה מותר רק בחדר סגור המיוחד לבני הזוג. לא ישתמש בטלית בעל הבית באופן שעלול להשאירה מוכתמת, שלא לכך נתנה לו.**
+- **EN** — **During famine and comparable troubles intercourse is forbidden out of regard for shared distress, except for one who has yet to fulfill the mitzvah of procreation. Guests may have intercourse only in a closed room reserved for the couple. Do not use the host’s covering in a way that may leave a stain, since the host lent it for another purpose.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חז״ל הזהירו מתשמיש במיטה שישן בה תינוק פחות מבן שנה למרגלותיה בלי הנחת יד עליו, מחשש נכפה לפי המסורת שמביא המחבר. האזהרה אינה כוללת בן שנה, ישן בראש המיטה, או כשהניח יד עליו. הזוהר מזכיר להשהות הנקה לאחר תשמיש כדי הילוך שני מילין, ולכל הפחות מיל, שמונה עשרה דקות.**
+- **EN** — **The Sages warn against intercourse in a bed where an infant under one year sleeps at its foot without a hand resting on the infant, because the tradition cited by the author associated this with seizures. Their warning excludes an infant a year old, one at the head of the bed, or one on whom a hand rests. The Zohar gives a waiting period before nursing afterward of two mil of walking time, with a minimum of one mil, eighteen minutes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר היציאה מבית הכיסא ימתין שעה, ואחר תשמיש ייטול ידיו. המחבר משבח הרהור בצדיקים כשעשוי להיוולד ולד מן הביאה. ראש המיטה ומרגלותיה לצפון ולדרום, ויש פירושים שונים.
+- **EN** — Wait an hour after leaving the privy, and wash hands after intercourse. The author commends thinking about righteous people when conception may result. Orient the head and foot of the bed north and south, a rule with differing interpretations.
