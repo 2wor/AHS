@@ -8572,6 +8572,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 537,
+      "expected_source_seif_count": 13,
+      "completed_verified_seif_count": 13,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:537",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0537.md",
+      "output_sha256": "92b66c6f9beb5437eaabd4979902509f932662a2edb51e7840e4e8294f583669",
+      "source_he_words": 1623,
+      "kitzur_he_words": 1015,
+      "he_compression_pct": 62.5,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "537:9 source prints (תוספות פר\"י נ:) — unusual printed citation preserved literally in HE (פר״י נ׳ ע״ב) and transliterated in EN (*Par’i* 50b), likely referring to Tosafos on Perek R. Yishmael (Avodah Zarah 50b)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
