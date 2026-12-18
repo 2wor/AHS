@@ -31591,3 +31591,166 @@
 
 - **HE** — נהגו להזכיר את אליהו בפיוטים ולהתפלל שיבוא עם משיח בן דוד. אינו בא בערבי שבת ויום טוב, ובשבת עצמה יש ספק משום תחומין, ולפיכך מקווים לבואו במוצאי שבת. מנהג זה ופסוקי הברכה מפיגים את עצבות צאת השבת בתקוות הגאולה ובזכות מסירותו לתורה. יש אומרים ״רבון״ הנדפס בסידורים, לפי מנהג המקום.
 - **EN** — The custom invokes Eliyahu in piyyutim and prays for his arrival with Mashiach ben David. Eliyahu does not arrive on the eve of Shabbat or Yom Tov, and boundary rules leave his arrival on Shabbat uncertain, so Saturday night is a time to hope for him. These verses and songs ease the sadness of Shabbat’s departure through hope for redemption and the merit of Eliyahu’s dedication to Torah. Some say the Ribbon prayer printed in siddurim, according to local custom.
+
+# Orach Chaim — סימן 296
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל סמכו הבדלה על היין לפסוקי ״ולהבדיל בין הקדש ובין החול״, ״ולהורות את בני ישראל״ ו״אשה כי תזריע וילדה זכר״, ואמרו שזוכה לבנים זכרים הראויים להוראה. המחבר רואה באסמכתאות אלו סיוע שעיקר הבדלה מן התורה.
+- **EN** — The Sages link Havdalah over wine to verses about separating holy from ordinary, issuing instruction to Israel, and bearing a son. They say one merits sons qualified to give halachic instruction. The author sees this scriptural support as evidence for a Torah obligation of Havdalah itself.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מצות ״זכור״ מן התורה לקדש בדברים בכניסת שבת ולזכרה בהבדלה ביציאתה. מן התורה די בתפילה, וחכמים תיקנו נוסח וכוס יין כשם שתיקנו נוסחי קידוש.**
+- **EN** — **Rambam understands the Torah’s command to remember Shabbat to require verbal Kiddush at its onset and verbal Havdalah at its departure. Prayer suffices at the Torah level. The Sages instituted the formula and the cup, just as they instituted the Kiddush formulas.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הסמ״ג והחינוך מחייבים הבדלה מן התורה. בסמ״ג הכניסה נלמדת מ״זכור״ והיציאה מ״שמור״, ובמפרש בנזיר שתיהן מ״זכור״. גם הגמרא בנזיר משווה יין הבדלה ליין קידוש. בפרקי דרבי אליעזר אדם הראשון בירך ביציאת שבת, והמבדיל על היין נעשה סגולה לה׳.
+- **EN** — Semag and Sefer Hachinuch take Havdalah as a Torah duty. Semag derives the onset from “remember” and the departure from “observe.” The commentary in Nazir derives both from “remember,” and Nazir equates the wine of Havdalah with that of Kiddush. Pirkei DeRabbi Eliezer describes Adam blessing at the end of Shabbat and one who makes Havdalah over wine becoming treasured by Hashem.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש חולקים שהבדלה מדרבנן ודרשותיה אסמכתא. אם היא מן התורה נשים חייבות ככל דיני שבת. לדעה שהיא תקנה נפרדת התלויה בזמן, יש פוטרים נשים, ויש מחייבים אף אז מפני שנתקנה כדוגמת קידוש.
+- **EN** — Some authorities regard Havdalah as rabbinic and its verses as scriptural support. If it is a Torah duty, women are obligated as in other Shabbat laws. If it is a separate time-bound rabbinic enactment, some exempt women. Others require it even then because the enactment follows Kiddush.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מחייב נשים ומביא חולקים. הרמ״א מעדיף שישמעו מאנשים. לדעת המחבר יש לחוש שלא יוציאו אנשים, וטוב שישמעו מאיש המחויב. כשאין מי שיבדיל להן, מבדילות לעצמן ושותות מהכוס, שאין מנהג הימנעות משתייה איסור. איש שכבר הבדיל יכול ומצוה להבדיל לנשים שאינן יכולות בעצמן, אבל אם יכולות עדיף שיבדילו בעצמן.**
+- **EN** — **Shulchan Aruch rules that women are obligated and cites a dissent. Rema prefers they hear Havdalah from men. The author gives weight to the doubt about women fulfilling men’s obligation and prefers they hear an obligated man. When no one can recite for them, they make Havdalah themselves and drink from the cup. The custom of avoiding the cup does not prohibit this. A man who has already fulfilled Havdalah may and should recite it for women unable to do so, although it is preferable for women who can to say it themselves.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרוב הפוסקים הן חייבות מן התורה או לכל הפחות כדין אנשים מדרבנן. המחבר דוחה חילוקים בין חיוב תורה לחיוב דרבנן ובין דיבור למעשה, שהרי נשים מברכות על לולב גם בשאר הימים ובהבדלה שותים מן הכוס. בשופר הפטור לנשים מוסכם, ולכן אינו ראיה להבדלה.
+- **EN** — Most authorities obligate women under Torah law or at the same rabbinic level as men. The author rejects distinctions between Torah and rabbinic obligations and between speech and action. Women bless over the lulav even after the first day, and Havdalah includes drinking. Shofar differs because women’s exemption there is agreed.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדר הבדלה יין, בשמים, נר והבדלה. יזהר מכוס פגומה, שבורה מעט או סדוקה בסדק גדול, ומיין פגום שטעמו ממנו.**
+- **EN** — **The order of Havdalah is wine, spices, flame and the Havdalah blessing. Avoid a cup that is chipped or has a large crack, and wine from which someone already drank.**
+
+### טעם הדין / Rationale
+
+- **HE** — יין קודם מפני שהוא תדיר וגורם להבדלה. בשמים תדירים מנר, וברכת ההבדלה עיקר העניין וחותמת אותו.
+- **EN** — Wine comes first because it is frequent and occasions Havdalah. Spices are more frequent than the flame blessing, and the Havdalah blessing concludes the act.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א עדיף יין פגום משכר. המגן אברהם מפרש שדווקא בשכר שאינו חמר מדינה, ושכר שאינו פגום שהוא חמר מדינה עדיף. המחבר מבין שהרמ״א מעדיף יין פגום אף במקום שכר חשוב, אך אינו מכריע, והגר״א והגר״ז העדיפו שכר שאינו פגום.**
+- **EN** — **Rema prefers impaired wine to beer. Magen Avraham limits this to beer that is not chamar medinah and prefers unimpaired beer when it does qualify. The author reads Rema as preferring impaired wine even to a qualifying beer, but leaves the practical dispute open. Gra and Gra’z prefer the unimpaired beer.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהבדלה בבית הכנסת מתחילים בברכת הגפן. בבית נוהגים להקדים פסוקי ישועה וברכה ובהם ״הנה אל ישועתי״, ״ושאבתם מים״ ו״כוס ישועות אשא״, ויש מוסיפים ״ליהודים היתה אורה״ ואומרים ״כן תהיה לנו״.**
+- **EN** — **In synagogue start with the wine blessing. At home customarily preface Havdalah with verses of deliverance and blessing, including Hinei El Yeshuasi, Ush’avtem Mayim and Kos Yeshuos Esa. Some add Layehudim Haysah Orah and say Kein Tihyeh Lanu.**
+
+### טעם הדין / Rationale
+
+- **HE** — משמיטים אותם בבית הכנסת להראות שאינם מגוף ההבדלה, וכבר אמרו פסוקי סימן טוב ב״ויתן לך״.
+- **EN** — Synagogue practice omits these verses to show they are outside Havdalah proper. The verses of good omen in Veyiten Lecha have already been said.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המבדיל והשומעים נותנים עיניהם בכוס ובנר שלא יסיחו דעתם. אין צריך להסתכל בבשמים שאינם מעכבים.**
+- **EN** — **The leader and listeners look at the cup and flame to maintain attention. They need not look at the spices, which do not affect the validity of Havdalah.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א הביא מנהג שפיכת מעט יין בתחילת השבוע לסימן ברכה, וכיבוי הנר ורחיצת העיניים ביין שלאחר ההבדלה לחיבוב מצוה. המחבר דוחה לפרש שהשפיכה עצמה עושה יין פגום, שאין פגם אלא בטעימה. יש חוששים לביזוי בשפיכה אחר הברכה, והמחבר מעיר שהוא שייך גם באמצעה.
+- **EN** — Rema records spilling some wine as a sign of blessing for the new week, then extinguishing the flame and moistening the eyes with the wine left after Havdalah to show affection for the mitzvah. The author rejects treating the spilled wine as impaired merely by pouring, since impairment comes from drinking. Some object to pouring after the blessing as disrespectful, and the author says that concern would also apply during the blessing.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש ממלאים את הכוס עד שתגלוש מעט, ויש נמנעים משום ביזוי משקה. לדעת המחבר ימלא כוס מלאה בלי שפיכה מכוונת, ואם נשפך מעט ממילא בנטילתה בתחילת ההבדלה אין קפידא, ובלבד שתישאר מלאה. אחר שתייה נוהגים לשפוך מעט בכלי או על השולחן, לכבות בו את הנר ולרחוץ העיניים לחיבוב מצוה ולרפואה.**
+- **EN** — **Some fill the cup until it spills slightly. Others avoid spilling out of respect for the beverage. The author would fill it without deliberately spilling. A small incidental overflow while lifting it at the beginning is acceptable so long as the cup remains full. After drinking, the custom pours a little onto the table or into a vessel, extinguishes the flame with it and moistens the eyes in affection for the mitzvah and as a remedy.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך מפרש המחבר את הרמ״א, שאינו מצריך שפיכה בידיים בתחילת ההבדלה ומקפיד שלא יישפך הרבה. מן הגאונים נזכר גם להוסיף מים לשיור ולשתות ולרחוץ הפנים משום חיבוב מצוה.
+- **EN** — The author reads Rema as requiring no active pouring at the outset and as guarding against losing too much. A Geonic tradition also adds water to what remains, drinks from it and washes the face in affection for the mitzvah.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מבדילים על הפת, שאין הבדלה צריכה סעודה. ביום טוב שחל במוצאי שבת, אם מקדש על הפת, עיקר הדין שאגב קידוש מבדיל עליה. יש מעדיפים אז קידוש והבדלה יחד על שכר או שאר משקה.**
+- **EN** — **Havdalah cannot ordinarily be recited over bread because it does not require a meal. When Yom Tov begins Saturday night and Kiddush is made over bread, the primary ruling allows including Havdalah with that Kiddush. Some prefer using beer or another beverage for both in that case.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין יין מבדילים על שכר או שאר חמר מדינה, חוץ ממים, ואפילו מי סודה, לימונדה או מים שנתנו בהם דבש או פירות לטעם. בדחק שאין משקה מתאים שביכולתו לשתות, המחבר מתיר חלב או תה מתוק.**
+- **EN** — **If wine is unavailable, use beer or another chamar medinah. Water does not qualify, including soda water, lemonade or water flavored with honey or fruit. In pressing circumstances with no suitable drink one can consume, the author permits milk or sweet tea.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מביא מנהג להבדיל במוצאי פסח על שכר החביב עליו. המגן אברהם מצמצם למקום ששכר חמר מדינה ואין יין מצוי. המחבר מפרש שאף כשיין מצוי אלא שגם שכר חמר מדינה, במוצאי פסח חביבותו מכריעה, ובכל השנה יין קודם.
+- **EN** — Rema records using beer at the end of Pesach because it is especially welcome then. Magen Avraham limits this to where beer qualifies as chamar medinah and wine is unavailable. The author understands it to apply even with wine available if beer also qualifies, with its special appeal controlling after Pesach. Wine otherwise takes precedence.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שום משקה להבדלה, יש מתירים לאכול אחר הבדלה בתפילה או אמירת ״המבדיל״ בלי ברכה, והמחבר נוטה לכך. יש מצריכים להמתין בלא אכילה עד למחר אם מצפה לכוס אז, ואינם מצריכים לצום כל היום אם לא תשיגו עד הלילה.**
+- **EN** — **If no beverage is available, some allow eating after Havdalah in prayer or after saying Hamavdil without a blessing, and the author inclines to this. The stricter view requires waiting until the next day if a cup is then expected, but does not require fasting all day when no cup is expected until the next night.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר רואה בתענית אמימר מידת חסידות. למחמירים ההמתנה קודמת אף לסעודת מוצאי שבת, ואף לסעודת יום טוב בלילה לדעה שאין להבדיל אז על הפת. המחבר הכריע שביום טוב אפשר להבדיל אגב קידוש על הפת.
+- **EN** — The author treats Ameimar’s fasting as exceptional piety. The stricter view gives waiting precedence even over the Saturday night meal or a Yom Tov evening meal on the view barring Havdalah over bread. The author permits combining Kiddush and Havdalah over bread when Yom Tov follows Shabbat.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אלא כוס רביעית מצומצמת, ולדעה שברכת המזון טעונה כוס, אם צפויה כוס למחר מבדיל עכשיו וממתין בסעודה עד מחר. אם אין צפויה, אוכל תחילה ומברך ברכת המזון על הכוס, ואינו שותה עד שיבדיל עליה. לדעה שברכת המזון אינה טעונה כוס, מבדיל ואוכל ומברך בלי כוס, וכן המנהג אצל המחבר.**
+- **EN** — **If one has only an exact revi’is and follows the view that Bircas Hamazon requires a cup, make Havdalah now and delay the meal if another cup is expected tomorrow. If none is expected, eat first and say Bircas Hamazon over the cup, waiting to drink until after Havdalah over it. Under the view that Bircas Hamazon needs no cup, make Havdalah, eat and recite Bircas Hamazon without a cup, as is the author’s practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאפשר להוסיף מעט מים בלי קלקול, מבדיל תחילה, טועם מעט בשעת הדחק ומשלים לרביעית במים לברכת המזון.
+- **EN** — If a little water can be added without spoiling the wine, make Havdalah first, drink a minimal amount in the pressing situation, and add water to restore the revi’is for Bircas Hamazon.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת לאכול קודמת לכל. בין יין לקידוש ליין להבדלה, הבדלה קודמת, שקידוש הלילה אפשר בפת ואף קידוש היום יוצא בפת בדוחק גדול, ועוד שקידוש היום מדרבנן והבדלה לרבים מן התורה. נר חנוכה קודם ליין הבדלה משום פרסום הנס.**
+- **EN** — **Bread for eating takes precedence over everything. If one can buy wine for only Kiddush or Havdalah, give Havdalah priority. Night Kiddush can be over bread, and daytime Kiddush can be fulfilled with bread in great need. Daytime Kiddush is rabbinic and many consider Havdalah a Torah obligation. A Chanukah lamp takes priority over Havdalah wine because it publicizes the miracle.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מבדילים מיושב משום קביעות להוציא אחרים. לרמ״א עומדים כלוויית מלך ודי בהכנת השומעים לקביעות, וכן מנהגו, ויש גדולים שיושבים. אוחז בימין את היין בברכתו ואת הבשמים בברכתם, ומחזיר את היין לימין. אין חובה להחזיק את הדבר האחר בשמאל, ואפשר להניחו.**
+- **EN** — **Shulchan Aruch says to sit for a settled group when discharging others. Rema records standing as when escorting a king, since listeners’ readiness makes a group even while standing. Some leading authorities sit. Hold the wine in the right hand for its blessing and the spices in the right for theirs, then return the wine to the right. One may set down the other item instead of holding it in the left.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמעו בבית הכנסת ונתכוונו שלא לצאת, או שמעו בסתם ודרכם להבדיל בבית, יבדילו בבית ואין זו ברכה שאינה צריכה. מי שרגיל לצאת בבית הכנסת יוצא בשמיעה סתמית, אלא אם כיוון שלא לצאת. טוב לכל בעל בית להבדיל בביתו.**
+- **EN** — **If the household heard Havdalah in synagogue intending not to fulfill it, or heard without specific intent and normally makes Havdalah at home, it should recite at home. These blessings are needed. Someone who regularly relies on the synagogue fulfills it by listening without specific intent, unless expressly intending otherwise. The author prefers each householder to recite Havdalah at home.**
