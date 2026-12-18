@@ -41768,3 +41768,74 @@
 
 - **HE** — גזרת שחיקת סממנים אינה שייכת בבהמה. אין לבקש מאינו יהודי להקיז אלא בחשש מיתה, שמא מתוך בהלה יעשה בעצמו, והבטוח שלא יעשה ראוי שיימנע.
 - **EN** — The decree against grinding medicinal ingredients does not apply to an animal. Do not ask a non-Jew to bleed it except if it may die, lest the owner in distress otherwise act directly. Someone certain they would not do so should preferably refrain.
+
+# Orach Chaim — סימן 333
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מותר להסתפק מאוצר תבואה או יין, ואין מתחילים לפנותו אלא למצוה כגון הכנסת אורחים או קביעת בית מדרש. כל אחד מפנה ארבע או חמש קופות עד שיגמרו, ואין מכבדים את הקרקע. עושה שביל ברגליו.**
+- **EN** — **Rambam permits using provisions from stored grain or wine, but beginning to clear the store is allowed only for a mitzvah such as receiving guests or making space for study. Each person may move four or five baskets until finished. Do not sweep the floor. One may make a path with one's feet.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — למגיד משנה ולכסף משנה אוצר אינו מוקצה כרבי שמעון, ופינויו לרשות אסור משום טרחה. אין מכבדים את קרקעו שמא ישווה גומות משום בונה. לדעתם עשיית שביל ברגליו נאמרה בדבר הרשות כשהוא צריך להיכנס.
+- **EN** — For Maggid Mishneh and Kesef Mishneh, goods held in storage are not muktzeh, following Rabbi Shimon, but clearing them for an ordinary purpose entails forbidden exertion. Sweeping is forbidden lest one level hollows, which is building. They read the footpath allowance as applying to ordinary entry when needed.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמב״ם מפרש בירושלמי שגם בפינוי למצוה אין לפנות את שאריות התבואה שעל הקרקע. לאחר פינוי הקופות מותר להזיז את השאריות ברגליו לעשות שביל, ואין זה סותר היתר שביל לרשות בבבלי.
+- **EN** — The author understands Rambam, following the Jerusalem Talmud, to forbid clearing the grain left on the ground even when making room for a mitzvah. After removing the baskets, one may push the residue aside with the feet. This is consistent with the Babylonian Talmud's separate permission to make a path for ordinary entry.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע מאוצר גדול מפנים חמש קופות, ואם יש רק חמש מפנים ארבע שלא יגמור ויבוא להשוות גומות. שיעור קופה בירושלמי שלוש סאין.**
+- **EN** — **The Tur and Shulchan Aruch permit removing five baskets from a large store, or four if there are only five, lest clearing it entirely lead to leveling the ground. A basket holds three seah according to the Jerusalem Talmud.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם התחיל לפנות מבעוד יום, הבית יוסף והמג״א מתירים להמשיך אף לדבר רשות. הט״ז חולק משום טרחה, והמחבר מתיר מפני ששוב אין הפינוי התחלת דבר מובדל.
+- **EN** — If clearing began before Shabbat, Beit Yosef and Magen Avraham permit continuing even for an ordinary purpose. Taz objects because the effort remains. The author permits it since the person is no longer starting to clear a store set apart.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שבות שהותרה למצוה הותרה להכנסת אורחים, גם כשמתארחים אצל אחר. הזמנת חבר מקומי לבדה סעודת רשות, אבל הזמינו לכבוד אורח היא סעודת מצוה, ולמחבר גם כשמזמינו מפני שהוא תלמיד חכם.**
+- **EN** — **Rema extends a rabbinic allowance for a mitzvah to hospitality, including for travelers staying elsewhere. Inviting a local friend by itself is an ordinary meal. Inviting the friend in honor of the guest makes it a mitzvah meal, as does inviting the friend in recognition of being a Torah scholar in the author's view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המצוה למארח, ואצל האורחים היא סעודת רשות כדברי המג״א.
+- **EN** — The mitzvah belongs to the host. For guests it is an ordinary meal, according to Magen Avraham.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפנים קופות לכל מקום, אף לגג או לעלייה בסולם. אין מחלקים לקופות קטנות להקל במשא, שמרבה בהילוך וניכר יותר.**
+- **EN** — **Baskets may be moved wherever needed, even up a ladder to a roof or loft. Do not divide them into smaller baskets to lighten the load, since the extra trips make the activity more conspicuous.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השיעור ארבע או חמש קופות לכל אורח, ולא יפנה אדם אחד בשביל כולם. כל אחד יפנה לעצמו או אחר בעדו.
+- **EN** — The four- or five-basket measure applies per guest. One person should not do the clearing for everyone. Each may clear for themselves or have another person clear for them.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין פורקים חביות יין מן העגלה בשבת אלא לאורחים או למצוה, כדין פינוי אוצר. חבית שיש בה יותר מחמש עשרה סאה אינה בכלל ההיתר.**
+- **EN** — **Rema forbids unloading wine barrels from a wagon on Shabbat except for guests or a mitzvah, as with clearing a store. A barrel holding more than fifteen seah is beyond the allowance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מדובר בעגלה שבאה מערב שבת. באה מחוץ לתחום בשבת, אסור למי שבאה בשבילו כדין סימן שכ״ה.
+- **EN** — This concerns a wagon that arrived before Shabbat. If brought from beyond the limit on Shabbat, the intended recipient is prohibited under Siman 325.
