@@ -31556,3 +31556,38 @@
 
 - **HE** — **שכח מעריב של מוצאי שבת ומתפלל שתי תפילות בשחרית, יש אומרים שאין אומר ״אתה חוננתנו״ בתשלומין, ויש מצריכים. המחבר פוסק שאם כבר הבדיל על הכוס אינו אומר, שהתשלומין כנוסח תפילת היום. אם עדיין לא הבדיל מפני שלא היתה לו כוס, מזכיר כדי לצאת בהבדלה שבתפילה.**
 - **EN** — **If one missed Saturday night Maariv and says two morning Amidahs, some omit Atah Chonantanu from the makeup prayer and others require it. The author rules to omit it if Havdalah was already recited over a cup, since the makeup follows the current prayer. If Havdalah has not been said because no cup was available, include it to fulfill Havdalah in prayer.**
+
+# Orach Chaim — סימן 295
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים במוצאי שבת ״ויהי נועם״ וקדושה דסדרא בנעימה ובאריכות, וכופלים ״אורך ימים״. מתחילים ״ואתה קדוש״ בלי ״ובא לציון גואל״ ו״ואני זאת בריתי״. חל יום טוב בתוך השבוע, אין אומרים שניהם, ואם חל בשבת הבאה אומרים, שיש ששת ימי מעשה.**
+- **EN** — **Say Vayehi Noam and the Kedushah of Uva Letzion on Saturday night with a drawn-out melody, and repeat Orech Yamim. Begin at Ve’atah Kadosh, omitting Uva Letzion Go’el and Va’ani Zos Berisi. If Yom Tov occurs during the coming workweek, omit both sections. If it falls on the next Shabbat, recite them, since there are six working days.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרב עמרם האריכות מעכבת את חזרת הרשעים לגיהנם. המזמור ברכת משה בסיום מלאכת המשכן וסימן ברכה לימי המעשה. ״ואתה קדוש״ מוסמך לשמירת ה׳ ב״יושב בסתר״ ולהשראת שכינה במשכן. אין מזכירים גאולה בלילה ועיקר מלאכת התורה ביום. הטור קשר את הכפל לשם היוצא מן הפסוקים, והמחבר מציע זכר למניין טו״ב.
+- **EN** — Rav Amram says the extended prayer delays the return of the wicked to Gehinnom. The psalm invokes Moshe’s blessing upon completion of the Mishkan as a sign for the workweek. Ve’atah Kadosh follows the promise of Hashem’s protection in Yoshev Beseser and evokes the divine presence in the Mishkan. The redemption text is omitted at night, and daytime is the principal time for Torah study. Tur ties the repeated verse to a divine name derived from the verses, while the author suggests the number seventeen, the value of tov.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השליח ציבור מבדיל על הכוס להוציא את מי שאין לו יין או אינו בקי, ומכוון לכלל הציבור, לרבות נשים והשומעים בחוץ. המבקשים לצאת מכוונים ושומעים כל ברכה ועונים אמן. גם בעמידה נחשבת הכנתם לשמוע לקביעות.**
+- **EN** — **The prayer leader makes Havdalah over a cup for those without wine or unable to recite it, intending to include all, including women and listeners outside. Those fulfilling the obligation listen with intent to each blessing and answer Amen. Preparing to listen counts as joining the occasion even while standing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״ויתן לך״, ״המלאך הגואל״ ושאר פסוקי ברכה גם כשמשמיטים ״ויהי נועם״ ו״ואתה קדוש״. במוצאי שבת בחול המועד אין נכון לאומרם, שפסוקי ברכה לימי מלאכה מזלזלים בחול המועד.**
+- **EN** — **Say Veyiten Lecha, Hamalach Hago’el and the other blessing verses even when omitting Vayehi Noam and Ve’atah Kadosh. Omit them on Saturday night during Chol Hamoed, because verses directed to the coming workweek would slight the festival’s intermediate days.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו להזכיר את אליהו בפיוטים ולהתפלל שיבוא עם משיח בן דוד. אינו בא בערבי שבת ויום טוב, ובשבת עצמה יש ספק משום תחומין, ולפיכך מקווים לבואו במוצאי שבת. מנהג זה ופסוקי הברכה מפיגים את עצבות צאת השבת בתקוות הגאולה ובזכות מסירותו לתורה. יש אומרים ״רבון״ הנדפס בסידורים, לפי מנהג המקום.
+- **EN** — The custom invokes Eliyahu in piyyutim and prays for his arrival with Mashiach ben David. Eliyahu does not arrive on the eve of Shabbat or Yom Tov, and boundary rules leave his arrival on Shabbat uncertain, so Saturday night is a time to hope for him. These verses and songs ease the sadness of Shabbat’s departure through hope for redemption and the merit of Eliyahu’s dedication to Torah. Some say the Ribbon prayer printed in siddurim, according to local custom.
