@@ -40102,3 +40102,369 @@
 
 - **HE** — אין גורפים אבוס של שור פטם אף כשהוא כלי, גזרה משום אבוס קרקע והשוויית גומות. אין מסלקים תבן שנמאס ומוקצה לצדדים. בקהילת המחבר גרפו אבוס סוס במעט, שאינו כשל שור פטם ואין שם אבוס קרקע.
 - **EN** — Do not scrape out a fattening ox's trough even if movable, as a safeguard against leveling depressions in an earthen trough. Soiled straw is muktzeh and may not be pushed aside. The author's community did a little scraping of horse troughs, since they differed from those for fattened oxen and local troughs were not earthen.
+
+# Orach Chaim — סימן 325
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להזמין אינו יהודי לסעודת שבת על המוכן מבעוד יום. ביום טוב אסור להזמינו משום חשש שירבה בבישול, אלא אם בא מאליו כדין סימן תקי״ב.**
+- **EN** — **One may invite a non-Jew to a Shabbat meal already prepared. On a festival one may not invite them, lest one cook extra for them, though they may come on their own under Siman 512.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשבת אין חשש בישול נוסף, והטרחה מותרת מפני דרכי שלום.
+- **EN** — On Shabbat the invitation concerns food already prepared. The effort involved is permitted for peaceful relations.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת לחם לעני אינו יהודי בחצר, שמצוה לפרנס ענייהם. נטל ויצא מעצמו אינו נזקק לו, שהלחם כבר שלו והיה יכול לאכלו שם.**
+- **EN** — **One may give bread to a poor non-Jew in a courtyard because supporting their poor is a mitzvah. If the recipient takes it out independently, one need not intervene, since the bread belongs to them and could have been eaten there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור לתת על מנת שיוציא, או כשידוע שלא יאכל שם, או שנתן יותר מכדי אכילה בחצר או חפץ שאינו מאכל ובהכרח יוציאנו.
+- **EN** — One may not give it for the purpose of carrying it out or if the recipient is known not to eat there. Do not give more than could be eaten there or a nonfood object that will inevitably be carried out.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משאילים כלי לאינו יהודי בשבת. לרמב״ם משום חשד שמכר לו, אף בעיר מעורבת. לבית יוסף משום חשד שצווה להוציאו, בעיר שאינה מעורבת.**
+- **EN** — **One may not lend a utensil to a non-Jew on Shabbat. Rambam cites suspicion of sale even in a town with an eruv. Beit Yosef cites suspicion of ordering it carried, in a town without an eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום שאין עירוב השו״ע אוסר למסור להוצאה אף חפץ של אינו יהודי מפני הרואים שיחשבו שהוא של ישראל. הרמ״א מחמיר אף אם ייחד לו מקום לפני שבת. אסור לתת ביד העומד בחוץ גם משום עקירה, אבל העומד בחצר והולך בעצמו הוא העוקר, כדעת האליה רבה.
+- **EN** — Without an eruv, Shulchan Aruch forbids handing over even property belonging to the non-Jew for removal, because onlookers may think it belongs to a Jew. Rema is strict even if space was assigned beforehand. Handing it to someone outside also involves lifting it in one domain. If the recipient is in the courtyard and walks out, that person performs the lifting, as Eliyah Rabbah explains.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למג״א חפץ של אינו יהודי מותר לתת לו כשהוא בחצר, ולא כשהוא בחוץ ופושט ידו פנימה אף אם נוטלו בעצמו, מפני מראית העין. משכון שביד ישראל אסור אף בייחוד מקום, ולדעת המחבר אם הפקירו קודם שבת מותר.**
+- **EN** — **Magen Avraham permits giving a non-Jew their own object while they are in the courtyard, but forbids even letting them take it while standing outside and reaching in, because of appearances. A pledge held by a Jew is forbidden even if a place was assigned. The author permits it if declared ownerless before Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעיר מעורבת מותר לפי הטעם האמור. אף בלי עירוב הט״ז מצדד להקל במקום שאין רשות הרבים גמורה. יניח לפניו שיטול מעצמו כדי לא לעשות עקירה אף בכרמלית, וכן נראה המנהג.
+- **EN** — With an eruv it is permitted under the stated rationale. Taz finds room for leniency without an eruv where there is no full public domain. Put it down for the recipient, avoiding lifting for them even into a karmelit. This is apparently customary.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפני אינו יהודי אלים, דרכי שלום או מצוה כגון הוצאת חמץ, מותר למסור באופן שיטול בעצמו או לשלוח על ידי אינו יהודי. אין נותנים מיד ליד משום עקירה.**
+- **EN** — **To avert trouble from a violent non-Jew, preserve peaceful relations, or fulfill a mitzvah such as removing chametz, one may leave the object for the recipient to take or send it through a non-Jew. Do not hand it over directly where that supplies the lifting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מתוספות ובית יוסף משמע שהיתר זה כשאין רשות הרבים גמורה. המחבר תמה על סתימת השו״ע.
+- **EN** — Tosafot and Beit Yosef imply that the allowance is where there is no full public domain. The author questions Shulchan Aruch's unqualified wording.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי המבקש להחליף משכון ולצאת לבוש בבגד החלופי רשאי, בלי חשבון או דיבור על דמים. גם ישראל רשאי להחליף משכון כשצריך ללבשו בשבת.**
+- **EN** — **A non-Jew may exchange a pledge and leave wearing the replacement garment, without discussing money or accounts. A Jew may likewise exchange a pledge if the garment is needed for wear on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עדיף שיקח ויניח בעצמו, ומותר לישראל להביא משכון שאינו במקום גלוי. אם הניח מעות מעצמו ונטל את משכונו אין למחות, ובלבד שהישראל לא ישתתף בחשבון.
+- **EN** — Prefer letting the recipient take and replace it unaided. The Jew may bring out a pledge stored out of sight. If the recipient independently leaves money and takes the pledge, one need not protest, provided the Jew does no accounting.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפת פלטר שנאפתה בשבת לצרכו, רבנו תם חושש שנטחנה בשבת והיתה מוקצה בין השמשות. הרא״ש מתיר כי גמרה בידי אדם והמלאכה לצורך אינו יהודי. השו״ע סומך על המתירים בדוחק או בסעודת מצוה, כגון מילה או לצורך המוציא.**
+- **EN** — **For a non-Jewish baker's bread baked for himself on Shabbat, Rabbeinu Tam is concerned it was ground that day and was muktzeh at twilight. The Rosh allows it because people could finish preparing it, and the work was for the non-Jew. Shulchan Aruch relies on the lenient view in need or for a mitzvah meal, such as a circumcision or the bread blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ההיתר במקום שאוכלים פת פלטר, ולא פת בעל הבית. הרמ״א אוסר לשלם לפני שבת כדי לקבלה בשבת, שאז אופה בשביל ישראל.
+- **EN** — This applies where a non-Jewish baker's bread is permitted and does not extend to private household bread. Rema forbids paying before Shabbat for delivery on Shabbat since the baking would be for the Jew.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שרבנו תם לשיטתו שנולד אסור בשבת וכבה״ג שטחינה נולד. לרוב הפוסקים אין נולד זה אסור, ויש גם חולקים שטחינה אינה נולד, וסומכים על ההיתר בדוחק ובמצוה.
+- **EN** — The author explains that Rabbeinu Tam forbids newly formed items on Shabbat and follows Behag in treating grinding as forming a new product. Most authorities do not forbid this type of new product, and some also decline to classify grinding that way. This supports leniency in need or for a mitzvah.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת הרא״ש, כפי שמבאר המחבר, מי שלא תלש פרי לפני שבת הראה שהסיח דעתו, שתלישה קלה. הכנת פת טעונה טחינה, לישה ואפייה, ולכן עיכובה אינו מורה על דחייה.
+- **EN** — The author explains that for the Rosh, leaving fruit attached before Shabbat shows it was put aside because picking is easy. Making bread requires milling, kneading and baking, so postponement does not show that intention.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בביאור השני לדעת רבנו תם, כשלא התחילה הטחינה מבעוד יום הרי זו דחייה כתלישת פירות. נטחן לפני שבת, בין בידי ישראל ובין בידי אינו יהודי, אינו מוקצה והפת מותרת כשנאפתה לצורך האופה.**
+- **EN** — **On the author's second explanation of Rabbeinu Tam, not beginning the milling before Shabbat is an act of setting it aside, like leaving fruit on a tree. If milled before Shabbat by either a Jew or non-Jew it is not muktzeh, and the resulting bread is allowed when baked for the baker.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דגים שצד או פירות שליקט אינו יהודי לעצמו אסורים לישראל בו ביום אף בספק אם צד או ליקט היום. במוצאי שבת מותרים מיד אף כשהדבר ודאי.**
+- **EN** — **Fish a non-Jew caught or fruit they picked for themselves are forbidden to a Jew that day even if it is unclear whether they were obtained that day. After Shabbat they are permitted immediately even if they were certainly obtained on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עשה בשביל ישראל או בשביל ישראל ואינו יהודי, ימתין במוצאי שבת בכדי שיעשו. בספק אם עשאם בשביל ישראל או אם נעשו היום, אסורים בו ביום, ויש מחלוקת אם צריך להמתין במוצאי שבת.
+- **EN** — If the work was for a Jew or for both a Jew and a non-Jew, wait after Shabbat the time the work would take. If it is uncertain whether it was for a Jew or occurred that day, it remains forbidden that day and authorities dispute the need to wait afterward.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — ספר המצוות מביא מחלוקת אם לאסור בדגים ופירות אף כשעשאם לעצמו מפני תאוות האכילה וקירוב המלאכה. המחבר מקשה שפת שאפה לעצמו הותרה, וכן מים שמילא לעצמו אף שקל להביאם וזקוקים להם לשתייה.
+- **EN** — Sefer HaMitzvot records disagreement over prohibiting fish and fruit even if obtained for the non-Jew's own use because food is desired and easily obtained. The author objects that bread baked for oneself and water drawn for oneself can be allowed, although water is easily drawn and wanted for drinking.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו מקבל גזרת שמא יעלה ויתלוש מפירות הנושרים כטעם כאן, וגם לא הטעם שצידה ולקיטה אינן נראות כמלאכה.
+- **EN** — The author rejects importing the decree against climbing and picking from fallen fruit, and also rejects the explanation that catching and picking do not look like labors.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר טעם האיסור כמוקצה של מחובר ודגים שאינם בידו בין השמשות. לרש״י אין לחלק במחובר שלו או של אינו יהודי, שדומה לגרוגרות וצימוקים ואף רבי שמעון מודה.**
+- **EN** — **The author identifies the principal reason as the muktzeh of attached fruit and fish unavailable at twilight. For Rashi it makes no difference who owns the fruit. It resembles figs and grapes set aside to dry, for which even Rabbi Shimon agrees.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחיטים, קמח, נר, חומרי כבש ומי באר היו הדברים נגישים, ואין הקצאה כזו. בשימוש בנר ובכבש אף אינו מטלטלם.
+- **EN** — Wheat, flour, a lamp, ramp materials and well water were already accessible and were not set aside in that way. Using the lamp or ramp also involves no handling of it.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כדי שיעשו נדרש כשנעשה בשביל ישראל, שלא יאמר לאינו יהודי לעשות לו ושלא יהנה מן המלאכה שנעשתה בשבילו. ספק מוכן אסור אף בדרבנן משום שיש לו מתירין, וכן מחמירים בהמתנה בספק אם נלקט בשבילו, ויש מקילים אז במוצאי שבת.**
+- **EN** — **The delay applies to work for a Jew, lest they ask the non-Jew to do it and so they do not benefit from work done for them. Doubt whether something was ready before Shabbat is treated strictly even under rabbinic law because it will become permitted. A doubt whether it was picked for the Jew is likewise treated strictly for the delay, though some permit it immediately after Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הביא לביתו לדורון, מן הסתם ליקט בשבילו. הביא למכור, הדבר נשאר ספק.
+- **EN** — If brought to the house as a gift, it was presumably picked for the recipient. If brought for sale, the purpose is uncertain.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הביא אינו יהודי מחוץ לתחום לעצמו דבר שאין בו חשש צידה או מחובר, מותר לישראל באכילה ובטלטול בשבת. הביא לישראל, אסור באכילה לו ולבני ביתו, ומותר לאחרים ולאורחיו. בטלטול מותר אף למי שהובא לו.**
+- **EN** — **If a non-Jew brings an item from beyond the Shabbat limit for themselves, and there is no concern of trapping or attached produce, a Jew may eat or move it on Shabbat. If brought for a Jew, they and their household may not eat it, but other people and their guests may. Even the intended recipient may move it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לערב ממתינים כשיעור ההבאה לפי הדרך שהובא, ברכיבה או ברגל. יש מחמירים למנות מהבוקר כשאין רגילים להביא בלילה, והמחבר דוחה. ויש פוטרים מהמתנה לגמרי כשאין מלאכת תורה.
+- **EN** — After dark the usual delay is the time the trip took by the actual means, on horseback or on foot. Some start counting in the morning when delivery at night is uncommon, and the author rejects that stringency. Others require no waiting for a violation that was not a Torah labor.
+
+### טעם הדין / Rationale
+
+- **HE** — הובא בספינה מותר מצד תחומין, אך אם היה ביבשה בין השמשות אין להוציאו מארבע אמות. כשאינו יהודי אחד הביא לשני ישראלים אין מחליפים ביניהם. המחבר מתיר כשהיו שני מביאים.
+- **EN** — Bringing on a ship is permitted under the boundary rule, but if the goods were on land at twilight they may not be moved beyond four amot. Two Jews may not swap items delivered to them by the same non-Jew. The author permits swapping when the deliveries were by two different people.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שבא מחוץ לתחום אסור בטלטול מעבר לארבע אמות אף כשהותר באכילה. בעיר מוקפת לדירה מותר לטלטל בתוכה, שסתם עיירות מוקפות לדירה וסתם מבצרים לא. הפרטים בסימן ת״א.**
+- **EN** — **An item brought from beyond the limit may not be moved beyond four amot even if permitted for eating. It may be moved within a town enclosed for habitation. Ordinary towns are presumed enclosed for habitation, while fortresses ordinarily are not. Details appear in Siman 401.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספק אם בא מחוץ לתחום או אם בא בשביל ישראל, אסור בו ביום משום שיש לו מתירין, ולערב מותר מיד. הספק שייך כשאינו דר בעיר או בתחום, או כשהפרי אינו מצוי שם.**
+- **EN** — **If it is doubtful whether the item came from beyond the limit or was brought for a Jew, it is forbidden that day because it will become permitted, and allowed immediately at night. The doubt applies if the non-Jew does not live locally or within the limit, or the fruit is unavailable locally.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשדר בתחום והפרי מצוי שם אין חוששים, ואף כשיש לו בית בתוך התחום ובית מחוצה לו תולים שהגיע מתוכו, ומותר אף למי שהובא בשבילו.
+- **EN** — If the non-Jew lives within the limit and the fruit is available there, no doubt is raised. Even with one home within and one beyond the limit, presume a local source and permit it even for the intended recipient.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדליק אינו יהודי נר לעצמו או עשה כבש לעצמו, ישראל משתמש לאורו או יורד אחריו. במים שמילא לבהמתו ועשבים שליקט, מכירו אסור כשיש לחוש שירבה בשבילו.**
+- **EN** — **If a non-Jew lit a lamp or made a ramp for their own use, a Jew may use the light or follow down the ramp. With water drawn for their animal or grass gathered, a Jew known to them may not use it if there is a concern that extra will be provided.**
+
+### טעם הדין / Rationale
+
+- **HE** — אביי התיר במכירו שלא בפניו, ורבא התיר בכבש אף בפניו שנר לאחד נר למאה. אביי חשש שמא הכבש בפני רבן גמליאל הנשיא נעשה כולו בשבילו, ורבא ייחסו לצורך העושה עצמו.
+- **EN** — Abaye permits for an acquaintance absent during the work. Rava permits a ramp even in their presence, because a lamp for one serves a hundred. Abaye was concerned that a ramp made in the presence of Rabban Gamliel might be entirely for him as leader. Rava attributed it to the maker's needs.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א, לר״ן ולמגיד משנה אף לרבא כשהעושה מכיר את ישראל ועושה שלא בפניו, מותר גם במה שאפשר להרבות, כגון מים ועשבים. בפניו מותר בדבר שאין בו ריבוי, כגון כבש.**
+- **EN** — **For Rashba, Ran and Maggid Mishneh, even Rava agrees that if an acquaintance works in the Jew's absence, the result is permitted even for water or grass that could otherwise be increased. In their presence, an indivisible benefit such as a ramp is permitted.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר סובר שכן דעת הרי״ף, הרמב״ם והרא״ש אף שלא פירשו, שלשון ׳אחריו׳ במשנה מורה שהם יחד, וכן משמע מפירוש המשניות לרמב״ם.
+- **EN** — The author considers this the position of Rif, Rambam and Rosh even though unstated. The Mishnah's word “after him” implies that they are together, and Rambam's Mishnah commentary suggests the same.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף אוסר במכירו אף שלא בפניו משום שסובר שהרי״ף והרמב״ם השמיטו את היתר אביי, וסומך על התוספתא שחוששת שירגילו לשבת אחרת. המחבר פוסק כרשב״א, ר״ן, מגיד משנה וראב״ן להתיר שלא בפניו.**
+- **EN** — **Beit Yosef prohibits benefit for an acquaintance even in their absence, reading Rif and Rambam's omission as rejecting Abaye's allowance and citing the Tosefta's concern about establishing a habit for another Shabbat. The author follows Rashba, Ran, Maggid Mishneh and Raavan in allowing it in their absence.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבבלי השמיט את החשש לשבת אחרת. אף בתוספתא לשון ׳עמו׳ מורה שהם יחד, שאז נוצר הרגל להבא.
+- **EN** — The Babylonian Talmud omits the concern for a later Shabbat. The Tosefta's wording “with him” also implies that they are together, which establishes a habit.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מקיים מנהג שתיית חמין אצל מכר שאינו יהודי בשבת כשהכינם שלא בפני ישראל, מכוח שיטת המתירים. אף לבית יוסף מצדד להתיר בסמובר, שאין בו תוספת מים מחמת אורח אחד או שניים, ובכהאי גוונא אינו מרבה בתה.**
+- **EN** — **The author upholds the custom of drinking hot water at a non-Jewish acquaintance's home on Shabbat when prepared in the Jew's absence, under the lenient view. Even on Beit Yosef's view he suggests allowing a samovar, in which one or two guests would cause no addition of water or tea leaves.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מילא אינו יהודי מבור שהוא רשות היחיד לרשות הרבים בשביל בהמתו, ישראל רשאי להשקות אחריו כשאינו מכירו, ולמחבר אף במכירו שלא בפניו. מילא בשביל בהמת ישראל ברשות הרבים, אסורים כל מיני תשמיש לכל ישראל.**
+- **EN** — **If a non-Jew drew from a private-domain well into a public domain for their own animal, a Jew may water their animal if unknown to them. The author permits even an acquaintance in whose absence it was done. If drawn for a Jew's animal through a public domain, all Jews are forbidden to use the water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מביא מן הבור לכרמלית בשביל ישראל, אסור רק למי שמילא בשבילו ומותר לישראל אחר.
+- **EN** — If brought from the well to a karmelit for a Jew, it is forbidden only to the intended recipient and permitted to another Jew.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם אם מילא מים בשביל ישראל שיכול לרדת ולשתות אותם מן הבור, מותר לשתות, שההוצאה לא הועילה לו היתר חדש. לבהמה שאינה יכולה להגיע לבור אסור. ר״י חולק.**
+- **EN** — **Rabbeinu Tam allows the intended recipient to drink water drawn for them if they could have gone down and drunk it from the well, since the transport did not give them access they lacked. For an animal unable to reach the well it is forbidden. Ri disagrees.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כן בעשבים, אם יכול להעמיד את בהמתו אצל אותם עשבים מותר לרבנו תם. אם נהר או דבר אחר מונע הגעתו אסור, אף שיכול להשיג מים או עשבים אחרים.
+- **EN** — Similarly Rabbeinu Tam permits feed if the owner could direct the animal to that very grass. A river or other barrier preventing access makes it forbidden, even if other water or grass was available.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מקילים לאכול ולשתות מה שהובא לישראל אף דרך רשות הרבים, כשיכול ללכת ולאכלו במקומו, וכל שכן דרך כרמלית. יש מתירים אף לבקש לכתחילה להביא דרך כרמלית או מקום בלי עירוב.**
+- **EN** — **Rema cites leniency to consume food or drink brought for a Jew even through a public domain if they could have gone to consume it there, and all the more through a karmelit. Some permit even requesting delivery initially through a karmelit or where there is no eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף שיש להחמיר, הרמ״א אינו מוחה במקילים לצורך שבת ובשעת הדחק, בצירוף דיני אמירה לאינו יהודי בסימן ש״ז.
+- **EN** — Although stringency is appropriate, Rema does not protest leniency for a Shabbat need in pressing circumstances, in conjunction with the rules on asking a non-Jew in Siman 307.
+
+## סעיף 25 / Se’if 25
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שאפשר שהרמ״א נסמך על הבאת נר דולק שאפשר לטלטלו מן הצד. כאן הבקשה להביא בדרך הכרמלית מפורשת, ולכן הדמיון חלקי. צורך גדול, מצוה או מקצת חולי מצטרפים להתיר אמירה באיסור דרבנן.
+- **EN** — The author suggests Rema relied on asking for a lit lamp that could be moved indirectly. The analogy is partial, because here the request entails carrying through a karmelit. Great need, a mitzvah or some illness can support asking a non-Jew to perform a rabbinically forbidden act.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למעשה אינו מוחה במקילים לצורך שבת, וראוי להתרחק מן ההיתר. אין לעשות מקח באמצעות אינו יהודי, אף כשהשליח משלם תחילה משלו.**
+- **EN** — **In practice the author does not protest leniency for a Shabbat need and considers it proper to avoid relying on this allowance. One may not buy through a non-Jewish agent even if the agent initially pays with their own money.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי שליקט עשבים לעצמו משייר לבהמת ישראל, אם אינו מכירו או שעשה שלא בפניו לדעת המחבר. יעמוד ישראל מרחוק לכוון את בהמתו, ולא יעמוד עליה שמא יטלטל את העשבים המוקצים.**
+- **EN** — **A Jew may let their animal eat grass a non-Jew picked for their own animal if the non-Jew does not know them or, in the author's view, picked it in their absence. Stand some distance away to guide the animal rather than directly over it, lest one move the muktzeh grass.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חוששים במכירו בפניו כשאפשר להרבות. בנר וכבש שעשה לעצמו, שאין בהם ריבוי, מותר אף במכירו בפניו.
+- **EN** — The concern when an acquaintance is present applies where one can do extra. A lamp or ramp made for the non-Jew's own use permits benefit even in the presence of a Jewish acquaintance, since no addition is needed.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר שעושה לצורך ישראל, או שמעשיו מורים כן, כגון שהדליק נר והלך בלי להשתמש בו, אסור לכול להשתמש. כן כשהישראל אינו בפניו אבל העושה יודע צרכו ונראה שהרבה בשבילו.**
+- **EN** — **If the non-Jew says the work is for a Jew or the conduct shows it, as when lighting a lamp and leaving without using the light, all Jews may not use it. Likewise, absence does not permit benefit when the non-Jew knows the need and evidently made extra for the Jew.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באיסור שבא מחמת עצם היכרותו, אין צריך להמתין בכדי שיעשו במוצאי שבת.
+- **EN** — Where the restriction rests solely on the relationship with an acquaintance, there is no need to wait the time the labor takes after Shabbat.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשה לצרכו ולצורך ישראל בדבר הנצרך יותר לשניים, כמו מים ועשבים, אסור. בנר ובכבש המג״א אוסר אף כשאין ריבוי, והמחבר מתיר כרשב״א, כדבריו בסימן רע״ו.**
+- **EN** — **Work for both the non-Jew and a Jew is forbidden when two need more than one, as with water or grass. Magen Avraham also forbids a lamp or ramp for both even though no extra work is needed. The author follows Rashba in permitting it, as in Siman 276.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לסמוך על כך שמשרת אינו יהודי שותה מן התה שהכין לבני הבית בשבת. כשעיקר הכנתו בשבילם או שמרבה תה בשבילם, שתייתו איננה היתר.**
+- **EN** — **A non-Jewish servant's drinking some of the tea prepared for the household on Shabbat does not permit the household to drink it. The work remains for the household when it is the principal beneficiary or extra tea is added for it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר דוחה היתר משום חולי כללי אצל חמין, כשאפשר להכינם קודם שבת ולהעמידם בחום בדרכי היתר. עדיפות הטעם אינה מתירה.
+- **EN** — The author rejects treating a general desire for hot water as illness when it can be prepared before Shabbat and kept warm by permitted means. Better taste does not create an allowance.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשה אינו יהודי מעצמו והביא מים או תלש עשבים להאכיל או להשקות את בהמת ישראל באקראי, אין צריך למחות. אם רגיל בכך ומערים לומר שעושה לעצמו, אסור, שהוא כשלוחו.**
+- **EN** — **If a non-Jew on their own initiative occasionally draws water or cuts grass for a Jew's animal, the Jew need not stop them. If they routinely do it and use the pretext that it is for themselves, it is forbidden as acting on the Jew's behalf.**
+
+### טעם הדין / Rationale
+
+- **HE** — היתר אי המחאה נאמר כשהישראל עצמו אינו נהנה בגופו מהמעשה, כגון בהמתו, שלא כהשתמשות באור הנר.
+- **EN** — The allowance to refrain from protesting applies when the Jew does not directly benefit in person, as with feeding an animal, unlike using a lamp's light.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארון או קבר שעשה אינו יהודי לעצמו בשבת, אם נתפנה וראוי לקבורת ישראל מותר. עשה לישראל בפרהסיא כשנודע למי נעשה, אסור לו ולבני ביתו לעולם משום גנאי. נעשה בצנעא, מותר לאחר כדי שיעשו.**
+- **EN** — **A coffin or grave a non-Jew made for their own use on Shabbat may be used for Jewish burial when available and suitable. If made publicly for an identified Jew, that person and their household may never use it because of the indignity. If made privately, use is allowed after waiting the required time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ישראל אחר מותר אף בפרהסיא לאחר כדי שיעשו. לא חילקו במלאכה גמורה שנעשתה בשביל ישראל. כן בדבר אחר שנעשה לו בפרהסיא כדין ארון וקבר.
+- **EN** — Another Jew may use it even if made publicly once the required time has passed. The waiting requirement applies to fully prohibited work for a Jew without distinguishing who will use it. The same publicity rule applies to comparable work.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלילים שהובאו להספד בשביל ישראל דרך רשות הרבים אסורים לו ולאחרים עד מוצאי שבת בכדי שיעשו, כשיעור הבאה ממקום קרוב מחוץ לתחום. אם ידוע שבאו ממקום רחוק, ממתינים משם אף אם מצויים קרוב. אם הובאו בפרסום, אסורים לו לעולם.**
+- **EN** — **Flutes brought for a Jewish funeral through a public domain are forbidden to the intended recipient and others until after Shabbat and the time to bring them from nearby beyond the limit. If the distant origin is known, wait that travel time even if equivalent flutes are available nearby. If brought publicly, the intended recipient may never use them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם רק באו מחוץ לתחום, לאחרים מותר מיד, ויש מתירים גם לו בלי המתנה במוצאי שבת. יש אומרים שבחלילים שאין בהם איסור רשות הרבים הכל מודים שאין צריך המתנה, שההנאה מועטת. ספק תחום כדין סעיף י״ז.
+- **EN** — If the only issue was crossing the limit, others may use them immediately, and some permit even the intended recipient without delay after Shabbat. Some say all agree to immediate permission afterward for flutes brought without a public-domain violation because the benefit is slight. Doubt about the limit follows paragraph 17.
+
+### טעם הדין / Rationale
+
+- **HE** — דין כדי שיעשו חל גם כשהישראל אמר לאינו יהודי לעשות, ואין מוסיפים על שיעור זה.
+- **EN** — The waiting period applies even when a Jew asked the non-Jew to do the work. The law adds no further delay.
