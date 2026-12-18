@@ -34679,3 +34679,635 @@
 
 - **HE** — **מותר לומר לנכרי לבשל או לאפות משלו לצורכו. אין נותנים לו בשבת בשר ישראל ואומרים לבשל לעצמו, אף שאין מזונותיו על ישראל. בין השמשות הותר שבות לצורך מצוה, לרבות אמירה לנכרי להדליק נר. יכול ישראל לקרוא שם מעשר בין השמשות, אבל לא להפריש ודאי. יש מתירים כשהיה טרוד כל היום, והמחבר משאיר בצריך עיון.**
 - **EN** — **One may ask a non-Jew to cook or bake their own food for themselves. Do not hand them a Jew’s meat on Shabbat and tell them to cook it for themselves, even if the Jew owes them no food. During twilight a rabbinic restriction may be set aside for a mitzvah, including asking a non-Jew to light a lamp. A Jew may designate tithes then but may not separate tithes from definitely untithed produce. Some allow more when the person was occupied all day, which the author leaves unresolved.**
+
+# Orach Chaim — סימן 308
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם גזרו על טלטול כדי שתהא שבת ניכרת גם שלא במלאכה. בלי הגבלה יבוא אדם לסדר כליו ולהצניע חפצים כבחול, ויבטל ״למען ינוח״. בכלים שמלאכתם לאיסור יש גם חשש שישתמש בהם ויעשה מלאכה. אף מי שאינו עוסק במלאכה בחול שובת כך שביתה ניכרת, ולכן הותרו כלים הצריכים לו.
+- **EN** — Rambam explains that the limits on handling distinguish Shabbat even outside prohibited labor. Without them a person could spend the day arranging utensils and storing things as on weekdays, defeating the command to rest. Handling implements used for prohibited labor also risks using them. The limits give even those who do no weekday work a recognizable rest, while permitting the utensils they need.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד מקשה שהגמרא תולה איסור טלטול בהוצאה, שאי אפשר להוציא בלי לטלטל. עוד נאמר שבימי נחמיה, לאחר זלזול בשבת, היו שלושה כלים בלבד מותרים, והתירו בהדרגה עד שהוציאו מן הכלל מסר גדול ויתד מחרישה.
+- **EN** — Ra’avad objects that the Talmud connects restrictions on handling to carrying, which cannot occur without moving an object. It also recounts that when Shabbat observance declined in Nechemiah’s time, only three utensils could be moved, followed by successive allowances that ultimately excluded a large saw and a plow peg.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר טוען שאין לפרש שגזירת מוקצה הקבועה התחילה בימי נחמיה. בית דין מאוחר אינו מבטל תקנה קבועה בלי שיהיה גדול בחכמה ובמניין, ואין טעם לומר שהדורות הבאים היו גדולים מנחמיה, עזרא והנביאים או שהם עצמם שינו שוב ושוב גזירה לדורות.
+- **EN** — The author argues that the permanent muktzeh rule could not have begun with Nechemiah. A later court cannot revoke a fixed enactment without being greater in wisdom and number. There is no reason to suppose later authorities were greater than Nechemiah, Ezra and the prophets, or that these leaders repeatedly changed a permanent enactment themselves.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם ״תשבות״ כולל שביתה אף מדברים שאינם מלאכה, ומסירת גדריהם לחכמים כדברי המגיד משנה. לפי המחבר השבותים נמסרו למשה בסיני, כדברי המדרשים ״שבתון שבות״, שכן בלעדיהם אין מנוחת שבת. הם אינם במניין אבות המלאכה ואין בהם סקילה וחטאת.
+- **EN** — Rambam reads “you shall rest” as requiring restraint even from acts outside the categories of labor, with their scope entrusted to the Sages as Maggid Mishneh explains. The author traces the rabbinic rest duties to Moshe at Sinai, consistent with Midrashic readings of “complete rest,” since Shabbat rest requires them. They are outside the primary labors and do not incur stoning or a sin offering.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר עיקר דיני מוקצה מסיני כפי הנהוג, שמלאכתו לאיסור מותר לצורך גופו ומקומו ולא מחמה לצל, ומלאכתו להיתר מותר אף מחמה לצל. בימי נחמיה החמירו לשלושה כלים בלבד מפני פריצת השבת, על אותו דור כדברי תוספות. כשנזהרו שוב חזרו בהדרגה לדין הקודם. טעמי הרמב״ם אמורים בעיקר הדין, והחשש להוצאה מצטרף להם.
+- **EN** — The author traces the ordinary muktzeh rules to Sinai. A tool for prohibited work may be moved for a permitted use or its space, but not merely from sun to shade. A tool for permitted work may be moved for protection as well. In Nechemiah’s day only three utensils were allowed because of desecration. Tosafos says the stringency was for that generation. As observance improved, they gradually restored the earlier law. Rambam explains the underlying rule, alongside the safeguard against carrying.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת הלכה כרבי שמעון במוקצה, ולרי״ף, לרמב״ם ולרוב הפוסקים גם בנולד. רבנו תם מחמיר בנולד. נולד גמור שלא היה בעולם כלל אסור אף לרבי שמעון.**
+- **EN** — **The Shabbat ruling follows Rabbi Shimon on muktzeh, and Rif, Rambam and most authorities follow him also on nolad, matter newly available during Shabbat. Rabbeinu Tam is stringent about nolad. Even Rabbi Shimon prohibits something entirely new that did not previously exist.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביצה שנולדה ומשקה שהיה בלוע בפרי כבר היו בעולם לדעת המחבר. איסור ביצה בשבת והגזירה במשקי פירות נובעים מהכנה או מגזירות אחרות ולא מעצם נולד.
+- **EN** — An egg was already present within the hen, and liquid was already absorbed in fruit. The author explains the Shabbat restrictions on a laid egg or fruit juice through preparation or other decrees, rather than mere nolad.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבי שמעון מודה במוקצה שאינו ראוי לשבת כלל, כגון בעלי חיים, מעות, צרורות, עפר ומתכת שאינה כלי, וכן בדבר מסריח. מודה במוקצה מחמת חסרון כיס, כגון סכין שחיטה או מסר ששומרים למלאכתם בלבד, ובדחייה בידיים כגון גרוגרות וצימוקים שהניח לייבוש. כלי שמלאכתו לאיסור אין מטלטלים מחמה לצל בלי צורך האדם.**
+- **EN** — **Rabbi Shimon agrees that living animals, money, stones, earth, unworked metal and putrid objects unusable on Shabbat are muktzeh. He also agrees about financially sensitive implements reserved for their designated work, such as a slaughtering knife or saw, and about deliberate exclusion, such as figs or raisins set aside to dry. A tool for prohibited work may not be moved merely for protection when the person has no use for it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה כרבי שמעון בדבר הראוי לשימוש, כגון מוקצה מחמת מיאוס של נר חרס ישן, דבר שבאוצר וכלי שמלאכתו לאיסור לצורך גופו או מקומו. מחמה לצל אסור בכלי שמלאכתו לאיסור, ואפשר להצילו בהעברתו לשימוש מותר ממשי. מוכן לאדם נחשב מוכן לכלבים, כגון בהמה או עוף בריא שמתו בשבת.**
+- **EN** — **The ruling follows Rabbi Shimon for usable objects, such as an unpleasant old earthenware lamp, something kept in storage, or a tool for prohibited work moved for a permitted use or for its place. A tool for prohibited work may not be moved merely for protection, but may be moved to perform an actual permitted use. What was ready for people is considered ready for dogs, as with a healthy animal or bird that died on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף רבי שמעון מודה במוקצה מחמת מצוה ובבסיס לדבר האסור. בשמן של נר דולק יש הקצאה למצוה וגם בסיס לשלהבת שאינה ניטלת.
+- **EN** — Even Rabbi Shimon accepts muktzeh by designation for a mitzvah and a base for a prohibited object. Oil in a burning lamp is set aside for the mitzvah, and the lamp serves as a base for the flame, which may not be moved.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוקצה שנאסר בין השמשות נשאר אסור כל השבת אף אם נסתלק הגורם, כגון נר שדלק בכניסת שבת וכבה או כלי שהיו עליו אפרוחים כל בין השמשות. כאן הלכה כרבי יהודה ולא כרבי שמעון.**
+- **EN** — **An item that was muktzeh at twilight remains so throughout Shabbat even after the cause is gone. Examples are a lamp burning at the onset of Shabbat that later went out and a utensil that held chicks throughout twilight. Here the ruling follows Rabbi Yehudah rather than Rabbi Shimon.**
+
+### טעם הדין / Rationale
+
+- **HE** — לבה״ג רבי מאיר מסכים לרבי יהודה, ורבי שמעון יחיד במקום רבים.
+- **EN** — Behag explains that Rabbi Meir agrees with Rabbi Yehudah, leaving Rabbi Shimon in the minority.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי תשמיש כגון כיסאות, שולחנות, מיטות, ארגזים וקורה המיוחדת לישיבה ניטלים, אף אם הם גדולים וכבדים מאוד ואין רגילים להזיזם בחול. העיקר שתורת כלי עליהם.**
+- **EN** — **Functional articles such as chairs, tables, beds, storage chests and a beam designated for sitting may be moved even if very large and heavy and not usually moved on weekdays. They retain the status of implements.**
+
+### טעם הדין / Rationale
+
+- **HE** — בעירובין התירו קורה שנשאו בעשרה ומכתשת בנפח חצי כור. זה עיקר ההלכה כנגד דין החלתא שנדחה.
+- **EN** — Eruvin permits a beam that needed ten people to carry it and a mortar holding half a kor. That is the accepted ruling over the stricter basket precedent.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שמקפידים שלא להשתמש בו אלא למלאכתו האסורה, כגון סכין שחיטה, מילה או תיקון קולמוס, מוקצה מחמת חסרון כיס אף לצורך גופו ומקומו. גם אם תחוב בנדן עם סכינים אחרים אינו בטל להם. הנדן המיועד גם לסכינים מותרים אינו נאסר כבסיס לאיסור בלבד.**
+- **EN** — **An implement reserved against other use for its prohibited task, such as a slaughtering, circumcision or pen-trimming knife, is muktzeh because of potential loss even for a permitted use or its place. Keeping it in a sheath with other knives does not make it subordinate to them. The sheath also holds permitted knives and is not prohibited as a base only for muktzeh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלי בשמים או סחורה שמקפידים עליהם בכלל זה. כלי יקר בחזקת שמקפיד, וזול מותר כשאינו מקפיד ולא נתנו לאוצר. סחורה בחנות בחזקת שמקפידים עליה אף שראויה לשימוש, אבל אוכל ומשקה בחנות אינם מוקצה מחמת אוצר.
+- **EN** — The same applies to spice implements or merchandise the owner is particular to preserve. An expensive object is presumed reserved. A cheap article is permitted if the owner is unconcerned and has not put it away in storage. Stock in a store is presumed reserved even if usable. Food and beverages stored there do not become muktzeh merely by being stock.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כלי שמלאכתו להיתר, כגון כוס, קערה, סכין אוכל או קורדום קטן לפצח אגוזים, ניטל לצורך שימוש, מקום או שמירת הכלי. כלי שמלאכתו לאיסור, כגון מכתשת וריחיים שנועדו לכתישה וטחינה, ניטל לצורך שימוש מותר או מקומו בלבד. אין חילוק בין עץ, חרס, אבן ומתכת.**
+- **EN** — **Rambam permits moving an implement for permitted work, such as a cup, bowl, food knife or small axe used to crack nuts, for a use, its space or its protection. An implement for prohibited work, such as a mortar or mill for crushing or grinding, may be moved only for a permitted use or its place. Wood, earthenware, stone and metal follow the same rule.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קערה מותר להזיז כדי לאכול בה, לשבת במקומה או להגן עליה מגניבה, חמה או גשם. מכתשת או ריחיים מותר להזיז לפצח עליהן אגוזים, לעלות עליהן למיטה או לשבת במקומן, ולא כדי שלא יישברו או ייגנבו. אבנים, מעות, קנים וקורות שאינם כלים אסורים בטלטול.**
+- **EN** — **A bowl may be moved for eating, to sit in its place, or to protect it from theft, sun or rain. A mortar or mill may be moved to crack nuts on it, use it as a step to the bed or sit in its place, but not merely to prevent breakage or theft. Stones, money, reeds and beams without the status of implements may not be moved.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שמלאכתו לאיסור העומד להיפסד או להיגנב, מותר להעבירו אם מייעדו עתה לשימוש מותר ומשתמש בו בפועל. בירושלמי התירו כך מצודות שבחמה כשמניחן תחת ראשו. אף שזו הערמה התירו משום הפסד.**
+- **EN** — **An implement for prohibited work at risk of damage or theft may be moved if one now assigns and actually puts it to a permitted use. The Yerushalmi allows moving traps out of the sun by using them under one’s head. This device was allowed to avert loss.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שמלאכתו להיתר מותר לצורך הכלי עצמו, אבל לשולחן ערוך אין לטלטלו בלי שום תכלית. אם נהנה מעצם הטלטול מותר בכלי היתר, ואין זה נחשב צורך גופו בכלי איסור. כתבי הקודש ואוכלין ניטלים אף שלא לצורך.**
+- **EN** — **A tool for permitted work may be moved for its protection, but under Shulchan Aruch it may not be moved aimlessly. Enjoyment of the movement itself suffices for such a tool, though it does not qualify as permitted use for a tool of prohibited work. Sacred writings and food may be moved even without a specific purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש חולקים או מסתפקים באיסור טלטול כלי היתר בלי צורך, והמחבר מורה לסמוך על פסק השולחן ערוך.
+- **EN** — Some authorities disagree or are uncertain about aimless handling of a permitted tool. The author follows Shulchan Aruch’s ruling.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מת שאין מטלטלים אותו, במקום צורך מותר להניח עליו כיכר או תינוק ולטלטלו. יש מתירים בדרך זו להגן גם על כלי שמלאכתו לאיסור מפני החמה או שבירה. הם מפרשים שהייחוד למת שולל מוקצה גמור כצרורות ועפר, ולא כלי. יש חולקים, והפרטים בסימן שי״א.**
+- **EN** — **A body, ordinarily prohibited to move, may be moved when necessary by placing a loaf or child on it. Some allow the same device to protect an implement for prohibited work from sunlight or breakage. They read the rule singling out a body as excluding wholly muktzeh objects such as stones or earth, without excluding implements. Others disagree. See Siman 311.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפילין ניטלות לצורך כלשהו, אף מחמה לצל. בלי צורך אינן ככתבי הקודש. יש דנים אותן ככלי שמלאכתו לאיסור משום איסור הנחתן על פי הזוהר, ולמעשה לשיטתם מותר לטלטלן לצורך מקומן. המחבר סומך על המתירים. מגילת אסתר מותרת בטלטול ככתבי הקודש גם בשבת שאין קוראים בה, ויש אוסרים. לולב ואתרוג מוקצה מחמת הקפדה, ושופר ניטל לצורך גופו ומקומו. חוטי ציצית שאינם בבגד מוקצה.**
+- **EN** — **Tefillin may be moved for any purpose, even for protection. Unlike sacred writings, they may not be moved aimlessly. Some classify them as implements for prohibited work because the Zohar prohibits putting them on. Practically, that view permits moving them for their place. The author accepts the permissive view. The Esther scroll may be handled like sacred writings even on Shabbat when it is not read, though some prohibit it. Lulav and esrog are muktzeh because their owners are particular about them. A shofar may be moved for permitted use or its place. Tzitzis threads unattached to a garment are muktzeh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נייר חלק שמקפיד עליו לכתיבה מוקצה מחמת חסרון כיס, וכן חשבונות שעדיין נצרכים. נייר שאינו שמור לכתיבה, חשבונות שעברו ואיגרות שאין צורך בהן ראויים לכיסוי או קינוח ומותרים, אלא אם הושלכו לאשפה בלא ייחוד מבעוד יום.
+- **EN** — Blank paper reserved for writing is muktzeh because of possible loss, as are accounts still needed. Paper not reserved for writing, old accounts and unwanted letters may be moved for covering or wiping unless thrown away without prior designation.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שמלאכתו לאיסור ולהיתר דינו ככלי שמלאכתו להיתר. נטל כלי שמלאכתו לאיסור לצורך גופו או מקומו רשאי להניחו במקום שירצה. המחבר מתיר גם אם נטלו בשכחה, ויש מגבילים לנטילה בהיתר או לכלי שמלאכתו לאיסור ולא למוקצה גמור.**
+- **EN** — **A tool used for permitted and prohibited work follows the rules for permitted tools. Once a tool of prohibited use was picked up for a permitted use or its place, it may be put down wherever one wishes. The author allows this even after picking it up by mistake. Some limit this to permitted pickup or to tools of prohibited use rather than fully muktzeh objects.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להזיז מוקצה בנפיחה, ברגל או לאחר יד. נגיעה בלי תנועה מותרת, אף במנורה דולקת קבועה או בתנור חם, ולא במנורה תלויה הנעה בנגיעה. מותר ליטול חפץ היתר שעל מוקצה אף שמנדנדו מעט, כטלטול מן הצד לצורך המותר.
+- **EN** — Muktzeh may be moved by blowing, with the foot or with the back of the hand. Touching without moving is permitted, even a fixed burning lamp or hot stove. A hanging lamp that moves on contact may not be touched. A permitted object may be taken off muktzeh even if it moves slightly, since this is indirect handling for a permitted purpose.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שנשבר בשבת, שבריו ניטלים אם יש בהם תשמיש כלשהו, כגון לכסות פי חבית או פך, אף שלא כעין מלאכתם. אינם ראויים לכלום, אסורים. הלכה כחכמים נגד רבי יהודה, והמחבר אומר שאינם נולד, ואף לרבנו תם מותרים.**
+- **EN** — **Fragments of a vessel broken on Shabbat may be moved if useful for anything, such as covering a barrel or flask, even for a use unlike the original. Useless fragments are prohibited. The ruling follows the Sages over Rabbi Yehudah. The author does not classify these as nolad and allows them even under Rabbeinu Tam.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שברי כלים להסקה ביום טוב שונים, שלא עמדו לכך. כלי שעשה נכרי בשבת נידון כנולד ותלוי במחלוקת שבו, והמחבר פוסק כרוב המתירים נולד בשבת.
+- **EN** — Fragments for Yom Tov fuel differ because the vessels were not intended for burning. An implement made by a non-Jew on Shabbat falls under the dispute about nolad, which the author resolves with the majority who permit nolad on Shabbat.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסלק שברים העלולים להזיק לרגלים או לידיים, כגון זכוכית בדרך או על השולחן. עדיף לטאטאם, ומותר לטאטא שברים אף בלי נזק ודאי משום טלטול מן הצד לצורך. מותר לדרוך בלי כוונת שבירה אף אם נשברים.**
+- **EN** — **Fragments that may injure feet or hands, such as glass on a path or table, may be removed. Sweeping is preferable. One may also sweep other fragments with no definite danger as indirect handling for a purpose. One may step on them without intending to break them even if they do break.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שברי כלים שימושיים מותרים בין שנשברו בשבת או לפניה ובין שכל הכלי נשבר או רק חלק ממנו. יש מצריכים שבר שניתק בשבת שיהא ראוי למלאכתו הראשונה, והמחבר חולק. שברים שנזרקו לאשפה מבעוד יום מוקצה, אבל זריקה בשבת אינה מבטלת תורת כלי שחלה בין השמשות.**
+- **EN** — **Usable fragments may be moved whether the vessel broke before or during Shabbat and whether it broke entirely or only a part came off. Some require a piece broken off during Shabbat to serve the original use. The author disagrees. Fragments discarded before Shabbat are muktzeh, but discarding them on Shabbat does not undo their utensil status at twilight.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חתיכת חרס או זכוכית הראויה לכיסוי כלי ניטלת אף שאין שם כלי לכסות, גם אם עיקר הכלי נשאר. אם בעליה זרקה לאשפה מבעוד יום אסורה אף לעני המחשיב אותה. אם עני לקחה וייחדה לכיסוי קודם שבת, מותרת לכל, שנעשה בעליה והכינה לשימוש.**
+- **EN** — **A ceramic or glass fragment fit to cover a vessel may be moved even where no vessel is available and the main vessel remains intact. If its owner discarded it before Shabbat, it is prohibited even to someone poor who values it. If that person took and designated it as a cover before Shabbat, it is permitted to everyone because the new owner prepared it for use.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צרורות, אבנים ושברים שהושלכו מבעוד יום הם מוקצה גמור גם לצורך גופם או מקומם, אף אם ניתן לכסות בהם, אלא אם ייחדם מבעוד יום. פתילה ראויה לתשמיש היא כלי וניטלת לצורך גופה או מקומה, ושייריה כצרורות. נר שעוה או חלב אפילו שלם, וכן פמוט ומנורת שמן המיועדים להדלקה בלבד, ועצים, מוקצה גמור.**
+- **EN** — **Stones and fragments discarded before Shabbat are fully muktzeh even for a use or their place, despite being fit as covers, unless designated before Shabbat. A usable wick counts as an implement and may be moved for a use or its place. Its scraps are like stones. Even a whole wax or tallow candle, a candlestick or oil lamp used only for lighting, and wood are fully muktzeh.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלת בית או חלון המחוברים לקרקע אסור לפרקם או להחזירם משום סתירה ובניין, אף כשדרכו לפרקם בכל לילה. נתפרקו בחול או בשבת אסורים בטלטול. נתפרקה הדלת לפני שבת וייחדה לאכילה או שינה, מותרת. ייחוד בשבת אינו מועיל למה שהוקצה בין השמשות.**
+- **EN** — **Do not detach or reinstall a house door or window attached to the ground, because of dismantling and building, even if ordinarily removed nightly. If detached during the week or on Shabbat, it may not be moved. A door detached and designated before Shabbat for eating or sleeping may be moved. Designation during Shabbat does not help something muktzeh at twilight.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלתות של שידה, תיבה ומגדל מותר להסיר, ואסור להחזיר שמא יתקע בחוזק ויגמור את הכלי משום מכה בפטיש. דלת של כלי הניטל מותרת בטלטול לאחר שנתפרקה אף בשבת, שנשארת כלי ויכולה לשמש כיסוי.**
+- **EN** — **Doors on cabinets, chests or cupboards may be removed, but not reinstalled lest they be fitted tightly and complete the implement. A detached door from a movable implement may be handled even if detached on Shabbat, since it remains usable as a cover.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלת לול המחובר לקרקע, וכן דלת אכסדרה, רפת ובור, כדלת בית אף כשהמבנה או הדלת רפויים. אין להסיר או להחזיר משום בניין וסתירה, וכשנתפרקה אסורה בטלטול.**
+- **EN** — **Doors on a chicken coop fixed to the ground, a portico, cattle stall or pit follow house doors even when the structure or attachment is loose. Do not remove or reinstall them because of building and dismantling, and a detached door is muktzeh.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיסוי בור ודות צריך בית אחיזה להיכר שהוא כיסוי, וכן חבית קבורה כולה בקרקע. בכלי המחובר בטיט די בהכנת הכיסוי מבעוד יום במעשה או בשימוש, ולדעת המחבר גם במחשבה. בכיסוי כלי תלוש המחבר אינו מצריך תיקון נוסף, ויש מצריכים.**
+- **EN** — **A cover for a pit or cistern needs a handle as a sign that it is a cover, as does a barrel wholly buried in the ground. For a vessel fixed by mortar, preparing its lid beforehand through an act or actual use suffices, and in the author’s view intent also suffices. For a freestanding vessel the author requires no further preparation, while some do.**
+
+### טעם הדין / Rationale
+
+- **HE** — דלת התלויה בבניין היא כמותו. כיסוי הניכר ככיסוי אינו נראה כבניין.
+- **EN** — A door hung on a structure is part of the structure. A recognizable lid does not look like construction.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחט יד שלמה ניטלת להוצאת קוץ או לצורך מקומה, וכן חדשה שעדיין לא ניקבה. ניטל החוד או החור, אסורה, שדרך לזורקה והפקיעה מתורת כלי. אם התקין מחט שהחור שלה ניטל למתיחת בגד, המחבר מחזיר לה דין כלי. מחט גדולה של שקים אינה ראויה לנטילת קוץ.**
+- **EN** — **An intact hand needle may be moved to remove a thorn or for its place, as may a new needle whose eye has not yet been pierced. One that lost its point or eye is prohibited because it is normally discarded and loses its utensil status. If a needle that lost its eye was prepared for stretching fabric, the author restores its utensil status. A large sack needle is unsuitable for extracting a thorn.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיירי מחצלת ישיבה הראויים לכסות לכלוך ניטלים אף בפחות משלוש אצבעות על שלוש ואף מחמה לצל, אלא אם נזרקו קודם שבת. במקומו שאין יושבים על מחצלות והן לסחורה, המחבר נותן למחצלות דין מלאכתן לאיסור, ולשייריהן דין מוקצה גמור כל שלא ייחדם מבעוד יום.**
+- **EN** — **Remnants of a sitting mat that can cover dirt may be moved even below three fingerbreadths square and even for protection, unless discarded before Shabbat. In the author’s locality mats were not used for sitting and were mainly merchandise. He treats such mats as tools for prohibited use and the remnants as wholly muktzeh unless designated before Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ייחדם לתשמיש היתר מותרים, ולתשמיש איסור ניטלים לצורך גופם ומקומם בלבד.
+- **EN** — Designation for a permitted use allows handling. Designation for prohibited work permits moving them only for a permitted use or their place.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מטלית פחות משלוש אצבעות על שלוש מוקצה אפילו לעני. משל עני בשיעור זה ראויה לטלאי ומותרת לו ולעניים לצורך גופה ומקומה. עשיר צריך שלושה טפחים על שלושה, ומטליתו הקטנה מזה אסורה גם לעני. השכן נגרר אחר הבעלים. זרק מטלית לאשפה אסורה, ובגד או כלי שלם אינו מבטלו בזריקה.**
+- **EN** — **A rag under three fingerbreadths square is muktzeh even for a poor person. A poor owner’s rag of that size can serve as a patch and may be moved by that owner or other poor people for its use or place. For a wealthy owner the measure is three tefachim square, and a smaller rag owned by such a person is prohibited even to the poor. A neighbor follows the owner’s status. A discarded rag is prohibited, but discarding an intact garment or implement does not nullify it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים אף פחות מן השיעור לכסות דבר מאוס, ומעמידים את השיעור בטלית מצוה שאסורה בשימוש בזוי. המחבר מחמיר שאין די בתשמיש בזוי. ייחוד מבעוד יום לשימוש מותר מועיל בכל עניין.
+- **EN** — Some allow a smaller rag to cover refuse, applying the measure only to a worn mitzvah tallis excluded from disrespectful uses. The author considers that use insufficient. Designation for permitted use before Shabbat works in all cases.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דפוס מנעל ככלי שמלאכתו לאיסור. מותר לשלופו ממנעל חדש או ישן או לשלוף את המנעל מעליו, כדי להשתמש בחלל המנעל. מותר גם לכסות בו כלי. אין מעבירים להגנתו בלבד, אלא אם מייעדו ומשתמש בו להיתר כדין לעיל.**
+- **EN** — **A shoe last is an implement for prohibited work. It may be pulled out of a new or old shoe, or the shoe may be slipped off it, in order to use the interior of the shoe. It may also be used to cover a vessel. It cannot be moved for protection alone without an actual permitted use as above.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סנדל שרצועותיו נקרעו אבל עדיין ראוי לנעילה, וכן נעל קרועה שניתנת לנעילה, מותרים. נקרע רובו באופן שמתבייש לצאת בו ואין לו תשמיש אחר, מוקצה גמור אף לצורך מקומו. שיעור מטלית אינו נוהג בנעל קשה, שאינה ראויה לכיסוי מפני מיאוסה.**
+- **EN** — **A sandal with broken straps that can still be worn, or a torn shoe still wearable, may be moved. A shoe so torn that wearing it is embarrassing and it has no other use is wholly muktzeh even for its place. The rag measure does not apply to rigid shoes, which are too dirty to serve as covers.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסנדל הקדום שתי רצועות נחוצות לנעילה. נפסקו שתיהן, בטל מתורת כלי. נפסקה הפנימית, מותר מפני שניתן לתקנו ולנעול. נפסקה החיצונית, אסור מפני שתיקונה ניכר והוא גנאי.**
+- **EN** — **Ancient sandals needed two straps. If both broke, the sandal lost its status as an implement. If only the inner one broke, it may be moved because it can be repaired and worn. If the outer strap broke, it may not be moved because the repair would show and be embarrassing.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפסקה רצועת הסנדל בכרמלית ואי אפשר להצניעו שם, קושר תחתיה גמי לח הראוי לבהמה, שוודאי יסירו אחר שבת. חוט אסור בקשר מחשש שיישאר, אבל מותר בעניבה. במקום שמור שמותר לטלטל אליו מצניעו ואינו קושר, ולדעת המחבר כשאין לו מנעל אחר יכול לקשור בגמי.**
+- **EN** — **If a sandal strap breaks in a karmelis and it cannot be left safely, tie it using a fresh rush fit for animal feed, which will be removed after Shabbat. Do not knot a thread lest it be left in place, but a bow is allowed. Where it can be put away safely without prohibited carrying, store it instead. The author permits a rush when no other footwear is available.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ברשות הרבים אין להביא גמי אף מתוך ארבע אמות, שמא יעבירנו הלאה. בכרמלית אין חוששים כך.
+- **EN** — In a public domain do not bring a rush even from within four amos, lest one carry it farther. This concern is not applied in a karmelis.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלוק התלוי לייבוש על קנה שלא יוחד לכך מבעוד יום, שומט את החלוק ומשאיר את הקנה. אין שולף את הקנה, שהוא מוקצה גמור אף לצורך מקומו. אם הקנה יועד לכך מבעוד יום, או שהמתלה הוא כלי, אפילו שמלאכתו לאיסור, יכול להוציאו.**
+- **EN** — **Slip a shirt off a reed used for drying but not designated beforehand, leaving the reed in place. Do not pull out the reed, which is wholly muktzeh even for its space. If the reed was designated beforehand or the hanger is an implement, even one for prohibited work, it may be removed.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כירה שנשמטה אחת מרגליה אינה ניטלת אפילו לצורך גופה ומקומה. עדיין תורת כלי עליה, אבל גזרו שמא יחזיר את הרגל ויתקע בחוזק.**
+- **EN** — **A stove that lost a leg may not be moved even for a permitted use or its place. It retains its utensil status, but the Sages feared the leg would be fitted back tightly.**
+
+### טעם הדין / Rationale
+
+- **HE** — חיבור גמור אסור משום בונה אף בכלים, או משום מכה בפטיש, ואף חיבור האסור מדרבנן קרוב לעשותו ולכן גזרו.
+- **EN** — Firm reassembly can count as building even in an implement, or as completing the work. Even a rabbinically prohibited reattachment is likely enough to warrant the safeguard.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספסל שנשמטה רגלו אינו ניטל להניחו על ספסל אחר לישיבה, אלא אם ישב עליו כך קודם שבת, ואין מחשבה מספיקה. אין להחזיר רגל אפילו ברפיון, אלא אם דרכה להיות רפויה תמיד. נשברה הרגל ונשאר ראשה בנקב, או אבדה מכבר וצריך לעשות אחרת, מותר להושיב את הספסל על אחר ולשבת עליו.**
+- **EN** — **A bench whose leg slipped out may not be moved onto another bench for sitting unless it was actually used that way before Shabbat. Intent does not suffice. Do not reinstall the leg even loosely unless it always fits loosely. If the leg broke and its end remains in the socket, or it was lost earlier and needs replacement, one may set the bench on another and sit on it.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגזירה היא שמא יחזיר ויתקע בחוזק. אין חשש כשהתרגל בישיבה בלעדיה או כשהחזרתה בלתי אפשרית.
+- **EN** — The concern is that the person will force the leg back into place. It does not apply after sitting without it has become established or when reinserting it is impossible.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבנים שנותרו מבניין הותרו בגמרא כשעמדו לישיבה, ולא אם סידרן זו על זו לבניין. במקומו של המחבר הן מוקצה גם בסתם, שאין יושבים עליהן. סולם עלייה המיוחד להטחת גג אסור כגוף בניין. סולם שובך מותר להטות ממקום למקום ולא להעביר לשובך אחר, מחשש צידה וכדרך חול. סולם רגיל שאינו להטחת גג ניטל לצורך גופו או מקומו.**
+- **EN** — **The Talmud allows moving leftover bricks used for sitting, but not if stacked for construction. In the author’s locality even unstacked bricks are muktzeh because people do not sit on them. A large attic ladder reserved for roof work is treated as part of the building. A dovecote ladder may be shifted in place but not moved to another dovecote, to avoid weekday conduct and trapping. An ordinary ladder not used for roof work may be moved for a permitted use or its place.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוץ העלול להזיק לרבים ברשות הרבים, מוליכו פחות פחות מארבע אמות עד הצד. על ידי נכרי אפשר אף להכניסו לחצר. בכרמלית מסלקו כדרכו אפילו מרחק גדול בעקירה אחת, שבמקום נזק רבים לא גזרו שבות ומוקצה. אין ללמוד מכאן לשאר מקרים.**
+- **EN** — **One may carry a thorn posing a public hazard in a public domain to the side in successive stretches of less than four amos. A non-Jew may take it into a courtyard. In a karmelis it may be moved normally even a substantial distance from a single lifting, because the rabbinic handling and carrying restrictions give way to that public hazard. Do not generalize from this case.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חריות דקל שקצצן להסקה מוקצה. ישב עליהן מעט מבעוד יום, או חשב לשבת עליהן, אפילו בחול, או קשרן לכך, מותר לשבת עליהן בשבת. לרמב״ן שימוש בפועל מועיל יותר ממחשבה, ולרבנו תם צריך מעשה ממש. רוב הפוסקים מקילים כרי״ף ורמב״ם.**
+- **EN** — **Palm branches cut for firewood are muktzeh. Sitting on them briefly before Shabbat, intending beforehand to use them for sitting even on weekdays, or tying them for that purpose permits their use on Shabbat. Ramban accepts actual use over intent alone. Rabbeinu Tam requires a physical act. Most authorities follow the Rif and Rambam’s leniency.**
+
+## סעיף 41 / Se’if 41
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מתיר בחריות ישיבה או מחשבה, ובנדבך אבנים מצריך סידור נוסף. למגיד משנה חריות עומדות גם לישיבה ולכן מחשבה מסלקת את ההקצאה לעצים, אבל נדבך אינו עומד לישיבה. כך פסק השולחן ערוך, ולפירוש זה גם בעצים הרגילים צריך מעשה.
+- **EN** — Rambam accepts prior sitting or intent for palm branches but requires arranging a course of stones. Maggid Mishneh explains that branches are sometimes used for sitting, so intent replaces the original designation as wood, while a course of stones is not ordinarily a seat. Shulchan Aruch follows this reading, under which ordinary wood also needs an act.
+
+## סעיף 42 / Se’if 42
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש ברמב״ם שההבדל הוא התאמה בפועל. נדבך גבוה שאינו ראוי לישיבה צריך סידור, והסידור עצמו מספיק. אם ראוי כמות שהוא, די במחשבה או בשימוש מבעוד יום, וכך עולה גם מדברי הרמ״א. אבן המכבידה כלי שאיבה צריכה להיות קבועה כך שלא תיפול, שאם לא כן אינה ראויה לתשמיש.
+- **EN** — The author reads Rambam’s distinction as practical fitness. A high stack unsuitable for sitting must be arranged, and that arrangement itself suffices. If the material is suitable as it is, intent or prior use suffices, in keeping with Rema. A stone weighing down a vessel used to draw water must be secure enough not to fall out, or it is unfit for that use.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבן שעל חבית בשכחה, מטה את החבית והאבן נופלת. הניחה בכוונה, החבית נעשית בסיס לדבר האסור. הר״ן מסביר שהנחה לפני שבת מועילה בחריות שדרכן לישיבה ולא באבן שאין דרכה לשמש מכסה.**
+- **EN** — **If a stone was forgotten on a barrel, tip the barrel to let it fall. If it was placed there intentionally, the barrel becomes a base for muktzeh. Ran explains that prior use suffices for palm branches commonly used as a seat, unlike a stone not ordinarily used as a cover.**
+
+## סעיף 44 / Se’if 44
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרשב״א אבן המיוחדת לעולם לפצח אגוזים מותרת. ייחדה רק לשבת אחת, צריך מעשה. לכן הנחת אבן על החבית אינה מועילה בלי ייחוד קבוע. לר״ן די בייחוד לשבת אחת לדבר שדרכו בכך, והחיסרון בכיסוי חבית הוא שאין דרכה של אבן בכך.
+- **EN** — Rashba permits handling a stone permanently designated to crack nuts. Designating it for one Shabbat requires a physical act. Thus placing a stone on a barrel is ineffective without permanent designation. Ran accepts designation for one Shabbat for ordinary uses. A stone is not normally used as a barrel cover.
+
+## סעיף 45 / Se’if 45
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר לרמב״ם אין צורך בייחוד קבוע או בדרך שימוש מקובלת, אלא שיהא הדבר ראוי כפי שהוא. אבן שאינה מתיישבת יפה על פי החבית טעונה תיקון, ובלי תיקון היא מוקצה והחבית בסיס לה.
+- **EN** — The author reads Rambam as requiring suitability in its present state, rather than permanent designation or customary use. A stone that does not sit properly over a barrel requires adjustment. Without it the stone remains muktzeh and the barrel a base for it.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך אבן או בקעת לכיסוי חבית, סגירת דלת או הכאה בברזא צריכה ייחוד לעולם, ובשימוש רגיל כפיצוח אגוזים די לשבת אחת. יש מצריכים ייחוד לעולם בכל שימוש, ויש מצריכים תיקון במעשה. המחבר מקל אם הדבר ראוי והשתמש או חשב מבעוד יום, שמוקצה דרבנן.**
+- **EN** — **Under Shulchan Aruch, a stone or piece of wood to cover a barrel, block a door or strike a plug needs permanent designation. A customary use such as cracking nuts needs designation only for one Shabbat. Some require permanent designation for every use, and others require a physical adjustment. The author relies on the lenient view for a suitable object used or designated beforehand, because muktzeh is rabbinic.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לשבת על אבן או קורה כבדה שאינה זזה, שאין איסור נגיעה. מותר לשבת על עשבים מחוברים, שתנועתם אינה טלטול ואם ייתלשו אין זו תוצאה הכרחית ולא התכוון.
+- **EN** — One may sit on a heavy stone or beam that does not move, since mere contact is permitted. One may sit on attached grass, since moving it in place is not handling and uprooting is neither inevitable nor intended.
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענף דקל שחתכו מבעוד יום וייחדו לגרש זבובים, להסיר פירורים, לשחק בו או להרתיע ילד, נעשה כלי. ייחדו בעת החיתוך, המעשה מועיל אף לשבת אחת. חתכו בלי כוונה, לשיטה המחמירה צריך ייחוד לעולם. כך בענף שהוציא ממטאטא.**
+- **EN** — **A palm branch cut before Shabbat and designated to shoo flies, sweep crumbs, play with, or warn a child becomes an implement. Designating it while cutting counts as an act and suffices even for one Shabbat. With no intent when cutting, the stricter view requires permanent designation. The same applies to a branch removed from a broom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לבקש מנכרי לתולשו בשבת, ותלשו מעצמו אסור משום מוקצה. אף תלשו קודם שבת וישראל לא ידע עד שבת, אסור. המחבר נוטה שלא יועיל ייחוד הנכרי בלא ידיעת ישראל בין השמשות.
+- **EN** — Do not ask a non-Jew to detach it during Shabbat. If detached independently it is muktzeh. It is also prohibited if detached before Shabbat but unknown to the Jew until Shabbat. The author doubts that designation by a non-Jew suffices without the Jew’s awareness at twilight.
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פשתן סרוק וצמר מנופץ להגנת מכה מבגדים מותרים כשהכין במחשבה, הניח על המכה מבעוד יום, צבעם בשמן או כרכם במשיחה. ההנחה להגנה כמלבוש ואינה רפואה. יש מצריכים יותר ממחשבה, והמחבר סומך על הדעה הראשונה.**
+- **EN** — **Combed flax and carded wool to protect a wound from clothes may be used if intended beforehand, placed on the wound before Shabbat, stained with oil or wrapped with a cord. This protects like clothing and is not a treatment. Some require more than intent, while the author follows the first view.**
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן הגמרא עורות יבשים ניטלו לישיבה אף של אומן, ולחים לא. יש מתירים בעור בהמה גסה אף לח, ומצריכים מחשבה מבעוד יום בעור דקה. במקומו של המחבר אין יושבים על עורות, והם מוקצה בלא ייחוד מבעוד יום להצעה או לשכיבה. בייחוד כזה נותן להם דין כלי שמלאכתו לאיסור לצורך גופו ומקומו.**
+- **EN** — **In Talmudic times dry hides could be moved for seating even when owned by a craftsman. Wet hides could not. Some permit hides of large animals even wet, and require prior designation for hides of smaller animals. In the author’s locality hides were not ordinarily used for sitting and are muktzeh unless designated to spread out or lie on before Shabbat. With that designation he permits moving them for a use or their place as implements of prohibited use.**
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נסרי בעל הבית מותרים שאינו מקפיד להשתמש בהם. נסרי אומן או חנווני שמקפידים עליהם אינם ניטלים לשמירתם, אלא אם חשב מבעוד יום לתשמיש היתר כגון הנחת פת. לדעת המחבר דינם ככלי שמלאכתו לאיסור ומותר לצורך גופו ומקומו.**
+- **EN** — **A householder’s boards may be moved because the owner does not reserve them. A craftsman’s or merchant’s reserved boards may not be moved for protection without prior designation for a permitted use such as holding bread. The author treats them as implements for prohibited work that can be moved for a permitted use or their place.**
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצמות רכות לכלבים, קליפות למאכל בהמה ופירורים פחות מכזית אפשר לסלק ביד, אף שנפרדו בשבת. עצמות קשות וקליפות אגוזים, שקדים וביצים שאינן ראויות לבהמה אסורות בטלטול ביד. מנער את המגש או פולט את הקליפות בלשונו לאחוריו.**
+- **EN** — **Soft bones fit for dogs, peels fit for animals, and crumbs under a kezayis may be removed by hand even if separated on Shabbat. Hard bones and inedible nut shells, almond shells and eggshells may not be handled directly. Shake the tray or spit the shells out behind oneself.**
+
+### טעם הדין / Rationale
+
+- **HE** — מוכן לאדם מוכן גם לכלבים, ולהלכה נולד מותר כאן. השולחן אינו בסיס למה שנפל עליו בשבת, וגם לא הוקצה לכך בכוונה ולעתים יש בו פת.
+- **EN** — What was prepared for people counts as prepared for dogs, and the ruling permits this kind of nolad. The table does not become a base for something falling on it during Shabbat. It was not designated for that purpose and may also hold bread.
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קליפות רגילות אינן מאוסות כגרף של רעי. אם יש פת על המגש, אפשר להגביה הכל כי הקליפות טפלות לה. אם אין פת, אין מניחים כיכר כדי להתירן, ויש מתירים. כשצריך את מקום השולחן ואין די בניעור, מותר להזיזו עם הקליפות אף בלי פת.**
+- **EN** — **Ordinary shells are not repulsive enough for the refuse exception. If bread is already on the tray, lift everything because the shells are subordinate to it. If no bread is present, do not add it merely to permit handling, though some allow this. If the table’s space is needed and shaking does not suffice, move the table with the shells even without bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — טלטול המגש לצורך מקומו הוא טלטול מן הצד לצורך דבר המותר. ניעור קליפות מותר מפני מיאוסן במקצת.
+- **EN** — Moving the tray for its space is indirect handling for a permitted need. Shaking it free of shells is allowed because they are somewhat repulsive.
+
+## סעיף 53 / Se’if 53
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבילות קש ועצים רכים הראויים לבהמה ניטלות אף כשהן גדולות אם הזמינן למספוא. בסתם הכל לפי המקום. קש להסקה או לגגות מוקצה, וקש העומד לאכילה או לשכיבה מותר. חציר יבש העומד למספוא מותר.**
+- **EN** — **Bundles of straw or soft wood fit for animals may be moved even when large if designated as feed. Otherwise local use governs. Straw normally used for fuel or roofing is muktzeh. Straw for feed or bedding, and dry hay ordinarily used for feed, may be moved.**
+
+## סעיף 54 / Se’if 54
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל הראוי לחיה או עוף שמגדלים בעיר בקביעות מותר, כגון חצב לצבאים וחרדל ליונים במקומם, אבל אין די שמצויים אצל שרים בלבד. למין שאינו מצוי מותר למי שמחזיק בו. עצמות לכלב אינן ניטלות במקום שאין כלבים, ועצמות קשות שאינן ראויות אסורות בכל מקום.**
+- **EN** — **Food fit for a species commonly kept in town may be moved, such as squill for gazelles or mustard for doves where those animals are ordinarily kept. Their presence only among the wealthy does not suffice. For an uncommon species, an owner who keeps one may move its feed. Bones fit for dogs may not be moved in a place without dogs, and hard inedible bones are prohibited everywhere.**
+
+## סעיף 55 / Se’if 55
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרעיני תמרים מותרים במקום שמאכילים אותם לבהמה. אדם חשוב יחמיר לטלטלם בשינוי, כגון בצירוף חתיכת פת. קליפות וגרעינים שאינם מאכל בהמה פולט בלשונו לאחוריו ולא ביד. לא יצבור אותם לפניו כדי להתירם כגרף של רעי.**
+- **EN** — **Date pits may be moved where they are fed to animals. A person of standing should use an indirect method, such as moving them together with bread. Spit out inedible pits or shells behind oneself rather than remove them by hand. Do not accumulate them in front in order to invoke the refuse exception.**
+
+## סעיף 56 / Se’if 56
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שברי זכוכית לנעמיות, חבילי זמורות לפילים ולוף לעורבים אינם ניטלים כשמינים אלה אינם מצויים. המגדל אחד מהם לעבודה או לנוי יכול לטלטל את מאכלו. אין לגדל מינים האסורים באכילה כדי למכור בשרם, כדין יורה דעה קי״ז.**
+- **EN** — **Rambam treats glass fragments for ostriches, bundles of branches for elephants and arum for ravens as muktzeh when those animals are uncommon. Someone who keeps such an animal for work or decoration may move its feed. One may not raise nonkosher animals to sell their meat, under Yoreh De’ah 117.**
+
+## סעיף 57 / Se’if 57
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בשר תפוח, היינו מסריח, ניטל כשהוא מאכל לחיה מצויה. לטור ולשולחן ערוך הוא ראוי לכלבים ומותר במקום שהם מצויים. יש מפרשים שתפוח הוא בשר תפל ולא מסריח, והמחבר משאיר את הפירוש בצריך עיון. בשר חי הראוי לאדם ודג מלוח מותרים, ודג תפל אסור.**
+- **EN** — **Rambam permits moving bloated meat, which he understands as spoiled, when it is feed for a commonly found animal. Tur and Shulchan Aruch allow it as dog food where dogs are found. Some interpret the term as unsalted rather than spoiled meat, which the author leaves unresolved. Raw meat fit for people and salted fish may be moved. Unsalted fish is prohibited.**
+
+## סעיף 58 / Se’if 58
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשר חי תפל מותר לראשונים אם ראוי לאדם או לכלבים, ויש מחמירים כשאין בדעתו לתת לכלבים. בזמנו של המחבר בשר חי אפילו אווז ושומן חי צונן מוקצה, שאין אוכלים אותם חיים וחסים מליתנם לכלבים. ביצה חיה שנולדה מאתמול אינה מוקצה לדעתו. בהמה שהרג נכרי בשבת מותרת בטלטול.**
+- **EN** — **Early authorities allow moving unsalted raw meat fit for people or dogs. Some require an intent to give it to dogs. In the author’s time even raw goose meat and cold raw fat were muktzeh because people did not eat them raw and would not give them to dogs. A raw egg laid before Shabbat is not muktzeh in his view. An animal killed by a non-Jew during Shabbat may be moved.**
+
+## סעיף 59 / Se’if 59
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קמיע שאסור לצאת בו אינו מוקצה, ויכול לשאתו בבית ובחצר. יש מתירים אף בכרמלית. בריא רשאי לטלטל תרופות הנצרכות לחולה.**
+- **EN** — **An amulet prohibited outdoors is not muktzeh and may be worn at home or in a courtyard. Some allow it in a karmelis as well. A healthy person may move medicines needed by a patient.**
+
+## סעיף 60 / Se’if 60
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פסולת מאוסה כגון צואה, קיא, עכבר או עוף מת, מותר להוציא ביד ממקום שבבית או בחצר שמשתמשים בו תדיר, משום כבוד הבריות. עדיף על ידי נכרי או קטן אם אפשר. במבוי במקום דריסה מסלק לצד. במקום שאינו בשימוש או באשפה אסור. בצואת סוסים המחבר מסתפק באסטניס.**
+- **EN** — **Repulsive refuse such as excrement, vomit or a dead mouse or bird may be removed by hand from a regularly used area in the house or courtyard out of human dignity. A non-Jew or child is preferable if available. Move it aside in a walkway. It may not be moved from an unused area or rubbish heap. The author questions whether horse manure qualifies for a particularly sensitive person.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לנקות מקום הישיבה בבית הכסא אם אי אפשר לשבת. במקום אחר החשש שילד יתלכלך אינו מתיר פינוי ביד, אלא יכסה בכלי או יפנה על ידי נכרי.
+- **EN** — One may clean a toilet seat that cannot otherwise be used. Elsewhere the risk that a child may soil themselves does not permit direct removal. Cover the refuse with a vessel or have a non-Jew remove it.
+
+## סעיף 61 / Se’if 61
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר נוטה שלא להתיר פינוי ביד כשהלכלוך היה ידוע מערב שבת ויכול היה לסלקו ממקום שהיה עתיד לשבת בו. על ידי נכרי מותר, והוא משאיר בצריך עיון לאור ההיתר שבסעיף ס״ג.
+- **EN** — The author inclines against direct removal when the refuse was known before Shabbat and could have been cleared from the intended sitting area then. A non-Jew may do it. The author leaves the ruling open in light of the allowance in Se’if 63.
+
+## סעיף 62 / Se’if 62
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר שפינה גרף או עביט והניח את הכלי, אין מחזירו כשהוא מוקצה אלא אם נתן בו מים ראויים לשתיית בהמה. עודנו בידו, יכול להניחו במקומו. כלי שופכין הראוי לשימוש חוזר, או כלי הנצרך לצורכי תינוק, מותר בטלטול.**
+- **EN** — **After emptying a refuse or urine vessel and setting it down, do not return it while muktzeh unless water fit for an animal to drink was added. If still in hand, return it to its place. A wastewater vessel fit for continued use, or a vessel needed for a child’s toileting, may be moved.**
+
+## סעיף 63 / Se’if 63
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יוצרים גרף של רעי לכתחילה כדי להתיר פינוי. עבר ועשהו, מותר לפנות. במקום היזק מותר לקבוע ישיבה במקום הפסולת כדי לפנותה, כגון להביא מיטתו ולהתיישב בחדר ריחיים שהגשם מזיק בהן. ישיבת עראי אינה מועילה.**
+- **EN** — **Do not create repulsive refuse in order to permit removing it. If one did, it may be removed. To prevent loss one may establish a regular sitting area where the offensive object is, such as bringing a bed into a mill room where rain is damaging the mill. Merely sitting there briefly does not qualify.**
+
+## סעיף 64 / Se’if 64
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עפר שהכניס מבעוד יום בקופה וייחד לו קרן זווית, מותר להשתמש בו בשבת בלי מעשה הכנה. עפר החצר בטל לקרקע ואינו מועיל לו ייחוד כללי. בבית מרוצף לדעת המחבר אין צריך קרן זווית. חול שנצבר להטמין ירקות מוכן, וניתן להוציאם ממנו.**
+- **EN** — **Earth brought in a basket before Shabbat and assigned a corner may be used without a further act of preparation. General designation cannot free courtyard soil from its attachment to the ground. The author does not require a corner on a paved indoor floor. Sand piled for storing vegetables is prepared, and the vegetables may be removed from it.**
+
+## סעיף 65 / Se’if 65
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל בהמה, חיה ועוף מוקצה ואין נוטלים ביד. מותר להפוך סל כדי שאפרוחים יעלו וירדו, שכלי ניטל לצורך דבר שאינו ניטל. בעודם עליו אין מזיזים אותו. היו עליו בין השמשות אסור כל היום, ועלו באמצע שבת מותר אחר שירדו.**
+- **EN** — **Domestic animals, other animals and birds are muktzeh and may not be picked up. One may invert a basket for chicks to climb on and off, since an implement may be moved to serve a muktzeh object. Do not move the basket while they are on it. If they were on it at twilight, it remains prohibited all day. If they climbed on during Shabbat, it may be moved after they leave.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין זה מבטל כלי מהיכנו, שדרכם לרדת ויכול להפריחם בקול.
+- **EN** — This does not render the implement unavailable, since they usually come down and can be shooed by voice.
+
+## סעיף 66 / Se’if 66
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנוע צער מדדים בהמה, חיה ועוף בחצר בהחזקת צוואר וצדדים, בלי להגביה רגליהם. לדעת המחבר גם בכרמלית מותר, ולא ברשות הרבים שמא יגביהם. תרנגולת אין מדדים מפני שמגביהה עצמה, ולרמב״ם מפני שתישמט וייתלשו כנפיה. מותר לדחותה בידיים שתיכנס.**
+- **EN** — **To prevent suffering, guide an animal or bird in a courtyard by supporting its neck and sides without lifting its feet. The author permits this in a karmelis as well, but not in a public domain lest one lift it. Do not guide a hen this way because it raises itself off the ground, or under Rambam because it may slip away and lose feathers. One may push it by hand to go inside.**
+
+## סעיף 67 / Se’if 67
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדדים ילד בריא שאינו כפות אף ברשות הרבים, כשהוא מגביה רגל אחת ומניח את חברתה על הארץ. אם הוא גורר רגליו, או שהוא חולה או כפות, אין גוררים אף בכרמלית, שזה כנשיאה. בנושא ילד שאינו יכול להלך אין היתר חי נושא את עצמו.**
+- **EN** — **A healthy child who is not bound may be helped to walk even in a public domain when lifting one foot while keeping the other on the ground. If the child drags both feet, is ill or is bound, do not drag the child even in a karmelis, since that is like carrying. The exemption for living people supporting their own weight does not apply to a child unable to walk.**
+
+## סעיף 68 / Se’if 68
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נגיעה במוקצה בלא הזזה מותרת. הזזה בנפיחה, ברגל או לאחר יד מותרת, ולדעת המחבר רק כשיש צורך כלשהו.
+- **EN** — Touching a muktzeh object without moving it is permitted. Moving it by blowing, with the foot or with the back of the hand is allowed. The author requires at least some purpose.
+
+## סעיף 69 / Se’if 69
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגופת חבית שנשברה, היא ושבריה ניטלים כשהם ראויים לכיסוי, אלא אם הושלכו לאשפה לפני שבת. אין לתלוש שבר מכלי רעוע כדי לכסות או לסמוך רגל מיטה, אף שעומד להיפרד. לרש״י נאסר גם תיקון שבר בהסרת בליטות ועוקצים משום מכה בפטיש.**
+- **EN** — **A broken barrel lid and its fragments may be moved if suitable as covers unless discarded before Shabbat. Do not detach a shard from a damaged vessel to use as a cover or prop for a bed leg, even if it is about to come off. Rashi also prohibits shaping a shard by removing protrusions or sharp points because that finishes an implement.**
+
+## סעיף 70 / Se’if 70
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לטלטל כדור ולשחק בו משום שאין לו תשמיש אחר, ויש מתירים כשנהנה מן המשחק, וכן המנהג. המחבר אינו מקבל לחלק להתיר ביום טוב בלבד. בירושלמי נזכר עונש על משחק בכדור בשבת.**
+- **EN** — **Some disallow handling or playing with a ball because it has no other use. Others permit it when the game brings enjoyment, and this is the custom. The author rejects allowing it only on Yom Tov. He also records the Yerushalmi’s account associating a punishment with ball playing on Shabbat.**
+
+## סעיף 71 / Se’if 71
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נושאים תולעי משי תחת הזרוע לחממן, משום משא ומוליד בשבת, ומפני מוליד אסור גם ביום טוב. בבגד שעטנז יש אוסרים בטלטול שאינו ראוי ללבישה, ויש מתירים מפני תורת כלי. לדעת המחבר לכל היותר דינו ככלי שמלאכתו לאיסור, שמותר לצורך גופו ומקומו.**
+- **EN** — **Do not carry silkworms under the arm to warm them, because of carrying and causing production on Shabbat. The latter also applies on Yom Tov. Some regard a shatnez garment as muktzeh because it cannot be worn. Others allow handling because it remains an implement. The author treats it at most as an implement for prohibited use, movable for a permitted use or its place.**
+
+## סעיף 72 / Se’if 72
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מניפה לגירוש זבובים ומטאטא לרצפה מרוצפת מותרים. לדעת האוסרים לכבד את הבית, המטאטא כמלאכתו לאיסור. הרשב״א מתיר לטלטל אצטרולב לעיון בחכמה, והמחבר מתיר מעיקר הדין כדבריו בסימן ש״ז.**
+- **EN** — **A fan to shoo flies and a broom for paved floors may be moved. Those who prohibit sweeping the house treat the broom as a tool for prohibited use. Rashba permits handling an astrolabe for scientific study, and the author permits it under the underlying law as in Siman 307.**
+
+## סעיף 73 / Se’if 73
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שעון חול או מכשיר מדידת זמן דומה לו, השולחן ערוך מביא ספק בטלטולו והמנהג לאסור. עצם המדידה אינה מצוה אף כשלומד ממנה זמן תפילה, ויכול לגשת ולראות את השעה בלי להזיזו.**
+- **EN** — **Shulchan Aruch questions moving an hourglass or similar time-measuring device, and the custom prohibits it. Timing is itself not a mitzvah even when used to learn when to pray, and one can approach the device and check it without moving it.**
+
+## סעיף 74 / Se’if 74
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שעון קטן של כסף או זהב שנושאים בחיק כמנהג תכשיט מותר בטלטול לדעת המחבר. דין הוצאה בלא עירוב נתבאר בסימן ש״א. שעון גדול העומד ליד הכותל, ומפתחותיו ומשקלותיו, ניטלים לצורך גופם ומקומם בלבד.**
+- **EN** — **The author allows handling a small silver or gold watch of the kind ordinarily carried as an ornament. Siman 301 addresses carrying it outside without an eruv. A large clock that stands by the wall, and its keys and weights, may be moved only for a permitted use or their space.**
+
+## סעיף 75 / Se’if 75
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שבעליו העשיר אינו מחשיבו כלל ועומד לזורקו נעשה מוקצה אף לעני. זכה בו העני מבעוד יום, מותר לעניים, ואף לעשיר הדר אצל העני הנגרר אחר בעל הבית. לעשיר אחר שאינו מחשיבו אסור. כשאינו ראוי לבעלים רק מפני איסורו האישי, כגון יין לנזיר המותר לאחרים, רשאי אף הוא לטלטלו.**
+- **EN** — **An item a wealthy owner considers useless and intends to discard is muktzeh even to a poor person. If a poor person acquired it before Shabbat, other poor people and a wealthy person dwelling with that owner may move it. Another wealthy person to whom it is useless may not. If an item is unusable to its owner only because of a personal prohibition, such as wine to a nazir while others may drink it, the owner may still move it.**

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 308
+- **Target:** Orach Chaim, Siman 309
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–307 passed editorial and structural review, totaling 3722 se’ifim.
+- **Review status:** Simanim 1–308 passed editorial and structural review, totaling 3797 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 308 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 309 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -697,3 +697,9 @@ Siman 305 is complete. All 22 se’ifim passed Hebrew source, bilingual, and str
 Siman 306 is complete. All 25 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled weekday and mitzvah speech, waiting at the boundary, wages and donations, commerce and measurement, and exceptions involving public welfare and rescue. Next is Orach Chaim 307:1.
 
 Siman 307 is complete. All 33 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled speech and reading, direct requests and hints, dual rabbinic restrictions, benefit after work, and allowances for trade, loss and twilight. Next is Orach Chaim 308:1.
+
+This scheduled continuation added 300 distinct new se’ifim, Orach Chaim 299:11 through 308:16. Of these, 284 passed final siman QA and are published through 307:33. Both GitHub main branches were verified at `6d3899e19f2a479ea13bb283c4b6428f766e4c9d`. The sixteen new entries in Siman 308:1–16 passed batch editorial and structural review and are saved locally. Siman 308:17–75 and final siman QA are pending. Resume at 308:17. Source is the pinned official Sefaria Hebrew export at commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, blob `c9485f1b75d369b5cca43a0a97918d449de63f54`.
+
+The existing continuation was verified active for December 18, 2026 at 10:32:44 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 308:17 and uses the 300-entry checkpoint.
+
+Siman 308 is complete. All 75 se’ifim passed Hebrew source, bilingual, and structural QA. The current session added se’ifim 17–75. Reconciled categories and the twilight rule, broken vessels and preparation, food and animal feed, removal of refuse, use of animals, clothing, and timepieces. Next is Orach Chaim 309:1.
