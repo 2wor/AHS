@@ -33902,3 +33902,74 @@
 
 - **HE** — **אסור לסרוק במסרק התולש שיער בהכרח, משום גוזז, ומותר לחוף ולפספס ביד. יש מתירים במברשת זיפי חזיר כשאינה בוודאי תולשת. המחבר מגביל צד זה לזיפים דקים ומחמיר בעבים ובמסרק רגיל.**
 - **EN** — **Do not comb with a comb that inevitably pulls hairs, because of shearing. One may rub or separate the hair by hand. Some permit a bristle brush if it need not pull any hair. The author limits this possibility to fine bristles and rules stringently for thick bristles and ordinary combs.**
+
+# Orach Chaim — סימן 304
+
+## סעיף 1 / Se’if 1
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דיני הסימן בעבדים הקנויים בגופם כבדורות קדומים, ולדברי המחבר אינם נוהגים בזמנו שאין המלכות מאפשרת עבדות. שכיר יום, שכיר שנה וקבלן נכרים ככל נכרים לעניין שבות אמירה, כמבואר בסימנים רמ״ג–רמ״ח וש״ו–ש״ז.
+- **EN** — This siman concerns historical chattel slavery. In the author’s time it did not apply because civil law no longer permitted slavery. Non-Jewish day workers, annual employees and contractors follow the general rabbinic rules on requesting labor, as discussed in Simanim 243–248 and 306–307.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבד כנעני מצווה מן התורה על שביתת שבת, ועבד עברי חייב כישראל גמור. לרמב״ם גם האדון מצווה שלא להניח לעבדו לעשות מלאכה. לראב״ד האיסור מוטל על העבד, שהוא בן דעת.**
+- **EN** — **A Canaanite slave is obligated by Torah law in Shabbat rest. A Hebrew slave has the complete obligation of any Jew. Rambam also obligates the master to prevent the slave from doing labor. Ra’avad places the duty upon the adult slave.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שלרמב״ם ״למען ינוח עבדך ואמתך כמוך״ מופנה לבעלים כדוגמת ״למען ינוח שורך וחמורך״.
+- **EN** — The author explains that Rambam understands the command that the slave rest like the master as directed to the owner, paralleling the verse requiring rest for the ox and donkey.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העבד שמל וטבל לשם עבדות וקיבל עול מצוות חייב במצוות כאשה ובשביתת שבת כישראל. מי שלא מל וטבל וקיבל שבע מצוות דינו כגר תושב. רשאי לעשות מלאכה לעצמו, ואסור מן התורה לעשות מלאכה עבור רבו או ישראל אחר בתנאים שלהלן.**
+- **EN** — **A slave who underwent circumcision and immersion for that status and accepted the mitzvos is obligated as a woman and observes Shabbat rest as a Jew. Someone who did not undergo them but accepted the seven Noahide laws has the status of a resident alien. Such a person may do labor for personal needs but may not perform it on behalf of the master or another Jew, under the conditions below.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא מל וטבל ולא קיבל שבע מצוות, לרמב״ם ולרמב״ן דינו כשכיר ולרשב״א, סמ״ג וספר התרומות גם הוא בכלל ״וינפש בן אמתך״, וכן משמע בטור. לרשב״א האיסור בשני המינים שלא מלו וטבלו חל כשישראל אמר לעשות מלאכה. אם עושה מעצמו אין חיוב להפרישו, אך כשניכר שעושה מרצונו של רבו חייב רבו למנעו.**
+- **EN** — **A slave who neither underwent circumcision and immersion nor accepted the seven laws is treated as an employee by Rambam and Ramban, while Rashba, Semag and Sefer Haterumah include such a person in the rest command, as Tur appears to do. Under Rashba the prohibition for the latter two categories applies when a Jew requested the labor. The owner need not stop an independent act except when it is apparent the person is acting to fulfill the master’s wishes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לישראל אחר אין חובת הפרשה אם עושה בשבילו מעצמו, אבל לא יאמר לו לעשות ולא ייהנה מאותה מלאכה בשבת מדרבנן. בשכיר נכרי אין המעסיק מצווה על שביתתו לכל הדעות.
+- **EN** — Another Jew has no duty to intervene when the worker acts independently for that Jew, but may neither request the act nor benefit from it on Shabbat. The restriction on benefit is rabbinic. All agree an employer need not enforce rest on a non-Jewish employee.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבד המותר במלאכה לעצמו, יכול לדאוג למזונות עצמו בשבת בתנאי שהתנה עמו רבו מבעוד יום, ובצינעה מפני הרואים.**
+- **EN** — **A slave permitted to work for personal needs may provide for personal sustenance on Shabbat if the master established the arrangement beforehand, and should do so privately to avoid appearances.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש לחשוש שהרואה יאמר שעובד בשביל ישראל. המחבר מציע שבלי תנאי נראה שעושה על דעת רבו, אף שמלאכת עצמו מותרת.
+- **EN** — An observer might think the work was for the Jew. The author suggests that without a stipulation it may appear to be done at the master’s direction even though personal work is allowed.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מבקשים מעבד שחייב בשביתה או שנאסר במלאכת ישראל לטפל בחולה שאין בו סכנה או במת ביום טוב ראשון כדין בקשה מנכרי. במקום סכנה מותר כשם שמותר לישראל. לרמב״ם ולרמב״ן מי שלא קיבל שבע מצוות ולא מל וטבל דינו כשכיר, ומותר באותם צרכים.**
+- **EN** — **One may not ask a slave obligated to rest or barred from working for Jews to attend to a non-dangerously ill person or to a body on the first day of Yom Tov under the general non-Jewish labor allowance. In danger the same permission applies as for a Jew. Rambam and Ramban treat someone who accepted none of these obligations as an employee, permitting those requests.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבה״ג מצות שביתת העבד נוהגת גם ביום טוב. לרמב״ן נאמרה בשבת בלבד.
+- **EN** — Behag applies the slave’s rest obligation to Yom Tov as well. Ramban limits it to Shabbat.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חותם מתכת אסור בין בבגד בין בצוואר, שמא ייפול ויטלטלנו מחמת חשיבותו. חותם טיט שעשה רבו מותר בצוואר, שאם נשבר יניחו, ומיראת רבו לא יסירנו. בבגד אסור שמא יישבר ויישא את בגדו על כתפיו כדי שלא ייראה בלא חותם. חותם שעשה לעצמו אסור אף מטיט ובצוואר, שמא יסירנו וישאנו.**
+- **EN** — **A metal seal is prohibited on clothing or around the neck, lest the wearer retrieve it if it falls because of its importance. A clay seal supplied by the master is permitted around the neck. If it breaks the wearer will leave it, and fear of the master prevents deliberate removal. On clothing it is prohibited lest it break and the person carry the garment on the shoulders to avoid wearing it unmarked. A seal made by the wearer is prohibited even if clay and around the neck, lest it be removed and carried.**
