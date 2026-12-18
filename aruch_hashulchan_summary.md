@@ -35612,3 +35612,274 @@
 
 - **HE** — כן בכל בסיס לשניהם מותר לטלטל את שניהם כשיש הכרח, כגון חשש קלקול או גניבה. בשכח אין דין בסיס, ולרמב״ן אין בסיס לאיסור שאין בו כל חשיבות.
 - **EN** — The same necessity rule applies to any base for both items, including when shaking would risk damage or theft. A forgotten item does not create a base. Ramban holds that a forbidden item of no importance does not create one either.
+
+# Orach Chaim — סימן 311
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שהמת מוקצה גמור, הקילו חכמים בטלטולו ובהוצאתו במקום שאיסור ההוצאה מדרבנן. כשאפשר בדרך היתר, אין מתירים דרך איסור.**
+- **EN** — **Although a body is fully muktzeh, the Sages relaxed restrictions on moving it and carrying it where the carrying prohibition is rabbinic. Use a permitted method whenever available.**
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר ההיתר משום כבוד המת והחיים, שכבוד הבריות דוחה איסור דרבנן. בדליקה נוסף החשש שמרוב בהלה על מתו יבוא לכבות אם לא נתיר את הצלתו.
+- **EN** — The primary reason is the dignity of the deceased and the living, which overrides a rabbinic prohibition. In a fire there is the additional concern that someone distraught over the deceased may extinguish the fire if rescue is forbidden.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחשש דליקה מניח על המת ככר או תינוק ומטלטל שניהם. באין אלו הופכו ממיטה למיטה עד מקום בטוח, שהוא טלטול מן הצד. כשאין שתי מיטות או שמוטל על הארץ ואין ככר או תינוק, מטלטלו כדרכו.**
+- **EN** — **When a fire threatens, put a loaf or a child on the body and move them together. If neither is available, transfer the body from bed to bed until it reaches safety, which is indirect movement. If there are no two beds or the body lies on the ground, and neither a loaf nor a child is available, it may be moved directly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם המיטה נעשית בסיס והמת היה עליה בין השמשות, אסורה גם לאחר שסילקוהו. אם לא היה עליה אז, מותרת לאחר סילוקו. בעל המאור סובר שאין המיטה בסיס לעולם, שמקומו של המת בקרקע. הרא״ש חולק וכן משמע משאר הפוסקים.
+- **EN** — If the bed became a base and the body was on it at twilight, the bed remains forbidden after removal. If it was absent at twilight the bed becomes permitted on removal. Baal HaMaor holds that the bed never becomes a base because the body's place is on the ground. The Rosh disagrees, and the other authorities appear to concur.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, בדליקה בחצר שהמת בה מותר אף להוציא לחצר שלא עירבה עמה או לכרמלית, קל וחומר מהיתר סרחון. גם שם מחזרים אחר הקל תחילה לענין מוקצה, ויש אומרים שבחוץ ימעט בהוצאה ולא יוסיף ככר או תינוק.**
+- **EN** — **In the author's view, if the fire is in the courtyard holding the body, one may carry it even to a courtyard with which there is no joint eruv or to a karmelit, all the more so than when it is decomposing. Use the least restrictive method first regarding muktzeh. Some say to minimize carrying in those domains by omitting the loaf or child.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מתיר בדליקה באותה רשות בלבד, שהסרחון לדעתו בזיון גדול משריפה. המחבר וסיעתו מפרשים שייחוד החצר ברמב״ם מלמד על מקום הדליקה, ששם בהול יותר ועלול לכבות. בחצר אחרת מצילים בככר או תינוק בלבד ולמקום המעורב.
+- **EN** — Beit Yosef permits rescue from fire only within the same domain, viewing decomposition as a greater indignity. The author and other authorities read Rambam's reference to the courtyard as identifying where the fire is, since a fire there causes greater panic and may lead to extinguishing it. If the fire is in another courtyard, rescue requires a loaf or child and a destination within the eruv.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, כל עוד הדליקה בחצר אחרת, צריך לחזר אחר ככר או תינוק ולהוציא רק למקום המותר בהוצאה. אם הגיעה לחצר שהמת בה, חוזרים כל היתרי ההצלה שבסעיפים הקודמים.**
+- **EN** — **In the author's view, while the fire remains in another courtyard, seek a loaf or child and carry only where carrying is permitted. Once the fire reaches the courtyard holding the body, all the rescue allowances in the preceding paragraphs apply.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מדייק כן מלשון הרמב״ם, שאימת הדליקה אינה גדולה כל כך כשהיא בחצר אחרת. לשון הגמרא והטור סתומה.
+- **EN** — The author infers this from Rambam's wording, since a fire in another courtyard causes less panic. The Gemara and Tur leave the point unstated.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מת המוטל בחמה שעדיין אינו מתקלקל ורק עלול להתקלקל בהמשך, מעבירים לצל בככר או תינוק ובאותה חצר. באין ככר או תינוק אין מטלטלים אף ממיטה למיטה, שטלטול מן הצד לצורך המוקצה אסור.**
+- **EN** — **If a body in the sun is still intact but may deteriorate later, move it to shade in the same courtyard with a loaf or child. Without either, even transfer from bed to bed is forbidden, since indirect movement for the sake of muktzeh is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היתר ככר או תינוק במוקצה גמור מיוחד למת, אף לדעות המרחיבות אותו לכלי שמלאכתו לאיסור. באין ככר או תינוק יש תקנת מחצלת כדלהלן.
+- **EN** — The loaf-or-child allowance for full muktzeh is reserved for a body, even according to those who extend it to utensils whose usual use is forbidden. If neither is available, the mat procedure below is an option.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להצל על המת, שני בני אדם יושבים לצדו. כשחם להם מלמטה מביא כל אחד מיטה ויושב עליה. כשחם להם מלמעלה פורסים מחצלת על עצמם. כל אחד זוקף מיטתו ונשמט, והמחצלת נשארת מאליה על המיטות ומצלה על המת.**
+- **EN** — **To shade the body, two people sit beside it. When hot from below, each brings a bed and sits on it. When hot from above, they spread a mat over themselves. Each raises his bed and slips out, leaving the mat resting on the beds and shading the body.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר לעשות כן כשאין ככר או תינוק או מקום צל, ואף כשרוצים שלא להזיז את המת. אין לפרוס לכתחילה על המיטות משום עשיית אהל, וממתינים עד שחם להם להיכר שנעשה לצורך החיים.
+- **EN** — This may be done when there is neither a loaf nor a child, when shade is unavailable, or when they prefer to leave the body in place. Spreading it directly over the beds would erect a shelter. Waiting until they are hot makes it evident that they initially spread it for the living.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התוספות מפרשים שאף העמדת מיטה וסדין בסוכה נעשית בדרכי ההיתר לצורך החיים. לתירוצם השני, מניעת סרחון שיאלץ את החיים לצאת מן הסוכה עצמה נחשבת צורך החיים.**
+- **EN** — **Tosafot explain that setting up a bed and sheet in a sukkah likewise uses the permitted procedure for the living. In their second explanation, preventing decomposition that would force the living out of the sukkah itself is a need of the living.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המג״א נוקט כן בסתם, ולדעת המחבר מסתבר שגם כשייאלצו לצאת מביתם נחשב לצורכם.
+- **EN** — Magen Avraham states the rule generally. The author finds it reasonable that preventing the occupants from having to leave their home likewise counts as their need.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולשו״ע, מת שכבר הסריח ומצויים החיים עמו מותר להוציא לכרמלית משום כבוד הבריות. אם יש לחיים מקום אחר יצאו הם, שכבר אין תועלת בהוצאה למת עצמו. במוטל בחמה לא התירו להם הוצאה זו.**
+- **EN** — **According to Rambam and Shulchan Aruch, a body already decomposing among the living may be taken to a karmelit for human dignity. If the living have somewhere else to go, they leave it in place, since moving it would no longer benefit the deceased. In their view, exposure to the sun does not permit such carrying.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י ולטור אף מוטל בחמה בכלל היתר ההוצאה. הטור מתיר מן היחיד לכרמלית בככר או תינוק, ובאין אלו אוסר אפילו להפוך ממיטה למיטה, הן בחמה הן בסרחון. המחבר תמה שהחמיר בטלטול מן הצד יותר מבהוצאה לכרמלית.
+- **EN** — Rashi and the Tur extend the carrying allowance to a body in the sun. The Tur permits carrying from a private domain to a karmelit with a loaf or child. Without either he forbids even transfer from bed to bed, whether the body is in the sun or decomposing. The author questions treating indirect movement more strictly than carrying to a karmelit.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא היתר הוצאה אף בקרוב להסריח. משמע שגם אז אם החיים יכולים לצאת יצאו הם, ולדעת הטור מוציאים את המת כדי למנוע את סרחונו.**
+- **EN** — **Rema cites a view allowing removal when the body is close to decomposing. His wording implies that even then the living should leave if they can. The Tur permits moving the body to prevent decomposition even if the living can leave.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שיסוד הרמ״א בלשון הרמב״ם, שבזיון המת והחיים הוא בהיותם יחד, וכשהחיים יוצאים גם בזיון המת מסתלק. כן הביא המגיד משנה בשם הראב״ד.
+- **EN** — The author traces Rema's view to Rambam's wording, in which the indignity of both the deceased and living arises from their presence together. Once the living leave, the indignity to the deceased also ends. Maggid Mishneh cites this in the name of Raavad.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהיתר הוצאה לכרמלית, דעת רש״י, התוספות והטור להוציא בככר או תינוק, ויש לסמוך עליהם למעשה. הרמב״ם לא הזכירם, והרמב״ן סובר שמוטב בלי ככר או תינוק שלא להרבות בהוצאה.**
+- **EN** — **When carrying to a karmelit is permitted, Rashi, Tosafot and the Tur require a loaf or child, and one may rely on them in practice. Rambam does not mention either. Ramban holds that it is preferable to omit them to avoid carrying extra.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים אף לרשות הרבים בתינוק, שהוצאת המת מלאכה שאינה צריכה לגופה, והתינוק הנושא עצמו פטור, ואף כשאינו הולך טפל למת שהוא ממינו. בככר אוסרים, שאינו ממין המת וחייב על הוצאתו. לרמב״ם חייב אף במלאכה שאינה צריכה לגופה.
+- **EN** — Some permit carrying the body even into a public domain with a child. Carrying the body is labor performed for a purpose other than its defining purpose, and there is no Torah liability for carrying a child able to walk. Even a child unable to walk is incidental to the body since both are human. A loaf is of a different kind and incurs liability for carrying. Rambam imposes liability even for labor performed for a purpose other than its defining purpose.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר בזיון כולל גם לעג למת בספינה וכיוצא בו, וכן חדר צר שקשה אווירו ליושבים עמו. מותר לומר לאינו יהודי לטלטלו לכבודו עד מוצאי שבת, כדין ככר או תינוק, ובכרמלית בלבד.**
+- **EN** — **The dignity allowance covers indignities such as mockery of the deceased aboard a boat and a cramped room where those sitting with the body find the air difficult. One may ask a non-Jew to move it to a clean place until Shabbat ends, as with a loaf or child, including into a karmelit but not a public domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צרכי קבורה אסורים אף על ידי אינו יהודי, שבזיון הוא למת שיתחלל שבת בעסק קבורתו, ויכולים להמתין למוצאי שבת.
+- **EN** — Burial preparations are forbidden even through a non-Jew. It is an indignity to the deceased for Shabbat to be violated in attending to burial, and those preparations can wait until Shabbat ends.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין מטלטלים את המת בככר או תינוק לצורך כהנים או צורך אחר של החיים. יש מתירים על ידי אינו יהודי, וכן נהגו לצורך מצוה או חתונה. היתר זה הוא שבות דשבות במקום מצוה, ובכלל זה מניעת צער הכהנים לצאת מביתם.**
+- **EN** — **Rema forbids moving the body with a loaf or child for kohanim or another need of the living. Some permit having a non-Jew move it, and that was the practice for a mitzvah or wedding. This is a double rabbinic restriction for the sake of a mitzvah, including sparing kohanim the hardship of leaving their homes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהרי״ל התיר בככר או תינוק לצורך החיים והעיד שכך נהגו. המחבר מעדיף אינו יהודי במקום שמצוי, ומצדד לסמוך על מהרי״ל כשאי אפשר. למג״א הפיכה ממיטה למיטה לצורך מקום הכהנים מותרת, שהיא טלטול מן הצד לצורך המותר.
+- **EN** — Maharil permits a loaf or child for the living and attests to that custom. The author prefers a non-Jew when available and considers relying on Maharil otherwise. Magen Avraham permits transfer from bed to bed to free the space for kohanim, as indirect movement for a permitted purpose.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהנים בריאים אינם כופים את הקרובים להוציא את המת אף בחול ואף כשאינם יכולים להיכנס לבית הכנסת, שהקרובים רשאים לחוש לבזיון והכהנים פטורים. אם ממילא חייבים להוציאו קודם הקבורה למקום שעושים בו טהרה בבית הקברות, יכולים לכוף להוציאו מיד.**
+- **EN** — **Healthy kohanim cannot compel the family to move the body even on a weekday and even if they cannot enter the synagogue. The family may consider moving it degrading, and the kohanim are excused. Where the body must in any case be taken out before burial for preparation at the cemetery, they may demand its immediate removal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הקרובים רוצים להוציאו בשבילם, מותר בחול ובשבת לפי ההיתרים שנתבארו. בכהן חולה שאינו יכול לצאת כופים להוציא את המת כדי למנוע איסור תורה, או חוסמים את מעבר הטומאה לחדרו שלא יהא שם חלל טפח כדיני יו״ד שע״א.
+- **EN** — If the family wishes to move it for them, it may do so on a weekday or on Shabbat under the stated allowances. If an ill kohen cannot leave, the family is compelled to remove the body to prevent a Torah violation, or the passage of impurity into his room is blocked by leaving no opening of a tefach, as in Yoreh Deah 371.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל בגד או חפץ מותר מועיל כככר או תינוק. יש אומרים שהמת הלבוש בכסותו אינו צריך דבר נוסף, ורק מת ערום צריך לו.**
+- **EN** — **Any permitted garment or other item may serve in place of a loaf or child. One view needs an extra item only if the body is unclothed, since its ordinary clothes can serve that purpose.**
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שבגדי שעת המיתה בטלים למת כבסיס. לדעה המקילה הם כשוכח או שאין להם שייכות למת, בניגוד לתכריכים הטפלים לגופו. בגדי מלך אסורים בשימוש ומוקצים בפני עצמם.
+- **EN** — The clothes worn at death may be subordinate to the body like a base. The lenient view treats them as forgotten or as having no inherent connection to the body. Burial shrouds are subordinate to the body itself. A king's clothing is forbidden for others to use and is independently muktzeh.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפיכה ממיטה למיטה לצורך המת בחמה אסורה. לצורך המקום לחיים, או לצורך דבר המותר שהמת מונח עליו ולא נעשה בסיס קבוע בין השמשות, מותר להפכו, דטלטול מן הצד לצורך דבר המותר מותר.**
+- **EN** — **Transfer from bed to bed for the sake of the body in the sun is forbidden. One may transfer it to free its space for the living or to retrieve a permitted item beneath it that did not become a continuing base at twilight, since indirect movement for a permitted purpose is allowed.**
+
+### טעם הדין / Rationale
+
+- **HE** — ככר או תינוק מתירים מוקצה גמור רק לכבוד המת. יש מקילים גם בכלי שמלאכתו לאיסור משום קלותו, שהוא עצמו מותר לצורך גופו ומקומו.
+- **EN** — A loaf or child permits moving fully muktzeh only for the dignity of the deceased. Some also allow it for a utensil whose usual use is forbidden, since that utensil may itself be moved for use or for its space.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מת בשבת או לפני שבת שלא הספיקו לקברו ולהניחו על הארץ נשאר במיטתו עד מוצאי שבת, אף כשיש ככר או תינוק. בחשש קלקול או קושי לחיים, כגון מצעים מרופדים, אדם שמן, בית חם, תינוקות מפוחדים או חולה שקשה לו לראותו, מניחים עליו בגד ומעבירים לחדר קר או למרתף.**
+- **EN** — **A person who dies on Shabbat or too close to Shabbat for burial, and whose body was not laid on the ground before Shabbat, remains in bed until Shabbat ends even if a loaf or child is available. If there is concern for deterioration or hardship to the living, such as padded bedding, a heavy body, a hot house, frightened children, or an ill person distressed by the sight, place a garment on the body and move it to a cool room or cellar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אפשר, עדיף על ידי אינו יהודי. ואם אפשר לסגור את החדר ולפתוח חלון לאווררו כדי למנוע קלקול, עדיף כך, וכן מורה המחבר למעשה.
+- **EN** — Prefer having a non-Jew move it if possible. If the room can be closed and a window opened to air it and prevent deterioration, that is preferable, as the author rules in practice.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסוך את המת במקום שנהגו ולהדיחו כשהוא מלוכלך, וכן להשמיט כר שאינו בסיס מתחתיו כדי שלא יסריח. יזהרו שלא יזיזו אבר. מותר לקשור את הלחי למנוע פתיחה נוספת, ואסור לסגור מה שנפתח אף במקצת, וכן אסור לעצום את עיניו.**
+- **EN** — **Where customary one may anoint the body, wash off dirt, and slip out a pillow that is not a base to prevent deterioration. Take care to move no limb. One may tie the jaw to prevent it opening further. Closing what has opened even partly, or closing the eyes, is forbidden.**
+
+### טעם הדין / Rationale
+
+- **HE** — נגיעה בלבד הותרה לכבודו אף לדעות המחמירות בנגיעה לצורך מוקצה. אין הקשירה מבטלת כלי מהיכנו, שאפשר להסירו בלי להזיז את המת. המחבר והאליה רבה מתירים על ידי אינו יהודי בלי קציצה מערב שבת, וכן המנהג.
+- **EN** — Mere contact is allowed for the deceased's dignity, even according to those strict about touching muktzeh for its own sake. The tie does not disable the item used, since it can be removed without moving the body. The author and Eliyah Rabbah permit using a non-Jew without a payment agreement before Shabbat, as is customary.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איברים שנתעקמו מיישרם אינו יהודי. יש מקומות שעושה ישראל משום סכנה שקיבלו עליה, ולפחות ילחוץ על המקום בחפץ עד שיתיישר. המחבר מתיר רק על ידי אינו יהודי.**
+- **EN** — **A non-Jew may straighten bent limbs. In some places a Jew does so on the basis of a received tradition of danger, and should at least press on the limb with an object until it straightens. The author's ruling permits only a non-Jew to do it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגמרא מניחים כלי קירור או כלי מתכת על כריסו שלא תתפח וסותמים את נקביו שלא תיכנס רוח, ומנהג זה אינו ידוע אצל המחבר. אם מלוכלך הרבה בטיט וצואה רוחצים במים קרים על ידי אינו יהודי.
+- **EN** — The Gemara describes placing cooling implements or metal utensils on the abdomen to prevent swelling and plugging the body's openings against air. The author records that these were not known local practices. If it is heavily soiled with mud or excrement, a non-Jew washes it in cold water.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צנון הטמון בארץ מותר להוציא אף שמזיז עפר מן הצד לצורך המותר, בתנאי שלא השריש, שלא התכוון לזריעה ושמקצת העלים מגולים וניתן להוציאו בהם.**
+- **EN** — **A buried radish may be taken out even though this indirectly shifts earth for a permitted purpose, provided it has not rooted, was not put there to grow, and has partly exposed leaves by which it can be pulled out.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השריש, הנוטלו חייב משום תולש. תוספת מלחות הקרקע אינה זריעה בלי כוונה. כשהעלים מכוסים, תחיבת מחט או כוש נראית כעשיית גומא. יש מתירים בשדה שאין חוששים שישווה גומא, ובבית או בחצר אסור.
+- **EN** — Removing a rooted radish incurs liability for uprooting. Slight growth from soil moisture does not count as sowing without intent. If the leaves are covered, inserting a needle or spindle appears to make a hole. Some permit it in a field, where leveling the hole is not a concern, while it is forbidden in a house or courtyard.
+
+### טעם הדין / Rationale
+
+- **HE** — יסוד ההיתר כניעור מעות שנשכחו על הכר בסימן ש״ט. החיטים שנזרעו שבסימן ש״י לא גדלו בלי השרשה, ובצנון כוונת זריעה עם תוספת גידול משנה את הדין.
+- **EN** — The basis is the same as shaking forgotten money off a pillow in Siman 309. The planted wheat in Siman 310 had not grown without rooting, whereas in the radish case the combination of growth and intent to plant changes the ruling.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טלטול מוקצה בגופו כלאחר יד מותר אף לצורך המוקצה. לפיכך קש שעל מיטה, שסתמו להסקה במקום שמסיקים בו, מנענע בגופו לרככו לשכיבה. יש מפקפקים ומתירים רק כשצריך למיטה והקש מעכב.**
+- **EN** — **Moving muktzeh with one's body in an unusual manner is permitted even for the sake of the muktzeh. Thus one may use one's body to fluff straw on a bed to soften it for lying down, even where straw ordinarily serves as fuel. Some question this and allow it only when one needs the bed and the straw is in the way.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חשב מבעוד יום לשכב עליו, וכל שכן כשנתן עליו כר או כסת, מותר לנענעו בידו שהוכן מבעוד יום, כדין סימן ש״ח.
+- **EN** — If before Shabbat one intended to lie on it, and certainly if one put a pillow or cushion on it, it may be moved by hand because it was prepared, as explained in Siman 308.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות הטמונים בתבן או קש של מוקצה נוטלם במחט או כוש והקש ננער מאליו, שהוא טלטול מן הצד לצורך המותר. חשש עשיית גומא שבצנון שייך בעפר בלבד.**
+- **EN** — **Fruit buried in muktzeh straw or chaff may be lifted with a needle or spindle, letting the straw fall away on its own. This is indirect movement for a permitted purpose. The concern about making a hole in the radish case applies only to earth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחול או בעפר שבבית שהוכן בערימה וייחדו לו זוית מבעוד יום, מותר ליטול כדרכו, שהעפר אינו מוקצה כמבואר בסימן ש״ח.
+- **EN** — If the fruit is in sand or earth piled in a designated corner of the house before Shabbat, one may take it normally. The earth is not muktzeh, as explained in Siman 308.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתיר ליטול את הצנון אף כשטמנו לכל השבת, שאין האוכל נעשה כאן בסיס. המחבר מחלק בין צנון שכבר ראוי והעפר שומר עליו, שהשומר טפל לאוכל, לבין פרי שאינו בשל הטמון להבשיל או חררה הטמונה בגחלים להיאפות, שלדעת התוספות נעשים בסיס כשהונחו לכל השבת.**
+- **EN** — **Rema permits taking the radish even if buried for all Shabbat, since the food does not become a base here. The author distinguishes an edible radish for which the earth serves as protection, making the earth subordinate to it, from unripe fruit buried to ripen or dough buried in coals to bake. Tosafot consider the latter a base when left there for the whole of Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז מפרש שכיוון לאכול בשבת כשירצה, ובכלבו מפורש שכיוון שהעפר ישמש את האוכל. המחבר מסביר בכך כיצד שייך בסיס באוכל שאינו ראוי עדיין.
+- **EN** — Taz explains that the owner intended to eat it on Shabbat whenever he wished. Kol Bo explicitly grounds the ruling in the intent for the earth to serve the food. The author's distinction accounts for the application of the law of a base to food that is still unfit.
