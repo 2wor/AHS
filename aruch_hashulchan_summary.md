@@ -37695,3 +37695,691 @@
 
 - **HE** — במקום חשש לקשר לזמן, כגון בקופסת תכשיטים, יזהר להשתמש בעניבה. קשרי ציצית אסורים.
 - **EN** — Where a knot might last, such as on a jewelry box, use a bow. Tying tzitzit knots is forbidden.
+
+# Orach Chaim — סימן 318
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בישול אב מלאכה, שבישלו סממנים במשכן. המשנה נקטה אופה לפי סדר עשיית הפת, ואפייה ובישול דין אחד להם. בישול בתולדות האור, כגון צליית ביצה בצד מיחם שאצל האש, הוא תולדת מבשל וחייב.**
+- **EN** — **Cooking is a primary labor, modeled on preparing dyes in the Tabernacle. The Mishnah lists baking to follow the sequence of breadmaking, and baking and cooking share the same law. Cooking by fire-derived heat, such as roasting an egg beside a hot urn near a fire, is derivative cooking and incurs liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המתיך מתכת כל שהיא או מחממה עד שתיעשה גחלת, וכן הממס דונג, חלב, זפת, כופר או גפרית, חייב משום תולדת מבשל.
+- **EN** — Melting any amount of metal or heating it until it glows, or melting wax, tallow, pitch, bitumen or sulfur, incurs liability as derivative cooking.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י המייבש יתד לח בתנור כדי שיתקשה חייב משום מבשל. לרמב״ם הדוגמה היא שריפת כלי אדמה עד שנעשה חרס, ובין הרפה גוף קשה ובין הקשה גוף רך באש חייב.**
+- **EN** — **For Rashi, drying a wet peg in an oven to harden it incurs liability for cooking. Rambam's example is firing an earthen vessel until it becomes pottery. Heat that softens a hard substance or hardens a soft one incurs liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי דשבת אפייה, צלייה, טיגון, שליקה ועישון חייבים משום מבשל, וכן הלכה אף שבנדרים הסתפקו בעישון. בחמי טבריה ובתולדות חמה אסור מדרבנן, ובחמה עצמה מותר, כמבואר בסעיף י״ז.
+- **EN** — The Jerusalem Talmud on Shabbat treats baking, roasting, frying, boiling and smoking as cooking, and this is the law despite the doubt about smoking in Nedarim. Cooking in the hot springs of Tiberias or with sun-derived heat is rabbinically forbidden, while direct sunlight is permitted, as explained in paragraph 17.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור חיוב באפייה או בישול מאכל כגרוגרת. במים כדי לרחוץ אבר קטן, ובסממנים לשיעור הראוי למטרה שמבשלים להם. הראב״ד משער כדי לצבוע בגד קטן של פי סבכה, ולא נודע למחבר מקורו.**
+- **EN** — **Baking or cooking food incurs liability at the volume of a dried fig. For water, the measure is enough to wash a small limb, and for dyes, enough to serve the intended use. Raavad gives the measure of enough to dye a small piece of fabric at the edge of a hairnet, whose source the author did not find.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הנותנים אש, עצים, קדרה, מים, בשר ותבלין כאחת חייבים כולם משום מבשל. כשנתנו בזה אחר זה, הקדרה ותוכנה תחילה ואחר כך אש ועצים ובא אחר והגיס, רק נותן העצים והמגיס חייבים. כשהאש באה לבסוף על העצים, נותן האש חייב.**
+- **EN** — **According to Rambam, when different people simultaneously supply the fire, wood, pot, water, meat and seasoning, all incur liability for cooking. If they act in sequence, starting with the pot and its contents, then fire and wood, and someone then stirs it, only the person adding wood and the stirrer incur liability. If fire is supplied last onto the wood, the person supplying fire is liable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגמרא חיוב מעמיד קדרה עצמה משום ליבון בקדרה חדשה. לרמב״ן ולרשב״א רק המגיס הראשון חייב, והגסה נוספת אסורה מדרבנן כי תועלתה מעטה.
+- **EN** — The Gemara's liability for setting up the pot itself concerns heating a new pot to strengthen it. Ramban and Rashba impose liability only on the first stirrer. Later stirring is rabbinically forbidden, since it accomplishes little.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ותוספות בשר שעל גחלים שנצלה לגמרי חייב אף מצד אחד. אם נצלה רק כמאכל בן דרוסאי, שליש בישול לשיטתם, חייב כשהפכו ונצלה כך משני צדדים.**
+- **EN** — **For Rashi and Tosafot, meat fully cooked on coals incurs liability even when cooked on one side. If only cooked to the stage of Maachal Ben Derusai, one-third cooked in their view, liability requires turning it so it reaches that stage on both sides.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השיעור כגרוגרת, ואף מעט בכמה מקומות מצטרף.
+- **EN** — The measure is a dried fig's volume, and smaller amounts in different spots combine toward it.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בשר שנצלה כגרוגרת לגמרי חייב אף בשניים או שלושה מקומות. כשאין בו כגרוגרת צלויה לגמרי, מחייב בנתבשל כולו חצי בישול, שהוא שיעור מאכל בן דרוסאי לשיטתו. חצי בישול רק מצד אחד פטור עד שיהפכנו ויתבשל משני צדדים.**
+- **EN** — **For Rambam, roasting a dried fig's volume fully incurs liability even if spread over two or three places. If that much is not fully roasted, liability applies when the whole piece is half-cooked, Rambam's measure of Maachal Ben Derusai. Half-cooking from only one side is exempt until turned and cooked on both sides.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שהרמב״ם דייק מחילוק הסוגיה בין שני צדדים לכגרוגרת, ומשאיר בתמיהה את הצורך בכל החתיכה בחצי בישול.
+- **EN** — The author suggests that Rambam inferred this from the passage's separate treatment of cooking on both sides and of the dried-fig measure. He leaves the requirement of the entire piece at the halfway stage in question.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המדביק פת בתנור בשבת מותר לרדותה קודם שתקרום פניה, אף שרדייה שבות, כדי למנוע איסור תורה. מותר בין שהדביק במזיד ובין בשוגג ונזכר.**
+- **EN** — **Someone who put bread in the oven on Shabbat may remove it before its surface crusts. Although removal is a rabbinic restriction, it is allowed to prevent a Torah violation, whether the person put it in deliberately or inadvertently and then remembered.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשוגג שנזכר כבר אין חיוב חטאת מפני שאין תחילתו וסופו בשגגה, ומכל מקום גוף איסור האפייה עומד להיעשות.
+- **EN** — After remembering, he would no longer owe a sin offering since the act is not inadvertent throughout. The underlying baking violation would still occur.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, לגאונים ולשו״ע ישראל שבישל בשבת במזיד אסור לו ליהנות מן הבישול לעולם, ולאחרים מותר מיד במוצאי שבת. בשוגג מותר לכולם מיד במוצאי שבת. יש פוסקים כרבי מאיר שמותר בשוגג אף בו ביום, ובמזיד אסור לכולם עד הערב ואז אף למבשל מותר.**
+- **EN** — **According to Rambam, the Geonim and Shulchan Aruch, a Jew who deliberately cooked on Shabbat may never benefit from that cooking. Others may benefit immediately after Shabbat. If he cooked inadvertently, all may benefit immediately after Shabbat. Some follow Rabbi Meir and permit inadvertent cooking on Shabbat itself, and prohibit deliberate cooking to everyone until night, when even the cook may benefit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם הקדרה אסורה, ומותרת במבשל לחולה. העושה על פי חכם נחשב שוגג. אם במוצאי שבת חל יום טוב, אסור משום שאין שבת מכינה ליום טוב.
+- **EN** — The pot is also forbidden, but remains permitted when used to cook for a sick person. Acting on a halachic authority's ruling is inadvertent. If a festival begins as Shabbat ends, the food is forbidden because Shabbat does not prepare for a festival.
+
+### טעם הדין / Rationale
+
+- **HE** — אין צריך להמתין בכדי שיעשו, שגזרו המתנה במלאכת אינו יהודי לישראל שמא יאמר לו לעשות בשבילו. אף לטעם רש״י שלא ליהנות ממלאכת שבת, לא גזרו במלאכת ישראל שאינה מצויה.
+- **EN** — No wait equivalent to the cooking time is required. That delay was decreed for work a non-Jew performed for a Jew, lest a Jew ask him to do it. Even on Rashi's rationale of avoiding benefit from Shabbat labor, the decree was not extended to work by a Jew, a less common case.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעשה שבת שנתערב אינו דבר שיש לו מתירין לגבי המבשל במזיד, שנאסר לו לעולם. אף שלאחרים מותר משיצאה שבת, דנים כל אדם לפי היתרו, כדוגמת תרומה בתערובת לגבי ישראל.**
+- **EN** — **Shabbat-cooked food mixed with other food does not count as an item that will become permitted for the deliberate cook, to whom it remains forbidden forever. Although others may eat it after Shabbat, each person's status governs, as with terumah mixed into other food for a non-kohen.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המג״א מצדד לחלק בין תערובת בשבת לתערובת במוצאי שבת, והמחבר אינו מחלק. גם מי שבישלו בשבילו מותר במוצאי שבת, שאין כאן חשש שישראל יבשל בעבורו כדרך החשש בביטול איסור בשביל אחר.
+- **EN** — Magen Avraham suggests distinguishing mixtures formed on Shabbat from those formed after Shabbat. The author makes no such distinction. The intended recipient may also eat after Shabbat, since the concern about deliberately nullifying forbidden food on another's behalf does not carry over to a Jew cooking for them on Shabbat.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שחיטה אב מלאכה משום נטילת נשמה, שהיה בעורות אילים במשכן. כל נטילת נשמה בחיה, בהמה, עוף, דג ושרץ חייבת, בשחיטה, בנחירה או בהכאה. חונק הוא תולדת שוחט.**
+- **EN** — **Slaughtering is a primary labor because it takes life, as with the rams used for hides in the Tabernacle. Taking the life of a wild or domestic animal, bird, fish or creeping creature incurs liability, whether by slaughter, piercing or striking. Suffocating is derivative slaughtering.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם המוציא דג מן המים חייב כשהתייבש בו כסלע בין סנפיריו ואינו יכול לחיות, אף קודם מיתתו. וכן המדלדל עובר במעי בהמה חייב.
+- **EN** — According to Rambam, removing a fish from water incurs liability once an area the size of a sela between its fins has dried and it can no longer live, even before it dies. Detaching a fetus within an animal also incurs liability.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשרצים הפרים מזכר ונקבה או הנחשבים באים מן העפר חייב, ובנחשבים באים מן הזיעה פטור, כמבואר בסימן שט״ז. חובל משום נטילת נשמה שייך לשוחט.**
+- **EN** — **Killing creatures that breed or were understood to arise from the earth incurs liability, while those understood to arise from sweat are exempt, as explained in Siman 316. Wounding under the category of taking life belongs to slaughtering.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי נחלקו אם שחיטה אב וחבורה תולדה או להיפך. לדעת המחבר אם חבורה אב אפילו קלקול בלבד חייב. אם שחיטה אב, כחיוב בבבלי, חבורה נידונה כשחיטה שיש בה תיקון ולפיכך נחלקו בחבורה מקלקלת.
+- **EN** — The Jerusalem Talmud disputes whether slaughtering or wounding is the primary labor and the other derivative. The author suggests that if wounding is primary, even pure destruction incurs liability. If slaughtering is primary, as in the Babylonian Talmud, wounding is compared to slaughtering that has a constructive consequence, allowing a dispute over destructive wounding.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק למאן דפוטר במקלקל אם ההורג בהמה חייב, שאין אכילתה מותרת ויש בה טומאת נבלה, ורק הוציאה מאיסור אבר מן החי. אפשר שתיקון זה חשוב דיו לחייב לדברי הכל.
+- **EN** — On the view exempting destructive labor, the author questions liability for killing an animal that remains unfit to eat and conveys carcass impurity, since the only improvement is ending its status as a living animal for the ban on a limb from the living. That may be enough to establish liability for all views.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה שעשה ישראל לחולה שיש בו סכנה, כגון בישול, אסורה בשבת לבריא או לחולה שאין בו סכנה, שמא ירבה בשבילם. נתן תוספת לאחר שהקדרה על האש חייב משום בישול בפני עצמו. הוסיף קודם לכן אסור מדרבנן ויש מחייבים מן התורה.**
+- **EN** — **Work a Jew performed on Shabbat for a dangerously ill person, such as cooking, is forbidden to a healthy or non-dangerously ill person on Shabbat, lest extra be prepared for them. Adding food after the pot is on the fire incurs liability as a separate cooking act. Adding it first is rabbinically forbidden, and some impose Torah liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף בישול אינו יהודי לחולה אסור לבריא בשבת, ומותר לו מיד במוצאי שבת בלי להמתין ובלי איסור בישולי אינו יהודי. לחולה שאין בו סכנה מותר ממנו, שמותר לבשל בשבילו על ידי אינו יהודי כדין סימן שכ״ח.
+- **EN** — Even food a non-Jew cooked for the sick person is forbidden to a healthy person on Shabbat and permitted immediately afterward, with no wait and no prohibition on food cooked by a non-Jew. A non-dangerously ill person may eat it, since a non-Jew may cook for that person under Siman 328.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השוחט לחולה בשבת מותר לבריא לאכול מן הבשר בלא בישול, ששחיטת כל הבהמה נצרכת אף לכזית ואין לחוש שמא ירבה. לראב״ד ולר״ן כשחלה בשבת אסור לבריא משום מוקצה, ולטור ולשו״ע בעקבות הרא״ש מותר אף כשחלה בשבת.**
+- **EN** — **If an animal was slaughtered on Shabbat for a dangerously ill person, a healthy person may eat from its meat without cooking, since even an olive's volume requires slaughter of the whole animal and there is no concern of increasing the act. Raavad and Ran forbid it as muktzeh if the illness began on Shabbat. Tur and Shulchan Aruch follow the Rosh in permitting it even then.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר פיקוח נפש מתיר את השחיטה וכל שכן את המוקצה, ואילו היתה הסכנה בין השמשות היה המוקצה מסתלק גם אז. העדר דעת מבעוד יום הוא רק מוקצה קל שנחלקו בו רבי יהודה ורבי שמעון.
+- **EN** — The author explains that danger to life permits slaughter and therefore also lifts muktzeh. Had the danger existed at twilight, muktzeh would have been lifted then too. Lack of prior intent creates only the lesser form of muktzeh disputed by Rabbi Yehudah and Rabbi Shimon.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א אוסר לבריא פירות שנקצצו לחולה בשבת אף כשחלה מבעוד יום, משום מוקצה של הגידול בשבת. המחבר מתקשה בטעם זה, שגם בהמה גדלה ונשחטת בשבת, ויש סוברים שהגידול בטל ברוב.**
+- **EN** — **Rema forbids a healthy person to eat fruit picked for an ill person on Shabbat even if the illness began earlier, on the ground that the Shabbat growth is muktzeh. The author questions this because the animal also grows and is slaughtered on Shabbat, and some hold the new growth is nullified by the majority.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף בלא מוקצה שייך כאן טעם שמא ירבה, שיוכל לקצוץ עוד פרי כשם שיכול לבשל עוד חתיכה. העובדה שנקצץ פרי אחד ולא נאכל כולו אינה מסלקת חשש זה.
+- **EN** — Even apart from muktzeh, the concern about increasing the amount applies. One could pick another fruit just as one could cook another piece. The fact that only one fruit was picked and was not fully eaten does not remove that concern.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — מקור הרמ״א בארחות חיים הוא בפרי שלא נגמר בישולו, ויש מפרשים שהמוקצה תלוי בכך. המחבר תמה למה נשמט התנאי, ולמה גמר הבשלה משנה דין מוקצה או ביטול הגידול ברוב.
+- **EN** — Rema's source, Orchot Chaim, discusses unripe fruit, and some explain that muktzeh depends on that condition. The author questions why Rema omits it and why ripeness should affect either muktzeh or nullification of the new growth in the majority.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם אי אפשר לתלות בהכנה לתלישה בשבת בלי ביאור, שהכנה למחובר אינה פשוטה כדין פירות שתלש אינו יהודי בסימן שכ״ה. המחבר משאיר טעם דין זה בצ״ע.
+- **EN** — The distinction also cannot simply rest on designating the fruit in advance for picking on Shabbat, since designation of attached fruit is doubtful, as with fruit a non-Jew picks in Siman 325. The author leaves the rationale unresolved.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתירים לבריא לשתות מן התה שהוכן לחולה בשבת בסמובר, אף אם הוכן על ידי אינו יהודי, וכן לא נהגו היתר.**
+- **EN** — **A healthy person may not drink tea made for an ill person on Shabbat in a samovar, even if a non-Jew made it. That is the custom the author records.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש שהשוו לשחיטה, שכן הסמובר צריך להתמלא והתה אינו נמדד במדויק לכוס אחת. המחבר חושש שאם יתירו לבריאים יוסיפו הרבה תה מלכתחילה בשביל השותים, אף שהחשש לבישול חדש לגמרי אינו יסוד הגזירה.
+- **EN** — Some compare it to slaughter, since the samovar requires filling and the leaves cannot be measured precisely for one cup. The author is concerned that allowing healthy people to drink would lead to adding substantially more tea at the outset. Cooking a separate fresh batch is not the concern underlying the decree.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בישול בתולדות האור חייב, כגון ביצה בצד קדרה חמה או על סודר שחומם באש. בתולדות חמה, כגון סודר, גג או חול שחוממו בשמש, אסור מדרבנן משום תולדות האור. בחמה עצמה מותר לחמם מים או ביצה, שאין מחליפים חמה באש.**
+- **EN** — **Cooking with fire-derived heat incurs liability, as with an egg beside a hot pot or on cloth heated by fire. Sun-derived heat, such as a sun-heated cloth, roof or sand, is rabbinically forbidden lest it be confused with fire-derived heat. One may heat water or an egg in direct sunlight, which cannot be confused with fire.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטמנת ביצה בחול או אבק דרכים שהוחמו בשמש אסורה אף מבעוד יום משום הטמנה. מותר להניח תבשיל בבור לשומרו מקלקול בלא חשש השוויית גומות, ולצנן מים יפים בתוך מים שאינם יפים.
+- **EN** — Embedding an egg in sun-heated sand or road dust is forbidden even before Shabbat because of insulation. One may place food in a pit to preserve it without concern for leveling hollows, and cool good water by setting it in unsuitable water.
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר חימום מתכת עד שנעשית גחלת הוא שינוי כבישול. חימום ברזל לצרפו בחום פחות מזה נידון כמבעיר בלבד לרמב״ם.
+- **EN** — In the author's view, heating metal until it glows effects a change like cooking. Rambam treats heating iron for tempering at a lesser degree as kindling alone.
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם חילק דיני בישול בין פרק ט׳ לאיסורי תורה ופרק כ״ב לשבותין, והטור והשו״ע כללו את שניהם כאן. ההבחנה למעשה היא שספק תורה לחומרא וספק דרבנן לקולא.
+- **EN** — Rambam separates Torah cooking prohibitions in chapter 9 from rabbinic restrictions in chapter 22, while Tur and Shulchan Aruch treat both here. The practical distinction is that a Torah-law doubt is treated strictly and a rabbinic-law doubt leniently.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין חיוב בישול אחר שנתבשל כל צרכו, בין יבש ובין לח ואף כשנצטנן או שמצטמק ויפה לו. אם לא נתבשל כל צרכו חייב אף שהגיע למאכל בן דרוסאי. הרשב״א, הרמ״ך ואחרים פוטרים מן התורה משיעור מאכל בן דרוסאי.**
+- **EN** — **For Rambam, cooking a fully cooked food again incurs no Torah liability, whether dry or liquid, even if it cooled or improves by reduction. If it is not fully cooked, liability applies even after it reached Maachal Ben Derusai. Rashba, Ramach and others exempt further cooking once that stage is reached.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המבשל דבר שאינו צריך בישול כלל פטור. שמן בכלל בישול לפי המסקנה. פטור אינו היתר לבשל על האש או להחזיר על הכירה שלא בתנאים, ואף במצטמק ורע לו.
+- **EN** — Cooking something that requires no cooking at all is exempt. The conclusion includes oil in cooking law. Exemption does not allow cooking over a fire or returning a pot to a stove without the required conditions, even when reduction worsens the food.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם דבר שנתבשל או נשרה בחמין לפני שבת מותר לשרותו בחמין בשבת אף אם נצטנן. היתר זה לשרייה ולא לבישול ממש, כלשון המשנה.**
+- **EN** — **Rambam allows soaking food in hot water on Shabbat if it was cooked or soaked in hot water beforehand, even if it cooled. The Mishnah's allowance is to soak it, while actual cooking remains forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מפרש שמותר אף בכלי ראשון שהוסר מן האש, שלשיטתו בישול מן התורה הוא כשהקדרה עומדת על האש, וגזירת כלי ראשון שייכת במה שאינו מבושל.
+- **EN** — The author includes a first vessel removed from the fire. In his view, a pot must be on the fire for Torah cooking, and the rabbinic first-vessel prohibition concerns uncooked items.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר כלי ראשון שהוסר מן האש מבשל מדרבנן וכלי שני לא נאסר בכללו. בירושלמי אמרו שבישול ברור כשהאור תחתיו, ושחכמים עשו הרחקה לכלי ראשון.**
+- **EN** — **In the author's view, a first vessel removed from the fire cooks under rabbinic law, and a second vessel is not generally forbidden. The Jerusalem Talmud calls cooking unambiguous when fire is beneath it and says the Sages added a safeguard for the first vessel.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אסור להוסיף תבלין לקדרה רותחת אף לאחר שהוסרה מהאש, ומותר להוסיף מלח מפני שנצרך לאש גדולה. בדומה לכך בבבלי מלח צריך כבשר שור.
+- **EN** — Rambam forbids adding spices to a boiling pot even after removal from the fire, but allows salt because it needs a strong fire. The Babylonian Talmud similarly says salt requires cooking like ox meat.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל שנתבשל כל צרכו או נאפה, וכן דבר שאינו צריך בישול, לדעת המחבר בשיטת הרמב״ם מותר לתת בכלי ראשון רותח שהוסר מן האש, אף במצטמק ויפה לו. בתנור חם הראוי לבישול אסור מדרבנן.**
+- **EN** — **On the author's reading of Rambam, one may put fully cooked or baked food, or something requiring no cooking, in a boiling first vessel removed from the fire, even if reduction improves it. Heating in an oven still hot enough to cook is rabbinically forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לדעת המחבר להוסיף בצלים ושומים חיים לתבשיל חם שהוסר מן האש בשעת אכילה. אין דרכם כאן להתבשל, כוונתו שלא יתבשלו, וברוב פעמים טעמם נשאר חי ואין פסיק רישא. עיין סעיפים כ״ה ומ״ד.
+- **EN** — The author permits adding raw onions or garlic when serving hot food removed from the fire. They are not being used here for cooking, the person wants them to stay raw, and they usually retain their raw taste, so cooking is not inevitable. See paragraphs 25 and 44.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע תבשיל לח שנתבשל כל צרכו ונצטנן יש בו בישול אחר בישול, ובעודו רותח אין בו. אם לא נתבשל כל צרכו, אף שהגיע למאכל בן דרוסאי והוא רותח, יש בו בישול. מאכל יבש שנתבשל מותר לשרותו בחמין.**
+- **EN** — **For the Tur and Shulchan Aruch, further cooking applies to a fully cooked liquid dish once it cools. If still boiling hot, it does not. A dish not fully cooked is subject to further cooking even while boiling hot and even if it reached Maachal Ben Derusai. Cooked dry food may be soaked in hot water.**
+
+### טעם הדין / Rationale
+
+- **HE** — דעה זו מיוחסת לרש״י. לרמב״ם אין בישול אחר בישול גם בלח מן התורה, ואפשר שאין מחלוקת בחיוב תורה כיון שהטור והשו״ע לא פירשו, אך הרמב״ם אינו מחלק במפורש בין לח ליבש.
+- **EN** — This view is attributed to Rashi. Rambam holds that Torah cooking does not apply to reheating even a liquid. Since the Tur and Shulchan Aruch do not specify the degree of prohibition, they may agree about Torah liability, though Rambam does not expressly distinguish wet from dry.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״א ממיץ יש בישול במשקים אחר אפייה או צלייה, ואין אפייה אחר אפייה או צלייה אחר צלייה. לכן אוסר פת אפילו בכלי שני שהיד סולדת בו. הטור מיקל בכלי שני, והשו״ע מביא שתי הדעות. הרמ״א מביא מקילים אף בכלי ראשון ומנהג ליזהר אפילו בכלי שני בחום זה.**
+- **EN** — **According to Rabbi Eliezer of Metz, cooking in liquid applies after baking or roasting, while further baking or further roasting does not apply after the same process. He therefore forbids putting bread even in a second vessel at yad soledet bo. The Tur is lenient in a second vessel, and Shulchan Aruch cites both views. Rema cites leniency even in a first vessel and records the custom to avoid even a second vessel at this temperature.**
+
+### טעם הדין / Rationale
+
+- **HE** — ראיית הר״א ממיץ ממצה שנאפתה ואחר כך נתבשלה. הראבי״ה דוחה שפסולה משום שניטל טעם מצה, ולא ראיה שהבישול מבטל את האפייה לענין שבת.
+- **EN** — Rabbi Eliezer cites baked matzah that was subsequently cooked. Raavyah explains its invalidity by the loss of matzah flavor, leaving no proof that cooking undoes baking for Shabbat law.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחמירים בבישול אחר אפייה אסור להניח פת ברוטב חם בכלי ראשון, ויש הרואים בישול בכלי ראשון כאיסור תורה. האוסרים אף בכלי שני מחשיבים פת רכה כקלה להתבשל. המקילים ברמ״א סוברים כראבי״ה שאין בישול אחר אפייה.**
+- **EN** — **Those who recognize cooking after baking forbid putting bread in hot gravy in a first vessel, and some treat such first-vessel cooking as a Torah prohibition. Those forbidding even a second vessel consider soft bread easy to cook. Rema's lenient authorities follow Raavyah in holding that cooking after baking does not apply.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בצלים ושומים בכלי ראשון אסורים לדעות שמבשל מן התורה בוודאי, והמחבר מצדד להקל כשאינו רוצה בבישולם. בכלי שני הוא מתיר גם לשיטות המחמירות בפת רכה, והט״ז מחמיר אף שם.
+- **EN** — On the views that first-vessel cooking is a Torah prohibition and the result certain, raw onions and garlic are forbidden there. The author inclines to allow them where their cooking is unwanted. He permits them in a second vessel even under the view that forbids soft bread there. Taz is strict even in a second vessel.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא שאין בישול אחר בישול בלח שנצטנן אלא במצטמק ויפה לו. הב״ח, הט״ז והמג״א חולקים, שהחילוק נאמר בשהייה משום חשש חיתוי. המחבר פוסק כרמ״א.**
+- **EN** — **Rema cites a view that further cooking of a cooled liquid applies only if reduction improves it. Bach, Taz and Magen Avraham disagree, viewing that distinction as a rule for leaving food on a stove because of concern about stoking. The author follows Rema.**
+
+### טעם הדין / Rationale
+
+- **HE** — במצטמק ורע לו מכוון רק לחימום מעט ואינו רוצה בבישול, ואף אם הוא ודאי זהו פסיק רישא דלא ניחא ליה. המחבר מצרף את הרמב״ם, הרשב״א והרמ״ך שאין כאן בישול מן התורה.
+- **EN** — Where reduction worsens it, the person intends only slight warming and does not want it cooked. Even if cooking is inevitable, it is an unwanted result. The author also relies on Rambam, Rashba and Ramach, who see no Torah cooking here.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שלא בא בחמין קודם שבת מותר להדיח בעירוי מכלי שני, אבל לא לשרות בו, שנראה כמבשל. מליח ישן וקולייס האיספנין אסור אף להדיח, שהדחתם בחמין גמר מלאכתם ונחשבת בישול.**
+- **EN** — **Food never put in hot water before Shabbat may be rinsed by pouring from a second vessel but may not be soaked there, since soaking looks like cooking. Aged salted fish and kolyas ha'ispanin may not even be rinsed with hot water, since this completes their preparation and counts as cooking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכאן שאסור לערות חמין מכלי שני על הרינג. בצוננים או פושרים מותר, ולענין שרייה בצונן מסתפק המחבר שמא נראית כמלאכה, אבל רחיצה בוודאי מותרת. חמין כאן כשהיד סולדת בהם.
+- **EN** — Accordingly, one may not pour hot water from a second vessel onto herring. Cold or lukewarm water is permitted. The author questions whether cold soaking looks like labor but certainly permits rinsing. Hot here means yad soledet bo.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר עירוי חמין על תה חייב משום בישול אף מכלי שני, שהתה קל להתבשל ואף בכלי שלישי מתבשל. מה שעושים בו קודם המכירה כדי להכינו לבישול אינו נחשב בישול גמור, והעברה בין כלים אינה מועילה.**
+- **EN** — **In the author's view, pouring hot water onto tea leaves incurs liability for cooking even from a second vessel. Tea cooks readily, even in a third vessel. Processing before sale that merely readies it for brewing does not count as full cooking, and transferring the water between vessels does not help.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המכינים תה יבש על ידי עירוי מכלי ראשון מערב שבת צריכים להשהות המים עד שיתבשל, ואז אין בישול אחר בישול ביבש. הדרך הנכונה לדעת המחבר להכין תמצית מערב שבת, וכן נהגו. דין זה גם בקפה, שוקולד וקקאו.
+- **EN** — If preparing dry tea by pouring from a first vessel before Shabbat, leave the water on long enough to cook the leaves. Once cooked and dry, the rule against further cooking does not apply. The author prefers preparing the concentrated brew before Shabbat, as was customary. He applies the same rule to coffee, chocolate and cocoa.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א דבר קשה שאינו ראוי כלל לאכילה בלא שרייה אסור לשרותו משום גמר מלאכה. רבים מפרשים בחמין דווקא, והמחבר מפרש אף בצונן כשהשרייה עושהו ראוי, וחייב משום מכה בפטיש.**
+- **EN** — **Rema forbids soaking a hard food wholly inedible without soaking, since it completes its preparation. Many limit this to hot water. The author includes cold water when soaking makes the food edible, incurring liability for finishing work.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כן בדבר מלוח שאינו ראוי בלי הדחה. המחבר מציין שאינו מכיר מאכלים שאינם ראויים כלל בלי שרייה.
+- **EN** — The same applies when a salted item cannot be eaten without rinsing. The author notes that he does not know foods wholly inedible without soaking.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל האסור בבישול אסור להניח על כירה או בתנור קודם היסק אף כשאינו יהודי מסיקו. כשהסיק מיד והם כמעשה אחד יש חיוב לישראל המניח, וכשהסיק לאחר זמן פטור אבל אסור.**
+- **EN** — **Food forbidden to cook may not be placed on a stove or in an oven before firing even if a non-Jew will light it. If he fires it immediately as part of a single operation, the Jew who placed it incurs liability. If he fires it later, the placing is forbidden but exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היתר כשהאינו יהודי עצמו מעמיד את הקדרה כפוף לפרטים שבסוף סימן רנ״ג.
+- **EN** — The allowance where the non-Jew places the pot himself is subject to the rules at the end of Siman 253.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל יבש שנתבשל כל צרכו מותר להניח כנגד המדורה אף שהצטנן ובמקום שהיד סולדת. כנגד המדורה במרחק קצת יש היכר כסמיכה ואין חוששים לחיתוי. על גבי הכירה עצמה אסור משום דיני שהייה.**
+- **EN** — **One may place fully cooked dry food near the fire even if entirely cold and even at a spot reaching yad soledet bo. The slight distance identifies it as adjacent warming, so stoking is not a concern. Placing it directly on the stove is forbidden under the rules for keeping food there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בלח שנצטנן אסור לדעה שיש בו בישול אחר בישול, ובעוד היד סולדת בו מותר. הרמ״א מביא מקילים בסמוך לאש אף כשנצטנן, כדעת הרמב״ם, והמנהג להקל כל שלא נצטנן לגמרי. המחבר מבאר שבצונן לגמרי חששו למחמירים בלח, וביבש מותר.
+- **EN** — A cooled liquid is forbidden under the view that further cooking applies. If still at yad soledet bo it is permitted. Rema cites leniency beside the fire even after cooling, in line with Rambam, and records the custom to permit while not entirely cold. The author explains that the custom observes the stricter view for entirely cold liquid, while dry food remains permitted.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר מעיקר הדין להניח פשטידה הדומה לקוגל כנגד האש בחום יד סולדת, אף ששומנה הקרוש נמס מאליו. כל שכן קדרה שהרוטב נקרש והשומן אינו ניכר כשנמס. יש מחמירים בשומן הניכר משום נולד, וכן המנהג לכתחילה, ובצורך סומכים על ההיתר.**
+- **EN** — **Under the basic law, a cooked pastry like kugel may be placed near the fire at yad soledet bo even if congealed fat melts on its own. This applies all the more to a pot of congealed gravy whose melted fat does not remain distinguishable. Some forbid visible melted fat as a newly formed substance, and the custom is to be strict initially. In need one may rely on the allowance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין טיגון אחר טיגון כשמתחמם שוב באותו אופן. גם למחמירים הפשטידה עצמה אינה נאסרת והרוטב המעורב מותר. חזרה לתנור או לכירה כפופה לאיסור חיתוי, ולסמוך לקאכלין מותר כדיני סימנים רנ״ג וש״ך.
+- **EN** — Further frying does not apply when the fried food is reheated in the same manner. Even the strict view does not forbid the pastry itself and allows gravy in which the fat is mixed. Returning food to an oven or stove is subject to the concern about stoking. Warming beside a tiled heater follows Simanim 253 and 320.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להניח בקאכלין בשר, דגים, מאכלי בצק, דייסה יבשה וקוגל וכיוצא בהם, כשאין השומן ניגר בפני עצמו. בצורך גדול מותר אף בשומן ניכר.**
+- **EN** — **Cooked meat, fish, dough dishes, dry porridge, kugel and similar foods may be set in the warming recess of a tiled heater if the fat does not run off separately. Where there is a great need, even visible fat is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוך התנור אסור להכניס, אלא כשחומו וגחליו מועטים והוא קרוב להצטנן כדין סימן רנ״ג. מהרי״ט התיר בתנורים שפתחם מן הצד משום שדומים לכנגד המדורה, והמחבר משאיר בצ״ע.
+- **EN** — Placing food inside the oven is forbidden unless little heat or coal remains and it is nearly cool, as in Siman 253. Maharit permits ovens that open on the side because he treats them as warming near the fire. The author leaves that ruling in question.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע אסור להניח תבשיל לח שאין היד סולדת בו על קדרה שיכולה לחממו עד שתהא היד סולדת בו, שתולדות האור כאור. יבש שנתבשל כל צרכו או לח גמור שהיד סולדת בו מותר להניח לשמירת חומו, אף על קדרה הטמונה במוסיף הבל, שאין זו הטמנה.**
+- **EN** — **The Tur and Shulchan Aruch forbid placing liquid food below yad soledet bo on a pot that could heat it to that point, since fire-derived heat is treated as fire. Fully cooked dry food or fully cooked liquid still at yad soledet bo may be kept warm there, even on a pot insulated in heat-adding material. This does not constitute insulating the upper dish.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הט״ז מתיר אף כשלא נתבשל כל צרכו, שאין לדעתו בישול גמור על קדרה. המחבר פוסק כחולקים. לשיטת הרמב״ם שהביא הרמ״א מותר גם לח מבושל שאין היד סולדת בו.
+- **EN** — Taz permits even partially cooked food on a pot because he considers full cooking impossible there. The author rules with those who disagree. The Rambam's view cited by Rema permits even fully cooked liquid below yad soledet bo.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים להניח את הכלי העליון כדין אף כשהקדרה התחתונה על האש. המחבר פוסק כן, שהקדרה מפסקת ומשמשת היכר שלא יחתה. יש אוסרים משום שנראה כמניח לכתחילה על הכירה.**
+- **EN** — **Some permit setting the upper dish in place under the stated conditions even when the lower pot is on the fire. The author agrees because the intervening pot provides a reminder against stoking. Others forbid this as resembling a fresh placement on the stove.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם למחמירים מותר להחזיר את העליון על הקדרה אם נטלו מהכירה משחשיכה באופן שמותר להחזירו לפי סימן רנ״ג. דרישת הט״ז להרחיק מן האש כשלא נתבשל כל צרכו לשיטתו נאמרה.
+- **EN** — Even the stricter view permits returning the upper pot onto the lower one if it was removed after dark under conditions allowing return in Siman 253. Taz's requirement to keep undercooked food away from the fire follows his own position just discussed.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להדביק מעט בצק שנילוש מבעוד יום על פי כלי העליון, כדי שלא יהא מגולה. אסור להחליקו היטב באצבע, וכן בשאר דבר המתמרח.**
+- **EN** — **One may attach a little dough kneaded before Shabbat to the mouth of the upper vessel to keep it covered. One may not smooth it thoroughly with a finger. The same applies to other spreadable materials.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חוששים שימרח בכיסוי לשעה קלה. גם אפיית הבצק אינה מכוונת או ודאית.
+- **EN** — A short-term cover is unlikely to be smoothed. Baking the dough is neither intended nor inevitable.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל יבש וקר שנתבשל כל צרכו מותר לדעת המחבר להניח על מיחם שעל האש, כשם שמותר כנגד המדורה במקום שהיד סולדת בו.**
+- **EN** — **The author permits setting cold, fully cooked dry food on a hot-water urn over the fire, just as it may be set near a fire where the heat reaches yad soledet bo.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש אוסרים כדין הנחה לכתחילה על כירה, שאסורה אף במצטמק ורע לו שמא יחתה. לדעת המחבר המיחם מפסיק ומשמש היכר, כמרחק בהנחה כנגד המדורה.
+- **EN** — Some forbid this like fresh placement on a stove, which is forbidden even if reduction worsens the food, out of concern for stoking. In the author's view the urn intervenes and serves as a reminder, like the distance when placing food near a fire.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע תבשיל ברוטב המצטמק ויפה לו אסור על גבי מיחם לדברי הכל. המחבר מפרש כשהתבשיל כבר מתחת לחום יד סולדת.**
+- **EN** — **Shulchan Aruch states that a dish in gravy that improves by reduction is forbidden on a hot-water urn according to all views. The author explains that the dish has already fallen below yad soledet bo.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר חום המיחם קל משל קדרה טמונה, ולכן במיחם האיסור רק במצטמק ויפה לו.
+- **EN** — The author distinguishes an urn from the stronger heat of an insulated pot and limits the urn restriction to food that improves by reduction.
+
+## סעיף 39 / Se’if 39
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר למד מן הרמב״ם ורש״י ומסוגיות הבבלי והירושלמי שכלי ראשון שהוסר מהאש מבשל מדרבנן, ובישול תורה כשהוא על האש. מסתימת הטור והשו״ע ומדברי התוספות משמע שכלי ראשון מבשל מן התורה אף משהוסר.
+- **EN** — The author reads Rambam, Rashi, and passages in both Talmuds as treating a first vessel removed from the fire as cooking rabbinically, with Torah cooking when the pot remains on the fire. The Tur and Shulchan Aruch's wording and Tosafot imply Torah cooking even after removal.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הר״ן מייחס את השיטה הראשונה לירושלמי בלבד, והמחבר משיג שגם בבבלי משמע כן כדלעיל.
+- **EN** — Ran attributes the first view only to the Jerusalem Talmud. The author finds evidence for it in the Babylonian Talmud as well, as above.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי ראשון מבשל לאחר שהוסר מהאש כל זמן שהיד סולדת בו. כשאין היד סולדת בו מותר. בכלי שני אין להחמיר בסתם משום בישול אף כשהיד סולדת בו.**
+- **EN** — **A first vessel cooks after it is removed from the fire while it remains at yad soledet bo. Below that temperature it is permitted. A second vessel is generally not restricted for cooking even at yad soledet bo.**
+
+### טעם הדין / Rationale
+
+- **HE** — בדיני איסור והיתר יש מקום להחמיר בהבלעה והפלטה בכלי ראשון אף מתחת לחום זה, או בכלי שני בחום זה. המחבר אינו לומד מזה לבישול, שלדעתו איסור כלי ראשון מדרבנן.
+- **EN** — For dietary prohibitions there is room to be stringent about transferring absorbed flavors in a first vessel below this temperature, or in a second vessel at this temperature. The author does not extend that reasoning to cooking, for which he sees the first-vessel prohibition as rabbinic.
+
+## סעיף 41 / Se’if 41
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ההרחקה שעשו בירושלמי לכלי ראשון נאמרה כשהיד סולדת בו. לרבי יוסא ההבדל בין הכלים הוא אם היד שולטת, ולרבי יונה גם כשאין היד שולטת בשניהם גזרו רק בראשון. המחבר חולק על קריאת המג״א והגהתו.
+- **EN** — The author holds that the Jerusalem Talmud's first-vessel safeguard applies at yad soledet bo. Rabbi Yose distinguishes the vessels by whether a hand can tolerate the heat. Rabbi Yonah applies the safeguard only to the first even when neither vessel is tolerable to the hand. The author rejects Magen Avraham's reading and textual change.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי ראשון שהיד סולדת בו אסור לתת בו תבלין ודבר שצריך בישול, ובכלל זה בצל ושום הניתנים לבישול. מלח מותר מעיקר הדין, שאינו מתבשל אלא בחום חזק כבשר שור. יש אוסרים מלח אף בכלי שני שהיד סולדת בו, והמחמיר תבוא עליו ברכה.**
+- **EN** — **Spices and other ingredients requiring cooking may not be added to a first vessel at yad soledet bo. This includes onions and garlic added for cooking. Salt is permitted under the basic law because it takes strong heat to cook, like ox meat. Some forbid salt even in a second vessel at yad soledet bo, and stringency is commendable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשר שור עצמו אסור משום שהשומן והלחלוחית מתבשלים. אם עבר ונתן מלח בקדרה שעל האש, התבשיל מותר לדעת המחבר, שהמלח אינו ניכר ובטל, וגם המליחה הקודמת משתתפת בנתינת הטעם. במלח שכבר נתבשל ובסוכר יש מפקפקים.
+- **EN** — Ox meat itself is forbidden because its fat and moisture can cook. If salt was added to a pot on the fire in violation of the law, the author permits the dish because the salt is indistinguishable and nullified, and the earlier salting also contributes flavor. Some question the leniency for previously cooked salt and sugar.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשר שור אסור בכלי ראשון חם. לטור משום בישול הלחלוחית, ולרא״ש במליח ישן משום שממהר להתבשל. השו״ע אוסר בשר מלוח אף של שור, והרמ״א אוסר גם בלא מלח ומבאר שבלאו הכי יש בו איסור דם.**
+- **EN** — **Ox meat may not be put in a hot first vessel. The Tur explains this by the cooking of its moisture and the Rosh by aged salted meat cooking more readily. Shulchan Aruch forbids salted meat even from an ox. Rema also forbids unsalted meat and explains that the blood independently forbids it.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר המליחה מרככת את הבשר, ולפיכך גם מליח חדש או בשר שנתייבש עשוי להתבשל בכלי ראשון. אם לא נמלח אי אפשר להתיר משום הדם.
+- **EN** — In the author's view, salting softens the meat, so even recently salted or dried meat can cook in a first vessel. If it was not salted, it remains forbidden because of the blood.
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שני אינו מבשל בסתם אף כשהיד סולדת בו, ומותר להוסיף בו תבלין, בצל ושום. הט״ז מחמיר בבצל מפני שמתמתק בו, והמחבר מתיר, שהמתיקות באה מהרוטב והשומן ובצל צריך בישול רב.**
+- **EN** — **A second vessel generally does not cook even at yad soledet bo. Spices, onions and garlic may be added to it. Taz is strict with onions because they become sweeter there. The author permits them because the gravy and fat soften their flavor, and onions need substantial cooking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לתת בצל בדייסה כשהיא מתפזרת בקערה, אף שהיא דבר גוש, וכל שכן בצלחת שהיא כלי שלישי. כן המנהג והוא עונג שבת לאוהבים אותו.
+- **EN** — One may add onion to porridge spread out in a bowl although the porridge is a solid mass, and certainly on a plate serving as a third vessel. This is customary and provides Shabbat enjoyment to those who like it.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לערות מכלי ראשון שהיד סולדת בו על תבלין, שעירוי מבשל כדי קליפה. עירה, התבלין נאסר כדי קליפה. המחבר מתיר את התבשיל בדיעבד כשלא קילפו, וכן כשקשה לקלוף.**
+- **EN** — **One may not pour from a first vessel at yad soledet bo onto spices because such a pour cooks a surface layer. If one did, that layer of the spices is forbidden. The author permits the finished dish if the layer was not removed, and when it is difficult to remove.**
+
+### טעם הדין / Rationale
+
+- **HE** — לענין הגעלה חוששים לדעה שעירוי אינו ככלי ראשון, ובשבת מחמירים לדעה שעירוי מבשל.
+- **EN** — For purging utensils one accounts for the view that pouring has less force than a first vessel, and on Shabbat one accounts for the view that it cooks.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין נותנים צוננים ולא פך שמן לתוך אמבטי מלאה חמין לרחיצה. מותר לערות חמין לתוך אמבטי של צוננים.**
+- **EN** — **Rambam forbids putting cold water or a flask of oil in a bath full of hot water. Hot water may be poured into a cold bath.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מיחם שפינה ממנו את המים מותר לתת לתוכו מים צוננים כדי להפשירם. בכלי שאינו ראשון מותר לערב חמין וצונן לשני הכיוונים, בכפוף לדין אמבטי.
+- **EN** — One may add cold water to an urn emptied of hot water to take off the chill. Hot and cold water may be mixed in either order outside a first vessel, subject to the bath rule.
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ן ולבית יוסף אמבטי של הרמב״ם כלי ראשון. צוננים מועטים מתחממים בתוכה ואסורים, וממנה לצוננים מותר שהתחתון גובר ומסתמא הצוננים מרובים. במיחם שפינה את מימיו מותר לתת צוננים מרובים להפשרה, ומועטים אסורים.**
+- **EN** — **Ran and Beit Yosef understand Rambam's bath to be a first vessel. A little cold water added to it heats up and is forbidden. Pouring from it into cold water is permitted because the lower liquid governs and the cold water is generally more abundant. One may add abundant cold water to an emptied urn to take off the chill, but may not add a little.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מפרש שלשיטה זו גם כלי שני לרחיצה בכלל היתר הערבוב. הגבלת המשנה לכלי שפינוהו עם מימיו נאמרה לשיטה שדבר שאין מתכוון אסור.
+- **EN** — On this reading, the author includes a second vessel used for bathing in the general permission to mix. The Mishnah's restriction to an urn removed with its water follows the view that prohibits unintended effects.
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגיד משנה, לב״ח ולט״ז אמבטי של הרמב״ם היא כלי שני, והחמירו בה מפני שמחממים מי רחיצה הרבה. בשאר כלי שני מותר, אף בספל לרחיצה שאין בו מים הרבה. לט״ז אמבטי בכלי ראשון אסורה אף בעירוי חמין לצוננים.**
+- **EN** — **Maggid Mishneh, Bach and Taz understand Rambam's bath as a second vessel, singled out because bathwater is heated substantially. Other second vessels are permitted, even a small washing basin. Taz forbids pouring hot water from a first-vessel bath even into cold water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח אוסר בכלי ראשון גם צוננים מרובים למעט חמין, והשו״ע אינו סובר כן. מים מתערבים מיד ואין בהם כדי קליפה, ובדבר יבש כרוך בעירוי או במגע בישול קליפה עד שיצטנן, כגון בשר רותח ברוטב צונן.
+- **EN** — Bach forbids adding even abundant cold water to a little hot water in a first vessel. Shulchan Aruch does not follow this. Water mixes immediately and does not cook a separate surface layer. A solid can impart enough heat to cook that layer before cooling, as when hot meat is put in cold gravy.
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור כוס לשתייה שהיא כלי שני מותר לערב בה חמין וצוננים בשני הכיוונים. ספל חמין לרחיצה אסור להוסיף בו צוננים אף בכלי שני משום חומו הרב, ומותר לערות ממנו לתוך צוננים, שהתחתון גובר.**
+- **EN** — **The Tur permits mixing hot and cold water in either order in a drinking cup that is a second vessel. A hot washing basin cannot receive cold water even as a second vessel, because it is very hot. One may pour from it into cold water, since the lower liquid governs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכלי ראשון לשתייה מותר לערות לתוך צוננים. צוננים לתוכו אסורים במועטים, ומותרים כשהם מרובים והחמין רק מפיגים צינתם.
+- **EN** — One may pour from a drinking-water first vessel into cold water. A little cold water may not be added to it. Abundant cold water is allowed if the hot water merely takes off its chill.
+
+## סעיף 50 / Se’if 50
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על הטור שמסקנת הגמרא שספל אינו כאמבטי. אינו מקבל שינוי נוסח הטור, ואף לפירוש הדרישה שאמבטי אסורה גם מחמין לצונן נשארת השאלה למה הטור השמיט דינה.
+- **EN** — The author questions the Tur because the Gemara concludes that a basin is unlike a bath. He rejects changing the Tur's text. Even on Derishah's reading that a bath forbids hot into cold as well, the Tur's omission of the bath rule remains difficult.
+
+## סעיף 51 / Se’if 51
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שהספל שהתירה הגמרא הוא כלי שלישי ששואבים בו מן האמבטי, או כלי לשתייה, כפי שמצינו ספל בשירת דבורה. ריבוי מים לבדו אינו אוסרו במסקנה. ספל רחיצה בכלי שני דינו כאמבטי לטור.
+- **EN** — The author reconciles the Tur by reading the Gemara's permitted basin as a third vessel filled from the bath, or as a drinking vessel, as the word is used in the Song of Devorah. A large quantity of water alone does not make it forbidden. The Tur treats a washing basin that is a second vessel like a bath.
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מותר לערות חמין לשתייה מכלי ראשון אף לתוך מעט צוננים, שהתחתון גובר ומקרר את העירוי מעט מעט. מכאן המנהג לערות רותחים על מעט תמצית תה צוננת בכלי, בלי לערות תחילה לכלי שני.**
+- **EN** — **The Tur permits pouring hot drinking water from a first vessel even into a little cold water, since the lower liquid governs and cools the stream as it enters. This supports the custom of pouring boiling water onto a little cold tea concentrate without first pouring it into a second vessel.**
+
+## סעיף 53 / Se’if 53
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות בשבת חמין מכלי ראשון מותרים לתוך צוננים רק כשהצוננים מרובים, ולשיטתם יזהר שלא לערות על מעט תמצית צוננת. המחבר מתיר למעשה כטור, כר״ן וכתוספות בפסחים, שאין בישול קליפה במשקים המתערבים מיד.**
+- **EN** — **Tosafot in Shabbat allow pouring hot water from a first vessel into cold water only if the cold water is more abundant. On their view one should avoid pouring onto a little cold concentrate. In practice the author allows it, following the Tur, Ran and Tosafot in Pesachim, since liquids that mix immediately do not cook a separate surface layer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצרף גם את הדעות שאין בישול אחר בישול מן התורה אף בלח. בבית יוסף ודרכי משה נחלקו בעירוי ממי רחיצה שבכלי ראשון לצונן, והמחבר משאיר בכוונת הרמ״א בשו״ע צ״ע.
+- **EN** — The author also relies on views that further cooking of cooked liquids does not incur Torah liability. Beit Yosef and Darkei Moshe disagree about pouring from a first vessel of bathwater into cold water. The author leaves Rema's position in Shulchan Aruch in question.
+
+## סעיף 54 / Se’if 54
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע מותר לתת מים צוננים מרובים למיחם שפינו ממנו את החמין, להפשירם בלבד. מותר לערב חמין וצוננים בשני הכיוונים שלא בכלי ראשון. כשהצוננים מרובים כל כך שרק תפוג צינתם, מותר גם בכלי ראשון שהוסר מן האש.**
+- **EN** — **Shulchan Aruch permits adding enough cold water to an urn emptied of hot water to take off its chill. Hot and cold water may be mixed in either order outside a first vessel. If the cold water is abundant enough that it will merely lose its chill, even a first vessel removed from the fire is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום על האש או על הגחלים שיכול להתבשל אסור אף להניח מעט זמן ולסלק מיד. במיחם חם, ריק או שיש בו חמין, מעט צוננים יתבשלו. במרובים אין איסור צירוף המיחם, שאינו מכוון ואינו ודאי.
+- **EN** — On the fire or coals where the water could cook, even brief placement followed by immediate removal is forbidden. A little cold water would cook in a hot urn whether empty or holding hot water. With abundant cold water, tempering the urn is unintended and uncertain, so it is permitted.
+
+## סעיף 55 / Se’if 55
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להניח קיתון מים או משקים בכלי שני של חמין אף כשהיד סולדת בו, שדפנותיו קרות והוא מתקרר. בכלי ראשון אסור. ישאיר ראש הקיתון מגולה משום הטמנה, האסורה בשבת גם באינו מוסיף הבל.**
+- **EN** — **One may put a jug of water or other liquid in a second vessel of hot water even at yad soledet bo, since its cooler walls allow it to cool. A first vessel is forbidden. Leave the top of the jug exposed because insulating on Shabbat is forbidden even with material that adds no heat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים בכלי ששאבו בו מכלי ראשון לדונו ככלי ראשון. אם השהוהו בכלי הראשון עד שהעלה רתיחות, ודאי דינו ככלי ראשון.
+- **EN** — Some treat a vessel dipped into a first vessel as a first vessel for stringent rulings. If it remained inside the first vessel until its contents bubbled, it certainly has first-vessel status.
+
+## סעיף 56 / Se’if 56
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להפיג צינת מים או משקים עד שיהיו פושרים מול האש או סמוך לכירה, לתנור או לקאכלין, רק במקום שאינו יכול להגיע לחום יד סולדת. במקום שיכול להגיע לכך אסור אפילו לזמן קצר.**
+- **EN** — **One may warm water or other liquids to lukewarm near a fire, stove, oven or tiled heater, but only where they cannot reach yad soledet bo. At a spot where they could reach it, even brief placement is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יד סולדת נמדדת בחום שכריסו של תינוק נכווית בו, מפני שרגישות היד משתנה. אותו דין בפירות הנאכלים חיים ובשאר מאכלים קרים, ומותר אף בכלי עופרת כשהתחממות הכלי המועטת אינה מכוונת.
+- **EN** — Yad soledet bo is measured by heat that would scald a child's belly, since hands vary in sensitivity. The same applies to fruit eaten raw and other cold food. Even a lead vessel may be used when the slight heating of the vessel is unintended.
+
+## סעיף 57 / Se’if 57
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להפשיר צונן על מיחם במקום שיכול להגיע ליד סולדת, כדין כנגד המדורה. במיחם שאינו חם כל כך מותר. ביבש שנתבשל כל צרכו מותר אף על קדרה רותחת, כגון בשר או דגים קרים.**
+- **EN** — **Cold food may not be taken just to lukewarm on an urn if the spot could bring it to yad soledet bo, as when warming near a fire. A cooler urn is permitted. Fully cooked dry food, such as cold meat or fish, may be placed even on a boiling pot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צלי ומטוגן דינם כלא נתבשלו לדעה שיש בישול אחר צלייה או טיגון. תבשיל בצק מטוגן אסור על קדרה במקום שיכול להתבשל. בשר הקרוי אצל המחבר ׳צלי׳ לרוב מבושל, וצלי ממש כגון על שיפוד באש.
+- **EN** — Roasted or fried food is treated as uncooked under the view that cooking can follow roasting or frying. A fried dough dish may therefore not be placed on a pot where it could cook. What was commonly called roast meat in the author's locality was cooked in a pot. True roasting includes meat on a spit over a fire.
+
+## סעיף 58 / Se’if 58
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדרה רותחת שהוסרה מהאש ולא נתבשלה כל צרכה, אסור להגיס בה ואף להוציא ממנה בכף משום מבשל. בנתבשלה כל צרכה מותר מעיקר הדין. הרמ״א מזהיר לכתחילה מהגסה גם אז, והמחבר מקיים מנהג הוצאת אוכל בכף בלא הגסה ממש.**
+- **EN** — **One may neither stir a boiling pot removed from the fire while its contents still need cooking nor serve from it with a spoon, because this stirs the food and cooks it. Both are permitted under the basic law once fully cooked. Rema cautions against stirring even then. The author upholds the custom of serving with a spoon without actively stirring.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביורת צבע אסור להגיס אף שקלט הצמר את הצבע, שכל הגסה משביחה אותו. אסור לטוח שמן ושום על צלי שהיד סולדת בו גם כשנצלה קודם שבת והוסר מהאש, שהשמן והשום מתבשלים.
+- **EN** — Dye may not be stirred even after the wool has taken up the color, since each stirring improves it. Oil or garlic may not be spread on roast meat at yad soledet bo even if it was roasted before Shabbat and taken from the fire, since those ingredients would cook.
+
+### טעם הדין / Rationale
+
+- **HE** — יש מתירים להניח שומן מבושל על הבשר שייבלע מאליו ולא לרסקו ביד. אינו ניכר לעצמו ואין כאן נולד לשיטה זו, ובשומן מטוגן החימום כטיגון אחר טיגון. אפשר שלמחמירים בנולד אסור, ובצורך יש לסמוך על ההיתר.
+- **EN** — Some allow placing cooked fat on the meat to melt and be absorbed by itself without crushing it by hand. On this view its absorption avoids the issue of a newly formed substance. For fried fat, reheating is frying after frying. The stricter view of newly formed substances may forbid it, but in need one may rely on the allowance.

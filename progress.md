@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 318
+- **Target:** Orach Chaim, Siman 319
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–317 passed editorial and structural review, totaling 4005 se’ifim.
+- **Review status:** Simanim 1–318 passed editorial and structural review, totaling 4063 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 318 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 319 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -721,3 +721,11 @@ Siman 315 is complete. All 18 se’ifim passed Hebrew source, bilingual, and str
 Siman 316 is complete. All 38 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled when capture is complete, concurrent and renewed capture, destructive and purposeful wounding, protective exceptions, and routinely returning domesticated animals. Next is Orach Chaim 317:1.
 
 Siman 317 is complete. All 29 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the skill and duration rules across examples, and reconciled tying, sewing, tearing and reopening temporary connections. Next is Orach Chaim 318:1.
+
+## Scheduled continuation checkpoint through Orach Chaim 318:33
+
+This session drafted and batch-reviewed exactly 300 new se’ifim, from 308:17 through 318:33. Of these, 267 passed final siman QA and were published through 317:29. Primary and backup main were verified at `14182b4c15df1fecbc7d73267c996faf35a275a0`, with 4,005 published se’ifim. The remaining 33 entries, 318:1–33, passed batch editorial and structural review and are saved in the original checkout. Resume at 318:34. Draft 318:34–58 and perform final cross-entry QA of all 58 se’ifim before publishing Siman 318. The source was the official Sefaria Hebrew export pinned at `3f1013631fdfe452e953a93a2c5f921319e394ed`, Git blob `c9485f1b75d369b5cca43a0a97918d449de63f54`.
+
+The existing continuation was verified active for December 18, 2026 at 16:06:18 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 318:34 and uses the 300-entry checkpoint.
+
+Siman 318 is complete. All 58 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled cooking thresholds and vessel sequence, renewed cooking by medium, use of food prepared on Shabbat, and the separate rules for stirring and finishing. Next is Orach Chaim 319:1.
