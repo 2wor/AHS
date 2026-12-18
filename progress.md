@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 339
+- **Target:** Orach Chaim, Siman 340
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–338 passed editorial and structural review, totaling 4491 se’ifim.
+- **Review status:** Simanim 1–339 passed editorial and structural review, totaling 4513 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 339 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 340 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -769,3 +769,5 @@ Siman 336 is complete. All 38 se’ifim passed Hebrew source, bilingual, and str
 Siman 337 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked inevitable effects and ground leveling, and the rules for dragging, sweeping and cleaning. Next is Orach Chaim 338:1.
 
 Siman 338 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Checked music versus signals, ordinary speech and tools, games and commerce, and the separate rules for water and rain. Next is Orach Chaim 339:1.
+
+Siman 339 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA. Checked movement and support, the scope of the music decree, court activity, marriage and divorce, and prior designation versus completed separation. Next is Orach Chaim 340:1.

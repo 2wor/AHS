@@ -42944,3 +42944,214 @@
 
 - **HE** — מותר להעמיד כלי תחת דלף הראוי לרחיצה ולרוקנו ולהחזירו. בדלף שאינו ראוי אסור משום ביטול כלי מהיכנו. אם כבר העמידו במקום ישיבתו יכול להוציאו כגרף של רעי ולא להחזירו. בהפסד גדול מותר אף לכתחילה.
 - **EN** — A container may catch a leak if the water is fit for washing, and may be emptied and returned. Unfit water would disable the container and may not be caught. If already caught in an occupied place, one may remove it as repulsive refuse and not return it. To prevent great loss, placing it there is permitted initially.
+
+# Orach Chaim — סימן 339
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין רוכבים או משתמשים בבעל חיים, אף בצדדיו, וצדי צדדיו מותרים. עלה על בהמתו ירד מיד משום שביתתה מן התורה, שלא כאילן שיש בו קנס במזיד.**
+- **EN** — **One may neither ride nor use an animal or its direct attachments. Secondary attachments are permitted. If one mounted one's animal, dismount at once because its rest is a Torah obligation, unlike the penalty for deliberately climbing a tree.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי פירוש אחד בירושלמי מותר להישען על אילן חזק ולא על רפה, כמבואר בסימן של״ו.
+- **EN** — One reading of the Jerusalem Talmud permits leaning on a sturdy tree but not a weak one, as discussed in Siman 336.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לפי נוסח המחבר בירושלמי בריא ותש נאמרו באדם. בריא הנשען מעט ועומד בכוח עצמו אינו משתמש באילן או בבהמה. חלש הנסמך עליהם, ואף בריא הנשען בכל כובדו, אסור.
+- **EN** — On the author's text of the Jerusalem Talmud, strong and weak describe the person. A strong person leaning lightly while standing under their own strength is not using the tree or animal. If a weak person depends on it, or a strong person leans with their full weight, it is forbidden.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אדם חלוש אינו נשען על בהמה או אילן, ובריא מותר במשען קל בלבד. המחבר משלב את שני פירושי הירושלמי, ומוצא בבבלי איסור בשימוש בכל כוחו.**
+- **EN** — **A frail person may not lean on an animal or tree. A strong person may lean lightly alone. The author combines the two explanations in the Jerusalem Talmud and sees the Babylonian Talmud as restricting full-weight use.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שטים מפני החשש שיעשה כלי שייטים. בנהר שבכרמלית יש גם חשש שיתיז מים מחוץ לארבע אמות. אמבטי בחצר מותרת מצד זה, וכן בריכה עם שפה המחזירה את המים.**
+- **EN** — **Do not swim, lest one make a flotation device. In a river in a karmelit there is also a concern about splashing water beyond four amot. A bath in a courtyard is allowed on this ground, as is a pool with a rim retaining the water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בריכה השווה לקרקע בלי שפה דינה כנהר, ואמבטי שמחוץ לחצר אסורה כשיש חשש התזה.
+- **EN** — A pool flush with the surrounding ground without a rim is like a river. A bath outside a courtyard is forbidden where splashing is a concern.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משיטים חפץ במים להביאו או להרחיקו, ובכלל זה פיזור קיסמים לניקוי המים לאחר זמן. בכלי מותר מצד השטה, ולשתות מיד מותר לסלקם לפי פירוש המחבר בירושלמי.**
+- **EN** — **Do not float an object to bring it closer or send it away. This includes moving floating splinters to clear water for later. The floating restriction does not apply in a vessel. The author reads the Jerusalem Talmud to permit clearing them for immediate drinking.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נכנסים לספינה בשבת לשוט. מותר להיכנס כשהיא מונחת על הקרקע ליד החוף או קשורה היטב לנמל ואינה יכולה לשוט. מעבורת כספינה.**
+- **EN** — **Do not board a boat on Shabbat to travel. One may enter if it is grounded by the shore or securely tied in harbor and unable to sail. A ferry follows the same rule.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגמרא התירה לתלמיד חכם להיכנס לישון בה לפני שמפליגה, והמחבר אוסר לסמוך על כך בזמנו. בהפסד גדול יש מתירים לעבור ויש אוסרים; בשינוי הנסיבות על ידי הערמה המחבר מתיר, ויש מקילים גם למצוה עוברת.
+- **EN** — The Gemara permits a Torah scholar to board to sleep before it sails. The author does not apply that status in his time. Some permit crossing to avoid a great loss and others forbid it. The author allows a lawful workaround, and some are lenient for a mitzvah that would otherwise pass.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מטפחים כף על כף, סופקים כף על ירך או מרקדים לשמחה ולשיר, שמא יתקן כלי שיר. גם הכאת אצבעות בקצב או קשקוש לתינוק בנעימה אסורים. סיפוק כלאחר יד מותר.**
+- **EN** — **Do not clap, slap the thigh, or dance for music and rejoicing, for fear of repairing an instrument. Rhythmically tapping fingers or rattling melodically for a child is likewise forbidden. Slapping in an unusual manner is permitted.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מסביר שאין מוחים במנהג מפני שמוטב שיהיו שוגגים. ויש מתירים בזמנו מפני שאין בקיאים בתיקון כלי שיר. המחבר משיג שקשירת מיתר וכיוונו שכיחים, ושאין לבטל שבות מטעם זה.
+- **EN** — Rema explains the lack of protest by preferring inadvertent to deliberate violation. Some permit the practice in his time because people are unfamiliar with instrument repair. The author objects that tying or tuning strings remains common and that such reasoning cannot annul a rabbinic decree.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מחיאות כפיים וריקוד חופשי המלווים שירה בפה, בלא כלי ובלא סדר הכלים, לא נכללו בגזרה. בכלל זה שמחת תורה, ויש שהתירו שם משום כבוד התורה.**
+- **EN** — **In the author's view, clapping or informal dancing accompanying vocal song, without instruments or their choreographed rhythm, was outside the decree. This includes Simchat Torah. Some instead permit the practice there out of respect for the Torah.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין דנים בשבת ואין מבצעים עונשי בית דין, אף כשמצוה להעניש. מן התורה אין מיתת בית דין דוחה שבת, ולרמב״ם גם מלקות ושאר עונשים אינם דוחים.**
+- **EN** — **Courts do not adjudicate or administer penalties on Shabbat even where they are commanded to punish. Judicial executions do not override Shabbat under Torah law, and Rambam includes lashes and other punishments.**
+
+### טעם הדין / Rationale
+
+- **HE** — בבבלי אין דנים ממונות שמא יכתוב טענות ופסק. הירושלמי דורש ׳בכל מושבותיכם׳ על בתי דין, והמחבר מרחיב זאת לכל דין. גם קביעת מקום לחליצה אסורה כישיבה לדין.
+- **EN** — The Babylonian Talmud forbids adjudicating civil cases lest the claims or ruling be written. The Jerusalem Talmud reads “in all your dwellings” as referring to courts, and the author extends that to any adjudication. Designating a place for chalitzah is likewise forbidden as convening a court.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שולחים התראה ואין מקבלים עדות, אלא כשיש מצוה שלא תוכל להיעשות לאחר השבת, כגון עדות לעגונה. בעל דין לא יסדר טענותיו, ודיין רשאי לעיין בדין כלימוד, אך אין יושבים בבית הדין כבימות החול.**
+- **EN** — **Do not send a court notice or receive testimony, except for a mitzvah that cannot be completed after Shabbat, such as taking testimony for an agunah. A litigant should not organize their claims. A judge may study the law of a pending case as Torah study, without the court convening as on weekdays.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א אין כולאים את מי שנתחייב עונש אף מחשש שיברח, וכל שכן אין מלקים. בענין עבירה יכולים לשמרו בבית, ומותר להכריז צרכי רבים.
+- **EN** — Rema forbids jailing someone subject to punishment even if they might flee, and certainly forbids flogging. For a transgression one may guard the person at home. Announcements for communal needs are permitted.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מקדשים, כונסים לחופה, חולצים או מייבמים בשבת, גזרה שמא יכתוב. המחבר מסביר שטעם קניין אינו הסבר נפרד לשיטת הרמב״ם, שגם במקח ושכירות חשש לכתיבה.**
+- **EN** — **Do not betroth, enter marriage, perform chalitzah or conduct levirate marriage on Shabbat, lest one write. The author explains that acquisition does not furnish a separate reason on Rambam's approach, which also cites writing for sales and leases.**
+
+### טעם הדין / Rationale
+
+- **HE** — עם זאת המחבר רואה במקח וממכר שבות בפני עצמה כדברי נחמיה והרמב״ן.
+- **EN** — The author also regards commerce as a distinct rabbinic prohibition, drawing on Nechemiah and Ramban.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולרוב הפוסקים אין מקדשים גם כשאין לו אשה ובנים. רבנו תם מתיר אז משום מצוה, ויש להסתפק אם גם חופה בכלל, שזכויות הקניין בה רחבות יותר.**
+- **EN** — **Rashi and most authorities forbid betrothal even where the man has no wife or children. Rabbeinu Tam permits it there for the mitzvah. Whether this extends to marriage under the chuppah is uncertain, since marriage creates additional legal rights.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין אין חופה בשבת אף אם קידש מערב שבת. הרמ״א סומך על המקילים באין לו אשה ובנים בשעת הדחק משום כבוד הבריות, כגון כשהכל הוכן והדחייה תבייש את החתן והכלה.**
+- **EN** — **The principal rule forbids a chuppah on Shabbat even after a betrothal before Shabbat. In pressing circumstances Rema relies on the lenient view when the man has no wife or children, for human dignity, such as when everything is ready and postponement would shame the couple.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש לקבוע חופה מוקדם כדי שלא תידחה ללילה. המחבר משבח את התקנה להימנע מחופות בערב שבת, בפרט בימים קצרים.
+- **EN** — Schedule the chuppah early enough to avoid drifting into the night. The author praises avoiding Friday weddings by communal enactment, particularly on short days.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע הכונס אלמנה אינו בא עליה ביאה ראשונה בשבת או ביום טוב כשהביאה גומרת את הקניין. לשיטה שייחוד הראוי לביאה הוא החופה, ייחוד כשר לפני שבת מועיל אף באלמנה. יש מצריכים ייחוד כזה אף בבתולה.**
+- **EN** — **Shulchan Aruch forbids first intercourse with a newly married widow on Shabbat or a festival where intercourse completes the marriage. Under the view that private seclusion suitable for intercourse is the chuppah, suitable seclusion before Shabbat works even for a widow. Some require such seclusion even for a previously unmarried bride.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מזהיר באלמנה גם מחמת סכנה שהביא המהרי״ל. בגרושה אחר ייחוד כשר מותר. הייחוד צריך להיות בלא אדם אחר ובזמן שראויה לביאה, ואם לא היתה ראויה אז אין טובלת לשם כך בשבת.
+- **EN** — The author cautions about a widow also because of a danger recorded by Maharil. First relations with a divorcee are permitted after valid seclusion. Seclusion requires absence of others and eligibility for intercourse. If she was ineligible then, do not immerse for this purpose on Shabbat.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מגרשים בשבת אף בגט שהוכן מבעוד יום והוא כשר, שהגירושין דומים לקניין. בשכיב מרע שעומד למות ותיזקק ליבום או חליצה, התירו להקנות לה את מקום הגט בחזקת פתיחה ונעילה.**
+- **EN** — **Do not deliver a divorce document on Shabbat even if properly prepared beforehand, because divorce resembles an acquisition. If a person is near death and the wife would be subject to levirate marriage or chalitzah, the Sages permitted her to acquire the place holding the document by opening and locking it.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפרישים תרומות ומעשרות בשבת משום תיקון, אף מדרבנן ואף לתת לכהן בו ביום. ודאי אסור גם בין השמשות. בדמאי התירו בין השמשות שרוב עמי הארץ מעשרים, ובשבת אסרו.**
+- **EN** — **Do not separate terumah or tithes on Shabbat, even rabbinic tithes or for delivery to a kohen that day, because it effects a correction. Definitely untithed produce is forbidden even at twilight. Demai may be tithed at twilight because most ordinary people tithe, but not on Shabbat itself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מעלים את האחת במדומע, אף כשהתרומה בטלה במאה, משום שנראה כמתקן.
+- **EN** — Do not remove the single portion from a terumah mixture even if it can be nullified with a hundred parts, because it resembles fixing.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מקדישים, מעריכים או מחרימים כמקח וממכר. בהפרשת תרומות יש גם דמיון להקדש, ומעשר בהמה אסור שמא יסמן בסיקרא. מקדיש פסחו בשבת וחגיגתו ביום טוב שהן מצוות היום.**
+- **EN** — **Consecration, valuations and declarations of cherem are forbidden as resembling commerce. Separating terumah also resembles consecration. Tithing animals is forbidden lest one mark them with pigment. One may designate the Pesach offering on Shabbat and the festival offering on a festival, as mitzvot of the day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אין מקדשים מי חטאת. המחבר מסתפק בטעם ומציע שאין להזות בשבת, ואפשר שהמים והאפר מוקצים משום קדושתם.
+- **EN** — Rambam forbids preparing purification water. The author questions the reason and suggests that sprinkling is itself forbidden on Shabbat, or that the water and ashes are muktzeh because of their sanctity.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפריש בשוגג יאכל, ובמזיד ימתין עד מוצאי שבת. בשניהם הפירות מתוקנים. הקדש, ערך או חרם שעשה בשבת חלים, וכן הקנאה שנעשתה באיסור קונה.**
+- **EN** — **If separation was inadvertent, one may eat. If deliberate, wait until Shabbat ends. In both cases the produce was corrected. A consecration, valuation or cherem takes effect even if made on Shabbat, and a forbidden acquisition is valid.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הקורא שם למעשר עני של ודאי או לתרומת מעשר של דמאי ומייחד מקומם לפני שבת בלי להפרישם, לא יטלם לשם נתינה בשבת. כהן או עני הרגילים לאכול אצלו באים ואוכלים, ומודיעם שזו מתנתם.**
+- **EN** — **For Rambam, designation of poor tithe from definitely untithed produce, or terumah of tithe from demai, before Shabbat without physically separating it does not permit taking it for delivery on Shabbat. A kohen or poor person who habitually eats at his home may come and eat if informed it is their due.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כך גם בתרומת מעשר של ודאי המופרשת בידי לוי. בתרומה גדולה אין דרך להשהות, ומעשר ראשון שאינו מתוקן אינו מועיל ללוי בשבת.
+- **EN** — The same applies to terumah of tithe from definitely untithed produce when designated by a Levi. Ordinary terumah was generally separated promptly, and first tithe still requiring separation would not serve the Levi on Shabbat.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שאין סתירה בין הרמב״ם לירושלמי. בקריאת שם בלבד ההיתר לרגילים לאכול אצלו. כשכבר הפרישן לגמרי מערב יום טוב, הרמב״ם מתיר להוליכן לכהן כדין הבבלי.
+- **EN** — The author reconciles Rambam with the Jerusalem Talmud. For mere designation the allowance is for regular guests. Once the portions were fully separated before the festival, Rambam permits delivering them to the kohen in accordance with the Babylonian Talmud.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבי עקיבא איגר מסתפק בזכייה מן ההפקר בשבת. המחבר מתיר כשהחפץ אינו מוקצה, שאין כאן מקנה ואין חשש כתיבה. כהן הזוכה במתנותיו מקבלן מכוח התורה, וזו ראיה.**
+- **EN** — **Rabbi Akiva Eiger questions acquiring ownerless property on Shabbat. The author permits it when the item is not muktzeh because there is no transferor and no concern about writing. A kohen receives his portions by operation of Torah law, which supports the distinction.**
