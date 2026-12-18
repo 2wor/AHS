@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 346
+- **Target:** Orach Chaim, Siman 347
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–345 passed editorial and structural review, totaling 4612 se’ifim.
+- **Review status:** Simanim 1–346 passed editorial and structural review, totaling 4624 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 346 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 347 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -783,3 +783,5 @@ Siman 343 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 344 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked counting, survival needs, walking to safety, and known departure days. Next is Orach Chaim 345:1.
 
 Siman 345 is complete. All 46 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled open fourth sides, usable vessel walls, through streets and enclosures, variations in traffic, and domain transitions at holes, water, roofs, and pillars. Next is Orach Chaim 346:1.
+
+Siman 346 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled brief resting, intent, joining public-domain distances, and the distinction between pass-through and exchanges. Checked garden and threshold applications against 345. Next is Orach Chaim 347:1.

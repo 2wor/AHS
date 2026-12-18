@@ -44130,3 +44130,149 @@
 
 - **HE** — **לרמב״ם עמוד ברשות הרבים גבוה י׳ ורחב ד׳ שנתנו בראשו יתד הראויה לתלייה נעשה כרמלית, אפילו היתד נמוכה מג׳ ואף אם מילאהו יתדות, שמודדים מן היתד ולמעלה. לגירסת רש״י ותוספות אין היתד מבטלת רשות היחיד אף בגובה ג׳, ואף כשכולו מלא יתדות, שהן ראויות לתלייה ולהנחה עליהן. שאר הפוסקים לא הביאו דין הרמב״ם, ושמא גרס אחרת.**
 - **EN** — **According to Rambam, if a usable hanging peg is inserted atop a public-domain pillar ten tefachim high and four wide, it becomes karmelis, even if the peg is under three high or the top is filled with pegs, since measurement begins from the peg. In the text used by Rashi and Tosafos, even a peg three high or a top filled with pegs does not negate private-domain status, because items can be hung from or placed on them. The other authorities omit Rambam’s rule, and he may have had a different text.**
+
+# Orach Chaim — סימן 346
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארבע דרכי העברה מן התורה: הוצאה, הכנסה, זריקה והושטה. דינן שווה בעיקרו, והושטה חמורה בפרטים שלהלן. הזורק מרשות היחיד לרשות היחיד דרך רשות הרבים פטור, שקלוטה אינה כמונחת. לרמב״ם אם עבר בתוך ג׳ טפחים לקרקע ונח על משהו ברשות הרבים חייב, אף שחזר והתגלגל לרשות היחיד. לרבנו חננאל ולרמב״ן די שעבר בתוך ג׳.**
+- **EN** — **The four Torah modes of transfer are carrying out, carrying in, throwing and passing. Their basic rule is the same, with added stringencies for passing as explained below. Throwing between private domains through a public domain is exempt, since passing through airspace does not count as resting. Rambam imposes liability if the object traveled within three tefachim of the ground and rested on something in the public domain, even if it rolled on into the other private domain. Rabbeinu Chananel and Ramban count passage within three as sufficient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשנחשב כמונח באמצע יש בו הוצאה והכנסה, ובשוגג אינו חייב אלא חטאת אחת, שאין מחייבים על תולדה במקום אב.
+- **EN** — When it counts as resting midway, there is both carrying out and carrying in. An inadvertent act incurs only one sin offering, since a derivative act does not generate separate liability alongside its primary category.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזורק בין שתי רשויות הרבים דרך רשות היחיד, ואין ד׳ אמות בצירוף שתי רשויות הרבים, פטור. אם עבר בתוך ג׳ ונח על משהו ברשות היחיד חייב משום הכנסה, אף שנתגלגל משם. לרבנו חננאל ולרמב״ן אף בלי מנוחה על משהו.**
+- **EN** — **Throwing between two public domains through a private domain is exempt if the distances in the public domains total less than four amos. If the object passed within three tefachim and rested on something in the private domain, there is liability for carrying in even if it rolled away. Rabbeinu Chananel and Ramban impose liability even without resting on an object.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החיוב משום הכנסה כשנתכוון שתנוח שם מעט, או שתנוח בכל מקום שתרצה. כשנתכוון דווקא לרשות הרבים האחרת, אין זו מלאכת מחשבת של הכנסה. ד׳ אמות בשתי רשויות הרבים מצטרפות בלי הנחה ביניהן, אפילו עבר בעצמו עם החפץ, שמהלך אינו כעומד, וכל שכן בזורק.
+- **EN** — Liability for carrying in applies when one intended a brief rest there or allowed the object to rest wherever it would. If one intended specifically the other public domain, the resting does not qualify as intentional carrying in. Distances in two public domains combine for four amos if the object did not rest between them, even if one walked through the private domain with it, since walking is not standing. All the more so for throwing.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המושיט בין שתי רשויות היחיד דרך רשות הרבים חייב אף למעלה מי׳ טפחים כשהן זו אחר זו לאורך הדרך, כעגלות הלויים שהושיטו ביניהן קרשי המשכן. אם הן משני צדי הדרך פטור. זורק אינו חייב משום הושטה. המעביר ד׳ אמות ברשות הרבים חייב אף כשהגביה את החפץ למעלה מי׳, כמשא בני קהת.**
+- **EN** — **Passing an object between private domains through a public domain incurs liability even above ten tefachim when the domains lie one behind the other along the road, as with the Levites passing Mishkan boards between wagons. If the domains are across the road from one another, one is exempt. Throwing does not incur liability under the passing rule. Carrying four amos in a public domain incurs liability even if the object is raised above ten en route, as with the loads of the Kehathites.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י ולרע״ב הושטה היא מסירת משא לחברו, ומתוספות משמע אף שלא לחברו. לדעת המחבר גם משא קל בכלל החיוב.
+- **EN** — Rashi and Rav Ovadiah of Bartenura describe passing a load to another person. Tosafos implies that a recipient is unnecessary. In the author’s view, even a light object qualifies.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא, הזורק או המושיט בין שתי רשויות היחיד או בין שתי רשויות הרבים דרך כרמלית פטור, כל עוד אין ד׳ אמות בצירוף שתי רשויות הרבים. הושטה דרך כרמלית אינה כעבודת הלויים.**
+- **EN** — **Carrying, throwing or passing between two private domains or two public domains through a karmelis is exempt, provided there are less than four amos total in the public domains. Passing through a karmelis does not follow the Levites’ pattern.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העברה מרשות היחיד לרשות הרבים או להיפך דרך כרמלית חייבת בלי הנחה באמצע. אם הניח בכרמלית וחזר ועקר משם, פטור.
+- **EN** — Transfer between a private and a public domain through a karmelis incurs liability without an intermediate placement. If one rested the object in the karmelis and then lifted it again, one is exempt.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המעביר בין רשות היחיד לרשות הרבים דרך מקום פטור או כרמלית חייב, שמהלך אינו כעומד. אף בזורק אין מעבר באוויר כהנחה. בזריקה בתוך ג׳ לקרקע, אם נח שם משהו פטור, ולרבנו חננאל ולרמב״ן אף בלי מנוחה על משהו.**
+- **EN** — **Transfer between a private and public domain through an exempt place or karmelis incurs liability because walking does not constitute stopping. For a thrown object, passage through airspace does not count as rest. A throw within three tefachim of the ground is exempt if it rests briefly there. Rabbeinu Chananel and Ramban exempt even without its resting on something.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם עומד במקום פטור או בכרמלית ולוקח מרשות אחת ונותן באחרת או ליד אדם שבה, פטור, כדלהלן בסעיף ח׳.
+- **EN** — One who stands in an exempt place or karmelis and takes from one domain and places in the other, including in the hand of a person there, is exempt, as explained in se’if 8.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המעביר ד׳ אמות ברשות הרבים דרך עליו חייב. לרש״י ולרמב״ם, אף שהגביהו מעל ראשו למעלה מי׳, אם הניחו בסוף ד׳. לרבנו חננאל, לראב״ד ולרשב״א, אף כשהעבירו מימין לשמאל כנגד גופו בלי עיכוב. אם עיכבו שם רגע, פטור.**
+- **EN** — **One who moves an object four amos in a public domain via his own person incurs liability. For Rashi and Rambam this includes raising it above his head, higher than ten tefachim, before setting it down at the end of four amos. For Rabbeinu Chananel, Raavad and Rashba it includes moving it from right to left across his body without a pause. If he pauses it there briefly, he is exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהלך אינו כעומד דווקא בלי עיכוב. עמידה נחשבת הנחה, ועקירת גופו נחשבת עקירת החפץ, כדלהלן בסימן שמ״ז.
+- **EN** — Walking does not count as stopping when uninterrupted. Stopping counts as placement, and starting to move counts as lifting the object, as discussed in Siman 347.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין כרמלית לרשות היחיד או לרשות הרבים אסרו חכמים הוצאה, הכנסה, זריקה והושטה מפני שדומה לרשות הרבים. בין מקום פטור לרשות היחיד או לרשות הרבים מותר אף מדרבנן.**
+- **EN** — **The Sages prohibited carrying out, carrying in, throwing or passing between a karmelis and either a private or public domain because a karmelis resembles a public domain. Transfer between an exempt place and a private or public domain is permitted even rabbinically.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכתחילה אסור לשאת או לזרוק מרשות היחיד למקום פטור או לרשות היחיד אחרת דרך רשות הרבים, שמא יעצור שם או שהחפץ ינוח או יתעכב שם.
+- **EN** — One may not initially carry or throw from a private domain to an exempt place or another private domain through a public domain, lest the person stop or the object fall or pause there.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המעביר בהליכה, בהושטה או בזריקה בין רשות היחיד לרשות הרבים דרך מקום פטור או כרמלית בלי הנחה חייב. העומד על מקום פטור ונוטל מאדם ברשות אחת ונותן לאדם ברשות האחרת פטור, אבל לכתחילה אסור משום זלזול באיסור הוצאה בשבת.**
+- **EN** — **Walking with, passing or throwing an object between a private and a public domain through an exempt place or karmelis without rest incurs liability. One standing on an exempt place who takes from someone in one domain and gives to someone in the other is exempt, but this is prohibited initially because it treats the Shabbos carrying prohibition lightly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרא״ש ולטור אסור להחליף כך גם בין רשויות דרבנן, כגון שתי חצרות שלא עירבו. הרי״ף והרמב״ם מתירים ברשויות דרבנן.
+- **EN** — Rosh and Tur prohibit such an exchange even between domains separated only rabbinically, as with two courtyards that made no joint eruv. Rif and Rambam permit it between rabbinic domains.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לטלטל ולזרוק בכל רשות היחיד ובכל מקום פטור, אף כשהם גדולים. ברשות הרבים ובכרמלית אין מטלטלים חוץ לד׳ אמות, ובהעברה, זריקה או הושטה חוץ לד׳ חייב ברשות הרבים ופטור בכרמלית. לרמב״ם מותר להעביר קוץ בכרמלית אף כמה אמות, כשאינו צריך לגוף ההוצאה ועושה כן למנוע נזק לרבים.**
+- **EN** — **One may carry or throw throughout a private domain or exempt place, however extensive. In a public domain or karmelis one may not carry beyond four amos. Carrying, throwing or passing beyond four incurs liability in a public domain and is exempt in a karmelis. Rambam permits moving a thorn in a karmelis even several amos when the transfer itself is unneeded and the purpose is to prevent public injury.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העברה בין הרשויות אסורה בדרך כלל, ומותרת בין שתי רשויות היחיד בכפוף לדיני עירוב, או בין מקום פטור לכל רשות. בין כרמליות מותר בתוך ד׳ אמות, ובירושלמי מבואר שאסור.
+- **EN** — Transfer between domains is generally prohibited. It is permitted between two private domains subject to eruv rules, or between an exempt place and any domain. Transfer between two areas of karmelis is permitted within four amos, while Yerushalmi prohibits it.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קרפף יותר מבית סאתים שלא הוקף לדירה, אף שהוא רשות היחיד מן התורה, הרי הוא ככרמלית לענין טלטול בתוך ד׳ אמות בינו לבין כרמלית גמורה. לכן מותר לקחת מפתח מן הכרמלית שלפני גינה כזו, לפתוח ולנעול ולהחזירו לשם, בתוך ד׳ אמות.**
+- **EN** — **An enclosure larger than two se’ah that was not enclosed for residential use is private by Torah law but treated as karmelis for carrying within four amos between it and an actual karmelis. Thus one may take a key from the karmelis in front of such a garden, unlock and lock the garden, and return the key there within four amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ביניהם אסקופה גבוהה י׳ ורחבה ד׳ שהיא רשות היחיד גמורה, אסור לטלטל אליה מן הגינה או מן הכרמלית שלפניה.
+- **EN** — If a threshold ten tefachim high and four wide lies between them and forms a full private domain, one may not carry onto it from the garden or the karmelis in front.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מונה כאסקופה של רשות היחיד גם מקום שיש לו שתי מחיצות צד רחבות ד׳ ומשקוף רחב ד׳, אף כשאין האסקופה עצמה גבוהה י׳. עם זאת אסור להעביר בינה לרשות היחיד, שמא יפחת הקירוי מד׳ ותלך אחר הרשות שלפניה.**
+- **EN** — **Rema includes as a private threshold an area with two sidewalls and a lintel each four tefachim wide, even if the threshold itself is under ten high. Transfer between it and a private domain is nevertheless prohibited, lest the covering become narrower than four and the threshold take the status of the area in front.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם נפחת הקירוי, אסקופה פחותה מג׳ בטלה לשלפניה. אף בגובה ג׳, אם לפניה כרמלית, סופחת אותה הכרמלית לדעה זו. קירוי בלי מחיצות צד וגג הבולט לפני הבית דינם כרשות שלפניהם.
+- **EN** — If the covering narrows, a threshold below three merges with the area in front. Even at three high, when the area in front is karmelis, this view merges the threshold into it. A covering without sidewalls or a roof projecting in front of the house has the status of the area in front.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקוף רחב ד׳ עם שתי מחיצות רחבות ד׳ וחלל ד׳ יוצר רשות היחיד באסקופה מדין פי תקרה יורד וסותם את שני הצדדים הפתוחים. אף שלהלן בסימן שס״א מצריכים מחיצות סמוכות כמין דל״ת, חוששים כאן שמא זו חומרא ומעיקר הדין מועיל גם במחיצות זו כנגד זו.**
+- **EN** — **A four-tefach lintel with two four-tefach walls and four tefachim of interior space makes the threshold private because the roof edges project downward to close both open sides. Although Siman 361 requires the walls to meet at a right angle, here one accounts for the possibility that this is a stringency and the basic rule also works with opposing walls.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עם זאת אין להעביר מן האסקופה לרשות היחיד או להיפך, שמא ייפחת הקירוי מד׳. גג קטן התלוי על מוטות ברזל לפני פתח וכן גשר קטן, כשאין תחת הגג מחיצה שיש בה השיעור וכשאין בגשר גובה י׳ ורוחב ד׳, דינם כדין הרחוב. המחבר מכריע כדין הרמ״א נגד הפקפוק שהובא בשם מהרי״ל.
+- **EN** — Transfer between the threshold and a private domain remains prohibited lest the roof narrow below four. A small canopy suspended on iron rods over a doorway without a partition of the required dimensions beneath it, and a small bridge without ten tefachim of height and four of width, take the status of the street. The author follows Rema despite the objection cited in the name of Maharil.
