@@ -43630,3 +43630,29 @@
 
 - **HE** — **קטן שלא הגיע לחינוך העושה מלאכת תורה בשבת, כשאין ידוע על דעת מי עושה, מוחים אלא אם ידוע שעושה לעצמו. בשבות מניחים שעושה לעצמו, ומוחים כשידוע שעושה על דעת האב או אחרים.**
 - **EN** — **If a child below the age of education does Torah labor on Shabbat and the purpose is unknown, intervene unless it is known the child acts independently. For rabbinic restrictions presume independent action, but intervene when the child is known to act for the father or others.**
+
+# Orach Chaim — סימן 344
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התועה במדבר ואינו יודע מתי שבת, מונה שישה ימים מן היום שעמד על שכחתו, ומציין את השביעי בקידוש והבדלה. בכל יום אסור במלאכה ואף בשבות מספק שבת, ואין כאן ביטול ברוב או ספק דרבנן רגיל.**
+- **EN** — **Someone lost in the wilderness who has lost track of Shabbat counts six days starting with the day they realize it and marks the seventh with Kiddush and Havdalah. Torah and rabbinically prohibited labor are forbidden every day because any day may be Shabbat. This is neither nullification by majority nor an ordinary rabbinic doubt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאין מזון עושה בכל יום כדי קיומו בלבד, אף ביום שמקדש, ולא יכין כפול יום קודם שמא הוא שבת. רשאי ללכת בכל יום כמה שצריך לצאת מן המדבר, אף מעבר לתחום.
+- **EN** — When out of food, one works each day only for subsistence, including on the day marked as Shabbat. Do not prepare a double portion the prior day, since that may be Shabbat. One may walk as far as needed every day to leave the wilderness, even past the Shabbat boundary.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם יודע כמה ימים מיציאתו ואינו יודע את יום השבוע, רשאי לעשות מלאכה בכל יום שמיני ליציאתו ואחריו כל שבעה ימים, שבוודאי לא יצא בשבת. אם יודע שלא יצא גם בערב שבת, מותר בכל שביעי ושמיני למחזור מיציאתו.**
+- **EN** — **If the elapsed days since departure are known but the weekday is unknown, one may work on the eighth day from departure and every seven days thereafter, because one did not depart on Shabbat. If departure certainly was not Friday either, both the seventh and eighth days of each cycle are permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם יכול להכין בימים הידועים את מזון כל השבוע חייב לעשות כן, ואסור במלאכה בשאר הימים.
+- **EN** — If one can prepare the week's food on the known days, one must do so and refrain from labor on the other days.
