@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 315
+- **Target:** Orach Chaim, Siman 316
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–314 passed editorial and structural review, totaling 3920 se’ifim.
+- **Review status:** Simanim 1–315 passed editorial and structural review, totaling 3938 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 315 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 316 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -715,3 +715,5 @@ Siman 312 is complete. All 11 se’ifim passed Hebrew source, bilingual, and str
 Siman 313 is complete. All 33 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled construction versus finishing work, fixed versus temporary shelters, hardware distinctions, and sectional utensils across all 33 entries. Next is Orach Chaim 314:1.
 
 Siman 314 is complete. All 26 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled intact and repaired vessels, the distinction between holes and closures, detachable hardware, and the conditions for food access. Next is Orach Chaim 315:1.
+
+Siman 315 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Checked when shelter is intentional or incidental, the dimensional conditions, preparatory acts and extension, and the relation between erection and removal. Next is Orach Chaim 316:1.

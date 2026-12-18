@@ -36704,3 +36704,221 @@
 
 - **HE** — המחבר מיישב שלעיקר הדין תלוש מותר בלי שליפה מוקדמת משום שאין בנין בכלים בכגון זה. מנהג העולם להחמיר אף בתלוש, והוא הדין שכתב הרמ״א לעיל וכמבואר בסעיף י׳.
 - **EN** — The author reconciles the rulings by explaining that under the basic law, removal from a detached object is allowed without prior withdrawal since this is not building in a utensil. The prevailing practice is strict even for a detached object, as Rema rules earlier and as discussed in paragraph 10.
+
+# Orach Chaim — סימן 315
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשיית אהל קבוע תולדת בונה, וסתירתו תולדת סותר כשמכוון לתקן. עשיית אהל עראי וסתירתו אסורות מדרבנן שמא יעשה או יסתור קבוע, ותוספת על אהל עראי מותרת.**
+- **EN** — **Making a permanent shelter is derivative building, and dismantling it with constructive intent is derivative dismantling. Making or dismantling a temporary shelter is rabbinically forbidden for fear of doing so to a permanent one. One may extend a temporary shelter.**
+
+### טעם הדין / Rationale
+
+- **HE** — בונה חייב אף בכל שהוא, וגם בנין לשעה ראוי להתקיים. אהל עראי מעצם טיבו אינו עומד אלא לשעה ואינו בכלל אהל המחייב מן התורה.
+- **EN** — Building incurs liability for any amount, and even structure intended for brief use could endure. A temporary shelter by its nature is short-lived and falls outside the shelter that incurs Torah liability.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אהל עראי אסור בשבת וביום טוב. לרש״י איסור אהל בגג בלבד. לרבנו תם אף מחיצה המתרת, כגון דופן המתירה סוכה או טלטול, אסורה, ולצניעות בלבד מותרת.**
+- **EN** — **A temporary shelter is forbidden on Shabbat and festivals. Rashi limits the shelter prohibition to roofing. Rabbeinu Tam includes partitions that create a halachic permission, such as a wall permitting use of a sukkah or carrying, while permitting a partition solely for privacy.**
+
+### טעם הדין / Rationale
+
+- **HE** — שם אהל לרש״י תלוי בהאהלה מלמעלה, ולרבנו תם אף בדופן הנותנת היתר יש תועלת החשובה כהגנת אהל.
+- **EN** — For Rashi, a shelter covers from above. Rabbeinu Tam treats a side partition that creates a permission as serving a substantial function comparable to the protection of a shelter.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע פוסק כרבנו תם, כדעת רוב הפוסקים והרמב״ם והראב״ד. לדעת המחבר מחיצת צניעות לשעה מותרת אף כשעומדת היטב, וכן מחיצה קבועה המתנועעת. קבועה שאינה מתנועעת אסורה כתוספת אהל קבע.**
+- **EN** — **Shulchan Aruch follows Rabbeinu Tam, in agreement with most authorities, including Rambam and Raavad. The author permits a temporary privacy partition even when firm, and a permanent one that moves. A permanent, rigid partition is forbidden as an addition to a permanent shelter.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להעמיד מחיצה בין אנשים לנשים בשעת דרשה אף כשהיא יציבה, ולתלות וילון קבוע לפני פתח כשהוא מתנועע ואינו מעכב מעבר. וילון קבוע העומד כמחיצה בלי נענוע אסור.**
+- **EN** — **One may erect a partition between men and women during a sermon even if it is stable, and hang a permanent doorway curtain that moves and leaves passage free. A permanent curtain that stands like a rigid partition is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פרוכת לפני ארון שיש לו דלתות מותרת אף בקביעות לכבוד התורה, שאינה חשובה מחיצה, ויזהר שלא יעשה גג טפח. לפי התנאים האמורים מותרת מחיצה מפני חמה, צינה או רוח, וכן להגן על נרות מכיבוי ברוח.
+- **EN** — The curtain in front of an ark with doors may be hung even permanently in honor of the Torah, since it does not serve as a partition. Take care to avoid a roof a tefach wide. Under the stated conditions one may erect partitions against sun, cold or wind, including to keep wind from putting out candles.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אסור בשבת להעמיד מחיצה המתרת תשמיש בפני אור נר או ספרים, או לעשות צרכיו בפני ספרים. אם היה טפח מבעוד יום מותר להוסיף, כגון לתלות סדין על בליטה ברוחב טפח. ביום טוב התירו מחיצה זו.**
+- **EN** — **Rema forbids erecting a partition on Shabbat that makes marital relations permissible in the presence of candlelight or sacred books, or permits relieving oneself near sacred books. One may extend a partition with a tefach already in place before Shabbat, such as by hanging a sheet from a one-tefach projection. The Sages allowed this partition on a festival.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיסוי הספרים בשני כיסויים מותר. מחיצה פחותה מעשרה טפחים מותרת כשהיא מספקת לכיסוי הנר או הספרים, שהיא ככיסוי בלבד.
+- **EN** — One may cover the books with two coverings. A partition under ten tefachim is permitted if it adequately screens the candle or books, since it counts as a cover.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להוסיף על גג שיש בו טפח מבעוד יום. בחשוקי ספינה או עריסה מותר לפרוס אם אחד ברוחב טפח או שהם סמוכים בפחות משלושה טפחים ועושים טפח מדין לבוד. באין רוחב טפח וברווח של שלושה אסור.**
+- **EN** — **One may extend a roof a tefach wide that was in place before Shabbat. On hoops over a boat or cradle, spread a mat or sheet if one hoop is a tefach wide or the hoops less than three tefachim apart together create a tefach by lavud. If no hoop is a tefach wide and the gaps are three tefachim, spreading is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מחצלת המגולגלת במקומה מותר לפרוס אם נותר טפח פרוס לפני שבת חוץ מן הגליל. הגליל עצמו אינו מצטרף לטפח.
+- **EN** — A rolled-up mat may be spread if one tefach remained spread before Shabbat beyond the roll. The roll itself does not count toward the tefach.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין צריך לחלל שתחת הכיסוי אין עליו שם אהל, כגון ספר על שני ספרים או דף על שולחן של ארבע רגליים. במיטה צריך לחלל שתחתיה למנעלים, ולכן שייך בה אהל כשיש דפנות.**
+- **EN** — **A cover whose space below is unneeded does not count as a shelter, such as a book resting on two books or a board over four table legs. A bed's space below can be used for shoes, so shelter rules apply where it has side walls.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באהל עראי הנעשה ממילא צריכים דפנות המגיעות לארץ, ואף שתי דפנות זו כנגד זו מועילות כשמשתמש תחתיו. בארבע דפנות אסור להניח דף בשבת אלא אם כן היה טפח מכוסה מבעוד יום. מחצלת שעיקרה לצל אסורה אף בלא דפנות.
+- **EN** — A temporary shelter made incidentally needs walls reaching the ground. Even two opposing walls suffice when the space beneath is used. With four walls, laying the board on Shabbat is forbidden unless a tefach was already roofed before Shabbat. A mat spread primarily for shade is forbidden even without walls.
+
+### טעם הדין / Rationale
+
+- **HE** — לר״ן התנאים תלויים זה בזה, שבאין דפנות אינו משתמש בחלל. לרשב״א העיקר אם צריך לחלל שתחתיו.
+- **EN** — Ran sees the conditions as related, since without walls one does not use the space beneath. Rashba considers the need for the space underneath decisive.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשיית אהל כדרך בנין היא דפנות ואחר כך גג. במיטת חלקים בעלת דפנות עד הארץ, יחזיק תחילה את קרשי הכיסוי באוויר ויכניס את הדפנות תחתיהם. במיטה בלא דפנות מותר בכל אופן, ושולחן לפי הסעיף הקודם.**
+- **EN** — **A shelter is normally made like a building, with walls first and the roof next. For a sectional bed with sides reaching the ground, hold the covering boards in the air first and bring the sides underneath. A bed without walls may be set up either way. Tables follow the preceding paragraph.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיטה שיש לה דפנות וחבלים במקום קרשים, אם בין חבל לחבל שלושה טפחים אסור להציע עליה או להסיר את המצע התחתון משום בנין וסתירת אהל. אם הניח כר, כסת או סדין ברוחב טפח מבעוד יום מותר להוסיף בעודו עליה.**
+- **EN** — **For a bed with walls and webbing in place of boards, if the cords are three tefachim apart, laying bedding or removing the bottom covering is forbidden as making or dismantling a shelter. If a pillow, cushion or sheet a tefach wide was laid before Shabbat, one may add bedding while it remains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין להסיר את הכיסוי הראשון, שסותר אהל ושוב אינו יכול להציע. בפחות משלושה בין החבלים מותר בכל אופן, שהם גג מוכן מדין לבוד.
+- **EN** — Do not remove the initial cover, which would dismantle the shelter and would prevent later spreading. If the cords are less than three tefachim apart, either operation is allowed, since lavud treats the roof as already in place.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לפתוח ולסגור כיסא מתקפל ועורו, וכן מיטת ברזל מתקפלת, שהכול נפתח יחד ולא כדרך עשיית אהל. מותר להעמיד ולסלק חופה ואת הדף שליד כותל בית הכנסת.**
+- **EN** — **One may open and close a folding chair with its leather seat or a folding iron bed, since the parts unfold together outside the usual manner of erecting a shelter. One may set up and remove a wedding canopy and the board beside the synagogue wall.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לפרוס מפה על שולחן או על סטנדר גם כשהקצוות יורדים עד הארץ, שהדף כבר שם ואין צריך לחלל שתחתיו.
+- **EN** — A cloth may cover a table or lectern even if its edges hang to the ground, since the surface is already present and the space underneath is unneeded.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסידור חבית על שתיים אוחז את העליונה ומניח את התחתונות תחתיה. לא יקדים את התחתונות כשהחלל נצרך, ומסתמא צריך אוויר שלא יתעפשו.**
+- **EN** — **When stacking a barrel on two others, hold the upper barrel and put the lower barrels underneath. Do not put the lower barrels down first if the space beneath is needed. It is ordinarily needed for airflow to prevent mold.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פתיחת וסגירת פי עשן בתנור בכלי המתכת מותרות מצד אהל, שאין סביבו דפנות והוא תוספת על כיסוי קיים. כשיש אש אסור משום מבעיר ומכבה.
+- **EN** — Opening and closing a stove's flue with its metal shutter is permissible under shelter law, since it has no surrounding walls and adds to an existing cover. When the fire is burning, doing so is forbidden because of kindling and extinguishing.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר הנעשה לצל או להגנה מגשם הוא אהל גם בלא מחיצות ותשמיש אחר בחלל שתחתיו. לפיכך לשיטת רבנו תם והרמב״ם כובע ששפתו בולטת טפח אסור משום אהל עראי, כמבואר בסימן ש״א.**
+- **EN** — **Something made to provide shade or shelter from rain counts as a shelter even without walls or some other use for the space beneath. Thus Rabbeinu Tam and Rambam forbid a hat with a brim projecting a tefach as a temporary shelter, as explained in Siman 301.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מטרייה העשויה להגן מן החמה והגשמים אסורה אף בחצר משום אהל.
+- **EN** — An umbrella made to protect against sun or rain is forbidden even within a courtyard because of shelter.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיפוע אהל נחשב גג אם רוחבו טפח בראשו או בתוך פחות משלושה טפחים ממנו. באין טפח בשניהם, לרי״ף ולרמב״ם אסור מדרבנן אם לא הוכן מבעוד יום. השו״ע נקט כן ולא כדעה המתירה אהל משופע כזה לכתחילה בלי הכנה.**
+- **EN** — **A sloping shelter counts as having a roof if it is a tefach wide at its peak or within less than three tefachim of the peak. If neither reaches a tefach, the Rif and Rambam forbid it rabbinically when it was not prepared before Shabbat. Shulchan Aruch follows this view over the one permitting such a sloping shelter without preparation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כילת חתנים המוכנה לכך ואין בה טפח כנזכר מותר לנטותה ולפורקה, ובלבד שלא תשתלשל טפח מן המיטה. גם ירידה זקופה של טפח בסוף השיפוע עושה את השיפוע גג ואת הירידה דופן ומחמירה.
+- **EN** — One may spread or remove a prepared bridal canopy lacking a tefach as above if it does not hang a tefach below the bed. A straight drop of a tefach at the end of a slope also makes the slope a roof and the drop a wall, so the allowance does not apply.
+
+### טעם הדין / Rationale
+
+- **HE** — בכילה המיועדת לצל המיטה שבאמצע נחשבת גג. סדין על מיטה רגילה או מפה על שולחן מונחים על כיסוי קיים שאינו נעשה לצל.
+- **EN** — With a shade canopy, the bed in its midst functions as a roof. Bedding on an ordinary bed and a cloth on a table rest on an existing surface not placed to provide shade.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משמרת לשמרים שמותחים פיה על כלי אסור לנטות ולמתוח בשבת אף כשהיתה תלויה עם שמרים מבעוד יום. אף שאין לה מחיצות גזרו על דרך חול וזלזול בשבת.**
+- **EN** — **A strainer whose mouth stretches over a vessel to filter lees may not be spread and tightened on Shabbat even if it was already hanging with lees before Shabbat. Although it lacks walls, the Sages prohibited this weekday manner of working out of regard for Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לתלותה לפירות ולדברים אחרים, או לסנן יין ומים צלולים במקום שהסינון עצמו מותר.
+- **EN** — One may hang it to hold fruit or other items, or to strain clear wine and water where the straining itself is permitted.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טלית כפולה על מוט וקצותיה לארץ לצל אסור לתלות בשבת אף בלי רוחב טפח בגג או בתוך שלושה טפחים. אם היתה תלויה ומוכנה מערב שבת ואין בה טפח כאמור, מותר לנטותה ולפורקה.**
+- **EN** — **A cloak doubled over a pole with its ends reaching the ground to make shade may not be hung on Shabbat even if it lacks a tefach of width at or near the top. If hung and prepared before Shabbat and lacking that width, it may be spread and taken down.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם יש גג טפח או רוחב טפח בתוך פחות משלושה מן הראש, תלייה בלבד מבעוד יום אינה מספיקה. כשכבר היה טפח פרוס למעלה, מוסיף עליו כדין אהל עראי. פרוכת קלה יותר כדלעיל.
+- **EN** — If it is a tefach wide at the top or within less than three tefachim from it, hanging it before Shabbat alone does not suffice. If a tefach was already spread on top, one may extend it. An ark curtain is more lenient, as above.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתליית פרוכת צריך להיזהר שלא תתקפל לרוחב טפח ותיעשה גג. גדולה לא יתלה אדם אחד מפני שבודאי תתקפל, אלא שניים אוחזים בקצותיה. יש נזהרים שלא לתלות פרוכת כלל בשבת.**
+- **EN** — **When hanging an ark curtain, avoid a fold a tefach wide that would form a roof. A large curtain will certainly fold if hung by one person. Two should hold its ends. Some take care to avoid hanging an ark curtain at all on Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — פרוכת שעוסק בפריסתה לכסות בפני ספר התורה שונה מבגד המתעטף בו שבלט מראשו טפח, שאינו עוסק בעשיית אהל.
+- **EN** — Hanging the ark curtain to screen the Torah scrolls differs from wrapping oneself in a garment that happens to project a tefach from the head, where one is not engaged in setting up a shelter.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כילה שיש לה גג ניכר ברוחב טפח אין מותחים אפילו בעשרה, מפני שאי אפשר שלא תעשה אהל עראי בעת המתיחה.**
+- **EN** — **A canopy with a recognizable roof a tefach wide may not be stretched even by ten people, since a temporary shelter will inevitably form during stretching.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שהכוונה למתיחתה כווילון ולא לנטייתה לצל, ומגודלה תתקפל על הארץ ותעשה אהל. לכן מסתבר לו לגרוס ׳על הארץ׳.
+- **EN** — The author suggests that the case concerns stretching it as a curtain, with its size making it fold above the ground and form a shelter, and proposes a corresponding correction to the wording.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחבית גדולה שיש בה משקה וחלל בגובה טפח, לא יפרוס בגד על פני כל הפה משום אהל, אלא ישאיר קצת מגולה. כשאין חלל טפח אין איסור אהל. כיסוי קדירה קטנה כדרך בישולה מותר מצד אהל.**
+- **EN** — **A cloth may not cover the entire mouth of a large barrel holding liquid with a tefach of empty space above it. Leave part of the opening exposed. With less than a tefach of space there is no shelter restriction. Covering a small pot in its usual cooking manner is permitted under shelter law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיסוי שנעשה להגן על היין חשוב אהל אף בלי דפנות נצרכות, וכשהשאיר מקצת מגולה חסרה הגנת הכיסוי. חשש סחיטה מבואר בסימן ש״ך.
+- **EN** — A cover placed to protect wine counts as a shelter even without required walls. Leaving some of the opening exposed defeats that protective function. The separate concern of squeezing is discussed in Siman 320.
