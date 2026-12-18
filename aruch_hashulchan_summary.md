@@ -36922,3 +36922,441 @@
 
 - **HE** — כיסוי שנעשה להגן על היין חשוב אהל אף בלי דפנות נצרכות, וכשהשאיר מקצת מגולה חסרה הגנת הכיסוי. חשש סחיטה מבואר בסימן ש״ך.
 - **EN** — A cover placed to protect wine counts as a shelter even without required walls. Leaving some of the opening exposed defeats that protective function. The separate concern of squeezing is discussed in Siman 320.
+
+# Orach Chaim — סימן 316
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צידה מאבות מלאכות. הצד מין שדרך העולם לצודו חייב במזיד סקילה וכרת ובשוגג חטאת. צדו במשכן חלזון לצביעת תכלת ותחשים לכיסויי המשכן, וכן נצרכו לצידת השליו.**
+- **EN** — **Trapping is a primary labor. Trapping a species generally hunted incurs stoning and karet when intentional and a sin offering when inadvertent. For the Tabernacle they caught chilazon for blue dye and tachash for coverings, and they also needed to catch quail.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי יש חולק בצידת חלזון, שלדעת המחבר מחשיבו כמין שאין דרכו להיצוד. בבבלי פשוט שחייב וכן הלכה.
+- **EN** — A view in the Jerusalem Talmud exempts trapping chilazon, apparently because it treats it as a species not usually caught. The Babylonian Talmud takes liability as evident, and that is the law.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המשלח כלב ומסייעו ברדיפה אחר חיה או בעמידה כנגדה עד שתיתפס חייב משום תולדת צידה, וכן בעופות. שילוח הכלב בלי סיוע אסור מדרבנן, ובזה מתפרשים דברי הרמ״א.**
+- **EN** — **According to Rambam, one who sends a dog and helps it by pursuing the animal or blocking its escape until it is caught incurs liability for derivative trapping. The same applies to birds. Sending the dog without helping is rabbinically forbidden, and Rema's ruling follows this distinction.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים ציד בכלבים אף בחול משום מושב לצים. ציד בעצמו מותר בחול לצורך מלאכתו, פרנסתו או אכילתו.
+- **EN** — Some forbid hunting with dogs even on weekdays as frivolous company. One may hunt on a weekday oneself if needed for work, livelihood or food.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצד מין הניצוד חייב כשמביאו למקום שאין בו צורך בצידה נוספת, כגון צבי לבית או חצר קטנים ונעל, עוף למגדל ונעל, ודג מן הים לספל מים. צפור בבית, דג בבריכה וצבי בטרקלין רחב פטור כשעדיין צריך לרדוף אחריהם. ארי חייב רק כשהכניסו לכיפה הכובלת אותו.**
+- **EN** — **Trapping a species usually hunted incurs liability when brought to a place where no further chase is needed, such as a deer locked in a small house or yard, a bird locked in a cabinet, or a fish transferred from the sea into a cup of water. A bird in a house, fish in a pool, or deer in a large hall is exempt where further pursuit is still needed. A lion incurs liability only when put in its confining cage.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מקום קטן הוא שיכול להשיג את החיה בריצה אחת, או שקירותיו קרובים עד שצל שניהם מגיע יחד לאמצע. מעבר לשיעור זה ההכנסה פטורה.
+- **EN** — A place counts as small if one can reach the animal in a single run, or its walls are close enough for their shadows to reach the center together. Confinement in a larger space does not incur Torah liability.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע צפור דרור הנשמטת מזוית לזוית ניצודה במגדל, ושאר ציפורים אף בבית. הרי״ף, הרמב״ם, הרא״ש והטור לא חילקו, ולדעת המחבר מסקנת הגמרא תולה בכל עוף אם המקום קטן דיו לצוד בריצה אחת.**
+- **EN** — **According to Shulchan Aruch, a free-roaming bird that slips from corner to corner is trapped in a cabinet, while other birds count as trapped in a house. Rif, Rambam, Rosh and Tur do not distinguish species. The author understands the Gemara's conclusion to make every bird depend on whether the enclosure is small enough to catch it in one run.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות הצד ממקום שעדיין מחוסר צידה חייב מן התורה, אף שאין החיה יכולה לצאת משם. המחבר מציע שהיא תולדת צידה ומדייק ברמב״ם שאפשר שאין זו צידה גמורה. אם הראשון עצמו גמר את הצידה, המחבר מסתפק שמא חייב מצד צירוף פעולותיו.**
+- **EN** — **According to Tosafot, catching from an enclosure requiring further pursuit incurs Torah liability even if the animal cannot escape from it. The author suggests that Tosafot may classify this as derivative trapping. He infers from Rambam that it may fall short of full trapping. If the same person completes the capture, he leaves open whether the combined acts incur liability.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צבי ישן או סומא נשמט כשממשמשים בו והצדו חייב. חיגר, חולה או זקן שאינו נשמט פטור כניצוד ועומד. הרמב״ם הוסיף קטן, והמחבר לא מצא מקורו.**
+- **EN** — **A sleeping or blind deer still slips away when handled, so catching it incurs liability. An animal that is lame, sick or old and does not slip away is exempt as already caught. Rambam adds a young animal, for which the author found no source.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כן בשאר חיות ועופות. לדעת המחבר חילוקים אלו אינם שייכים בדגים, השטים מקטנותם ואף בחוליים ונצרכים לצידה.
+- **EN** — The same applies to other animals and birds. The author considers these distinctions inapplicable to fish because they swim from birth and while sick, so they still need catching.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י הצד חולה מחמת חמימות חייב, ובחולה מחמת עייפות פטור. לרמב״ם פירוש אחר ולא חילק, והטור והשו״ע לא חילקו בחיוב ופטור, שמכל מקום אסור מדרבנן.**
+- **EN** — **According to Rashi, catching an animal sick from heat incurs liability, while catching one sick from exhaustion is exempt. Rambam interprets the passage differently and makes no such distinction. Tur and Shulchan Aruch omit the difference in liability because catching is rabbinically forbidden in either event.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מין שאינו ניצוד, כגון זבובים ויתושים, פטור אף בצדם לצורך, ואסור מדרבנן אף שלא לצורך, ביד או בכפיית כלי. בתיבה קטנה שיש בה זבובים יזהר שלא לסגרה, שהצידה ודאית. בתיבה גדולה שאין הזבוב נתפס בה לא החמירו במין זה.**
+- **EN** — **Trapping a species not usually caught, such as flies or mosquitoes, is exempt even if needed, and rabbinically forbidden even when unneeded, by hand or by covering with a vessel. Avoid closing a small box with flies in it because trapping is inevitable. The Sages did not extend the restriction to a large box where such flies remain hard to catch.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מקילים אף בקטנה כשהזבובים יברחו מיד בפתיחה. למעשה כשרואה זבובים יבריחם ככל האפשר, ואינו חייב לבדוק אם יש שם זבובים.
+- **EN** — Some are lenient even with a small box if the flies would escape immediately when opened. In practice, drive away any visible flies as far as possible. One need not check for flies.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פורסים מחצלת על כוורת מפני חמה או גשמים כשאינו מכוון לצוד, ויניח נקב מן הצד או יפרוס ברפיון באופן שאין הצידה ודאית. אם השאיר פתח גדול וניכר לדבורים לצאת ברווח, אין צידה כלל. כשסותם כל יציאה אסור אף באין כוונה.**
+- **EN** — **One may spread a mat over a hive against sun or rain if one does not intend to trap and leaves a side opening or lays it loosely so trapping is not inevitable. If a large opening visible to the bees lets them leave freely, there is no trapping at all. If every exit is blocked, it is forbidden even without intent.**
+
+### טעם הדין / Rationale
+
+- **HE** — פסיק רישא אסור גם בדרבנן. הדבורים שבכוורת רצויות לו, ובזבובים יש מקילים מפני שאין הצידה רצויה ואף עלולה לקלקל את שבכלי.
+- **EN** — An inevitable result is forbidden even under rabbinic law. The bees are wanted in the hive. Some are lenient with flies because catching them is unwelcome and may spoil the contents.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצד מתוך אפר, מרעה רחב מגודר, חייב כשמחוסר צידה. הצד לתוכו פטור מן התורה, שעדיין צריך לרדוף. לדעת המחבר אף לפי דקדוקו ברמב״ם בסעיף ה׳, באפר גדול מאוד הצידה מתוכו גמורה.**
+- **EN** — **Catching an animal inside a broad fenced pasture incurs liability if further pursuit is required. Driving it into the pasture is exempt from Torah liability because it still needs pursuit. The author holds that even on his reading of Rambam in paragraph 5, capture from a particularly large pasture is full trapping.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור לפרוס מצודה בשבת לעכברים וכיוצא בהם, ופטור כשבאו לאחר זמן. אם היו שם בשעת הפריסה ונלכדו מיד חייב חטאת, ולענין סקילה אין זה מזיד ודאי. המצודה מוקצה גמורה אף לצורך גופה ומקומה.
+- **EN** — Setting a trap on Shabbat for mice or similar creatures is forbidden, but is exempt when they come later. If the creature was present at setup and entered immediately, one incurs a sin offering. It is not the certain deliberate act required for stoning. The trap is fully muktzeh, even for use or for its space.
+
+### טעם הדין / Rationale
+
+- **HE** — התוספתא פוטרת את המשחרר חיה או עוף שנלכדו, ולדעת המחבר הדבר אסור מדרבנן ככל מקלקל.
+- **EN** — The Tosefta exempts one who releases an animal or bird caught in a trap. The author considers it rabbinically forbidden as a destructive act.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צבי שנכנס בעצמו לבית ונעל אחד בפניו חייב, שהנעילה גומרת את הצידה והיא מעשה הצידה. שניים שנעלו ויכלו כל אחד לבדו פטורים. לא יכלו אלא יחד, שניהם חייבים. יכול אחד בלבד, הוא חייב והאחר מסייע.**
+- **EN** — **If a deer enters a house on its own and someone closes the door in front of it, that person is liable. Closure completes the capture and is the trapping act. If two close it and either could do so alone, both are exempt. If only together could they close it, both are liable. If only one could, that one is liable and the other is a mere assistant.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היה הפתח כבר מגופף באופן שהצבי ניצוד, מותר לנעול במנעול ולהוסיף שמירה, שכבר נגמרה הצידה.
+- **EN** — If the door was already shut so the deer was caught, one may secure it with a lock. The improved security comes after the trapping was complete.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישב אחד ומילא את פתח הבית ובכך צד את הצבי, מותר לשני לשבת לצדו מלפניו או מאחוריו, ואף להישאר כשקם הראשון. הראשון חייב והשני אינו אלא שומר על הניצוד.**
+- **EN** — **If the first person sits and blocks the doorway, trapping the deer, a second may sit alongside, in front or behind, and remain when the first leaves. The first incurs liability, and the second merely guards an already trapped animal.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שהשני מותר לישב לפני הראשון או אחריו כשהפתח נשאר חסום. ישב מן הצד, והראשון קם והפתח היה פנוי עד שהשני מילאו, גם השני חייב על צידה חדשה.**
+- **EN** — **Some allow the second person to sit in front of or behind the first only while the entrance stays blocked. If he sat beside the first and the entrance was briefly clear after the first got up, the second also incurs liability by blocking it anew.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים אף אז, שהצבי כבר נצוד, ומדמים לסגירת דלת על תרנגולת שבבית לאחר שנפתחה.
+- **EN** — Some permit even this because the deer had already been caught, comparing it to closing a door that opened while a chicken was inside the house.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר בעלת שני פתחים, הנועל אחד פטור, והנועל את השני חייב. חזר הראשון ופתח ונעל אחר שנתאפשר לצבי לצאת, חייב על צידה שנייה. מכאן ראיה לדעה הראשונה.**
+- **EN** — **In a courtyard with two exits, one who closes the first is exempt and one who closes the second is liable. If the first reopens a door and closes it after the deer has had an opportunity to leave, he incurs liability for a new capture. This supports the restrictive view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהשני ממלא את מקום הראשון מיד בלי רגע פנוי, מותר גם לדעה זו. ואף שעקרונית לאחר פתיחה של זמן מועט יש צידה חדשה, בעופות הבית הרגילים שלנו אין חשש בסגירת הפתח, כדיני חיה ועוף שכבר ברשותו.
+- **EN** — If the second immediately fills the first person's place and the entrance is never open, even this view permits it. Although an opening that lasts briefly can make closure a new capture, closing the doorway on our usual domestic birds poses no such concern, under the rules for animals already in one's possession.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאחד יושב בפתח וצד את הצבי, הבא ותופסו בתוך הבית פטור, שכבר ניצוד. לדעת המחבר תפיסתו זו אסורה מדרבנן.**
+- **EN** — **When one person traps a deer by sitting in the doorway, another who catches it in the house is exempt because it is already confined. The author considers this direct capture rabbinically forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ישב בלי לדעת שהצבי בבית, צידתו קדמה למחשבה. כשנודע לו מותר לדעת המחבר להישאר עד הלילה, כדין צפור שנכנסה תחת כנפיו ומותר לשומרה שם.
+- **EN** — If he sat unaware of the deer inside, the capture preceded his intent. After finding out, the author permits remaining until nightfall, as when a bird slips beneath one's garment and may be kept there.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זה יכול וזה אינו יכול נמדד במעשה שעושה עכשיו, אף שהמסייע יכול בכוחו לעשותו בדרך אחרת. לפיכך הבריא המסייע בכוח שאינו מספיק לבדו פטור, והחולה שנעל באופן שהיה מספיק לבדו חייב.**
+- **EN** — **When only one of two participants can perform a labor, capacity is judged by what each is actually doing, even if the helper could do it differently. Thus a healthy person contributing insufficient force is exempt, and an ill person closing with sufficient force to do so alone is liable.**
+
+### טעם הדין / Rationale
+
+- **HE** — כן פירשו התוספות בנושא קורה באצבעו או באחיזה שאינה מספקת לבדה, וכן משמע מן הירושלמי בענין נעילה.
+- **EN** — Tosafot explain this through one who helps carry a beam with a finger or a grip insufficient on its own. The Jerusalem Talmud implies the same for closing a door.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים בירושלמי שמותר לנעול ביתו לשמירה אף כשיודע שהצבי ניצוד ממילא. הר״ן משיג משום פסיק רישא, ומפרש שלא ידע ואינו חייב לפתוח אחר שנודע לו.**
+- **EN** — **Some read the Jerusalem Talmud as permitting someone to lock a house for protection even when aware that a deer will thereby be trapped. Ran objects that the result is inevitable and understands the ruling to concern one unaware of the deer, who need not open the door after discovering it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שאם היה עסוק בנעילה וכבר בגמרה נכנס הצבי, אינו חייב לעכב את הנעילה, שאין לו עסק בצידתו.
+- **EN** — The author suggests that if the deer enters when one is already completing the act of locking the house, one need not interrupt the closure, since one is not engaged in trapping it.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצוד נחש, עקרב או רמש מזיק למנוע נשיכה אף כשאין הנזק ודאי. צידתו לרפואה חייבת כשאין סכנה, או כשיש סכנה ואין הרפואה בדוקה. בסכנה ורפואה בדוקה מותר.**
+- **EN** — **One may trap a snake, scorpion or harmful creature to prevent a bite even if the harm is uncertain. Trapping it for treatment incurs liability where the patient is not in danger, or where there is danger but the remedy is unproven. For danger and a proven remedy it is permitted.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת הפוסקים כרבי שמעון, צידה להגנה היא מלאכה שאינה צריכה לגופה, ולא גזרו בחשש היזק. צידה לשימוש רפואי צריכה לגופה. בדיני הריגה יש חילוק בין רודפים לשאינם רודפים, כמבואר בהמשך.
+- **EN** — According to authorities following Rabbi Shimon, defensive capture is labor done for an incidental purpose, so the Sages waived their restriction in the face of possible injury. Capture for medical use serves the labor's own purpose. Killing distinguishes between pursuing and non-pursuing creatures, as below.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מתיר לצוד רמשים נושכים אף שאינם ממיתים, כשהכוונה להינצל, כגון בכפיית כלי או בקשירה. כשמתכוון לצוד מין הניצוד, חייב אף שלא לצורך או לשם שחוק, וכל שכן לרפואה.**
+- **EN** — **Rambam permits restraining biting creatures even if they are not deadly when the intention is to avoid injury, such as by covering or tying them. Intentional trapping of a species normally caught incurs liability even for no need or for amusement, and certainly for medical use.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שהרמב״ם מחייב במלאכה שאינה צריכה לגופה, המחבר מפרש שפעולת הגנה שמטרתה הרחקת המזיק אינה בכלל צידה לרשותו, ולכן אין כאן פסיק רישא של מלאכה.
+- **EN** — Although Rambam imposes liability for labor done for an incidental purpose, the author understands defensive restraint to aim at keeping the creature away, outside the category of taking it into one's possession. It therefore does not count as an inevitable performance of this labor.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיה ורמש שנשיכתם ממיתה ודאי מותר להרוג בשבת משנראו אף כשאינם רודפים. שאר מזיקים מותר להרוג כשרודפים, ושלא ברדיפה אסור להורגם בכוונה.**
+- **EN** — **An animal or creeping creature whose bite is certainly lethal may be killed on Shabbat on sight even if it is not pursuing anyone. Other harmful creatures may be killed when pursuing someone. Without pursuit, intentionally killing them is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השו״ע מתיר לדרוס לפי תומו ואף בכוונה כשמראה עצמו כאינו מכוון, לשיטת הפוטר במלאכה שאינה צריכה לגופה. המחבר מפרש ברש״י וברמב״ם שדורס לפי הליכתו בלי כוונת הריגה ושאין ההריגה ודאית. אז יש היתר בחשש נזק אף לרבי יהודה.
+- **EN** — Shulchan Aruch permits walking over them in one's ordinary course, and even intending to while appearing unintentional, under the view exempting labor done for an incidental purpose. The author understands Rashi and Rambam to allow continuing one's normal walk without intent to kill, where death is not inevitable. Possible harm then warrants the allowance even according to Rabbi Yehudah.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מתיר להרוג משנראו מינים הממיתים ודאי במקומות שנמנו, כגון עקרב שבהרים, נחש שבארץ ישראל וכלב שוטה בכל מקום. שאר מזיקים היושבים או בורחים אסור להרוג, ואם דרסם לפי תומו בשעת הליכה והרגם מותר.**
+- **EN** — **Rambam permits killing on sight species known to be lethal in the listed places, such as the mountain scorpion, the snake of the Land of Israel, and a rabid dog anywhere. One may not kill other harmful creatures that sit still or flee. If one steps on them in the ordinary course of walking and kills them, the act is permitted.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשונו ׳והרגן׳ והכללת מזיקים בורחים מלמדות למחבר שמדובר בהריגה שאינה ודאית ואינה מכוונת, ודוחה את הפירוש שההיתר בהריגה מכוונת מפני שרוב נחשים ועקרבים ממיתים.
+- **EN** — The words “and killed them,” along with the inclusion of fleeing creatures, show the author that death is unintended and uncertain. He rejects the explanation that Rambam permits deliberate killing because most snakes and scorpions are lethal.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלב שוטה ודאי מותר להרוג. אם ספק אם הוא שוטה, המחבר מסתפק אם דינו כספק פיקוח נפש הדוחה שבת כשאין הסכנה נראית בעיקרה, ומורה בוודאי לומר לאינו יהודי להרגו.**
+- **EN** — **A certainly rabid dog may be killed. If its rabies is uncertain, the author leaves open whether the danger-to-life allowance applies when the very basis for danger is unclear. He rules that one should certainly ask a non-Jew to kill it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שממית שאינה מזיקה אסור להרוג מן התורה וחייב חטאת. חשש נפילתה באוכל אינו מוכיח סכנה, ואפשר לכסותו. חייבים להודיע זאת למי שנוהג להורגה.
+- **EN** — Killing a harmless gecko is forbidden by Torah law and incurs a sin offering. Possible contact with food does not establish danger, and the food can be covered. Those who kill it should be informed of the prohibition.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למשנה ולשו״ע צידת שמונת השרצים שבתורה סתמה לצורך עורם וחייבת. בשאר שקצים ורמשים ממין הניצוד, לצורך חייב ושלא לצורך או סתם פטור, שסתמם לסלק היזק. בכל המינים הדין תלוי בצורך.**
+- **EN** — **According to the Mishnah and Shulchan Aruch, trapping the eight creeping creatures listed in the Torah is presumed to be for their hides and incurs liability. With other creatures of a species normally caught, purposeful trapping incurs liability. Unneeded or unspecified trapping is exempt, since its presumed aim is averting harm. The purpose governs in either group.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם בכל מין הניצוד חייב כשהתכוון לצוד אף שלא לצורך, שמלאכה שאינה צריכה לגופה חייבת. הגנה מנשיכה אינה צידה לדעתו, כאמור בסעיף י״ט.
+- **EN** — According to Rambam, intentionally trapping any species normally caught incurs liability even without a need, since labor done for an incidental purpose is liable. Defending against a bite is outside trapping in his view, as explained in paragraph 19.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החובל חייב כשמתכוון ליהנות מן הדם או הבשר, כגון לרפואה או למאכל בהמה, ויצא דם או נצרר תחת עור חשוב. פציעה להזיק או לצער בלבד פטורה כמקלקל.**
+- **EN** — **Wounding incurs liability when intended to make use of the blood or flesh, such as for treatment or animal food, and blood comes out or collects beneath a substantial skin. Wounding only to injure or cause pain is exempt as destructive.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשמונת השרצים עור לענין שבת אף כשדינו כבשר בטומאה, ונצרר תחתיו דם חייב. בשאר שקצים ורמשים שעורם דק ורך צרירת דם אינה מוכיחה חבורה, ופטור עד שיצא דם לחוץ.
+- **EN** — The eight creeping creatures have skin for Shabbat law even where it counts as flesh in impurity law, so blood collected underneath incurs liability. In the other creatures the skin is so thin and soft that collected blood does not establish a wound, and there is no liability until blood comes out.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם חובל חייב משום מפרק, תולדת דש, כשמוציא דם כגרוגרת או שנצרר במקום כשיעור זה. לבהמה, חיה, עוף ואדם דין גידולי קרקע, ובדגים ובריות המים אין חיוב חובל לשיטתו.**
+- **EN** — **Rambam classifies wounding as extracting, a derivative of threshing. Liability requires extracting a dried fig's volume of blood or blood collecting in an area of that measure. Land animals, birds and people count as products of the land. On his view there is no liability for wounding fish or other aquatic creatures.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י פירש משום צובע או משום נטילת נשמה שהיא תולדת שוחט. לתוספות ושאר הראשונים החיוב משום נטילת נשמה, ואף במעט דם.
+- **EN** — Rashi offers either coloring or taking life, which is derivative slaughtering. Tosafot and the other early authorities adopt taking life, for which even a little blood incurs liability.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם החובל באדם לשכך חמתו חייב, אף שאינו צריך לדם, שהנחת רוח נחשבת תיקון ומלאכה שאינה צריכה לגופה חייבת. כן בקורע בחמתו ובמבעיר גדיש או בית חברו לנקמה. לרוב הפוסקים הפוטרים באינה צריכה לגופה פטור.**
+- **EN** — **Rambam imposes liability for wounding a person to appease anger even when the blood is unneeded. The emotional satisfaction counts as a constructive effect and labor performed for an incidental purpose incurs liability. He applies this to tearing in anger and burning another's stack or house in revenge. Most authorities exempt labor performed for an incidental purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לראב״ד ולכמה ראשונים אף לרבי יהודה אינו תיקון. לרמב״ם גנות הפעולה, האסורה אף בחול, אינה מפקיעה את החיוב בשבת.
+- **EN** — Raavad and several early authorities hold that even Rabbi Yehudah would not call it constructive. For Rambam the reprehensible act is forbidden even on a weekday, and that does not remove the Shabbat liability.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבי יהודה פוטר במקלקל בחבורה ובהבערה, ורבי שמעון מחייב, בהיפוך שיטותיהם במלאכה שאינה צריכה לגופה. מילה בשבת והאיסור לשרוף בת כהן בשבת מלמדים לשיטת רבי שמעון שחבלה והבערה חייבות אף בקלקול.**
+- **EN** — **Rabbi Yehudah exempts destructive wounding and burning while Rabbi Shimon imposes liability, reversing their views on labor performed for an incidental purpose. The Torah's allowance for circumcision and prohibition on executing a bat kohen by burning on Shabbat show Rabbi Shimon that even destructive wounding and burning incur liability.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרבי יהודה מעשה מצוה נחשב תיקון אף שאין צריך לתכלית המלאכה. כן בחובל לצורך דם לכלבו ובמבעיר לצורך אפרו, שלשיטתו חייב באינה צריכה לגופה.
+- **EN** — For Rabbi Yehudah, fulfilling a mitzvah is constructive even without needing the defining purpose of the labor. So too is wounding for blood to feed one's dog or burning to obtain ash, since labor for an incidental purpose incurs liability on his view.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם פוסק בחובל לצורך הדם ובמבעיר לצורך האפר שחייב, וכשאינו צריך להם פטור כמקלקל, כדעת רבי יהודה. לשאר הפוסקים לכאורה היה ראוי לחייב בכל חבורה והבערה אף בקלקול, ולא נמצא פסק מפורש כן.**
+- **EN** — **Following Rabbi Yehudah, Rambam imposes liability when blood or ash is needed and exempts destructive acts when it is not. The other view would apparently impose liability even for destructive wounding or burning, but the author finds no explicit ruling to that effect.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור והשו״ע לא פירשו דרגת החיוב, שמקלקל אסור על כל פנים מדרבנן. השאלה לדעת הפוטרים באינה צריכה לגופה מתבארת להלן.
+- **EN** — Tur and Shulchan Aruch do not specify the level of liability because destructive labor is at least rabbinically forbidden. The next paragraph addresses the view exempting labor performed for an incidental purpose.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י רבי שמעון מחייב בחבלה ובהבערה אף כשאינו צריך לדבר. לתוספות רבי אבהו מפרשו כך, ורבי יוחנן מצריך צד תיקון, כגון מעשה מצוה שנעשה בגוף המלאכה. אף במקלקל מצריכים התוספות מלאכה הצריכה לגופה.**
+- **EN** — **For Rashi, Rabbi Shimon imposes liability for wounding and burning even when nothing is needed. Tosafot attribute this to Rabbi Abahu, while Rabbi Yochanan requires some constructive element, such as a mitzvah performed through the labor itself. Tosafot require labor serving its defining purpose even in a destructive case.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשיטת התוספות חובל לדם לכלבו ומבעיר לאפרו בדרך כלל פטורים כאינה צריכה לגופה, כחופר לצורך העפר. באיסורי הנאה שאין ראויים לדבר אחר, כשסבור שיכול להשתמש בדם או באפר וצריך להם, חייב.
+- **EN** — For Tosafot, wounding for blood for a dog and burning for ash are ordinarily exempt as incidental purposes, like digging to obtain earth. With items forbidden for benefit and unfit for any other use, mistakenly believing the blood or ash may be used, and needing it, incurs liability.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צידת מין שאין דרכו להיצוד, כגון פרעוש, יתוש וצרעה, אסורה מדרבנן. פרעוש העוקץ על הבשר מותר ליטול ולהשליך משום צער, ואסור להורגו, והורגו חייב. אף למוללו אסור שמא יהרגנו.**
+- **EN** — **Trapping species not normally caught, such as fleas, mosquitoes and wasps, is rabbinically forbidden. One may remove and discard a flea biting the skin because of pain. Killing it incurs liability, and squeezing it is forbidden lest it die.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — על בגדו מבחוץ ואינה נושכת אסור ליטול. יש מתירים מבפנים בחלוק, במכנסיים או בגרביים כשקופצת שם, וכן המנהג, ויש מחמירים אף על הבשר כשאינה עוקצת. כינה שבראש ובבלאי בגדים מותרת בהריגה מעיקר הדין, שלשיטתם באה מן הזיעה.
+- **EN** — One may not take a non-biting flea off the outside of clothing. Some permit removing one jumping inside a shirt, trousers or stockings, and this is customary. Some are strict even when it is on the skin but not biting. The basic rule for lice in hair and worn clothing permits killing them, on the authorities' understanding that they arise from sweat.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפלה בגדיו מכינים מוללן וזורקן ואינו הורגן, שפרעושים מצויים שם וגזרו שמא יהרגם. המפלה ראשו מותר להרוג את הכינים, שאין פרעושים מצויים בראש.**
+- **EN** — **One who delouses clothing may squeeze and discard the lice but not kill them, for fear of killing fleas also found there. One who delouses the head may kill lice because fleas are uncommon there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם מחלק בין פרים ורבים או המתהווים מן העפר כפרעושים, שההורגם חייב, למתולדים מן הגללים או מקלקול בשר, פרי וקטניות, שההורגם פטור אבל אסור. כינים שמן הזיעה מותרות לשיטתו.
+- **EN** — Rambam distinguishes creatures that reproduce or that were understood to form from earth, such as fleas, whose killing incurs liability, from those understood to arise from waste or decaying meat, fruit or legumes, whose killing is forbidden but exempt. He permits killing lice, understood to arise from sweat.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברצפת עפר אסור לשפשף רוק שמא ישווה גומות משום בונה. משום מיאוס מותר לדורסו כדרכו בלי כוונת מירוח. לרמב״ם צריך שלא יהיה פסיק רישא, ולשאר הפוסקים מותר אף כשודאי משום מלאכה שאינה צריכה לגופה.**
+- **EN** — **On an earthen floor one may not rub away spit, for fear of leveling hollows, which constitutes building. Because it is repulsive one may tread on it in the ordinary course without intending to spread it. Rambam requires that leveling not be inevitable. Other authorities allow it even if inevitable, as labor performed for an incidental purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שבזמננו ברוק יניח רק רגלו בלי שפשוף, ובליחה מן הפה והחוטם מותר בשפשוף מפני מיאוסה. ברצפה מרוצפת מותר בכל ענין, שאין גומות, ובליעה בקרקע אינה מירוח.
+- **EN** — Some say that in current practice one should only rest a foot on spit without rubbing, but may rub away phlegm from the mouth or nose because it is repulsive. On a paved floor either is allowed because there are no hollows to level and making it disappear into the floor does not count as spreading a substance smooth.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיה ועוף שברשותו כגון אווזים, תרנגולים ויוני עלייה, לרמב״ם ולמחבר הצדם פטור אבל אסור. השו״ע מתיר, והמחבר משיג שהפטור המותר בגמרא נאמר בשומר על צבי שכבר ניצוד בפתח.**
+- **EN** — **Catching animals and birds in one's possession, such as geese, chickens and loft pigeons, is exempt but forbidden according to Rambam and the author. Shulchan Aruch permits it. The author objects that the Gemara's exceptional permission concerns guarding a deer already caught by another at the doorway.**
+
+### טעם הדין / Rationale
+
+- **HE** — התוספתא פוטרת באווזים ותרנגולים ודומיהם כמו במקום שיש בו צידה שאינה גמורה, ולדעת המחבר כשם ששם אסור כך גם כאן.
+- **EN** — The Tosefta exempts geese, chickens and similar creatures on the model of confinement short of full capture. The author sees this as evidence for a rabbinic prohibition in both cases.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בירושלמי, בעלי חיים שעברו לחצר אחרת וצדם להביאם לרשותו חייב, אף אם לא מרדו ויבואו בשריקה. שור שמרד חייב אף ברשותו כשאינו מניח לתופסו, וכן תרנגולת מורדת הפורחת מפינה לפינה.**
+- **EN** — **On the author's reading of the Jerusalem Talmud, chasing and capturing animals in another courtyard to return them incurs liability even if they are not rebellious and would come when called. Catching a rebellious ox incurs liability even on one's property if it will not let itself be caught. The same applies to a rebellious hen that flies from corner to corner.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע חיה ועוף שברשותו מותר לצוד אם אינם מורדים. במורדים אסור אף בחצר גדולה שאילו לא גדלו אצל בני אדם היו צריכים מצודה. לרמ״א בשאינם מורדים אסור ופטור, ובמורדים אפילו פרה וסוס חייב, וכן פוסק המחבר.**
+- **EN** — **Shulchan Aruch permits catching animals and birds in one's possession if they are not rebellious. Rebellious animals may not be caught even in a yard so large that an untamed animal would require a trap. Rema forbids but exempts where they are not rebellious and imposes liability even for a cow or horse that rebels. The author follows Rema.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר תפיסה ברשות אחרת חייבת גם כשלא מרדו, ולמעשה אין לעסוק בתפיסת בהמה, חיה או עוף בשבת.
+- **EN** — In the author's view capture on another's property incurs liability even without rebellion. In practice one should not engage in catching animals or birds on Shabbat.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמות ועופות ביתיים המורגלים להיכנס מעצמם לכלובם או באים בשריקה בלי סירוב, אין בהם צידה בדרך זו. בזה נאמר שמדדים חיה ועוף בחצר, והאיסור בתרנגולת שם משום מוקצה.**
+- **EN** — **When tame domestic animals and birds enter their own enclosures or come at a call without resisting, this is outside trapping. The Mishnah's allowance to guide animals and birds in a courtyard concerns such cases. Its restriction for a hen is because of muktzeh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחלוקות בצידת שברשותו נאמרו כשעדיין אינם מורגלים וצריכים תחבולה או חסימת דרך כדי להכניסם.
+- **EN** — The disputes over catching animals in one's possession concern those not yet accustomed to enter and requiring an effort such as blocking their path.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרות וסוסים נחשבים מורגלים בדרך כלל, ותרנגולים הבאים מיד לקול או לשריקה מותר להכניס כך. אם הם בחוץ ופורחים ונשמטים עד שצריך לחסום דרכם, אסור לישראל להכניסם כך ומותר על ידי אינו יהודי. במורדים ביותר קרוב לאיסור תורה.**
+- **EN** — **Cows and horses are ordinarily tame. Chickens that come immediately to a call or whistle may be brought in that way. If outside birds fly off and evade handling so their path must be blocked, a Jew may not bring them in that way. A non-Jew may do so. With strongly rebellious birds there is a real risk of a Torah prohibition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אווזים ותרנגולי הודו נראים נוחים, אך אם אינם באים בשריקה טוב להכניס על ידי אינו יהודי. ביונים המחבר מצדד לאסור בכל אופן משום צידה.
+- **EN** — Geese and turkeys appear tractable, but if they will not come when called, it is preferable to bring them in through a non-Jew. The author inclines to forbid catching pigeons in any event.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לעמוד בפני חתול, אף ביתי, ולחסום דרכו עד שייכנס. אם בא בשריקה מפני הרגלו בבית, נראה שמותר. תפיסתו ביד אסורה גם משום מוקצה.**
+- **EN** — **One may not stand in the way of even a domestic cat and block it until it enters the house. If it comes when called because it is accustomed to the house, the author inclines to permit it. Handling it directly is also forbidden as muktzeh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דבורים שיצאו מכוורת אסור להחזירן משום צידה.
+- **EN** — Returning escaped bees to a hive is forbidden as trapping.
