@@ -39233,3 +39233,505 @@
 
 - **HE** — בהשקה רוצים בחיבור המים ולכן אין מהדקים. לדעת המחבר ההיתר למנוע הצפה במקום יבש, שלא כדעת בית יוסף שגם שם אינו חושש להדק.
 - **EN** — For connecting the pools, one wants the water to pass and so leaves the plug loose. The author understands the flood-prevention allowance as blocking a dry spot. Beit Yosef explains that one does not insist on a tight seal there either.
+
+# Orach Chaim — סימן 321
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוחן אב מלאכה, שהיו טוחנים סממנים במשכן. טחינת אוכל כגרוגרת חייבת, וכן שוחק תבלין במכתשת. חיתוך ירק תלוש דק, ניסור עצים ליהנות מן הנסורת ושיוף מתכת הם תולדות.**
+- **EN** — **Grinding is a primary labor, modeled on grinding dyes in the Tabernacle. Grinding food to the measure of a dried fig, or grinding spices in a mortar to that measure, incurs liability. Finely chopping detached vegetables, sawing wood for sawdust and filing metal are derivatives.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במתכת חייב בכל שהוא. בעצים שיעור כדי לבשל כגרוגרת מביצה, בנסורת או בחתיכות. כשאין צורך בניסור כלל הוא מקלקל. חיתוך עצים תוך הקפדה על המידה משום מחתך, ובחיתוך דק בלא הקפדה משום טוחן.
+- **EN** — Metal incurs liability for any amount. Wood requires enough sawdust or chips to cook a dried fig's volume of egg. Unneeded sawing is destructive. Cutting wood to a prescribed size falls under measured cutting. Cutting finely without regard to a prescribed size falls under grinding.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולרמב״ם חיתוך ירק דק שייך בטוחן. לתוספות הדין נאמר בסילקא בלבד. הרא״ש כרבנו חננאל מפרש שמדובר בפירוק נימי דקל לאבקה, ולא בחיתוך אוכל. הטור אוסר ירק דק דק מפני שדומה לטוחן.**
+- **EN** — **Rashi and Rambam treat finely chopping vegetables as grinding. Tosafot limit the rule to silka. The Rosh follows Rabbeinu Chananel in reading the case as breaking up palm fibers into powder rather than chopping food. The Tur forbids cutting vegetables very finely because it resembles grinding.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שהטור לא ראה חיוב חטאת כשיטת אביו, אבל חשש לאיסור כדעת רש״י והרמב״ם.
+- **EN** — The author suggests that the Tur followed his father in finding no liability for a sin offering but took account of Rashi and Rambam in forbidding it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א ולר״ן חיתוך דק אסור כשמכין לאחר זמן. לאכילה מיד מותר כבורר בשעת אכילה, ואף להכין סמוך לסעודה בשביל כל המשתתפים.**
+- **EN** — **Rashba and Ran forbid fine chopping for later use. It is permitted for immediate eating, as taking food while eating is permitted, and one person may prepare it shortly before a meal for all present.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מחייב בחיתוך ירק דק לבשלו. הבית יוסף מפרש שכוונת בישול תנאי לחיוב, ומסתפק באיסור דרבנן כשאוכלו חי. המחבר מציע ש״כדי לבשלו״ הוא שיעור הדקות הרגיל בבישול.
+- **EN** — Rambam imposes liability for finely chopping vegetables to cook them. Beit Yosef takes intent to cook as a condition of liability and questions whether there is a rabbinic prohibition for eating them raw. The author proposes that the words describe the fineness customary when chopping for cooking.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חתיכות גדולות אינן בכלל זה. בירושלמי חייבו בשחיקת מלח, פלפל ושום ובחבטת פשתן, וברמב״ם בעצים ובמתכת, אף שאין עניינם תלוי בבישול.
+- **EN** — Large pieces are outside this rule. The Jerusalem Talmud imposes liability for grinding salt, pepper and garlic and breaking up flax, and Rambam includes wood and metal, without a requirement that the material be cooked.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על לשון הרמב״ם שאין טחינה בפירות ולכן חותכים דלועים. פלפלין הם פרי והירושלמי מחייב בטחינתם, ודלועים עצמם בכלל ירק בכלאים.
+- **EN** — The author questions Rambam's explanation that gourds may be cut because grinding does not apply to fruit. Pepper is a fruit and the Jerusalem Talmud imposes liability for grinding it. Gourds themselves count as vegetables for the laws of mixed planting.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר טחינה בחיתוך שייכת בדבר שדרכו לחתוך דק, מכל מין. פירות, דלועים, מלפפונים וצנון אין דרכם בכך. סלק, כרוב, בצל ושום דרכם בחיתוך דק.**
+- **EN** — **In the author's view, cutting counts as grinding for whatever is normally chopped fine. Fruit, gourds, cucumbers and radishes are not ordinarily chopped that way. Beets, cabbage, onions and garlic are.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — השו״ע מחייב בחיתוך ירק דק בלי לפרש תנאי. המחבר משווה את הדעות: לרש״י ולרמב״ם יש טחינה בירק, לבית יוסף ברמב״ם רק לבישול, לתוספות רק בסילקא, ולרא״ש אין טחינה בירק. הרשב״א והר״ן מתירים לאכילה מיד.
+- **EN** — Shulchan Aruch imposes liability for finely chopping vegetables without stating conditions. The author compares the views. Rashi and Rambam include vegetables, Beit Yosef reads Rambam as limited to cooking, Tosafot limit it to silka, and the Rosh excludes vegetables. Rashba and Ran permit preparation for immediate eating.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף מרש״י אין הכרע מעבר לפירוש שפרים הוא חיתוך דק, ואפשר שמודה לתוספות. המחבר משאיר את סתימת השו״ע בצ״ע.
+- **EN** — Rashi may agree with Tosafot, since he expressly defines the operation as fine cutting without settling its scope. The author leaves the unqualified wording of Shulchan Aruch open.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין חותכים גרוגרות וחרובים דק לזקנים על מנת להניח. לחם מותר לפרר לתרנגולים, שאין טוחן אחר טוחן. לאכילה מיד מותר לחתוך דק, כדעת הרשב״א והר״ן.**
+- **EN** — **Rema forbids finely cutting dried figs or carobs for elderly people to set aside. Bread may be crumbled for chickens because further grinding does not apply to what was already ground. Fine cutting for immediate eating is permitted, following Rashba and Ran.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכן מותר לחתוך בצל דק לשומן או לחמין לסעודה הקרובה, אף כשמקדים שעה לצורך ההכנה. חיתוך זה מותר בסכין, שדרך אכילה בכך.
+- **EN** — Thus one may finely cut onions to mix into fat or cholent for the upcoming meal, even an hour ahead for preparation. Cutting in this manner is permitted with a knife because it is ordinary food preparation.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר לחתוך בצל לסעודה בסכין קציצה מעוגלת ככל סכין. הריב״ש חשש בגירור גבינה במגררת העושה פירורים דקים כקמח, שזו דרך טחינה.**
+- **EN** — **The author permits chopping onions for the meal with a curved chopping knife, like any knife. Rivash treats grating cheese into flour-like particles with a grater as a possible grinding prohibition, since that is the usual manner of grinding.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש חוששים בחיתוך שעתיים או שלוש קודם הסעודה. המחבר מקל כשמכין לאותה סעודה, וטוב סמוך לה. לרבים יכול להקדים כפי צורכם.
+- **EN** — Some are strict when chopping two or three hours before the meal. The author permits preparation for the same meal, preferably close to it. For many diners one may start as early as preparation requires.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתוספתא אין מרסקים גרוגרות וחרובים כדרכם, ומותר בשינוי ביד הסכין או בעץ הפרור. חיתוך וריסוק שווים לענין זה.**
+- **EN** — **The Tosefta forbids crushing dried figs or carobs in the usual manner, and permits using a knife handle or stirring stick as a change. Fine cutting and crushing follow the same rule.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מתירים למי שיכול לאכול בלא חיתוך. המחבר מקשה שיכולת האדם לא משנה כשלעצמה את שם הטחינה, ומבאר את החילוק להלן.
+- **EN** — Some permit it for someone who can eat without cutting. The author questions whether the person's ability itself changes the act of grinding and explains the distinction below.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין טחינה בפירות שאין דרכם לחתכם דק, אבל לזקנים שצריך לחתוך גרוגרות וחרובים דק נחשבת החתיכה דרך טחינה. סמוך לאכילה מותר להם כבירק. למי שאוכלם כמות שהם אין דרכו בטחינה זו.**
+- **EN** — **Grinding does not apply to cutting fruit that is not ordinarily chopped fine. Where dried figs or carobs must be cut fine for the elderly, this counts as grinding in the usual manner for them. It is allowed just before eating, as with vegetables. It is not a usual form of grinding for those who can eat the fruit as it is.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שאלמלא דברי הרמ״א היה אפשר לפרש את האיסור משום ממחק באוכל שאי אפשר לאכלו בלא החלקה.
+- **EN** — The author suggests that aside from Rema's reading, the prohibition might have been explained as smoothing food that cannot be eaten without smoothing.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פלפלין ושאר תבלין מותר לדוך אף הרבה לצורך הסעודה בקת הסכין בתוך קערה. יש מסתפקים בשינוי אחד, והמחבר מצריך שניים, במקום ריחיים ובמקום מדוכה, כשיטת רש״י.**
+- **EN** — **Pepper and other spices may be crushed even in quantity for the meal with a knife handle in a bowl. Some require only one change. The author follows Rashi in requiring both, replacing both the mill and the mortar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא ידוך בתוך חפץ שהריח ייקלט בו, משום הולדת ריח. אף שלרוב הפוסקים נולד קל בשבת מביו״ט, לדעת המחבר ראוי לאסור לכתחילה.
+- **EN** — Do not crush spices inside an object that takes on their scent, because this creates a scent in the object. Although most authorities are more lenient with newly formed items on Shabbat than on festivals, the author forbids doing so initially.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלח גס אין כותשים במדוך אף של עץ. מרסקים בשינוי ביד הסכין או בעץ הפרור. מלח שהיה דק ונתבשל לפתיתים מותר לחתוך בסכין, שאין טחינה אחר טחינה, אבל מכתשת אסורה משום עובדא דחול.**
+- **EN** — **Coarse salt may not be crushed in a mortar even if it is wooden. It may be crushed unusually with a knife handle or stirring stick. Salt that was already fine and cooked into lumps may be cut with a knife because a previously ground substance is not subject to further grinding. A mortar remains forbidden as a weekday implement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפרי מגדים מחיל זאת גם על סוכר, ועיין סימן ש״ך.
+- **EN** — Pri Megadim extends this to sugar. See Siman 320.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשר מבושל או צלי מותר לחתוך דק בסכין, אף לאחר זמן ואף למי שאינו יכול ללעסו, שאין דין טוחן בבשר שאינו גידולי קרקע לענין זה.**
+- **EN** — **Cooked or roasted meat may be chopped fine with a knife even for later or for someone unable to chew it as it is, since grinding does not apply to meat, which is not produce of the land for this purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשר חי לעופות אסרו לחתוך דק כשהעופות אינם יכולים לאכלו בלא כן, משום הכנת אוכל לבהמה. המחבר מתקשה בזה לאור סימן שכ״ד, והט״ז מתיר.
+- **EN** — Some forbid finely chopping raw meat for poultry unable to eat it otherwise, as preparing animal food. The author questions this in light of Siman 324, and Taz permits it.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לגרר גבינה במגררת אף קטנה, מפני שהיא כלי המיוחד לטחינה. מותר לחתוך בסכין לחתיכות קטנות אף גבינה קשה, וכן בקרדום או מגירה המשמשים לחיתוך.**
+- **EN** — **Cheese may not be grated even on a small grater because it is a dedicated grinding utensil. One may cut even hard cheese into small pieces with a knife, hatchet, or saw used for cutting.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפרר עץ רקוב לאבקה, רגבי עפר, טיט, זבל יבש, גחלים או קליפות אוכלין חייב משום טוחן. אסור לגרור טיט הדבוק בבגד, כפרטי סימן ש״ב.**
+- **EN** — **Crumbling rotten wood into powder, or crumbling clods, clay, dried manure, coals or food shells incurs liability for grinding. Scraping mud adhering to clothing is forbidden under the rules in Siman 302.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לישה בבצק היא אב מלאכה, מן הסממנים במשכן. גיבול עפר ושאר חומרים לתערובת אחת הוא תולדה, וכן עריכת הבצק וטחיית משקה עליו. בירושלמי גיבול סובין, רטייה, סממנים, שום שחוק וסיקרא בכלל לש.**
+- **EN** — **Kneading dough is a primary labor, modeled on preparing dyes in the Tabernacle. Binding earth and other materials into one mass is a derivative, as are shaping dough and spreading liquid over it afterward. The Jerusalem Talmud includes mixing bran, dressing compounds, dyes, crushed garlic, and red pigment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השיעור בעיסה למאכל אדם כגרוגרת, ובעפר כדי לעשות פי כור צורפים, וכן בשאר חומרים כשיעור הוצאתם.
+- **EN** — The measure for dough for people is a dried fig and for earth enough to make a goldsmith's furnace opening. Other materials follow their carrying measures.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין גיבול באפר, בחול גס או במורסן. נתינת שומשמין או פשתן במים חייבת, שהם נדבקים זה בזה. הראב״ד, התוספות, ספר התרומה והסמ״ג מחייבים באפר כבר בנתינת מים.**
+- **EN** — **For Rambam, ash, coarse sand and coarse bran are not kneadable. Putting sesame or flax seeds in water incurs liability because they adhere to one another. Raavad, Tosafot, Sefer HaTerumah and Semag impose liability for ash as soon as water is added.**
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר לחלק בין סובין שהירושלמי מחייב בגיבולם למורסן שהוא גס יותר. דיני מורסן מבוארים בסימן שכ״ד.
+- **EN** — The fine bran included by the Jerusalem Talmud can be distinguished from coarse bran. The latter is discussed further in Siman 324.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם קמח קלי מתבואה גמורה מערבים מעט מעט, שמא יגבל קמח רגיל. שתיתא, תבואה שלא הביאה שליש שנקלתה ונטחנה גס כחול, מותר לגבל בכמות גדולה בבלילה רכה, בשינוי שיקדים את השתיתא לחומץ. בעבה אסור מפני שנראה כלש.**
+- **EN** — **Rambam allows mixing toasted flour from mature grain a little at a time, lest one knead ordinary flour. Shetita, grain harvested before one-third maturity, toasted and coarsely ground like sand, may be mixed in a large quantity if thin and with the change of adding the flour before the vinegar. A thick mixture is forbidden as resembling kneading.**
+
+### טעם הדין / Rationale
+
+- **HE** — הקלי נתייבש בקלייה ואינו בר גיבול ממש, אך נראה כקמח רגיל. השתיתא מתבואה שלא הבשילה ניכרת כשונה ממנו.
+- **EN** — Roasting dries the mature flour so it does not form a true dough, but it looks like ordinary flour. Shetita from immature grain is visibly different.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור שתיתא עבה מגבל מעט מעט, ורכה מותרת הרבה בשינוי סדר נתינת הקמח והחומץ. השו״ע העתיק את הרמב״ם והרמ״א מצריך שינוי אף ברכה, ובעבה שינוי אינו מתיר הרבה.**
+- **EN** — **The Tur permits mixing thick shetita in small amounts. Thin shetita may be mixed in quantity if the order of the flour and vinegar is reversed. Shulchan Aruch follows Rambam, and Rema requires a change even for a thin mixture. A change does not permit a large amount of thick mixture.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצה כתושה דינה כשתיתא לדעת המחבר, ומערבה בכמות מועטת ובשינוי, קמח ואחר כך משקה, ובבלילה רכה. הט״ז אוסר אף בשינוי. המחבר מסתפק שמא מצה קלה יותר משום שכבר נלושה.
+- **EN** — The author treats ground matzah like shetita. Mix a small amount with a change, flour first and then liquid, and keep it thin. Taz forbids even with a change. The author leaves open whether matzah could be more lenient because it was already kneaded.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבי נתינת מים לקמח חייבת מיד משום לש, ולרבי יוסי ברבי יהודה רק כשמגבל. הרי״ף, הרמב״ם והרא״ש פוסקים כרבי יוסי וכן נראה בראב״ד. ספר התרומה פוסק כרבי, וכן נראה בסמ״ג וסמ״ק.**
+- **EN** — **Rabbi Yehudah HaNasi imposes liability as soon as water is added to flour, while Rabbi Yosei son of Rabbi Yehudah requires actual mixing. Rif, Rambam and Rosh follow Rabbi Yosei, apparently also Raavad. Sefer HaTerumah follows Rabbi Yehudah HaNasi, as do apparently Semag and Semak.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשום כתוש יש להיזהר שלא לתת מעט משקה ולעשותו גוש. ישתמש בשום שכתשו מבעוד יום או יחתוך בסכין ויתננו במאכל.
+- **EN** — Avoid adding a little liquid to crushed garlic and binding it into a mass. Use garlic crushed before Shabbat or cut it with a knife and add it to food.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חרדל שנילוש מבעוד יום מותר לערב בדבש בנחת, ביד או בכלי, בלי טריפה בכוח. שחלים שנידוכו מבעוד יום מערב ביין וחומץ, ושום שנידוך מבעוד יום בפול וגריסין. יש אומרים לערב ביד ולא בכף.**
+- **EN** — **Mustard kneaded before Shabbat may be mixed gently with honey by hand or with a utensil, without beating. Previously crushed cress may be mixed with wine and vinegar, and previously crushed garlic with beans and grits. Some require mixing by hand rather than with a spoon.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחייבים שיתן את המשקה לפני שבת. המנהג להתיר בשינוי, אוכל תחילה ומשקה אחר כך וערבוב באצבע. אם כן דרכו בחול, יקדים את המשקה בשבת.
+- **EN** — Some require adding liquid before Shabbat. The custom permits it with a changed order, food first and liquid second, stirring with a finger. If that is the weekday order, put the liquid first on Shabbat.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבי יוסי מותר לתת משקה בשבת לחרדל שנילוש ולשחלים ושום שנידוכו לפני שבת. יערב מעט מעט בנחת באצבע או בנענוע הכלי, ולדעה ראשונה גם בכף. טריפה בכוח עשויה לחייב אף כשנילוש כבר, שעיקר הלישה בחיבור המשקה.**
+- **EN** — **For Rabbi Yosei one may add liquid on Shabbat to mustard kneaded before Shabbat and to cress or garlic crushed beforehand. Mix gently in stages with a finger or by shaking the vessel, or with a spoon under the first view. Beating vigorously can incur liability even after prior kneading, since the main binding occurs with the liquid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרבי נותנים משקה לפני שבת ואפשר להוסיף עליו בשבת. אם לא נתן מערב שבת, המנהג מתיר בשינוי. המחבר מציע שההיתר משום לישה כלאחר יד או משום שאין במינים אלו חיוב תורה.
+- **EN** — For Rabbi Yehudah HaNasi the initial liquid is added before Shabbat and more may be added on Shabbat. If none was added beforehand, custom permits a change from the usual method. The author suggests that this is either because of the unusual manner of mixing or because these mixtures do not incur Torah liability.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חרדל וחזרת בחומץ או במי כבישה יכין מערב שבת, ויכול להוסיף בשבת. לא נתן מבעוד יום, יתן בשינוי סדרו בחול, כגון להקדים בחזרת את החומץ או מי הכבישה, ויערב ברפיון.**
+- **EN** — **Prepare mustard and horseradish with vinegar or brine before Shabbat. More liquid may be added on Shabbat. If none was added beforehand, reverse the weekday order, such as putting the vinegar or brine in first for horseradish, and mix gently.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים בלי שינוי כשאינה כעיסה, וקשה למחבר לסמוך על כך.
+- **EN** — Some allow it without a change when it does not form a paste. The author hesitates to rely on that view.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפוסקים כרבי יש איסור להטיל מי רגלים בטיט או בעפר, משום גיבול בנתינת משקה. המחבר נוטה שהלכה כרבי יוסי, ויש צד היתר אף לרבי משום שאינו מתכוון והתוצאה אינה רצויה.**
+- **EN** — **Authorities who follow Rabbi Yehudah HaNasi forbid urinating on mud or soil because adding liquid counts as kneading. The author inclines to follow Rabbi Yosei and suggests that even Rabbi Yehudah HaNasi might permit it because the result is unintended and unwanted.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפשיט אב מלאכה מן האילים והתחשים במשכן, ושיעורו עור כדי לעשות קמיע. הפרדת דוכסוסטוס מקלף תולדה. לדעת המחבר גם הפשטת עור דג או עוף קודם בישול היא אב, אף כשדינו כבשר לענין טומאה.**
+- **EN** — **Skinning is a primary labor, modeled on flaying rams and tachash in the Tabernacle. Its measure is enough skin to make an amulet. Separating dokhsostos from parchment is a derivative. The author includes skinning fish or poultry before cooking as a primary labor even when its skin counts as flesh for impurity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעור מבושל מותר לפשוט מעט מעט בשעת אכילה, שזו דרך אכילה וגם נעשה כבשר.
+- **EN** — Cooked skin may be removed a little at a time while eating, because this is the manner of eating and the cooked skin is like flesh.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיבוד עור אב מלאכה ושיעורו כדי לעשות קמיע. מליחה בכלל עיבוד. דריסה להקשות את העור, או ריכוכו ומתיחתו והשוואתו כדרך הרצענים, חייבות משום תולדה.**
+- **EN** — **Tanning leather is a primary labor and its measure is enough for an amulet. Salting is included. Treading on the hide to harden it, or softening, stretching and smoothing it like a leatherworker, incurs liability as derivative tanning.**
+
+### טעם הדין / Rationale
+
+- **HE** — בבבלי גרעו מולח מן המנין הנפרד ומנו שרטוט במקומו. המחבר מפרש כך גם בירושלמי, ששרטטו עורות מארבע רוחות להשוותם לאחר העיבוד.
+- **EN** — The Babylonian Talmud removes salting as a separate category and counts ruling in its place. The author reads the Jerusalem Talmud likewise, referring to lines marked on four sides to square the hides after tanning.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המשרטט קו לשתי אותיות חייב, בצבע ובלי צבע. סימון קורה לנסרה בשווה או אבן לפצלה בשווה הוא תולדה.**
+- **EN** — **Ruling a line for two letters incurs liability, with or without pigment. Marking a beam for an even cut or stone for an even split is a derivative.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שרטוט שאינו מתקיים אינו מלאכה. יש להזהיר שלא לשרטט בציפורן על נייר, שהשרטוט מתקיים.
+- **EN** — A line that does not last is outside the labor. People should be warned against scoring paper with a fingernail because the line lasts.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עיבוד מן התורה באוכלין, אף במליחת בשר בהרבה מלח לזמן ארוך. לרש״י ותוספות יש בו גזרת עיבוד מדרבנן, כגון מי מלח עזים ומליחת צנון. הרמב״ם נותן טעמים אחרים.**
+- **EN** — **Tanning does not apply to food under Torah law even when meat is heavily salted for long keeping. Rashi and Tosafot apply a rabbinic restriction on activities resembling tanning, such as strong brine and salting radish. Rambam gives other grounds.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מערב מעט מים, מלח ושמן לטבל פת או לתבשיל. הרבה אסור שנראה כמלאכת התבשיל. מי מלח עזים, שני שלישים מלח ושליש מים, אסורים כנראים כמורייס.**
+- **EN** — **Rambam permits mixing a little water, salt and oil for dipping bread or adding to a dish. A large amount looks like food-preparation labor and is forbidden. Strong brine, two parts salt and one part water, is forbidden because it resembles making muries, a brine sauce.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר למלוח ביצה ולטבול צנון במלח ולאכלו. מליחת צנון וכיוצא בו אסורה כנראית ככובש כבשים, שכבישה דומה לבישול.
+- **EN** — One may salt an egg and dip radish in salt to eat. Salting radish and the like is forbidden because it looks like pickling, which resembles cooking.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור אין עושים מי מלח הרבה לכבשים משום עיבוד, שהמלח מקיימם. מעט לצורך התבשיל מותר. בשיעור שני שלישים מלח אסור אף מעט.**
+- **EN** — **The Tur forbids making abundant brine for pickles as resembling tanning, since the salt preserves them. A small amount for the dish is permitted. At two-thirds salt even a small amount is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא ימלח ארבע או חמש חתיכות צנון יחד, אלא טובל כל חתיכה ואוכל. ביצים מותרות במליחה, ולר״ש אין למלוח יחד הרבה פולין ועדשים שנתבשלו בקליפתם.
+- **EN** — Do not salt four or five radish pieces together. Dip and eat them one at a time. Eggs may be salted. Rash forbids salting many beans or lentils together that were cooked in their skins.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשיטת התוספות שומן או שמן ממתיקים את המלח ומסלקים חשש עיבוד. כן המנהג בצנון ובצל חתוכים הרבה, להקדים שמן או שומן למלח.**
+- **EN** — **According to Tosafot, fat or oil softens the salt's effect and removes concern that it resembles tanning. The custom when preparing much chopped radish or onion is to add oil or fat before salting.**
+
+### טעם הדין / Rationale
+
+- **HE** — השו״ע נקט כטור במי מלח וכרמב״ם בצנון. המחבר מסתפק אם שמן מועיל לשיטת הרמב״ם, שאסר הרבה מים במלח ושמן משום מראית מלאכה, ואפשר שהיתר הקדמת שמן במשנה נאמר רק במעט.
+- **EN** — Shulchan Aruch follows the Tur on brine and Rambam on radish. The author questions whether oil helps on Rambam's view, since he forbids making much water with salt and oil when it looks like a labor. The Mishnah may permit putting the oil first only in a small amount.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע יש מתיר לטבול כמה חתיכות צנון כל אחת לבדה ולהניחן יחד לאכלן מיד בזו אחר זו. הט״ז והמג״א מחמירים, והגר״א מסכים להיתר; המחבר נותן לסומך להקל.**
+- **EN** — **Shulchan Aruch cites a view allowing one to dip several radish slices separately and gather them to eat immediately in succession. Taz and Magen Avraham are strict, and the Vilna Gaon permits it. The author allows relying on the lenient view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מליחה כדי שישהו אסורה. מנהג המחבר להקדים שמן או שומן למליחה.
+- **EN** — Salting the slices to keep them for later is forbidden. The author's local custom is to put oil or fat on them before salting.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מולחים יחד הרבה פולין ועדשים שבושלו בקליפתם או מלפפונים חיים שדרך לכבשם. טובל כל חתיכה ואוכל. בשמן או שומן מותר, ובסלט יכול לתת גם מלח ואחריו שמן וחומץ.**
+- **EN** — **Do not salt many beans or lentils cooked in their skins together, or raw cucumbers of the sort often pickled. Dip each piece and eat it. Oil or fat permits the mixture. For salad one may also add salt and then oil and vinegar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לתת חומץ לבצל ירוק או למלפפון בשעת האכילה ממש, שאז אינו נראה ככובש. המחבר אינו מקבל את חומרת הט״ז לערב משקה בחומץ, ונוהגים לתת מעט חומץ ביין או במים לשתייה.
+- **EN** — Vinegar may be added to green onions or cucumber at the time of eating itself because it does not look like pickling then. The author rejects Taz's stringency on mixing a liquid with vinegar. Adding a little vinegar to wine or water to drink is customary.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור למלוח בשר או דגים חיים לשומרם מסרחון אף במקום הפסד. בשר מבושל בחומץ לאכילה מיד מותר. מותר לטלטל בשר חי אף שאינו מלוח כדין סימן ש״ח.**
+- **EN** — **One may not salt raw meat or fish against spoiling even at a loss. Cooked meat may be put into vinegar to eat immediately. Raw meat may be moved even when unsalted, as in Siman 308.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשר שלא הודח ויומו השלישי חל בשבת, אין מדיחים לצורך בישול אחר השבת. המחבר מתיר על ידי אינו יהודי במקום הפסד כשאין רגילים בצלייה על האש. יש מתירים ליטול ידיו עליו כשצריך נטילה, והמחבר מסכים.
+- **EN** — Meat unwashed by its third day may not be rinsed on Shabbat for later cooking. The author permits having a non-Jew rinse it to prevent loss where roasting over a fire is unfamiliar. Some allow washing one's hands over it when handwashing is needed, and the author agrees.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע אוסר למלוח בשר וביצים מבושלים להניחם. הגר״א מפרש להניח לחול, משום טרחה. הט״ז והמג״א מפרשים אף לסעודה אחרת כשאין יתרון למליחה עכשיו.**
+- **EN** — **Shulchan Aruch forbids salting cooked meat or eggs to put them aside. The Vilna Gaon understands this as setting them aside for a weekday, because of the unnecessary effort. Taz and Magen Avraham include a later meal when there is no benefit to salting now.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם יש תועלת במליחה עכשיו, כגון שהבשר חם או שמעט מלח ופלפל משביחים אותו לסעודת שבת הבאה, מותר.
+- **EN** — If salting now is beneficial, such as when the meat is warm or a little salt and pepper improve it for the next Shabbat meal, it is permitted.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממחק אב מלאכה, הסרת שיער או צמר מן העור לאחר מיתה להחליקו, כשיעור עור לקמיע. כך עשו בעורות שבמשכן.**
+- **EN** — **Smoothing is a primary labor, as when removing hair or wool from a hide after death to smooth it, over an area sufficient for an amulet. This was done with the hides for the Tabernacle.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מריטת נוצה היא תולדה. מריחת רטייה, שעוה או זפת להחליקן חייבת אף בכל שהוא, וכן שפשוף עור מתוח ביד או החלקת קלף בסיד.
+- **EN** — Plucking a feather is a derivative. Spreading a dressing, wax or pitch to smooth it incurs liability even for a slight amount. So does smoothing a stretched hide by hand or parchment with lime.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שום, בוסר ומלילות שריסק לפני שבת, משקיהם הזבים מותרים. אם עדיין מחוסרים דיכה אין לגמור, שזו סחיטה, ואם נותרה רק שחיקה מותר לגומרה. מותר למעך דייסה שבושלה כל צרכה בכלי, שאין בה משום מגיס.**
+- **EN** — **Liquid running from garlic, unripe grapes or ears of grain crushed before Shabbat is permitted. If pounding still remains, it may not be completed because this would squeeze them. If only rubbing remains, that may be completed. Fully cooked porridge may be mashed with a utensil without liability for stirring.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מאכל שאפשר לאכלו כך מותר למרוח על הפת או להחליק בקערה, כגון תפוחי אדמה מבושלים. המג״א אוסר לטרוף בחוזק עד שדייסה, בשר ומים נעשים גוף אחד, והרמב״ם בתשובה מתיר.
+- **EN** — Food that can be eaten as it is may be smoothed on bread or in a bowl, such as cooked potatoes. Magen Avraham forbids beating hard until porridge, meat and water form a single mass. Rambam permits it in a responsum.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאי אפשר לאכול בלי שחיקה או מירוח, המחבר מחמיר מדרבנן. הרמ״א משבח המחמיר במאכל תפוחים וכדומה שדרך להחליקו, אבל מירוח קל מותר לכל הדעות. נוהגים למעך ולמרח תפוחי אדמה וקטניות המבושלים בחמין.**
+- **EN** — **Where food cannot be eaten without grinding or spreading, the author rules strictly under rabbinic law. Rema commends stringency with an apple dish or the like customarily smoothed, though slight spreading is permitted according to all views. It is customary to mash and spread potatoes and legumes cooked in cholent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קילוף שום ובצל מותר לאכילה מיד ולא כדי להניח, לפי פרטי בורר שבסימן שי״ט.
+- **EN** — Peeling garlic and onions is permitted for immediate eating, subject to the sorting rules in Siman 319.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחתך אב מלאכה. חותך עור לקמיע חייב כשהקפיד על אורך ורוחב. חיתוך דרך השחתה או בלי כוונת מידה כמתעסק פטור אבל אסור. קיטום כנף ויישור ראשי קורות הם תולדות, וכן חיתוך עץ ומתכת למידה.**
+- **EN** — **Measured cutting is a primary labor. Cutting hide for an amulet incurs liability when aiming at its length and width. Destructive or casual cutting without intent for a measure is forbidden but exempt. Trimming a feather and leveling the ends of beams are derivatives, as is cutting wood or metal to size.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ניסור לפי מידה משום מחתך, ולנסורת משום טוחן. גם קריעת נייר לכיסוי כלי או לקינוח, או בד למידה מסוימת, היא מחתך. קריעה מקלקלת אסורה מדרבנן.
+- **EN** — Sawing to size is measured cutting, and sawing for sawdust is grinding. Tearing paper to cover a vessel or wipe, or fabric to a specified measure, is measured cutting. Destructive tearing is rabbinically forbidden.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבילי סיאה, אזוב וקורנית שהוכנסו להסקה מוקצים. בהכניסם למאכל בהמה או בסתם מותר להשתמש בהם, למלול מעט בשינוי בראשי אצבעותיו ולאכול.**
+- **EN** — **Bundles of savory, hyssop and thyme brought in for fuel are muktzeh. If brought in as animal food or with no designation, they may be used. Rub a little unusually with the fingertips and eat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קוטם חתיכה ביד ולא בכלי כדרך חול. המתכוון למידה חייב משום מחתך, שהשרביטין כעץ.
+- **EN** — Break off a piece by hand rather than using a tool as on a weekday. Cutting to a measure incurs liability because the stalks are like wood.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להשקות ירק תלוש שלא יכמוש כשהוא ראוי בלא זה. אם אינו ראוי לאכילה בלי השקיה אסור, ויש מתירים לצורך היום והמחבר משאיר בצ״ע.**
+- **EN** — **One may moisten detached vegetables to prevent wilting if they are usable without it. If they are inedible without moistening, it is forbidden. Some permit even then for the day's needs, and the author leaves this in question.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עציצים נקובים העומדים על הקרקע נחשבים מחוברים והשקייתם חייבת משום זורע.
+- **EN** — Perforated pots resting on the ground count as attached, so watering them incurs liability for planting.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רדיית דבש הדבוק בכוורת אסורה מדרבנן כדומה לתולש. אם החלות נתלשו מערב שבת, מותר ליטלן לאכול את הדבש הדבוק סביבן, ולא לרסקן. אם נתרסקו קודם שבת מותר דבש הזב. הוצאת כל החלות מן השעוה אסורה משום בורר.**
+- **EN** — **Removing honey attached to a hive is rabbinically forbidden as akin to detaching. A comb detached before Shabbat may be taken to eat the honey adhering around it, but may not be crushed. Honey flowing from a comb crushed before Shabbat is permitted. Separating all the combs from the wax is forbidden as sorting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טריפת ביצים בקערה אסורה כדרך חול, שנראה שרוצה לבשלן. המג״א חושש לטחינה בלועס דבר שאינו ראוי לאכילה, והמחבר דוחה.
+- **EN** — Beating eggs in a bowl is forbidden as a weekday practice that looks like preparation for cooking. Magen Avraham raises grinding when chewing an inedible item, and the author rejects this.
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להכין יינומלין, יין ישן בדבש ופלפלין, שהוא משקה רגיל. אין מכינים אלונתית, יין ישן עם מים צלולים ושמן אפרסמון, שנועדה לרפואה ואינה ראויה כמשקה לבריאים.**
+- **EN** — **One may make yainomelin, aged wine with honey and pepper, as an ordinary drink. One may not make aluntit, aged wine with clear water and balsam oil, since it is medicinal and unsuitable as a drink for healthy people.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שורין חילתית אף בצוננים כדרך רפואה, אבל מותר לטבלה בחומץ ולאכל עם פת. אם היתה שרויה מבעוד יום מותר לשרותה בשבת, שכבר נחשבת משקה.**
+- **EN** — **Do not soak asafoetida in even cold water for its customary medicinal use. It may be dipped in vinegar and eaten with bread. If it had been soaked before Shabbat, it may be soaked on Shabbat since it already has the status of a drink.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שתה בחמישי ושישי במהלך טיפול של שבעה ימים רצופים, והפסקה מסכנת, מותר להמשיך בשבת אף כשהתחיל משום מיחוש בלבד. מותר לשרות בצונן ולתת בחמה, ואם אין חמה אף באש משום סכנה. כן בכל מקרה דומה.
+- **EN** — If a person drank it on Thursday and Friday as part of a seven-day course that would be dangerous to interrupt, the treatment may continue on Shabbat even if begun for mild discomfort alone. One may soak it in cold water and place it in sunlight, or even heat it over fire if there is no sun because of the danger. The same applies in comparable cases.

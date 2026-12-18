@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 321
+- **Target:** Orach Chaim, Siman 322
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–320 passed editorial and structural review, totaling 4141 se’ifim.
+- **Review status:** Simanim 1–321 passed editorial and structural review, totaling 4186 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 321 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 322 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -733,3 +733,5 @@ Siman 318 is complete. All 58 se’ifim passed Hebrew source, bilingual, and str
 Siman 319 is complete. All 42 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled immediate use and sorting for later, peeling versus sorting mixed skins, filtering and drinking, and the distinction between sorting and related labors. Next is Orach Chaim 320:1.
 
 Siman 320 is complete. All 36 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fruit and textile extraction, food and liquid destinations, melting, and the distinct positions on laundering and extracting in the final examples. Next is Orach Chaim 321:1.
+
+Siman 321 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the links between grinding and immediate use, kneading and changes of method, salting and preservation, and smoothing and measured cutting. Next is Orach Chaim 322:1.
