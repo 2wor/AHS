@@ -43155,3 +43155,325 @@
 
 - **HE** — **רבי עקיבא איגר מסתפק בזכייה מן ההפקר בשבת. המחבר מתיר כשהחפץ אינו מוקצה, שאין כאן מקנה ואין חשש כתיבה. כהן הזוכה במתנותיו מקבלן מכוח התורה, וזו ראיה.**
 - **EN** — **Rabbi Akiva Eiger questions acquiring ownerless property on Shabbat. The author permits it when the item is not muktzeh because there is no transferor and no concern about writing. A kohen receives his portions by operation of Torah law, which supports the distinction.**
+
+# Orach Chaim — סימן 340
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעמר אב מלאכה, שמקבץ תבואה תלושה לאגודות או ערימות. שיעורו כגרוגרת לאדם, כמלא פי גדי לבהמה, וכדי לבשל כגרוגרת מביצה להסקה.**
+- **EN** — **Gathering produce is a primary labor, as when collecting cut grain into piles or bundles. The measure is a dried fig for people, a kid goat's mouthful for animals, and enough fuel to cook a dried fig's volume of egg.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין חיוב עימור אלא בגידולי קרקע, ולכן צבירת מלח ממשרפות מלח אינה אב מלאכה.
+- **EN** — Liability for gathering applies only to produce of the land. Collecting salt from evaporation pans is therefore outside the primary labor.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם קיבוץ דבלים לעיגול או השחלת תאנים לחבל לגוף אחד הוא תולדת מעמר. קיבוץ ירק או פירות תלושים למקום אחד בשדה או בפרדס הוא אב, כשיעור שנתבאר.**
+- **EN** — **For Rambam, pressing figs into a cake or stringing them together into one mass is derivative gathering. Collecting detached vegetables or fruit into one place in a garden or orchard constitutes the primary labor at the stated measure.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי משטח פירות כדי שיהיו יחד חייב משום מעמר, ואם עיקר כוונתו להסיר קליפות משום דש. מעמר שייך באיסוף מן השדה או סביב האילן, ולא בסידור בבית, וכל שכן במוצר שכבר נטחן, נאפה או נתבשל.**
+- **EN** — **The Jerusalem Talmud treats spreading fruits out to collect them together as gathering, while removal of husks is threshing. Gathering applies to collection at the field or tree, rather than arranging items at home, and all the more excludes products already ground, baked or cooked.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גוזז אב מלאכה. לרמב״ם הגוזז צמר או שיער מבהמה או חיה, מן החי, מן המת או מעור מופשט, חייב בשיעור חוט כמלא הסיט כפול.**
+- **EN** — **Shearing is a primary labor. Rambam imposes liability for shearing wool or hair from a domestic or wild animal, living or dead, or from a removed hide, in an amount sufficient for a thread a double sit long.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רוחב הסיט כבוהן עד האצבע הראשונה במתיחה, קרוב לשני שלישי זרת. תלישת כנף מעוף תולדה, ותלישה מבהמה אינה כגזיזה. הטווה מן החי פטור, שאינה דרך גזיזה, ניפוץ או טווייה.
+- **EN** — A sit is the span from thumb to forefinger when stretched, about two-thirds of a zeret. Plucking a bird's feather is a derivative, while pulling hair from a beast is not equivalent to shearing. Spinning wool directly from a live animal is exempt because it is not the ordinary manner of shearing, carding or spinning.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לירושלמי בגוזז לטווייה או בסתם צריך כפול הסיט, ולאריגה די במלא הסיט. המחבר מבאר שהרמב״ם שנתן שיעור כפול עסק בסתם.**
+- **EN** — **The Jerusalem Talmud requires a double sit when shearing for spinning or without a stated purpose, and a single sit when shearing for weaving. The author reads Rambam's double measure as addressing shearing without specified intent.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטילת ציפורניים, שיער, שפם או זקן בכלי תולדת גוזז. ביד פטור אבל אסור. בכלי הצריך לניטל חייב, ובלא צורך בו נחלקו הרמב״ם והפוסקים כרבי שמעון בדין מלאכה שאינה צריכה לגופה.**
+- **EN** — **Cutting nails or hair, including a mustache or beard, with a tool is derivative shearing. By hand it is forbidden but exempt. Cutting with a tool and needing what was cut incurs liability. If it is unneeded, the dispute between Rambam and authorities following Rabbi Shimon applies.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חיוב שיער שתי שערות. ליקוט לבנה מתוך שחורות חייב באחת, ואף בחול אסור משום ׳לא ילבש׳.
+- **EN** — The liability measure for hair is two hairs. Picking out one white hair from dark ones incurs liability and is forbidden even on weekdays under the prohibition on cross-gender adornment.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החותך יבלת ביד פטור, ובמקדש מותר. ביבלת לחה בכלי, נוסח הרמב״ם שלפנינו פוטר אף שאוסר במקדש. המגיד משנה תמה, והמחבר סובר שזו טעות ושיש חיוב תורה בכלי. ביבשה במקדש חותך אף בכלי.**
+- **EN** — **Removing a wart by hand is exempt and allowed in the Temple. For a moist wart cut with a tool, the printed Rambam exempts it despite forbidding it in the Temple. Maggid Mishneh questions this, and the author considers it a textual error because using a tool incurs Torah liability. A dry wart may be cut with a tool in the Temple.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פטורי שבת אסורים מדרבנן אלא אם נאמר היתר. לכן אסור לאסוף מלח במשרפות אף שאינו גידולי קרקע, ופחות משיעור מלאכה אסור כחצי שיעור. בבית אין עימור בהנחת הפירות יחד, שעימור במקומם הטבעי.**
+- **EN** — **An act exempt on Shabbat is normally rabbinically forbidden unless expressly permitted. Thus salt may not be collected from evaporation pans although it is not produce of the land. Performing less than the liability measure is forbidden as a partial measure. Arranging fruit together at home is allowed since gathering belongs at the place where it grows.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנפץ אב מלאכה, בהפרדת צמר או פשתן דבוקים בחבטה או בסירוק. שיעורו כדי לטוות חוט ארבעה טפחים. ניפוץ גידים עד שנעשים כחומר לטווייה הוא תולדה.**
+- **EN** — **Carding is a primary labor, as when separating matted wool or flax by beating or combing. Its measure is enough to spin a four-tefach thread. Processing sinews into spinnable material is a derivative.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי אף ניפוץ סיבי דקל, הוצין וגומא לדקקם לאריגה חייב.
+- **EN** — The Jerusalem Talmud also imposes liability for separating palm fibers or rushes into finer fibers for weaving.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טווה אב מלאכה במשכן, וכן היו בו גוזז ומנפץ בצמר ופשתן, ומעמר באיסוף הסממנים. לרמב״ם הטווה ארבעה טפחים מכל דבר הנטווה חייב. עשיית לבד היא תולדה, כשיש בו חומר לחוט ארבעה טפחים בעובי בינוני.**
+- **EN** — **Spinning was a primary labor in the Tabernacle, as were shearing and carding for the wool and flax and gathering the dye plants. Rambam imposes liability for four tefachim of any spinnable material. Making felt is derivative spinning if it contains enough for a medium-thickness thread four tefachim long.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד חולק שעשיית לבד מחברת צמר בלי טווייה ודומה לגיבון, תולדת בונה, ומסתפק בשיעור. המחבר מציע ראיה לרמב״ם מן הירושלמי, שמפרש ׳ממזור׳ כמזרן של לבד.
+- **EN** — Raavad views feltmaking as joining wool without spinning, analogous to making cheese and hence derivative building, and leaves the measure uncertain. The author proposes support for Rambam from the Jerusalem Talmud by reading its term mamzor as a felt mat.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיסך אב מלאכה, מתיחת חוטי השתי בנול באורך וברוחב קודם הכנסת הערב. השובט לסדר ולהפריד את החוטים תולדה, ושיעורו רוחב שתי אצבעות. כך עשו ביריעות המשכן.**
+- **EN** — **Setting the warp is a primary labor, stretching its threads lengthwise and across the loom before inserting the weft. Beating the threads to arrange and separate them is a derivative, with a measure of two fingerbreadths in width. This was done for the Tabernacle curtains.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי עשיית שתי בקונטרן, נפה, מחצלת, קופה או מיטה מעץ רך בכלל מיסך, וכן סידור השתי בנקבי האריגה.**
+- **EN** — **The Jerusalem Talmud classifies setting the warp in a reed sack, sieve, mat, basket or soft-wood bed as setting the warp. Arranging warp threads in the loom holes likewise counts.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשיית שתי בתי נירין אב מלאכה. המחבר כולל עשיית שתי טבעות ונתינת שני חוטין. עשיית שני בתים בנפה, כברה, סל, רשת או סירוג מיטה תולדה.**
+- **EN** — **Making two heddles is a primary labor. The author includes forming two loops or putting two threads through them. Making two openings in a sieve, sifter, basket, net or roped bed is a derivative.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מפרש בירושלמי שגם שני חוטים בבית אחד או שני קצוות חוט בשני בתים מחייבים.
+- **EN** — The author reads the Jerusalem Talmud as imposing liability also for two threads in one opening or putting the ends of one thread into two openings.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורג אב מלאכה, בהכנסת שתי וערב. לרמב״ם שיעור שני חוטים ברוחב שתי אצבעות, בתחילת האריגה או בהוספה לה. חוט אחד המשלים בגד חייב, וכן שני חוטים ברוחב שלוש בתי נירין בשפת היריעה.**
+- **EN** — **Weaving is a primary labor, interlacing warp and weft. Rambam requires two threads across two fingerbreadths, whether beginning or extending weaving. One thread completing the fabric incurs liability, as do two threads across three heddles at its border.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם ׳מלא הסיט׳ באריגה אינו ׳רוחב הסיט׳ בטווייה. רש״י מפרש ששיעורו חצי משיעור טווייה, שני טפחים.
+- **EN** — Rambam distinguishes the sit in weaving from the width of a sit in spinning. Rashi reads the weaving measure as half the spinning measure, two tefachim.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם סידור והפרדת חוטים בעת אריגה וקליעת נימים הן תולדות אורג. שיעור הקליעה שתי אצבעות, ולרש״י שני טפחים. בירושלמי גם שילוב רוחב ואורך בעץ רך בכלל.**
+- **EN** — **Rambam treats arranging and separating threads during weaving and braiding fibers as derivatives. The length for braiding is two fingerbreadths, or two tefachim according to Rashi. The Jerusalem Talmud includes interlacing soft wooden strands.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פוצע אב מלאכה. לרמב״ם מפריד שתי וערב של שני חוטים לשם תיקון, כגון איחוי שני אריגים. סותר קליעה לתקן תולדה כשיעור זה.**
+- **EN** — **Unweaving is a primary labor. Rambam defines it as separating two threads of warp or weft constructively, such as when joining two pieces of fabric. Undoing a braid constructively is a derivative with the same measure.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י מפרש ניתוק חוטים עודפים לדקקם, והראב״ד חיתוך שני חוטים להפריד אריג גמור מן הנול.
+- **EN** — Rashi describes thinning excess threads by removing them. Raavad describes cutting two threads to free finished fabric from the loom.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותב ומוחק אבות מלאכות, שמסמנים את קרשי המשכן לצירופם. הכותב שתי אותיות בהעלם אחד חייב. המוחק כדי לכתוב חייב בשיעור שתי אותיות, ודרך קלקול פטור אבל אסור.**
+- **EN** — **Writing and erasing are primary labors, modeled on marking the Tabernacle boards for assembly. Writing two letters in one lapse of awareness incurs liability. Erasing to write incurs liability at the measure of two letters, and destructive erasing is forbidden but exempt.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם רישום צורה או ציור כדרך הציירים תולדת כותב ומחיקתו לתקן תולדת מוחק. לרבי יוסי אף שני סימנים סתם חייבים משום רושם.**
+- **EN** — **Rambam treats drawing forms as artists do as derivative writing, and erasing a drawing constructively as derivative erasing. Rabbi Yosei imposes liability even for two ordinary marks.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר נוקט שהרמב״ם אינו פוסק כרבי יוסי, אף שיש בירושלמי משמעות כשיטתו.
+- **EN** — The author reads Rambam as disagreeing with Rabbi Yosei, even though the Jerusalem Talmud appears to favor that view.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אות אחת גדולה כשתיים פטורה, ואם השלים בה ספר חייב. במחיקה די במקום לשתי אותיות אף שמחק אות גדולה אחת או כתם דיו או שעוה. מחיקה לקלקל פטורה.**
+- **EN** — **For Rambam, one letter as large as two is exempt unless it completes a book. Erasure is measured by room for two letters even if one large letter or a blot of ink or wax was removed. Destructive erasing is exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הכותב כדי לקלקל את העור חייב, שהחיוב על הכתב ולא על מקום הכתיבה.
+- **EN** — Writing to damage the hide incurs liability, because liability concerns the writing regardless of the surface.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — אף כתם על מקום חלק בכלל מוחק אם מפנה מקום לכתיבת שתי אותיות. הרא״ש נטה תחילה להצריך מחיקת כתב, ולמד מן התוספתא שעיקר החיוב בהכשר מקום הכתיבה, ואף אות מוטעית כמי שאינה.
+- **EN** — An ink blot on a blank area counts for erasing when it clears room for two letters. The Rosh first thought erasure required written letters. He learned from the Tosefta that liability chiefly concerns preparing the writing surface, and an erroneous letter itself counts as if absent.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להסיר שעווה מספר אף על מקום אות אחת מדרבנן, ובמקום שתי אותיות יש מחייבים חטאת. אף שיש מפקפקים, המחבר מורה שלא לסלקה. דפים שנדבקו בשעווה במקום הכתב אין להפריד.**
+- **EN** — **Do not remove wax from a book even over space for one letter, a rabbinic prohibition. Some impose liability for a sin offering over space for two letters. The author forbids removal despite reservations of some authorities. Do not separate pages stuck with wax at the writing.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א אוסר לשבור עוגה שעליה אותיות משום מוחק. המחבר מיקל באותיות וציורים מגוף העיסה, תבלין או דבש במים, ומציע שעיקר האיסור בכתב מדיו או צבע. יש מתירים אפילו אז, ומעיקר הדין המחבר נוטה להיתר.**
+- **EN** — **Rema forbids breaking a cake with lettering because of erasing. The author permits letters or pictures made of dough, seasoning or watered honey, suggesting that the restriction concerns ink or pigment. Some permit even that, and the author inclines to permit under the basic law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראוי לתת מקום האותיות לתינוק. יש אוסרים לפתוח ספר שכתוב על חודי דפיו, והרמ״א בתשובה מתיר פתיחתו וסגירתו, שעשויים לכך תמיד כדלת.
+- **EN** — It is preferable to give the lettered part to a child. Some forbid opening a book marked across its page edges. Rema's responsum permits opening and closing it because, like a door, that is its ongoing use.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי אותיות שוות שיש בהן תיבה, כגון גג או שש, חייב. בלא כוונת תיבה פטור. בכל כתב ולשון חייב, ואף בשתי סמניות, לרש״י בשני צבעים ולגאון אף בתמונת אות הפוכה.**
+- **EN** — **Two identical letters forming a word incur liability. Without intent to form a word they are exempt. Any script or language qualifies, including two differently marked letters. Rashi gives different inks, and the Gaon includes recognizable letters written upside down.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כתב אות אחת סמוך לאות קיימת, או העביר דיו או צבע על כתב דיו, פטור. העביר דיו על כתב צבע חייב משום מוחק וכותב, שמוחק את הצבע ומשביח את הכתב. צבע על צבע, אף ממין אחר, פטור.**
+- **EN** — **Adding one letter alongside an existing letter, or going over ink writing with ink or pigment, is exempt. Going over pigment with ink incurs liability for erasing and writing because it replaces the pigment and improves the inscription. One pigment over another is exempt even if different.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתכוון לחי״ת וכתב שני זייני״ן, או כתב אותיות במקומות שאינן נקראות יחד, כגון קורה וקרקע או דפים רחוקים, פטור. כשסמוכות בשני כותלי זוית או בקצות שני דפים ונקראות יחד חייב.**
+- **EN** — **One who intends a chet and writes two zayins is exempt. Letters written where they cannot be read together, as on the ground and a beam or on widely separated pages, are exempt. Adjacent marks on walls meeting at a corner or on neighboring page edges incur liability if read together.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל משטח שהכתב ניכר ומתקיים עליו, כגון נייר, קלף ועץ, בכלל.
+- **EN** — Any surface on which the writing is visible and lasting qualifies, including paper, parchment and wood.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כתב אות בטבריה ואות בציפורי, חייב כשאפשר לקרבן בלי מעשה נוסף עד שייקראו יחד. רש״י מפרש שנכתבו בשפתי שני הלוחות, והמגיד משנה מפרש ברמב״ם שקלף רך אפשר לכפוף גם כשהאותיות לא בשוליים.**
+- **EN** — **Writing one letter in Tiberias and another in Tzippori incurs liability when simply bringing their surfaces together makes them readable together. Rashi places them at the edges of two boards. Maggid Mishneh reads Rambam as including flexible parchment that can be bent to align letters away from its edge.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אות יחידה שמשמשת קיצור לתיבה או למספר פטורה. המגיה אות אחת ועושה ממנה שתיים, כגון חי״ת לשני זייני״ן, חייב. גם תיקון אות אחת המשלים את הספר חייב.**
+- **EN** — **A single letter serving as an abbreviation or numeral is exempt. Editing one letter into two, as by splitting a chet into two zayins, incurs liability. Correcting a single letter to complete a book also incurs liability.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השימוש ביד שאינה רגילה לכתיבה, בגב היד, ברגל, בפה או במרפק פטור. איטר חייב בשמאלו ופטור בימינו, והשולט בשתי הידיים חייב בכל אחת.**
+- **EN** — **Writing with the nonwriting hand, the back of the hand, a foot, the mouth or the elbow is exempt. A left-handed writer incurs liability with the left hand and is exempt with the right. An ambidextrous writer is liable with either.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קטן האוחז בקולמוס וגדול מניע ידו לכתוב, הגדול חייב. בהיפוך פטור, שהולכים אחר הכותב בפועל ולא אחר אוחז הקולמוס.
+- **EN** — If a child holds the pen and an adult guides the child's hand to write, the adult is liable. With the roles reversed there is no liability, since the act follows the one doing the writing rather than holding the pen.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיוב כתיבה רק בחומר מתקיים על משטח המתקיים, ומחיקה בכתב כזה. משקה או עלי ירקות אינם בכלל. דיו על הגוף חייב אף שיעבור אחר זמן, ושריטת אות בגוף פטורה.**
+- **EN** — **Writing incurs liability only with a lasting medium on a lasting surface, and the same applies to erasing. Liquid or vegetable leaves lack the needed durability. Ink on skin incurs liability even though the mark will later wear off, while scratching a letter into the body is exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לגרסת הרמב״ם החורט ככתב בעור חייב והרושם פטור. בתוספתא שלפנינו להיפך, והמחבר מכריע כגרסת הירושלמי והרמב״ם. המשלים שתי נקודות לשתי אותיות חייב.
+- **EN** — In Rambam's text, incising letters on hide incurs liability and merely marking them is exempt. The printed Tosefta reverses this. The author follows the reading of the Jerusalem Talmud and Rambam. Completing two dots into two letters incurs liability.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין כותבים באצבע במשקה, באפר שעל שולחן או בלחלוחית חלון, אף שאינם מתקיימים. אותיות באוויר או תנועת אצבע על שולחן יבש מותרות שאין רושם כלל.**
+- **EN** — **Do not write with a finger in liquid, ashes on a table or condensation on a window even though the marks do not last. Forming letters in the air or tracing on a dry table is allowed because it leaves no mark.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רושם סימן בעלמא בציפורן על קלף מותר לדעת המחבר מפני שאינו מתקיים, ואילו בנייר הרושם מתקיים ואסור. כתיבת אותיות אסורה אף בקלף. עט עופרת הוא כתיבה מן התורה.**
+- **EN** — **The author permits scratching a simple mark on parchment with a fingernail because it does not last, but forbids this on paper where it does. Forming letters is forbidden even on parchment. Writing with a lead stylus incurs Torah liability.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כתיבה בכל לשון בכלל איסור תורה. המג״א לומד מגיטין שאפשר שאותיות כסף התחובות בבגד נחשבות כתב, והמחבר קורא את הסוגיה להיפך.**
+- **EN** — **Writing in any language falls under Torah law. Magen Avraham draws from Gittin that silver letters inserted in cloth may count as writing. The author reads the passage as indicating otherwise.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין למתוח חוט תפירה שנפתח משום תופר. חוט הידוק בשרוול מותר למתוח כשעובר בנקבים רחבים ותפורים בעיגול, אף אם החוט במחט. מותר כשדרכו להיפתח יום יום, ואם נשאר לכמה ימים אסור כקשר של קיימא.**
+- **EN** — **Do not tighten a loosened sewing thread because of sewing. A sleeve drawstring may be pulled through sufficiently wide, sewn round openings even if threaded through a needle. This applies to daily opening and closing. Leaving it for several days creates a lasting-knot concern.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מיישרים אף מחט שנתעקמה מעט משום מתקן כלי. מוכין שנפלו מכסת מותר להחזיר, ולא למלא כסת לראשונה, משום תיקון כלי וחשש תפירה.
+- **EN** — Do not straighten even a slightly bent needle because of fixing a utensil. Filling that fell out of a cushion may be put back. Do not stuff a cushion for the first time because that makes a utensil and may lead to sewing.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שומשמין ואגוזים בדבש אין מחבצים ביד, וזרעי פשתן ושומשמין במים חייבים משום לש, שכבר בנתינה נדבקים. פרטי הדינים בסימנים שי״ט ושל״ו.**
+- **EN** — **Do not work sesame and nuts into honey by hand in the manner of chibutz. Adding flax or sesame seeds to water incurs liability for kneading because they adhere immediately. See Simanim 319 and 336.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין שוברים חרס או קורעים נייר לתיקון כלי. המחבר שואל למה הובא בשבת הדין שנשנה ביום טוב לצורך צלייה, הרי בשבת שאר איסורי שבירה וחיתוך נוהגים ממילא.
+- **EN** — Do not break earthenware or tear paper to fashion a utensil. The author questions why the festival rule for preparing a surface for roasting is cited for Shabbat, when the regular restrictions on breaking and cutting already apply.
