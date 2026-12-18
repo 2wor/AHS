@@ -38679,7 +38679,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הנותן שמרים במשמרת בשבת חייב משום בורר או מרקד, אף שתלויה מבעוד יום. כשהשמרים בה מבעוד יום מותר להוסיף מים בשבת כדי שיזובו ויצטלו.**
+- **HE** — **הנותן שמרים במשמרת בשבת חייב משום בורר או מרקד, אף שתלויה מבעוד יום. כשהשמרים בה מבעוד יום מותר להוסיף מים בשבת כדי שיזובו ויצטַללו.**
 - **EN** — **Putting lees in a strainer on Shabbat incurs liability for sorting or sifting even if the strainer was hung before Shabbat. If the lees were in it before Shabbat, one may add water so the liquid runs clear.**
 
 ## סעיף 29 / Se’if 29
@@ -39148,7 +39148,7 @@
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
 - **HE** — לרמב״ן שיעור הליבון בחוטים כמלא רוחב הסיט כפול, ובאריג שלושה על שלושה כשיעור הוצאה. לשונו ׳תולדת צובע׳ מכוונת לתולדת מלבן.
-- **EN** — For Ramban the laundering measure is a double sit in thread and three by three handbreadths in fabric, like its carrying measure. His expression “derivative of dyeing” refers here to derivative laundering.
+- **EN** — For Ramban the laundering measure is a double sit in thread and three by three fingerbreadths in fabric, like its carrying measure. His expression “derivative of dyeing” refers here to derivative laundering.
 
 ## סעיף 30 / Se’if 30
 
