@@ -40468,3 +40468,151 @@
 
 - **HE** — דין כדי שיעשו חל גם כשהישראל אמר לאינו יהודי לעשות, ואין מוסיפים על שיעור זה.
 - **EN** — The waiting period applies even when a Jew asked the non-Jew to do the work. The law adds no further delay.
+
+# Orach Chaim — סימן 326
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — תחילה הותרה רחיצה במים שהוחמו מערב שבת. כשהבלנים חיממו בשבת ואמרו שהוחמו מבעוד יום, אסרו חמין והתירו זיעה. כשרחצו בחמין בטענה שהם מזיעים, אסרו גם זיעה, ונשאר היתר צונן וחמי טבריה.
+- **EN** — Bathing in water heated before Shabbat was initially permitted. When attendants heated water on Shabbat and claimed it had been heated beforehand, the Sages banned hot bathing but allowed sweating. When bathers took hot baths under cover of sweating, the Sages banned sweating too, leaving cold water and the hot springs of Tiberias permitted.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין רוחצים כל גופו או רובו בחמין, אף שהוחמו מערב שבת, ואף אבר אבר או בשפיכה על הגוף, בכלי או בקרקע ובין במרחץ ובין בחוץ. בחמין מבעוד יום מותר לרחוץ פנים, ידיים ורגליים או שאר מיעוט הגוף.**
+- **EN** — **One may not bathe all or most of the body in hot water even if heated before Shabbat, even limb by limb or by pouring, whether in a vessel or in the ground, and whether at a bathhouse or elsewhere. With water heated before Shabbat one may wash the face, hands and feet or another minority of the body.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מים שהוחמו בשבת אסורים אף לטבילת יד, אפילו חימם אינו יהודי לצרכו, שעצם הרחיצה נאסרה.
+- **EN** — Water heated on Shabbat may not be used even to dip a hand, even when a non-Jew heated it for themselves, because the act of washing was itself restricted.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשה המתחילה שבעה נקיים ביום ראשון יכולה לרחוץ בין יריכותיה לעת ערב בשבת בחמין מבעוד יום, בידיה בלי מטפחת משום סחיטה. הרחיצה אינה מעכבת כדין יו״ד קצ״ו.**
+- **EN** — **A woman beginning the seven clean days on Sunday may wash between her thighs toward evening on Shabbat with water heated beforehand, by hand without a cloth because of squeezing. This washing is not indispensable, as in Yoreh Deah 196.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר חשיכה בערב שבת אין טובלים במקווה חמה, אלא בצוננת, פושרת או מעט חמימה. השיעור אינו מבורר, והמחבר נוקט שכל הנקרא חם בפי העולם אסור.
+- **EN** — After dark on Friday, do not immerse in a hot mikveh. It may be cold, lukewarm or slightly warm. The threshold is uncertain, and the author forbids what people ordinarily call hot.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמי טבריה מותרים בקרקע ולא בכלי העלול להתחלף בחמי האור. במקום מקורה שיש בו זיעה אסור לדעה ראשונה, ויש מתירים זיעת חמי טבריה.**
+- **EN** — **The hot springs of Tiberias are permitted in the ground, while water in a vessel might be confused with fire-heated water and is forbidden. The first view forbids a roofed area where there is steam, while some permit sweating from the hot springs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במרחצאות מעיינות חמים הידועים ככאלה מותר לרחוץ במים עצמם ואף באמבטאותיהם. ייזהר מן הזיעה, ובשעת הדחק אפשר לסמוך על המתירים.
+- **EN** — One may bathe in recognized hot-spring water, including in the baths there. Avoid the steam, but in pressing circumstances one may rely on those permitting it.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להעביר צוננים בסילון סגור המשוקע בחמי טבריה אף מבעוד יום, כהטמנה במוסיף הבל. המים אסורים בשבת בשתייה ואף ברחיצת אבר. ביום טוב מותרים בשתייה וברחיצת פנים, ידיים ורגליים, ולא כל הגוף.**
+- **EN** — **One may not run cold water through a closed pipe submerged in the hot springs of Tiberias even before Shabbat, since it resembles insulating with heat-adding material. On Shabbat the water may neither be drunk nor used to wash even one limb. On a festival it may be drunk or used to wash face, hands and feet, but not the whole body.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהצוננים נופלים ומתערבים במעיין, אם התחיל לפני שבת מותר אף בהמשך כל השבת וברחיצת כל הגוף, שאין זו הטמנה לדעת התוספות. רש״י מחמיר.
+- **EN** — If cold water flows directly into the spring and mixes, one may bathe the whole body if the flow began before Shabbat, even though it continues all day. Tosafot do not treat this as insulation. Rashi is strict.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ישטוף כל גופו בצונן ויתחמם אצל האש, שהמים שעליו מתחממים והרי זו כרחיצה בחמין. להתחמם תחילה ואחר כך לשטוף בצונן מותר.**
+- **EN** — **Do not rinse the whole body in cold water and then warm by the fire, since the water on the skin heats up like a hot bath. One may warm oneself first and then rinse in cold water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ברחיצת אבר אחד יש מתירים לחממו כשהדבר אינו דרך רחיצה גמורה, ויש אוסרים. ראוי לנגב ידיו לפני קירובן לאש. מותר מרחוק במקום שאין היד סולדת בו לדעת המחבר, ויש מחמירים.
+- **EN** — For one limb some allow warming it where this is not a full act of bathing, while others forbid it. Dry the hands before warming them at the fire. The author permits a distance where the water cannot reach yad soledet bo, though some are stricter.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לחמם בגד יבש ולתת על בטנו, וכן לדעת המחבר מחבת שנתחממה מעט במקום שאין היד סולדת. אין להניח כלי מים שהוחמו בשבת שמא ישפכו ותהא רחיצה בחמין.**
+- **EN** — **One may warm a dry garment and put it on the abdomen. The author likewise allows a pan warmed a little where it cannot reach yad soledet bo. Do not use a container of water heated on Shabbat because it might spill and result in hot washing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף במים שהוחמו מערב שבת יש סכנת כוויה גם בחול. לתוספות בכלי מים יש גם גזרת רפואה במיחוש קל, ובבגד לא גזרו. בחולי גמור דיני רפואה על ידי אינו יהודי בסימן שכ״ח.
+- **EN** — Even water heated before Shabbat can scald and is restricted on weekdays too. Tosafot also apply the rabbinic medical restriction to a hot-water vessel for a minor complaint, but do not extend it to a garment. For actual illness, treatment by a non-Jew follows Siman 328.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העולה מן הנהר ינגב גופו היטב קודם שילך ארבע אמות בכרמלית. אין שוחים, מפזרים קיסמים על פני המים לפנות מקום, או סוחטים שיער, שאסור מדרבנן.**
+- **EN** — **Someone leaving a river must dry thoroughly before walking four amot in a karmelit. Do not swim, spread floating splinters to clear the water, or squeeze hair, which is rabbinically forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רטיבות גשם בדרך אינה כמים המרובים שהביא על עצמו ברחיצה, ומה שירד עליו בעל כורחו אין בידו למנוע.
+- **EN** — Rainwater on someone walking outdoors differs from the water a bather deliberately acquires, and rain falling on the person is beyond their control.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפני מכשולי רחיצה בנהר נהגו שלא לרחוץ כל הגוף אף בצונן בשבת בנהרות, אגמים ומעיינות. מהרי״ל כתב שנשים נמנעות גם מטבילה שלא בזמנה בשבת, ותרומת הדשן מביא מנהג איסור רחיצה בצונן.**
+- **EN** — **Because river bathing poses several difficulties, longstanding custom forbids bathing the entire body even in cold rivers, lakes and springs on Shabbat. Maharil records that women also avoid off-schedule immersion on Shabbat. Terumat HaDeshen records the custom against cold bathing.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טבילה במקווה בשבת שחרית מותרת, ובפרט לרגיל לטבול לקריו, שאין בכך תיקון לאחר שבטלה חובת הטבילה. המנהג להקל אף שיש מפקפקים.**
+- **EN** — **Immersion in a mikveh on Shabbat morning is permitted, especially for one who regularly immerses after an emission. It does not effect a halachic correction because the original obligation was repealed. The customary practice is lenient despite reservations.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יהיו המים צוננים או פושרים ויזהר שלא לסחוט שיער. מי שאינו בקי ראוי שיימנע שמא יבא לסחיטה.
+- **EN** — Use cold or lukewarm water and avoid squeezing hair. Someone unfamiliar with the rules should preferably abstain because of the risk of squeezing.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוחצים בחומר שאינו משיר שיער אף שמעורב בו מיעוט חומר משיר, כל שאינו ודאי ואינו מכוון. כשהחומר המשיר הוא הרוב אסור. אין לרחוץ במלח, סבון מוצק או חלב הנימוח ביד משום נולד.**
+- **EN** — **One may wash with a substance that does not remove hair even with a minority of hair-removing material mixed in, if removal is uncertain and unintended. If the hair remover predominates, it is forbidden. Do not wash with salt, solid soap or fat that dissolves in the hand, because it creates a new substance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השו״ע מתיר מורסן בגיבול כלאחר יד, כגון נטילתו בידיים רטובות. מנהג המחבר להחמיר במורסן וסובין מחשש שישפוך מים, וכן באפר. חול גס מותר, וכן אבקת לבנה וסבון שכבר הותך מערב שבת.
+- **EN** — Shulchan Aruch permits coarse bran by an unusual manner of mixing, such as taking it with wet hands. The author follows the custom to avoid bran for fear of pouring water onto it, and likewise with ash. Coarse sand, powdered brick and soap dissolved before Shabbat are permitted.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרחץ שנקביו נסתמו לפני שבת מותר לפתוח במוצאי שבת ולרחוץ מיד. לא נסתמו והמרחץ התחמם מאליו, ימתין במוצאי שבת בכדי שיעשו מפני גזירת חיתוי בגחלים.**
+- **EN** — **If the vents to a bathhouse were sealed before Shabbat, they may be opened and the bath used immediately afterward. If they were left open and it heated on its own, wait the usual heating time after Shabbat, because of the concern about stoking the coals.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לפתוח פתח קטן מתנור הבית שהוסק להעביר חום לחדר אחר אם אין בפתיחה הבערה או כיבוי. במרחץ דרך ההסקה כוללת פתיחה וסתימה, ולכן שם חוששים לחיתוי.
+- **EN** — One may open a small hatch from a heated domestic stove to warm another room if this neither kindles nor extinguishes. In a bathhouse opening and closing vents is part of heating, making stoking a concern there.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לעבור במרחץ קטן מלא זיעה. במרחץ גדול שאין בו הבל הרבה מותר לעבור. מרחץ שהוסק בשבת בעיר שרובה אינם יהודים מותר מיד במוצאי שבת. ברוב ישראל או מחצה על מחצה ימתין בכדי שיוחם.**
+- **EN** — **Do not pass through a small bathhouse full of steam. It is permitted in a large one without much steam. A bathhouse heated on Shabbat in a majority non-Jewish town may be used immediately afterward. In a majority Jewish or evenly divided town one must wait its heating time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם בספק מחמירים משום דבר שיש לו מתירין.
+- **EN** — A doubt is treated strictly because the bath will become permitted after waiting.
