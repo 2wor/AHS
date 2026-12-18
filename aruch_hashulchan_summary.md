@@ -33651,3 +33651,254 @@
 
 - **HE** — **אין מסתכלים בשבת במראת מתכת חדה כאיזמל, שמא ישיר בה שערות מדולדלות, אף אם היא קבועה בכותל. במראה שאינה חדה מותר אף שאינה קבועה. דין הסתכלות בחול משום ״לא ילבש״ ביורה דעה קנ״ו.**
 - **EN** — **Do not look in a metal mirror sharp as a blade on Shabbat, lest one use it to remove loose hairs, even if fixed to the wall. A mirror without a cutting edge is permitted even if not fixed. Yoreh De’ah 156 addresses weekday mirror use under the prohibition on cross-dressing.**
+
+# Orach Chaim — סימן 303
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — מפני שכיחות ההוצאה וחומרתה גזרו בתכשיטים העלולים להסירם לטבילה, להוציאם להראות, או לשאתם לאחר נפילה או לעג. יש גם איסורים משום מראית העין. החשש הוא טלטול ארבע אמות ברשות הרבים לאחר ההסרה.
+- **EN** — Because carrying is both frequent and serious, the Sages restricted ornaments likely to be removed for immersion or display, or carried after falling or provoking ridicule. Some restrictions concern appearances. The concern is carrying the removed object four amos in a public domain.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא תצא אשה בחוטי צמר או פשתן וברצועות הכרוכים על ראשה. אם יזדמן לה לטבול, צריכה לרפותם שלא יחצצו, ושמא תסירם ותישאם בידה בהליכה או בחזרה. גזרו גם בבתולות וזקנות. לא גזרו בבגדים גדולים שאינה רגילה לשאת בידה.**
+- **EN** — **A woman may not go out with wool or flax threads or straps wound around her head. If she needs to immerse, she must loosen them to prevent a barrier and may remove and carry them by hand on her way or return. The decree covers young and elderly women as well. It does not cover large garments she is unaccustomed to carrying in hand.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוטים הקלועים בשיער מותר לצאת בהם, שאין קולעים או מתירים קליעה בשבת והיא תסירם מבעוד יום לטבילה. רש״י אוסר מחשש שתוכל לרפות ולטבול ואז להסירם. להלכה אין רפיון מועיל לקליעות אלו לעניין טבילה.**
+- **EN** — **Threads braided into the hair may be worn out because braiding and undoing braids on Shabbat are prohibited, so she will remove them before Shabbat for immersion. Rashi prohibits out of concern she may loosen, immerse and later remove them. Loosening such braids does not suffice for immersion under the ruling cited.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוטי רשת רפויים שמים נכנסים ביניהם מותר לצאת בהם אף שאינם קלועים, שאינם חוצצים. אם הם מטונפים בטיט או מוזהבים ויקרים והיא עשויה להסירם שלא ילכלכו או ייפגעו במים, אסור.**
+- **EN** — **Loose netted threads that admit water may be worn out even unbraided, since they pose no barrier. Muddy threads or gilded, valuable threads are prohibited if she may remove them to keep the water clean or protect the ornament.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוטים רפויים סביב הצוואר מותרים, שאינה מהדקת עד חניקה ומים באים בהם. מטונפים או יקרים שהיא עשויה להסיר, אסורים. קטלא בעלת רצועה רחבה אסורה, שאפשר להדקה כדי לשפר את המראה בלי לחנוק והיא חוצצת. קטלא חשובה אסורה גם מחשש שתסיר להראות.**
+- **EN** — **Loose neck threads are permitted because they are not tightened to the point of choking and water can enter. Dirty or valuable threads that she may remove are prohibited. A katla with a broad strap is prohibited because she can tighten it for appearance without choking, creating a barrier. An ornate katla is also restricted lest she remove it for display.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוטפת מאוזן לאוזן וסרביטין המשתלשלים ללחיים אסורים שמא תסירם להראות. כשהם תפורים בשבכה מותר, שאינה מסירה את הכיסוי ונשארת בגילוי ראש. יש מתירים כך רק לנשואה, ואוסרים לבתולה שרגילה לגלות ראשה. תכשיטים אלו היו מנהג זמנם.**
+- **EN** — **A frontlet reaching ear to ear and ornaments hanging along the cheeks are prohibited lest she remove them for display. They are allowed when sewn into the netted head covering, since she will not take it off and leave her head uncovered. Some restrict that allowance to a married woman, excluding an unmarried woman accustomed to uncovering her hair. These ornaments reflect the dress of the period.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כּבול, כיפת צמר צרה סביב הפנים, אסורה שמא תסיר להראות. איצטמא אסורה. לרי״ף ולרמב״ם היא מטלית חוטי צבע לסילוק זבובים מפני כלה, ולכן משא אף שהיא צריכה לה. לרש״י היא כיסוי קטן האוגד שיער היוצא, ולערוך תכשיט מוזהב באבנים, האסור מחשש שתראהו.**
+- **EN** — **A kavul, a narrow wool cap around the face, is prohibited lest she remove it for display. The istima is prohibited too. Rif and Rambam describe a colored-thread fly guard for a bride, which remains a burden even when needed. Rashi describes a small cap containing stray hair, and Aruch an ornate gilded cloth with stones, prohibited because she may display it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא תצא בעיר של זהב, כגון ירושלים של זהב. לרש״י תכשיט עגול מצויר כמין עיר ומחובר למלבוש, ולרבנו תם כעטרה. בשניהם החשש שתסירו להראות.**
+- **EN** — **A gold city ornament, such as a Jerusalem of Gold, may not be worn out. Rashi describes a round ornament showing a city and attached to clothing, while Rabbeinu Tam describes a crown. In either case it may be removed for display.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלילא הקשורה על המצח מאוזן לאוזן מותרת, בין שחתיכות הזהב חרוזות בחוט ובין שקבועות בבד. דרכן של נשים חשובות בלבד לענדה ואינן מסירות להראות. בתכשיטים הנענדים דרך כלל אף אשה חשובה בכלל הגזירה.**
+- **EN** — **A kelila tied across the forehead from ear to ear may be worn whether its gold pieces are threaded or fixed to cloth. It is normally worn only by women of standing, who do not remove it to show. Women of standing are still covered by the decree for commonly worn ornaments.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רסוקיא מהודקת ברצועות מותרת, ובלי רצועות אסורה. קטלא ונזמי אף אסורים שמא תסיר להראות. נזמי אוזן מותרים כשהצעיף מכסה את האוזניים וקשה להסירם, אבל באוזניים גלויות אסורים כשהם נשלפים בקלות.**
+- **EN** — **A resukya secured with straps is permitted, and without them is prohibited. A katla and nose rings are prohibited lest she remove them for display. Earrings are permitted when the covering hides the ears and makes removal difficult, but prohibited with exposed ears if easily removed.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחט נקובה של תפירה אינה תכשיט לאשה, ואם יצאה בה כדרך הוצאה חייבת. מחט שאינה נקובה יכולה להיות תכשיט, אבל אסורה כשמשמשת לחלוקת השיער או כקישוט שעלולה להסירו. לטור מחט המחזיקה בפועל את קישורי ראשה מותרת.**
+- **EN** — **An eyed sewing needle is not an ornament for a woman, and taking it out in the ordinary manner incurs liability. An eyeless pin can be jewelry, but is restricted when used to part the hair or as an ornament that may be removed. Tur permits a pin actually securing the head covering.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י מחט חלוקת השער תכשיט, והשאלה בגמרא היא שאין חולקים שיער בשבת. לתוספות, לרא״ש ולרשב״א כלי חלוקת שיער הוא משא, והגמרא מכשירה שם מחט שיש לה טס זהב. המחבר קורא את הרמב״ם כרש״י, ומיישב שגם לחולקים מחט רגילה ללא נקב הנתחבת בצעיף לשם נוי היא תכשיט, ורק המיוחדת לחלוקת שיער היא כלי.
+- **EN** — Rashi considers a hair-parting pin an ornament and understands the Talmud to ask why it is needed when hair is not parted on Shabbat. Tosafos, Rosh and Rashba treat a tool for parting hair as a burden unless it has the gold plate mentioned there. The author reads Rambam with Rashi, and explains that even the dissenters treat an ordinary eyeless pin placed in a scarf for adornment as jewelry. A dedicated parting tool remains an implement.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מחט לחלוקת שיער אסורה אף אם יש בה נוי, ומחט המחזיקה את קישורי הראש מותרת. מחט נקובה של תפירה מחייבת כדרך הוצאה. מחט שאינה נקובה התחובה בצעיף כנוי אסורה מחשש הסרה, ואם יצאה פטורה.**
+- **EN** — **Tur prohibits a hair-parting tool even if ornamented, and permits a pin securing the head covering. An eyed sewing needle incurs liability if carried in the ordinary way. An eyeless pin set decoratively in a scarf is prohibited lest it be taken off, but does not incur Torah liability.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מחט שאינה נקובה המחזיקה את הקישורים מותרת, ותחובה לשם נוי אסורה שמא תסירנה. כשאינה משמשת דבר, אם תחובה במקומה הרגיל בקישורים חייבת, ובבגד שלא כדרך פטורה. במחט נקובה המחזיקה קישורים יש מחייבים ויש פוטרים. המחבר מתיר אף נקובה המשמשת כסוגר, וכן נראה שנהגו.**
+- **EN** — **Shulchan Aruch permits an eyeless pin that fastens the covering. One worn merely for adornment is prohibited lest it be removed. A pin serving no purpose incurs liability if placed where such pins are normally transported in the head covering, but is exempt if stuck into clothing unusually. Authorities differ on Torah liability for an eyed needle actually fastening the covering. The author permits even an eyed needle serving as a fastener and understands this to be the custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במחטים פשוטות שאינן נאות אין חשש שתסיר להראות. המחבר דן במנהג הנשים לענוד תכשיטים בהמשך.
+- **EN** — Ordinary undecorated pins do not raise a concern of removal for display. The author discusses the custom of wearing jewelry below.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טבעת חותם לאשה אסורה וחייבת עליה, ובלי חותם תכשיט הוא ואסורה מחשש שתראה לחברותיה, ופטורה. כולייאר וכובלת של בושם אסורים באותו חשש. כולייאר המחזיק בפועל את החלוק סגור לא יוסר אם תתגלה בכך.**
+- **EN** — **A signet ring is prohibited for a woman and incurs liability. A ring without a seal counts as jewelry and is prohibited for fear she may show it, but is exempt from Torah liability. A kulyar and a bundle of perfume are likewise restricted. If a kulyar actually keeps her dress closed so removal would expose her, she is unlikely to remove it.**
+
+### טעם הדין / Rationale
+
+- **HE** — כולייאר נתפרש כתכשיט לפתח החלוק, רדיד או עטרה. הכובלת היא קשר הנושא בושם לריח טוב.
+- **EN** — A kulyar is variously explained as an ornament at the opening of a garment, a shawl or a crown. A kovelet is a tied sachet of fragrance.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שן תותבת של זהב אסורה מפני שמא ילעגו ותסירנה ותישאנה. שן של כסף הדומה לצבע השיניים מותרת, וכל שכן שן אדם. המחבר מציין שתותבות העצם במקומו דומות לטבעיות.**
+- **EN** — **A gold replacement tooth is prohibited lest ridicule lead her to remove and carry it. A silver tooth resembling the other teeth is allowed, all the more a human replacement tooth. The author notes that the bone dentures of his time resembled natural teeth.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשה לא תצא במנעל קרוע למעלה או במנעל חדש שלא ניסתה מבעוד יום, שמא תסירו מפני לעג או מידה שאינה מתאימה. באיש בדרך כלל אין חוששים, חוץ ממנעל יחיד. בשאר מלבושים אף אשה אינה רגילה לפשוט ברחוב.**
+- **EN** — **A woman should not go out in a shoe torn on top or in a new shoe she has not tried before Shabbat, lest she remove it because of ridicule or poor fit. The author generally does not extend that concern to men, except for a single shoe. With other clothes even a woman does not normally undress in public.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יוצאת בפאה משערה, משער חבירתה או משער בהמה. זקנה לא תצא בשיער ילדה וילדה לא בשיער זקנה, שמא המראה החריג יביאנה להסירו ולטלטלו.
+- **EN** — She may wear a wig made from her own hair, another woman’s hair or animal hair. An older woman should not wear a young woman’s hair or the reverse, lest its unusual appearance lead her to remove and carry it.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאת בקשר שנעשה לרפואת עין הרע, במוך מהודק באוזן או קשור בסנדל. במנעל סגור המוך מותר אף בלי קשירה. מוך למנוע צער מן הדם על גופה מותר אף שאינו קשור, ואין חוששים שתביאנו אם ייפול מפני מיאוסו. אם נועד רק לשמור על בגדיה מלכלוך, אסור כשאינו מלבוש גמור.**
+- **EN** — **She may go out with a knot used against the evil eye, padding secured in the ear, or padding tied in a sandal. In a closed shoe, fastening is unnecessary. A pad to prevent bodily discomfort from menstrual blood is permitted without fastening. If it falls, its repulsiveness makes retrieval unlikely, even if it has a handle. A pad used solely to protect clothing from soiling is a burden unless it is proper clothing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר פלפל, מלח או בושם בפיה כשנתנה לפני שבת. אין נותנת לכתחילה בשבת מחשש שחיקת סממנים או שנראה כהערמה להוצאה, ולפי הטעם השני אף במוכין כן. נפל מפיה על קרקע לא תחזיר. אם נפל על כלי, לטעם הערמה אינה מחזירה, ולחשש שחיקה בלבד אין זו נתינה חדשה.
+- **EN** — Pepper, salt or a fragrance may be worn in the mouth if placed before Shabbat. Do not insert it first on Shabbat because of grinding ingredients or the appearance of circumventing carrying. The second reason also applies to the pads. Do not replace what fell onto the ground. If it fell into a vessel, the concern about circumvention prohibits replacing it, while replacing it would not be a new placement under the grinding rationale.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאת בבתי שוקיים הקשורים היטב במשיחה אף שאינה מחוברת להם בקביעות. יוצאת באצעדה הדבוקה לזרוע או לשוק ואינה נשמטת, שאין דרכה לגלותם כדי להראות. יש אוסרים בשל זרוע שלפעמים נגלית.**
+- **EN** — **She may go out with stockings tied firmly by a cord even if it is not permanently attached. She may wear a band snug against the arm or calf because it will not slip and she is unlikely to uncover the limb for display. Some prohibit the arm band because the arm is sometimes uncovered.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להתיר ברשות הרבים דבר שהתירו לצאת בו, שחזקה תחזור ותקשרנו. במה שאסרו לצאת בו, לרי״ף ולרמב״ם אסור גם בחצר שאינה מעורבת, חוץ מכבול ופאה שלא תתגנה על בעלה. הרמב״ם מתיר בחצר מעורבת ובבית. לרמב״ן ולרשב״א האיסור אף בבית, ולרבנו תם כל התכשיטים מותרים בחצר שאינה מעורבת.**
+- **EN** — **An ornament permitted outdoors may be untied in the public domain, since she is expected to retie it. Rif and Rambam extend the restriction on forbidden ornaments to a courtyard without an eruv, except for a kavul and wig so that she remain attractive to her husband. Rambam permits the other ornaments at home and in a courtyard with an eruv. Ramban and Rashba prohibit even at home, while Rabbeinu Tam permits all ornaments in a courtyard without an eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשיטת האוסרים בבית, יש אוסרים לשים מפתח בחגורה גם בבית ובחצר מעורבת שמא יצא עמו כמלבוש. מותר שם להביאו ביד.
+- **EN** — Under the view extending the decree indoors, some likewise prohibit wearing a key on the belt at home or in a courtyard with an eruv, lest the person go out still wearing it. It may be brought by hand there.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — יש שביקשו ליישב את המנהג לצאת בתכשיטים משום שלא ישמעו למחאה, והמחבר דוחה הסבר זה להיתר. תוספות סמכו על רבנו תם בחצר שאינה מעורבת, וסברו שכרמלית במקום שאין בו רשות הרבים דינה כחצר זו, אף שבזמן שהיתה רשות הרבים החמירו בכרמלית לעניין הצלה מדליקה.
+- **EN** — Some accounted for the absence of objections to jewelry by saying people would not listen, which the author rejects as grounds for permission. Tosafos relies on Rabbeinu Tam’s permission in a courtyard without an eruv and treats a karmelis alike where there is no public domain, although a karmelis was treated more strictly for rescue from a fire where a public domain existed.
+
+## סעיף 22 / Se’if 22
+
+### טעם הדין / Rationale
+
+- **HE** — ההיתר התלוי בהעדר רשות הרבים אינו מספיק לכל השיטות, ויש גם ערים של ששים ריבוא. יש מתירים משום שתכשיטים מצויים אף בחול ואינן מסירות אותם ברחוב. המחבר מוסיף שרגילות להיפגש בבתים ובבתי הכנסת ויכולות להראות שם, ובפועל אינן מסירות תכשיט ברחוב אף בחול. בכך מיישב את המנהג.
+- **EN** — An allowance based on the absence of a public domain does not work under all opinions, and some cities have six hundred thousand people. Other authorities allow because jewelry is common on weekdays and women do not remove it in the street. The author adds that regular meetings at homes and synagogues allow display there instead, and that even on weekdays women no longer remove jewelry to show it in the street. He relies on this to explain the custom.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר התכשיטים נוגע לחשש הסרה להראות, ולא לחשש לעג או לחפץ שהוא משא. מה שנחשב משא משתנה לפי דרך הלבישה. בימיו טבעת בלי חותם לאיש וטבעת חקוקה לאשה היו תכשיטים, שהחקיקה לנוי. מחטים המשמשות להעמדת הצעיף מותרות אף נקובות, אבל לא תוסיף מעבר לנצרך.**
+- **EN** — **The jewelry allowance addresses removal for display. It does not cover items likely to be removed out of embarrassment or items that are burdens. What counts as a burden changes with how an item is ordinarily worn. In the author’s time an unsigneted ring for a man and an engraved ring for a woman were adornments, since the engraving was decorative. A woman may use pins, even eyed needles, needed to secure a scarf, without adding extras.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחט שאינה נקובה שניטלו חודה ועוקצה מוקצה אף אם נשברה מערב שבת, אלא אם ייחדה לתשמיש כגון תחיבה בצעיף. יש אוסרים אף כשניטל רק אחד מהם, ואין זו עיקר הדעה. מחט נקובה של תפירה אסורה בהוצאה אף שלמה, כשאינה משמשת את הבגד.**
+- **EN** — **An eyeless pin that lost both its point and its head is muktzeh even if broken before Shabbat, unless designated for a use such as pinning a scarf. Some prohibit it after losing only one end, which the author does not follow. An eyed sewing needle is restricted for carrying even intact when not serving the garment.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטנות יוצאות בחוטים או קיסמים שאינם צבועים באוזניהן לשמור את הנקבים פתוחים. צבועים אסורים מחשש שתסיר להראות, ובייחוד כשדרכה לגלות את אוזניה. לדעת המחבר ההיתר באינם צבועים אף לגדולות.**
+- **EN** — **Girls may go out with uncolored threads or splinters in the ears to keep piercings open. Colored ones are prohibited lest they remove them for display, especially when the ears are normally uncovered. The author extends the allowance for uncolored items to adults.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאים ברעלה כדרך המקום. לרש״י היא כסות הראש והפנים חוץ מן העיניים, לטור ושולחן ערוך מניחים את הפנים גלויות, ולרמב״ם היא כעין זג בצוואר או בבגד. מותר גם לפרוף טלית כדרך מדי, ברצועה מצד אחד התופסת כרך אבן או אגוז בצד האחר. מנהגי ערב ומדי דוגמאות לכל הלובש כך.**
+- **EN** — **A veil may be worn in the customary manner. Rashi describes a cover over the head and face except the eyes, Tur and Shulchan Aruch leave the face uncovered, and Rambam identifies a bell-like piece on the neck or clothing. A wrap may likewise be fastened in the Median style by looping the strap on one side around cloth gathered over a stone or nut on the other. The Arabian and Median practices are examples rather than limits on who may dress this way.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פורפת בשבת על אגוז או על אבן שייחדה לכך מבעוד יום. מטבע מוקצה אף אם ייחדתו בלבד, ואסור לפרוף עליו בשבת. פרפה עליו מבעוד יום מותרת לצאת בו, וכל שכן כשלבשה אותו כך לפני שבת.**
+- **EN** — **One may fasten the wrap on Shabbat over a nut or a stone designated before Shabbat. Mere designation does not make a coin movable, so one may not place it in the fastening on Shabbat. If it was already fastened that way before Shabbat, it may be worn out, all the more if worn that way beforehand.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פורפת על אגוז כדי להוציאו לבנה קטן בדרך הערמה, אסורה לרשות הרבים ומותרת לכרמלית. הגמרא נשארה בספק, והמחבר מבאר שזו הערמה הניכרת.**
+- **EN** — **If a woman fastens her garment with a nut as a device to take the nut out for her child, it is prohibited into a public domain and permitted into a karmelis. The Talmud leaves the question unresolved, and the author explains that the device is conspicuous.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצאת באבן תקומה לפי הסגולה שנזכרה למניעת הפלה, אף קודם הריון במקום חשש, ולדעת המחבר כשהיא ממשפחה שמפילות. לרבי מאיר ולהלכה מותר גם חפץ שנמצא מעצמו שווה במשקל לאבן, ודווקא שנשקל כנגדה בלי להתאימו. כשנשקל כנגד החפץ ולא כנגד האבן ספק אם מועיל, ואסור ברשות הרבים. המחבר מציע שבכרמלית אפשר להקל.**
+- **EN** — **The Talmud allows wearing an even tekumah, a traditional object used in the hope of preventing pregnancy loss, even before pregnancy when there is a concern. The author limits this to a family history of such losses. The ruling follows Rabbi Meir that an object naturally found to match the stone’s weight may also be worn, provided it was measured against the stone rather than adjusted to match it. The status of a second object weighed against the first object, rather than against the stone itself, remains doubtful and it may not be taken out in a public domain. The author suggests leniency in a karmelis.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לאשה לצבוע פניה בסרק, לכחול עיניה או לטוח פניה בבצק המאדים את העור כשמסירים אותו. איסור הצביעה מדרבנן, ולרמב״ם הכיחול משום כותב לפי גרסתו.**
+- **EN** — **A woman may not apply rouge, put pigment around the eyes, or cover the face with dough that reddens the skin when removed. The coloring prohibition is rabbinic. Rambam, following his reading, treats applying eye pigment as writing.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקלוע שיער או להתיר קליעה בשבת משום בניין וסתירה מדרבנן. המחבר מתיר לחלק את השיער באצבעות, שאין הכרח שייתלש. הרמ״א מביא מנהג לאסור חלוקה בכלי כשהיא חזקה עד שנראה פס חלק ועלולה לתלוש בהכרח.**
+- **EN** — **Do not braid or undo braids on Shabbat under the rabbinic restrictions on building and dismantling. The author permits parting hair with the fingers because it need not uproot hairs. Rema records avoiding a sharply defined part made with an implement, when the author explains that hairs will inevitably be pulled out.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לסרוק במסרק התולש שיער בהכרח, משום גוזז, ומותר לחוף ולפספס ביד. יש מתירים במברשת זיפי חזיר כשאינה בוודאי תולשת. המחבר מגביל צד זה לזיפים דקים ומחמיר בעבים ובמסרק רגיל.**
+- **EN** — **Do not comb with a comb that inevitably pulls hairs, because of shearing. One may rub or separate the hair by hand. Some permit a bristle brush if it need not pull any hair. The author limits this possibility to fine bristles and rules stringently for thick bristles and ordinary combs.**
