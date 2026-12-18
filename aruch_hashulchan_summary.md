@@ -39959,3 +39959,146 @@
 
 - **HE** — יזהר שלא להרטיב חלק מבגדו או את מגבת הניגוב במי ההדחה משום סחיטה. מנהג המחבר לנקות בידיים בלי סיבי השפשוף של חול.
 - **EN** — Avoid wetting clothing or the drying towel in the wash water because of squeezing. The author's custom is to clean by hand without the scrub fibers used on weekdays.
+
+# Orach Chaim — סימן 324
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזונות בהמה, חיה ועוף שאתה מגדל מוטלים עליך ומכינים להם בשבת. נותנים לפני אווזים, תרנגולים, יוני בית וכלב שמזונותיו עליך. אין נותנים מים ומזון לפני דבורים, יוני שובך ועלייה הלוקטות בעצמן, או לפני חזיר.**
+- **EN** — **One must feed and provide for animals and birds one raises on Shabbat. This includes geese, chickens, domestic pigeons and a dog one is responsible for. Do not put out water or food for bees, dovecote or loft pigeons that forage on their own, or for a pig.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ללבוש ההיתר בכלב שמגדל בביתו. לדעת המחבר מותר להאכיל גם כלב זר באקראי, וביישוב לא ירגילנו לבוא דרך קבע. המחבר רואה מצוה לתת בשבת לכל בעל חיים שידוע לו שהוא רעב.**
+- **EN** — **Levush limits the allowance to a dog one raises at home. The author allows feeding an unfamiliar dog occasionally, though in town one should not get it used to coming regularly. He regards feeding any animal known to be hungry as a mitzvah even on Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר לומד מן הטור ורש״י שמזונות הכלב החסר מוטלים על האדם במידה זו, ומבסס את הדין על רחמי ה׳ על בריותיו.
+- **EN** — The author reads the Tur and Rashi as placing some responsibility for a hungry dog on a person, and grounds the rule in Hashem's compassion for His creatures.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מצדיק מנהג זריקת חיטים לעופות בשבת שירה, לזכר שמחת שירת הים, אף שאין מזונותיהם עליו. ויש מתירים משום שהכוונה למצוה.**
+- **EN** — **The author defends the custom of scattering wheat for birds on Shabbat Shirah as a commemoration of the rejoicing at the Sea, even though one is not responsible for the birds. Some permit it because the intention is a mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להאכיל תולעי משי שאינן מתקיימות בלי מאכל שהאדם נותן, וכן צריך להאכיל חתול שמגדל בביתו.
+- **EN** — One may feed silkworms which depend on what a person supplies, and one must feed a cat raised in the home.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מאכילים בהמה או עוף כדרך פיטום בחול. לא יאכיל גמל לשלושה או ארבעה ימים, לא ירביץ עגל וימלא פיו יחד מים וכרשינים, ולא ידחוק אוכל בעוף למקום שאינו יכול להחזירו.**
+- **EN** — **Do not feed an animal or bird by the weekday fattening method. Do not feed a camel three or four days' worth, lay down a calf and put vetch and water together in its mouth, or push feed into a bird's mouth beyond where it can bring it back up.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להאכיל ולהשקות בהמה מעומד, או לתת בפיה מים וכרשינים בפני עצמם במקום שיכולה להחזירם. כך בעוף ביד, וכל שכן להניח לפניהם. לרמב״ם האיסור שמא יכתוש או ילוש, ויש אומרים משום טרחה יתרה.
+- **EN** — One may feed and water a standing animal or put water and vetch separately into its mouth where it can return them. The same applies to feeding a bird by hand, and certainly to putting food in front of it. Rambam is concerned about crushing or kneading feed. Others cite excessive exertion.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין כוברים תבן בכברה או מגביהים אותה כדי שיפול המוץ. מותר להוליך את התבן בכברה לאבוס, אף אם נופל מקצת מוץ בלי כוונה. אין מודדים שעורים בכלי מדה, אלא משערים באומד.**
+- **EN** — **Do not sift straw or raise its sieve to drop chaff. One may carry straw in the sieve to a trough even if a little chaff falls unintentionally. Do not measure barley in a standard measure. Estimate the amount.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מותר לתת מים על מורסן ולהעביר תרווד שתי וערב, בלי למרס ביד. אם לא נתערב, מנער מכלי לכלי. לרש״י רק מעבר אחד לאורך ואחד לרוחב.**
+- **EN** — **Rambam permits adding water to coarse bran and passing a scoop lengthwise and crosswise without kneading by hand. If still unmixed, shake it from vessel to vessel. Rashi allows only one pass each way.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לערב בכלי אחד ולחלק בין בעלי החיים, אפילו כור או כוריים כשצריך הרבה להיום. אפשר גם לגבל מעט מעט כדין קלי.
+- **EN** — One may mix it in a single container and divide it among the animals, even a kor or two where much is needed that day. One may also mix small amounts at a time as with toasted flour.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד, לתוספות, לספר התרומה ולסמ״ג נתינת המים במורסן היא גיבול, ולכן יתנם מערב שבת ורק יוליך שתי וערב בשבת. הרא״ש פוסק כרמב״ם ומנהג העולם נראה להקל.**
+- **EN** — **Raavad, Tosafot, Sefer HaTerumah and Semag count adding water to coarse bran as kneading. The water should be added before Shabbat, and the scoop may pass in both directions on Shabbat. The Rosh follows Rambam and the prevailing practice appears lenient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראוי לחוש לדעה המחייבת מן התורה, ולכל הפחות לעשות על ידי אינו יהודי.
+- **EN** — It is proper to take account of the view imposing Torah liability, at least by having a non-Jew do it.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משווים אוכל לבהמה כשאינה יכולה לאכלו כמות שהוא, ואין טורחים לשפר אוכל שכבר ראוי. מתירים קש הקשור בכמה מקומות כדי להאכיל, אבל אין משפשפים אותו רק לשיפור.**
+- **EN** — **One may make feed usable when an animal cannot eat it as it is. One may not exert effort merely to improve usable food. Bundled straw may be untied so the animal can eat, while rubbing it simply to improve it is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ההתרה בקשר העומד להתרה יום יום. יש אוסרים שני קשרים זה על זה מחשש שנעשו לזמן רב, ומתירים עניבה וכיוצא בה.
+- **EN** — The knot must be one meant to be undone daily. Some forbid a double knot that could have been made for a long period, while allowing a bow or similar tie.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצים לחים שנקצצו ומיועדים למאכל בהמה מתיר ומשפשף כשבלי השפשוף אינם ראויים. חותך דלועים קשים שהבהמה אינה יכולה לאכול שלמים, ולא רכים, ורק אם נתלשו מבעוד יום.**
+- **EN** — **Cut leafy or moist branches meant as animal feed may be untied and rubbed if they are unusable without it. One may cut hard gourds the animal cannot eat whole, while soft gourds need no cutting. The gourds must have been detached before Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — דלועים המחוברים בין השמשות מוקצים אפילו לרבי שמעון, כדבר שנדחה בידים.
+- **EN** — Gourds attached at twilight are muktzeh even according to Rabbi Shimon, like something actively put aside.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נבלה קשה מותר לחתוך לכלבים כשאינם יכולים לאכלה כמות שהיא, ואף כשאוכלים בדוחק. כשהיא ראויה להם בריווח, אסור לחתוך רק להקל עליהם.**
+- **EN** — **One may cut a tough carcass for dogs when they cannot eat it as it is or could do so only with difficulty. If it is readily edible, do not cut it merely for their convenience.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר אף שנתנבלה בשבת והיתה בריאה מבעוד יום, כרבי שמעון, שאין זו דחייה בידים. על חיתוך דק לפני עופות עיין סימן שכ״א.
+- **EN** — This applies even if the animal died on Shabbat and was healthy before Shabbat, following Rabbi Shimon, since it was not actively put aside. See Siman 321 for finely chopping feed for poultry.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חותכים ירקות וחרובים לבהמה דקה או גסה כשכבר ראויים לה. מותר לתת מאכל בפי תרנגולים בתנאים שנתבארו, ולפרר להם פת שאינה בכלל טוחן אחר טוחן.**
+- **EN** — **Do not cut vegetables or carobs for small or large livestock when they are edible already. One may put food in a chicken's mouth under the stated conditions and crumble bread for it, since a previously ground substance is not subject to further grinding.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעמיד בהמה אצל עשבים מחוברים לאכול. אין מעמידה ממש אצל עשבים מוקצים שנתלשו היום, שמא יקחם בידו ויאכילה. מותר לעמוד מרחוק מעט ולכוונה שתלך לשם.**
+- **EN** — **One may place an animal by attached grass to eat. Do not stand over it at muktzeh grass detached that day, for fear of taking some by hand to feed it. One may stand a little away and direct it there.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חוששים לתלישה מפני חומרתה כאב מלאכה, וחוששים לטלטול מוקצה שהוא איסור קל.
+- **EN** — The concern does not extend to picking attached grass because uprooting is a serious primary labor. Moving muktzeh is a lighter restriction.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוטלים שיירי חמור לשור ולא שיירי שור לחמור, שאינו אוכל מהם כדרכו מפני הריר. יש מחמירים גם בשאר מינים, ואם ידוע שהאחר אוכלם מותר.**
+- **EN** — **One may give donkey leftovers to an ox, but not ox leftovers to a donkey, which does not ordinarily eat them because of the saliva. Some are similarly strict with other species. If the receiving animal is known to eat them, transfer is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין גורפים אבוס של שור פטם אף כשהוא כלי, גזרה משום אבוס קרקע והשוויית גומות. אין מסלקים תבן שנמאס ומוקצה לצדדים. בקהילת המחבר גרפו אבוס סוס במעט, שאינו כשל שור פטם ואין שם אבוס קרקע.
+- **EN** — Do not scrape out a fattening ox's trough even if movable, as a safeguard against leveling depressions in an earthen trough. Soiled straw is muktzeh and may not be pushed aside. The author's community did a little scraping of horse troughs, since they differed from those for fattened oxen and local troughs were not earthen.
