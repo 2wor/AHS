@@ -36017,3 +36017,376 @@
 
 - **HE** — מותר לצדד אבנים גדולות למושב חלול במקום הקבוע לכך בשדה, שלא גזרו על בנין עראי משום כבוד הבריות. עשיית אהל אסורה. מתקנת יהושע בענין קינוח עיין חושן משפט רע״ד.
 - **EN** — One may arrange large stones as a hollow seat at a regular field latrine. The Sages waived the ban on temporary construction for human dignity, while making a shelter remains forbidden. See Choshen Mishpat 274 for Yehoshua's enactment concerning this need.
+
+# Orach Chaim — סימן 313
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבונה אב מלאכה. מקרשי המשכן שעל האדנים למד הירושלמי שבנין לשעה, בנין מן הצד ובנין על גבי דבר אחר נחשבים בנין. לדעת המחבר אף בנין גמור על גבי כלים חייב, ושאינו גמור פטור.**
+- **EN** — **Building is a primary labor. From the Tabernacle's boards on their sockets, the Jerusalem Talmud derives that temporary building, building from the side, and building atop another object count as building. In the author's view full construction atop utensils also incurs liability, while less complete construction there is exempt.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ׳מן הצד׳ כולל דפנות בלי גג בנוי, כקרשים שהיו פרוסות עליהם יריעות. בדיני אהל לשיטת רש״י הגג הוא העיקר ולחולקים גם מחיצה המתרת בכלל, כמבואר בסימן שט״ו.
+- **EN** — The author understands building from the side to include upright walls without a built roof, like the boards covered by spread curtains. For the related law of shelter, Rashi requires a roof, while other authorities also include a partition that creates a halachic permission, as explained in Siman 315.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הירושלמי דוחה ראיה מן האדנים לכלים, שהאדנים כקרקע. המחבר לומד בנין גמור על כלים מבנין גמור בכלים עצמם, כמבואר בסימן שי״ד.
+- **EN** — The Jerusalem Talmud rejects proof from the sockets for construction on utensils because the sockets count as ground. The author derives liability for full construction on utensils from full construction of utensils themselves, as explained in Siman 314.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבונה חייב בכל שהוא, כגון סתימת נקב קטן, שכך עשו בקרשי המשכן. לרש״י המצדד אבן ביסוד בארץ עד שמתיישבת חייב אף בלא טיט.**
+- **EN** — **Building incurs liability for even the smallest amount, such as plugging a small hole, as was done in the Tabernacle's boards. According to Rashi, positioning a foundation stone firmly in the ground incurs liability even without mortar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מפרש שלרמב״ם באבן התחתונה צריך גם להטמינה בעפר, באמצעית נותן הטיט חייב, ובנדבך העליון אפילו המניח את האבן על הטיט חייב. הפטור שכתב בבונה על גבי כלים הוא כשאין בנין גמור.
+- **EN** — The author explains that Rambam requires the bottom stone to be set in earth as well. In a middle course the person applying mortar is liable. In the top course even the person laying the stone on the mortar is liable. Rambam's exemption for construction atop utensils concerns less than full construction.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם השוואת קרקע הבית, כגון הסרת תל או תיקון גיא, היא בונה. תולדות בונה הן עשיית אהל קבוע, עשיית כלי אדמה כגון תנור או חבית לפני שריפתם, וגיבון כשיעור גרוגרת. יש אומרים שגיבון אסור מדרבנן.**
+- **EN** — **According to Rambam, leveling the ground in a house, such as lowering a mound or leveling a hollow, is building. Derivative forms include making a permanent shelter, forming an unfired clay oven or jar, and making cheese in the amount of a dried fig. Some hold that making cheese is only rabbinically forbidden.**
+
+### טעם הדין / Rationale
+
+- **HE** — גיבון דומה לבנין מפני שמחבר חלקים עד שנעשים גוף אחד.
+- **EN** — Cheese-making resembles building because it joins parts into a single body.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקובע יד קרדום או תוקע עץ בעץ במסמר או בהידוק עד שנתאחדו חייב משום תולדת בונה. הפותח נקב כל שהוא בלול חייב, שעשוי להכניס אור ואוויר ולהוציא ריח רע, וכל פתח צריך שיהא עשוי להכניס ולהוציא.**
+- **EN** — **Fixing an ax handle in its socket or joining wood to wood by a nail or a tight fit incurs liability as derivative building. Making even a tiny opening in a chicken coop incurs liability because it admits light and air and vents foul air. An opening must serve both entry and exit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחזיר דלת בית או דלת של בור, דות או יציע חייב משום בונה. דלת שידה, תיבה ומגדל דינה מבואר בסעיף כ״ז.
+- **EN** — Replacing the door of a house, a pit, a cistern or an annex incurs liability for building. Doors of chests, boxes and cabinets are discussed in paragraph 27.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הירושלמי מחייב משום בונה על ציור צורה בכלי, ניפוח כלי זכוכית ועשיית כלי בדפוס. הבבלי מחייב בציור ובניפוח משום מכה בפטיש, וכן הלכה. אם התרו עליו בשני אלו משום בונה אינו חייב.**
+- **EN** — **The Jerusalem Talmud classifies forming a design on a vessel, blowing glass and forming a vessel in a mold as building. The Babylonian Talmud classifies forming the design and blowing glass as finishing work, and this is the law. For those two acts a warning for building does not establish liability.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סותר על מנת לבנות הוא אב מלאכה, אף כשבונה במקום אחר, שאין הלכה כרבי יוסי. סתירה דרך השחתה פטורה כמקלקל. חורבן דבר שעשייתו תולדת בונה הוא תולדת סותר, וחייב כשסותר כדי לבנות.**
+- **EN** — **Dismantling in order to build is a primary labor even if the new construction is elsewhere, since the law does not follow Rabbi Yosei. Purely destructive dismantling is exempt. Undoing a derivative form of building is derivative dismantling, and incurs liability when done in order to build.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף לשיטה הפוטרת במלאכה שאינה צריכה לגופה אין צריך שתשביח הסתירה את הבנין יותר מבלא סתירה, שכך היתה הסתירה במשכן. בכיבוי למדנו מן המשכן שהכיבוי מועיל להבערה, כגון עשיית פחמים להתכת מתכות, כמבואר בסימן רע״ח.
+- **EN** — Even under the view exempting labor done for a purpose other than its defining purpose, dismantling need not improve the resulting building beyond what would be possible without it, since dismantling in the Tabernacle had no such requirement. Extinguishing follows the different Tabernacle model of aiding subsequent burning, such as making coal to smelt metal, as explained in Siman 278.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכה בפטיש הוא גמר מלאכה, כדרך אומן המחליק את המתכת במכת קורנס בגמר עבודתו. כל גמר מלאכה חייב משום תולדת מכה בפטיש.**
+- **EN** — **Striking with a hammer is the finishing labor, like a craftsperson smoothing metal with a final hammer blow. Completing work incurs liability as derivative finishing labor.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי אמרו שחכמים סמכו למכה בפטיש מלאכה שלא מצאו לה סמך לאב אחר.
+- **EN** — The Jerusalem Talmud says the Sages assigned to finishing work a labor for which they found no other primary labor.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הכאה אחת בפטיש חייבת. תולדות הן ניפוח כלי זכוכית, ציור אפילו מקצת צורה, גירור כל שהוא, ועשיית נקב כל שהוא בעץ, במתכת, בבנין או בכלי. אין חיוב בפתח שאינו עשוי להכניס ולהוציא.**
+- **EN** — **According to Rambam, one hammer blow incurs liability. Derivatives include blowing a glass vessel, making even part of a design, scraping any amount, and making even a tiny hole in wood, metal, a building or a vessel. There is no liability for an opening that does not serve both entry and exit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י מפרש גירור כלונסאות וקלפים משום ממחק. המחבר מפרש ברמב״ם גירור לניקוי בגמר המלאכה, ותמה למה חייב בנקב משום מכה בפטיש ובנקב הלול משום בונה, ולמה לא פירש תנאי הגמרא של ניקוב בברזל הנשאר במקומו לשיטת מכה בפטיש.
+- **EN** — Rashi classifies scraping poles or parchment as smoothing. The author understands Rambam as referring to scraping for cleanup at the end of the work. He leaves open why Rambam classifies making a hole as finishing work while treating the coop opening as building, and why he omits the Gemara's condition for the finishing-work view that the iron used to pierce the hole remains in place.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הפותח שחין כדי להרחיב פי המכה כדרך הרופאים חייב משום מכה בפטיש, ולרש״י משום בונה. הפותחו רק להוציא את הליחה מותר.**
+- **EN** — **According to Rambam, opening an abscess to widen the wound as physicians do incurs liability for finishing work. Rashi classifies it as building. Opening it only to drain discharge is permitted.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרחבת פי המכה היא גמר מלאכת הרופא, והוצאת הליחה עשויה לחזור פעמים רבות. ההיתר עומד לרמב״ם אף שפסק כרבי יהודה במלאכה שאינה צריכה לגופה.
+- **EN** — Widening the opening completes the physician's work, while draining discharge may need to be repeated. Rambam accepts the allowance even though he follows Rabbi Yehudah regarding labor done for a purpose other than its defining purpose.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מחייב משום מכה בפטיש במסתת אבן כל שהוא ובמצדד אבן ביסוד, מתקנה בידו ומושיבה במקום הראוי לה.**
+- **EN** — **Rambam classifies even slight dressing of a stone as finishing work, and likewise positioning a stone in the foundation, adjusting it by hand and seating it where it belongs.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה, שהצידוד בתחילת הבנין ובסוגיה נמנה עם נדבכי בונה. לפיכך סובר שעיקר כוונת הרמב״ם לאבן גמר בראש הנדבך שבירושלמי, ודין הצידוד שבבבלי נדחה כאמור בסעיף ב׳.
+- **EN** — The author questions this because positioning a foundation stone begins the building and the Talmud groups it with courses classified as building. He therefore reads Rambam as referring to the finishing stone atop the course mentioned in the Jerusalem Talmud, and regards the Babylonian Talmud's rule for positioning the bottom stone as superseded, as in paragraph 2.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הלוקט יבולת מבגד צמר ומקפיד עליה חייב משום מכה בפטיש, ואם הסירה כמתעסק פטור. המנער טלית חדשה שחורה ליפותה ולהסיר צמר לבן כדרך אומנים חייב, ואם אינו מקפיד מותר, כמבואר בסימן ש״ב.**
+- **EN** — **According to Rambam, removing woolen nubs from a garment when one cares about them incurs liability for finishing work. Removing them casually is exempt. Shaking out a new black garment to improve its appearance and remove white wool as craftspeople do incurs liability, while doing so without particular concern is permitted, as explained in Siman 302.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י הפותח בית הצואר חייב משום מכה בפטיש. כן הטח טפילה על תנור לאחר צירופו והחותך קנים הבולטים מכוורת גמורה, שכל אלו גמר מלאכה.
+- **EN** — Rashi classifies opening a garment's neck opening as finishing work. The same applies to coating an oven after firing it and trimming reeds protruding from a finished hive, since these acts finish the work.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י מפרש שמכה בפטיש בעיקרו הוא מכת חוצב המפרקת אבן לאחר שחצב סביבה. במשנת אבות מלאכות פירש במכת קורנס של אומן על הסדן, שמלאכת אבנים לא היתה במשכן וצריך למצוא את האב במשכן, כדברי התוספות יום טוב.
+- **EN** — Rashi's basic example of finishing work is the quarry worker's blow separating a stone after cutting around it. In the Mishnah listing the primary labors, he instead gives the craftsperson's hammer blow on the anvil. As Tosafot Yom Tov explains, quarrying was absent from the Tabernacle and the primary labor needs a Tabernacle precedent.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדברי רש״י והר״ן בשם רבנו חננאל אף מעשה שאינו מלאכה מצד עצמו, כגון נטילת חוטים בולטים מן הבגד או מכה המיישרת עקמימות כלי, חייב כשבו גומר מלאכתו.**
+- **EN** — **Rashi and Ran in the name of Rabbeinu Chananel imply that even an act that is no labor by itself, such as removing stray threads from a cloak or hammering a bend out of a vessel, incurs liability when it finishes the work.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — לשון רבה ורב זירא ׳כל מידי דאית ביה גמר מלאכה׳ משמעה שיש מלאכות שאין בהן גמר מלאכה בפני עצמו. אילו כל גמר היה חייב, היה ראוי לומר שכל גמר חייב אף כשאין בו מלאכה מצד עצמו.
+- **EN** — Rabbah and Rav Zeira's wording, “anything that has a finishing act,” implies that some work has no distinct finishing act. If every ending of work counted, they could simply have said that any completion incurs liability even if the act by itself is no labor.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מכה בפטיש הוא פעולה נפרדת לאחר עיקר המלאכה. כשהפעולה האחרונה היא המשך אחד של הקודמות אין בה גמר מלאכה בפני עצמו.**
+- **EN** — **In the author's view, finishing work is a distinct act after the principal work. When the final operation simply continues the earlier operations, it is not a separate finishing act.**
+
+### טעם הדין / Rationale
+
+- **HE** — כגון תיקוני חייט אחרי תפירה, מכה המנתקת אבן אחרי חציבה, החלקת האומן והסרת יבולת או צמר לבן לאחר האריגה. אף הרמב״ם בפירוש המשנה מונה מירוט, חיכוך ומיני יפוי כתולדות.
+- **EN** — Examples are a tailor's finishing touches after sewing, freeing quarried stone with a blow, a craftsperson's smoothing, and removing nubs or white wool after weaving. Rambam's Mishnah commentary likewise lists polishing, rubbing and other ways of improving appearance as derivatives.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשיית אהל קבוע חייבת משום בונה. עשיית אהל עראי או סתירתו אסורות מדרבנן שמא יעשה או יסתור קבוע, ומותר להוסיף על אהל עראי.**
+- **EN** — **Making a permanent shelter incurs liability for building. Making or taking down a temporary shelter is rabbinically forbidden for fear of making or dismantling a permanent one. One may extend a temporary shelter.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לסתום חלון בפקק שאינו קשור, ואף ארובה שבגג, כתוספת על אהל עראי. אם כבר סתם בו, מותר. אם עדיין לא השתמש בו, מועילה מחשבה מערב שבת.
+- **EN** — One may plug a window with an untied cover, including a roof opening, as an extension of a temporary shelter. A cover already used for this purpose is permitted. Before its first use, designation before Shabbat suffices.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנה שתוחב בכותל אצל הדלת סמוך לקרקע נראה יותר כבנין וצריך תיקון מעשה מערב שבת. לרש״י צריך שיהא ראוי גם לתשמיש אחר, כגון הפיכת זיתים, ולרבנו תם די בתיקונו לנעילה. המחבר סומך על רבנו תם בדרבנן.**
+- **EN** — **A rod inserted into the wall near a door at ground level resembles construction more closely and requires physical preparation before Shabbat. Rashi requires it to be suitable for another use too, such as turning olives. Rabbeinu Tam requires only preparation for locking, and the author relies on him in this rabbinic matter.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם מצריך תורת כלי ושיטתו אינה מוכרעת. לר״ן שימוש לנעילה מבעוד יום מקנה תורת כלי. יש מצריכים מעשה אף בפקק חלון שלא השתמשו בו, והטור והשו״ע לא הביאום.
+- **EN** — Rambam requires the status of a utensil, with his position on the dispute unstated. Ran holds that locking with the rod before Shabbat gives it that status. Some require physical preparation even for a window cover not previously used, a view the Tur and Shulchan Aruch omit.
+
+### טעם הדין / Rationale
+
+- **HE** — לרבנו תם הקנה כלי שמלאכתו להיתר. לרש״י אם תשמישו האחר אסור בשבת הרי הוא כלי שמלאכתו לאיסור ומותר לנעול בו לצורך גופו.
+- **EN** — According to Rabbeinu Tam, the rod is a utensil whose use is permitted. According to Rashi, if its other use is forbidden on Shabbat it is a utensil whose usual use is forbidden, and locking with it is permitted as use of the utensil itself.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנה שהכינוהו כדין אינו צריך קשירה. נגר שתוחבים באסקופה למטה דומה יותר לבנין, ואין נועלים בו אלא אם כן קשרו מבעוד יום. מחשבה ותיקון מעשה, אף לתשמיש אחר, אינם מספיקים.**
+- **EN** — **A properly prepared locking rod need not be tied. A bolt inserted into the threshold resembles construction more closely, so it may be used only if tied before Shabbat. Designation and physical preparation, even for another use, do not suffice.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נגר שיש בראשו גלוסטרא, ראש עבה הראוי לכתישה, נחשב ככלי ולפיכך די בקשירתו בחבל דק שייפסק אם יטלנו בו, אפילו לבריח ולא לדלת עצמה. מותר גם בחבל ארוך כשהנגר נגרר או כולו מונח בארץ.**
+- **EN** — **A bolt with a thickened head capable of pounding resembles a utensil, so a thin cord that would break if used to lift it suffices, even when tied to the door bar. A long cord is also permitted even if the bolt drags or rests entirely on the ground.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בלא קשירה אין הגלוסטרא מועילה, שתחיבתו בארץ דומה לבנין.
+- **EN** — Without a tie, the thickened head is insufficient, because inserting the bolt into the ground resembles construction.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נגר בלי גלוסטרא הקשור לדלת עצמה מותר אף בחבל דק ואף כשכולו בארץ. קשור לבריח צריך חבל חזק הראוי לנטלו בו, ואז מותר אף כשמונח בארץ. אם שומטו ומניחו בקרן זוית אסור.**
+- **EN** — **A bolt without a thickened head tied to the door itself may be used even with a thin cord and even if it rests on the ground. If tied to the bar, it needs a cord strong enough for lifting it. It may then rest on the ground. A bolt removed and set aside in a corner is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, אם תלוי באוויר די בחבל דק אף כשקשור לבריח, שהתלייה היכר גדול מן הקשר החזק כשהוא מונח בארץ.
+- **EN** — The author holds that a thin cord even to the bar suffices if the bolt hangs above ground, since hanging identifies its use more clearly than a strong cord on a grounded bolt.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נגר הנכנס בחלל מוכן באסקופה או בקרקע מותר כשיש בו שאר התנאים. אם נפחתה האסקופה והוא נוקב מחמת כך בקרקע שלא הוכנה לו, אסור משום בנין.**
+- **EN** — **A bolt fitting a preformed socket in the threshold or ground is permitted if the other conditions are met. If the threshold breaks and the bolt now pierces unprepared ground, it is forbidden as building.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למג״א בית יד העושהו כמקבת מוכיח שהוא כלי, והמחבר מצדד שבניקוב מחמת הפחת אסור אף בו. נגר המחובר במסמרים ונע בחוליה לתוך מקומו הרגיל מותר להעלותו ולהורידו, וכן נגרי חלונות.
+- **EN** — Magen Avraham treats a handle making it resemble a mallet as evidence that it is a utensil. The author inclines to forbid even that bolt when a broken threshold makes it pierce the ground. A bolt nailed to the door and sliding through a guide into its regular socket may be raised or lowered, as may window bolts.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסתום חלון למנוע טומאת מת. לר״י הלוי ההיתר קודם המיתה, ואחריה נראה כמתקן. החולקים מתירים אף אחריה, שהכלים שכבר שם נטמאו, ולבא אחר כך זו רק גרמת הצלה.**
+- **EN** — **One may plug a window to prevent corpse impurity entering. Rabbi Yitzchak HaLevi limits this to before death, as afterward it appears to effect a correction. Those who disagree allow it even afterward, since utensils already present became impure and the act only indirectly protects those brought in later.**
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י פירש את המעשה בגמרא קודם המיתה, שבסתימה אחריה אין תועלת לכלים שכבר בבית.
+- **EN** — Rashi places the Talmudic incident before death because plugging the window afterward cannot help utensils already in the house.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פתח שרגילים להיכנס ולצאת בו מותר לנעול אף בלי ציר ואף בדלת הנגררת בארץ. דלת רחבה אחורית שאינה תדירה, חבילות קוצים או מחצלת לסתום פרצה, צריכים להיות קשורים ותלויים מעל הארץ כשלא היה להם ציר מעולם.**
+- **EN** — **A frequently used entrance may be closed even if it has never had a hinge and its door drags along the ground. A door of a seldom-used back lot, or bundles of thorns or a mat used to close a breach, must be tied and hang above ground if they never had hinges.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש להם ציר או היה להם ונאבד, די בהיכר זה עם קשירה ותלייה אף שנגררים בארץ. כשאין היכר ציר, הגבהת סתימה גדולה הנגררת מן הארץ לפתח שאינו תדיר נראית כבנין, ומחשבה ומעשה אינם מספיקים.
+- **EN** — If they have hinges now or formerly did, that identifying feature with tying and hanging suffices even if they drag. Without evidence of a hinge, lifting a large dragging closure into a seldom-used entrance looks like building. Designation and physical preparation alone are insufficient.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלת אלמנה ששומטים ומניחים בארץ בפתיחה, אם היא מלוח אחד או שאין לה אסקופה תחתונה, אין נועלים בה אף שיש לה ציר. דלת מרובת לוחות עם אסקופה מותרת אף כששומטים אותה, וכן קרשים רבים הנכנסים בחריצים למעלה ולמטה.**
+- **EN** — **A removable door that is laid on the ground when opened may not be used for closing, even with a hinge, if made of one board or lacking a lower threshold. A door with several boards and a threshold may be used even if taken down, as may multiple boards fitted into grooves above and below.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח והמג״א מתירים אף לוח יחיד כשעשוי לכניסה ויציאה תדיר, והמחבר סומך עליהם, שגם דעת הרמב״ם קלה.
+- **EN** — Bach and Magen Avraham allow even a single board on a frequently used entrance. The author permits reliance on them, given Rambam's more lenient position.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם דלת אלמנה אסורה רק כשהיא מלוח אחד וגם אין לה אסקופה תחתונה. ריבוי לוחות או אסקופה לבדה מספיקים, שהאסקופה מוכיחה שהיא כלי מוכן לנעילה.**
+- **EN** — **Rambam forbids a removable door only if it is a single board and has no lower threshold. Either several boards or a threshold suffices, since a threshold shows that it is a fixture prepared for closing the entrance.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, לטור ולשו״ע ההכנות בקנה, נגר ודלתות נצרכות משום בנין, אף אם כבר השתמש בהם. המחבר מדייק ברמב״ם שרק פקק החלון משום תוספת בנין, והשאר משום מוקצה עד שיוכנו בתורת כלי כדרכם.**
+- **EN** — **For Rashi, Tur and Shulchan Aruch, the preparation of a rod, bolt and removable doors is required because of building even if they were previously used. The author infers that Rambam treats only the window cover as an addition to construction and treats the others as muktzeh until they acquire the requisite status of utensils.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדקדוקו ברמב״ם, בתשמיש מחובר אין די במחשבה, אבל אם כבר נשתמשו בהם לנעילה מוכנים הם. המחבר משאיר בצ״ע את הנפקא מינה למעשה משום שלא הזכירוה הפוסקים.
+- **EN** — On this reading of Rambam, designation alone does not prepare objects used with a fixture, but previous use for closing does. The author leaves the practical implication in question because the authorities did not address it.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלתות בית, בור, דות וכל המחובר לקרקע, וכן חלונות הבית, אסור להסיר מן הצירים ולהחזיר משום סותר ובונה, אף באמירה לאינו יהודי. צריך להודיע דין זה למי שאינם יודעים.**
+- **EN** — **Doors of a house, pit, cistern or other fixture, and house windows, may not be removed from or returned to their hinges, because of dismantling and building. One may not ask a non-Jew to do so. Those unaware of the rule should be informed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דלתות כלים כגון שידה, תיבה ומגדל מותר להסיר, שאין בנין וסתירה בכלים כאלו. אסור להחזירן שמא יתקע בחוזק, שבנין גמור שייך גם בכלים.
+- **EN** — Doors of utensils such as chests, boxes and cabinets may be removed, since such removal is not dismantling a structure. Reattaching them is forbidden for fear of fastening them tightly, as even utensils are subject to full construction.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדלת כלי שיש לה ציר עליון עיקרי וציר תחתון, אם התחתון יצא כולו אסור להחזירו שמא יתקע, ואם יצא מקצתו דוחקו למקומו כל שהעליון נשאר. בעליון או בציר אמצעי אסור אף ביצא מקצתו.**
+- **EN** — **For a utensil door with a principal upper hinge and a lower one, a fully dislodged lower hinge may not be restored for fear of fastening it tightly. If partly dislodged, press it into place while the upper hinge remains. An upper or middle hinge may not be pressed back even if only partly dislodged.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפתח שידה ותיבה כלפי מעלה אין חילוק עליון ותחתון כבדלת מן הצד. ביום טוב הקלו משום שמחת יום טוב, כמבואר בסימן תקי״ט.
+- **EN** — The upper and lower distinction of a side door does not apply to an upward-opening chest lid. On a festival the Sages relaxed the rule for festival rejoicing, as explained in Siman 519.
+
+## סעיף 29 / Se’if 29
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגזירה שמא יתקע נאמרה בצירי עץ, שהבליטות נכנסות בחורים במשקוף ובאסקופה. בצירי ברזל המחוברים במסמרים ונכנסים לתוך חורי ברזל רחבים וקשים, נראה למחבר שאין חשש תקיעה, שהדחיקה אינה מועילה. הפרטים בסימן שי״ד סעיף י״ז.
+- **EN** — The concern about fastening hinges tightly concerns wooden pivots fitted into holes in the lintel and threshold. The author considers that concern inapplicable to nailed iron hinges fitting wide, hard iron sockets, where pressure accomplishes nothing. Details appear in Siman 314, paragraph 17.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיטת פרקים אסור להקים ולהדק. הידוק בלבד אסור מדרבנן משום גמר מלאכה, ותקיעה חזקה ביתדות חייבת. אם דרכה להיות רפויה ובני אדם אינם מקפידים כשהיא מעט מתנועעת, מותר להקימה.**
+- **EN** — **A bed made of separate sections may not be assembled and tightened. Tightening alone is forbidden rabbinically as finishing work, while firm fastening with pegs incurs liability. If it normally fits loosely and slight movement is accepted, it may be assembled.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מיטת ברזל המתקפלת ונפתחת כשהיא נשארת שלמה מותרת, כדלת מתקפלת המחוברת בחוליות, וכן המנהג.
+- **EN** — An iron bed that unfolds and folds while staying intact may be used, like a hinged folding door. This is the customary practice.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוס של פרקים מותר לפרק ולהחזיר כשאין דרכה בהידוק. חלקים מהודקים אסורים, ויש אומרים שאם דרכה בהידוק אסור אף כשהחזירה רפויה. וכן סטנדר של בית הכנסת ושאר כלים של פרקים.**
+- **EN** — **A sectional cup may be taken apart and reassembled if it is not normally tightened. Tightened parts are forbidden, and some forbid even loose reassembly if the cup is normally assembled tightly. The same applies to a synagogue lectern and other sectional utensils.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלי סעודה או שתייה שדרך שימושם לפרקם ולהחזירם בכל פעם, כגון כף, מזלג וסכין המחוברים בכלי אחד, מותרים, שזו דרך תשמישם כמפתח.
+- **EN** — Tableware or drinkware normally taken apart and put back together at every use, such as a spoon, fork and knife joined in one utensil, is permitted. This is its usual operation, like using a key.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה שנשברה מותר לסמכה בארוכות המיטה או בכלי אחר, רק כדי שלא תוסיף לנפול. לא יגביה את הקורה ולא יהדק את הכלי עד שלא ניתן להוציאו, משום בונה ומבטל כלי מהיכנו.**
+- **EN** — **A broken beam may be propped with bed rails or another utensil merely to keep it from falling farther. One may not raise the beam or wedge the utensil so it cannot be removed, because of building and disabling a utensil.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עץ בעלמא אסור לסמיכה אף כשהוכן, שנראה כבונה. אם סמכו בו מבעוד יום ונפל בשבת, המחבר מצדד להחזירו. רגל ספסל שנשמטה אסור להחזירה, ויש אוסרים להישען בצד זה על ספסל אחר. בנשברה מותר לסומכה כדין סימן ש״ח.
+- **EN** — One may not prop it with ordinary wood even if prepared, since that resembles building. If it was in place before Shabbat and fell, the author inclines to allow restoring it. A dislodged bench leg may not be reinserted. Some forbid resting that side on another bench. If the leg broke, one may prop it, as explained in Siman 308.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר שהתקלקלה מן הגשמים מותר לזרות בה תבן כשמתכוון ליטלו אחר כך למאכל בהמה או לטיט, ובשינוי על שולי קופה הפוכה. לא יזרה כבחול בסל, בקופה או ביד. להניח את התבן בקביעות אסור משום תוספת בנין בקרקע.**
+- **EN** — **A rain-damaged courtyard may be strewn with straw if one plans to retrieve it for animal feed or mortar, using the underside of an overturned basket as a change from the usual method. Scattering it with a basket in the usual way or by hand is forbidden. Leaving it permanently adds to the ground and is forbidden as building.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — על ידי אינו יהודי מותר, וטוב להימנע בשבת. לכיסוי רוק או צואה מותר תבן שאינו מוקצה. תקיעה חזקה של עץ בעץ או יד קרדום היא תולדת בונה, ופירוק יד הקרדום סותר, כמבואר בסעיף ד׳.
+- **EN** — A non-Jew may do this, though preferably one avoids it on Shabbat. Non-muktzeh straw may cover spit or excrement. Firmly joining wood to wood or fitting an ax handle is derivative building, and removing the handle is dismantling, as discussed in paragraph 4.
