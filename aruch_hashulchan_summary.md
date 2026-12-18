@@ -41284,3 +41284,129 @@
 
 - **HE** — יש אוסר קורי עכביש על חתך משום רפואה. המחבר רואה זאת כעיכוב דם בלבד, אך קור שלא הוכן מוקצה, ונראה לו להתיר על ידי אינו יהודי.
 - **EN** — One view forbids putting cobwebs on a cut as treatment. The author considers the historical practice mere blood control, but unprepared cobweb is muktzeh and he inclines to allow a non-Jew to apply it.
+
+# Orach Chaim — סימן 329
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחשש סכנת נפשות מדליקה מותר לכבות וגם להביא כלי מים דרך רשות הרבים לעצור את האש, כגון כשפינוי חולה או קטנים בבהלה עלול להזיקם. אם ספק שפעולה אחת תספיק, המחבר מתיר את שתיהן. כן כשהאש בחצר אחרת ויש חשש שתעבור אליהם.**
+- **EN** — **If a fire may endanger life, one may extinguish it and bring vessels of water through a public domain to stop it, as when evacuating a patient or children in panic could injure them. The author permits both measures if one may not suffice. The same applies if a fire in a neighboring courtyard may spread to them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הפינוי דורש הוצאה ברשות הרבים, מוטב לכבות לשיטת רוב הפוסקים הפוטרים מדאורייתא במלאכה שאינה צריכה לגופה. לכרמלית שניהם מדרבנן לשיטה זו. לרמב״ם הכיבוי אסור מן התורה כשאין סכנה.
+- **EN** — If evacuation would entail carrying in a public domain, extinguishing is preferable under the majority view that labor for an incidental purpose is rabbinic. Carrying into a karmelit and extinguishing are both rabbinic under that view. According to Rambam the extinguishing would be Torah-prohibited in the absence of danger.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם חצר ובה אפילו ישראל אחד ואלף אחרים שנפלה עליהם מפולת, מפנים על כולם. פירש אחד מהקבוע ונפלה עליו מפולת בחצר אחרת, מפנים שמא הוא ישראל.**
+- **EN** — **According to Rambam, if a courtyard collapses on even one Jew among a thousand others, clear the debris for everyone. If one person leaves the fixed group and a second courtyard collapses on them, clear it because that person could be the Jew.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נעקרו כולם ונתפרדו, והמפולת נפלה על אחד מן הפורשים, הולכים אחר הרוב לפי שנסתלקה הקביעות. ברוב ישראל, ולדעת המחבר אף במחצה על מחצה, מפנים גם אז.
+- **EN** — If the entire group left and dispersed and a collapse traps one of them, follow the majority because the fixed group has ceased. With a Jewish majority, and in the author's view even an even division, clear the debris in that case too.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, לתוספות, לראב״ד ולרמב״ן כשפירשו כולם ואחד מהם נלכד מפנים, שישראל הוחזק בקבוצת הפורשים. כשפירשו מקצתם ואחד מהם נלכד, אין מפנים אלא אם פירשו רובם או מחציתם, שאז מחזיקים ישראל ביניהם.**
+- **EN** — **According to Rashi, Tosafot, Raavad and Ramban, if the entire group leaves and one is trapped, clear the debris because the departing group is known to include a Jew. If only some leave and one is trapped, clear it only if a majority or half left, when the departing group may be treated as including a Jew.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הטור והשו״ע פסקו כרמב״ם. המחבר משיג על פתיחת השו״ע שאין הולכין בפיקוח נפש אחר הרוב, שאין זה כלל בכל מצב, והרמב״ם ביאר בתשובה שהכלל אינו נפסק ללא סייג.
+- **EN** — Tur and Shulchan Aruch follow Rambam. The author qualifies Shulchan Aruch's opening statement that the majority does not govern danger to life, since there are exceptions. Rambam likewise clarified in a responsum that the rule is not absolute.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ׳וחי בהם׳ מרחיב את החשש כל עוד הקביעות קיימת. לרמב״ם כשמקצת פירשו נמשכת הקביעות וכשכולם נעקרו בטלה. לרש״י כשכולם פירשו יחד נשמר מעמד הקבוצה המקורית, וכשנפרדו מקצתם דנים את הפורשים כפי מצבם עכשיו.
+- **EN** — In the author's explanation, “one shall live by them” extends the concern while a fixed group remains. For Rambam it persists if some depart and lapses when all disperse. For Rashi the original status continues when all depart together, whereas if only some depart the smaller group is judged in its present state.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עקירה בזה אחר זה מבטלת קביעות, וכן לדעת המחבר עקירה יחד עם פיזור לכל צד. בתינוק שנמצא בעיר שרובה אינם יהודים אין העיר כקבוצה קבועה, שתושביה מתפזרים מדי יום.
+- **EN** — Leaving one by one breaks up the fixed group, as does simultaneous departure followed by dispersal in the author's view. For an infant found in a majority non-Jewish town, the town is not a fixed group, since its residents disperse daily.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפקחים מפולת אף בריבוי ספקות, כגון ספק אם אדם שם, ואם שם ספק חי או מת, וספק ישראל או אחר. המחבר מוציא חייב מיתה ובא במחתרת כדינם.**
+- **EN** — **Clear rubble even with multiple doubts, such as whether anyone is underneath, whether that person is alive, and whether they are Jewish. The author excepts a person subject to execution and an intruder under the specific halachic rule of a break-in.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצאו חי, ממשיכים עד שיוציאוהו ומטפלים בלי שהייה. מצאו מת, מפסיקים ומניחים עד הערב. אף כשאינו יכול לחיות אלא שעות מעטות, מצילים לחיי שעה.**
+- **EN** — **If found alive, continue until the person is extricated and treat them without delay. If found dead, stop and leave the body until nightfall. Rescue is required even if it can extend life only by a few hours.**
+
+### טעם הדין / Rationale
+
+- **HE** — כשבלי טיפול ימות ודאי, מותר לשקול טיפול שיש בו סיכוי להחלמה אף שיש בו סיכון לקיצור שעותיו. בשני המקרים דנים לפי טובתו.
+- **EN** — If death without treatment is certain, treatment offering recovery may be considered even if it risks shortening the hours remaining. Both rulings consider the patient's interests.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבדיקת הנפגע בודקים בחוטם לפי הסוגיה, בין שמצאו ראשו תחילה ובין רגליו. כשנלכדו רבים מחפשים עד שימצאו כולם, אף אם העליונים נמצאו מתים, שאפשר שהתחתונים חיים.**
+- **EN** — **In the Talmudic procedure, check for breathing at the nose whether the head or feet are uncovered first. If many were trapped, continue searching for everyone even if those above have been found dead, because those below might still be alive.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לסטים הבאים לגזול ממון בלבד אינם דוחים שבת. באו על עסקי נפשות או שלא נודעה כוונתם, חוששים לסכנת נפשות ויוצאים להצלה אף בכלי זיין. די אף בספק סכנה כשהתקיפה מתקרבת.**
+- **EN** — **Bandits coming only to seize property do not override Shabbat. If they threaten life or their purpose is unknown, treat the situation as dangerous and go to the rescue, including armed defense. Possible danger suffices even when the attack is still impending.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעיר גבול בזמן הקדמון חיללו אף כשבאו על תבן וקש, שכיבוש עיר הגבול מסכן את כל הארץ.
+- **EN** — At a frontier town in ancient times, Shabbat could be overridden even when the demand was for straw and stubble, because capture of the town endangered the whole country.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שגם שוד ממון עלול לדחות שבת כשאנשים צפויים להתנגד והלסטים עלולים להרגם. יחיד שיכול להימנע מהסכנה בהנחת הממון יניחם לקחתו. הדין תלוי בנסיבות.**
+- **EN** — **Some permit overriding Shabbat even for robbery when people are likely to resist and the attackers may kill them. An individual who can avoid danger by yielding the property should do so. The circumstances determine the ruling.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מבחין בזמנו בין ערים שיש בהן שלטון ובין כפרים שבהם ראה אפשרות למקרה זה.
+- **EN** — In the author's setting he distinguishes towns under effective government from villages where he considered such a case possible.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה להציל בשבת אנשים בספינה מיטלטלת, מסכנת נהר שוטף או יחיד הנרדף על ידי לסטים. על כפייה לדבר עבירה עיין סוף סימן ש״ו.**
+- **EN** — **It is a mitzvah to rescue people on a foundering vessel, those endangered by a flood, or an individual pursued by bandits, even on Shabbat. For coercion to violate a commandment see the end of Siman 306.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היוצאים מחוץ לתחום להציל רשאים לחזור למקומם לפי דעה אחת. יש מתירים רק אלפיים אמה לכל רוח, כמבואר בסימן ת״ז.
+- **EN** — One view allows those who went beyond the Shabbat limit to rescue others to return home. Another gives them only two thousand amot in each direction, as explained in Siman 407.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספקות מרובים בצורך ההצלה אינם מעכבים. כשצריך להביא רפואה בדוקה ממקום רחוק וספק אם היא שם, מחללים שבת להשיגה.**
+- **EN** — **Multiple uncertainties about rescue do not bar action. If an established treatment is needed from far away and its availability there is uncertain, override Shabbat to obtain it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מביא צד להקל אף בספק אם הרפואה פועלת, אך מסיים שנראה ממשנת יומא שההיתר ברפואה עצמה בדוקה, ומשאיר את ספק היעילות לעיון.
+- **EN** — The author raises the possibility of overriding Shabbat even if the treatment's efficacy is uncertain. He then reads the Mishnah in Yoma as allowing it for an established treatment and leaves uncertainty about efficacy open.
