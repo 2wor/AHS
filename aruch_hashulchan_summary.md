@@ -31125,3 +31125,55 @@
 
 - **HE** — מברכים חולה בעיר אחרת שאין ידיעה שמת, שרוב חולים לחיים. אם הניחו גוסס, אין מברכים אלא אם ידוע שהוא חי.
 - **EN** — One may bless a patient in another town when there is no information that the patient died, since most sick people survive. If last known to be dying, bless only when known to be alive.
+
+# Orach Chaim — סימן 289
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת בבוקר עורך את השולחן לסעודה השנייה, מציע את המטות או מסדר הכסאות כמצפה לאורח נכבד, ופורס מפה על הפת כבַלילה. כבוד היום קודם לכבוד הלילה, ולכן מניח יין ומגדנות שניתן לשמור בטיבם לסעודת היום.**
+- **EN** — **On Shabbat morning set the table for the second meal, make the couches or arrange the chairs as for an honored guest, and cover the bread as at night. The daytime meal has priority in honor, so reserve wine and delicacies that keep well for the day.**
+
+### טעם הדין / Rationale
+
+- **HE** — חיוב קידוש הלילה מן התורה מפני כניסת שבת. קידוש היום מדרבנן לכבוד היום וסעודתו.
+- **EN** — Friday night Kiddush is a Torah obligation because Shabbat is beginning. Daytime Kiddush is rabbinic, in honor of the day and its meal.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר הסעודה ביום, וגם חביבה היא יותר לאחר שכבר אכל בערב שבת ביום. במקדש ניכרה קדושת היום בהקרבת המוסף, ועיקר תוקף הזמן והפעילות ביום.
+- **EN** — The main meal belongs by day and is more welcome because one also ate on Friday before the night meal. In the Temple Shabbat’s special holiness was apparent by day in the extra offering. Daytime is generally the principal time for activity.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קידוש היום מדרבנן על כוס יין קודם הסעודה, ועיקר נוסחו ברכת הגפן בלבד. יש מקדימים פסוקי ״זכור״, ״על כן ברך״, ״ה׳ רועי״ או פרשת הבזיכים. המחבר מעיד שראה גדולים שלא הקדימו כלום, וכך משמע מהגמרא. פרשת הבזיכים אינה ראויה קודם חצות.**
+- **EN** — **Daytime Kiddush is a rabbinic requirement over a cup of wine before the meal. Its essential formula is the wine blessing alone. Some preface it with Zachor, Al Ken Berach, Hashem Ro’i or the passage of the frankincense bowls. The author saw leading authorities omit any preface, as the Talmud implies. The bowl passage is inappropriate before midday.**
+
+### טעם הדין / Rationale
+
+- **HE** — סמכו על יתור ״יום״ ב״זכור את יום השבת״, אף שיום כולל גם לילה. לשאילתות הכוס מבדילה בין שבת לחול לכבוד הסעודה. ״קידושא רבה״ כינוי מושאל, או על שם שברכה זו משותפת לכל קידוש.
+- **EN** — The extra word “day” in the command to remember Shabbat supplies scriptural support, although “day” can include night. She’iltos explains that the cup distinguishes Shabbat from weekday conduct in honor of the meal. The name Kiddusha Rabba is figurative or reflects that the wine blessing appears in every Kiddush.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר קידוש נוטל ידיו וסועד על לחם משנה. נהגו מקצת לאכול עוגות או מיני מתיקה קודם הנטילה. אם סועד מיד אינו צריך ברכה אחרונה עליהם, ואם ממתין מברך. הקדמונים העדיפו ליטול ולסעוד מיד.**
+- **EN** — **After Kiddush wash and eat the meal with two loaves. Some have cake or sweets before washing. If the meal follows immediately, no separate concluding blessing is needed for those foods. If the meal is delayed, say the concluding blessing. Earlier authorities preferred washing and beginning the meal immediately.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קודם קידוש אסור לטעום אף מים. קודם שחרית מותר לשתות חמין, שטרם חלה חובת קידוש. קודם מוסף, אחר שחרית, צריך לקדש קודם שיטעם.
+- **EN** — Before Kiddush even water may not be tasted. A hot drink before Shacharis is allowed because the Kiddush obligation has not begun. After Shacharis one must make Kiddush before tasting even if Musaf has not yet been said.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מקדשים ביום על הפת כשיש משקה, שברכת המוציא לבדה אינה היכר. כשאין יין מצוי יקדש על שכר או יי״ש או שאר משקה, ולדעת המחבר אפילו אינו חמר מדינה, ובאין משקה אחר אף חלב. אין משקה כלל, אינו טועם לפני כן ומברך המוציא בכוונה לקידוש. אם אין גם פת אוכל מה שיש לו.**
+- **EN** — **Do not use bread for daytime Kiddush when a beverage is available, since Hamotzi alone leaves no distinction. If wine is unavailable, use beer, spirits or another beverage. The author allows even a drink that is not chamar medinah and, when nothing else is available, milk. If no drink is available, refrain from tasting beforehand and say Hamotzi with Kiddush in mind. If bread is also unavailable, eat what is available.**
