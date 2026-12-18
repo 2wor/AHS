@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 319
+- **Target:** Orach Chaim, Siman 320
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–318 passed editorial and structural review, totaling 4063 se’ifim.
+- **Review status:** Simanim 1–319 passed editorial and structural review, totaling 4105 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 319 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 320 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -729,3 +729,5 @@ This session drafted and batch-reviewed exactly 300 new se’ifim, from 308:17 t
 The existing continuation was verified active for December 18, 2026 at 16:06:18 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 318:34 and uses the 300-entry checkpoint.
 
 Siman 318 is complete. All 58 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled cooking thresholds and vessel sequence, renewed cooking by medium, use of food prepared on Shabbat, and the separate rules for stirring and finishing. Next is Orach Chaim 319:1.
+
+Siman 319 is complete. All 42 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled immediate use and sorting for later, peeling versus sorting mixed skins, filtering and drinking, and the distinction between sorting and related labors. Next is Orach Chaim 320:1.

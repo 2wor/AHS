@@ -38383,3 +38383,449 @@
 
 - **HE** — יש מתירים להניח שומן מבושל על הבשר שייבלע מאליו ולא לרסקו ביד. אינו ניכר לעצמו ואין כאן נולד לשיטה זו, ובשומן מטוגן החימום כטיגון אחר טיגון. אפשר שלמחמירים בנולד אסור, ובצורך יש לסמוך על ההיתר.
 - **EN** — Some allow placing cooked fat on the meat to melt and be absorbed by itself without crushing it by hand. On this view its absorption avoids the issue of a newly formed substance. For fried fat, reheating is frying after frying. The stricter view of newly formed substances may forbid it, but in need one may rely on the allowance.
+
+# Orach Chaim — סימן 319
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בורר, זורה ומרקד אבות מלאכה. במשכן הפרידו פסולת מן הסממנים בברירה, ברוח ובנפה. הזורה ברוח חייב, שזו דרך המלאכה אף שהרוח משלימה אותה.**
+- **EN** — **Sorting, winnowing and sifting are primary labors. In the Tabernacle impurities were separated from the dye materials by sorting, wind and sieve. One who winnows using wind incurs liability because the wind completes the work in its ordinary manner.**
+
+### טעם הדין / Rationale
+
+- **HE** — בדיני נזקין סיוע הרוח נחשב גרמא. בשבת זו מלאכת מחשבת כדרכה, ולא בכלל גרמא שהתירו.
+- **EN** — The wind's contribution counts as indirect causation for damages. On Shabbat it is part of ordinary purposeful work, outside the allowance for indirect causation.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בורר ביד, זורה ברוח ומרקד בנפה, וכל אחד אב לעצמו מפני שעשאוהו במשכן אף שיסודם אחד. לענין חיוב סקילה צריך להתרות בשם האב הנכון.**
+- **EN** — **Sorting is done by hand, winnowing with wind, and sifting with a sieve. Each has primary status because it was done in the Tabernacle, although all three separate materials. For liability to stoning the warning must identify the correct labor.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחבץ המפריד מי חלב מחלב קפוי חייב משום תולדת בורר. וכן לדעת המחבר הפרדת הנוזל מן החמאה או החמאה ממנו, והוצאת הגבינה מן הפסולת שנותרה בעשייתה.**
+- **EN** — **Draining whey from coagulated milk incurs liability for derivative sorting. The author applies this likewise to separating liquid from butter or butter from the liquid, and removing curds from the residue of cheese-making.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סינון שמרים חייב, ונחלקו רבה ורבי זירא אם משום בורר או מרקד. ברמב״ם לא הוכרע. מתרים משום משמר עצמו, או משום שני האבות אם מתרים בשם האב. השיעור כגרוגרת, ובמשמר המחבר מצדד ברביעית.
+- **EN** — Filtering lees incurs liability. Rabbah and Rabbi Zeira dispute whether it is sorting or sifting, and Rambam leaves the classification open. A warning can name the filtering itself, or both primary labors. The general measure is a dried fig, and the author suggests a revi'it for filtering liquids.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בירושלמי, המוציא צרורות מכרי ולא גמר לבררו פטור אבל אסור אף אם עסק כל היום. נטל כגרוגרת ביד וביררה חייב, וכן כשהוציא כגרוגרת אוכל מן הפסולת.**
+- **EN** — **On the author's reading of the Jerusalem Talmud, removing pebbles from a heap without finishing its separation is forbidden but exempt even if done all day. One who takes and sorts a dried-fig amount in hand is liable, as is one who removes a dried-fig amount of food from refuse.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנפה חייב כשיצא כגרוגרת קמח טוב, ובזרייה ברחת חייב משום תולדת זורה. מרקד שייך גם במוץ, חול ועפר. הפוסקים מכנים פעולות אלו בורר לענין איסורן, ושמות האבות נצרכים להתראה.
+- **EN** — With a sieve liability applies once a dried-fig amount of clean flour falls through. Using a winnowing shovel incurs liability for derivative winnowing. Sifting applies even to chaff, sand and earth. The authorities group these activities under sorting for their prohibition, while the distinct names govern warnings.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בורר אוכל מתוך פסולת או פסולת מתוך אוכל חייב כדרך ברירה. לרמב״ם הוצאת פסולת חייבת אפילו ביד לאכילה מיד, והוצאת אוכל ביד לאכול מיד מותרת. בנפה חייב אף כשהאוכל נשאר למעלה והפסולת יורדת.**
+- **EN** — **Sorting food from refuse or refuse from food incurs liability when done as sorting. For Rambam, removing refuse incurs liability even by hand for immediate eating, while taking food by hand to eat immediately is permitted. Sifting incurs liability even if the food stays above and the refuse falls below.**
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות דרך ברירה להוציא את המיעוט, בין שהוא אוכל ובין שהוא פסולת.
+- **EN** — Tosafot describe the usual sorting method as taking out the minority component, whether food or refuse.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבורר תערובת שני מיני אוכל, כגון תאנים וענבים, חייב, שהמין שאינו חפץ בו נחשב פסולת כלפי הרצוי. במין אחד הפרדת גדולים מקטנים או שחורים מלבנים אינה ברירה לדעת המחבר, והט״ז מחמיר.**
+- **EN** — **Sorting two mixed types of food, such as figs and grapes, incurs liability because the unwanted type counts as refuse relative to the one desired. Within a single type, selecting larger from smaller or black from white is not sorting in the author's view. Taz is strict.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף לדעת המחבר הפרדת קמח מפירורים או חלבון מחלמון נחשבת ברירה.
+- **EN** — Even in the author's view, separating flour from crumbs or egg white from yolk counts as sorting.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברירה שייכת גם בשאינו אוכל, כגון הוצאת צרורות מחומר לחבית או לתנור, ובחירת קנים נאים לכוורת. כן במשכן בררו סממנים שאינם לאכילה.**
+- **EN** — **Sorting applies to nonfoods too, such as taking pebbles out of material for a barrel or oven, or selecting good reeds for a hive. In the Tabernacle it was used for dye materials, which are not food.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — מכיוון ששייכת ברירה גם בכלים, יש לברר את מנהג נטילת הסכינים, הכפות והמזלגות מתערובתם, וכן בחירת בגדים תלויים, ספרים המונחים יחד וכלי הגשה לשימוש מעכשיו.
+- **EN** — Since sorting can apply to utensils, the author examines the ordinary practice of taking cutlery from a mixed group, and selecting clothes hanging together, books stacked together, or dishes for immediate use.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטילת בגדים, כלים או ספרים הניכרים היטב היא לדעת המחבר נטילה בעלמא. גם נטילת הפריט הרצוי ביד לשימוש מיד מותרת כנטילת אוכל בשעת אכילה.**
+- **EN** — **Picking out clearly distinguishable clothing, utensils or books is ordinary taking in the author's view. Taking the desired item by hand for immediate use is also permitted, like taking food while eating.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פירות קטנים ורבים המעורבים צריכים ברירה אף שניכר מינם. סידור ספרים, בגדים או כלים לאחר השימוש אינו בכלל היתר שימוש מיד, והמחבר משאיר לעיון את ההיתר מצד שהם ניכרים.
+- **EN** — Small fruits mixed in quantity require sorting even when the types are identifiable. Arranging books, clothes or utensils after use is outside the immediate-use allowance. The author leaves open whether their clear identifiability permits it.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת אכילה מותר ליטול ביד אוכל מתוך פסולת או מין אוכל הרצוי מתוך מה שאינו רצוי. בנפה או כברה זו ברירה. המוציא את הפסולת או את המין שאינו רוצה ומניח את הרצוי חייב, אף כשאוכל מיד.**
+- **EN** — **When eating, one may take food by hand out of refuse, or take the type wanted from the one unwanted. Using a sieve is sorting. Removing the refuse or unwanted type and leaving the desired food incurs liability even for immediate eating.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הבורר את האוכל הרצוי ביד לאכול מיד מותר. בנפה וכברה חייב, ובקנון ותמחוי פטור אבל אסור כברירה כלאחר יד. הבורר פסולת ביד חייב.**
+- **EN** — **According to Rambam, taking the desired food by hand to eat immediately is permitted. A sieve or sifter incurs liability. A kanon or tamchui, implements that separate by tilting and shaking, is forbidden but exempt as an unusual means. Removing refuse by hand incurs liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בורר ביד כדי להניח לאחר זמן חייב כבורר לאוצר, אף לבו ביום, וכן בין שני מיני אוכלין כגון משחרית לבין הערבים.
+- **EN** — Sorting by hand to save the food for later incurs liability as sorting for storage even on the same day. This also applies to two kinds of food, for example sorting in the morning for the evening.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א לאלתר כולל הכנה סמוך לסעודה העומדת להתחיל ולכל המשתתפים. לפיכך נוטלים את עלי הסלט הטובים מן המעופשים לצורך סעודה זו.**
+- **EN** — **For Rema, immediate use includes preparation just before a meal about to start and for all at the meal. Thus one may pick out the good salad leaves from the spoiled ones for that meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין ליטול את המעופשים, אף אם בדוחק אפשר לאכלם, שכיון שאינו רוצה בהם כעת נחשבים פסולת.
+- **EN** — One may not pick out the spoiled leaves even if they could be eaten with difficulty. Being unwanted now makes them refuse.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע כרמב״ם מתיר נטילת הרצוי ביד לסעודה המזומנת, בין מאוכל ופסולת ובין משני מיני אוכלין. המניח לאחר זמן חייב כבורר לאוצר לפי גדרי כל מקרה.**
+- **EN** — **Shulchan Aruch follows Rambam in allowing one to take the desired food by hand for the imminent meal, whether mixed with refuse or with another food. Putting it aside for later incurs liability as sorting for storage under the conditions of each case.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מדייק שהדוגמה של ברירה משחרית לבין הערבים נאמרה בשני אוכלים בלבד, ובירורה להלן.
+- **EN** — The author notes that sorting from morning for evening is given as an example only for two foods, as examined below.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף מדייק ברמב״ם שבאוכל מתוך פסולת חייב אף לאחר שלוש או ארבע שעות, ובאוכל מתוך אוכל משחרית לבין הערבים. לא מצא מקור לחילוק, ולדעתו לאחר שעה חייב כדברי המרדכי.
+- **EN** — Beit Yosef infers from Rambam that sorting food from refuse for three or four hours later incurs liability, whereas sorting one food from another incurs liability from morning to evening. He finds no source for this distinction and follows Mordekhai in imposing liability after an hour.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף על פי כן נקט השו״ע את לשון הרמב״ם, ולדעת המחבר הדבר לא היה מוכרע לו.
+- **EN** — Shulchan Aruch nevertheless retains Rambam's wording. The author takes this to mean that Beit Yosef had not settled the matter.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בשני מיני אוכלין חיוב ברירה הוא מסעודה לסעודה, כגון משחרית לבין הערבים. באוכל מתוך פסולת ממש חייב כשבורר לאחר שעה.**
+- **EN** — **In the author's view, sorting two foods incurs liability when sorting for a later meal, as from morning to evening. With actual refuse, setting the food aside for an hour incurs liability.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשני אוכלים הרצון לסעודה זו קובע איזה נחשב פסולת. בהפרש של שעה, שתיים או שלוש שעדיין שייך לאותה סעודה, אפשר שיימלך לאכול גם את השני, והחיוב אינו כשמפריד פסולת ממש.
+- **EN** — With two foods, the person's plans for this meal determine which counts as refuse. An interval of one, two or three hours still associated with the same meal leaves room to decide to eat the second food, unlike separating actual refuse.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור כשהאוכל מרובה בורר את הפסולת, אלא אם הוצאת הפסולת טורחת יותר, כגון שהיא דקה. בפסולת מרובה הטור אוסר גם טלטול. השו״ע פוסק כרמב״ם שהוצאת פסולת ביד חייבת אף כשהאוכל מרובה ונטילתו טורחת יותר, ואפילו לאלתר.**
+- **EN** — **The Tur permits removing refuse where food is more abundant unless removing the refuse takes more effort, such as when it is fine. If refuse is more abundant he forbids moving the mixture. Shulchan Aruch follows Rambam in imposing liability for removing refuse by hand even when food predominates and is harder to extract, including for immediate use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השו״ע לא אסר טלטול בפסולת מרובה, שהאוכל המיועד לאכילה אינו בטל בפסולת, וכל שכן כשהפסולת ראויה לבהמה.
+- **EN** — Shulchan Aruch does not forbid moving the mixture when refuse predominates, because food intended for eating does not lose its status in refuse, especially if the refuse is fit for animals.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שני מיני דגים אסורים בברירה אף בחתיכות גדולות הניכרות, אלא ביד לאכילה מיד. במין אחד אין ברירה בין גדולות לקטנות, ואף בשני מינים מותר לברור משניהם יחד לפי גודל.**
+- **EN** — **Rema applies sorting to two kinds of fish even with large, distinguishable pieces, permitting selection by hand for immediate eating. Within one kind it does not apply to choosing by size. Even with two kinds one may select by size across both.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מקל בנטילה רגילה מקערה שיש בה רק ארבע או חמש חתיכות, אפילו כדי להצניע מין אחד מן הבשר, העוף או הדג. אפילו במין אחד חתיכות שקשות לאכילה נחשבות פסולת.
+- **EN** — The author permits ordinary taking from a dish containing only four or five pieces, even to set aside one kind of meat, poultry or fish. Even within one kind, pieces difficult to eat count as refuse.
+
+### טעם הדין / Rationale
+
+- **HE** — תפוחים חמוצים ומתוקים ראויים נחשבים מין אחד, ותפוחים ואגסים שני מינים. לחם שיפון ולחם חיטה שני מינים, ולחמי שיפון בדרגות ניפוי שונות מין אחד.
+- **EN** — Edible sour and sweet apples count as one kind, while apples and pears count as two. Rye bread and wheat bread are two kinds, and rye breads sifted to different degrees count as one.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבורר תורמוסים מפסולתם חייב אף לאלתר, שהפסולת ממתיקה אותם בשליקתם ונחשבת אוכל לגביהם. במקום שמכירים מין זה יבררם מערב שבת.**
+- **EN** — **Removing lupins from their refuse incurs liability even for immediate use. The refuse sweetens them when boiled and thus counts as the food relative to them. Where this variety is known, it should be sorted before Shabbat.**
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הוצאת פסולת היא מלאכה הצריכה לגופה, שהפרדתה מכשירה את האוכל המבוקש. כך היתה דרך העבודה במשכן. אין לדמות למוציא את המת שאין צורך בתכלית ההוצאה.
+- **EN** — The author considers removing refuse a labor serving its defining purpose because the separation makes the desired food usable. This was also the method used in the Tabernacle. Carrying out a body is different because its defining purpose is unneeded.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשחיקת שומים רבים יחד, הפרדת הראשים חייבת משום מפרק תולדת דש, ובחירת הקליפות שהתערבו בשומים חייבת משום בורר. קילוף שום או בצל אחד אחד בשעת אכילה מותר כקילוף אגוזים ושקדים.**
+- **EN** — **When many cloves are crushed together, removing the tops incurs liability for extracting, a derivative of threshing. Sorting out the skins mixed among the garlic incurs liability for sorting. Peeling garlic or onions one at a time for eating is permitted like shelling nuts or almonds.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אסור לקלוף שום ובצל כדי להניח, ומותר לאכול לאלתר. סמ״ג, סמ״ק והתרומה מעמידים את הירושלמי בקולף להניח.**
+- **EN** — **Rema forbids peeling garlic or onions to set them aside and permits peeling for immediate consumption. Semag, Semak and Terumah read the Jerusalem Talmud as discussing peeling for later.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרבנו ירוחם האיסור בקליפה כדי לשחוק, ומותר להסיר כדי לאכול כך, וכן בבצלים קטנים. רבנו פרץ מתיר מעט מעט, וקילוף קיבוץ גדול נראה כבורר.
+- **EN** — Rabbeinu Yerucham limits the prohibition to peeling for crushing and permits peeling garlic to eat as it is, and likewise small onions. Rabbeinu Peretz permits doing a little at a time, since peeling a large batch looks like sorting.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר איסור ברירה בקילוף שום ובצל נאמר כשהקליפות מתערבות באוכל. כשהקולף מניח את הקליפות בפני עצמן אין כאן ברירה, אף אם מכין לסעודה מאוחרת.**
+- **EN** — **The author limits the sorting restriction in peeling garlic and onions to cases where the skins become mixed with the food. If one puts each skin aside separately, there is no sorting even when preparing for a later meal.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש כך גם את הרמ״א ורבנו פרץ. בתערובת מותר ליטול את האוכל לאלתר, ולתוספות ולטור אף את הפסולת כשהאוכל מרובה. לרבנו ירוחם קילוף לשחיקה דרכו להתערב, וקילוף לאכילה כך אינו מתערב.
+- **EN** — The author reads Rema and Rabbeinu Peretz this way. If mixed, the food may be taken for immediate use. Tosafot and the Tur also allow taking refuse when food predominates. Rabbeinu Yerucham distinguishes peeling for crushing, which causes mixing, from peeling to eat as is.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ולרמב״ם מותר למלול מלילות בראשי אצבעותיו בשינוי, כדי שייפול האוכל. בכף היד כבחול אסור מדרבנן, והפרדה ישירה ביד היא מפרק תולדת דש.**
+- **EN** — **Rif and Rambam permit rubbing ears of grain unusually with the fingertips to release the grain. Rubbing with the full palm as on a weekday is rabbinically forbidden. Direct removal by hand is extracting, a derivative of threshing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים מלילת תבואה וקטניות בשבת לגמרי, ומפרשים שההיתר בשבת נאמר רק לרכך את המאכל.
+- **EN** — Some forbid rubbing grain and legumes on Shabbat altogether and read the allowance on Shabbat as applying only to softening food.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הדין כרי״ף ורמב״ם, ומוללים מעט בשינוי בראשי אצבעותיו לאכול מיד. טוב להחמיר באגוזים ולוזים שלא להוציאם מקליפה ירוקה, כשאפשר לשברם ולאכול בלי פירוק.**
+- **EN** — **The principal ruling follows Rif and Rambam, permitting a small amount to be rubbed unusually with the fingertips for immediate eating. It is proper to avoid removing nuts or hazelnuts from a green husk when one can crack them and eat them without extracting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקליפה הדקה שעל המאכל עצמו, באגוז או בקטניות, מותר לקלוף לכל הדעות לצורך האכילה שעומדת לפניו, ולא להניח לאחר שעה.
+- **EN** — All views permit peeling the thin skin directly on a nut or legume for the eating at hand, rather than setting it aside for an hour.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר פירוק קטניות ביד מן התרמיל אסור משום מפרק, ויש בו חיוב חטאת. אם נתקו ממקום חיבורן מערב שבת, מוציאן בשבת אחת אחת לאכול מיד.**
+- **EN** — **The author forbids pulling legumes out of pods by hand as extracting and considers it liable to a sin offering. If detached from their points of attachment before Shabbat, they may be taken out one at a time to eat immediately.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מקילים בתרמילים הראויים לאכילה, ואין זה בכל תרמיל. יש שדימו קטניות המחוברות בתרמיל לפרי בענף שנשבר, והמחבר מורה להחמיר.
+- **EN** — Some are lenient where pods are edible, which is not true of every pod. Some compare legumes attached to a pod to fruit on a broken branch. The author rules strictly.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטים שנמללו לפני שבת ונשארו מעורבות במוץ אסור לנפות בקנון ותמחוי, וכל שכן בנפה וכברה שיש בהן חיוב. לא יערה משתי ידיים כבחול, אלא מנפח ביד אחת בשינוי בהגבהה ובהשפלה. בפיו נראה שמותר.**
+- **EN** — **Grain rubbed free before Shabbat but still mixed with chaff may not be sifted with a kanon or tamchui, and certainly not with a sieve, which incurs liability. Do not toss it between two hands as on a weekday. One may winnow with one hand by raising and lowering it in an unusual manner. Blowing by mouth appears permissible.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להכניס תערובת למים כדי שהעפר ישקע או שהתבן יצוף. אין שורים כרשינים כדי להציף פסולת ואין משפשפים להסירה, שזה דרך ברירה.**
+- **EN** — **One may not put a mixture into water to sink dirt or float straw. Vetch may neither be soaked to float out impurities nor rubbed by hand to remove them, since this is sorting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להניח כרשינים בכברה בלי לכבור, אף שהפסולת נופלת מאליה, שהוא מניח כדרך הנחה בעלמא.
+- **EN** — One may place the vetch in a sieve without sifting, even if refuse falls through on its own, since one merely put it down as usual.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנותן שמרים במשמרת בשבת חייב משום בורר או מרקד, אף שתלויה מבעוד יום. כשהשמרים בה מבעוד יום מותר להוסיף מים בשבת כדי שיזובו ויצטלו.**
+- **EN** — **Putting lees in a strainer on Shabbat incurs liability for sorting or sifting even if the strainer was hung before Shabbat. If the lees were in it before Shabbat, one may add water so the liquid runs clear.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקה שרוב בני אדם שותים בלי סינון מותר לסננו מצד בורר, אף שיש בו מעט משקע או קיסמים. משקה עכור לגמרי אסור. מים ויין לבן אסורים בסודר משום כיבוס וסחיטה, ומותרים במשמרת המיוחדת לכך לדעה זו.**
+- **EN** — **A beverage most people would drink unfiltered may be filtered under sorting law, despite a little sediment or a few splinters. Entirely cloudy liquid is forbidden. Water and white wine may not be filtered through an ordinary cloth because of laundering and squeezing, but this view permits a dedicated strainer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יין אדום, שכר ודומיהם מלכלכים את הסודר ומותרים בו. לא יעשה גומא בסודר, ולא יגביה סל גומא טפח משולי הכלי, לשינוי. לטור הטעם משום אהל, ויש אוסרים משום כך לכסות בסודר את כל פי הכלי. נפה המיוחדת לסינון כמשמרת.
+- **EN** — Red wine, beer and similar liquids soil rather than launder a cloth and may be strained through it. Change the weekday practice by making no depression in the cloth and raising a reed basket less than a tefach from the lower vessel's bottom. The Tur explains the height limit as shelter law. Some therefore forbid covering the entire mouth with the cloth. A dedicated filtering sieve counts as a strainer.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין מסננים במשמרת אף יין ומים צלולים. בסודר או בכפיפה מצרית מותר לצללם יותר, ובלבד שלא יעשה גומא בסודר. אף תליית משמרת אסורה כדרך חול.**
+- **EN** — **Rambam forbids filtering through a dedicated strainer even for clear wine or water. A cloth or reed basket may be used to clarify them further, without making a depression in the cloth. Even hanging a strainer in the weekday manner is forbidden.**
+
+### טעם הדין / Rationale
+
+- **HE** — גזרו במשמרת שמא יסנן אף משקה שאינו צלול, והרמב״ם מדייק שהמשנה התירה סודרים וכפיפה. שיעור חיוב שהביא הרמב״ם כגרוגרת.
+- **EN** — The safeguard is against filtering a cloudy liquid in a dedicated strainer. Rambam draws on the Mishnah's allowance specifically for a cloth and reed basket. Rambam gives a dried fig's volume as the measure for liability.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם יין שבגת עודנו תוסס מותר לטרפו עם שמריו ולסננו בסודר, שהשמרים לא נפרשו היטב והכול גוף אחד. כן בחרדל וכיוצא בו.**
+- **EN** — **Rambam allows stirring fermenting new wine with its lees and filtering it through a cloth because the lees have not separated fully and the wine is treated as one substance. The same applies to mustard and similar mixtures.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שהגמרא התירה צלולים ויין מגתו במשמרת, לדעת המחבר הרמב״ם הבינה כסודר, מפני שהמשנה עזבה לשון משמרת והזכירה בהיתר רק סודרים וכפיפה.
+- **EN** — Although the Gemara permits clear drinks and new wine in a strainer, the author reads Rambam as understanding that term to mean cloth because the Mishnah switches from mentioning a strainer to allowing only cloth and a reed basket.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקה הראוי לשתייה כמות שהוא מותר בסינון, כגון מי כבישת ירקות, משקה משקדים שנכתשו מערב שבת וחומץ סמיך מעט. אם החומץ או המשקה עכור או סמיך עד שאינו ראוי לשתייה בלא סינון, אסור.**
+- **EN** — **A drink fit as it is may be filtered, such as pickled vegetable brine, a drink made with almonds crushed before Shabbat, or slightly thick vinegar. If vinegar or another liquid is too thick or cloudy to drink without filtering, filtering is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משקה הראוי לשתייה שיש בו קש, קיסמים או זבובים מותר לנפחם לצד אחד ולשתות.
+- **EN** — If a drink is already fit, one may blow straw, splinters or flies to one side and drink.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשתות מים שיש בהם תולעים דרך מפה המעכבת אותן בשעת השתייה, שאין זו ברירה או שימור. במים יש שחששו לכיבוס, והמחבר סומך על המקילים בכמות מועטת בבגד נקי ומצדד שכאן דרך לכלוך. שאר משקים אינם מלבנים.**
+- **EN** — **One may drink water containing worms through a cloth that keeps them out of the mouth as one drinks. That is neither sorting nor filtering as a distinct operation. Some are concerned about laundering with water. The author allows relying on the lenient view for a little water on clean cloth and considers this soiling, since the cloth catches debris. Other liquids do not launder it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — זבוב שבכוס לא יוציא לבדו אף בשעת שתייה, אלא עם מעט משקה, וכן המנהג. כך בכל פסולת הניטלת בשעת אכילה או שתייה, נוטלה עם מעט אוכל או משקה.
+- **EN** — Do not remove a fly from a cup alone even while drinking. Take it with a little drink, as is customary. Likewise any refuse removed while eating or drinking should be taken with a little food or liquid.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יהדק קש וקיסמים בפי כלי לערות בו יין מן החבית, שזו מסננת. אף שהשמרים עוברים כדברי הר״ן, הקיסמים והלכלוך נעצרים והפעולה סינון, גם כשהכלי עצמו לא נעשה לכך.**
+- **EN** — **Do not pack straw or splinters tightly into the mouth of a vessel used to pour wine from a barrel, since they form a filter. As Ran explains, the lees may pass through, but splinters and debris are held back. The action is filtering even if the vessel was made for another purpose.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לערות בנחת מכלי לכלי. כשנפסק הקילוח ומתחילות טיפות קטנות מן הפסולת, יפסיק וישאירן עם השמרים. כן בתה, קפה, שכר וכיוצא בהם כשמערה מכלי לכלי שלא בשעת שתייתו.**
+- **EN** — **One may pour gently from one vessel to another. Once the steady stream stops and small drops begin coming from the residue, stop and leave them with the lees. The same applies when transferring tea, coffee, beer or similar drinks outside the act of drinking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשעת שתייתו מותר כדרך שתייה כשם שמותר ליטול את האוכל בשעת אכילה.
+- **EN** — When drinking, this is permitted as ordinary drinking, just as one may take the desired food while eating.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שומן הצף על תבשיל שרוצה לאכול עכשיו אסור להסיר כולו, שהוא המין שאינו רוצה בו ונחשב פסולת. ישאיר מקצת שומן עם התבשיל.**
+- **EN** — **Do not remove all the fat floating on a dish one wants to eat now. The unwanted fat counts as refuse. Leave some with the dish.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שמנת וחלב חמוץ שמתחתיה נראים למחבר כמין אחד. אם מחשיבם שני מינים ואינו אוכל את שניהם לאלתר, ישאיר מעט שמנת עם החלב. יטול רק לצורך שבת, ובהפסד אפשר על ידי אינו יהודי.
+- **EN** — The author treats cream and the sour milk beneath it as apparently one kind. If treated as two kinds and both will not be eaten immediately, leave a little cream with the milk. Take it only for Shabbat use. Where loss is at stake, a non-Jew may do it.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להגביה חבית להגביר את קילוח היין כל עוד לא החלו לרדת טיפות מתוך השמרים. מותר להוסיף מים לשמרים שבחבית לקלוט טעם יין לשתייה בו ביום.**
+- **EN** — **One may raise a barrel to increase the flow of wine until individual drops begin to come from the lees. Water may be added to the lees in the barrel to absorb wine flavor for drinking that day.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סינון חרדל שיש בו פסולת הראויה לאכילה אסור מדרבנן, שנראה כבורר. אם החרדל כבר במסננת מערב שבת, מותר להניח ביצה עליה לתיקון המראה, כשהחלמון יורד והחלבון נשאר מאליו.**
+- **EN** — **Straining mustard with edible residue is rabbinically forbidden because it looks like sorting. If the mustard was in the strainer before Shabbat, one may add an egg for color so the yolk runs down and the white remains on its own.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפרדת חלבון מחלמון ביד אסורה אף לצורך המראה. הפרדה כדי לאכול את החלמון עצמו אסורה מדרבנן, שחלבון חי נחשב כפסולת כלפיו. תיקון מראה במאכל אחר מותר בתנאים האמורים.
+- **EN** — Separating white and yolk directly by hand is forbidden even for appearance. Separating them to eat the yolk itself is rabbinically forbidden, since the raw white then counts as refuse. One may color another food under the same conditions as mustard.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם נתינת קיבה בחלב לחבצו חייבת משום בורר, שמפריד את הקום מן החלב. עשיית הגבינה חייבת משום בונה, שמדבק את החלקים לגוף אחד. לרש״י גם ניקוז מי החלב מן הקפוי בכלי גומא הוא בורר.**
+- **EN** — **Adding rennet to milk to separate its components incurs liability for sorting according to Rambam. Forming the cheese incurs liability for building because the parts are joined into one body. Rashi likewise classifies draining whey from curds in a reed vessel as sorting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אף שנותנים שומשמין ואגוזים בדבש, אין מחבצם ביד. בתוספתא החיוב משום גיבול.
+- **EN** — According to Rambam, sesame and nuts may be put into honey but may not be worked by hand in the manner of separating curds. The Tosefta attributes liability to mixing.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להוסיף שמרים למשקה כדי להעמידו אף כשראוי לשתותו בשבת, ששמריו שלו שוקעים מחמת כן ודומה למחבץ שהוא תולדת בורר.**
+- **EN** — **One may not add lees to settle a beverage even if the beverage could be drunk on Shabbat. This causes its own lees to sink and resembles separating curds, a derivative of sorting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר לא הכיר מעשה זה ואת אופן חיבוץ השומשמין והאגוזים בדבש.
+- **EN** — The author reports that he was unfamiliar with this procedure and with working sesame and nuts in honey in the manner described.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אסור לתלות משמרת כדרך חול אף כשכוונתו לשימוש אחר, שהתלייה עצמה עובדא דחול. המג״א מצדד שפשט הפוסקים מתיר לתלות לצורך אחר.**
+- **EN** — **The author forbids hanging a strainer in its weekday manner even for a different use because the hanging itself is a weekday practice. Magen Avraham finds that the authorities appear to permit hanging it for another use.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מהירושלמי שהרוקק ברוח והיא מפזרת את הרוק חייב משום זורה. המחבר מקשה שהפיזור אינו רצוי ושאין כאן הפרדת אוכל מפסולת, ומציע שצריך לגרוס זורק, כשהרוח מעבירה ארבע אמות.**
+- **EN** — **Rema cites the Jerusalem Talmud that spitting into wind that disperses the saliva incurs liability for winnowing. The author questions this because dispersion is unwanted and separates no food from refuse. He proposes reading the text as throwing, where the wind carries it four amot.**
