@@ -40616,3 +40616,48 @@
 
 - **HE** — גם בספק מחמירים משום דבר שיש לו מתירין.
 - **EN** — A doubt is treated strictly because the bath will become permitted after waiting.
+
+# Orach Chaim — סימן 327
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיכה בשבת מותרת בשמן, אבל אסור בדבר שנימוח משום נולד, בדבר שמתמרח משום ממרח, ובדבר שמוליד ריח.**
+- **EN** — **Anointing with oil is permitted on Shabbat. Substances that melt, are smeared smooth, or impart a new scent are forbidden under the respective restrictions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעל מיחוש שאסור לו להתרפא משום גזרת שחיקת סממנים רשאי לסוך בדבר שדרך בריאים לסוך בו, אף כשכוונתו לרפואה, שאינה ניכרת.
+- **EN** — Even someone with a minor complaint, ordinarily restricted from treatment lest one grind ingredients, may anoint with something healthy people use, since the medical purpose is not evident.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החושש במתניו סך בשמן לבדו, ולא בחומץ עם שמן או בשמן ורד במקום שאין בריאים סכים בהם. במקום ששמן ורד מצוי ורגילים בו גם שלא לרפואה מותר.**
+- **EN** — **One with pain in the loins may apply ordinary oil alone, without vinegar or rose oil where healthy people do not use them. Rose oil is permitted where it is common for nonmedical use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום שאין רגילים לסוך בחול, אסורה סיכה לרפואה בשבת, כגון בראש שיש בו חטטין. המחבר מסתפק בבריא הסך שם, שמא ייראה כסיכה לרפואה.
+- **EN** — Where anointing is unfamiliar on weekdays, medical anointing is forbidden on Shabbat, as on a scalp with sores. The author leaves open whether a healthy person may anoint there, since it could appear medicinal.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסוך ולמשמש כאחד בשינוי, ברפיון ידיים ולא בכוח, שלא כדרך חול שסך תחילה וממשמש אחר כך. אין מגרדים בכלי מיוחד אלא להסיר טיט וצואה מהידיים והרגליים, או במגררת המיוחדת לשבת.**
+- **EN** — **One may oil and massage at the same time as a change, gently rather than forcefully. On weekdays these are done successively. Do not scrape with a scraper except to remove mud or excrement from the hands or feet, or with a scraper reserved for Shabbat.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המרכך עור בשמן כדרך עבדנים חייב משום מעבד. לא יסוך רגלו בתוך מנעל חדש, אבל יסוך לפני שנועלו, וכן יכול להתגלגל על עור חדש כשיש בו מעט שמן בלי כוונה לצחצח. שמן רב המרכך עור חדש אסור אף בלי כוונה. בישן אין איסור זה.**
+- **EN** — **Softening leather with oil as tanners do incurs liability for tanning. Do not oil a foot inside a new shoe, but one may oil it before putting the shoe on. One may roll on new leather with a little oil if not intending to polish it. Enough oil to soften new leather is forbidden even without intent. This restriction does not apply to old leather.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מצחצחים מנעלים, ומשיחת שעווה חייבת משום ממרח. מותר להסיר אבק בלבד ביד, ברגל או במטפחת.
+- **EN** — Polishing shoes is forbidden. Spreading wax incurs liability for smoothing. One may remove surface dust with a hand, foot or cloth.
