@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 291
+- **Target:** Orach Chaim, Siman 292
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–290 passed editorial and structural review, totaling 3347 se’ifim.
+- **Review status:** Simanim 1–291 passed editorial and structural review, totaling 3359 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 291 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 292 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -659,3 +659,5 @@ Siman 288 is complete. All 17 se’ifim passed Hebrew source, bilingual, and str
 Siman 289 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked daytime honor, the cup and Kiddush formula, the second meal and fallback beverages. Next is Orach Chaim 290:1.
 
 Siman 290 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked enjoyment and the hundred blessings, rest, public study and meal timing. Next is Orach Chaim 291:1.
+
+Siman 291 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the third meal’s time, relation to Minchah, splitting a meal, bread and wine requirements, and exceptions. Next is Orach Chaim 292:1.

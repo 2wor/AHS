@@ -31210,3 +31210,129 @@
 
 - **HE** — **אסור לקבוע סעודה בזמן בית המדרש. במקומו של המחבר למדו ודרשו עד מנחה, ואחריה אכלו סעודה שלישית. אם הדרשה נמשכת עד שלא יישאר זמן לסעודה שלישית, ילך לקיים את הסעודה.**
 - **EN** — **Do not schedule a meal during the communal study session. In the author’s community, study and teaching continued until Minchah, followed by the third meal. If the sermon will leave no time for that meal, leave to fulfill the meal obligation.**
+
+# Orach Chaim — סימן 291
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יהא זהיר מאוד בשלוש סעודות ובייחוד בסעודה שלישית. ללבוש החיוב מן התורה משלוש פעמים ״היום״. אף אם אינו דין תורה ממש, ודאי מתקנת משה שקיבל מסיני.**
+- **EN** — **Take particular care to eat three Shabbat meals, especially the third. Levush derives a Torah obligation from the three occurrences of “today” in the manna passage. Even if the obligation is not itself Torah law, the author treats it as Moshe’s enactment received at Sinai.**
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל אמרו ששומרי סעודה שלישית ניצולים מחבלי משיח, מדין גיהנם וממלחמת גוג ומגוג. שלוש הסעודות רומזות לאבות ולתורה, נביאים וכתובים, ואף המן ניתן כנגדן.
+- **EN** — The Sages say those who observe the third meal are spared the travails preceding Mashiach, judgment in Gehinnom and the war of Gog and Magog. The meals correspond to the patriarchs and to Torah, Prophets and Writings. The manna was likewise apportioned for them.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שבע אוכל פת יותר מכביצה, שכביצה בלבד אכילת עראי. בדוחק יוצא בכזית, ואם אי אפשר לו כלל לאכול אינו חייב להצטער. לא ימלא בטנו בבוקר כדי שיוכל לאכול סעודה שלישית.**
+- **EN** — **Even if full, eat more than an egg’s volume of bread, since an egg’s volume is casual eating. In pressing circumstances a kezayis suffices. A person unable to eat need not cause distress. Leave room at the morning meal for the third meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא אכל בליל שבת, אוכל שלוש סעודות ביום. לא אכל בליל יום טוב, אוכל שתי סעודות ביום ואומר את קידוש הלילה.
+- **EN** — If the Friday night meal was missed, eat three meals by day. If the Yom Tov night meal was missed, eat two by day and say the nighttime Kiddush.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמן סעודה שלישית משש שעות ומחצה ביום ואילך. סיימה קודם לכן לא יצא. מעיקר הדין אינה תלויה בתפילת מנחה, ויש דעה שצריך לאכלה דווקא קודם מנחה.**
+- **EN** — **The third meal begins at six and a half seasonal hours or later. A meal finished before then does not qualify. The underlying law does not link it to the Minchah prayer, though one authority specifically requires eating before Minchah.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבנו תם חשש למדרש האוסר שתיית מים בין מנחה למעריב, ומכאן טעמו להקדים.
+- **EN** — Rabbeinu Tam’s reason for eating first is a Midrash restricting water between Minchah and Maariv.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו לאכול אחר מנחה. אם יש קושי או מניעה, רשאי לאכול קודם מנחה. נשים חייבות בסעודה שלישית כאנשים.**
+- **EN** — **The author’s custom is to eat after Minchah. If that is difficult or impossible, one may eat before Minchah. Women are obligated in the third meal equally with men.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרי״ף ולרמב״ם האוסרים אף סעודה קטנה סמוך למנחה גדולה, מתפלל תחילה אלא אם כבר התחיל קודם זמן האיסור. רוב הפוסקים אינם קובעים סדר, ויש שהקדימו את הסעודה כנזכר. המקובלים מצריכים אחר מנחה, שכל סעודה שייכת לתפילתה.
+- **EN** — Rif and Rambam, who prohibit even a small meal close to Minchah Gedolah, require praying first unless the meal already began before the restriction. Most authorities leave the order open, and some put the meal first as above. The kabbalists place it afterward because each meal follows its corresponding prayer.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א יש שחששו לשתיית מים בין מנחה למעריב כשהנשמות חוזרות לגיהנם, ולכן אכלו קודם מנחה. המנהג לכתחילה אחר מנחה משום חשש אכילה לפניה. לפי ההיתר מים שבבית ושאר משקים מותרים, ועיקר החשש במי נהרות. ויש מגבילים את החשש לשנים עשר חודש על אב ואם, או לערב שבת בלבד.
+- **EN** — Rema records a concern about drinking water between Minchah and Maariv, when souls return to Gehinnom. This led some to eat before Minchah. The general custom eats afterward, respecting the restriction on eating before that prayer. Under the permissive view, water in a home and other beverages are allowed, with the concern directed at river water. Some limit it to the twelve months after a parent’s death or to Friday.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם כבר קיים סעודה שנייה והתחיל סעודה נוספת קודם הזמן מתוך כוונה שתימשך לזמן סעודה שלישית, ואכל בזמן, יצא לדעת המחבר. כשנמשכה מאליה בלי כוונה יש להסתפק אם יצא, ויש אומרים שאף בהמשכה אין יוצאים מפני שהולכים אחר התחלה.**
+- **EN** — **If one already ate the second meal and started another early intending it to extend into the third-meal period, then ate in the proper period, the author rules it counts. If it simply ran long without that intent, the author doubts whether it counts. Some say an extended meal never counts because the start determines its status.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם התיר בנמשכה וכתב לאסור כשידע שתימשך. המחבר דוחה את החילוק ומעדיף היתר כשהתכוון לכך.
+- **EN** — Magen Avraham allows a meal that ran long but prohibits planning to have it run long. The author rejects restricting planned continuation, which better establishes the intended meal.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמשכה סעודת הבוקר עד זמן מנחה, יכול לברך ברכת המזון, ליטול שוב ידיו, לברך המוציא ולאכול סעודה שלישית. טוב להפסיק מעט בדברי תורה או בהליכה.**
+- **EN** — **If the morning meal continues to Minchah time, one may say Bircas Hamazon, wash again, say Hamotzi and eat the third meal. Ideally pause briefly for Torah discussion or a walk.**
+
+### טעם הדין / Rationale
+
+- **HE** — אם ימתין זמן רב אחרי סעודה ממושכת, ייתכן שלא יוכל לאכול אלא באכילה גסה.
+- **EN** — After a long meal, waiting may leave the person too full to eat except by forcing it.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדיעבד יצא אף אם מיד אחר ברכת המזון נטל ידיו שוב ונשאר במקומו. יש מחמירים לראותו כסעודה אחת בלי הפסק, ואין המחבר פוסק כך.**
+- **EN** — **After the fact one fulfills the obligation even by washing again immediately after Bircas Hamazon without leaving one’s place. Some consider it one continuous meal without a pause. The author does not follow that view.**
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות חששו לברכה שאינה צריכה בחלוקת סעודה. הרא״ש ומהר״ם עשו כן לצורך המצוה, ומהר״ם עשה כן מיד בחורף כשהיום קצר. ההפסק שבמרדכי הידור בלבד.
+- **EN** — Tosafos were concerned about unnecessary blessings when splitting a meal. Rosh and Maharam did so to fulfill the mitzvah, and Maharam proceeded immediately on short winter days. The pause Mordechai recommends is preferable but not essential.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היכול לאכול לאחר מנחה בציבור לא יחלק את סעודת הבוקר ולא יקדים סעודה שלישית לכתחילה. אם הקדים, יצא לאחר שהגיע הזמן. בערב יום טוב שחל בשבת לא יחלק כשיכול לאכול עוד קודם שעה עשירית. כשזמנו או טבעו מקשים, ינהג באופן שיוכל לקיים את המצוה.**
+- **EN** — **Someone able to eat after congregational Minchah should not initially split the morning meal or advance the third meal. If eaten before Minchah but after its starting time, it counts. On Shabbat that is Erev Yom Tov, do not split when the third meal can be eaten before the tenth hour. When a practical constraint or one’s constitution makes the usual timing difficult, choose a workable time to fulfill the mitzvah.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אפילו עני המתפרנס מצדקה סועד שלוש סעודות, ומותר להוסיף. חולה מריבוי האכילה או המתענה תמיד פטור כשאכילה מצערתו. בכל אחת מן הסעודות קובע על היין, ולכסף משנה היינו שתיית יין בסעודה חשובה, בלי קידוש נוסף.**
+- **EN** — **Rambam requires three meals even of a poor person supported by charity and permits adding more. One who becomes ill from eating or who fasts regularly and is distressed by eating is excused. Rambam calls for establishing each meal over wine. Kesef Mishneh reads this as drinking wine during a distinguished meal, without a second daytime Kiddush.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מן המקובלים יש מצריכים קידוש גם בשלישית, ובפרי עץ חיים שותים יין באמצע הסעודה בלי קידוש. המחבר לא שמע מי שקידש בסעודה שלישית, ואין מנהגו לכסות בה את הפת.
+- **EN** — Some kabbalists prescribe Kiddush at the third meal. Pri Etz Chaim instead calls for wine during the meal without Kiddush. The author knew no one who made Kiddush then, and his custom did not cover the bread at this meal.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרוב הפוסקים בוצע בשלישית על שתי ככרות, וכן ראוי. יש סומכים על ככר אחת מן המכילתא, ואין לעשות כן אלא כשאי אפשר להשיג שנייה. יש מצריכים לחם משנה אף בסעודה רביעית בשבת. יום טוב דומה לשבת בלחם משנה, לא בחיוב סעודה שלישית.**
+- **EN** — **Most authorities require two loaves for the third meal, and that is the proper practice. Some rely on the Mekhilta for a single loaf. Use that allowance only when a second is unavailable. Some require two loaves even if one eats an additional meal on Shabbat. Yom Tov shares the two-loaf requirement without requiring a third meal.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר סעודה שלישית בפת, ואין להקל בלי צורך. יש מתירים מזונות מחמשת המינים, ויש מתירים בשר ודגים שמלפתים בהם פת ולא פירות, ויש מתירים אף פירות. השולחן ערוך סומך על החלופות כששבע מאוד או כשאין אפשרות לאכול פת, כגון ערב פסח שחל בשבת. המחבר מזהיר מאוד שלא להקל כהרגל ומתיר לחולה.**
+- **EN** — **Bread is the primary requirement for the third meal and should not be omitted without need. Some allow food from the five grains that takes Mezonos. Others allow foods eaten with bread, such as meat and fish, but exclude fruit. A further view allows fruit. Shulchan Aruch relies on alternatives for someone very full or unable to eat bread, such as on Erev Pesach that falls on Shabbat. The author strongly opposes making such leniency routine and permits it for illness.**
