@@ -36390,3 +36390,317 @@
 
 - **HE** — על ידי אינו יהודי מותר, וטוב להימנע בשבת. לכיסוי רוק או צואה מותר תבן שאינו מוקצה. תקיעה חזקה של עץ בעץ או יד קרדום היא תולדת בונה, ופירוק יד הקרדום סותר, כמבואר בסעיף ד׳.
 - **EN** — A non-Jew may do this, though preferably one avoids it on Shabbat. Non-muktzeh straw may cover spit or excrement. Firmly joining wood to wood or fitting an ax handle is derivative building, and removing the handle is dismantling, as discussed in paragraph 4.
+
+# Orach Chaim — סימן 314
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין בנין וסתירה בכלים נאמר במעשים שאינם בנין או סתירה גמורים, כגון נטילת דלת כלי, סילוק תריסים וזקיפת מנורה. עשיית כלי בבנין גמור אסורה מן התורה.**
+- **EN** — **The rule that utensils are exempt from building and dismantling applies to acts short of full construction or demolition, such as taking off a utensil door, removing shutters, or setting up a lamp. Making a utensil by full construction is forbidden by Torah law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשבירה דרך קלקול כדי להגיע לעירוב או למאכל שבחבית יש היתרים שפרטיהם להלן.
+- **EN** — Destructive breaking to reach an eruv or food in a barrel is permitted in the circumstances described below.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בנין גמור בכלי ובמחובר שווים. עשיית כלי אדמה, קביעת יד קרדום, חיבור עצים בתקיעה ואף גיבון חייבים משום תולדת בונה.**
+- **EN** — **Rambam applies the same rule to full construction of a utensil and of a fixture. Making an earthenware vessel, setting an ax handle, fastening two pieces of wood, and even making cheese incur liability as derivative building.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם כתב שאין בנין וסתירה בכלים בדבר שרק נראה כבנין, כגון החזרת מנורה של חוליות, שאסורה והמחזירה פטור. דלתות המחוברות אין נוטלים ואין מחזירים, ודלת שידה, תיבה ומגדל נוטלים.
+- **EN** — Rambam applies the utensil exemption where an act merely resembles construction, such as reassembling a sectional lamp. It is forbidden but incurs no Torah liability. Doors attached to the ground may neither be taken off nor restored, while those of chests, boxes and cabinets may be taken off.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות בנין וסתירה גמורים שייכים בכלי, כגון קביעת חלק של כלי עבודה. היתר דלתות עוסק בנטילה שאינה סתירה גמורה, ויש היתר במנעול הקשור בחבל, ואילו שבירת הכלי גופו אסורה.**
+- **EN** — **Tosafot apply full building and dismantling to utensils, such as fitting a part of a work tool. The door allowance concerns removal short of full dismantling, and an allowance also applies to a lock tied with cord. Breaking the utensil itself is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היתר שבירת החבית לשיטתם במוסתקי, חבית משברים שחוברו יחד.
+- **EN** — On their view, breaking a barrel is permitted in the case of musteki, a barrel made of joined fragments.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם נקב כל שהוא בלול כדי להכניס אור חייב משום בונה. לפי ביאור המחבר, נקב גדול העשוי להכניס אור או אוויר ולהוציא הבל, לאחר שכבר נגמר הלול, חייב משום מכה בפטיש, כי זו מלאכת הגמר.**
+- **EN** — **According to Rambam, making even a tiny hole in a chicken coop to admit light incurs liability for building. The author explains that making a sizable opening to admit light or air and vent foul air after the coop is already built incurs liability for finishing work, as that is the final operation.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש שמחייב משום שניהם, והמג״א חילק בין מחובר לתלוש. המחבר דוחה חילוקים אלו, ומבחין בין הסוגיה בבונה לבין דין פתח העשוי להכניס ולהוציא שבפרק חבית.
+- **EN** — One explanation imposes liability for both labors, and Magen Avraham distinguishes a fixed coop from a portable one. The author instead distinguishes the case discussed under building from the separate Talmudic rule of an opening designed both for entry and exit.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שובר אפילו חבית שלמה לאכול מתוכה, ובלבד שלא יתכוון לדקדק בנקב יפה ולעשותה כלי.**
+- **EN** — **According to Rambam, one may break even an intact barrel to eat food from within, provided one does not aim to make a neat opening that refashions it into a usable vessel.**
+
+### טעם הדין / Rationale
+
+- **HE** — סתירה שלא על מנת לבנות היא קלקול האסור מדרבנן. לצורך המאכל לא גזרו בכלי, ופתיחת נקב יפה היא כסותר על מנת לבנות.
+- **EN** — Destructive breaking carries a rabbinic prohibition. For access to food the Sages did not apply it to a utensil. Forming a neat opening is like dismantling in order to build.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב במגדל שננעל ואבד מפתחו: בירושלמי מגדל עץ ניתן לשבור כדי להגיע לעירוב כחבית, ובמגדל אבנים צריך טעם אחר להכשיר. גם הבבלי דן במגדל לבנים, ומעמיד את ההיתר כשאין טיט ביניהן.**
+- **EN** — **For an eruv locked inside a cabinet whose key was lost, the Jerusalem Talmud permits breaking a wooden cabinet to reach the eruv as with a barrel. A stone cabinet requires another basis for validating the eruv. The Babylonian Talmud also discusses a brick cabinet and applies an allowance when there is no mortar between the bricks.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לר״ן היתר השבירה נאמר בחבית קטנה, ומגדל גדול דומה לבנין ולא התירו לשוברו.
+- **EN** — Ran limits the permission to break a container to a small barrel. A large cabinet resembles a building and may not be broken.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ולרא״ש חבית שלמה אסורה בשבירה כמגדל. היתר המשנה הוא במוסתקי שחוברה בזפת, וכן פסקו הטור והשו״ע.**
+- **EN** — **According to Tosafot and the Rosh, an intact barrel is forbidden to break like a cabinet. The Mishnah permits a vessel assembled from fragments joined with pitch, as the Tur and Shulchan Aruch rule.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י, הרמב״ם, הר״ן ורע״ב מתירים לשבור חבית קטנה שלמה לאכילה, וכן משמע בירושלמי. המחבר תמה למה לא הביאו דעה זו באיסור דרבנן.
+- **EN** — Rashi, Rambam, Ran and Bartenura permit breaking an intact small barrel to get food, as the Jerusalem Talmud also implies. The author questions the omission of this view on a rabbinic prohibition.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע חבית שנשברה ודובקה בזפת מותר לשבור כדי להוציא את תוכנה בלי לכוון לפתח יפה, והרמ״א מצריך שאינה מחזקת ארבעים סאה. בשלמה אסורים שבירה, נקב חדש והרחבת נקב בכוונה.**
+- **EN** — **The Tur and Shulchan Aruch permit breaking a barrel reassembled with pitch to retrieve its contents without aiming to make a neat opening. Rema requires that it hold less than forty seah. For an intact barrel they forbid breaking it, making a new hole, or intentionally enlarging an existing one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאין יכולים לפתוח חותם בקבוק משקה, השוברים את ראשו נוהגים שלא כדעת הטור והשו״ע. לדעת המחבר אין לגעור בהם, שיש להם לסמוך על המתירים בחבית שלמה ובהם הרשב״א, וכן פסק הגר״א.
+- **EN** — Where a drink bottle cannot be unsealed, breaking its neck goes against the Tur and Shulchan Aruch. The author says not to rebuke those who do so, since they can rely on authorities permitting an intact barrel, including Rashba, and the Vilna Gaon rules likewise.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקב יפה העשוי להכניס ולהוציא אסור מן התורה, וקטן אסור מדרבנן. אף מתירי שבירה אוסרים עשיית נקב מתוקן. המחבר מפרש שהחידוש בטור ובשו״ע הוא אף נקב דרך שבירה המאפשר שימוש מועט.**
+- **EN** — **A neat hole serving both entry and exit is forbidden by Torah law, and a small one by rabbinic law. Even the authorities permitting breaking forbid making a finished opening. The author understands the Tur and Shulchan Aruch to add that even a hole made destructively for limited use is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרחבה ישירה ודאי אסורה. בשימוש רגיל שהנקב עשוי להתרחב מאליו ואין הדבר ודאי, מותר אם לא כיוון לכך ואסור אם כיוון.
+- **EN** — Direct enlargement is certainly forbidden. Ordinary use that might incidentally enlarge the hole is allowed without intent to enlarge it, provided the enlargement is not inevitable.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכין התחובה בחבית מערב שבת מותר להוציאה ולהכניסה אף שהנקב מתרחב מעט, שהקילו בזה באיסור דרבנן. יש מצריכים שהוציאה פעם אחת מבעוד יום, שאחרת ההרחבה ודאית.**
+- **EN** — **A knife inserted into a barrel before Shabbat may be taken out and reinserted even if the hole widens slightly, a rabbinic leniency for a knife inserted beforehand. Some require taking it out once before Shabbat, since otherwise widening is inevitable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים בצורך גדול אף בלא הוציאה מבעוד יום, והמחבר סומך עליהם במקום הכרח. עיין סעיף כ״ו.
+- **EN** — Some permit removal for a great need even if the knife was never withdrawn before Shabbat. The author relies on them when necessary. See paragraph 26.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקב שנסתם למטה מן השמרים אסור לפתוח אף אם הברז מוכן, שכובד היין מחייב סתימה גמורה והרי הוא כנקב חדש. למעלה מן השמרים מותר לפתוח אף במקדח, שסתימתו אינה גמורה.**
+- **EN** — **A sealed hole below the sediment may not be reopened even if the tap is available. The weight of the wine requires a firm seal, so reopening is like making a fresh hole. Above the sediment one may reopen it even with a drill, since the seal is incomplete.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכאן המנהג לפתוח פקק בקבוק זכוכית במקדח כשאין אותיות בפקק. ברז שנשבר בחבית ואינו יוצא מותר לנקבו במקדח או לדוחפו בברז אחר כשצריך ליין בשבת, ובלבד שאינו כנגד השמרים.
+- **EN** — Hence the custom of opening a glass bottle's stopper with a boring implement when the stopper has no lettering. If a barrel tap breaks and cannot be removed, one may bore through it or drive it out with another tap when the wine is needed on Shabbat, provided that it is not at the sediment.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שהיתר פתיחת נקב ישן בחבית חרס. בחבית עץ שסתמוה בהידוק לעולם, כגון שקיצצו את הסתימה והשוו אותה לחבית, אסור לפתוח כנקב חדש. בצורך סומכים על הדעה הראשונה.**
+- **EN** — **Some limit reopening an old hole to an earthenware barrel. In a wooden barrel permanently stopped with a tight plug, such as a plug trimmed flush with the barrel, reopening counts as making a fresh hole. In a case of need one may rely on the first view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פקק בקבוק זכוכית מותר לפתוח אף למחמירים, שהותקן כדי לפתוח.
+- **EN** — Even the stricter view permits removing a stopper from a glass bottle, since it was placed there to be opened.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתחוב קנה חלול בנקב החבית להוציא יין אף אם לא היה בו מעולם, שהחבית מוכנה ואינו עושה כלי. אסור לכוף עלה הדס או עלה אחר לעשותו כמרזב.**
+- **EN** — **A hollow reed may be inserted into a barrel opening to draw wine even on its first use there. The barrel is already suited to it, and no utensil is made. One may not bend a myrtle leaf or other leaf to form a spout.**
+
+### טעם הדין / Rationale
+
+- **HE** — גזרו בעלה שמא יעשה מרזב קבוע, או שמא יקטמנו מן האילן. לרא״ש ולטור עיקר הטעם משום קטימה, ואם יש לו עלים קטומים רבים מותר. עלה שהיה בחבית מבעוד יום נראה שמותר.
+- **EN** — The decree against using a leaf guards against forming a permanent spout, or against breaking off a leaf from a tree. The Rosh and Tur treat breaking it off as the main concern and permit use when many cut leaves are available. The author inclines to allow using a leaf already in the barrel before Shabbat.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להתיז ראש חבית שבורה ודבוקה בזפת, אף מגופה וחלק מן החבית יחד, שאינו עושה פתח. לדעת הרמב״ם וסיעתו מותר גם בשלמה. ראש המגופה לבדו מותר אף בשלמה לכל הדעות, שאינה חיבור לחבית.**
+- **EN** — **One may strike off a barrel's top, including the stopper and part of the barrel together, if rebuilt with pitch, since this does not make an opening. According to Rambam and those who agree, this is permitted even with an intact barrel. Striking off the top of the stopper alone is permitted for all views, because it is separate from the barrel.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נקב בצד חבית או מגופה אסור אף ברומח, שניכר שמכוון לפתח. למעלה במגופה מותר גם בשלמה, שאין דרך לעשות שם פתח שיכניס עפר. בגוף החבית למעלה הט״ז מתיר, ולדעת המחבר אסור, שרוצה בפתח נוסף ויכול לסותמו במגופה משלו.
+- **EN** — Piercing the side of a barrel or stopper is forbidden even with a spear, since it is evidently intended as an opening. Piercing the top of the stopper is permitted even on an intact barrel, since people do not normally make an opening there that would admit dirt. Taz permits piercing the top of the barrel itself. The author forbids it because an extra opening can be useful and can have its own stopper.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבלי סלים ושקים של פירות מותרים בהתרה, בחיתוך ובפירוק קליעתם כקליפת אגוז, שאין קשרם של קיימא ואין כאן מלאכה. לרמב״ם מנתק ואינו סותר את שרשרות החבל.**
+- **EN** — **The cords closing baskets or sacks of fruit may be untied, cut or unraveled, like breaking a nutshell. The knot is temporary and the act is no labor. Rambam permits severing the cord but not undoing its strands.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחותמות שבקרקע מתיר את הקשר בלבד, וחיתוך ופירוק הם כסתירת בנין. בחותמות של כלים התירו את הסוג הזה של סתירה.
+- **EN** — A seal on a fixture may only be untied, as cutting or dismantling it resembles demolishing a structure. This kind of dismantling is permitted with utensil seals.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע מתיר להתיר, לחתוך או לפרק קליעת חבל הקושר כיסוי שידה, תיבה ומגדל. מנעול עץ או מתכת אסור להפקיע ולשבור, שבנין וסתירה גמורים שייכים בכלים.**
+- **EN** — **Shulchan Aruch permits untying, cutting, or unraveling a cord fastening the cover of a chest, box or cabinet. A wooden or metal lock may not be forced or broken, since full construction and demolition apply to utensils too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באבד המפתח יש מחלוקת בהסרת הצירים שמאחורי התיבה, וגם בשבירת מנעול תיבה יש מתיר ואוסר. השו״ע מתיר שבירת מנעול על ידי אינו יהודי, בתנאים שיבוארו.
+- **EN** — When a key is lost, authorities dispute removing the hinges at the back of a chest, and they also dispute breaking its lock. Shulchan Aruch allows breaking the lock through a non-Jew, as qualified below.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו פרץ היתר נטילת דלת כלי נאמר כשאין צירים. נטילת הצירים מהדלת או הדלת מהם היא סתירה גמורה כמנעול. לר״י מקינון הסרת צירים בלי שבירה מותרת, שהסתירה גרועה והכלי נשאר כלי.**
+- **EN** — **Rabbeinu Peretz limits the permission to remove a utensil door to one without hinges. Removing hinges from the door or removing the door from its hinges is full dismantling, like breaking a lock. Ri of Chinon permits removing hinges without breaking them, since the dismantling is minor and the utensil remains usable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החזרת דלת לצירים אסורה משום שמא יתקע. קביעת הצירים במסמרים ודאי אסורה כתיקון כלי וקרובה לאיסור תורה.
+- **EN** — Rehanging the door is forbidden for fear of fastening it tightly. Attaching the hinges with nails is certainly forbidden as fixing a utensil and approaches a Torah prohibition.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרא״ש אוסר שבירת מנעולי כלים, והסמ״ק הביא מתירים שאין זו סתירה. אפשר שלא התירו אלא במנעולי תיבות קטנות, ולא בגדולות הדומות לבנין.**
+- **EN** — **The Rosh forbids breaking utensil locks. Semak cites authorities who permit it because it does not count as demolition. Their allowance may apply only to locks on small boxes, since larger chests resemble buildings.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מורה כשיטת הרא״ש, ובצורך גדול מתיר שבירת מנעול או נטילת צירים רק על ידי אינו יהודי.
+- **EN** — The author follows the Rosh and permits breaking a lock or removing hinges in a case of great need only through a non-Jew.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חותלות של תמרים וגרוגרות הקשורות בחבל מתיר, מפרק או חותך בסכין, ואף גוף החותלות שאינן כלים גמורים, כקליפת פרי. לרמב״ם אין מפרקים את שרשרות החבל.**
+- **EN** — **Cords on date and dried-fig wrappers may be untied, unraveled, or cut with a knife. The wrappers themselves may be cut if they are not full utensils, like a fruit shell. Rambam forbids unraveling the cord's strands.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחותלות של כלי גמור מורה המחבר שלא לחתוך, ואף למתירי שבירת חבית שלמה יש לחלק, שכאן די בפתיחת החבל.
+- **EN** — The author rules against cutting a wrapper that is a full utensil. Even those who permit breaking an intact barrel may distinguish this case, since undoing the cord suffices.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לחתוך ולהפקיע חוטי קשירת שיפוד שבטלה או בעוף, וכן חוטי קצות מעיים ממולאים. זהו קלקול בתלוש לצורך שבת, ומחתך הוא בחיתוך למידה. מותר לקרוע עור המכסה פי חבית בקרע ארוך בלי לעשות נקב נאה או צורת נוד.**
+- **EN** — **One may cut or undo the cords tying a lamb or poultry to a spit, or holding shut the ends of a stuffed casing. This is destructive cutting of detached material for Shabbat, while measured cutting is the prohibited labor. A hide sealing a barrel may be torn in a long rip without forming a neat opening or the shape of a spout.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קלקול בכלי אסור מדרבנן, כגון הסרת חישוקי חבית קטנה כדי להגיע לתוכנה, ומותר על ידי אינו יהודי.
+- **EN** — Destructively altering a utensil is rabbinically forbidden, as when removing a small barrel's hoops to reach its contents. This may be done by a non-Jew.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבל הקושר דלת בור וכיוצא בו מותר להתיר, שהוא עומד להתרה. אם נשאר לקיום בשבת אסור להפקיעו או לחתכו משום סתירה. כשאינו עשוי לקיום, כגון לוח שבפתח התנור שנמרח בטיט לשעה, מותר להסירו.**
+- **EN** — **A cord tying the door of a pit or similar fixture may be untied because it was meant to be undone. If intended to remain through Shabbat, it may not be unraveled or cut because of dismantling. A closure not meant to last, such as a board temporarily sealed with clay across an oven opening, may be removed.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מצדד שבנין לשעה שבירושלמי נאמר בקיום יום אחד לפחות, ולומד מחניית המשכן, אף שמשאיר ספק מחניית ערב עד בוקר. ובמאכל אינו מצריך כוונה להתיר דווקא במוצאי שבת, שהקשר עומד להתרה.
+- **EN** — The author suggests that temporary building in the Jerusalem Talmud requires at least a day, drawing on the Tabernacle encampments, though he leaves a question from the encampments lasting just overnight. For food, he does not require specific intent to untie immediately after Shabbat, since the knot is meant to be undone.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אסור לסתום נקב בחבית אף בקיסם או צרור שאין בו מירוח וסחיטה. מותר להניח אוכל בנקב להצנעה והנקב נסתם מאליו, ואף להערים כך.**
+- **EN** — **Rambam forbids plugging a barrel even with a chip or pebble that does not involve smoothing or squeezing. Food may be placed there for safekeeping even if it incidentally blocks the hole, and this may be used as a workaround.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור ולשו״ע הערמה זו רק לתלמיד חכם, שאינו בא לעשות לכתחילה. המחבר סובר שלענין זה יש דין תלמיד חכם אף בזמן הזה, בצירוף דעת הרמב״ם שמתיר לכל אדם. לרמב״ם הגבלת הגמרא נאמרה במעבורת שדברה מפורסם.
+- **EN** — The Tur and Shulchan Aruch permit the workaround only to a Torah scholar, who will not come to plug it directly. The author applies that status even in his day, given Rambam's broader permission. Rambam understands the Talmud's limitation as referring to the public act of crossing on a ferry.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממרח רטייה חייב לדעת הרמב״ם משום ממחק. לפיכך אין סותמים בשעוה שמא ימרח, ואף בשומן גזרו משום שעוה.**
+- **EN** — **According to Rambam, spreading a dressing smooth incurs liability for smoothing. One may therefore not plug a hole with wax, for fear of smoothing it, or even with solid fat, as a safeguard concerning wax.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגיד משנה מחלק בין מילוי כל החלל שאסור בכל דבר משום בנין לבין כיסוי פי הנקב שאסור רק בחשש מירוח. הכסף משנה מפרש שמירוח מוסיף איסור. המחבר מציע שאף הערמת הצנעה אסורה בדבר המתמרח, ומשאיר בצ״ע את מוקצה בשעוה והכנתה.
+- **EN** — Maggid Mishneh distinguishes filling the entire hole, forbidden with any material as building, from covering its surface, forbidden only where smoothing is a concern. Kesef Mishneh treats smoothing as an additional prohibition. The author suggests that material subject to smoothing is forbidden even when placed as a pretext for safekeeping. He leaves open how wax could be prepared to avoid muktzeh.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור אוסר לתת שעוה או שמן עב בנקב משום מירוח, ובנקב שהיין יוצא ממנו אוסר אף לסתום בבד של שום. בערמה של הצנעה מתיר לתלמיד חכם בלבד.**
+- **EN** — **The Tur forbids placing wax or thick oil in a hole because of smoothing, and where wine leaks out, forbids plugging even with a piece of garlic. Only a Torah scholar may use the safekeeping workaround.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שהדין הראשון בסדקים שאינם נקב גמור, שאין בהם בנין אלא חשש מירוח, וכפירוש רש״י במריחת שעוה סביב הנקב. הדין השני בנקב ממש שהיין יוצא ממנו.
+- **EN** — The author reads the first ruling as addressing cracks short of a real hole, where only smoothing is at issue, consistent with Rashi's explanation of spreading wax around the opening. The second ruling addresses a real hole from which wine leaks.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע שעוה או שמן עב אסורים משום מירוח. כשאין היין יוצא דרך הנקב, מותר בדבר שאינו מתמרח. כשהיין יוצא, כל סתימה אסורה ואף הערמת הצנעה אסורה למי שאינו תלמיד חכם.**
+- **EN** — **Shulchan Aruch forbids wax or thick oil because of smoothing. If wine does not leak through the hole, material that is not smeared is permitted. Where wine leaks, any plug is forbidden, and only a Torah scholar may use the safekeeping workaround.**
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז והמג״א הקשו שאין הימצאות יין משנה את דין הנקב. המחבר מפרש שהנקב קטן מכדי שיין יוכל לצאת, וכוונת היתר סתימה בעץ למגופה העשויה להינטל.
+- **EN** — Taz and Magen Avraham question why the presence of wine should change the status of the hole. The author explains that the opening is too small for wine to pass through, and interprets permission to plug with wood as a removable stopper.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכין התחובה בכותל מערב שבת אסור להוציא, ואם תחבה ושלפה כבר מבעוד יום הרמ״א מתיר. בספסל או תלוש אחר השו״ע מתיר להוציא אף בלא שלפה.**
+- **EN** — **A knife stuck into a wall before Shabbat may not be withdrawn. Rema permits it if it had already been inserted and withdrawn before Shabbat. In a bench or other detached object, Shulchan Aruch permits taking it out even if it had not previously been withdrawn.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מיישב שלעיקר הדין תלוש מותר בלי שליפה מוקדמת משום שאין בנין בכלים בכגון זה. מנהג העולם להחמיר אף בתלוש, והוא הדין שכתב הרמ״א לעיל וכמבואר בסעיף י׳.
+- **EN** — The author reconciles the rulings by explaining that under the basic law, removal from a detached object is allowed without prior withdrawal since this is not building in a utensil. The prevailing practice is strict even for a detached object, as Rema rules earlier and as discussed in paragraph 10.
