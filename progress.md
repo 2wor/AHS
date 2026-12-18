@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 301
+- **Target:** Orach Chaim, Siman 302
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–300 passed editorial and structural review, totaling 3456 se’ifim.
+- **Review status:** Simanim 1–301 passed editorial and structural review, totaling 3579 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 301 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 302 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -683,3 +683,5 @@ The existing continuation was verified active for December 18, 2026 at 05:11:08 
 Siman 299 is complete. The scheduled continuation added se’ifim 11–24, and all 24 passed Hebrew source, bilingual, and structural QA. Reconciled the end of Shabbat and meal continuation, Havdalah wine and blessings, make-up Havdalah and fasting, and the distinction between permission to eat and to do labor. Next is Orach Chaim 300:1.
 
 Siman 300 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the purpose and minimum of Melaveh Malkah, food and timing, and related Saturday night customs. Next is Orach Chaim 301:1.
+
+Siman 301 is complete. All 123 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled transfer and liability measures, independent and subordinate objects, ordinary and unusual wearing, walking and supported mobility, protective and medicinal wear, rescued sacred objects, and wet garments. Next is Orach Chaim 302:1.

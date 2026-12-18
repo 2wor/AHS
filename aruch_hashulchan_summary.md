@@ -32283,3 +32283,1151 @@
 
 - **HE** — **נהגו לקפל את הטלית במוצאי שבת, כמעשה מהרי״ל, לעסוק מיד במצוה. נהגו לשתות חמין. אין לדחות מבקש חוב או גמילות חסד בטענה שמוצאי שבת הוא סימן רע, משום ניחוש ודרכי האמורי.**
 - **EN** — **The custom follows Maharil in folding the tallis on Saturday night to engage in a mitzvah immediately. People also customarily drink something hot. Do not put off someone requesting repayment or a loan on the ground that Saturday night is a bad omen, because that is divination and a superstitious practice.**
+
+# Orach Chaim — סימן 301
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוצאה מרשות היחיד לרשות הרבים היא אב מלאכה, שנעשתה במשכן. משה עצר את ישראל מלהוציא מבתיהם למחנה לויה, שהיה רשות הרבים שכל ישראל פנו אליו.**
+- **EN** — **Transferring from a private to a public domain is a primary labor performed in connection with the Mishkan. Moshe stopped Israelites from bringing contributions from their homes into the Levite camp, a public domain to which all Israel came.**
+
+### טעם הדין / Rationale
+
+- **HE** — הכתוב קורא להבאה ״מלאכה״. נצרך גילוי מפורש מפני שחפץ המוצא משתנה במקומו ולא בעצמותו.
+- **EN** — Scripture explicitly calls bringing the contributions “labor.” This is needed because carrying changes an object’s location without altering the object itself.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוצאה אב והכנסה תולדה, והמחבר תמה על הרמב״ם שמנה גם הכנסה כאב. זריקה בין הרשויות, העברה או זריקה ארבע אמות ברשות הרבים, והושטה בין שתי רשויות היחיד שבדיוטא אחת דרך רשות הרבים הן תולדות. דין ארבע אמות הלכה למשה מסיני. רשות הרבים מחייבת עד עשרה טפחים בלבד, חוץ מהושטה.**
+- **EN** — **Transfer out is a primary labor and transfer in a derivative. The author questions Rambam’s classification of both as primary. Throwing between domains, carrying or throwing four amos in a public domain, and handing an object between two private domains along one level through a public domain are derivatives. The four-amos rule is transmitted from Sinai. Public-domain liability extends only ten tefachim above ground, except for handing across.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חייב עד שיוציא את השיעור הנדרש, יעשה בעצמו עקירה והנחה, ויוציא את כל החפץ. הוציא רק רוב קופה מלאה, אף אם מלאה חרדל, פטור עד שתצא כולה, שהכלי מאגד את תוכנו. הפסיק ברשות הפטור או הניח על אסקופת כרמלית וחזר והוציא, פטור מפני שלא עשה מלאכתו בבת אחת.**
+- **EN** — **Liability requires carrying the minimum quantity, personally lifting and setting down the object, and transferring the whole object. Transferring only most of a full basket, even one packed with mustard, does not incur liability, since the vessel unifies its contents. An intervening rest in an exempt area or on a karmelis threshold also removes liability, since the labor did not occur in one act.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב בהוצאה כדרך המוציאים, כגון בימין, בשמאל, בחיקו או בכיס רגיל, צרור בסדינו או על כתפו. נשיאה על הכתף מחייבת אף מעל עשרה טפחים, כמשא בני קהת. בדרך משונה פטור.**
+- **EN** — **Ordinary carrying incurs liability, for example in either hand, in a fold or ordinary pocket, bundled in one’s garment, or on the shoulder. Carrying on the shoulder incurs liability even above ten tefachim, as the sons of Kehas carried. An unusual method does not incur Torah liability.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשיאה בגב היד, ברגל, בפה של דבר שאינו אוכל, במרפק, באוזן, בשיער, בכיס צר שפיו למטה, או בתוך נעל, סנדל או גרב, היא שלא כדרך. פטור מן התורה ואסור מדרבנן.**
+- **EN** — **Carrying on the back of the hand, with the foot, in the mouth for a nonfood item, in the crook of an elbow, on or in the ear, tied in the hair, in a narrow downward-facing pocket, or inside a shoe, sandal or sock is unusual. It remains rabbinically prohibited without Torah liability.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, משא כבד המונח על הראש ותופסו בידו חייב, שכן דרך נשיאתו. חפץ קל כגון בגד, ספר או סכין פטור כשמוציא על הראש. לדעת המחבר אף אחיזת הקל ביד אינה עושה דרך נשיאה, וכך מפרש גם ברש״י.**
+- **EN** — **Under Rambam, a heavy load carried on the head and steadied by hand incurs liability because this is ordinary carrying. A light item such as a garment, book or knife carried on the head does not. The author holds that steadying the light object does not make it ordinary and reads Rashi the same way.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר משאיר בצריך עיון מדוע במשנה נראה שחייב בכל משא על הכתף, אף שגם שם דרך הרגילות במשא כבד.
+- **EN** — The author leaves open why the Mishnah appears to impose liability for every shoulder load when ordinarily only heavy objects are carried that way.
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שיעורי ההוצאה הנידונים כאן חלים גם על הכנסה, העברה, זריקה והושטה. פרטי העקירה, ההנחה והרשויות בסימן שמ״ז.
+- **EN** — The transfer quantities here also apply to bringing in, carrying, throwing and handing across. Siman 347 treats lifting, placing and domain details.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא אוכל אדם חייב בכגרוגרת, ומיני אוכל מצטרפים. אין מצטרפים קליפות, גרעינים, עוקצים, סובין ומורסן, ואף קליפות הנאכלות עם הפרי או סובין הנאכלים עם הקמח.**
+- **EN** — **Carrying food for people incurs liability at the volume of a dried fig. Different foods combine. Exclude peels, pits, stems and both grades of bran, even if the peels are eaten with the fruit or the bran with the flour.**
+
+### טעם הדין / Rationale
+
+- **HE** — צריך שיעור חשוב מן האוכל עצמו, ולכן כגרוגרת הגדולה מכזית. השיעורים מסיני, ולא נתברר שיעור הגרוגרת בצמצום.
+- **EN** — The measure requires a significant amount of the food itself, so a dried fig is larger than a kezayis. These measures are transmitted from Sinai, and the exact dried-fig volume has not been established.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שיעור יין רובע רביעית, כדי מזיגת כוס ברכה בשלושה חלקי מים. המחבר סובר ששיעור כל יין לפי מזיגתו, ויין שאינו מקבל מזיגה שיעורו רביעית שלמה. יין קרוש שיעורו כזית, שכך מתקבצת רביעית ואינו מקבל מזיגה.**
+- **EN** — **Rambam gives a quarter of a revi’is for wine, enough for a cup of blessing once mixed with three parts water. The author measures each wine by its suitable dilution. Wine unsuitable for dilution requires a full revi’is. Congealed wine is measured by a kezayis, to which a revi’is contracts, since it cannot be diluted.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעורי הרמב״ם הם חלב טהורה כדי גמיעה, חלב טמאה לכחול עין אחת, חלב אשה ולובן ביצה למשיפה, שמן לסוך אצבע קטנה שברגל תינוק בן יומו, טל לשוף קילור וקילור לשוף במים. מים לרחוץ פני מדוכה, דבש לראש מכה, ודם, שאר משקים ושופכים ברביעית.**
+- **EN** — **Rambam gives a swallow for milk of a kosher animal and enough to treat one eye for milk of a nonkosher animal. Human milk and egg white require enough for a rubbing preparation, oil enough to anoint a newborn’s little toe, dew enough to mix eye salve, and salve enough to mix with water. Water requires enough to rinse a mortar’s surface, honey enough to put on a bruise, and blood, other liquids and wastewater a revi’is.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גמיעה יתירה מכגרוגרת, והמחבר מפקפק אם היא מלא לוגמיו. הירושלמי מעמיד את שיעור מי הקילור במי טל, ומים רגילים לרחוץ מדוכה. הרמב״ם סמך עליו אף שאין זו משמעות הבבלי בפשטות.
+- **EN** — A swallow exceeds a dried fig’s volume. The author doubts whether it equals a cheekful. The Yerushalmi applies the eye-salve quantity to dew and the mortar-rinsing quantity to ordinary water. Rambam follows it despite the apparent implication of the Bavli.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תבן תבואה שיעורו כמלא פי פרה אף כשהוציאו לגמל. תבן קטניות בסתם צריך מלא פי גמל, שאין הפרה אוכלתו אלא בדוחק. הוציא ממנו מלא פי פרה לצורך פרה, הרמב״ם מחייב משום שאכילה בדוחק שמה אכילה.**
+- **EN** — **Grain straw requires a cow’s mouthful even if destined for a camel. Unspecified legume straw requires a camel’s mouthful because a cow eats it only when pressed. If one carried a cow’s mouthful of legume straw specifically for a cow, Rambam imposes liability because eating under constraint counts as eating.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מסבירים את פסקו בגרסה ״רבי אושעיא״ במקום ריש לקיש. המחבר מיישבו גם בגירסתנו, שרבי יוחנן חזר בו והודה שאכילה בדוחק שמה אכילה, וכן בדיני נזיקין.
+- **EN** — Some explain Rambam through a variant reading that names Rabbi Oshaya rather than Reish Lakish. The author reconciles the standard text as well because Rabbi Yochanan retracted and accepted eating under constraint, as in the law of damages.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קש שיבולים שיעורו מלא פי טלה, ועשבים הראויים גם לגדי מלא פי גדי אף אם הוציאם לטלה. עלי שום ובצל לחים כגרוגרת, ויבשים מלא פי גדי. מיני המספוא מצטרפים רק לשיעור הגדול שביניהם, כגון תבן תבואה וקטניות למלא פי גמל.**
+- **EN** — **Stalks require a lamb’s mouthful. Grass fit for a kid requires a kid’s mouthful even if carried for a lamb. Moist garlic and onion leaves require a dried fig’s volume, and dried leaves a kid’s mouthful. Different feeds combine only to the larger of their thresholds, such as grain and legume straw to a camel’s mouthful.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצים כדי לבשל כגרוגרת מביצת תרנגולת טרופה בשמן או משקה בכלי, שממהרת להתבשל. קנה כדי לעשות קולמוס המגיע לראשי אצבעותיו. קנה עבה או מרוצץ שאינו ראוי לכתיבה דינו כעצים, וכן לדעת המחבר במקום שאין כותבים בקנים.**
+- **EN** — **Wood requires enough to cook a dried fig’s volume of a hen’s egg beaten with oil or liquid in a pan, which cooks quickly. A reed requires enough to make a pen reaching the fingertips. A thick or crushed reed unsuitable for writing is measured as wood, as is a reed where people no longer write with them, in the author’s view.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תבלין כדי לתבל כגרוגרת מביצה קלה, היינו של תרנגולת. תבלינים הראויים יחד להטעים את הקדירה מצטרפים. לדעת המחבר זהו גם פירוש הרמב״ם, שפלפל וזנגביל מצטרפים אף שאינם מתוקים, אבל מלח המסלק תפלות אינו מצטרף להם.**
+- **EN** — **Spices require enough to season a dried fig’s volume of a quickly cooked hen’s egg. Seasonings that together improve the dish combine. The author reads Rambam this way too, allowing pepper and ginger to combine although they are not sweet, while excluding salt that merely removes blandness.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פלפלת המיועדת לריח הפה, עטרן לרפואת כאב ראש, מיני ריח ובשמים העשויים להריח בלבד, צבע ארגמן, מתכות קשות הראויות לדרבן קטן, אבני המזבח ועפרו, בלויי ספרים ומטפחותיהם וגחלת, שיעורם כל שהוא. פלפל רגיל ובשמים למאכל כדין תבלין, ולדעת המחבר כן שיעור מלח. מוורד בחור די באחד, עלה או פתילה לפי הגרסאות.**
+- **EN** — **The peppery substance used to freshen the breath, tar residue used for headache, pleasant or unpleasant odorants, spices used only for scent, purple dye, hard metal fit for a small goad, material from the altar, worn sacred books and their coverings, and a coal require any amount. Ordinary pepper and spices used in food follow the seasoning measure, which the author applies to salt too. A single young rose leaf or rose-shaped wick suffices, depending on the textual reading.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הוציא שלהבת לבדה פטור. על קיסם או חרס חייב אף שאין בנשא שיעור, והמחבר תמה שהרמב״ם לא חילק. המוציא כל שהוא ממשמשי עבודה זרה פטור לרמב״ם, כדחיית דעת רבי יהודה בבבלי, אף שלרבי יהודה מצות ביעורם מחשיבה אותם ובירושלמי גם רבי שמעון מודה.
+- **EN** — Carrying a flame alone is exempt. Carrying it on a splinter or shard incurs liability even if the carrier lacks its own minimum quantity, a distinction the author finds missing in Rambam. Rambam exempts carrying any amount of an idolatrous accessory, following the Bavli’s rejection of Rabbi Yehudah, who gives it significance because it must be destroyed. The Yerushalmi also reports Rabbi Shimon agreeing there.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אף ״כל שהוא״ צריך ממשות מועטת הראויה לשימוש, בלא שיעור קצוב. דרבן קטן צריך חומר, ובשמים צריכים משהו שנתפס ביד.**
+- **EN** — **The author understands “any amount” to require some usable substance, without a fixed minimum. Even the smallest goad requires material, and fragrance entails an amount that can be held.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זרעוני גינה שאינם נאכלים, שיעורם מעט פחות מכגרוגרת, ולא נתברר כמה. המחבר מציע שצריך יותר מחציה. קישואים, דלועים ופול המצרי שני זרעים. סובין שיעורם כדי פי כור צורפי זהב ששורפים בהם כשאין פחמים. בזמנו של המחבר סובין למאכל בהמה שיעורם מלא פי גדי.**
+- **EN** — **Inedible garden seed requires slightly less than a dried fig’s volume, with the exact amount unsettled. The author suggests more than half. For cucumber, gourd and Egyptian bean seed, two suffice. Bran is measured by what is needed at the mouth of a goldsmith’s furnace where it replaces charcoal. The author’s local bran is animal feed and takes a kid’s mouthful.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מורסן למאכל אדם כגרוגרת, לבהמה מלא פי גדי, ולצביעה כדי בגד קטן. לולבי זרדין וחרובים לפני שהמתיקו כגרוגרת, ולאחר מכן מלא פי גדי. לוף, חרדל, תורמוסים ושאר נכבשים כגרוגרת לפני המתקה ואחריה.
+- **EN** — Coarse bran requires a dried fig’s volume for human food, a kid’s mouthful for animal feed, and enough to dye a small cloth if used as dye. The named shoots and carobs require a dried fig before sweetening and a kid’s mouthful afterward. Arum, mustard, lupines and other pickled foods require a dried fig’s volume before or after sweetening.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרעיני תמרים לנטיעה או לחשבון שיעורם שניים, ולהסקה כדי לבשל כגרוגרת מביצה קלה. לאכילה שיעורם כמלא פי חזיר, אחד לרש״י וחמישה לרמב״ם, שנראה שגרסתו שונה.**
+- **EN** — **Date pits require two for planting or tallying, or enough for fuel to cook a dried fig’s volume of a quick-cooking egg. For animal feed the measure is a pig’s mouthful, one pit under Rashi and five under Rambam, whose text apparently differed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי חיטים מדיות חשובות כשני זרעים. הרמב״ם לא הביאו, ואפשר שסובר ששיעורן ככל אוכל בכגרוגרת. המחבר משאיר בצריך עיון אם לדחות את הירושלמי.
+- **EN** — The Yerushalmi gives prized Median wheat a two-grain threshold. Rambam omits this, perhaps measuring it like other food at a dried fig. The author leaves open whether the Yerushalmi can be set aside.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אזוב למאכל אדם כגרוגרת, לבהמה מלא פי גדי, לעצים כדין עצים ולהזאה כדי לטבול ראשי גבעולים ולהזות. קליפי אגוז ירוקים, רימון, אסטיס ופואה כדי לצבוע בגד קטן שבראש סבכה. חומרי ניקוי, כגון מי רגלים בני ארבעים יום, נתר אלכסנדרי, בורית, קמוניא ואשלק, כדי לכבס אותו בגד.**
+- **EN** — **Hyssop requires a dried fig’s volume for human food, a kid’s mouthful for feed, the wood measure for fuel, and enough stalk tips to dip and sprinkle for sprinkling. Green nut husks, pomegranate peel, woad and madder require enough to dye a small cloth at the edge of a head net. Cleaning agents such as forty-day-old urine, Alexandrian natron, borith, kimmonia and ashlak require enough to wash that cloth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סממני צבע שכבר שרויים די בהם כדי לצבוע דוגמא קטנה של אורג. כשהם יבשים אין אדם טורח לשרותם בשביל דוגמא בלבד.
+- **EN** — Already soaked dye requires only enough for a small weaver’s sample. People do not go to the trouble of soaking dry material for a mere sample.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיו שיעורו לשתי אותיות. בקולמוס די בכמות שתכתוב שתיים, ובקסת או בפני עצמו צריך יותר כדי שייטול הקולמוס די לשתיים. שתי כמויות בשני קולמוסים או בשתי קסתות מצטרפות. בכמויות נפרדות שבקסת, בקולמוס ובדיו בפני עצמו ספק אם מצטרפות, אף כשיש אחת בכל כלי. הקולמוס והקסת טפלים לדיו אף כשהוא פחות מכשיעור.**
+- **EN** — **Ink requires enough for two letters. In a pen, it must write two. In an inkwell or on its own, extra ink is needed for a pen to take up enough. Amounts in two pens or two inkwells combine. Combining portions in different forms, in a pen, a well and alone, is doubtful even with one letter’s worth in each. A pen or well is subordinate to its ink even below the threshold.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הוציא דיו לשתיים וכתבן בעודו הולך, כתיבתן היא הנחתן וחייב, וכל שכן אם עמד לנוח. הוציא לאות אחת וכתבה, וחזר והוציא לאחרת בהעלם אחד וכתבה, פטור. משהו מן הראשונה חסר כשמתייבש, כשני חצאי גרוגרת שאין הראשון קיים בשלמותו.
+- **EN** — If one carried ink for two letters and wrote them while walking, writing counts as setting down and incurs liability. Stopping to rest all the more does. If one carried and wrote one letter, then carried and wrote the other in a single lapse of awareness, there is no liability. Some of the first ink is lost on drying, like successive half measures when the first is no longer intact.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כחול לרפואה כדי עין אחת. לקישוט שיעורו עין אחת במקום שמגלים רק אחת, ושתי עיניים במקום שרגילים לקשט שתיהן. זפת וגפרית כדי לסתום בשיעור נקב קטן של כלי לכסף חי, ושעוה כדי פי נקב של יין הקטן משל שמן ודבש. דבק כדי ראש קנה הציידים שעליו נדבק העוף. רבב כדי למשוח תחת רקיק כסלע.**
+- **EN** — **Eye pigment for treatment requires enough for one eye. For adornment the threshold is one eye where only one is exposed and two where both are ordinarily adorned. Pitch or sulfur requires enough for the small opening of a vessel holding mercury. Wax requires enough to seal a wine opening, smaller than those for oil and honey. Adhesive requires enough for the top of a fowler’s pole, and fat enough to grease under a wafer the size of a sela.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י מפרש רבב שומן או שמן. המחבר משאיר פתוח אם שיעורו שווה לשיעור סיכת האבר הקטן, או שיש שמנים שונים לפי שימושם.
+- **EN** — Rashi explains revav as fat or oil. The author leaves open whether this equals the amount for anointing a small toe or whether the uses call for different oils.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אדמה אדומה כדי חותם אגרת, ועפר ואפר כדי לכסות דם ציפור קטנה. טיט ולבינה כתושה כדי פי כור צורפים, ושיער כדי לערב בטיט בשיעור זה. זבל או חול דק כדי לזבל כרישה, וחול גס כדי לערב בכף סיידים. סיד כדי לסוד אצבע קטנה של בת. אבן לזרוק בבהמה שתרגיש, משקל עשרה זוזים, וחרס כדי לקבל רביעית.**
+- **EN** — **Red clay requires enough to seal a letter, ordinary earth and ash enough to cover a small bird’s blood, and mortar or crushed brick enough for the mouth of a goldsmith’s furnace. Hair requires enough to mix into that quantity of mortar. Manure or fine sand requires enough for a leek, and coarse sand enough to mix with a plasterer’s trowelful. Lime requires enough to treat a girl’s little finger. A stone requires enough to strike an animal so it feels it, a weight of ten zuz. A shard requires capacity for a revi’is.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבל כדי ידית קופה, אף חבל מצרי. גמי כדי מתלה לנפה או כברה. ספק אם גמי לח נמדד כך או כמלא פי גדי מפני שראוי למספוא. עלי דקל כדי ידית סל מצרי, וסיב הדקל כדי לסנן יין בפי משפך קטן. מוכין כדור כאגוז, עצם כדי כף רופאים, וזכוכית כדי חידוד קצה כלי אורגים או כדי לפצוע שני חוטים יחד.**
+- **EN** — **Rope, including Egyptian rope, requires enough for a basket handle. Rush requires enough to hang a sieve, with doubt whether a fresh rush takes this measure or a kid’s mouthful because it is feed. Palm leaves require enough for an Egyptian basket’s handle, and palm fiber enough to strain wine through a small funnel. Stuffing requires a nut-sized ball, bone enough for a physician’s spoon, and glass enough to scrape the point of a weaving tool or split two threads at once.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משער זנב סוס או פרה צריך שתיים לציד עופות. מזיף חזיר קשה די באחד לצורך תפירת סנדלר. נצרי דקל שניים לבתי נירין, ותורי דקל אחד לגרידת דלעת. כותנה, כלך, צמר גמלים וארנבים, חית הים ושאר הנטווים כדי חוט באורך ארבעה טפחים.**
+- **EN** — **Two horse- or cow-tail hairs suffice for snaring birds. One stiff pig bristle suffices for a cobbler’s stitching. Two palm fibers suffice for two heddles, and one palm strip for scraping a gourd. Cotton, silk-like fiber, camel or rabbit hair, the named sea animal’s fleece and other spinnable fibers require enough for a four-tefach thread.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגד שלושה על שלושה, שק ארבעה על ארבעה ועור חמישה על חמישה כשיעור טומאה. לדעת המחבר מצטרפים לשיעור הגדול. במפץ יש צד לשישה על שישה כדין טומאה, אבל הגמרא והרמב״ם השמיטוהו לעניין הוצאה והדבר נשאר בצריך עיון.
+- **EN** — Cloth requires three by three, sackcloth four by four, and leather five by five, as in the laws of impurity. The author combines the materials only to the larger threshold. A mat might require six by six as for impurity, but its omission by the Bavli and Rambam leaves the question unresolved.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עור רך שלא עובד כדי לצור משקולת שקל. נמלח בלבד כדי קמיע. עובד בקמח ולא בעפצים כדי לכתוב גט. נגמר עיבודו חמישה על חמישה. לרש״י בשיעור האחרון מדובר כשהתקשה בבישול וראוי לכיסוי מושב או מיטה.**
+- **EN** — **Soft unprocessed hide requires enough to wrap a shekel weight. Salted hide requires enough for an amulet, flour-treated hide without gallnuts enough to write a get, and finished leather five by five. Rashi specifies leather hardened by boiling and fit to cover a seat or bed for the last threshold.**
+
+### טעם הדין / Rationale
+
+- **HE** — כל שלב נמדד לפי השימוש הראוי לו, ואף עיבוד משובח עשוי להגדיל את השיעור.
+- **EN** — Each stage takes the measure suited to its use. Greater processing can therefore raise the threshold.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קלף מעובד כדי לכתוב ״שמע״, הפרשה הקטנה שבתפילין, הראויה לבית אחד. דוכסוסטוס כדי מזוזה שלמה הנכתבת על עור אחד, ואינו כשר לתפילין. נייר כדי שתי אותיות גדולות של קשר מוכסים. הקשר עצמו מחייב אף לאחר שהראהו, שעדיין מעיד על תשלום. נייר מחוק כדי כריכת פי כלי בשמים קטן, או כשיש בו מקום לבן לשתי אותיות של מוכס.**
+- **EN** — **Processed parchment requires room for Shema, the smallest tefillin passage, which fits one compartment. Duchsustos requires room for an entire mezuzah on one piece, and is invalid for tefillin. Paper requires room for two large letters of a customs receipt. The receipt itself still incurs liability after presentation because it remains proof of payment. Erased paper requires enough to wrap the mouth of a small perfume vessel or enough remaining blank space for two customs letters.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא אדם חי המסוגל לשאת את עצמו פטור, שחי נושא עצמו. תינוק שאינו יכול לדרוך ברגליו, חולה שאינו נושא עצמו ואדם כפות מחייבים. אף המוציא בהמה, חיה או עוף חייב, שהם מכבידים עצמם.**
+- **EN** — **Carrying a living person who can bear some of their own weight does not incur Torah liability. Carrying a baby unable to step, a sick person unable to support themselves, or a bound person does incur liability. Carrying livestock, other animals or birds also incurs liability, since they bear down rather than support their own weight.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין הפטור מחמת משקל קל. נשיאת אדם המשתתף בנשיאתו משונה משאר משאות ולא היתה במשכן, ואילו האחרים נישאים בשלמות כשאר משאות.
+- **EN** — The exemption does not arise from a light load. Carrying someone who assists in being carried differs from carrying an ordinary burden and did not occur in the Mishkan. The other cases are full burdens like other loads.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לשאת ילד במקום שאין בו היתר טלטול. תינוק שאינו הולך חייבים עליו מן התורה, וילד ההולך פטור אבל אסור מדרבנן. מותר לדדות ילד כשעומד על הארץ ומסוגל להרים רגל אחת ולהניח את השנייה, באחיזה בידו.**
+- **EN** — **Do not carry a child where carrying is prohibited. A baby unable to walk incurs Torah liability. Carrying a child who can walk is rabbinically prohibited. One may hold the child’s hand and help the child take steps while the child stays on the ground and can lift one foot and place the other.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנושא אדם חי במיטה פטור גם על המיטה וכל טפל, לרבות בגדיו כדרך מלבוש וטבעות על אצבעותיו. בגדים על כתפו או טבעות בידו שאינן ענודות אינם טפלים ומחייבים. הנושא ילד המסוגל ללכת וכיס מעות תלוי בצווארו חייב על הכיס, אף אם ניתן למשחק או להרגעה. דברים שדרכם לתלות עליו בטלים לו.**
+- **EN** — **When carrying a living person on a bed, the bed is subordinate, as are clothes worn normally and rings worn on the fingers. Clothes carried on the shoulder and rings held in the hands are independent burdens. If one carries a child who can walk with a purse tied at the neck, the purse incurs liability even when supplied as a plaything or to calm the child. Things ordinarily hung on the child are subordinate.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חגב טהור חי שיעורו כל שהוא למשחק קטן, ומת כגרוגרת. אין נותנים לקטן חגב טמא שמא ימות ויאכלנו, ולדעת המחבר אם נתן והחשיבו חייב בהוצאתו בכל שהוא. בירושלמי חגב טמא מת כמלא פי חזיר, והרמב״ם לא חילק.**
+- **EN** — **A live kosher grasshopper has an any-amount threshold as a child’s plaything. A dead one requires a dried fig’s volume. Do not give a child a nonkosher grasshopper, lest it die and the child eat it. The author considers it significant if it was nevertheless given, so any amount incurs liability. The Yerushalmi gives a dead nonkosher grasshopper a pig’s mouthful, a distinction Rambam omits.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צפורת כרמים, חיה או מתה, חשובה לרפואה בכל שהוא, ולא נתברר זיהויה למחבר.
+- **EN** — The creature called tzipporas keramim, live or dead, has an any-amount threshold for medicinal use. The author did not establish its identity.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור הוצאת מת ונבלה כזית ושרץ כעדשה, כשיעור טומאתם. לרמב״ם הוציא חצי זית מכזית מצומצם חייב, שביטל מהנשאר שיעור טומאה. הוציא חצי זית מכזית ומחצה פטור, שעדיין נשאר שיעור.**
+- **EN** — **Human remains and carrion require a kezayis and a sheretz a lentil’s volume, matching their impurity thresholds. Rambam imposes liability for removing half a kezayis from exactly one kezayis, since the remainder no longer imparts impurity. Removing half from one and a half does not incur liability because a full measure remains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — זהו לרבי יהודה המחייב מלאכה שאינה צריכה לגופה. לרבי שמעון ולפוסקים כמותו פטור בהוצאת טומאה כדי שלא תטמא, ואף בהוצאת מת לקבורה, שהיא צורך המת ולא המוציא.
+- **EN** — This follows Rabbi Yehudah, who imposes liability for labor done for a purpose other than its characteristic one. Rabbi Shimon and those who follow him exempt removing impurity to prevent contamination, and even taking a body for burial, which serves the deceased rather than the carrier.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוציא לזריעה, לרפואה או לדוגמא חייב אף בכל שהוא. הצניע לכך ושכח את מטרתו והוציא בסתם, מחשבתו הראשונה קובעת לו. אדם אחר חייב רק בשיעור הרגיל. אף הראשון חוזר לשיעור הרגיל אם ביטל ייעודו, כגון שזרקו למחסן אף שמקומו ניכר.**
+- **EN** — **Carrying something for planting, medicine or a sample incurs liability in any usable amount. If one stored it for that purpose, forgot why and carried it without express intent, the original intent governs. Another person needs the ordinary quantity. The original person also returns to the ordinary threshold after abandoning the purpose, for example by throwing the item into storage even if its place remains identifiable.**
+
+### טעם הדין / Rationale
+
+- **HE** — מחשבה בלבד קבעה את הייעוד, ולכן מחשבה אחרת מבטלתו.
+- **EN** — The initial designation was established by intent alone, so a change of intent can cancel it.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר הראוי להצניע בשיעור שמצניעים כמותו מחייב כל מוציא, אף עשיר שאינו מחשיבו. דבר שאין ראוי להצניע או שאין מצניעים כמותו מחייב רק את מי שהחשיבו והצניעו.**
+- **EN** — **Anyone who carries something ordinarily kept in that quantity incurs liability, even a wealthy person who places no value on it. If the item or quantity is not ordinarily kept, only the person who treated it as significant and set it aside incurs liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דם נדה אינו ראוי להצניע אף שיש ששומרים לחתול. אף עצי אשרה אינם בכלל, אף שמצוה להוציאם ולבערם. הירושלמי מחייב בעצי אשרה והבבלי אינו כן.
+- **EN** — Menstrual blood is not ordinarily kept, although some may keep it for a cat. Wood of an asherah is also excluded, although it must be removed and destroyed. The Yerushalmi imposes liability for asherah wood, while the Bavli does not.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצי שיעור הוצאה או מלאכה פטור אבל אסור. אין זה כחלק מארבע אמות המותר לעצמו, שאינו ראוי להצטרף, ואילו חצי שיעור ראוי להצטרף.**
+- **EN** — **Half the required amount for transfer or another labor incurs no liability but is prohibited. This differs from carrying less than four amos, which is permitted on its own because it cannot combine in the same way, whereas half a quantity can combine.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר בחצי שיעור של שאר מלאכות חוץ מהוצאה יש איסור תורה, וכן משמע מרש״י. בתוספתא ביצה מפורש שאינו אלא שבות, והדבר נשאר בצריך עיון.
+- **EN** — The author considers half the threshold for labors other than transfer a Torah prohibition, as Rashi implies. The Tosefta in Beitzah expressly calls it rabbinic, leaving the question unresolved.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוציא חצי שיעור והניח וחזר והוציא והניח חצי אחר, חייב. הגביה את הראשון לפני הנחת השני, פטור כאילו נשרף הראשון. העביר בידו את השני בתוך שלושה טפחים מעל הראשון, חייב אף שלא הניח. בזריקה תוך שלושה צריך שתהא הנחה על משהו לדעת הרמב״ם כרבא, ולרבנו חננאל ולרמב״ן כרב חלקיה אין צריך.**
+- **EN** — **If one transferred and set down successive half quantities, they incur liability together. If the first was lifted before the second was set down, it is as if the first was burned, and there is no liability. Passing the second by hand within three tefachim of the first counts without setting it down. For throwing within three, Rambam follows Rava in requiring some actual contact or resting point. Rabbeinu Chananel and Ramban follow Rav Chilkiyah in dispensing with it.**
+
+### טעם הדין / Rationale
+
+- **HE** — פחות משלושה כלבוד, ובמעביר אחיזת היד נחשבת הנחה על משהו.
+- **EN** — Within three tefachim is deemed joined, and a held object counts as resting on something for carrying by hand.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני חצאי שיעור מצטרפים בהעלם אחד ולא בשתי העלמות. לדעת המחבר גם כשהשגגות שונות, כגון שכח מלאכה וידע ששבת באחת ולהיפך בשנייה, נחשבות העלם אחד כפי הדין בשיעורים שלמים.**
+- **EN** — **Two half quantities combine in one lapse of awareness, but not in separate lapses. The author combines them even if the errors differ, such as forgetting the labor prohibition while knowing it is Shabbat in one instance and the reverse in the other, as with full measures.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצאים מצטרפים כשהניחם באותה רשות, אף במרחק, ובלבד שלא תפסיק ביניהם רשות אחרת מן התורה, כגון רשות היחיד בין שתי הוצאות או רשות הרבים בין שתי הכנסות. הפסק כרמלית אינו מונע צירוף לרמב״ם.**
+- **EN** — **Half quantities combine when placed in one domain even at a distance, provided no Torah-level domain separates them, such as a private domain between two outward transfers or a public domain between two inward transfers. An intervening karmelis does not prevent combination under Rambam.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך שיעור בעקירה ובהנחה. הוציא פחות מכשיעור ותפח, או הוציא כשיעור והצטמק לפני הנחה, פטור. היה שיעור בתחילה ובסוף אבל הצטמק באמצע, ספק אם חייב, שמא נדחה כשחסר באמצע.**
+- **EN** — **The full measure must be present at lifting and at placement. There is no liability if a lesser amount swelled after lifting or a full measure shrank before placement. If the threshold was met at both ends but the item shrank in between, liability is doubtful because the interim shortage might disqualify it.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשגגה די שהיה שוגג בתחילה ובסוף אף שהזיד באמצע. בחסרון שיעור יש ספק דיחוי, בדומה לדיחוי במצוות.
+- **EN** — A lapse of awareness at both ends suffices despite intervening deliberateness. An interim shortage raises a distinct question of disqualification, analogous to an object set aside from a mitzvah.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוציא כגרוגרת לאכילה, הצטמקה וחשב בהנחה לזריעה או לרפואה, חייב אף שמחשבותיו שונות. הוציא פחות מכשיעור לזריעה ונמלך לאכילה, פטור אם לא תפח לשיעור. אם תפח קודם שנמלך, חייב.**
+- **EN** — **If one lifted a dried fig’s volume for food and it shrank, but by placement one intended it for planting or medicine, liability applies even though the purposes differ. If one lifted less than the food measure for planting and switched to eating, there is no liability unless it swelled to the full measure. If it swelled before the change of intent, liability applies.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם צריך שתתפח קודם שנמלך, שאם היה זמן ביניים של חסרון לפי הכוונה החדשה, חוזר ספק הדיחוי.
+- **EN** — Rambam requires swelling before the change of intent. Otherwise there is an intervening shortage under the new purpose, reviving the doubt about disqualification.
+
+## סעיף 40 / Se’if 40
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — זרק כזית תרומה לבית טמא והשלימה שם אוכלין לכביצה, ספק אם כשם שמצטרף לטומאה מצטרף לשבת אף שחסר כגרוגרת. ספק זה בזריקה, שההנחה והטומאה באות יחד, ולא בהכנסה שהחיובים אינם חלים יחד. פחות מכזית תרומה או כזית חולין אינם מצטרפים, שאין בהם איסור אכילת תרומה טמאה כשיעור.
+- **EN** — If one threw a kezayis of terumah into an impure house and thereby brought the food there to an egg’s volume, it is doubtful whether combining for impurity also suffices for Shabbat despite falling short of a dried fig’s volume. This question concerns throwing, when placement and impurity coincide, unlike carrying it in. Less than a kezayis of terumah or a kezayis of ordinary food does not combine because it lacks the relevant prohibition of eating a full measure of impure terumah.
+
+## סעיף 41 / Se’if 41
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם מביא ספק צירוף לכביצה גם בכזית אוכל סתם, ונראה שלא גרס ״תרומה״. כזית חשוב בשאר מקומות וייתכן שחשיבותו בצירוף מועילה לשבת, אבל לא פחות ממנו. לדעת המחבר הספק רק באוכל שהוכשר לקבל טומאה.
+- **EN** — Rambam raises the question even for a kezayis of ordinary food, apparently reading the text without “terumah.” A kezayis is significant elsewhere and might count for Shabbat when it completes the measure for impurity. Less does not. The author limits the doubt to food already susceptible to impurity.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוציא אוכל פחות מכשיעור בכלי, פטור גם על הכלי הטפל, ואם התכוון להוציאו חייב. לירושלמי ולראב״ד כשהאוכל אינו צריך לכלי חייב אף בלי כן. הרמב״ם לא חילק. הנושא אדם חי המסוגל להלך במיטה פטור על שניהם, אבל חייב על כפות או תינוק שאינו מהלך. הוציא קופת רוכלים ובה מינים רבים, אף כשנושא המינים בכפו, חייב רק אחת.**
+- **EN** — **Carrying less than the required food quantity in a vessel exempts the subordinate vessel too. If one intends to carry the vessel itself, it incurs liability. The Yerushalmi and Ra’avad impose liability if the food has no need for the vessel, a distinction Rambam omits. Carrying a living person able to walk on a bed exempts both, but carrying a bound person or a baby unable to walk incurs liability. Carrying a peddler’s assortment, even together in one hand, is a single act of transfer.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ירוץ ולא יפסע פסיעה גסה בשבת. לדעת המחבר פסיעה גדולה מאמה אסורה, כחצי אמה כף רגל וכחצי אמה רווח, אלא אם אינו יכול ללכת בפחות כדרכו. לדבר מצוה כגון בית הכנסת, מותר ומצוה לרוץ.**
+- **EN** — **Do not run or take large strides on Shabbat. The author defines a large stride as over an amah, about half an amah of foot and half of space, except when a person cannot walk with shorter steps. Running for a mitzvah, such as going to synagogue, is permitted and desirable.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״אם תשיב משבת רגליך״ ו״מעשות דרכיך״ מחייבים הילוך מנוחה ולא כדרך העסקים בחול. חפצי שמים מותרים. בשם האגודה הובאה גם הגדרה של עקירת הרגל השנייה לפני הנחת הראשונה.
+- **EN** — The prophet’s words about holding back one’s feet and refraining from one’s ordinary ways call for restful walking instead of weekday haste. Pursuing sacred purposes is permitted. Agudah also defines a large stride as lifting the second foot before placing the first.
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הריצה והקפיצה מותרות למי שמתענג במשחקו, וכן לרוץ לראות דבר שמתענג בראייתו, כשאינו עושה לצורך עסק של חול. אין רצים להתעמל ולהזיע לרפואה. טיול כדרכו מותר אפילו כל היום ואף כשמתכוון להועיל לבריאותו.**
+- **EN** — **Running and jumping are permitted when the activity itself is enjoyable, or to see something one enjoys, apart from weekday business. Do not run to exert oneself and sweat as treatment. An ordinary walk is permitted even all day and with a health purpose as well.**
+
+### טעם הדין / Rationale
+
+- **HE** — ריצה לרפואה ניכרת כטיפול ומצערת בשעתה. טיול רגיל נעים ואינו ניכר כרפואה.
+- **EN** — Running as treatment is recognizable and causes discomfort at the time. Ordinary walking remains pleasant and does not look like treatment.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך לדבר הרשות ופגע באמת מים, מוטב לדלג מלהקיף אף בפסיעה גדולה. אם רחבה מכדי לדלג, יקיף. אין לעבור במים מחשש סחיטת בגדים, אף אם אי אפשר להקיף.**
+- **EN** — **Someone walking for an ordinary purpose who meets a water channel should jump across rather than take a long route, even if the single leap exceeds the usual stride. If it is too wide, go around. Do not wade, even when there is no route around, because of the concern about wringing clothing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באמה יבשה עדיף לדלג כשירידה ועלייה טורח כהיקף. אם אינו יכול לדלג, ירד בה ויעלה, והכל לפי עומקה.
+- **EN** — For a dry channel it is preferable to jump when descending and climbing are as burdensome as going around. If unable to jump, one may walk through it, taking its depth into account.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך לדבר מצוה, כגון להקביל רבו או גדול ממנו בחכמה, ידלג אם יכול. אם אינו יכול, לגדולים יקיף כשאפשר, ולרמ״א עדיף לעבור במים מלהרבות בהילוך. במים ילך בבגדיו כדרכו בלי להגביהם ביד בולטת מתחת לשוליהם, להיכר שלא יסחוט.**
+- **EN** — **Someone going for a mitzvah, such as greeting a teacher or a greater scholar, should jump across if possible. If unable, some leading authorities prefer going around when possible. Rema prefers wading to a longer walk. When wading, walk in the garments as worn rather than raising them with a hand protruding beneath their edges, as a reminder against wringing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא יעבור בסנדל רפוי העלול ליפול שמא יטלטלנו ברשות הרבים או בכרמלית. מנעל הקשור היטב מותר. לדעת המחבר מנעלי מקומו מהודקים, אבל מנעלים עליונים העלולים ליפול אסורים במים עמוקים קצת.
+- **EN** — Do not cross in a loose sandal liable to fall off, lest one carry it in a public domain or karmelis. A securely fastened shoe is allowed. The author considers ordinary local shoes secure, but prohibits overshoes liable to fall off in somewhat deep water.
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להולך לשמור פירות מגניבה הותר מעבר המים בהליכה באותם אופנים, אבל לא בחזרה. לדבר מצוה הותר אף לחזור, שלא יימנע מן המצוה. שמירה שאינה כרוכה במעשה אסור מותרת בשבת.**
+- **EN** — **The same crossing allowances apply on the way to guard fruit from theft, but not when returning. A mitzvah journey permits crossing on return as well, lest otherwise one avoid undertaking it. Guarding without performing prohibited work is permitted.**
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלבוש כדרך לבישה ותכשיט כדרך קישוט אינם משא. מטפחת לקינוח האף הכרוכה בצוואר כמלבוש מותרת כשהיא המטפחת היחידה, או כשמגינה על פתח הבגד מן הקור. כריכה על היד או הרגל היא משא.**
+- **EN** — **Clothes worn normally and ornaments worn as such are not burdens. A handkerchief worn as a neck covering qualifies if it is the only one there or if it keeps cold from entering the garment. Wrapping it around the hand or foot is carrying a burden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו מתיר מטפחת במקום חגורה כשאין דרך לחגור כך. בשעת הדחק מצדד להתיר כשמתיר את קרסי הבגד ומשתמש במטפחת באמת לקשור את שני צדדיו.
+- **EN** — The author does not permit using a handkerchief as an imitation belt when it is not ordinarily worn that way. In pressing circumstances he considers allowing it if the clasps are opened and the cloth actually holds the sides together.
+
+## סעיף 49 / Se’if 49
+
+### טעם הדין / Rationale
+
+- **HE** — חכמים גדרו את ההוצאה מפני שרגילים בה. אסרו תכשיט שעלול להסירו כדי להראות, רפוי העלול ליפול, ולבוש שיבייש את הלובש עד שיסירנו, שמא יטלטלו ארבע אמות ברשות הרבים. יש איסורים מפני מראית העין, ויש שאסרו שריון ודומיו שלא בשעת מלחמה.
+- **EN** — The Sages made safeguards because carrying is habitual. They restricted ornaments likely to be removed for display, loose items liable to fall, and clothing likely to be removed out of embarrassment, lest it then be carried four amos in a public domain. Some restrictions concern appearances, and armor and similar dress are restricted outside wartime.
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוציא כדרכו דבר שאינו מלבוש או תכשיט, חייב, ובשינוי פטור. אסור לצאת בתכשיט רפוי העלול ליפול, ואם יצא פטור מחטאת. אשה לא תצא בתכשיט שדרכה להסיר להראות, והיקף הדין ברשות הרבים, בחצר ובבית בסימן ש״ג.**
+- **EN** — **Ordinary carrying of something neither clothing nor ornament incurs liability. An unusual way of carrying is exempt. A loose ornament liable to fall is forbidden, but does not entail a sin offering. A woman should not go out with an ornament customarily removed to show others. Siman 303 discusses the scope in the public domain, courtyard and home.**
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איש רגיל לא יצא בסייף, קשת, תריס, אלה או רומח, אף כשהם תלויים בבגדיו כדרך בעלי מלחמה, ואם יצא חייב. לדעת המחבר לבעל מלחמה כגון חייל הרי אלו כבגדיו כשהם נישאים כדרך מלבושו. נשיאה ביד אינה תכשיט, וחייב ברשות הרבים ואסור בכרמלית אף כשמקושט.**
+- **EN** — **An ordinary person may not go out wearing a sword, bow, shield, club or spear even attached in the manner of soldiers, and doing so incurs liability. The author treats them as apparel for soldiers when worn as part of their dress. Carrying an item by hand is not wearing an ornament, and even an ornate one incurs liability in a public domain and is rabbinically prohibited in a karmelis.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר דוחה את ההיתר למטה עם כפתור נאה בכרמלית, שהיתר תכשיט הוא דרך ענידתו ולא נשיאתו ביד.
+- **EN** — The author rejects allowing a staff with an ornamental knob in a karmelis, because the ornament allowance applies when worn, rather than held.
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יצא בשריון, קסדת ברזל או מגפי ברזל. אם יצא פטור, שהם בגדים לבעלי מלחמה. לא יצא בתפילין שמא יסירם לבית הכסא ויטלטלם, ואם יצא דרך לבישתם פטור. מנעל גדול אסור למי שרגלו קטנה שמא ייפול. חלוק גדול אינו נופל ולא יפשיטנו, אבל בגד עליון גדול אסור אם עלול ליפול או להסירו מחמת לעג.**
+- **EN** — **Do not go out in armor, an iron helmet or iron boots. They are military clothing, so there is no Torah liability. Do not go out wearing tefillin lest one remove and carry them when using a privy. Wearing them in their usual manner is exempt from liability. Someone with a small foot may not wear an oversized shoe likely to fall. An oversized undershirt may be worn because it neither falls nor is likely to be removed, but a large outer garment is prohibited if it could fall or be removed out of embarrassment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא יצא במנעל אחד בלא מכה שמא ילעגו ויסירו. יש מכה, יש מתירים לנעול ברגל הבריאה מפני שהטעם ניכר, ויש אוסרים וראוי להחמיר.
+- **EN** — Do not go out wearing a single shoe without an injury, lest ridicule lead to removing it. If one foot is injured, some permit the shoe on the healthy foot because the reason is apparent. Others prohibit it, and stringency is preferable.
+
+## סעיף 53 / Se’if 53
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר גזירות שמא ייפול, ילעגו או יסיר לבית הכסא שייכות לרשות הרבים ולא לכרמלית. תכשיטי נשים שנאסרו מחשש שתסיר להראות שונים, שנאסרו בחצר ובבית כחלק מגזירה אחת שלא תתקשט בהם בשבת.**
+- **EN** — **The author limits decrees based on possible falling, ridicule or removal for a privy to a public domain, without extending them to a karmelis. Women’s ornaments restricted because they may be taken off for display differ. The same original decree extended to wearing them in a courtyard or home.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבא אינו מוסיף חשש טלטול בכרמלית בדין העומד ברשות אחת ושותה באחרת, ומכאן ראיית המחבר.
+- **EN** — Rava does not extend the concern about carrying to a karmelis in the case of someone standing in one domain and drinking in another. The author reasons from that precedent.
+
+## סעיף 54 / Se’if 54
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במנהג שתיארו הרי״ף והרמב״ם טבעת חותם תכשיט לאיש, ובלי חותם תכשיט לאשה. האיש שיצא בשלה והאשה בשלו חייבים, שלפרקים מעבירים טבעת הזולת על האצבע לשמירה או לתיקון. הרגל לפרקים נחשב דרך הוצאה, וכן דרך לבישה לפרקים נחשבת מלבוש.**
+- **EN** — **In the practice described by Rif and Rambam, a signet ring is an ornament for a man, and an unsigneted ring for a woman. A man carrying hers or a woman carrying his incurs liability because each sometimes transports the other’s ring on a finger for safekeeping or repair. Even an occasional practice counts as an ordinary way of carrying, and occasionally wearing a garment a certain way counts as clothing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי, טבעת העשויה לקישוט ולחתימה, הוציאה לחתום חייב. הוציאה לתכשיט, החותם טפל לה.
+- **EN** — In the Yerushalmi, carrying a ring suitable for adornment and sealing incurs liability when intended for sealing. When worn as jewelry the seal is subordinate.
+
+## סעיף 55 / Se’if 55
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אשה לא תצא בטבעת תכשיט שמא תסיר להראות, ואם יצאה פטורה. איש מותר בטבעת חותם שאין דרכו להראות, ולרש״י אסור אף לאיש. תכשיט המשותף לאיש ולאשה אסור לשניהם לשולחן ערוך. במקום שנהגו הנשים לצאת בתכשיטים כדין סימן ש״ג, אף האיש מותר.**
+- **EN** — **Rambam prohibits a woman wearing an ornamental ring lest she remove it for display, without Torah liability. A man may wear a signet ring because he does not ordinarily remove it to show others. Rashi prohibits it even for a man. Shulchan Aruch restricts jewelry common to both men and women for both. Where women customarily wear such jewelry under Siman 303, men may also do so.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבן קבועה או אותיות כתובות אינן חותם. צריך שיהיו אותיות או צורות חקוקות. דין צורות בולטות בחול מבואר ביורה דעה קמ״א.
+- **EN** — A fixed stone or written letters do not make a seal, which requires engraved letters or figures. Raised figures are addressed in Yoreh De’ah 141 even on weekdays.
+
+## סעיף 56 / Se’if 56
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דין טבעת משתנה לפי המקום והזמן. במקום שרגילים הגברים לענוד טבעת בלי חותם כקישוט, מותר מעיקר הדין. המחבר מעדיף את מנהג החסידים שלא לצאת בטבעת כלל, אך אין לגעור במי שיוצא בטבעת זהב או משובצת כדרך תכשיט.**
+- **EN** — **Ring usage depends on the place and time. Where men ordinarily wear unsigneted rings as jewelry, they are permitted under the underlying law. The author prefers the pious practice of going out without a ring, but says not to rebuke someone wearing a gold or jeweled ring in the ordinary manner.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך עולה מהר״ן, ולשון הרמב״ם משקפת את המנהג בזמנו. המחבר דוחה לאסור טבעת משותפת לאיש ולאשה במקום שכבר נהגו להקל לנשים.
+- **EN** — Ran supports this, and Rambam’s wording reflects the use in his time. The author rejects prohibiting rings shared by men and women where women already follow the permissive practice.
+
+## סעיף 57 / Se’if 57
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם והרי״ף מבחינים בין מחט נקובה, שהיא משא לאשה ודרך האיש בה, למחט שאינה נקובה שהיא תכשיט לאשה ואינה תכשיט לאיש. אף בתכשיט האשה חוששים שתראה לחברותיה. המחבר מפרש שחיובם תלוי בהוצאה כדרכה, ומחט התחובה בבגד שלא כדרך פטורה גם אצל חייט.**
+- **EN** — **Rambam and Rif distinguish an eyed needle, a burden for a woman but ordinarily carried by a man, from an eyeless pin, ornamental for a woman but not for a man. Even a woman’s ornament is restricted lest it be removed for display. The author reads liability as conditional on ordinary carrying, so a needle stuck in clothing in an unusual manner is exempt even for a tailor.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך מיישב קושיית הרא״ש איך חייב כשהמחט תחובה בבגד, ואינו מקבל שמחט יחידה דרכה להינשא כך.
+- **EN** — This answers Rosh’s question about liability when a needle is stuck in clothing. The author rejects that a single needle is ordinarily transported that way.
+
+## סעיף 58 / Se’if 58
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איש לא יצא במחט התחובה בבגדו בין נקובה ובין שאינה נקובה. לטור פטור בשתיהן, ובשולחן ערוך דעות איזה מהן מחייבת, ולכולן אסור. לדעת המחבר מחט המשמשת בפועל במקום קרסים לחבר קצות הבגד מותרת.**
+- **EN** — **A man may not go out with a needle stuck in a garment, with or without an eye. Tur exempts both from liability, and Shulchan Aruch records opposing views about which incurs liability. All prohibit both. The author permits a pin actually fastening both sides of the garment in place of clasps.**
+
+## סעיף 59 / Se’if 59
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מפתח נאה המשמש גם תכשיט אסור מחשש מראית העין, ויש מתירים מפתח כסף. תיק כסף של משקפיים אינו מתיר להוציאם. מפתח ברזל או נחושת אסור אף כשהוא מחובר לחגורה, ויש שנהגו להקל באופן המבואר להלן.**
+- **EN** — **Shulchan Aruch restricts a decorative key with a practical use because it appears to be carried for use, while some allow a silver key. A silver case does not permit carrying eyeglasses. An iron or copper key is prohibited even attached to a belt, though some practice the limited allowance below.**
+
+## סעיף 60 / Se’if 60
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפתח ברזל או נחושת התלוי בחגורה ככלי לעצמו אינו בטל לה. אם הוא קבוע בקצה והוא עצמו סוגר את החגורה כקרס, יש מתירים אף ברזל ונחושת כשהכוונה ללבוש חגורה. בכוונה להוציא מפתח, אסור אף אז.**
+- **EN** — **An iron or copper key hanging as a separate implement remains a burden. If it is fixed at the end and actually fastens the belt like a clasp, some permit even iron or copper when the intent is to wear the belt. It remains prohibited even then if the object is carried as a key.**
+
+### טעם הדין / Rationale
+
+- **HE** — חשיבות המפתח לתשמיש מונעת ביטולו לחגורה. כסף נאה נחשב תכשיט למתירים, והמגבילים חוששים שהרואה את השימוש יאמר שלכך הוציאו.
+- **EN** — The key’s significance as a tool prevents its becoming subordinate to the belt. The permissive view treats an attractive silver key as jewelry. The stricter view is concerned that someone seeing its use will conclude that it was taken out for that purpose.
+
+## סעיף 61 / Se’if 61
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקפיים הם כלי תשמיש ואינם בטלים לתיק או לשלשלת תכשיט, אף כשעשויים כסף או זהב. משקפי קריאה בלבד אסור להוציא אף אם מחוברים לבגד ואינם נופלים, וחייב עליהם ברשות הרבים. לדעת המחבר אפשר להקל כשצריך להרכיבם תמיד ואינו מסירם, בתנאי שהם מחוברים לבגד ואינם יכולים ליפול.**
+- **EN** — **Eyeglasses are functional implements even when made of silver or gold. A case or decorative chain does not make them subordinate. Reading glasses may not be taken out even when attached to clothing and secure against falling, and doing so in a public domain incurs liability. The author allows room for leniency when one must wear them constantly and never removes them, provided they are attached to the garment and cannot fall.**
+
+### טעם הדין / Rationale
+
+- **HE** — משקפי קריאה אינם כמקל שהוא במקום רגל למי שאינו יכול ללכת בלעדיו. צורך בקריאה לבדו אינו הופך כלי למלבוש.
+- **EN** — Reading glasses differ from a cane serving as a leg for someone unable to walk without it. Using an implement to read does not make it clothing.
+
+## סעיף 62 / Se’if 62
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מורה שעות שעיקרו לדעת השעה אסור להוציא במקום שאין עירוב, אף מזהב טהור ואף בשלשלת נאה, וחייב ברשות הרבים.**
+- **EN** — **A watch whose principal use is telling time may not be taken out without an eruv, even if made of pure gold or attached to a decorative chain. In a public domain this incurs liability.**
+
+### טעם הדין / Rationale
+
+- **HE** — עיקרו כלי תשמיש שמייפים אותו. אילו התקלקל היו מצניעים אותו, וגם חשיבותו מונעת שיתבטל לשלשלת.
+- **EN** — A watch is a functional implement that may be made attractive. If broken it would be put away, and its significance also prevents its becoming subordinate to the chain.
+
+## סעיף 63 / Se’if 63
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יצא אומן בכלי אומנותו בדרך משונה, כגון חייט במחט בבגדו, נגר בקיסם באוזנו, סורק במשיחה, אורג בחוט, צבע בדוגמא בצווארו או שולחני במטבע באוזנו. לרבי מאיר אף אומן פטור אבל אסור, וכן פסק הרמב״ם מכוח הסוגיה. לרבי יהודה אומן חייב ושאר אדם פטור.**
+- **EN** — **An artisan may not go out carrying a tool unusually, such as a tailor with a needle in a garment, a carpenter with a splinter in the ear, a carder with a strand, a weaver with a thread, a dyer with a sample at the neck, or a money changer with a coin in the ear. Rabbi Meir exempts even artisans from liability but forbids it, and Rambam follows that view based on the Talmudic discussion. Rabbi Yehudah imposes liability on the artisan and exempts others.**
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י מציע שאומנים נושאים כך לפרקים או כדי שיכירו במלאכתם וישכרום. המחבר אינו רואה הבדל להלכה בין פירושיו.
+- **EN** — Rashi describes artisans carrying these objects occasionally or as a sign of their trade to attract employment. The author sees no practical difference between his explanations.
+
+## סעיף 64 / Se’if 64
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם מחלק בין מקום בבגד שרגילים לתחוב בו את המחט לפרקים, שלדעתו חייב, לבין מקום שאינו דרך הוצאה ורק מראה את אומנותו. המחבר דוחה חילוק זה, שלשונות רש״י עוסקות באותו מקום ובסוגיה לא חילקו כך.
+- **EN** — Magen Avraham distinguishes a place in the garment where one sometimes carries the needle, which he treats as liable, from a place used solely to display the trade. The author rejects this distinction because Rashi’s readings concern the same placement and the Talmud makes no such distinction.
+
+## סעיף 65 / Se’if 65
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זב לא יצא בכיס שנועד למנוע לכלוך, ולרמב״ם חייב במלאכה שאינה צריכה לגופה ולחולקים אסור מדרבנן. אשה לא תצא בבגד קשור למנוע לכלוך הדם, אלא בסינר העשוי מלבוש לפנים ולאחור, ולא בבגד שמאחוריה בלבד וקשור לפנים. אם קושרת את המוך למנוע כאב או צער, מותר. בלי קשירה אסור שמא ייפול.**
+- **EN** — **A zav may not go out with a pouch used to prevent soiling clothes. Rambam imposes liability for labor done for a purpose other than its characteristic one, while others prohibit it rabbinically. A woman may not go out in cloth tied solely to prevent blood staining unless it is an apron worn as clothing over front and back. A cloth covering only the back and tied in front is insufficient. A pad secured to prevent pain or distress is permitted. An unsecured one is forbidden lest it fall.**
+
+## סעיף 66 / Se’if 66
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצאת במלבוש גשם או כובע גם אם אינו נאה ונועד לשמור מלכלוך. כיסוי שמניח על הצעיף או על הכובע בלבד שלא יתלכלך אסור, שאינו דרך מלבוש. אם הוא מכסה גם את הגוף, או מכסה את הפנים כדי למנוע צער מן הגשם, מותר גם כשמגן בכך על הכובע.**
+- **EN** — **Rain clothing or a hat may be worn even if unattractive and intended to prevent soiling. A cloth merely covering a scarf or hat to protect it from dirt is prohibited because it is not worn as clothing. If it also covers the body, or covers the face to prevent discomfort from the rain, it is permitted even though it also protects the hat.**
+
+## סעיף 67 / Se’if 67
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שנקטעה רגלו לא יצא בקב העשוי רק למראה הרגל. לרש״י הוא משא, ולתוספות הוא כמנעל אלא שחוששים שייפול. לפירוש רבנו פורת כשהקב מגיע לארץ ודורכים עליו מותר, והאיסור בקב שבשוק הכפופה שאינו מגיע לקרקע. לדעת המחבר אף לפירוש רש״י, קב שדורך עליו היטב ואינו יכול להלך אם ייפול, מותר אפילו צריך מקל לצדו.**
+- **EN** — **A person with an amputated leg may not go out with a prosthetic form used only to give the appearance of a foot. Rashi treats it as a burden. Tosafos treats it like a shoe but fears it may fall. Rabbeinu Porat permits a support that reaches the ground and bears weight, restricting the foot-shaped attachment on a bent leg that does not reach the ground. The author allows even under Rashi a weight-bearing prosthesis without which the person could not walk, even if a cane is also needed.**
+
+## סעיף 68 / Se’if 68
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתקדם בישיבה ובדחיפה על סמוכות ידיו רשאי לצאת בכיסא ובספסלים הקטנים שבידיו. סמוכות רגליו התלויות ואינן מונחות בקרקע אסורות שמא יישמטו. ההולך על שוקיו וברכיו בסמוכות עור רשאי לצאת בהן, שאינן נשמטות כדרך התלויות.**
+- **EN** — **Someone who moves seated by pushing with hand supports may go out with the seat and small supports held in the hands. Supports hanging from the legs and not resting on the ground are prohibited because they might slip off. Someone who moves on the shins and knees may wear leather supports there because they do not slip like hanging supports.**
+
+## סעיף 69 / Se’if 69
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנעל עץ מהודק מותר, וגדול מרגלו הרבה אסור שמא ייפול. לרמ״א פנטופל עור או מחופה עור במידת רגלו מותר אף אם מרווח, ויש מחמירים. בשעת הדחק אפשר לסמוך על המקילים, בפרט כשאין דרך ללכת יחף.**
+- **EN** — **A secure wooden shoe may be worn, but an excessively large one is prohibited lest it fall. Rema permits a properly sized leather or leather-lined slipper even if roomy, while some prohibit it. In pressing circumstances one may follow the lenient view, especially where people do not walk barefoot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכבוד שבת לא ילך יחף אף אם רגיל בחול, אלא במקומות שכולם יחפים. נכון שיהא במלבוש שבת דבר שונה מחול, לכבוד שבת ולהזכירו שלא יחללנה.
+- **EN** — Out of respect for Shabbat, avoid going barefoot even if that is one’s weekday practice, except where everyone goes barefoot. Distinguish Shabbat clothing from weekday clothing to honor the day and remember its restrictions.
+
+## סעיף 70 / Se’if 70
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו יכול לילך בלא מקל, ובכלל זה חולה שקם מחוליו ונזקק לו גם בביתו, רשאי לצאת בו אף שאינו קשור, שהוא כרגלו. מי שיכול לילך בלעדיו ונוטלו לנוחות בלבד אסור, וכל שכן בריא במקל נאה. זקן, חלש או צולע קצת שאינו יכול ללכת בבטחה על הקרח בלי מקל, רשאי.**
+- **EN** — **Someone unable to walk without a cane, including a person recovering from illness who needs it even indoors, may take it out without tying it on because it serves as a leg. Someone able to walk without it may not take it merely for comfort, and a healthy person may not carry an ornate cane. An older, weak or slightly impaired person who cannot safely walk on ice without it may use it.**
+
+## סעיף 71 / Se’if 71
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שיש עירוב מותר למי שהמקל מקל עליו את ההליכה, אף שלא היה רשאי להוציאו בלי עירוב. לבריא אף מקל נאה אסור משום עובדין דחול. אין יוצאים בכיסא שבני אדם נושאים, ואם רבים צריכים לו מותר במקום עירוב.**
+- **EN** — **Where there is an eruv, someone whom a cane helps to walk may use it even if they could not take it out without an eruv. A healthy person may not take even an ornate cane because it is weekday conduct. A chair carried by others is prohibited, unless the person is needed by the public and there is an eruv.**
+
+## סעיף 72 / Se’if 72
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך סומא המכיר את מקומו ויכול ללכת בלי מקל לא יצא בו בלי עירוב. בעירוב או על קרח מותר. המחבר מתיר גם במקום זר שאינו יכול ללכת בו בבטחה בלי למשש במקל, כדין מי שתלוי במקל להילוכו.**
+- **EN** — **Shulchan Aruch bars a blind person who knows the surroundings and can walk unaided from taking a cane out without an eruv. With an eruv or on ice it is permitted. The author also permits it in unfamiliar surroundings where one cannot walk safely without probing with a cane, as for anyone who depends on a cane for mobility.**
+
+## סעיף 73 / Se’if 73
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האסור בכבלים מהודקים ברגליו רשאי לצאת בהם כבגד, שאינם נופלים. אין יוצאים בתחפושת חמור, בכלונסאות להליכה בטיט, במסכת ליצנים או בתיבה, קופה ומחצלת על הראש, שהם משא. שק העשוי בגד, יריעה וחמילה מותרים כמלבוש אפילו בלא גשם.**
+- **EN** — **A prisoner may go out in securely attached leg irons, which are worn like clothing and will not fall. Do not go out in a mock donkey costume, on mud stilts, in a jester’s mask, or with a box, basket or mat on the head. These are burdens. A sackcloth garment, sheet or coarse wrap may be worn even when it is not raining.**
+
+## סעיף 74 / Se’if 74
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאים במוך, ספוג, קליפת שום או בצל, רטייה וכיוצא בהם הנתונים על מכה לרפואה. אם נפלו לא יחזיר משום ממרח, וכל שכן שלא יתן לכתחילה אלא בסכנה או על ידי נכרי, כדין סימן שכ״ח. מותר לאגוד בחוט הנצרך לקשירה, אבל חוט לנוי בלבד משא.**
+- **EN** — **One may go out with padding, a sponge, garlic or onion peel, a dressing or similar material applied to a wound for treatment. If it falls off, do not replace it because of smoothing, all the more so do not first apply it except in danger or through a non-Jew, under Siman 328. A thread needed to secure the dressing is subordinate and may be tied. A decorative thread alone is a burden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יוצאים בעשבים קשורים לרפואה כשנתנם מומחה או שידוע שמועילים לדעת המחבר.
+- **EN** — The author permits going out with herbs tied on for treatment if provided by an expert or known to be effective.
+
+## סעיף 75 / Se’if 75
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאים בקמיע מומחה, ובשאינו מומחה אסור אף בכרמלית. אם יצא פטור מפני שנשאו דרך מלבוש. לרש״י מומחיות הכותב מועילה גם לעניינים אחרים, ולחש שהוחזק מועיל אף בכתב של אחר. מלשון הרמב״ם נראה כן למחבר, אלא שאפשר שמצריך את הכתב המסוים שריפא שלושה אנשים.**
+- **EN** — **One may wear a proven amulet, while an unproven one is prohibited even in a karmelis. Wearing it is exempt from liability because it is worn like clothing. Under Rashi, a proven writer is relied upon for other uses too, and a proven formula can be written by someone else. The author thinks Rambam likely agrees, but considers that Rambam may require the particular writing that helped three people.**
+
+## סעיף 76 / Se’if 76
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ולשולחן ערוך כותב נעשה מומחה ללחש מסוים כשכתבו בשלוש אגרות וכל אחת ריפאה אדם אחר. אין מומחיות זו ללחש אחר, ואם אבדה מומחיות הכותב אין סומכים על האגרות מכוחו. אגרת נעשית מומחית כשריפאה שלוש פעמים, אף אדם אחד, בלי להכשיר אגרת אחרת של אותו לחש. כששלוש אגרות ריפאו כל אחת שלוש פעמים, אפשר להחזיק הן את הכותב ללחש והן את האגרות עצמן.**
+- **EN** — **Under Tosafos and Shulchan Aruch, a writer becomes proven for a particular formula by writing it on three slips that each helped a different person. This does not qualify the writer for another formula, and the slips cease to be accepted on the writer’s standing if that standing is lost. A slip itself is proven after helping three times, even the same person, without qualifying another slip of the same formula. If three slips each helped three times, both the writer for this formula and the slips themselves can be established.**
+
+## סעיף 77 / Se’if 77
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שלוש אגרות שריפאו אדם אחד שלוש פעמים אינן מחזיקות את הכותב ולא את הקמיע, שתולים במזלו של החולה. אותו חולה רשאי לצאת בו, כל עוד לא אבדה מומחיות הכותב כשזו נצרכת.
+- **EN** — Three slips that helped one patient on three occasions establish neither the writer nor the amulet, since the outcome can be attributed to the patient. That patient may wear it as long as the writer has not lost any standing on which it depends.
+
+## סעיף 78 / Se’if 78
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שתי המומחיויות חלות יחד כשאותה הצלחה משלימה גם שלושה אנשים לכותב וגם הצלחה שלישית לאותה אגרת. אם כבר הוחזק הכותב תחילה, תולים בו את ההצלחה ואינה מחזיקה את האגרות בפני עצמן, ונפקא מינה כשאיבד מומחיותו.
+- **EN** — Both forms of standing arise together when the same result establishes three patients for the writer and a third success for a slip. If the writer was established first, later success is attributed to the writer and does not independently establish the slips. This matters if the writer loses that standing.
+
+## סעיף 79 / Se’if 79
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קמיע מומחה של כתב או של עיקרין מותר לחולה מסוכן ושאינו מסוכן, ואף למניעת חולי משפחתי. קמיע שיש בו פסוקים צריך חיפוי עור מפני בית הכסא. קושר ומתירו ברשות הרבים בלי חשש שיטלטלנו, אבל לא יקשרנו בצמיד או בטבעת שנראה כמוציאו לשם תכשיט. הרופא נאמן לומר שהוא מומחה.**
+- **EN** — **A proven amulet, written or made of roots, may be worn for dangerous or non-dangerous illness or to prevent a family ailment. An amulet containing verses must be enclosed in leather for entering a privy. It may be tied and untied in a public domain without concern that it will be carried, but it may not be tied to a bracelet or ring where it would appear to be worn as jewelry. A physician may attest to their own expertise.**
+
+## סעיף 80 / Se’if 80
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם והשולחן ערוך מתירים לצאת בסגולות הרפואה שבמשנה, כגון ביצת חרגול, שן שועל ומסמר מן הצלוב, רק כשמומחים אימתו את תועלתן. טיפול טבעי של רופאים מותר. מעשה שאינו טיפול טבעי ואין לו תועלת מוכחת אסור אף בחול משום דרכי האמורי.**
+- **EN** — **Rambam and Shulchan Aruch allow taking out the Mishnah’s medicinal objects, such as a locust egg, a fox tooth and the specified nail, when experts have confirmed their benefit. Ordinary medical treatment is permitted. A practice that neither treats by ordinary means nor has established benefit is forbidden even on weekdays as superstition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לחשים בלי מעשה מותרים אם אינם של עבודה זרה ולא נוסו ונמצאו בלתי מועילים. יש חוששים לקמיע שאינו ממומחה. המחבר מעדיף להיזקק לרופאים מומחים, לתפילה לה׳ ולצדקה.
+- **EN** — Verbal formulas without an action are permitted if they are neither idolatrous nor found ineffective on testing. Some object to amulets from an unproven source. The author favors relying on competent physicians, prayer to Hashem and charity.
+
+## סעיף 81 / Se’if 81
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצאת במטבע קשור על מכה בכף הרגל, בין לרפואה ובין רק להגן שלא תינגף, כדעת המחבר והאחרונים, והמגן אברהם אוסר כשהוא רק מגן.**
+- **EN** — **A coin secured over a foot wound may be worn out both as treatment and merely to protect the wound from impact, according to the author and the cited later authorities. Magen Avraham prohibits it if it only protects.**
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא תיארו לסגולה מטבע כסף קשה שיש עליו צורה. המחבר אינו מצריך תועלת רפואית מעבר להגנה.
+- **EN** — The Talmud describes a hard silver coin bearing an impression for the traditional remedy. The author allows protection even without a further curative effect.
+
+## סעיף 82 / Se’if 82
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ילדים יוצאים בפעמונים קטנים הארוגים או תפורים בבגד. אם אינם מחוברים כך אסור שמא ייפלו ויביאום.**
+- **EN** — **Children may go out with small bells woven into or sewn onto their garments. Otherwise they are prohibited lest they fall and be carried.**
+
+## סעיף 83 / Se’if 83
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א חיבור לבגד מועיל לדבר שדרכו בחיבור. עיגול זיהוי שהמלכות חייבה יהודים ללבוש מותר בחיבור כלשהו, ומטפחת לקינוח מותרת כשמחוברת לכסות, בתנאים שלהלן. היתר פעמונים הוא בלי ענבל המשמיע קול.**
+- **EN** — **Rema permits an item attached to clothes when ordinarily worn attached. A badge that the authorities required Jews to wear may be worn if attached even without sewing. A handkerchief may be attached under the conditions below. The allowance for bells concerns those without a clapper producing sound.**
+
+## סעיף 84 / Se’if 84
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פעמונים מתחברים באריגה או בתפירה, ולא בקשירה העלולה להינתק. תכשיט שאין דרך לחברו לבגד אינו בטל אפילו בתפירה, וכל שכן חפץ שאינו תכשיט.**
+- **EN** — **Bells should be woven or sewn in, rather than tied on where the knot may come loose. Even sewing does not subordinate an ornament not ordinarily attached to clothing, and all the more so an ordinary object.**
+
+### טעם הדין / Rationale
+
+- **HE** — העיגול הכפוי נשמר מנפילה מחמת יראת המלכות, ודי בחיבור היטב אף בלי תפירה. חותם עבד שחיבורו קל שונה בזה.
+- **EN** — The mandated badge is watched carefully because of fear of the authorities, so secure attachment suffices without stitching. This differs from a servant’s loosely attached seal.
+
+## סעיף 85 / Se’if 85
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מטפחת הנצרכת לגוף בטלה לבגד כשהיא ארוגה או תפורה, ולא בקשר גרידא. בתפירה לחגורה אינה בטלה. המחבר אינו מתיר לקשור קצה מטפחת לקצה חגורה בקשר עראי כדי להאריך אותה, אף שיש מתירים.**
+- **EN** — **A handkerchief needed for bodily use is subordinate when woven or sewn into clothing, rather than merely tied. Sewing it to a belt does not make it subordinate. The author rejects tying a handkerchief to the end of a belt with a temporary knot to extend it, though some permit this.**
+
+### טעם הדין / Rationale
+
+- **HE** — קשר עראי עלול להתפרק, וניכרים שני החפצים. איסור קול הפעמונים מתפרש כקול כלי שיר.
+- **EN** — A temporary knot can come apart, and the two objects remain visibly distinct. The author understands the restriction on bells as concerning a sound like that of a musical instrument.
+
+## סעיף 86 / Se’if 86
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גזרו על סנדל עץ המסומר במסמרים לחיזוק, שלא לנעלו או לטלטלו בשבת ויום טוב. מסמרים לנוי, כחמישה או שבעה לסנדל, מנעל עור תפור בתוכו, מסמרים כפופים, או כיסוי כולו במסמרים להגן משחיקה, מותרים.**
+- **EN** — **The decree bars wearing or moving the wooden sandal reinforced with nails on Shabbat and Yom Tov. Decorative nails, such as five or seven per sandal, a sewn-in leather shoe, bent fittings, or an entirely nailed sole to guard against wear are permitted.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגזירה באה לאחר אסון בשבת ונקבעה לצורת הסנדל הקדום. לפי הטור מנעלי העור המסומרים שבזמנו אינם בכלל, והמחבר לא הכיר את מנהג האוסרים.
+- **EN** — The decree followed a fatal incident on Shabbat and applied to the specific ancient sandal. Tur excludes the nailed leather shoes of his time, and the author did not know the stricter custom.
+
+## סעיף 87 / Se’if 87
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם עבד יוצא בחותם טיט שבצווארו, אבל לא של מתכת שמא ייפול ויביאנו. טיט שנפל נשבר. חותם הקבוע ברפיון בבגד אסור אף מטיט, שמא ייפול ובעל החותם יישא את בגדו על כתפיו מיראה.**
+- **EN** — **Rambam permits an enslaved person to wear a clay seal around the neck, but prohibits a metal one lest it fall and be carried. Clay would break on falling. A loosely attached seal on a garment is prohibited even if clay, lest it fall and the wearer, out of fear, carry the garment over the shoulders.**
+
+## סעיף 88 / Se’if 88
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המתעטף בטלית וקופל קצותיה כדי שלא ייקרעו או יתלכלכו אסור. להתנאות כמנהג המקום מותר. היוצא בטלית מקופלת על כתפו חייב. סודר על כתפו מותר אפילו בלי קשירת נימה לאצבע, וצריך שיהא ראוי לחפות ראשו ורובו. קצר וצר, יכול לקשור ראשיו מתחת לכתפיים כעין אבנט.**
+- **EN** — **Rambam prohibits folding up the ends of a worn tallis to prevent tearing or soiling, but permits arranging them for appearance in the local manner. Carrying a folded tallis on the shoulder incurs liability. A scarf may be worn on the shoulder without tying a fringe to a finger if it could cover the head and most of the body. A short, narrow one may instead be tied below the shoulders like a belt.**
+
+## סעיף 89 / Se’if 89
+
+### טעם הדין / Rationale
+
+- **HE** — בקיפול הראשון הטלית עוד מכסה את הגוף והקצוות מקובצים ביד או על הכתף, ונראית מאחור כמרזב. כשהקיבוץ לשמירת הטלית האיסור מדרבנן, שעודנה לבישה. כשמטרתו להתנאות, כגון שאינו רוצה שתהא תלויה על ידיו, מותר.
+- **EN** — In the first case the tallis still covers the body while the ends are gathered by hand or at the shoulder, resembling a channel at the back. Gathering it to preserve the tallis is rabbinically prohibited because it remains worn. It is permitted as a way to arrange one’s appearance, such as avoiding loose folds on the hands.
+
+## סעיף 90 / Se’if 90
+
+### טעם הדין / Rationale
+
+- **HE** — הטלית הגדולה המקופלת ומונחת רק על הכתף אינה לבישה. סודר קטן שדרכו על הראש והכתפיים ראוי גם ללבישה על הכתף בלבד, אם יש בו כדי לכסות ראשו ורובו. אפשר להחזיק נימיו ביד לשמרו מנפילה. סכנית קצרה מכך נלבשת רק אם קשרה כאזור.
+- **EN** — A large folded tallis resting solely on the shoulder is a burden. A smaller scarf ordinarily worn over the head and shoulders may be worn on the shoulder alone if large enough to cover the head and most of the body. Its fringes may be held by hand to keep it in place. A shorter cloth may be worn only if tied in the manner of a belt.
+
+## סעיף 91 / Se’if 91
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך העוטף ראשו בטלית ומגביה את שוליה עד הכתפיים חייב, אבל כשמשולשלת לרוחבה מתחת לכתפיו ומכסה את גופו מותר, אף שהתקצרה מעט. לכן מותר להביאה לבית הכנסת כשהוא עטוף בה מתחת לגלימה. לרמ״א מותר אף כשמניח צד ימין על כתף שמאל כדרך עטיפה.**
+- **EN** — **Under Shulchan Aruch, bringing the edges of a tallis up onto the shoulders after covering the head incurs liability. Letting it hang broadly below the shoulders and cover the body is permitted, even if slightly shortened. It may therefore be worn under one’s cloak to synagogue. Rema permits placing the right side over the left shoulder as part of the usual wrap.**
+
+## סעיף 92 / Se’if 92
+
+### טעם הדין / Rationale
+
+- **HE** — זהו פירוש רש״י והטור לטלית מקופלת, והרמב״ם פירשה אחרת אך אפשר שמודה למעשה. כשכל רוחב הטלית כרוך סביב הכתפיים אין זו לבישה אף אם הקצוות תלויים מלפנים. כשמכסה רוב הגוף מאחור, הרי זה מלבוש. בפירוש הראשון לרמב״ם הטלית משולשלת על הידיים, והקיפול מן הצדדים.
+- **EN** — Rashi and Tur read the folded tallis this way. Rambam reads it differently but may agree in practice. If its whole breadth is gathered around the shoulders, it is not worn as a garment even if the ends hang in front. Covering most of the body at the back counts as being worn. In Rambam’s first case, the tallis drapes past the shoulders over the hands, and the folding is from the sides.
+
+## סעיף 93 / Se’if 93
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצאת בטלית קטנה כעין צעיף סביב הצוואר אם כך דרך הלבישה, כדברי הרשב״א על מנהג ספרד. היתר זה אינו בטלית גדולה המקופלת על הכתפיים.**
+- **EN** — **One may wear a small tallis serving as a scarf around the neck if it is normally worn that way, as Rashba describes in Spain. This does not permit carrying a large folded tallis across the shoulders.**
+
+## סעיף 94 / Se’if 94
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסודר קטן על הכתפיים יש אוסרים כדין טלית מקופלת, וקושטא נהגו להתיר כרשב״א. המדקדקים תוחבים קצותיו בחגורה, ויש להחמיר לקשרם כדי שלא יישמט. בצעיף ארוך וצר שקצותיו מוכנסים בהצלבה בתוך הבגד אין חשש נפילה לדעת המחבר.
+- **EN** — Some treat a small scarf over the shoulders like a prohibited folded tallis, while Constantinople follows Rashba’s permission. Careful people tuck its ends into their belt, and tying them provides additional security against slipping. The author sees no falling concern with a long narrow scarf whose ends cross and tuck into the garment.
+
+## סעיף 95 / Se’if 95
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלבוש בעל שרוולים כשהידיים בהם, מותר לתפוס מעט שוליו להגביהו מן הטיט או שלא יעכב הליכה. דין יריעה מרובעת שקיפלוה כדי שלא תתלכלך שונה, והמחבר מצדיק את היתר השולחן ערוך בבגד גמור.**
+- **EN** — **When sleeves are being worn, one may lift a garment’s lower edges slightly to keep them out of mud or ease walking. A square sheet folded to protect it from dirt is different. The author upholds Shulchan Aruch’s allowance for a proper garment.**
+
+## סעיף 96 / Se’if 96
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להגביה את הבגד עד מתחת הזרועות בקיפול, שאז בטל ממנו שם מלבוש. מגביה ביד בלי לקפל כדי ששוליו לא יתלכלכו. ללבוש כשאין הידיים בשרוולים אין להגביה הרבה עד סמוך לכתפיים, ולדעת המחבר הגבהה מעטה מותרת.**
+- **EN** — **Do not fold the garment up under the arms, which removes its character as clothing. Lift the hem by hand without folding it to keep it clean. Levush cautions against lifting near the shoulders when the arms are outside the sleeves. The author allows a slight lift.**
+
+## סעיף 97 / Se’if 97
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך יוצא בסודר על כתפו אף בלי לקשור נימה לאצבע, ואם אינו חופה ראשו ורובו צריך לקשור את ראשיו זה לזה. המחבר תמה על לשון ״מקופל״ ומפרש שמדובר בסודר קטן כדרך לבישה, ולא בטלית גדולה מקופלת.**
+- **EN** — **Shulchan Aruch permits a scarf on the shoulder without tying a fringe to a finger. If it cannot cover the head and most of the body, tie its ends together. The author questions the word “folded” and reads the case as an ordinary small scarf, rather than a folded large tallis.**
+
+## סעיף 98 / Se’if 98
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יצא במעות צרורות בסדינו, חייב אף שאינו חנווני. זו דרך הוצאה, שכך חנוונים נושאים מעות לפרקים.**
+- **EN** — **Carrying money bundled in one’s garment incurs liability even for someone who is not a shopkeeper. It is a recognized way of carrying because shopkeepers sometimes do so.**
+
+## סעיף 99 / Se’if 99
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעות, כסף או זהב התפורים בעצמם בבגד אסורים מדרבנן, שזו הוצאה בשינוי. לדעת המחבר מעות בכיס התפור שפיו למעלה נישאות כדרכן וחייב, ובכיס שפיו למטה פטור.**
+- **EN** — **Coins, silver or gold sewn directly into a garment are rabbinically prohibited as unusual carrying. The author treats money in a sewn pocket opening upward as ordinarily carried and liable. A pocket opening downward is exempt from Torah liability.**
+
+## סעיף 100 / Se’if 100
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא היתר בשעת הפסד למעות התפורות בבגד כשצריך לצאת וחושש שייגזלו אם יניחן. אם יכול להישאר בביתו או להניחן שם בלי חשש לא יצא בהן. למחבר ההיתר רק בתפירה ישירה בלי כיס או תיק, ונייר הכרוך על המעות אפשר שאינו כיס.**
+- **EN** — **Rema records allowing money sewn into clothing in danger of loss when one must go out and fears theft if it is left. If one can stay inside or leave the money safely, do not take it out. The author limits the allowance to direct stitching without a pocket or pouch. Paper wrapped around the money may not count as a pocket.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עדיף להישאר באכסניה ולהתפלל ביחידות מלהסתמך על ההיתר. הסוחרים שנהגו להקל ייזהרו שלא לתפור כיס מלא מעות בבגד, שהוא הוצאה כדרכה.
+- **EN** — It is preferable to remain at the lodging and pray alone. Merchants who follow the permissive practice should avoid sewing a pocket full of money to the garment, which is ordinary carrying.
+
+## סעיף 101 / Se’if 101
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הט״ז מתיר במקום הפסד להחזיק מעות בין בשרו לבגדו אף שאינן תפורות. המגן אברהם אוסר, וכן עיקר למחבר, שבכיס זו קרובה לחיוב חטאת. בבית או בחצר מעורבת מותר לשאת מעות צרורות בבגד בלא טלטול ביד. מטבעות מנוקבים הראויים לתכשיט מותר לשאת אצל הבגד או בכיס אף שאינם צרורים. בידיים אסור אף מנוקבים.**
+- **EN** — **Taz allows holding unstitched money between body and garment to avert loss. Magen Avraham prohibits it, and the author agrees, since carrying money in a pocket is close to incurring Torah liability. At home or in an enclosed courtyard with an eruv, money bundled in a garment may be carried without being handled directly. Pierced coins fit for jewelry may be carried against a garment or in a pocket even unbundled. Direct handling is prohibited even for pierced coins.**
+
+## סעיף 102 / Se’if 102
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מצעות רכות ודקות הנעטפות כמלבוש מותרות, וקשות אסורות כמשא. כר וכסת ממולאים נוצות אינם מלבוש. כך גם לבד קשה אסור ורך הראוי ללבישה מותר. הכל לפי מנהג המקום.**
+- **EN** — **Rambam permits soft, thin bedding when wrapped as clothing, and prohibits stiff bedding as a burden. Feather-filled pillows are not clothing. Stiff felt is likewise prohibited, and soft felt suited to wearing is permitted. Ordinary dress in that place determines the rule.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נשים הרגילות להתעטף בסדין מפני גשם יכולות לעשות כן, ואין לגעור אף בלא גשם. באנשים שאינם רגילים בכך כלל, המחבר נוטה לאסור ומשאיר את הדין בצריך עיון.
+- **EN** — Women accustomed to wrapping in a sheet in rain may do so, and one should not rebuke them even in dry weather. The author inclines to prohibit for men who never dress that way but leaves the ruling open.
+
+## סעיף 103 / Se’if 103
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר ללבוש בגדים זה על גבי זה, אף להביא אחד לחבירו דרך לבישה. בשתי חגורות בלא בגד ביניהן יש מתירים ויש אוסרים. כשבגד מפסיק או שדרך הבגד בשתי חגורות, כגון אחת למעלה ואחת למטה, מותר.**
+- **EN** — **One may wear garments in layers even to bring one to another person. Opinions differ on two belts with no garment between them. It is permitted if a garment intervenes or if that garment is customarily worn with two belts, such as one above the other.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חגורה תפורה בטלה לבגד. נשים הרגילות לחגור גם חגורת משי או כסף מותרות בשתיהן, וטוב שלא לקשור את התפורה כדי שהנוספת תהיה נצרכת.
+- **EN** — A sewn-in belt is subordinate to the garment. Women accustomed to adding a silk or silver belt may wear both, though leaving the sewn belt unfastened is preferable so the added one is needed.
+
+## סעיף 104 / Se’if 104
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר כיסוי ראש קטן תחת כובע גדול, ולא שני כובעים גדולים שאין דרך ללבשם כך. במקום שהממשלה מענישה על הכיסוי הקטן, המחבר אוסר ללובשו תחת הגדול שמא יסירו מפחד השוטר ויטלטלו. מותרות שתי גרביים או שני מנעלים זה על זה כדרך הרגילה.**
+- **EN** — **A small head covering under a larger hat is permitted. Two full-sized hats are prohibited where they are not ordinarily worn together. Where authorities penalize the small covering, the author prohibits wearing it under the large one lest one remove and carry it upon meeting an officer. Two pairs of socks or shoes may be layered where ordinarily worn that way.**
+
+## סעיף 105 / Se’if 105
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך כפפות הן מלבוש ומותרות, ויש מחמירים לתופרן לשרוולים מבעוד יום או לקשרן בקשר של קיימא, שמא יסירן לשימוש היד ויטלטלן. טוב לחוש, ויש אומרים שאף קשירה אינה מועילה. בשרוול חימום לשתי ידיים מותר, שאם יוציא אחת יישאר על השנייה. בקור גדול המחבר מתיר כפפות בפשיטות.**
+- **EN** — **Shulchan Aruch permits gloves as clothing. Some require sewing them to the sleeves before Shabbat or tying them permanently lest one remove and carry them to use the hands. The author advises taking this view into account. Some say even tying is insufficient. A muff for both hands is permitted because withdrawing one leaves it on the other. In severe cold the author readily permits gloves.**
+
+## סעיף 106 / Se’if 106
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המציל בגדים מדליקה רשאי ללבוש ולעטוף כל שביכולתו, לצאת, לפשוט ולחזור וללבוש. בדליקה התירו אף שכבות רבות שאין רגילים ללבוש כך שלא בשעת דליקה.**
+- **EN** — **To save clothing from a fire, one may put on and wrap oneself in as much as possible, go out, remove it and repeat. A fire permits even more layers than would ordinarily be worn.**
+
+## סעיף 107 / Se’if 107
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רצועות רגילות התלויות בכילה או באבנט בטלות למלבוש אף שאינן קשורות. רצועות משי חשובות אינן בטלות כשהן תלויות בלי שימושן. לולאה או רצועה שנפסקה וראשה האחד מחובר, אם אינה חשובה בטלה. אין כוונה לתקנה לבדה אוסרת ברצועה רגילה לדעת המחבר.**
+- **EN** — **Ordinary straps hanging from a canopy worn as a wrap or from a belt are subordinate even when untied. Important silk straps are independent burdens when hanging unused. A broken loop or strap still attached at one end is subordinate if it has no independent significance. The author rules that intending to repair an ordinary strap does not by itself prohibit it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שנצי חלוק התפורים מאחוריו ושנצי מכנסיים בטלים אף כשאינם קשורים. שלייקעס שלא חיבר למכנסיו נחשבים חפץ לעצמו ואסורים ברשות הרבים ובכרמלית.
+- **EN** — Sewn robe ties and trouser drawstrings are subordinate even when untied. Suspenders not fastened to the trousers remain a separate object and are prohibited in a public domain or karmelis.
+
+## סעיף 108 / Se’if 108
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טלית שציציותיה אינן כהלכה, החוטים חשובים לו לצורך המצוה ואינם בטלים, והיוצא בה חייב. לדעת המחבר אם מתכוון לזרוק את החוטים הם בטלים. ציצית כשרה בלבן בלי תכלת מותרת אפילו בלילה בטלית שדרכה בלבישה. טלית גדול שאין דרכו בליל שבת אסור לכתחילה, חוץ מליל יום הכיפורים שנוהגים ללובשו.**
+- **EN** — **A tallis with invalid tzitzis carries independently significant threads because they are intended for the mitzvah, so going out in it incurs liability. The author treats them as subordinate if they are destined to be discarded. Valid white tzitzis without techeiles may be worn out even at night in a garment ordinarily worn then. A large tallis not ordinarily worn on Friday night is prohibited initially, except on Yom Kippur night when it is customary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדיעבד היוצא בטלית גדול בליל שבת פטור מחטאת לדעת המחבר, שהוא בגד של מצוה.
+- **EN** — Even if someone went out in a large tallis on Friday night, the author exempts it from a sin offering, since it is a mitzvah garment.
+
+## סעיף 109 / Se’if 109
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י החשש בכובע רפוי הוא שמא יעיפנו הרוח ויטלטלנו ברשות הרבים. כובע מהודק או עמוק מותר אף כששפתו טפח, וכל שכן כשקשור תחת הגרון. יש מקילים כשאין דרך ללכת בלעדיו, שיחזירו מיד לראשו. לדעת המחבר החשש אינו בכרמלית. לרבנו תם כובע ששפתו הקשה בולטת טפח אסור משום אהל אף בבית, וכן מפרש ברמב״ם.**
+- **EN** — **Rashi’s concern about a loose hat is that it may blow away and be carried in a public domain. A snug or deep hat is permitted even with a tefach brim, all the more so if tied under the chin. Some allow it when people do not walk without it, since they would put it immediately back on. The author limits that concern to a public domain. Rabbeinu Tam considers a stiff brim protruding a tefach a temporary tent even indoors, as the author reads Rambam.**
+
+## סעיף 110 / Se’if 110
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י אינו חושש לאהל בכובע. המחבר מציע שאין אהל בלא מחיצות, או שאין דרך בניין בבגד, או שאין זה בניין הנעשה בבת אחת. פרטי אהל בסימן שט״ו.
+- **EN** — Rashi does not apply the temporary-tent prohibition to a hat. The author suggests this may be because a tent needs walls, clothing is not constructed like a building, or the brim takes shape in one act. See Siman 315 for temporary coverings.
+
+## סעיף 111 / Se’if 111
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם, רבנו חננאל והרמב״ם שפה קשה הבולטת טפח לצל נידונה כאהל. שפה רכה כגון טלית, שפה משופעת, או כובע שאין הכוונה לצל, מותרים. לדעת המחבר משקף קשיח לצל לחולי עיניים מותר כשהוא משופע, אף שרוחבו טפח.**
+- **EN** — **Rabbeinu Tam, Rabbeinu Chananel and Rambam treat a stiff tefach-wide brim made for shade as a temporary tent. A soft brim such as a tallis, a slanted brim, or a hat not intended to provide shade is allowed. The author permits a stiff, slanted visor for an eye ailment even if a tefach wide and intended to shade the eyes.**
+
+## סעיף 112 / Se’if 112
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך חושש גם לאהל בנתינת כובע ששפתו הקשה בולטת טפח, וגם לנפילת כובע חמה רפוי ביציאה. מצד אהל מותר אם היה לבוש מבעוד יום, ומצד נפילה אין חילוק. המנהג להקל באהל בכובע כרש״י וכראשונים, ובמקום שאין רשות הרבים אין חשש הנפילה לדעת המחבר. אין לחשוש לאהל בכיסוי הראש בטלית רכה, שזו דרך עטיפה.**
+- **EN** — **Shulchan Aruch considers both setting a hat with a stiff tefach brim on the head as making a tent and going out in a loose sun hat as risking a fall. The tent concern does not apply if the hat was already worn before Shabbat, while the risk of falling does. The custom follows Rashi and other early authorities against applying the tent rule to a hat. The author sees no fall concern where there is no public domain. A soft tallis worn over the head follows ordinary wrapping and presents no tent concern.**
+
+## סעיף 113 / Se’if 113
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מטרייה או שמשייה הנפתחת בקרסים ונעשית גג להגנת הראש והגוף אסורה בנשיאה על הראש אף בחצר מצד אהל. כל שכן שאסור לפותחה ולסוגרה, שיש בזה כעין בניין. פרטי אהל בסימן שט״ו.**
+- **EN** — **An umbrella or parasol that opens by means of fasteners and provides a canopy for the head and body may not be held overhead even in a courtyard because it is a shelter. Opening and closing it are all the more prohibited as resembling construction. See Siman 315 for shelter rules.**
+
+## סעיף 114 / Se’if 114
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוצא תפילין במקום שאינן שמורות מכלבים העלולים לטנפן, מכניסן זוג זוג בדרך לבישה כבחול. אם רק אינן שמורות מגנבים, אין היתר זה. אף ששבת אינו זמן תפילין, לבישתן כדרך חול אינה משא.**
+- **EN** — **If found tefillin are exposed to dogs that may soil them, bring them in by wearing one pair at a time in the usual manner. Exposure solely to theft does not permit this. Although Shabbat is not a time for tefillin, wearing them in the weekday manner is not carrying a burden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מעיקר הדין יש מקום לשני זוגות אם שניהם קטנים ומונחים במקומם, ואין בל תוסיף בלי כוונת מצוה בשבת. אין להורות כן כרגיל, ששלא במקומן הן משא, ואפשר שלא התירו יותר מן הלבישה בחול.
+- **EN** — In principle there is room for two pairs if both are small and fully in position, and adding a mitzvah does not apply without mitzvah intent on Shabbat. This should not be the ordinary instruction because tefillin out of position are a burden, and the permission may be limited to ordinary weekday wear.
+
+## סעיף 115 / Se’if 115
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת סכנה מכסה תפילין שנמצאו והולך. אף בלא סכנה כשאין רצועות ויש ספק שהן קמעות, מכסה ומניח. יש רצועות בלי קשרים, אסור לקשור קשר של קיימא, ואם אפשר יענוב כצורת הקשר וילבשן.**
+- **EN** — **In danger, cover found tefillin and leave. Even without danger, if there are no straps and they might be amulets, cover and leave them. If the straps are present but unknotted, do not tie a permanent knot. If possible, form the tefillin knot with a bow and wear them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשיש הרבה ולא יספיק להכניס זוג זוג קודם לילה, משמרן עד הלילה. אם ירא מליסטים, מוליך פחות פחות מארבע אמות או נותן לחבירו וחבירו לחבירו עד החצר החיצונה. כשיש מעט, מכניס בדרך לבישה עד שיכניס כולן.
+- **EN** — If there are too many to bring in by wearing pairs before night, guard them until night. If afraid of robbers, carry them in successive stretches under four amos or pass them from person to person to the outer courtyard. If there are few, bring them all in by wearing them.
+
+## סעיף 116 / Se’if 116
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם אשה אינה מכניסה תפילין שנמצאו בדרך לבישה, ובטלית מצויצת שיוצאת בה הציצית משא וחייבת. מלבוש גמור של איש יכול לשמש גם אשה לעניין הוצאה, אלא אם יש חשש שיסירוהו מחמת לעג ויביאוהו ביד.**
+- **EN** — **Magen Avraham does not allow a woman to rescue found tefillin by wearing them. He treats the tzitzis of a tallis worn out by a woman as a burden incurring liability. A man’s regular garment can count as clothing for a woman for carrying purposes, unless ridicule might induce her to take it off and carry it by hand.**
+
+### טעם הדין / Rationale
+
+- **HE** — תפילין וציצית שונות, שאין מניחים לנשים ללבשן אף אם רצונן בכך לפי הדין המובא שם.
+- **EN** — Tefillin and tzitzis differ because, under the cited practice, women were prevented from wearing them even if they wished to.
+
+## סעיף 117 / Se’if 117
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצא ספר תורה בשדה, משמרו עד הלילה ומביאו. בסכנה מניחו והולך. בגשם העלול לטשטשו, רשאי להתעטף בקלפיו כמלבוש וללבוש בגד מעליו ולהכניסו. אם ירא להמתין עד הלילה מוליכו פחות פחות מארבע אמות או מוסר לחבירו וחבירו לחבירו.**
+- **EN** — **Guard a Torah scroll found in a field until night and then bring it in. In danger, leave it and go. If rain threatens to blur its writing, one may wrap its parchment around oneself as clothing, wear another garment over it and enter. If afraid to wait until night, carry it in stretches of less than four amos or hand it from person to person.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מעדיף בפחות פחות מארבע אמות בדברי קדושה, שמסירה מיד ליד נראית בזיון. כך גם מזוזות וספרי קודש אף מודפסים.
+- **EN** — For sacred writings the author prefers carrying in short stretches, because passing them hand to hand appears disrespectful. The principle extends to mezuzos and sacred books even when printed.
+
+## סעיף 118 / Se’if 118
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשרו בגדיו במים, מהלך בהם בלא חשש שיחשדוהו שכיבס או שיסחטם. לא ישטחם לייבוש אפילו בחדרי חדרים, מפני מראית העין של כיבוס דאורייתא. שטח בגדים מכובסים מערב שבת, אינו צריך להסירם בשבת.**
+- **EN** — **If clothes got soaked, one may continue wearing them without concern about suspicion of laundering or that one will wring them. Do not spread them out to dry even in a private room, because it would look like Torah-prohibited laundering. Laundered garments set out before Shabbat need not be taken down during Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — לא הטריחוהו לפשוט מפני כבוד הבריות. החשד בייבוש הוא בשטיחה עצמה, שאילו כיבס מערב שבת היה שוטח אז.
+- **EN** — One is not required to undress, out of human dignity. Suspicion concerns the act of hanging them on Shabbat, since a prior wash would ordinarily have been hung out beforehand.
+
+## סעיף 119 / Se’if 119
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שוטחים בשבת בגד שנרטב מזיעה. יש מתירים לשטוח בגד שמעט מים נפלו רק על מקצתו, ושאר הבגד יבש וניכר שלא נתכבס.**
+- **EN** — **Do not spread a garment to dry on Shabbat even if damp from perspiration. Some permit it if only a little water fell on part of the garment and the rest is visibly dry, so it does not look laundered.**
+
+## סעיף 120 / Se’if 120
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מייבשים בגד רטוב ליד אש במקום שהיד סולדת בו, משום מלבן ומבשל, אף שנרטב מעט ואף כשהוא לבוש בו. במקום שאין היד סולדת אין איסורים אלה, אבל בבגד שרוי הרבה עדיין אסור לשטחו משום מראית העין.**
+- **EN** — **Do not dry a wet garment near a fire at heat from which the hand recoils, because of laundering and cooking, even if barely wet or while wearing it. Those prohibitions do not apply at lower heat, but spreading a well-soaked garment remains prohibited because of appearances.**
+
+## סעיף 121 / Se’if 121
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להסתפג במגבת ולהביאה ביד במקום עירוב, אף בזמננו, ולא למסרה לבלנים החשודים על סחיטה. לדעת המחבר מותר לטלטלה גם לאחר שבא לביתו, שאינו מקפיד על הרטיבות. בגדים שרויים שמקפיד על מימיהם אסור לטלטלם שמא יסחט.**
+- **EN** — **One may dry with a towel and carry it by hand where there is an eruv, even nowadays. Do not hand it to bath attendants suspected of wringing. The author permits moving it after returning home since towel dampness is normally accepted. Soaked garments whose wetness is objectionable may not be moved lest one wring them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין ללכת לטייל במקום שעלול להחליק למים ולהגיע לסחיטה. כשדרכו מוכרחת לעבור שם, אין איסור הליכה זה לדעת המחבר.
+- **EN** — Avoid walking for leisure where one may slip into water and come to wring clothing. The author does not prohibit taking a necessary route.
+
+## סעיף 122 / Se’if 122
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לרחוץ ידיו בנהר, שהוא כרמלית. לא ידחוף בו מים ארבע אמות, ולא יוציא מים שעל ידיו ארבע אמות אל מקום שהוא גם כרמלית. אם שפת הנהר רשות הרבים או רשות היחיד, ינגבן בעודן מעל הנהר לפני העברתן, שאף פחות מארבע אמות אסור בין הרשויות.**
+- **EN** — **One may wash hands in a river, which is a karmelis. Do not push the water four amos within it or carry water on the hands four amos into an area that is also a karmelis. If the bank is a public or private domain, dry the hands while still over the river, since even a shorter transfer between domains is prohibited.**
+
+## סעיף 123 / Se’if 123
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעלי פצעים בראש יוצאים בפאה מפשתן או מצמר, כמלבוש או תכשיט, לאחר הכנה מבעוד יום במעשה כגון צביעה וכריכה, או בלבישה שעה אחת מבעוד יום. מותר לצאת בכיסוי לחולה ראש או זרוע התלוי בצוואר לפי המנהג, ובסמרטוטים הכרוכים על פצע היד או האצבע.**
+- **EN** — **A person with sores on the head may wear a flax or wool hairpiece as clothing or adornment if prepared before Shabbat by an act such as coloring and wrapping or by wearing it for a time before Shabbat. One may wear a covering customary for a head or arm wound suspended at the neck, or bandaging wrapped around a wound on the hand or finger.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בטיפול במוקצה שבסמרטוטים צריכה הזמנה. לט״ז צריך לצאת בהם מבעוד יום, ולמגן אברהם די בהזמנה בלי מעשה, וכן עיקר. דורבנות ברזל מחודדים אסורים בנעליים, וקשת ברזל בלי חידוד מותרת.
+- **EN** — Wound cloths must be designated to avoid muktzeh. Taz requires wearing them out before Shabbat, while Magen Avraham accepts designation without an act, which the author prefers. Pointed iron spurs are prohibited on shoes, while an unpointed iron arch is permitted.
