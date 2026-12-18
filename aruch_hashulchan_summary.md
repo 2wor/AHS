@@ -38829,3 +38829,407 @@
 
 - **HE** — **הרמ״א מביא מהירושלמי שהרוקק ברוח והיא מפזרת את הרוק חייב משום זורה. המחבר מקשה שהפיזור אינו רצוי ושאין כאן הפרדת אוכל מפסולת, ומציע שצריך לגרוס זורק, כשהרוח מעבירה ארבע אמות.**
 - **EN** — **Rema cites the Jerusalem Talmud that spitting into wind that disperses the saliva incurs liability for winnowing. The author questions this because dispersion is unwanted and separates no food from refuse. He proposes reading the text as throwing, where the wind carries it four amot.**
+
+# Orach Chaim — סימן 320
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דש, צובע ומלבן אבות מלאכה. במשכן דשו סממנים, צבעו תכלת וליבנו צמר או פשתן ליריעות ולבגדי כהונה. דישה בגידולי קרקע ושיעורה כגרוגרת.**
+- **EN** — **Threshing, dyeing and laundering are primary labors. In the Tabernacle they threshed dye materials, dyed wool blue and whitened wool or flax for curtains and priestly garments. Threshing applies to produce of the land and its measure is a dried fig.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי למדו מאדמימות עורות האילים שאף תוספת צבע מעט, כגון תוספת אודם לשפה אדומה, חייבת.
+- **EN** — The Jerusalem Talmud's example of reddening ram hides shows that even a slight addition of color incurs liability, such as adding red to a lip already red.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שיעור מלבן כדי לטוות חוט כמלא רוחב הסיט כפול, ארבעה טפחים. צובע חייב בחוט באורך זה או בצמר או פשתן שלא נטוו בכמות המספיקה לחוט זה.**
+- **EN** — **Rambam measures whitening by enough material to spin one thread a double sit wide, four tefachim. Dyeing incurs liability for a thread of that length or enough unspun wool or flax to make one.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר קושר את ניסוח השיעור במלבן לסדר הליבון והטווייה, ובצובע מפורש שהשיעור כולל חומר שטרם נטווה.
+- **EN** — The author connects the phrasing of the whitening measure to the sequence of whitening and spinning. For dyeing, unspun material is expressly included.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפרק תולדת דש, כגון הפרדת תבואה מן השיבולים, פשתן מגבעוליו או גרעיני צמר גפן, ולפירוש הערוך גם הפרדת אוכל מעפרוריתו ומלילת שיבולים.**
+- **EN** — **Extracting is derivative threshing, as when separating grain from ears, flax from stalks or cotton from its seeds. Arukh likewise includes separating food from adhering soil and rubbing ears of grain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם החולב, החובל והסוחט פירות חייבים משום מפרק בתנאים שנתבארו. בהמה נחשבת גידולי קרקע, ובחובל עיין סימן שט״ז.
+- **EN** — For Rambam, milking, wounding and squeezing fruit incur liability as extracting under the applicable conditions. An animal counts as a product of the land. For wounding see Siman 316.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי כותש אורז, שעורים או חילקא להסרת קליפתם חייב משום דש. כן פורר ראשי חיטים להסרת קליפה, מכה על פשתן להוציאו מקליפתו, שוחק שום להסיר ראשיו, וכותש את החלק הרך שסביב קליפת אילן להפרידו.**
+- **EN** — **The Jerusalem Talmud treats pounding rice, barley or cracked grain to remove their husks as threshing. It likewise includes rubbing wheat heads to remove the hull, beating flax free of its husk, crushing garlic to remove the tops, and pounding the soft layer around tree bark to separate it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם העושה צבע, כגון קנקנתום במי עפצים להשחיר, חייב משום תולדת צובע. הראב״ד פוטר עד שיצבע בו דבר. למגיד משנה בשיטת הרמב״ם בישול סממנים חייב גם משום מבשל וגם משום צובע.**
+- **EN** — **Rambam imposes liability for derivative dyeing when making dye, such as darkening gallnut water with vitriol. Raavad exempts until an object is colored with it. Maggid Mishneh reads Rambam as imposing liability for both cooking and dyeing when cooking dyes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מחשיב סיוד כותל לתולדת צובע. צביעת הפנים בשרק או בטיחת בצק להאדימם מבוארות בסימן ש״ג.
+- **EN** — The author treats whitewashing a wall as derivative dyeing. Coloring the face with pigment or applying dough to redden it is discussed in Siman 303.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין חיוב אלא בצבע המתקיים. צבע שאינו מתקיים כלל, כגון צבע אדום על ברזל או נחושת שאפשר להעבירו מיד, פטור.**
+- **EN** — **For Rambam, only lasting color incurs liability. An entirely impermanent color, such as red pigment on iron or copper that can be removed immediately, is exempt.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צביעה באוכלין לצורך אכילה, כגון כרכום בתבשיל אף לשם מראה או צבע מיץ הפירות בפת. סוחר המבקש לייפות מאכל או משקה לתצוגה יימנע, שיש בו ספק צובע.**
+- **EN** — **Coloring food for consumption does not count as dyeing, as with saffron added for appearance or fruit juice coloring bread. A merchant should avoid coloring food or drink for display, since it may count as dyeing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראוי שלא לגעת בבגד או במפה בידיים הצבועות מפירות, אף שיש מתירים דרך לכלוך. כן הנחת מטלית על פצע מדמם לדעה המחמירה. צבע שנדבק לידיו או לפנים בדרך אכילה מותר כשאין דרכו לצבוע אותם.
+- **EN** — It is proper to avoid touching clothing or a tablecloth with fruit-stained hands, though some permit incidental soiling. The strict view applies also to putting a cloth on a bleeding wound. Food staining the hands or face is permitted where one does not ordinarily color them.
+
+### טעם הדין / Rationale
+
+- **HE** — יש אוסרים לקנח צבע שנפל על בגד משום תיקון, והמחבר מסכים עם המתירים.
+- **EN** — Some forbid wiping dye off a garment as restoring it. The author agrees with those permitting it.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כיבוס תולדת מלבן, וסחיטת מים מבגד חייבת כחלק מן הכיבוס. בשיער ובעור אין חיוב סחיטה.**
+- **EN** — **According to Rambam, laundering is derivative whitening and squeezing water from a garment incurs liability as part of laundering. Squeezing hair or leather does not incur liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי נזכרו עישון גפרית לבגד, הלבנת מטווה והחזקת חוט בפה כדרך החייטים והאומנים. השיעור בכל אלה כפול הסיט, ארבעה טפחים.
+- **EN** — The Jerusalem Talmud lists fumigating garments with sulfur, whitening yarn, and holding thread in the mouth as tailors and other craftspeople do. The measure in these cases is a double sit, four tefachim.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם סחיטת זיתים או ענבים לכלי ריק חייבת משום מפרק בכגרוגרת משקה. אשכול לתוך אוכל מותר לסחוט, שמשקה הבא לאוכל כאוכל והרי הוא מפרק אוכל מאוכל.**
+- **EN** — **Rambam imposes liability for squeezing olives or grapes into an empty vessel once the liquid amounts to a dried fig. One may squeeze a cluster into food. Liquid going into food counts as food, so the act separates food from food.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החולב לתוך אוכל או היונק בפיו פטור, והחולב לכלי חייב. גם אם החלב הולך לאיבוד המעשה בגדר מפרק.
+- **EN** — Milking into food or drawing milk directly by mouth is exempt, while milking into a vessel incurs liability. Milking remains an act of extracting even if the milk is lost.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם סחיטת זיתים וענבים למשקה חייבת מן התורה, שרובם עומדים לשמן ויין. תותים ורימונים אסורים מדרבנן, שמקצת בני אדם סוחטים אותם וגזרו משום זיתים וענבים. פירי שאין דרכו בסחיטה מותר לסחוט.**
+- **EN** — **According to Rambam, squeezing olives and grapes for liquid incurs Torah liability, since they are predominantly pressed for oil and wine. The Sages forbade mulberries and pomegranates because some people press them and might come to press olives and grapes. One may squeeze fruit not ordinarily pressed.**
+
+### טעם הדין / Rationale
+
+- **HE** — ייחוד יין ושמן כמשקים ניכר גם בדיני תרומה, מעשר שני, ערלה וביכורים, טומאה ומזבח.
+- **EN** — Wine and oil's special standing as liquids is also reflected in the laws of terumah, second tithe, orlah, first fruits, impurity, and the altar.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשו״ע מתירים סחיטת שאר פירות אף לשם משקה כשאין דרכם להיסחט. הגהות סמ״ק מתירות רק למתק את הפרי, והב״ח והט״ז מחמירים. המחבר פוסק להקל באיסור דרבנן ומפרש שרש״י ותוספות לא כתבו כך למסקנה.**
+- **EN** — **Tur and Shulchan Aruch permit squeezing other fruits even for liquid when they are not ordinarily pressed. Hagahot Semak permits only improving the fruit, and Bach and Taz are strict. The author rules leniently on this rabbinic prohibition and reads Rashi and Tosafot's stricter language as applying before the Gemara's conclusion.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כבשים ושלקות דרכם בסחיטה ולכן דינם שונה. גם פרי שדרכו להיסחט בכלל גזרת תותים ורימונים.
+- **EN** — Pickled or boiled produce is normally squeezed, and is therefore treated differently. Other fruit ordinarily squeezed likewise falls under the decree for mulberries and pomegranates.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א אוסר כבתותים ורימונים במקום שנהגו לסחוט פרי לשתייה. לבית יוסף מנהג סחיטה במקום אחד יכול לאסור בכל מקום. המחבר מחלק בין מנהג חשוב למקומי בלבד.**
+- **EN** — **Rema applies the restriction for mulberries and pomegranates where people customarily press a fruit for drinking. Beit Yosef treats pressing in one locale as potentially binding elsewhere. The author distinguishes a significant practice from a merely local one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הפרי מרובה באותו מקום וחסר בשאר מקומות, ומהטעם הזה לא סוחטים בשאר מקומות, מנהג המקום אוסר בכל מקום. אם הפרי מצוי בכל מקום ורק שם סוחטים, כגון תפוחים בנסיבות אלו, האיסור שם בלבד.
+- **EN** — If the fruit is abundant there but scarce elsewhere, and scarcity explains why others do not press it, that practice determines the rule everywhere. If the fruit is abundant everywhere but pressed only there, as can happen with apples, the restriction is local.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר למצוץ משקה מענבים בפיו כדרך אכילה, ויש אוסרים מדרבנן כדין יניקה מבהמה. המחבר נותן לסומך על המקילים לסמוך, והרוצה להחמיר יחמיר בענבים בלבד.**
+- **EN** — **Rema permits sucking the juice from grapes by mouth in the manner of eating. Some forbid it rabbinically by analogy to drawing milk from an animal by mouth. The author allows relying on the lenient view and limits optional stringency to grapes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המקילים מחלקים שיניקה בפה דרך יניקה, ומציצת ענבים אינה דרך סחיטה. בשאר פירות, במרק מבשר וביין מפת יש להקל כדעת הרמ״א, ולא כדעה המחמירה במשקה שכבר היה משקה.
+- **EN** — The lenient authorities distinguish ordinary nursing by mouth from sucking fruit, which is not the ordinary way it is pressed. Follow Rema in permitting other fruits, broth sucked from meat, and wine from bread, despite a stricter view for liquid that was liquid before soaking.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקה שזב מאליו בשבת מזיתים וענבים אסור עד מוצאי שבת אף כשהם עומדים לאכילה. מתותים ורימונים מותר בעומדים לאכילה ואסור בעומדים למשקה, שמא יסחוט. משאר פירות מותר אף כשייעדם למשקה.**
+- **EN** — **Liquid that runs out of olives or grapes on its own on Shabbat is forbidden until Shabbat ends, even if they were set aside for food. Juice from mulberries or pomegranates is permitted if they were for eating and forbidden if for drinking, lest one squeeze them. Liquid from other fruits is permitted even if intended for drinking.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיתים וענבים שרוסקו לפני שבת, משקיהם הזבים מותרים, ששוב אין בסחיטתם איסור תורה. ענבים שלמים שביין מבעוד יום ונבקעו בשבת, היוצא מהם בטל ברוב היין, שאיסורו מעולם לא ניכר בפני עצמו.**
+- **EN** — **Liquid from olives or grapes crushed before Shabbat is permitted because squeezing them no longer entails Torah liability. If intact grapes were in wine before Shabbat and split on Shabbat, the juice is nullified by the greater quantity of wine, since it was never discernible on its own as forbidden liquid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור לתת ענבים ביין בשבת כדי שיתבקעו. אפילו נתנם בלא כוונה לכך ונבקעו, אסור עד מוצאי שבת לדעת המחבר, והיתר המסת שלג בכוס אינו ראיה לזה.
+- **EN** — One may not add grapes to wine on Shabbat so they will split. If added without that purpose and they split, the author forbids the wine until Shabbat ends. The allowance to melt snow in a cup does not establish an allowance here.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע ורוב הפוסקים מותר לסחוט אשכול לתבשיל כדי לתקנו, שמשקה הבא לאוכל כאוכל. בכלי ריק אסור. יש מתירים לתוך אוכל ביום טוב בלבד.**
+- **EN** — **Shulchan Aruch and most authorities permit squeezing a cluster into a dish to improve it, since liquid going into food counts as food. An empty vessel is forbidden. Some allow squeezing into food only on a festival.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רבנו תם אוסר בבוסר שאינו ראוי לאכילה, משום בורר אוכל מפסולת, ויש מתירים אף בו. לט״ז אף לרבנו תם מותר בשעת אכילה, והמג״א אוסר כשסוחט לכלי ואחר כך שותה.
+- **EN** — Rabbeinu Tam forbids unripe, inedible grapes as sorting food from refuse. Some permit even these. Taz allows it during eating even according to Rabbeinu Tam. Magen Avraham forbids squeezing into a vessel and drinking afterward.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע מותר לסחוט לימונים. המחבר מתיר אף למחמירים בשאר פירות, שלימונים נסחטים לתיבול או לתוך משקה אחר ולא לשתיית מימיהם לבדם, ולכן הנסחט נחשב אוכל. כל שכן מותר למצוץ בפיו, והמחבר משווה תפוזים ללימונים.**
+- **EN** — **Shulchan Aruch permits squeezing lemons. The author extends this even to those strict with other fruit, because lemons are pressed to season food or add to another drink, and their juice was not drunk straight. He therefore treats it as food. Sucking a lemon is certainly permitted, and he treats oranges like lemons.**
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם, לטור ולשו״ע הלכה כרבי שמעון בנולד בשבת חוץ מנולד גמור. ביצה שנולדה בשבת נאסרה משום הכנה וגזירת יום טוב שאחר השבת. רבנו תם פוסק כרבי יהודה בנולד.
+- **EN** — Rambam, Tur and Shulchan Aruch follow Rabbi Shimon on newly formed items on Shabbat except for a wholly new product. An egg laid on Shabbat is forbidden on grounds of preparation and the decree for a festival following Shabbat. Rabbeinu Tam follows Rabbi Yehudah on newly formed items.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משקה הבא לאוכל נחשב כאוכל גם לרבנו תם. תוספות מפרשים שמשקה שבפרי כבר נחשב אוכל, שלא כגרעיני תמרים שאינם ראויים למאכל לאחר הפרדתם.
+- **EN** — Liquid going into food counts as food even for Rabbeinu Tam. Tosafot treat liquid within fruit as already food, unlike date pits that are inedible on separation.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כבשים ושלקות מותר לסחוט לתקן את גופם כשהמים היוצאים אינם נצרכים, אף לקערה ריקה, מפני שהמשקה בא מבחוץ. לצורך מימיהם אסור, אלא לתוך מאכל כדין משקה הבא לאוכל.**
+- **EN** — **Pickled and boiled produce may be squeezed to improve it when the liquid is unwanted, even into an empty bowl, since the absorbed liquid came from elsewhere. Squeezing for its liquid is forbidden except into food, under the rule of liquid going into food.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרבנו חננאל חייב כשצריך למימיהם אף לתוך אוכל, וכן באשכול ענבים, ורוב הפוסקים חולקים.
+- **EN** — Rabbeinu Chananel imposes liability when the liquid is wanted even if it is squeezed into food, and likewise for grapes. Most authorities disagree.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דג המבושל או השרוי במים, במשקה או במלח עד שנעשה ציר, דינו ככבשים ושלקות. לגוף הדג מותר לסחוט, ולצורך הציר אסור אלא לקדרה שיש בה אוכל.**
+- **EN** — **Fish boiled or steeped in water, liquid or salt until it forms brine follows the rule for pickled or boiled produce. It may be squeezed to improve the fish. For its brine, squeezing is forbidden unless into a vessel containing food.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מרסקים ביד שלג, ברד וכפור כדי להוציא מימיהם, אבל מותר להניחם בכוס מים או יין ולהמיסם מאליהם. יש מתירים לרסק לתוך הכוס עצמה כדעת הרמב״ם.**
+- **EN** — **Snow, hail and frost may not be crushed by hand to release their water, but may be placed in a cup of water or wine to melt on their own. Some permit crushing directly into the cup, in line with Rambam.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם החשש משום סחיטת פירות ובתערובת לא גזרו. לרש״י, לתוספות, לרא״ש ולספר התרומה החשש משום נולד בשעת הריסוק, ואסור אף לתוך הכוס.
+- **EN** — For Rambam the decree guards against squeezing fruit and was not extended to melting into a mixture. Rashi, Tosafot, Rosh and Sefer HaTerumah treat the product as formed at the instant of crushing, so they forbid even crushing into the cup.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע שלג וברד שהניחם בחמה או כנגד המדורה ונפשרו מותרים, וכן אפשר להניחם בכוס. המחבר מתקשה איך מתיר הפשרה בפני עצמה אם איסור הריסוק משום נולד.**
+- **EN** — **Shulchan Aruch permits snow or hail set in the sun or near a fire that melted, and permits putting it in a cup. The author questions how melting on its own can be permitted if crushing is forbidden as forming something new.**
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שהשו״ע מתיר אף ריסוק לתוך הכוס, ולשונו כלשון הגמרא, ואז שיטתו שאין כאן נולד.
+- **EN** — The author suggests that Shulchan Aruch's wording, which follows the Gemara, may also permit crushing into the cup, in which case he does not classify the result as newly formed.
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שהאוסרים ריסוק שלג והפשרת שומן משום נולד מחשיבים אותם נולד גמור, שאסור אף לרבי שמעון. כך מובנים רש״י והרא״ש אף שנוטים להקל בנולד רגיל בשבת. הדבר נשאר בצ״ע.
+- **EN** — The author suggests that those forbidding crushed snow and melted fat as newly formed treat them as wholly new products, forbidden even to Rabbi Shimon. This would explain Rashi and the Rosh even though they tend to permit ordinary newly formed items on Shabbat. The author leaves the point open.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת סוכר בכוס חמין. הריסוק בכפית בתוך הכוס מותר למתירי ריסוק לתוך כוס. המחבר מצדד להתיר אף למחמירים, שהסוכר נמס בלי שיהא המשקה החדש ניכר לעצמו, ובפרט שכבר נתבשל.**
+- **EN** — **Sugar may be put in a cup of hot water. Crushing it with a spoon in the cup is allowed by those who permit crushing into a cup. The author inclines to allow it even under the stricter view, since the dissolved sugar is never independently visible and the sugar was already cooked.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשבר קרח כדי ליטול מים שלא קפאו תחתיו, כפתיחת כלי להגיע לאוכל. לא ירחץ ידיו במים עם שלג או ברד אם ירסקם, ואם נוטל יזהר שלא ידחקם בידיו.**
+- **EN** — **One may break surface ice to take unfrozen water beneath it, like opening a container to reach food. Do not wash in water containing snow or hail if that will crush them, and if using the water avoid pressing them between the hands.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסתפק בריסוק קרח למים: אפשר להקל מפני שהיה מים מקודם, אך המסת שומן הקרוש מלמדת שיש צד נולד, ובייחוד כשמרסק בידים.
+- **EN** — The author leaves crushing ice into water in question. Its prior liquid state may support leniency, but melting congealed fat suggests a concern about forming a new product, particularly when crushed by hand.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ישפשף ידיו במלח שנימוח למים. במלח המקומי המחבר מסתפק במציאות זו, ובמלח ים מסתפק אם דינו כקרח. מותר ללכת בשלג אף שנמס מעט בדרך הילוכו.**
+- **EN** — **Do not rub the hands with salt that dissolves into water. The author questions whether local salt actually liquefies in this way and whether sea salt follows the ice rule. One may walk in snow even though a little melts in the course of walking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהר״ם מרוטנבורג התיר להטיל מי רגלים בשלג משום צורך האדם, והרא״ש נזהר מפני שהוא ממיס במעשה. במקום שהשלג מצוי בכל מקום המחבר נוקט כמנהג להקל.
+- **EN** — Maharam of Rothenburg permits urinating in snow because it is a bodily need. The Rosh avoided doing so because it directly causes melting. Where snow is everywhere, the author follows the lenient custom.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סחיטת פירות משום מפרק תולדת דש, וסחיטת בגד להוציא מימיו משום כיבוס תולדת מלבן. לרמב״ם אין לדחוק מטלית או מוך בפי חבית שמא יסחוט, ואין מקנחים בספוג בלי בית אחיזה.**
+- **EN** — **Squeezing fruit is extracting, a derivative of threshing. Wringing water out of clothing is laundering, a derivative of whitening. Rambam forbids pressing cloth or padding into a barrel opening for fear of squeezing, and wiping with a sponge without a handle.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מכסים חבית מים בבגד שאינו מיוחד לכך מחשש סחיטה, ופרטיו להלן.
+- **EN** — Do not cover a water barrel with cloth not designated for it, for fear of squeezing, as qualified below.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות סחיטת מים מן הבגד היא מלבן. ביין, שמן ושאר משקים המלכלכים את הבגד, האיסור משום מפרק כשהמשקה רצוי, ולא משום מלבן.**
+- **EN** — **According to Tosafot, wringing water from cloth is laundering. For wine, oil and other liquids that soil cloth, the restriction is extracting when the liquid is wanted, rather than laundering.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חשש שיבוא לסחוט לשם ליבון נאמר במים. ביין ובשמן שהולכים לאיבוד אין מפרק לשיטתם, ואף תוצאה ודאית היא פסיק רישא דלא ניחא ליה.
+- **EN** — The safeguard against wringing for laundering concerns water. On their view, extracting is absent when wine or oil goes to waste, and even inevitable squeezing has an unwanted result.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרשב״א מסכים לתוספות. לרמב״ן מפרק בסחיטה היינו גידולי קרקע כשהמשקה נצרך ובשיעור כגרוגרת. סחיטת בגד מכבסת אף ביין אם מתלבן מעט.**
+- **EN** — **Rashba agrees with Tosafot. Ramban limits extracting by squeezing to products of the land when the liquid is wanted and reaches a dried fig's volume. Wringing cloth launders it even with wine if the fabric is slightly whitened.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ן שיעור הליבון בחוטים כמלא רוחב הסיט כפול, ובאריג שלושה על שלושה כשיעור הוצאה. לשונו ׳תולדת צובע׳ מכוונת לתולדת מלבן.
+- **EN** — For Ramban the laundering measure is a double sit in thread and three by three handbreadths in fabric, like its carrying measure. His expression “derivative of dyeing” refers here to derivative laundering.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע אוסר לפרוס סודר על פי החבית ולהניח עליו כלי השאיבה, שמא יסחוט. בגד שהוכן לפריסה מותר, שאין מקפיד לסוחטו.**
+- **EN** — **Shulchan Aruch forbids spreading a cloth over a barrel and resting the drawing vessel on it, for fear of wringing. A cloth designated for this use is permitted, since its owner is unconcerned about wringing it.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שמדובר בחבית מים, כלשון הרמב״ם ומעשה הגמרא, שכן בשיטת התוספות שנקט השו״ע בסימן שי״ט החשש אינו ביין.
+- **EN** — The author understands this as a water barrel, following Rambam and the Talmudic incident, since the view of Tosafot followed by Shulchan Aruch in Siman 319 does not apply this concern to wine.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע אסור להדק מוכין בפי פך משקה ואין מקנחים בספוג בלי בית אחיזה. לרמב״ם ולרמב״ן האיסור שייך אף כשאינו צריך למשקה, ולתוספות במים או כשצריך לשאר המשקה הנסחט.**
+- **EN** — **Shulchan Aruch forbids packing padding into a liquid flask and wiping with a sponge without a handle. For Rambam and Ramban this applies even if the liquid is unwanted. For Tosafot it applies to water, or to other liquid that one wants to recover.**
+
+### טעם הדין / Rationale
+
+- **HE** — ייחוד הספוג אינו מתיר כשסחיטתו ודאית, ובבית אחיזה אינה ודאית. לראב״ד בבית אחיזה אף כשנסחט הרי הוא כמריק מכלי ואינו דרך סחיטה.
+- **EN** — Designating a sponge does not help when squeezing is inevitable, while with a handle it is not inevitable. Raavad considers it like pouring from a container when it has a handle even if liquid comes out.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פקק פשתן בחבית יין שנסחט בהסרתו, יש מתירים כשאין כלי למטה והיין הולך לאיבוד משום פסיק רישא דלא ניחא ליה. אחרים אוסרים אף בזה.**
+- **EN** — **Some permit removing a flax plug from a wine barrel even when it is invariably squeezed, if no vessel is beneath it and the wine goes to waste. The inevitable result is unwanted. Others forbid even then.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השו״ע מלמד זכות על המקילים בברז ארוך שאין היד נוגעת בנעורת, כספוג בעל ידית, אך אינו סומך על הדמיון לבדו, וטוב שלא יהא כלי תחתיו.
+- **EN** — Shulchan Aruch finds some basis for the lenient custom with a long tap that keeps the hand off the flax, like a sponge handle. Since the analogy is uncertain, it is preferable to keep a collecting vessel away.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דחיקת ברז שבגד כרוך סביבו גורמת בהכרח לסחיטה. לרמב״ן ולרמב״ם אסורה משום מלבן. לתוספות איסור ביין משום מפרק, ולערוך בנקב מן הצד שהיין הנשפך הולך לאיבוד מותר, בניגוד לנקב העליון שהיין נשפך לתוך החבית.**
+- **EN** — **Pressing in a tap wrapped with cloth inevitably squeezes it. Ramban and Rambam forbid this as laundering. Tosafot treat the wine as extracting. Arukh permits a side opening where the squeezed wine is wasted, while at a top opening the wine runs back into the barrel.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ר״י בעל התוספות אוסר מדרבנן אף כשאין לו הנאה מן הסחיטה, והטור מביא את המחלוקת.
+- **EN** — Ri of Tosafot forbids it rabbinically even without benefit from the squeezing. The Tur records the dispute.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מצדד לסמוך על הערוך בברז כשהיין הולך לאיבוד, אף שר״י והר״ן אוסרים. יסיר את הכלי שמתחתיו. כשהיין נאסף, לדעת המחבר אסור מדרבנן אף לערוך, ואין לסמוך על אורך הברז לבדו.**
+- **EN** — **The author favors relying on Arukh for a tap when the wine goes to waste, even though Ri and Ran forbid it. Remove the collecting vessel. If the wine is collected, the author finds a rabbinic prohibition even under Arukh, with no sufficient allowance from the length of the tap alone.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר קורא את השו״ע כשיטת התוספות במפרק ביין. לרמב״ם איסור מלבן חל אף כשהיין הולך לאיבוד.
+- **EN** — The author reads Shulchan Aruch as following Tosafot in classifying the squeezing of wine as extracting. For Rambam the laundering prohibition applies even if the wine is lost.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין חיוב סחיטה בשיער, שלרש״י שיער קשה ואינו בולע. מכל מקום סחיטת שיער אסורה מדרבנן, ויזהרו בה היוצאים ממקווה בשבת.**
+- **EN** — **Rambam does not impose liability for wringing hair. Rashi explains that hair is hard and does not absorb. Wringing hair is nevertheless rabbinically forbidden, so those leaving a mikveh on Shabbat must take care.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שהצעת רב אשי שיש סחיטה בשיער נאמרה דרך דחייה, או שהלכה כרבה ורב יוסף שהם רבים.
+- **EN** — The author explains that Rav Ashi may have raised liability for wringing hair only as a rebuttal, or that the ruling follows Rabbah and Rav Yosef together.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שתי מטהרות זו על גבי זו מותר להסיר את הפקק להַשקה ולהחזירו ברפיון. מותר לפקוק ביב בסודר או בכלי מיטלטל כדי שלא יצופו מים על אוכל וכלים, ואסור לדחוק פקק שרוי במים כדי להסיטם לבור, שמא יסחוט.**
+- **EN** — **Rambam permits removing the plug between two stacked purification pools to connect their water and returning it loosely. One may block a drain with cloth or another movable item to keep water from flooding food and utensils, but may not force in a soaked plug to divert it to a pit, for fear of squeezing.**
+
+### טעם הדין / Rationale
+
+- **HE** — בהשקה רוצים בחיבור המים ולכן אין מהדקים. לדעת המחבר ההיתר למנוע הצפה במקום יבש, שלא כדעת בית יוסף שגם שם אינו חושש להדק.
+- **EN** — For connecting the pools, one wants the water to pass and so leaves the plug loose. The author understands the flood-prevention allowance as blocking a dry spot. Beit Yosef explains that one does not insist on a tight seal there either.
