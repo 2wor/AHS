@@ -34396,3 +34396,286 @@
 
 - **HE** — סכנה לחיים או סכנה הנשקפת לקיום כל שבתותיה שונה מעבירה אחת.
 - **EN** — Danger to life, or to her ability to observe Shabbat for the rest of her life, differs from a one-time transgression.
+
+# Orach Chaim — סימן 307
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״ודבר דבר״ אוסר דיבור בענייני עסק, מקח וממכר וחשבונות בשבת לדעת רש״י. לתוספות גם אין להרבות בשיחה של חול שאינה עסק. ״ממצא חפצך״ עוסק בהכנה ניכרת למעשה האסור בשבת.**
+- **EN** — **Under Rashi, “speaking of affairs” prohibits discussing business, sales and accounts on Shabbat. Tosafos also restricts excessive casual weekday conversation. “Pursuing your affairs” concerns recognizable preparatory action for something prohibited on Shabbat.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לומר שיעשה למחר מלאכה או יקנה סחורה. הטור והשולחן ערוך כתבו גם שלא ירבה בשיחת בטלה, והמחבר מבאר שזה ממידת חסידות. הרמ״א מתיר לספר חדשות למתענג בכך, אבל מי שאינו מתענג לא יספר רק לתענוג חברו.**
+- **EN** — **Do not say that one will do prohibited work or buy merchandise tomorrow. Tur and Shulchan Aruch also restrict excessive idle conversation, which the author understands as a pious Shabbat practice. Rema allows sharing news if one enjoys it, but someone who does not enjoy it should not tell it solely to entertain another.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מתיר דיבור של מצוה כדין חפצי שמים, אבל לא לומר שישן בשבת כדי לעשות מצוה למחר, שהשינה נעשית בשביל מחר.
+- **EN** — The author permits mitzvah speech under the rule for sacred affairs, but does not permit saying one will sleep on Shabbat in order to perform a mitzvah tomorrow, since the rest is directed to tomorrow.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקרוא בשטרי חוב, מקח וחשבונות, ואף עיון בשתיקה אסור. בקריאה יש איסור דיבור בענייני חול, ולרמב״ם ולסמ״ג גם בעיון שמא ימחוק טעות שמצא.**
+- **EN** — **Do not read notes of debt, sales or accounts, even silently. Reading aloud involves weekday speech. Rambam and Semag restrict silent review as well lest one erase an error.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך אוסרים גם איגרות שלום. הרמב״ן ועוד מתירים ומעידים שכך נהגו. אף למחמירים איגרת שהגיעה ואינו יודע מה בה, מותר לעיין בה ולא לקרוא בקול. אם הובאה בשבילו מחוץ לתחום, טוב שלא ייגע בה.**
+- **EN** — **Tur and Shulchan Aruch also prohibit ordinary correspondence. Ramban and others permit it and record that practice. Even the stricter ruling allows silently examining an incoming letter of unknown contents, without reading aloud. If brought from beyond the boundary on the recipient’s behalf, it is preferable not to touch it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איגרת שלא נודע תוכנה מעיינים פעם אחת בשתיקה, שמא יש בה פיקוח נפש, ואחר כך מצניעים בלי לטלטלה שוב. איגרת חתומה אין אומרים לנכרי לפותחה, אלא אפשר לומר ״איני יכול לקרותה״. דואר המובל עם מכתבים רבים אינו בא במיוחד בשביל ישראל זה לדעת המחבר, ויש נוהגים שלא לקבלו מיד השליח.**
+- **EN** — **Silently inspect an unknown letter once because it may concern danger, then put it away without further handling. Do not directly ask a non-Jew to open a sealed letter, but one may say, “I cannot read it.” The author treats ordinary mail carried with other letters as not delivered specially for this recipient. Some avoid taking it directly from the courier.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש חוששים למוקצה באיגרת הבאה מחוץ לתחום, ויש חוששים שהמקבל ישלים הנחה שהנכרי עקר. חשש זה אינו בכרמלית, ולא לאחר שהשליח עמד, ורבים מתירים.
+- **EN** — Some regard a letter brought across the boundary as muktzeh. Others fear that accepting it will complete a transfer begun by the courier. This concern does not apply to a karmelis or after the courier has stopped. Many permit handling.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קוראים רשימת אורחים או מאכלים שהוכנה לשבת, אף אם היא כתובה גבוה על הקיר. אותיות שקועות החקוקות בכותל מותרות. אותיות בולטות אסורות שמא יחתוך, ובטבלה או בפנקס אף חקיקה אסורה.**
+- **EN** — **Do not read a guest list or menu prepared for Shabbat, even high on a wall. Incised writing on a wall is allowed. Raised letters are prohibited lest one cut them away. An inscription on a tablet or ledger remains prohibited.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברשימה יש חשש מחיקה או הרגל לקרוא בשטרי הדיוטות. חקיקה שקועה בכותל אינה עשויה להימחק ואינה דומה לשטר.
+- **EN** — A list raises concerns about erasing or growing accustomed to reading business papers. An incised wall inscription is hard to erase and does not resemble a document.
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מיישב מנהג שמש הקורא מוזמנים לחתונה או למילה מתוך רשימה שהוכנה מבעוד יום. אין לו סמכות לגרוע ולהוסיף, ולכן אין חשש מחיקה, ובמצוה וצורך רבים אין גוזרים שיבוא לקרוא בשטרי הדיוטות.
+- **EN** — The author justifies an attendant reading from a list prepared before Shabbat to call guests to a wedding or circumcision. The attendant cannot change the list, so there is no concern about erasing. For a mitzvah and communal need the reading is not prohibited on account of business records.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת אין קוראים ואף אין מעיינים בכתוביות שמתחת לציורים ודיוקנאות, כגון מעשה דוד וגלית, משום שטרי הדיוטות. בחול מותר לקרוא כתובית קצרה. בתמונה עצמה תוספות מתירים להסתכל כשהיא לנוי ולא לעבודה זרה, ויש מחמירים בהתבוננות אף לנוי. ראייה בעלמא מותרת.**
+- **EN** — **On Shabbat do not read or silently examine captions beneath pictures or portraits, such as David and Golyas, because of the decree concerning ordinary documents. A short caption may be read on weekdays. Tosafos permits looking at a picture made for decoration rather than idolatry. Some prohibit sustained study of the image even if decorative. A casual glance is permitted.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך אוסר בשבת מליצות חולין, משלים, ספרי מלחמות ודברי חשק. דברי הבל המביאים לקלות ראש ומופעי שחוק אסורים אף בחול לשיטתו, ודברי חשק חמורים גם משום גירוי יצר הרע. המחבר מתיר בחול כתבי עת המודיעים חדשות הנוגעות למעשה.**
+- **EN** — **Shulchan Aruch prohibits secular verse and tales, war books and erotic writing on Shabbat. Its ruling also restricts frivolous material and performances on weekdays, with an additional concern about erotic material. The author permits reading current periodicals on weekdays because practical news is useful.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתיר למתענג לקרוא סיפורי חולין ומלחמות בלשון הקודש, וכן נהגו. המחבר מסביר שאין קוראים בלשון לעז מפני שטרי הדיוטות הנכתבים בה. דברי חשק אסורים בכל לשון. ספרי היסטוריה שיש בהם מוסר ויראת שמים מותרים אף בלשון לעז ובשבת.**
+- **EN** — **Rema permits those who enjoy secular stories and accounts of war to read them in Hebrew, as is customary. The author explains that reading in the usual vernacular would resemble reading business papers, which are written in it. Erotic writing remains prohibited in any language. Historical works that teach ethics and reverence for Hashem are permitted even in another language on Shabbat.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מביא איסור ללמוד חכמות שאינן תורה בשבת ויום טוב, ויש מתירים, וממילא מותר להם לעיין בכלי חוזי כוכבים ולטלטלו. המחבר רואה בהגבלה לתורה בלבד מידת חסידות הראויה לכבוד שבת. דיבורי רפואה המותרים בחול מותרים, ואין מדברים דברי צער.**
+- **EN** — **Shulchan Aruch cites a prohibition against studying secular disciplines on Shabbat and Yom Tov and a permissive view. The latter also allows using and handling an astrolabe. The author regards limiting study to Torah as a pious way to honor Shabbat. Spoken healing practices permitted on weekdays remain permitted, while distressing conversation should be avoided.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שוכרים פועלים בשבת ואף לא משוחחים עמם אם ישתכרו. אסור לומר לנכרי לשכור לו פועלים, אף שצריך את העבודה רק אחר שבת. גם מבעוד יום אסור לומר לנכרי לעשות בשבת דבר האסור לישראל. אם אינו מייחד שבת, או שהימנעות ישראל מן המעשה רק חומרא, אפשר להתיר לפי פרטי הדין.**
+- **EN** — **Do not hire workers on Shabbat or discuss whether they would take the job. Do not ask a non-Jew to hire workers even if the work is needed only after Shabbat. Even before Shabbat, one may not direct a non-Jew to perform on Shabbat an act prohibited to a Jew. A request that does not specify Shabbat, or concerns a personal stringency beyond the law, may be permitted under the applicable conditions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים לומר אחר שבת ״למה לא עשית כן בשבת שעברה״ אף שיבין מכך להבא, בתנאי שמותר לנכרי לעשות לפי סימן רנ״ב. יש חולקים.
+- **EN** — Some allow asking after Shabbat, “Why did you not do that last Shabbat?” even if it suggests what to do in future, provided the non-Jew may carry out the act under Siman 252. Others disagree.
+
+## סעיף 13 / Se’if 13
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור נוטה לאסור גם את הרמז בימות החול. הרמ״א אוסר רמז בשבת לעשות מלאכה האסורה בה, ומתיר לרמוז לעשות לאחר שבת. המחבר מציע שהרמ״א אוסר רמז לעשות בשבת רק כשמרמז בשבת עצמה.
+- **EN** — Tur inclines to prohibit even the weekday hint. Rema prohibits hinting on Shabbat to perform prohibited work on Shabbat but permits hinting for work afterward. The author reads Rema as addressing hints given during Shabbat itself.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מותר לרמוז בחול על מלאכת שבת שעברה כשגוף הדבר מותר לפי דיניו, אך בשבת אין לרמוז בלשון המזכירה את המלאכה, כגון למה לא פתחת. מותר לתאר מצב בלבד כגון שאינו יכול לקרוא מפני שהמכתב סגור או שקר לו, אף שהנכרי יבין. המגן אברהם מפרש שהרמ״א אוסר אף רמז כזה.**
+- **EN** — **The author permits hinting on a weekday about something not done the preceding Shabbat if the underlying act is permitted under its rules. On Shabbat do not hint by naming the task, such as asking why it was not opened. The author permits simply describing a condition, such as being unable to read a sealed letter or feeling cold, even if the listener understands. Magen Avraham reads Rema as prohibiting even that kind of hint.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נותנים לנכרי מעות בערב שבת לקנות עבורו בשבת. יכול לומר קנה לעצמך ואם אצטרך אקנה ממך אחרי שבת, או לבקש שיקנה לו סתם כשאפשר גם בחול. אם יום השוק בשבת, מסירה בערב שבת בסתם כייחוד שבת. כן במוסר סחורה למכור. כמה ימים קודם שבת מותר בסתם אפילו כשיום השוק בשבת, שיש זמן למקח קודם שבת.**
+- **EN** — **Do not give a non-Jew money on Friday to buy on Shabbat for the Jew. One may say to buy for themselves and that one might purchase it afterward, or ask them to buy without specifying the day when weekday purchase is possible. If market day is Shabbat, a Friday assignment is treated as specifying Shabbat, even without saying so. The same applies to goods given for sale. Several days earlier an unspecified assignment is allowed even if market day is Shabbat, since it could be done beforehand.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שנשכר בקציצה להוביל סחורה לא ייטול מבית ישראל בשבת אף אם ייחד לה מקום. ייטול מבעוד יום ואז רשאי להוביל בשבת לשכרו. במזיד ראוי לקונסו, בשוגג אין קונסים ונאמן לומר ששגג. אם קבע לו ליטול קודם שבת והנכרי איחר ואינו יכול למחות, אין איסור עליו.**
+- **EN** — **A non-Jew contracted to haul merchandise should take it from the Jewish home before Shabbat, even if given a designated place for it. After a timely pickup the worker may carry it on Shabbat for the agreed fee. A deliberate violation warrants a penalty, whereas an inadvertent one does not, and the person is believed about the mistake. If the worker was told to pick up before Shabbat but delayed and the Jew cannot intervene, the Jew is not at fault.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לקבוע שצריך את הדבר מיד במוצאי שבת או שיוצא אז לדרך אם משמעותו עבודה בשבת. הט״ז אוסר ליהנות בשבת מדבר שנקנה בשבת אף בהיתר האמירה, והמחבר משאיר ספק אם מקח בלי מלאכה בגוף החפץ דומה לשאר מלאכה.
+- **EN** — Do not state that the item is needed immediately Saturday night or that travel begins then when this effectively requires work on Shabbat. Taz prohibits benefiting on Shabbat from an item purchased that day even under a permissible arrangement. The author questions whether a purchase involving no physical alteration follows the same rule as labor.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבות אחת אסורה אף לצורך מצוה, הפסד, צער או קצת חולי. לומר לנכרי לעשות מלאכה גמורה מותר בחולי ממש אף בלי סכנה. שבות דשבות, כגון לומר לנכרי לעשות מעשה האסור רק מדרבנן, מותר לצורך מצוה, מקצת חולי, צער מרובה או הפסד רב.**
+- **EN** — **A single rabbinic prohibition applies even for a mitzvah, loss, distress or minor illness. One may ask a non-Jew to do full-fledged labor for actual illness even without danger. A double rabbinic restriction, such as requesting an act itself prohibited only rabbinically, is permitted for a mitzvah, minor illness, substantial distress or significant loss.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולמנהג מותר לבקש מנכרי שבות לצורך מצוה, כגון טיפוס להביא שופר או סכין מילה, הבאת חמין לקטן מצטער בין חצרות בלי עירוב, והבאת טלית, ספר או אוכל לשבת דרך כרמלית. גם אירוח, הפסד מרובה, צער מרובה וקצת חולי בכלל. לתוספות ההיתר דווקא למילה הדוחה שבת, והעיקר לרמב״ם.**
+- **EN** — **Rambam and common practice permit asking a non-Jew for a rabbinically restricted act for a mitzvah. Examples include climbing for a shofar or circumcision knife, bringing hot water through courtyards with no eruv for a distressed child, or bringing a tallis, book or food needed for Shabbat through a karmelis. Hospitality, major loss, substantial distress and minor illness also qualify. Tosafos limits the allowance to circumcision, which overrides Shabbat. The author follows Rambam.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מקילים בהבאה אף ברשות הרבים מפני שאפשר בדין אילו היו מחיצות. היתרים ואיסורים מיוחדים, כגון יישוב ארץ ישראל וכיבוי, אינם ראיה לכל שבות.
+- **EN** — Some permit having a non-Jew bring an item even through a public domain, since partitions could have made it permissible for a Jew. Special allowances and prohibitions, such as settling Eretz Yisrael or extinguishing, do not determine every rabbinically restricted act.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חשבונות שאין בהם תועלת מעשית, כגון הוצאות המדינה או חשבונותיו שכבר עברו ונגמרו, מותרים מעיקר הדין, וראוי להימנע משיחה בטלה. אם יש עוד תשלום או ספק אם סיים את החשבון, אסור.**
+- **EN** — **Calculations with no practical bearing, such as public accounts or one’s own completely settled expenses, are permitted, though one should avoid idle talk. If payment remains due or it is uncertain whether the account was settled, discussing it is prohibited.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אומר לחבירו שרוצה לשכרו או ״היה נכון עמי לערב״. יכול לומר ״הנראה שתעמוד עמי לערב״, אף ששניהם מבינים למה, שאין זו פקודה או הזכרת עסק. כך גם לנכרי, ובכל לשון צריך להקפיד על דרך השאלה.**
+- **EN** — **Do not tell another that one wishes to hire them or say, “Be ready to meet me this evening.” One may ask, “Do you think you will be able to meet me this evening?” even when both understand the purpose, because it is neither an instruction nor an express reference to business. The rule also applies to a non-Jew, and the phrasing matters in any language.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לומר שיעשה למחר דבר שאינו ניתן להיתר בשבת. אם יש צד היתר, כגון הליכה לעיר אילו היו בורגנין במרחק שבעים אמה ושיריים, רשאי להזכיר שילך למחר אף שאינם שם, ולבקש מחברו ללכת בלי להזכיר שכר. אין לומר שייסע בעגלה או ברכבת או ירכוב, אבל הפלגה יכולה להיות מותרת לפי דיניה.**
+- **EN** — **Do not say one will do tomorrow what has no permissible form on Shabbat. Where there is a permissible form, such as walking to another town if there were huts at intervals of seventy amos and a remainder, one may mention walking there tomorrow even without the huts, and ask another to go without discussing pay. Do not say one will travel by wagon or train or ride an animal. One may mention sailing, which can be permitted under its rules.**
+
+## סעיף 22 / Se’if 22
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ן ולרשב״א צריך צד היתר כשמפיק תועלת מהאמירה, כגון שמזמין חברו לבוא עמו. אמירה בעלמא על מה שיעשה למחר מותרת לשיטתם אף ברכיבה או מלאכה, ולדעת המחבר כך אפשר לקרוא ברמב״ם.
+- **EN** — Ramban and Rashba require a permissible form when the statement serves a purpose, such as inviting a companion. On their view, a gratuitous statement of what one will do tomorrow may mention even riding or work. The author reads Rambam as compatible with that approach.
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — לשון הרמ״א אוסרת אף אמירת ״אעשה דבר פלוני למחר״. השולחן ערוך, הטור ותוספות מצריכים צד היתר גם באומר לחבירו שילך לעיר פלונית בלי להזמינו במפורש. המחבר מיישב שכולם מחלקים לפי תועלת הדיבור.
+- **EN** — Rema’s wording bars even saying, “I will do such-and-such tomorrow.” Shulchan Aruch, Tur and Tosafos require a permissible form even when informing someone of a trip without explicitly inviting them. The author reconciles these formulations by considering what the speech accomplishes.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר ההיתר תלוי בכוונה. דיבור לעצמו או שיחה בטלה שאין ממנה תועלת מעשית אינם ״ממצא חפצך״. כשהכוונה להודיע לחברו כדי שיידע לצורך מעשה, הרי כאילו הזמינו, ואסור אם אין צד היתר בשבת.**
+- **EN** — **The rule depends on the purpose of the words. Talking to oneself or making idle remarks with no practical benefit does not count as pursuing weekday affairs. Informing another person so that they can act on the information is like inviting them and is prohibited if the act has no permissible form on Shabbat.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לבקש להביא למחר פירות מוקצה אפילו בתוך התחום, ואף איסור דרבנן שאין בו צד היתר אוסר דיבור מועיל. אין ממתינים בקצה התחום כדי להביאם לאחר שבת. לשמרם מותר להחשיך, ואם נמלך לאחר מכן מותר להביאם. בתוך התחום מותר להמתין כדי לתלוש לאחר שבת כשהכוונה אינה ניכרת.**
+- **EN** — **Do not ask someone to bring muktzeh fruit tomorrow even from within the boundary. Even a rabbinic prohibition with no permitted form bars practical discussion. Do not wait at the boundary to bring that fruit after Shabbat. One may wait to guard it, and if one later changes plans, may bring it. Within the boundary one may wait to pick fruit after Shabbat if the purpose is inconspicuous.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יכול לומר לחבירו ״שמור פירות שבתחומך ואני אשמור פירותיך שבתחומי״, ששמירה מותרת בשבת.
+- **EN** — One may ask another to guard fruit within their boundary and offer to guard the other person’s fruit in return, since guarding is permitted on Shabbat.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשאול יין ושמן לצורך שבת בלשון ״השאילני״ ולא ״הלויני״. אינו מאמינו, מניח טלית אצלו ועושה עמו חשבון אחר שבת.**
+- **EN** — **One may ask for wine or oil for Shabbat using the expression for borrowing an item rather than taking a loan. If the lender will not trust the borrower, leave a garment as collateral and settle after Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — הלוואה סתם לשלושים יום ולרש״י עלול לכתוב שלא ישכח. לתוספות הלוואה חוזרת בתמורה ושאלה בעין, ולשון שאלה תזכיר שלא לכתוב אף כשיין ושמן יוחזרו בתמורה.
+- **EN** — An unspecified loan runs for thirty days, so Rashi fears the lender will write it down. Tosafos distinguishes a loan repaid with a substitute from an item returned in kind. The wording for borrowing reminds the parties even when the wine or oil itself will not be returned.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלשון שאינה מחלקת בין שאלה להלוואה אומר ״תן לי״, ויכול להוסיף שיחזיר. המנהג להקל מפני שאין רגילים לרשום הלוואת אוכל וכלים ותובעים גם הלוואה מיד. לצורך שבת יכול להניח משכון בלי לומר ״הילך משכון״. אין לווים או פורעים שלא לצורך שבת. המחבר מתיר לפרוע ביין או שמן כשהמשאיל צריך להם בשבת.**
+- **EN** — **In a language that does not distinguish borrowing an object from a loan, say “Give me,” and one may add that it will be returned. The lenient custom relies on people not recording loans of food or utensils and requesting repayment promptly. For a Shabbat need, leave collateral without declaring it a pledge. Do not borrow or repay without a Shabbat need. The author permits repaying in wine or oil that the lender needs for Shabbat.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשממון עומד להיפסד בהצפה, גשם או חבית שנבקעה, אין מצווים לנכרי להציל במלאכה גמורה. מותר לקרוא לו ולהראותו אף שיודע שיציל. יש אוסרים לומר מחוץ לדליקה ״כל המציל אינו מפסיד״, והמחבר מתיר לסמוך על המיקל.**
+- **EN** — **When flooding, rain or a cracked barrel threatens property, do not ask a non-Jew to save it by performing full-fledged labor. One may summon the person and point out the situation even knowing they will intervene. Some restrict saying “Whoever saves it will not lose” to a fire, but the author allows relying on the lenient view for other losses.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהפסד כשההצלה אינה אלא שבות, מותר לומר לנכרי בפירוש להציל ולהציע שכר, וכל שכן בהפסד גדול. כשאין שבות אלא קצת טורח מותר להציל בעצמו, לפי פרטי סימנים של״ה ושל״ח. המחבר מורה לשאול חכם בדבר הצלה כדי לברר דרגת האיסור.**
+- **EN** — **When loss can be prevented through an act prohibited only rabbinically, one may directly ask a non-Jew to save the property and offer payment, all the more so for a major loss. If there is no rabbinic prohibition and only some effort, one may act personally, under Simanim 335 and 338. The author directs consulting a halachic authority to determine the level of the restriction.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר לנכרי לעשות מלאכה בשבת, לרמב״ם ולשולחן ערוך מותר ליהנות בערב לאחר שימתין בכדי שיעשו. יש אוסרים לעולם למזיד במלאכה דאורייתא, ובפרהסיא אסור לעולם כמבואר בסימן שכ״ה. עשה בעצמו מלאכה דאורייתא במזיד אסור לו לעולם.**
+- **EN** — **If one asked a non-Jew to perform labor on Shabbat, Rambam and Shulchan Aruch allow benefit that evening after waiting the time the work would take. Some prohibit benefit permanently to someone who deliberately requested Torah-level labor. Publicly performed work is prohibited permanently as explained in Siman 325. Torah-level labor personally done deliberately is permanently prohibited to the person who did it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר סובר שבשבות שעשה בעצמו די בכדי שיעשו, ומציע שבאמירה לשבות או באמירה בשוגג למלאכת תורה אין צריך להמתין. ההמתנה שוללת רווח מזירוז המלאכה בשבת.
+- **EN** — The author considers waiting the work’s duration sufficient for a rabbinically prohibited act done personally. He suggests no wait is needed for requesting a rabbinically prohibited act, or inadvertently requesting Torah-level work. The waiting period removes the advantage of having the work done early on Shabbat.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שהכניס חפציו לבית ישראל, מותר לומר לו להניחם בזווית מסוימת. לדעת המחבר גם כשעתיד לקנותם לאחר השבת. יש מתירים לתת מפתח לאוצר לנכרי המביא תבואה מחובו, כשמודד ומונה את שלו ורק אחר שבת יחשבו. אין לקבל בשבת סחורה שכבר של ישראל.**
+- **EN** — **If a non-Jew brings personal property into a Jewish home, one may tell them where to place it. The author includes goods intended for purchase after Shabbat. Some permit giving a storehouse key to a non-Jew bringing grain owed to the Jew, when it is still the supplier’s during measuring and counting and accounts will be settled afterward. Do not accept goods that already belong to the Jew on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם באו מעצמם עם סחורת ישראל ואינם מוכנים להמתין, ויש הפסד אם יעבירוה, המחבר מתיר לומר שאינו יכול לקבלה בשבת. אם יפרקו מעצמם, לא ידבר על העסק עד מוצאי שבת.
+- **EN** — If carriers independently arrive with the Jew’s goods, refuse to wait, and taking them elsewhere would cause loss, the author permits saying one cannot accept delivery on Shabbat. If they unload independently, do not discuss the transaction until after Shabbat.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גבינות מנכרי העושה משלו כדי למכור לישראל יכול ישראל לקנותן אחר שבת, אף שעומד שם לפקח על הכשרות תקופה ארוכה. אף כשיטול אותן בחובו מותר, שהמלאכה עתה לסחורת הנכרי.**
+- **EN** — **A Jew may buy cheese after Shabbat that a non-Jew made from their own stock to sell to Jews. A Jew may be present for kosher supervision even on an ongoing basis. Accepting the cheese against a debt is also permitted because it belonged to the producer during manufacture.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לומר לנכרי לבשל או לאפות משלו לצורכו. אין נותנים לו בשבת בשר ישראל ואומרים לבשל לעצמו, אף שאין מזונותיו על ישראל. בין השמשות הותר שבות לצורך מצוה, לרבות אמירה לנכרי להדליק נר. יכול ישראל לקרוא שם מעשר בין השמשות, אבל לא להפריש ודאי. יש מתירים כשהיה טרוד כל היום, והמחבר משאיר בצריך עיון.**
+- **EN** — **One may ask a non-Jew to cook or bake their own food for themselves. Do not hand them a Jew’s meat on Shabbat and tell them to cook it for themselves, even if the Jew owes them no food. During twilight a rabbinic restriction may be set aside for a mitzvah, including asking a non-Jew to light a lamp. A Jew may designate tithes then but may not separate tithes from definitely untithed produce. Some allow more when the person was occupied all day, which the author leaves unresolved.**
