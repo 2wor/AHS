@@ -35311,3 +35311,110 @@
 
 - **HE** — **דבר שבעליו העשיר אינו מחשיבו כלל ועומד לזורקו נעשה מוקצה אף לעני. זכה בו העני מבעוד יום, מותר לעניים, ואף לעשיר הדר אצל העני הנגרר אחר בעל הבית. לעשיר אחר שאינו מחשיבו אסור. כשאינו ראוי לבעלים רק מפני איסורו האישי, כגון יין לנזיר המותר לאחרים, רשאי אף הוא לטלטלו.**
 - **EN** — **An item a wealthy owner considers useless and intends to discard is muktzeh even to a poor person. If a poor person acquired it before Shabbat, other poor people and a wealthy person dwelling with that owner may move it. Another wealthy person to whom it is useless may not. If an item is unusable to its owner only because of a personal prohibition, such as wine to a nazir while others may drink it, the owner may still move it.**
+
+# Orach Chaim — סימן 309
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טבל אף מדרבנן, מעשר ראשון בלי תרומתו, תרומה טמאה, מעשר שני והקדש שלא נפדו כהלכה, ושאר מאכלים האסורים אף מדרבנן, מוקצה אם אינם ראויים לבהמה. דמאי ראוי לעניים ומותר, ומעשר שני והקדש שנפדו בלי חומש מותרים. ישראל מטלטל תרומה טהורה הראויה לכהן. כלי שנאסר בבליעה, אף אינו בן יומו, מוקצה אם אינו ראוי אף להאכלת בעלי חיים.**
+- **EN** — **Untithed produce even under rabbinic law, first tithe whose terumah was not separated, impure terumah, improperly redeemed second tithe and consecrated property, and other forbidden foods even under rabbinic law are muktzeh unless fit for animal feed. Demai may be handled because the poor may eat it. Second tithe and consecrated property redeemed without adding the fifth may be handled. A Jew who is not a kohen may move pure terumah fit for a kohen. A vessel forbidden because of absorbed food remains muktzeh even beyond a day, unless usable for feeding animals.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ילד המתגעגע לאביו עד שיש חשש שיחלה, והאבן בידו ואם יסירוה יבכה, מותר לאב לישא אותו עם האבן. אין היתר בלי געגועים כאלה. במעות אין נושאים את הילד שמא ייפלו ויביאן. יש אוסרים גם לאחוז בידו בעודו מהלך, ויש מתירים. במקום סכנה מותר בכל אופן.**
+- **EN** — **If a child longs for the father enough to risk falling ill, and holds a stone that would cause crying if taken away, the father may carry the child with the stone. This is not permitted without that distress. Do not carry the child with money in hand, lest it fall and be retrieved. Some also prohibit holding the child’s hand while the child walks, and others permit it. In danger all these actions are permitted.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבן הסותמת נקב בכלכלה מותרת בטלטול עמה כדופן. למגן אברהם צריך הידוק, ולמחבר די בהנחה כי אין חשש שתיפול למים כדלעת שאיבה.**
+- **EN** — **A stone plugging a hole in a basket may be carried with it as part of its wall. Magen Avraham requires securing it. The author accepts placement alone because, unlike a drawing gourd, the stone is not liable to fall into water.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבן המכבידה דלעת לשאיבת מים בטלה לה כשהיא מהודקת ואינה נופלת. אם אינה מחוברת יפה אסור אף שהכינה לפני שבת. הטור והשולחן ערוך כתבו קשירה, ולדעת המחבר סומכים על הירושלמי שמספיק הידוק.**
+- **EN** — **A stone weighting a gourd for drawing water is subordinate if fitted securely and will not fall. If not securely fitted it is prohibited even after prior preparation. Tur and Shulchan Aruch speak of tying. The author relies on the Yerushalmi that a tight fit suffices.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סל שאינו נקוב ובו אבן ופירות רטובים העלולים להתקלקל בניעור, מותר לטלטלו כשהוצאת הפירות אחד אחד טורח גדול. יבשים מנער עם האבן. לחים בתוך סלים קטנים, נוטל את הסלים, מנער אבן ומחזירם. כשצריך מקום הסל מטלטלו כמות שהוא.**
+- **EN** — **An unperforated basket holding a stone and moist fruit that would spoil if shaken out may be moved as is when removing the fruit individually would be onerous. Shake dry fruit out with the stone. If moist fruit sits in smaller baskets, remove those baskets, shake out the stone and put them back. To clear the basket’s place, move it as is.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם והשולחן ערוך מתירים כאמור במקום טורח גדול. לרש״י ותוספות אפילו בפירות לחים היתר זה רק בסל שנפחת. בסל שלם מוציא את הפירות ומנער. בסיס לאיסור ולהיתר ניטל עם האיסור רק כשיש צורך שאינו נפתר בניעור.
+- **EN** — Rambam and Shulchan Aruch allow this where removing the fruit is onerous. Rashi and Tosafos limit the allowance even for moist fruit to a damaged basket. With an intact basket, remove the fruit and shake out the stone. A base for permitted and prohibited items is carried with the prohibited item only when shaking does not meet the need.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תרומה טמאה בכלי אחד עם טהורה או חולין, כשהמותרים למטה וייטנפו בניעור, מטלטל הכל יחד. באגוזים ושקדים וכדומה, מנער ונוטל את המותר ומניח את האסור. לצורך מקום הכלי מטלטל יחד.**
+- **EN** — **When impure terumah shares a container with pure terumah or ordinary food below it and shaking would soil the permitted food, move all together. With nuts or almonds, shake out the contents, take the permitted food and leave the prohibited food. To clear the container’s place, move them together.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח אבן על חבית או מעות על כר, מטה את החבית או מנער את הכר לצורך המותר. אם אי אפשר להטות בין החביות, יכול להעבירה ולהטותה במקום אחר. לא ינער רק לשמור את המעות, שטלטול מן הצד לצורך המוקצה אסור, חוץ מדין מת.**
+- **EN** — **If a stone was forgotten on a barrel or money on a cushion, tip or shake the support for a permitted need. If the barrel cannot be tipped in place among other barrels, move it elsewhere and tip it there. Do not shake merely to secure the money, since indirect handling for the muktzeh object is prohibited apart from the rule for a body.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י הניח מוקצה בכוונה שיישאר על היתר בין השמשות, נעשה בסיס ואסור אף אחר שהמוקצה נפל. לרבנו תם צריך כוונה לכל השבת, ובמקום הפסד סומכים עליו אם הניח רק לכניסתה. הניח על דעת להסיר קודם שבת ושכח נקרא שוכח.**
+- **EN** — **Rashi makes an object a base if muktzeh was intentionally left on it at twilight, prohibiting movement even after it fell off. Rabbeinu Tam requires intent for all Shabbat. Where loss threatens, rely on that view if it was intended only for the onset. An object intended for removal before Shabbat and forgotten is treated as forgotten.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — יש מקשים מדוע חבית שיש בה יין אינה בסיס להיתר ולאיסור. תירצו שהאבן החוסמת את הפתח עושה אף את היין בסיס לה, והמחבר מעיר שאין חילוק זה מפורש בפוסקים.
+- **EN** — Some ask why a barrel containing wine does not support both permitted and prohibited objects. One answer is that the stone blocks access to the wine and dominates even the wine. The author notes that the codifiers do not state that distinction.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — שאלו איך מטלטלים מפה לאחר סילוק נרות שהונחו עליה בהדלקה. הגר״ז מחשיב הנחה על מפה כאקראי, והמחבר מפקפק. המחבר מצדד שהמפה קשורה לשולחן המותר והנרות האסורים, ובייחוד כשגם לחם משנה מונח עליה.
+- **EN** — Authorities ask how a tablecloth may be moved after removing candles deliberately set upon it. Gra’z treats placement on the cloth as incidental, which the author questions. The author considers the cloth to serve the permitted table as well as the prohibited candles, particularly if the two loaves were placed there too.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אם ההיתר והאיסור הונחו לקראת שבת יחד, שניהם קובעים את הבסיס, כמפה ונרות. כשההיתר היה שם מכבר והמוקצה הונח סמוך לכניסת שבת, זו ההקצאה הקובעת, כגון יין בחבית שלאחר מכן נתנו עליה אבן.
+- **EN** — The author considers permitted and prohibited items placed together for Shabbat to determine the base jointly, as with the cloth and candles. If the permitted item was there long before and muktzeh was set on it near twilight, the latter placement controls, as with wine already in a barrel before a stone was put on top.
+
+## סעיף 13 / Se’if 13
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שהנחת מוקצה במקרה על חפץ, כגון בארגז כשאין מקום פנוי, אינה אלא כשכחה. יש אוסרים בכל הנחה מכוונת. לדעת המחבר הדבר תלוי בעיקר וטפל ולא באקראיות כשלעצמה, והמיקל בדרבנן לא הפסיד.
+- **EN** — Some treat incidental placement of muktzeh on another object, such as when a chest lacks room, like forgetfulness. Others include all deliberate placement. The author focuses on which item is primary and which subordinate rather than whether placement was incidental. Those relying on the lenient view in this rabbinic matter may do so.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אדם עושה את חפץ חברו בסיס בהנחת מוקצה עליו בלא דעת הבעלים. אם מסתבר שהבעלים רוצים בכך, כגון כלי תחת נר להגן על השולחן, ספק אם נעשה בסיס כשנפל בו הנר. אף בכלי שהעמיד הבעלים ונפל בו נר בין השמשות ואחר כך יצא, המחבר משאיר ספק.**
+- **EN** — **A person cannot make another’s object a base by placing muktzeh on it without the owner’s assent. If the owner likely approves, such as a vessel set beneath a lamp to protect the table, it is doubtful whether the fallen lamp makes it a base. Even when the owner put out the vessel and a lamp fell into it at twilight and then out again, the author leaves the status unsettled.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידע שמוקצה ייפול לתוך הכלי בהכרח בין השמשות, נחשב כמניח, כגון ביצה שיש בה אפרוח בקן. בשוכח מנער תחילה, ולא מטלטל עם המוקצה, אלא אם צריך להעביר את הכלי כדי לנערו או שצריך את מקומו וניעור אינו מספיק.**
+- **EN** — **Knowing muktzeh will inevitably fall into a vessel at twilight counts as placing it, such as an egg containing a chick in a nest. If the item was forgotten, shake it off before moving the vessel unless the vessel must be moved to shake it, or its space is needed and shaking is insufficient.**
