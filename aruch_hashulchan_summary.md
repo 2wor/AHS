@@ -42719,3 +42719,81 @@
 
 - **HE** — **מותר לעלות ולרדת בבור אפילו עמוק מאה אמה. לא גזרו שמא יעקר עפר, שאין עקירת קרקע קלה כתלישה מן האילן.**
 - **EN** — **One may descend into and climb out of a pit even a hundred amot deep. The Sages did not decree against dislodging soil because that is not as easy as plucking from a tree.**
+
+# Orach Chaim — סימן 337
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שאין מתכוון מותר אף במלאכת תורה אם התוצאה אינה ודאית. פסיק רישא אסור אף בדרבנן, שלא כדעה המקילה. בתוצאת תורה הרצויה לו חייב אף לרבי שמעון.**
+- **EN** — **An unintended consequence is permitted even for Torah labor when it is not inevitable. An inevitable result is forbidden even under rabbinic law, contrary to the lenient view. An inevitable and welcome Torah labor incurs liability even under Rabbi Shimon.**
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות תוצאה רצויה שקולה לכוונה ולצריכה לגופה. המחבר מבאר את דרך הרמב״ם בסימן רמ״ב.
+- **EN** — For Tosafot a welcome result is treated as intended and serving the labor's defining purpose. The author explains Rambam's approach in Siman 242.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חפירה, חריץ והשוואת גומות בשדה משום חורש, ובבית השוואת הקרקע משום בונה. החופר גומא רק לעפרה פטור כמקלקל אף לרבי יהודה, ואסור מדרבנן.**
+- **EN** — **Digging, furrowing and leveling depressions in a field are plowing. Leveling a floor in a house is building. Digging a hole only for its earth is forbidden rabbinically but exempt as destructive even for Rabbi Yehudah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לגרור מיטה, כיסא וספסל כשאינו מתכוון לחריץ ואין ודאות שייעשה. בכבד שבוודאי יחרוץ אסור אף על שיש בעיר שיש בה רצפת עפר. אם כל העיר מרוצפת לא גזרו משום עיר אחרת.**
+- **EN** — **A bed, chair or bench may be dragged when no furrow is intended and it is not inevitable. An item certain to furrow may not be dragged even across marble in a town with unpaved floors. If the whole town is paved, the decree does not extend to it from another town.**
+
+### טעם הדין / Rationale
+
+- **HE** — גרירה אינה דרך חפירה רגילה והאיסור מדרבנן, ואף בזה פסיק רישא אסור.
+- **EN** — Dragging is an unusual way to dig, making this rabbinic, but an inevitable result is forbidden there too.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל למה חריץ בבית אסור, והרי חריץ בקרקע שווה מקלקל. הוא מציע שהוא עלול להיעשות במקום גומא וליישרו, או שמא ימלא אחר כך את החריץ.
+- **EN** — The author asks why furrowing a house floor is forbidden when a groove damages a level surface. He suggests it could level an existing depression or one might later fill the groove.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לזלף מים למניעת אבק אף ברצפת עפר, שאין השוואת הגומות ודאית. בטאטוא הרי״ף מתיר אף עפר, הרמב״ם מתיר מרוצף בלבד, ור״י והרא״ש אוסרים אף מרוצף משום גזרה, וכן מנהג הרמ״א.**
+- **EN** — **One may sprinkle water against dust even on an earthen floor because leveling depressions is not inevitable. Rif permits sweeping even bare earth. Rambam permits only paved floors. Ri and Rosh extend the decree even to paved floors, as Rema's custom does.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום שהרצפות כולן מרוצפות נוהגים לטאטא, בין עץ ובין אבן. ברמב״ם אף במרוצף אסור לסוך, להדיח או לנפח קרקע; בטאטוא הצורך גדול יותר.
+- **EN** — Where all floors are finished, the custom permits sweeping both wood and stone. Rambam forbids oiling, washing, or blowing dust off even a paved floor. The need for sweeping is greater.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו להקל בטאטוא על ידי אינו יהודי אף אם התוצאה ודאית ואינה מכוונת, ויש אוסרים. ישראל רשאי לטאטא בבגד קל או בכנף שאינם משווים גומות.**
+- **EN** — **The practice is to allow sweeping through a non-Jew even when the side effect is inevitable but unintended. Some forbid it. A Jew may sweep with a light cloth or feather that does not level depressions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קליפות אגוזים המוקצות מותר לטאטא כגרף של רעי וכטלטול מן הצד לצורך ניקוי.
+- **EN** — Muktzeh nutshells may be swept as repulsive refuse and as indirect movement for the permitted purpose of cleaning.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א אוסר לנקות בגד במטאטא קיסמים שמא יישברו. במברשת שיער שאינו נשבר מותר להסיר נוצות וכיוצא בהן לפי דיני סימן ש״ב. גם בטאטוא הבית יזהר מכלי העלול להישבר.**
+- **EN** — **Rema forbids cleaning a garment with a twig brush because the twigs may break. Feathers and similar debris may be removed with a hair brush that does not break, under the rules of Siman 302. For floor sweeping also avoid implements likely to break.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מצדדים חבית כבדה בחוזק על עפר, שהשוואת הגומות ודאית. העמדה רגילה מותרת, ועל רצפה מותר אף לצודד. לשפוך מחבית על עפר יגביהנה וישפוך בלי לדחוק אותה לצד.**
+- **EN** — **Do not force a heavy barrel sideways against earth, since it will inevitably level depressions. Simply setting it down is allowed, as is tilting on a finished floor. To pour from a barrel on earth, lift it and pour without pressing it sideways into the ground.**
