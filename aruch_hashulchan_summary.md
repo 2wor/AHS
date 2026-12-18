@@ -41410,3 +41410,180 @@
 
 - **HE** — המחבר מביא צד להקל אף בספק אם הרפואה פועלת, אך מסיים שנראה ממשנת יומא שההיתר ברפואה עצמה בדוקה, ומשאיר את ספק היעילות לעיון.
 - **EN** — The author raises the possibility of overriding Shabbat even if the treatment's efficacy is uncertain. He then reads the Mishnah in Yoma as allowing it for an established treatment and leaves uncertainty about efficacy open.
+
+# Orach Chaim — סימן 330
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יולדת הכורעת ללדת נחשבת בסכנת נפשות ומחללין עליה שבת. קוראים למיילדת, חותכים וקושרים את הטבור ומדליקים נר כשהיא זקוקה לו, אפילו היא סומא, ליישב דעתה.**
+- **EN** — **A woman in active labor is treated as in danger and Shabbat is overridden for her. Call a midwife, cut and tie the umbilical cord, and light a lamp if needed to reassure her, even if she is blind.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מביאים לה שמן וכיוצא בו, ובשינוי כשאפשר, כגון כלי תלוי בשיער. כשאי אפשר בשינוי מביאים כדרכם.
+- **EN** — Bring oil and other necessities. Change the manner of carrying when feasible, for example by suspending the vessel from the hair. Otherwise carry it normally.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שהרמב״ם מצריך צורך בנר משום שלידה טבעית, ורוב הנשים אינן זקוקות לכך לפני הלידה. בפחד חריג אף סומא זקוקה לביטחון שרואים את מצבה ומטפלים בה, שהפחד עלול להזיקה.
+- **EN** — The author explains that Rambam specifies a need for the lamp because childbirth is a natural process and most women do not need it before delivery. If unusually frightened, even a blind woman needs reassurance that those caring for her can see her condition, since fear can do harm.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצרכים הבאים ליישב את דעתה משנים כשאפשר. אין דרך לכבות נר ליולדת שאינה צריכה לישן בשעת הלידה, ואם אירע שהיא צריכה לכיבוי, מכבים.**
+- **EN** — **For measures needed to reassure her, use a changed method when possible. Extinguishing a lamp is not generally needed during labor, when she is not going to sleep. If she does need it extinguished, do so.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהגיעה לחודש התשיעי אנשי מעשה מכינים מערב שבת את צורכי הלידה, שמא תלד בשבת.**
+- **EN** — **In the ninth month, conscientious people prepare what is needed for delivery before Shabbat in case labor occurs on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מביא את הדין בנכרית שאין מיילדים אותה אף בלא מלאכה במסגרת הדין הנידון, וקוראים לחברתה לטפל בה.
+- **EN** — In the case discussed, the author cites the rule against attending a non-Jewish woman's delivery even without labor and directs that another non-Jewish woman be called to attend her.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחללים שבת לצורכי יולדת משהיא על המשבר בצירים, משעה שהדם שותת, או כשנושאים אותה מפני שאינה יכולה לילך. די באחד מהם.**
+- **EN** — **Shabbat may be overridden for the woman's needs when she is on the birthing stool with contractions, when blood is flowing, or when she has to be carried because she cannot walk. Any one of these signs suffices.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לקרוא למיילדת מותר קודם לכן, משהרגישה התחלת הלידה, אף מחוץ לתחום, מפני שאי אפשר להשיגה מיד.
+- **EN** — One may summon a midwife earlier, at the first signs of labor, even beyond the Shabbat boundary, since she cannot arrive immediately.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשלושת הימים הראשונים אחר הלידה מטפלים ביולדת מיד כדרך חול, לרבות בישול, חימום ורחיצה, על ידי גדולי ישראל. לשאילתות ולרמב״ם אין ממתינים לאומד ואף אם היולדת או הרופא אומרים שאין צורך מחללים.**
+- **EN** — **For the first three days after birth, capable adult Jews promptly provide ordinary weekday care, including cooking, heating water and washing. Sheiltot and Rambam require no assessment and allow overriding Shabbat even if the mother or physician says it is unnecessary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ן אין מחללים כשגם היולדת וגם הרופא והמיילדת אומרים שאינה צריכה. די שאחד מהם או אחת הנשים שעמה תאמר שצריכה, אף אם נראית אוכלת כהרגלה. למעשה המחבר מורה להזדרז אף בספק רחוק.
+- **EN** — For Ramban, Shabbat is not overridden when the mother, physician and midwife all say it is unnecessary. If any of them, or a woman attending her, says it is needed, act even if she appears to be eating normally. In practice the author directs prompt action even with a remote doubt.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משלושה ועד שבעה מחללים כשאמרה צריכה או כשלא אמרה דבר, וכל שכן כשהרופא מצריך. אמרה שאינה צריכה, אין מחללים בלא עדות אחרת. כשחברותיה אומרות צריכה, המחבר חושש לספק סכנה אף כשהיא חולקת.**
+- **EN** — **From the third through the seventh day, override Shabbat if she says she needs it or says nothing, and certainly if a physician says it is needed. If she says it is unnecessary, that governs unless there is contrary evidence. The author treats attendants' report of need as sufficient to raise possible danger even if she disagrees.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משבעה ועד שלושים דינה כחולה שאין בו סכנה. חולי נוסף או סכנה ממושכת באשה חלשה נידונים לפי מצבה ועדות היולדת או הרופא כדין סימן שכ״ח.
+- **EN** — From seven through thirty days she ordinarily has the status of a patient whose life is not in danger. Further illness or prolonged danger in a weakened woman follows her condition and her or the physician's judgment under Siman 328.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה, שבעה ושלושים ימים נמנים משעת הלידה, ולא מן הישיבה על המשבר או משתיתת הדם.**
+- **EN** — **The three, seven and thirty days are counted from the time of birth, rather than from the start of active labor or bleeding.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר קורא כך ברמב״ם וברע״ב. סירב לקצר את שלושת הימים בחשש פיקוח נפש.
+- **EN** — The author reads Rambam and Bartenura this way and rejects shortening the three days where danger to life may be involved.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתה האם על המשבר, מחללים שבת אף להביא סכין דרך רשות הרבים להצלת הוולד שאולי חי, אף שאין לו חזקת חיים. יש מצריכים שכבר נעקר לצאת, ויש שאינם מחלקים.**
+- **EN** — **If the mother dies in active labor, Shabbat may be overridden even to bring a knife through a public domain to save the child who may still be alive, although the child has no presumption of life. Some require that delivery be underway, while others draw no such distinction.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר כותב שבזמנו לא עשו כן להצלה גם בחול, כי לא ידעו לקבוע מיתה בסמוך לה. הוא לא ידע טעם המנהג המקומי להשתדל בהוצאת הוולד אף לאחר מכן.
+- **EN** — The author says this was not done as a rescue measure in his day even on weekdays because death could not be established promptly. He did not know the reason for the local custom of trying to deliver the child afterward.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליולדת שנצטננה עושים מדורה כל שלושים יום, אפילו בקיץ, ולדעת המחבר גם בידי ישראל. הצינה קשה לה ונחשבת סכנה, ולא רק בארצות קרות.**
+- **EN** — **A fire may be made for a woman who becomes chilled within thirty days of giving birth, even in summer. The author allows a Jew to make it. Chilling is considered dangerous to her even outside cold climates.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין עושים מדורה לחולה אחר כשאפשר לחממו בכרים וכסתות. הטור, הרי״ף והרא״ש מתירים גם בחולה, והמחבר מורה למעשה לעשות על ידי אינו יהודי.**
+- **EN** — **Rambam does not allow making a fire for another patient if blankets and cushions can provide warmth. The Tur, Rif and Rosh allow it for a patient too. In practice the author directs that a non-Jew make it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבריאים מותר ליהנות ממדורה שהודלקה ליולדת או לחולה. בקור גדול מותר לומר לאינו יהודי להסיק אף לכתחילה כדין סימן רע״ו.
+- **EN** — Healthy people may warm themselves at a fire made for a postpartum woman or a patient. In intense cold one may ask a non-Jew to heat the stove under Siman 276.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התירו לטפל בוולד בשבת, ובכלל זה חיתוך הטבור, רחיצה, ומליחה וליפוף כדרך שנהגו. כך דרשו מתוכחת יחזקאל על הזנחת צורכי הוולד.**
+- **EN** — **The Sages allowed newborn care on Shabbat, including cutting the cord, bathing, and the historical practices of salting and swaddling. They derived this from Yechezkel's rebuke over neglected newborn care.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו להטמין את השלייה כסגולה לחימום הוולד, ובשבת הניחוה בצמר, במוכין או בתבן ולא בארץ.
+- **EN** — The placenta was customarily insulated as a practice believed to warm the newborn. On Shabbat it was placed in wool, wadding or straw rather than buried in earth.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מניעת צורכי הוולד האמורים סכנה, ולכן התירו אף מלאכת תורה כשנצרכת. לתוספות הם צורך למניעת צער בלבד ולא התירו אלא דרבנן.**
+- **EN** — **Rambam considers withholding the stated newborn care dangerous and therefore permits even Torah labor when needed. Tosafot view this care as preventing distress and allow only rabbinically prohibited acts.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במלאכת תורה המחבר מעדיף אינו יהודי כשאפשר, ואחרת יעשה ישראל משום ספק נפשות.
+- **EN** — For Torah labor the author prefers using a non-Jew if possible. Otherwise a Jew acts because of the possible danger.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע עושים צורכי הוולד במי שנולד לשבעה או לתשעה חודשים. בשמונה או בספק שבעה או שמונה, התנו שגמרו שערו וציפורניו, שאם לא כן החזיקוהו בלתי בר קיימא לפי ההבחנה שבמקור.**
+- **EN** — **The Tur and Shulchan Aruch authorize newborn care for a child born at seven or nine months. For eight months or an uncertain seventh or eighth month, they require fully formed hair and nails, without which the historical rule presumed the child nonviable.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבחין בין סימן ריעותא בוולד עצמו לספק חיים גרידא, וחולק על התניית הצלת הוולד במיתת אמו בידיעה שכלו חודשיו.
+- **EN** — The author distinguishes an adverse sign in the child from mere doubt about survival and rejects requiring proof of full term when rescuing a child after the mother's death.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ולד שהוחזק בלתי בר קיימא לפי התנאים לעיל אסור בטלטול משום מוקצה. האם יכולה לשחות עליו להניק או להוציא בידה חלב המצער אותה כשהוא הולך לאיבוד.**
+- **EN** — **An infant presumed nonviable under the conditions above is muktzeh. The mother may lean over to nurse or express milk by hand to waste when it causes her pain.**
+
+### טעם הדין / Rationale
+
+- **HE** — במקום צער לא גזרו על הוצאה לאיבוד, שאינה מפרק מן התורה לדעת המחבר.
+- **EN** — The Sages waived the restriction in pain when the expressed milk goes to waste, which the author treats as outside Torah-level extracting.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע יישור איברי הוולד מותר ביום הלידה בלבד. המחבר מפרש שהרמב״ם אוסר אף אז כשאין סכנה, ומתיר את הטיפול שהשו״ע הביא בערלת הגרון שנפלה, אף אם לפעמים מקיא.**
+- **EN** — **The Tur and Shulchan Aruch allow straightening displaced limbs on the day of birth only. The author reads Rambam as forbidding it even then absent danger, while allowing the procedure cited in Shulchan Aruch for a displaced structure in the throat, even if it sometimes induces vomiting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר ללפף את הוולד כדרכו למנוע עיקום, אבל תיקון חוליות השדרה אסור אף בליפוף. בספק אם הוולד בר קיימא נוהגים להקל בטלטול, ורק בודאי נפל אסור.
+- **EN** — One may swaddle as usual to prevent limbs from bending, but may not adjust vertebrae even by wrapping. The customary practice permits moving a child of doubtful viability, restricting movement only when the child is considered certainly nonviable.

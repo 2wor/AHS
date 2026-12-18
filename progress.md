@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 330
+- **Target:** Orach Chaim, Siman 331
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–329 passed editorial and structural review, totaling 4338 se’ifim.
+- **Review status:** Simanim 1–330 passed editorial and structural review, totaling 4353 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 330 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 331 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -751,3 +751,5 @@ Siman 327 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 328 is complete. All 58 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled emergency versus nonurgent care, opinions about Shabbat restrictions, degrees of illness, medical assessment, and care procedures as presented in the historical source. Next is Orach Chaim 329:1.
 
 Siman 329 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled urgent, multiple-doubt and short-term rescue, the fixed-group cases, and the unresolved question of an unproven remedy. Scheduled checkpoint: 300 new se’ifim from 318:34 through 329:12, all final-reviewed. Resume at 330:1. Next is Orach Chaim 330:1.
+
+Siman 330 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled active labor, the postpartum intervals, the degree of danger and doubtful viability in the historical text, and the distinctions among labor, comfort and routine care. Next is Orach Chaim 331:1.
