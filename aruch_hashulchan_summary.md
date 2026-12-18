@@ -42361,3 +42361,361 @@
 
 - **HE** — **פירות שנתפזרו על שטח גדול בחצר מלקט מעט מעט ואוכל, ולא לתוך סל כדרך חול. אם נפלו מקובצים מותר לסל. אם נתערבו בעפר או בצרורות, יטול אחד אחד לאכול מיד כדין בורר.**
 - **EN** — **Fruit scattered over a wide area of a courtyard may be picked up in small amounts for eating, but not collected into a basket as on a weekday. Fruit that fell together may be put into a basket. If mixed with dirt or pebbles, take individual pieces to eat immediately under the sorting rules.**
+
+# Orach Chaim — סימן 336
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זורע אב מלאכה, מזריעת סממני המשכן. זריעת תבואה, זרעים וירקות, ונטיעה, הברכה, הרכבה וזמירה להצמחה, כולן אב אחד מפני שעניינן להגדיל את הצמח.**
+- **EN** — **Sowing is a primary labor, modeled on planting the Tabernacle's dye plants. Sowing grain, seed or vegetables, and planting, layering, grafting or pruning trees to increase growth, all belong to the same primary labor.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי כל המשביח את הפרי בכלל זורע, ובהם קיצוץ, דישון סביבו, טיפול בתולעים ובהשקיה ושאר טיפולי אילן.
+- **EN** — The Jerusalem Talmud includes all work that fosters the fruit, among it pruning, treatments around the tree, removing worms, watering and other cultivation.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השקיית צמח או אילן ושריית חיטים, שעורים וכיוצא בהן במים הן תולדות זורע. שיעור זריעה, נטיעה ושריית זרע כל שהוא, שגרעין אחד ראוי לזריעה.**
+- **EN** — **Watering plants or trees and soaking wheat, barley or comparable seed in water are derivatives of sowing. Planting, sowing and soaking seed incur liability for any amount, because even one kernel can be planted.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חורש אב מלאכה, כחרישת מקום הסממנים במשכן. חייב בין לפני הזריעה ובין לאחריה בקרקע קשה. חופר ועושה חריץ בכלל אותו אב, שכולם מרפים את הקרקע.**
+- **EN** — **Plowing is a primary labor, modeled on preparing soil for the Tabernacle's dye plants. It incurs liability before sowing and even afterward where the soil is hard. Digging and furrowing belong to the same primary labor because each loosens soil.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ניכוש, קיצוץ עשבים ושריגים לייפות את הקרקע, והורדת תל או מילוי גיא וגומות בשדה, תולדות חורש. בירושלמי חפירה וחריצה נקראו תולדות, ובבבלי משמע שהן אב.**
+- **EN** — **Rambam includes weeding, trimming growth to improve the ground, leveling a mound, or filling a hollow or depressions in a field as derivative plowing. The Jerusalem Talmud calls digging and furrowing derivatives, while the Babylonian Talmud implies they belong to the primary labor.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל פעולה להנאת הקרקע בכלל, כגון עידור וזיבול, סיקול אבנים, סילוק קנים המפריעים לחרישה ותיקון מדרגות או גומות סביב גפנים.
+- **EN** — Work that improves the ground is included, such as hoeing, fertilizing, removing stones, clearing reeds that impede plowing, and forming terraces or basins around vines.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החורש חייב בכל שהוא, כשיעור מקום לגרעין קטן כגון דלעת או חיטה. כן בתולדות, כגון ניכוש וקיצוץ, ליקוט עשבים לתיקון הקרקע והשוואת פניה.**
+- **EN** — **Any amount of plowing incurs liability, as it can make room for a small seed such as squash or wheat. The same measure applies to derivatives such as weeding, trimming, gathering grass to improve the ground, and leveling it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוצר אב מלאכה, מן הסממנים במשכן. קצירת תבואה וקטניות ובצירת ענבים, גדירת תמרים, מסיק זיתים ואריית תאנים כולם אב אחד של עקירת דבר מגידולו. תלישה ביד היא תולדה.**
+- **EN** — **Harvesting is a primary labor, modeled on harvesting the Tabernacle's dye plants. Reaping grain or legumes and gathering grapes, dates, olives or figs all share the primary labor of removing something from its growth. Picking by hand is a derivative.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם התולש עשבים מצרור, כשות מסנה או עשב מחבית שגדל עליה חייב. עציץ נקוב כשורש קטן כקרקע, ושאינו נקוב פטור אבל אסור.**
+- **EN** — **According to Rambam, picking grass grown on a clod or barrel, or hops growing on a thornbush, incurs liability. A pot with a hole the size of a small root counts as ground. Picking from an unperforated pot is forbidden but exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק בעציץ עץ או חרס, באילן ששורשיו מחלחלים, ובצמח היוצא לאוויר הקרקע מן העציץ, לאור דיני ביכורים, ערלה ועוקצים. מכל מקום אין לתלוש אף משאינו נקוב.
+- **EN** — The author questions the effect of a wooden versus an earthen pot, a tree whose roots can penetrate its container, and growth extending from the pot over the ground, drawing on first fruits, orlah and the laws of plant attachment. Either way, do not pick even from an unperforated pot.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור קצירה באוכל כגרוגרת. הזומר גפן להצמיחה וצריך לעצים חייב משום קוצר ונוטע. אם אין צריך לעצים חייב רק משום נוטע אף לרבי יהודה, שאין זו דרך קצירה.**
+- **EN** — **Harvesting food incurs liability at a dried fig's volume. Pruning a vine to improve growth while needing the wood incurs liability for both harvesting and planting. Without need for the wood there is liability only for planting even according to Rabbi Yehudah, because the act is not regarded as harvesting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מחייב שתיים בצריך לעצים אף בלי כוונת הצמחה כשהצמיחה תוצאה ודאית ורצויה.
+- **EN** — The author imposes both liabilities when the wood is needed even without intent to improve growth, where regrowth is an inevitable and welcome result.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקוצר אספסתא או סילקא באופן שהקצירה מצמיחה חייב משום קוצר וזורע, ולמחבר אף כשאינו צריך לנקצר, שזו דרך קצירתם. ענפי אילן פרי שונים, שאין דרך לקצור אותם להסקה בלי כוונה לעצים.**
+- **EN** — **Cutting alfalfa or silka in a manner that promotes regrowth incurs liability for harvesting and sowing. The author applies this even when the clippings are not needed because this is a normal harvest. Fruit-tree branches differ since they are not ordinarily cut for fuel without intending to use the wood.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המגביה גבשושית עם עשבים מהקרקע ומניחה על יתדות חייב משום תולש, ובהחזרה לקרקע משום זורע. לרש״י ותוספות בגבשושית איסור דרבנן בלבד.**
+- **EN** — **For Rambam, moving a clod bearing grass from the ground to supports incurs liability for uprooting, while returning it to the ground incurs liability for planting. Rashi and Tosafot treat the clod case as rabbinic.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תאנים או שאר פירות שהתייבשו באילן, התולש חייב אף שדינם כעקורים לטומאה. בעולשין וזרדין שיעור לאדם כגרוגרת, לבהמה כמלא פי גדי, ולהסקה כדי לבשל ביצה.
+- **EN** — Picking dried figs or other fruit still on the tree incurs liability even if considered detached for impurity. Chicory and shoots are measured by a dried fig for people, a kid goat's mouthful for animals, and enough fuel to cook an egg.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי גזיזת אילנות מסוימים או ירק החוזר וצומח חייבת משום קוצר וזורע. המחבר מציע שבאילנות מדובר במינים שנקצצים להסיק או לשימוש רגיל אחר, שאם לא כן שונה מן הבבלי.**
+- **EN** — **The Jerusalem Talmud imposes liability for harvesting and sowing when cutting certain trees or vegetables that regrow. The author suggests these trees may be species ordinarily cut for fuel or another use, since otherwise this differs from the Babylonian Talmud.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עציץ נקוב על גבי נקוב מחייב משום קוצר בתחתון וזורע בעליון. קצירת קורת שקמה מחייבת קוצר וזורע, והחלקתה לגמר הכנתה לבנין מכה בפטיש.
+- **EN** — Placing one perforated pot over another incurs liability for harvesting in the lower one and planting in the upper. Cutting a usable sycamore beam incurs liability for harvesting and sowing, while smoothing it to complete it for construction counts as finishing work.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי מחשיב הוצאת דג ממקום חיותו לקוצר, והרשב״א קובע שאין זו שיטת הבבלי. הרמב״ם מונה דלדול עובר במעי בהמה עם נטילת נשמה, וכן מבאר הרשב״א בשם הרמב״ן את הלשון עוקר דבר מגידולו.
+- **EN** — The Jerusalem Talmud classifies taking a fish from its source of life as harvesting. Rashba says the Babylonian Talmud takes a different approach. Rambam groups detaching a fetus in an animal with taking life, as Rashba in Ramban's name explains the Talmud's description of removal from growth.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עולים, נתלים או משתמשים באילן מחובר בשבת ויום טוב, לח או יבש, שמא יתלוש. לדעת המחבר יבש כולו אין בו חיוב תלישה, אבל ייבשו פירותיו והאילן חי, חייב התולש לרמב״ם.**
+- **EN** — **Do not climb, hang from or use an attached tree on Shabbat or a festival, whether living or dry, lest one pick from it. The author considers a wholly dry tree outside Torah liability for picking. If only its fruit dried and the tree is alive, picking incurs liability according to Rambam.**
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — ביבש אין היכר בימות הגשמים, ובקיץ יש חשש שיבקע ענפים משום מחתך. אף כשנשרו הענפים לא חילקו. באילן חששו לתלישה ביד אפילו באינו עושה פרי, ובעשב ההיתר בהליכה מפני שתלישה אגב הילוך אינה מכוונת.
+- **EN** — In the rainy season a dry tree is hard to distinguish. In summer one might split off branches, which can be cutting. The decree applies even if its branches fell off. With a tree the concern is deliberate picking even if fruitless, while walking on grass is permitted because pulling grass loose would be unintended.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עלה באילן בשבת במזיד, קנסוהו להישאר עד הלילה. בשוגג או כשעלה מבעוד יום יורד. יש מחמירים כשעלה קודם שבת כדי להישאר עליו בשבת.**
+- **EN** — **Someone who climbed a tree deliberately on Shabbat is penalized by having to stay until night. One who climbed inadvertently or before Shabbat may descend. Some are strict if the person climbed before Shabbat intending to stay on it during Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ברכיבה על בהמתו לא קנסוהו להישאר, שהרי כל שעה מבטל שביתת בהמתו.
+- **EN** — One who climbed onto their animal is not penalized by having to remain on it, since that would prolong the violation of the animal's rest.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חפץ שהונח על אילן אסור ליטול אף שהונח מבעוד יום, לדעה שנטילתו שימוש במחובר. הרא״ש מתיר נטילה מאילן או מבעל חיים כשאינו נשען עליו. לאדם התירו ירידה במקרים הנזכרים מפני הקושי.**
+- **EN** — **One view forbids retrieving an object from a tree even if placed before Shabbat, because taking it constitutes using the tree. The Rosh permits retrieval from a tree or animal without leaning on it. A person is allowed to descend in the specified cases because remaining there is difficult.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר להשתמש בקנים רכים כירק. הב״ח והט״ז אוסרים מכוח לשון הרמב״ם, והמחבר חולק. לרשב״א קנים שעתידים להתקשות אסורים אף ברכותם, וקני אגם שאינם מתקשים מותרים בכל גודל כעשבים.**
+- **EN** — **Rema allows using soft reeds that are like vegetation. Bach and Taz forbid it based on Rambam's wording, and the author disagrees. Rashba forbids reeds that will harden even while soft but permits marsh reeds that stay soft, large or small, like grass.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר גדם שנקצץ כדי שיגדל שוב ויש בו שלושה טפחים מן הקרקע אסור בשימוש כאילן. נקצץ לגמרי ולא נשאר לצמיחה, הרי הוא כעץ בעלמא אף בשלושה.**
+- **EN** — **The author treats a stump three tefachim above ground, cut to grow back, as a tree that may not be used. If cut down permanently and no longer left to grow, it counts as ordinary wood even at that height.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יושבים על שורש הגבוה שלושה טפחים. לרש״י גוף האילן בפחות משלושה מותר כשאין ענפים שם. לרבנו יהונתן המשנה בשורש היוצא מן הצד, ואפשר שעיקר הגזע אסור גם בפחות.**
+- **EN** — **One may not sit on a root three tefachim high. According to Rashi the lower part of a tree below three tefachim may be used where there are no branches. Rabbeinu Yehonatan reads the Mishnah as referring to a protruding side root, and the main trunk may be prohibited even below that height.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קלחי כרוב הגבוהים שלושה אסורים בשימוש בהם ובעליהם כשורשי אילן.
+- **EN** — Cabbage stalks three tefachim high and their leaves may not be used, like tree roots.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שורש המתכופף משלושה טפחים ומעלה אל מתחת לשלושה, הגבוה אסור והנמוך מותר. כשגבוה משלושה צדדים, הצד השווה לקרקע בטל להם ואסור. כששני צדדים שווים לקרקע, הם מותרים.**
+- **EN** — **A root bending from three tefachim or more down below three is forbidden at the higher part and permitted at the lower. If three sides are elevated, the one side flush with the ground follows them and is forbidden. If two sides are flush, they are permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חלל שלושה מתחת לשורש בתוך הקרקע דינו כגובה שלושה, וכך דנים בצדדים.
+- **EN** — A three-tefach cavity beneath a root within the ground counts as height, with the same distinctions among the sides.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר ללכת על עשבים ארוכים או קצרים, במנעל או יחף, ואף במרוצה. תלישה אינה ודאית, ואם אירעה אינה מכוונת. המחבר דוחה את החומרה במרוצה בעשב גדול.**
+- **EN** — **One may walk on long or short grass, wearing shoes or barefoot, and may even run. Uprooting is not inevitable and if it occurs is unintended. The author rejects the stringency about running in tall grass.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפיכת מים על עשבים אסורה מן התורה משום זורע אף בלי כוונה, מפני שהתוצאה ודאית. יזהרו שלא ליטול ידיים על העשב, ומוטב שלא לאכול בגינה כשעלולים לשפוך שם מים.**
+- **EN** — **Pouring water on grass is a Torah prohibition of sowing even without intent, because watering is inevitable. Do not wash the hands over grass, and avoid eating in a garden where water is likely to be spilled.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משקה שאינו מצמיח מותר מעיקר הדין, אך ראוי להימנע כשאין הדבר ברור. המחבר מציין שגם מי רגלים נחשבו מועילים לזיבול לפי עדות שהביא.
+- **EN** — Liquid that does not promote growth is allowed under the basic law, but avoid it when that is uncertain. The author cites a report that even urine was found beneficial as fertilizer.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משליכים זרעים במקום שיורדים גשמים, שמא יצמחו. לתרנגולים נותן כשיעור שיאכלו היום או ביומיים, קודם הצמיחה ביום השלישי. במקום דריסת בני אדם מותר.**
+- **EN** — **Do not scatter seed in a place receiving rain where it will grow. For chickens, give only what they will eat within a day or two, before seed ordinarily sprouts on the third day. It is permitted where people tread and the seed will not grow.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עשב שצמח מעצמו על צרור או אוזן כלי נחשב מחובר. עשבים שטמן בעפר ללחות, בלי כוונת זריעה ושלא השרישו, מוציאם בעליהם אף שהעפר נופל מאליו, שהוא טלטול מן הצד לצורך מותר.
+- **EN** — Grass that grew on its own on a clod or vessel handle counts as attached. Herbs placed in earth to keep moist, without planting intent and before they root, may be lifted by the leaves even if dirt falls away, as indirect handling for a permitted purpose.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תולשים מעציץ שאינו נקוב ואין מעבירים אותו בין קרקע ליתדות בשום כיוון, בין של חרס ובין של עץ. מענף שכבר נתלש מותר לקטוף פירותיו, כגון ענבים, שאין בהם קוצר או מפרק.**
+- **EN** — **Do not pick from an unperforated pot or move it in either direction between the ground and supports, whether earthenware or wood. Fruit may be plucked from a branch already detached, as with grapes, without harvesting or extracting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מפרק שייך באוכל שבתוך שיבולת או קליפה ירוקה, ולא בפרי התלוי בענף. חיתוך העץ עצמו אסור במקום שהוא מחתך.
+- **EN** — Extracting applies to food enclosed in a stalk or green husk, rather than fruit hanging from a branch. Cutting the wood itself remains forbidden where it constitutes measured cutting.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צינור גג שנסתם בקש ועשב ומימיו דולפים לבית, מותר למעך את הסתימה ברגל בצינעא משום הפסד, שתיקונו בשינוי מדרבנן. בלא הפסד אסור.**
+- **EN** — **If straw or grass blocks a roof drain and water leaks into the house, one may privately press the blockage with a foot to prevent loss. The unusual repair is rabbinic. In the absence of loss it is forbidden.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרי ריחני העומד לאכילה אין מריחים בו במחובר, שמא יתלוש או ינשוך. המג״א מחשיב נשיכה כתלישה מדרבנן, והמחבר מחייב מן התורה, שזו דרך אכילתו.**
+- **EN** — **Do not smell fragrant fruit intended for eating while attached to the tree, lest one pick or bite it. Magen Avraham treats biting it from the tree as rabbinic uprooting. The author considers it Torah-prohibited because it is a normal way of eating.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדס המחובר מותר להריח בו, שאינו עומד לאכילה וריחו טוב במחובר. אתרוג, תפוח וכיוצא בהם אסורים בהרחה במחובר שמא יתלשם או יאכל מהם בפיו.**
+- **EN** — **One may smell attached myrtle because it is used for scent and smells stronger while attached. Do not smell an attached etrog, apple or similar fruit, lest one pick it or bite into it.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שריית חיטים ושעורים במים לצמיחה במשך ימים חייבת בכל שהוא משום זורע. נתינה לפי שעה למאכל בהמה מותרת מצד זה. שומשמין ופשתן נדבקים מיד במים וחייבים משום לש אף בעצם נתינתם.**
+- **EN** — **Soaking wheat or barley for days to sprout incurs liability for any amount under sowing. Briefly putting them in water for animal feed is allowed under this rule. Sesame and flax seeds immediately stick together in water, so merely adding them incurs liability for kneading.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להניח תבואה במים לימים עד שתצמח, כגון שעורים לעשיית לתת. החיוב חל בנתינה, ואם הוציאן מיד פטור. זרעים נדבקים אסורים משום לש, ושאינם נדבקים מותר לתת לזמן קצר למאכל בהמה.**
+- **EN** — **Do not leave grain in water for days to sprout, as with barley for malt. Liability arises upon putting it in, but if removed immediately it is exempt. Seeds that stick together are forbidden because of kneading. Other seeds may be put in briefly for animal feed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צימוקים ופירות יבשים מותר לשרות לאכילה מיד או לאחר שעה, ולא לכבשם לימים.
+- **EN** — Dried fruit such as raisins may be soaked to eat immediately or soon afterward, but not pickled for days.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענפים שעמדו במים לפני שבת מותר להחזיר לאותם מים, ולא להוסיף או להחליף מים. פרחים הנפתחים בלחות אין להעמיד להשהותם אף במים הישנים משום הצמחה.**
+- **EN** — **Branches already standing in water before Shabbat may be returned to the same water. Do not add or replace water. Flowers that open with moisture may not be set to stand even in the existing water, because this promotes growth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין להשקות צמחים בכלי גידול בין נקובים ובין שאינם נקובים, שלענין זריעה אף עציץ שאינו נקוב בכלל.
+- **EN** — Do not water plants growing in a container whether or not it has drainage holes. Sowing includes an unperforated pot.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש התולש מגידול בגג קבוע שמילאוהו עפר חייב, שרק בכלי מיטלטל שייך דין עציץ שאינו נקוב. הביא ראיה מבצלים שהשרישו בעלייה.**
+- **EN** — **The Rosh imposes liability for picking from plants rooted in soil on a fixed roof. The rule for an unperforated pot concerns a movable vessel. He cites onions that took root in an upper story.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שלרמב״ם ולרא״ש ההשרשה נחשבת חיבור גם לשבת ולמעשר, והירושלמי המצמצם לטומאה בלבד הוא כרבי שמעון.
+- **EN** — The author explains that for Rambam and the Rosh, such rooting counts as attachment for Shabbat and tithing too. The Jerusalem Talmud's limitation to impurity follows Rabbi Shimon.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות יבשים על אילן חי אסורים בתלישה מן התורה, אף שנחשבים עקורים לענין טומאה. כן בתאנים ובכל הפירות. כשעיקר האילן יבש אין חיוב תורה, ועשבים יבשים כתלושים.**
+- **EN** — **Picking dried fruit from a living tree is Torah-prohibited even though the fruit is treated as detached for impurity. This applies to figs and other fruit. No Torah liability applies when the tree itself has dried. Dried grass counts as detached.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שצריך להיזהר מתלישת שיער אף אחד מבגד עור או מכובע פרווה משום גוזז, ומביאים ירושלמי שתלישה מן המתה היא גזיזתה. המחבר חולק להלן בהבנת הדין.**
+- **EN** — **One view cautions against pulling even one hair from a fur garment or hat as shearing, citing the Jerusalem Talmud that plucking from a dead creature is its form of shearing. The author disputes the reading below.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור לתלוש עור מן הגוף או דלדולי עור סביב הציפורניים, שנחשבים מחוברים.
+- **EN** — Do not pull skin from the body or remove attached strips around the nails, which remain attached.
+
+## סעיף 34 / Se’if 34
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על חיוב תלישת שיער מעור מתה, שהסרת שיער עד החלקת עור היא ממחק. בבבלי תלישת כנף משום גוזז, קיטומה משום מחתך ומריטתה משום ממחק, והמחבר מציע שהתלישה שם מחיים.
+- **EN** — The author objects to treating plucking hairs from a dead hide as independently liable, since removing hair to smooth the hide is smoothing. The Babylonian Talmud classifies pulling a feather as shearing, cutting it as measured cutting, and stripping it as smoothing. The author suggests the initial pulling there is from a living bird.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גזיזת צמר ושיער חייבת אף בבהמה מתה. לדעת המחבר תלישה ממנה אינה גזיזה, ולעוף שאין דרך לגוזזו תלישה היא גזיזתו אפילו אחר מיתה לשיטת הר״ן.**
+- **EN** — **Shearing wool or hair incurs liability even from a dead animal. The author distinguishes pulling from such an animal from shearing, but plucking a bird functions as its shearing, even after death on Ran's reading.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש את הירושלמי בתלישה מן המתה על עוף ולא על בהמה, ומשאיר לעיון את היחס למריטת נוצה משום ממחק.
+- **EN** — The author reads the Jerusalem Talmud's reference to plucking from the dead as referring to birds, and leaves open how it relates to stripping feathers under smoothing.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענף שנשבר ועוד מעורה ויכול לחיות נחשב מחובר, והתולש ממנו חייב. כן ירק או זרע המחובר במקצתו ויכול להתקיים, וכן דלדולי עור ובשר באדם אף שרובם נפרדו.**
+- **EN** — **A broken branch still joined to the tree and able to live remains attached, so picking from it incurs liability. The same applies to plants still joined in part and able to live, and to strips of human skin or flesh still attached even if mostly separated.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צדדי אילן אסורים בשימוש וצדי צדדים מותרים. אין משעינים סולם על האילן, ומותר על יתד הקבועה בו. אין נוטלים מכלכלה התלויה בגזע, ומותר ליטול חפץ מכלכלה התלויה ביתד בלי לנענע את האילן. את הכלכלה עצמה לא יסיר.**
+- **EN** — **Direct attachments to a tree may not be used, while secondary attachments may. Do not lean a ladder against the tree, but one may lean it on a peg in the tree. Do not take from a basket hung directly from the tree. One may take an object from a basket on a peg without shaking the tree, but may not remove the basket itself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי פירוש אחד בירושלמי מותר להישען על אילן חזק בלי לנענעו, כנגיעה בלבד, ולא בחלש המתנועע. גם בבעלי חיים צדדים אסורים וצדי צדדים מותרים.
+- **EN** — On one reading of the Jerusalem Talmud, one may lean on a sturdy tree without moving it, as mere contact. A weak tree that moves is forbidden. Direct attachments to animals are likewise forbidden and secondary attachments allowed.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לעלות ולרדת בבור אפילו עמוק מאה אמה. לא גזרו שמא יעקר עפר, שאין עקירת קרקע קלה כתלישה מן האילן.**
+- **EN** — **One may descend into and climb out of a pit even a hundred amot deep. The Sages did not decree against dislodging soil because that is not as easy as plucking from a tree.**
