@@ -39735,3 +39735,91 @@
 
 - **HE** — שתה בחמישי ושישי במהלך טיפול של שבעה ימים רצופים, והפסקה מסכנת, מותר להמשיך בשבת אף כשהתחיל משום מיחוש בלבד. מותר לשרות בצונן ולתת בחמה, ואם אין חמה אף באש משום סכנה. כן בכל מקרה דומה.
 - **EN** — If a person drank it on Thursday and Friday as part of a seven-day course that would be dangerous to interrupt, the treatment may continue on Shabbat even if begun for mild discomfort alone. One may soak it in cold water and place it in sunlight, or even heat it over fire if there is no sun because of the danger. The same applies in comparable cases.
+
+# Orach Chaim — סימן 322
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה שנולדה בשבת אסורה אף בטלטול. גזרו בכל שבת משום שבת שאחר יום טוב, שביצה נגמרת מאתמול ואין יום טוב מכין לשבת. לרוב הפוסקים אין האיסור כאן משום נולד.**
+- **EN** — **An egg laid on Shabbat is forbidden even to move. The decree applies every Shabbat because an egg finishes forming the day before, and a festival cannot prepare for Shabbat. Most authorities trace this prohibition to preparation rather than the status of a newly formed item.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור אף לגעת בביצה העלולה להתנדנד, ומותר לכפות עליה כלי לשומרה. נתערבה בביצים, אפילו באלף אינה בטלה, אף בספק אם נולדה בשבת, שתותר במוצאי שבת.**
+- **EN** — **One may not touch the egg where it is liable to roll. A vessel may cover it for protection. If mixed among eggs, it is not nullified even in a thousand, even if it is uncertain whether it was laid on Shabbat, because it becomes permitted afterward.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נתערבה בשאינו מינה בטלה בששים. לפיכך חלבון או חלמון שהתערב בתבשיל ואי אפשר להוציאו בטל בששים.
+- **EN** — In a mixture with another kind it is nullified in sixty. Thus egg white or yolk that cannot be removed from a cooked dish is nullified in sixty.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כששבת ויום טוב סמוכים, ביצה שנולדה בזה אסורה בזה, בין שיום טוב קודם ובין ששבת קודמת. היתר ביום השני היה נחשב הכנתו על ידי הראשון, ואין אחד מהם מכין לחברו.**
+- **EN** — **When Shabbat and a festival adjoin, an egg laid on either is forbidden on the other. Permitting it on the second day would treat its permission as prepared by the first, and neither day prepares for the other.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שנשרו או נתלשו בשבת אסורים בו ביום, משום שמא יתלוש ומשום שהיו מוקצים במחובר בין השמשות. נשרו מאליהם, מותר מיד במוצאי שבת בלא להמתין בכדי שיעשו.**
+- **EN** — **Fruit that fell or was picked on Shabbat is forbidden that day because of the concern one may pick fruit, and because it was attached and muktzeh at twilight. Fruit that fell on its own is permitted immediately after Shabbat without waiting the time needed to pick it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בציפורים שדרכן לתלוש והיה דעתו על כך מבעוד יום אפשר שאין מוקצה, ועדיין גזרת תלישה. בזרעים הטמונים בארץ שצריך כלי לחופרם אין אותה גזרה, אבל מוקצה שייך.
+- **EN** — If birds routinely detach fruit and one expected that before Shabbat, muktzeh may not apply, but the picking decree still does. For produce buried in the earth that requires digging tools, the picking decree does not apply, though muktzeh does.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לקטום קש או תבן הראוי לבהמה אף בסכין לשם חציצת שיניים, שאוכל מוכן לתשמישים אלו. קיסם אסור ליטול אפילו כמות שהוא שמא יתקנו, ותיקונו ככלי חייב.**
+- **EN** — **One may trim animal-feed straw, even with a knife, for use as a toothpick because food is available for such uses. A wood splinter may not be taken even unaltered, for fear of shaping it. Shaping it into a toothpick incurs liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אורח שלא הספיק להכין קיסם, ובמקומו אי חציצת שיניים היא בזיון, רשאי ליטול קיסם כמות שהוא לכבוד הבריות. היתר אוכל אינו מתיר לעשות ממנו כלי גמור.
+- **EN** — A guest who could not prepare a toothpick may take an unaltered splinter for human dignity where leaving the teeth uncleaned is considered degrading. The food allowance does not permit making a true utensil.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצי בשמים מותרים בטלטול להריח ולהניף לחולה, והמחבר מצדד אף לבריא. קוטם ומתקן ביד ולא בכלי, ומולל ביד להריח בין קשים ובין רכים.**
+- **EN** — **Aromatic twigs may be handled for smelling or wafting toward a sick person, and the author considers permitting this for a healthy person too. Break or adjust them by hand rather than with a tool, and rub both hard and soft twigs by hand to release fragrance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היתר הוספת ריח ופרטי איסור הולדת ריח מבוארים בסימן תקי״א.
+- **EN** — Siman 511 explains when fragrance may be enhanced and when imparting a new fragrance is forbidden.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בני חבורה המחלקים את בישולם ונוהגים להקפיד על חלקיהם לא יאכלו כך בשבת, שמא ישקלו, ימנו, יחשבו או ימדדו. בסתם מותר בלי גורל. הטלת גורל מגלה קפידה ואסורה אף בסתם שכנים.**
+- **EN** — **People who cook together, divide the food and are particular about their shares may not eat that way on Shabbat, lest they weigh, count, calculate or measure. An ordinary group may do so without a lottery. Drawing lots reveals such concern and is forbidden even to ordinary neighbors.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעל הבית רשאי להגריל מנות שוות בין בני ביתו למנוע קנאה, שהכול משלו. במנה גדולה מול קטנה הטור אוסר אף בבני ביתו משום דמיון לקוביא ולמשא ומתן.
+- **EN** — A host may draw lots for equal portions among the household to avoid jealousy, since all the food is his. For large versus small portions the Tur forbids it even within the household as resembling dice-playing and commerce.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם אוסר גורל וקוביא משום מקח וממכר, ומתיר לבני ביתו אף מנה גדולה כנגד קטנה, שאין מקפידים. הטור אוסר בגדולה כנגד קטנה.**
+- **EN** — **Rambam forbids lotteries and dice-playing as resembling commerce, but permits even a large versus a small portion within one's household because they are unconcerned. The Tur forbids drawing for unequal portions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדבר מצוה מותר גורל כמקדש בקדשים. עושים בפתיחת ספר על פי האותיות ולא בפתקאות. גורל לדבר אחר אסור אף על ידי אינו יהודי. המג״א מחמיר אף במצוה כשאפשר מבעוד יום, והמחבר דוחה את ראייתו.
+- **EN** — Drawing lots for a mitzvah is permitted, as for sacred portions in the Temple. One may use the letters on a page opened in a book rather than drawing slips. A lottery for another purpose is forbidden even through a non-Jew. Magen Avraham is strict even for a mitzvah if it could be done earlier, and the author rejects his proof.
