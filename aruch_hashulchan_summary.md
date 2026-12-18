@@ -41587,3 +41587,144 @@
 
 - **HE** — מותר ללפף את הוולד כדרכו למנוע עיקום, אבל תיקון חוליות השדרה אסור אף בליפוף. בספק אם הוולד בר קיימא נוהגים להקל בטלטול, ורק בודאי נפל אסור.
 - **EN** — One may swaddle as usual to prevent limbs from bending, but may not adjust vertebrae even by wrapping. The customary practice permits moving a child of doubtful viability, restricting movement only when the child is considered certainly nonviable.
+
+# Orach Chaim — סימן 331
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מילה בזמנה הותרה בשבת; מילה שלא בזמנה אינה דוחה שבת. עושים מילה, פריעה ומציצה ונותנים כמון שנשחק לפני שבת. המחבר מתיר לכתחילה לחלק את שלוש הפעולות בין שלושה מוהלים גם בשבת.**
+- **EN** — **Circumcision at its appointed time is permitted on Shabbat. A delayed circumcision does not override Shabbat. The circumcision, peri'ah and metzitzah may be performed, and cumin ground beforehand may be applied. The author permits three practitioners to share the three tasks even as the initial arrangement on Shabbat.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל זמן שעוסקים בחיתוך או בפריעה, אף כשהעושה מתחלף, חוזרים גם על ציצין שאינם מעכבים. לאחר פריעה חוזרים רק על המעכבים או על פריעה שלא נעשתה כדין. מציצה חוזרת אף בספק מפני סכנה.**
+- **EN** — **While cutting or peri'ah continues, even if another practitioner takes over, nonessential remnants may also be removed. After peri'ah, return only for an obstructing remnant or peri'ah not properly performed. Repeat metzitzah even if in doubt, under the source's rule of danger.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשר החופה רוב גובה העטרה במקום אחד מעכב אף כשהוא דק, ומיעוט אינו מעכב. המחבר מתיר לחזור בשבת גם בספק אם הציץ מעכב או הפריעה כשרה. אחר השבת חוזרים אף על שאינם מעכבים.
+- **EN** — A remnant covering most of the height of the corona in one place is obstructing even if thin. Coverage of a minority does not obstruct. The author permits returning on Shabbat if there is doubt about the remnant or validity of peri'ah. Nonobstructing remnants may be removed after Shabbat.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע בן שמונה שגמרו שערו וציפורניו נימול בשבת, שנחשב בן שבעה שנשתהה. בלא גמר אין מלין אף בספק שבעה או שמונה. בן שבעה ודאי נימול אף בלא גמר.**
+- **EN** — **Shulchan Aruch permits circumcision on Shabbat for an eight-month newborn with fully formed hair and nails, treating the child as a seven-month infant whose birth was delayed. Without those signs it is forbidden even if the month is uncertain. One certainly born in the seventh month may be circumcised even without those signs.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפנה לקשיים בדין זה ולסתירות ברמב״ם שביאר ביו״ד רס״ו ובאה״ע קנ״ו.
+- **EN** — The author refers to his discussions in Yoreh Deah 266 and Even HaEzer 156 for the difficulties in this rule and apparent contradictions in Rambam.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מ׳ביום השמיני׳ למדו למול בזמנה אף בשבת. ספק זכר או נקבה, נולד מהול וספק זמן אינם דוחים שבת. בין השמשות מתחיל מיד בשקיעה לענין זה, וקבלת שבת לפניה אינה משנה את זמן המילה.**
+- **EN** — **“On the eighth day” establishes circumcision on Shabbat at its appointed time. Uncertainty of sex, birth with no apparent foreskin, and uncertainty of timing do not override Shabbat. Twilight starts at sunset for this purpose, regardless of earlier acceptance of Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נולד בשבת בין השמשות נימול ביום ראשון, ואף בנולד ביום שישי בין השמשות אין מלין בשבת שמא זמנה ביום שישי. לפעמים הספק דוחה עד יום שנים עשר. הטפת דם ברית בנולד מהול אינה דוחה שבת למעשה.
+- **EN** — One born at twilight on Shabbat is circumcised on Sunday. One born at twilight on Friday is not circumcised on Shabbat either, since the appointed time may be Friday. In some cases uncertainty defers it to day twelve. Drawing covenantal blood for one born circumcised does not in practice override Shabbat.
+
+### טעם הדין / Rationale
+
+- **HE** — ׳ערלתו׳ נדרש לערלה ודאית, ולרי״ף יש ספק בדין נולד מהול. המחבר משאיר בצ״ע את חלוקת הדרשות.
+- **EN** — The wording “his foreskin” is read as requiring a definite foreskin. Rif treats birth without apparent foreskin as a legal doubt, and the author leaves the precise allocation of the textual derivations unresolved.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נולד מהול היינו שנראה כך גם שלא בקישוי. כשכך נראה ודאי, אין מלין בשבת או ביום טוב. גם יוצא דופן, בן למי שנתגיירה לאחר הלידה, ובעל שתי ערלות אינם דוחים שבת.**
+- **EN** — **Birth without apparent foreskin means the child appears that way even when not erect. If established, do not circumcise on Shabbat or a festival. Neither a child born by cesarean delivery, a child whose mother converted after delivery, nor a child with two foreskins overrides Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שתי ערלות הן שני עורות של הערלה ממש או שני איברים לפירוש רש״י. המחבר דוחה את הפירוש שמדובר בשתי שכבות דקות במקום הפריעה.
+- **EN** — Rashi reads two foreskins as two actual layers of foreskin or two organs. The author rejects interpreting it as two thin layers at the site of peri'ah.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכשירי מילה שאפשר להכין מבעוד יום אינם דוחים שבת ביד ישראל, ואף איזמל דרך כרמלית לא יביא. לשו״ע אומרים לאינו יהודי באיסור דרבנן משום שבות דשבות במקום מצוה. המחבר סומך לצורך מילה גם על המתירים אמירה במלאכת תורה, להבאת האיזמל או לתיקונו.**
+- **EN** — **Preparations possible before Shabbat do not override it through a Jew. Even carrying the knife through a karmelit is forbidden. Shulchan Aruch allows asking a non-Jew to do what would be a rabbinic prohibition, a double rabbinic restriction for a mitzvah. For circumcision the author relies on those permitting a request even for Torah labor, such as bringing or repairing the knife.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין להביא תינוק לבית הכנסת אף על ידי אינו יהודי בחצר שלא עירבה, שאפשר למולו בבית. יש אוסרים לטלטל את הסכין אחר שהניחו או להדיח דמו, והמחבר מתיר כדבריו ביו״ד.
+- **EN** — Do not bring the infant to the synagogue even through a non-Jew in an unenclosed-by-eruv courtyard, since circumcision can be done at home. Some forbid moving the knife after putting it down or rinsing off its blood. The author permits as explained in Yoreh Deah.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפני המילה אין שוחקים כמון או אבקת עץ שלא הוכנו, אלא בשינוי, כגון לעיסה. יין ושמן שלא נטרפו מבעוד יום אין טורפים, ואם לא עורבו נותנים כל אחד לעצמו או מערבים בשינוי.**
+- **EN** — **Before circumcision, do not grind unprepared cumin or wood powder normally. An unusual method such as chewing is permitted. Wine and oil not beaten beforehand may not be beaten. If unmixed beforehand, apply separately or combine by a changed method.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר המילה עושים את הדרוש גם במלאכה בשעת סכנה.
+- **EN** — After circumcision, do what is necessary even when it involves labor if the child is in danger.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיסוי הדוק שנועד למנוע חזרת העור אין עושים בשבת אם לא הוכן. משתמשים בסמרטוט, ומותר להביאו על אצבעו דרך מלבוש בשינוי דרך חצר אחרת אף שלא נשתתפו, ולא דרך רשות הרבים.**
+- **EN** — **Do not make an unprepared tight covering meant to keep the skin from returning. Use a cloth. It may be brought on a finger as clothing, using a changed manner, through a separate courtyard even without a joint eruv, but not through a public domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ההגבלה אף לאחר המילה, שאין הכיסוי נחוץ לרפואה ואפשר לדחותו.
+- **EN** — This restriction applies after circumcision too because the covering is not needed to treat the child and can wait.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור לפני המילה אין אומרים לאינו יהודי לחמם מים, ומותר להביאם על ידו דרך מבוי או חצר שלא עירבו. המחבר מתיר הבאה אף דרך רשות הרבים לשיטתו לעיל. מים שחוממו בידי אינו יהודי לצרכו או בחילול שבת של ישראל מותרים לרחיצת המילה.**
+- **EN** — **The Tur forbids asking a non-Jew to heat water before circumcision but permits having it brought through an alley or courtyard without an eruv. The author allows even transport through a public domain under his earlier ruling. Water heated by a non-Jew for personal use, or by a Jew in violation of Shabbat, may be used to bathe for the circumcision.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר המילה בסכנה נוהגים ככל חולה שיש בו סכנה.
+- **EN** — If there is danger after circumcision, follow the ordinary rules for a patient in danger.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מתיר במקומות שנהגו לרחוץ את התינוק לפני המילה, אחריה וביום השלישי, אף בכל הגוף. בתשובתו ביאר שהיתר חימום בשבת משום סכנה נאמר בשלישי, ולא להכנת המילה.**
+- **EN** — **Rambam allows the customary bathing of the infant before circumcision, afterward and on the third day, including bathing the whole body. In his responsum he explains that permission to heat water on Shabbat because of danger refers to the third day, rather than preparations for the circumcision.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אין חמין מוכנים לא ימול ויחמם אחר כך. נשפכו לאחר המילה ומוכרחים לחמם, מחממים.
+- **EN** — If hot water is unavailable, do not proceed intending to heat it afterward. If it spilled after circumcision and heating is necessary, heat it.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע מסביר שבימי חכמי הגמרא חסרון רחיצה בחמין לפני המילה, אחריה וביום השלישי נחשב סכנה. בזמנו שאין המנהג לרחוץ, נידון התינוק ככל אדם, ואין רוחצים כל גופו בחמין אף שהוחמו מבעוד יום.**
+- **EN** — **Shulchan Aruch explains that in Talmudic times going without hot bathing before and after circumcision or on the third day was considered dangerous. In his own day, without that practice, the child's bathing follows the general rule. The whole body may not be washed in hot water even if heated before Shabbat.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג הרמ״א רוחצים את כל גופו לפני המילה בחמין מבעוד יום ואחר המילה במוצאי שבת. בשלישי שחל בשבת רוחצים לפי הצורך בחמין שהוכנו. כשיש חשש סכנה אחר המילה, מחללים שבת לפי הצורך.**
+- **EN** — **Rema's custom is to bathe the whole body before circumcision in water heated beforehand, and afterward once Shabbat ends. On the third day, if it falls on Shabbat and bathing is needed, use water heated beforehand. If danger is suspected after circumcision, override Shabbat as needed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רוחצים בידיים בלי סדין משום סחיטה. לא יעשה מילה או פריעה פעם ראשונה בשבת שמא יחבול שלא במקום מצוה. מי שכבר עשה פעם אחת רשאי, אף אם הוא אבי הבן.
+- **EN** — Wash by hand without a cloth because of squeezing. A first circumcision or peri'ah must not be undertaken on Shabbat lest an error cause a wound outside the mitzvah. Someone who has performed the respective procedure before may do it, even if he is the child's father.
