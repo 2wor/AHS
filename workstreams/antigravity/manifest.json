@@ -9902,6 +9902,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 586,
+      "expected_source_seif_count": 37,
+      "completed_verified_seif_count": 37,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:586",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0586.md",
+      "output_sha256": "0a7ee92a80110460e9ad2e019cc0f8000d388947622de8dc158e15e0f7d17669",
+      "source_he_words": 5616,
+      "kitzur_he_words": 3389,
+      "he_compression_pct": 60.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "586:1–4 — Pinned Sefaria export prints bracketed textual correction \"רבי [אבהו] (אבוה)\" across se'ifim 1–4 and \"הקדוש ברוך הוא\" (586:1); edition normalizes the Sage name to רבי אבהו / R. Avahu and Divine Name to ה׳ / Hashem.",
+        "586:3, 5, 17, 19, 21, 23 — Pinned Sefaria export cites Rav Yosef Karo as רבותינו בעלי השולחן ערוך (586:3) and רבינו הבית יוסף (586:5, 17, 19, 21, 23) when quoting the Shulchan Aruch; edition attributes explicitly to Rav Yosef Karo (and Rema) in the Shulchan Aruch.",
+        "586:14, 16, 31, 36 — Pinned Sefaria export prints הר\"י גאות (for הר\"י גיאות / R. Yitzchak ibn Ghiyyat, 586:14), וא\"א (for ואבי אדוני = Rosh, 586:16), \"כמו שכתבתי בסעיף כה\" referring back to the same-species patching rule in se'ifim 23 and 25 (586:31), and author leaves צריך עיון on Shulchan Aruch HaRav and Magen Avraham s.k. 25 regarding a Jew's horn crafted by a non-Jew on Yom Tov (586:36); edition resolves and preserves all references cleanly."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
