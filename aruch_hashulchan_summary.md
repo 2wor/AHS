@@ -33973,3 +33973,209 @@
 
 - **HE** — **חותם מתכת אסור בין בבגד בין בצוואר, שמא ייפול ויטלטלנו מחמת חשיבותו. חותם טיט שעשה רבו מותר בצוואר, שאם נשבר יניחו, ומיראת רבו לא יסירנו. בבגד אסור שמא יישבר ויישא את בגדו על כתפיו כדי שלא ייראה בלא חותם. חותם שעשה לעצמו אסור אף מטיט ובצוואר, שמא יסירנו וישאנו.**
 - **EN** — **A metal seal is prohibited on clothing or around the neck, lest the wearer retrieve it if it falls because of its importance. A clay seal supplied by the master is permitted around the neck. If it breaks the wearer will leave it, and fear of the master prevents deliberate removal. On clothing it is prohibited lest it break and the person carry the garment on the shoulders to avoid wearing it unmarked. A seal made by the wearer is prohibited even if clay and around the neck, lest it be removed and carried.**
+
+# Orach Chaim — סימן 305
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעלים מצווים מן התורה על שביתת בהמתם, חייתם ועופם, שלא יישאו משא או ימשכו קרון. אם אחר הטעינם חייב להסיר, והחיוב בהוצאה עם עקירה והנחה. נשים מצוות כאנשים. מחמר אחר בהמה טעונה אסור מן התורה אף כשהיא של נכרי. שימוש בבעלי חיים כגון הישענות אסור מדרבנן.**
+- **EN** — **Owners are responsible by Torah law for the Shabbat rest of their domestic animals, other animals and birds, which may not carry loads or draw a wagon. If someone else loads them, the owner must remove the load. Carrying liability involves lifting and setting down. Women and men share the obligation. Driving a laden animal is a Torah prohibition even if it belongs to a non-Jew. Using an animal, such as leaning on it, is rabbinically prohibited.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — מה שנצרך לבהמה לשמירתה, לחימומה או לצורכי גופה, כגון הגנה על צמרה או טיפול בחלבה וברביעתה, דינו כמלבוש ולא כמשא אף שהאדם מעוניין בתועלת. נשיאת משא היא העבודה שנאסרה.
+- **EN** — What an animal needs for restraint, warmth or bodily care, such as protecting its wool or managing milk and breeding, counts as clothing even if the owner seeks the benefit. Carrying a burden is the prohibited labor.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותרת שמירה המועילה לבהמה לפי צורכה. שמירה שאינה מועילה או יתירה במידה ניכרת היא משא. אין מדקדקים בתוספת קלה כדרך העולם. קישוט בהמה אסור להלכה כתוספות. יש מתירים קישוט הרגיל בחול, ואף לשיטתם המחבר אוסר קישוט המיוחד לרכיבה או למשיכת קרון.**
+- **EN** — **Useful restraint proportionate to the animal’s needs is allowed. Ineffective or conspicuously excessive restraint is a burden. There is no need to fine-tune a slight excess within ordinary practice. The ruling follows Tosafos in barring decorative gear. Some allow ordinary weekday ornaments, but the author excludes even on their view decoration specifically used for riding or drawing a wagon.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נאקה יוצאת בחטם של ברזל מפני שצריכה שמירה חזקה. חמור לובי ברסן ברזל וגמל זכר באפסר חבל. פרד, חמור וסוס יוצאים באפסר או ברסן המתאים להם, ולא בשניהם. חמור רגיל יוצא ברסן רצועות ולא ברסן ברזל.**
+- **EN** — **A female camel may go out with a metal nose ring because it needs stronger restraint. A Libyan donkey may use an iron bridle, and a male camel a rope halter. Mule, donkey and horse may use a suitable halter or bridle but not both. An ordinary donkey may wear a strap bridle, rather than an iron one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לכרוך את האפסר סביב הצוואר כדרכו ולהלבישו בשבת, שאינו מוקצה, ובלבד שלא יישען על הבהמה.
+- **EN** — The halter may be wrapped around the neck in the customary manner and put on during Shabbat, since it is not muktzeh, provided one does not lean on the animal.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבל בפי סוס נשמט ואסור. רסן ברזל בחמור רגיל שמירה יתירה, אבל בחמור פרא או בכל בהמה הזקוקה לכך מותר. כלבי ציידים וחיות קטנות הרגילים בשיר יוצאים בקולר ואפסר כרוך כשהוא נגיש לתפיסה, ודי ברפיון להכניס יד. לנוי בלבד אסור לדעת המחבר, ורש״י מקל בנוי רגיל.**
+- **EN** — **A rope in a horse’s mouth slips out and is prohibited. An iron bridle is excessive for an ordinary donkey, but permitted for an unruly donkey or another animal needing it. Hunting dogs and small animals normally restrained by a collar may go out with a collar and wrapped lead if it can be grasped, loose enough to insert a hand. The author prohibits purely decorative use, while Rashi permits customary decoration.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלב שאינו של ציידים אינו יוצא בטבעת. המחבר נוטה לאסור גם טבעת זיהוי בעלים במקום שהורגים כלב שאין לו סימן, כי סימן נחשב משא.
+- **EN** — A non-hunting dog may not go out with a ring. The author inclines to disallow even an ownership marker where an unmarked dog would be killed, because an identifying mark counts as a burden.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילים יוצאים בעור הקשור למנוע עלייה על נקבות. רחלות יוצאות כשאלייתן קשורה למעלה כדי שיזדווגו, או בכיסוי השומר את צמרן. עזים יוצאות בדדים קשורים בחוזק כדי לצמקם. אסורות כשהקשירה נועדה לאסוף חלב, שהקשר רפוי ועלול ליפול.**
+- **EN** — **Rams may go out with a leather covering preventing mounting. Ewes may go out with tails tied up for mating or a covering that keeps wool clean. Goats may go out with udders bound firmly to reduce milk production. A loose binding to collect milk is prohibited because it may fall.**
+
+### טעם הדין / Rationale
+
+- **HE** — מה שנוגע לגוף הבהמה נחשב צורך שלה גם כשהמטרה תועלת לבעליה. דבר העשוי לסימן נשאר משא.
+- **EN** — Care involving the animal’s body counts as care for the animal even when it serves the owner’s interests. A marker remains a burden.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמור יוצא במרדעת לחימום אם נקשרה מערב שבת. בלי קשירה עלולה ליפול, וקשירה בשבת מצריכה להישען עליו. אסור לצאת באוכף משא אף בחמור. בחצר או במקום עירוב מניחים מרדעת על חמור בלי קשירה. על סוס אין מניחים מרדעת בחצר כשאינו צריך חימום, שנראה כמטעינו.**
+- **EN** — **A donkey may go out with a warming blanket secured before Shabbat. A loose one might fall, and fastening it on Shabbat would require leaning on the animal. Even a donkey may not go out with a load saddle. In a courtyard or place with an eruv one may lay a blanket over a donkey without fastening it. Do not put a blanket on a horse in a courtyard when it needs no warmth, as that looks like loading it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום עירוב אין איסור יציאה מטעם משא בלבד. אין מסירים מרדעת כשאין צער בהשארתה. אוכף אין מניחים או מסירים שלא לצורך שבת.
+- **EN** — An eruv removes the restriction based solely on carrying a burden. Do not remove a blanket when leaving it causes no discomfort. Do not put on or take off a saddle without a Shabbat need.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוס המצטער בקור גדול דינו כחמור לעניין מרדעת. מותר להניח עליו כיסוי נגד זבובים נושכים. בחמור יגע שבא מהדרך אין מסירים אוכף ביד כדי לצננו, אלא מתירים חבלו בלי להישען ומוליכים בחצר עד שייפול מאליו.**
+- **EN** — **A horse distressed by severe cold may use a blanket like a donkey. A covering may also protect it from biting flies. To cool a tired donkey returning from travel, do not remove its saddle by hand. Untie the strap without leaning on it and walk it in the courtyard so the saddle falls by itself.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תולים כלי אוכל בצוואר חמור שיכול לאכול בלעדיו, משום טורח וחשש שיישען עליו. לעגלים וסייחים צעירים המתקשים לאכול מהקרקע מותר לתלות כלי קטן בחצר, ולא לצאת בו לרשות הרבים. אין לתלות שק שיבולת שועל לסוס שיכול לאכול מן האבוס.**
+- **EN** — **Do not hang a feed basket from a donkey’s neck if it can eat without one, because of unnecessary effort and the concern one will lean on it. Calves and young animals that struggle to reach the ground may have a small feed basket worn in the courtyard, but may not go out with it into a public domain. Do not hang an oat bag on a horse that can eat from a trough.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוס לא יצא בזנב שועל נגד עין הרע או בזהורית לנוי. הטור והשולחן ערוך אוסרים גם כיס דדי עזים נגד קוצים. הרמב״ם אינו מזכירו ומתיר עור על לב האילים להגנת זאבים.**
+- **EN** — **A horse may not go out wearing a fox tail against the evil eye or a red ornament. Tur and Shulchan Aruch also bar a pouch protecting a goat’s udder from thorns. Rambam omits that case and permits a leather chest covering to shield rams against wolves.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שלטור הגנה כזו היא משא כשאינה מלבוש גמור, והרמב״ם אינו רואה מחלוקת בין ההיתרים הנזכרים בגמרא.
+- **EN** — The author suggests that Tur treats protective gear of this kind as a burden when it is not proper clothing, whereas Rambam reads the Talmudic examples as compatible.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרה לא תצא בחסום למניעת רעייה בשדות אחרים, ובהמה לא תצא בסנדלים שעלולים ליפול. מותר אגד מכה, לוחות על שבר ושליה שיצאה מקצתה. זוג פקוק מותר בחצר, אך אסור ברשות הרבים בין בצוואר בין בכסות, שנראה כמוליכה למכירה. אינו פקוק, אסור גם בחצר משום קול או מראית מוליכה לשוק.**
+- **EN** — **A cow may not go out with a muzzle to keep it from grazing in others’ fields, nor an animal with shoes liable to fall. A wound dressing, splints around a fracture and a partly emerged placenta may remain. A plugged bell may be worn in a courtyard but not in the public domain, whether on the neck or covering, since it looks like taking the animal to market. An unplugged bell is prohibited even in the courtyard because of the sound or appearance of going to market.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חותם בצווארה או בכסותה אסור שהוא סימן בעלמא, ועוד עלול להיפסק ויביאנו.
+- **EN** — A seal on its neck or covering is prohibited because it is merely a mark of identification, and might break loose and be carried.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גמל אינו יוצא בכר שתחת הזנב אם קשור לו בזנב בלבד, שמא ייפול, אלא כשהוא קשור גם בחטוטרתו או בשליה. אין בהמה יוצאת עקודה, שקושרים רגל קדמית לאחורית, או רגולה, שקושרים רגל אחת כלפי מעלה. הגבלה כזו שמירה יתירה.**
+- **EN** — **A camel may not go out with a cushion under the tail attached only to the tail, lest it fall. It may go out if also attached to its hump or placenta. An animal may not go out with a foreleg tied to a hindleg or with one leg tied up, because that is excessive restraint.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לקשור גמלים זה לזה ולמשוך באפסר הראשון, שנראה כמוליכם למכור. מותר לאחוז כמה אפסרים לחוד, ויש מתירים להוביל רק בהמה אחת. לא יוציא מקצה החבל טפח מתחת לידו ולא ישקיע את חלקו שבינו לבהמה בתוך טפח מהקרקע, שלא ייראה כנושא חבל לעצמו. חבל ארוך כורכו רפוי סביב הצוואר.**
+- **EN** — **Do not tie camels in a line and pull the first halter, since this looks like taking them to market. One may hold several halters individually, though some allow leading only one animal. Do not let a tefach of loose rope hang below the hand or let the section between the hand and the animal sag within a tefach of the ground, lest the rope appear to be carried separately. Wrap a long lead loosely around the neck.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חמור יוצא במרדעת שלא נקשרה מערב שבת, בזוג אף פקוק, בלוחות בצווארו למנוע חיכוך מכה, או ברצועת רגל העלולה ליפול או שאינה נצרכת. תרנגול אינו יוצא בחוט לסימן או ברצועה לשמור כלים משבירה, אבל רצועה לשמרו מבריחה מותרת. איל אינו יוצא בעגלה לאלייתו מפני חפירה בקרקע, ועז אינה יוצאת בעץ באפה לעיטוש שמא ייפול.**
+- **EN** — **A donkey may not go out with a blanket unsecured before Shabbat, a bell even plugged, neck boards preventing rubbing against a sore, or a leg strap liable to fall or not needed. A chicken may not wear an identifying thread or a tether to protect vessels from breakage, but may be restrained against escape. A ram may not go out with a tail cart because it furrows the ground, and a goat may not wear wood in its nose to induce sneezing because it might fall.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עגל לא יצא בעול קטן או בזמם שמונע יניקה ומצערו. פרה לא תצא בעור רפוי המגן על דדיה או ברצועה בין קרניה לנוי או לשמירה יתירה. פרה ושור יוצאים בחבל בצוואר רק כשעסקיהם רעים. עגלים צריכים שמירה ומותרים אף בחבל כרוך ברווח יד. קמיע מומחה לבהמה מותר, ולא די במומחיות לאדם.
+- **EN** — A calf may not wear a small yoke or a muzzle preventing suckling and distressing it. A cow may not wear loose leather over its udder or a decorative or excessive restraining strap between the horns. A cow or ox may use a neck rope only when unruly. Calves need restraint and may use a loosely wrapped rope with room for a hand. An amulet proven for animals is permitted, but proof for humans does not suffice.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מה שאסרו בבהמה משום משא בלבד מותר בחצר ובכרמלית, ויש אוסרים בכרמלית. חשש נפילה והבאה ביד עשוי לאסור גם בכרמלית. מה שנראה כמוליכה למכירה אסור אף במבוי מעורב וגם ביום טוב.**
+- **EN** — **The author permits animal gear in a courtyard and even a karmelis if its only prohibition is being a burden. Some prohibit it in a karmelis. A genuine concern it might fall and be retrieved may prohibit it there as well. Gear suggesting the animal is being taken to market is prohibited even in an alley with an eruv and on Yom Tov.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין רוכבים, נתלים או משתמשים אף בצדי בהמה בשבת וביום טוב. גזרו שמא יחתוך זמורה להכותה או להנהיגה.**
+- **EN** — **Do not ride, hang from, or use even the side of an animal on Shabbat or Yom Tov. The decree guards against cutting a branch to strike or guide it.**
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי מזכיר שביתת בהמה. הבית יוסף מפרשו משום צערה אף שחי נושא עצמו. המחבר מציע שההנהגה בזמורה עלולה להביא לידי הנהגת בהמה טעונה, שהיא ביטול שביתתה.
+- **EN** — The Yerushalmi invokes the animal’s rest. Beis Yosef explains it in terms of suffering even if the rider supports some of their weight. The author suggests it addresses the risk of driving a loaded animal with a branch and thereby interrupting its rest.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צדי צדדים, כגון שימוש בחפץ נוסף המונח על צדה, מותרים. קרון שהבהמה מושכת נחשב שימוש בצדה או חמור ממנו. אסור לישב בו אף כשהסוס והקרון של נכרי והוא נוהג, ואף לדחוף כשהסוס רתום. לדעת המחבר הנוסע גורם גם למשיכת הקרון כמשא, ויש חשש חיתוך זמורה. מחוץ לתחום נוסף איסור תחומין.**
+- **EN** — **Secondary supports, such as another object resting against the animal, may be used. A wagon drawn by an animal counts as direct use of its side or more. Do not sit in it even when a non-Jew owns and drives it, or push it while the horse is hitched. The author treats the rider as causing the wagon itself to be drawn as a burden, in addition to the risk of cutting a branch. Travel beyond the boundary adds a techum restriction.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עולים על בהמה מבעוד יום כדי לישב עליה בשבת. עלה בשבת אפילו במזיד יורד משום צער בעלי חיים, שלא כעולה במזיד על אילן. פורקים משאה אף כשהוא מוקצה משום צערה. מטה שק תבואה לצד שייפול מאליו, ונוטל כלים המותרים בטלטול בהגיעו לחצר החיצונה כדין סימן רס״ו.**
+- **EN** — **Do not mount before Shabbat intending to stay on the animal on Shabbat. Someone who mounted on Shabbat may dismount even after doing so deliberately because of animal distress, unlike a deliberate climb into a tree. Unload an animal to relieve suffering even when the load is muktzeh. Tilt a sack of grain so that it falls and remove movable utensils when reaching the outer courtyard, as in Siman 266.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה שנפלה לאמת מים, אם אפשר לפרנסה שם נותנים לה מזון וממתינים למוצאי שבת. מותר לבקש מנכרי להעלותה משום צער בעלי חיים. אם אין נכרי ואינה יכולה להתפרנס ועלולה למות, מניח כרים וכסתות תחת רגליה כדי שתוכל לעלות, אף שמבטל כלי מהיכנו. אינו מעלה אותה בידיים.**
+- **EN** — **If an animal falls into a water channel and can be fed there, feed it and wait until Saturday night. One may ask a non-Jew to lift it to prevent suffering. If no non-Jew is available and the animal cannot be fed and may die, put cushions and bedding under its feet so it can climb, even though they may become unavailable for use. Do not lift it directly by hand.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לבקש מנכרי לחלוב בהמה המצטערת מעודף חלב. החלב מוקצה ונולד ואסור כל השבת. יש מצריכים לקנותו ממנו במעט כדי שלא ייראה כחולב לישראל, והמנהג לשלם מועיל גם לשיטה זו. בלא עובד קבוע בבית, טוב לקבוע נכרי שיבוא לחלוב בשבת בלי בקשה חדשה בכל שבת.**
+- **EN** — **One may ask a non-Jew to milk an animal suffering from full udders. The milk is muktzeh as something newly produced and prohibited all Shabbat. Some require purchasing it from the worker for a small amount so it does not appear that they milked for the Jew. Customary payment satisfies this view as well. If no regular worker is at home, the author prefers a standing arrangement so the request need not be repeated each Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — במשרת לשנה יש מקילים שעושה לצורכו בתפקידו, ויש מחמירים שעושה על דעת הבעלים בביתו. המחבר מקיים את המנהג להקל, שהחלב אינו בשימוש ישראל בשבת והחליבה ניכרת כמניעת צער.
+- **EN** — Some are lenient with a yearly employee acting to discharge their own duties. Others consider the work on the owner’s behalf in the home. The author upholds the customary allowance because the Jew does not use the milk on Shabbat and the milking visibly relieves distress.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גבינות שעשו משרתים נכרים מעצמם מחלב ישראל מותרות, אבל אם יודע שהם עושים חייב למחות. אף במלאכה שנצטוו עליה, השולחן ערוך אוסר בדיעבד רק בכדי שיעשו כדין סימן ש״ז, ולא לעולם.**
+- **EN** — **Cheese that non-Jewish workers made independently from a Jew’s milk is permitted afterward. If the Jew knows in advance that they are making it, they must object. Even when work was requested, Shulchan Aruch prohibits its benefit after Shabbat only for the time it would take to do the work, under Siman 307, rather than permanently.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משרת נכרי הרוכב מעצמו על בהמת ישראל להוליכה להשקותה אין צריך למחות, שחי נושא את עצמו ואין כאן איסור תורה. מחויב למנוע משא של בגדים או חפצים, חוץ מאוכף הטפל לבהמה. אם נותר משא מערב שבת, מונע יציאתה לרשות הרבים. אם הולכת מחוץ לתחום מעצמה אין צריך למונעה.**
+- **EN** — **If a non-Jewish worker independently rides a Jew’s animal to water it, there is no duty to object, since a living rider supports some of their own weight and no Torah prohibition applies. One must prevent loading clothing or objects, apart from the subordinate saddle. If a load remains from before Shabbat, prevent the animal going with it to the public domain. One need not stop it crossing the boundary by itself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר למסור בהמה לרועה נכרי שאין לו טובת הנאה משימושה, ומוחה אם רואהו משתמש. בשכירות או שאלה אין לסמוך על תנאי שלא יעבוד. אין חוששים שהרועה יוציאה רחוק מחוץ לתחום, אבל אסור לומר לו להוציאה. משלוח שוורים רחוק בקציצה יתחיל בערב שבת ולא בשבת.
+- **EN** — One may entrust an animal to a non-Jewish shepherd who gains nothing from using it, and object if one sees use. Renting or lending is different, and one may not rely on a condition that no work be done. There is no concern the shepherd will go far beyond the boundary, but do not instruct him to cross it. Distant transport of cattle under a fixed-price arrangement should begin before Shabbat, not during it.
