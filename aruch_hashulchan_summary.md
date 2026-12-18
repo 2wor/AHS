@@ -43656,3 +43656,477 @@
 
 - **HE** — אם יכול להכין בימים הידועים את מזון כל השבוע חייב לעשות כן, ואסור במלאכה בשאר הימים.
 - **EN** — If one can prepare the week's food on the known days, one must do so and refrain from labor on the other days.
+
+# Orach Chaim — סימן 345
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארבע רשויות לשבת: רשות היחיד, רשות הרבים, כרמלית ומקום פטור. המעביר או הזורק בין רשות היחיד לרשות הרבים במזיד חייב סקילה, ובשוגג חטאת. בין כרמלית לאחת מהן אסור מדרבנן, וממקום פטור אליהן וכן להיפך מותר מצד עיקר הדין.**
+- **EN** — **Shabbat has four domains: private domain, public domain, karmelit and exempt place. Carrying or throwing between the private and public domains incurs stoning when done deliberately and a sin offering when done inadvertently. Transferring between a karmelit and either is rabbinically forbidden. Transfer between an exempt place and either is permitted under the basic rule.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם ברשות היחיד גמורה יש הגבלות מדרבנן, כגון חצר ומבוי שלא עירבו או קרפף יותר מבית סאתיים שלא הוקף לדירה, לפי פרטי כל דין.
+- **EN** — Even a full private domain may be subject to rabbinic restrictions, as with courtyards or alleys without an eruv or an enclosure over two beit seah not enclosed for habitation, according to their respective rules.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם תל בגובה עשרה וברוחב ארבעה על ארבעה טפחים, וכן חריץ בעומק עשרה ורוחב זה, הם רשות היחיד. כן חלל בשיעור זה מוקף מחיצות עשרה, אף שנמשך כמה מילין.**
+- **EN** — **For Rambam, a mound ten tefachim high and four by four tefachim wide is a private domain, as is a trench ten deep at that width. An area at least that wide between walls ten tefachim high can likewise extend several mil.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בכלל זה עיר מוקפת חומה שדלתותיה ננעלות בלילה, מבוי בשלושה כתלים ולחי וחצר, דיר וסהר המוקפים לדירה. אף ספינה, תיבה או כוורת בשיעור זה רשות היחיד.
+- **EN** — This includes a walled town whose gates close at night, an alley with three walls and a sidepost, and a courtyard or animal enclosure enclosed for use. A ship, chest or hive of the same dimensions likewise qualifies.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היקף לדירה נצרך להיתר מדרבנן, ורשות היחיד מן התורה גם בלי היקף לדירה. לרוב הפוסקים שלוש מחיצות מספיקות מן התורה. לרמב״ם במבוי קורה מתירה בטלטול כהיכר בלבד, והזורק ממנו לרשות הרבים פטור. לחי נחשב מחיצה ברוח הרביעית וחייב.**
+- **EN** — **Enclosure for habitation is needed for rabbinic carrying permission. Torah private-domain status can apply without it. Most authorities count three walls as sufficient under Torah law. For Rambam an overhead beam serves as a reminder and permits carrying within the alley, but throwing from it into a public domain is exempt. A sidepost counts as a fourth wall and transfer incurs liability.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר הרמב״ם מודה בשלוש מחיצות כשהצד הפתוח אינו מול רשות הרבים. כשפתוח לרבים והם רגילים להיכנס, צריך הפסק, ולחי מקנה רשות היחיד מן התורה. אם הרבים בצד אחת המחיצות, זריקה דרך חלון או פתח אליהם חייבת.**
+- **EN** — **The author reads Rambam as accepting three walls when the opening does not face the public domain. When the public can enter directly, a separation is needed and a sidepost confers Torah private-domain status. If the public domain lies beyond one of the walls, throwing into it through an opening or window incurs liability.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארבעה על ארבעה ברשות היחיד של מחיצות נמדדים בחלל ואינם כוללים עובי מחיצה. הב״ח והט״ז מצרפים את העובי מכוורת, והמחבר מחלק שבכלי אפשר להשתמש על גבי הכיסוי, בדומה לבור וחולייתו.**
+- **EN** — **Four by four tefachim in a domain used within its walls are measured in the interior, excluding wall thickness. Bach and Taz include the thickness by analogy to a hive. The author distinguishes a vessel whose covered top can be used, as with a pit and its raised rim.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרשב״א מצרף כשיש כתלים חזקים הראויים לכסות ולהשתמש עליהם, ולא בדפנות כוורת ומחצלת. המחבר דוחה את החלת דבריו על מחיצות קרקע ומבאר שעוסק בכלים.
+- **EN** — Rashba includes thick, sturdy walls when they can support a cover in use, unlike the sides of a hive or mat. The author reads this as a discussion of vessels rather than walls enclosing an area on the ground.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — שימוש במחיצות קרקע הוא בתוכן ולא על גביהן, שלא ככיסוי על חוליית בור או כלי. בירושלמי צירוף עובי וחלל תלוי גם שהעומד מרובה, תנאי שאינו נאמר במחיצות הקרקע.
+- **EN** — Walls set on the ground primarily serve the area within them rather than a surface above them, unlike a pit rim or vessel that supports a cover. The Jerusalem Talmud also conditions joining solid and empty space on the solid predominating, a condition not applied to ordinary ground walls.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף בכלי צירוף הדפנות שנוי במחלוקת, ולרבנו חננאל צריך ארבעה בחלל כוורת. הטור והשו״ע סתמו בכלי גבוה עשרה שאפשר לרבע בו ארבעה על ארבעה. המחבר פוסק לחומרא בספק הצירוף.**
+- **EN** — **Counting wall thickness even in a vessel is disputed. Rabbeinu Chananel requires four tefachim inside the hive. The Tur and Shulchan Aruch do not specify beyond a vessel ten high that accommodates four by four. The author rules strictly where the combination is disputed.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי יכול להיות רשות היחיד, אבל כלי מיטלטל רחב ארבעה שאינו גבוה עשרה אינו כרמלית לעצמו אלא בטל לרשות שבה הוא עומד. המחובר לקרקע יכול להיות כרמלית, שאינו מיטלטל ככלי.**
+- **EN** — **A vessel can constitute a private domain. A movable vessel four tefachim wide but under ten high is not an independent karmelit, and follows its surroundings. If fixed to the ground, it can be a karmelit because it no longer moves as a vessel.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בכרמלית הכלי בטל לכרמלית, כגון ספינה במים במקום שאין לה רשות היחיד משלה.
+- **EN** — In a karmelit the vessel follows the karmelit, as with a boat in water when it lacks independent private-domain status.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על גבי כתלי רשות היחיד דינו כרשות היחיד אף שאין ברוחבם ארבעה. אוירה עולה עד לרקיע, ולכן הנחה על קנה גבוה בתוכה נחשבת הנחה ברשות היחיד.**
+- **EN** — **The tops of walls that form a private domain have private-domain status even if less than four tefachim wide. Its airspace extends indefinitely upward, so landing atop a tall pole within it counts as placement in the private domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סלסלה בראש קנה ברשות הרבים, גבוהה עשרה ורחבה ארבעה, רשות היחיד לעצמה ולא מתחתיה. בפחות מגובה עשרה אין מורידים את המחיצה במקום בקיעת גדיים, שלושה טפחים ומעלה. בעמוד שראשו רחב ד׳ וגובהו י׳ ובסיסו צר מד׳ במשך ג׳ טפחים, רק ראשו רשות היחיד, אף כשאין גדיים בוקעים. אם החלק הצר דק כלשהו ויש בקיעת גדיים, אף ראשו אינו רשות היחיד.
+- **EN** — A basket atop a pole in a public domain, ten tefachim high and four wide, is itself a private domain, while the ground beneath is not. With a basket under ten high, its walls cannot be projected down where young goats can pass through a clearance of three tefachim or more. A pillar ten high and four wide at the top with a base narrower than four for three tefachim is private only at its top, even without room for young goats to pass. If the narrow part has only slight thickness and goats can pass, even the top is not a private domain.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חורי כותל הפונים לרשות היחיד דינם כרשות היחיד, בין גדולים ובין קטנים, בין גבוהים ובין נמוכים, שבעליה משתמש בהם. הפונים לחוץ נידונים לפי גובהם ורוחבם, כדלהלן בסעיף ל״ו.**
+- **EN** — **Holes in a wall facing a private domain are part of that domain, whether large or small, high or low, since its owner uses them. Outward-facing holes are classified by their height and width, as explained in se’if 36.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א הביא דעה שצריך בד׳ על ד׳ טפחים הן ואלכסונן, כלומר ה׳ טפחים וג׳ חומשים. לדעה זו מחשבים אלכסון בכל שיעורי שבת, כד׳ אמות לטלטול ברשות הרבים, שאין חיוב עד שיעביר ה׳ אמות וג׳ חומשים.**
+- **EN** — **Rema cites an opinion that four by four tefachim must include the diagonal, yielding five and three-fifths tefachim. This view includes the diagonal in all Shabbos measurements, as with four amos in a public domain, for which liability begins at five and three-fifths amos.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארוך השולחן מפרש שהרמ״א חושש לדעת רבנו תם רק להחמיר, כגון בכוורת עגולה גבוהה י׳ שנזרקה לרשות הרבים. ברוחב ו׳ היא עשויה לפטור כרשות לעצמה, ולדעה זו דורשים גם אלכסון לחומרא. מקום גבוה י׳ ורחב ד׳ נידון כרשות היחיד להלכה, ואין מקילים לדונו כמקום פטור.**
+- **EN** — **Aruch HaShulchan understands Rema to heed Rabbeinu Tam’s view only where stricter, as with a round beehive ten tefachim high thrown into a public domain. At six tefachim wide it can exempt the thrower as a domain of its own, and this view adds the diagonal as a stringency. A place ten tefachim high and four wide is ruled a private domain and cannot be treated leniently as an exempt place.**
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י, רשב״ם ותוספות דחו את רבנו תם. אף לרמב״ם היתר ד׳ אמות כולל את אלכסון הריבוע שאדם רשאי לטלטל בתוכו, ואין מכאן ראיה למידות הרשויות.
+- **EN** — Rashi, Rashbam and Tosafos reject Rabbeinu Tam’s view. Rambam likewise includes the diagonal in the four amos because one may carry anywhere within that square, which gives no rule for domain dimensions.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רשות הרבים גמורה היא סרטיא, דרך העוברת מעיר לעיר, פלטיא גדולה, מקום מסחר ציבורי, ומבוי רחב ט״ז אמה המפולש בשני ראשיו לסרטיא, כפירוש רש״י.**
+- **EN** — **A full public domain includes a main road connecting towns, a large public marketplace, and an alley sixteen amos wide opening at both ends onto the main road, as Rashi explains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החצרות והמבואות בני שלוש המחיצות היו מערבים יחד או כל מבוי לעצמו. בסרטיא, בפלטיא ובמבואות המפולשים אין צורת הפתח מועילה, וצריכים דלתות.
+- **EN** — Courtyards and three-sided alleys could join in one eruv or each alley could make its own. A doorway frame does not suffice for the main road, marketplace or through alleys, which require doors.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רשות הרבים צריכה להיות רחבה ט״ז אמה, כנגד שתי עגלות המשכן, ובלתי מקורה כדגלי המדבר. חומה, הר גבוה י׳ או חריץ עמוק י׳ ורחב ד׳ מפסיקים את הרשות. אם השערים מכוונים זה כנגד זה ואין דלתות הננעלות בלילה, הדרך שביניהם רשות הרבים. אף נעילת דלת אחת בלילה מבטלת את הפילוש, אבל צורת הפתח אינה מועילה.**
+- **EN** — **A public domain must be sixteen amos wide, corresponding to two Mishkan wagons side by side, and open to the sky like the wilderness camp. A wall, hill ten tefachim high or trench ten deep and four wide interrupts the domain. If gates face one another and no doors are locked at night, the road between them is a public domain. Locking even one door at night ends the thoroughfare, while a doorway frame is insufficient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ט״ז אמה הן י״ב ארשין, שהם ד׳ סאזען במידות רוסיה שבזמנו. חז״ל אמרו שאלמלא נעילת דלתות ירושלים בלילה היו חייבים בה משום רשות הרבים, שההרים לא הקיפו את כל המקומות.
+- **EN** — Sixteen amos equal twelve arshins, or four sazhens, in the Russian measures of his time. The Sages taught that without Jerusalem’s doors being locked at night, one would incur liability there for carrying in a public domain, since the hills did not enclose every area.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף הביא יש אומרים שאין רשות הרבים אם אין עוברים בה שישים ריבוא בכל יום. כן דעת הטור לענין רחובות ושווקים ברוחב ט״ז על ט״ז אמה המפולשים משער לשער, על פי רש״י שלמד מן המספר המפורש בדגלי המדבר.**
+- **EN** — **Beis Yosef cites an opinion that there is no public domain unless six hundred thousand pass through daily. Tur follows this approach for streets and markets sixteen by sixteen amos open from gate to gate, based on Rashi’s use of the number stated explicitly for the wilderness camp.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש ראשונים שהסכימו, ורבים חלקו. הרי״ף והרמב״ם לא הזכירו תנאי זה, וגם בבבלי ובירושלמי לא נאמר בפירוש.
+- **EN** — Some early authorities agree and many disagree. Rif and Rambam omit this requirement, and neither Talmud states it explicitly.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירובי הערים במקומו נסמכו על שיטת שישים ריבוא, שלפיה די בצורת הפתח. לשיטה הראשונה, רחובותיהם הרחבים ט״ז אמה הם רשות הרבים וצריכים דלתות הננעלות בלילה.**
+- **EN** — **The local town eruvin relied on the six-hundred-thousand view, under which doorway frames suffice. On the first view, their streets sixteen amos wide are public domains requiring doors locked at night.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הט״ז והמגן אברהם כתבו שרוב הפוסקים מקילים. המשכנות יעקב מנה עם רש״י את התרומה, הסמ״ג, הסמ״ק, מהר״ם מרוטנבורג, הרא״ש והטור, והראה שרבו החולקים, ובהם הרי״ף, הרמב״ם, רבנו תם, רשב״ם, ראב״ן, רמב״ן, רשב״א, ריטב״א, ר״ן, המגיד משנה, הריב״ש וכמה מבעלי התוספות. גם המהרש״ל הכריע לאסור.
+- **EN** — Taz and Magen Avraham wrote that most authorities are lenient. Mishkenos Yaakov lists Sefer HaTerumah, Semag, Semak, Maharam of Rothenburg, Rosh and Tur with Rashi, and shows that more disagree, including Rif, Rambam, Rabbeinu Tam, Rashbam, Raavan, Ramban, Rashba, Ritva, Ran, Maggid Mishneh, Rivash and several Tosafists. Maharshal also rules stringently.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש שפירשו ברש״י שמספיקה דרך המפולשת לרבים וראויה למעבר שישים ריבוא, להוציא דרך קטנה המיועדת לעיר אחת. לפי זה אף הדרכים שלנו רשות הרבים.**
+- **EN** — **Some interpret Rashi as requiring a public thoroughfare capable of accommodating six hundred thousand, excluding small roads serving one town. On this reading, our roads, too, are public domains.**
+
+### טעם הדין / Rationale
+
+- **HE** — נחמיה זעק וגזר על הבאת סחורה בשבת לירושלים כשכל הקהל מנה כארבע רבבות בלבד. עם זאת עירובים על סמך השיטה המקילה נהגו ברוב ערי ישראל מאות שנים, ורשות הרבים גמורה נחשבה מצויה רק בערים גדולות מעטות שיש בהן שישים ריבוא. לפיכך ארוך השולחן מבקש ללמד זכות על המנהג.
+- **EN** — Nechemiah protested and legislated against bringing merchandise into Jerusalem on Shabbos even though the entire assembly numbered only about forty thousand. Nevertheless, most Jewish towns relied on the lenient view for centuries, and full public domains were regarded as limited to a few large cities with six hundred thousand. Aruch HaShulchan therefore seeks grounds for the practice.
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל למדו הוצאה מאזהרת משה שלא להביא מן האוהלים שבמחנה ישראל למחנה לויה, שהוגדר רשות הרבים לפי שהכל מצויים אצל משה. ארוך השולחן שואל מדוע מחנה לויה הוגדר כך בפני עצמו, והלא מחנה ישראל כולו, שסודר בריבוע ג׳ פרסאות על ג׳, היה ראוי לכאורה לאותו דין.
+- **EN** — The Sages derive carrying out from Moshe’s warning against bringing materials from the tents of the Israelite camp to the Levite camp, deemed a public domain because everyone came to Moshe. Aruch HaShulchan asks why the Levite camp was singled out when the entire Israelite camp, arranged in a square three parsahs on each side, would seemingly have had the same status.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארוך השולחן מציע שרשות הרבים היא דרך מרכזית אחת ממזרח למערב ואחת מצפון לדרום, או פלטיא שהכל מתקבצים בה. במקום שכל רחוב מפולש ותושבי כל רחוב יכולים לצאת מן העיר דרך רחובם, אין דרך שכל הרבים פונים אליה.**
+- **EN** — **Aruch HaShulchan proposes that a public domain is one central route east to west and one north to south, or a marketplace where everyone gathers. Where every street is a thoroughfare and its residents can leave town along their own street, there is no road to which the whole public turns.**
+
+### טעם הדין / Rationale
+
+- **HE** — בערים הקדומות היו הבתים בחצרות והחצרות במבואות סתומים משלוש רוחות. המבואות יצאו לסרטיא מרכזית שהיתה דרך היציאה היחידה, ולמסחר התכנסו בפלטיא.
+- **EN** — In older towns, homes opened into courtyards and courtyards into three-sided alleys. The alleys opened onto a central road that was the sole exit, and people gathered to trade in the public marketplace.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — לפי זה רחובות דגלי המדבר שימשו את השבטים בדרכי יציאה שונות, ולפיכך לא היתה דרך אחת לכל הרבים. מחנה לויה היה רשות הרבים לפי שכל ישראל באו בו אצל משה. לאחר העגל היה מחנה לויה מחוץ למחנה ישראל עם המשכן והעגלות.
+- **EN** — On this reasoning, the streets of the wilderness camp provided different exits for each tribe, so no one route served the whole public. The Levite camp was a public domain because all Israel came there to Moshe. After the Calf, the Levite camp stood outside the Israelite camp, together with the Mishkan and wagons.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי זה, בעיר שיציאותיה מתחלקות לכמה רחובות והמסחר מפוזר גם מחוץ לשוק, אין סרטיא או פלטיא גמורה. הרחובות כחצרות או מבואות מפולשים, ומועיל בהם עירוב בלי דלתות נעולות.**
+- **EN** — **On this view, where a town’s exits are spread among several streets and commerce extends beyond the market, there is no full public road or marketplace. The streets are like courtyards or alleys open at both ends and may be included in an eruv without locked doors.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ואף אם לדעה שאינה מצריכה שישים ריבוא דינם כרשות הרבים לענין הוצאה והכנסה, אפשר שדלתות נדרשות רק בסרטיא יחידה. עיקר דעתו שאין כאן רשות הרבים, מסוגיית מחנה לויה.
+- **EN** — Even if they count as public domains for transferring according to the view that does not require six hundred thousand, doors may be required only on a town’s single main road. He favors ruling that these streets are not a public domain, based on the Levite camp passage.
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי למד מ״ויכלא העם מהביא״ הוצאה מבתיהם לגזברים, ור׳ חזקיה בשם ר׳ אילא למד אף הכנסת הגזברים ללשכה. לא הזכיר היכן ישב משה. אפשר שלדבריו כל המחנה רשות הרבים ורק לסרטיא יחידה אין עירוב מועיל, אך מסתבר שגם לשיטתו הגזברים והלשכה היו במשכן שבמחנה לויה, כבבלי.
+- **EN** — Yerushalmi derives carrying out from the people ceasing to bring offerings from their homes to the treasurers. R. Chizkiyah in the name of R. Ila also derives carrying in from the treasurers’ bringing them into the chamber. Yerushalmi does not specify where Moshe sat. It may regard the whole camp as a public domain and bar an eruv only on a single main road. More likely, like Bavli, it places the treasurers and their chamber at the Mishkan in the Levite camp.
+
+## סעיף 24 / Se’if 24
+
+### טעם הדין / Rationale
+
+- **HE** — הבה״ג אוסר טלטול ד׳ אמות בדרך המלך ״היכא דליכא עירוב״. דלתות נעולות הן מחיצות גמורות, ובסוגיית עירובין אינן בכלל עשיית עירוב. מכאן ראיה שיש רשות הרבים שעירוב מועיל בה.
+- **EN** — Behag prohibits carrying four amos on the king’s road where there is no eruv. Locked doors form full partitions and the discussion in Eruvin does not call them making an eruv. This supports the view that some public domains can be included in an eruv.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ורוב הפוסקים מדבר בזמן שישראל שרו בו רשות הרבים, ואילו מדברות ויערות בזמננו כרמלית. לרמב״ם גם מדברות ויערות בכלל רשות הרבים, ודרך מפולשת בכלל זה כשהיא רחבה ט״ז אמה ואינה מקורה.**
+- **EN** — **According to Rashi and most authorities, the wilderness was a public domain when Israel camped there, while deserts and forests nowadays are karmelis. Rambam includes deserts and forests among public domains, and includes an open thoroughfare when it is sixteen amos wide and uncovered.**
+
+### טעם הדין / Rationale
+
+- **HE** — הכסף משנה בשם בן הרמב״ם מפרש שמחנות ישראל הסדורים עשו את המדבר שמחוץ למקום עמידתם כשדה. כיום הדרך פתוחה לכל, שיירות מצויות במדבר ורבים צריכים לעצי היער. מקום משה במחנה לויה נותר רשות הרבים.
+- **EN** — Kesef Mishneh cites Rambam’s son as explaining that Israel’s organized camps made the wilderness outside the actual camp like a field. Today anyone can travel there, caravans frequent the wilderness, and many people need wood from forests. Moshe’s place in the Levite camp still counted as a public domain.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דרך אחת מפולשת מעיר לעיר, שנוסעים דרכה לכל מקום, היא רשות הרבים לרוב הפוסקים ולפי ביאור ארוך השולחן. למצריכים שישים ריבוא אינה כן כשאין עוברים בה בשיעור זה. דרך צדדית לכפר או לחצר אינה נראית כרשות הרבים.**
+- **EN** — **A single open intercity road used to travel to all destinations is a public domain according to most authorities and Aruch HaShulchan’s explanation. Authorities requiring six hundred thousand exclude it when it lacks that traffic. A side road serving a village or courtyard does not appear to qualify.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעתו מסילת הברזל רשות הרבים אף לרש״י, שהרי עוברים בה שישים ריבוא במשך זמן שאינו ארוך, וכעין לשון הריטב״א ״לפעמים״. הטור כתב שעוברים בה והשו״ע הוסיף ״בכל יום״, שלפי פשוטו מוציא גם מסילה, אך מסתבר לו שאינו דווקא. נסתפק אם הדרכים הישנות שמעטים עוברים בהן נשארו רשות הרבים לדעה שאינה מצריכה שישים ריבוא.
+- **EN** — In his view a railway is a public domain even for Rashi because six hundred thousand travel on it within a relatively short period, in keeping with Ritva’s reference to occasional traffic at that scale. Tur requires that they pass through, and Shulchan Aruch adds “daily,” which literally excludes even a railway, but he doubts it is meant literally. He leaves open whether older roads with little traffic remain public domains under the view that does not require six hundred thousand.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רשות הרבים ברוחב ט״ז אמה שמתקצרת במקצתה נשארת רשות הרבים. אף מבוי רחב ט״ז אמה ההולך לאורך רשות הרבים ומתקצר במקצתו כן דינו. מבוי המפולש לרשות הרבים בשני ראשיו נידון כרשות הרבים אף אם רוחבו רק י״ג אמה ושליש.**
+- **EN** — **A public domain sixteen amos wide remains a public domain where it narrows briefly. The same holds for an alley sixteen amos wide running along a public domain that narrows briefly. An alley open at both ends into a public domain qualifies even if only thirteen and one-third amos wide.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ארוך השולחן מפרש את דיני שני המבואות כדינים נפרדים בשו״ע, והגר״ז הציגם כשתי דעות.
+- **EN** — Aruch HaShulchan reads the two alley rules as separate provisions in Shulchan Aruch. Shulchan Aruch HaRav presents them as two opinions.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תל המתלקט לגובה י׳ טפחים בתוך ד׳ אמות הוא רשות היחיד מפני שאינו נוח להילוך. אם השיפוע עולה י׳ רק בחמש אמות, הוא נוח להילוך ודינו כרשות הרבים.**
+- **EN** — **A mound that rises ten tefachim within four amos is a private domain because it is hard to traverse. If it takes five amos to rise ten tefachim, it is easy to traverse and counts as a public domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פסי ביראות, ארבעה דיומדין כאילו שמונה מחיצות, בגובה י׳ וברוחב ו׳ טפחים לכל זרוע, יוצרים רשות היחיד מן התורה אף כשהפרוץ מרובה. ארבע מחיצות גמורות מועילות בזה, בשונה מקנים או קרשים סמוכים שהפרוץ מבטל בהם את העומד.
+- **EN** — Well enclosures with four L-shaped corner pieces forming eight faces, each arm ten tefachim high and six wide, create a Torah-level private domain even when gaps predominate. Four full partitions count here, whereas gaps invalidate a series of closely set posts or boards when they predominate.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נסתפק ארוך השולחן אם די בדיומדין פחותים מו׳ טפחים כשהפרוץ מרובה, ונוטה שאינו רשות היחיד. פחות מד׳ ודאי אינו חשוב. בזרועות של ד׳ אין רשות היחיד אלא כשהעומד מרובה או שווה לפרוץ.**
+- **EN** — **Aruch HaShulchan questions whether corner arms under six tefachim suffice when gaps predominate and leans against classifying the area as private. Under four certainly lacks significance. With four-tefach arms the domain is private only if the solid portions equal or exceed the gaps.**
+
+### טעם הדין / Rationale
+
+- **HE** — בפסי ביראות העמידו על דין תורה ואף על פי כן הצריכו ו׳. האוויר שמשני הצדדים מבטל את העומד הקטן, אבל בשתי זרועות סמוכות שכל אחת ו׳, חשיבותן מונעת ביטול.
+- **EN** — The well enclosure rests on the Torah minimum and still requires six. Open space on both sides cancels a short solid section, but adjacent arms six tefachim each have sufficient significance to resist this.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר ברשות הרבים שגובהו פחות מג׳ טפחים בטל לרשות הרבים, אפילו צואה וקוצים שאין דורסים עליהם, וחייב על הנחה עליו מרשות היחיד. מג׳ עד פחות מי׳ וברוחב ד׳ על ד׳ הרי הוא כרמלית בתל או אבן, אבל כלי אינו נעשה כרמלית. בגובה י׳ ורוחב ד׳ הרי זו רשות היחיד אף בכלי, ובפחות מד׳ רוחב הרי זה מקום פטור אף בגובה י׳.**
+- **EN** — **An object in a public domain below three tefachim merges with it, even excrement or thorns people avoid stepping on. One incurs liability by transferring from a private domain onto it. From three to under ten high and four by four wide, a mound or stone is karmelis, while a utensil does not become karmelis. At ten high and four wide it is private even if a utensil. Below four wide it is exempt even at ten high.**
+
+### טעם הדין / Rationale
+
+- **HE** — רשות הרבים אינה יכולה להיות מישור גמור, ולפיכך גובה או שקע פחות מג׳ כלבוד.
+- **EN** — A public domain cannot be perfectly flat, so a rise or depression under three is treated by lavud as part of the surface.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עמוד ברשות הרבים שרגילים הרבים לתקן עליו משאותיהם על הכתף דינו כרשות הרבים בין רחב ד׳ ובין צר. לרש״י ולרמב״ם דווקא בגובה ט׳ מצומצם, ולרא״ש ולטור עד גובה י׳. מה שראוי לכיתוף בלא שימוש הרבים אינו מועיל.**
+- **EN** — **A pillar in a public domain that people regularly use to adjust shoulder loads is public domain whether or not four tefachim wide. Rashi and Rambam require precisely nine tefachim in height, and Rosh and Tur extend this up to ten. Mere suitability for such use is insufficient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגובה י׳ ומעלה, אם רוחבו ד׳ הוא רשות היחיד, ואם לאו מקום פטור. אין חוקקין להשלים, כגון חור שרוחבו ד׳ לצד רשות היחיד והפתח כלפי חוץ צר מד׳.
+- **EN** — At ten high or more, it is private if four wide and exempt otherwise. One does not treat a recess as enlarged by potential carving, as with a hole four wide on the private side whose outward opening is narrower.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גומא ברשות הרבים פחותה מג׳ בעומק דינה כרשות הרבים. מעומק ג׳ עד פחות מי׳ ורוחב ד׳ היא כרמלית, ומי׳ ומעלה ורוחב ד׳ רשות היחיד. בפחות מד׳ ברוחב היא מקום פטור.**
+- **EN** — **A depression in a public domain under three tefachim deep is public domain. From three to under ten deep and four wide it is karmelis. From ten deep and four wide it is private. Under four wide it is an exempt place.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעתו בפחות מג׳ רוחב, הרבים פוסעים מעליה והמקום שמעליה רשות הרבים, אבל הנחה בתוכה אינה ברשות הרבים, שאין נוח להשתמש בה ואין בה דין כיתוף. דף שרוחבו ד׳ שמוליך את הרבים מקצה הגומא לקצה רשות הרבים, ובפחות מד׳ אינו נוח להילוך.
+- **EN** — In his view, if the depression is under three wide, people step over it and the space above is public domain. Placing something inside is outside the public domain because the depression is inconvenient for use and lacks the shoulder-load rule. A board four wide carrying the public across the depression is public domain. A narrower board is hard to walk on.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גומא עמוקה י׳ ורחבה ד׳ נשארת רשות היחיד כשהיא מלאה מים, שהמים אינם מבטלים את המחיצות והן נראות. פירות מבטלים אותן בעודם שם אף אם מותר לטלטלם, וכל שכן תבן, קש או צרורות.**
+- **EN** — **A depression ten tefachim deep and four wide remains private when filled with water because the walls remain visible and retain their status. Fruit nullifies them while in place even if movable on Shabbos, and straw, stalks and pebbles all the more so.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעמק משופע, אם מתלקט י׳ טפחים בתוך ד׳ אמות הוא רשות היחיד, ואם בתוך ה׳ אמות רשות הרבים. עמק מן הסוג האחרון המלא מים הוא כרמלית מחמת קושי השימוש.
+- **EN** — A sloped valley is private if it drops ten tefachim in four amos, and public if it takes five amos. A valley of the latter kind filled with water is karmelis because it is difficult to use.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רקק שאינו עמוק י׳ ורגילים לעבור בו הוא רשות הרבים, שהילוך בדוחק שמו הילוך. אף בפחות מד׳ רוחב, אם מדלגים עליו במקום להקיפו הרי הוא רשות הרבים. אם מקיפים אותו הרי הוא כרמלית.**
+- **EN** — **A pool under ten tefachim deep that people regularly cross is public domain because walking with difficulty counts. Even if under four wide, it is public domain if people jump over it instead of going around. If they go around, it is karmelis.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דף שעוברים עליו מעל הרקק או הבור הוא רשות הרבים. לדעתו צריך שיהא רחב ד׳, שבפחות מכך יראים ללכת עליו.
+- **EN** — A board used to cross a pool or pit is public domain. In his view it must be four tefachim wide, since people fear walking on a narrower board.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוויר רשות הרבים עד גובה י׳ בלבד, ולמעלה מי׳ מקום פטור, הלכה למשה מסיני. מותר לקלוט שם ולהכניס לרשות היחיד, וכן דבילה שנדבקה לכותל למעלה מי׳ ופניה לאוויר נידונה כך. חור או ראש עמוד שאין בו ד׳ על ד׳ מקום פטור אף למטה מי׳, ואם יש בו ד׳ על ד׳ במחיצות הראויות, רשות היחיד גם למעלה מי׳.**
+- **EN** — **Public-domain airspace extends only to ten tefachim, and above ten is exempt, by a law given to Moshe at Sinai. One may catch an object there and bring it into a private domain. A pressed fig stuck to a wall above ten with its face toward the air has the same status. A hole or pillar top under four by four is exempt even below ten. Where it has four by four and the requisite walls, it is private even above ten.**
+
+### טעם הדין / Rationale
+
+- **HE** — בעל רשות היחיד שולט גם במרחב שמעליה ויכול לבנות בו. הרבים משתמשים בקרקע למעבר ולשעה, ושלטונם באוויר מוגבל לגובה מחיצה.
+- **EN** — The owner of a private domain controls the space above and may build there. The public uses the ground for passage and temporary purposes, and its control of the airspace is limited to the height of a partition.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חור הפונה לרשות הרבים ואינו מפולש לרשות היחיד נידון לפי מידותיו. בפחות מג׳ רוחב הוא בטל לרשות הרבים, מג׳ עד פחות מד׳ הוא מקום פטור בכל גובה, וברוחב ד׳ הוא כרמלית למטה מי׳ ורשות היחיד מי׳ ומעלה. חור סמוך לארץ פחות מג׳ דינו בכל ענין כרשות הרבים.**
+- **EN** — **A hole facing a public domain without opening through to a private domain follows its dimensions. Under three tefachim wide it merges with the public domain. From three to under four wide it is exempt at any height. At four wide it is karmelis below ten and private at ten or higher. A hole less than three above ground is public domain in every case.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חור המפולש לפנים נידון לדעתו כרשות היחיד. בסעיף ל״א מדובר בחורים נפרדים משני צדי הכותל, עם הפסק ביניהם.
+- **EN** — In his view a hole opening all the way through is private domain. Se’if 31 concerns separate holes on opposite sides of the wall with a barrier between them.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כרמלית היא מקום שאינו דרך הילוך לרבים ואין לו מחיצות כהלכתן, אף אם הוא בבעלות יחיד. מן התורה היא כמקום פטור, והעברה בינה לרשות היחיד או לרשות הרבים מותרת, ואסרו זאת חכמים.**
+- **EN** — **A karmelis is an area that is neither a public thoroughfare nor properly enclosed, even if privately owned. Torah law treats it as exempt and permits transfer between it and a private or public domain, which the Sages prohibit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קרפף יותר מבית סאתים שלא הוקף לדירה הוא רשות היחיד גמורה מן התורה, והזורק מרשות הרבים לתוכו חייב. חכמים אסרו טלטול יותר מד׳ אמות בתוכו, ובענין זה בלבד דינו ככרמלית.
+- **EN** — An enclosure larger than two se’ah that was not enclosed for residential use is fully private under Torah law, with liability for throwing into it from a public domain. The Sages prohibit carrying more than four amos inside it, and it is treated as karmelis in that respect.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכלל כרמלית מקום מוקף, תל, עמוד או חריץ שיש בהם ד׳ על ד׳ ואין בהם גובה או עומק י׳ הראוי לרשות היחיד. וכן ימים, נהרות, יערות, מדבריות, שדות ובקעות, גנות, סימטאות, צדי רשות הרבים ואגמים.**
+- **EN** — **A karmelis includes an enclosed area, mound, pillar or trench measuring four by four tefachim without the ten-tefach height or depth needed for private-domain status. Seas, rivers, forests, deserts, fields and valleys, gardens, lanes, the sides of public thoroughfares and lakes also qualify.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגומא קטנה ביישוב שמשתמשים בה אמרו שמים אינם מבטלים מחיצות, אבל ימים ונהרות הם מקומות גדולים לעצמם. יש שהסבירו שאינם מתלקטים י׳ בתוך ד׳ אמות. גומא בים עמוקה י׳ ורחבה ד׳ היא רשות היחיד מן התורה, אבל מדרבנן אסורה בטלטול ככל הים.
+- **EN** — Water preserves the walls of a small depression in a settled area that people use, while seas and rivers are extensive domains in their own right. Some explain that their slopes do not drop ten tefachim in four amos. A distinct depression in the sea ten deep and four wide is private under Torah law, but carrying there is prohibited rabbinically as in the rest of the sea.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איצטבאות של מוכרים לפני חנויות או עמודי השוק, שרוחבן ד׳ טפחים וגובהן מג׳ ועד פחות מי׳, הן כרמלית מחמת קושי השימוש. בגובה י׳ וברוחב ד׳ הן רשות היחיד, ובפחות מד׳ רוחב מקום פטור. בין העמודים רשות הרבים מפני שהרבים עוברים שם, אף אם אין ביניהם י״ג אמה ושליש.**
+- **EN** — **Merchants’ platforms in front of shops or market columns are karmelis when four tefachim wide and from three to under ten high, since they are inconvenient to use. At ten high and four wide they are private, and if under four wide they are exempt. The area between the columns is public domain because people pass through, even if the gaps are less than thirteen and one-third amos.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קרן זוית הסמוכה לרשות הרבים היא כרמלית. לרש״י זהו שטח לפני בית הנסוג מקו הרחוב, או מבוא לפני בית אלכסוני שפינתו הבולטת מעכבת כניסה ישירה. אף כשהרבים נכנסים בדוחק, אין המקום נוח לתשמיש. גם דרך הרבים מקורה שאין לה מחיצות היא כרמלית.**
+- **EN** — **A corner recess adjoining a public domain is karmelis. Rashi gives a setback in front of a house or an opening along a house set diagonally, whose projecting corner prevents direct entry. Even if people squeeze in occasionally, it is inconvenient for public use. A roofed public road without walls is also karmelis.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם פירש במבוי בעל ג׳ מחיצות הפתוח לרשות הרבים בלי לחי או קורה ברביעית, לשיטתו שאינו רשות היחיד מן התורה. לטור ולרמ״א שהביאוהו, ולשאר הפוסקים, מבוי כזה רשות היחיד מן התורה ואסור בטלטול מדרבנן.
+- **EN** — Rambam explains it as a three-sided alley opening onto a public domain without a sidepost or crossbeam on the fourth, consistent with his view that it is not private under Torah law. For Tur and Rema, who cite him, and the other authorities, such an alley is private under Torah law and carrying there is prohibited rabbinically.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית רחב שאין גובהו י׳ הוא כרמלית. אם חקק בקרקע להשלים לי׳ בתוך ג׳ טפחים מן הכותלים, נעשה רשות היחיד. אם החקק רחוק מהם ג׳, המחיצות אינן מצטרפות.**
+- **EN** — **A wide house under ten tefachim high is karmelis. Excavating its floor to reach ten within three tefachim of the walls makes it private. If the excavation is three or more from the walls, they do not join it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם גובה הבית מבחוץ עם הקירוי מגיע לי׳, הגג רשות היחיד והפנים כרמלית כשאין בחללו י׳. אם חקק ד׳ על ד׳ להשלים לי׳ בפנים, אף רחוק מהכתלים, כל הבית רשות היחיד, והשטח מן החקק עד הכתלים כחורי רשות היחיד.
+- **EN** — If the roof brings the outside height to ten, the roof is private and the interior is karmelis when its clearance is under ten. Excavating four by four to obtain ten inside makes the whole house private even far from the walls, with the area from the excavation to the walls treated as recesses of the private domain.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גג השווה לכותלי הבית הוא רשות היחיד מדין גוד אסיק מחיצתא, הלכה למשה מסיני. כשהגג בולט ומחיצות הבית אינן ניכרות לעומד עליו, הוא כרמלית אף כשהוא גבוה ורחב הרבה. חלון ד׳ על ד׳ הפתוח אליו עושה את כולו כחורי רשות היחיד.**
+- **EN** — **A roof flush with the house walls is private by gud asik, the law given to Moshe at Sinai that projects walls upward. An overhanging roof is karmelis even if very high and wide, since someone standing on it cannot see the walls beneath. A window four by four opening onto it makes the whole roof a recess of the private domain.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברוחב ד׳ אין דין מקום פטור משום קושי תשמיש. הגג משמש כקרקע לעצמו לענין כרמלית עד י׳ מעליו.
+- **EN** — Difficulty of use does not make an area four wide exempt. The roof serves as its own ground level for karmelis airspace up to ten above it.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיז הבולט מכותל ואינו רחב ד׳ הוא מקום פטור, ואם יש בו ד׳ על ד׳ ואין לו גובה מחיצה י׳ הוא כרמלית. אם חלון ד׳ על ד׳ פתוח מן הבית להשתמש על הזיז, דינו כחורי רשות היחיד. חורי כרמלית נמדדים כחורי רשות הרבים, כדין סעיף ל״ו.**
+- **EN** — **A ledge jutting from a wall that is under four tefachim wide is exempt. If four by four without a ten-tefach partition it is karmelis. If a four-by-four window opens from the house for use of the ledge, it is a recess of the private domain. Recesses facing a karmelis are measured like those facing a public domain, as in se’if 36.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כרמלית טעונה ד׳ על ד׳, ואווירה עד י׳ טפחים, ולמעלה מי׳ מקום פטור. בימים ובנהרות מודדים מפני המים. בור בכרמלית שאינו רחב ד׳ נגרר אחר הכרמלית אף בעומק מאה אמה, לדעה שאין מקום פטור בתוכה. אם יש בו ד׳ על ד׳ ועומק י׳, הוא רשות היחיד.**
+- **EN** — **A karmelis requires four by four tefachim and its airspace extends to ten, with exempt space above. In seas and rivers, measure from the water surface. A pit in a karmelis under four wide takes on its status even one hundred amos deep, according to the view that there is no exempt place within a karmelis. If four by four and ten deep, it is private.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום שאין בו ד׳ על ד׳ והוא גבוה מג׳ ומעלה, או חריץ שאינו רחב ד׳ ועומקו מג׳ ומעלה, דינו כמקום פטור ברשות הרבים, אף אם אורכו משלים את השטח. וכן מחיצות מג׳ ומעלה שאין ביניהן חלל ד׳ על ד׳, שאין המחיצות מצטרפות. ברשות היחיד מקומות אלו נידונים כרשות היחיד.**
+- **EN** — **An area under four by four raised three tefachim or more, or a trench under four wide and at least three deep, is exempt within a public domain even if its length makes up the area. The same holds for partitions three or more high enclosing less than four by four of clear space, since wall thickness does not count. Within a private domain these areas count as private.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתוך כרמלית יש אומרים שנגרר אחריה, שאין צריך בה נוחות שימוש כדרך רשות הרבים, ויש אומרים שהוא מקום פטור שלא להחמיר בכרמלית מרשות הרבים. מסוגיית עירובין נראה לו כדעה הראשונה.
+- **EN** — Within a karmelis, one view applies the surrounding karmelis status because a karmelis does not require ease of use like a public domain. Another retains the exempt status so that a karmelis is no stricter than a public domain. He reads the passage in Eruvin as supporting the first view.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם עמוד ברשות הרבים גבוה י׳ ורחב ד׳ שנתנו בראשו יתד הראויה לתלייה נעשה כרמלית, אפילו היתד נמוכה מג׳ ואף אם מילאהו יתדות, שמודדים מן היתד ולמעלה. לגירסת רש״י ותוספות אין היתד מבטלת רשות היחיד אף בגובה ג׳, ואף כשכולו מלא יתדות, שהן ראויות לתלייה ולהנחה עליהן. שאר הפוסקים לא הביאו דין הרמב״ם, ושמא גרס אחרת.**
+- **EN** — **According to Rambam, if a usable hanging peg is inserted atop a public-domain pillar ten tefachim high and four wide, it becomes karmelis, even if the peg is under three high or the top is filled with pegs, since measurement begins from the peg. In the text used by Rashi and Tosafos, even a peg three high or a top filled with pegs does not negate private-domain status, because items can be hung from or placed on them. The other authorities omit Rambam’s rule, and he may have had a different text.**
