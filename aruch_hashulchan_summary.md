@@ -42281,3 +42281,83 @@
 
 - **HE** — המחבר לא ידע שיעור הפשוטים, ומציין אומדן מקומי לפי פרוטה בלי מסורת ברורה.
 - **EN** — The author did not know the value of the peshutim. He records a local estimate using a perutah without a definite tradition.
+
+# Orach Chaim — סימן 335
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחבית יין או שמן שנשברה מצילים לצורך השבת, שלוש סעודות קודם הלילה, שתיים קודם שחרית ואחת קודם סעודה שלישית. אף מן הקרקע מוגבלת ההצלה. אין סופגים בספוג אף בעל ידית ואף לצורך השבת.**
+- **EN** — **From a broken wine or oil barrel, save for Shabbat only, three meals before Friday night's meal, two before the morning meal and one before the third meal. This limit applies even to liquid on the ground. Do not soak it up with a sponge even with a handle and even for Shabbat use.**
+
+### טעם הדין / Rationale
+
+- **HE** — טרדת ההצלה עלולה להביאו להוציא כלים או לתקן את החבית. ספיגה היא דרך חול ויש חשש שיסחט בכוונה מתוך הטרדה.
+- **EN** — Salvage may distract one into carrying vessels or repairing the barrel. Sponging is a weekday practice and distraction could lead to deliberate squeezing.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין טובלים את היד בשמן ומקנחים אותה בכלי כדי לאסוף אותו, שזו דרך חול. בכלי אחד מותר להציל אף הרבה, ואפשר לומר לאחרים ׳הצילו לכם׳ כדיני הדליקה.**
+- **EN** — **Do not dip the hand into oil and wipe it into a vessel to recover the oil, since that is a weekday practice. One vessel may be used to save even a large amount. One may tell others to save for themselves, as under the fire rules.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לספר התרומה יכול להציל כמה שירצה לחצרו או לבית בחצר האחרת שמותר להוציא אליה. המחבר מציע שאף הטור יודה כאן מפני שהבהלה פחותה.
+- **EN** — Sefer HaTerumah allows saving as much as desired to one's own courtyard or to a house in another courtyard where carrying is permitted. The author suggests that the Tur may agree here because the panic is less than in a fire.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שההגבלות בשבירה או סדק גדול. כשמטפטף מעט מותר להציל בכמה כלים, ואף לקלוט באוויר או לצרף כלי לגג, שאין בהלה גדולה.**
+- **EN** — **Some limit these restrictions to a break or large split. For a slow drip, one may save with several vessels, including by catching the flow in the air or placing a vessel at the edge of the roof, since there is no great panic.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשברה חבית על הגג, לא יעלה לגג כדרך חול, אלא יניח כלי למטה כנגד קילוחה. כלי אחד יכול להחזיק הרבה, ויכול להציל בו גם בקליטה באוויר או בצירוף לגג. ככלל אין מוסיפים כלי לקלוט או לצרף על הכלי המונח.**
+- **EN** — **If a barrel breaks on the roof, do not go up in the weekday manner. Set a vessel below the stream. One vessel may hold a large amount, and may be used either to catch the stream or at the roof edge. Ordinarily do not add a vessel for one of those methods to a vessel already set below.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נחלקו כשכלי הקרקע אינו מספיק לשלוש סעודות, והמחבר מצדד להוסיף כלי לקלוט או לצרף עד צורכו. יכול להעמיד כמה כלים כנגד משך הקילוח, שאינו מרבה במיני הצלה.**
+- **EN** — **Authorities disagree on adding a catching vessel when the one below cannot save three meals. The author inclines to permit the additional method to meet the need. One may place several vessels successively under the span of the flow without multiplying the methods of salvage.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באורחים שזקוקים לעוד משקה מותר להביא כלי נוסף לקלוט או לצרף. יקדים להזמינם, ולא יערים באורחים שאינם צריכים. יש אומרים שלרמב״ם הערמה בדרבנן מותרת; אם כבר הציל ואחר כך הזמין, מותר בדיעבד.**
+- **EN** — **Guests who need more drink warrant another vessel for catching the flow. Invite them first and do not use guests who need nothing as a pretext. Some read Rambam as allowing circumvention for a rabbinic law. If someone already saved it and then invited guests, it is permitted after the fact.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — תירוש הזב מגיגית ענבים שלא נדרכו מוקצה. העמדת כלי לקבלו מבטלת כלי מהיכנו, גם כשהוא מטפטף לאט ואין בעצם ההצלה הגבלה של צורכי שבת.
+- **EN** — Juice dripping from unpressed grapes is muktzeh. Setting a vessel to catch it disables that vessel, even if a slow leak removes the usual limit to Shabbat needs.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפני הפסד רשאי לקבוע ישיבתו אצל הדלף כדי שייחשב כגרף של רעי, ולהעמיד כלי לקבלו לסילוק הלכלוך. לשו״ע שופכו לגיגית שכבר אסורה. המחבר מתקשה איך ישפוך לכלי הדולף עצמו.**
+- **EN** — **To prevent loss one may establish one's place by the leak, so the liquid can be removed as a repulsive nuisance, and catch it to prevent soiling. Shulchan Aruch has one empty it back into the vat already forbidden for use. The author questions how this works if the vat is itself leaking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע כלי עם מים, שהיין מתבטל מעט מעט. אף אם יתרבה היין אפשר לסמוך בהלכות מוקצה על המתירים בזה. דבר שיש לו מתירין אינו מונע ביטול בשאינו מינו.
+- **EN** — The author proposes a vessel with water so incoming wine is nullified incrementally. Even if wine comes to predominate, one may rely for muktzeh on authorities permitting this. An item that will later become permitted can be nullified in a different substance.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שנתפזרו על שטח גדול בחצר מלקט מעט מעט ואוכל, ולא לתוך סל כדרך חול. אם נפלו מקובצים מותר לסל. אם נתערבו בעפר או בצרורות, יטול אחד אחד לאכול מיד כדין בורר.**
+- **EN** — **Fruit scattered over a wide area of a courtyard may be picked up in small amounts for eating, but not collected into a basket as on a weekday. Fruit that fell together may be put into a basket. If mixed with dirt or pebbles, take individual pieces to eat immediately under the sorting rules.**
