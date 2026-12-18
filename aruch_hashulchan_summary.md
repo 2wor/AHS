@@ -39823,3 +39823,139 @@
 
 - **HE** — לדבר מצוה מותר גורל כמקדש בקדשים. עושים בפתיחת ספר על פי האותיות ולא בפתקאות. גורל לדבר אחר אסור אף על ידי אינו יהודי. המג״א מחמיר אף במצוה כשאפשר מבעוד יום, והמחבר דוחה את ראייתו.
 - **EN** — Drawing lots for a mitzvah is permitted, as for sacred portions in the Temple. One may use the letters on a page opened in a book rather than drawing slips. A lottery for another purpose is forbidden even through a non-Jew. Magen Avraham is strict even for a mitzvah if it could be done earlier, and the author rejects his proof.
+
+# Orach Chaim — סימן 323
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקח וממכר אסור בשבת וביום טוב בדיבור או במשיכת החפץ. לדעת המחבר אף כשקבעו מקח ושילם מבעוד יום אסורה משיכה בשבת, כשבה נעשה עיקר הקנין.**
+- **EN** — **Buying and selling are forbidden on Shabbat and festivals, by spoken agreement or by taking possession. The author forbids taking possession on Shabbat even after agreement and payment beforehand, where that act effects the acquisition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לשאול אוכל ומשקה ולבקש מחנווני ׳תן לי׳ בסתם, אף שיודעים שישלם אחר שבת. וכן ׳מלא לי כלי זה׳ אף בכלי מדה, בלי להזכיר מדה או תשלום. הגר״ז מיקל בהזכרת תשלום, והמחבר חולק.
+- **EN** — One may borrow food and drink or ask a shopkeeper to give them without discussing terms, even if both know payment will follow Shabbat. One may ask to have a container filled even if it is a measure, without naming the measure or payment. The author disagrees with Shulchan Aruch HaRav's allowance to mention payment.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למלא כלי מדה כשהלוקח נוטלו לביתו. אין לשפוך מכלי מדה לכלי הלוקח כדרך מכירה; ימלא את כלי הלוקח או יערה אליו מכלי שאינו של מדה.**
+- **EN** — **The seller may fill a measuring container the recipient takes home. Pouring from the measure to the recipient's vessel resembles a sale. Fill the recipient's own vessel or transfer from a non-measuring vessel.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מביא מקילים כשמוסיף או מחסר מעט, כגון שנותן טבעת שאינה מוקצה במדה, ומביא מנהג למדוד כרגיל. גדולי האחרונים חלקו, והמחבר מורה כמנהגו ליטול בכלי הלוקח ולמדוד אחר שבת.
+- **EN** — Rema cites leniency where the measure is slightly over or under, such as by putting a non-muktzeh ring into it, and records a custom of measuring normally. Later authorities disagree. The author rules in keeping with his practice of filling the recipient's own vessel and measuring after Shabbat.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לומר ׳מלא לי כלי זה ולמחר נמדוד אותו׳, שאפשר שמתכוון לשאלה וכמה להחזיר. אין לומר ׳תן לי מדה פלונית׳.**
+- **EN** — **One may say “Fill this vessel and we'll measure it tomorrow,” since it could refer to the amount to return on a loan. One may not specify a named measure.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לבקש מחנווני הרגיל אצלו מספר ביצים או אגוזים, שכך מונים גם בבית. אין להזכיר מחיר או מדה, ואין לצרף לחשבון עם מה שקיבל מקודם, בין במניין ובין במדה.**
+- **EN** — **One may ask one's regular shopkeeper for a number of eggs or nuts, since that is how one counts them at home. Do not give a price or measure, or add the amount to an earlier account, whether by item count or by measure.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מנהג להקל בהזכרת המדה או הדמים כשהמחיר ידוע וכוונתו לציין כמה צריך, אם אינו מצרף לסכום כולל. המחבר פוסק כאחרונים האוסרים להזכיר דמים ומדה אף כך.**
+- **EN** — **Rema records a custom permitting mention of a measure or price when the price is known and the buyer is specifying how much is needed, without adding it to a total. The author follows the later authorities who forbid naming either even in that case.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מפקפק גם בפתקאות או נקבים לסימון הכמות, ונוקט בשבת רק את ההיתרים שהתפרשו בטור ובשו״ע.
+- **EN** — The author also questions using slips or holes to record quantities. On Shabbat he relies only on the express allowances of the Tur and Shulchan Aruch.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור יביא כדי יין לצורך היום בשינוי, לפניו או על כתפו ולא בסל וקופה, אף שהשינוי אינו מקל על המשא. אם אי אפשר, כגון לצורך אורחים רבים שצריך לזרז, מותר בלא שינוי.**
+- **EN** — **The Tur requires a change when carrying wine jugs for the day, such as carrying them in front or on one's shoulder rather than in a basket, even when the change does not lighten the load. If it is impractical, such as when many guests need the wine promptly, one may carry as usual.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות דין שינוי נאמר ביום טוב ברשות הרבים. בשבת בחצר עדיף למעט בהילוך ולהביא את כולם בסל בפעם אחת. לצורך חול אסורה הטירחה.
+- **EN** — Tosafot apply the change to carrying in a public domain on a festival. In a courtyard on Shabbat it is preferable to make fewer trips and carry them all in one basket. Exertion for a weekday is forbidden.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מדיחים כלים כשברור שלא יצטרך להם עוד בשבת. אם אפשר שיצטרך, מותר להדיח, וכן מן הלילה לצורך היום. כוסות אפשר להדיח כל היום לפי שאין זמן קבוע לשתייה, ואף כמה כדי לבחור מהן.**
+- **EN** — **Do not wash dishes clearly unneeded for the remainder of Shabbat. If they may be needed, one may wash them, including Friday night for the day meal. Cups may be washed throughout the day because drinking has no fixed time, and one may wash several to choose from.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשיש כלים נקיים בריווח אין נכון להדיח. מן הסתם אחרי סעודה שלישית כבר אין בהם צורך.
+- **EN** — If plenty of clean utensils are available it is preferable to leave the others unwashed. Ordinarily they are no longer needed after the third meal.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי הנצרך בשבת מותר להדיח אף משירי איסור, כדרך ניקוי. פירורים מאוסים ניתנים לטלטול כגרף של רעי, ושיירים שאינם חשובים אינם עושים את הכלי בסיס אף שהיו שם בין השמשות.**
+- **EN** — **A utensil needed on Shabbat may be rinsed even of forbidden residue, as ordinary cleaning. Repulsive crumbs may be removed as refuse. Insignificant residue does not make the utensil a base even if present at twilight.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור לבטל איסור בשבת משום תיקון, גם באופן שמותר בחול. בתערובת יבשה חד בתרי מותר להשליך את האחד לפי דינה, שמן הדין כבר הותרה, ומותר לשער ששים.
+- **EN** — One may not nullify prohibited food on Shabbat as this effects a correction, even where nullification is permitted on a weekday. In a dry mixture of one forbidden piece with two permitted ones, one may remove one piece under the rule for that mixture, since it is already permitted under the basic law. One may estimate whether there is sixtyfold.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אסור להטביל כלים טמאים בשבת מפני שנראה כמתקן. אדם טמא טובל שנראה כמיקר, אבל אין מזין עליו. הטביל בשוגג משתמש, ובמזיד ימתין למוצאי שבת.**
+- **EN** — **Rambam forbids immersing impure utensils on Shabbat because it resembles fixing them. An impure person may immerse because it looks like cooling off, but may not be sprinkled. If utensils were immersed inadvertently they may be used, and if deliberately they may be used only after Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להשיק מים טמאים למקווה בכלי שאינו מקבל טומאה. ביום טוב הטעם לרמב״ם שמא ישהה, ומטבילים בוולד הטומאה. המחבר מציע שלענין שבת גם הוא נראה כמתקן, ומשאיר את החילוק בצ״ע.
+- **EN** — Impure water may be purified by contact with mikveh water in a vessel unsusceptible to impurity. For festivals Rambam cites concern about postponement and permits immersion for secondary impurity. The author suggests that on Shabbat even this looks like fixing, and leaves the difference open.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור אוסר להטביל כלי חדש. השו״ע מביא היתר ואיסור, וירא שמים נותן לאינו יהודי במתנה וחוזר ושואלו. המחבר פוסק לאסור טבילה משום תיקון כלי.**
+- **EN** — **The Tur forbids immersing a new utensil. Shulchan Aruch cites permissive and restrictive views, and advises one who fears Hashem to give it to a non-Jew as a gift and borrow it back. The author forbids immersion because it resembles completing a utensil.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבית יוסף ייחס היתר לרי״ף ולרמב״ם מטעם שמא ישהה בהלכות יום טוב. המחבר משיג שדין שבת ברמב״ם משום תיקון, השייך גם בכלי חדש.
+- **EN** — Beit Yosef attributes the leniency to Rif and Rambam based on the concern about postponement in festival law. The author objects that Rambam's Shabbat rule turns on fixing, which also applies to a new utensil.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתנת כלי לאינו יהודי לצורך שבת ושאילתו מותרות. אחר השבת יטבילנו בלי ברכה. עבר והטביל בשבת, ראוי שלא להשתמש בו, ויש צד להקל בדיעבד מחמת המתירים לכתחילה.**
+- **EN** — **One may give a utensil to a non-Jew for a Shabbat need and borrow it back. Afterward immerse it without a blessing. If it was immersed on Shabbat, it is preferable not to use it then, though there is room for leniency after the fact because some permit immersion initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א כלי הראוי למילוי מים ימלא מן המקווה ועלתה לו טבילה, כשהמים ראויים לשתייה ונראה כדולה, בלי ברכה. במים שאינם ראויים ניכר שטובל ואסור.
+- **EN** — Rema permits filling a suitable vessel from the mikveh where the water is drinkable and the act looks like drawing water. This effects immersion without a blessing. If the water is undrinkable, the immersion is evident and forbidden.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי הנצרך לשבת מותר לנקות בחול שהוכן, אף כלי כסף ונחושת, שאין ההחלקה מכוונת או ודאית. לא ישפשף כסף במשקעי יין קשים שמחליקים בוודאי. מלח הנמס בשפשוף ובורית אסורים, ועפר ואפר אסורים משום גיבול.**
+- **EN** — **Utensils needed on Shabbat may be cleaned with prepared sand, even silver and copper, because smoothing is unintended and uncertain. Do not scour silver with hardened wine residue that certainly smooths it. Salt that liquefies on rubbing and soap are forbidden, as are earth and ash because of kneading.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יזהר שלא להרטיב חלק מבגדו או את מגבת הניגוב במי ההדחה משום סחיטה. מנהג המחבר לנקות בידיים בלי סיבי השפשוף של חול.
+- **EN** — Avoid wetting clothing or the drying towel in the wash water because of squeezing. The author's custom is to clean by hand without the scrub fibers used on weekdays.

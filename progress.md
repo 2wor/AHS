@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 323
+- **Target:** Orach Chaim, Siman 324
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–322 passed editorial and structural review, totaling 4194 se’ifim.
+- **Review status:** Simanim 1–323 passed editorial and structural review, totaling 4206 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 323 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 324 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -737,3 +737,5 @@ Siman 320 is complete. All 36 se’ifim passed Hebrew source, bilingual, and str
 Siman 321 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the links between grinding and immediate use, kneading and changes of method, salting and preservation, and smoothing and measured cutting. Next is Orach Chaim 322:1.
 
 Siman 322 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked preparation between adjacent holy days, mixtures, permitted use of edible material, and household and mitzvah lots. Next is Orach Chaim 323:1.
+
+Siman 323 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled trade language and quantities, the timing of wash and cleaning needs, and immersion versus cleaning and nullifying. Next is Orach Chaim 324:1.
