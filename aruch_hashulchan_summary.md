@@ -31988,3 +31988,253 @@
 
 - **HE** — המחבר מיישב את הרשב״א והירושלמי בהבחנה בין כלי שקוף לכלי המסתיר. ראיית אש דרך זכוכית נחשבת ראייה.
 - **EN** — The author reconciles Rashba with the Yerushalmi by distinguishing a transparent enclosure from one that hides the flame. Seeing fire through glass counts as seeing it.
+
+# Orach Chaim — סימן 299
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משחשיכה אין מתחילים לאכול או לשתות עד הבדלה על הכוס, אף שכבר הבדיל בתפילה. מים מותרים מעיקר הדין, אלא שנהגו להימנע מהם מטעם המדרש בענין חזרת הנשמות לגיהנם. מחמירים לכתחילה כבר בספק חשיכה, בערך חצי שעה קודם לילה. לא אכל סעודה שלישית, יאכלנה אף מעט אחר השקיעה.**
+- **EN** — **After dark do not start eating or drinking until Havdalah over a cup, even if it was already recited in prayer. Plain water is permitted under the underlying law. The custom to refrain follows the Midrash concerning the souls’ return to Gehinnom. Initially be stringent once twilight is in doubt, about half an hour before night. If the third meal was missed, eat it even shortly after sunset.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — האיסור חל אף לדעה שהבדלה מדרבנן. התפלל ערבית מבעוד יום, המגן אברהם אוסר לאכול עד שיבדיל והפרי מגדים חולק שאין דינו כקידוש.
+- **EN** — The restriction applies even on the view that Havdalah is rabbinic. If one prayed Maariv early, Magen Avraham bars eating until Havdalah. Pri Megadim disagrees because Havdalah differs from Kiddush.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סעודה גדולה סמוך לחשיכה הב״ח והמגן אברהם אוסרים, והט״ז מתיר להתחיל עד ודאי חשיכה. בשעת הדחק המחבר מקל עד חשיכה ממש, ולכתחילה מהדרים להתחיל לכל המאוחר בשקיעה.**
+- **EN** — **Bach and Magen Avraham forbid starting a substantial meal near nightfall. Taz permits beginning until it is definitely dark. The author allows relying on the leniency in pressing circumstances and initially prefers to begin no later than sunset.**
+
+### טעם הדין / Rationale
+
+- **HE** — בפסקי תוספות ראוי לבעל נפש להיזהר בספק חשיכה ואין למחות במקילים. ברמב״ם נאמר ״משיצא היום״, וכלל באותה לשון אכילה, שתייה ומלאכה.
+- **EN** — Piskei Tosafos calls for personal stringency in doubtful darkness without objecting to those who are lenient. Rambam says “once the day has ended,” using the same expression for eating, drinking and labor.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל סעודה מבעוד יום, ממשיך לאכול ולשתות אף כמה שעות לאחר חשיכה. אין להפסיק מיד בצאת שבת, שנראה כמגרש את המלך.**
+- **EN** — **A meal begun during the day may continue with food and drink even for hours after dark. One should not interrupt upon nightfall, since that appears to dismiss the King.**
+
+### טעם הדין / Rationale
+
+- **HE** — בכניסת שבת מפסיקים לקידוש מפני כבודה. ביציאתה כבודה להאריך בישיבה, כמי שאינו חפץ שאוהבו ייפרד ממנו. שבת קובעת לקידוש ולא להבדלה.
+- **EN** — The honor of Shabbat requires interrupting for Kiddush when it arrives and continuing the meal as it departs, like someone reluctant to part with a guest they love. Shabbat itself establishes the need to interrupt for Kiddush but not for Havdalah.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרוב הפוסקים ולמנהג הרמ״א ממשיכים סעודה שהתחילה ביום אף בודאי חשיכה, וכן עיקר. לדעת יש אומרים שהביא השולחן ערוך, ההיתר רק בספק חשיכה, ובודאי חשיכה פורס מפה ומבדיל ואחר כך גומר סעודתו.**
+- **EN** — **Most authorities and Rema’s custom allow a meal begun by day to continue after definite nightfall, and the author follows their ruling. A dissenting view cited in Shulchan Aruch allows it only while darkness is in doubt. After definite nightfall it requires spreading a cover, saying Havdalah and then finishing the meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הסמ״ג הבין כך בדעת הרי״ף, וכן כתב העיטור. יש שחששו לדעה זו, ומצינו שהמהרש״א הפסיק בסעודת נישואין להתפלל ושב לסעודה.
+- **EN** — Semag reads Rif this way and Ittur concurs. Some accommodated this view, and Maharsha paused a wedding meal to pray and then returned to it.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השותה משחשיכה חייב להפסיק אף אם רבים קבעו לשתות, וכן באכילת פירות ומגדנות. לדעת המחבר אף מזונות אינם קביעות לעניין זה, ומפסיק, שרק סעודת פת בנטילת ידים והמוציא בכלל היתר המשך הסעודה.**
+- **EN** — **Drinking must stop when night falls even if a group gathered for drinks. The same holds for fruit and delicacies. The author requires stopping even for mezonos, since only an established bread meal begun with washing and Hamotzi qualifies for continuation.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל לאכול משחשיכה באיסור, מפסיק להבדלה אף אם כבר קרא שמע, וכן עיקר אף אם הבדלה מדרבנן. יש אומרים שלדעה שהיא מדרבנן אינו מפסיק. התחיל בספק חשיכה אינו מפסיק להבדלה, לפי שיש מתירים להתחיל אז. אם עדיין לא קרא שמע, יקרא לכל הפחות על שולחנו.**
+- **EN** — **If one wrongly began eating after dark, interrupt for Havdalah even if Shema was already said. This is the ruling even if Havdalah is rabbinic. Some exempt one from interrupting on that view. If the meal began during doubtful darkness, do not interrupt for Havdalah because some allow starting then. If Shema was not said, recite it at least at the table.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבדלה נקבעה לתחילת הלילה ולכן מחייבת הפסק אף אם מדרבנן. חיוב קריאת שמע מצריך להפסיק אף אם התחיל בחצי שעה הסמוכה לחשיכה.
+- **EN** — Havdalah is scheduled for the onset of night and thus requires interruption even if rabbinic. The obligation of Shema requires interrupting even when the meal started in the half hour before dark.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היו שותים ואמרו ״בואו ונבדיל״, אם חזרו ושתו קודם הבדלה, לרמב״ם ולסתם השולחן ערוך אין צריכים ברכה חדשה, ולראב״ד צריכים. דין זה לעניין הפסק הברכה, ולא היתר לשתות במקום שחייבים להפסיק.**
+- **EN** — **If people drinking said “Let us recite Havdalah” and resumed drinking before doing so, Rambam and the primary ruling in Shulchan Aruch require no new blessing. Ra’avad does require one. This concerns whether the blessing was interrupted and does not authorize drinking where one must stop.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם קידוש קובע הפסק אף בסעודה, ולכן ״בואו ונקדש״ מפסיק, והבדלה קלה ממנו. לראב״ד באמירה קובעים מרצונם את ההבדלה לאותה שעה. אפשר שהמקרה קודם חשיכה, בתוך סעודה או בשתייה שנעשתה באיסור.
+- **EN** — For Rambam, Kiddush interrupts even a meal, so declaring an intent to recite it breaks continuity, while Havdalah is less restrictive. For Ra’avad, the declaration makes Havdalah due by choice at that moment. The case may be before dark, during a meal, or involve drinking despite the prohibition.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם צריך להבדיל באמצע סעודה קודם מעריב, רשאי. שתה יין בסעודה, לדעת המחבר אינו חוזר לברך הגפן על כוס ההבדלה. כשהיו רק שותים וחייבים להפסיק, מברך שוב. יש פוטרים אף בשתייה, ויש מחייבים אף בסעודה. טוב לסיים סעודה, להתפלל ולהבדיל אחר כך כמנהג.**
+- **EN** — **If necessary, one may make Havdalah during a meal before Maariv. If one already drank wine during the meal, the author says to omit a new wine blessing over the Havdalah cup. If merely drinking and required to stop, repeat the wine blessing. Some omit it even when drinking alone, and some require it even during a meal. Prefer the usual practice of finishing the meal, praying Maariv and then making Havdalah.**
+
+### טעם הדין / Rationale
+
+- **HE** — בסעודה אין חובה להפסיק להבדלה ולכן אינה הפסק. גם קידוש שחייב להפסיק בשבילו אינו מפסיק לברכת הגפן כשכבר שתה, משום ששייך לסעודה. בשתייה בלבד חובת ההפסק להבדלה מחייבת ברכה לדעת המחבר.
+- **EN** — At a meal there is no duty to interrupt for Havdalah, so it does not break continuity. Even Kiddush, for which one must interrupt, does not require a new wine blessing when wine has been drunk, since Kiddush belongs to the meal. For drinking alone, the duty to stop for Havdalah requires a fresh blessing in the author’s view.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיים סעודה שהתחילה ביום ומברך ברכת המזון על הכוס, אם דרכו תמיד בכוס רשאי לשתות גם בלילה קודם הבדלה. אם דרכו לברך בלי כוס לא ישתה בלילה. קודם לילה, אף מעט אחר שקיעה, שותה בכל אופן כשיש כוס אחרת להבדלה. אין כוס אחרת, משייר כוס זו ואחר הברכה מבדיל עליה ושותה, מיד או לאחר ערבית.**
+- **EN** — **If a meal begun by day ends with Bircas Hamazon over a cup, a person who always uses a cup may drink from it even at night before Havdalah. Someone who normally recites without a cup should not drink at night. Prior to night, even shortly after sunset, drink in either case if there is another cup for Havdalah. If no other cup is available, keep this one and make Havdalah over it before drinking, either immediately or after Maariv.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחרי ברכת המזון אסורה שתייה, אבל כוס תמידית של ברכת המזון שייכת לסעודה.
+- **EN** — Drinking after Bircas Hamazon is ordinarily prohibited before Havdalah, but a customary Bircas Hamazon cup belongs to the meal.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המבדיל על יין בשולחנו, לשולחן ערוך פוטר את היין שבתוך הסעודה אף קודם נטילת ידים. יש מצריכים שייטול קודם הבדלה. הרמ״א כתב שאם הבדיל תחילה צריך ברכה מעין שלוש. כשהיין שבהבדלה פוטר את יין הסעודה, אינו מברך ברכה אחרונה נפרדת על כוס ההבדלה.**
+- **EN** — **According to Shulchan Aruch, wine used for Havdalah at one’s table covers the wine served during the meal even before washing. Some require washing before Havdalah. Rema requires a concluding abridged blessing when one made Havdalah first. When the Havdalah wine covers the meal wine, it requires no separate concluding blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היתה לו כוס אחת והתכוון שיביאו עוד יין לסעודה ולא הביאו, ובירך ברכת המזון בלי כוס, יש אומרים שצריך ברכה אחרונה על כוס ההבדלה. המחבר מציין שדינים אלו טעונים ביאור.
+- **EN** — If one had a single cup, expected more wine for the meal and received none, and recited Bircas Hamazon without a cup, one view requires a concluding blessing for the Havdalah wine. The author says these rulings require explanation.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לדעה הראשונה, כשסועד מיד אחר הבדלה, יין ההבדלה פוטר יין שבסעודה ככל יין שלפני המזון, וברכת המזון פוטרתו מברכה אחרונה בתנאים שלהלן. לדעה השנייה הבדלה אינה לצורך הסעודה כקידוש, ולכן רק כשנטל ידיו קודם נחשבת שייכת לסעודה. הרמ״א מצריך ברכה אחרונה כשלא נטל, לפי הדעה השנייה.
+- **EN** — On the first view, when one eats immediately after Havdalah, its wine covers wine during the meal like any wine before a meal. Bircas Hamazon covers its concluding blessing under the conditions below. On the second view, Havdalah serves a purpose independent of the meal, unlike Kiddush. Washing first connects it to the meal. Rema’s requirement for a separate concluding blessing when one did not wash first follows the second view.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לדעה הראשונה, ברכת המזון פוטרת יין של הבדלה כששתה יין בסעודה, שנחשבים כיין אחד, או כשבירך ברכת המזון על הכוס וברכתה האחרונה פוטרת גם את יין ההבדלה. כשלא שתה יין בסעודה ולא בירך על הכוס, צריך ברכה אחרונה על יין ההבדלה.**
+- **EN** — **Even under the first view, Bircas Hamazon covers the Havdalah wine if one drank wine during the meal, so both count together. If one recited Bircas Hamazon over a cup, that cup’s concluding blessing covers the Havdalah wine as well. When one neither drank wine during the meal nor used a cup for Bircas Hamazon, the Havdalah wine needs a separate concluding blessing.**
+
+### טעם הדין / Rationale
+
+- **HE** — יין רגיל שלפני המזון בא להכין לאכילה וקידוש צריך סעודה, ולכן ברכת המזון פוטרתם בכל עניין. הבדלה מצד עצמה אינה שייכת לסעודה.
+- **EN** — Ordinary wine before a meal prepares for eating, and Kiddush requires a meal, so Bircas Hamazon covers those in any case. Havdalah itself is independent of the meal.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידע שלא יהיה לו יין בסעודה ולא כוס לברכת המזון, מברך מיד ברכה אחרונה על יין ההבדלה. חשב שיהיה לו והמתין, ולבסוף לא שתה יין בסעודה ובירך בלי כוס, יש מי שמצריך לברך אף לאחר ברכת המזון.**
+- **EN** — **If one knows there will be no wine during the meal or cup for Bircas Hamazon, say the separate concluding blessing over the Havdalah wine immediately. If one expected wine and deferred the blessing, but ultimately drank no wine during the meal and used no cup for Bircas Hamazon, one view requires the concluding blessing even afterward.**
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן ערוך מביא זאת בשם יש מי שאומר מפני שיש צד שברכת המזון פטרה בדיעבד כשבשעת הבדלה ציפה ליין נוסף.
+- **EN** — Shulchan Aruch presents this as one view because Bircas Hamazon might have covered the wine after the fact when one initially expected more.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הסועד מיד לאחר הבדלה לא יביא פת לשולחן קודם לה, ואם הביא יכסה במפה. הפת קודמת ליין בפסוק, והכיסוי מונע את בושתה כשמקדימים את היין, אף שאין מבדילים על הפת.**
+- **EN** — **When eating directly after Havdalah, leave the bread off the table until afterward. If it is already there, cover it. Bread precedes wine in the verse, and covering it avoids the slight of giving wine precedence, even though bread cannot serve for Havdalah.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך גם בקידוש היום שאין עושים על הפת. בשבת הכיסוי גם זכר למן, אך הראיה שעיקרו משום בושת היא שאין נוהגים לכסות בסעודה שלישית.
+- **EN** — The same consideration applies to daytime Kiddush, which is ordinarily not made over bread. On Shabbat the cover also recalls the manna. The author takes the custom of leaving bread uncovered at the third meal as evidence that the main concern is the slight to bread.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טעימה או אכילה קודם הבדלה, אפילו במזיד, אינה מבטלת את חיוב ההבדלה. לא הבדיל במוצאי שבת, לרמב״ם ולרוב הפוסקים מבדיל עד סוף יום שלישי, ששלושה ימים שייכים לשבת שעברה. לגירסת הגאונים והרי״ף רק עד סוף יום ראשון, ולשון הרי״ף שלפנינו אינה אחידה.**
+- **EN** — **Tasting or eating before Havdalah, even deliberately, does not remove the obligation. If Saturday night was missed, Rambam and most authorities allow Havdalah through the end of Tuesday because the first three days belong to the preceding Shabbat. The Geonic and Rif version limits it to the end of Sunday. The wording in the available Rif is inconsistent.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המבדיל לאחר מוצאי שבת מברך הגפן והמבדיל בלבד, בלי בשמים ונר. לרמ״א מבדיל עד סוף יום שלישי אף אם טעם, כדעת רוב הפוסקים. לבה״ג מי שטעם מבדיל במוצאי שבת, אבל לא מבדיל ביום אחר.**
+- **EN** — **Delayed Havdalah includes the wine and Havdalah blessings only, without spices or flame. Rema follows most authorities in allowing it through Tuesday even if one already ate. Behag allows Havdalah after eating on Saturday night itself, but not on a later day.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שלבה״ג אמימר התענה כדי שיוכל להבדיל למחר. לאחר מוצאי שבת רק ההימנעות מאכילה מחמת קדושת השבת קושרת את ההבדלה ליציאתה. ההיתר לאכול כשאין כוס נידון בסימן רצ״ו.
+- **EN** — The author suggests that Behag explains Ameimar’s fast as necessary to retain the ability to make Havdalah the next day. After Saturday night, refraining from food on account of Shabbat keeps the act connected to its departure. Siman 296 discusses whether eating is permitted when no cup is available.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתענה שלושה ימים ולילות ממוצאי שבת ישמע הבדלה מאחרים. אם אין מי שיבדיל, מבדיל מבעוד יום בזמן שמותר להקדים הבדלה, שותה ואחר כך מקבל תעניתו. בתענית לילה של יום או יומיים יכול להבדיל אחריה בתוך הזמן, ועדיף לשמוע בזמנה אם אפשר.**
+- **EN** — **Someone fasting three days and nights from Saturday night should hear Havdalah from another person. If nobody is available, make Havdalah during Shabbat at a time when early Havdalah is permitted, drink and then accept the fast. For a one- or two-day fast starting at night, Havdalah can still follow the fast within its time, though hearing it on time is preferable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתענית שקיבל מעצמו על דעת כן, ההבדלה המוקדמת אינה מתחילה את התענית. אם לא פירש שצם מתחילת הלילה, לשון תענית סתם היא מבוקר עד ערב.
+- **EN** — For a voluntary fast undertaken on that condition, early Havdalah does not start the fast. If the person did not specify starting at night, a fast ordinarily means from morning to evening.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התענה ממוצאי שבת עד ליל שלישי שחל בו ראש השנה ולא שמע הבדלה, מקדש על כוס ואחר כך מבדיל על כוס אחרת. אין מצרפים הבדלת חול לקידוש יום טוב, שלא כהבדלת שבת ליום טוב שהיא ״בין קודש לקודש״.**
+- **EN** — **If someone fasted from Saturday night until Monday evening, Rosh Hashanah began then, and Havdalah has not been heard, make Kiddush over one cup and then Havdalah over another. Delayed Havdalah to the weekday is separate from festival Kiddush, unlike Havdalah directly from Shabbat to Yom Tov, which distinguishes one sanctity from another.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אין יין, יכול לקדש על הפת ולאכול ואחר כך להבדיל על שכר כשאין דרך אחרת, או לקדש גם על שכר. טוב יותר לשמוע קידוש מאחר ואחר כך להבדיל.
+- **EN** — If wine is unavailable, one may make Kiddush over bread and eat before making Havdalah over beer when no other route is available, or use beer for Kiddush as well. Preferably hear Kiddush from someone else and then make Havdalah.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משיצאה שבת אין עושים מלאכה עד הבדלה. הבדיל בתפילה, מותר במלאכה קודם הבדלה על הכוס. צריך לעשות מלאכה קודם תפילה, אומר ״המבדיל בין קודש לחול״ בלי ברכה, וביום טוב שחל במוצאי שבת ״המבדיל בין קודש לקודש״. היתר זה למלאכה בלבד, ואכילה טעונה הבדלה על הכוס.**
+- **EN** — **After Shabbat ends, do not perform labor until Havdalah. Havdalah in prayer permits labor before the cup. If labor is needed before prayer, say “Who distinguishes holy from ordinary” without a blessing. If Yom Tov begins then, say “Who distinguishes one sanctity from another.” This permits labor only. Eating requires Havdalah over a cup.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש ובה״ג מצריכים ברכה בשם, ולרא״ש אף כשכבר הבדיל בתפילה. השולחן ערוך והמנהג כרש״י, שסומך על אמירה להיכר בלבד או על הבדלה בתפילה, ונמנע מספק הזכרת השם לבטלה.
+- **EN** — Rosh and Behag require a blessing with Hashem’s name, and Rosh requires it even after Havdalah in prayer. Shulchan Aruch and common practice follow Rashi, treating the plain statement as a reminder and accepting Havdalah in prayer, avoiding possibly invoking Hashem’s name in vain.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלמדים את מי שלא התפללה מעריב לומר ״המבדיל בין קודש לחול״ לפני מלאכה, אף להדליק אש. הרמ״א מביא שנהגו להדליק לאחר ברכו בלי אמירה, על סמך דעה המחלקת בין כתיבה ואריגה לבין הדלקה והוצאה, אך פוסק שעיקר כדעה הראשונה שאף בהן צריך הבדלה.**
+- **EN** — **Teach women who did not pray Maariv to say “Who distinguishes holy from ordinary” before labor, even lighting a flame. Rema records a custom to light after Barechu without saying it, based on a view distinguishing writing and weaving from lighting and carrying between domains. His primary ruling requires the distinction even for those acts.**
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שמצוות הבדלה מן התורה זוכרת קדושת שבת ואינה בעצמה מתירה מלאכה, וחכמים הוסיפו היכר בדיבור. למקילים היכר נצרך דווקא במלאכה שניכרת כעבודה. זהו יישוב למנהג בלבד, ונכון ללמד בבית לומר ״המבדיל״ אף לפני הדלקה.
+- **EN** — The author suggests that the Torah duty of Havdalah remembers Shabbat’s sanctity, while the Sages imposed a spoken reminder before labor. The lenient view requires the reminder only for conspicuous work. This accounts for the custom, but the author advises teaching one’s household to say the distinction even before lighting.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי מנהג הנשים להימנע ממלאכה עד גמר סדר התפילה מנהג כשר, ואין יסוד להימנע כל הלילה. המחבר לא הכיר מנהג כל הלילה. במקומו נהגו להמתין עד אחר הבדלה ואז לעשות כל מלאכה.**
+- **EN** — **The Yerushalmi recognizes the custom of women refraining from labor until the prayer service ends and rejects extending it through the entire night. The author did not know such a full-night custom. In his community women waited until Havdalah and then resumed all work.**
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — הזוהר מזהיר שלא להדליק נר לפני קדושה דסדרא, מפני שמקדים בכך את אש גיהנם. המגן אברהם הביא לשון עד הבדלה על הכוס, והמחבר תמה שהרי צריך נר להבדלה. לדעתו הנוסח מתפרש עד תחילת ההבדלה, אחר סדר קדושה, כדי שיוכל להדליק להבדלה עצמה.
+- **EN** — The Zohar warns against lighting before the congregational Kedushah of Uva Letzion because it hastens Gehinnom’s fire. Magen Avraham cites wording that extends the delay until Havdalah over a cup. The author asks how one would light the Havdalah candle and reads it as waiting until Havdalah is about to begin after the Kedushah, allowing the flame for Havdalah itself.
+
+## סעיף 24 / Se’if 24
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מביא מנהג לדלות מים במוצאי שבת על פי המסורת שבאר מרים סובבת בבארות ושתייתה מרפאת, והמחבר לא ראה מנהג זה. מי שמוסיף מחול על הקודש רשאי לבקש ממי שכבר הבדיל לעשות לו מלאכה וליהנות ממנה, כמבואר בסימן רס״ג. פסוקי הברכה, אליהו ותפילת ״רבון״ נידונו בסימן רצ״ה.
+- **EN** — Rema records drawing water on Saturday night because of the tradition that Miriam’s well passes through the wells and its water heals. The author had not seen the custom. Someone extending Shabbat may ask a person who has already made Havdalah to do work and may benefit from it, as in Siman 263. Siman 295 discusses the blessing verses, Eliyahu and the Ribbon prayer.
