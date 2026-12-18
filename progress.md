@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 312
+- **Target:** Orach Chaim, Siman 313
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–311 passed editorial and structural review, totaling 3850 se’ifim.
+- **Review status:** Simanim 1–312 passed editorial and structural review, totaling 3861 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 312 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 313 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -709,3 +709,5 @@ Siman 309 is complete. All 15 se’ifim passed Hebrew source, bilingual, and str
 Siman 310 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the classifications of muktzeh and mistaken set-aside, and the dependencies among twilight, money pockets, shaking and comparative importance. Next is Orach Chaim 311:1.
 
 Siman 311 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the hierarchy of methods, the distinctions among fire, sun and indignity, and the interaction of indirect movement with purpose and base status. Next is Orach Chaim 312:1.
+
+Siman 312 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the relationships among prior preparation, dignity, carrying domains, and taking or using suitable materials. Next is Orach Chaim 313:1.

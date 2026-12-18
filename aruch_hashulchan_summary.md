@@ -35883,3 +35883,137 @@
 
 - **HE** — הט״ז מפרש שכיוון לאכול בשבת כשירצה, ובכלבו מפורש שכיוון שהעפר ישמש את האוכל. המחבר מסביר בכך כיצד שייך בסיס באוכל שאינו ראוי עדיין.
 - **EN** — Taz explains that the owner intended to eat it on Shabbat whenever he wished. Kol Bo explicitly grounds the ruling in the intent for the earth to serve the food. The author's distinction accounts for the application of the law of a base to food that is still unfit.
+
+# Orach Chaim — סימן 312
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בתי הכסא בזמן הגמרא היו בשדות, ולרוב לא היו קבועים, ואף הקבועים שימשו לרבים. היו מקנחים באבנים רכות, מפני שלא היה נייר מצוי והקפידו שלא לקנח בדבר שהאור שולט בו.
+- **EN** — In Talmudic times latrines were in fields, usually without a fixed location, and even fixed ones were shared. People cleaned themselves with soft stones. Paper was unavailable and they avoided using material that could catch fire.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — האבנים מוקצות, וקשה להכינן מבעוד יום: אי אפשר להוציאן מהבית לשדה בשבת, ובשדה יטלון אחרים. מכאן הצורך בהיתר מפני כבוד הבריות.
+- **EN** — The stones are muktzeh and hard to prepare. Stones left at home could not be carried to the field on Shabbat, and others might take those left in the field. Human dignity therefore called for an allowance.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משום כבוד הבריות התירו לטלטל אבנים הראויות לקינוח. במקום קבוע נוטל מלא היד בטרחה אחת, שיכול להשתמש בנותרות בפעם אחרת, ואף אם יטלן אחר אין בכך כלום. כשאין מקום קבוע נוטל רק כדי קינוח, כשיעור בוכנה קטנה של בשמים.**
+- **EN** — **For human dignity, one may move stones fit for cleaning oneself. At a fixed latrine one may take a handful in one action for later personal use as well, even if someone else ends up taking the rest. At an unfixed location one takes only enough for one use, the size of a small spice pestle.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבן שניכר בה שקינחו בה מוכנה, אף כשהיא גדולה, וכן כמה אבנים אפילו יותר ממלא היד. אף לאחר גשם מועיל רושם ניכר, וספק אם שימשו לכך לפני שבת מותר משום שהקילו כאן.
+- **EN** — A stone showing prior use is prepared even if large, and one may take several such stones, even more than a handful. A visible trace suffices even after rain. One may be lenient if unsure whether they were used before Shabbat.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להעלות אבני קינוח לגג כשעלה לפנות שם, ואין חוששים לטרחה יתירה או מחייבים שהעלן מבעוד יום כדברי הטור.**
+- **EN** — **If one goes up to a roof to relieve oneself, stones for cleaning may be brought up too. The extra effort is allowed and the Tur does not require setting them there before Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שהוא מקום המיוחד לו, הגג אינו נחשב מקום קבוע לענין זה, כדברי התוספות בסוכה.
+- **EN** — Though the roof is available for one's exclusive use, Tosafot in Sukkah explain that it does not count as a fixed location for this purpose.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבית הכסא שבמקום קבוע שאפשר להכין בו נייר מערב שבת, חייב להכין. אם לא הכין, לדעת המחבר מותר לקחת מן החצר מוקצה הראוי לקינוח מפני כבוד הבריות.**
+- **EN** — **Where a fixed latrine lets one prepare paper before Shabbat, one must do so. If one failed to prepare it, the author permits taking a suitable muktzeh item from the courtyard for human dignity.**
+
+### טעם הדין / Rationale
+
+- **HE** — המג״א והגהות מיימוניות אוסרים במקום שאפשר היה להכין. הבית יוסף והגהות אשר״י מתירים, וכן משמע לטור, שמאחר שהתירו מפני חוסר מקום קבוע התירו לכל בשעת הצורך.
+- **EN** — Magen Avraham and Hagahot Maimoniyot forbid this where advance preparation was possible. Beit Yosef and Hagahot Ashri permit it. The Tur likewise implies that once the allowance was enacted for those without fixed latrines, it applied to anyone in need.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא דעה המתירה טלטול אבנים לצורך קינוח באותה רשות בלבד, ולפיה גם ארבע אמות בכרמלית אסורות וייפנה סמוך לאבנים. הדעה השנייה מתירה אף הוצאה מכרמלית לרשות היחיד, ולמעשה יש להקל בדרבנן.**
+- **EN** — **Rema cites a view allowing stones for cleaning to be moved only within the same domain. It also forbids carrying four amot in a karmelit, so one must relieve oneself near the stones. Another view allows carrying them from a karmelit to a private domain, and in practice one may be lenient on this rabbinic question.**
+
+### טעם הדין / Rationale
+
+- **HE** — הדעה הראשונה מחמירה בהוצאה ממוקצה, או בצירוף שני איסורים. לדעה השנייה הוצאה מדרבנן קלה ממוקצה, ואין צירוף האיסורים מונע היתר כבוד הבריות.
+- **EN** — The first view treats carrying as more serious than muktzeh, or forbids combining two restrictions. The second views rabbinically prohibited carrying as less serious than muktzeh and allows human dignity to override both.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים עם האבן שניכר בה הקינוח גם את האבנים שסביבה, והמג״א והאליה רבה חולקים. המחבר מצדד בהיתר, שהכין את המקום לקחת משם ואינו מחפש דווקא את האבן הראשונה.**
+- **EN** — **One view permits surrounding stones along with the visibly used stone. Magen Avraham and Eliyah Rabbah disagree. The author favors permitting them, since the person designated that area as a source of stones and would not seek only the first stone.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ייחוד האבנים שבמקום זה בפה או במחשבה מבעוד יום ודאי מועיל. ראוי להכין בפירוש כל דבר הראוי לקינוח שבחצר.
+- **EN** — Express or mental designation before Shabbat certainly prepares the stones in that spot. It is proper to designate expressly whatever in the courtyard is fit for cleaning.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבנים שנשקעו בגשם ומכוסות בעפר אסור לחטט אחריהן משום חופר. אם ניכרות מלמעלה כאבנים, מותר להוציאן לקינוח, שאין להן חיבור לקרקע ואין בזה חופר, סותר או טוחן.**
+- **EN** — **One may not dig for stones sunk by rain and covered by earth. If they remain visibly identifiable as stones, one may take them for cleaning. They are separate from the ground, so removing them does not constitute digging, dismantling or grinding.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צרור שעלו בו עשבים מותר לקנח בו, שתלישתם אינה ודאית ואם נתלשו לא נתכוון. אף כשמונח בארץ והגבהתו כתולש מדרבנן, התירו לכבוד הבריות כשאין לו דבר אחר.
+- **EN** — One may clean with a stone on which grass grew. Detachment is not inevitable, and any detachment is unintended. Even if it rests on the ground and lifting it counts as rabbinic uprooting, it is allowed for human dignity if nothing else is available.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רגב עפר נפרך ואינו ראוי לקינוח, ואסור לטלטלו לכך. חרס חד מסוכן למעי ואסור אף בחול. כשיש צרור ואזני חרס חלקות, יעדיף את החרס בשבת, שהוא ראוי לכיסוי כלי, אף שנזכר חשש כשפים בסימן ג׳.**
+- **EN** — **A clod crumbles and is unsuitable for cleaning, so it may not be moved for that purpose. Sharp earthenware is dangerous and forbidden even on weekdays. With a choice between a stone and smooth earthenware handles, prefer the earthenware on Shabbat because it can serve as a cover for a vessel, despite the concern about sorcery mentioned in Siman 3.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשיש צרור ועשבים, יעדיף עשבים לחים. יבשים חדים ומחתכים את הבשר, וגם האור שולט בהם.
+- **EN** — With a choice of a stone or grass, prefer moist grass. Dry grass can cut the skin and is also flammable.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשבים לחים המחוברים וארוכים דיים מותרים בקינוח, ובלבד שלא ישמטם מן הארץ משום תלישה.**
+- **EN** — **Moist grass still attached to the ground may be used for cleaning if long enough, provided it is not pulled out of the ground.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר סובר שאין העשבים מוקצה בעודם מחוברים, ושימוש במחובר נאסר באילן ולא בירק, כמבואר בסימן של״ו.
+- **EN** — The author holds that grass is not muktzeh while attached. The ban on using attached growth applies to trees, not vegetation of this kind, as explained in Siman 336.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצריך לפנות ואינו יכול, אם ממשמש בצרור או בברזא המיוחד לכך, לא יאחזנו בכל היד כבחול משום השרת שיער, אלא בשתי אצבעות כלאחר יד.**
+- **EN** — **If a person unable to relieve himself uses a stone or plug for that purpose, he should hold it in two fingers in an unusual manner to avoid dislodging hair, instead of grasping it in his whole hand as on a weekday.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אסור לצאת בברזא אף כשכולו בתוך הגוף, אף בכרמלית. כיוון שמכניסו כדי להוציאו תדיר הרי הוא משא וזו דרך הוצאתו, כמוציא בפיו.
+- **EN** — One may not go out with the plug even completely inside the body, including into a karmelit. As it is repeatedly inserted for later removal, it counts as a load carried in its usual manner, like an item carried in the mouth.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לפנות בשדה שלו שנחרש ועומד לזריעה, שמא ישווה גומות, כגון שיטול צרור מתלולית ויתננו בגומא. בשדה חברו אסור אף בחול, שמקלקל את הניר בדריסתו.**
+- **EN** — **On Shabbat one may not relieve oneself in one's own field plowed for sowing, for fear of leveling depressions, such as by taking a stone from a raised spot and putting it in a hole. Another person's plowed field is forbidden even on a weekday because treading on it damages the plowing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לצדד אבנים גדולות למושב חלול במקום הקבוע לכך בשדה, שלא גזרו על בנין עראי משום כבוד הבריות. עשיית אהל אסורה. מתקנת יהושע בענין קינוח עיין חושן משפט רע״ד.
+- **EN** — One may arrange large stones as a hollow seat at a regular field latrine. The Sages waived the ban on temporary construction for human dignity, while making a shelter remains forbidden. See Choshen Mishpat 274 for Yehoshua's enactment concerning this need.
