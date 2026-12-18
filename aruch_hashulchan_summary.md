@@ -43477,3 +43477,43 @@
 
 - **HE** — אין שוברים חרס או קורעים נייר לתיקון כלי. המחבר שואל למה הובא בשבת הדין שנשנה ביום טוב לצורך צלייה, הרי בשבת שאר איסורי שבירה וחיתוך נוהגים ממילא.
 - **EN** — Do not break earthenware or tear paper to fashion a utensil. The author questions why the festival rule for preparing a surface for roasting is cited for Shabbat, when the regular restrictions on breaking and cutting already apply.
+
+# Orach Chaim — סימן 341
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל או אב מפירים בשבת אף נדר שאינו לצורך היום, מפני שההפרה רק ביום שמעם. התרת חכם מותרת לצורך שבת, כגון מאכל, משקה או בגד חשוב, אף כשיכלו לשאול קודם. המחבר מתיר גם לצורך מצוה, ויש אוסרים.**
+- **EN** — **A husband or father may annul a vow on Shabbat even if it is unrelated to that day, because annulment is available only on the day he hears it. Release by a scholar is permitted for a Shabbat need such as food, drink or fine clothing, even if it could have been sought beforehand. The author permits it for another mitzvah too, while some forbid it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפר בשבת אומר ׳טלי אכלי, טלי שתי׳ וחושב הפרה בלבו. בהתרת חכם צריך לומר ׳מותר לך׳. התירו גם נידוי בחלום בשבת.**
+- **EN** — **When annulling on Shabbat, tell her to eat or drink while intending annulment. A scholar releasing a vow must say that it is permitted. Excommunication in a dream was also lifted on Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם איש שקיים נדר אשתו יכול להישאל על הקמתו רק ביום שמעו, מותר לשאול גם שלא לצורך היום כמו בהפרה עצמה.
+- **EN** — Under the view that a husband who confirmed his wife's vow can obtain release from that confirmation only on the day he heard it, he may seek release even without a Shabbat need, as with annulment.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מודיעים לבעל על הנדר בשבת אם אפשר שיודע לו מחר ויפר, אלא לצורך שבת. אם האב שמע נדר ארוסה, מודיעים לארוס כדי ששניהם ישמעו ויפרו כדין ביום אחד.**
+- **EN** — **Do not inform the husband of the vow on Shabbat if he can hear and annul it tomorrow, except for a Shabbat need. If a father already heard his betrothed daughter's vow, tell the fiancé so they both hear and can annul that day as required.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חלה שנפלה לתבשיל ואין בה כדי ביטול, מותר להישאל על הפרשתה בשבת כדי להתיר את התבשיל לצורך היום.
+- **EN** — If separated challah fell into a dish without enough food to nullify it, one may seek release from the separation on Shabbat so the dish can be eaten that day.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שנשבע לגמור מלאכה עד יום מסוים בלי שידע שהוא שבת, ולא עשאה עד אז, נשאל ומתירים בשבת על ידי פתח או חרטה. חרמי ציבור שנוהגים להתיר אף בלא צורך השבת בכלל צרכי ציבור כחפצי שמים.**
+- **EN** — **If one swore to finish work by a certain date without knowing it was Shabbat and did not do it earlier, seek release on Shabbat on grounds of an overlooked circumstance or regret. Communal bans customarily lifted even without a Shabbat need are treated as communal concerns of sacred purpose.**
