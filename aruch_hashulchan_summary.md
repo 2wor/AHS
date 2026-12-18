@@ -31754,3 +31754,74 @@
 
 - **HE** — **שמעו בבית הכנסת ונתכוונו שלא לצאת, או שמעו בסתם ודרכם להבדיל בבית, יבדילו בבית ואין זו ברכה שאינה צריכה. מי שרגיל לצאת בבית הכנסת יוצא בשמיעה סתמית, אלא אם כיוון שלא לצאת. טוב לכל בעל בית להבדיל בביתו.**
 - **EN** — **If the household heard Havdalah in synagogue intending not to fulfill it, or heard without specific intent and normally makes Havdalah at home, it should recite at home. These blessings are needed. Someone who regularly relies on the synagogue fulfills it by listening without specific intent, unless expressly intending otherwise. The author prefers each householder to recite Havdalah at home.**
+
+# Orach Chaim — סימן 297
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בשמים משיבים את הנפש במוצאי שבת כשהנשמה היתירה מסתלקת. עוד אמרו שמנוחת גיהנם מסתיימת אז והריח הטוב מחזק את הנפש. במוצאי יום טוב אין בשמים משום שאין בו נשמה יתירה, ובמוצאי שבת שחל בו יום טוב אין בשמים משום שמנוחת גיהנם נמשכת.
+- **EN** — Spices revive the spirit on Saturday night as the additional Shabbat soul departs. Another explanation ties them to the end of Gehinnom’s rest, when pleasant scent strengthens the spirit. After Yom Tov there are no spices because it has no additional soul. When Yom Tov begins Saturday night, spices are also omitted because Gehinnom continues to rest.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם יש בשמים מברך עליהם, ואם אין לו אינו צריך לחזר אחריהם ואינם מעכבים הבדלה. המדקדקים דואגים שיהיו להם בשמים.**
+- **EN** — **If spices are on hand, say the blessing. If none are available, there is no obligation to seek them out, and their absence does not affect Havdalah. Those careful about the practice arrange to have spices ready.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברכים על העשוי לשם ריח טוב. אין מברכים על בשמים להעביר סרחון או זיעה, כגון בבית הכסא או אצל המת, ולא על בשמים האסורים בהנאה, כגון במסיבת עובדי כוכבים המכוונת לעבודתם. בירך עליהם, חוזר ומברך על בשמים כשרים המצויים בביתו.**
+- **EN** — **Bless over a substance intended to provide an enjoyable scent. Do not bless over deodorizing spices, such as those used for perspiration, near a privy or by a body, or over spices from which benefit is forbidden, such as at a gathering directed to idol worship. If one blessed over them, repeat the blessing over suitable spices available at home.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מברכים על בשמים שעל ערוה משום חשש הרגל דבר, ולדעת המחבר אם בירך בדיעבד אינו צריך לחזור. אין מברכים על מוגמר לבישום כלים, על הכלים שנתבּשמו, על כלי שדשו בו בשמים או על ריח שאין לו עיקר. בירך על מוגמר או כליו חוזר ומברך כדין.
+- **EN** — Do not bless over a forbidden partner’s personal perfume, lest it lead to intimacy. The author does not require repeating if one did bless. Do not bless over incense used to scent utensils, over the scented utensils themselves, over the scent left in a spice mortar, or over a fragrance without a present source. If one blessed over such incense or its utensils, repeat over valid spices.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהבדלה מנהגנו לברך ״בורא מיני בשמים״ על כל בשמים, מפני שאין הכל בקיאים בברכת עצי בשמים, עשבי בשמים, ריח טוב בפירות ושמן ערב. ברכה כללית זו מועילה לכולן.**
+- **EN** — **The author’s Havdalah custom uses Borei Minei Vesamim for all spices because people are not equally familiar with the specific blessings for fragrant wood, herbs, fruit and oil. The general blessing is valid for them all.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מנהג לברך על פלפלין, ומברכים על זנגביל כתוש וכל שכן קינמון. יש מתירים על פת חמה ואין נוהגים כן. בשמים שבשקים שנתנו לתוך יין כדי לבשמו, אף שמותר להריחם, אינם ראויים להבדלה משום מיאוס.**
+- **EN** — **The custom does not bless over pepper. Crushed ginger and all the more so cinnamon qualify. Some allow warm bread, but that is not the practice. Spices steeped in bags to scent wine may be smelled but are considered unsuitable for Havdalah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשולחן ערוך נוהגים להדר בהדס שכבר נעשתה בו מצות ארבעה מינים. לרמ״א אין מברכים על הדס יבש שאינו מריח, ומברכים על בשמים אחרים, ואפשר לצרף להם הדס. במקומו של המחבר לא נהגו לצרף, מפני שההדסים מתייבשים וריחם קלוש.
+- **EN** — Shulchan Aruch prefers myrtle already used for the four species. Rema disallows a dried myrtle with no fragrance and uses other spices, which may be combined with myrtle. The author’s locality did not add it, since myrtle dried out and retained little scent.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי יום הכיפורים אין מברכים על הבשמים אף כשחל בשבת, ויש חולקים כמבואר בסימן תרכ״ד. המתענה תענית חלום בשבת מברך במוצאי שבת.**
+- **EN** — **The ruling cited for the end of Yom Kippur omits spices even if it fell on Shabbat. Siman 624 records a dissent. Someone who fasted on Shabbat because of a dream blesses over spices at nightfall.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביום הכיפורים התענית מתחילה בלילה ולדעה זו אין נשמה יתירה. בתענית חלום כבר אכל בלילה והנשמה היתירה נשארה.
+- **EN** — Yom Kippur’s fast starts at night and, on this view, precludes the additional soul. A dream fast begins after the night meal, so the additional soul remains.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו מריח אינו מברך. לשולחן ערוך יכול לברך להוציא קטנים שהגיעו לחינוך או מי שאינו יודע לברך, ויש חולקים מפני שזו ברכת הנהנין שאינה מעכבת הבדלה. המבדיל לאחרים ואינו מתכוון להריח עתה אינו מברך, והשומעים יברכו. אם רוצה להריח, מברך אף שכבר הריח קודם.**
+- **EN** — **Someone unable to smell does not bless for personal use. Shulchan Aruch allows saying the blessing for children of educational age or a person who does not know it. Others disagree because it is a blessing on enjoyment and Havdalah is valid without it. A person reciting Havdalah for others without intending to smell now should leave the blessing to the listeners. If intending to smell again, the leader may bless despite having smelled earlier.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המנהג שהשומעים מברכים לעצמם על הבשמים, וכן על הנר.
+- **EN** — The custom is for listeners to recite their own blessings over the spices and the flame.

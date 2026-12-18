@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 297
+- **Target:** Orach Chaim, Siman 298
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–296 passed editorial and structural review, totaling 3403 se’ifim.
+- **Review status:** Simanim 1–297 passed editorial and structural review, totaling 3410 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 297 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 298 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -671,3 +671,5 @@ Siman 294 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 295 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Saturday night liturgy, its omissions, congregational Havdalah and its listeners, and local customs. Next is Orach Chaim 296:1.
 
 Siman 296 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled Havdalah’s obligation and women’s participation, order and cup customs, substitute beverages, priorities and scarcity, and intent at synagogue. Next is Orach Chaim 297:1.
+
+Siman 297 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked purposes and availability of spices, eligible fragrance and correct blessing, fasting exceptions and blessing for listeners. Next is Orach Chaim 298:1.
