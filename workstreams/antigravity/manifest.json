@@ -9632,6 +9632,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 576,
+      "expected_source_seif_count": 22,
+      "completed_verified_seif_count": 22,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:576",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0576.md",
+      "output_sha256": "59706a33e93ed8dae0f544a9d1e687c76d9f38336a509d54423266ab837be604",
+      "source_he_words": 2493,
+      "kitzur_he_words": 1520,
+      "he_compression_pct": 61.0,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "576:2, 9, 21 — Pinned Sefaria export prints ASCII apostrophe in \"ברוך ה'\" (576:2), \"יראי אלקים\" (576:9), and \"מאלקינו\" in Ezra 8:23 (576:21); edition normalizes Divine Names strictly to ה׳ / Hashem.",
+        "576:3, 18 — Pinned Sefaria export omits space in \"אין עושין!ונראה לי\" (576:3); author leaves open tension (צריך עיון) in 576:18 between Talmud 22b (sounding for excessive rain), Rambam ch. 3 / Shulchan Aruch OC 576:11 (prayer only), and Rambam ch. 2 / Shulchan Aruch OC 576:12 (fasting and sounding for all listed troubles including livelihood).",
+        "576:18, 19 — Pinned Sefaria export cites Rav Yosef Karo as רבינו הבית יוסף when quoting Shulchan Aruch OC 576:11–12; edition attributes explicitly to Rav Yosef Karo in the Shulchan Aruch."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
