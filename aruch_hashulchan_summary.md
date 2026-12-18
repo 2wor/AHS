@@ -31825,3 +31825,166 @@
 
 - **HE** — המנהג שהשומעים מברכים לעצמם על הבשמים, וכן על הנר.
 - **EN** — The custom is for listeners to recite their own blessings over the spices and the flame.
+
+# Orach Chaim — סימן 298
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — מברכים על האש במוצאי שבת, שבו נתן ה׳ דעת באדם הראשון והוציא אש משתי אבנים. בפרקי דרבי אליעזר נשתלח לו עמוד אש להאיר ולשמור, ופרש ידיו ובירך ״בורא מאורי האש״. כשהרחיק ידיו הכיר בצאת השבת ואמר ״המבדיל בין קודש לחול״.
+- **EN** — The flame blessing marks the first Saturday night, when Hashem gave Adam the understanding to bring fire from two stones. Pirkei DeRabbi Eliezer describes a pillar of fire sent to give him light and protection. He extended his hands and blessed Borei Me’orei Ha’esh. Withdrawing his hands, he recognized Shabbat’s departure and said Hamavdil Bein Kodesh Lechol.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ברכת מוצאי שבת עיקרה על תחילת יצירת האש, וגם על חידוש ההיתר להשתמש בה אחר שבת. ביום הכיפורים הטעם השני עיקר ולכן צריך אור ששבת, ובמוצאי שבת אין צריך אור ישן. בו ביום אין מברכים דרך כלל על הנאת העין מאור מלאכותי. ברכת השמש משום התחדשותה בכל יום.
+- **EN** — The Saturday night blessing principally marks fire’s first creation, and also the renewed permission to use it after Shabbat. At the end of Yom Kippur the second reason is primary, requiring a flame that rested. Saturday night permits a new flame. Ordinary visual enjoyment of artificial light does not require a repeated blessing. The sun’s blessing marks its daily renewal.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אין אור אין מחזרים אחריו. הברכה סדורה עם הבדלה אבל אינה תלויה בכוס, ולכן במוצאי שבת שחל בו תשעה באב מברכים על אור גם בלא הבדלה על הכוס באותה שעה.**
+- **EN** — **If no flame is available, one need not seek it out. The blessing is placed in Havdalah but does not depend on the cup. Thus when Tishah Be’Av begins on Saturday night, bless over the flame even without Havdalah over a cup at that time.**
+
+### טעם הדין / Rationale
+
+- **HE** — הברכה על יצירת האש וחזרת היתר השימוש אינה חיוב כחיזור אחר מצוות, בדומה לברכת שהחיינו שהיא רשות.
+- **EN** — The blessing marking the creation of fire and the renewed permission to use it does not require seeking it out as one seeks obligatory mitzvos, comparable to the optional Shehecheyanu.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין חיוב לחזר אחר הנר גם במוצאי יום הכיפורים, וכך משתמע בטור. לשולחן ערוך יש אומרים שבמוצאי יום הכיפורים מחזרים אחר אור ששבת. מי שאין לו כוס יכול לברך על האור ועל הבשמים בפני עצמם.**
+- **EN** — **Rambam does not require seeking a flame even after Yom Kippur, as Tur also implies. Shulchan Aruch cites a view that requires seeking a rested flame after Yom Kippur. Someone without a cup may bless over a flame and spices separately.**
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד תולה את החיזור ביום הכיפורים בהבדל היום משאר הימים, שנאסר בו האור ועתה הותר. המחבר מקשה שגם בשבת כך, ומציע שעיקר תקנת שבת על תחילת הבריאה, ועדיין תמה מה מוסיף הדבר לחובת ההבדלה.
+- **EN** — Ra’avad bases the Yom Kippur requirement on the difference from ordinary days, since previously prohibited use is now allowed. The author asks why this does not apply to Shabbat, suggests that Shabbat’s principal rationale is the first creation of fire, and still questions what this adds to Havdalah itself.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך ״בורא מאורי האש״, בלשון רבים מפני גוני השלהבת. אם אמר ״מאור האש״ לא יצא. אמר ״ברא״ במקום ״בורא״, לדעת המחבר יצא, מפני שאמר את עניין הברכה אף ששינה לשונה. נהגו בנר שעוה קלוע שאפשר לעשותו אבוקה.**
+- **EN** — **Say Borei Me’orei Ha’esh, in the plural because flame has several colors. The singular Ma’or Ha’esh does not fulfill the blessing. The author accepts Bara in place of Borei after the fact because the meaning remains. The custom uses braided wax candles to make a torch.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה מן המובחר באבוקה, ובנר אחד יוצא. מנהגנו להדליק נר להבדלה נוסף על נר הבית כשאין אבוקה, אף שיש אומרים שאין צריך. שני נרות סמוכים או שתי פתילות סמוכות חשובות אבוקה. נהגו בנרות שעוה קלועים, ולא באבוקה של עצים משום ביזוי וריח מאוס.**
+- **EN** — **A torch is preferable because it gives substantial light and reveals the flame’s colors. A single candle suffices. The author’s custom lights a separate candle for Havdalah in addition to the room light when no torch is available, while others see no need. Two adjacent candles or wicks count as a torch. The custom uses braided wax rather than a wooden torch, because of appearance and possible offensive odor.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים עד שקרוב לנר ויכול ליהנות מן האור כדי להבחין בין מטבעות שווים בגודלם ושונים בצורתם. נהגו להסתכל בכפות ובציפורניים להיכר האור, וגם זכר לציפורני אדם הראשון.**
+- **EN** — **Bless only when close enough to benefit from the flame and distinguish coins of equal size but different designs. The custom looks at palms and nails to demonstrate the light’s usefulness and recall Adam’s fingernails.**
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מסתכלים בציפורניים ובשרטוטי הכף להכיר בין ציפורן לבשר ולסימן ברכה, שהציפורניים פרות ורבות. לרמ״א מחזיק הכוס בשמאל ומכופף אצבעות ימינו לכף כדי לראות ציפורניים וכף יחד, בלי להראות פנים האצבעות, ומכסה האגודל בכף. אחר כך פושט האצבעות ומסתכל מאחוריהן. לדעת המחבר עושים כן בימין בלבד.
+- **EN** — Look at the nails and palm lines to distinguish nail from flesh and as a sign of blessing, since nails keep growing. Rema holds the cup in the left hand and curls the right fingers into the palm to see the nails and palm together without exposing the inner fingers, tucking in the thumb. Then extend the fingers and view them from behind. The author uses only the right hand.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים על להבה שהודלקה בשבת שלא בהיתר לישראל, אף אם נכרי הדליק לעצמו, ולא יצא בדיעבד. הודלק בהיתר לחולה מסוכן או ליולדת, אף בידי ישראל, מברכים. המחבר מכשיר אף נר שהדליק נכרי לצורך חולה שאין בו סכנה, ויש אוסרים. נר שהודלק לעבודה זרה אסור בהנאה ואין מברכים עליו אף אם הודלק קודם שבת או אחריה.**
+- **EN** — **Do not bless over a flame lit on Shabbat in circumstances that would have been forbidden to a Jew, even if a non-Jew lit it for personal use. Such a blessing does not fulfill the obligation even after the fact. A flame lit permissibly for dangerous illness or childbirth qualifies even if a Jew lit it. The author allows a flame lit by a non-Jew for non-dangerous illness as well, while some reject it. A flame lit for idolatry is barred from benefit and may not be used regardless of whether it was lit before or after Shabbat.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שהדליק במוצאי שבת מנר ישראל, או ישראל שהדליק מנר נכרי שהודלק בשבת, מברכים על הנר החדש משום תוספת שלהבת בהיתר. נכרי שהדליק מנר נכרי כזה, אין מברכים לכתחילה משום גזירת הראשון, ובדיעבד יצא. ישראל שהדליק מנר עבודה זרה יכול לברך, אבל אסור להדליק ממנו לכתחילה.**
+- **EN** — **If a non-Jew lights after Shabbat from a Jew’s flame, or a Jew lights from a non-Jew’s flame lit on Shabbat, one may bless over the new flame because the additional fire is permitted. If a non-Jew lights from another non-Jew’s such flame, omit the blessing initially lest one bless on the original flame, but after the fact it counts. If a Jew lit from an idolatrous flame, the new flame qualifies, although such lighting is initially forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם אוסר לכתחילה גם בנר שנכרי הדליק לחולה ממדורתו או באש חדשה שהוציא נכרי במוצאי שבת מעצים ואבנים, ומתיר לאחר מעשה. המחבר מפקפק בהחמרה לחולה, ואינו רואה איסור לברך על אש חדשה שנודע שהוציאוה בלילה.
+- **EN** — Magen Avraham also initially disallows a flame a non-Jew took from his fire for a patient or newly produced from wood or stone after Shabbat, while accepting it after the fact. The author questions the first stringency and sees no reason to disallow blessing on fire known to have been newly made after dark.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראה אור שימושי מחוץ לעיר ואינו יודע של מי, ברוב נכרים אין מברכים, וברוב ישראל או במחצה על מחצה מברכים. כשידוע מהיכן יצא האור, הולכים אחר בעל אותו מקום אף שהוא יחיד בעיר. אין מתירים ברוב נכרים מכוח כל קבוע כמחצה על מחצה.**
+- **EN** — **If one sees usable light outside a town and does not know its source, omit the blessing when most residents are non-Jews. Recite it if most or exactly half are Jews. When the particular source is known, follow the occupant of that place even if in the minority. The rule treating a fixed source as an equal doubt does not permit the flame in a predominantly non-Jewish town.**
+
+### טעם הדין / Rationale
+
+- **HE** — החשש שהודלק לפני צאת שבת תלוי במקורו, וכשמזהים את מקור האור אין רוב העיר מכריע.
+- **EN** — The concern that it was lit before Shabbat ended follows the actual source. Once the source is identified, the town’s majority does not decide.
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — בגמרא, ראה מחוץ לכרך סמוך לחשיכה אדם גדול נושא נר, אין מברך עליו בחשיכה, ומסיק שהוא נכרי. ראה קטן, בודק אם הוא ישראל. הפוסקים השמיטו, ולדעת המחבר המקרה בגבול חשיכה שאי אפשר לצמצמו, שהרי בנר שידוע שהודלק בשבת אין לברך אף על נר קטן ישראל.
+- **EN** — The Talmud treats an adult carrying a lamp outside town near nightfall as a non-Jew and disallows blessing on the flame afterward. If a child carries it, one checks whether the child is Jewish. The codifiers omit this case. The author explains that it concerns a narrow period of uncertain nightfall that cannot be precisely determined, since a Jewish child’s flame lit on Shabbat would also be invalid.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברכים במוצאי שבת על אש שהוציא מעצים ואבנים כמעשה אדם הראשון. במוצאי יום הכיפורים אין מברכים על אש חדשה כזו, ואף לא על נר שהדליק ישראל מנר נכרי, שצריך אור שהודלק מערב יום הכיפורים כדין סימן תרכ״ד.**
+- **EN** — **On Saturday night one may bless over flame brought from wood or stone, as Adam did. After Yom Kippur neither such a new fire nor a flame a Jew lit from a non-Jew’s lamp qualifies, since a flame lit before Yom Kippur is required under Siman 624.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברכים על גחלים העשויות להאיר כשכוחן להדליק קיסם ואפשר ליהנות לאורן כנר. אין מברכים על אור שנעשה לצורך אחר בלבד, כגון כבשן בתחילת שריפת הלבנים. לאחר שנשרפו, אם עשוי להאיר מברכים. נר הבדלה שמכבים מיד אחריה כשר, שעשוי להאיר בשעת ההבדלה.**
+- **EN** — **Bless over glowing coals intended to give light if they can ignite a splinter and provide usable light like a lamp. Do not bless over fire made solely for another purpose, such as a kiln while firing bricks. After the bricks are fired the flame qualifies if used for light. A Havdalah candle extinguished immediately afterward is valid, because it provides intended light during Havdalah.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר העשוי לכבוד בלבד אין מברכים עליו. בנר בית הכנסת נחלקו אם אדם חשוב מורה שהדליקו להאיר לו או שהדליקו לכבודו. אם מאיר לשמש האוכל בחדר סמוך דרך חלון ואין אור לבנה המספיק לו, מברכים. בזמנו של המחבר נראה שנרות בית הכנסת הודלקו להאיר לציבור ומברכים עליהם.**
+- **EN** — **A light lit only for honor does not qualify. For a synagogue lamp, opinions differ on whether an important person’s presence shows intent to provide light or to confer honor. If the light reaches an attendant eating in an adjacent room through a window and moonlight is insufficient, it qualifies. In the author’s time synagogue lamps appeared intended to provide light to the congregation and were used.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נר של חתן תמיד לכבודו ואין מברכים עליו. נר של מת שאף ביום היו מדליקים לכבודו אין מברכים עליו גם בלילה. אם ביום לא היו מדליקים, בלילה נעשה להאיר ומברכים.
+- **EN** — A groom’s lamp is for honor and does not qualify. A lamp carried for the deceased that would have been lit even by day is also for honor at night. If it would not have been lit by day, the nighttime lamp is for illumination and qualifies.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה כבית הלל בבבלי אחד מברך על האור לכולם ועונים אמן משום ״ברוב עם הדרת מלך״, אף בבית המדרש. המנהג אצל המחבר שכל אחד מברך לעצמו.**
+- **EN** — **The codified ruling follows Beis Hillel in the Bavli: one person blesses over the flame for everyone and they answer Amen to honor the King in a multitude, even in a study hall. The author’s local custom was for each person to bless individually.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה על המנהג ומציע שנשען על גירסת התוספתא שהופכת את הדעות, או משום שהאור אינו מגיע לכולם כאחת והמתנה להנאה היא הפסק. הוא משאיר את יישוב המנהג בצריך עיון.
+- **EN** — The author questions the custom and suggests it may follow the Tosefta’s reversed attribution, or reflect that not everyone can benefit from the flame at once and waiting creates a break. He leaves the reconciliation unresolved.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סומא אינו מברך על האש לפי שאינו נהנה מאורה, אבל לשולחן ערוך חייב בשאר ההבדלה. בשם הגאונים מובא שסומך על הבדלה בתפילה בלבד. המחבר מתקשה בטעמם אך חושש להם, ולפיכך עדיף שישמע הבדלה מאחר.**
+- **EN** — **A blind person omits the flame blessing, as the light gives no direct benefit, but under Shulchan Aruch remains obligated in the rest of Havdalah. A Geonic view relies on Havdalah in prayer alone. The author questions its reason but takes it into account and prefers that a blind person hear Havdalah from someone else.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים בלי לראות את השלהבת וגם ליהנות לאורה. ראייה מרחוק בלי שימוש או שימוש מן הצד בלי ראייה אינם מספיקים. בעששית של זכוכית שקופה רואה את השלהבת, ואם נהנה מאורה יכול לברך. בפנס או אספקלריא הכל לפי אם השלהבת עצמה נראית.**
+- **EN** — **One needs both sight of the flame and usable light. Seeing it from too far to use, or using its light from the side without seeing it, is insufficient. A clear glass lantern allows seeing the flame and qualifies when one can benefit from the light. Other enclosures or reflective surfaces depend on whether the flame itself is visible.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב את הרשב״א והירושלמי בהבחנה בין כלי שקוף לכלי המסתיר. ראיית אש דרך זכוכית נחשבת ראייה.
+- **EN** — The author reconciles Rashba with the Yerushalmi by distinguishing a transparent enclosure from one that hides the flame. Seeing fire through glass counts as seeing it.
