@@ -30949,3 +30949,179 @@
 
 - **HE** — **בניחום אבלים בשבת אפשר לדעת המחבר לומר ״המקום ינחמך בתוך״ כבימות החול. יש אומרים ״שבת היא מלנחם ונחמה קרובה לבא, ורחמיו מרובין ושבתו בשלום״. במקומו לא נהגו לנחם אבלים בשבת.**
 - **EN** — **The author considers the ordinary weekday consolation “May the Omnipresent comfort you among” acceptable on Shabbat. Some say “It is Shabbat, when we refrain from offering consolation, and comfort is near. His mercy is abundant, and rest in peace.” The author’s community did not visit mourners on Shabbat.**
+
+# Orach Chaim — סימן 288
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להתענות לשם תענית בשבת אפילו שעה אחת. אף בלא כוונת תענית, אין מגיעים לחצות בלא אכילה, אפילו עוסק בתורה ותפילה. קידש ואכל כזית קודם חצות, או לדעת המחבר שתה חמין קודם תפילה, יצא מכלל תענית ומותר להמתין.**
+- **EN** — **Intentional fasting on Shabbat is prohibited even for one hour. Even without an intention to fast, one should not reach midday without eating, including when occupied with study or prayer. Kiddush followed by a kezayis before midday, or in the author’s view a hot drink before prayer, avoids the fast, and one may wait to eat.**
+
+### טעם הדין / Rationale
+
+- **HE** — השעה השישית היא סוף זמן אכילת תלמידי חכמים. במדרש אמרו ששבת נתנה יותר לאכילה ושתייה לעוסקים בתורה כל השבוע, ולעוסקים במלאכה נתנה יותר ללימוד התורה.
+- **EN** — The sixth hour ends the normal eating time of Torah scholars. The Midrash gives those who study all week more time on Shabbat for food and drink and those who work all week more time for Torah.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שאין חשש תענית אם טעם לפני חצות, לדעת המחבר ראוי להתחיל את הסעודה השנייה עצמה קודם חצות, וכן נהג. הפוסקים לא הזכירו זאת ורבים אינם מקפידים.**
+- **EN** — **Although eating a little before midday avoids fasting, the author holds that the second meal itself should start before midday and practiced accordingly. Other authorities do not mention this and many do not observe it.**
+
+### טעם הדין / Rationale
+
+- **HE** — שלוש פעמים ״היום״ מורות על זמני הסעודות בלילה, בשחרית ובמנחה. זמן סעודה שלישית לאחר חצות אף כשעדיין לא התפלל מנחה.
+- **EN** — The three occurrences of “today” suggest separate times for the night, morning and afternoon meals. The third meal belongs after midday even before praying Minchah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהאכילה מזיקה לו ועונג לו בהימנעות, לא יאכל. יש סומכים אף על מנהג חסידים המתענים כל יום שאכילה בשבת מצערת אותם מחמת שינוי הרגלם.**
+- **EN** — **A person harmed by eating who enjoys abstaining should not eat. Some likewise rely on the precedent of pious people who fasted daily and found that eating on Shabbat caused distress by changing their routine.**
+
+### טעם הדין / Rationale
+
+- **HE** — שבת ניתנה לעונג ולא לצער. ״יש אומרים״ בדין הראשון מציין מקור יחיד, ולא בהכרח מחלוקת.
+- **EN** — Shabbat was given for enjoyment and relief from distress. Shulchan Aruch’s “some say” in the first rule identifies a single source rather than an established dispute.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פטור אף אם נהנה בשעת האכילה והיא מזיקה לבריאותו אחר כך. גם שינוי הווסת הגורם צער אחר האכילה מוציא מידי עונג אף שנהנה מטעמה. מאכל שאינו ערב לחכו אינו צריך לאוכלו בשבת.
+- **EN** — One is excused even if the food is enjoyable while eaten but later harms one’s health. Discomfort after eating due to a change in one’s habitual regimen also prevents it from counting as enjoyment, despite good taste. Food that one finds unpalatable need not be eaten on Shabbat.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתיר לבכות בשבת אם הבכי עצמו מפיג צער שאין בידו לסלקו בדרך אחרת, כגון צער על נפטר או הפסד. אין להצטער בשבת כשאפשר להסיח את הצער. הט״ז מתיר בכי של דבקות ושמחה וחולק בבכי מחמת צער.**
+- **EN** — **Rema permits crying on Shabbat when tears relieve distress one cannot otherwise dispel, such as grief or a loss. One should set aside distress where possible. Taz permits tears of devotion and joy but disagrees about crying over distress.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר פוסק כרמ״א, ומפרש שרבי עקיבא בכה כדי להסיר צער ולא מפני דבקות בלבד, שאם כן לא היו תלמידיו תמהים. כשהבכי אינו מוציא את הצער מלבו אין היתר.
+- **EN** — The author follows Rema. He reads the account of Rabbi Akiva as describing tears that relieved distress, since tears from devotion alone would not have surprised the students. The allowance is limited to tears that actually relieve the grief.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית חלום רע מותרת באותו יום אף בשבת למי שמוצא בכך הקלה, וצריך להתענות אחר כך לכפרה על ביטול עונג שבת, לכתחילה ביום ראשון כשאפשר.**
+- **EN** — **Someone comforted by fasting over a disturbing dream may fast that day even on Shabbat, and must fast afterward to atone for foregoing Shabbat enjoyment, preferably on Sunday when possible.**
+
+### טעם הדין / Rationale
+
+- **HE** — השונה ממי שהאכילה מזיקה לו או מצערתו מחמת הרגלו, שאינו צריך כפרה, הוא שבעל החלום יכול שלא להשגיח בו. רוב חלומות הבל, ואפשר שביטל את העונג בחינם.
+- **EN** — Unlike someone unable to eat without harm or distress from a change in routine, the dreamer can choose to disregard the dream. Most dreams are without substance, so Shabbat enjoyment may have been given up needlessly.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם תענית ציבור או תענית קבועה שלו אינה עולה לכפרת תענית שבת, אבל תענית שאינו רגיל בה, או שרגיל שלא להשלים והשלימה, עולה. לט״ז אף תענית המחויבת עולה לשניהם, והמחבר נוטה לכך. מי שהתענית קשה עליו יכול לסמוך על המיקל.**
+- **EN** — **Magen Avraham says an obligatory public fast or a person’s regular fast does not count for the Shabbat atonement. A fast that is not habitual, or completing one habitually ended early, does count. Taz allows even an obligatory fast to serve both purposes. The author favors that view, and someone for whom fasting is difficult may rely on it.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מביא ראיה שעולת יולדת מחויבת מכפרת גם על ביטול מצוות עשה, וממילא גם תענית אחת יכולה לכפר על שני עניינים.
+- **EN** — The author cites the obligatory burnt offering after childbirth, which can also atone for neglected positive commands. Likewise a single fast may serve two purposes.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין הכרח לצום לכפרה מיד למחרת כשקשה להתענות יומיים רצופים. אם למחר ראש חודש, חנוכה, פורים או יום טוב אף שני של גליות, דוחה. לדעת המחבר דוחה אף בימים שאין מתענים בהם מכוח מנהג.**
+- **EN** — **The makeup fast need not be the following day when two consecutive fasts would be difficult. Postpone it if the next day is Rosh Chodesh, Chanukah, Purim or Yom Tov, including the diaspora’s second festival day. The author also postpones it on days when fasting is avoided by custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מצדד להתענות ביום שאיסורו רק ממנהג, ולשון הזוהר משמעה למחרת. המחבר סובר שאין לבטל מנהג כשהתענית יכולה להידחות.
+- **EN** — Magen Avraham favors fasting on a day protected only by custom, and the Zohar suggests fasting the next day. The author preserves the custom because the fast can be deferred.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתענה תענית חלום בשבת אומר ״עננו״ בתוך ״אלקי נצור״ בסוף התפילה בלי חתימת ברכה, כדעת הטור והשולחן ערוך. בה״ג מתיר לקבוע שם ברכה לעצמה. אחר התפילה אומר ״רבון העולמים״ ויכול לומר ״אלקי עד שלא נוצרתי״, שמותר לבקש שלא יחטא אף שאין שואלים צרכים בשבת.**
+- **EN** — **One fasting over a dream on Shabbat says Aneinu within Elokai Netzor at the end of the Amidah without a blessing conclusion, according to Tur and Shulchan Aruch. Behag allows a separate blessing there. After the prayer one may say Ribbon Ha’olamim and Elokai Ad Shelo Notzarti. A petition to avoid sin is permitted even though requests for personal needs are restricted on Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — דברי הגמרא על קריעת גזר דינו של המתענה בשבת נאמרו בתענית חלום לפי רבנו חננאל.
+- **EN** — Rabbeinu Chananel understands the Talmud’s statement about annulling the decree of someone fasting on Shabbat as referring to a dream fast.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא שמתענה על חלום רע משנת צהרים מחצות עד חצות הלילה, ואז מבדיל, וצריך תענית כפרה אף שאכל קודם לכן. אין חובה לצום על חלום, ולרב עמרם ורבנו קלונימוס בזמן הזה אין מתענים בשבת משום שאין בקיאים בפתרונם.**
+- **EN** — **Rema records the view that a bad dream during a midday nap allows fasting from midday to midnight, then reciting Havdalah. An atonement fast is still needed despite eating earlier because the abstention was intentional. A dream fast is optional. Rav Amram and Rabbeinu Kalonymus oppose it on Shabbat nowadays because dream interpretation expertise has been lost.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם ההיתר הוא למי שנפשו עגומה והתענית מקילה עליו. טוב שלא להשגיח בחלומות, בייחוד כשמבוססים על הרהורי היום או לאחר ריבוי אכילה ושתייה.
+- **EN** — Even the permissive view applies to someone distressed whom the fast would relieve. It is preferable to disregard dreams, particularly those reflecting daytime thoughts or following a heavy meal or drink.
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שאין מתענים בשבת אלא על חלום שנשנה שלוש פעמים, ויש אוסרים בזמן הזה. במסורת המובאת בשולחן ערוך נזכרו שריפת ספר תורה, ולמגן אברהם גם תפילין, נפילת קורות הבית או השיניים. יש מוסיפים ראיית יום הכיפורים, כל שכן נעילה, קריאה בתורה או נשיאת אשה. נפילת הלחיים נחשבת טובה. השולחן ערוך מצדד גם בחלומות הרעים שבפרק הרואה. יש לדקדק בלשון החלום, ואין לצום בשבת על הפסד ממון.
+- **EN** — Some rule that a Shabbat dream fast is allowed only if the dream recurred three times. Others prohibit the practice nowadays. The tradition cited in Shulchan Aruch names a burning Torah scroll, or also tefillin according to Magen Avraham, the collapse of house beams, and falling teeth. Some add seeing Yom Kippur, especially Ne’ilah, reading the Torah or getting married. Falling jaws are regarded as a favorable dream. Shulchan Aruch inclines to allow it for the unfavorable dreams in Berachos’s last chapter. Pay close attention to wording, and do not fast on Shabbat over a dream of financial loss.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף בחלומות שנמנו יש מקילים שלא להתענות, שעינוי בשבת חמור. לשל״ה אין להתענות אלא כשנפשו עגומה וימצא נחת רוח, ונהג להורות שני ימים בחול. לב״ח בעגמת נפש מותר בכל חלום, ובחלומות שנמנו אף בלא עגמת נפש. לריב״ש אם אינו מקפיד או שהתענית מצערת יותר מן החלום, אסור בשבת ואף בחול אינה מצוה.**
+- **EN** — **Even for the listed dreams some favor abstaining from a fast, given the seriousness of fasting on Shabbat. Shelah requires distress and relief from the fast, and advised two weekdays instead. Bach permits fasting over any dream that causes distress, and over the listed dreams even without distress. Rivash rules that if the person is unconcerned or the fast causes greater distress than the dream, it is prohibited on Shabbat and is no mitzvah even on a weekday.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרהורי היום ושינה בכרס מלאה מוציאים את החלום מחשש. נהגו לבקש מן החכם לפרש לטובה, ולא ירגיל עצמו בחלומות.
+- **EN** — Dreams from daytime thoughts or sleeping after a heavy meal are grounds for no concern. The custom is to ask the local sage to interpret for good, without cultivating preoccupation with dreams.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכבדים שבת בשינוי זמן הסעודה לפי הנאתו. אם נתעכלה סעודת הלילה ונוח לו להקדים, יקדים מבחול, ואם עדיין לא נתעכלה והאיחור מרבה תיאבון, יאחר.**
+- **EN** — **Honor Shabbat by adjusting the time of the meal according to enjoyment. If the night meal has been digested and eating earlier is pleasant, eat earlier than on weekdays. If waiting increases appetite because the night meal has not yet digested, eat later.**
+
+### טעם הדין / Rationale
+
+- **HE** — לכן דברי רב להקדים ודברי שמואל לאחר תלויים בטבע האדם ואינם חולקים למעשה.
+- **EN** — Rav’s advice to advance the meal and Shmuel’s to delay it address different individual needs.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שרגיל במאכלים טובים בכל יום יעשה היכר בשבת בשינוי מעט בזמן הסעודה. לדעת המחבר אף אכילה בחדר נאה יותר או שימוש בכלים יקרים המיוחדים לשבת עושים היכר.**
+- **EN** — **Someone used to good food daily should distinguish Shabbat by moving the meal a little earlier or later. In the author’s view, using a finer room or special, more valuable tableware also provides a distinction.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתענים על צרה בשבת. בדבר נחוץ יכול יחיד לבקש רחמים וליפול על פניו. אין צועקים ומתריעים על צרות אלא בצרת המזונות ובסכנת היום, כגון עיר המוקפת אויבים או מים, ספינה בסכנה או יחיד נרדף. זועקים בפה, ואין תוקעים בשופר אלא לגייס עזרה להצלת נפשות.**
+- **EN** — **Do not fast over a calamity on Shabbat. In urgent circumstances an individual may privately pray for mercy and fall on their face. Public crying out is reserved for food distress or immediate danger, such as a city surrounded by attackers or water, a ship in distress, or a person pursued. Appeal aloud. Sound a shofar only to summon people for rescue.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחולה בסכנת היום, ובכלל זה משבר נפשי המסכן את חייו או מקשה לילד, זועקים ומתחננים. בסכנה גדולה בו ביום נהגו לומר תפילות ותהלים, לברכו ולשנות את שמו. בסתם חולה מברכים ״מי שבירך״ בנוסח ״שבת היא מלזעוק״.**
+- **EN** — **Cry out and pray for someone in immediate danger from illness, including a life-threatening mental crisis or difficult labor. For grave danger that day, the custom includes special prayers, Tehillim, a blessing and a change of name. For ordinary illness, recite Mi Shebeirach with the formula “It is Shabbat, when we refrain from crying out.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מברכים חולה בעיר אחרת שאין ידיעה שמת, שרוב חולים לחיים. אם הניחו גוסס, אין מברכים אלא אם ידוע שהוא חי.
+- **EN** — One may bless a patient in another town when there is no information that the patient died, since most sick people survive. If last known to be dying, bless only when known to be alive.
