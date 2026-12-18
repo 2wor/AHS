@@ -31177,3 +31177,36 @@
 
 - **HE** — **אין מקדשים ביום על הפת כשיש משקה, שברכת המוציא לבדה אינה היכר. כשאין יין מצוי יקדש על שכר או יי״ש או שאר משקה, ולדעת המחבר אפילו אינו חמר מדינה, ובאין משקה אחר אף חלב. אין משקה כלל, אינו טועם לפני כן ומברך המוציא בכוונה לקידוש. אם אין גם פת אוכל מה שיש לו.**
 - **EN** — **Do not use bread for daytime Kiddush when a beverage is available, since Hamotzi alone leaves no distinction. If wine is unavailable, use beer, spirits or another beverage. The author allows even a drink that is not chamar medinah and, when nothing else is available, milk. If no drink is available, refrain from tasting beforehand and say Hamotzi with Kiddush in mind. If bread is also unavailable, eat what is available.**
+
+# Orach Chaim — סימן 290
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה להרבות בפירות, מגדנות וריחות טובים לעונג שבת ולהשלמת מאה ברכות. טוב לברך בעצמו, אף שאפשר לצרף שמיעת ברכות העולים. כמה פירות שברכתם אחת לפניו, מברך פעם אחת לפטור כולם ואינו מוציא אחרים מכלל הברכה. לצורך מאה ברכות אפשר שיביאו לפניו כל מין בפני עצמו ויכוון רק למה שלפניו, אף שיש אוסרים גם זה.**
+- **EN** — **It is a mitzvah to enjoy extra fruit, delicacies and pleasant scents on Shabbat and thereby help complete the hundred blessings. Saying one’s own blessings is preferable, though listening to aliyah blessings may count. When several fruits with the same blessing are present, one blessing covers them all, and one should not intentionally exclude any. To make up the hundred, one may have the fruits brought out one kind at a time and intend only the kind present, though some disallow even that.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרגיל בשנת צהרים לא יבטלנה, ששינה בשבת תענוג. לא יאמר שישן כדי לעשות מלאכה או ללמוד במוצאי שבת, שנראה כמכין לחול. יישן לנוח בשבת.
+- **EN** — Someone accustomed to a nap should take it for Shabbat enjoyment. Do not say the nap is to prepare for work or study on Saturday night, which resembles preparation from Shabbat for the weekday. Sleep for rest on Shabbat itself.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר סעודת שחרית והשינה קובעים מדרש לנביאים ואגדה ברבים. החיוב ללמוד בשבת מוטל במיוחד על הטרודים בפרנסתם בחול.**
+- **EN** — **After the daytime meal and rest, arrange public learning from the Prophets and aggadah. Shabbat study is especially incumbent on those occupied with their livelihoods during the week.**
+
+### טעם הדין / Rationale
+
+- **HE** — המדרש מציג את השבת כזמן שניתן לתורה כשישראל פנויים ממלאכת שדה וכרם. בפרשת ויקהל למדנו לכנס קהילות בשבת בבתי כנסת ומדרש ללמד תורה ברבים, שהקב״ה מחשיב כקבלת מלכותו.
+- **EN** — The Midrash presents Shabbat as the Torah’s appointed time when people are free from tending fields and vineyards. Vayakhel teaches gathering people in synagogues and study houses to teach Torah publicly, which Hashem regards as accepting His kingship.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקבוע סעודה בזמן בית המדרש. במקומו של המחבר למדו ודרשו עד מנחה, ואחריה אכלו סעודה שלישית. אם הדרשה נמשכת עד שלא יישאר זמן לסעודה שלישית, ילך לקיים את הסעודה.**
+- **EN** — **Do not schedule a meal during the communal study session. In the author’s community, study and teaching continued until Minchah, followed by the third meal. If the sermon will leave no time for that meal, leave to fulfill the meal obligation.**
