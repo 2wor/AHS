@@ -31417,3 +31417,41 @@
 
 - **HE** — בקיץ אומרים פרקי אבות ובחורף ״ברכי נפשי״ ושירי המעלות. יש אומרים תהלים בערב, ״אשרי תמימי דרך״ ו״למנצח בנגינות״, לפי מנהג המקום.
 - **EN** — In summer recite Pirkei Avos and in winter Barchi Nafshi and the Songs of Ascents. Some recite evening psalms, Ashrei Temimei Darech and Lamnatzeach Binginos, by local custom.
+
+# Orach Chaim — סימן 293
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאחרים מעריב במוצאי שבת כדי להוסיף מחול על הקודש. ממתינים לשלושה כוכבים קטנים רצופים, מפני שאין בקיאים בבינוניים. ביום מעונן ממתינים עד שיצא הספק. מנהג המחבר להמתין שבעים ושתיים דקות מן השקיעה ואז מותר במלאכה. כשרקיע מלא כוכבים אין צריך סימן נוסף.**
+- **EN** — **Delay Saturday night Maariv to add weekday time to Shabbat. Wait for three small stars close together because medium-sized stars cannot be reliably identified. On a cloudy evening wait until the doubt clears. The author’s custom is to wait seventy-two minutes after sunset, after which labor is permitted. A sky full of stars needs no additional sign.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבי יוסי שיבח את המקדימים לקבל שבת בטבריה שבעמק, ואת המאחרים להוציאה בציפורי שעל ההר.
+- **EN** — Rabbi Yosi praised those who welcomed Shabbat early in Tiberias in the valley and those who ended it late in Tzippori on the mountain.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השליח ציבור מאריך בנעימה ובקול בוכים ב״והוא רחום״ וב״ברכו״ ובמענהו, וכן המנהג ואין לשנות.**
+- **EN** — **The prayer leader prolongs Vehu Rachum and Barechu in a plaintive melody, including the response. Preserve the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מבאר שמוסיפים בכך מחול על הקודש. קדמונים הזכירו גם לוויית שבת כמלך, הגנה מזיקים בשבוע הבא והשהיית חזרת הנשמות לגיהנם.
+- **EN** — Rema explains that this adds weekday time to Shabbat. Earlier authorities also speak of escorting Shabbat as a king, protection from harm in the coming week, and delaying the souls’ return to Gehinnom.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך אנוס, כגון שצריך להחשיך על התחום לצורך מצוה, יכול להתפלל עמידת מוצאי שבת ולהבדיל על הכוס מפלג המנחה. אינו מברך על הנר, אינו עושה מלאכה קודם צאת הכוכבים, ולמגן אברהם קורא שמע וברכותיה רק אחר צאת הכוכבים אף שלא יסמוך גאולה לתפילה.**
+- **EN** — **Shulchan Aruch allows a person under constraint, such as one waiting at the boundary for a mitzvah, to say the Saturday night Amidah and Havdalah over a cup from plag haminchah. The flame blessing is omitted, and labor remains prohibited until stars appear. Magen Avraham delays Shema and its blessings until then even though redemption and the Amidah will not be adjacent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מגביל לכשאין לו יין במקום שילך אליו או שיצטרך להתפלל בהליכה. בסימן פ״ט נתבאר שעדיף לסמוך גאולה גם בתפילה בהליכה. המחבר אומר שלא נהגו בהקדמה זו ואין לעשות כן, בפרט כשמתפללים מנחה עד הערב.
+- **EN** — Magen Avraham limits the allowance to someone lacking wine at the destination or needing to pray while walking. Siman 89 prefers keeping redemption adjacent even if one prays while walking. The author reports no such practice and advises against early prayer, particularly where Minchah itself is said close to evening.
