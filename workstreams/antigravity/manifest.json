@@ -9243,6 +9243,36 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 562,
+      "expected_source_seif_count": 33,
+      "completed_verified_seif_count": 33,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:562",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0562.md",
+      "output_sha256": "76ba1d8a9a92b05db55e26481fa5a921fbb738dfc813b19128c5c9f7060e253d",
+      "source_he_words": 4804,
+      "kitzur_he_words": 3159,
+      "he_compression_pct": 65.8,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "562:4, 10, 12, 16, 19, 33 — Pinned Sefaria export cites Rav Yosef Karo as רבינו הבית יוסף (when quoting Shulchan Aruch OC 562:2, 1, 2, 13), רבותינו בעלי השולחן ערוך (562:16), and המחבר (562:19); edition attributes explicitly to Rav Yosef Karo (and Rema) in the Shulchan Aruch.",
+        "562:6, 7, 18, 21 — Pinned Sefaria export prints typo ערב רראש חודש (562:6 for ראש חודש), unclosed wikilink [[ערוך השולחן אורח חיים תקסח|סימן תקסח (562:7), author-flagged printer error in Magen Avraham s.k. 9 (562:18), stray dash מתענית – שעות (562:21), and Yiddish term יארציי״ט (562:6); edition renders cleanly while preserving the Magen Avraham textual note and siman 568 cross-reference.",
+        "562:3, 33 — Pinned Sefaria export prints המלך ה' (562:3) and אלקים in Genesis 28:20 (562:33); edition normalizes Divine Names strictly to ה׳ / Hashem."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
