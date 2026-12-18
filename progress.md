@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 328
+- **Target:** Orach Chaim, Siman 329
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–327 passed editorial and structural review, totaling 4268 se’ifim.
+- **Review status:** Simanim 1–328 passed editorial and structural review, totaling 4326 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 328 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 329 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -747,3 +747,5 @@ Siman 325 is complete. All 32 se’ifim passed Hebrew source, bilingual, and str
 Siman 326 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled prior heating, extent and temperature of bathing, hot springs and steam, cold immersion, and bathhouse heating. Next is Orach Chaim 327:1.
 
 Siman 327 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked ordinary and medicinal anointing, changes from weekday massage, and oiling skin versus treating leather. Next is Orach Chaim 328:1.
+
+Siman 328 is complete. All 58 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled emergency versus nonurgent care, opinions about Shabbat restrictions, degrees of illness, medical assessment, and care procedures as presented in the historical source. Next is Orach Chaim 329:1.

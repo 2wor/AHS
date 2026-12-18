@@ -40661,3 +40661,626 @@
 
 - **HE** — אין מצחצחים מנעלים, ומשיחת שעווה חייבת משום ממרח. מותר להסיר אבק בלבד ביד, ברגל או במטפחת.
 - **EN** — Polishing shoes is forbidden. Spreading wax incurs liability for smoothing. One may remove surface dust with a hand, foot or cloth.
+
+# Orach Chaim — סימן 328
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פיקוח נפש ואף ספקו דוחה שבת, שנאמר ׳וחי בהם׳. אין עומד בפני פיקוח נפש אלא עבודה זרה, גילוי עריות ושפיכות דמים. אסור להתמהמה בצורך הצלת חולה מסוכן, והזריז משובח.**
+- **EN** — **Danger to life, even when uncertain, overrides Shabbat, as in “one shall live by them.” Only idolatry, prohibited sexual relations and bloodshed stand before danger to life. Do not delay rescuing someone in danger, and prompt action is commendable.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי גינו את השואל בשעה שההמתנה מסכנת, ואת הנשאל שלא לימד ברבים שפיקוח נפש דוחה שבת. משפטי התורה רחמים וחסד ושלום.
+- **EN** — The Jerusalem Talmud censures asking when waiting creates danger, and the authority who failed to teach publicly that danger to life overrides Shabbat. The Torah's laws serve compassion, kindness and peace.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בחולה שזמנו בהול וכל רגע חשוב אין להתעכב בשאלה או בדקדוקים, ועושים מיד כפי הנצרך. כשאין הזמן בהול אפשר להתיישב ולשאול בלי לדחות צורך של הצלה.**
+- **EN** — **In the author's view, when time is critical and every moment matters, do what is needed immediately without pausing for a question or technical distinctions. Where time is not critical, one may consider the matter and ask without delaying needed care.**
+
+### טעם הדין / Rationale
+
+- **HE** — מן הריצב״א למד כן, וכסוגיית חולה הצריך שתי גרוגרות ויש שתיים בשני עוקצים או שלוש באחד, שביררו שיקטוף את השלוש בפעולה אחת.
+- **EN** — The author derives this from Ritzba and from the case of a patient needing two dried figs, with two on separate stems or three on one stem. The Talmud could examine the options and ruled to pick the three in one action.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרשב״א ולר״ן שבת דחויה אצל פיקוח נפש, וכן לשון הרמב״ם. מדברי רבנו מאיר שהביא הרא״ש משמע שהיא הותרה, שמדמה לאוכל נפש ביום טוב, שמלאכתו נחשבת כחול.
+- **EN** — Rashba and Ran treat Shabbat restrictions as set aside for danger to life, as Rambam's wording suggests. Rabbeinu Meir, cited by the Rosh, implies that the needed work is fully permitted, analogizing it to festival food preparation, which is treated like weekday work.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר משאיר מקום לעיין אם לשון הרמב״ם ׳דחויה׳ מדויקת לגמרי, ומה ניתן ללמוד ממילה בשבת.
+- **EN** — The author leaves open whether Rambam's expression “set aside” is entirely literal, and what can be inferred from circumcision on Shabbat.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהיתר ואיסור שניהם מוכנים לחולה וראויים בשווה, נותנים את ההיתר.**
+- **EN** — **When permitted and prohibited options are both on hand and equally suitable for the patient, provide the permitted one.**
+
+### טעם הדין / Rationale
+
+- **HE** — מדין טומאה בציבור היה מקום לחלק כשצריך להשיג את ההיתר בין דחויה להותרה. המחבר אינו מוצא חילוק כזה בפוסקים, שהזהירו להזדרז בכל צרכי החולה.
+- **EN** — The rules of communal impurity suggest a possible distinction between restrictions being set aside or fully lifted when the permitted option needs to be obtained. The author does not find that distinction in the authorities, who emphasize attending promptly to all the patient's needs.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לדעה ששבת דחויה אין ממתינים להשיג את ההיתר כשעלולה לצמוח סכנה. כששניהם לפנינו נוטלים את ההיתר כמבואר לעיל.**
+- **EN** — **Even if Shabbat restrictions are merely set aside, do not delay to obtain a permitted option where danger may result. When both options are available use the permitted one, as above.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרשב״א מבחין בבשר: אם נבלה מוכנה, לדעה ששבת הותרה שוחטים לחולה, ולדעה שדחויה נותנים מן המוכן כדי להימנע מאב מלאכה, בכפוף לטעמים שבהמשך.
+- **EN** — Rashba distinguishes the meat case. If meat from an improperly slaughtered animal is on hand, one slaughters for the patient under the view that Shabbat is fully permitted. If it is only set aside, one uses the available meat to avoid a primary labor, subject to the considerations below.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה הנצרכת לחולה מסוכן יעשו ישראלים גדולים, ואין תולים את ההצלה באינו יהודי, נשים או קטנים.**
+- **EN** — **Have Jewish adults perform work needed for a patient in danger. The Talmud directs that rescue should not depend on non-Jews, women or children.**
+
+### טעם הדין / Rationale
+
+- **HE** — לר״ן ולרא״ש, שמא יחשבו הרואים שאין היתר לגדולים ויימנעו כשאין אחרים. לתוספות החשש שיתעכב ביצוע המלאכה ויבוא לידי סכנה.
+- **EN** — Ran and Rosh explain that onlookers might think adult Jews lack permission and refrain when no one else is present. Tosafot emphasize the risk of delay endangering the patient.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע משתדלים לעשות על ידי ישראלים גדולים ובני דעת. הרמ״א מביא מנהג לעשות בשינוי או על ידי אינו יהודי אם אין שום דיחוי או חשש עיכוב. המחבר והט״ז חולקים, ולמעשה המחבר מעדיף ישראל גדול.**
+- **EN** — **Shulchan Aruch directs that capable Jewish adults act. Rema records a custom of using a changed method or a non-Jew where there is no delay or risk of delay. Taz and the author object, and in practice the author prefers an adult Jew.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ברמב״ם גם גדולי תורה ויראה יעשו בעצמם, להראות שהתורה ציוותה להציל ולחלל שבת כשצריך.
+- **EN** — On the author's reading of Rambam, Torah leaders should act themselves to demonstrate that the Torah requires rescue even when Shabbat labor is necessary.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצילים מיד בלי רשות בית דין, אף כשנעשית מלאכה נוספת: מעלים תינוק במצודה אף שעולים דגים, עוקרים חוליית בור אף שנעשית מדרגה, ושוברים דלת כדי שלא ייבהל תינוק הנעול. מכבים דליקה בחשש שיש שם אדם אף אם מתיישרת דרך.**
+- **EN** — **Rescue immediately without a court's permission even if other work results. Lift a child with a net even if fish come up, remove a section of a pit even if a step forms, and break open a door before a trapped child panics. Extinguish a fire if someone may be inside, even if the ground is thereby leveled.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פרש מצודה להציל והעלה דגים בלבד פטור. נתכוון לדגים והעלה גם את התינוק פטור אף שלא ידע עליו. לדעת המחבר מותר לפצל את הדלת בשקט כדי שלא ייבהל מקול השבירה.
+- **EN** — Someone who set out to rescue a child in a net and lifted only fish is exempt. Someone who intended to catch fish and also lifted the child is exempt even if unaware of the child. The author allows splitting open the door quietly to avoid frightening the child with a loud break.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה מסוכן שנצרך לרפואה שמונה ימים מתחילים מיד, אף אם כך יעברו שתי שבתות, ואין ממתינים ללילה. מותר לכבות נר כדי שיישן כשצריך לכך כדין סימן רע״ח. מחללים שבת אף להאריך חיים בשעות מועטות, כדין סימן שכ״ט.**
+- **EN** — **Start immediately if a dangerously ill person needs eight days of treatment, even if two Shabbatot will be involved. Do not wait until night. One may extinguish a lamp to let the patient sleep when that is needed, as in Siman 278. Shabbat is overridden even to extend life by a few hours, as in Siman 329.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה מסוכן הזקוק לבשר או מרק עוף, שוחטים בשבילו ואין מאכילים נבלה כחלופה קבועה כדי להימנע משחיטה.**
+- **EN** — **If a dangerously ill patient needs meat or poultry broth, slaughter for them rather than ordinarily substituting meat from an improperly slaughtered animal to avoid slaughtering.**
+
+### טעם הדין / Rationale
+
+- **HE** — שמא ימאס החולה בנבלה. כבר נדחתה שבת בהבערה ובבישול, ושחיטה אחת במקום איסור כל כזית נותנת בשר המותר באכילה. שבת עומדת כנגד רפואתו, ואיסור נבלה אינו מעכב כשאפשר בשר כשר.
+- **EN** — The patient may be repelled by improperly slaughtered meat. Shabbat is already set aside for kindling and cooking, and one act of slaughter supplies permitted meat instead of a fresh prohibition for each olive's volume. Shabbat otherwise obstructs the treatment, while the ban on that meat does not when kosher meat can be prepared.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם נבלה מוכנה והחולה צריך מיד והשחיטה דורשת זמן, מאכילין מן המוכן. אם אפשר להמתין, לשיטה ששבת הותרה שוחטים, ולשיטה שדחויה נותנים נבלה מוכנה. כשאין שוחט מאכילין נבלה.**
+- **EN** — **If improperly slaughtered meat is ready and the patient needs it immediately but slaughter would take time, give the available meat. If there is time, slaughter if Shabbat restrictions are fully lifted. If they are only set aside, use the meat already available. If no slaughterer is available, give the available meat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שחטו והחולה צריך מיד, אין ממתינים למליחה. אין חילוק בין גדול לקטן.
+- **EN** — If slaughter took place and the patient needs the meat immediately, do not wait to salt it. The rule applies to adults and children.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשצריך לחמם יין לחולה מסוכן, ימלא ישראל ואינו יהודי יחמם, ויש אומרים שישראל יחמם כדי שלא יהא איסור בכל טיפה. לרמ״א בתשובה סתם יינם מותר אף לחולה שאין בו סכנה, ויש מגבילים למסוכן.**
+- **EN** — **If wine must be warmed for a dangerously ill patient, a Jew fills the vessel and a non-Jew warms it. Some have a Jew warm it to avoid a prohibition with every drop. Rema permits ordinary non-Jewish wine in a responsum even for a non-dangerously ill patient. Others limit this to danger.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השוחט עוף בשבת אינו מכסה את הדם עד הלילה אם רישומו ניכר.
+- **EN** — When slaughtering a bird on Shabbat, leave the blood uncovered until night if its trace remains visible.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רופאים שאמדו שגרוגרת אחת מספיקה ורצו רבים ותלשו כל אחד גרוגרת, כולם פטורים ומקבלים שכר אף אם נתרפא בראשונה. אין מעכבים את הזריז לברר מי עוד הולך.**
+- **EN** — **If physicians assess that one dried fig is enough and several people rush to pick one each, all are exempt and rewarded even if the first was enough. Prompt responders need not pause to find out who else is going.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם צריך שתיים ויש שתיים על שני עוקצים או שלוש על אחד, ימעט בתלישות ויתלוש את השלוש. יש שתיים על עוקץ אחד, יבחר בו. מדקדקים רק כשיש פנאי, ובמקרה בהול מצילים מיד.
+- **EN** — If two are needed, choose three on one stem over two on separate stems to minimize the acts of picking. If two are on one stem, choose that one. Apply such distinctions only when time permits. In an urgent case act immediately.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל חולי שהרופאים אומרים שהוא סכנה דוחה שבת אף כשנראה מבחוץ. רופא אחד מול אחד מחללים, ואין חילוק בין יהודי לאינו יהודי. אחד נגד שניים שווים בחכמה אינו מכריע להקל, אבל אם הוא מופלג ושולח לטפל שומעים לו. מופלג האומר שאין צורך אינו דוחה רופא אחר האומר שצריך.**
+- **EN** — **Any illness physicians identify as dangerous overrides Shabbat even if externally visible. One physician against another is enough to override Shabbat regardless of whether either is Jewish. One against two of equal expertise is insufficient, but a much greater expert who calls for treatment is heeded. A greater expert who denies the need does not override another physician calling for treatment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם שניים אומרים צריך, אפילו מאה אומרים שאין צריך מחללים. החולה האומר צריך נאמן נגד כל הרופאים. כשהרופא אומר צריך והחולה מסרב, כופים על הטיפול, כדיני יום הכיפורים בסימן תרי״ח.
+- **EN** — If two say treatment is needed, even a hundred opposing opinions do not prevent it. The patient's statement of need is accepted against all physicians. If the physician says it is needed and the patient refuses, treatment is compelled, as in Siman 618.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דעת עובר אורח שאינו מבין בחולאים אינה יוצרת ספק נגד רופא. יש אומרים שכשמכירין שהוא בקי בחולאים והוא אומר שיש סכנה, מחללים מספק אף נגד רופא.**
+- **EN** — **An uninformed passerby's opinion does not create uncertainty against a physician. Some treat a person known to understand illnesses who identifies danger as sufficient to override Shabbat out of doubt even against a physician.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר ר״י והיש אומרים בשו״ע סומכים על מי שמבין בחולאים ליצור ספק להקל אף נגד רופא. המג״א מעמיד כשאין רופא כלל. גם רופא שאינו בעל התואר הגבוה יכול להכריע להקל כנגד בעל התואר.**
+- **EN** — **The author reads Ri and the secondary view in Shulchan Aruch as recognizing the judgment of someone familiar with illness sufficiently to establish doubt even against a physician. Magen Avraham limits it to when no physician is available. A practitioner without the highest credential can likewise establish grounds to treat against the judgment of a credentialed physician.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מגביל את ההסתמכות על סתם בני אדם לישראל היודע חומרת השבת, ולא למי שאינו יהודי ואינו רופא.
+- **EN** — Rema limits reliance on laypeople in this category to Jews familiar with the gravity of Shabbat, excluding non-Jews who are not practitioners.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחולה שאין בו סכנה אומרים לאינו יהודי לעשות אף מלאכה. בישולו הותר לצרכו, ובסתם יינם יש מחלוקת. ישראל אינו עושה עבורו מלאכת תורה.**
+- **EN** — **One may ask a non-Jew to perform even a labor for a patient whose life is not in danger. Food a non-Jew cooks for the patient's need is allowed. Ordinary non-Jewish wine is disputed. A Jew may not perform Torah-prohibited work for the patient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באיסור דרבנן נחלקו בהבנת הרמב״ם, ויש מחלקים אם יש לו סמך למלאכת תורה. השו״ע נוקט כרמב״ן שבשינוי מותר, ומורה המחבר כן.
+- **EN** — For rabbinic prohibitions, authorities differ in their reading of Rambam. Some distinguish restrictions closely related to Torah labor. Shulchan Aruch follows Ramban in permitting a changed method, and the author rules accordingly.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסכנת אבר שאין בה סכנת הגוף, עושים איסור דרבנן בידיים וכל שכן שאומרים לאינו יהודי לעשות אף מלאכת תורה. ישראל אינו עושה מלאכת תורה, ואם החולי עלול להתפשט ולסכן את הגוף מחללים עליו כשאר סכנת נפשות.**
+- **EN** — **For danger to a limb without danger to the body, a Jew may perform a rabbinically prohibited act and one may certainly ask a non-Jew to perform Torah-prohibited work. A Jew may not perform Torah-prohibited work for the limb alone. If the condition could spread and endanger the body, treat it as danger to life.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דין חולה חל על המוטל במיטה או שאינו יכול לצאת מביתו, וכן כשמיחוש מחליש את כל גופו אף שמתחזק והולך בכבדות. בעל מיחוש קל המהלך ומתעסק כבריא אינו בכלל חולה, ורפואתו אסורה אף על ידי אינו יהודי משום גזרת שחיקת סממנים.**
+- **EN** — **The rules for illness apply to someone confined to bed or unable to leave home, and to a complaint weakening the entire body even if they still walk with difficulty. A person with a minor complaint who functions as usual is not in this category. Medical treatment is forbidden even through a non-Jew because of the safeguard against grinding ingredients.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תינוק שאינו יכול לאכול כגדולים דינו כחולה שאין בו סכנה. אומרים לאינו יהודי לבשל לפי הצורך, ומותר להאכילו מוקצה כשצריך. האם יכולה להאכילו מן החליבה והבישול, אך לא תניח את המאכל בקדרה בעצמה, וכן בחולה אחר.**
+- **EN** — **A small child unable to eat ordinary food has the status of a non-dangerously ill patient. Ask a non-Jew to cook if needed, and feed the child muktzeh when necessary. The mother may feed the child what was milked or cooked but has the non-Jew put the food into the pot. The same applies to another patient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דין החולה והמסייע לו שווה. החולה רשאי לסייע סיוע שאין בו ממש, כגון פתיחת עין או פתיחת הפה להוצאת שן. הט״ז אוסר סיוע שקודם למעשה, וכמה אחרונים חולקים.
+- **EN** — The patient and another Jew are subject to the same rules. The patient may give insubstantial assistance, such as opening an eye or opening the mouth for a tooth extraction. Taz forbids such assistance before the act starts, and several later authorities disagree.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכה בחלל הגוף מן השפתיים ולפנים, כגון פגיעה באבר פנימי או בועה, נחשבת סכנה ומחללים עליה שבת מיד בלי אומד.**
+- **EN** — **An internal injury from the lips inward, such as an injured internal organ or an abscess, is treated as dangerous. Override Shabbat immediately without waiting for an assessment.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם בלי רופא אפשר להכיר פגיעה לפי הכאב והייסורים באבר פנימי. כשיש רופא האומר שיש סכנה, סומכים עליו גם בלי שיאבחן את המכה.
+- **EN** — Even without a physician, pain and distress originating in an internal organ can indicate an injury. If a physician reports danger, that suffices even without identifying the injury.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כאב שיניים רגיל הוא מיחוש. כאב עז בשן או בחניכיים שהחלה כל גופו הוא בכלל סכנה אף בלא נפילה למשכב. צפידנא המתחילה בפה ומתפשטת למעיים מסוכנת, וסימנה דם מבין השיניים כשנותן דבר בפיו.**
+- **EN** — **Ordinary toothache is a minor complaint. Severe pain in a tooth or gums that makes the whole body ill counts as dangerous even without confinement to bed. Tzafidna, the condition described as beginning in the mouth and spreading to the intestines, is dangerous, with bleeding between the teeth when something is put into the mouth as its sign.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהשן מצערת עד שנחלש כל הגוף ואין סכנה, הרמ״א מתיר לומר לאינו יהודי לעוקרה. ישראל אינו עוקר, משום עוקר דבר מגידולו.**
+- **EN** — **When dental pain weakens the whole body without danger to life, Rema permits asking a non-Jew to extract the tooth. A Jew may not extract it, because it removes something from its place of growth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פתיחת הפה סיוע שאין בו ממש לדעת המחבר, ויש שאוסרים מטעם סיוע כמבואר לעיל.
+- **EN** — Opening the mouth is insubstantial assistance in the author's view. Some forbid assisting, as above.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במכה של חלל עושים בלי אומד אף כשאין בקיאים, והחולה שותק או אינו שוכב תמיד. למגיד משנה עושים אף כל מה שרגילים בחול. מרש״י משמע שמלאכת תורה הותרה לרפואה המסלקת את הסכנה, וכן ראוי להיזהר.**
+- **EN** — **For an internal injury act without waiting for an assessment, even if no expert is present, the patient is silent, or they are not continuously bedridden. Maggid Mishneh allows doing what is normally done on a weekday. Rashi implies that Torah labor is permitted for treatment removing danger, and the author finds that limitation proper.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ברור שאפשר להמתין עד הלילה בלי סכנה, אין עושים מלאכת תורה עכשיו. לכן אין חולבים בשבת עבור הגונח מלבו אם ידוע שהעדר שתייה אחת אינו מסכנו.
+- **EN** — If it is clear the treatment can safely wait until night, do not perform Torah labor now. Thus do not milk for someone with the specified chest complaint if missing one drink is known to pose no danger.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במכה חיצונית שואלים בקי וחולה, ומחללים כשאחד אומר שצריך או שיש ספק נפשות. סתם מכה חיצונית אינה כן. מכה בגב היד או הרגל בצד הציפורניים, מעבר לאצבעות, דינה כמכה של חלל.**
+- **EN** — **For an external injury consult an expert and the patient. Override Shabbat when either identifies a need or possible danger to life. An ordinary external injury does not establish this. An injury to the back of the hand or top of the foot, on the nail side past the digits, is treated as internal.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשיכת כלב שוטה או רמש שאפשר שממית היא סכנה אף בספק. גם פצע ממכת ברזל, שחין בפי הטבעת וסימטא בכלל. רבי עקיבא איגר מסתפק בברזל שלא בכוח, והמחבר מצריך הכאה חזקה.**
+- **EN** — **The bite of a possibly rabid dog or potentially lethal creeping creature is treated as dangerous even if uncertain. An iron-inflicted wound, a boil at the anus, and the condition called simta are included. Rabbi Akiva Eiger questions whether a gentle blow from iron suffices; the author requires forceful impact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קדחת חמה ביותר או קור וחום כאחד נחשבים סכנה, ולא קדחת רגילה שבאה בזה אחר זה. אחזו דם החזיקוהו במסוכן אף ביום ראשון ובעודו הולך, ולא כשאחזו במקצת בלבד אלא על פי רופא. חום המפיל למשכב מסוכן עד שתושלם הזיעה לפי ראות העין.
+- **EN** — Very high fever or concurrent chills and heat are considered dangerous, while ordinary chills followed by heat are treated as non-dangerous illness. The condition historically treated by bloodletting was considered dangerous even on the first day in someone still walking, except when mild, unless a physician said treatment was needed. A bedridden person with fever was considered at risk until the sweating episode appeared complete.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עין שמרדה בתחילת החולי או באמצעו, כגון כאב עז עם דמעות, דם או הפרשה, דוחה שבת אף בעין אחת. חז״ל ראו בזה סכנה ללב ולכל הגוף. אותם סימנים בסוף החולי אינם בחזקת סכנה.**
+- **EN** — **A serious eye attack at the beginning or middle of illness, such as severe pain with tearing, bleeding or discharge, overrides Shabbat even in one eye. The Sages viewed this as a danger to the heart and body. The same signs at the end of illness are not presumed dangerous.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רפואה לחיזוק הראייה בלבד אסורה. אם רופא מזהה סכנה מחללים.
+- **EN** — Treating only to improve vision is forbidden. If a physician identifies danger, override Shabbat.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה שנצטנן, לרבות לאחר הקזת דם, נחשב בסכנה ומבעירים לו מדורה אף בקיץ. אם אין עיכוב, עדיף על ידי אינו יהודי. אמר הרופא שצריך מיד, ישראל עושה מיד.**
+- **EN** — **An ill person who becomes chilled, including after bloodletting, is treated as in danger, and a fire is lit even in summer. If there is no delay, a non-Jew is preferable. If a physician says warmth is needed immediately, a Jew acts immediately.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בישול אינו יהודי לחולה שאין בו סכנה הותר לו בשבת, ולא לערב לדעה הראשונה. הרמ״א מתיר אף לאחרים אחר שבת, והמחבר סומך בדיעבד על המקילים שאין הכלי צריך הכשר.
+- **EN** — Food cooked by a non-Jew for a patient without danger is permitted for the patient on Shabbat, but under the first view not after Shabbat. Rema permits it afterward even for others. The author allows relying after the fact on those who do not require kashering the utensil.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יין בתוך העין אסור כדרך רפואה. על גב העין הותר כשהיה דרך רחיצה, ולא כשעוצם ופותח כדי שייכנס. היום שאין רוחצים ביין אסור אף מבחוץ. מים שרחץ בהם פיו ומעבירם על עיניו כדרכו מותרים.**
+- **EN** — **Wine inside the eye is forbidden as medicinal treatment. On top of the eye it was permitted as ordinary washing, unless blinking to let it in. Where wine is no longer used for washing, it is forbidden even externally. Water used to rinse the mouth and then passed over the eyes in the ordinary way is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רוק תפל קודם שטעם בבוקר אסור אף על גב העין, ומותר ללחלח בו עין שקשה לפתחה כשניכר שעושה לפתיחה בלבד.
+- **EN** — Early-morning saliva before tasting food is forbidden even on the outside of the eye. It may moisten a stuck eyelid when evidently used only to open it.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קילורין רכים שנשרו מערב שבת הותרו על גב העין כשאינו עוצם ופותח ונראה כרוחץ. עבים נראים כרפואה ואסורים. המחבר אוסר במקום שאין בריאים משתמשים בכך לתענוג.**
+- **EN** — **A thin eye preparation soaked before Shabbat was allowed over the eyelid when one does not blink it into the eye and it looks like washing. Thick material looks medicinal and is forbidden. The author forbids where healthy people do not use it for comfort.**
+
+### טעם הדין / Rationale
+
+- **HE** — השרייה מבעוד יום משמשת היכר מפני שחיקת סממנים. תוספות העמידו בבריא דווקא, ורש״י אינו משמע כן.
+- **EN** — Soaking before Shabbat serves as a reminder against grinding ingredients. Tosafot limit the case to a healthy person, while Rashi does not imply that limitation.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעבירים גלדים מעל מכה וסכים בשמן אף בסוף ההחלמה לתענוג, ולא בחלב הנימוח משום נולד. אין נותנים שמן וחמין יחד על המכה משום רפואה, אבל אפשר לתת לצידה שיזובו עליה.**
+- **EN** — **One may remove scabs from a wound and anoint with oil even at the end of healing for comfort. Do not use solid fat that melts into a new substance. Oil and hot water together may not be applied to the wound as a treatment, but may be placed beside it to trickle onto it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מים או שמן מעורב במים על מוך אסורים משום סחיטה. שמן לבד מותר כשאין צריך לשמן הנסחט. במקום שאין רגילים לסוך בחול אוסר המחבר אף סיכת הגלדים בשמן כשניכר שעושה לרפואה.
+- **EN** — Water or oil mixed with water may not be put on wadding because of squeezing. Oil alone is permitted when the expressed oil is not needed. Where anointing is not ordinary weekday practice, the author forbids oiling scabs when it is evidently medicinal.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת על מכה ספוג או חתיכות בגד יבש חדש לשמירה מחיכוך, ולא בגד ישן המרפא. בגד ישן שכבר היה על המכה מותר, ששוב אינו מרפא. ספוג רגיל מותר אף ישן.**
+- **EN** — **A sponge or pieces of new dry cloth may protect a wound from rubbing. Old cloth considered medicinal is forbidden unless previously used on the wound, when it no longer treats it. An ordinary sponge is permitted even if old.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם ספוג צמר נידון כספוג או כבגד.
+- **EN** — The author leaves open whether a wool sponge follows the sponge or cloth rule.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת עלה להגן על מכה מחיכוך. עלי גפן, עלים וגמי הניתנים לרפואה ומשחה אסורים במכה קלה.**
+- **EN** — **One may place a leaf on a wound to protect it from rubbing. Vine leaves, leaves or reeds used as remedies, and ointment are forbidden for a minor wound.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הרופאים מזהים סכנת הגוף או סכנת אבר, נוהגים לפי דיני סכנה, ובסכנת אבר עושים על ידי אינו יהודי או איסור דרבנן בידי ישראל.
+- **EN** — When physicians identify danger to the body or to a limb, apply the respective rules of danger. For a limb one may have a non-Jew act or a Jew perform a rabbinically prohibited act.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רטייה שמונחת מבעוד יום ונפלה לארץ אין מחזירים שמא ימרח. נפלה על כלי מעצמה מחזירים כרטייה שנשמטה, וקושר רק בעניבה. הסירה בכוונה, יש אוסרים להחזיר ויש מתירים.**
+- **EN** — **A dressing placed before Shabbat that falls to the ground may not be returned, lest one smooth its ointment. If it fell on a utensil by itself, it may be replaced like a slipped dressing and tied only with a bow. If removed deliberately, authorities disagree about replacing it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בצער רב ניתן לומר לאינו יהודי להניח רטייה מוכנה אף לכתחילה. להכין רטייה חדשה במריחה אינו מותר על ידו משום צער בלבד, אבל בחולי כל הגוף או סכנת אבר מותר.
+- **EN** — Where pain is severe, a non-Jew may place a prepared dressing even initially. Making a new dressing by spreading ointment is not permitted through a non-Jew for pain alone, but is allowed for illness affecting the whole body or danger to a limb.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לגלות מקצת רטייה שהונחה מערב שבת, לקנח את המכה, להחזיר ולגלות את הצד האחר. אין מקנחים את הרטייה משום ממרח. על מכה שנתרפאה מותר להניח רטייה מוכנה לשמירה.**
+- **EN** — **One may lift part of a dressing applied before Shabbat, wipe the wound, return it and uncover the other side. Do not wipe the dressing itself because of smoothing. One may put a prepared dressing on a healed wound for protection.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — על מכה שלא נתרפאה אסור להניח רטייה לכתחילה או אף אפר לשם רפואה, ומותר על ידי אינו יהודי בצער רב. במקדש הותרה הנחת רטייה כשחוזר מעבודה, שאין שבות במקדש.
+- **EN** — Do not initially apply even ash or a dressing as treatment to an unhealed wound. It may be done by a non-Jew where pain is severe. In the Temple a dressing could be reapplied after service because the Temple was exempt from these rabbinic restrictions.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פותח או מרחיב פי שחין כדרך הרופאים חייב לרמב״ם משום מכה בפטיש, ולרש״י משום בונה פתח או תיקון כלי. להוציא ליחה בלבד בלי להקפיד שיישאר פתוח מותר, וטוב על ידי אינו יהודי כשאפשר.**
+- **EN** — **Opening or enlarging an abscess opening as physicians do incurs liability for finishing work according to Rambam, and for constructing or making an opening according to Rashi. Relieving it of discharge alone, without concern whether it stays open, is permitted. Prefer having a non-Jew do it if possible.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להוציא קוץ במחט, ויזהר שלא להוציא דם.
+- **EN** — One may remove a splinter with a needle, taking care not to draw blood.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנקב רפואי שנסתם, המחבר מצדד שנתינת קטנית להוציא ליחה כמפיס שחין להוצאת ליחה, אף שחוששים שעושה פתח קבוע. רטייה עליו מותרת לשמירה ולא לרפואה.**
+- **EN** — **For a medical drainage opening that has closed, the author inclines to allow the historical practice of inserting a legume to relieve the discharge, as with opening an abscess for that purpose. He considers the concern that doing so makes a lasting opening. A dressing is allowed to protect the site but not as treatment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דם מועט היוצא עם הליחה נחשב דם מכה שכבר נפרד. לא יחכך שחין להוציא דם חדש. מותר להחליף בגד שנתקלקל על המכה בבגד בלי רטייה מרפאת.
+- **EN** — A little blood coming out with discharge is treated as blood already collected in the wound. Do not rub a sore to draw fresh blood. A soiled cloth over the wound may be replaced with one without a medicinal dressing.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבלה קלה ביד או רגל מותר לצמות ביין, ולא בחומץ, יי״ש או חריף אחר הניכר כרפואה. לאיסטניס יין כחומץ. בחשש סכנה, כגון נגיפה בצומת הגידים, יעשו לפי הוראת רופא וגדרי סכנה.**
+- **EN** — **The source permits applying wine to a minor injury of the hand or foot to check bleeding, but forbids vinegar, spirits or other strong liquids visibly used as treatment. For a particularly sensitive person wine is like vinegar. With possible danger, such as injury at a junction of tendons, follow medical judgment and the rules for danger.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנקע שאין בו סכנה אין לשפשף הרבה בצונן כדרך רפואה, אלא רוחץ כדרכו.
+- **EN** — For a non-dangerous dislocation, do not rub extensively with cold water as treatment. Ordinary washing is permitted.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע מותר להחזיר עצם שיצאה ממקומה. המג״א מגביל היתר הגמרא לשבר. המחבר מסביר שהחזרה מותרת בנקע, והאיסור לשפשף בצונן לאחר ההחזרה דין אחר.**
+- **EN** — **The Tur and Shulchan Aruch permit setting a dislocated bone. Magen Avraham limits the Talmudic permission to fractures. The author permits putting a dislocation back in place and distinguishes the separate restriction on rubbing with cold water after it is set.**
+
+## סעיף 40 / Se’if 40
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע ששמואל התיר החזרת שבר לפי הסכנה שהכיר כרופא בזמנו, ובנקע ורפואתו אין כלל אחיד. לכן אפשר שהרמב״ם השמיט פרטים אלה וכללם ברופא האומר שצריך.
+- **EN** — The author suggests that Shmuel allowed setting a fracture because he recognized the danger in his time as a physician, while dislocations and their treatment do not have one fixed rule. Rambam may therefore have omitted these cases and included them under acting when a physician says treatment is needed.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למעשה בשבר או בעצם שיצאה ממקומה ידרוש אצל רופאים ויעשה כדבריהם.**
+- **EN** — **In practice, for a fracture or dislocation, consult medical professionals and follow their judgment.**
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטילת ציפורן בכלי חייבת משום גוזז, וביד פטור אבל אסור. ציפורן או רצועת עור שפירשו מקצתן אסור להסיר. פירשו רובן כלפי מעלה ויש צער רב, התירו להסיר ביד.**
+- **EN** — **Removing a nail with a tool incurs liability for shearing. By hand it is forbidden but exempt. A partly detached nail or strip of skin may not be removed. When mostly detached upward and very painful, the Sages permitted hand removal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י מפרש כלפי קצות האצבעות ורבנו תם כלפי הגוף. מחמת הספק למעשה יכרוך במטפחת וימתין ללילה.
+- **EN** — Rashi understands upward as toward the fingertips, and Rabbeinu Tam as toward the body. Because of the dispute, wrap the finger in a cloth and wait until night.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במיחוש שיניים קל אין מגמע חומץ ופולטו, שניכר לרפואה, אבל מותר לגמע ולבלוע או לטבל כדרכו. חולשת הגוף מחמת כאב חזק נידונה לפי גדרי הסכנה שבסעיף כ״ב.**
+- **EN** — **For a minor toothache, do not swish vinegar and spit it out, since that is recognizably medicinal. One may sip and swallow or dip food as usual. Whole-body illness from severe pain follows the danger rules in paragraph 22.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החושש בגרונו מיחוש קל לא ישהה שמן בפיו כדרך רפואה אף באניגרון, אבל מותר לבלעו. יש אוסרים בזמן שאין בריאים רגילים לשתות שמן. אף לומר לאינו יהודי לרפא מיחוש קל אסור, וכן בכאב שיניים קל.**
+- **EN** — **For a minor throat complaint, do not hold oil in the mouth as treatment, even in anigron. Swallowing it is permitted. Some forbid it where healthy people no longer drink oil. Asking a non-Jew to treat a minor complaint is forbidden, including a mild toothache.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לגונח מכאב לב הזקוק לחלב התירו לינוק ישירות מהבהמה בשבת, שהמפרק כלאחר יד הותר במקום צער חולי. לתוספות ולטור צער רעב הותר רק ביום טוב, ולפי הבנת המחבר ברי״ף ובדעה ראשונה בשו״ע מותר בשבת גם כשנצרך לחלב מחמת רעב.**
+- **EN** — **For the chest complaint treated with milk, the Sages allowed drawing it directly from the animal by mouth on Shabbat because they waived unusual extracting in the distress of illness. Tosafot and the Tur permit it for the pain of hunger only on a festival. The author reads Rif and the first view in Shulchan Aruch as permitting it on Shabbat too if hunger creates a specific need for milk.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם התינוק יכול לינוק כרגיל לא תטיף האם חלב לכלי להניקו. כשהתינוק אינו נאחז עד שמטיפה מעט חלב על הדד מותר משום צורכו. מותר גם לצורך חולה מסוכן על פי רופאים, אבל לשאינו מסוכן אסור משום מפרק.**
+- **EN** — **If a baby can nurse normally, the mother should not express milk into a vessel to feed the child. If the baby will not latch until a little milk is expressed onto the breast, that is permitted for the baby's need. It is also permitted for a dangerously ill patient on medical advice, but otherwise expressing is prohibited as extracting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו סומך על המתירים להטיף חלב לצער גדול בלבד משום מלאכה שאינה צריכה לגופה, ובוודאי שאין להתיר כשאין סכנה מחמת מה שכינו רוח רעה.
+- **EN** — The author does not rely on the allowance to express milk solely for great distress as labor performed for an incidental purpose. He also forbids it for what the source calls an evil wind when there is no danger.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לועסים מצטכי או משפשפים בו שיניים לרפואה כשהבריאים אינם משתמשים בו. לריח הפה מותר, שלא למנוע ממנו להיות בין הבריות.**
+- **EN** — **Do not chew mastikhi or rub it on the teeth as treatment when healthy people do not use it. One may use it for bad breath so the person need not avoid company.**
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שבריאים רגילים לאכול או לשתות מותר לבעל מיחוש אף בכוונת רפואה, גם כשהבחירה בו מגלה את כוונתו. הרמב״ם, הטור והשו״ע משמיעים כן, והמחבר משאיר בצ״ע סוגיית ברכות שמשמיעה שעיקר כוונתו לאכילה.**
+- **EN** — **A person with a minor complaint may eat or drink what healthy people ordinarily consume even for treatment, including when the choice reveals that purpose. Rambam, Tur and Shulchan Aruch imply this. The author leaves open how it fits the passage in Berachot implying that eating must be the primary intent.**
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר שאין בריאים אוכלים או שותים אסור לבעל מיחוש אף שהוא טעים. בריא רשאי לאכלו לרעבו או לשתותו לצמאו, ולמעשה לא יקחנו בכוונה מפורשת לחיזוק בריאותו.**
+- **EN** — **A substance healthy people do not ordinarily eat or drink is forbidden for treatment of a minor complaint even if it tastes good. A healthy person may eat it for hunger or drink it for thirst, but in practice should not take it expressly to improve health.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש כך גם את היתר השו״ע לבריא, שאוכל בסתם ולא לשם רפואה.
+- **EN** — The author reads Shulchan Aruch's allowance for a healthy person in this sense, as normal consumption rather than treatment.
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה שנפל למשכב אף בלא סכנה מותר לאכול דבר הראוי לאכילה שאין הבריאים רגילים בו. לדעת המחבר ההיתר לכל הדעות, אף שיש מחלוקת אם רשאי לעשות איסור דרבנן בידיים.**
+- **EN** — **A bedridden patient even without danger may eat edible substances healthy people do not ordinarily eat. The author sees this as permitted by all views despite disagreement over performing a rabbinically prohibited act directly.**
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לאכול שרפים מתוקים ולגמוע ביצה חיה להנעים את הקול, שהוא עונג ולא רפואת חולי. אין טורפים חלמונים עם סוכר בשבת. יכין לפני שבת ובשבת יכשכש מעט מעט בכף.**
+- **EN** — **One may eat sweet resins or swallow a raw egg to improve the voice, as enjoyment rather than medical treatment. Do not beat yolks with sugar on Shabbat. Prepare them beforehand and then stir gently with a spoon in small increments.**
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור ליטול חומר להקיא כדי לאכול עוד אף בחול משום הפסד אוכלין. בצער מרוב אכילה מותר בחול אף בסם, ובשבת אסור בסם משום רפואה והותר בלי סם. חשש מחלה נידון לפי דרגתו.**
+- **EN** — **Taking an emetic in order to eat more is forbidden even on weekdays because it wastes food. The text allows medication on weekdays for distress from overeating and forbids it on Shabbat under the medical restriction, while allowing a non-drug method. Suspected illness follows its severity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למיחוש מעיים מותר לתת כוס שעירו ממנה חמין שעדיין יש בה הבל. לשיכור מותר לסוך כפות ידיו ורגליו בשמן, ולא לשים בחוטמו אבקת עשב כתרופה. טבק הרגיל להרחה מותר מצד גזרה זו.
+- **EN** — For digestive discomfort the source permits placing a cup still warm after hot water was emptied. It permits anointing an intoxicated person's palms and soles with oil, but forbids administering powdered herbs through the nose as a remedy. Ordinary snuff is outside this particular restriction.
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מעמלים את הגוף בלחיצה חזקה כדי שייגע ויזיע. לרמב״ם בלי כוונת זיעה מותר. זיעה מכוונת נאסרה משום שעושים אותה לרפואה בסממנים. אין דוחקים כריסו של תינוק להוציא רעי מחשש שייתן לו משלשלים. בחולה נוהגים לפי דינו.**
+- **EN** — **Do not press the body vigorously to cause fatigue and sweating. Rambam permits it without intent to induce sweat. Inducing sweat was restricted because it was also done medicinally with ingredients. Do not press an infant's belly to induce a bowel movement for fear of administering a laxative. Illness follows the rules above.**
+
+## סעיף 53 / Se’if 53
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הותרה כפיית כוס שהיו בה חמין על הטבור והעלאת האוזניים ביד או בכלי. רש״י פירש בהעלאת גידי האוזניים שיש סכנה בירידתם, ואילו הרמב״ם מתיר משום שאין עושים זאת בסממנים.**
+- **EN** — **The source permits the historical practices of putting an emptied hot-water cup over the navel and raising the ears by hand or with an implement. Rashi understands the latter as treating a dangerous displacement of the structures of the ear. Rambam permits the procedure because it is not done with medicinal ingredients.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי ובמדרש מבואר שהדין תלוי אם מכת האוזן מסוכנת, ובסכנה מרפאים בשבת.
+- **EN** — The Jerusalem Talmud and Midrash recognize a dangerous form of the ear condition, for which treatment is permitted on Shabbat.
+
+## סעיף 54 / Se’if 54
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שאין מחלוקת בדין אלא במציאות. לרש״י מדובר בגידים שנפלו והלחיים התפרקו, סכנה הדוחה גם איסור בונה. לרמב״ם מדובר בחיזוק האוזניים עצמן כשנתרפו מעט, בלא בונה או סכנה.
+- **EN** — The author suggests the difference concerns the condition. Rashi addresses displaced structures affecting the jaw, a danger that overrides a building prohibition. Rambam describes supporting slightly slack ears, without building or danger.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כן התירו את הטיפול באונקלי, תנוך שלפי תיאור המחבר נכפף לצד פנים ומעכב נשימה. באלו שאין עושים בסממנים התירו משום צער, אף שנראים קצת כמעשה חול.**
+- **EN** — **The source likewise permits the historical treatment of onkeli, described as an inward-bent structure interfering with breathing. For painful conditions these non-drug procedures were allowed despite some resemblance to weekday practice.**
+
+## סעיף 55 / Se’if 55
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין אוכלים או שותים כרפואה דברים שאינם מאכל בריאים, כגון אזוב יון, פואה, משלשלים או מי סממנים, אבל מאכלי בריאים כגון כוסברה, כשות ואזוב רגיל מותרים.**
+- **EN** — **Rambam forbids medicinal use of substances not normally consumed by healthy people, such as Greek hyssop, madder, laxatives or herbal decoctions. Ordinary foods such as coriander, hops and common hyssop are permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין שוהים במים מצערים, משלשלים או רעים ובטיט שטובעים בו, משום עונג שבת. יורד ועולה מיד מותר מצד זה אף שיש לו חטטין, שנראה כמקרר. במים שדרך לרחוץ בהם מותר מצד רפואה אף שהם מלוחים, בכפוף לדיני רחיצה.
+- **EN** — Do not remain in painful or foul water, water that induces purging, or mud one sinks into, for the sake of Shabbat enjoyment. Entering and leaving at once is permitted on this ground even with scalp lesions because it looks like cooling off. Ordinary bathing water, even salty, presents no medical objection, subject to the bathing laws.
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם אוסר לעמוד בקרקע דימוסית משום שהיא מעמלת ומרפאת. לחש על נחשים ועקרבים למנוע היזק אינו צידה.
+- **EN** — Rambam forbids standing on the ground called demosith because of its exerting and therapeutic effect. Reciting a charm against harmful snakes or scorpions does not constitute trapping.
+
+## סעיף 56 / Se’if 56
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להניח כלי הניטל בשבת על העין לצננה, להקיף בטבעת למנוע התפשטות נפיחות, ולדחוק חבורה בסכין שלא תתפשט, שאין חשש שחיקת סממנים במעשים אלו.**
+- **EN** — **The source permits cooling the eye with a movable vessel, circling it with a ring to keep swelling from spreading, and pressing a bruise with a knife to contain it, since these acts do not raise a concern about grinding ingredients.**
+
+## סעיף 57 / Se’if 57
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להניח בגד על מכה מדממת משום צובע אף בדרך קלקול, וכל שכן בבגד אדום. המחבר מציע לשטוף תחילה את הדם ואז להניח תחבושת מוכנה. יש משתמשים בקורי עכביש שהוכנו לחצוץ בין הדם לבד.**
+- **EN** — **Do not place cloth on a bleeding wound because it will be colored, even when this soils the cloth and certainly on red cloth. The author suggests first rinsing away the blood, then covering the wound with prepared cloth. Some used prepared cobwebs to keep the blood from contacting the cloth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא ידחק או יהדק בחוזק באופן שמוציא דם משום מפרק. עלוקות והקזת דם אסורות אלא במקום סכנה.
+- **EN** — Do not press or tighten in a manner that forces blood out, because of extracting. Leeches and bloodletting are forbidden except where there is danger.
+
+## סעיף 58 / Se’if 58
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פתילה לעצירות אסורה כדרך הרגילה, והתירו פתילה מוכנה מבעוד יום בשינוי. חוקן בכלי אסור וקרוב לאיסור תורה, ורק בחולה שיש בו סכנה יעשוהו.**
+- **EN** — **The ordinary use of a suppository for constipation is forbidden, but a previously prepared one is allowed when used in a changed manner. The text reserves an enema administered with a dedicated device for danger to life, since it may involve a Torah prohibition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסר קורי עכביש על חתך משום רפואה. המחבר רואה זאת כעיכוב דם בלבד, אך קור שלא הוכן מוקצה, ונראה לו להתיר על ידי אינו יהודי.
+- **EN** — One view forbids putting cobwebs on a cut as treatment. The author considers the historical practice mere blood control, but unprepared cobweb is muktzeh and he inclines to allow a non-Jew to apply it.
