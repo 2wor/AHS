@@ -43552,3 +43552,81 @@
 
 - **HE** — **יש מסתפק אם ההיתר חל גם בבין השמשות של מוצאי שבת מחמת חזקת שבת. המחבר מכריע שאין חילוק בין כניסתה ליציאתה.**
 - **EN** — **Some question applying this allowance at twilight after Shabbat because the day retains a presumption of Shabbat. The author applies the same rule at both ends.**
+
+# Orach Chaim — סימן 343
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם קטן העושה איסור מעצמו אינו מחייב בית דין להפרישו בעודו חסר דעת. אסור להאכילו או להרגילו בחילול שבת ומועד אף באיסור דרבנן. אביו מצווה לגעור בו לחנכו.**
+- **EN** — **For Rambam, the court need not stop a child who acts on their own before reaching understanding. One may not directly feed prohibited food to a child or accustom them to desecrating Shabbat or festivals, even under rabbinic restrictions. The father must correct the child for education.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר סובר שגם האם מחויבת בחינוך וגם בת בכלל. בהגיע לחינוך ודאי מחנכים למצוות ומרחיקים מאיסור.
+- **EN** — The author holds that the mother is responsible for education too, and daughters are included. Once children reach the age of education they must be taught mitzvot and kept from violations.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש המחייבים את בית הדין להפריש משהגיע לחינוך, ויש המטילים חינוך על האב בלבד. המחבר מחייב את בית הדין בחינוך יתום. הגיל תלוי בהבנת הילד את הענין.**
+- **EN** — **Rema cites those who oblige the court to intervene once education applies, and those who assign that duty only to the father. The author obliges the court for an orphan. The threshold depends on the child's understanding of the matter.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדבר העלול להביא תקלה לרבים, כגון תקיעת שופר בשבת שקולה נשמע מרחוק, בית דין מפריש.
+- **EN** — The court intervenes where the act could cause public error, as when a shofar sounds far enough to be heard on Shabbat.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יתן לקטן חגב טמא לשחק שמא ימות ויאכלנו, וכן דבר האסור משום בל תשקצו. מותר בעוף טמא שאינו ראוי לאכילה אם ימות, ובדומה לו.**
+- **EN** — **Do not give a child a live unclean locust as a toy, lest it die and be eaten, or another object whose consumption is forbidden as repulsive. An unclean bird that would be unsuitable for eating after death, and comparable cases, are permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לבקש מאינו יהודי להאכיל איסור אלא לתינוק שנחלש וצריך לכך. אין חובה למחות אם עשה מעצמו. בדבר הכרחי, כגון אכילת תינוק ביום הכיפורים, ישראל מאכילו בידיים.
+- **EN** — Do not ask a non-Jew to feed a prohibited food unless a child is weakened and needs it. One need not protest if the non-Jew acts independently. For an essential need, such as feeding a child on Yom Kippur, a Jew may feed the child directly.
+
+### טעם הדין / Rationale
+
+- **HE** — ראוי להרגיל קטן במצוה ולהרחיקו מעבירה, במיוחד מלשון הרע, רכילות ושקר שמתקבעים בהרגל.
+- **EN** — Accustom children to mitzvot and keep them from transgressions, particularly malicious speech, gossip and lying, which can become entrenched habits.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן שהכה אביו או עבר עבירה אינו חייב בתשובה כשיגדל. הרמ״א ממליץ שיקבל על עצמו דבר לתשובה ולכפרה אף שלא היה בר עונשין.**
+- **EN** — **A child who struck a parent or transgressed is not obligated to repent on reaching adulthood. Rema considers it proper to undertake something toward repentance and atonement despite being below the age of liability.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — בהלכות שבת הרמב״ם מזכיר שאין מפרישים קטן שעשה שבות, ואין מוחים באב שהניחו. המגיד משנה והטור תמהו שגם באיסור תורה אינו צריך להפריש כשעשה לעצמו, כנבלה או כיבוי. הבית יוסף מפרש שהצמצום נוגע למחאה באב בלבד.
+- **EN** — In his Shabbat laws Rambam exempts the court from stopping a child's rabbinic violation and from objecting to a father who leaves the child alone. Maggid Mishneh and the Tur note that spontaneous Torah violations such as eating carrion or extinguishing also do not require intervention. Beit Yosef reads the restriction as applying only to protesting against the father.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מגביל בלשונו את חיוב האב להפריש לאיסור תורה. המג״א מפרש שמדובר במחאת בית הדין באב, והב״ח מחלק לפי גיל חינוך. המחבר מקשה על שניהם, בפרט שאין טעם לפטור מחינוך לשבות.
+- **EN** — Rema's wording limits the father's duty to stop an act to a Torah prohibition. Magen Avraham reads it as the court's objection to the father. Bach distinguishes children according to age of education. The author questions both, particularly why education would exclude rabbinic restrictions.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — באכילה מניחים שעושה לתאוותו. במלאכת שבת יש לברר אם הקטן עושה על דעת אחרים, כבדין כיבוי. לדעת המחבר ברמב״ם, בשבות אין צריך לחקור, ואף שתיקת האב אינה מוכיחה שהקטן עושה בשבילו.
+- **EN** — Eating is presumed to be for the child's own appetite. With Shabbat labor there is reason to ask whether the child is doing it on someone else's behalf, as with extinguishing. The author reads Rambam as dispensing with investigation for rabbinic restrictions, where the father's silence does not prove the child acts for him.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן שלא הגיע לחינוך העושה מלאכת תורה בשבת, כשאין ידוע על דעת מי עושה, מוחים אלא אם ידוע שעושה לעצמו. בשבות מניחים שעושה לעצמו, ומוחים כשידוע שעושה על דעת האב או אחרים.**
+- **EN** — **If a child below the age of education does Torah labor on Shabbat and the purpose is unknown, intervene unless it is known the child acts independently. For rabbinic restrictions presume independent action, but intervene when the child is known to act for the father or others.**
