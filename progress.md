@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 317
+- **Target:** Orach Chaim, Siman 318
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–316 passed editorial and structural review, totaling 3976 se’ifim.
+- **Review status:** Simanim 1–317 passed editorial and structural review, totaling 4005 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 317 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 318 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -719,3 +719,5 @@ Siman 314 is complete. All 26 se’ifim passed Hebrew source, bilingual, and str
 Siman 315 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Checked when shelter is intentional or incidental, the dimensional conditions, preparatory acts and extension, and the relation between erection and removal. Next is Orach Chaim 316:1.
 
 Siman 316 is complete. All 38 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled when capture is complete, concurrent and renewed capture, destructive and purposeful wounding, protective exceptions, and routinely returning domesticated animals. Next is Orach Chaim 317:1.
+
+Siman 317 is complete. All 29 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the skill and duration rules across examples, and reconciled tying, sewing, tearing and reopening temporary connections. Next is Orach Chaim 318:1.

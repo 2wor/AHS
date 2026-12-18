@@ -37360,3 +37360,338 @@
 
 - **HE** — דבורים שיצאו מכוורת אסור להחזירן משום צידה.
 - **EN** — Returning escaped bees to a hive is forbidden as trapping.
+
+# Orach Chaim — סימן 317
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קושר ומתיר מאבות מלאכות. במשכן קשרו קשרי אומן של קיימא ברשתות החלזון והתירו חוטים להעבירם מרשת לרשת. הירושלמי מצא קשירה והתרה גם בתופרי ואורגי היריעות, והבבלי לא קיבל ביאור זה.**
+- **EN** — **Tying and untying are primary labors. For the Tabernacle, skilled permanent knots were tied in nets for catching chilazon and strands undone for transfer between nets. The Jerusalem Talmud also locates these labors in stitching and weaving the curtains, an explanation the Babylonian Talmud does not adopt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם הפותל חבל מהוצין, חלף, צמר, פשתן או שיער חייב משום תולדת קושר בשיעור שהפתיל עומד בלי קשירה. המפריד כשיעור זה חייב משום תולדת מתיר אם אינו מתכוון רק לקלקל. טווייה ושזירה שייכות בחוטי בגד דקים.
+- **EN** — According to Rambam, twisting cord from palm strands, sedge, wool, linen or hair incurs liability as derivative tying when enough is twisted to hold without being tied. Separating that amount is derivative untying if done for more than destruction. Spinning and plying pertain to fine threads for fabric.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולרמב״ם חייב על התרה שיש בה תיקון אף בלי כוונה לשוב ולקשור, כגון שמתיר רשת לקצרה ולהרחיבה. לתוספות, לרא״ש ולרע״ב צריך להתיר על מנת לקשור, כקורע על מנת לתפור.**
+- **EN** — **Rashi and Rambam impose liability for constructive untying even without intent to retie, such as undoing a net to shorten or widen it. Tosafot, Rosh and Bartenura require intent to retie, like tearing in order to sew.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעה הראשונה ההתרה עצמה עשויה להיות התיקון, ואילו קריעה מצד עצמה קלקול. לשון הרמב״ם במפריד פתיל, ׳שלא יתכוין לקלקל בלבד׳, מורה כן.
+- **EN** — In the first view, undoing can itself accomplish the repair, while tearing in itself is destructive. Rambam's condition that one separate a twist for more than destruction reflects this view.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם קשר קבוע לעולם ומעשה אומן שאין הדיוט יודע לעשותו חייב חטאת. אם יש בו רק אחת משתי המעלות, אסור ופטור. כשאינו של קיימא ואינו מעשה אומן מותר לכתחילה.**
+- **EN** — **For Rambam, a knot tied to last indefinitely and requiring skill beyond that of a layperson incurs a sin offering. If only one condition is present, it is forbidden but exempt. An unskilled temporary knot may be tied initially.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דוגמאות הרמב״ם לקשר אומן של קיימא הן קשר הגמלים והספנים וקשר רצועה שהרצען קושר בייצור הנעל או הסנדל. רצועה או חבל שנפסקו וקשרם לקיום, וכן חבל לדלי או רסן לבהמה, הם קשרי הדיוט של קיימא ופטור אבל אסור.**
+- **EN** — **Rambam's examples of skilled permanent knots include camel drivers' and sailors' knots and the strap knot a cobbler ties in making a shoe or sandal. Tying a broken strap or cord to last, a rope to a bucket, or a bridle to an animal are ordinary permanent knots, forbidden but exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קשר אומן לזמן אסור אף שאינו קבוע. רוב הקשרים הרגילים אינם קשרי אומן ואינם של קיימא.
+- **EN** — A skilled knot tied for a limited time is forbidden even though not permanent. Most ordinary knots are neither skilled nor permanent.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולטור אין חילוק בין אומן להדיוט. קשר תמידי חייב חטאת, קשר לזמן פטור אבל אסור, וקשר שמתירים בכל יום מותר לכתחילה. יש דעות במשך הזמן שבו עדיין מותר.**
+- **EN** — **For Rashi and the Tur, skill does not determine a knot's status. A permanent knot incurs a sin offering, a fixed-term knot is forbidden but exempt, and a knot undone daily may be tied initially. Authorities disagree on how long a knot may last and still be permitted.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור כתב שקשר לעולם חייב בקשירתו ובהתרתו, בין של אומן ובין של הדיוט, קשר לשבעה ימים פטור אבל אסור, ושמתירים בכל יום מותר.**
+- **EN** — **The Tur states that tying or untying an indefinite knot incurs liability, whether skilled or ordinary. A knot for seven days is forbidden but exempt, and a knot undone daily is permitted.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מעיר שמלשון הרישא והסיפא אין ללמוד דין מוסכם לבין יום לשבעה או לבין שבעה ולעולם, כי הדיוקים סותרים זה את זה.
+- **EN** — The author notes that the wording yields conflicting implications for periods between one and seven days, and between seven days and indefinitely.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש שהטור מנה זמנים שדינם ודאי ולא הכריע במחלוקות שביניהם. למעשה הטור מתיר רק קשר שדרכו להתירו בכל יום. לרש״י קשר לשבוע או שבועיים פטור אבל אסור.**
+- **EN** — **The author reads the Tur as listing the definite cases and leaving the intervening periods disputed. In practice the Tur permits only a knot customarily undone daily. To Rashi a knot for one or two weeks is forbidden but exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחייבים על קשר ליותר משבעה ימים, ויש מחשיבים חצי שנה לקיימא לחיוב. יש אוסרים מדרבנן יותר מיום אחד.
+- **EN** — Some impose liability for a knot tied for more than seven days. Others treat six months as permanent for liability. Some rabbinically forbid a knot for more than one day.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא שיטה שקשר שאין דרכו להתירו באותו יום נקרא של קיימא לענין איסור דרבנן, ומקילים עד שבעה ימים לכתחילה. יש תולים בכוונה בעת הקשירה, ולמחבר אין הכרח כן.**
+- **EN** — **Rema cites a view treating a knot not normally undone the same day as lasting for the rabbinic restriction, and a lenient view permitting it for up to seven days. Some make the law depend on intent when tying. The author finds that unproven.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למעשה קשר שדרכו להתקיים יותר מיום אחד אסור לקשור ולהתיר בשבת. קשרי לבוש הנפתחים בכל יום בכלל הקשרים התכופים.
+- **EN** — In practice, one may not tie or untie a knot customarily left more than one day. Clothing ties undone daily fall within the ordinary daily knots.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרמ״א להיזהר משני קשרים זה על זה, הן לקשור הן להתיר, מחשש קשר אומן האסור אף לשעה. קשר אחד בראש חוט או משיחה דינו כשניים. במקום צער מותר להתיר, שהאיסור מדרבנן.**
+- **EN** — **Rema records the custom of avoiding tying or untying a double knot for fear it counts as a skilled knot, forbidden even when temporary. A single knot in one end of a thread or cord counts as a double knot. Untying is permitted in a case of distress, since the restriction is rabbinic.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי שיטת הרמב״ם אפשר שההידוק הגדול מעורר חשש מעשה אומן, ושני קשרים זה על זה או קשר בעצם ראש חוט מהודקים ביותר.
+- **EN** — On Rambam's approach, very tight fastening could raise concern that the knot is skilled. A double knot or a knot in the end of a cord tightens firmly.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מעשה אומן תלוי במיומנות צורת הקשר, וחומרת הרמ״א בשני קשרים נוגעת בעיקר להיתר קשר לזמן עד שבעה ימים. קשר שדרכו להתירו בכל יום אינו בכלל החשש. במקום צער מותר אף בשניים הקשורים לכמה ימים.**
+- **EN** — **In the author's view, a skilled knot involves skill in its construction, and Rema's concern over a double knot mainly qualifies the allowance for a knot lasting up to seven days. A daily knot is outside that concern. In distress the allowance applies even to a double knot tied for several days.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כן שייך החשש בקשר בראש חוט או בחיבור חוט שניתק בהידוק לקיום. במקום מצוה קשר שדינו פטור אבל אסור מותר לכתחילה.
+- **EN** — The same concern applies to a knot at the end of a cord or a tight join meant to last in a broken cord. For a mitzvah a knot otherwise rabbinically forbidden is permitted initially.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קשרי רצענים הקבועים ברצועות מנעל וסנדל חייבים על קשירתם והתרתם. קשר הרצועה על הרגל בשעת הלבישה מותר, ורצועה שפושטים את המנעל בלעדי התרתה ומתירים רק לפרקים, קשירתה והתרתה אסורות מדרבנן.**
+- **EN** — **Permanent cobblers' knots on shoe and sandal straps incur liability for tying or untying. One may tie the strap around the foot when putting it on. A strap that stays tied when the shoe is removed and is undone only occasionally may neither be tied nor untied by rabbinic law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צורות המנעלים והרצועות שבגמרא אינן ידועות בזמננו, ובמקום שיש רצועות דנים לפי דרך קשירתן.
+- **EN** — The specific forms of Talmudic shoes and straps are unfamiliar in the author's time. Where shoes have straps, their usual tying practice determines the rule.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רצועות מנעל וסנדל שנשמטו לגמרי או בחלקן מתוך הנקבים, מותר להחזירן למקומן. אסור לקשור את קצותיהן שלא יישמטו, אף כשצריך לקשור קצה אחד בלבד. במנעל חדש השחלתן אסורה משום מתקן כלי.**
+- **EN** — **Shoe or sandal straps that slipped wholly or partly from their holes may be put back. One may not tie their ends to prevent them slipping again even if only one end needs tying. Threading straps in a new shoe is forbidden as completing a utensil.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתוספתא אף חוטמו שנשמט מותר להחזיר בלי קשירה.
+- **EN** — The Tosefta likewise allows replacing a dislodged front piece without tying it.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מחזירים רצועה בלא טורח, ובטורח אסור שמא יחוס על טרחתו ויקשור את ראשה לקיום. המחבר פוסק כמותו וסומך על הגהות מרדכי והגאונים.**
+- **EN** — **Rema permits putting a strap back without difficulty. If it takes effort it is forbidden, for fear that one will tie off its end so the work need not be repeated. The author follows Rema, relying on Hagahot Mordekhai and the Geonim.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש משיגים שטורח אסור אף בלא חשש קשירה וחשש קשירה אוסר אף בלא טורח. המחבר מחלק שבגד עליון גדול אסור מחמת טרחה, וחשש קשירה בלי טרחה הוא במקום שרגילים לתקוע ולקשור.
+- **EN** — Some object that effort is forbidden even without a risk of tying, and a risk of tying forbids even where no effort is involved. The author distinguishes a large outer garment, for which effort itself is forbidden, and says tying is a concern without effort where the normal practice is to fasten and tie.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להשחיל רצועה בנעל, בבגד או במכנסיים חדשים משום תיקון כלי. מותר להשחיל אבנט במכנסיים במקום שדרכו להוציאו שוב. חוט או משיחה שנשארים שם אסורים.**
+- **EN** — **Threading a strap into a new shoe, garment or pair of trousers is forbidden as completing a utensil. One may insert a belt in trousers where it is normally removed again. A thread or cord normally left in place is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם כבר היתה הרצועה שם ונשמטה, דינה כדלעיל.
+- **EN** — A previously installed strap that slipped out follows the preceding rules.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — בתוספתא מתירים לקרוע חותל או פטליא של תמרים וגרוגרות כדי לאכלם, ובלבד שלא יקשור. עוד נאמר שאין חייב אלא בקשר של קיימא שאינו ניתר ביד אחת, והפוסקים לא הביאו כלל זה.
+- **EN** — The Tosefta permits tearing palm wrappers for dates or dried figs to eat them, provided no knot is tied. It further requires for liability a permanent knot that cannot be undone with one hand. The authorities omit this criterion.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשיטת הרמב״ם אפשר שאינו ניתר ביד אחת הוא סימן לקשר אומן, ולרש״י אפשר שנאמר כתנאי בקשר של קיימא.
+- **EN** — In Rambam's approach the one-hand test could identify a skilled knot. In Rashi's approach it could be a condition of a permanent knot.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפוסקים דחו לדעת המחבר את כלל יד אחת כדעת רבי מאיר, שאין הלכה כמותו. גם קשר של קיימא הניתר ביד אחת אסור, כגון קשרי נוי בבגדים שאינם נפתחים מדי יום וקשר קבוע מאחורי המכנסיים שמרחיבים או מקצרים לפרקים.**
+- **EN** — **The author explains that the authorities reject the one-hand criterion as Rabbi Meir's minority view. A permanent knot that can be undone with one hand is nevertheless forbidden, such as decorative clothing knots not opened daily and a permanent trouser adjustment knot changed only occasionally.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקשר תמידי יש חשש איסור תורה. אם עשוי בעניבה, מותר לקשור ולהתיר לפי דיניה.
+- **EN** — A lasting knot can involve a Torah prohibition. A bow may be tied and untied under its applicable rules.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תופר אב מלאכה, ושיעורו שתי תפירות עם קשירת קצות החוט כדי שיתקיימו, או שלוש תפירות המתקיימות בלא קשר. קורע על מנת לתפור שתי תפירות חייב כשיש צורך בקריעה ליישר את התפר.**
+- **EN** — **Sewing is a primary labor. Its minimum for liability is two stitches with the thread ends tied to secure them, or three stitches which hold without tying. Tearing in order to sew two stitches incurs liability where tearing is necessary to regularize the seam.**
+
+### טעם הדין / Rationale
+
+- **HE** — במשכן תפרו את היריעות וקרעו בשעת תיקון נקב עגול מתולעת כדי שלא יתקמטו. כבסותר על מנת לבנות, אין צריך שהתוצאה תהיה טובה מבלא הקריעה. כן במתיר לשיטה שצריכה על מנת לקשור.
+- **EN** — In the Tabernacle the curtains were sewn, and a round wormhole was slit to prevent puckering during repair. As with dismantling in order to build, the result need not improve on what could have been achieved had there been no tearing. The same applies to untying according to the view requiring intent to retie.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המדביק ניירות, עורות או חומרים אחרים זה לזה חייב משום תולדת תופר, שחיבור בדבק כחיבור בתפירה. בקשר אפשר להתיר ולהחזיר לקדמות, ובתפירה ודיבוק ההפרדה דורשת קריעת החיבור.**
+- **EN** — **Gluing papers, hides or other materials together incurs liability as derivative sewing. A knot can be undone to restore the original condition, whereas sewing or gluing requires tearing the connection to separate the pieces.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בספר תורה דווקא תפירה בגידים מכוח הלכה למשה מסיני, ודבק או חוטים פסולים, כמבואר ביו״ד רע״ח. בשאר דינים, כגון כלאים, חיבור בדבק ובתפירה שווה.
+- **EN** — A Torah scroll specifically requires sewing with sinews by an oral law given to Moshe at Sinai. Glue and ordinary thread are invalid, as explained in Yoreh Deah 278. For other laws such as mixed textiles, adhesive and stitched joins are treated alike.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המפריד ניירות או עורות דבוקים חייב משום תולדת קורע כשאינו מתכוון לקלקל בלבד. לדעת המחבר כשעצם ההפרדה מתקנת אין צריך להדביק מחדש, כדין מתיר לשיטת הרמב״ם. קורע דרך קלקול צריך על מנת לתפור.**
+- **EN** — **According to Rambam, separating glued papers or hides incurs liability as derivative tearing if not intended merely to destroy. The author understands that constructive separation need not be followed by regluing, like untying according to Rambam. Destructive tearing requires intent to sew.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תוספות מצריכים במתיר על מנת לקשור כמבואר בסעיף ב׳, ובזה שונים מיסוד זה של הרמב״ם.
+- **EN** — Tosafot require intent to retie in the law of untying, as explained in paragraph 2, a different approach from Rambam's.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הקורע בחמתו או על מת שחייב לקרוע עליו חייב משום תיקון דעתו, שמלאכה שאינה צריכה לגופה חייבת. לרש״י בדעת רבי שמעון פטור בשניהם, שתיקון המצוה לבדו אינו צריכה לגופה.**
+- **EN** — **According to Rambam, one who tears clothing in anger or for a deceased person for whom tearing is obligatory is liable, because it settles the mind and labor performed for an incidental purpose incurs liability. Rashi exempts both under Rabbi Shimon, since fulfilling the mitzvah alone does not make it necessary for its defining purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות בקריעה על מת חייב גם לרבי שמעון, שהקריעה מתקנת גם את הבגד בכך שמותר ללבשו. בקריעה בחמתו פוטר רבי שמעון. לראב״ד ואחרים אין חיוב בריצוי הכעס אף לרבי יהודה, כמבואר בסימן הקודם.
+- **EN** — Tosafot impose liability for mourning even under Rabbi Shimon, since tearing also changes the garment by making it permissible to wear. Rabbi Shimon exempts tearing in anger. Raavad and others exempt appeasing anger even under Rabbi Yehudah, as discussed in the preceding siman.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתירים קשר שבבית הצואר שהכובס קשר כדי לפותחו. הפותח בית צואר סתום מתחילתו חייב, לרש״י משום מכה בפטיש בגמר החלוק, ולרמב״ם אפשר משום קורע בדרך תיקון.**
+- **EN** — **One may undo the knot a launderer ties at a neckline with the intention that it be opened. Creating a neckline originally closed incurs liability. Rashi classifies this as finishing the shirt, while the author suggests that Rambam may classify it as constructive tearing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מפרשים את חיוב פתיחת בית הצואר גם כשכבר נפתח בחול והאומן סגרו בתפירה קלה, שפתיחתה גמר כלי.
+- **EN** — Some interpret the case of liability as a neckline already opened on a weekday and then lightly sewn closed by the craftsperson. Opening it finishes the garment.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע מתירין קשר הכובס בבית הצואר, ואין פותחין אותו מחדש אפילו נפתח בעבר אם חזר האומן וקשרו או תפרו כדרך אומנים, משום תיקון כלי.**
+- **EN** — **Shulchan Aruch allows undoing the launderer's knot. Reopening a neckline closed by the craftsperson's customary knotting or stitching is forbidden as completing the garment, even if it had been opened before.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים שקשר הכובס רגיל להיפתח בו ביום. המחבר מתיר אף אם הכביסה נמשכה כמה ימים, מפני שהקשר עשוי להיפתח בסיום הכביסה ומעולם לא נקשר לקיום.
+- **EN** — Some require that the launderer's knot routinely be opened the same day. The author permits it even if laundering lasts several days because the knot was made to be opened at the end of laundering.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קשר או תפירת האומן שאי אפשר לפתוח בלי חיתוך אסורים בפתיחה, שהיתר הכובס בהתרה בלבד. החיתוך דרך קלקול אסור מדרבנן, ובפתיחת חיבור האומן נראה גם כמעשה חדש.**
+- **EN** — **A craftsperson's knot or stitching that cannot be opened without cutting is forbidden to open. The launderer's allowance is for untying. Destructive cutting is rabbinically forbidden and opening the craftsperson's connection also resembles performing a new operation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי זה אסור להפריד או לחתוך זוג נעליים שתפר האומן זו לזו אף שהתפר זמני. יש מתירים בתפירה זמנית, ואין להתיר כן בפני עם הארץ.
+- **EN** — On this basis, one may not tear apart or cut shoes stitched together by the craftsperson even though the stitching is temporary. Some permit cutting temporary stitching. One may not apply that leniency in front of someone unlearned in the law.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איסור הניתוק נאמר בקשירות האומן הנראות כחידוש, ויש מתירים בנעליים מפני שחיבור הזוג אינו ממלאכת הנעל. קשרי לבוש זמניים שנתהדקו ואי אפשר להתירם מותר לנתק לכל הדעות, בצינעא ולא בפני עם הארץ.**
+- **EN** — **The prohibition on severing applies to the maker's ties whose opening resembles a new operation. Some permit separating a pair of shoes because pairing them is unrelated to making the shoe. Temporary clothes ties that tightened beyond untying may be severed according to all views, in private rather than before someone unlearned in the law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים לפתוח קשר כתונת שדרכו להישאר משבת לשבת. לדעת המחבר כשהוא מקפיד על כך אסור, וכשפותח לפעמים בכל לילה ואינו מקפיד מותר, וכן המנהג.
+- **EN** — Some forbid undoing a shirt tie ordinarily left from one Shabbat to the next. The author forbids if the wearer intentionally insists it stay tied and permits where it is sometimes undone nightly without a fixed practice. This is customary.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עניבה מותרת אף לזמן מרובה, וכן שתי עניבות זו על זו. הרמ״א מביא היתר בעניבה מעל קשר אחד, והמפרשים מעמידים בקשר העומד להיפתח ביומו. במרדכי אוסר בעניבה מעל קשר.**
+- **EN** — **A bow is permitted even for a long period, including two bows one on top of the other. Rema records the custom permitting a bow over one knot, which commentators apply to a knot meant to be opened the same day. Mordekhai forbids a bow over a knot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מבאר שהעניבה מעל קשר יומי אינה כשני קשרים של אומן. מעל קשר העומד לכמה ימים כגון בלולב, אסורה בשבת וביום טוב. יעשה רק עניבה או עניבה על גבי עניבה.
+- **EN** — The author explains that a bow above a daily knot does not count as a skilled double knot. Over a knot meant to last several days, as with a lulav, it is forbidden on Shabbat or a festival. Use a bow alone or a bow over a bow.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקשור חבל בדלי העומד אצל הבאר גם אם מתחילה מתכוון להסירו, שמא יימלך וישאירנו בקביעות. כל קשר שפעמים משאירים לעולם דינו כן, כגון רצועה מאחורי המכנסיים שלפעמים משאירים עד שתבלה.**
+- **EN** — **One may not tie a rope to a well bucket even if one initially intends to remove it, for fear of changing one's mind and leaving it attached. The same rule applies to a knot sometimes left indefinitely, such as a rear trouser strap sometimes left until it wears out.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדלי השאיבה אסור לקשור אף חבל אומנים יקר שלא יבטלנו שם, משום חבל רגיל. מותר לקשור במשיחה או באבנט, וכן לעשות עניבה אף בחבל, שאין גוזרים עניבה משום קשר.**
+- **EN** — **One may not tie even an expensive craft rope to a well bucket, although it will not be left attached, as a safeguard concerning ordinary ropes. One may use a string or belt, or make a bow with a rope, since a bow is not forbidden on account of a knot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דלי המשמש בבית ונלקח באקראי לשאיבה מותר לקשור בחבל שיתירנו מיד. אם הוא מיוחד לשאיבה, אסור אף כשהוא בבית.
+- **EN** — An ordinary household bucket taken out occasionally for drawing water may be tied with a rope because it will be undone immediately. A bucket designated for drawing is forbidden even if kept indoors.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לקשור חבל לרוחב פתח מקום הבהמה, שדרכה לצאת בכל יום וצריך להתירו. אף שני חבלים זה מעל זה או חבל הקשור בשני קצות הפתח מותרים.**
+- **EN** — **A rope may be tied across the entrance of an animal's enclosure because the animal goes out daily and the rope needs undoing. One may use even two ropes above one another, or tie a rope at both sides of the entrance.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חוששים שישאיר אחד קשור, או יתיר רק קצה אחד. דרך הפתח להיות עם דלת, והחבל נעשה רק באקראי.
+- **EN** — There is no concern that one rope or one end will remain tied, because the entrance normally has a door and the rope is an occasional measure.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקשור עכשיו שני קצות חבל רגיל, אחד סביב צוואר הפרה ואחד באבוס, שמא ישאיר קצה אחד קשור לשימוש יומי. חבל אומנים שודאי יתיר משני קצותיו מותר. היה קצה אחד קשור מקודם, מותר לקשור את השני אף בחבל רגיל, שיתיר את הקשר החדש.**
+- **EN** — **One may not newly tie both ends of an ordinary rope, one around a cow's neck and one to the trough, because one end may be left tied for daily use. A craft rope that will certainly be undone at both ends is permitted. If one end was already tied, one may tie the other even with ordinary rope, since the newly tied end will be undone.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום חשש לקשר לזמן, כגון בקופסת תכשיטים, יזהר להשתמש בעניבה. קשרי ציצית אסורים.
+- **EN** — Where a knot might last, such as on a jewelry box, use a bow. Tying tzitzit knots is forbidden.
