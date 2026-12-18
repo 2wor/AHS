@@ -34179,3 +34179,220 @@
 
 - **HE** — מותר למסור בהמה לרועה נכרי שאין לו טובת הנאה משימושה, ומוחה אם רואהו משתמש. בשכירות או שאלה אין לסמוך על תנאי שלא יעבוד. אין חוששים שהרועה יוציאה רחוק מחוץ לתחום, אבל אסור לומר לו להוציאה. משלוח שוורים רחוק בקציצה יתחיל בערב שבת ולא בשבת.
 - **EN** — One may entrust an animal to a non-Jewish shepherd who gains nothing from using it, and object if one sees use. Renting or lending is different, and one may not rely on a condition that no work be done. There is no concern the shepherd will go far beyond the boundary, but do not instruct him to cross it. Distant transport of cattle under a fixed-price arrangement should begin before Shabbat, not during it.
+
+# Orach Chaim — סימן 306
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לעסוק או לדבר בעסקי חול בשבת אף בלי מלאכה. הרהור מותר כשהוא בלי דאגה וטרדת הלב, אך מצוה שלא להרהר כלל ולראות כאילו מלאכתו עשויה. הרהור המצער אסור משום ביטול עונג שבת.**
+- **EN** — **Weekday business and business talk are prohibited on Shabbat even without prohibited labor. Thinking about business without worry is technically permitted, but it is a mitzvah to set it aside and regard all work as complete. Thoughts that create distress impair Shabbat enjoyment and are prohibited.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך דרשו במכילתא ״ועשית כל מלאכתך״. החסיד שנמנע מלתקן פרצה אף לאחר שבת זכה לפי הברייתא שצמח לו שם צלף שממנו התפרנס.
+- **EN** — The Mekhilta reads “you shall do all your work” this way. The baraita relates that a pious man who left a breach unrepaired even after Shabbat was supported by a caper plant that grew there.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״ממצא חפצך״ אוסר אף פעולה מותרת כשניכר שהיא הכנה לעסק או למעשה שאסור בשבת במלאכה או בשבות. כשהמטרה אינה ניכרת, הדבר כהרהור ומותר.**
+- **EN** — **“Pursuing your affairs” prohibits even an otherwise permitted action when it visibly prepares for business or another act forbidden on Shabbat by Torah or rabbinic law. If the purpose is inconspicuous, it is like private thought and is permitted.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יסייר בשדה לראות מה צריך עידור וניכוש, ולא יבקר במפעל לבחון צרכיו. לא ימתין במעמד המורה שייכנס למרחץ מיד בלילה, ולא יחשיך בקצה התחום כדי לשכור פועלים או לעשות מעשה שאינו אפשרי בשבת. בתוך התחום מותר כשהמטרה אינה ניכרת.**
+- **EN** — **Do not inspect a field to see what needs hoeing or weeding, or a factory to see what it needs. Do not wait conspicuously to enter a bathhouse at nightfall or wait at the boundary to hire workers or perform an act that cannot be done on Shabbat. Within the boundary an inconspicuous purpose is permitted.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להחשיך על התחום להביא בהמה מהלכת, שאפשר שתיכלל בתחום על ידי בורגנין במרחק שבעים אמה ושיריים, או פירות תלושים שאינם מוקצה, שאפשר להביאם אילו היו מחיצות. לא יחשיך להביא מחובר, מוקצה או בהמה קטנה שצריך לשאתה. לשמור עליהם מותר, ואם נמלך אחר כך להביאם רשאי לאחר שבת.**
+- **EN** — **One may wait at the boundary to bring back an animal that can walk, since huts spaced seventy amos and a remainder apart could extend the boundary, or to bring detached non-muktzeh fruit, since walls could make carrying possible. Do not wait to bring attached produce, muktzeh, or a small animal that needs carrying. One may go to guard them, and if one later changes plans, may bring them after Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתוך התחום מותר כשהכוונה אינה ניכרת. טיול למצוא סוס, ספינה או קרון אסור כשהכוונה ניכרת, או בהחשכה על התחום.
+- **EN** — Within the boundary inconspicuous intent is permitted. Walking to secure a horse, ship or wagon is prohibited when obvious or when waiting at the boundary.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — בהחשכה לדבר מותר אין החשד אוסר. יראו לאחר מכן שעשה כדין, ובעיקר אין מעשיו מגלים הכנה אסורה, שהיא הנחשבת כדיבור.
+- **EN** — Suspicion does not bar waiting for a permitted purpose. Later conduct will reveal the purpose, and the person is not actually making a visible preparation for something prohibited, which is what would count like speech.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה מחוץ לתחום קורא לה והיא באה, אף אם עוברת בכך את תחומה כשהיתה מסורה לרועה. אינו מביאה ביד מעבר לתחומה. אפילו מעבר לתחום בעליה יכול לקרוא, שאין חוששים שיימשך אחריה.**
+- **EN** — **Call an animal outside the boundary and let it come even if it thereby leaves its own boundary, as when entrusted to a shepherd. Do not lead it by hand across its boundary. One may call even when it stands beyond the owner’s boundary, without concern that the owner will follow.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״ממצא חפצך ודבר דבר״ אינו אוסר הכנה ודיבור של מצוה. מלאכה ושבות אינן מותרות מטעם זה אף לחפצי שמים, ודיני פיקוח נפש ומקדש עומדים לעצמם.**
+- **EN** — **The rules against pursuing weekday affairs and speaking of them allow preparation and speech for a mitzvah. This does not permit labor or ordinary rabbinic prohibitions for a mitzvah. Saving life and certain Temple acts have their own allowances.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״לא תעשה כל מלאכה״ כולל מלאכת מצוה. בהקטרת איברים ופדרים נדרש היתר מיוחד, ואף ״אין שבות במקדש״ אינו כולל כל שבות.
+- **EN** — The Torah’s general prohibition includes labor for a mitzvah. Burning sacrificial parts required its own permission, and the Temple’s exemption from rabbinic restrictions does not apply to every such restriction.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להחשיך על התחום לצורך כלה, מת או מצוה אחרת, ולעודד חבירו להביא ארון, תכריכים או צרכים למחר. יכול לציין מקומות ולומר שינסה במנה ואם לא ימצא במאתיים, בלי לקבוע מחיר מרבי. הרמ״א מביא מתיר קציבת מחיר כשאין אפשרות אחרת ופוסק כהאוסרים. הוספת פריט לחשבון חוב בסכום מפורש דומה למקח ואסורה.**
+- **EN** — **One may wait at the boundary for a bride, the deceased or another mitzvah, and ask another person to bring a coffin, shrouds or other necessities the next day. One may name locations and suggest trying a maneh and then two hundred if necessary, without setting a fixed maximum. Rema cites permission to set a price if essential, but follows the stricter view. Explicitly adding a new item to an existing debt to state the total resembles a purchase and is prohibited.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ליטול שכר שבת לבדו אף עבור עבודה מותרת, כגון שמירה של מצוה. שכר שבוע, חודש או תקופה הכולל את שבת בהבלעה מותר. שומר יום אינו מקבל שכר שבת ואין אחריות שבת עליו, ושומר לתקופה שמקבל בהבלעה אחראי גם בשבת.**
+- **EN** — **Do not take separate Shabbat pay even for permitted work such as guarding something for a mitzvah. A weekly, monthly or other period rate that absorbs Shabbat is permitted. A daily guard receives no Shabbat pay and bears no Shabbat liability, while a guard hired by the period and paid inclusively remains accountable then.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השכיר לתקופה תובע שכר שבוע, חודש או מקצתם, ולא תשלום עבור שבת בפני עצמה. לדעת המחבר מותר לומר עבור שבעה או עשרה ימים כשהם בהבלעה. משלם לפי ימים אם מסלקו באמצע, דינו כשכיר יום אף אם שכרו לחודש. אם משלם שבוע שלם אף בסילוק באמצעו, מותר.**
+- **EN** — **An employee hired by the period may request weekly, monthly or partial payment without identifying a payment specifically for Shabbat. The author permits referring to seven or ten days when covered by the aggregate rate. If a dismissal midweek leads to pay calculated by exact days, it is daily employment even under a monthly arrangement. If the week remains fully payable upon midweek dismissal, it is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ברווח של היתר עיסקא יחשוב תשלום לפי שבוע ולא לפי ימים. לחשב לפי ימים כדי להפחית מותר.
+- **EN** — Calculate returns under a heter iska by the week rather than each day. A daily calculation solely to reduce the amount is permitted.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי הדין האוסר שכר שבת אף למצוה, אין לשכור חזן לשבת בלבד אלא בהבלעה של שבוע, חודש או שנה. יש מצריכים שיתפלל בכל יום בשכר שבוע. המחבר מעלה ספק במנהג לשלם לחזנים אורחים על תפילות שבת ויום טוב כשהשכירות מתייחסת בעיקר אליהן, אף אם מתחייבים לבוא לחתונה או למילה.**
+- **EN** — **Under the view prohibiting separate Shabbat wages even for a mitzvah, a cantor should be hired for a week, month or year with Shabbat included. Some require daily prayer duties for weekly compensation. The author questions the practice of paying visiting cantors when hiring is mainly for Shabbat and festival services, even if they agree to attend a wedding or circumcision.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השולחן ערוך מביא איסור שכירת חזן לשבת לבדה ויש מתיר. הטור אוסר, ובסימן תקפ״ה נאמר שנוטל שכר אינו רואה סימן ברכה. המחבר מיישב את המתירים כשצריך לתפילת הציבור ואין מי שיעשה בחינם, והשכר הוא על הכנה ובטלה בחול. בחזנים אורחים הציבור רואה בשירתם עונג וכבוד שבת, ונתינתו כנדבה, ומכאן לימוד זכות למנהג.
+- **EN** — Shulchan Aruch gives a prohibition against hiring a cantor only for Shabbat and cites a permissive view. Tur prohibits it, while Siman 585 says the recipient sees no sign of blessing. The author explains the permissive view where the congregation needs the service and no one will provide it free, with compensation for preparation and time during the week. He also defends offerings to visiting cantors as donations for what the public regards as enjoyment and honor of Shabbat.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לחשב חשבונות מצוה, כגון צדקה וסעודת מצוה, ולפסוק צדקה בשבת. אין מקדישים ואין מעריכים, שדיבור להקדש כהעברת בעלות, אבל צדקה לעניים ולבית הכנסת כנדר מצוה בלבד. המחבר מעדיף שלא למסור את החפץ לגבאי בשבת, אף שיש צד היתר כשכבר נדבו מבעוד יום.**
+- **EN** — **One may discuss mitzvah accounts, such as charity or a mitzvah meal, and pledge charity on Shabbat. Consecration and pledges of statutory value are restricted because speech effects transfer of ownership to the sanctuary. Ordinary charity for the poor or synagogue is a mitzvah pledge. The author prefers avoiding actual delivery to the treasurer on Shabbat, although a prior pledge may provide grounds to allow it.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסדר בדיבור ענייני ציבור אף כשהנושא עסק חול, כגון פרנסה וגבולות, אבל לא הותרה בכך מלאכה או שבות אמירה לנכרי. מותר לשדך ולדבר עם מלמד או אומן אם יקבל ללמד תורה או אומנות, בלי קניין ובלי מחיר קבוע.**
+- **EN** — **One may discuss and arrange communal matters verbally even when they concern weekday needs such as livelihoods or boundaries. This does not permit labor or asking a non-Jew to do it. One may discuss a marriage match or ask whether a teacher or artisan will teach Torah or a craft, without a formal acquisition or a fixed wage.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במי שבירך לעולה נהגו להתיר לפסוק סכום לצדקה או לחזן, אפילו עשיר, משום שניתן למצוות תפילה ולא כתשלום בעד העלייה. יש אוסרים להזכיר את הסכום.**
+- **EN** — **The custom allows naming a sum in the Mi Shebeirach of a Torah reader as a donation to charity or to the cantor, even a wealthy cantor, since it supports prayer rather than buying the aliyah. Some prohibit stating the sum.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למכור מצוות כגון עליות, הגבהה, גלילה, פתיחת הארון או יין לקידוש ולהבדלה. ההצעות הן נדרי צדקה מותנים בזכייה, ואין המפסיד חייב לשלם אף שחסידים נהגו כן. מכירת מקומות ישיבה בבית הכנסת אסורה, שהיא מקח ממש.**
+- **EN** — **One may auction honors such as aliyos, lifting or rolling the scroll, opening the ark, or providing wine for Kiddush or Havdalah. Bids are charitable pledges conditional on winning, so losing bidders are not liable, though some pious bidders used to pay anyway. Selling synagogue seats is prohibited as an actual sale.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קונים, מוכרים או שוכרים בשבת משום ״ממצא חפצך״ ושמא יכתוב. מתנה אסורה בדרך כלל כהעברת רשות, אבל מותרת למצוה או לצורך שבת. מותר לשמח חתן וכלה במתנות בסעודת השבת שלאחר החתונה, משום מצוה וצורך היום.**
+- **EN** — **Buying, selling and renting on Shabbat are prohibited as weekday business and because they may lead to writing. Gifts ordinarily entail a restricted change of ownership, but are permitted for a mitzvah or a Shabbat need. Giving gifts to a bride and groom at the Shabbat celebration after the wedding is permitted to bring them joy and serves the day.**
+
+### טעם הדין / Rationale
+
+- **HE** — מתנה אינה מסחר להרוויח ואין רגילות לכותבה בפנקס. בדומה להקדש פתחו היתר לצורך היום, כגון הקדשת פסח בשבת.
+- **EN** — A gift is not commercial profit and is not ordinarily entered into a ledger. As with consecration, an allowance was made for the day’s need, such as consecrating the Paschal offering on Shabbat.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור למכור בעל פה או במסירה, במשקל או בלעדיו, וכן לשקול, למנות ולמדוד כדרך חול בכלי, ביד או בחבל. מותרת מדידה של מצוה, כגון פתח טפח לטומאה, ארבעים סאה במקוה או מדידת חגורת חולה לרפואה לפי המנהג.**
+- **EN** — **A sale is prohibited whether verbal or by delivery, with or without a scale. Weekday weighing, counting and measuring are also prohibited, by vessel, hand or rope. Measuring for a mitzvah is permitted, such as a tefach opening for transmitting impurity, forty se’ah in a mikveh, or a patient’s belt under the customary healing practice.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשבע לפרוע ביום שחל בשבת ולא הקדים, אם תבעו המלווה בשבת חייב לקיים שבועתו, אף שהתביעה עצמה אסורה. נותן משכון בשומה או מקנה בגוף החפץ. לדעת המחבר שומה או מדידה למצוה מותרת, ואם אפשר על ידי נכרי אין לעשותן על ידי ישראל. לא תבעו אינו עובר.**
+- **EN** — **If one swore to repay on a date that falls on Shabbat and did not pay beforehand, a demand on Shabbat makes performance of the oath due even though the demand was prohibited. Give collateral at its assessed value or transfer ownership in the object itself. The author allows valuation or measuring for the mitzvah, but requires using a non-Jew if available to do it. Without a demand one does not violate the oath.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם התחייב דווקא מעות, אין היתר לטלטל מוקצה. אפשר להקנות את החדר והמעות נקנות בחצר. יש מציעים לבקש מנכרי להניח את המעות בבית המלווה. נכרי המחליף משכון בשבת מותר רק כשמוציא את הראשון דרך מלבוש, כמבואר בסימן שכ״ה.
+- **EN** — If the oath requires money itself, it does not permit handling muktzeh. One may grant the room so the money is acquired through the premises. Some propose having a non-Jew leave the money in the creditor’s home. A non-Jew may exchange collateral only if taking out the first pledge by wearing it, as in Siman 325.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לדבר בצרכים ממשיים של כלה ומת, אבל אין שולחים נכרי מחוץ לתחום להביא קרובים משום כבוד בלבד. חולה מסוכן המבקש קרוביו, שולחים ואף שוכרים נכרי מחשש שתיטרף דעתו. אין ישראל עושה שבות בעצמו על סמך חשש זה בלבד. אם הרופא קובע סכנה, דינו ככל חולה מסוכן.**
+- **EN** — **One may discuss practical needs of a bride or a deceased person, but may not send a non-Jew past the boundary to bring relatives for honor alone. For a dangerously ill patient requesting relatives, send or even hire a non-Jew lest the patient become severely distressed. A Jew may not directly perform a rabbinically prohibited act on that concern alone. If the physician identifies danger, the ordinary rules of life-threatening illness apply.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לקח בית מנכרי בארץ ישראל או בסוריה לפני שבת, ואם צריך עכשיו כתיבת שטר, מותר לומר לנכרי לכתבו משום יישוב ארץ ישראל. לקנות בשבת עצמה אסור. המחבר מציע שהטור השמיט משום שסבר שאין הדבר נוהג בחורבנה.**
+- **EN** — **If a house in Eretz Yisrael or Syria was acquired from a non-Jew before Shabbat and the deed must now be written, one may ask a non-Jew to write it for the sake of settling Eretz Yisrael. The purchase itself may not be done on Shabbat. The author suggests Tur may have omitted this because he thought the rule did not apply in the post-destruction period.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתקן את נוסח השולחן ערוך לפי הגמרא והרמב״ם, שהקונה אומר לנכרי לחתום ולהעלות בערכאות, ואינו כותב בעצמו. כתיבה בכל כתב ולשון אסורה מן התורה, והוא דוחה את הנוסח שכתב נכרי אינו אסור אלא מדרבנן. השבות כאן היא האמירה לנכרי.**
+- **EN** — **The author corrects the printed Shulchan Aruch against the Talmud and Rambam: the buyer asks a non-Jew to sign and register the deed and does not write it personally. Writing in any script or language is prohibited by Torah law. The author rejects the printed claim that a non-Hebrew script is only rabbinically prohibited. The rabbinic restriction here is the request to a non-Jew.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להכריז בשבת על אבידה אף שהיא מוקצה, וכן למבקש אבידתו כשצריך. מותר להתיר איסור ציבור גם כשאינו לצורך שבת אם התכנסות הציבור אינה אפשרית בחול. הכרזת איסור חדש לצורך שבת בלבד, אבל דבר הנוגע לתקנת העיר והרבים מותר.**
+- **EN** — **One may announce found property on Shabbat even if it is muktzeh, and a loser may announce the loss if needed. A communal prohibition may be lifted even for a later need when the congregation cannot gather on weekdays. Announcing a new restriction is limited to a Shabbat need, except for measures that affect the town or public welfare.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הכרזה המגינה על מסחר רבים, כגון על מי שאינו פורע ביריד, נחשבת צורך ציבור גם כשמדובר ביחיד.
+- **EN** — An announcement protecting the public’s commerce, such as naming a debtor who defaults at a fair, counts as communal business despite concerning one individual.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להכריז שכל בעל זכות בקרקע הנמכרת יבוא ויודיע, לתקנת כלל המוכרים והקונים. אין לומר במפורש שמי שלא יבוא יאבד זכותו, שנראה כפסק דין בשבת. הכרזת יין למכירה אסורה לדעת הרמ״א, והמחבר אוסר לציין מחיר אף כשהיין נצרך לקידוש ולהבדלה.**
+- **EN** — **One may announce that anyone with a claim in property being sold should come forward, for the benefit of property buyers and sellers generally. Do not explicitly state that failing to appear forfeits the claim, which looks like issuing a ruling on Shabbat. Rema bars announcements of wine for sale. The author bars quoting a price even if the wine is needed for Kiddush or Havdalah.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשנודע שעומדים להרוג נערה או להוציאה בכפייה מכלל ישראל, מצוה לכל אדם לצאת בשבת ולהשתדל להצילה, אף מעבר לשלוש פרסאות ובעגלה או ברכיבה אם צריך. כופין על ההצלה. בכפייה לעבירה חד פעמית אין מחללים שבת מטעם זה בלבד. כשהיא גרמה לכך בפשיעה, המחבר מסיים בצריך עיון ותולה בפרטי המקרה.**
+- **EN** — **When a girl is reported to be in danger of being killed or forcibly taken out of the Jewish community, anyone must set out to help rescue her on Shabbat, even traveling beyond three parsa’os and using a wagon or riding if necessary. The duty is enforceable. Coercion to commit a single transgression does not itself authorize violating Shabbat. If she brought the situation about through her own fault, the author leaves the issue open and dependent on the facts.**
+
+### טעם הדין / Rationale
+
+- **HE** — סכנה לחיים או סכנה הנשקפת לקיום כל שבתותיה שונה מעבירה אחת.
+- **EN** — Danger to life, or to her ability to observe Shabbat for the rest of her life, differs from a one-time transgression.

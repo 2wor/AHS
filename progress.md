@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 306
+- **Target:** Orach Chaim, Siman 307
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–305 passed editorial and structural review, totaling 3664 se’ifim.
+- **Review status:** Simanim 1–306 passed editorial and structural review, totaling 3689 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 306 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 307 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -693,3 +693,5 @@ Siman 303 is complete. All 32 se’ifim passed Hebrew source, bilingual, and str
 Siman 304 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked historical applicability, categories and rest obligations, personal needs, exceptions, and attached seals. Next is Orach Chaim 305:1.
 
 Siman 305 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled animal rest and labor, needed fittings, use of animals, rescue and relief of distress, and non-Jewish caretakers. Next is Orach Chaim 306:1.
+
+Siman 306 is complete. All 25 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled weekday and mitzvah speech, waiting at the boundary, wages and donations, commerce and measurement, and exceptions involving public welfare and rescue. Next is Orach Chaim 307:1.
