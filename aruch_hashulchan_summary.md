@@ -32238,3 +32238,48 @@
 
 - **HE** — הרמ״א מביא מנהג לדלות מים במוצאי שבת על פי המסורת שבאר מרים סובבת בבארות ושתייתה מרפאת, והמחבר לא ראה מנהג זה. מי שמוסיף מחול על הקודש רשאי לבקש ממי שכבר הבדיל לעשות לו מלאכה וליהנות ממנה, כמבואר בסימן רס״ג. פסוקי הברכה, אליהו ותפילת ״רבון״ נידונו בסימן רצ״ה.
 - **EN** — Rema records drawing water on Saturday night because of the tradition that Miriam’s well passes through the wells and its water heals. The author had not seen the custom. Someone extending Shabbat may ask a person who has already made Havdalah to do work and may benefit from it, as in Siman 263. Siman 295 discusses the blessing verses, Eliyahu and the Ribbon prayer.
+
+# Orach Chaim — סימן 300
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יסדר שולחנו במוצאי שבת אפילו אינו צריך אלא לכזית. חמין ופת חמה במוצאי שבת נזכרו בגמרא כרפואה.**
+- **EN** — **Set the table on Saturday night even if one needs only a kezayis. The Talmud describes hot drinks and warm bread on Saturday night as restorative.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבי אבהו ייחד מאכל חשוב לסעודה. כשניסה להסתפק בשיור מערב שבת אבד השיור, כמסופר בגמרא.
+- **EN** — Rabbi Avahu prepared a choice dish for this meal. When he tried relying on what had been set aside from Friday, the portion was lost, as the Talmud relates.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סעודת ״מלוה מלכה״ מכבדת את השבת ביציאתה, כמלך שמלווים אותו בסעודה. נהגו בפיוטים וזמירות ללוותה, ונכון לאומרם לאחר הבדלה.**
+- **EN** — **The Melaveh Malkah meal honors Shabbat at its departure, as one escorts a king with a meal. The custom is to sing piyyutim and zemiros in farewell, preferably after Havdalah.**
+
+### טעם הדין / Rationale
+
+- **HE** — לפי המסורת עצם הנסכוי או הלוז ניזונה רק מסעודה זו. ממנה נוצר האדם, והיא אינה כלה ומשמשת לתחיית המתים.
+- **EN** — According to the tradition, the bone called niskoi or luz is nourished only by this meal. The person is formed from it, and it endures for the resurrection.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראוי להקפיד על מלוה מלכה ולאכול לפחות כזית. יאכל פת עם בשר אם יכול, ואם לאו דגים או פירות טובים כשיש לו. אינו יכול לאכול פת כלל, יקיים במזונות ובפירות. נמשכה סעודה שלישית ללילה ואכל כזית בלילה, יכול לצאת גם ידי מלוה מלכה.**
+- **EN** — **Take care to observe Melaveh Malkah and eat at least a kezayis. Eat bread with meat if able, otherwise fish or fine fruit when available. Someone unable to eat bread at all may use mezonos and fruit. If the third meal continued into the night and one ate a kezayis after dark, it can also count as Melaveh Malkah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם לעני העובר ממקום למקום נותנים סעודה למוצאי שבת.
+- **EN** — Provide the Saturday night meal even for a poor person traveling from place to place.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לקפל את הטלית במוצאי שבת, כמעשה מהרי״ל, לעסוק מיד במצוה. נהגו לשתות חמין. אין לדחות מבקש חוב או גמילות חסד בטענה שמוצאי שבת הוא סימן רע, משום ניחוש ודרכי האמורי.**
+- **EN** — **The custom follows Maharil in folding the tallis on Saturday night to engage in a mitzvah immediately. People also customarily drink something hot. Do not put off someone requesting repayment or a loan on the ground that Saturday night is a bad omen, because that is divination and a superstitious practice.**
