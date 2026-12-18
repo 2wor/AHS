@@ -31455,3 +31455,104 @@
 
 - **HE** — המגן אברהם מגביל לכשאין לו יין במקום שילך אליו או שיצטרך להתפלל בהליכה. בסימן פ״ט נתבאר שעדיף לסמוך גאולה גם בתפילה בהליכה. המחבר אומר שלא נהגו בהקדמה זו ואין לעשות כן, בפרט כשמתפללים מנחה עד הערב.
 - **EN** — Magen Avraham limits the allowance to someone lacking wine at the destination or needing to pray while walking. Siman 89 prefers keeping redemption adjacent even if one prays while walking. The author reports no such practice and advises against early prayer, particularly where Minchah itself is said close to evening.
+
+# Orach Chaim — סימן 294
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבדילים במוצאי שבת בתפילה ועל הכוס. בתפילה מוסיפים ״אתה חוננתנו״ בברכת ״אתה חונן״, כתקנת אנשי כנסת הגדולה.**
+- **EN** — **Recite Havdalah in the Saturday night Amidah and over a cup, as enacted by the Men of the Great Assembly. In prayer add Atah Chonantanu in the blessing Atah Chonen.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבדלה היא חכמה, ולפיכך מקומה בברכת הדעת. דעת תורה וקיום מצוותיה מאפשרים להכיר מעלת המנוחה ולהבדיל בין קודש לחול.
+- **EN** — Distinguishing holy from ordinary requires wisdom, so Havdalah belongs in the blessing for understanding. Knowledge of Torah and observance enable one to recognize the value of Shabbat rest and make this distinction.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר המנהג לומר גם ״אתה חונן״ וגם ״אתה חוננתנו״, וחוזר ל״וחננו מאתך״ פעם אחת בלבד. יש אומרים ש״אתה חוננתנו״ מחליף את הפתיחה, ואין המנהג כן.**
+- **EN** — **The standard practice says both Atah Chonen and Atah Chonantanu, followed by Vechoneinu Me’itecha only once. Some would substitute Atah Chonantanu for the opening, but this is not customary.**
+
+### טעם הדין / Rationale
+
+- **HE** — הפתיחה על דעת האדם בכלל או על חכמת תורה, והתוספת על דעת תורה בפרט או חכמת ההבדלה. לירושלמי קבעוה בתחילת הברכות האמצעיות, מפני שאין תובעים צרכים קודם הבדלה.
+- **EN** — The opening concerns general human understanding or Torah wisdom, while the addition concerns Torah knowledge in particular or the discernment needed for Havdalah. The Yerushalmi places it at the start of the middle blessings because personal needs are requested only after Havdalah.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לא הוסיפו ברכה בפני עצמה להבדלה בתפילה, מפני שיש בה כבר י״ט ברכות ומברכים על הכוס. ברכת קדושת היום של שבת נתקנה משום חובת תפילת שבת עצמה, שהרי היא גם במוסף ובמנחה שאין בהם קידוש.
+- **EN** — No additional Amidah blessing was instituted for Havdalah because the weekday Amidah already has nineteen and Havdalah has its own cup blessing. Shabbat’s sanctification blessing serves the Shabbat prayer obligation itself, as seen in Musaf and Minchah where no Kiddush is recited.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — בסדר שעל הכוס מונים שלוש הבדלות, ו״בין יום השביעי לששת ימי המעשה״ אינו מן המניין אלא מעין החתימה. המחבר תמה למה אומרים לשון זו ב״אתה חוננתנו״ שאין בו חתימה נפרדת. אפשר שהשוו את הנוסח לכוס או שאין שם קפידא על המניין, ועדיין צריך עיון. הבדלת שבת ליום טוב שונה, שנאמרות בה שבע הבדלות.
+- **EN** — Over the cup there are three counted distinctions. “Between the seventh day and the six days of labor” anticipates the conclusion and is outside the count. The author questions its use in Atah Chonantanu, which has no separate conclusion. Perhaps they kept the same wording or the number does not matter in prayer, but he leaves the question open. Havdalah from Shabbat to Yom Tov differs because it includes seven distinctions.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח ״אתה חוננתנו״, אינו חוזר מפני שיבדיל על הכוס. עד שיאמר ״המבדיל בין קודש לחול״ או יבדיל לא יעשה מלאכה. אם גם טעם קודם הבדלה על הכוס, חוזר ומתפלל בהבדלה ואחר כך מבדיל על הכוס, אף שטעימה לבדה אינה מונעת הבדלה.**
+- **EN** — **If one omitted Atah Chonantanu, do not repeat the Amidah because Havdalah will be made over a cup. Do no labor until saying Hamavdil Bein Kodesh Lechol or making Havdalah. If one also tasted before Havdalah over a cup, repeat the Amidah with Havdalah and then recite it over the cup, even though tasting alone does not prevent valid Havdalah.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם לא הביא חזרה כשהשמיט בתפילה וטעם. רבנו יונה פירש שהחזרה קנס על הטעימה. המחבר תמה איך החזרה מתקנת את הטעימה, ואם קונסים גם בשוגג, ומדוע מתקנים חזרה של י״ט ברכות בשביל כן.
+- **EN** — Rambam omits the requirement to repeat after omission and tasting. Rabbeinu Yonah reads it as a penalty for tasting. The author questions how repeating prayer remedies the tasting, whether the penalty would include accidental tasting, and why it would warrant repeating nineteen blessings.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שלרמב״ם ״טעה בזו ובזו״ היינו ששכח הבדלה וגם טעה בברכה אמצעית אחרת. אם עוד לא השלים תפילתו וחייב לחזור מחמת הטעות האחרת, חוזר לראש האמצעיות להשלים גם הבדלה. הרמב״ם לא כתב אף פירוש זה, והפוסקים פירשו כאמור לעיל.
+- **EN** — The author suggests that Rambam may read the two errors as omitting Havdalah and erring in a different middle blessing. If one has not yet finished and must repeat because of the other error, one goes back to the first middle blessing to include Havdalah. Rambam does not record this reading either, and the codified view interprets the case as stated above.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח הבדלה בתפילה ואין לו כוס ואף למחר אינו מצפה להשיגה, חוזר ומתפלל. אם צפויה כוס למחר והוא מוכן שלא לאכול עד אז, אינו חוזר. רוצה לאכול קודם שתזדמן לו הכוס, חוזר. בתשעה באב שחל ביום ראשון אינו חוזר, שהרי יבדיל בסוף התענית.**
+- **EN** — **If one omitted Havdalah in prayer and expects no cup that night or the next day, repeat the Amidah. If a cup is expected the following day and one can wait without eating, do not repeat. If one wishes to eat before a cup will be available, repeat. If Tishah Be’Av is Sunday, do not repeat, since Havdalah will follow the fast.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם יש לו כוס וגמר ברכת חונן הדעת, אינו חוזר אף שלא התחיל ברכה שאחריה. אם לא הזכיר את השם בחתימה, אף שכבר אמר ״ברוך אתה״, משלים ״אתה חוננתנו״. יש מתירים לחזור כל שלא פתח בברכה שאחריה. כשאין כוס מזכיר אף אחר גמר הברכה, ואם נזכר קודם שומע תפילה יכול לכלול בה.**
+- **EN** — **If one has a cup and finished Chonen Hada’as, do not go back even before beginning the next blessing. If one has not said Hashem’s name in the conclusion, even after saying “Baruch Atah,” insert Atah Chonantanu. Some allow going back until the next blessing begins. With no cup, insert it even immediately after completing the blessing, or in Shomea Tefillah if one remembers before it.**
+
+### טעם הדין / Rationale
+
+- **HE** — דבר שמחייב חזרה אינו הפסק בין הברכות, אבל תוספת שאין חייבים לחזור עליה נעשית הפסק משנגמרה ברכתה.
+- **EN** — A required correction does not interrupt the blessings. Where going back is unnecessary, inserting the text after its blessing is complete constitutes an interruption.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, כשיש לו כוס ושכח, לא יאמר ב״שומע תפילה״, אבל יכול לומר ״אתה חוננתנו״ אחר ״יהיו לרצון״ כתחנונים. אמירה זו אינה מקיימת את תקנת הבדלה בתוך התפילה, אך די באמירת הבדלה בלא ברכה להתיר מלאכה.**
+- **EN** — **The author disallows inserting Atah Chonantanu into Shomea Tefillah when a cup is available, but permits saying it after Yihyu Leratzon as a personal supplication. This does not fulfill the enactment to recite Havdalah in the Amidah. Saying the distinction without a blessing does suffice to allow labor.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת רבנו תם הרוצה לחזור על תוספת שאין מחויבים לחזור עליה, רשאי כשהוא עדיין בתפילה אף שהתחיל בברכה הבאה. לרא״ש ולשולחן ערוך אינו חוזר באמצע אחר שגמר את הברכה. לאחר גמר התפילה רשאי לחזור כנדבה.**
+- **EN** — **Rabbeinu Tam allows going back to insert an omission that does not require repetition as long as one remains in the Amidah, even after starting the next blessing. Rosh and Shulchan Aruch forbid going back midprayer once the blessing was completed. After finishing, one may repeat as a voluntary Amidah.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח מעריב של מוצאי שבת ומתפלל שתי תפילות בשחרית, יש אומרים שאין אומר ״אתה חוננתנו״ בתשלומין, ויש מצריכים. המחבר פוסק שאם כבר הבדיל על הכוס אינו אומר, שהתשלומין כנוסח תפילת היום. אם עדיין לא הבדיל מפני שלא היתה לו כוס, מזכיר כדי לצאת בהבדלה שבתפילה.**
+- **EN** — **If one missed Saturday night Maariv and says two morning Amidahs, some omit Atah Chonantanu from the makeup prayer and others require it. The author rules to omit it if Havdalah was already recited over a cup, since the makeup follows the current prayer. If Havdalah has not been said because no cup was available, include it to fulfill Havdalah in prayer.**
