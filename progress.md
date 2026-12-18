@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 332
+- **Target:** Orach Chaim, Siman 333
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–331 passed editorial and structural review, totaling 4365 se’ifim.
+- **Review status:** Simanim 1–332 passed editorial and structural review, totaling 4369 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 332 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 333 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -755,3 +755,5 @@ Siman 329 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 330 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled active labor, the postpartum intervals, the degree of danger and doubtful viability in the historical text, and the distinctions among labor, comfort and routine care. Next is Orach Chaim 331:1.
 
 Siman 331 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled timing and eligibility, preparation before Shabbat, post-procedure danger, and the different bathing customs. Next is Orach Chaim 332:1.
+
+Siman 332 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked delivery versus assistance, the disputed Shabbat allowance, and animal suffering versus comfort. Next is Orach Chaim 333:1.

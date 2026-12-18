@@ -41728,3 +41728,43 @@
 
 - **HE** — רוחצים בידיים בלי סדין משום סחיטה. לא יעשה מילה או פריעה פעם ראשונה בשבת שמא יחבול שלא במקום מצוה. מי שכבר עשה פעם אחת רשאי, אף אם הוא אבי הבן.
 - **EN** — Wash by hand without a cloth because of squeezing. A first circumcision or peri'ah must not be undertaken on Shabbat lest an error cause a wound outside the mitzvah. Someone who has performed the respective procedure before may do it, even if he is the child's father.
+
+# Orach Chaim — סימן 332
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מושכים ולד בהמה מן הרחם בשבת, ואף ביום טוב אין מיילדים אותה. באשה מיילדים אף בשבת. המחבר מסביר שנשנתה ההשוואה במסכת שבת, ומברר אם ההיתר לסעד בהמה שייך גם בשבת.**
+- **EN** — **Do not pull an animal's young from the womb on Shabbat, and do not deliver it even on a festival. A woman in labor is attended even on Shabbat. The author explains why the comparison appears in tractate Shabbat, and examines whether lesser assistance for an animal is permitted on Shabbat too.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור מתיר לסעד בהמה בשבת. הרא״ש הביא ספק בשם ר״י, והשו״ע השמיט את הדין. המג״א רואה בהשמטה איסור, והמחבר רואה בה ספק וסומך על הטור, בפרט בצער בעלי חיים.**
+- **EN** — **The Tur permits lesser assistance for an animal on Shabbat. The Rosh records Ri's doubt and Shulchan Aruch omits the issue. Magen Avraham reads the omission as a prohibition. The author reads it as uncertainty and allows relying on the Tur, especially to relieve animal suffering.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיוע כולל אחיזת הוולד שלא ייפול, פתיחת נחיריו כדי שיוכל לנשום ועזרה שיינק. לרמב״ם בפירוש המשנה גם התרת רגלי הבהמה ונענועה בכלל, וכל שהוא סעד בלבד מותר.**
+- **EN** — **Assisting includes supporting the newborn so it does not fall, clearing its nostrils so it can breathe, and helping it nurse. Rambam's Mishnah commentary also includes freeing the animal's legs and moving it. The permission applies to assistance short of delivering the young.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור הביא ביום טוב פעולות לעורר רחמי האם על הוולד. המחבר מצדד שאף בשבת דינן כסיוע, שאין הבדל בטרחה.
+- **EN** — The Tur records measures on a festival to encourage the mother to accept her newborn. The author inclines to permit them on Shabbat like other assistance, because they involve comparable effort.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסירים גלדים או סכים את מכת הבהמה בסוף החלמתה לתענוג. בראשית מכה מותר כדי למנוע צער. בהמה המצטערת מרוב כרשינים מותר להריץ בחצר ולא ברבים משום דרך חול. אם אחזה דם, מותר להעמידה במים לצננה.**
+- **EN** — **Do not remove scabs or oil an animal's nearly healed wound merely for comfort. At the beginning of an injury one may do so to relieve pain. An animal in distress from overeating vetch may be made to run in a courtyard, but not in public because that resembles weekday conduct. The source allows cooling in water for a condition then treated by bloodletting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גזרת שחיקת סממנים אינה שייכת בבהמה. אין לבקש מאינו יהודי להקיז אלא בחשש מיתה, שמא מתוך בהלה יעשה בעצמו, והבטוח שלא יעשה ראוי שיימנע.
+- **EN** — The decree against grinding medicinal ingredients does not apply to an animal. Do not ask a non-Jew to bleed it except if it may die, lest the owner in distress otherwise act directly. Someone certain they would not do so should preferably refrain.
