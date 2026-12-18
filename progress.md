@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 338
+- **Target:** Orach Chaim, Siman 339
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–337 passed editorial and structural review, totaling 4476 se’ifim.
+- **Review status:** Simanim 1–338 passed editorial and structural review, totaling 4491 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 338 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 339 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -767,3 +767,5 @@ Siman 335 is complete. All 9 se’ifim passed Hebrew source, bilingual, and stru
 Siman 336 is complete. All 38 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the growth and harvest categories, material considered attached, watering and germination, and direct versus indirect use of trees. Next is Orach Chaim 337:1.
 
 Siman 337 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked inevitable effects and ground leveling, and the rules for dragging, sweeping and cleaning. Next is Orach Chaim 338:1.
+
+Siman 338 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Checked music versus signals, ordinary speech and tools, games and commerce, and the separate rules for water and rain. Next is Orach Chaim 339:1.

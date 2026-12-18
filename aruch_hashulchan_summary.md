@@ -42797,3 +42797,150 @@
 
 - **HE** — **אין מצדדים חבית כבדה בחוזק על עפר, שהשוואת הגומות ודאית. העמדה רגילה מותרת, ועל רצפה מותר אף לצודד. לשפוך מחבית על עפר יגביהנה וישפוך בלי לדחוק אותה לצד.**
 - **EN** — **Do not force a heavy barrel sideways against earth, since it will inevitably level depressions. Simply setting it down is allowed, as is tilting on a finished floor. To pour from a barrel on earth, lift it and pour without pressing it sideways into the ground.**
+
+# Orach Chaim — סימן 338
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הגומר או מתקן כלי חייב משום מכה בפטיש. משום חשש תיקון כלי שיר אסרו להשמיע קול שיר, אף בהכאת אצבעות על לוח או זו בזו כדרך משוררים, ובקשקוש לתינוק כדרך ניגון.**
+- **EN** — **Rambam classifies finishing or fixing a utensil as finishing work. The Sages forbade making musical sound for fear of repairing an instrument. This includes tapping a board or tapping one's fingers together musically, and rhythmically rattling an object for a child.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לעולא כל השמעת קול אסורה. הרי״ף הרמב״ם והרא״ש פסקו כרבה שרק קול שיר אסור, וכן השו״ע מתיר נקישה בדלת שלא כדרך שיר.**
+- **EN** — **Ulla forbids making any sound. Rif, Rambam and Rosh follow Rabbah, who restricts musical sound. Shulchan Aruch accordingly permits ordinary knocking on a door.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר גם פעמון מכני העשוי להודיע על פתיחת דלת או לקרוא שיפתחו מותר מצד זה, בין שנשמע בפתיחת הדלת, במשיכת חוט או בלחיצה, אף כשקולו נעים.
+- **EN** — The author treats a mechanical bell alerting occupants to entry or calling for the door to be opened as permissible under this rule, whether sounded by opening the door, pulling a wire or pressing it, even if the tone is pleasant.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פעמוני הפרוכת וספר התורה מותרים לדעת המחבר, שמודיעים על פתיחת הארון והולכת הספר ולא נועדו לשיר. הט״ז מחמיר, והמנהג להקל.**
+- **EN** — **The author allows the bells on an ark curtain or Torah scroll, because they announce that the ark has opened or the scroll is being carried. Taz is strict, while the ordinary custom is lenient.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל קול הנעשה לנעימת נגינה אסור אף בלי כלי שיר, כגון הכאת אצבעות בקצב או קשקוש אגוז ופעמון בנעימה להרגיע תינוק. כן טפטוף מים לכלי מתכת כדי ליצור קול נעים.**
+- **EN** — **Sound made for a musical effect is forbidden even without an instrument, as with rhythmic tapping or rattling a nut or bell melodically to soothe a child. The same applies to dripping water into metal to produce a musical sound.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קול של הודעה בלבד מותר מצד שיר, כגון נקישת שמש לקרוא לתפילה או פעמון הודעה. גם הקשת אגוזים במשחק אינה קול שיר, אך על עפר אסורה משום גומות. מותר להכין שעון מצלצל מערב שבת, שקולו להודיע את השעה.**
+- **EN** — **A sound made solely to announce something is allowed under the music rule, as with a synagogue attendant calling people to prayer or an alert bell. Nuts knocking together in play are not music, though playing on earth is forbidden because of leveling. A striking clock may be set up before Shabbat to announce the hours.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מצדד שלא להעמיד כלי שיר אף מערב שבת לנגן מעצמו בשבת, שמא יתקנו כשלא ינגן היטב. העמדתו בשבת משום תיקון כלי.
+- **EN** — The author inclines to forbid setting up an instrument even before Shabbat to play by itself, for fear it will be fixed if it plays poorly. Setting it up on Shabbat involves fixing a utensil.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתיר צפצוף בפה כציפור לקרוא לחבר, כשאין מעשה נגינה. שירה בפה לא נאסרה.**
+- **EN** — **Rema permits imitating a bird with the mouth to call someone when no musical action is performed. Singing by mouth was allowed.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל מה חידש מעבר לדין שירה בפה, ומבאר להלן.
+- **EN** — The author asks what this adds to the allowance for vocal music and explains below.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש שהיתר צפצוף כולל אצבע בפה לעיצוב הקול. אף שהיד מסייעת, הקול בא מן הפה והאצבע אינה מנגנת בעצמה.**
+- **EN** — **The author understands the allowance to include placing a finger in the mouth to shape the whistle. The hand assists, but the sound comes from the mouth and the finger does not itself play.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מלמד זכות מסופקת על חזנים הנוטלים קול ממזלג כיוון: הקול קצר ונשמע להם בלבד כדי לכוון את שירת הפה. הוא מביע הסתייגות מן המנהג.
+- **EN** — The author tentatively finds grounds to defend cantors who take a pitch from a tuning fork. The brief sound is heard only by the cantor to guide vocal singing. He expresses reservations about the practice.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם בכפילת תיבות ובשימוש בתווים המחבר מצטער על המנהג אך אינו קובע איסור ברור, ומזכיר את הדין המיוחד ב׳שמע שמע׳.
+- **EN** — He also expresses reservations about repeating words and using sheet music without identifying a definite prohibition, and notes the special rule against repeating “Shema.”
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין להקיש בטבעת הדלת הקבועה לכך, ואף שמש לא ישתמש בכלי הנקישה המיוחד בחול. יכה ביד או בכלי אחר כמנהג מקומות. המחבר מפרש משום עובדא דחול.**
+- **EN** — **Rema forbids using a fixed door knocker, and a synagogue attendant should not use the dedicated weekday implement. Knock by hand or use a different implement as some communities do. The author explains the restriction as a weekday practice.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש קדמונים המתירים לבקש מאינו יהודי לנגן בחתונה משום שבות דשבות למצוה. הרמ״א הביא אף היתר תיקון הכלי לכבוד חתן וכלה, והמחבר חולק ומורה שלא לבקש ניגון גם מערב שבת.**
+- **EN** — **Some early authorities permit asking a non-Jew to play at a wedding as a double rabbinic restriction for a mitzvah. Rema cites permission even to repair the instrument for the couple's honor. The author disagrees and directs that they not be asked to play, even by a request before Shabbat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם בא לנגן מעצמו אין צריך למחות. המחבר אינו מרחיב לנגינה ממש את הקולא שנאמרה בטיפוח וריקוד.
+- **EN** — If the non-Jew comes to play independently, one need not protest. The author does not extend the leniency for clapping and dancing to playing an instrument.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוחאים כפיים, מכים כפיים על הירך או רוקדים להבריח חיה ועוף מן הפירות. החשש כאן שמא יזרוק צרור לרשות הרבים, ולא כלי שיר. במקום שאין רשות הרבים גמורה המחבר משאיר צד להקל.**
+- **EN** — **Do not clap, slap the thigh or dance to scare animals or birds away from produce. The concern here is throwing a stone into a public domain rather than fixing an instrument. The author leaves room for leniency where there is no full public domain.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משחקים באגוזים, תפוחים או שאר פירות על עפר שמא ישווה גומות. על שולחן או רצפה מותר שאין דרך משחק בקביעות לגזור מזה על עפר. מותר לשחק גם בעצמות המשמיעות קול שאינו שיר.**
+- **EN** — **Do not play with nuts, apples or other fruit on earth lest one level hollows. A table or finished floor is permitted, since play is not a regular enough activity to decree against it there on account of earthen ground. Bones that make ordinary noise during a game are likewise permitted.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משחק להרוויח אסור משום מקח וממכר, כגון משחק אגוזים או זוג ופרט. הרמ״א אומר שלא למחות בנשים וילדים שלא ישמעו, שמוטב שיהיו שוגגים באיסור דרבנן.**
+- **EN** — **Playing for gain is forbidden as resembling commerce, including games with nuts or odd and even. Rema says not to protest where women or children are known not to heed the warning, so they remain inadvertent for a rabbinic prohibition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע ללמד זכות במשחקים שאין בהם חיוב אמיתי אלא אסמכתא, והתשלום בפועל מתנה למאן דאמר אסמכתא לא קניא.
+- **EN** — The author tentatively defends games with no effective obligation because the wager is an asmakhta. Paying would then merely be a gift under the view that an asmakhta does not effect acquisition.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גלגל המעלה מים בריבוי ובלא מאמץ נאסר מחוץ למקדש, שמא ימלא להשקות גינה או לשרות פשתן. כשאין גינה, חורבה או בריכת שרייה במקום לא גזרו.**
+- **EN** — **A wheel drawing much water with little effort was forbidden outside the Temple lest one draw to water a garden or soak flax. Where there is no garden, vacant plot or soaking pool the decree does not apply.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מפרשים שהאיסור רק בגלגל גדול עם דליים רבים המעלים מים יחד. המחבר פוסק שלפיכך גלגל רגיל שמעלה מעט מותר.
+- **EN** — Some restrict this to a large wheel with many buckets drawing together. The author follows this view and permits an ordinary wheel drawing small quantities.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות על גג מפני מטר אין משלשלים דרך ארובה בשבת משום טרחה, אבל מותר לכסותם במחצלת אף כשהם לבנים מוקצות, וכן פוסק המחבר כשו״ע.**
+- **EN** — **Do not lower produce from a roof through a skylight on Shabbat to avoid rain, because of the exertion. One may cover it with mats, and the author follows Shulchan Aruch in extending that allowance even to muktzeh bricks.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להעמיד כלי תחת דלף הראוי לרחיצה ולרוקנו ולהחזירו. בדלף שאינו ראוי אסור משום ביטול כלי מהיכנו. אם כבר העמידו במקום ישיבתו יכול להוציאו כגרף של רעי ולא להחזירו. בהפסד גדול מותר אף לכתחילה.
+- **EN** — A container may catch a leak if the water is fit for washing, and may be emptied and returned. Unfit water would disable the container and may not be caught. If already caught in an occupied place, one may remove it as repulsive refuse and not return it. To prevent great loss, placing it there is permitted initially.
