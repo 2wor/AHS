@@ -9961,6 +9961,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 588,
+      "expected_source_seif_count": 10,
+      "completed_verified_seif_count": 10,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:588",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0588.md",
+      "output_sha256": "59df7cb3fd2a06d607f9b795d2ac008b031340abe1fee35163b3fc8e634d24d0",
+      "source_he_words": 1037,
+      "kitzur_he_words": 621,
+      "he_compression_pct": 59.9,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "588:2 — Pinned Sefaria export cites \"כמו שכתבתי בסימן הקודם סעיף ה\", whereas the partial-blast dispute and Magen Avraham s.k. 5 appear in siman 587 se'if 9; edition resolves the cross-reference to siman 587 se'if 9 while noting the printed \"se'if 5\" variant.",
+        "588:9, 10 — Pinned Sefaria export prints \"הקדוש ברוך הוא\" (588:9) and \"אם ירצה השם\" (588:10); edition normalizes Divine Names strictly to ה׳ / Hashem."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
