@@ -33431,3 +33431,223 @@
 
 - **HE** — בטיפול במוקצה שבסמרטוטים צריכה הזמנה. לט״ז צריך לצאת בהם מבעוד יום, ולמגן אברהם די בהזמנה בלי מעשה, וכן עיקר. דורבנות ברזל מחודדים אסורים בנעליים, וקשת ברזל בלי חידוד מותרת.
 - **EN** — Wound cloths must be designated to avoid muktzeh. Taz requires wearing them out before Shabbat, while Magen Avraham accepts designation without an act, which the author prefers. Pointed iron spurs are prohibited on shoes, while an unpointed iron arch is permitted.
+
+# Orach Chaim — סימן 302
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנער טלית חדשה שחורה כשהוא מקפיד על נקיונה חייב חטאת. לשיטת רש״י שיעור זה נאמר בניעור עפר שהסרתו ליבון, ולרבנו חננאל ותוספות בטל, שהסרתו דומה לכיבוס. בגמרא הקלו בישן, בלבן ובאדום, כמבואר להלן.**
+- **EN** — **Shaking out a new black tallis incurs liability when the owner is particular about keeping it clean. Rashi interprets this as shaking out dust and treats the cleaning as laundering. Rabbeinu Chananel and Tosafos read it as shaking off dew, which resembles washing. The Talmud is lenient for old, white or red garments, as explained below.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רוב הראשונים והשולחן ערוך פירשו בטל. הרמב״ם מפרש במנער מבגד שחור חדש צמר לבן שנדבק בו בעת עשייתו, כדי לנאותו, וחייב משום מכה בפטיש. כשאינו מקפיד מותר. לבן ניכר על שחור. לשאר הפירושים ״חדש״ הוא שעודנו בחידושו ולא נשתמשו בו הרבה, בלי שיעור קצוב.
+- **EN** — Most early authorities and Shulchan Aruch interpret the ruling as dew. Rambam reads it as shaking loose white wool left from manufacture to improve a new black garment, incurring liability for finishing the work. It is permitted if the person is unconcerned. White wool stands out against black. Under the other readings, “new” means still in its original condition and little used, with no fixed cutoff.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הדין שניעור טל אסור כדעת רבנו חננאל, ויש לחוש גם לשאר הפירושים. בשחור חדש מסתמא מקפיד, ובלבן, אדום ושחור ישן מסתמא אינו מקפיד. כשהקפדתו ידועה היא קובעת, ולכן אפילו לבן אסור אם מקפיד, ושחור חדש מותר אם ידוע שאינו מקפיד.**
+- **EN** — **The primary ruling prohibits shaking dew off a garment under Rabbeinu Chananel, and the author takes the other readings into account too. One presumes particular care for new black garments but not white, red or old black ones. Known personal practice controls. Even white clothing is prohibited if the person is particular, and new black clothing is permitted if the person is known to be unconcerned.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לנער מבגד מים שנפל בהם או גשם שירד עליו כשמקפיד, ובכל צבע מקפידים דרך כלל כל עוד הבגד בחידושו. טוב לחוש לשיטת רש״י ולא לנער אבק כשרגיל להקפיד עליו.**
+- **EN** — **Do not shake water or rain off clothing when particular about it. For water or rain one is ordinarily particular about garments of any color while they are still in new condition. It is proper to heed Rashi and avoid shaking out dust when particular about it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבגדי משי וצמר יקרים, ובפרט בבגדי פרווה ובכובעי פרווה, רגילים להקפיד על הגשם עד שנתיישנו לגמרי, ולדעת המחבר המנער אותם חייב.**
+- **EN** — **People are ordinarily particular about rain on fine silk and wool, especially fur garments and hats, until fully worn out. The author considers shaking these garments to incur liability.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המסיר מן הבגד אחרי האריגה ראשי חוטים וקשרים או קש וקיסמים שנארגו בו, חייב משום מכה בפטיש אם מקפיד שלא ללבשו קודם הסרתם. באינו מקפיד מותר.**
+- **EN** — **Removing loose thread ends, knots, straw or splinters left from weaving incurs liability for finishing if one would not wear the garment before removing them. If unconcerned, removal is permitted.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הלוקט גבשושיות צמר מעל הבגד כדי לייפותו חייב משום מכה בפטיש. המחבר מפרש שסתם בני אדם מקפידים ומסירים לשם נוי. אם מסיר דרך התעסקות בעלמא ואינו מקפיד ללבשו כך, מותר.**
+- **EN** — **Rambam imposes liability for finishing a garment by picking off wool knots to improve its appearance. The author presumes people are normally particular and remove them for appearance. If someone merely fiddles with them and would wear it as it is, removal is permitted.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם הסרת חוטי מכלב זמניים שהחייט נתן לחבר את חלקי הבגד עד סיום התפירה היא גמר מלאכה וחייב משום מכה בפטיש. המחבר מחיל את הדין על כל הפירושים ולא רואה ביניהם מחלוקת למעשה.**
+- **EN** — **Removing temporary basting stitches that held pieces together until sewing was complete is also the final step of making the garment and incurs liability for finishing. The author applies the rule to all the interpretations without a practical disagreement among them.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתיר להסיר נוצה מבגד. לדברי המחבר, מי שמקפיד עליה אסור לפי שיטת רש״י, שנהגו לחוש לה. מותר לקלף זרע פשתן או תבשיל שנדבק, אף מבגד שחור חדש. בגד שהסתבך בקוצים מפרידים במתינות ובצינעה בלי כוונת קריעה, ולא בחוזק שוודאי ייקרע.**
+- **EN** — **Rema permits removing a feather from clothing. The author prohibits it for someone particular about feathers under Rashi’s view. A flaxseed or food stuck to a garment may be peeled off even from new black clothing. Free cloth caught on thorns gently and discreetly, without intending to tear it. Do not pull hard enough that tearing is certain.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין עושים בשבת קמטים מקצועיים בשרוולים ואין מקפלים בגדים כלאחר כיבוס. לצורך לבישה בשבת, כשאין לו אחר, מותר לאיש אחד לקפל בגד חדש לבן. קיפול פשוט אינו תיקון כלי. מציעים מיטה מליל שבת לשבת, ולא משבת למוצאי שבת.**
+- **EN** — **Rambam prohibits professionally creasing sleeves or folding clothes as after laundering. For wear on Shabbat, if no replacement is available, one person may fold a new white garment. Ordinary folding is not treated as repairing an implement. Make a bed on Friday night for Shabbat, but not on Shabbat for Saturday night.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם אוסר מפני שנראה כמתקן, והראב״ד תולה את איסור הצעת המיטות בטורח משבת לחול.
+- **EN** — Rambam gives the appearance of repairing as the reason. Ra’avad attributes the bed-making prohibition to preparing on Shabbat for the weekday.
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם קיפול פשוט שאין בו תיקון מותר אף לצורך חול. לראב״ד ולתוספות המחבר חושש גם לטורח, כגון קיפול מדויק של טלית בית הכנסת לצורך מחר. קיפול בלתי מדויק מותר גם לשיטתם.
+- **EN** — Rambam allows a plain fold with no repair even for weekday use. The author understands Ra’avad and Tosafos to take weekday preparation into account, such as carefully folding a synagogue tallis for tomorrow. An imprecise fold is permitted even on their view.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראבי״ה ולשולחן ערוך טלית שאינו צריך עוד בשבת אין לקפל כסדר קיפולה, אף כשהיא לבנה, ישנה ובידי אחד. שלא כסדר קיפולה מותר אפילו בשניים. מנהג רבים לקפל כרגיל נשען על כך שקיפול רגיל אצלנו אינו תיקון ולא פישוט קמטים של אומנים.**
+- **EN** — **Raavyah and Shulchan Aruch prohibit folding a tallis no longer needed on Shabbat along its original folds, even if it is old and white and one person folds it. Folding it differently is permitted even by two people. The author explains the widespread practice of ordinary folding by its lack of repair or professional smoothing of creases.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להציע מיטה הנראית בחדר שמשתמשים בו, לנוי הבית ולכבוד שבת. האיסור להכין למוצאי שבת שייך כשהמיטה בחדר נפרד. להצעה לשינה עדיף להכין מבעוד יום כשאפשר.**
+- **EN** — **One may make a visible bed in a room in active use for the appearance of the home and the honor of Shabbat. The restriction on preparing for Saturday night applies to a bed in a separate room. Preparing a bed for sleep before Shabbat is preferable when practicable.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב גם את קיפול המפות לאחר הסעודה בכך שסידור רגיל אינו תיקון. אפשר לערוך את המיטה לנוי מבעוד יום ולהכינה לשינה לאחר הסעודה.
+- **EN** — The author similarly accounts for folding tablecloths after the meal because ordinary arranging is not repair. One may arrange the bed attractively before Shabbat and prepare it for actual sleep after the meal.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכבש של בעל הבית מתירים להוציא בגדים לצורך שבת, אבל אין כובשים בו. במכבש של אומן אין מתירים ואף אין נוגעים, מפני הידוקו, משום מוקצה מחמת חסרון כיס או מחשש שיבוא להתירו.**
+- **EN** — **One may release a household press to remove clothes needed for Shabbat, but may not press clothes in it. Do not release or handle a professional press. Its fastenings are tight enough that release resembles dismantling. It is also treated as muktzeh reserved for skilled use, or kept untouched lest one release it.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלוק שנעשה קשה בכביסה מותר לשפשף לשם ריכוך בלבד. בסודר ובכלי פשתן כגון כובע, כשמשפשף לצחצח ולהצהיל את מראם, אסור משום מלבן.**
+- **EN** — **A shirt that stiffened in washing may be rubbed solely to soften it. Rubbing a scarf or other linen garment such as a hat to polish and brighten it is prohibited as laundering.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מיישב את מנהג השפשוף בזמנו מפני שכביסתם אינה מקשה את הבגדים ואינה מלבינה ככביסה הקדומה.
+- **EN** — The author explains the local practice of rubbing clothes because their laundering did not stiffen the cloth or produce the bright finish of the older process.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טיט שעל בגד מותר לשפשף מצדו הפנימי, ולא מבחוץ שנראה כמלבן. אפשר לגררו בציפורן או בסכין. יש אוסרים לגרור טיט יבש שיש בו ממשות ומתפורר משום טוחן, בכל מין בגד. מראה טיט בלבד מותר לגרר, וכן בשאר לכלוך בלי ממשות.**
+- **EN** — **Mud can be rubbed off from the inside of a garment, but rubbing from outside resembles laundering. It can be scraped with a nail or knife. Some prohibit scraping substantial dry mud that breaks into crumbs as grinding, regardless of fabric. A mere mud stain or other discoloration without substance may be scraped.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין זה ליבון ממש בלא מים. טחינת הפירורים אינה צריכה לגופה, ואסורה מדרבנן, ולרמב״ם מן התורה אם יש בה טחינה.
+- **EN** — Without water the rubbing is not actual laundering. Crumbling the dried particles is not done for the characteristic purpose of grinding. If it constitutes grinding, it is rabbinically prohibited, and according to Rambam prohibited by Torah law.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לגרד מנעל בציפורן או בסכין, חדש או ישן, משום ממחק העור. טיט שעל רגל או מנעל מקנח בכותל או בקורה ולא בקרקע, שמא ישווה גומות. יש אוסרים בכותל אבן מפני שנראה כמוסיף לבניין, ויש מתירים גם בכותל וגם בקרקע כשאינו מתכוון להשוות.**
+- **EN** — **Do not scrape a shoe with a nail or knife, whether new or old, because this smooths the leather. Wipe mud from the foot or shoe on a wall or beam, avoiding the ground lest one level depressions. Some prohibit using a stone wall because it looks like adding to the building. Others permit both a wall and the ground when there is no intent to level it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לגרד בברזל חד, כגון מגרדת נעליים שבפתח. בברזל עב מותר, וטוב להחמיר. מותר להסיר טיט או צואה בחרס שאינו מוקצה, כגון שראוי לכסות כלי.
+- **EN** — Avoid a sharp iron scraper such as a door scraper. A blunt one is permitted, though stringency is preferable. Mud or excrement may be removed with a non-muktzeh shard, such as one that can cover a vessel.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכלוך על בגד מקנח בסמרטוט בקל שלא יסחוט. אין שופכים עליו אפילו מעט מים ואין משכשכים בגד, ששריית מקום מלוכלך היא כיבוס. מנעל עור מותר לשכשך במים בלי לשפשף צד בצד ככיבוס.**
+- **EN** — **Wipe dirt from cloth lightly with a rag to avoid wringing. Do not pour even a little water onto the dirty spot or rinse the garment, because soaking the dirt out is laundering. A leather shoe may be rinsed with water without rubbing one side against the other in a washing motion.**
+
+### טעם הדין / Rationale
+
+- **HE** — עור קשה אינו מתכבס כבגד, ואף בעור רך שרייה או נתינת מים לבדן אינן כיבוס. דין שאר משקים בסימן שי״ט.
+- **EN** — Hard leather does not launder like cloth, and even with soft leather soaking or pouring water alone is not washing. Other liquids are discussed in Siman 319.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש מתירים מעט מים בבגד נקי, ולא הרבה שמא יסחוט. יש אוסרים גם בבגד נקי כשנותן דרך ניקיון. כשמרטיב דרך לכלוך אין זה כיבוס, ולדברי המחבר הפוסקים תפסו חילוק זה לעיקר.**
+- **EN** — **Rema cites a view permitting a little water on clean cloth but not enough to invite wringing. Others prohibit even on clean cloth when the application is for cleaning. Wetting in a way that soils the cloth does not count as laundering, and the author says the authorities adopt that distinction.**
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות מיישבים כך הליכה במים לצורך מצוה וטבילת נדה בבגדיה, או מחלקים בין בגד מלוכלך לנקי. במקום מצוה לא גזרו משום סחיטה באותם מקרים.
+- **EN** — Tosafos uses this distinction to explain crossing water for a mitzvah and immersion in clothing, or alternatively distinguishes between dirty and clean cloth. In those mitzvah cases the Sages did not impose the safeguard against wringing.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך ממליץ לשפשף ידיו להסיר רוב מים לפני ניגוב. הרמ״א מתיר לנגבן מיד במפה, וכן המנהג, שניגוב הוא דרך לכלוך. מותר לנגב ידיים בבגד שהרטיב תינוק כדי לבטל מי רגליו, אבל אין שופכים מים על מקומם.**
+- **EN** — **Shulchan Aruch recommends rubbing most of the water off one’s hands before drying them. Rema permits using the towel immediately, as is customary, because drying soils the towel. One may wipe wet hands on fabric a child has urinated on to neutralize it, but may not pour water onto the spot.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף בדרך לכלוך חוששים לטלטל בגד רטוב כשמקפיד על מימיו, ולדעת המחבר דווקא בריבוי מים ולא בלחות של ניגוב ידיים. ניגוב ידיים מועיל למי רגלים ספוגים ולא לצואה, ואין אף ליטול ידיו מעל מי הרגלים. ברוחץ תינוק משתמש בידיים ולא במפה שרויה משום סחיטה.**
+- **EN** — **Even when cloth was wetted in a way that soils it, handling it may be restricted if one is particular about its moisture. The author limits this to substantial water, excluding moisture from hand drying. Wiping hands can neutralize absorbed urine, but does not suffice for excrement. Do not even wash one’s hands so that the water falls onto the urine. Bathe an infant with the hands rather than a soaked cloth that may be wrung.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי רגלים בעין צריכים רביעית לבטלם. רטיבות ספוגה בבגד עד כדי טופח להטפיח מספיקה לה לחלוחית הניגוב. טוב להחזיק תינוק על כר כדי שלא ירטיב את בגדיו.
+- **EN** — Unabsorbed urine requires a revi’is to neutralize it. For absorbed dampness sufficient to wet another surface, moisture from wiping suffices. It is preferable to hold an infant on a cushion so the person’s clothing is not wetted.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יד שנתלכלכה בטיט או בצואה מקנח בזנב בהמה או במפה גסה כגון שק ומחצלת, ולא במגבת ידיים רגילה, שמא יכבסנה כדרך חול.**
+- **EN** — **Wipe mud or excrement from the hand on an animal’s tail or coarse material such as sacking or a mat, rather than an ordinary hand towel, lest one wash it as on a weekday.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע ליישב שאין נזהרים במקומו, שאין מכבסים מיד בגד שהתלכלך אלא מכנסים כביסה.
+- **EN** — The author suggests that people in his area are less careful about this because soiled fabric is not washed immediately, but gathered for a load.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך אוסר לנגב כוס מים או יין במפה מחשש סחיטה. המנהג אינו מקפיד, והמחבר משאיר את האיסור בצריך עיון. במפה המיוחדת לכך הוא מתיר.**
+- **EN** — **Shulchan Aruch prohibits drying a water or wine cup with a cloth lest the cloth be wrung. Common practice is lenient, and the author questions the prohibition. He permits a cloth designated for that purpose.**
+
+### טעם הדין / Rationale
+
+- **HE** — ניגוב כוס דומה לניגוב ידיים דרך לכלוך, ולרוב אין בדפנות לחלוחית כדי סחיטה. ביין יש גם דעות המקילות בסחיטה.
+- **EN** — Drying a cup resembles drying hands, which soils the cloth, and the sides normally hold too little moisture to wring out. Some authorities are also lenient about wringing wine.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסתכלים בשבת במראת מתכת חדה כאיזמל, שמא ישיר בה שערות מדולדלות, אף אם היא קבועה בכותל. במראה שאינה חדה מותר אף שאינה קבועה. דין הסתכלות בחול משום ״לא ילבש״ ביורה דעה קנ״ו.**
+- **EN** — **Do not look in a metal mirror sharp as a blade on Shabbat, lest one use it to remove loose hairs, even if fixed to the wall. A mirror without a cutting edge is permitted even if not fixed. Yoreh De’ah 156 addresses weekday mirror use under the prohibition on cross-dressing.**
