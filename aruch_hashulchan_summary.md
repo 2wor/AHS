@@ -35418,3 +35418,197 @@
 
 - **HE** — **ידע שמוקצה ייפול לתוך הכלי בהכרח בין השמשות, נחשב כמניח, כגון ביצה שיש בה אפרוח בקן. בשוכח מנער תחילה, ולא מטלטל עם המוקצה, אלא אם צריך להעביר את הכלי כדי לנערו או שצריך את מקומו וניעור אינו מספיק.**
 - **EN** — **Knowing muktzeh will inevitably fall into a vessel at twilight counts as placing it, such as an egg containing a chick in a nest. If the item was forgotten, shake it off before moving the vessel unless the vessel must be moved to shake it, or its space is needed and shaking is insufficient.**
+
+# Orach Chaim — סימן 310
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוקצה מחמת מיאוס או מחמת אוצר מותר, כגון עץ שתולים בו בשר ודגים, נר חרס שלא דלק בין השמשות, ומאכל ומשקה הראויים לאכילה שנתייחדו לסחורה.**
+- **EN** — **Objects set aside because they are repulsive or stored as stock may be moved. Examples include a peg for hanging meat and fish, an earthenware lamp unlit at twilight, and edible food and drink held for sale.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אוכל תלוש הראוי לאכילה אינו מוקצה. אף חותם שעל מאכל או משקה מותר לשבור כדי לאכול או לשתות, בכפוף לפרטי סימן שי״ד.
+- **EN** — Detached food fit to eat is not muktzeh. One may even break the seal on food or drink to consume it, subject to the rules in Siman 314.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבי שמעון מודה במוקצה כשדחהו בידים וגם לא היה ראוי בין השמשות, כגון תאנים וענבים שהניח לייבש ונפסלו מאכילה קודם גמר ייבושם. אף אם נעשו ראויים בשבת אסורים.**
+- **EN** — **Rabbi Shimon agrees that an item is muktzeh if one actively sets it aside and it is unfit at twilight. Thus figs and grapes set out to dry that become inedible during drying remain forbidden even if they become edible on Shabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — הסיח דעתו מהם עד גמר ייבושם ונטילתם, בדומה לכוס וקערה הדולקות שאינו מצפה לכיבוין. בנר הרגיל הוא מצפה לכיבוי ולפיכך רבי שמעון מתיר לאחר שכבה, ולמעשה קיי״ל שגם הוא אסור מפני שהוקצה בין השמשות.
+- **EN** — He puts the fruit out of mind until it has dried and been taken in, as with a burning cup or bowl that he does not expect to go out. With an ordinary lamp he expects it to go out, so Rabbi Shimon permits it afterward. In practice it too remains forbidden because it was muktzeh at twilight.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשו״ע מתירים ליטול חיטים שזרען ולא השרישו וביצים שתחת תרנגולת כל עוד ראויות לאכילה. וכן מותר לאכול תמרים שנלקטו קודם בישולם והוכנסו לסלים להבשיל.**
+- **EN** — **The Tur and Shulchan Aruch permit taking planted wheat that has yet to root and eggs under a hen while they remain edible. One may also eat dates picked early and put in baskets to ripen.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחיטים ובביצים היתה דחייה בידים והיו ראויים בין השמשות. בתמרים אף כשאינם ראויים הכינוס מקרבם לאכילה. גרוגרות וצימוקים אסורים כשדחאם בידים וידע שיסריחו וייפסלו מאכילה.
+- **EN** — The wheat and eggs were actively put aside but remained fit at twilight. Gathering the dates helps prepare them for eating even when still unripe. Figs and grapes set aside to dry are forbidden when one knew they would spoil temporarily and become unfit to eat.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרוגרות וצימוקים של אינו יהודי שהניח לייבש, אם נתנם לישראל בשבת וראויים לאכילה, מותר לאכלם. וכן דבר משלו שישראל רשאי לאכלו בחול והאיסור בשבת משום מוקצה בלבד. כלים המוקצים אסורים גם כשהם שלו.**
+- **EN** — **If a non-Jew set out his own figs or grapes to dry and gives them to a Jew on Shabbat when they are edible, they may be eaten. The same applies to his food a Jew may eat on a weekday whose only Shabbat restriction would be muktzeh. Muktzeh utensils remain forbidden even if he owns them.**
+
+### טעם הדין / Rationale
+
+- **HE** — נחלקו בירושלמי אם צריך הכנה בשל אינו יהודי, וקיי״ל שאין צריך, שאין בו דיחוי מחמת איסורי שבת.
+- **EN** — The Jerusalem Talmud disputes whether a non-Jew’s property needs prior preparation. The law follows the view that it does not, since the Shabbat restrictions do not cause him to set it aside.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוקצה לחצי שבת. דבר שהיה ראוי בין השמשות ונאסר באמצע השבת, באכילה או בטלטול, חוזר להיתרו כשנתקן. דבר שהוקצה בין השמשות אסור כל השבת כדעת רבי יהודה.**
+- **EN** — **Muktzeh arising partway through Shabbat ends once the item becomes fit again, whether the restriction involved eating or moving it. If it was muktzeh at twilight, it remains so all Shabbat, following Rabbi Yehudah.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקצאה בטעות אינה הקצאה. נר שלא דלק בין השמשות ובעליו סבר שדלק מותר בטלטול בנרות של זמנם. בנרות שלנו הדין מבואר בסימנים רע״ז וש״ח שאסורים בכל ענין.**
+- **EN** — **Setting an item aside under a mistaken assumption does not make it muktzeh. An old-style lamp unlit at twilight may be moved even if the owner thought it was lit. The lamps of the author's day are forbidden in either case, as discussed in Simanim 277 and 308.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גרוגרות וצימוקים שנתברר שנתייבשו לגמרי והיו ראויים בין השמשות מותרים, אף שהבעלים לא ידעו אז.
+- **EN** — If it turns out that the figs and raisins were fully dry and edible at twilight, they may be eaten even though the owners did not know it then.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שראויים בין השמשות רק למקצת בני אדם צריכים הזמנת הבעלים מבעוד יום. הזמנה בשבת אינה מועילה, וכן אינה מועילה כלל לפירות שאינם ראויים לאכילה. לדעת המחבר אף הרגיל לאכלם במצב זה צריך להזמינם אם לא ידע שהגיעו אליו.**
+- **EN** — **Fruit fit at twilight only for some people needs express designation by the owner before Shabbat. Designation on Shabbat is ineffective, and designation cannot help fruit that is entirely inedible. In the author's view even someone who regularly eats fruit at that stage must designate it if he did not know it had reached that stage.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תמרים שנתנו עליהם מים מערב שבת ונעשו ראויים בשבת מותרים, שהם נעשים ראויים במהרה ואין בהם דיחוי כגרוגרות וצימוקים.
+- **EN** — Dates covered with water before Shabbat that become edible on Shabbat are permitted. They quickly become edible and lack the period of rejection that applies to figs and grapes set out to dry.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להניח כלי תחת מוקצה בשבת לקבלו, שמבטל כלי מהיכנו ויש בזה משום בנין וסתירה כמבואר בסימן רס״ה. מותר לכפות עליו כלי, ובלבד שלא יגע בו אם עלול לנדנדו, כגון ביצה.**
+- **EN** — **One may not set a vessel beneath muktzeh on Shabbat to catch it. This disables the vessel for use, involving the prohibitions of building and dismantling as explained in Siman 265. One may cover the item with a vessel, taking care not to touch it if it might shift, as with an egg.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר גם כשהמוקצה לא יתנדנד, כשעסקו בכיסוי המוקצה עצמו ראוי להימנע מנגיעה שמא יגיע להזזה. בנגיעה זו כשלעצמה אין איסור גמור.
+- **EN** — In the author's view, when working directly to cover the muktzeh it is best to avoid contact for fear of moving it, even if touching it normally would not shift it. Such contact by itself is not strictly forbidden.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המניח מוקצה בכוונה על דבר מותר עושהו בסיס. אם הונחו מעות על מיטה בשבת בידי אינו יהודי או קטן בידיעת הבעלים, היא אסורה כל שהמעות עליה. אם הונחו מבעוד יום על דעת שיהיו עליה בין השמשות או כל השבת, לפי הדעות שבסימן ש״ט, אסורה כל היום אף כשנפלו.**
+- **EN** — **Intentionally placing muktzeh on a permitted item makes it a base for muktzeh. If a non-Jew or a child placed money on a bed on Shabbat with the owner's knowledge, the bed is forbidden while the money remains on it. If the money was placed there before Shabbat to remain at twilight or all Shabbat, according to the views in Siman 309, the bed remains forbidden all day even if the money falls off.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דין הבסיס כדין המוקצה, ולפיכך בסיס למעות אסור אף לצורך גופו ומקומו, ובסיס לכלי שמלאכתו לאיסור מותר לאלו. שכח את המעות או הניחן שלא בכוונה, מנער והן נופלות.
+- **EN** — The base takes the status of its muktzeh. A base for money is forbidden even for use or for its space, while a base for a utensil whose usual function is forbidden may be moved for either need. If the money was forgotten or put there unintentionally, shake it off.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת הרי״ף והרמב״ם ייחוד מיטה למעות אינו אוסר כשלעצמו, שקיי״ל כרבי שמעון במוקצה מחמת איסור. בין ייחדה ובין לא ייחדה, בהניח מעות בכוונה אסורה בעודן עליה, ואם היו עליה בין השמשות באופן שנעשית בסיס אסורה כל השבת.**
+- **EN** — **According to the Rif and Rambam, designating a bed for money does not by itself forbid moving it, following Rabbi Shimon's rule for objects set aside for a prohibited use. Whether the bed was designated or not, it is forbidden while intentionally placed money remains on it, and all Shabbat if it was a base at twilight.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיס מעות או קופסת טבק שהיו ריקים בין השמשות ועודם ריקים מותרים לצורך גופם ומקומם. מדברי הרמ״א משמע שאם ראויים לתשמיש היתר מותרים לגמרי, והמחבר מסתפק אם כלי מיוחד כזה בכל זאת מלאכתו לאיסור. הכיסים התפורים בבגד מותרים לגמרי.
+- **EN** — A money pouch or tobacco case empty at twilight and still empty may be moved for use or for its space. Rema implies that if it can serve a permitted use it may be moved freely. The author questions whether such a dedicated container still counts as a utensil whose usual function is forbidden. Pockets sewn into a garment may be moved freely.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם, מיטה שייחדה למעות וכבר נתן עליה מעות בחול אסורה בטלטול אף כשהיתה ריקה בין השמשות, ומותרת לצורך גופה ומקומה כמפורש בתוספות ובהגהות אשר״י.**
+- **EN** — **According to Rabbeinu Tam, a bed designated for money and already used for money on a weekday may not be moved even if empty at twilight, except for use or for its space, as Tosafot and Hagahot Ashri state.**
+
+### טעם הדין / Rationale
+
+- **HE** — המג״א למד מדימוי הרא״ש לכלי אומנות שאסורה אף לצורך גופה ומקומה כמוקצה מחמת חסרון כיס. לדעת המחבר, הבית יוסף והרמ״א מותר לאלו: ההשוואה מלמדת שמקפיד לייחד את המיטה, ובמיטה אין חשש קלקול למלאכתה ככלי אומנות.
+- **EN** — Magen Avraham reads the Rosh's comparison to specialized tools as forbidding even movement for use or space, like muktzeh due to financial loss. The author sides with Beit Yosef and Rema in permitting those needs. The comparison explains why the owner reserves the bed, while using it for another purpose does not risk ruining it for its designated use as with a specialized tool.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נוהגים כרבנו תם בכיס מעות, שאף אם הוציא את המעות מבעוד יום אסור בטלטול, אלא אם כן פחתו בתחתיתו וביטל את ייחודו. לצורך גופו ומקומו מותר.**
+- **EN** — **Rema records the custom of following Rabbeinu Tam for a money pouch. Even if emptied before Shabbat it may not be moved unless physically altered by making an opening in the bottom to end its designation. It may be moved for use or for its space.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיס התפור בבגד בטל לבגד, ואם הוציא המעות מותר ללבוש. שכח מעות בכיס, מותר לטלטל את הבגד שאין המעות מונחות על עיקרו, ואסור ללובשו בשבת שמא יצא בו.
+- **EN** — A pocket sewn into a garment is subordinate to the garment. Once the money is removed one may wear it. If money was forgotten in the pocket, one may move the garment since the money does not rest on its main fabric. Wearing it on Shabbat is forbidden for fear of going out with the money.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיס תפור מותר ביציאה לאחר שהוציא המעות, שהוא בטל ואינו משא. כשיש בו מעות אפילו הניחן בכוונה אין הבגד בסיס, ומכל מקום אסור להניחן שם בכוונה שמא יצא בהן, ואסור להכניס ידו לכיס. לרמ״א אין צריך לנערו בשכח, ולמג״א צריך לנער.**
+- **EN** — **A sewn-in pocket may be worn outside after the money is removed, as it is part of the garment and does not count as a load. Even deliberately placed money does not make the garment a base, though placing it there deliberately is forbidden for fear of going out with it. One may not put one's hand into the pocket. If the money was forgotten, Rema requires no shaking, while Magen Avraham requires shaking it out.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיס בפני עצמו הקשור לבגד, מעות שבתוכו עושות את הבגד בסיס. המג״א אוסר גם שולחן שמעות בתיבתו אלא אם כן יש עליו דבר מותר העושהו בסיס לשניהם. המחבר נוטה להתיר, שהתיבה טפלה לשולחן ואינה כמוכני שעיקר הטלטול על ידו.
+- **EN** — A separate pouch tied to a garment makes the garment a base when it contains money. Magen Avraham likewise forbids moving a table with money in its drawer unless a permitted item on the table makes it a base for both. The author inclines to permit moving it because the drawer is subordinate to the table, unlike a carriage or support by which the furnishing itself is moved.
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מחשיב כיס הראוי לכל דבר ככלי שמלאכתו להיתר לדעת הרי״ף והרמב״ם. המחבר מצדד שכיס העומד בפני עצמו בכלל כלי שמלאכתו לאיסור, כדעת המג״א.
+- **EN** — Rema reads the Rif and Rambam as treating a pouch suited to any use as a utensil whose usual function is permitted. The author inclines to agree with Magen Avraham that a dedicated stand-alone pouch counts as a utensil whose usual function is forbidden.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסיס לדבר האסור והמותר מותר בשעת הדחק, וכשאפשר מנער את האיסור. צריכים להיות שניהם עליו בין השמשות, שהוספת היתר בשבת אינה מפקיעה בסיס שנעשה אז לאיסור בלבד.**
+- **EN** — **A base for both a forbidden and a permitted item may be moved when necessary. Shake off the forbidden item when possible. Both must have been on it at twilight, since adding a permitted item on Shabbat cannot undo a base formed at twilight for the forbidden item alone.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם האיסור הונח רק בשבת, הבסיס אסור בעודו עליו בלבד. אז יכול להניח עליו היתר לכתחילה כשמוכרח לטלטל ואינו יכול לנער, או שיגרום הניעור הפסד.
+- **EN** — If the forbidden item was put there only on Shabbat, the base is forbidden only while it remains there. One may then add a permitted item if moving the base is necessary and shaking is impossible or would cause a loss.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחתה שיש בה מבעוד יום אפר שניסוק מערב שבת וראוי לכסות רוק או צואה, וגם שברי עצים מוקצים, מותר לטלטלה כשחשיבות האפר גדולה משל העצים. כשהאיסור חשוב יותר אסור. בשווים יש אוסר, ולדעת המחבר מותר שאין אחד בטל לחברו.**
+- **EN** — **A firepan holding ash from before Shabbat fit to cover spit or excrement, along with muktzeh wood scraps, may be moved when the ash matters more than the wood. If the forbidden item matters more, it is forbidden. One authority forbids when both are equally important, while the author permits because neither is subordinate to the other.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המג״א החשיבות תלויה בבעלים. ההגהות מיימוניות מתירים לטלטל תיבה שיש בה אוכל ומעות כל שאין המעות עיקר.
+- **EN** — According to Magen Avraham, importance depends on the owner. Hagahot Maimoniyot permit moving a box holding food and money as long as the money is not the principal item.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לטלטל מחתה עם אפר ועצים כשצריך לאפר ואינו יכול להוציאו לבדו אף על ידי ניעור, או כשצריך למקום המחתה. אם צריך רק למחתה ינער את שניהם במקומם ויטלנה. אם יכול לנער את האיסור לבדו חייב לנערו.**
+- **EN** — **One may move a firepan with ash and wood if the ash is needed and cannot be removed separately even by shaking, or if one needs the pan's space. If only the pan is needed, shake out both where it rests and take it. If the forbidden item can be shaken off separately, one must do so.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כן בכל בסיס לשניהם מותר לטלטל את שניהם כשיש הכרח, כגון חשש קלקול או גניבה. בשכח אין דין בסיס, ולרמב״ן אין בסיס לאיסור שאין בו כל חשיבות.
+- **EN** — The same necessity rule applies to any base for both items, including when shaking would risk damage or theft. A forgotten item does not create a base. Ramban holds that a forbidden item of no importance does not create one either.

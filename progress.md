@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 310
+- **Target:** Orach Chaim, Siman 311
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–309 passed editorial and structural review, totaling 3812 se’ifim.
+- **Review status:** Simanim 1–310 passed editorial and structural review, totaling 3828 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 310 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 311 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -705,3 +705,5 @@ The existing continuation was verified active for December 18, 2026 at 10:32:44 
 Siman 308 is complete. All 75 se’ifim passed Hebrew source, bilingual, and structural QA. The current session added se’ifim 17–75. Reconciled categories and the twilight rule, broken vessels and preparation, food and animal feed, removal of refuse, use of animals, clothing, and timepieces. Next is Orach Chaim 309:1.
 
 Siman 309 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled unusable food, indirect handling, mixed bases, forgetting or deliberate placement, and timing and owner intent. Next is Orach Chaim 310:1.
+
+Siman 310 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the classifications of muktzeh and mistaken set-aside, and the dependencies among twilight, money pockets, shaking and comparative importance. Next is Orach Chaim 311:1.
