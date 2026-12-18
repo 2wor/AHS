@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 334
+- **Target:** Orach Chaim, Siman 335
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–333 passed editorial and structural review, totaling 4376 se’ifim.
+- **Review status:** Simanim 1–334 passed editorial and structural review, totaling 4421 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 334 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 335 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -759,3 +759,5 @@ Siman 331 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 332 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked delivery versus assistance, the disputed Shabbat allowance, and animal suffering versus comfort. Next is Orach Chaim 333:1.
 
 Siman 333 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked ordinary use versus clearing storage, quantity limits, hospitality, and arrival before Shabbat. Next is Orach Chaim 334:1.
+
+Siman 334 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled property versus danger to life, differing allowances for the source and destination of salvage, sacred objects, indirect extinguishing and historical penitential practice. Next is Orach Chaim 335:1.

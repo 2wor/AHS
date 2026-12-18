@@ -41839,3 +41839,445 @@
 
 - **HE** — מדובר בעגלה שבאה מערב שבת. באה מחוץ לתחום בשבת, אסור למי שבאה בשבילו כדין סימן שכ״ה.
 - **EN** — This concerns a wagon that arrived before Shabbat. If brought from beyond the limit on Shabbat, the intended recipient is prohibited under Siman 325.
+
+# Orach Chaim — סימן 334
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבעיר ומכבה אבות מלאכה, מהאש להתכת מתכות המשכן ומכיבויה להכנת גחלים. לרמב״ם חימום ברזל לצירוף תולדת מבעיר, וכיבויו במים כדי לחסמו תולדת מכבה. חימום מתכת עד גחלת משום מבשל.**
+- **EN** — **Kindling and extinguishing are primary labors, modeled on fire for working the Tabernacle metals and extinguishing it to make charcoal. Rambam classifies heating iron for tempering as derivative kindling, and quenching it to harden it as derivative extinguishing. Heating metal until it glows is cooking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לראב״ד צירוף מדרבנן. לרמב״ם ורש״י ותוספות צירוף אסור מן התורה, וההיתר בעששיות במקווה הוסבר ברמב״ן משום שאין שם צירוף ממש.
+- **EN** — Raavad treats tempering as rabbinic. Rambam, Rashi and Tosafot treat it as a Torah prohibition. Ramban explains that the metal placed in the mikveh did not actually undergo tempering.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המבעיר כל שהוא לצורך האפר, להתחמם או להאיר חייב. מבעיר דרך השחתה בלבד פטור. העושה לנקמה חייב לשיטתו מפני ששיכוך חמתו נחשב תיקון, כקורע בחמתו.**
+- **EN** — **Rambam imposes liability for kindling any amount for ash, warmth or light. Pure destruction is exempt. Burning in revenge incurs liability on his view because appeasing anger counts as constructive, as with tearing in anger.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפוטרים במלאכה שאינה צריכה לגופה הפועל לנקמה פטור. יש ראשונים הפוטרים אף לרבי יהודה, כמבואר בסימן שט״ז.
+- **EN** — Those exempting labor for an incidental purpose exempt burning in revenge. Some early authorities would exempt it even according to Rabbi Yehudah, as discussed in Siman 316.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — חיוב הבערה לצורך אפר לשיטת הרמב״ם מתאים לחיוב במלאכה שאינה צריכה לגופה. לרש״י רבי שמעון מחייב במקלקל בהבערה אף בלא אפר. תוספות מצריכים תיקון כלשהו, כגון מצוה או צורך באפר, כדין סימן שט״ז.
+- **EN** — Rambam's liability for burning for ash follows his approach to labor for an incidental purpose. In Rashi, Rabbi Shimon imposes liability for destructive burning even if no ash is needed. Tosafot require some constructive purpose such as a mitzvah or needing the ash, as in Siman 316.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המכבה כדי להציל שמן, פתילה או נר חייב אף שאינו צריך לגוף הכיבוי. לרוב הפוסקים כיבויים אלו פטורים מן התורה, וחייב כשמכבה כדי להבהב את הפתילה ולהיטיב את הדלקתה, כעשיית גחלים במשכן.**
+- **EN** — **Rambam imposes liability for extinguishing to preserve oil, wick or lamp even if extinguishing serves an incidental purpose. Most authorities exempt these cases from Torah liability, and impose it when extinguishing makes the wick burn better in the future, as with making charcoal in the Tabernacle.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כיבוי כל שהוא בנר או גחלת עץ חייב. בגחלת מתכת פטור בלי צירוף, והמצרף חייב. מותר לכבות גחלת מתכת ברשות הרבים למנוע נזק לרבים.**
+- **EN** — **For Rambam, extinguishing any part of a lamp or wooden coal incurs liability. For glowing metal there is no liability without tempering, but actually tempering it incurs liability. One may cool glowing metal in a public domain to prevent public injury.**
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד והרמ״ך מקשים שהצירוף תוצאה ודאית גם בלי כוונה. המגיד משנה מפרש שבלי כוונת עשיית כלי אין זו מלאכה. המחבר משווה לסברת הערוך בפסיק רישא שאינו רצוי.
+- **EN** — Raavad and Ramach object that tempering would be inevitable even without intent. Maggid Mishneh explains that without intent to make a tool the labor is absent. The author compares this to Arukh's reasoning on an inevitable but unwanted result.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מעדיף לפרש שכיבוי מתכת כשלעצמו אינו מלאכת כיבוי, ואינו גורם בהכרח לצירוף. לצירוף נדרשים יותר מים, וכשנתכוון לכך ועשה כן חייב.
+- **EN** — The author prefers to explain that cooling metal does not itself count as the labor of extinguishing and need not temper it. Tempering requires more water. One who intends and accomplishes that is liable.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפסד ממון אינו דוחה כיבוי בשבת, אלא סכנת נפשות. כשאין סכנה יצאו מן המקום ולא יכבו להצלת הרכוש. לרמב״ם בכיבוי כזה חייב, ולרוב הפוסקים פטור מן התורה ואסור מדרבנן.**
+- **EN** — **Loss of property does not override the ban on extinguishing on Shabbat, while danger to life does. Leave the area and do not put out the blaze to save property when life is not endangered. Rambam imposes Torah liability in this case. Most authorities consider it forbidden rabbinically.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמב״ם בא להוציא כיבוי דליקה בגלל גחלים המזיקות לרבים. בגחלת מתכת הותר איסור דרבנן לנזק רבים. בכיבוי דליקה יש לשיטתו מלאכת תורה, המותרת בסכנת נפשות.
+- **EN** — The author sees Rambam as excluding extinguishing a fire just because its coals may injure the public. With glowing metal, a rabbinic prohibition yields to public injury. Extinguishing a blaze is Torah labor in Rambam's view and is permitted for danger to life.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשו״ע מתירים לכבות גחלת עץ או מתכת במקום שרבים ניזוקים, וכן הלכה. לרמב״ם גחלת עץ אסורה.**
+- **EN** — **The Tur and Shulchan Aruch permit extinguishing a wooden or metal coal where the public may be injured, and this is the ruling. Rambam forbids extinguishing a wooden coal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מתיר מטעם זה לכבות שריפה בבתים שעל מיצר הרחוב כשגחלים רבות מתפזרות לרשות הרבים ואי אפשר לכבות כל אחת במקומה.
+- **EN** — The author extends this to extinguishing a fire in buildings bordering a street where many coals scatter into the public domain and cannot each be put out where they fall.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להצלת ממון בלבד לא התירו אפילו איסור דרבנן. ממקום הדליקה הגבילו הצלת אוכל אף בהיתר גמור למזון שלוש סעודות כפי צורכו, שמא ירבה בהצלה ומתוך בהלתו יבוא לכבות.**
+- **EN** — **Saving property alone does not permit even a rabbinic prohibition. From the fire's location, even food that could otherwise be carried may be saved only up to the meals still needed, at most three. Extensive salvage might lead one in panic to extinguish the fire.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בחצר המעורבת מצילים מאכל הנצרך בשבת, כלי תשמיש ובגדים שיכול ללבוש. כשהחצר האחרת אינה מעורבת לא מצילים אפילו מזון וכלים.**
+- **EN** — **Rambam permits saving food and utensils needed that Shabbat and clothes one can wear, where the courtyard is joined by an eruv. Without an eruv for the other courtyard, even food and utensils may not be carried there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפני סעודת ליל שבת מצילים שלוש סעודות, בשחרית שתיים ובמנחה אחת, לבני ביתו וכן מזון הראוי לבהמה.
+- **EN** — Before Friday night's meal, save food for three meals. In the morning before eating save two meals, and in the afternoon save one, for the household. Animal feed may likewise be saved for the animals.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגבלת הצלה בדליקה נוהגת גם לפוטרים בכיבוי שאינו צריך לגופו. רבא עצמו חשש לכיבוי אף שפוסק כרבי שמעון. היתר איסור דרבנן מפני הפסד בצינור, במעיכה ברגל כלאחר יד, הוא בצינעא ולא בכיבוי שריפה בפרהסיא.**
+- **EN** — **The limit on salvaging applies even to authorities who exempt extinguishing for an incidental purpose. Rava himself follows Rabbi Shimon yet guards against this. The rabbinic allowance for saving property by pressing a clogged pipe with the foot concerns an unusual act done privately. A fire is extinguished in public.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — בתוספות חילקו שבממון הצלה מרובה מביאה לידי כיבוי בשוגג מתוך טרדה, ובמת החשש שיכבה במזיד אם לא יתירו להצילו. המחבר מקשה שגם בממון מצינו היתרים מחמת חשש עבירה, כגון לבישת בגדים, מחיצת כלים לפני הדליקה וכיס בדרך.
+- **EN** — Tosafot distinguish ordinary property, where extensive salvage could lead to inadvertent extinguishing in the confusion, from a body, where refusing rescue might lead to deliberate extinguishing. The author notes that property sometimes also warrants allowances to avert violations, as with putting on more clothes, setting a barrier against fire, or carrying a purse caught on the road.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — בבכור שאחזו דם רבי יהודה אוסר הקזה אף בלי מום שמא יטיל מום. חכמים מתירים בלי מום, שאיסור גמור עלול להביאו לעבור במזיד. הלכה כחכמים. המחבר שואל למה בהצלת ממון חששו להיפך, ומבאר להלן.
+- **EN** — For a firstborn animal with the condition treated by bloodletting, Rabbi Yehudah forbids even an act that would leave no blemish, lest one cause a blemish. The Sages permit what leaves no blemish because a total ban could prompt deliberate violation. Their view prevails. The author asks why salvage was treated differently.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר עדיף להגביל הצלה בתחילתה כדי שלא ייטרד וישכח שבת. כשכבר עוסק בהצלה שאין למונעה או שהותרה, עדיף לפתוח דרך היתר מספקת שמא מתוך טרדה יחלל שבת.
+- **EN** — In the author's view, it is preferable to limit salvage at the outset so that distraction does not lead to forgetting Shabbat. Once someone is already engaged in unavoidable or permitted rescue, a sufficient lawful option helps prevent a violation in the confusion.
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — מזון שלוש סעודות אינו הצלה מרובה ומותר בלי לפתוח היתר כללי. במחיצה בכלים או בהצלת בגדים כבר התחיל בהיתר, ובכיס בדרך כבר מחזיק בו, ובבכור כבר מטפל בו. לכן צמצום נוסף עלול להביאו לעבירה. מניעת הצלה גם באמצעות אינו יהודי נועדה להרחיקו מטרדה.
+- **EN** — Saving three meals is a small exception without opening the way to extensive salvage. With a barrier or clothing, rescue is already permitted, and someone caught on the road is already holding the purse. The owner of the firstborn is already treating it. Further limits could provoke a violation. A ban on hiring a non-Jew to salvage likewise serves to keep the owner out of the commotion.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם הגבלת ההצלה משום בהלה בבית הדליקה. בבית סמוך שחושש שתגיע אליו רשאי להציל הכול. הב״ח מגביל לחצר אחרת, שבכל החצר שבה הדליקה יש בהלה, וכן נוטה המחבר.**
+- **EN** — **Rabbeinu Tam ties the salvage limit to panic at the burning house. A neighboring house at risk of spread may save everything. Bach limits this to a separate courtyard because the entire affected courtyard shares the panic. The author inclines to agree.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים להציל מעות ומוקצה מדליקה או מאנסים מפני הפסד, ויש אוסרים. לשיטת ספר התרומה שכנים המותרים בהצלה רשאים להציל אף מוקצה. הגבלת בית הדליקה משום חשש כיבוי עדיין נוהגת לפירוש זה.**
+- **EN** — **Some allow saving money or muktzeh from fire or seizure because of the loss. Others forbid it. Sefer HaTerumah permits neighbors who may salvage to save muktzeh too. On this reading the fire-house limit still applies because of the concern about extinguishing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגשמים על סחורה יש אוסר אף אמירה מפורשת לאינו יהודי, כמבואר להלן.
+- **EN** — If rain threatens merchandise, some forbid even expressly asking a non-Jew to move it, as explained below.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם המתירים מוקצה התירו רק לחצר מעורבת, ולא לחצר שאינה מעורבת או לכרמלית. מצילים תיק ספר עם הספר אף כשיש בו מעות, ולא מעות בלי ספר במקום שלא הותר.**
+- **EN** — **Even those allowing muktzeh allow it only into a courtyard joined by an eruv, without extending the allowance to an unjoined courtyard or karmelit. A book case may be saved with its sacred book even if it contains money. Money alone is forbidden where carrying it was not allowed.**
+
+### טעם הדין / Rationale
+
+- **HE** — כבוד המת מתיר יותר מהפסד ממון, ויש צד להתיר את מוקצה שלו בככר או תינוק. ארנק ששכח אינו כדליקה ואנסים, משום שהשכחה פשיעה.
+- **EN** — The dignity of a deceased person warrants more than property loss, and the muktzeh of a body can in some cases be addressed by a loaf or child. A forgotten purse differs from fire and seizure because forgetting is negligent.
+
+## סעיף 20 / Se’if 20
+
+### טעם הדין / Rationale
+
+- **HE** — הטור אוסר מוקצה בהצלה. ההיתר בכיס בדרך מונע הוצאה מן התורה, ובאנסים חושש להוציא מפניהם, ועוד שאין רשות הרבים לשיטתו בזמנו. בבית סמוך לדליקה אין חשש כיבוי. הב״ח והמג״א פוסקים כספר התרומה, שיש לחוש אף להטמנה בחפירה או למלאכה אחרת.
+- **EN** — The Tur forbids salvaging muktzeh. The purse allowance prevents a Torah violation of carrying. With robbers the owner is afraid to take the property out in front of them, and the Tur also assumes no Torah public domain locally. At a neighboring house one need not fear extinguishing. Bach and Magen Avraham follow Sefer HaTerumah because the owner could still dig to hide the property or perform another labor.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשגשם מפסיד סחורה מוקצה, אין היתר להצילה בידי ישראל אף למקילים בדליקה ואנסים. מותר לקרוא לאינו יהודי שיראה מעצמו או לומר ׳כל המציל אינו מפסיד׳, כדין סימן ש״ז.**
+- **EN** — **When rain would ruin muktzeh merchandise, a Jew may not salvage it even under the lenient view for fire or robbery. One may call a non-Jew who will see what needs doing, or say that whoever saves it will not lose out, as in Siman 307.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים שספר התרומה מתיר מעות וחפצים יקרים אף בבית הדליקה, שמא יעבור במזיד מרוב בהלה. באוכל ודברים פשוטים הצלה מרובה עלולה לגרום כיבוי בשוגג, ולכן הוגבלה. הב״ח דוחה פירוש זה, והמחבר מציין ספק אם לסמוך עליו ומנהג להקל.**
+- **EN** — **Some read Sefer HaTerumah as permitting money and valuables even in the burning house because panic could prompt a deliberate violation. With food and ordinary belongings, extensive salvage might instead prompt inadvertent extinguishing and is therefore limited. Bach rejects this reading. The author records both doubt about relying on it and a lenient custom.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מציל מזון הסעודות לכל בני ביתו. למג״א אף אם הציל פת הרבה, כל אחד מבני הבית יכול להציל לעצמו. המחבר מגביל זאת כשההצלה הראשונה היתה לעצמו, ולא כשהציל כבר בעדם.**
+- **EN** — **One may save the permitted meals for each member of the household. Magen Avraham permits them to save their own even if much bread was saved first. The author limits this to salvage for oneself, when the earlier provisions were not saved for them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחרי פת גסה מותר להציל פת נקייה ולא להיפך. אחרי בשר יכול להציל דגים וכיוצא בזה. משקה מצילים לכל היום.
+- **EN** — After saving coarse bread, one may save finer bread, but not the reverse. One may save fish after meat and similarly with other foods. Drink may be saved for the entire day.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצילים מיום הכיפורים לשבת הסמוכה ולא משבת ליום הכיפורים, שאכילתו בלילה ואפשר להכין אז. בלוח שלנו יש נפקא מינה כשיום הכיפורים בחמישי ויודע שלא ישיג בערב שבת.**
+- **EN** — **One may save provisions on Yom Kippur for the Shabbat immediately following, but not on Shabbat for Yom Kippur because eating resumes at night and preparations can then be made. Under the present calendar this applies when Yom Kippur is Thursday and provisions will be unavailable on Friday.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מיום הכיפורים למוצאיו מצילים סעודה אחת. לחולה, לזקן ולרעבתן מצילים כשיעור אדם בינוני.
+- **EN** — One may save one meal for after Yom Kippur. The standard person's measure applies to a patient, an elderly person and a voracious eater alike.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגבלת שלוש סעודות כשמציל בכמה כלים. בכלי אחד מותר אפילו הרבה, שהוא משא וטרחה אחת. מותר לערות מכלים לטלית ולשאתה, ואסור לשים את הכלים עצמם בטלית.**
+- **EN** — **The three-meal limit applies when using multiple vessels. In one vessel, even more may be saved because it is one load and one effort. One may empty several vessels into a cloth and carry the cloth, while carrying the separate vessels in the cloth is forbidden.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצילים כלי סעודה וכלי שתייה הנצרכים לכל היום. מותר ללבוש את כל הבגדים שיכול, להוציא, לפשוט ולחזור, שהלבישה משמשת היכר לשבת. יש מגבילים לפעם אחת.**
+- **EN** — **Save utensils needed for meals and drinking throughout the day. One may put on as many clothes as possible, take them out, remove them and return for more, because wearing serves as a reminder of Shabbat. Some permit only one trip.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באוכל אין חוזרים להציל שוב שלוש סעודות בכל פעם משום חשש הכיבוי.
+- **EN** — One may not make repeated trips for three meals each time, because of the concern about extinguishing.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל הבית יכול לומר לאחרים ׳בואו והצילו לכם׳, והם מצילים שלוש סעודות כל אחד ולובשים מה שיכולים. יכולים לזכות לעצמם משום שהפקיר. בלא אמירה זו אינם קונים, חוץ ממה שהצילו ממש מן האש כשלא היה פנאי לבעלים.**
+- **EN** — **The owner may invite others to “come and save for yourselves.” Each may save three meals and wear what they can. They may keep it because the owner relinquished it. Without that statement they do not acquire the goods, except when saved from the flames themselves with no time for the owners to act.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חסיד מחזיר בלא שכר, ואחר יכול להחזיר ולקבל שכר טרחה, שאינו שכר שבת כשהדבר שלו מעיקר הדין ולא ירד כשכיר. אם כבר החזיר לא יכוף לשלם, אבל מקבל כשנותנים לו.
+- **EN** — A particularly pious person returns it without payment. Another may return it and accept compensation, which is not Shabbat wages because the goods were theirs by law and they did not act as a hired worker. If already returned, payment cannot be compelled but may be accepted if offered.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע הצלה לחצר אחרת רק כשמעורבת, והרמ״א מביא מקילים אף לשאינה מעורבת. החילוק נוגע לבגדים שלובש בלבד, ולא לנשיאת אוכל, משקה או כלים.**
+- **EN** — **Shulchan Aruch limits salvage to another courtyard with an eruv. Rema cites a lenient view even without one. The distinction concerns clothes being worn, rather than carrying food, drink or utensils.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה על החומרה אף בבגדים, שכדרך לבישה אין ההצלה ניכרת.
+- **EN** — The author questions the strict view for clothing because ordinary wear does not visibly constitute salvage.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר גם לרמב״ם, לטור ולשו״ע מותר להוציא בגדים כדרך לבישה לחצר שאינה מעורבת, וכן מפורש בספר התרומה. שלא כדרך לבישה אסור אף בבגדים.**
+- **EN** — **The author reads Rambam, Tur and Shulchan Aruch as allowing clothes to be worn into a courtyard without an eruv, as Sefer HaTerumah states explicitly. Carrying them outside the manner of dress is forbidden even for clothing.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לספר התרומה הגבלת ההצלה לחצר או מבוי פתוחים הסמוכים לרשות הרבים אף כשעירבו. לחצר שלו או לבית שבחצר חברו שעירבו מציל כל שירצה. הטור אוסר הרחבה זו, ויש מפרשים שאינו חולק בחצר שלו.**
+- **EN** — **Sefer HaTerumah limits the salvage restriction to an uncovered courtyard or alley near a public domain even with an eruv. One may save as much as desired to one's own courtyard or to a house in a neighbor's courtyard joined by an eruv. The Tur disagrees, though some read him as allowing one's own courtyard.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר בית חברו משמש היכר שלא יבוא לכבות, בדומה להצלה בדרך לבישה.
+- **EN** — The author sees entering the neighbor's house as a reminder against extinguishing, analogous to saving clothes by wearing them.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצילים כתבי קודש אף לחצר שאינה מעורבת, דרך מבוי בשלוש מחיצות ולחי. בלא לחי אסור. הירושלמי מתיר לרבי שמעון אף כיבוי לשם הצלתם, והפוסקים נוקטים שבבבלי לא הותר כיבוי.**
+- **EN** — **Sacred writings may be saved even into a courtyard without an eruv through an alley with three walls and a sidepost. Without a sidepost this is forbidden. Under Rabbi Shimon, the Jerusalem Talmud would even permit extinguishing to save them. The authorities read the Babylonian Talmud as withholding that allowance.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדין הקדום מצילים כתבי קודש שנכתבו אשורית ובלשון הקודש, אף בצבע שאינו מתקיים. אין מצילים כתובים בכתב או בלשון אחרים, ואף בחול לא קוראים בהם לדין זה.**
+- **EN** — **Under the earlier law, save sacred writings in the Hebrew language and square Hebrew script even in impermanent ink. Writings in other languages or scripts were not saved and under this rule were not read even on weekdays.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מצילים גליונות ריקים שמסביב ובין פרשיות ודפים, או ברכות וקמיעות, אף שיש בהם שמות ודברי תורה. דיני זמננו להלן.
+- **EN** — Blank margins and spaces between sections or pages were not saved, nor blessings or amulets, even containing sacred names and Torah material. The current rule follows below.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספר תורה שיש בו שמונים וחמש אותיות מתוך תיבות שלמות מצילים, אף כשיש בכללן תיבות ארמיות. אם נותרו בו שמות קדושים, מצילים אף כשאין פ״ה אותיות.**
+- **EN** — **Save a Torah scroll with eighty-five letters in complete words, including Aramaic words. If sacred names remain, save it even with fewer than eighty-five letters.**
+
+### טעם הדין / Rationale
+
+- **HE** — השיעור כנגד ׳ויהי בנסוע הארון׳ שנחשב ספר בפני עצמו. בדין הקדום אין מצילים הלכות ואגדות שאסור היה לכותבן.
+- **EN** — The measure follows “When the Ark set out,” treated as a book of its own. The earlier law did not permit saving written halachah or aggadah, which could not then be written.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר שהתירו לכתוב תורה שבעל פה שלא תשתכח, מצילים כל ספרי קודש, כולל ספרים מודפסים, סידורים וברכות. תורה שבכתב קודמת, וספר תורה קודם לשאר הספרים.**
+- **EN** — **Once committing the Oral Torah to writing was permitted to prevent its loss, all sacred books may be saved, including printed works, prayer books and blessings. Written Scripture has priority, and a Torah scroll precedes the other books.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצילים גם בלשון אחרת שבקיאים בה או בתרגום, שלא באשורית או בצבע שאינו מתקיים, ובלבד שנכתב או נדפס לשם קדושה.
+- **EN** — Save them in a language the readers understand or in translation, even in a script other than square Hebrew or in impermanent ink, provided they were written or printed for sacred use.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריך למגילת אסתר אשורית, קלף ודיו מפני שאין בה אזכרות. המחבר מציל אף נייר ולשון אחרת שהותרה לקריאה, אבל לא בסם וסיקרא כשדיו מצוי.**
+- **EN** — **One view requires a Megillah of Esther to be written on parchment in square script and with ink because it has no sacred names. The author allows saving even on paper or in another permitted language, but excludes impermanent coloring where ink is available.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קמיעות בפסוקים אין מצילים לדעת המג״א, שאינם עשויים לקריאה ולא נכללו בהיתר העת לעשות. הט״ז מתיר והמחבר פוסק כמג״א.
+- **EN** — Magen Avraham forbids saving amulets containing verses because they are not written for reading and are outside the allowance for written teachings. Taz permits it, and the author follows Magen Avraham.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצילים תיק ספר או תפילין עמם אף שיש בו מעות, בלי לנער אותן, אפילו מבית הדליקה לחצר שאינה מעורבת במקום שכתבי הקודש ניצולים. כן בארנק עם תפילין מפני דליקה, גנבים או גזלנים.**
+- **EN** — **Save a sacred book or tefillin in its case even if it contains money without shaking it out, including from a burning house into an unjoined courtyard where sacred writings can be saved. The same applies to a purse holding tefillin threatened by a fire or theft.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הניח תפילין בארנק מבעוד יום מועיל אף לצורך הצלה. בשבת אינו מועיל אם הניח בכוונה להציל, ואם הניח שלא לשם הצלה מותר.
+- **EN** — Putting tefillin in the purse before Shabbat works even if intended for salvage. Doing so on Shabbat expressly to salvage it does not help. If placed there on Shabbat for another purpose, salvage is permitted.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים להציל כיס מעות מבית הדליקה בככר או בתינוק, אף כשמוסיף אותם לצורך זה והמעות חשובות יותר, ולרשות היחיד שמותר לטלטל בה בלבד. למתירים מוקצה בבית הדליקה אין צריך ככר או תינוק.**
+- **EN** — **Some permit saving a purse from the burning house by adding a loaf or child even if the money is more important, provided it stays within a private domain where carrying is allowed. Those who allow salvaging muktzeh from the burning house do not require a loaf or child.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כתבי קודש ניצולים אף לחצר שלא עירבה ולמבוי שלא השתתפו בו כשיש שלוש מחיצות ולחי.
+- **EN** — Sacred writings may be saved into an unjoined courtyard or alley if there are three walls and a sidepost.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשם גאון התירו לומר לאינו יהודי להציל כתבי קודש אף דרך רשות הרבים. מה שמצילים מן האש מצילים גם ממים ושאר איבוד.**
+- **EN** — **A Gaon permits asking a non-Jew to save sacred writings even through a public domain. Whatever may be saved from fire may also be saved from water or other destruction.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גליונות אין מצילים, ומותר לכורך לקצצם קודם שלמדו בספר. אחר שלמדו אסור. ספרים שהמחבר מסווג כספרי כפירה או עבודה זרה אינם ניצולים אף שיש בהם שמות.
+- **EN** — Blank margins are not rescued. A binder may trim them before the book has been studied from, and may not do so afterward. Books the author classifies as heretical or idolatrous are not saved even if they contain sacred names.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרם כיבוי מותר במקום הפסד, כגון מחיצה בכלי מים אף שיתבקעו. אפשר לפרוס עור להגן על חלק תיבה מן האש או לכפות קערה על נר להגן על קורה.**
+- **EN** — **Indirect extinguishing is permitted to prevent loss, as when placing vessels of water as a barrier even if they will burst. One may spread hide to keep flames from reaching part of a chest or cover a lamp with a bowl to protect a beam.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טלית שאחזה בה האש פושטה ומתכסה כדרכו, וספר תורה פושטים וקוראים בו, ואם כבו כבו. יש מצריכים שלא ינענע או ירוץ בכוונה לכבות.
+- **EN** — A burning garment may be spread out and worn in the usual manner, and a burning Torah scroll spread out and read. Incidental extinguishing is allowed. Some forbid running or shaking the garment to put it out.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לתת משקה על חלק הבגד שעדיין לא בער מחשש שנראה ככיבוי ישיר, ויש מתירים כגרמא. המחבר מצדד להתיר בשאר משקים חוץ ממים משום כיבוס.**
+- **EN** — **Some forbid putting liquid on the part of a garment not yet burning because it appears like direct extinguishing. Others allow it as indirect. The author inclines to permit liquids other than water, which involves laundering.**
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי המכבה מעצמו אין צריך למחות בו, אף שהוא שכיר ישראל, שעושה על דעת עצמו. קטן המכבה על דעת אביו או גדול אחר, צריך למחות.**
+- **EN** — **When a non-Jew extinguishes on their own initiative, one need not protest even if the person is a Jewish employer's worker, because they act for their own reasons. Protest when a child extinguishes on behalf of a parent or other adult.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבחין בין סילוק נזק בכיבוי לבין הנאה ישירה מנר שהודלק בשביל ישראל.
+- **EN** — The author distinguishes preventing damage by extinguishing from directly enjoying the light of a lamp lit for a Jew.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לומר ׳כל המכבה אינו מפסיד׳ ואף לקרוא לאינו יהודי שיוכל לכבות מעצמו, בלי ציווי מפורש. כן בהפסד פתאומי כגון חבית שנתרועעה. ברכוש בלבד אין מצווים במפורש לכבות מפני בהלת הבעלים.**
+- **EN** — **One may say that whoever puts out the fire will not lose out, and call a non-Jew who may act on their own, without an explicit command. The same applies to sudden loss such as a deteriorating barrel. In property-only cases one may not directly request extinguishing because of the owner's panic.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כתבי קודש קודמים לרכוש, ומת קודם אף לכתבי קודש, גם בחול.
+- **EN** — Sacred writings take priority over other property, and a body takes priority over sacred writings even on a weekday.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן ובמקום שבו שריפה נחשבת חשש סכנת נפשות, חובה לכבות אפילו כשבית אינו יהודי בוער. המחבר מבסס את המנהג על ראשונים שהביא הרמ״א ועל חשש נזק רבים שנתבאר לעיל.**
+- **EN** — **Where a fire is understood to pose possible danger to life, it must be extinguished even if a non-Jew's house is burning. The author grounds the custom in early authorities cited by Rema and in the previously discussed danger of injury to the public.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א חשש סכנת נפשות מתיר כיבוי והזריז משובח, אף בדליקה של אינם יהודים. כשברור שאין סכנה אין מכבים, ואין מחללים שבת להציל ממון בלבד.**
+- **EN** — **Rema permits extinguishing for possible danger to life even at a non-Jewish property, and commends prompt action. When it is certain there is no danger, extinguishing is forbidden. Do not desecrate Shabbat solely to save property.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א כתב תשובה למחלל שלא כדין: ארבעים צומות בשני וחמישי ושני, בלי בשר ויין בלילה שאחר הצום, וי״ח פשוטים לצדקה במקום חטאת, או פדיון כל צום בי״ב פשוטים.
+- **EN** — For an unjustified violation Rema records a penitential practice of forty fasts on Mondays and Thursdays, no meat or wine on the night after a fast, and eighteen peshutim to charity in place of a sin offering. Each fast may be redeemed for twelve peshutim.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התשובה על חילול להצלת ממון אף באיסור דרבנן כשלא הותר. לכיבוי מפני חשש סכנה אין צריך תשובה, ואף מונעים התענית כדי שלא יתרשלו בהצלה. על טלטול מוקצה אין צריך תשובה במקום הפסד שהותר.**
+- **EN** — **Penitence applies to prohibited Shabbat violations for property, even rabbinic ones. Extinguishing for possible danger calls for no penitence, and the fast is discouraged so that people do not hesitate to rescue. Moving muktzeh where loss warrants an allowance calls for no penitence.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר לא ידע שיעור הפשוטים, ומציין אומדן מקומי לפי פרוטה בלי מסורת ברורה.
+- **EN** — The author did not know the value of the peshutim. He records a local estimate using a perutah without a definite tradition.
