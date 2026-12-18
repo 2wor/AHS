@@ -9700,7 +9700,7 @@
       "completed_verified_seif_count": 2,
       "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:578",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0578.md",
-      "output_sha256": "259dde45f663ce9b7826a29585e4e9457dab2548a7de1f45b41435cffee24f69",
+      "output_sha256": "e7fee1df568ff56a25d81e1a34fcc990563a49b020df154c6fc162e5404985ff",
       "source_he_words": 222,
       "kitzur_he_words": 148,
       "he_compression_pct": 66.7,
@@ -9714,7 +9714,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "published_primary_and_backup",
+        "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
@@ -9818,7 +9818,7 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
-        "state": "pending_commit_and_push",
+        "state": "published_primary_and_backup",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }

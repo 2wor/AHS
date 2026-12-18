@@ -371,7 +371,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0575.md` — Orach Chaim Siman 575 (15/15 se’ifim verified; SHA-256 `a11236c5f1b12f8a6d047a060edfc0b2aadb079c58841963aea609960106319a`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0576.md` — Orach Chaim Siman 576 (22/22 se’ifim verified; SHA-256 `59706a33e93ed8dae0f544a9d1e687c76d9f38336a509d54423266ab837be604`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0577.md` — Orach Chaim Siman 577 (2/2 se’ifim verified; SHA-256 `42a52fa0846639e9af102908df50938172950b7f2ae18d5cea6316ab6f8aa5d8`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0578.md` — Orach Chaim Siman 578 (2/2 se’ifim verified; SHA-256 `259dde45f663ce9b7826a29585e4e9457dab2548a7de1f45b41435cffee24f69`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0578.md` — Orach Chaim Siman 578 (2/2 se’ifim verified; SHA-256 `e7fee1df568ff56a25d81e1a34fcc990563a49b020df154c6fc162e5404985ff`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0579.md` — Orach Chaim Siman 579 (12/12 se’ifim verified; SHA-256 `8dc459c52e5b47f633dd6759a8f1795768a61050544999ec76b54d908edf48aa`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0580.md` — Orach Chaim Siman 580 (4/4 se’ifim verified; SHA-256 `b0daa9fc10279349c643804844c058af870cef72d757c054d3081b3a7360d389`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0581.md` — Orach Chaim Siman 581 (13/13 se’ifim verified; SHA-256 `e85ab4abcaa5e142ec4ab8a87a835041f3db630235750ee3e5a1c21876336b74`).
@@ -788,7 +788,8 @@
 - **Siman 579 (12 se’ifim):** Completed, QA passed, published and verified (`ec09f61`). Cumulative Session 6: 1,077/1,500 (total workstream: 4,365/5,467; 338/456 simanim).
 - **Siman 580 (4 se’ifim):** Completed, QA passed, published and verified (`402bb9b`). Cumulative Session 6: 1,081/1,500 (total workstream: 4,369/5,467; 339/456 simanim).
 - **Siman 581 (13 se’ifim):** Completed, QA passed, published and verified (`fd56341`). Cumulative Session 6: 1,094/1,500 (total workstream: 4,382/5,467; 340/456 simanim).
-- **Siman 582 (14 se’ifim):** Completed, QA passed, published and verified (`PENDING`). Cumulative Session 6: 1,108/1,500 (total workstream: 4,396/5,467; 341/456 simanim).
+- **Siman 582 (14 se’ifim):** Completed, QA passed, published and verified (`e44e05e`). Cumulative Session 6: 1,108/1,500 (total workstream: 4,396/5,467; 341/456 simanim).
+- **Siman 578 remediation (2 se’ifim):** Balance EN/HE parity (1.40) and enrich source phrasing in Se’ifim 1–2. Published and verified (`PENDING`).
 
 ## Exact next action
 
