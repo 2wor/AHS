@@ -31336,3 +31336,84 @@
 
 - **HE** — **עיקר סעודה שלישית בפת, ואין להקל בלי צורך. יש מתירים מזונות מחמשת המינים, ויש מתירים בשר ודגים שמלפתים בהם פת ולא פירות, ויש מתירים אף פירות. השולחן ערוך סומך על החלופות כששבע מאוד או כשאין אפשרות לאכול פת, כגון ערב פסח שחל בשבת. המחבר מזהיר מאוד שלא להקל כהרגל ומתיר לחולה.**
 - **EN** — **Bread is the primary requirement for the third meal and should not be omitted without need. Some allow food from the five grains that takes Mezonos. Others allow foods eaten with bread, such as meat and fish, but exclude fruit. A further view allows fruit. Shulchan Aruch relies on alternatives for someone very full or unable to eat bread, such as on Erev Pesach that falls on Shabbat. The author strongly opposes making such leniency routine and permits it for illness.**
+
+# Orach Chaim — סימן 292
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במנחת שבת אומרים ״אשרי״ ו״ובא לציון״, שנדחה משחרית מפני אריכותה, וחצי קדיש. בשבת אומרים ״ואני תפלתי״ אף ביחידות או בלא ספר תורה. ביום טוב שאין בו קריאת התורה במנחה אין אומרים אותו.**
+- **EN** — **At Shabbat Minchah say Ashrei and Uva Letzion, deferred from the lengthy morning prayer, and half Kaddish. On Shabbat say Va’ani Sefillasi even alone or without a Torah scroll. Omit it at Yom Tov Minchah, which has no Torah reading.**
+
+### טעם הדין / Rationale
+
+- **HE** — דוד אמר שאף לאחר השתייה ישראל פונים לתורה ותפילה. מנחת שבת היא עת רצון מיוחדת, ובלשון הזוהר ״רעוא דרעוין״.
+- **EN** — David’s words express that even after drinking Israel turns to Torah and prayer. Shabbat Minchah is a special time of favor, which the Zohar calls Ra’ava Dera’avin.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר חצי קדיש מוציאים ספר תורה ואומרים ״ויהי בנסוע״, ״בריך שמיה״ ו״גדלו״, בלי ״שמע ישראל״ שבשחרית. עומדים בהוצאת התורה ובקדיש, ונשארים עומדים גם ב״ואני תפלתי״ שביניהם.**
+- **EN** — **After half Kaddish take out the Torah and say Vayehi Binsoa, Berich Shemei and Gadlu. Omit the Shema Yisrael said in the morning. Stand for removing the Torah and for Kaddish, and remain standing for Va’ani Sefillasi between them.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע ש״שמע ישראל״ שייך למפטיר, שאינו במנחה. הוא מסביר את העמידה ב״ואני תפלתי״ מכך שאין כדאי לישב לרגעים, ואינו מוצא טעם עצמאי לעמוד בו.
+- **EN** — The author suggests that Shema belongs to the maftir, who is absent at Shabbat Minchah. He explains standing for Va’ani Sefillasi as avoiding sitting briefly between occasions for standing, and gives it no separate reason.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים עשרה פסוקים מן הסדרה הבאה לשלושה, כהן לוי וישראל, מתקנת עזרא בשביל יושבי קרנות. מחזירים את התורה להיכל, ואז אומרים קדיש ומתפללים. השליח ציבור חוזר בקול ואומרים קדושה.**
+- **EN** — **Read ten verses from the coming week’s portion for three aliyos, kohen, levi and Yisrael, under Ezra’s enactment for those who otherwise miss public Torah study. Return the scroll to the ark, then say Kaddish and pray the Amidah. The leader repeats it aloud and the congregation says Kedushah.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין אומרים קדיש נפרד מיד אחר הקריאה, כדי שיהיו דברי תורה שעליהם אומרים קדיש קודם התפילה. כך גם במנחת תענית ציבור, תשעה באב ויום הכיפורים. עדיף שלא להתחיל תפילה לפני החזרת התורה, שהנושאה עובר בפני המתפללים.
+- **EN** — There is no separate Kaddish immediately after the reading, so the reading can provide the basis for Kaddish before the Amidah. This also applies at Minchah on public fasts, Tishah Be’Av and Yom Kippur. Prefer returning the Torah before praying so its carrier does not pass in front of people in the Amidah.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב שחל בשבת קוראים במנחה מסדרת השבוע, ומתפללים תפילת יום טוב. במנחת שבת רגילה אומרים ״אתה אחד״ קודם עיקר ברכת שבת ״רצה במנוחתנו״ ו״מקדש השבת״.**
+- **EN** — **When Yom Tov falls on Shabbat, read the weekly portion at Minchah and pray the Yom Tov Amidah. At ordinary Shabbat Minchah, Atah Echad introduces the Shabbat blessing Retzeh Vimnuchaseinu and its conclusion Mekadesh HaShabbat.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״אתה קדשת״ כנגד שבת בראשית, ״ישמח משה״ כנגד שבת מתן תורה, ו״אתה אחד״ כנגד שבת שלעתיד. ב״ומי כעמך ישראל״ נרמז שישראל ושבת מעידים על אחדות ה׳, ה׳ וישראל על מנוחת שבת, וה׳ ושבת על ייחוד ישראל.
+- **EN** — Atah Kidashta marks the Shabbat of creation, Yismach Moshe the Shabbat of revelation, and Atah Echad the Shabbat of the future. Umi Ke’amcha Yisrael alludes to Israel and Shabbat testifying to Hashem’s unity, Hashem and Israel to Shabbat’s rest, and Hashem and Shabbat to Israel’s distinctness.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — ״אברהם יגל״ על שמחת אברהם בבשורת יצחק, ״יצחק ירנן״ על היותו צדיק, ו״יעקב ובניו ינוחו בו״ לפי שקבע יעקב תחומין מבעוד יום וכל בניו שמרו שבת. יש אומרים ״שבת קדשך״ ו״וינוחו בו״, ויש אומרים ״שבתות קדשך״ ו״וינוחו בם״, שמנחה בסוף היום כוללת יום ולילה.
+- **EN** — Avraham Yagel recalls Avraham’s joy at the promise of Yitzchak. Yitzchak Yeranen describes the rejoicing of the righteous. Yaakov and his sons rest on Shabbat because Yaakov set the boundary before nightfall and all his sons kept Shabbat. Some use the singular “Your holy Shabbat” and “rest on it.” Others use the plural because late-afternoon Minchah embraces day and night.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר חזרת השליח ציבור אומרים שלושה פסוקי ״צדקתך״. אשכנזים מתחילים ״צדקתך צדק״, וספרדים מתחילים ״צדקתך כהררי״ כסדר תהלים.**
+- **EN** — **After the repetition recite the three Tzidkascha verses. Ashkenazim begin Tzidkascha Tzedek. Sephardim begin Tzidkascha Keharerei, following the order in Tehillim.**
+
+### טעם הדין / Rationale
+
+- **HE** — זהו צידוק הדין ליוסף, משה ודוד שנקשר פטירתם לשעת מנחת שבת. משה מת בערב שבת ולפי המסורת נגנז בשבת בשעת רצון. אשכנזים מקדימים את הפסוק המסתיים ״ותורתך אמת״ לכבוד משה.
+- **EN** — This acknowledges divine judgment in memory of Yosef, Moshe and David, whose passing is associated with Shabbat Minchah. In the cited tradition Moshe died before Shabbat and was laid to rest at the Shabbat hour of favor. Ashkenazim give precedence to the verse ending “Your Torah is truth” in his honor.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אומרים ״צדקתך״ ביום שאילו חל בחול לא היו אומרים תחנון, כגון ראש חודש או ערב ראש חודש. נהגו שלא לקבוע מדרש בחבורה בין מנחה למעריב לכבוד הצדיקים, ואין קפידא ביחיד או בשניים. יש מנהגים שקובעים מדרש אף אז.**
+- **EN** — **Omit Tzidkascha on a day that would omit Tachanun on a weekday, such as Rosh Chodesh or its eve. The custom avoids a formal group study session between Minchah and Maariv out of respect for the righteous. Individuals or pairs may study. Some communities hold a formal session even then.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקיץ אומרים פרקי אבות ובחורף ״ברכי נפשי״ ושירי המעלות. יש אומרים תהלים בערב, ״אשרי תמימי דרך״ ו״למנצח בנגינות״, לפי מנהג המקום.
+- **EN** — In summer recite Pirkei Avos and in winter Barchi Nafshi and the Songs of Ascents. Some recite evening psalms, Ashrei Temimei Darech and Lamnatzeach Binginos, by local custom.
