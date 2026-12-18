@@ -9873,6 +9873,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 585,
+      "expected_source_seif_count": 8,
+      "completed_verified_seif_count": 8,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:585",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0585.md",
+      "output_sha256": "3e1c8a7fb4e35620e98a69760daef99c1899178bf110597c6712a4483fbca8f8",
+      "source_he_words": 1007,
+      "kitzur_he_words": 651,
+      "he_compression_pct": 64.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "585:2 — Author closes by flagging the Talmudic and commentarial accounts (Rashi and Tosafos citing the Aruch) of \"כדי לערבב השטן\" as requiring further elucidation (\"והדברים צריכים ביאור\"), which he resolves in 585:3.",
+        "585:3, 6, 8 — Pinned Sefaria export prints הקדוש ברוך הוא (585:3, 8), \"עלה אלקים בתרועה\" (585:6), and unquoted ויהי נועם (585:8); edition normalizes Divine Names strictly to ה׳ / Hashem and formats the prayer citation cleanly."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
