@@ -43517,3 +43517,38 @@
 
 - **HE** — **מי שנשבע לגמור מלאכה עד יום מסוים בלי שידע שהוא שבת, ולא עשאה עד אז, נשאל ומתירים בשבת על ידי פתח או חרטה. חרמי ציבור שנוהגים להתיר אף בלא צורך השבת בכלל צרכי ציבור כחפצי שמים.**
 - **EN** — **If one swore to finish work by a certain date without knowing it was Shabbat and did not do it earlier, seek release on Shabbat on grounds of an overlooked circumstance or regret. Communal bans customarily lifted even without a Shabbat need are treated as communal concerns of sacred purpose.**
+
+# Orach Chaim — סימן 342
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שבות הותרה בין השמשות לדבר מצוה או לדוחק, כגון לעלות באילן או לשוט להביא לולב ושופר ולהוציא עירוב מאילן או כרמלית. כשאין צורך כזה אין היתר, ולפיכך ודאי אין מעשרים בין השמשות בסתם, ודמאי מעשרים.**
+- **EN** — **Rambam permits rabbinically restricted acts at twilight for a mitzvah or pressing need, such as climbing or swimming to get a lulav or shofar, or retrieving an eruv from a tree or karmelit. Without such need there is no allowance. Thus demai may be tithed at twilight while definitely untithed produce ordinarily may not.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שלדבר מצוה מותר אף בלא דוחק, ולרשות רק בנחפז וטרוד שלא היה יכול להקדים. היתר השבות בגמרא נאמר בעיקר בעירובי תחומין, שבהם צורך מצוה רחב מן החיוב הגמור.
+- **EN** — The author reads Rambam as permitting a mitzvah even without urgency, and an ordinary need only if hurry or distraction prevented acting earlier. The Talmud chiefly applies the allowance to boundary eruvin, for which a mitzvah need includes more than strict obligations.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש שלטור שבות בין השמשות מותר לצורך מצוה, ולא לדבר רשות. בטרדה מתיר לעשר דמאי, אבל לא ודאי אלא אם אין לו מה יאכל. ברמב״ם מתיר גם ודאי בדוחק.**
+- **EN** — **The author reads the Tur as permitting a rabbinic restriction at twilight for a mitzvah, while excluding ordinary needs. Where pressed, he permits tithing demai but not definitely untithed produce unless there is nothing else to eat. Rambam permits even the latter in pressing need.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לומר לאינו יהודי להדליק נר בין השמשות לצורך, ואף נר יארצייט.
+- **EN** — One may ask a non-Jew to light a needed lamp at twilight, including a yahrzeit lamp.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מסתפק אם ההיתר חל גם בבין השמשות של מוצאי שבת מחמת חזקת שבת. המחבר מכריע שאין חילוק בין כניסתה ליציאתה.**
+- **EN** — **Some question applying this allowance at twilight after Shabbat because the day retains a presumption of Shabbat. The author applies the same rule at both ends.**
