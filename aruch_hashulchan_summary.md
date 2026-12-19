@@ -48247,3 +48247,76 @@
 
 - **HE** — **מרפסת בתוך י׳ לגובה החצר, אף שמוקפת גדר י׳ עם פתח עד י׳ אמות, טעונה עירוב עם החצר. אם עשו לפני הפתח מחיצה ברוחב ד׳ טפחים וגובה י׳, הרי זה סילוק ובני החצר מערבים לעצמם. המחבר נוטה להגביל סילוק זה למרפסת ולא לבית בחצר.**
 - **EN** — **A balcony less than ten tefachim above the courtyard requires a joint eruv even with a ten-tefach fence and an opening up to ten amos. A partition four tefachim wide and ten high before the opening shows withdrawal, allowing the courtyard to make its own eruv. The author leans toward limiting this rule to a balcony rather than a house opening to the courtyard.**
+
+# Orach Chaim — סימן 376
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בור משותף לשתי חצרות שלא עירבו יחד, אין ממלאים ממנו בכלי בית ואין מביאים מימיו לבית בלי תיקון. בכלים ששבתו בחצר מותר לשתות או להשקות בחצר בלא תיקון, שהחצרות רשות אחת לכליהן.**
+- **EN** — **If two courtyards share a well and have no joint eruv, they may not draw with utensils that began Shabbos indoors or bring the water into a house without a remedy. With courtyard utensils they may draw to drink or water animals in the courtyard without a remedy, since the courtyards form one domain for those utensils.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להתיר מילוי לבית, עושה מחיצה י׳ טפחים המבדילה בין החצאים, לפחות טפח בתוך המים וטפח מעליהם, כגון ט׳ וטפח בכל סדר. מחיצה רגילה על פי הבור אינה מועילה, שכל אחד צריך היכר בתוך המים שדלו לא ייטה לחלק חברו.**
+- **EN** — **To permit drawing for a house, install a ten-tefach partition dividing the halves, with at least one tefach below the water and one above, such as nine and one in either order. An ordinary wall over the well mouth does not suffice, since there must be a visible division in the water so neither bucket strays into the other half.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חוששים לעירוב המים מתחת למחיצה. בגזוזטרא הדלי יורד ישר דרך הנקב, ולכן אין צריך שתגיע מחיצתה למים.
+- **EN** — Mixing beneath the partition is disregarded. On a balcony the bucket descends straight through the hole, so its partition need not reach the water.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה רחבה ד׳ על פי הבור מועילה אף בלי מחיצה אחרת, מדין פי תקרה. כל צד ממלא מצדו, שאין הדלי נוטה יותר מד׳ טפחים. מעבר תחת הקורה עצמה אינו ניכר ככניסה לחלק חברו.**
+- **EN** — **A beam four tefachim wide above the well works without another wall by projecting its edge down. Each side draws from its own side, since a bucket does not swing farther than four tefachim. Passing beneath the beam itself does not appear to enter the other side’s domain.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י באר בשביל בין שתי חצרות הרחוקה ד׳ טפחים מכל אחת, ונגישה רק דרך חלונות שגבוהים י׳ מן המים, מותרת לשתיהן בלא תיקון אף בבעלות משותפת. אין אוסרים זה על זה בתשמיש דרך אוויר הכרוך בהפלגה ושלשול. כשפתוחות לשביל בפתחים, שתיהן אוסרות עד שיתקנו.**
+- **EN** — **For Rashi a well in a path between courtyards, four tefachim from each and accessible solely through windows ten above the water, may be used by both without a remedy even under joint ownership. Use across airspace by reaching out and lowering the bucket does not cause mutual restriction. If both courtyards have doorways into the path, both restrict carrying until remedied.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם והשו״ע התירו בבאר שבשביל אף כשהיא רחוקה ד׳ מכל כותל. למגיד משנה ולרמ״א מדובר בשימוש דרך חלונות בלבד. לדעת המחבר, לרמב״ם אף בפחות מד׳ מועיל תשמיש דרך אוויר בגובה או עומק י׳.**
+- **EN** — **Rambam and Shulchan Aruch permit a well in the path even when four tefachim from both walls. Maggid Mishneh and Rema limit this to use through windows. The author understands Rambam to allow use through airspace of ten tefachim in height or depth even with a horizontal gap under four.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקולא בבאר שבשביל שהוא רשות לעצמו, שתשמישה אינו קבוע ודרך מילוי בלבד. באר הנמצאת בחלקה בכל חצר, או תשמיש קבוע בחצר ומרפסת, יכולים לאסור אף דרך אוויר.
+- **EN** — The allowance applies to a well in a path that forms its own domain, with occasional use limited to drawing. A well partly in each courtyard, or customary use in the courtyard-and-balcony case, can impose mutual restrictions even through airspace.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שלרמב״ם באר בתוך ד׳ שייכת יותר לחצרות, ואין האחד אוסר דרך אוויר את שימוש חברו בשלו. הרמב״ם מחדש שאף בריחוק ד׳ אין אוסרים. בפחות מד׳ אפשר להתיר אף בפתחים ממש, והגר״ז הביא רק שיטת רש״י.
+- **EN** — The author explains that under Rambam a well within four tefachim belongs more directly to the courtyards, and neither can restrict the other’s own use across airspace. Rambam adds that even at a distance of four they do not restrict one another. Under four there may be grounds to permit even with actual doorways. Shulchan Aruch HaRav gives only Rashi’s view.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, באר משותפת שבתוך ד׳ לחצר אחת ורחוקה ד׳ או יותר מן השנייה ניתנת לקרובה, שתשמישה נוח יותר. באר השייכת לאחת ניתנת לה בכל ענין, אף אם הרשתה לאחרת לשאוב בחול.**
+- **EN** — **In the author’s view a shared well within four tefachim of one courtyard and at least four from the other is assigned to the nearer one because access is easier. A well belonging to one courtyard is assigned to it in any case even if it let the other draw on weekdays.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוש חורבות בשורה בין שני בתים ומשתמשים בהן דרך חלונות, כל בית משתמש בחורבה שלצדו. האמצעית מותרת לשניהם, שכל אחד מגיע אליה רק בזריקה ובהפלגת אוויר דרך החיצונה. בצורת סגול, כשהשלישית קרובה לשניהם, כל אחד משתמש בסמוכה לו והשלישית אסורה לשניהם.**
+- **EN** — **If three ruins stand in a row between two houses and are used through windows, each house may use the ruin closest to it. Both may use the middle one because each must toss across airspace past an outer ruin. If the ruins form a triangle with the third close to both houses, each uses its adjacent ruin and the third is prohibited to both.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י מבחין בין שימושים רבים בחורבה למילוי בלבד בבאר. המאור חושש בחורבה השלישית שמא החפץ ייפול לרשות הרבים ויביאנו. בעלים שאינם דרים בחורבה אינם אוסרים. בית הכיסא משותף לשני בתים אוסר בלי עירוב.
+- **EN** — Rashi distinguishes the multiple uses of a ruin from drawing water alone. Baal HaMaor fears an object might fall from the third ruin into the public domain and be retrieved. Owners who do not live in a ruin do not restrict carrying. A privy shared by two houses restricts them without an eruv.
