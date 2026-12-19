@@ -50795,3 +50795,88 @@
 
 - **HE** — בעירוב ברגל עמידתו במקומו מספיקה, אבל בפת צריך שיהא ניכר שהיא לשם עירוב.
 - **EN** — For an eruv on foot his presence at the site suffices. With bread he must make clear that he set it out as an eruv.
+
+# Orach Chaim — סימן 416
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שבת ויום טוב הסמוכים זה לזה הן שתי קדושות להלכה. אף שני ימים טובים של גלויות הן שתי קדושות, שעושים שני ימים מספק ורק אחד מהם קדוש מעיקרו. שני ימי ראש השנה קדושה אחת הם, כיום ארוך.
+- **EN** — Adjacent Shabbos and Yom Tov are two separate sanctities as a matter of law. The two festival days in the Diaspora are also two sanctities, observed as two out of doubt although only one is intrinsically holy. The two days of Rosh Hashanah form a single sanctity, like one long day.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ויום טוב סמוכים ובשני ימים טובים של גלויות, מניח את שני העירובים קודם היום הראשון ויכול לערב לרוח אחת ליום אחד ולרוח אחרת ליום השני, או לסמוך על תחום העיר באחד מהם. ביום שיש בו עירוב יש לו אלפיים אמה לכל רוח ממקום העירוב, וביום האחר מעירו.**
+- **EN** — **For adjacent Shabbos and Yom Tov and for the two Diaspora festival days, he can place both eruvin before the first day, designate one direction for one day and another direction for the other, or keep his town boundary for one day. On a day with an eruv he has 2,000 amos in every direction from it, and on a day with the town boundary he measures from the town.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מברך ואומר על כל אחד שיהא מותר לו ללכת על ידו באחד משני הימים. יכול לבחור למחר איזה עירוב יהיה ליום הראשון ואיזה לשני, שיש ברירה בתחומין דרבנן.
+- **EN** — He blesses and declares over each eruv that it should permit travel on one of the two days. He may decide the next day which applies to the first day and which to the second, because bereirah applies to rabbinic techumin.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש השנה מערב לשני הימים כאחד, ועירוב ליום אחד אינו חל כעירוב לחצי שבת. יכול להתנות על שבתות או ימים טובים מסוימים, או על שבתות בלבד או ימים טובים בלבד. בשבת ויום טוב ובימים טובים של גלויות יכול לערב לאותה הרוח לשני הימים, אבל צריך קניית שביתה לכל יום בפני עצמו.**
+- **EN** — **On Rosh Hashanah an eruv must cover both days together. One for a single day fails like one for half of Shabbos. For other occasions he may stipulate specific Shabbosos or festivals, or designate Shabbosos only or festivals only. For adjacent Shabbos and Yom Tov and the Diaspora festival days, he may designate the same direction for both days, but must acquire residence separately for each.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעירוב פת לשתי קדושות, הפת צריכה להיות בשלימות גם בין השמשות שבסוף היום הראשון. מניחה מבעוד יום ומחשיך עליה, ומביאה לביתו אם הוא ליל יום טוב. למחר מחזירה לשם ומחשיך עליה, ואוכלה שם בליל שבת או מחזירה אם רוצה בליל יום טוב. נאכלה או אבדה קודם בין השמשות השני, אין עירוב לשני.**
+- **EN** — **For a bread eruv covering two sanctities, the eruv food must be intact at twilight at the end of day one. He places it before the first day and waits until dark, and may take it home if that night begins Yom Tov. The next day he returns it to the site and waits until dark, then can eat it there if Shabbos has begun or take it home if Yom Tov has begun. If it was eaten or lost before the second twilight, there is no eruv for day two.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירב ברגליו לשתי קדושות, עומד במקום בשני זמני בין השמשות. בשני מהרהר שקונה שם ואינו אומר, מפני איסור הכנה אפילו בדיבור בין שתי הקדושות. אם אמר קנה, אבל עירוב בפת חדשה אינו חל, מפני קריאת שם עירוב כהכנה.**
+- **EN** — **For an eruv on foot covering two sanctities he stands at the place at both twilights. At the second he intends to acquire residence silently, since even preparation by speech is forbidden between the two sanctities. If he spoke, he acquired residence. New bread cannot serve as the eruv, because designating it prepares for the next day.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירב בראשון במאכל יכול לערב בשני ברגליו במחשבה, ואם אמר אינו מעכב. בפת מערב בשני רק באותה פת שכבר קרא עליה שם עירוב. לדעת המחבר אם לא עירב כלל בראשון, אף ברגליו במחשבה אסור לערב בשני, ואם עירב אינו חל, שזו הכנה חדשה.**
+- **EN** — **If he made a food eruv for day one, he can make an eruv on foot for day two by silent intent. Speaking does not invalidate it. A bread eruv for the second day must use the same bread that was already designated. In the author’s view, if he made no eruv for the first day, even an eruv on foot with silent intent for day two is forbidden, and if made it is ineffective because it is an entirely new preparation.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש השנה מערב מערב יום טוב לשני הימים. לרמב״ם, לטור ולשולחן ערוך עירוב פת שנאכל בראשון מועיל לשני, וכן עירוב ברגל בראשון בלי לחזור ולערב. לראב״ד קדושה אחת נאמרה רק לחומרא וצריך עירוב קיים או קניית שביתה ברגל גם בשני.**
+- **EN** — **For Rosh Hashanah an eruv is made before Yom Tov for both days. According to Rambam, Tur, and the Shulchan Aruch, a bread eruv eaten on day one serves for day two, and so does an eruv on foot acquired on day one without repeating it. Raavad treats the days as one sanctity only for stringency and requires an extant food eruv or reacquisition on foot on day two.**
+
+### טעם הדין / Rationale
+
+- **HE** — רוב הפוסקים סוברים שחכמים עשאום קדושה אחת גם לקולא לענין תחומין דרבנן.
+- **EN** — Most authorities hold that for rabbinic techumin the Sages treated the days as one sanctity for leniency as well.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני עירובים לשתי רוחות צריך שיהא יכול להגיע לשניהם ביום הראשון. אם העירוב של היום השני מחוץ להישג יד ביום הראשון גם מחמת ספק יום טוב של גלויות, אינו מועיל.**
+- **EN** — **With two eruvin in different directions he must be able to reach both on day one. If day two’s eruv is inaccessible on day one, even due to the uncertainty underlying the second festival day in the Diaspora, it is ineffective.**
+
+### טעם הדין / Rationale
+
+- **HE** — צריך סעודה הראויה מבעוד יום, אף שבגלויות רק יום אחד קדוש מעיקרו.
+- **EN** — The meal must be accessible before the second day begins, even though only one day in the Diaspora is intrinsically holy.
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הניח לראשון אלפיים אמה למזרח, אינו יכול להניח לשני אף סמוך במערב. הניח לראשון אלף וחמש מאות אמה במזרח, יכול להניח לשני עד חמש מאות במערב.
+- **EN** — If day one’s eruv is 2,000 amos east, he cannot place day two’s eruv even a short distance west. If day one’s is 1,500 amos east, day two’s can be up to 500 amos west.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יום הכיפורים כשבת לעירובי חצרות ותחומין, ומערב בו אף בפת הראויה לתינוק. ביום טוב נוהג עירוב תחומין ולא עירוב חצרות, כמבואר בסי׳ שצ״ז סעיף ד׳.**
+- **EN** — **Yom Kippur follows Shabbos law for courtyard and techum eruvin. Bread can serve even though only a child may eat it. Yom Tov has techum eruvin but does not require courtyard eruvin, as explained in Siman 397:4.**
