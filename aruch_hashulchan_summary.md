@@ -51449,3 +51449,74 @@
 
 - **HE** — **בשנה מעוברת לרוב הפוסקים ולרמ״א אדר ראשון הוא אדר סתם, ובשני צריך לכתוב ״אדר שני״ ואם כתב סתם פסול. חוששים למה שמשמע ברמב״ם שהשני עיקר, ולכן מנהגנו לכתוב ולהכריז אף ״אדר ראשון״. לענין יארצייט העיקר אדר ראשון, כמבואר ביו״ד ר״כ.**
 - **EN** — **According to most authorities and Rema, unqualified Adar in a leap year means Adar I. A document for Adar II must specify “Adar II,” or it is invalid. Taking into account Rambam’s apparent view that Adar II is primary, the custom is to write and announce “Adar I” explicitly as well. Adar I is the primary month for a yahrzeit, as explained in Yoreh Deah 220.**
+
+# Orach Chaim — סימן 428
+
+## סעיף 1 / Se’if 1
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין קובעים ראש השנה באד״ו, יום הכיפורים באג״ו, פורים י״ד בבד״ז, פסח וי״ז בתמוז ותשעה באב בבד״ו, שבועות והושענא רבה בגה״ז, חנוכה בג׳ ותענית אסתר באג״ו. ל״ג בעומר ביום השבוע של פורים. חנוכה הבא ביום של שבועות אם חשוון וכסלו כסדרם או חסרים, וביום השני של שבועות אם מלאים.
+- **EN** — Rosh Hashanah cannot begin Sunday, Wednesday or Friday. Yom Kippur and the Fast of Esther cannot fall Sunday, Tuesday or Friday. Purim on the fourteenth cannot fall Monday, Wednesday or Shabbos. Pesach, 17 Tammuz, and Tishah B’Av cannot fall Monday, Wednesday or Friday. Shavuos and Hoshana Rabbah cannot fall Tuesday, Thursday or Shabbos, and Chanukah cannot begin on Tuesday. Lag BaOmer falls on the weekday of Purim. The next Chanukah begins on the weekday of the first day of Shavuos if Cheshvan and Kislev are regular or short, and on the weekday of the second day if both are full.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ימי קביעת ראש חודש: ניסן אגה״ז, אייר בגה״ז, סיון אגד״ו, תמוז אגה״ו, אב בדו״ז, אלול אבד״ו, תשרי בגה״ז, מרחשון בדה״ז, כסלו אבגדה״ו, טבת אבגד״ו, שבט בגדה״ז, אדר זבד״ו. במעוברת אדר ראשון בדה״ז ושני בדו״ז. בשני ימי ראש חודש הולכים אחר היום השני.
+- **EN** — The possible weekdays for Rosh Chodesh, numbered Sunday as 1, are Nisan 1, 3, 5, 7. Iyar 2, 3, 5, 7. Sivan 1, 3, 4, 6. Tammuz 1, 3, 5, 6. Av 2, 4, 6, 7. Elul 1, 2, 4, 6. Tishrei 2, 3, 5, 7. Marcheshvan 2, 4, 5, 7. Kislev 1 through 6. Teves 1, 2, 3, 4, 6. Shevat 2, 3, 4, 5, 7. Adar 2, 4, 6, 7. In a leap year Adar I is 2, 4, 5, 7 and Adar II is 2, 4, 6, 7. For a two-day Rosh Chodesh the list refers to the second day.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סימן א״ת ב״ש ג״ר ד״ק ה״ץ ו״ף. ימי פסח מראשון עד שישי חלים בימי השבוע של תשעה באב, שבועות, ראש השנה, שמחת תורה, יום הכיפורים ופורים שעבר, כסדרם.
+- **EN** — The mnemonic pairs the first through sixth days of Pesach, in order, with the weekdays of Tishah B’Av, Shavuos, Rosh Hashanah, Simchas Torah, Yom Kippur and the preceding Purim.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים ״צו״ לפני פסח בשנה פשוטה, ״מצורע״ במעוברת, ו״אחרי מות״ אם במעוברת ראש השנה בחמישי. ״במדבר״ קודם שבועות, ״ואתחנן״ אחר תשעה באב, ו״נצבים״ לפני ראש השנה.**
+- **EN** — **Read Tzav before Pesach in a regular year, Metzora in a leap year, and Acharei Mos if Rosh Hashanah was Thursday in a leap year. Read Bamidbar before Shavuos, Va’eschanan after Tishah B’Av, and Nitzavim before Rosh Hashanah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשראש השנה שני ושלישי מחלקים ״נצבים״ ו״וילך״. ״וילך״ בין ראש השנה ליום הכיפורים, ו״האזינו״ בין יום הכיפורים לסוכות. כשראש השנה בחמישי ושישי קוראים ״נצבים וילך״ יחד לפניו ו״האזינו״ בשבת שבינו ליום הכיפורים.
+- **EN** — When Rosh Hashanah is Monday and Tuesday, split Nitzavim and Vayelech. Vayelech falls between Rosh Hashanah and Yom Kippur and Haazinu between Yom Kippur and Sukkos. When Rosh Hashanah is Thursday and Friday, read Nitzavim and Vayelech together before it and Haazinu on the intervening Shabbos before Yom Kippur.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהאזינו בשחרית מחלקים כשיר מוסף במקדש, הזי״ו ל״ך: ״האזינו״, ״זכור״, ״ירכיבהו״, ״וירא״, ״לו חכמו״, ״כי אשא״, ולשביעי מסוף השירה לסוף הפרשה. רש״י גורס במקום שתי האחרונות ״לולי״ ו״כי ידין״. המנהג כדעה הראשונה, ואין מוסיפים קרואים. במנחה ובשני וחמישי מחלקים כרצונם.**
+- **EN** — **On Shabbos morning, divide Haazinu like the Temple Musaf song: Haazinu, Zechor, Yarkivehu, Vayar, Lu Chachmu, and Ki Esa, then the seventh reads from the end of the song to the end of the portion. Rashi has Lulei and Ki Yadin as the last two beginnings. Practice follows the first view, without adding aliyos. Minchah and Monday and Thursday readings may be divided as desired.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף כשמוציאים שלושה ספרים בשבת ראש חודש טבת או אדר אין מוסיפים, כדי שקריאת ראש חודש תהיה לשביעי ותימנה בין הקרואים.
+- **EN** — When three scrolls are taken out on Shabbos Rosh Chodesh Teves or Adar, do not add aliyos, so that the Rosh Chodesh reading is the seventh and counts among the required aliyos.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קללות שבתורת כוהנים קורא השלישי כולן כאחת, עם פסוקים שלפניהן ואחריהן. אין לסיים לשלישי לפני התוכחה ולהחזיר את הרביעי לתחילת אותה פרשה, משום עלבון התורה. בקללות שבמשנה תורה מותר להפסיק מעיקר הדין, ונהגו שלא להפסיק וגם להתחיל לפניהן ולסיים לאחריהן.**
+- **EN** — **The third reader reads all the curses in Toras Kohanim in one aliyah, with verses before and afterward. Do not end the third before the rebuke and have the fourth restart that passage, as it dishonors the Torah. Technically the curses in Mishneh Torah may be split, but custom is to keep them together with verses before and after.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א אין קוראים אדם בשמו לתוכחה אלא עולה מי שירצה. אצלנו נוהגים שהקורא עולה. מי שאינו רוצה לעלות יצא קודם, שאם נשאר ונקרא אסור לו לסרב משום ביזיון התורה. שמונת פסוקי התורה האחרונים נקראים כאחד, ובשחרית אין מפסיקים בארבעים ושניים המסעות כנגד שם מ״ב.
+- **EN** — Rema calls for a volunteer for the rebuke without naming anyone, and our custom is for the reader to take that aliyah. Someone unwilling should depart before then, as refusing if called while present dishonors the Torah. Read the Torah’s final eight verses in one aliyah, and at Shacharis do not divide the forty-two journeys, which correspond to the forty-two-letter Divine name.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי״ז בתמוז שלוש דפורענותא: ״דברי ירמיהו״, ״שמעו״, ״חזון״. שבע דנחמתא: ״נחמו״, ״ותאמר ציון״, ״עניה סוערה״, ״אנכי אנכי״, ״רני עקרה״, ״קומי אורי״, ״שוש אשיש״. לתשובה: ״דרשו״ במנחת צום גדליה ו״שובה״ בשבת לפני יום הכיפורים. אם יש שבת האזינו בין יום הכיפורים לסוכות מפטירים ״וידבר דוד״. יש מחלקים אז ״דרשו״ לפני יום הכיפורים ו״שובה״ לאחריו, ואין המנהג כן.**
+- **EN** — **From 17 Tammuz read the three haftaros of calamity, Divrei Yirmeyahu, Shim’u and Chazon. The seven of consolation are Nachamu, Vatomer Tziyon, Aniyah So’arah, Anochi Anochi, Rani Akarah, Kumi Ori and Sos Asis. For repentance, read Dirshu at Minchah on the Fast of Gedaliah and Shuvah on the Shabbos before Yom Kippur. If Haazinu falls between Yom Kippur and Sukkos, its haftarah is Vayedaber David. Some then read Dirshu on the preceding Shabbos and Shuvah after Yom Kippur, which is not our custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשאר שבתות מפטירים מעין הפרשה, ובפרשיות מחוברות כשנייה, חוץ מאחרי מות וקדושים שמפטירים ״הלא כבני כושיים״ של אחרי מות. דין ״השמים כסאי״ ו״מחר חודש״ בסימן תכ״ה. יש נוהגים בחתונה ״שוש אשיש״, ולא נהגנו כן, ואין מדלגים מנביא לנביא.
+- **EN** — On other Shabbosos the haftarah follows the portion. For combined portions it follows the second, except for Acharei Mos and Kedoshim, when read Halo Chivnei Kushiyim for Acharei Mos. See Siman 425 for Hashamayim Kis’i and Machar Chodesh. Some read Sos Asis for a wedding. We do not follow that practice, and do not switch between prophets.
