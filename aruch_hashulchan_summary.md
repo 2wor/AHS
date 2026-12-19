@@ -45244,3 +45244,250 @@
 
 - **HE** — יש מחמירים בכרמלית שבתוך עיר משום שמתחלפת ברשות הרבים, ומתירים בכרמלית שמחוץ לעיר, בחצר שלא עירבה, בעיר מוקפת חומה או בצינור העובר במקום פטור ומשם לכרמלית. צינורות תת־קרקעיים רחבים ועמוקים המוליכים לנהר מותרים, שהשפיכה לרשות היחיד והיציאה לנהר מכוחו בכרמלית.
 - **EN** — Some are stringent about a karmelis inside a town because it may be confused with a public domain. They permit a karmelis outside town, a courtyard without an eruv, a walled town, or a pipe passing through exempt space into karmelis. Wide, deep underground pipes leading to a river are permitted because the pouring is into a private domain and the flow to the river is indirect force in a karmelis.
+
+# Orach Chaim — סימן 358
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום המוקף ד׳ מחיצות הוא רשות היחיד מן התורה. ביותר מבית סאתים, אם לא הוקף לדירה, אסרו חכמים לטלטל בו יותר מד׳ אמות כדין כרמלית. עד בית סאתים בכלל, שהוא שבעים אמה ושיריים על שבעים אמה ושיריים, אין צורך בהיקף לדירה.**
+- **EN** — **An area enclosed by four partitions is private domain under Torah law. If it exceeds two se’ah and was not enclosed for residential use, the Sages prohibited carrying more than four amos within it as in a karmelis. Up to and including two se’ah, a square of seventy amos and a fraction on each side, residential enclosure is unnecessary.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — שיעור בית סאתים נלמד מחצר המשכן, מאה אמה על חמישים. כפשוטו המשכן, שלושים על עשר, עמד בשפת החמישים, והיו לפניו חמישים אמה ועשרים לשאר רוחותיו. בדרש מסבבים ריבוע חמישים בתוספת השטח, ומקבלים שבעים על שבעים ועוד מאה אמות מרובעות הנפרסות סביב, בתוספת פחות מאמה למידה.
+- **EN** — The two-se’ah measure derives from the Mishkan courtyard of one hundred by fifty amos. In the verse’s plain sense the Mishkan, thirty by ten, stood at the edge of the fifty, leaving fifty in front and twenty on its other sides. The homiletic reading redistributes the extra area around a square of fifty, yielding seventy by seventy with another hundred square amos spread around the perimeter, adding less than an amah to the dimension.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר המשכן לא דרו, וממנה למדו שבשיעורה אין צריך היקף לדירה וביותר צריך. השיריים הם ד׳ טפחים לכל צלע על שבעים אמה, ועוד דבר מועט שלא הקפידו עליו.**
+- **EN** — **No one lived in the Mishkan courtyard, establishing that an enclosure of its size needs no residential purpose, while a larger one does. The fraction adds four tefachim to each seventy-amah side, with a further negligible amount left out of account.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במידות רוסיה המחבר ציין כאן מ״ח ארשין או ט״ז סאזען לכל צלע, וכתב שד׳ אמות הן ג׳ ארשין או סאזען אחד וטפח שני ורשוקים.
+- **EN** — For the Russian measures of his time, the author gives forty-eight arshins or sixteen sazhens per side here, and says four amos are three arshins or one sazhen and a tefach is two vershoks.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית סאתים אינו טעון היקף לדירה בין מרובע, עגול או מאורך עד כפלים מרוחבו, כגון מאה על חמישים. אם אורכו עולה על פי שניים מרוחבו באמה שלמה, צריך היקף לדירה, אף כששטחו בית סאתים, ולדעת המחבר אף בפחות. תוספת פחות מאמה אינה פוסלת. הוקף לדירה, מותר אף בכמה מילין.**
+- **EN** — **An area of two se’ah needs no residential enclosure whether square, round or elongated up to twice its width, such as one hundred by fifty. If its length exceeds twice its width by a full amah, it needs residential enclosure even at two se’ah and, in the author’s view, even below that area. A surplus under one amah does not disqualify it. If enclosed for residential use, it is permitted even over several mil.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היקף לדירה מועיל כשפתח לבית דירה תחילה ואחר כך הקיף. הקיף תחילה שלא לדירה ואחר כך פתח, אינו מועיל. יפרוץ יותר מי׳ אמות לבטל את ההיקף, ואחר כך יגדור את העודף על י׳ לשם דירה.**
+- **EN** — **Residential enclosure works when the opening to a dwelling precedes the enclosure. Opening to a dwelling after making a nonresidential enclosure does not suffice. One may breach more than ten amos to nullify the enclosure, then close the amount beyond ten for residential use.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גנות, פרדסים וסוכות שמירה אינם מוקפים לדירה אף אם השומר דר שם, שמטרתם שמירה. בית דירה שנפתח אחר כך אינו מועיל. כך נראה גם בבית כנסת, בית מדרש ובית מרחץ בלי דירה לשמש או לשומר, וכן בקרפף חוץ לעיר לאחסון עצים או סחורה.**
+- **EN** — **Gardens, orchards and guard huts are nonresidential enclosures even if a guard lives there, since their purpose is guarding. A dwelling added afterward does not help. The author applies this also to a synagogue, study hall or bathhouse without a dwelling for an attendant or guard, and to a storage enclosure outside town for wood or merchandise.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר לפני בית ורחבה שאחוריו נחשבות מוקפות לדירה. אף מקום העשוי לכניסה ויציאה תדירה בכלל, כגון דיר זמני לזיבול שדה, סהר העיר ופסי ביראות לשתייה. רבנו יהונתן מתאר דיר שיש בו דירת שומר.**
+- **EN** — **A courtyard in front of a house or open area behind it counts as residential enclosure. Places intended for frequent coming and going also qualify, such as a temporary livestock pen for fertilizing a field, a town livestock enclosure and a well enclosure for drawing drinking water. Rabbeinu Yehonasan describes a pen with a guard’s dwelling.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם באלו הפתח או הדירה קודמים להיקף. סתם עיירות נחשבות מוקפות לדירה, שבונין בתים תחילה. סתם מבצרים בחזקת שהוקפו לפני הבנייה.
+- **EN** — In these cases too, the opening or dwelling precedes the enclosure. Ordinary towns are presumed residential since houses are built first. Fortresses are presumed enclosed before their buildings went up.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א הביא דעה שסתם קרפיפות שבזמנו מוקפות לדירה, שרגילים להשתמש בהם תדיר ולפתוח תחילה ואחר כך להקיף. עוד הביא שיש מחשיבים קרפף הסמוך לבית בתוך התחום כמוקף לדירה מפני שדעתו עליו, ויש חולקים. המחבר מבאר שדעה זו נוגעת גם למי שאינו מקבל את ההיתר הראשון.**
+- **EN** — **Rema cites a view that ordinary enclosures in his time counted as residential because people used them frequently and made the opening before enclosing them. He also cites a view that an enclosure near one’s house within the techum counts because one has it in mind, with dissent. The author explains that this view matters even to those rejecting the first allowance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם הבין שתוספות מודים בצירוף שומירה ובית דירה, והאליה רבה חלק. המחבר מסתפק אם הגהות אשר״י חלקו על תוספות להלכה.
+- **EN** — Magen Avraham reads Tosafos as agreeing where a guard hut and dwelling are present, while Eliyah Rabbah disagrees. The author questions whether Hagahos Ashri disagrees with Tosafos in practice.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר חצר בית האסורים מוקפת לדירה אף אם גדולה מאוד ואין בה דירת שומר. האסירים דרים בה, ודירה בעל כרחו שמה דירה לדעת חכמים שהלכה כמותם.**
+- **EN** — **In the author’s view a prison courtyard counts as residential even if very large and without a guard’s dwelling. The inmates live there, and the Sages, whose ruling prevails, recognize involuntary residence.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית סאתים שלא הוקף לדירה מותר בטלטול בתוכו ולחצר ולמבוי. לטלטול לבית יש חילוק, כדלהלן בסימן שע״ב. להיקף לדירה בונים דירה קודם, או פותחים פתח מן הבית לשם לפני ההיקף.**
+- **EN** — **An enclosure of two se’ah without residential purpose permits carrying inside and to a courtyard or alley. Transfer to a house differs, as discussed in Siman 372. To establish residential enclosure, build the dwelling first or open a doorway from the house to the area before enclosing it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הקיף ואחר כך פתח, פורץ יותר מי׳ אמות וסותם הכל או את היתר על י׳, והנותר פתח. מועיל לפרוץ אמה ולגודרה ושוב לפרוץ ולגדור את האמה הסמוכה, עד שנתחדש רצף של יותר מי׳.
+- **EN** — If he enclosed first and opened later, breach more than ten amos and close all of it or the part beyond ten, leaving a valid entrance. It also works to breach and rebuild one amah at a time along adjoining sections until a continuous stretch of more than ten has been renewed.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שבמקום לפרוץ אפשר לערום עפר משני צדי הכותל לאורך יותר מי׳ אמות וברוחב ד׳ טפחים, שלא יישארו י׳ מן העפר עד ראש הכותל. לאחר שבטלה המחיצה שבת אחת, מסיר את העפר והכותל נחשב מחיצה חדשה, אף אם העפר עצמו לא הגיע לגובה י׳.**
+- **EN** — **Some allow piling earth on both sides of the wall along more than ten amos and to a width of four tefachim, leaving less than ten tefachim from the earth to the wall top. After the wall has been nullified for one Shabbos, removal of the earth renews the wall even if the earth itself was under ten high.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעה זו מועיל אף כשדעתו לפנות את העפר. החולקים מצריכים עפר שאין דעתו לפנותו, כדלהלן בסימן שע״ב.
+- **EN** — This view allows it even when he plans to remove the earth. Dissenters require earth he has no intention of clearing away, as discussed in Siman 372.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תל גבוה י׳ דינו כקרפף. עד בית סאתים מותר בכל שטחו, וביותר רק בתוך ד׳ אמות. עשה עליו מחיצות י׳ לאחר שהכין בו דירה ופתח, מותר בכולו.**
+- **EN** — **A mound ten tefachim high follows the rules of an enclosure. One may carry throughout an area up to two se’ah, and only within four amos if larger. If one builds ten-tefach partitions after establishing a dwelling and opening there, carrying is permitted throughout.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק בבור, שיח או מערה יבשים ששטחם יותר מבית סאתים, אם נחשבים דירה בעצמם. מבאר שבפסי ביראות אין ראיה אלא לבאר מים.
+- **EN** — The author leaves open whether a dry pit, trench or cave larger than two se’ah itself qualifies as residential. A well enclosure only demonstrates the case of a well containing water.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילנות אינם ממעטים שטח קרפף אף כשהם מרובים וכל אחד גבוה י׳ ורחב ד׳, שהם נוי לו. אף זריעת השטח העודף אינה ממעטת אותו. עמוד רחב ג׳ ממעט, ובפחות מג׳ הוא בטל מדין לבוד.**
+- **EN** — **Trees do not reduce the calculated area of an enclosure even if numerous and each ten tefachim high and four wide, because they ornament it. Sowing the excess area likewise does not reduce it. A column three tefachim wide reduces the area, while a narrower column is absorbed under lavud.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם בור אינו ממעט לפי הבית יוסף והריטב״א. הרשב״א מנמק משום השקאת הגינה, והמחבר מציע שהדין חל גם בקרפף הראוי לזריעה כשהבור ראוי למים.
+- **EN** — A pit likewise does not reduce the area according to Beis Yosef and Ritva. Rashba gives garden irrigation as the reason, and the author suggests it extends to an enclosure fit for planting with a pit suitable for water.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר שפתח מן הבית, בונה מחיצה חדשה באורך יותר מי׳ אמות במרחק ג׳ טפחים לפחות מן המחיצה הראשונה כדי להחשיבה היקף חדש. בפחות מג׳ הרי זו תוספת לראשונה בלבד.**
+- **EN** — **After opening a doorway from the house, one may build a new partition more than ten amos long at least three tefachim from the original so it counts as a new enclosure. At less than three it merely extends the old partition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למיעוט השטח לבית סאתים, הטחת טיט על המחיצות מועילה לטור ולשו״ע אם הטיח יכול לעמוד בפני עצמו לאחר הסרת הכותל, ואין צריך להרחיקו ג׳. לרמב״ם ממעט אף כשאינו עומד לבדו.
+- **EN** — To reduce the area to two se’ah, Tur and Shulchan Aruch count plaster on the walls if it can stand independently after the wall is removed, with no three-tefach separation required. Rambam counts it even if it cannot stand on its own.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחיצות חדשות על גבי מחיצות קיימות אינן יוצרות היקף חדש. נפלו התחתונות והעליונות נשארו מאליהן, מותר על ידן. בתל יותר מבית סאתים, מחיצות המקיפות לדירה כדין מועילות אף על שפת התל, שהדירה בתוך המחיצות החדשות.**
+- **EN** — **New partitions atop existing ones do not create a new enclosure. If the lower ones fall and the upper ones remain standing by themselves, the latter permit carrying. On a mound larger than two se’ah, partitions properly installed for residential use work even along its edge because the dwelling stands within the new partitions.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילנות הם נוי לדירה ואינם מבטלים אותה. זרעים מבטלים היקף לדירה אף שנעשה לאחר פתיחת הבית. נזרע הרוב, אסור בכל החצר. נזרע מיעוט שאינו יותר מבית סאתים, בטל לרוב ומותר בכל החצר. אם המיעוט הזרוע יתר מבית סאתים, אינו בטל, והחצר אסורה מפני שפרוצה במילואה למקום האסור.**
+- **EN** — **Trees ornament a residential area and do not negate it. Crops negate residential enclosure even when the house was opened before the enclosure. Sowing the majority prohibits carrying throughout the courtyard. A sown minority of up to two se’ah merges with the majority, permitting carrying throughout. A sown minority larger than two se’ah retains its status and prohibits the courtyard because it is fully open to the prohibited area.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם כתב שבמוקף לדירה היתר מבית סאתים, נזרעו בית סאתים מותר בכולו, יותר מבית סאתים אסור בכולו, ואם נטע רובו באילנות מותר כחצר.**
+- **EN** — **Rambam rules that in a residential enclosure larger than two se’ah, carrying is permitted throughout if two se’ah were sown and prohibited throughout if more were sown. If most of it was planted with trees, carrying is permitted as in a courtyard.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה שלא חילק בזריעה בין רוב למיעוט, והרי קרפף שהוא מעט יותר מבית סאתים ונזרעו בו בית סאתים נזרע רובו.
+- **EN** — The author questions the omission of the majority–minority distinction, since sowing two se’ah in an enclosure only slightly larger than two se’ah means sowing most of it.
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר לרמב״ם שאין רוב זרוע אוסר כשאין בו יותר מבית סאתים, שהרי גינה כזו אינה צריכה היקף לדירה לענין טלטול בתוכה. כשנזרע יותר מבית סאתים, אפילו מיעוט אוסר משום פרוץ במילואו. לפי קריאתו, שיעור השטח הזרוע הוא הקובע ולא רוב ומיעוט.
+- **EN** — The author explains Rambam as holding that a sown majority of up to two se’ah does not prohibit carrying because a garden that size needs no residential enclosure for carrying within it. More than two se’ah prohibits even as a minority because the remainder is fully open to it. On Rambam’s reading, the size of the planted area determines the rule.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע נזרע רובו נחשב כאילו נזרע כולו. אם הכל יותר מבית סאתים, אסור לטלטל בו יותר מד׳ אמות. אף אם הכל בית סאתים או פחות, אסור לטלטל משם לבית ומבית לשם מפני שבטלה הדירה.**
+- **EN** — **Tur and Shulchan Aruch treat a sown majority as if the whole were sown. If the total exceeds two se’ah, carrying more than four amos is prohibited. Even if the total is two se’ah or less, transfer between it and the house is prohibited because residential status is lost.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור והשו״ע מחילים את גרירת המיעוט אחר הרוב שבנוסח הראשון בגמרא גם בנוסח האחרון. הרמב״ם אינו מחיל אותה בנוסח האחרון.
+- **EN** — Tur and Shulchan Aruch apply the first Talmudic version’s rule that the minority follows the majority to the latter version as well. Rambam does not read it into the latter version.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקרפף שהוקף לדירה, אילנות אפילו ברובו ואף שאינם בשורות אינם מבטלים דירה. זריעת רוב מבטלת, ואם כל השטח יתר מבית סאתים אסור בטלטול חוץ לד׳. כשהכל עד בית סאתים מותר בתוכו, ואסור להעביר ממנו לבית.**
+- **EN** — **In a residential enclosure, planting trees even across most of it and outside rows preserves its residential status. Sowing most of it negates that status. If the total exceeds two se’ah, carrying beyond four amos is prohibited. If it totals up to two se’ah, carrying within is permitted while transfer to the house is prohibited.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מיעוט זרוע עד בית סאתים מתיר טלטול בכולו. מן הזרוע לבית אסור, ויש אוסרים גם מהחלק שלא נזרע מפני שפתוח לזרוע, ויש מתירים מן החלק הזה. מיעוט זרוע יותר מבית סאתים אוסר בכולו חוץ לד׳, אלא אם יש גדר ביניהם. בחצר דין קל יותר, כדלהלן.
+- **EN** — If a sown minority is up to two se’ah, carrying throughout is permitted. Transfer from the sown part to the house is prohibited. Some also forbid transfer from the unsown part because it opens fully onto the sown area, while others permit it. A sown minority larger than two se’ah prohibits carrying beyond four amos throughout unless a fence divides them. A courtyard is more lenient, as follows.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר, רוב זרוע עד בית סאתים אוסר טלטול לבית מן הזרוע ומן החצר, אבל בתוכם מותר אף אם הכל יותר מבית סאתים. כשהזרוע עצמו יותר מבית סאתים, אוסר טלטול חוץ לד׳ בכל החצר אף כשהוא מיעוט.**
+- **EN** — **In a courtyard a sown majority of up to two se’ah prohibits carrying to the house from both the planted part and the courtyard, but carrying within them is permitted even if together larger than two se’ah. If the planted part itself exceeds two se’ah, it prohibits carrying beyond four amos throughout the courtyard even when it is the minority.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשזרע מיעוט עד בית סאתים, רק מן הזרוע לבית אסור לפי הכרעת השו״ע בהבנת המחבר, והגר״ז מפרש אחרת. תוספות והרא״ש מסתפקים אם זרעים מבטלים דירה בחצר או ברחבה כלל. המחבר מעלה אפשרות לסמוך על כך בעירוב עיר בשעת הדחק, או לראות את הגינה כמיעוט קטן מאוד, ומשאיר בצריך עיון.
+- **EN** — When the sown minority is up to two se’ah, the author reads Shulchan Aruch as prohibiting transfer to the house only from the planted part, while Shulchan Aruch HaRav reads it differently. Tosafos and Rosh question whether sowing negates residential status at all in a courtyard or rear yard. The author leaves open relying on this for a town eruv in pressing need or treating the garden as a very small minority.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גינה המופרדת מן החצר בגדר אינה אוסרת את החצר. אם היא יותר מבית סאתים אין מטלטלים בינה לחצר. עד בית סאתים מותר בין גינה לחצר, ואסור בין הגינה לבית, ואף מן החצר לגינה אסור בכלים ששבתו בבית, כדלהלן בסימן שע״ב.**
+- **EN** — **A garden fenced off from the courtyard does not restrict the courtyard. When larger than two se’ah, transfer between garden and courtyard is prohibited. Up to two se’ah such transfer is permitted, while transfer between garden and house is prohibited, including from courtyard to garden with utensils that began Shabbos in the house, as discussed in Siman 372.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים הראויים לשתיית אדם אינם מבטלים היקף לדירה, אף כשהם עמוקים ומכסים יותר מבית סאתים. מים שאינם ראויים לשתיית אדם דינם כזרעים אף אם ראויים לבהמה, ודווקא בעומק י׳. בפחות מי׳ הם כטיט ורפש שאינם חולקים רשות.**
+- **EN** — **Water fit for human consumption does not negate residential enclosure even when deep and covering over two se’ah. Water unfit for people follows the rule of sowing even if suitable for animals, provided it is ten tefachim deep. Shallower water is like mud and forms no separate domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מים עמוקים י׳ שאינם ראויים לשתייה אינם אוסרים את החצר שמסביב, מפני שעומקם משמש מחיצה.
+- **EN** — Water ten deep that is unfit to drink does not prohibit the surrounding courtyard, since its depth serves as a boundary.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קרפף של שלוש סאין שקירה בו בית סאה הותר, שפי תקרה יורד וסותם והשטח הפתוח נשאר בית סאתים. לטור הקילו אף בגג משופע.**
+- **EN** — **If one se’ah of a three-se’ah enclosure is roofed over, carrying is permitted because the roof edge is projected downward as a partition, leaving only two se’ah uncovered. Tur applies this allowance even to a sloped roof.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קרפף של בית סאתים מצומצם שנפרץ במילואו לחצר נאסר מפני שעובי מקום המחיצה מוסיף לשטחו. שטח החצר המוקפת לדירה אינו מצטרף לחישוב זה. החצר מותרת כשנשארו בה גיפופים מצדיה, אבל אם נפרצה במילואה לקרפף האסור גם היא אסורה.
+- **EN** — An enclosure of exactly two se’ah breached across its full side into a courtyard becomes prohibited because the space previously occupied by the wall adds area. The area of the residential courtyard does not count toward that calculation. The courtyard remains permitted if it retains wall remnants at the sides, but is prohibited if fully open to the now-prohibited enclosure.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחיצה החדשה שאורכה יותר מי׳ אמות ומרחקה ג׳ טפחים מן הישנה מתירה רק בעודה קיימת. כשנפלה, חוזר הקרפף לאיסורו, שעכשיו נשען שוב על המחיצה הראשונה שלא נעשתה לדירה.**
+- **EN** — **The new partition more than ten amos long and three tefachim from the old one permits carrying only while standing. If it falls, the enclosure becomes prohibited again because it once more depends on the original nonresidential wall.**
