@@ -45156,3 +45156,91 @@
 
 - **HE** — לשון עמוקה י׳ יכולה לשמש מחיצה להתיר טלטול בחצר אף בלי שרידים, אבל אינה מתירה שאיבה בלי הפסק מן הים. אין חוששים כאן לסחף כששרידי המחיצה גבוהים מאוד או רחוקים משפת הים. זו שיטת רש״י, תוספות, הראב״ד, הטור והשו״ע, ולרמב״ם שיטה אחרת.
 - **EN** — An inlet ten deep can serve as a partition to permit carrying within the courtyard even without remnants, but does not permit drawing without separation from the sea. Silting is not a concern here if the remnants are very high or far from the shore. This is the view of Rashi, Tosafos, Raavad, Tur and Shulchan Aruch. Rambam takes another approach.
+
+# Orach Chaim — סימן 357
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר קטנה מד׳ אמות על ד׳ הסמוכה לרשות הרבים, אין שופכים בשבת בלי עוקה המחזקת סאתים מתחת לנקב, בפנים או בחוץ. עוקה שבחוץ טעונה כיסוי.**
+- **EN** — **In a courtyard smaller than four by four amos adjoining a public domain, one may not pour water on Shabbos without a sump holding two se’ah below its inlet, inside or outside. An outdoor sump must be covered.**
+
+### טעם הדין / Rationale
+
+- **HE** — כוחו ברשות הרבים אסור, ואפשר שאסור מן התורה כשהוא מכוון שהמים יצאו לשם או שהיציאה הכרחית. כוחו בכרמלית לא נאסר.
+- **EN** — Indirect force into a public domain is prohibited, possibly by Torah law if one intends the water to flow there or the result is inevitable. Indirect force into karmelis was not prohibited.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר ד׳ על ד׳ אמות יש מקום להבליע סאתים, שיעור שופכין רגיל ליום, ואין צריך עוקה. אם יצאו המים לפעמים, אינו מתכוון. סאתים נכנסים בכלי חצי אמה על חצי אמה בגובה שלוש חמישיות אמה.**
+- **EN** — **A courtyard four by four amos can absorb two se’ah, the ordinary daily wastewater, so it requires no sump. If water sometimes escapes, that is unintended. Two se’ah fit in a vessel half an amah square and three-fifths of an amah high.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עוקה מחוץ לחצר הסמוכה לה מכסים בקרשים וכיוצא בהם. לדעת המחבר עוקה כזו ברוחב ד׳ ובעומק פחות מי׳ היא כרמלית בלא כיסוי, ועל ידי הכיסוי נידונה כחורי רשות היחיד. הטור, השו״ע ורש״י קראו לה מקום פטור, והרמב״ם מצריך כיסוי שלא יראוה בני רשות הרבים.
+- **EN** — An external sump adjoining the courtyard is covered with boards or the like. In the author’s view an uncovered sump four tefachim wide and under ten deep is karmelis, and covering makes it a recess of the private domain. Tur, Shulchan Aruch and Rashi call it exempt, and Rambam requires covering so passersby cannot see it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוקה המחזקת סאתים מתירה לשפוך בחצר כרצונו אף אם התמלאה מערב שבת. המים נחים תחילה בעוקה קודם יציאתם, ואין זו הוצאה מן התורה. כשאינה מחזקת סאתים אסור אפילו מעט, שמא ישפוך הרבה, בכפוף לדין ימות הגשמים שלהלן.**
+- **EN** — **A sump holding two se’ah permits pouring as much as one wishes in the courtyard even if it filled before Shabbos. The water rests there before leaving, so there is no Torah-level transfer. With a smaller sump even a little is prohibited lest one pour much, subject to the rainy-season rules below.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שטח ד׳ על ד׳ מועיל גם בארוך וצר. חצר ואכסדרה הפתוחה אליה מצטרפות. גם שתי דיוטאות סמוכות בתוך ד׳ טפחים מצטרפות אם יש עליהן מעזיבה רכה הראויה לבליעה.
+- **EN** — Equivalent area suffices even for a long, narrow space. A courtyard and an adjoining open portico combine. Two platforms within four tefachim likewise combine if their soft plaster can absorb water.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור, לשו״ע ולרא״ש, בימות הגשמים מותר לשפוך כרצונו גם בחצר קטנה בלי עוקה. לרמב״ם צריך עוקה גם בימות הגשמים.**
+- **EN** — **Tur, Shulchan Aruch and Rosh permit unrestricted pouring even in a small courtyard without a sump during the rainy season. Rambam requires a sump in the rainy season too.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבין את ההיתר הגמור לפי הטעם שאינו רוצה לטנף את חצרו בימות החמה, ושבגשמים אין חשד כי הצינורות רגילים לקלח. לפי הטעם שנפסק, ששטח קטן אינו בולע את המים, הוא תמה על היתר בלי עוקה.
+- **EN** — The author understands unrestricted permission under the rationale that someone wants to avoid dirtying the courtyard in summer, while in the rainy season running pipes do not look suspicious. Under the accepted rationale that a small area cannot absorb the water, he questions permission without a sump.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בימות הגשמים עוקה פחותה מסאתים מתירה עד מילואה, ועוקה המחזקת סאתים מתירה אף שישים סאה אף שיעלו המים ויצאו. בימות החמה, עוקה של סאתים מתירה רק סאתים, ופחותה ממנה אינה מתירה כלום.**
+- **EN** — **For Rambam in the rainy season a sump smaller than two se’ah permits pouring up to its capacity, and a sump of two se’ah permits even sixty se’ah despite overflow. In summer a two-se’ah sump permits only two se’ah, and a smaller sump permits no pouring.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר הסמוכה לכרמלית מותר לשפוך בלי תיקון אף בימות החמה ובחצר קטנה מאוד, שהמים היוצאים מכוח שפיכתו הם כוחו בכרמלית. כיסוי העוקה שבחוץ נצרך מפני שהותר לשפוך לתוכה במישרין.**
+- **EN** — **A courtyard adjoining a karmelis requires no adjustment even in summer or if very small, since water flowing out is indirect force in karmelis. The external sump requires a cover because pouring directly into it was permitted.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביב היוצא לרשות הרבים ומכוסה לאורכה ד׳ אמות, ויש בו שטח ד׳ על ד׳ לבליעה, מותר לשפוך על פיו אף בימות החמה. צריך שיהא של עפר הראוי לבלוע או מרוצף באבנים המבליעות, ולא של עץ.**
+- **EN** — **One may pour directly into a drain opening into a public domain even in summer if four amos along the public domain are covered and it has an absorbent area of four by four amos. It must be earth that can absorb water or stone paving through which it can soak, rather than wood.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר אבנים מועילות דווקא כעין רצפה שיש רווח בין רובד לרובד. צינור אבן שאינו בולע אסור.
+- **EN** — In the author’s view stone works only as paving with gaps between courses. A nonabsorbent stone pipe is prohibited.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביב היוצא לכרמלית, מותר לשפוך על פיו אף בימות החמה. לרמב״ם, אם יוצא לרשות הרבים, אף ביב עפר ארוך אסור לשפוך על פיו בימות החמה, אלא שופך מחוצה לו והמים יורדים אליו, שלא יהא נראה כשופך לרשות הרבים.**
+- **EN** — **If the drain leads into a karmelis, one may pour into its mouth even in summer. For Rambam, if it leads into a public domain, even a long earthen drain may not be poured into directly in summer. Pour outside it so the water flows into it, to avoid appearing to pour into the public domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים בכרמלית שבתוך עיר משום שמתחלפת ברשות הרבים, ומתירים בכרמלית שמחוץ לעיר, בחצר שלא עירבה, בעיר מוקפת חומה או בצינור העובר במקום פטור ומשם לכרמלית. צינורות תת־קרקעיים רחבים ועמוקים המוליכים לנהר מותרים, שהשפיכה לרשות היחיד והיציאה לנהר מכוחו בכרמלית.
+- **EN** — Some are stringent about a karmelis inside a town because it may be confused with a public domain. They permit a karmelis outside town, a courtyard without an eruv, a walled town, or a pipe passing through exempt space into karmelis. Wide, deep underground pipes leading to a river are permitted because the pouring is into a private domain and the flow to the river is indirect force in a karmelis.

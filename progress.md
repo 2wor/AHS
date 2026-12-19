@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 357
+- **Target:** Orach Chaim, Siman 358
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–356 passed editorial and structural review, totaling 4709 se’ifim.
+- **Review status:** Simanim 1–357 passed editorial and structural review, totaling 4717 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 357 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 358 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -809,3 +809,5 @@ Siman 354 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 355 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the differing balcony and boat partitions, airspace and indirect transfer, shallow water and privies, and shared balcony restrictions. Next is Orach Chaim 356:1.
 
 Siman 356 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled through channels versus one-sided inlets, thresholds of three tefachim and ten amos, and distinct drawing and courtyard carrying permissions. Next is Orach Chaim 357:1.
+
+Siman 357 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the rainfall dispute, capacity and absorption tests, and direct and indirect discharge through drains to different domains. Next is Orach Chaim 358:1.
