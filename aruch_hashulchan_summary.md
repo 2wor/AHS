@@ -50880,3 +50880,102 @@
 
 - **HE** — **יום הכיפורים כשבת לעירובי חצרות ותחומין, ומערב בו אף בפת הראויה לתינוק. ביום טוב נוהג עירוב תחומין ולא עירוב חצרות, כמבואר בסי׳ שצ״ז סעיף ד׳.**
 - **EN** — **Yom Kippur follows Shabbos law for courtyard and techum eruvin. Bread can serve even though only a child may eat it. Yom Tov has techum eruvin but does not require courtyard eruvin, as explained in Siman 397:4.**
+
+# Orach Chaim — סימן 417
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — חודשי השנה הם חודשי הלבנה, שחידושה ניכר לאחר שנתמעטה ונעלמה. הרמב״ם למד מ״עולת חדש בחדשו״, ודרשו על ״החדש הזה לכם״ שהראה ה׳ למשה את הלבנה ואמר ״כזה ראה וקדש״.
+- **EN** — The months are lunar, because the moon visibly renews after waning and disappearing. Rambam cites “the monthly offering in its month,” and the Sages read “This month shall be for you” to mean that Hashem showed Moshe the moon and said, “When you see this, sanctify it.”
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — השנים לפי החמה, שממנה עונות האביב, הקציר והאסיף שבהן חלים המועדים. שנת החמה יתירה על שנת הלבנה קרוב לאחד עשר יום. כשמצטברים כשלושים יום או קצת פחות מוסיפים אדר, והשנה המעוברת בת שלושה עשר חודש, ובה אדר ראשון ושני. במחזור קטן של תשע עשרה שנים שבעה עיבורים.
+- **EN** — The years follow the sun, which determines the seasons of spring, harvest and ingathering required for the festivals. The solar year exceeds the lunar year by nearly eleven days. When about thirty days or slightly less accumulate, an Adar is added, making a leap year of thirteen months with Adar I and Adar II. A nineteen-year cycle has seven leap years.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — חודש הלבנה עשרים ותשעה יום ומחצה ותשצ״ג חלקים. חצי היום מחייב חודשים בני עשרים ותשעה ושלושים יום, והחלקים המצטברים ליום שלם גורמים שחשוון וכסלו לפעמים שניהם מלאים, שניהם חסרים, או אחד מלא ואחד חסר. לפיכך ראש חודש לפעמים יום אחד ולפעמים שניים.
+- **EN** — A lunar month is 29 days, half a day and 793 parts of an hour. The half day calls for months of 29 and 30 days. As the parts accumulate to a whole day, Cheshvan and Kislev are sometimes both full, both short, or one full and one short. Thus Rosh Chodesh is sometimes one day and sometimes two.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל למה אין מוסיפים בכל שנה את עודף שנת החמה וחולקים חודש אחד בין שתי שנים, ולמה אין חולקים יום אחד בין שני חודשי לבנה לפי שעות וחלקים ועושים ראש חודש תמיד יום אחד.
+- **EN** — The author asks why the annual solar surplus cannot simply be added each year, dividing a month between two years, and why a day cannot be split between lunar months by hours and parts, with every Rosh Chodesh lasting one day.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מונים חודשים לשנים, ולא ימים, מן ״לחודשי השנה״. מחשבים ימים לחודשים, ולא שעות, מן ״עד חודש ימים״. לכן ממתינים שיצטרפו הימים לחודש לעיבור השנה, והשעות ליום שלם בחודש מלא שיש בו שני ימי ראש חודש.**
+- **EN** — **Years are counted in months, excluding partial months, from “for the months of the year.” Months are counted in days, excluding partial days, from “up to a month of days.” Thus days are accumulated until a whole month can be added to the year, and hours until a whole day is added to make a full month with two days of Rosh Chodesh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין פוחתים מארבעה חודשים מלאים בשנה ואין מוסיפים על שמונה. שני ימי ראש חודש מצויים כבר בימי דוד, כדברי הרד״ק.
+- **EN** — A year has at least four and at most eight full months. Two days of Rosh Chodesh were already observed in David’s time, as Radak explains.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה על בית הדין הגדול לקדש חודשים ולקבוע שנים בארץ ישראל, לחשב אם יכולה הלבנה להיראות ולקבל עדות עליה. עדות החודש מסורה לבית הדין מפי השמועה עד משה מסיני. ראשי חודשים ומועדים נקבעים על ידם, שלא כשבת שכל אחד מונה לה שישה ימים.**
+- **EN** — **It is a Torah commandment for the Great Court to sanctify months and fix years in Eretz Yisrael, calculate whether the moon could be visible, and receive testimony on its sighting. The authority over that testimony was transmitted to the Court by tradition back to Moshe at Sinai. The Court determines new moons and festivals. For Shabbos each person counts six days.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — משנתפזרו ישראל ובטלו הסנהדרין והסמיכה, קידשו הלל הנשיא, נכד נכדו של רבי, ובית דינו הסמוך את החודשים והמועדים ועיברו את השנים הראויות על פי חשבון עד סוף העולם. על קביעתם אנו סומכים, ולזכרה מברכים את החודש. בביאת הגואל ישובו לקדש כל חודש בפני עצמו. כך ביאר המחבר ברמב״ם וברמב״ן.
+- **EN** — With the scattering of Israel and the end of the Sanhedrin and classical ordination, Hillel the Nasi, a great-great-grandson of Rabbi Yehudah HaNasi, and his ordained court used calculation to sanctify months and festivals and intercalate the appropriate years for the future. We rely on their determination and commemorate it when blessing the month. When the redeemer comes, each month will again be sanctified individually. The author understands Rambam and Ramban this way.
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מברכים את החודש מעומד ומודיעים את המולד זכר לקידוש בית הדין, ובשבת שלפני ראש חודש כדי להודיע לרבים את זמנו.
+- **EN** — The month is blessed standing and the molad is announced in commemoration of the Court’s sanctification. This takes place on the preceding Shabbos to announce the date to the assembled congregation.
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מצא סמך בירושלמי בדברי רבי יוסה על מוסף, ופירשו על מוסף שבת והודעת ראש חודש.
+- **EN** — The author finds support in Rabbi Yosah’s reference to Musaf in the Yerushalmi, taking it to refer to Shabbos Musaf and the announcement of Rosh Chodesh.
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מברכים את תשרי, רמז ״בכסא ליום חגנו״, ויום זה נקרא ראש השנה ולא ראש חודש. בשנה מעוברת מכריזים אדר ראשון ואדר שני. ״מי שעשה נסים״ ו״יחדשהו״ נאמרים לסימן טוב ותקוות הגאולה.
+- **EN** — Tishrei is not announced, as alluded to by “at the concealed moon for our festival,” and the day is called Rosh Hashanah rather than Rosh Chodesh. In a leap year the announcements specify Adar I and Adar II. “May He Who performed miracles” and “May He renew it” express a good omen and hope for redemption.
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה על ״יהי רצון״ המוקדם, תפילת רב שבברכות בתוספת בקשה לחידוש החודש, מפני בקשת פרנסה ושאר צרכים בתפילה חדשה בשבת. ״בזכות תפילת רב״ נראה טעות דפוס. היה רוצה לבטל את התפילה אך קשה לשנות מנהג, והניח בצריך עיון.
+- **EN** — The author questions the preceding “May it be Your will,” Rav’s prayer from Berachos with a request for renewal of the month added. It introduces a new Shabbos prayer for livelihood and other personal needs. “In the merit of Rav’s prayer” appears to be a printing error. He would abolish the prayer but finds the custom difficult to change and leaves the matter open.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש חודש מותר במלאכה, ומנהג הנשים שלא לעשות מלאכה מנהג טוב, כשכר שלא נתנו נזמיהן לעגל. הולכים אחר מנהג ידוע להתיר מקצת מלאכות, ובסתם אסורות הנשים בכל המלאכות. נשים בעלות אומנות נוהגות לעבוד, שלא קיבלו עליהן להפסיד פרנסתן.**
+- **EN** — **Work is permitted on Rosh Chodesh, and women’s custom of refraining from work is commendable, a reward for withholding their jewelry from the golden calf. An established custom permitting some tasks is followed. Without such a custom women refrain from all work. Women with a trade customarily work, having never accepted the loss of their livelihood.**
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אנשי מעשה מתענים בערב ראש חודש משום מיעוט הלבנה. יש מקובלים שהתענו עד המולד, ומנהג המחבר עד הערב עם יום כיפור קטן. במניין עשרה קוראים ״ויחל״ ואומרים ״עננו״ כדין תענית ציבור. כשערב ראש חודש בשבת או בראשון מקדימים לחמישי.
+- **EN** — Some especially pious people fast on the eve of Rosh Chodesh because of the moon’s diminution. Some kabbalists fasted until the molad. The author’s custom is to fast until evening and recite Yom Kippur Katan. With ten, the congregation reads Vayechal and recites Aneinu as on a public fast. When the eve falls on Shabbos or Sunday, the fast moves to Thursday.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרגיל להתענות וחושש לבריאותו צריך התרה, אבל אם באמת אינו בריא אינו צריך התרה, שאסור לו להתענות. מנהגנו לומר הפיוטים והווידויים אחר מנחה, אף שהמגן אברהם מעדיף קודם מנחה.**
+- **EN** — **A habitual faster who has concerns about his health needs annulment to stop. If he is actually unwell, he needs no annulment because fasting is forbidden to him. Our custom is to say the piyyutim and confessions after Minchah, although Magen Avraham prefers before Minchah.**

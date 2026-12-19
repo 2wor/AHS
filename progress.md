@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 417
+- **Target:** Orach Chaim, Siman 418
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–416 passed editorial and structural review, totaling 5316 se’ifim.
+- **Review status:** Simanim 1–417 passed editorial and structural review, totaling 5327 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 417 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 418 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -937,3 +937,5 @@ Siman 414 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 415 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Verified mitzvah cases, twilight dissent, declaration, blessing and consequences after the fact. Next is Orach Chaim 416:1.
 
 Siman 416 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled separate and single sanctities, food and foot acquisition, preparation, and second-day accessibility. Next is Orach Chaim 417:1.
+
+Siman 417 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed calendrical units and limits, authority, announcement and prayer issues, and work and fasting customs. Next is Orach Chaim 418:1.
