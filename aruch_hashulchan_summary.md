@@ -52039,8 +52039,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כותל שנפל על חורים ששימשו לחמץ, במקום סכנת עקרבים אינו מכניס שם יד בספק חמץ אף בגל פחות משלושה טפחים. במקום שאין סכנה בודק. ודאי חמץ בפחות משלושה מוציא בכלים בלי להסתכן, ובשלושה טפחים ומעלה מבטל בלבו ודיו.**
-- **EN** — **If a wall falls over openings used for chametz, where there is danger of scorpions he does not reach into debris for possible chametz even if it is under three tefachim deep. Search where there is no danger. Remove known chametz under less than three tefachim with tools without risking harm. For three tefachim or more, mental renunciation suffices.**
+- **HE** — **כותל שנפל על חורים ששימשו לחמץ, במקום סכנת עקרבים אינו מכניס שם יד בספק חמץ אף בגל פחות משלושה טפחים. במקום שאין סכנת עקרבים בודק, ואף במקום נחשים בלי עקרבים למגן אברהם. ודאי חמץ בפחות משלושה מוציא בכלים בלי להסתכן, ובשלושה טפחים ומעלה מבטל בלבו ודיו.**
+- **EN** — **If a wall falls over openings used for chametz, where there is danger of scorpions he does not reach into debris for possible chametz even if it is under three tefachim deep. Search where there is no danger from scorpions. Magen Avraham includes places with snakes but no scorpions. Remove known chametz under less than three tefachim with tools without risking harm. For three tefachim or more, mental renunciation suffices.**
 
 ### טעם הדין / Rationale
 

@@ -975,3 +975,5 @@ Siman 433 is complete. All 14 se’ifim passed Hebrew source, bilingual, and str
 Siman 434 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Verified safekeeping levels, original and renewed search, both nullifications, missed chametz and agency. Next is Orach Chaim 435:1.
 
 Siman 435 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Verified delayed search and destruction across dates, disputed blessings and inheritors. Next is Orach Chaim 436:1.
+
+Editorial clarification in Siman 433. Made the Magen Avraham distinction about rubble in places without scorpions explicit. Its full structure was rechecked. Checkpoint remains Orach Chaim 436:1.
