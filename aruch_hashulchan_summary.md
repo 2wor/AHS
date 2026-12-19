@@ -44621,3 +44621,69 @@
 
 - **HE** — לרמב״ם אין מכאן אלכסון לשיעור ד׳ טפחים ברשות היחיד. לרבנו תם אף שם מחשבים אלכסון, כדלעיל בסימן שמ״ה.
 - **EN** — For Rambam this does not extend diagonal measurement to the four-tefach measure of a private domain. Rabbeinu Tam applies the diagonal there too, as discussed in Siman 345.
+
+# Orach Chaim — סימן 350
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידו הפשוטה לרשות אחרת נידונה לפי מקום היד. לפיכך רשאי לעמוד ברשות הרבים ולטלטל בידו בתוך רשות היחיד, וכן להיפך בתוך ד׳ אמות. אם העביר כשיעור חיוב ברשות הרבים חייב.**
+- **EN** — **An extended hand follows the domain where it is located. One may therefore stand in a public domain and move objects by hand within a private domain, or stand in a private domain and move objects within four amos in the public domain. Moving an object the distance that incurs liability in a public domain incurs liability here too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדפוס הרמב״ם כתוב פטור מפני שגופו ברשות אחרת. הראב״ד השיג, והמגיד משנה מצא נוסח חייב, שהוא עיקר לדעת המחבר וכדין מעביר דרך עליו.
+- **EN** — The printed Rambam exempts the person because his body is in another domain. Raavad objects, and Maggid Mishneh found a version imposing liability, which the author prefers in keeping with the law of moving an object across one’s body.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העומד ברשות היחיד ושותה ברשות הרבים או להיפך, יכניס ראשו ורובו למקום השתייה, שמא יביא את הכלי אצלו. בחפצים סתם התירו לטלטל ביד בלבד. בין כרמלית לרשות אחרת די בהכנסת הראש, שאין גוזרים שמא יעביר באיסור דרבנן.**
+- **EN** — **One standing in a private domain and drinking in a public domain, or the reverse, must put his head and most of his body into the domain where he drinks, lest he bring the vessel to himself. Ordinary objects may be moved with the hand alone. Between a karmelis and another domain, putting in his head suffices, since the Sages did not add a safeguard against a rabbinically prohibited transfer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם בכרמלית צריך להכניס ראשו, שאם פיו ברשות האחרת, המשקה נכנס אליה במישרין.
+- **EN** — Even with karmelis, he must put his head in, since with his mouth in the other domain the liquid enters that domain directly.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם צריך ראשו ורובו דווקא כששותה בכלי נאה. בשותה בכלי שאינו נאה די בראשו, ולכלי נאה שאינו שותה בו אין גזירה. רש״י, תוספות, רא״ש וטור תולים את הגזירה בצורך בחפץ, כגון משקה, בלא תנאי שיהא הכלי נאה.**
+- **EN** — **Rambam requires the head and most of the body specifically when one drinks from a fine vessel. The head alone suffices when drinking from an ordinary vessel, and a fine vessel one is not drinking from is outside the decree. Rashi, Tosafos, Rosh and Tur apply the safeguard to an object one needs, such as a drink, regardless of whether the vessel is fine.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המשקה נח תחילה בפיו ואחר כך יורד למעיים. כשהפה ברשות השתייה והגוף ברשות אחרת, הפה מקום פטור, ולכן אין כאן העברה ישירה. החילוף דרך מקום פטור נאסר מחשש שלא יניח בו, אבל בשתייה אי אפשר בלא הנחה בפה. לפיכך הצרכת רוב הגוף היא מחשש שיביא את הכלי.
+- **EN** — The drink rests in the mouth before descending to the stomach. When the mouth is in the drinking domain and the body is elsewhere, the mouth is an exempt place, so the transfer is indirect. Using an exempt place as a relay is normally prohibited lest one skip the placement there, but drinking necessarily involves rest in the mouth. The requirement to put in most of the body thus addresses concern about bringing the vessel across.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — מחשבתו משווה מקום בדבר שאינו קבוע, לפי שהוא בטל לרשות שעומד בה, אבל לא בדבר קבוע. כשהפה והגוף ברשות אחת, מחשבתו משווה את הפה כמקום ד׳ לענין רוק וכיוצא בו. כשהגוף ברשות אחרת, הפה אינו בטל לרשות שהושיטו לה ונשאר מקום פטור. ידו שונה, שהיא עצמה חשובה כד׳ על ד׳.
+- **EN** — Intent makes a movable object or being a significant place because it follows its surrounding domain. This does not apply to something fixed. When mouth and body are in the same domain, intent gives the mouth the significance of four tefachim for spitting and similar cases. If the body is elsewhere, the mouth does not merge with the domain into which it extends and remains exempt. A hand differs because it inherently counts as four by four.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לעמוד ברשות הרבים ולהושיט יד לרשות היחיד ליטול מפתח ולפתוח או לנעול, ובלבד שיניח את המפתח ברשות היחיד. אין חוששים שיביאנו אליו. היתר המפתח בכרמלית בסימן שמ״ו עוסק בהבאתו ממנה.**
+- **EN** — **One may stand in a public domain and reach into a private domain to take a key and unlock or lock the door, provided the key stays in the private domain. There is no concern he will bring it to himself. The karmelis permission in Siman 346 concerns bringing the key from that domain.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור להשתין או לירוק מרשות היחיד לרשות הרבים או להיפך, ובשוגג חייב חטאת, שמחשבתו משווה את מקום העקירה לד׳. וכן אסור בין כרמלית לאחת מהן. אף אם הוציא את הפה או את האבר לרשות השנייה אסור, שהחומר נעקר מגופו שברשות הראשונה ואינו נח באמצע, אבל אין חיוב חטאת מפני שהגמרא לא הכריעה.**
+- **EN** — **Urinating or spitting between a private and a public domain is prohibited, and if done inadvertently incurs a sin offering, since intent gives the point of origin the significance of four tefachim. It is likewise prohibited between a karmelis and either domain. Extending the mouth or organ into the second domain still leaves the act prohibited, since the substance leaves the body in the first domain without resting midway. There is no sin-offering liability in this case because the Gemara leaves it unresolved.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור, כשהצטבר רוק בפיו ברשות הרבים, לא ילך ד׳ אמות עד שירוק, שהרוק העומד להיזרק כמשא. הרמב״ם והרע״ב חולקים. בכיח וניע שכבר נתלשו ונחים בפה המחבר מחמיר, אף שאין ראיה גמורה, ובמקום שאין רשות הרבים מסתפק שמא הכל מודים להקל.
+- **EN** — Tur rules that one whose saliva has collected in his mouth in a public domain should spit before walking four amos, because saliva ready to expel counts as a load. Rambam and Bartenura disagree. The author is stringent about phlegm already loosened and resting in the mouth, although he finds no conclusive proof, and wonders whether all agree to be lenient where there is no public domain.
