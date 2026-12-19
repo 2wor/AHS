@@ -51956,3 +51956,133 @@
 
 - **HE** — **גם לאחר ניקיון כל המקומות כמה ימים קודם החג, ונשאר רק חמץ שמור לאכילה, מברכים ובודקים בליל י״ד. הברכה כוללת את הביטול וביעור שיירי אכילת הלילה והבוקר, ונחשב כאמצע הבדיקה.**
 - **EN** — **Even after cleaning all the relevant places several days before Pesach, when only protected chametz for meals remains, bless and search on the night of the fourteenth. The blessing includes renunciation and destroying the remains of the evening and morning meals, so the search is treated as still in progress.**
+
+# Orach Chaim — סימן 433
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בודקים לאור נר ולא לאור הלבנה. גם ביום, אם לא בדק בלילה, בודק בנר המאיר בחורים ובסדקים. באכסדרה הפתוחה לגמרי בצד אחד או כנגד ארובה שאורה רב, אור החמה מועיל. בש״ס ובטור אף לכתחילה, ובלשון הרמב״ם והשולחן ערוך משמע בדיעבד. כנגד חלון שבכותל מחלוקת, ודרך זכוכית אסור.**
+- **EN** — **Search by candlelight, not moonlight. If the nighttime search was missed, use a candle by day too because it illuminates holes and cracks. Sunlight suffices in a portico fully open on one side or beneath a bright roof opening. The Bavli and Tur allow this initially, while Rambam and the Shulchan Aruch phrase it as after the fact. Authorities dispute an open window in the wall. Light through glass is not sufficient.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שלשון בדיעבד חוששת לספק הירושלמי באור מרובה אף שהלכה כבבלי.
+- **EN** — The author explains the after-the-fact wording as accounting for the Yerushalmi’s question about bright natural light even though the ruling follows the Bavli.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין בודקים באבוקה, כגון שני נרות קלועים או דבוקים, או בעצים, שאורם לאחוריו ומתיירא להכניסם לסדקים. לרוב האחרונים אף בדיעבד לא יצא, והט״ז מכשיר בדיעבד. לכתחילה נר שעווה יחידי, שלא יחשוש לטפטוף חלב ושומן או לשפיכת שמן. אם אין שעווה ייקח נר חלב. בנר שמן ובנפט שבזכוכית מכשיר המחבר בדיעבד.**
+- **EN** — **Do not use a torch, including two candles twisted or stuck together, or burning wood. Its light is behind him and he is afraid to insert it in cracks. Most later authorities invalidate it even after the fact, and Taz accepts it after the fact. Use one wax candle initially to avoid concern about drips from tallow or grease or spilled oil. If wax is unavailable, take a tallow candle. The author accepts oil and glass kerosene lamps after the fact.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בודקים כל מקום שהכניסו בו חמץ או עשויים להיכנס אליו עם פת, כגון חדרים ועליות, מרתפי מזון ומשקה שמשתמשים בהם, ובתי עצים, תבן וגחלים. אוצר שאין מסתפקים ממנו בקביעות או נוטלים ממנו פעם אחת כל הצורך אינו טעון בדיקה.**
+- **EN** — **Search every place where chametz was brought or might be carried with bread in hand, including rooms, upper floors, food and drink cellars in active use, and stores of wood, straw and coal. A store not drawn from regularly, or from which all that is needed is taken at once, need not be searched.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בודקים תחת מיטות, כיסאות, תיבות ומגדלים שיש רווח תחתיהם, וכן תיבות קטנות שבתוך ארונות ותיבות גדולות, שפעמים מצניעים בהן פת.
+- **EN** — Search under beds, chairs, chests and cabinets with space underneath, and inside small drawers within cabinets or larger chests, where bread is sometimes left.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בודקים חורים וזיזים בגובה שהיד מגעת בעמידה, ולא גבוהים שאינם בהישג יד או נמוכים משלושה טפחים. כשמצויים ילדים בודקים גם הנמוכים. גג משופע אינו צריך בדיקה אף בתוך הבית, וגג שטוח של ארון בבית טעון בדיקה אף בגובה, שעולים על כיסא להשתמש בו. חלל שטוח תחת הגג שעולים אליו בסולם צריך בדיקה אם משתמשים בו לפרקים במשך השנה.**
+- **EN** — **Search holes and projections within standing reach, but not those too high to reach or under three tefachim from the floor. Where children are present search low spots too. A sloping top needs no search even indoors. A flat cabinet top indoors must be searched even high up, since people stand on chairs to use it. A flat attic reached by ladder needs searching when it is used at times during the year.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בספק חמץ אין בודקים ברפת, בלול ובקרקע הבית שהתרנגולים מצויים שם, שהבהמות והתרנגולים אוכלים אותו. תחת המיטות במקום תרנגולים די בכיבוד שמא נגררה חתיכה גדולה. כשאין תרנגולים צריך בדיקה שמא נכנס חמץ לסדק. בודקים תחת הכיסאות והספסלים.**
+- **EN** — **For possible chametz, no search is needed in a cowshed, a chicken coop, or on a floor frequented by chickens, because the animals would eat it. Under beds where chickens roam, sweeping suffices in case a large piece was dragged there. Without chickens a search is required because chametz could remain in a crack. Search under chairs and benches.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באמצע החצר עורבים ושאר עופות מצויים, ואין צריך לבדוק ספק חמץ. בוודאי חמץ בחצרו חייב לבדוק ולבער גם אם הוחזק שם ימים קודם. קודם האיסור מותר להשליך במקום הפקר שהעורבים מצויים בו. אם מצא אחר זמן האיסור אין להניח שם אלא לבער.**
+- **EN** — **In the middle of a courtyard frequented by ravens and other birds, no search is required for possible chametz. Known chametz in one’s own courtyard requires search and destruction, even if it was known to be there days earlier. Before the prohibition one may throw it onto ownerless property frequented by ravens. If it is found after the cutoff, one must remove it by destruction instead of leaving it there.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א הקשה מהיתר השלכה לעופות. יש מחלקים אם ראו חמץ קודם זמן הבדיקה או בשעתה, או בין קודם ליל י״ד לליל י״ד. המחבר פוסק כחילוק הב״ח והט״ז בין רשותו להפקר, שאין ספק אכילה מוציא מידי ודאי ברשותו.
+- **EN** — Rema questions the distinction in light of the permission to leave chametz for birds. Some distinguish finding chametz before the search time from finding it at the search, or before versus on the night of the fourteenth. The author follows Bach and Taz in distinguishing one’s own property from ownerless property. Possible consumption does not override known presence on one’s own property.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף ברפת ובלול ודאי חמץ שברשותו טעון בדיקה וביעור אף אם הוחזק שם ימים קודם. בצדי החצר חייב גם בספק, ששם אין העורבים מצויים.**
+- **EN** — **In the barn or coop, known chametz in one’s domain must be searched for and destroyed even if known to be there days earlier. Along a courtyard’s edges even possible chametz requires search, because ravens do not frequent them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום המחבר אין מנהג לבדוק בחצר, שאין רגילים לאכול בה, ובפרט בקור, ומכבדים אותה ויש בעלי חיים המחטטים ואוכלים.
+- **EN** — The author’s community does not ordinarily search the courtyard because people do not usually eat there, especially in the cold, the courtyard is swept, and animals forage in crevices.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחור משותף לשני ישראלים כל אחד בודק עד מקום שידו מגעת ואת השאר מבטל. בחור עם אינו יהודי די בביטול כשיש חשש סכנה שמא יחשוד בכשפים. ודאי חמץ יוציא ביום. לדעת המחבר במקום שאין חשד כזה חוזר חיוב בדיקה.**
+- **EN** — **In an opening shared by two Jews each searches as far as his hand reaches and renounces the rest. In an opening shared with a non-Jew, renunciation suffices where suspicion of sorcery could endanger him. Remove known chametz by day. The author holds that where there is no such suspicion the duty to search applies.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותל שנפל על חורים ששימשו לחמץ, במקום סכנת עקרבים אינו מכניס שם יד בספק חמץ אף בגל פחות משלושה טפחים. במקום שאין סכנה בודק. ודאי חמץ בפחות משלושה מוציא בכלים בלי להסתכן, ובשלושה טפחים ומעלה מבטל בלבו ודיו.**
+- **EN** — **If a wall falls over openings used for chametz, where there is danger of scorpions he does not reach into debris for possible chametz even if it is under three tefachim deep. Search where there is no danger. Remove known chametz under less than three tefachim with tools without risking harm. For three tefachim or more, mental renunciation suffices.**
+
+### טעם הדין / Rationale
+
+- **HE** — חוששים שיחפש מחט לאחר שגמר מצוותו. לב״ח גם בספק בודק למראית העין ביום ככל שיכול, ובוודאי יש מצריכים בלילה לאור הנר, בכלים (כסף משנה).
+- **EN** — He may go on looking for a lost needle when the mitzvah is over. Bach requires a reasonable daytime visual search even for possible chametz. For known chametz some require a nighttime candlelight search using tools (Kesef Mishneh).
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפל גל על חמץ ולא ביטלו, אם פחות משלושה טפחים עובר בבל ייראה. בשלושה ומעלה יש אומרים שנחשב כמבוער, ויש אומרים שעובר אם אפשר לפקחו בכלים. לדעה זו אחר זמן הביטול צריך לפקח ולבער. אם הגל גדול מכדי לפקחו אינו עובר, ויש מתירים לאכול את החמץ אם נמצא לאחר הפסח, והמחבר הניח בצריך עיון.**
+- **EN** — **If rubble covers chametz and he did not renounce it, he transgresses bal yera’eh when the cover is under three tefachim. At three or more some deem it eliminated, while others hold that he transgresses if he can clear it with tools. On the latter view he must clear it and destroy the chametz if the renunciation deadline passed. If the rubble is too large to clear, he does not transgress. Some permit the chametz if found after Pesach, which the author leaves open.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרתף יין שמסתפקים ממנו לסעודה וחביותיו ערוכות עד הקורה, בודק את השורה העליונה הפונה לקורה ולפתח ואת השורה שמתחתיה לרוחב הפתח. בשתי אלו רגילים להשתמש בשעת סעודה.**
+- **EN** — **In a wine cellar used for meals where barrels are stacked to the rafters, search the upper front row facing the beam and entrance and the row immediately below it across the front. Those are the two rows commonly accessed during a meal.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתי כנסיות ומדרשות טעונים בדיקה בליל י״ד, שילדים מכניסים שם חמץ. השמש בודק מחבואים, תיבות ועמודים. אם לא בדק בלילה יכול לבדוק ביום במקום שאור החלונות מרובה כאכסדרה.**
+- **EN** — **Synagogues and study halls require a search on the night of the fourteenth because children bring chametz. The attendant checks hiding places, cabinets and lecterns. If he missed the nighttime search, he may search by day where abundant window light compares to that of an open portico.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדבר הברכה יש המחייבים, ולדעת המחבר בודק בלא ברכה ואינו מבטל ב״כל חמירא״, שאין החמץ שלו או של בעלים מיוחדים והריהו הפקר.
+- **EN** — Some require a blessing. The author rules that the attendant searches without a blessing and does not say Kol Chamira, as the chametz belongs neither to him nor to a particular owner and is ownerless.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיבד ובדק בי״ג ושמר מחמץ, חוזר לבדוק בליל י״ד כתקנה. כיבוד בלבד אינו מנקה גומות וסדקים, ויבדוק היטב. יש מקלים בבדק בליל י״ג, והמחבר מצריך בדיקה בליל י״ד. אם בירך בליל י״ג אינו חוזר ומברך, ולא עשה מצוה מן המובחר.**
+- **EN** — **Even one who swept and searched on the thirteenth and protected the place from chametz searches again on the night of the fourteenth as instituted. Sweeping alone misses indentations and crevices, which require thorough inspection. Some exempt one who searched on the night of the thirteenth, but the author requires the search on the fourteenth. If he blessed on the thirteenth he does not bless again, and has missed preferred observance.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכבדים את החדרים לפני הבדיקה, ויש משתמשים בנוצות. רחיצה וגירוד עדיפים מכיבוד. כיסים ובתי יד של בגדים שמכניסים בהם לפעמים חמץ טעונים בדיקה בלילה וניעור יפה למחר.**
+- **EN** — **Sweep the rooms before searching. Some use feathers. Washing and scraping are more effective than sweeping. Pockets and sleeves that sometimes hold chametz require a nighttime search and thorough shaking the next day.**
