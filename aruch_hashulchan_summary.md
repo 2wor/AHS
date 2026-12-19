@@ -44540,3 +44540,84 @@
 
 - **HE** — **זרק לתוך ד׳ אמות ונתגלגל לחוץ, פטור. זרק לחוץ ונתגלגל פנימה, אם נח על משהו בחוץ חייב, ואם לא נח פטור. עצירת הרוח לרגע נחשבת הנחה על משהו.**
 - **EN** — **A throw aimed within four amos that rolls beyond them is exempt. If aimed beyond four and it rolls back inside, one incurs liability if the object first rests on something beyond four and is exempt if it never rests. A momentary arrest by the wind counts as resting on something.**
+
+# Orach Chaim — סימן 349
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מותר לטלטל ברשות הרבים בריבוע ד׳ על ד׳ אמות שאדם עומד בצדו. מודדים באמה שלו, ואם איבריו קטנים ביחס לגופו, באמה בינונית. מפי הקבלה למדו מ״שבו איש תחתיו״ ששיעור מקומו כאורך אדם הפושט ידיו ורגליו.**
+- **EN** — **Rambam permits carrying in a public domain within a square four by four amos beside the person. Use his own amah unless his limbs are disproportionately short, in which case use an average amah. Received tradition derives this measure from “Let each person remain in his place,” as the length of a person stretching out his arms and legs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ר׳ מאיר משער באמה לפישוט הידיים והרגליים, ור׳ יהודה באמה לנטילה ממרגלותיו והנחה למראשותיו. לדעת המחבר הרמב״ם הביא טעם ר׳ מאיר לפשט הכתוב, אבל פסק כר׳ יהודה באמות מצומצמות, שלא כפירוש הכסף משנה. לגירסת הרי״ף התוצאה אמות מורווחות.
+- **EN** — R. Meir allows an amah for stretching the arms and legs, and R. Yehudah allows it for moving an object from one’s feet to above one’s head. The author reads Rambam as citing R. Meir’s explanation for its fit with the verse while ruling with R. Yehudah for exact amos, differing from Kesef Mishneh’s interpretation. Rif’s version yields generous amos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, לטור ולשו״ע מותר לכתחילה לטלטל בתוך ד׳ אמותיו. לראב״ד רק כשיצא חוץ לתחום ואינו רשאי לזוז מד׳ אמותיו, או ששבת בהן והן מקום קביעותו.**
+- **EN** — **Rambam, Tur and Shulchan Aruch permit carrying within one’s four amos from the outset. Raavad permits it only when one has gone beyond the techum and may not leave these four amos, or established Shabbos residence there and they are his fixed place.**
+
+### טעם הדין / Rationale
+
+- **HE** — לראב״ד יש לחוש שיעביר חוץ לד׳. לרמב״ם היתר נשיאה במקטעים קצרים רק במקום הפסד מוכיח שבתוך מקום אחד של ד׳ אמות מותר, שאדם נזהר בגבולו.
+- **EN** — Raavad is concerned that one may carry beyond four. Rambam’s position follows from the fact that repeated short transfers are permitted only to avert loss. Carrying within a single four-amah area is permitted because one takes care to observe its boundary.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בורר ד׳ אמות לצד שירצה ולא שתיים לכל צד. לאחר שבחר אינו מחליף צד, אלא אם עזב את המקום והגיע למקום אחר. אמה שלו נמדדת מן המרפק עד קצה האצבע האמצעית. מי שאמתו קטנה לפי גופו ואינה מספקת מקבל אמה בינונית.**
+- **EN** — **One chooses four amos in any direction rather than two on each side. Once he chooses, he may not switch unless he leaves for another place. His amah runs from elbow to the tip of the middle finger. A person whose forearm is disproportionately short and insufficient uses an average amah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במידות רוסיה שבזמן המחבר ד׳ אמות הן י״ב ורשוקים, שהם ג׳ ארשין או סאזען אחד. גובה בינוני של ג׳ אמות הוא שני ארשין וארבעה ורשוקים. המחבר מונה בו את הראש כרמב״ן ורשב״א, ותוספות חולקים.
+- **EN** — In the Russian measures of the author’s day, four amos equal twelve vershoks, or three arshins, which are one sazhen. Average height of three amos is two arshins and four vershoks. The author includes the head with Ramban and Rashba, while Tosafos disagree.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולטור אדם רשאי לתת לחברו בתוך ד׳ אמותיו, וחברו לחברו, אפילו מאה אנשים וכמה מילין. לראב״ד רק בשעת הדחק, וכן נראה למחבר אף ברמב״ם. יש חולקים לגמרי. החפץ לא יצא מתחום בעליו, ובשל הפקר אינו קונה שביתה.**
+- **EN** — **Rambam and Tur permit a person to pass an object to another within four amos and onward from person to person, even through a hundred people over several mil. Raavad limits this to pressing need, and the author reads Rambam similarly. Some reject the permission entirely. The object may not leave its owner’s techum, while an ownerless object acquires no Shabbos residence.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אדם אחד לא יוליך במקטעים של פחות מד׳, אפילו בין השמשות ואפילו בכרמלית, שמא יטעה. הט״ז מתיר בצירוף כרמלית ובין השמשות. היתר תוך ד׳ אינו מתיר העברה מרשות לרשות, אף מרשות היחיד לכרמלית.
+- **EN** — One person may not carry in successive segments of less than four amos, even at twilight or in a karmelis, lest he err. Taz permits it when twilight and karmelis coincide. The allowance within four does not permit crossing from one domain to another, including from a private domain to a karmelis.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שניים שתחומי ד׳ אמותיהם חופפים רשאים להביא ולאכול בחפיפה, כגון בשתי האמות שבאמצע כשהם מרוחקים ו׳ אמות. כל אחד לא יוציא מתחומו לתחום חברו שמחוץ לחפיפה.**
+- **EN** — **Two people whose four-amah areas overlap may bring food and eat in the overlap, such as the middle two amos when they stand six amos apart. Neither may carry outside his own area into the other’s exclusive area.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשלושה, כשבין החיצונים ח׳ אמות והאמצעי חופף לכל אחד בשתיים, האמצעי משתמש עם כל אחד בחפיפה שלהם והחיצונים אסורים זה עם זה. כאן לא גזרו שמא יטעו בשימוש, שלא כחצרות שיש בהן ריבוי אנשים.
+- **EN** — With three people, when the outer two are eight amos apart and the middle person overlaps each by two, the middle person may use each overlap with the relevant person. The outer two may not carry between their areas. The Sages did not prohibit this out of concern for mistakes here, as they did among courtyards with more people.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בתוך ד׳ אמות מותר, וביותר מד׳ ועד פחות מה׳ אמות וג׳ חומשים פטור אבל אסור. בשיעור ה׳ וג׳ חומשים חייב, שזה אלכסון ריבוע ד׳ על ד׳. זהו שיעור חיוב בין מעביר ובין זורק.**
+- **EN** — **For Rambam carrying within four amos is permitted. Beyond four and under five and three-fifths is exempt but prohibited. At five and three-fifths one incurs liability, since that is the diagonal of a four-by-four square. This threshold applies to carrying and throwing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגיד משנה למד מלשון הגמרא שהאלכסון נצרך לחיוב ולא לאיסור. כרמב״ם סוברים רש״י, רבנו תם ורשב״א. לרשב״ם ולרמ״ך האלכסון נצרך כשמעביר באלכסון העולם, ובכיוון ישר חייב בד׳ אמות.**
+- **EN** — **Maggid Mishneh infers from the Gemara that the diagonal is required for liability, while the prohibition begins earlier. Rashi, Rabbeinu Tam and Rashba agree with Rambam. Rashbam and Ramach require the diagonal only when carrying diagonally relative to the compass directions, and impose liability at four amos on a straight axis.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אין מכאן אלכסון לשיעור ד׳ טפחים ברשות היחיד. לרבנו תם אף שם מחשבים אלכסון, כדלעיל בסימן שמ״ה.
+- **EN** — For Rambam this does not extend diagonal measurement to the four-tefach measure of a private domain. Rabbeinu Tam applies the diagonal there too, as discussed in Siman 345.
