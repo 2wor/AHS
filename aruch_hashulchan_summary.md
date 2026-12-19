@@ -49755,3 +49755,204 @@
 
 - **HE** — **אורחי יו״ט אינם מוליכים מנות מחוץ לתחום בעל הסעודה, אף שהזמינם מבעוד יום, אלא אם זיכה להם מנותיהם על ידי אחר קודם יו״ט. ביין, קמח ושאר חפצים דוממים שקנו בשותפות קודם יו״ט וחילקו ביו״ט, כל אחד מוליך את חלקו בתחומו, שיש ברירה בדרבנן. בבהמה אין החלוקה מנתקת תחומין שינקו זה מזה.**
 - **EN** — **Yom Tov guests may not take portions beyond their host’s boundary even if invited beforehand, unless he granted their portions through another person before Yom Tov. Wine, flour and other inanimate property bought jointly beforehand and divided on Yom Tov follow each owner’s boundary for his portion, because rabbinic law recognizes retroactive determination. With an animal, division does not separate boundaries that already drew from one another.**
+
+# Orach Chaim — סימן 398
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשובת בשדה מודדים אלפיים אמה מחוץ לד׳ אמות שביתתו. בשובת בעיר, אפילו גדולה כאנטוכיא ובלי חומה, יש לו כל העיר ועוד אלפיים. לטור מוסיפים לעיר עיבור של שבעים אמה ושיריים אף בלא בית, וכן פסק הרמ״א להקל בתחומין דרבנן.**
+- **EN** — **For someone resting in the open, measure two thousand amos beyond the four amos of his resting place. In a town, even one as large as Antioch or unwalled, the whole town is allowed plus two thousand amos. Tur adds a town extension of seventy amos and a fraction even without a house there. Rema rules leniently on the rabbinic boundary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אין מוסיפים עיבור ריק. כשיש בית בתוך ע׳ אמה ושיריים או בסופן, מודדים ממנו. כך מצרפים עוד בית בכל מרחק כזה, לכל הדעות.
+- **EN** — Rambam does not add an empty extension. A house within seventy amos and a fraction or at their edge counts, and one measures from it. All agree that further houses can join in this way at successive intervals.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר שנתיישבה ואחר כך הוקפה, מודדים מחומתה אף כשהבתים רחוקים ממנה. הוקפה ואחר כך נתיישבה, מודדים מסוף הבתים, אלא אם יש בית דירה בחומה.**
+- **EN** — **In a town settled before its wall went up, measure from its wall even if its houses are set back. If the walls were built before settlement, measure from the last houses unless the wall contains a dwelling.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מודד מן השדה אחרי ד׳ אמות שביתתו, מן הבית אחרי החצר, ומעיר מסוף הבתים או מן החומה שהוקפה לדירה. בית בתוך ע׳ אמה ושיריים מצטרף. בעיבור ריק הרמב״ם פוסק כחכמים שאין מוסיפים, והטור כר׳ מאיר להקל אף ביחיד נגד רבים.**
+- **EN** — **Measure from an open area beyond one’s allotted four amos, from a house beyond its courtyard, and from a town beyond the last houses or the wall erected for residence. A house within seventy amos and a fraction extends the boundary. For an empty extension, Rambam follows the Sages in omitting it, while Tur follows R. Meir leniently even against the majority.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרבעים את התחום. לרש״י, כשבית או מגדל בולט מרצף העיר, מותחים קו כנגד הבליטה לאורך כל צלע העיר, כאילו בולט גם בקצה השני, ומודדים משם.**
+- **EN** — **The boundary is squared. For Rashi, if a house or tower projects from the city line, carry a line through the projection along the whole side, as though the opposite end projected equally, and measure from there.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור מודד מן הקו שמול הבליטה החיצונית בכל צד, אף כשיש בליטות במזרח ובמערב. הרמב״ם והשו״ע לא הזכירו קו זה. המחבר מסביר שהרמב״ם פירש את המשנה בדין צירוף הבתים בעיבור ע׳ אמה ושיריים.**
+- **EN** — **Tur measures from the line at the outermost projection on each side, even with projections on both east and west. Rambam and Shulchan Aruch omit this line. The author explains that Rambam reads the Mishnah as joining outlying houses through the extension of seventy amos and a fraction.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לפי רש״י והטור, בליטה המשנה את צורת העיר יכולה להשפיע על הריבוע גם בצד אחר. לעומת זאת עיבור מצרף בתים רק בצד שהם עומדים בו. לדוגמה, כשנוסף לאורך עשר אמות וצריך ריבוע ממש, מוסיף גם לרוחב.
+- **EN** — For Rashi and Tur, a projection that changes the shape of a town can affect its squaring on the other sides too. A town extension joins houses only on the side where they stand. For example, adding ten amos to the length also adds ten to the width when a true square is required.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי ביאור המחבר, לטור בליטות הבתים נכללות בריבוע העיר ועשויות לחייב הרחבה ברוחות נוספות. לרמב״ם מרבעים את שורת הבתים הפנימית, והבליטות מצטרפות כדין עיבור רק ברוח שלהן.**
+- **EN** — **On the author’s analysis Tur includes projecting houses in the squaring of the town, potentially extending other sides. Rambam squares the inner line of buildings and counts projections only as extensions on their own side.**
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור, אם לאחר הבליטות יש לעיר זוויות ישרות ומבנה מלבני, אין מוסיפים לרוחב כדי להשוותו לאורך. כשהבליטות יוצרות צורה עגולה, משולשת או אחרת הטעונה יישור, מתקנים לריבוע ממש. לרמב״ם אין הבליטות בכלל הריבוע.
+- **EN** — For Tur, if the projections leave right angles and a rectangle, the width is not extended to equal the length. If the projections form a round, triangular or other shape that needs adjustment, make a true square. Rambam does not include the projections in the squaring.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר מלבנית, ארוכה וצרה או שאינה מכוונת לרוחות העולם, מניחים כמות שהיא אם זוויותיה ישרות, ומודדים אלפיים אמה מכל רוחותיה. ״פאת״ מלמד על זוית שווה ולא על אורך ורוחב שווים.**
+- **EN** — **Leave a rectangular town as it is if it has right angles, even if long and narrow or not aligned with the compass, and measure two thousand amos from each side. The term “corner” requires a right angle without requiring equal length and width.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר עגולה, משולשת או רבת צלעות מרבעים לפי רוחות העולם ומודדים אלפיים אמה מן הצלעות, ונשכרים את הזוויות. כשהיא רחבה מצד אחד וצרה מצד אחר, משווים את הצד הצר לרוחב הצד הרחב.**
+- **EN** — **For a round, triangular or many-sided town, lay out a square aligned to the compass and measure two thousand amos from its sides, gaining the corners. If broad at one end and narrow at the other, extend the narrow end to the width of the broad end.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ריבוע שלא כוון לרוחות העולם אפשר לשנות. כל עוד סימני התחום לא שונו, יחיד אינו רשאי לקבוע לעצמו ריבוע אחר.
+- **EN** — A square drawn without compass alignment may be redrawn, but while the existing boundary markers stand an individual may not set his own.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בעיר כמין גא״ם או קשת, אם בין הקצוות פחות מד׳ אלפים אמה, רואים את החלל כמלא בתים ומודדים מן היתר, שהתחומים מובלעים. בד׳ אלפים ומעלה אין ממלאים את החלל ומודדים מן הקשת.**
+- **EN** — **For Rambam, in an L-shaped or bow-shaped town with under four thousand amos between its ends, the intervening space counts as filled with houses and measurement begins at the chord because the boundaries overlap. At four thousand or more the vacant space does not count as filled and measure from the bow.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, בקשת מרבעים את הצדדים גם כשאין ממלאים את החלל, וגם כאשר מודדים מן היתר עדיין מרבעים את צדה החיצוני. בגא״ם אין צורך להוסיף זוויות כשכבר קיימות.
+- **EN** — In the author’s view a bow is squared on its sides even when the open space does not count as filled. Measuring from the chord still requires squaring the outside of the bow. The L shape does not require creating angles where they already exist.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרמ״א מודדים מן היתר אם בין ראשי הקשת פחות מד׳ אלפים, או אם מן הקשת ליתר עד אלפיים, אף כשבין הראשים ד׳ אלפים. כששני התנאים חסרים, מודדים ממקום שהמרחק ליתר מצטמצם לאלפיים או שהמרחק בין הצדדים פוחת מד׳ אלפים.**
+- **EN** — **For Tur and Rema measure from the chord if the tips are under four thousand amos apart, or if the bow is within two thousand of the chord even when its ends are four thousand apart. Where neither applies, measure from the point where the distance to the chord narrows to two thousand or the sides come under four thousand apart.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם והבית יוסף תולים את ההיתר בהבלעת התחומים ולא באפשרות ללכת בחלל. בכל הדעות, השובת בקשת יכול ללכת לאורכה כחלק מן העיר.
+- **EN** — Rambam and Beis Yosef rely on overlapping boundaries, rather than the ability to walk across the open space. On all views someone who rests along the bow can walk its length as part of the town.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית דירה היוצא מן העיר במרחק עד שבעים אמה ושני שלישים מצטרף אליה, ומודדים מעבר לו. לרמב״ם אין עיבור בלא בית. לטור ולרמ״א מותחים קו כנגד בתי העיר ומוסיפים שבעים ושיריים אף בלא בית נוסף.**
+- **EN** — **A dwelling within seventy and two-thirds amos of town joins it, and measurement begins beyond it. Rambam gives no extension without a dwelling. Tur and Rema draw a line at the houses and add seventy amos and a fraction even without an outlying house.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצרפים שרשרת בתי דירה ברווחים עד שיעור עיבור, אף לאורך מהלך כמה ימים, ומודדים מן האחרון. בית דירה טעון ד׳ אמות על ד׳. בית כנסת, בית תפילה, מרחץ, אוצר, גשר או קבר מצטרפים כשיש דירה לשמש, לכהן, לבעל המרחץ או לשומר לפי העניין.**
+- **EN** — **A chain of dwellings within the town-extension interval joins even over several days’ walk, and one measures from the last. A dwelling needs four by four amos. A synagogue, place of worship, bathhouse, warehouse, bridge or grave joins if it has quarters for an attendant, cleric, bathhouse operator or guard as applicable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר בית מדרש שלומדים בו וגם אוכלים וישנים בו נחשב דירה.
+- **EN** — In the author’s view a study hall where students also eat and sleep qualifies as a dwelling.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום הראוי לדירה מצטרף אף שאין דייר בפועל. בכלל זה שלוש מחיצות בלי גג, או שתיים עם תקרה ומעזיבה, ובית בשפת הים לפריקת כלים מספינה. צריך ד׳ אמות על ד׳ בפועל ולא שטח שווה ארוך וצר.**
+- **EN** — **A place fit for residence joins even if vacant. This includes three walls without a roof, two walls with a plastered ceiling, and a building on the shore for unloading vessels. Four actual amos in both dimensions are required, rather than equal area in a narrow shape.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מערה עם בית על פיה מצטרפת לבית להשלים לד׳ אם רוב השיעור בבית. מודדים את העיבור מעבר למערה אף אם הבית עצמו ד׳.
+- **EN** — A cave with a dwelling at its mouth combines with the house to reach four amos if the house provides the majority. Measure the extension from beyond the cave even if the house itself measures four.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבית המצטרף מותחים קו על פני צלע העיר ומודדים ממנו. שורות בתים מתמשכות משני צדדים זה כנגד זה עשויות להידון כקשת, ואם נמשכו רק בצד אחד הרי זה כגא״ם לדעת המחבר.**
+- **EN** — **From a qualifying outlying house project a line along the town’s side and measure from there. Extended lines of houses on two opposite sides can be treated like a bow. If only one side extends, the author treats it as an L shape.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שתי מחיצות בלי תקרה, מתקנים בלי בית דירה, בור, מערה, שובך ובית ספינה שאינו קבוע אינם מצטרפים. המחבר קורא בטור שהמחיצות החלקיות המועילות נשארו מבית שנחרב. סוכת שומר עיר אינה מצטרפת במקום גנבים או גשמים השוטפים אותה. סוכת שומר גינה ארעית בכל מקום לדעתו, והוא דוחה סוכה קטנה מד׳ על ד׳ גם במקום שמצטרפת.
+- **EN** — Two walls without a roof, facilities lacking residential quarters, pits, caves, dovecotes and movable boat cabins do not join. The author reads Tur’s qualifying partial walls as remnants of a ruined house. A town guard’s hut does not join where theft or flooding makes it temporary. In his view a garden guard’s hut is temporary anywhere, and even a qualifying hut needs four by four amos.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי עיירות או כפרים ששמותיהם קבועים, בריחוק עד קמ״א אמה ושליש, נעשים עיר אחת, שעיבור שתיהן מצטרף, ומודדים אלפיים אמה מחוץ לשתיהן. כן עיר שנפרצו רוחות חומתה זו מול זו וחרבו ביניהן בתים בשיעור זה, נחשבת סתומה. לבית יחיד אין עיבור נפרד.**
+- **EN** — **Two established towns or villages within one hundred forty-one and one-third amos count as one town because their extensions meet. Measure two thousand amos beyond both. A town with opposite breaches and ruined homes between them across that distance likewise counts as closed. An individual house has no separate extension.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה כפרים כסגול מצטרפים אם האמצעי בתוך אלפיים אמה מכל חיצון, ובהעמדתו ביניהם יישאר בינו לכל חיצון לכל היותר קמ״א אמה ושליש. הרווח הכולל יכול להיות רפ״ג פחות שליש נוסף על רוחב האמצעי, ואף יותר מד׳ אלפים אם האמצעי ממלא את העודף.**
+- **EN** — **Three villages in a triangular arrangement join if the middle village is within two thousand amos of each outer village and would leave at most one hundred forty-one and one-third amos on either side if placed between them. The total gap can be two hundred eighty-three less one-third plus the middle village’s width, even over four thousand if the middle village fills the excess.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשמרחק האמצעי מן החיצונים יותר מאלפיים אין מצרפים. בקשת יש בתי העיר לאורך העיקול, מה שאין כן בין הכפרים.
+- **EN** — If the middle village lies more than two thousand from the outer villages, they do not join. A bow-shaped town differs because houses run along its curve, unlike the gaps between villages.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולדעה שהביא הרמ״א, מחשיבים את האמצעי בין החיצונים לענין תחום החיצונים בלבד, ולאמצעי מודדים ממקומו. הטור מצריך שיהא האמצעי יכול להיכנס ביניהם, והרמ״א לא הביא תנאי זה.**
+- **EN** — **For Tur and the view cited by Rema, placing the middle village between the outer two is only for measuring the outer villages. The middle village measures from its actual location. Tur requires that the middle village fit between them; Rema omits that condition.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר על שפת נחל היבש בדרך כלל, שיש לפניה מחיצה רחבה ד׳ אמות לשימוש בנחל, מודדים משפתו השנייה, שהמחיצה מגלה שהנחל בכלל העיר כחצרה. בלי מחיצה מודדים מסוף הבתים אף אם משתמשים בנחל.**
+- **EN** — **For a town beside a usually dry streambed with a four-amah-wide structure on its bank for using it, measure from the far bank because the structure shows the streambed is treated like the town courtyard. Without that structure measure from the houses even if residents use the streambed.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם והשו״ע מפרשים בנחל המשמש את העיר. לרש״י ולרא״ש מדובר בעמק הגורם פחד: מחיצה מאפשרת שימוש ומודדים מסוף הבתים, ובלעדיה לכל אחד מפתח ביתו. לטור עיר בעמק שנהר לפניה נמדדת מחומה גבוהה ד׳ אמות, ובלעדיה מפתחי הבתים. לדעת המחבר הדינים יכולים להתקיים יחד וכל אחד נאמר במצבו.**
+- **EN** — **Rambam and Shulchan Aruch discuss a streambed used by the town. Rashi and Rosh describe a valley that makes residents afraid to use the area. With a barrier they measure from the last houses, and otherwise from each doorway. Tur measures a town in a valley facing a river from its wall four amos high, and otherwise from each doorway. The author sees the rules as compatible in their respective settings.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יושבי צריפים ארעיים מודדים כל אחד מביתו. מחיצה י׳ או חריץ עמוק י׳ נותנים להם דין עיר, וכן שלוש חצרות שיש בכל אחת שני בתים קבועים. מרבעים ומודדים אלפיים מכל רוח כשאר עיר.**
+- **EN** — **Residents of temporary huts each measure from their own dwelling. A partition ten tefachim high or trench ten deep gives the settlement town status, as do three courtyards each with two permanent houses. It is squared and the two thousand amos are measured from each side as in other towns.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הוקפה העיר ואחר כך ישבה, מודדים מן הבתים. ישבה ואחר כך הוקפה, מן החומה אף אם רחוקה. כשיש בית דירה בחומה, תמיד מודדים ממנה.
+- **EN** — If walls preceded settlement, measure from the houses. If settlement preceded enclosure, measure from the wall even if set back from the houses. Where the wall contains a dwelling, always measure from the wall.
