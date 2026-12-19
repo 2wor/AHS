@@ -49304,3 +49304,55 @@
 
 - **HE** — **לדעת המחבר, חצר נכרי בעלת מוצא אחר אינה מפסקת בין שתי חצרות ישראל, ורשאים לערב דרך הפתחים ולטלטל דרכה. היא אוסרת במבוי שפתוחה אליו, ולא בחצרות שיש לה מוצא בלעדיהן. יש מחמירים אף בפתח או חלון בתוך י׳, ומתירים בחלון למעלה מי׳ בלבד כשאין לה פתח למבוי או לחצרות.**
 - **EN** — **In the author’s view a non-Jewish courtyard with its own exit does not separate two Jewish courtyards. They may join through the connecting openings and carry through it. It restricts an alley it opens into but not courtyards it need not cross. Some are stringent if even a door or window below ten tefachim connects them, and permit only with a window above ten and no door to the alley or courtyards.**
+
+# Orach Chaim — סימן 391
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר שלא השתתפה במבוי יכולה לבטל את רשות המבוי בלבד, ואז אין מטלטלים בינה למבוי, או גם את חצרה, ואז מטלטלים בינה למבוי ולשאר החצרות והבתים. בני החצר המבטלת נחשבים אורחים, שדין כל החצר כיחיד לענין המבוי.**
+- **EN** — **A courtyard that did not join the shituf may relinquish only its alley rights, leaving transfer between it and the alley prohibited, or also its courtyard rights, permitting transfer between it and the alley and the other courtyards and houses. Its residents count as guests because the courtyard counts as one party relative to the alley.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר ששאר החצרות יבטלו לאותה חצר אם עירבה לעצמה, והיא תטלטל לפי היקף הביטול. החצרות המבטלות אינן כאורחים אצל חצר יחידה. בלא עירוב פנימי, הביטול לה אינו מועיל.
+- **EN** — The other courtyards may relinquish to that courtyard if it made its own eruv, and it may carry within the scope of the relinquishment. The relinquishing courtyards do not become one courtyard’s guests. Without its own eruv relinquishing to it does not work.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במבוי ובעיר, חצר נכרי אוסרת כשיש שתי חצרות ישראל האוסרות זו על זו. בחצר ישראל אחת אינו אוסר אף כשיש בה הרבה בתים.**
+- **EN** — **In an alley or town, a non-Jewish courtyard requires rental when two Jewish courtyards restrict one another. One Jewish courtyard does not require rental for the alley even if it contains several houses.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר שוכרים מבעל החצר או מאשתו, משכירו או מהממונה, ולא משכנו שאין לו זיקה אליו. כשאין שם בעלים, בני בית או ממונה, שוכרים מכל בעלי הבתים ששכרו ממנו.
+- **EN** — In the author’s view rent from the courtyard owner, his wife, employee or manager. An unrelated neighbor cannot grant the rights. If no owner, household member or manager is present, rent from all householders leasing from him.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר שכולה נכרים המוקפת חומה לדירה מותרת בטלטול. סתם עיר הוקפה אחר יישובה, וסתם מבצר הוקף לפני יישובו. כשיש שתי חצרות ישראל צריך שכירות. בעיר שאינה מוקפת אין מטלטלים ברחובות בלי תיקון, וגם בעיר המתוקנת בצורות הפתח נצרכת שכירות כשדיירים בה נכרים.**
+- **EN** — **Carrying is permitted in an entirely non-Jewish town walled for residential use. An ordinary town is presumed settled before enclosure, while a fortress is presumed enclosed first. Two Jewish courtyards require rental. An unwalled town needs a remedy for its streets, and even with doorway frames rental is needed when non-Jewish residents live there.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור שוכרים מכל חצר נכרית אם אין לשר זכות שימוש בבתי העיר. לפי הבית יוסף, שר הרשאי להושיב בהם את אנשיו או נציגו יכול להשכיר. לרמ״א שכירות השר מועילה לפחות למבוי שבשליטתו.**
+- **EN** — **For Tur rent from each non-Jewish courtyard if the governor lacks rights to use the houses. According to Beis Yosef, a governor entitled to lodge his men there, or his representative, can rent the rights. For Rema rental from the governor at least covers an alley under his control.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקומו של המחבר שוכרים מראש הרשות העירונית המנהלת את הבנייה, השווקים והרחובות, או ממשרתו, ולא מבית המשפט או מהמשטרה. בעיר קטנה אפשר לשכור מן הממונה הממשלתי המקומי או ממשרתו, וההיתר כולל את חצרות העיר.
+- **EN** — In the author’s locality, rent from the head of the municipal authority overseeing building, markets and streets or from his employee, rather than from the courts or police. In a small town one may rent from the local government official or his employee. The permission extends to the town’s courtyards.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר מוקפת כדין, כשיש רק חצר ישראל אחת, אורחים יהודים הלנים בחצר אחרת אינם אוסרים עד ל׳ יום, ומותר לטלטל בעיר.**
+- **EN** — **In a properly walled town with just one Jewish courtyard, Jewish guests staying in another courtyard do not restrict carrying for up to thirty days. Carrying remains permitted throughout town.**
