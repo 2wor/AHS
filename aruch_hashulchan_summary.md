@@ -49140,3 +49140,64 @@
 
 - **HE** — לא שיתף עם אף אחד, כשהרגיל עשה שיתוף והשני לא, כופים אותו להשתמש בשני באותה שבת, שאין לו הפסד והראשון ניצל מן האיסור.
 - **EN** — If it joined neither, its usual alley made a shituf and the other did not, it must use the other that Shabbos. It loses nothing, and the usual alley remains permitted.
+
+# Orach Chaim — סימן 387
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב חצרות מחבר דיורי הבתים, ולכן עושים אותו בפת, שמקום פת האדם קובע דירתו, ומניחים בבית. שיתוף מחבר את החצרות במבוי, ומועיל אף ביין או במאכל אחר ובמקום משתמר בחצר.**
+- **EN** — **A courtyard eruv joins residences, so it uses bread, which fixes a person’s dwelling, and is placed in a house. An alley shituf joins courtyards, so wine or other food can be used and it can be placed in a protected spot in a courtyard.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — עירוב פנימי בכל חצר אינו מתיר את המבוי, וצריך שיתוף. המחבר שואל למה שיתוף אינו מספיק לחצרות עצמן, ובפרט כשנשתתפו בפת המונחת בבית.
+- **EN** — Separate eruvin within each courtyard do not permit the alley, which still needs a shituf. The author asks why a shituf does not suffice for the courtyards themselves, especially when it uses bread kept in a house.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המשתתפים במבוי עושים גם עירובי חצרות כדי שלא ישכחו הילדים את חובת העירוב. שיתוף בפת מספיק לכתחילה, שהילדים מכירים בו. בשיתוף ביין או מאכל אחר, כששכחו לערב ואין מקפידים על פרוסתם, סומכים עליו רק בשבת הראשונה ובשעת הדחק.**
+- **EN** — **For Rambam those joining an alley shituf also make courtyard eruvin so children do not forget the eruv obligation. A bread shituf suffices from the outset because children recognize it. With another food or wine, if they forgot the eruv and are willing to share their bread, they can rely on the shituf only on the first Shabbos and in pressing need.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרא״ש, חצרות שעירבו דרך פתחים שביניהן אינן צריכות שיתוף במבוי. אם השתתפו במבוי אף ביין, אינם צריכים עירובי חצרות. הרמב״ם מצריך פת לשיתוף הבא במקום עירוב, ולא הזכיר את הדין הראשון.**
+- **EN** — **For Tur and Rosh, courtyards joined by an eruv through openings between them need no alley shituf. A shituf, even using wine, dispenses with courtyard eruvin. Rambam requires bread if the shituf is to serve as the eruv and does not mention the first rule.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף הביא דעה שאין שיתוף מחליף עירוב פנימי בכל חצר. אם עירבה כל חצר לעצמה, השיתוף מתיר גם מעבר דרך הפתחים ביניהן. אם החצרות עירבו דרך פתחיהן, סומכים על העירוב גם למבוי.**
+- **EN** — **Beis Yosef cites a view that a shituf does not replace each courtyard’s internal eruv. Once each has an eruv, the shituf also permits transfer through their connecting openings. If they joined by an eruv through those openings, the same eruv can permit the alley.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח והט״ז תמהו על מקור דעה זו.
+- **EN** — Bach and Taz question the source of this view.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מקבל ששיתוף אף ביין יכול להחליף עירוב ושעירוב יכול להחליף שיתוף. המנהג לעשות שיתוף אחד מקמח שכל בית תורם לו, שהוא גם עירוב. אין להוסיף עירוב בברכה על שיתוף זה.**
+- **EN** — **Rema accepts a shituf even of wine in place of an eruv and an eruv in place of a shituf. The practice is to make one flour-based arrangement to which every house contributes, so it serves as both. One should not add a separate eruv with a blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מבאר שטעם הרמ״א נצרך לדעה הדורשת גם עירוב אף בשיתוף פת. במקום המחבר, שהעיר כולה כחצר גדולה ואין בה מבואות כדין, עושים עירוב אחד בפת, ומניחים אותו בבית הכנסת.**
+- **EN** — **The author explains that Rema’s rationale addresses the view requiring an additional eruv even with a bread shituf. In the author’s locality the town counts as one large courtyard without halachic alleys, so a single bread eruv is placed in the synagogue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עירוב נפרד בחצר הכלולה בעירוב העיר עלול לחלק את העירוב, ולדעת המחבר אין לעשותו אלא בתנאי שיחול רק אם עירוב העיר בטל.
+- **EN** — In a courtyard covered by the town eruv, a separate eruv may divide the arrangement. In the author’s view one may make it only on condition that it take effect if the town eruv is invalid.
