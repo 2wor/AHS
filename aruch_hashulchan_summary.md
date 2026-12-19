@@ -48638,3 +48638,278 @@
 
 - **HE** — **מבטלים וחוזרים ומבטלים: כולם מבטלים ליחיד עד שיוציא צרכיו, ואחר כך מבטלים לאחר וכן הלאה. כך גם בשתי חצרות, מבטלת זו לזו ואחר כך השנייה לראשונה.**
 - **EN** — **Rights may be relinquished in succession. All may relinquish to one person until he has carried what he needs, then to another, and so on. The same applies between two courtyards, the first relinquishing to the second and then the second to the first.**
+
+# Orach Chaim — סימן 382
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי הדר בחצר עם ישראל יחיד אינו אוסר. כששני ישראלים דרים בבתים או בחדרים נפרדים ואוסרים זה על זה, אין עירובם מועיל עד שישכרו את רשות הנכרי בחצר. כששניהם באותו חדר לא גזרו.**
+- **EN** — **A non-Jewish resident sharing a courtyard with one Jew does not restrict carrying. If two Jews live in separate houses or rooms and restrict one another, their eruv works only after they rent the non-Jewish resident’s rights in the courtyard. The enactment does not apply if both Jews share one room.**
+
+### טעם הדין / Rationale
+
+- **HE** — מדין תורה אין דירת הנכרי אוסרת, וגזרו חכמים שלא ילמדו ממעשיו. לא גזרו על יחיד משום שדירה כזו לא היתה מצויה, ולא על שני בעלי בתים בחדר אחד, שגם זה אינו מצוי.
+- **EN** — Under Torah law the non-Jewish residence imposes no restriction. The Sages enacted it to discourage adopting the neighbor’s practices. They excluded the uncommon cases of a sole Jewish resident and two householders sharing one room.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא מסבירה שהשכירות עלולה להיתקל בסירוב מחמת חשש כשפים. לרש״י טורח והוצאות שכירות מדי שבת מקשים על המגורים. רבנו יהונתן מבאר שהשכן תמה על סירוב למתנה והתעקשות על שכירות בפחות משווה פרוטה.
+- **EN** — The Gemara explains that the neighbor might refuse to rent because he suspects sorcery. Rashi explains that the trouble and cost of weekly rental discourage living there. Rabbeinu Yehonasan explains that the neighbor wonders why a gift is refused in favor of renting for less than a perutah.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שהחשד שייך בשכירות רעועה בפחות מפרוטה, שאינה נראית תשלום, והמתנה בכל זאת אינה מועילה לתקנת חכמים. בשכר ממש לא יחשוד, אבל עלול לדרוש תשלום בכל שבת, כדברי רש״י.
+- **EN** — The author reconciles these explanations. A nominal rental under a perutah can arouse suspicion because it barely counts as payment, yet a gift does not satisfy the enactment. Substantial payment avoids that suspicion but can lead to a weekly charge, as Rashi describes.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי ישראל מבטל והנכרי משכיר. ביטול ניתן לחזרה ואין גמירות דעת להסתמך עליו, אבל לאחר שכירות אין המשכיר יכול לחזור בו.**
+- **EN** — **Yerushalmi distinguishes relinquishment by a Jew from rental by a non-Jew. Relinquishment can be revoked and cannot be relied on here, while a completed rental cannot be withdrawn.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם לרמב״ם, שהצריך שטר בקניין קרקע של נכרי, שכירות קרקע נקנית בכסף לפי מה שביאר המחבר בחושן משפט קצ״ד.
+- **EN** — Even for Rambam, who requires a deed for a non-Jew’s acquisition of land, renting land can be effected by payment, as the author explains in Choshen Mishpat 194.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביטול כל הישראלים לאחד אינו תחליף לשכירות מן הנכרי, אף אם כבר עירבו או אם הוא מסכים להשכיר ורק לא שכרו לשבת זו. לאחר ששכרו, יכולים לבטל כשיש צורך.**
+- **EN** — **All Jewish residents relinquishing to one of them does not substitute for renting from the non-Jewish resident, even if they already made an eruv or he was willing to rent but they did not do so for that Shabbos. After rental they may relinquish rights if needed.**
+
+### טעם הדין / Rationale
+
+- **HE** — אילו הותר ביטול כתחליף, עלולה להשתכח תורת עירוב. אין לחלק בין משכיר מרצון למסַרב.
+- **EN** — If relinquishment could substitute for rental, the eruv requirement could be forgotten. The law therefore applies whether the resident agrees to rent or refuses.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכירות נצרכת בחצר משותפת או בחצרות זו לפנים מזו כשיש דריסת רגל הכרחית, לפי הפרטים שלהלן. בשתי חצרות פתוחות זו לזו שכל אחת יוצאת לרשות הרבים או למבוי, כשנכרי באחת ושני ישראלים בשנייה, אין צריך שכירות אף אם הוא עובר לפעמים בחצרם. מותר להעביר דרך הפתח או החלון אף כלי בית.**
+- **EN** — **Rental is necessary in a shared courtyard or nested courtyards with obligatory passage, under the conditions below. With two connected courtyards each opening to a public domain or alley, a non-Jew in one and two Jews in the other need no rental even if he sometimes passes through theirs. Transfer through the doorway or window is permitted even for household items.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, אם בשתי חצרות זו לפנים מזו ישראל בכל אחת ונכרי באחת מהן, החיצונה אסורה עד שישכרו, שרגלי שניהם והנכרי מצויות בה. הפנימי מותר בפנימית.**
+- **EN** — **For Rambam, if each of two nested courtyards has one Jew and one of them also has a non-Jew, carrying in the outer courtyard requires rental, since both Jews and the non-Jew use it. The inner resident may carry in the inner courtyard.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מפרש בדעת הרמב״ם שנכרי לבדו בפנימית אוסר אף על ישראל יחיד בחיצונה, כי אין הכל יודעים שהוא יחיד. החולקים יתבארו להלן.
+- **EN** — Beis Yosef reads Rambam as holding that a sole non-Jewish resident in the inner courtyard restricts even one Jew in the outer courtyard, since it is not apparent that the Jew lives alone. The dissent is explained below.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולטור נכרי יחיד בפנימית אוסר בדריסת רגלו כששני ישראלים בחיצונה. גדולי האחרונים מפרשים שאף לרמב״ם אינו אוסר על יחיד בחיצונה, וכן עיקר. כשישראל ונכרי בפנימית וישראל בחיצונה, המחבר פוסק שהחיצונה אסורה, אף שיש מקילים משום שרגל הישראל מותרת במקומה.**
+- **EN** — **For Rashi and Tur a sole non-Jewish resident in the inner courtyard restricts two Jews in the outer courtyard through his use of it. Later authorities read Rambam as likewise allowing one Jewish resident in the outer courtyard, and the author follows them. If a Jew and non-Jew live in the inner courtyard and another Jew lives in the outer, the author prohibits carrying in the outer courtyard, though some permit it because the inner Jewish resident may carry at home.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל יחידי בחצר עם נכרי, ובית ישראל אחר סמוך שאינו פתוח לחצר, אין מערבים דרך החלונות שבין הבתים. חיבור השימוש דרך חלון מבטל את החשש שבגללו אין היחיד רגיל לדור שם, והגזירה נועדה שלא ישתקע.**
+- **EN** — **Where one Jew shares a courtyard with a non-Jew and another Jewish home adjoins his without opening to the courtyard, they may not join by the windows between the homes. Sharing use through a window removes the concern that would ordinarily discourage the sole resident from remaining, and the decree aims to discourage settling there.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י אסור לערב במקרה זה גם אם יש פתח בין שני הבתים. לר״י, פתח מתיר, שכבר יכול השני לבוא דרך הפתח ואין היחיד חושש לשבת שם. אין צריך שכירות מן הנכרי, שהרי רק ישראל אחד דר בחצר.**
+- **EN** — **Rashi bars the eruv in this case even through a door connecting the homes. Ri permits a door because the other Jew may already enter and the sole resident is no longer afraid to remain. No rental from the non-Jew is needed, since only one Jew lives in the courtyard.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, כשישראלים ונכרי דרים בחצר, יכולים הישראלים לערב דרך חלונות ביניהם ולטלטל דרכם מבית לבית. אין עוברים עם החפצים דרך פתחי החצר עד שישכרו, שאין עירוב עושה דיירים רבים כיחיד.**
+- **EN** — **For Rambam, when several Jews and a non-Jew reside in the courtyard, the Jews may join by their connecting windows and carry between houses through them. They cannot transfer through the courtyard doors without rental, since an eruv does not turn several residents into one.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבין שהרמב״ם מתיר קל וחומר עירוב דרך חלון עם ישראל שאינו דר בחצר כלל. השו״ע הביא גם את דין רש״י וגם את דין הרמב״ם, והמחבר משאיר את יישובם בצריך עיון. הטור השמיט את דין הרמב״ם.
+- **EN** — The author reasons that Rambam would all the more allow a window eruv with a Jew who does not reside in the courtyard at all. Shulchan Aruch cites both Rashi’s and Rambam’s rules, and the author leaves their reconciliation open. Tur omits Rambam’s rule.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שוכרים רשות בסתם בלי לפרש שמטרתה היתר טלטול ובלי כתב. אף פחות משווה פרוטה מועיל. מותר לשכור בשבת, שזו שכירות רעועה כרשות שימוש, ולא מקח וממכר.**
+- **EN** — **Rights may be rented without stating the purpose of permitting carrying and without a written agreement. Even less than a perutah suffices. This nominal rental is permitted on Shabbos because it functions as permission to use rather than commerce.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכירות סתם מועילה לאורך זמן כל עוד לא חזר המשכיר. לרמ״א אינה מתבטלת בחזרתו בלי החזרת הכסף. למגן אברהם זה בשכירות סתם קודם שבת ראשונה; אחר שהחזיקו בשבת, יכול לסיים שכירות סתם לעתיד בלא החזרת הכסף. בשכירות לזמן אינו חוזר תוך הזמן אף בהחזרה.**
+- **EN** — **An indefinite rental remains effective while the landlord does not withdraw. For Rema withdrawal does not cancel it unless he returns the payment. Magen Avraham applies this to an indefinite rental before its first Shabbos. Once the rights have been used on Shabbos, he can end an indefinite rental prospectively without refund. A fixed-term rental cannot be revoked during its term even with a refund.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לט״ז החזרת הכסף מאפשרת חזרה אפילו בתוך זמן שכירות. הב״ח והאליה רבה סוברים שאין חזרה אף לפני שבת ראשונה ובתוך זמן קצוב, ובשם הרמב״ן הובא שאין חזרה בתוך הזמן אף בהחזרת הכסף. המחבר מציע לסמוך על המקילים באיסור דרבנן.**
+- **EN** — **For Taz, returning payment allows withdrawal even during a fixed term. Bach and Eliyah Rabbah deny withdrawal even before the first Shabbos and during a fixed term. Ramban is cited as barring withdrawal midterm even with a refund. The author suggests relying on the lenient authorities in rabbinic law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור ולמרדכי אין חובה לשכור דווקא בכל ערב שבת, ויש מן הקדמונים שחלק.
+- **EN** — Tur and Mordechai do not require rental anew every Friday. An earlier authority disagrees.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלה זמן השכירות, לשו״ע חוזרים ושוכרים וגם מערבים מחדש, שאין העירוב הישן חוזר מעצמו. לדעת המחבר, כששכרו מחדש באותו שבוע ולא עברה שבת בלי שכירות, העירוב לא נתבטל.**
+- **EN** — **When a fixed rental expires, Shulchan Aruch requires a new rental and a new eruv, since the old eruv does not revive on its own. In the author’s view, if renewed that week without an intervening Shabbos lacking rental, the eruv has not lapsed.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שאינו דומה לפתח שנסתם ונפתח, מפני ששכירות היא תנאי לתקנת העירוב כאן ותלויה ברצון המשכיר.
+- **EN** — The author suggests this differs from a doorway that closed and reopened because rental is an essential condition here and depends on the landlord’s consent.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל ששכר רשות מנכרי לזמן והנכרי השכיר דירתו לאחר בתוך הזמן, השכירות הראשונה קיימת. לשיטת הט״ז טעם הדבר שהראשון נשאר בעלים, ולפי זה אף בשכירות סתם. המחבר פוסק כלבוש שבשכירות סתם צריך לשכור מן השני, ובקצובה רואים כאילו הראשון התנה עמו.**
+- **EN** — **When Jews rented rights from a non-Jew for a fixed period and he in turn rented his dwelling to someone else during that period, the first rental remains in force. For Taz this is because the first landlord retains ownership, which would apply even to an indefinite rental. The author follows Levush in requiring a new rental from the new occupant only where the first was indefinite. A fixed rental is treated as a condition of the second rental.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאליה רבה התנאי קיים אף במכירה בתוך הזמן. אם השכיר את הדירה לישראל, די בכך שהדייר נותן חלק בעירוב.
+- **EN** — Eliyah Rabbah maintains the condition even if the dwelling is sold midterm. If the new tenant is Jewish, his participation in the eruv suffices.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לט״ז מת המשכיר בתוך הזמן, צריך לשכור מן היורש. המחבר חולק: השכירות קיימת עד תום הזמן כל שלא חזר בה המוריש, גם לדעה שהיה יכול לחזור בהחזרת הדמים.**
+- **EN** — **For Taz if the landlord dies during the term, one must rent from the heir. The author disagrees. The rental remains in effect until the term ends if the predecessor did not revoke it, even under the view allowing revocation with a refund.**
+
+### טעם הדין / Rationale
+
+- **HE** — עירוב המוריש תלוי בדירתו, אבל יורשו מקבל נכסים הכפופים לשכירות שנעשתה מחיים.
+- **EN** — The predecessor’s eruv depends on where he lived. His heir takes the property subject to a rental made during the predecessor’s lifetime.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחד שוכר בשביל כל בני החצר. לדעת המחבר אין צריך להודיע למשכיר ששוכר בשביל כולם. שכירות בכפייה אינה מועילה, ואף אם השכיר בעבר אין כופים אותו. אפשר לשכור ממי שמוסמך לכך כגון אשתו או שכירו.**
+- **EN** — **One resident may rent for the entire courtyard. The author says the landlord need not be told that the rental is for all. Coerced rental is ineffective, and prior consent does not permit coercion now. The rights may be rented from someone able to grant them, such as his wife or employee.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נכרי ששאל או שכר בית מישראל אינו אוסר על המשכיר, שלא מסר לו כדי שיאסור עליו. אבל ישראל ששכר בית מנכרי הדר עמו לא שכר בכך את חלק הנכרי בחצר, וצריך שכירות להיתר טלטול.**
+- **EN** — **For Rema a non-Jew who borrows or rents a house from a Jew does not restrict the landlord, since the house was not granted on those terms. If a Jew rents from a non-Jew who lives with him, the lease does not rent the latter’s courtyard rights, and a separate rental is required for carrying.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מבחין בין השכרה מרצון לאכסניית חיילי המלך שהבעלים חייב להכניסם.
+- **EN** — The author distinguishes a voluntary rental from lodging royal troops whom the owner is required to admit.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל המשכיר בית לישראל אחר וגם דר בחצר עם נכרי הדר בביתו, צריך לשכור מן הנכרי אף אם למשכיר הישראלי תפיסת יד בבית השוכר. תפיסת יד אינה עושה את שני הישראלים ליחיד לעניין שכירות.**
+- **EN** — **If a Jew rents a house to another Jew and also lives in the courtyard with a non-Jew dwelling in his own house, rights must be rented from the non-Jew even if the Jewish landlord retains a foothold in the tenant’s dwelling. A foothold does not make the two Jews one resident for rental purposes.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שוכרים מאשת הנכרי או משכירו ולקיטו אף כשהוא מוחה. שכיר עובד כל השנה ולקיט נשכר לעונה. הב״ח מחמיר בשכיר ולקיט כשהבעלים מוחה, והמחבר מכריע כטור ושו״ע.**
+- **EN** — **Rights can be rented from the non-Jew’s wife or his regular or seasonal employee even over his objection. Bach is stringent about employees when the owner objects, while the author follows Tur and Shulchan Aruch.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר אפשר לשכור גם מילדיו, מחתנו וכלתו וכיוצא בהם כשדרים שם, וכן משכירו של השכיר.
+- **EN** — In the author’s view one can also rent from his children, son- or daughter-in-law or similar household members who live there, and from an employee’s employee.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אינו רוצה להשכיר, יכול ישראל לקבל ממנו רשות להניח חפצים בחצר ונעשה כשכירו ולקיטו. לרמב״ם שוכרים מן הישראל הזה אף שלא מדעת הבעלים. לרש״י ולטור די שהישראל נותן חלק בעירוב.**
+- **EN** — **If he refuses rental, a Jew may get permission to keep belongings in the courtyard and thereby obtain the status of his employee. For Rambam one rents the rights from this Jew, even without the owner’s knowledge. Rashi and Tur require only that the Jew contribute to the eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף ישראל שאינו מבני החצר יכול למלא תפקיד זה.
+- **EN** — Even a Jew from outside the courtyard can serve in this capacity.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רשות להניח חפצים מועילה גם כשאינו מניח בפועל, ולמגן אברהם צריך לעשות קנין. צריך שיהא רשאי להניח בכל מקום בבית. אם הוקצה לו מקום אחד בלבד, יש מכשירים כשגם הבעלים רשאי להשתמש באותו מקום, או כשהבעלים יכול לסלקו משם בכל שעה.**
+- **EN** — **Permission to keep possessions suffices even if unused, with an act of acquisition according to Magen Avraham. He must be allowed to keep them anywhere in the house. If assigned just one spot, some accept it if the owner may also use that spot or may remove him from it at any time.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכירות לזמן משכיר או לקיט נשארת עד סוף הזמן אף אם סולק. שכירות סתם בטלה בסילוקו. כך גם בגזבר השר שנסתלק לגמרי. אם איבד רק את משרת הגזברות ועדיין מקבל פרס מבית השר, נחשב שכירו ושכירות סתם נשארת.**
+- **EN** — **A fixed-term rental from an employee remains effective to the end of its term even if the employee is dismissed. An indefinite rental ends upon dismissal. The same holds if a governor’s treasurer leaves his service entirely. If he only loses the treasurer’s post and still receives support from the governor’s household, he remains an employee and even an indefinite rental continues.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעיר הזקוקה לשכירת רשות משר העיר אפשר לשכור ממי שמשרת אצלו. המחבר מציע זמן ארוך כגון חמישים שנה כדי שלא תתבטל השכירות בסילוקו. בשכירות סתם שנפסק שירותו, חוזרים ושוכרים ממשרת אחר.
+- **EN** — A town requiring rental of the governor’s rights may rent from someone in his service. The author suggests a long fixed term, such as fifty years, so dismissal does not end the rental. If an indefinite rental ends with that person’s service, they must rent from another employee.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל ונכרי בחדרים מיוחדים בבית אחד צריכים עירוב מן הישראל ושכירות מן הנכרי, ושני נכרים בחדרים נפרדים טעונים שכירות משניהם. כשכולם שותפים בכל הבית בלי חלוקת רשויות, כל אחד נחשב כשכירו ולקיטו של חברו, ודי בשכירות מאחד.**
+- **EN** — **A Jew and a non-Jew with separate dwellings in one house require an eruv from the Jew and rental from the non-Jew. Two non-Jews in separate rooms require rental from both. If all share the whole house without divided rights, each counts as the other’s employee for this purpose and rental from one suffices.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכירים ולקיטים ישראלים בבית נכרי אינם אוסרים זה על זה אף בחדרים נפרדים, ואינם אוסרים על בני החצר לאחר שכירות מן הבעלים או מאחד מהם. מקום שאפשר לבעל הבית להחליפו אינו דירה קבועה. לשוכר חדר לעצמו יש דיור עצמאי וצריך חלק בעירוב.**
+- **EN** — **Jewish employees living with a non-Jew do not restrict one another even in separate rooms. They do not restrict the courtyard once rights are rented from the landlord or one of the workers. Space the landlord might reassign is not a fixed dwelling. A person renting his own room is an independent resident and must contribute to the eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הריטב״א מצמצם את ההיתר כשאינם אוכלים ולנים שם, ומתוספות משמע שההיתר רחב יותר.
+- **EN** — Ritva limits the allowance to workers who do not eat and sleep there. Tosafos imply broader permission.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שהשכיר ביתו לנכרי אחר, אפשר לשכור מן הבעלים אם שייר תפיסה להנחת כלים או זכות לסלק את השוכר בכל שעה. אם אין לו לא זו ולא זו, שוכרים מן השוכר. אפשר לשכור גם מישראל הרשאי להניח חפציו בבית הנכרי בכל מקום שיבחר, בכפוף לדין מקום מיוחד שבסעיף כ״ד.**
+- **EN** — **When a non-Jew rents his house to another non-Jew, one may rent rights from the owner if he reserves a place for belongings or the right to remove the tenant at any time. If he retains neither, rent from the tenant. One may also rent from a Jew allowed to keep his belongings anywhere in the home, subject to the rule for a designated spot in se’if 24.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחצר נכרים שאין בה שני ישראלים דרים, כל הבא רשאי לטלטל בחצר ובין בתיה לחצר. בספינה שיש לישראלים בתים נפרדים צריך עירוב וגם שכירות מן הבעלים הנכרי, ואפשר להבליע את השכירות בשכר הספינה. שכירות הספינה לבדה אינה מספיקה.**
+- **EN** — **In a non-Jewish courtyard without two Jewish residents, anyone who comes may carry in the courtyard and between its houses and the courtyard. On a boat with separate Jewish dwellings, an eruv and rental from the non-Jewish owner are required. Payment for the rights can be included in the fare, though the boat rental alone does not suffice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשמסייעים בעסק הספינה יש לדונם כשכירו ולקיטו. המחבר מתאר את המנהג שלא לערב בספינות גדולות כשאין לישראלים חדרים נפרדים או שחדרי הנכרים מפסיקים ביניהם. כשיש לשני ישראלים שני חדרים נפרדים בלבד, הוא מזהיר שאין להעביר ביניהם בלי תיקון.
+- **EN** — Those who work in the boat’s operations can count as employees. The author records a practice of making no eruv on large boats without separate Jewish rooms or where non-Jewish rooms intervene. When two Jews have the only two separate rooms, he says transfer between them requires the prescribed arrangement.
