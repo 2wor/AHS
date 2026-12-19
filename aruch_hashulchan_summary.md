@@ -48962,3 +48962,19 @@
 
 - **HE** — הנכנס בשביל חוב נחשב ברשות כשהכניסה מורשית בדין הערכאות.
 - **EN** — Someone taking possession over a debt is treated as authorized if entry is lawfully sanctioned by the courts.
+
+# Orach Chaim — סימן 385
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צדוקי מבטל רשות כישראל, אבל אינו מערב אם אינו מודה בעירוב. השומרונים נידונים לענין זה כנכרים וצריכים שכירות. ישראל העובד עבודה זרה או המחלל שבת בפרהסיא, אפילו באיסור דרבנן, טעון שכירות ולא ביטול. המחלל בצינעא, אפילו באיסור תורה, מבטל, ועירובו מועיל רק אם מודה בו.**
+- **EN** — **A Sadducee may relinquish rights like a Jew but cannot join an eruv he does not recognize. Samaritans are treated as non-Jews for this purpose and require rental. A Jew who practices idolatry or publicly violates Shabbos, even in a rabbinic prohibition, requires rental instead of relinquishment. Someone who violates Shabbos privately, even on a Torah level, may relinquish rights and can join an eruv only if he recognizes it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל שנעשה עבריין בשכונה שעירבה וכל מוצאו דרך השכונה, אוסר בשבתות הבאות. אם יש לו מוצא לשכונת הנכרים, אף קטן ושאינו רגיל בו, דוחים אותו לשם. בעיר ששוכרים רשות לכל העיר אינו אוסר את העירוב הכללי. אם חצרו מערבת לעצמה, יש לשכור גם את רשותו בחצר.**
+- **EN** — **If a Jew becomes a transgressor of the kind specified above after a neighborhood made an eruv, and his only exit is through that neighborhood, he restricts subsequent Shabbosos. If he has an exit to the non-Jewish neighborhood, even a small one he seldom used, he is directed there. Where rights are rented for the entire town, he does not restrict the general eruv. If his courtyard makes its own eruv, his rights there must also be rented.**
