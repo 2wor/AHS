@@ -48068,3 +48068,43 @@
 
 - **HE** — **לרא״ש בגדיש שבין חצרות לא ייתן לקופה ולא יעמיד בהמה אף בחול, שמא יתמעט מי׳ בערב שבת בלי שירגיש. לא אסר משום מוקצה. בגדיש שבין בתים רשאי להאכיל ממנו, שאובדן שיעור י׳ טפחים לאורך יותר מי׳ אמות ניכר כשיש תקרה ומחיצות, אף כשהגדיש אינו מגיע לתקרה.**
 - **EN** — **For Rosh one may not scoop from a pile dividing courtyards or bring an animal to it even on weekdays, lest it fall below ten unnoticed before Shabbos. His prohibition does not rest on muktzeh. From a pile dividing houses one may feed an animal, because with a roof and walls a drop below ten tefachim over more than ten amos is noticeable even when the pile falls short of the ceiling.**
+
+# Orach Chaim — סימן 373
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי עליות משני צדי רשות הרבים, וגזוזטראותיהן זו כנגד זו למעלה מי׳ טפחים, יכולות להתחבר בנסר ברוחב ד׳ טפחים הקבוע במסמרים. הנסר כפתח, ובתנאים שלהלן מערבים יחד או בנפרד, שאין רשות הרבים תופסת למעלה מי׳.**
+- **EN** — **Two upper dwellings across a public domain with balconies facing one another above ten tefachim can connect by a board four tefachim wide nailed in place. The board acts as an entrance, allowing a joint or separate eruv under the conditions below, since a public domain does not extend above ten.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהגזוזטראות מוסחות זו מזו או שונות בגובה ג׳ טפחים ומעלה, נסר ד׳ אינו עושה פתח, שהילוך אלכסוני בגובה אינו נוח ואין דרך לעשות פתח בקרן זוית. בפחות מג׳ בהיסט או בגובה נידונות כשוות מדין לבוד.**
+- **EN** — **If the balconies are offset or differ in height by three tefachim or more, a four-tefach board does not form an entrance. Crossing diagonally at that height is uncomfortable, and corner entrances are uncommon. An offset or height difference under three is treated as aligned through lavud.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כשאין בין הגזוזטראות ד׳ טפחים, אפשר לערב יחד אף בלא נסר, שאפשר לפסוע ביניהן. כשהן נוגעות או בתוך ג׳, לדעת המחבר מערבים רק אחד, ובתוספתא כן אף בפחות מד׳.**
+- **EN** — **For Rema balconies less than four tefachim apart may join even without a board, since one can step between them. If they meet or are within three, the author requires one joint eruv. Tosefta extends that requirement to any gap under four.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מצביע על קושי בנוסח הרי״ף והרא״ש ועל נוסחים שונים בירושלמי, ואינו מכריע בתיקון הנוסח.
+- **EN** — The author notes difficulty with the text in Rif and Rosh and divergent versions in Yerushalmi, leaving a textual correction unresolved.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלא נסר ובריחוק ד׳ טפחים, מערבים רק בנפרד. בפחות מד׳ לתוספתא מערבים יחד בלבד, ולתוספות אפשר יחד או בנפרד. בנגיעה או בלבוד שמחברים רק חלק מהגזוזטראות ברוחב עד י׳ אמות, החיבור כפתח ומערבים כרצונם.**
+- **EN** — **Without a board and with a gap of four tefachim, they make separate eruvin only. Below four, Tosefta requires a joint eruv while Tosafos allow either arrangement. If contact or lavud joins only part of the balconies across up to ten amos, the connection is an entrance and either arrangement works.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נסר עד י׳ אמות שאינו במילואן כפתח. נסר במילואן או יותר מי׳ מחייבן לערב יחד.
+- **EN** — A board up to ten amos that does not fill their width counts as an entrance. A board across their full width or wider than ten requires a joint eruv.

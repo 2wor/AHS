@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 373
+- **Target:** Orach Chaim, Siman 374
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–372 passed editorial and structural review, totaling 4999 se’ifim.
+- **Review status:** Simanim 1–373 passed editorial and structural review, totaling 5003 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 373 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 374 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -845,3 +845,5 @@ Siman 370 is complete. All 21 se’ifim passed Hebrew source, bilingual, and str
 Siman 371 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled vacancy, return, death and inheritance before and during Shabbos, and the conditions for continuing permission. Next is Orach Chaim 372:1.
 
 Siman 372 is complete. All 32 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the onset location of utensils, joined courtyards, use versus doorway status, and the width, height and continuity of connecting or separating structures. Next is Orach Chaim 373:1.
+
+Siman 373 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked alignment, board and gap widths, and the distinction between optional and required joint eruv. Next is Orach Chaim 374:1.
