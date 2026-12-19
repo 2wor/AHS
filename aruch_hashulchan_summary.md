@@ -49530,3 +49530,38 @@
 
 - **HE** — **הניח לשני אנשים, לאחד מבעוד יום ונאכל בין השמשות, ולשני בין השמשות ונאכל בלילה, שניהם קנו, אף על ידי שליח אחד. אבל לאדם אחד שעירובו הונח ונאכל בין השמשות, אי אפשר להחשיב את זמן הנחתו ליום ואת זמן אכילתו ללילה, ואינו עירוב.**
 - **EN** — **If one person’s eruv was laid by day and eaten at twilight, and another’s was laid at twilight and eaten at night, both take effect even through the same agent. If a single person’s eruv was both laid and eaten at twilight, treating the placement as daytime and the eating as nighttime would contradict itself for that person, so the eruv does not take effect.**
+
+# Orach Chaim — סימן 394
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק עירוב כשר כשיש לו חזקת כשרות, כגון ספק אם נאכל או נטמאה התרומה מבעוד יום או משחשכה. ספק אם הונח כלל או אם היה טמא או טבל מתחילה אינו כשר. בספק אם הופרשו תרומות ומעשרות מבעוד יום מעמידים בחזקת טבל.**
+- **EN** — **Doubt about an eruv is resolved leniently when it was known to be valid, as when it is unclear whether it was eaten or its terumah became impure before or after nightfall. Doubt whether it was ever laid, or whether it was impure or untithed from the start, does not qualify. If uncertain whether tithes were separated before nightfall, it retains its prior status as untithed.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ספק דרבנן לקולא כשהמעשה נעשה בוודאות והספק בזמנו או במה שאירע אחר כך. ספק אם נעשה מעשה כשר כלל אינו כן, ותרומה טמאה כמוה כחוסר הנחה.
+- **EN** — Rabbinic doubt is resolved leniently when the act certainly took place and only its timing or a later event is uncertain. This does not apply when it is uncertain that a valid act occurred at all. Placing impure terumah counts as no placement.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העירוב צריך להיות נגיש בין השמשות. גל אבנים או ארון נעול שמפתחו אבד, כשאי אפשר להוציא את העירוב בלי מלאכת תורה, פוסלים. איסור דרבנן אינו מעכב בדבר שיש בו מצווה או צורך גדול בין השמשות. לטור סתירת אוהל פוסלת אף באיסור דרבנן.**
+- **EN** — **The eruv must be accessible at twilight. If a fallen pile or a locked cabinet with a lost key requires a Torah-level labor to reach it, the eruv is invalid. A rabbinic obstacle does not invalidate a mitzvah or substantial need at twilight. Tur invalidates even rabbinic dismantling of a shelter.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נמצא המפתח בשבת במקום שאפשר היה להביאו בין השמשות בלי מלאכת תורה, העירוב כשר, שמצוי שיימצא.
+- **EN** — If the key is found on Shabbos where it could have been brought at twilight without Torah-level labor, the eruv is valid because finding it there was reasonably possible.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך שהעירוב יתקיים בין השמשות בלבד, ומשחשכה ודאי אפשר לאוכלו. הרמ״א ממליץ לבצוע עליו בסעודת שחרית משום שכבר נעשתה בו מצווה. כשהסעודה הראשונה בלילה, המחבר מעדיף לבצוע אז. זה בעירוב שבועי, והמחבר מעדיף בדרך כלל עירוב שנתי.**
+- **EN** — **The eruv need exist only at twilight. Once certainly night, it may be eaten. Rema recommends using its bread for the morning meal since it already served one mitzvah. Where the first meal is at night, the author favors using it then. This concerns a weekly eruv, while the author generally prefers a yearly one.**
