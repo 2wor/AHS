@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 403
+- **Target:** Orach Chaim, Siman 404
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–402 passed editorial and structural review, totaling 5233 se’ifim.
+- **Review status:** Simanim 1–403 passed editorial and structural review, totaling 5237 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 403 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 404 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -905,3 +905,5 @@ Siman 400 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 401 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled sleeping, acquisition of ownerless goods, and the applicable enclosure for goods brought from beyond their boundary. Next is Orach Chaim 402:1.
 
 Siman 402 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled standing and flowing water, town ownership, partition dimensions and feed at a shared boundary. Next is Orach Chaim 403:1.
+
+Siman 403 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked enclosure timing, fixed walking boundaries, throwing and carrying, and whose belongings follow the boundary. Next is Orach Chaim 404:1.

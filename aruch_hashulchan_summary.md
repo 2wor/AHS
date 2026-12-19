@@ -50171,3 +50171,33 @@
 
 - **HE** — **בור או חבילה של תבן בין שני תחומים, רשאים להעמיד בהמות שיאכלו כל קבוצה מצדה, ואין חוששים שיעברו לצד השני. המחבר מבין שאין אוספים לתוך קופה, כדין גדיש בין חצרות בסימן שע״ב.**
 - **EN** — **If a pit or bundle of hay lies between two boundaries, each group may let its animals eat from its own side without concern that someone will take from the other side. The author reads the rule as barring scooping into a basket, like hay dividing courtyards in Siman 372.**
+
+# Orach Chaim — סימן 403
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — מקום שביתה מוקף לדירה אינו נכלל באלפיים אמה. מחיצה שנעשתה בשבת שמה מחיצה, ולכן היה מקום לומר שבקעה שהקיפוה נכרים בשבת לשם בתיה תיחשב כעיר ותיתן אלפיים מחוצה לה.
+- **EN** — A residentially enclosed resting place does not count toward the two thousand amos. A partition made on Shabbos is valid, so one might expect an open area enclosed on Shabbos by non-Jews for its houses to count as a town with two thousand amos beyond it.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רק מי ששבת בתוך המחיצות מבעוד יום מחשיב את כל ההיקף כד׳ אמות. הוקף בשבת, המקום כבר נכלל בתחום ואינו משנה אותו. מי שהוציאוהו חוץ לתחומו והכניסוהו להיקף בשבת, הקילו בו מפני שיש לו רק ד׳ אמות, כדלהלן בסימן ת״ה.**
+- **EN** — **Only someone already within the walls at the onset of Shabbos treats the entire enclosure as four amos. When it is enclosed later, the location was already included in his boundary, which does not change. Someone taken outside his boundary and put into an enclosure on Shabbos receives an allowance because he otherwise has only four amos, as discussed in Siman 405.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחיצות שנעשו בשבת לשם דירה מתירות לטלטל בתוך ההיקף. לרש״י, מחוץ לאלפיים אינו הולך אבל רשאי לזרוק לשם חפץ שאינו מוגבל לתחומו. ביד מותר רק במקום שרשאי ללכת. כליו שלו כרגליו ואינו זורק אותם מחוץ לתחום.**
+- **EN** — **Walls made on Shabbos for residential use permit carrying within their enclosure. For Rashi he cannot walk beyond two thousand amos, but may throw an item there that is not tied to his boundary. He may carry by hand where he can walk. His own items follow his boundary and he may not throw them beyond it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ותוספות, טלטול ביד אסור חוץ לד׳ אף בתוך האלפיים, שהחלק המותר בהליכה פתוח במילואו לחלק האסור. לרש״י אין זה פתוח למקום האסור, שהזריקה מותרת גם לשם ורק ההליכה נאסרה. הט״ז ואחרונים הכריעו כרש״י.**
+- **EN** — **For Rema and Tosafos, carrying by hand is prohibited beyond four amos even inside the two thousand, because the walkable area opens fully into a prohibited place. For Rashi throwing is permitted there and only walking is restricted, so that place does not invalidate the adjoining area. Taz and later authorities follow Rashi.**
