@@ -49356,3 +49356,135 @@
 
 - **HE** — **בעיר מוקפת כדין, כשיש רק חצר ישראל אחת, אורחים יהודים הלנים בחצר אחרת אינם אוסרים עד ל׳ יום, ומותר לטלטל בעיר.**
 - **EN** — **In a properly walled town with just one Jewish courtyard, Jewish guests staying in another courtyard do not restrict carrying for up to thirty days. Carrying remains permitted throughout town.**
+
+# Orach Chaim — סימן 392
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר של רבים משיירים מקום מחוץ לעירוב. בני השיור רשאים לערב לעצמם, ואין מעבירים בינם לעיר. השיור מזכיר שהעירוב מתיר טלטול ושיש איסור הוצאה. בעיר של יחיד אין צריך שיור.**
+- **EN** — **In a town of many, a place must be left out of the eruv. Its residents may make a separate eruv but cannot transfer between it and the town. The excluded area shows that carrying needs an eruv and recalls the prohibition of transfer. A town of one owner needs no exclusion.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרי״ף ולרמב״ם של רבים היא קניין רבים, ושל יחיד נבנתה בידי יחיד לעצמו, להשכרה או למכירה, או שהושיב בה דיירים ושייר לעצמו את הדרכים והשווקים.
+- **EN** — For Rif and Rambam a town of many is held collectively. A town of one owner was built by an individual for himself or to rent or sell, or he settled residents there while retaining its roads and marketplaces.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג המחבר מערבים ערים המתוקנות בצורות הפתח בלי שיור. לדעתו דין שיור נאמר בעיר מוקפת חומה, ואילו כאן צורות הפתח הניכרות והאיסור כשהן מתקלקלות או מחוץ להן מספקים היכר. גם בתים שמעבר לצורת הפתח יכולים לשמש שיור.**
+- **EN** — **In the author’s locality, towns enclosed by doorway frames make an eruv without deliberately excluding a site. He limits the exclusion requirement to walled towns. Visible frames show the limit here, as does the announced prohibition if a frame breaks. Houses beyond the frames can also serve as the excluded area.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש שתלו את המנהג בפירוש רש״י שעיר של רבים היא של שישים ריבוא, ויש שסמכו על שיור בתי נכרים. המחבר אינו נזקק לטעמים אלו.
+- **EN** — Some explain the practice through Rashi’s definition of a town of many as having six hundred thousand, or by counting non-Jewish homes as excluded. The author uses the visible boundaries to explain it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר שהיתה של יחיד ונעשית של רבים מערבים כולה בלא שיור, אף בחומה רבת פתחים. עיר של רבים שנעשית של יחיד עדיין צריכה שיור כשיש שני פתחים שונים לכניסה וליציאה. בפתח אחד הכל כחצר אחת ואין צריך שיור.**
+- **EN** — **A walled town of one owner that became a town of many can make one eruv without an exclusion even with several gates. A town of many that came into one ownership still needs an exclusion if it has two gates for entry and exit. With one gate it looks like a single courtyard and no exclusion is needed.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **די בשיור בית אחד עם חצר. אם שיירו כמה בתים וחצרות, יכולים לערב ביניהם דרך פתחיהם, אבל אין מעבירים בין השיור לשאר העיר.**
+- **EN** — **One house with a courtyard suffices as the excluded area. If several houses and courtyards are left out, they can join through their openings, but neither group may carry between the excluded area and the rest of town.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לערב כל מבוי לעצמו, ושיורו ניכר באיסור הטלטול ממבוי למבוי. בעיר מוקפת הנידונה כחצר אחת, לרמ״א מחלקים בשני פסין כשפתח החלוקה עד י׳ אמות, וביותר בצורת הפתח. לדעת המחבר כן אף בעיר של רבים שאפשר לערבה בשיור.**
+- **EN** — **Each alley can make its own eruv, making the distinction visible through the prohibition of carrying between alleys. For Rema in a walled town treated as one courtyard, divide with two strips if the opening is up to ten amos and with a doorway frame if wider. The author applies this even to a town of many that can join by excluding an area.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סולמות מעבר לחומה אינם נחשבים פתח שני לחייב שיור, אף אם עומדים זה בצד זה ברוחב י׳ ויותר. פתח שני שנסתם באשפה גבוהה י׳ טפחים אינו מחייב שיור כל עוד היא עומדת, אף באשפת יחיד.**
+- **EN** — **Ladders across the wall do not count as a second gate requiring an exclusion even if lined up across ten amos or more. A second gate blocked by a refuse heap ten tefachim high does not require an exclusion while the heap stands, even if privately owned.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ניטלה האשפה, המחבר מעלה שיעשו שיור, או שמא בשבת ההיתר נמשך כי לא נשתנו המחיצות.
+- **EN** — If the heap is removed the author considers requiring an exclusion, while allowing the possibility that permission continues that Shabbos because the partitions did not change.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית שיש לו חצר מועיל לשיור גם כשפתחו כלפי חוץ ואחוריו לעיר, ואף בית בקר או תבן שאינו צריך עירוב. בית בלי חצר אינו שיור ניכר.**
+- **EN** — **A house with a courtyard qualifies even if its entrance faces outside town, and even a cattle shed or hay barn that needs no eruv can qualify. A house without a courtyard is not a recognizable exclusion.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים שיור מבתי ישראל, ולדעה אחרת אף בית נכרי מועיל מפני שבני העיר אינם מטלטלים אליו. בירושלמי כדעה הראשונה.**
+- **EN** — **Some require a Jewish house for the exclusion, while another view accepts a non-Jewish house because townspeople cannot carry into it. Yerushalmi supports the first view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשיור של ישראל צריך לסמנו ולהפרידו כדי שלא יאסור על העיר, על ידי שני פסין או צורת הפתח לפי העניין.
+- **EN** — A Jewish excluded area needs a visible separation so it does not restrict the town, using two strips or a doorway frame as appropriate.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר מוקפת שנשתתפה חוץ ממבוי אחד, המבוי אוסר על כולם עד שיעמיד מצבה בפתחו. אפשר לערב כולה או לחלק מבוי מבוי במצבה נמוכה, וכל שכן בשני פסין או בצורת הפתח. מצבה קלה אינה מספיקה לחצות את העיר במקום הילוך משותף.**
+- **EN** — **In a walled town that joined except for one alley, the alley restricts the others until it installs a barrier at its entrance. The town may join as one or separate alley by alley with a low barrier, and certainly with two strips or a doorway frame. A low barrier does not suffice to split the town across a shared thoroughfare.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — השו״ע ניסח איסור חלוקה בעיר של יחיד שנעשית של רבים. לדעת המחבר הוא הדין בעיר של רבים לעניין חלוקה, מלבד חובת השיור, שגם הוא טעון היכר.
+- **EN** — Shulchan Aruch states the division rule for a town of one owner that became a town of many. In the author’s view it applies equally to a town of many, apart from the required exclusion, which also needs a visible marker.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איסור חלוקת העיר לשני עירובין נאמר במוקפת חומה י׳ עם דלתות. כשאין כל העיר מוכשרת, רשאים להכשיר חציה ולערב אותו. בעיר מוקפת לחי וקורה אינם מחלקים, אבל פס ד׳ או שני פסין מועילים עד י׳ אמות, וביתר צורת הפתח. מחיצה גמורה י׳ מועילה.**
+- **EN** — **The restriction on dividing a town into two eruvin applies where it has a ten-tefach wall with gates. If the town as a whole is not enclosed, one may enclose and make an eruv for a portion. In a walled town a sidepost or beam does not divide it, but a four-tefach strip or two strips work for up to ten amos and a doorway frame for a wider gap. A full ten-tefach wall works.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרמ״א, בעיר של יחיד אין מחלקים לאורכה כשהצדדים משתמשים בדרך הרבים שבאמצע, אבל אפשר לרחבה כשכל צד יוצא משערו ואין מעבר הכרחי, בתיקון הראוי. לרי״ף ולרמב״ם אין חלוקה זו מועילה אף לרחבה.**
+- **EN** — **For Tur and Rema, a town of one owner may not be divided lengthwise if both sides need the communal central road. It can be divided crosswise with the proper remedy when each side has its own gate and no mandatory passage through the other. Rif and Rambam disallow this division even crosswise.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמ״א דרך הרבים שבתוך החומה שייכת לשני הצדדים, ולא כחצר המשמשת בעיקר את בעליה. לרי״ף ולרמב״ם העיר כחצר אחת או שאין אפשרות להסתלק מן הדרך המשותפת.
+- **EN** — For Rema the communal road within the walls serves both sides, unlike a courtyard principally serving its own residents. Rif and Rambam treat the town as one courtyard or consider withdrawal from the common thoroughfare ineffective.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, לחי או קורה שהזכיר הרמ״א מועילים לחלק מבואות אחרי חלוקת העיר לרחבה, ולא בחציית העיר עצמה הטעונה צורת הפתח. בעיר של רבים שהדלתות ננעלות בלילה, המחבר עדיין מצריך שיור.**
+- **EN** — **The author reads Rema’s sidepost or beam as dividing individual alleys after a crosswise town division, while the dividing line itself needs a doorway frame. In a town of many, the author still requires an exclusion even when its gates lock at night.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיר של רבים שנתמעטה עד חמישים דיורים נעשית לענין זה כעיר של יחיד ואין צריך שיור.**
+- **EN** — **A town of many whose population falls to fifty households is treated as a town of one owner for this purpose and needs no exclusion.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המזכה לכל בני העיר בשיתוף אחד אינו צריך להודיעם, שזכות היא להם. בחלוקה צריך לשאול כל אחד לאיזה חלק רצונו להצטרף. השוכח להשתתף, השובת בעיר אחרת ונכרי הדר שם נידונים כדינם בחצר ובמבוי.**
+- **EN** — **One granting a share in one townwide shituf need not notify every resident because it benefits them. If the town is divided, ask each person which section they wish to join. An omitted participant, someone spending Shabbos elsewhere and a non-Jewish resident follow the corresponding courtyard and alley rules.**
