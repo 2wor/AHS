@@ -50647,3 +50647,24 @@
 
 - **HE** — אמירה בעדם אינה מועילה, שביקשו עירוב בפת ולא ברגל.
 - **EN** — Declaring residence on their behalf is ineffective because they wanted an eruv of bread, not residence acquired by going on foot.
+
+# Orach Chaim — סימן 411
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלח שליח להניח עירוב ממערב לביתו והוא במזרח בין השמשות, אם המרחק בינו לבין העירוב יותר מאלפיים אמה, העירוב בטל ונשאר לו תחום ביתו. אם המרחק לכל היותר אלפיים, תחומו מן העירוב אף שהוא גם בתוך אלפיים מביתו.**
+- **EN** — **If he sent an agent to place an eruv west of his home and was to its east at twilight, the eruv fails if it is more than 2,000 amos from him and he retains his home boundary. At 2,000 amos or less he follows the eruv boundary even if he is also within 2,000 amos of his home.**
+
+### טעם הדין / Rationale
+
+- **HE** — עמידתו במזרח אינה ראיה שאינו חפץ בעירוב שבמערב.
+- **EN** — His presence to the east does not show that he rejects the eruv to the west.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י אין מפסיד תחום ביתו מפני שאין אדם מסיח דעתו מביתו, וכך משמע מסימן ת״ח. לרבנו יונה השליח שינה משהרחיק כל כך והשליחות בטלה. הט״ז מציין נפקא מינה כשהניח בעצמו במערב ויצא למזרח.
+- **EN** — Rashi holds that he keeps his home boundary because a person never dismisses his home from consideration, as Siman 408 also implies. According to Rabbeinu Yonah the agent exceeded his instructions by going so far and thereby voided the agency. Taz notes a practical difference when the person himself placed the eruv west and went east.
