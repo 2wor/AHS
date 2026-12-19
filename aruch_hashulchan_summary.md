@@ -50369,3 +50369,24 @@
 
 - **HE** — **פירות שעדיין מחוץ לתחומם, אם הוציאום בשוגג רשאים לאכלם מי שעירבו לאותו צד, ואין מטלטלים אותם חוץ לד׳. במזיד יש אוסרים באכילה לכולם, ויש מתירים למי שלא הוציאם וכן הכריעו אחרונים. מהירושלמי משמע להחמיר, ועל ידי נכרי המחבר מתיר.**
 - **EN** — **Fruit still outside its boundary after inadvertent removal may be eaten by those whose eruv reaches it, but may not be moved beyond four amos. If removed deliberately, some prohibit it to everyone, while others and later authorities permit it to someone who did not remove it. Yerushalmi implies the stricter view, and the author permits where a non-Jew took it out.**
+
+# Orach Chaim — סימן 406
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שחוץ לתחום ומוגבל לד׳ אמות ונצרך לנקביו, רשאי ללכת למקום צנוע, אף אם יצא במזיד. אם יצא באונס, יתקדם לצד תחומו. אם לא מצא מקום צנוע קודם תחומו, רשאי להיכנס והתחום חוזר לו. אם מצא מקום קודם, ייפנה שם ויתרחק עד שיכלה הריח, ושם יש לו ד׳ אמות.**
+- **EN** — **Anyone outside his boundary and limited to four amos may go to a private place to relieve himself, even if he left deliberately. Someone who left involuntarily should go toward his original boundary. If no private spot comes before it, he may enter and regain his boundary. If he finds a spot earlier, he relieves himself there and moves away until clear of the odor, where he has four amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ההתרחקות מן הריח החזירה אותו לתחומו, ביצא באונס נחשב כמי שלא יצא. ביצא במזיד עדיין אין לו אלא ד׳ אמות.
+- **EN** — If moving away from the odor brings him into his original boundary, one who left involuntarily is treated as never having left. One who left deliberately still has only four amos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים לצאת למקום צנוע אף להשתנה, ויש מגבילים את ההיתר לגדולים. המחבר מעלה אפשרות להתיר כשצריך להתפלל או לברך ברכת המזון ואינו יכול בתוך ד׳ אמות של מי רגלים.**
+- **EN** — **Some allow going to a private spot even to urinate, while others limit this to defecation. The author considers an allowance where one needs to pray or recite Birkat Hamazon and cannot do so within four amos of the urine.**
