@@ -44744,3 +44744,36 @@
 
 - **HE** — המחבר תמה שהשו״ע השמיט שיטה זו, ומציע שבמקום שאין רשות הרבים, בצינור הדבוק לגג ולכותל ובסופו בליטה, רשאי להצמיד ידו לבליטה שאורכה ג׳. בפחות מג׳ יקלוט מן האוויר בלי להצמיד.
 - **EN** — The author questions why Shulchan Aruch omitted this view. He suggests that where there is no public domain, if a pipe attached to the roof and wall ends in a projection three tefachim long, one may put a hand directly against the projection. If shorter, catch the water in the air without touching it.
+
+# Orach Chaim — סימן 352
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הקורא בספר גלול בכרמלית, וקצהו האחד בידו והשני נתגלגל לרשות הרבים חוץ לד׳ אמות, הופכו על הכתב ומניחו, שמא יישמט כולו ויעבירנו ד׳ אמות. נתגלגל בתוך ד׳ או לרשות היחיד, גוללו אצלו. קרא ברשות היחיד ונתגלגל לרשות הרבים, אם נח שם הופכו על הכתב, ואם עודו תלוי באוויר גוללו אצלו.**
+- **EN** — **According to Rambam, a reader holding one end of a scroll in a karmelis whose other end unrolls beyond four amos into a public domain turns it writing-side down and leaves it, lest the whole scroll slip and he carry it four amos. If it unrolls within four amos or into a private domain, he may roll it back. If he reads in a private domain and the scroll unrolls into the public domain, he turns it writing-side down if it has rested there, but may roll it back if it still hangs in the air.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בחזרת קצה אחד כשהשני בידו אין טלטול כל הספר. מחשש שיישמט כולו גזרו במקום חשש חיוב תורה, אבל לא גזרו בכתבי הקודש על החזרה בתוך ד׳ לכרמלית, משום ביזיונם. בשאר חפצים אסור. אם התגלגל לרשות היחיד, אין שיעור ד׳ מגביל את החזרתו.
+- **EN** — Rolling back one end while holding the other does not move the entire scroll. The Sages prohibited doing so where dropping the whole scroll might lead to Torah liability, but allowed sacred writings to be rolled back within four amos into a karmelis to spare them indignity. Other objects remain prohibited. If it unrolled into a private domain, the four-amah limit does not restrict its return.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מרשות הרבים לרשות היחיד אפילו בתוך ד׳ אסור אם הקצה נח, שאיסור העברה בין רשויות אינו תלוי במרחק. אם תלוי באוויר מותר אף חוץ לד׳, שאין גוזרים שמא יישמט וגם ינוח. לדעת המחבר, כשלא נח מותר אף בשאר חפצים.
+- **EN** — From a public to a private domain, retrieval is prohibited even within four amos if the end has rested, since transfer between domains does not depend on distance. If it is hanging, retrieval is permitted even beyond four because the Sages did not combine concerns that it might both slip and come to rest. In the author’s view, even other objects may be retrieved when they have not rested.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולטור, הקורא במקום נמוך הסמוך לדריסת הרבים, אף על אסקופה שהיא רשות היחיד, וקצה הספר האחד בידו, גוללו אצלו אפילו נתגלגל לרשות הרבים חוץ לד׳, משום ביזיון כתבי הקודש. כן פסקו בעלי השו״ע, כדעת הרי״ף.**
+- **EN** — **According to Rosh and Tur, a reader in a low place beside public foot traffic, even on a threshold that is private domain, may roll the scroll back while holding its other end even if it unrolled beyond four amos into the public domain, to spare sacred writings indignity. Shulchan Aruch rules this way, in keeping with Rif.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקורא על הגג גוללו אם לא הגיע לי׳ הטפחים הסמוכים לארץ, אף אם נח על שיפוע. בתוך י׳, אם נח על כותל משופע שהרבים מכתפים עליו, הופכו על הכתב. אם השיפוע כרמלית, או שהכותל זקוף והספר עודנו תלוי, גוללו. בזה אין מחלוקת עם הרמב״ם.
+- **EN** — A reader on a roof may roll the scroll back before it reaches the ten tefachim nearest the ground, even if it rested on a slope. Within ten, if it rests on a sloped wall used by the public to adjust shoulder loads, he turns it writing-side down. If the slope is karmelis or the wall is vertical and the scroll still hangs, he may roll it back. Rambam agrees on this case.

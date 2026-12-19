@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 352
+- **Target:** Orach Chaim, Siman 353
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–351 passed editorial and structural review, totaling 4668 se’ifim.
+- **Review status:** Simanim 1–352 passed editorial and structural review, totaling 4671 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 352 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 353 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -799,3 +799,5 @@ Siman 349 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 350 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the treatment of hand and mouth, key and drinking rules, and direct discharge versus intermediate placement. Next is Orach Chaim 351:1.
 
 Siman 351 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked direct and airborne receipt, roof adjacency, and the distinct Rif–Rambam text and projected-outlet application. Next is Orach Chaim 352:1.
+
+Siman 352 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled domain, distance and rest distinctions for a partly unrolled scroll, including the low-threshold exception and rooftop slope. Next is Orach Chaim 353:1.
