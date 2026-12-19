@@ -49488,3 +49488,45 @@
 
 - **HE** — **המזכה לכל בני העיר בשיתוף אחד אינו צריך להודיעם, שזכות היא להם. בחלוקה צריך לשאול כל אחד לאיזה חלק רצונו להצטרף. השוכח להשתתף, השובת בעיר אחרת ונכרי הדר שם נידונים כדינם בחצר ובמבוי.**
 - **EN** — **One granting a share in one townwide shituf need not notify every resident because it benefits them. If the town is divided, ask each person which section they wish to join. An omitted participant, someone spending Shabbos elsewhere and a non-Jewish resident follow the corresponding courtyard and alley rules.**
+
+# Orach Chaim — סימן 393
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים עירובי חצרות ושיתופי מבואות ביום טוב שחל בערב שבת, משום תיקון והכנה. בשני ימים טובים של גלויות שחלו בחמישי ושישי, אם שכח, יכול לערב בתנאי: בראשון, אם חול הרי זה עירוב ואם קודש אין בדבריו כלום. בשני, אם קודש הרי עירב אתמול ואם חול יהא זה עירוב.**
+- **EN** — **Do not make a courtyard eruv or alley shituf on a Yom Tov that falls on Friday, because it sets up and prepares permission for Shabbos. If the two festival days in the Diaspora fall on Thursday and Friday and he forgot, he may make it conditionally. On Thursday, if it is a weekday this is the eruv, and if sacred the declaration has no effect. On Friday, if sacred the eruv was made yesterday, and if a weekday this is the eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בראש השנה אין תנאי מועיל, ששני ימיו קדושה אחת.
+- **EN** — This stipulation does not work on Rosh Hashanah, whose two days share one sanctity.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוטל ליום השני אותה פת לכתחילה, שלא יצטרך לשמור שתי כיכרות, אבל פת אחרת מועילה. אומר ״בהדין עירובא״ בשני הימים. לדעת המחבר אינו מברך בשום יום, שהמעשה תלוי בתנאי, אף שיש חולקים בדין המקביל בעירובי תבשילין.**
+- **EN** — **Preferably use the same bread on the second day to avoid keeping two loaves, though another loaf works. Say “Bahadein eruva” both days. The author rules against a blessing on either day since the declaration is conditional, though some disagree in the parallel case of eruv tavshilin.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם משנקבע הלוח אין מערבים בתנאי, שהראשון קודש ודאי והשני מנהג. הראב״ד, הרא״ש והרן חולקים שהתקנה נשארה במקומה, וכן הרי״ף הביא את התנאי להלכה והשו״ע לא הביא את דעת הרמב״ם.**
+- **EN** — **For Rambam, once the calendar is known a conditional eruv no longer works, since the first day is certainly sacred and the second observed by custom. Raavad, Rosh and Ran disagree because the original enactment remains in effect. Rif records the stipulation as law, and Shulchan Aruch omits Rambam’s position.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מערבים ומשתתפים בין השמשות, שספק דרבנן לקולא. יש מתירים אף למי שקיבל תוספת שבת, ויש אוסרים מפני שכבר חלה עליו שבת. לדעת המחבר, לשיטה האוסרת נראה שאף עירוב של אחר אינו מועיל לו אז.**
+- **EN** — **An eruv or shituf may be made at twilight, since rabbinic doubt is resolved leniently. Some allow it even for someone who accepted Shabbos early, while others prohibit it because Shabbos has taken effect for him. In the author’s view the stricter position appears to disallow even someone else making it on his behalf at that point.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הניח לשני אנשים, לאחד מבעוד יום ונאכל בין השמשות, ולשני בין השמשות ונאכל בלילה, שניהם קנו, אף על ידי שליח אחד. אבל לאדם אחד שעירובו הונח ונאכל בין השמשות, אי אפשר להחשיב את זמן הנחתו ליום ואת זמן אכילתו ללילה, ואינו עירוב.**
+- **EN** — **If one person’s eruv was laid by day and eaten at twilight, and another’s was laid at twilight and eaten at night, both take effect even through the same agent. If a single person’s eruv was both laid and eaten at twilight, treating the placement as daytime and the eating as nighttime would contradict itself for that person, so the eruv does not take effect.**

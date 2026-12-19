@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 393
+- **Target:** Orach Chaim, Siman 394
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–392 passed editorial and structural review, totaling 5154 se’ifim.
+- **Review status:** Simanim 1–393 passed editorial and structural review, totaling 5159 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 393 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 394 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -885,3 +885,5 @@ Siman 390 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 391 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked alley relinquishment and courtyard status, municipal rental authority, and visiting residents. Next is Orach Chaim 392:1.
 
 Siman 392 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled town exclusions, gates and alternate passages, division by alley or section, and consent for divided arrangements. Next is Orach Chaim 393:1.
+
+Siman 393 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked conditional festival placement, blessings, twilight and separate beneficiaries. Next is Orach Chaim 394:1.
