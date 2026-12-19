@@ -51313,3 +51313,123 @@
 
 - **HE** — **בשבת ראש חודש אלול לבית יוסף ״עניה סוערה״ קודמת, ולרמ״א ״השמים כסאי״ קודמת, שגם בה נחמת ירושלים והיא מעין קריאת המפטיר. בראש חודש אב בשבת יש מקדימים ״שמעו״ ויש מקדימים ״השמים כסאי״, וכן עיקר במקום שאין מנהג להפך. ״מחר חדש״ נדחית מפני ״שמעו״ ומפני ״עניה סוערה״, שאין לה קריאת מפטיר בתורה.**
 - **EN** — **On Shabbos Rosh Chodesh Elul, Beis Yosef gives precedence to Aniyah So’arah, while Rema gives precedence to Hashamayim Kis’i, which also comforts Jerusalem and matches the maftir reading. On Shabbos Rosh Chodesh Av some give precedence to Shim’u and some to Hashamayim Kis’i. The latter is preferable where there is no contrary custom. Machar Chodesh yields to both Shim’u and Aniyah So’arah because it has no corresponding maftir reading.**
+
+# Orach Chaim — סימן 426
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — המברך על הלבנה בזמנה כאילו מקבל פני שכינה, ולפיכך אמר אביי לברך מעומד. חכמי הקבלה קשרו מיעוט הלבנה לחטא אדם הראשון, ולעתיד יתוקן המיעוט ותהא אורה כאור החמה.
+- **EN** — Blessing the moon in its time is akin to greeting the Divine Presence, so Abaye taught that the blessing is said standing. Kabbalists link the moon’s diminution to Adam’s sin. In the future that diminution will be repaired and its light will be like the sun’s.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הלבנה הקרובה לארץ מגלה בהילוכה, בהקפתה ובשינוי מראה פניה את גדולת ה׳. ישראל המונים לה נמשלו אליה: היא מאירה מאור החמה, והם מאור ה׳ שבתורה. כשם שהיא שבה ומאירה לאחר חסרונה, וניתן בה אור גם בעת שנראית חשוכה, כך ישראל עתידים להתחדש. לפיכך קיבלו את המצוה בשמחה.
+- **EN** — The nearby moon reveals Hashem’s greatness through its perceptible motion, orbit, and phases. Israel counts by the moon and is compared to it. The moon has the sun’s light, and Israel Hashem’s light through Torah. As the moon shines again after waning and is illuminated even when it appears dark, Israel will be renewed. Hence Israel embraced the mitzvah joyfully.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה לבנה בחידושה מברך ״אשר במאמרו ברא שחקים״ וחותם ״מחדש חודשים״.**
+- **EN** — **One who sees the renewed moon says the blessing beginning “Who by His word created the heavens” and ending “Who renews the months.”**
+
+### טעם הדין / Rationale
+
+- **HE** — ״במאמרו״ ו״ברוח פיו״ לשון תהלים. ״חוק וזמן״ הם סדרי המאורות לאורך ימי עולם. לרש״י ״פועלי אמת שפעולתן אמת״ על החמה והלבנה שאינן משנות תפקידן. לתוספות ״פועל אמת שפעולתו אמת״ על ה׳ שמיעט את הלבנה בדין. חידושה בכל חודש רומז לחידושה השלם לעתיד ולחידוש ישראל העמוסים בתלאות.
+- **EN** — “By His word” and “by the breath of His mouth” come from Tehillim. “Rule and time” refers to the celestial order throughout the world’s span. Rashi reads “workers of truth whose work is true,” referring to the sun and moon keeping to their roles. Tosafos reads “Worker of truth Whose work is true,” referring to Hashem justly diminishing the moon. Its monthly renewal alludes to its full future renewal and the renewal of Israel, laden with troubles.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאחר הברכה אומרים ״ברוך יוצרך״ לסימן יעקב, ויש מתחילים ״ברוך עושך״ כסדר העולמות. רוקדים כנגדה שלוש פעמים על קצות האצבעות, אומרים ״כשם שאני״ ו״תיפול״ ולמפרע שלוש פעמים, ומנערים שולי הבגדים. אומרים ״דוד מלך ישראל חי וקיים״, ״שלום עליכם״ ושאר הפסוקים והתחינות שבסידור. רק הברכה מעכבת.
+- **EN** — After the blessing say Baruch Yotzrech, whose sequence alludes to Yaakov. Some begin Baruch Osech according to the order of the worlds. Rise on tiptoe toward the moon three times, recite Keshem She’ani and Tipol and its reversed wording three times, and shake the hems of the garments. Say David Melech Yisrael Chai Vekayam, Shalom Aleichem, and the other verses and prayers in the siddur. Only the blessing is indispensable.
+
+### טעם הדין / Rationale
+
+- **HE** — זרע דוד ומלכותו יתחדשו כלבנה. לרמ״א הריקודים כשמחת נישואין, שכנסת ישראל עתידה לשוב ולהתדבק בה׳.
+- **EN** — David’s line and kingdom will be renewed like the moon. Rema likens the dancing to wedding joy, as Israel will return to closeness with Hashem.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקדשים רק בלילה ממש, כשנהנים מאורה וזריחתה ניכרת בארץ עד שמטילה צל. מיישר רגליו ומברך מעומד. יש מביטים בלבנה בשעת הברכה, ולמנהג המקובלים מביט קודם הברכה ומשפיל עיניו בשעתה.**
+- **EN** — **Say Kiddush Levanah only after nightfall, when the moon’s light is usable and visible on earth enough to cast a shadow. Stand with feet aligned. Some look at the moon during the blessing. Kabbalistic practice is to look first and lower the eyes during the blessing.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לנוסח הטור והשולחן ערוך במסכת סופרים מהדרים לקדש במוצאי שבת כשהוא מבושם ובבגדים נאים, אם אפשר. תלמידי רבנו יונה גורסים ״עד שתתבשם״, היינו עד שיחשיך וייהנו לאורה, בלי תנאי מוצאי שבת.
+- **EN** — In Tur and the Shulchan Aruch’s text of Maseches Soferim, the preferred observance is after Shabbos, when pleasantly scented and nicely dressed, if possible. Rabbeinu Yonah’s students read “until it is sweet,” requiring darkness and usable moonlight without specifying Saturday night.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ממתינים למוצאי שבת רק אם הוא קודם עשרה ימים בחודש, שמא יתכסו השמים כמה לילות ויעבור הזמן. בחורף במקומות מעוננים, ובפרט בחשוון ובכסלו, אין להמתין. בחול לובש בגדים נאים, ולדעת המחבר די בבגדי תפילה נקיים והגונים אף שאינם יקרים.**
+- **EN** — **Rema waits for Saturday night only if it falls before ten days into the month, since several cloudy nights could otherwise exhaust the time. In cloudy places in winter, especially in Cheshvan and Kislev, do not wait. On a weekday wear presentable clothes. In the author’s view clean, respectable prayer clothes suffice even if they are inexpensive.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין מקדשים קודם תשעה באב מחמת צער החורבן או קודם יום הכיפורים מחמת דאגת הכפרה, ומקדשים במוצאי יום הכיפורים מתוך שמחה, ולא במוצאי תשעה באב או שאר תעניות. אבל בתוך שבעה ימתין אלא אם יעבור הזמן. יש מפקפקים בהמתנה משום זריזות וחשש מיתה, ויש משיבים שהידור דוחה שהייה קצרה. במקום עננים שכיחים אין כדאי להמתין, וכן נהגו גדולים.**
+- **EN** — **Rema defers the blessing before Tishah B’Av because of mourning the destruction and before Yom Kippur because of concern over atonement. He says it after Yom Kippur in joy, but not after Tishah B’Av or other fasts. A mourner during shivah waits unless the time would expire. Some object to delaying on grounds of promptness and possible death, while others allow a brief delay for preferred observance. Where clouds are frequent, it is better to proceed, as leading authorities did.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נראתה בלילה האחרון בשעת התפילה וקרוב שיעבור הזמן, מפסיק אף באמצע קריאת שמע או ברכותיה, ואם אפשר בסוף הפרק עדיף, וכן מפסיק בקריאת המגילה.**
+- **EN** — **If the moon appears during prayer on the last night and the deadline will likely pass, interrupt even within Shema or its blessings, preferably at a section break if possible. Likewise interrupt a Megillah reading.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין לקדש במוצאי שבת שחל בו יום טוב, וכל שכן בשבת, מטעמים שבקבלה. אם שבת הלילה האחרון מקדשים, ולדעת המחבר במקום מצוי בעננים מברכים בשבת אפילו נשאר עוד לילה אחד. בשבת אומרים את הברכה בלבד, בלי יתר הפסוקים והתחינות.**
+- **EN** — **Rema says not to bless on a Saturday night that is Yom Tov, and certainly not on Shabbos, for kabbalistic reasons. Bless on Shabbos if it is the last night. The author allows doing so in persistently cloudy places even if one night remains. On Shabbos say only the blessing, without the additional verses and prayers.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זמנה עד יום שישה עשר מהמולד ולא עד בכלל, עד שתתמלא פגימתה. לרמ״א יש לדקדק לכתחילה בחצי כ״ט יום, י״ב שעות ותשצ״ג חלקים מן המולד.**
+- **EN** — **Its time extends to, but excludes, the sixteenth day from the molad, when the moon’s disk has filled. Rema directs that ideally one observe the precise cutoff of half of 29 days, 12 hours and 793 parts from the molad.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אין מחלוקת למעשה, שהפוסקים מנו ימים ולא דקדקו בשעות ספורות שאין בהן חסרון ניכר. ״משעת המולד״ שבטור בא להוציא מניין מראש חודש, ולא לחייב מניין מעת לעת.
+- **EN** — The author sees no practical dispute. Other authorities counted days and did not insist on precision to a few hours when waning cannot yet be detected. Tur’s “from the molad” excludes counting from Rosh Chodesh and does not require counting exact 24-hour intervals.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לסמוך על הדעה שיום שישה עשר בכלל, נגד הראשונים, הטור והשולחן ערוך ובחשש ברכה לבטלה. אף במרחשוון אם לא נראתה מפני העננים אין להקל. דברי תנא דבי אליהו בסימן רע נאמרו בליקוי הלבנה, ולא בהסתרתה.**
+- **EN** — **Do not rely on the opinion including day sixteen, contrary to the early authorities, Tur and the Shulchan Aruch and with risk of a blessing in vain. This applies even when clouds conceal the moon in Marcheshvan. Tanna Devei Eliyahu’s adverse omen refers to a lunar eclipse, not concealment by clouds.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולרש״י מברך אף בלילה הראשון מהמולד. לתלמידי רבנו יונה רק ביום השני או השלישי, כשהאור ראוי ליהנות ממנו. לב״ח אחר שלושה ימים, וכן הסכימו האחרונים וכן מנהגנו. לבית יוסף על פי המקובלים ממתינים שיעברו שבעה ימים, וכן רבים נוהגים וטוב במקום שאין עננים מצויים.**
+- **EN** — **Rambam and Rashi permit blessing even on the first night after the molad. Rabbeinu Yonah’s students wait until the second or third day, when the light is usable. Bach waits for three days to pass, which the later authorities approve and which is our custom. Beis Yosef follows the kabbalists in waiting seven full days. Many observe this, and it is proper where clouds are uncommon.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מקדשים תחת כיפת השמים, ויש שביארו מחשש להאהיל על טומאה או כיציאה לקראת מלך. כשיש מיחוש, קושי לצאת, או יושב במסיבה, פותח חלון ומברך כשרואה. יש אוסרים דרך זכוכית, והמחבר והאחרונים חולקים שזו ראייה.**
+- **EN** — **Rema calls for blessing in the open air, explained either as avoiding a common covering with impurity or as going out to meet a king. Someone unwell, unable easily to go out, or sitting with company may open a window and bless with the moon in view. Some forbid blessing through glass, while the author and other authorities hold that it qualifies as seeing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למהרש״ל סומא חייב, כעין ברכת ״יוצר אור״, ויש מפקפקים שלשון הברכה תלויה בראייה. נשים פטורות כמצות עשה שהזמן גרמה ולא נהגו לברך, אף שבימי חז״ל משמע שבירכו ״ברוך מחדש חודשים״.
+- **EN** — Maharshal obligates a blind person, as with Yotzer Or, while some question this because the blessing is attached to sight. Women are exempt as from a time-bound positive commandment and have not adopted the blessing, although the Gemara implies that in its day they recited the short “Blessed is He Who renews the months.”
