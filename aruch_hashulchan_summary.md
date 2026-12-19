@@ -51261,3 +51261,55 @@
 
 - **HE** — המחבר מציע לתקן נוסח שירי המוספים במסכת סופרים: לראש חודש ״ברכי נפשי״, לראש השנה ״כל העמים תקעו כף״, וליום הכיפורים ״ממעמקים״. בכך נתיישב חסרון שיר ראש חודש והקושי בייחוס ״ברכי נפשי״ ליום הכיפורים, שמחקו הגר״א.
 - **EN** — The author proposes amending the list of Musaf songs in Maseches Soferim so that Borchi Nafshi is for Rosh Chodesh, Kol Ha’amim Tiku Chaf for Rosh Hashanah, and Mima’amakim for Yom Kippur. This supplies the missing Rosh Chodesh song and resolves the problem of assigning Borchi Nafshi to Yom Kippur, a reading the Gaon deleted.
+
+# Orach Chaim — סימן 425
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ראש חודש מתפלל שבע בערבית, שחרית ומנחה, ומזכיר ״יעלה ויבוא״ ב״רצה״ בלי להזכיר שם שבת שנזכרה בברכה הרביעית. שכח בערבית אינו חוזר שאין מקדשים את החודש בלילה, אף שתפילת ערבית בשבת חובה.**
+- **EN** — **On Shabbos Rosh Chodesh recite seven blessings at Maariv, Shacharis and Minchah, including Yaaleh Veyavo in Retzei without inserting Shabbos there, since it was mentioned in the fourth blessing. If omitted at Maariv, he does not repeat because the month is not sanctified at night, though Shabbos Maariv is obligatory.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במוסף אומר ״אתה יצרת״ וחותם ״מקדש השבת וישראל וראשי חדשים״. שבת קבועה ועומדת, וראש חודש תלוי בקידוש ישראל. לדעת המחבר אם חתם בשבת או בראש חודש בלבד לא יצא, ויש אומרים שיצא.
+- **EN** — At Musaf say Atah Yatzarta, closing “Who sanctifies Shabbos and Israel and the new months.” Shabbos is inherently fixed, while Rosh Chodesh depends on Israel’s sanctification. The author requires repeating if the conclusion mentioned only Shabbos or only Rosh Chodesh. Some rule that the prayer was valid.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנוסח ספרד אומרים ב״אתה יצרת״ אחר ״מחילת עוון״ גם ״קדשנו במצותיך״ עד ״וינוחו בו ישראל מקדשי שמך״, כמו בכל מועד שחל בשבת. לדעת המחבר נשמט מנוסח אשכנז בדפוס, והוא נוהג לאומרו.
+- **EN** — In the Sephardic text Atah Yatzarta includes Kadsheinu Bemitzvosecha after Mechilas Avon, through “May Israel who sanctify Your name rest on it,” as whenever a festival falls on Shabbos. The author thinks this was omitted from printed Ashkenaz texts and says it himself.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוציאים שני ספרים, בראשון שבעה או יותר בפרשת השבוע, מניחים את השני ואומרים קדיש על שניהם, ומגביהים וגוללים הראשון. המפטיר קורא בשני פסוקי שבת וראש חודש ומפטירים ״השמים כסאי״. בברכות ההפטרה מזכירים שבת בלבד, שאין הפטרה בראש חודש בחול.**
+- **EN** — **Take out two Torah scrolls. Call seven or more for the weekly portion in the first, set the second on the table, say Kaddish over both, and lift and roll the first. The maftir reads the Shabbos and Rosh Chodesh verses from the second, and the haftarah is Hashamayim Kis’i. Its blessings mention only Shabbos, since there is no haftarah for weekday Rosh Chodesh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראש חודש ביום ראשון מפטירים ״מחר חדש״. חל בשבת ובראשון, לבית יוסף מפטירים ״השמים כסאי״ ומוסיפים ראשון ואחרון של ״מחר חדש״. לרמ״א אין מדלגים מנביא לנביא וכן מנהגנו, אבל באותו נביא אפשר להוסיף. במקומות שמפטירים ״שוש אשיש״ לחתן יש דעות בדחייתה או בהוספתה כששתיהן בישעיה, ואין אצלנו מנהג זה.
+- **EN** — If Rosh Chodesh falls on Sunday, read Machar Chodesh. On a two-day Rosh Chodesh of Shabbos and Sunday, Beis Yosef reads Hashamayim Kis’i and adds the first and last verses of Machar Chodesh. Rema forbids skipping between prophets, as is our custom, but verses may be added from the same prophet. Where Sos Asis is read for a groom, there are differing rulings on setting it aside or adding it when both readings are in Yeshayah. Our community has no such practice.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפטרת ראש חודש נדחית מפני ארבע פרשיות, שקלים, זכור, פרה והחודש, ומפני חנוכה כשחל ראש חודש טבת בשבת. כל שכן ש״מחר חדש״ נדחית.**
+- **EN** — **The Rosh Chodesh haftarah yields to the Four Parashiyos, Shekalim, Zachor, Parah and Hachodesh, and to Chanukah when Rosh Chodesh Teves falls on Shabbos. Machar Chodesh certainly yields to them.**
+
+### טעם הדין / Rationale
+
+- **HE** — אלו חובות חשובות יותר והמפטיר קורא בהן בתורה.
+- **EN** — These are stronger obligations and are also the maftir’s Torah readings.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ראש חודש אלול לבית יוסף ״עניה סוערה״ קודמת, ולרמ״א ״השמים כסאי״ קודמת, שגם בה נחמת ירושלים והיא מעין קריאת המפטיר. בראש חודש אב בשבת יש מקדימים ״שמעו״ ויש מקדימים ״השמים כסאי״, וכן עיקר במקום שאין מנהג להפך. ״מחר חדש״ נדחית מפני ״שמעו״ ומפני ״עניה סוערה״, שאין לה קריאת מפטיר בתורה.**
+- **EN** — **On Shabbos Rosh Chodesh Elul, Beis Yosef gives precedence to Aniyah So’arah, while Rema gives precedence to Hashamayim Kis’i, which also comforts Jerusalem and matches the maftir reading. On Shabbos Rosh Chodesh Av some give precedence to Shim’u and some to Hashamayim Kis’i. The latter is preferable where there is no contrary custom. Machar Chodesh yields to both Shim’u and Aniyah So’arah because it has no corresponding maftir reading.**
