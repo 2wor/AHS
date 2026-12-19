@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 437
+- **Target:** Orach Chaim, Siman 438
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–436 passed editorial and structural review, totaling 5477 se’ifim.
+- **Review status:** Simanim 1–437 passed editorial and structural review, totaling 5484 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 437 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 438 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -981,3 +981,5 @@ Editorial clarification in Siman 433. Made the Magen Avraham distinction about r
 Editorial clarification in Siman 435. Restored the Mekor Chaim agency qualification for subsequently acquired chametz. Its full structure was rechecked. Checkpoint remains Orach Chaim 436:1.
 
 Siman 436 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled thirty-day rules, journeys and return dates, known and possible chametz, storage, and departing occupants. Next is Orach Chaim 437:1.
+
+Siman 437 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Verified title, key timing, search presumptions, expenses and reliability after renunciation. Next is Orach Chaim 438:1.

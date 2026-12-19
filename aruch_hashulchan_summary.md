@@ -52332,3 +52332,59 @@
 
 - **HE** — נכון להיזהר בשלושים יום קודם פסח שלא יישאר חמץ דבוק במקום שקשה להסירו או טמון בגומה. מי שקורא בספר בשעת האכילה ישגיח מפורים שלא יישאר בו אפילו משהו חמץ.
 - **EN** — During the thirty days before Pesach it is proper to avoid leaving chametz stuck where it is difficult to remove or hidden in a crevice. From Purim someone reading a book while eating should see that no trace of chametz remains in it.
+
+# Orach Chaim — סימן 437
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השכיר קודם י״ד בקניין המועיל, ונשאר המפתח אצל המשכיר בתחילת הלילה, המשכיר בודק ומבטל אף שיצא והשוכר נכנס באותו לילה, שהחמץ שלו והחיוב כבר חל עליו. אף השוכר מבטל. מסר את המפתח לשוכר מבעוד יום לאחר הקניין, השוכר בודק ומבטל, שהמשכיר הפקיר את הנשאר. בלא קניין אין מסירת המפתח אלא פיקדון והמשכיר בודק.**
+- **EN** — **If the lease was validly acquired before the fourteenth and the keys remained with the landlord as night began, he searches and renounces even if he moved out and the tenant enters that night, because the chametz is his and the obligation has attached. The tenant also renounces. If the keys were given to the tenant before nightfall after acquisition, the tenant searches and renounces, because the landlord abandoned what remains. Without acquisition, giving the keys is merely a deposit and the landlord searches.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם מצריך ביטול גם מן המשכיר כשמסר מפתח מבעוד יום. המחבר אינו מקבל את ראייתו, שהחמץ נחשב מצוי ברשות השוכר בזמן שכירותו.
+- **EN** — Magen Avraham requires renunciation by the landlord even if he handed over the keys before nightfall. The author rejects his proof, since the chametz counts as available in the tenant’s domain for the lease term.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במכירה גמורה כשיצא המוכר בי״ג, חיוב הבדיקה על הלוקח כשיקבל מפתח, אף אם נשאר אצל המוכר בתחילת ליל י״ד. השהה המוכר את המפתח כל הלילה, עליו לבדוק, שאין הלוקח יכול להיכנס.**
+- **EN** — **After a completed sale, if the seller moved out on the thirteenth, the purchaser must search when he gets the keys, even if the seller held them when the night of the fourteenth began. If the seller withheld the keys all night, the seller searches because the purchaser could not enter.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השוכר בי״ד בבוקר ואינו יודע אם בדקו, שואל את המשכיר אם הוא בעיר, ואם אינו בעיר חזקתו בדוק ומבטל בלבו. לדעה אחת אף בשכירות בלילה סומכים על חזקה אם תחילת הלילה היה ביד המשכיר. לרש״י ולאור זרוע אין חזקת בדוק בשכר בלילה, שמא המשכיר עדיין לא בדק וסמך על השוכר, וצריך לבדוק אם אינו יכול לברר.**
+- **EN** — **Someone renting on the morning of the fourteenth who does not know whether the house was searched asks the landlord if he is in town. Otherwise he presumes it was checked and renounces. One view presumes it was checked even for a nighttime rental if the landlord had it at the start of the night. According to Rashi and Or Zarua there is no such presumption for a nighttime rental, as the landlord may not have searched yet and may have relied on the renter. The renter searches if he cannot ascertain what was done.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם המשכיר או בני ביתו בעיר שואלים אותם, מפני שהחזקה שנבדק מוציאה מחזקת חמץ וצריך לברר כשאפשר. כשאין ממי לשאול רוב הפוסקים מקילים ונוקטים חזקת בדוק, ויש מחמירים.**
+- **EN** — **Ask the landlord or household members if they are in town. The presumption of a search displaces a prior presumption of chametz and should be verified when possible. If no one is available, most authorities rely on the presumption of a search, and some are stringent.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השכיר בחזקת בדוק ונמצא שאינו בדוק, אף כשהתנה כן במפורש אין המקח בטל, בין ששכר בי״ג ובין בי״ד. השוכר בודק או שוכר בודק, שנוח לאדם לעשות מצוה בהוצאה מועטת. יש אומרים שאם התנה בפירוש והוציא שכר בדיקה, מנכה לו הוצאותיו.**
+- **EN** — **If leased as already searched and found unsearched, the transaction stands even if a search was expressly stipulated, whether rented on the thirteenth or fourteenth. The tenant searches or hires someone at modest cost, as people accept a small expense to perform a mitzvah. Some allow deduction of the search expense if the condition was explicit and payment was required.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים, עבדים וקטנים נאמנים לומר שבדקו, שמן התורה די בביטול ובדיקה מדרבנן. הטרחה היתירה של בדיקה היא טעם שלא לתת אותה נאמנות כאן אילו היה הדבר מן התורה, אף שנשים נאמנות בשאר דיני תורה.**
+- **EN** — **Women, servants and minors may testify that they searched, since renunciation suffices by Torah law and the search is rabbinic. The effort a search takes is the reason this particular reliance would not extend to a Torah requirement, although women are trusted in other Torah laws.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפילו ידוע שהבעלים לא בדקו, נאמנים לומר ״אנו בדקנוהו״ כשביטל את החמץ, וקטן צריך דעת לבדוק. בלא ביטול אין סומכים על נאמנות זו. למגן אברהם אין כדאי לסמוך לכתחילה על בדיקת נשים, ובמקומנו המחבר מעיד שנשים בודקות ומנקות ביתר דקדוק.**
+- **EN** — **Even where the owners are known not to have searched, these witnesses are trusted if they say “We searched it,” provided the chametz was renounced. A minor must understand how to search. Without renunciation this rule of reliance does not apply. Magen Avraham advises against relying on a woman’s search initially. The author reports that women in his community search and clean more meticulously.**
