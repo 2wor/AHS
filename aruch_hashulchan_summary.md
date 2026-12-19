@@ -49956,3 +49956,137 @@
 
 - **HE** — הוקפה העיר ואחר כך ישבה, מודדים מן הבתים. ישבה ואחר כך הוקפה, מן החומה אף אם רחוקה. כשיש בית דירה בחומה, תמיד מודדים ממנה.
 - **EN** — If walls preceded settlement, measure from the houses. If settlement preceded enclosure, measure from the wall even if set back from the houses. Where the wall contains a dwelling, always measure from the wall.
+
+# Orach Chaim — סימן 399
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מודדים תחום בחבל פשתן של נ׳ אמה. קצר ממנו נמתח יתר על המידה, וארוך ממנו כבד ואינו נמתח כראוי. אין מודדים בשלשלת ברזל אף שהיא מדויקת, שהכתובים מזכירים חבל מדה ופתיל פשתים, ושיעור נ׳ נלמד מרוחב חצר המשכן.**
+- **EN** — **Measure the boundary with a fifty-amah flax rope. A shorter rope stretches too much and a longer one is too heavy to stretch properly. An iron chain is unsuitable despite its precision because Scripture specifies a measuring rope and a linen cord, and fifty amos derives from the Mishkan courtyard.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהנהר מתחיל לאחר ע״ה אמה ורחבו יותר מכ״ה, מודד חמישים, חוזר כ״ה ומותח חמישים עד הנהר. בירושלמי יש דעה להשלים את הנותר בחבל ד׳. נהר ברוחב עד כ״ה אפשר למדוד עם שארית הדרך באותה מתיחת נ׳.**
+- **EN** — **If a river begins at seventy-five amos and is wider than twenty-five, measure fifty, go back twenty-five, and stretch fifty to the bank. One view in Yerushalmi instead measures the balance with a four-amah rope. A river up to twenty-five wide can be crossed in a single fifty-amah span that includes the remaining land.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רוחב הנהר נכלל בתחום. בירושלמי עד נ׳ נמדד כקרקע חלקה, וביותר מציעים מעין קידור. המחבר תמה שהטור והשו״ע השמיטו את דרך מדידת הנהר.
+- **EN** — River width counts in the boundary. Yerushalmi measures a river up to fifty as level ground and appears to suggest short stepped measurements for greater width. The author questions why Tur and Shulchan Aruch omit the method for rivers.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני מודדים אוחזים כל אחד בקצה החבל כנגד לבו, ומותחים בכל כוחם. אחיזה בגבהים שונים או מתיחה רפה מקצרות את המידה.**
+- **EN** — **Two surveyors hold the ends of the rope at heart level and pull it taut. Holding it at different heights or leaving slack shortens the measurement.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מודדים כנגד העיר ממש, ולא עוברים הצדה למישור כדי לדלג על הרים וגאיות. הר ששיפולו מתרחק פחות מד׳ אמות מן האנך נחשב זקוף ואין מודדים את השיפוע, אלא את המישור בראשו אם ישנו.**
+- **EN** — **Measure directly opposite the town, without shifting sideways to level ground to skip hills or valleys. If the base of the slope is less than four amos horizontally from the plumb line, the hill counts as sheer. Measure only any flat area on top, not the slope.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשיפול המרוחק ד׳ אמות ובעלייה של י׳ טפחים מתוך ה׳ אמות, אם אפשר להבליע את ההר בחבל נ׳ מותחים אותו בין עצים גבוהים משפה לשפה.
+- **EN** — If the base extends four amos beyond the plumb line and the hill rises ten tefachim in five amos, span it with the fifty-amah rope if possible, stretching it between tall posts from one edge to the other.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הר שאינו נכנס בחבל נ׳ מודדים בקידור בחבל ד׳: התחתון אוחז כנגד לבו והעליון כנגד רגליו, וחוזרים כך לכל אורכו. בהר המתלקט י׳ מתוך ד׳ והשיפול מרוחק ד׳ מן האנך, אם לפי האומד אינו יותר מנ׳, משערים יפה בלי מדידה בין עצים. ביתר מנ׳ מקדרים.**
+- **EN** — **A hill that cannot be spanned by fifty amos is measured in four-amah steps. The lower surveyor holds the rope at heart level and the upper at foot level, repeating along the hill. If the hill rises ten tefachim in four amos and the base extends four beyond the plumb line, careful estimation suffices when it appears within fifty. Beyond fifty use the stepped method.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגיא ששיפולו מתרחק ד׳ אמות מן האנך, מבליעים בחבל נ׳ אם אפשר. אם לאו, מקדרים בחבל ד׳. לרש״י ולרמב״ם צריך מדידה אף במתלקט י׳ מתוך ד׳ כמו מתוך ה׳. הרשב״א מחלק בגיא כבהר.**
+- **EN** — **A ravine whose side extends four amos horizontally from the plumb line is spanned by fifty amos if possible, or measured in four-amah steps otherwise. Rashi and Rambam require measurement whether it drops ten tefachim in four amos or five. Rashba distinguishes those slopes as for hills.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגיא ראוי להילוך עמוק יותר מאלפיים אמה אין מבליעים, ומודדים את כל הירידה והעלייה כקרקע חלקה. כששיפולו בתוך ד׳ מן האנך, מבליעים בנ׳ אם אפשר, ואם לאו מודדים רק את מישור הקרקעית אף בעומק יותר מאלפיים, בכפוף לדעת הרמב״ם להלן.**
+- **EN** — **For a traversable ravine deeper than two thousand amos, do not span it. Measure its full descent and ascent as level ground. If the slope lies within four of the plumb line, span it with fifty if possible, or measure only the flat bottom even at a depth over two thousand, subject to Rambam’s rule below.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מדידת הקרקעית בלבד בגיא זקוף מוגבלת לעומק ד׳ אלפים אמה. הטור והשו״ע לא הביאו מגבלה זו.**
+- **EN** — **For Rambam, measuring only the bottom of a sheer ravine applies only up to a depth of four thousand amos. Tur and Shulchan Aruch omit this limit.**
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י ותוספות פירשו ״עד ד׳״ על ריחוק מן האנך. המחבר מציע שהרמב״ם פירשו על עומק ד׳ אלפים, ולדעתו נוחות ההילוך בשיפוע נמדדת לפי עומקו וגובהו ולא לפי ריחוק קבוע של ד׳ אמות.
+- **EN** — Rashi and Tosafos read “up to four” as the horizontal distance from the plumb line. The author reads Rambam as applying it to depth of four thousand, with ease of passage determined by the slope in relation to its depth or height rather than a fixed horizontal distance of four amos.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אי אפשר להבליע הר או גיא בחבל נ׳ כנגד העיר, אפשר להבליעו בצד צר יותר בצפון או בדרום בתוך תחום הצד. ממשיך מן השפה עד כנגד סופו של המכשול בקו המקורי, חוזר לקו זה ומשלים את המידה. אין יוצאים מתחום הצד כדי להבליע, שלא יאמרו שהתחום מגיע לשם.**
+- **EN** — **If a hill or ravine cannot be spanned with fifty amos directly opposite town, one may span it at a narrower point north or south within the side boundary. Continue from the edge until aligned with the end of the obstacle on the original line, then return to that line and complete the measurement. Do not go beyond the side boundary, lest observers think the techum reaches there.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סומכים על מודד מומחה, ומודדים בקו ישר ולא לפי עקמומיות הדרך. מומחה שמצא תחום ארוך או קצר מן המוחזק נאמן לשנותו, שאפשר שהשטח נשתנה. לדעת המחבר נאמן גם יחיד מפני שהמדידה ניתנת לבדיקה.**
+- **EN** — **Rely on an expert surveyor and measure in a straight line independently of bends in the road. An expert who finds a boundary longer or shorter than the established one is believed because the terrain may have changed. The author accepts even one expert because the measurement can be checked.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יישור הקו כנגד בית בולט ועיבורו שייך לקו העיר שממנו מתחילים. אין משווים גבולות תחום שנמדדו בשטח שונה. אם בצד אחד הרים וגאיות קיצרו את המדידה, כל צד נשאר לפי מדידתו.**
+- **EN** — **Extending the line to a projecting house and its extension applies to the town line where measurement starts. Boundaries measured over different terrain are not equalized. If hills and ravines shorten the measure at one end, both ends retain their own measurements.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמדד בקרן אחת יותר מן הקרן שכנגדה, לרא״ש ולטור מותח את קו התחום באלכסון בין הקצוות. לרש״י מותח כנגד המידה הארוכה, שתולים שמקצר לא מתח את החבל יפה. כשמומחה בירר את הסיבה מודדים על פיו.**
+- **EN** — **When measurement at one corner reaches farther than at the opposite corner, Rosh and Tur mark a diagonal between the endpoints. Rashi extends to the longer distance on the presumption that the shorter rope was not stretched properly. An expert’s determination of the actual reason governs.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני מומחים שמדדו באותו צד ובאותה קרן, ואחד ריבה ואחד מיעט ולא נתברר הדבר, סומכים על המרבה בספק תחומין. תולים שהממעט מדד באלכסון מן הקרן במקום מן הצלע, כשההפרש אינו יותר משיעור הטעות האפשרית, מעט יותר מתק״פ אמה כפי החשבון המובא. ביותר אין תולים בטעות זו.**
+- **EN** — **If two experts measure the same side and corner and disagree without resolution, follow the longer measure in the rabbinic doubt. One can attribute the shorter measure to measuring diagonally from the corner rather than from the side if their difference does not exceed the possible error, given here as slightly over five hundred eighty amos. A greater difference cannot be attributed to this error.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מודד אלפיים אמה בניצב לכל צלע וממלא את הקרן בריבוע, כך שאלכסון הקרן אלפיים ות״ת אמות. אם ימדוד אלפיים מן הקרן באלכסון, יפסיד ת״ת בקרן והתחום מול העיר יהיה רק אלף ותכ״ח אמות.**
+- **EN** — **Measure two thousand amos perpendicular to each side and fill the intervening corner with a square, giving a corner diagonal of two thousand eight hundred amos. Measuring only two thousand diagonally from the corner loses eight hundred at the corner and leaves only one thousand four hundred twenty-eight in front of the town.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הריבוע הגאומטרי מתקיים בעיר מרובעת ובקרקע שווה. במלבן או כשהשטח משנה את המדידה, אין משווים את הרוחות מכוח דין זה.
+- **EN** — A geometrically square boundary applies to a square town on level ground. In a rectangular town, or where terrain affects measurement, this rule does not make its sides equal.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם בתוספות ולרא״ש שיעור התחום אלפיים עם אלכסונם, אלפיים ות״ת אמה. לפי זה עירוב מאפשר חמשת אלפים ושש מאות אמה. יש סומכים על כך והמחבר משאיר בצריך עיון.**
+- **EN** — **Rabbeinu Tam in Tosafos and Rosh give the boundary as two thousand along with its diagonal allowance, or two thousand eight hundred amos. This lets an eruv extend the distance to five thousand six hundred. Some rely on this and the author leaves it open.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבד או שפחה נאמנים להעיד על גבול התחום. קטן אינו נאמן, שאין הדבר בידו, אבל גדול נאמן לומר שזכור לו עד היכן באו בשבת כשהיה קטן, שהקילו בעדות תחומין.**
+- **EN** — **A male or female slave is believed regarding the boundary. A minor is not believed because the matter is outside his control, but an adult may testify where people walked on Shabbos when he was a child, since the Sages relaxed the evidence requirements for boundaries.**
