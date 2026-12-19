@@ -48432,3 +48432,45 @@
 
 - **HE** — **יחיד בפנימית אינו אוסר על יחיד בחיצונה או על שניים שעירבו. כן ברבים הנחשבים כאחד שאינם צריכים עירוב. אף בשלוש חצרות זו לפנים מזו ויחיד בכל אחת, אין הפנימיות אוסרות על החיצונה. אם שניים בפנימית ולא עירבו, אוסרים על שתי החיצונות. שניים באמצעית שלא עירבו אוסרים על החיצונה.**
 - **EN** — **One person in the inner courtyard does not restrict an outer sole resident or two who made an eruv. The same applies to a group treated as one household. Even in three nested courtyards with one resident each, the inner residents do not restrict the outer. Two in the innermost who made no eruv restrict both outer courtyards. Two in the middle who did not join restrict the outer courtyard.**
+
+# Orach Chaim — סימן 379
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי חצרות שביניהן שלושה בתים בטור, והעירוב המשותף מונח באמצעי, אין שלושת הבתים צריכים לתת פת. החיצונים משמשים מעבר מבני החצרות לאמצעי ודינם כבתי שער, והאמצעי פטור שהעירוב מונח בו.**
+- **EN** — **When three houses stand in a row between two courtyards and their joint eruv is placed in the middle house, none of the three need contribute. The outer houses serve as passageways from the courtyards and count as gatehouses, and the middle house is exempt because it holds the eruv.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — שאר בתי החצרות נותנים את העירוב ומניחים אותו בבית האמצעי. פטור שלושת הבתים אינו היתר לחבר את החצרות בלא עירוב.
+- **EN** — The other houses in the courtyards contribute and place the joint eruv in the middle house. Exempting the three houses does not allow joining the courtyards without an eruv.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם העירוב מונח בבית אחר והדרך מן החצר האחת לשנייה עוברת בהכרח דרך שלושת הבתים, כולם פטורים כבתי שער. לדעת המחבר אם יש דרך אחרת, שלושתם טעונים פת.**
+- **EN** — **If the eruv is placed elsewhere and the only way from one courtyard to the other passes through the three houses, all are exempt as gatehouses. In the author’s view, if there is another route, all three must contribute.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי חצרות ושני בתים ביניהן, כשכל חצר מניחה עירוב לעצמה בבית הסמוך לחצר השנייה דרך הבית הסמוך לה, שתיהן אינן קונות עירוב. אי אפשר להחשיב כל בית בית שער לחצר אחת ובית דירה לשנייה באופן הסותר זה את זה בגלוי.**
+- **EN** — **If two houses lie between two courtyards and each courtyard places its own eruv in the house nearer the opposite courtyard via the house nearer its own, neither eruv takes effect. One cannot treat each house as a gatehouse for one courtyard and a dwelling for the other in a visibly contradictory way.**
+
+### טעם הדין / Rationale
+
+- **HE** — כששני הבתים בתי שער, אינם מקום לעירוב. כששניהם בתי דירה, הבית הקרוב מפסיק בין החצר לעירובה.
+- **EN** — If both houses are gatehouses, neither can hold an eruv. If both are dwellings, the nearer house separates each courtyard from its eruv.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבאים להתפלל בעיר מעורבת מבתים שמעבר להיקף העירוב אינם אוסרים אותה, אף כשיש להם מקומות בבית הכנסת. יש להם דרכים אחרות ומעמדם כאורחים, שלא כחצר פנימית שאין לה מוצא אלא דרך החיצונה.**
+- **EN** — **People coming from homes beyond the eruv to pray in a town do not restrict its eruv, even if they have seats in its synagogue. They have other routes and count as guests, unlike residents of an inner courtyard with no exit except through the outer courtyard.**
