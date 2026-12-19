@@ -51909,3 +51909,50 @@
 
 - **HE** — **מי שלא התפלל ערבית בציבור, למגן אברהם יבדוק תחילה אלא אם רגיל להתפלל בעשרה בבית הכנסת שקשה לקבצם אחר כך. המתפלל בביתו בקביעות בודק תחילה לדעתו. לדעת החק יעקב ערבית קודמת לעולם, וכן עיקר, שלא נתקנה הבדיקה קודם ערבית.**
 - **EN** — **For someone who has not prayed Maariv with the congregation, Magen Avraham puts the search first except when he regularly attends a synagogue minyan that will be difficult to assemble later. In his view someone who always prays at home searches first. Chok Yaakov gives Maariv precedence in every case, and that is the ruling, since the search was never instituted to precede Maariv.**
+
+# Orach Chaim — סימן 432
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קודם בדיקת חמץ מברך ״אשר קדשנו במצותיו וצונו על ביעור חמץ״. אמר ״לבער חמץ״ יצא. הברכה כוללת את הבדיקה, ביטול מה שלא ראה לאחריה, והביעור והביטול למחר. התחיל בלא ברכה מברך כל זמן שלא סיים, ואם סיים מברך למחר בשעת השריפה והביטול.**
+- **EN** — **Before searching for chametz say the blessing ending “Who sanctified us with His commandments and commanded us concerning removal of chametz.” One who said “to remove chametz” fulfills the obligation. The blessing includes the search, subsequent renunciation of chametz not seen, and the next day’s destruction and renunciation. If he started without the blessing, he recites it while the search is still in progress. If he already finished, he blesses at the next day’s burning and renunciation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נכון ליטול ידיים קודם הבדיקה. הבודק מיד אחר ערבית אינו צריך לחזור על הנטילה שלפני התפילה.
+- **EN** — It is proper to wash the hands before the search. One who searches immediately after Maariv need not repeat the washing before prayer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ידבר בין הברכה לתחילת הבדיקה. דיבר לענין הבדיקה אינו חוזר ומברך, ובדבר אחר חוזר ומברך. לאחר שהתחיל מותר מעיקר הדין לדבר, ונכון להימנע עד גמר הבדיקה כדי שלא ישכח לבדוק שום מקום הצריך בדיקה.**
+- **EN** — **Do not speak between the blessing and beginning the search. Search-related speech does not require a new blessing. Other speech does. Once he has started, speech is permitted by strict law, but it is proper to avoid it until finished so no place that needs searching is missed.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לט״ז דיבור אף באמצע אסור מעיקר הדין, מפני שחובה להשלים את כל הבדיקה. המחבר חולק, שברכה אחת חלה על כל הבדיקה ואף על כמה בתים, כשם שברכת ״המוציא״ חלה על המשך הסעודה לאחר דיבור.
+- **EN** — Taz considers speech even during the search forbidden by strict law because the entire search must be completed. The author disagrees because one blessing covers the entire search, even of several houses, just as Hamotzi covers the rest of a meal after conversation.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברכה אחת לכמה בתים וההליכה ביניהם אינה הפסק. בני בית המסייעים עומדים אצל בעל הבית בברכה, עונים אמן והולכים כל אחד לבדוק חלקו. שליח הבודק לבדו מברך בעצמו. מצוה בבעל הבית יותר מבשלוחו, ובוחר שליח בן דעת ובר חיובא ולא קטן.**
+- **EN** — **One blessing covers several houses, and walking between them is not an interruption. Household members helping with the search stand by the owner for the blessing, answer Amen and go search their assigned areas. An agent searching on his own says the blessing. The owner’s personal performance is preferable. If appointing an agent, choose a competent adult who is subject to the obligation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נוהגים להניח עשרה פתיתי חמץ קשים בחלונות, אבל אם לא הניח אינו מעכב, שהברכה על הבדיקה והביעור אם יימצא. אין ״שהחיינו״ על הבדיקה, שאין בה שמחה והיא נכללת ב״שהחיינו״ של קידוש בליל פסח.
+- **EN** — The custom is to place ten hard pieces of chametz by the windows. Omitting them is no impediment because the blessing covers the search and destruction of whatever is found. There is no Shehecheyanu at the search, which is not a joyous mitzvah and is covered by the blessing at the Pesach night Kiddush.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם לאחר ניקיון כל המקומות כמה ימים קודם החג, ונשאר רק חמץ שמור לאכילה, מברכים ובודקים בליל י״ד. הברכה כוללת את הביטול וביעור שיירי אכילת הלילה והבוקר, ונחשב כאמצע הבדיקה.**
+- **EN** — **Even after cleaning all the relevant places several days before Pesach, when only protected chametz for meals remains, bless and search on the night of the fourteenth. The blessing includes renunciation and destroying the remains of the evening and morning meals, so the search is treated as still in progress.**
