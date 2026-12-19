@@ -45655,3 +45655,55 @@
 
 - **HE** — **דין אחד מגופף ואחד פרוץ במילואו מתקיים כשכותלי הקטן נכנסים לגדול ג׳ טפחים. בלא זה, גיפופי הגדול נראים מבחוץ לקטן ועשויים להיחשב לו לחי או מחיצה, ונמצאו כולם מגופפים ואין לכל אחד אלא בית סאתים. פרטי הדין בסימן שע״ד.**
 - **EN** — **One enclosure retains wall remnants while the other is fully open when the smaller walls extend three tefachim into the larger. Otherwise the larger enclosure’s remnants are visible from outside the smaller one and may count for it as a sidepost or partition. Then all are treated as retaining remnants and each receives only two se’ah. Details appear in Siman 374.**
+
+# Orach Chaim — סימן 361
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גג הגבוה י׳ משלוש רוחות ופחות מי׳ מצד רשות הרבים הוא רשות היחיד מן התורה. אם הרבים משתמשים בו להניח משאות או כובעים, בעל הגג לא ישתמש בו מחצרו בלי סולם קבוע, המסלק את שימוש הרבים.**
+- **EN** — **A roof ten tefachim high on three sides and lower on the public-domain side is private under Torah law. If people use it to set down loads or hats, the owner may not use it from his courtyard without a fixed ladder, which reserves the roof for his use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סולם קבוע עומד שם לשבת ולחול. המיועד רק לאחד מהם אינו קבוע. לדעת המחבר סולם קבוע גדול מסולם עראי ויש בו לפחות ד׳ שליבות.
+- **EN** — A fixed ladder stays there on Shabbos and weekdays. One set there only for either is temporary. In the author’s view a fixed ladder is larger than a temporary one and has at least four rungs.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהגג גבוה י׳ מצד רשות הרבים אין צריך סולם, אף אם נמוך מי׳ לצד החצר. אם נמוך מי׳ מכל צד, סולם אינו מועיל, ואף אם תוך הבית גבוה י׳, הגג כרמלית.**
+- **EN** — **If the roof is ten high on the public-domain side, no ladder is required even if under ten on the courtyard side. If under ten on all sides, a ladder does not help. Even if the inside of the house reaches ten, the roof is karmelis.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר אין צריך תיקון כשאין הרבים משתמשים בו לכיתוף. הבית יוסף הבין שהטור מחמיר גם אז, והב״ח פירש שהטור מקל. הנידון כאן כשיטת הרמב״ם ותוספות, ולרש״י דרך אחרת.
+- **EN** — In the author’s view no remedy is needed where the public does not use it for adjusting shoulder loads. Beis Yosef reads Tur as stringent even then, and Bach reads Tur as lenient. The discussion follows Rambam and Tosafos, while Rashi takes another approach.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר שנפרצה לרשות הרבים במילואה או ביותר מי׳ אמות, מקום המחיצה כרמלית כדין צדי רשות הרבים, ובחצר אסור לטלטל יותר מד׳ אמות. לתוספות ולירושלמי החצר עצמה רשות היחיד מן התורה מעבר למקום המחיצה. לרמב״ם כל החצר ככרמלית מן התורה.**
+- **EN** — **If a courtyard opens into a public domain across its full side or across more than ten amos, the former wall site is karmelis like the sides of a public domain, and carrying more than four amos inside is prohibited. For Tosafos and Yerushalmi the courtyard beyond the former wall site remains private under Torah law. For Rambam the entire courtyard is like karmelis under Torah law.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרצה לאורך כותל שאינה יותר מי׳ אמות נחשבת פתח ומתירה טלטול בחצר, אף בלי מזוזות ומשקוף. בקרן זוית גם פרצה קטנה אוסרת, שאין רגילים לפתוח שם. אם עשה שם פתח במזוזות ומשקוף, מועיל אף בקרן זוית.**
+- **EN** — **A breach along a wall no wider than ten amos counts as an entrance and permits carrying in the courtyard even without doorposts or a lintel. At a corner even a small breach prohibits because entrances are not normally made there. If one makes a doorway there with posts and lintel, it works even at a corner.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית שנפרץ לרשות הרבים או לכרמלית וגגו נשאר, אומרים פי תקרה יורד וסותם, אפילו בפרצה במילואה או ביותר מי׳, ואף בשתי רוחות סמוכות. בשתי רוחות זו כנגד זו אין אומרים כן משום פילוש. צריך תקרה ישרה של ד׳ על ד׳, ומועילה אף למעלה מכ׳ אמה.**
+- **EN** — **For a house breached into a public domain or karmelis with its roof intact, project the roof edge down as a partition even across a full side or more than ten amos, and even on two adjacent sides. This does not apply to two opposing sides because the space is open through. A flat four-by-four roof is required, and it works even above twenty amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגג משופע אין פי תקרה לדעת השו״ע והמחבר, והט״ז מתיר ברחב ד׳. בקרפף המקורה בחלקו בסימן שנ״ח, ההקלה בשיפוע משום שהקירוי ממעט את הקרפף. בפרצת קרן זוית כשגם הקירוי נפרץ באלכסון, אין פי תקרה מועיל אף בפחות מי׳, שאינו עדיף מפתח.
+- **EN** — Shulchan Aruch and the author do not project the edge of a sloped roof, while Taz permits it when four wide. The allowance for a sloped roof over part of an enclosure in Siman 358 reflects the covering’s reduction of the enclosure. At a corner breach where the roof is also broken diagonally, projecting the edge does not work even under ten amos, since it has no greater force than a doorway.
