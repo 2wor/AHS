@@ -51650,3 +51650,262 @@
 
 - **HE** — **יש מפטירים ״וערבה״ רק כשערב פסח בשבת, זכר לביעור מעשרות בערב פסח בשנה רביעית ושביעית. למנהגנו מפטירים ״וערבה״ בכל שבת הגדול חוץ משבת ערב פסח, שאין מבערים בשבת, ואז מפטירים של הפרשה.**
 - **EN** — **Some read Ve’arvah only when Erev Pesach falls on Shabbos, recalling removal of tithes on Erev Pesach in the fourth and seventh years. Our custom reads Ve’arvah on every Shabbos Hagadol except Erev Pesach itself, when tithes could not be removed, and then reads the weekly portion’s haftarah.**
+
+# Orach Chaim — סימן 431
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוות עשה של פסח הן מצה וסיפור יציאת מצרים בליל ראשון, והשבתת חמץ ושאור בי״ד. לאוין: אכילת חמץ, אכילת תערובתו, בל ייראה ובל יימצא בשבעת הימים. לרמב״ם נוסף לאו באכילת חמץ מחצות י״ד, ולרוב הפוסקים יש אז עשה ד״תשביתו״ בלבד.**
+- **EN** — **The positive Pesach commandments are eating matzah and recounting the Exodus on the first night, and eliminating chametz and leaven on the fourteenth. The prohibitions during the seven days concern eating chametz, eating its mixtures, and having chametz visible or present in one’s possession. Rambam adds a prohibition on eating chametz from noon on the fourteenth. Most authorities recognize only the positive command to eliminate it then.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שאור שמחמיצים בו דינו כחמץ. בשבעת הימים אכל כזית חמץ או שאור במזיד חייב כרת, ובשוגג חטאת, וכן המחה ושתה. בתערובת יש לאו בלי כרת.
+- **EN** — Leaven used for fermentation has the same law as chametz. During the seven days, consuming a kezayis of either incurs kares if deliberate and a sin offering if inadvertent, including if dissolved and drunk. A chametz mixture is prohibited without kares.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ בפסח אסור בהנאה. לחזקיה ״לא יֵאָכל״ כולל שום היתר המביא לידי אכילה. לרבי אבהו שהרמב״ם פסק כמותו כל איסור אכילה כולל הנאה, אלא אם פירש הכתוב היתר כהיתר נתינת נבלה לגר. הרמב״ם הביא בחמץ את הדרשה הפשוטה של ״לא יֵאָכל״.**
+- **EN** — **Benefit from chametz is prohibited on Pesach. Chizkiyah derives from “it shall not be eaten” that no use leading to eating is permitted. Rabbi Avahu, whose view Rambam adopts, includes benefit in any scriptural prohibition on eating unless Scripture expressly permits it, as in giving a neveilah to a resident alien. For chametz Rambam cites the simpler derivation from “it shall not be eaten.”**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם האוכל חמץ ביום י״ד מתחילת שעה שביעית לוקה מן התורה, שנאמר ״לא תאכל עליו חמץ״, משעה שראוי לשחוט את הפסח. לראב״ד ולשאר הפוסקים אין אז לאו אלא עשה ד״תשביתו״.**
+- **EN** — **According to Rambam one who eats chametz on the fourteenth from the start of the seventh hour incurs Torah lashes, from “You shall not eat chametz with it,” meaning from the time fit for slaughtering the Pesach offering. Raavad and other authorities recognize the positive command to eliminate chametz at that time, without this prohibition.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שלכתחילה הפסח אחר תמיד של בין הערבים, בדיעבד כשר אם נשחט לאחר חצות קודם התמיד, ולכן עיקר זמנו מחצות. התמיד קודם מפני שבפסח נאמר גם ״בערב״ ועוד שהתמיד תדיר.
+- **EN** — Although the Pesach offering follows the afternoon daily offering as a rule, it is valid if slaughtered after noon before the daily offering, so its essential time starts at noon. The daily offering precedes it because of the added word “in the evening” for Pesach, and because the daily offering is more frequent.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גם הנאה אסורה מן התורה מחצות י״ד, שהיא בכלל ״לא תאכל״. לרוב הפוסקים אינה אסורה מן התורה עד הלילה, אבל מדרבנן אסורה כמבואר בסימן תמ״ג. אפילו לרמב״ם חמץ שנתערב בערב פסח אחר חצות בטל בשישים, ובפסח אוסר במשהו, מפני שבערב פסח אין כרת.**
+- **EN** — **Rambam also forbids benefit by Torah law from noon on the fourteenth under the prohibition on eating. For most authorities the Torah prohibition on benefit starts at night, though benefit is already rabbinically forbidden as explained in Siman 443. Even for Rambam, chametz mixed in on Erev Pesach after noon is nullified at sixty to one, while on Pesach even a trace prohibits, since Erev Pesach carries no kares.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אכילת חמץ כל שהוא בפסח אסורה מן התורה, וכרת או חטאת רק בכזית. במזיד בפחות מכזית מכים מכת מרדות.**
+- **EN** — **Rambam forbids eating any amount of chametz on Pesach by Torah law, while kares or a sin offering requires a kezayis. Deliberately eating less incurs disciplinary lashes.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגיד משנה פירש כדין חצי שיעור. המחבר תמה למה הוצרך הרמב״ם לכתוב זאת בחמץ ולהביא ״לא יאכל״, שהרי לשון אכילה בכזית. אין ליישב שהוא איסור לזמן בלבד, שהרי חצי שיעור נאמר גם ביום הכיפורים, או שלשון אכילה כפשוטה בכל שהוא, שההלכה מסיני גילתה שפירושה כזית.
+- **EN** — Maggid Mishneh explains this as the general rule for partial measures. The author asks why Rambam singles out chametz and cites “it shall not be eaten,” since eating normally means a kezayis. A time-limited prohibition does not explain it, since the partial-measure rule applies to Yom Kippur. Nor can eating simply mean any amount, since the law from Sinai established that the term means a kezayis.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר לרבי אבהו שינוי ״לא יֵאָכל״ פנוי לרבות חצי שיעור בחמץ, נוסף לטעם הכללי שהוא ראוי להצטרף לכזית. לכן אף בסוף היום השביעי, כששוב אי אפשר לצרפו לשיעור באיסור, חצי שיעור אסור מן התורה. אין בו כרת או חטאת, שהאיסור מריבוי ולא מפשט הכתוב.
+- **EN** — The author holds that for Rabbi Avahu the unusual wording “it shall not be eaten” is available to include a partial measure of chametz beyond the general rationale that it can combine to a kezayis. Thus even at the very end of the seventh day, when it can no longer combine into a forbidden measure, a partial measure is forbidden by Torah law. It carries no kares or sin offering because it is derived from the added wording.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד אין בל ייראה ובל יימצא עד הלילה. המגיד משנה פירש כן גם ברמב״ם, ולנודע ביהודה וכן דעת המחבר לרמב״ם עוברים מחצות י״ד, כדינו בלאו של אכילה. להלכה כרוב הפוסקים כראב״ד, שבל ייראה ובל יימצא מתחילים בלילה.**
+- **EN** — **Raavad starts the prohibitions of having chametz visible or present at night. Maggid Mishneh reads Rambam the same way. Noda BiYehudah and the author understand Rambam to start the prohibitions at noon on the fourteenth, as he does for eating. The ruling follows most authorities and Raavad that they start at night.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין לוקים על בל ייראה ובל יימצא אלא כשעשה מעשה, כגון שקנה חמץ בפסח או החמיצו. השהה ברשותו חמץ שהיה לו מלפני פסח עובר בשני לאוין, אך אין לוקה מן התורה משום שאין בו מעשה, ומכים מכת מרדות.**
+- **EN** — **Rambam imposes Torah lashes for having chametz visible or present only for an act, such as acquiring chametz or causing dough to ferment on Pesach. One who retains chametz owned before Pesach transgresses both prohibitions but incurs no Torah lashes because there was no act. He is given disciplinary lashes.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — הקשו על מלקות הרמב״ם בקונה חמץ בפסח או מחמיצו, שבל ייראה ניתק לעשה ד״תשביתו״ כל המועד. לדעת המחבר לרמב״ם, הפוסק ״קיימו ולא קיימו״, כשלא נותר זמן לקיים את העשה לוקה אף שלא ביטלו בידיים. כגון ברגע האחרון של שביעי, שביטול אינו מועיל ביום טוב וכל ביעור צריך שהות.
+- **EN** — Rambam’s lashes for acquiring or fermenting chametz on Pesach are questioned because the prohibition is linked to the corrective command to eliminate chametz throughout the festival. The author explains that Rambam follows the criterion of whether the correction was fulfilled, so lashes apply when there is no longer time to perform it, even if no one actively prevented it. An example is the last moment of the seventh day, when renunciation is ineffective on Yom Tov and any physical destruction takes time.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הנהנה מחמץ בפסח בלי אכילה אינו לוקה, ולרמב״ן לוקה וכן משמע מתוספות, סמ״ג וריא״ז. אין בל ייראה בפחות מכזית, ובחמץ ובשאור דין אחד. תערובת וחמץ נוקשה מבוארים בסימנים תמ״ב ותמ״ז.**
+- **EN** — **Rambam imposes no lashes for deriving benefit from chametz on Pesach without eating it. Ramban imposes lashes, as Tosafos, Semag and Riaz also imply. Having less than a kezayis does not violate bal yera’eh, and chametz and leaven have the same law. Mixtures and inferior chametz are discussed in Simanim 442 and 447.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמב״ם מונה הנאה כחלק מאיסור אכילה, ולשיטתו לוקים רק על עיקר המצוה ולא על חלקה.
+- **EN** — The author understands Rambam to classify benefit as a component of the eating prohibition, applying lashes to the principal prohibition only.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה להשבית חמץ ביום י״ד קודם זמן איסורו בחצות, ומדרבנן הקדימו את הזמן להרחקה.**
+- **EN** — **It is a Torah command to eliminate chametz on the fourteenth before its prohibition starts at noon. The Sages required an earlier time as a safeguard.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״ביום הראשון״ נדרש על י״ד, שהפסח נשחט אחר חצות ואסור לשוחטו כשהחמץ קיים. ״אך״ מחלק את היום, שמן התורה מותר בחמץ עד חצות.
+- **EN** — “On the first day” refers to the fourteenth, when the Pesach offering is slaughtered after noon and may not be slaughtered with chametz still held. Ach divides the day, permitting chametz by Torah law until noon.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מן התורה די בביטול חמץ. לרש״י ״תשביתו״ משמע אף השבתה בלב, וכן עולה מאונקלוס ומהספרי. לתוספות ולסמ״ג הביטול עושהו כהפקר, ושל אחרים ושל גבוה מותר לראות.**
+- **EN** — **Renouncing chametz suffices by Torah law. Rashi reads tashbisu to include mental nullification, as Onkelos and the Sifrei also indicate. Tosafos and Semag treat it as ownerless, and one may see chametz belonging to others or sacred property.**
+
+### טעם הדין / Rationale
+
+- **HE** — הקשו שהרמב״ם מצריך עד אחד להפקר מן התורה ושלושה מדרבנן, והפקר בלב אינו הפקר. ועוד שיש הסובר שהפקר נשאר ברשות המפקיר עד שיזכה אחר.
+- **EN** — Objections are that Rambam requires one witness for an ordinary declaration of ownerlessness by Torah law and three rabbinically, and an unspoken declaration does not suffice. There is also an opinion that abandoned property stays in the former owner’s domain until another acquires it.
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — חמץ שונה מהפקר רגיל. איסור ההנאה מוציאו מרשותו, והתורה עשאתו כאילו ברשותו רק לעניין בל ייראה. די בביטול בלב שמגלה שאינו רוצה בו ועושהו כעפר, וממילא הוא כהפקר.
+- **EN** — Chametz differs from ordinary abandonment. The prohibition of benefit removes it from a person’s control, while the Torah treats it as in his possession for bal yera’eh. It suffices to renounce it mentally, disavowing it and treating it as dust, so it is effectively ownerless.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מן התורה יוצא בביטול או בבדיקה וביעור. מי שאינו רוצה או יכול לכוון לבטל בודק כל מקום שמכניסים בו חמץ ומבערו בשריפה או בדרך אחרת המועילה. בדק כראוי ונמצא חמץ אחר כך, לא עבר מן התורה עד למציאתו, שסומכים על החזקה ואנוס הוא.**
+- **EN** — **By Torah law one fulfills the command through renunciation or through search and destruction. Anyone unwilling or unable to renounce it with genuine intent checks every place chametz is brought and eliminates it by burning or another effective means. If he searched properly and chametz is later found, he did not violate Torah law before its discovery, because he could rely on the presumption and was blameless.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חכמים הצריכו בדיקה בליל י״ד וביטול. אין סומכים על ביטול לבדו, שמא לא יוציא את החמץ מלבו לגמרי. אחר בדיקה מבטל שמא ימצא גלוסקה יפה, יחוס עליה וישהה קודם ביעורה המיידי ויעבור בבל ייראה.**
+- **EN** — **The Sages required both a search on the night of the fourteenth and renunciation. They did not rely on renunciation alone, in case he does not fully disavow the chametz. He renounces after searching in case he finds a fine loaf, is reluctant to destroy it immediately, and violates bal yera’eh by delaying.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחמץ ידוע ושאינו ידוע די מן התורה באחד, בדיקה וביעור או ביטול, ומדרבנן צריכים את שניהם. לדעת המחבר אף הרמב״ם סובר כן. דבריו שביטול השבתה מן התורה ובדיקה מדברי סופרים מלמדים שביטול לבדו מועיל מן התורה, ולא שבדיקה אינה מועילה, והוא עצמו חייב ביטול אחר בדיקה.**
+- **EN** — **For both known and unknown chametz, Torah law accepts either search and destruction or renunciation, and rabbinic law requires both. The author reads Rambam the same way. His statement that renunciation fulfills the Torah command and that search is rabbinic means Torah law accepts renunciation. A physical search and destruction also suffice, and Rambam himself requires renunciation after search.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — הכסף משנה דחה נוסח ברמב״ם המצריך הוצאה ממש לחמץ ידוע וביטול רק לשאינו ידוע, שהגמרא אמרה בסתם שמן התורה מועיל ביטול. נוסח זה לא הוזכר במגיד משנה, ואף שהכלבו הביא סברה זו בשם גאון אין לחדש חילוק נגד רוב הראשונים. אם יש חילוק הוא מדרבנן.
+- **EN** — Kesef Mishneh rejects a version of Rambam requiring actual removal for known chametz and accepting renunciation only for unknown chametz. The Gemara accepts renunciation by Torah law without qualification. Maggid Mishneh does not mention that version, and although Kol Bo quotes the view in a Gaon’s name, the author declines to introduce the distinction against most early authorities. Any distinction would be rabbinic.
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — לטעם הר״ן שמא לא יבטל כראוי, בדיקה נצרכת גם כשאין חמץ ידוע, וכן משמע ברמב״ם. לטעם תוספות שמא יאכלנו, כשאין חמץ ידוע היה מקום להסתפק בביטול. אפשר שכך יש לפרש את הגאון שבכלבו מדרבנן. אף לתוספות במקום שמכניסים בו חמץ ופוקדים אותו יש לבדוק, שמא יש שם חמץ ויאכלנו.
+- **EN** — On Ran’s rationale that renunciation may be inadequate, a search is necessary even without known chametz, as Rambam also implies. On Tosafos’ rationale that one might eat it, one might suffice with renunciation if there is no known chametz. This may be the rabbinic rule intended by the Gaon in Kol Bo. Even Tosafos requires checking a frequented place where chametz is brought, as one may find and eat it.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ שאינו ידוע במקום שדרכו בחמץ ולא נבדק, כשנמצא בו חמץ מתברר שעבר בבל ייראה. במקום שאין מכניסים בו חמץ אין חיוב בדיקה ואין עוברים על מה שנמצא בו באקראי.**
+- **EN** — **When a place ordinarily used for chametz was left unchecked, finding unknown chametz there establishes a violation of bal yera’eh. Where chametz is not ordinarily brought there is no duty to search and no violation for chametz found there by chance.**
+
+## סעיף 20 / Se’if 20
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י ביוצא בשיירה וחוזר בפסח כתב שעובר כשיראה. פירושו שנודע לו אז שהיה שם חמץ, ועובר למפרע אם לא בדק. ביודע שיש לו חמץ עובר אף שאינו רואהו. חמץ שהצניעה חיה אחר בדיקה כראוי דומה למקום שאין מכניסים בו חמץ, שאין חוששים שתצניעו. אילו ודאי הצניעה לא היה פטור בדין זה.
+- **EN** — Rashi says that a traveler returning on Pesach transgresses when he sees the chametz. This means that he then discovers it was there, establishing a retroactive violation if he failed to search. Known chametz violates the prohibition even out of sight. What an animal might hide after a proper search resembles chametz in a place where none is brought, since one need not suspect that animal of hiding it. If it surely hid chametz, that exemption would not apply.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — ב״לא יימצא״ כתוב ״שאור״ ו״בבתיכם״ בלי ״לך״, וב״לא ייראה״ חמץ ושאור, ״לך״ ו״בכל גבולך״. לדינא חמץ ושאור שווים. נצרכו שניהם, ששאור אינו ראוי לאכילה אבל חימוצו קשה ומחמיץ עיסות אחרות, וחמץ עשוי לאכילה.
+- **EN** — “It shall not be found” mentions leaven and “in your houses,” without “yours.” “It shall not be seen” mentions chametz and leaven, “yours,” and “throughout your territory.” The laws of both substances are the same. Both had to be stated because leaven is unfit to eat but strong enough to ferment other doughs, while chametz is food.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ של ישראל אסור ברשותו בכל מקום ואף שאינו נראה, וחמץ של אחר או הקדש מותר בבתיו כשלא קיבל אחריות. חמצו של אינו יהודי שקיבל עליו אחריות עובר עליו בבל ייראה ובל יימצא, כמבואר בסימן ת״מ. בתים וגבולים נלמדים זה מזה, ושאור וחמץ שווים.**
+- **EN** — **Chametz belonging to a Jew is forbidden in his domain anywhere, even out of sight. Another’s chametz or sacred property may be kept in his house if he accepted no liability. He violates both prohibitions for a non-Jew’s chametz for which he accepted liability, as explained in Siman 440. Houses and territory are derived from one another, and chametz and leaven follow the same law.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ״לא יימצא בבתיכם״ רומז לפיקדון, המצוי בבית שמור ומוצנע ושייך לאחר. הזכרת שאור מתאימה לפיקדון יותר מלחם העשוי לאכילה, ו״בכל גבולך״ מרבה כל מקום.
+- **EN** — The author explains that “not found in your houses” points to a deposit hidden for safekeeping in a house and belonging to someone else. Leaven is more typically deposited than bread meant to be eaten, and “throughout your territory” extends the rule to other places.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר שכל מיני חמץ טעונים בדיקה מחשש אכילה, אף כשאין בהם בל ייראה, כגון נוקשה ותערובות לדעת הפוטרים. המחבר מעלה שאפשר שלא עשו הרחקה אלא בחמץ שאכילתו בכרת ולא במה שאיסורו בלאו בלבד.**
+- **EN** — **The primary ruling is to search for all kinds of chametz for fear of eating, even where bal yera’eh does not apply, such as inferior chametz and mixtures according to the exempting views. The author suggests that the safeguard may extend only to chametz whose consumption carries kares and not to forms prohibited by a negative command alone.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחמץ אין בדלים כל השנה ועוד החמירה בו תורה בבל ייראה. לפי הטעם של בל ייראה או חשש שלא יבטל כראוי, הבדיקה הייתה מצומצמת לחמץ שיש בו בל ייראה. דין ספק בין לאו לכרת אינו מכריע את גדר ההרחקה.
+- **EN** — People are accustomed to chametz during the year, and the Torah is also stringent about retaining it. If the reason were bal yera’eh or the risk of insufficient renunciation, only chametz subject to bal yera’eh would require checking. The treatment of doubt regarding Torah prohibitions carrying different penalties does not settle the scope of a rabbinic safeguard.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בודקים בתחילת ליל י״ד לאור הנר. בחרו בלילה הקודם ולא בשחרית משום שאור הנר יפה לבדיקה, ובתחילת הלילה מפני שבני אדם מצויים אז בבתיהם.**
+- **EN** — **Search by candlelight at the start of the night of the fourteenth. The preceding night was chosen over the morning because candlelight is effective for inspection. The start of the night was fixed because people are then likely to be at home.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר כדעת הראב״ד שבודקים בתחילת ליל י״ד ולא בין השמשות. יש מקדימים קודם צאת הכוכבים. בודקים לאור הנר בחורים ובסדקים ובכל מקום שדרך להכניס בו חמץ.**
+- **EN** — **The principal ruling, following Raavad, is to search at the start of the night of the fourteenth, after twilight. Some start before nightfall. Search by candlelight in holes and cracks and wherever chametz is ordinarily brought.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחצי שעה קודם הלילה לא יתחיל מלאכה, סעודה, רחיצה ושאר דברים האסורים קודם מנחה. פת שברכתה ״המוציא״ אסורה אפילו כזית. פת שברכתה ״מזונות״ מותרת עד כביצה, ופירות ושאר מאכלים ומשקאות מותרים אף יותר.**
+- **EN** — **From half an hour before nightfall, do not begin work, a meal, bathing, or other activities restricted before Minchah. Even a kezayis of bread requiring Hamotzi is barred. Up to a kebeitza of baked food requiring Mezonos is permitted, and fruit, other foods, and drinks are allowed in greater quantity.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משהגיע זמן הבדיקה לא יתחיל ללמוד, אף אם יש לו עת קבועה. לט״ז אסור ללמוד מחצי שעה קודם, והמחבר מקל בלימוד ביחידות עד הזמן ופוסק כרמב״ם שלא לקבוע מדרש ברבים או להתחיל ללמד תלמידים קודם הלילה, מפני שנמשכים בלימוד.**
+- **EN** — **Once the search time arrives, do not start studying even at a regular study time. Taz forbids study beginning half an hour before. The author allows private study until the time comes, while following Rambam in forbidding starting a group session or teaching students before nightfall, since such study can run on.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגן אברהם מתיר שיעור קצר של דבר הלכה בלי פלפול אחר התפילה בבית הכנסת, שבכל אופן ילכו לביתם, ואוסר פלפול שמא יימשכו. המחבר מצדד לאסור גם זאת כדין קביעת מדרש ברמב״ם, שמשמע אף בבית המדרש.**
+- **EN** — **Magen Avraham allows a short halachic lesson without extended discussion in synagogue after prayer, because the participants will go home anyway. He forbids extended discussion for fear of delay. The author inclines to prohibit even the short lesson as an organized session under Rambam, whose words appear to include study halls.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל ללמוד מבעוד יום, לבית יוסף אינו חייב להפסיק, ולרמ״א עיקר שיפסיק. לדעת המחבר אין מחלוקת בעיקר הדין. תורה אין לה סוף ומוטב שיפסיק עתה, אבל יכול לסיים פרק או ענין שכבר עוסק בו.**
+- **EN** — **Beis Yosef does not require interrupting study started before nightfall, while Rema favors interrupting. The author sees no dispute over the underlying law. Torah study has no natural endpoint, so he should stop now, but may finish the chapter or topic already in progress.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל ללמוד כשהגיע הזמן, מפסיק. התחיל דבר הרשות מבעוד יום בהיתר, יש אומרים שמפסיק מפני שהבדיקה פעם בשנה ועיקר זמנה בתחילת הלילה, ויש אומרים שאינו מפסיק. המחבר סומך שיבקש מאשתו או מאחר להזכירו ואז יגמור מה שהתחיל.**
+- **EN** — **If he started study once the time arrived, he must stop. If he began an optional activity permissibly before nightfall, some require him to stop because the search is annual and its primary time is at the start of the night, while others allow him to continue. The author permits him to finish what he started if he asks his wife or someone else to remind him.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא התפלל ערבית בציבור, למגן אברהם יבדוק תחילה אלא אם רגיל להתפלל בעשרה בבית הכנסת שקשה לקבצם אחר כך. המתפלל בביתו בקביעות בודק תחילה לדעתו. לדעת החק יעקב ערבית קודמת לעולם, וכן עיקר, שלא נתקנה הבדיקה קודם ערבית.**
+- **EN** — **For someone who has not prayed Maariv with the congregation, Magen Avraham puts the search first except when he regularly attends a synagogue minyan that will be difficult to assemble later. In his view someone who always prays at home searches first. Chok Yaakov gives Maariv precedence in every case, and that is the ruling, since the search was never instituted to precede Maariv.**
