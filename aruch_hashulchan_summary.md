@@ -51063,3 +51063,126 @@
 
 - **HE** — מנהג אשכנז לומר ״ובראשי חדשיכם״ אחר פרשת התמיד בשחרית, כדי לפרסם ראש חודש ולהזכיר ״יעלה ויבוא״. בספרד אין אומרים מפני שקוראים בתורה, כמוספי יום טוב. פסוקי מוסף שבת אומרים, מפני שאין קוראים אותם בתורה בשבת.
 - **EN** — Ashkenaz recites “And on your new moons” after the daily offering passage at Shacharis to announce Rosh Chodesh and prompt Yaaleh Veyavo. Sephardic practice omits it because it will be read from the Torah, like the Yom Tov additional offerings. The verses of the Shabbos additional offering are recited because they are not read from the Torah on Shabbos.
+
+# Orach Chaim — סימן 422
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערבית, שחרית ומנחה של ראש חודש אומר ״יעלה ויבוא״ ב״רצה״. השמש מכריז עליו אחר חצי קדיש בערבית, ואין זה הפסק. השוכח בערבית אינו חוזר בשום לילה, שאין מקדשים את החודש בלילה. אחר שסיים ״המחזיר שכינתו לציון״ אינו מוסיפו.**
+- **EN** — **At Maariv, Shacharis and Minchah on Rosh Chodesh, say Yaaleh Veyavo in Retzei. The attendant’s announcement after half Kaddish at Maariv is not an interruption. Omitting it at Maariv on either night does not call for repetition because the month is not sanctified at night. Once he has finished “Who restores His Presence to Zion,” he does not insert it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשחרית ומנחה בשני הימים, אם נזכר קודם ״מודים״ אומרו שם. התחיל ״מודים״, חוזר ל״רצה״, ואם סיים תפילתו חוזר לראש אף שעדיין לא עקר רגליו.
+- **EN** — At Shacharis and Minchah on either day, if he remembers before Modim he says it there. Once he starts Modim, he returns to Retzei. After he finishes the prayer he starts again, even if he has not stepped back.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרגיל בתחנונים בסוף התפילה חוזר ל״רצה״ כל שלא סיימם. לאחר שסיימם חוזר לראש, וחולק המגן אברהם כל שלא עקר רגליו. העיקר למי שרגיל ב״יהיו לרצון״ אחר התחנונים, שאמירתו קובעת את סיום התפילה.**
+- **EN** — **One who regularly says supplications after the Amidah returns to Retzei while they are unfinished. Once he completes them he starts over, though Magen Avraham still sends him back only to Retzei until he steps back. The ruling for one who says Yihyu Leratzon after the supplications is that this line marks the end of the prayer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בערבית אף אם רק אמר ״ברוך אתה ה׳״ בחתימת ״רצה״ יחתום ולא יאמר ״יעלה ויבוא״, ואין להוסיף ״למדני חוקיך״ כדי לחזור.
+- **EN** — At Maariv, even if he has said only “Blessed are You, Hashem” in the conclusion of Retzei, he finishes the blessing without Yaaleh Veyavo. He should not add “Teach me Your statutes” to go back.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח ציבור ששכח בחזרת שחרית אינו חוזר משום טורח הציבור, שמוסף לפניו. יחיד שלא נזכר עד לאחר מוסף גם אינו חוזר. אם ירצה מתפלל מנחה שתיים, הראשונה לחובה והשנייה לתשלומין בכוונת נדבה. נזכר בתוך שלוש ראשונות של מוסף, מסיימן, ממשיך מ״אתה חונן״ לשחרית, ואחר כך מתפלל מוסף.**
+- **EN** — **A prayer leader who omitted Yaaleh Veyavo in the Shacharis repetition does not repeat it, to avoid burdening the congregation since Musaf is ahead. An individual who remembers only after Musaf likewise does not repeat Shacharis. If he wishes, he may say Minchah twice, first as his obligation and then as a make-up with the intent of a voluntary prayer. If he remembers during the first three blessings of Musaf, he finishes them, continues from Atah Chonen as Shacharis and then davens Musaf.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נסתפק אחרי התפילה אם הזכיר ״יעלה ויבוא״, מחלקים בדעת הרמ״א כדברי הט״ז. אם בתחילת העמידה זכר שהוא ראש חודש אינו חוזר. אם לא ידע או לא זכר אז שהוא ראש חודש חוזר, כחזקה שהתפלל כהרגלו. הב״ח והמגן אברהם דחו את דברי הרמ״א כפשוטם.**
+- **EN** — **If after praying he doubts whether he said Yaaleh Veyavo, the ruling follows Taz’s distinction in Rema. If he remembered that it was Rosh Chodesh at the start of the Amidah, he does not repeat. If he did not know or did not recall then, he repeats, because he likely prayed as usual. Bach and Magen Avraham reject the unqualified reading of Rema.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד בציבור ששכח ״יעלה ויבוא״ יכול לסמוך על חזרת השליח ציבור כדעת רש״י, אף שהטור העיר שאין כן משמעות הגמרא. צריך שיוכל לכוון ולשמוע את כל החזרה, ולא יפסיק אלא יענה אמן בלבד.**
+- **EN** — **An individual praying with a congregation who omitted Yaaleh Veyavo may rely on the leader’s repetition according to Rashi, although Tur observes that the Gemara does not read that way. He must be able to concentrate and hear the entire repetition, intervening only to answer Amen.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הלל של ראש חודש מנהג מימי חז״ל. הגאונים רמזו לשנים עשר חודשי השנה בשנים עשר לשונות הלל במזמור האחרון, ולחודש העיבור בכפל ״כל הנשמה״. לדעת המחבר חידוש הלבנה מרמז על חידוש ישראל כבקידוש לבנה, והרי הוא כעין ישועה.
+- **EN** — Rosh Chodesh Hallel is a custom from the time of the Sages. The Geonim link the twelve calls to praise in the final psalm to the twelve months, and the repeating of Kol Haneshamah to the leap month. The author sees the new moon as a sign of Israel’s renewal, as in Kiddush Levanah, and thus a measure of deliverance.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדלגים ״לא לנו״ ו״אהבתי״ להיכר שאינו חובה. לרש״י ולרמב״ם אין ברכה אף בציבור, וכן בארץ ישראל וסביבותיה אין מברכים בתחילה ובסוף. מן הרי״ף משמע שהציבור מברך ולא היחיד. לרבנו תם אף היחיד מברך, וכן מנהג מדינותינו לברך ״לקרוא את ההלל״ ולסיים ״מלך מהולל בתשבחות״.**
+- **EN** — **Omit Lo Lanu and Ahavti to mark that this is a custom. Rashi and Rambam rule against a blessing even with the congregation, and in Eretz Yisrael and nearby communities no blessing is said before or after. Rif implies that the congregation blesses but an individual does not. Rabbeinu Tam allows even the individual to bless, and our communities say “to read Hallel” beforehand and “King praised in songs of praise” at the end.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש חודש, בחול המועד ובימים האחרונים של פסח, ראוי לומר הלל עם הציבור מפני המחלוקת בברכת היחיד. הבא בשעת הלל יקרא עמם ויתפלל לאחר מכן, ואף באמצע פסוקי דזמרה יפסיק לכך. יש עצה לצרף שניים שיענו בראשי פרקים, ונוהגים כן ב״הודו״ ולא ב״אנא״, ובמקומנו לא נהגו. בהלל שלם אין צריך לכך.**
+- **EN** — **On Rosh Chodesh, Chol Hamoed Pesach and the final two days of Pesach, it is proper to say Hallel with the congregation because of the dispute over an individual’s blessing. Someone arriving during Hallel says it with them and prays afterward, and may interrupt even Pesukei Dezimrah for this. Another approach is to have two people respond at the section openings, a custom for Hodu but not Ana, and one not practiced locally. Full Hallel needs no such arrangement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר נוהג בהלל שבדילוג לצאת בברכות השליח ציבור בתחילה ובסוף בעניית אמן כדי למעט בברכות השנויות במחלוקת.
+- **EN** — For abbreviated Hallel the author fulfills both blessings by answering Amen to the prayer leader, to avoid multiplying disputed blessings.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חוזרים על ״הודו״ אחר ״יאמר נא״ ביחיד ואף לא בשניים, אלא בשלושה לפחות, שאחד אומר ושניים עונים. באמירת המזמורים כיחידה או פסקי פסקי נוהגים כמנהג המקום.**
+- **EN** — **Hodu is not repeated after the Yomar Na lines when saying Hallel alone or with only one other person. At least three are required, one leading and two responding. Follow local custom as to continuous or section-by-section recitation of the psalms.**
+
+### טעם הדין / Rationale
+
+- **HE** — מחלקים את פסוק ״אנא״ כדוגמת אמירתו בייסוד ההלל, וכעין חלוקת שירת הים.
+- **EN** — The verse beginning Ana is divided in keeping with the original recitation of Hallel, like the divisions in the Song at the Sea.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהלל שלם דיני הפסק כברכות קריאת שמע וקריאת שמע. בהלל שבדילוג כתב הבית יוסף שאפילו באמצע שואל בשלום מי שחייב לכבדו ומשיב לכל אדם, ואין מפסיקים לענין אחר.**
+- **EN** — **Interruptions in full Hallel follow the rules for the blessings of Shema and Shema itself. For abbreviated Hallel, Beis Yosef permits even in the middle greeting a person one must honor and returning anyone’s greeting. Other interruptions are forbidden.**
+
+### טעם הדין / Rationale
+
+- **HE** — תחילה פירש המחבר שהקולא בהלל שבדילוג כשאין מברכים, שהברכות מחייבות דיני הפסק כקריאת שמע.
+- **EN** — The author initially understood the leniency for abbreviated Hallel as applying where there are no blessings, reasoning that blessings would require the interruption rules of Shema.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — משתיקת הרמ״א ומלשון הטור שסמך על ברכת הרא״ש ותלה הקולא בדילוג, מוכח שההפסק קל גם כשמברכים. המחבר הניח את טעם החילוק בצריך עיון, שהטור והשולחן ערוך החמירו אפילו בפסוקי דזמרה.
+- **EN** — Rema’s silence and Tur’s linking the leniency to the abbreviation while adopting Rosh’s view requiring a blessing show that interruptions remain more lenient even with a blessing. The author leaves the reason open, since Tur and the Shulchan Aruch were stringent even in Pesukei Dezimrah.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהלל שבדילוג שהה כדי לגמור כולו אינו חוזר לראש, אף אם היה אנוס. בהלל שלם משמע שבאונס חוזר כדין סימן ס״ה, ויש אומרים שאינו חוזר כי הלל מדרבנן. הרוצה להחמיר חוזר וקורא בלי ברכה.**
+- **EN** — **In abbreviated Hallel a pause long enough to recite the entire Hallel does not require restarting, even when unavoidable. For full Hallel an unavoidable interruption of that length apparently does require restarting under Siman 65. Some disagree because Hallel is rabbinic. Anyone who wishes to be stringent may reread it without a blessing.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקורא הלל שלא כסדר לא יצא. טעה, חוזר למקום הטעות וקורא משם והלאה, ואינו משלים את החסר במקום שעומד. אם אינו יודע היכן טעה חוזר למקום היוצא מידי ספק כבקריאת שמע.**
+- **EN** — **Reading Hallel out of sequence does not fulfill the obligation. Upon an error, return to its place and continue in sequence, without inserting missed text at the current place. If unsure where the error was, return far enough to remove the doubt, as with Shema.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצות הלל מעומד, וסמיכה אינה כעמידה. מי שאינו בריא כראוי יכול לשבת אף שהוא מתאמץ לעמוד בשמונה עשרה, שהרי בליל פסח הלל מיושב.
+- **EN** — Hallel is to be said standing, and leaning does not qualify as standing. One who is unwell may sit even if he makes the effort to stand for the Amidah, as Hallel is said sitting on Pesach night.
