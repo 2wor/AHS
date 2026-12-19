@@ -48934,3 +48934,31 @@
 
 - **HE** — לאחר השכירות מבטל אחד לאחר, והשני יכול לחזור ולבטל לו לפי הצורך. מת לאחר שכבר שכרו, לט״ז אם נתבטל ההיתר שוכרים מן היורש ומחזירים את העירוב, שהיה ראוי להתקיים. לדעת המחבר שכירות לזמן נמשכת גם אחרי המיתה.
 - **EN** — After renting, one relinquishes rights to the other, who may then relinquish back as needed. If the landlord dies after rental, Taz allows rental from the heir to restore the eruv if permission lapsed, since it was expected to last. The author holds that a fixed-term rental continues after death.
+
+# Orach Chaim — סימן 384
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הירושלמי מחלק באכסניית פקיד המלך בין הבא בקביעות, האוסר מיד, לאורח שאינו רגיל, שאוסר לאחר ל׳ יום כשבא ברשות המלך. הנכנס שלא ברשות המלך אינו אוסר לעולם.**
+- **EN** — **Yerushalmi distinguishes a royal officer regularly lodged there, who restricts carrying immediately, from an occasional guest authorized by the crown, who restricts it after thirty days. One who enters without royal authorization never restricts carrying.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, כוחו של הפקיד הבא ברשות המלך מדינא דמלכותא. ברגיל המקום נחשב שלו מיד, ובאינו רגיל תחילתו כאורח עד ל׳ יום. מי שכופה אכסניה בלי סמכות המלך אינו אלא אנס, ואין לו רשות האוסרת.
+- **EN** — In the author’s view the authorized officer has rights under the law of the kingdom. A regular lodger gains possession immediately, while an occasional one starts out as a guest for thirty days. One who forces lodging without royal authority is an intruder and has no rights that would restrict carrying.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע, אכסנאי הנכנס ברשות המלך אוסר מיד אם רגיל, ולאחר ל׳ יום אם אינו רגיל. אנשי חיל שנכנסו מכוח פקודת המלך אוסרים אף כשבעל הבית הסכים, אלא אם השאיר במקומם כלים שאסורים בטלטול, שהם תפיסת יד.**
+- **EN** — **For Tur and Shulchan Aruch a lodger entering with royal authority restricts carrying immediately if regular and after thirty days if occasional. Troops quartered by royal order restrict carrying even if the householder agreed, unless he retained a foothold there through items that may not be moved on Shabbos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנכנס בשביל חוב נחשב ברשות כשהכניסה מורשית בדין הערכאות.
+- **EN** — Someone taking possession over a debt is treated as authorized if entry is lawfully sanctioned by the courts.
