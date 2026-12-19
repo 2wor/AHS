@@ -51608,3 +51608,45 @@
 
 - **HE** — מהרש״ל החמיר לאכול מעט מקמח פסח קודם החג לתלות בו חשש חמץ. אין מחזיקים איסור, ולמגן אברהם קמח בקמח כלח בלח ובטל בשישים או אינו מועיל בלא שישים. אפשר שמהרש״ל חשש לדעה שהוא יבש ביבש וחוזר וניעור. נהגו להכין קוגל שבת הגדול מקמח הפסח.
 - **EN** — Maharshal advised eating a little Pesach flour before the festival so any possible chametz could be attributed to the portion consumed. We do not presume a prohibition, and Magen Avraham treats mingled flour as a wet mixture: it is already nullified at sixty to one, and otherwise the measure cannot help. Maharshal may have considered the view that it is a dry mixture and reawakens on Pesach. The custom was to make the Shabbos Hagadol kugel from the Pesach flour.
+
+# Orach Chaim — סימן 430
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בשבת שלפני היציאה, בעשור בניסן, לקחו ישראל את פסחיהם וקשרום לכרעי המיטות. המצרים שעבדו לטלה שמעו שיישחט ושתקו. בכוריהם ששמעו על מכת בכורות נלחמו בפרעה ובאבותיהם, ״למכה מצרים בבכוריהם״. על הנס נקראת שבת הגדול.
+- **EN** — On the Shabbos before the Exodus, the tenth of Nisan, Israel selected their Pesach lambs and tied them to their bedposts. The Egyptians who worshiped the ram learned it would be slaughtered and remained silent. Their firstborns heard of the coming plague and fought Pharaoh and their fathers, “Who struck Egypt through their firstborn.” The miracle gives Shabbos Hagadol its name.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — קבעו את הזכר בשבת ולא בעשור בניסן, שבו מתה מרים, ועוד שלא ייחשב זכר למעבר הירדן בעשור, שמציינים אז את ניסי מצרים הגדולים ממנו.
+- **EN** — The commemoration was fixed to Shabbos because Miriam died on the tenth of Nisan, and to avoid confusion with commemorating the crossing of the Jordan on the tenth. This season marks the greater miracles of Egypt.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — ללבוש שאלו המצרים מדוע ישראל צריכים שה בשבת, ולפרישה שאלו על קשירתו בשבת. נמצא ששבת גרמה לפרסום הנס. לבית יוסף קבעוה בתחילתו אף שנמשך עד הפסח.
+- **EN** — Levush says the Egyptians asked why Israel needed a lamb on Shabbos. Perishah says they asked about tying it on Shabbos. Shabbos thus occasioned public notice of the miracle. Beis Yosef explains that its beginning is marked even though it continued until Pesach.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר שבת מעידה על חידוש העולם ופסח על ההשגחה וחיבת ישראל, וענייניהם משלימים זה את זה. לכן נצטוו על שבת מיד לאחר היציאה, ולפני מתן תורה, ובשבת זו נתגדלו כבוד ה׳ ובחירת ישראל.
+- **EN** — The author links Shabbos as testimony to creation with Pesach as testimony to providence and Hashem’s love of Israel. They complement each other. Shabbos was therefore commanded just after the Exodus, before the Torah was given, and this Shabbos celebrates Hashem’s greatness and His choice of Israel.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מפסיקים ״ברכי נפשי״ בשבת הגדול וקוראים ״עבדים היינו״ עד ״לכפר על כל עונותינו״, ויש מפקפקים מכוח הדרשה ״ביום ההוא״. יש מקדימים את הדרשה כשערב פסח בשבת כדי ללמד את הדינים, ומנהגנו לדרוש בשבת ערב פסח, שהשאלות נשאלות לרב והדינים בפיוט.
+- **EN** — On Shabbos Hagadol the custom stops Borchi Nafshi and reads Avadim Hayinu through Lechaper Al Kol Avonoseinu. Some question the reading on the basis of the interpretation of “on that day.” When Erev Pesach is Shabbos, some bring the derashah forward to teach the laws in time. We give it on Erev Pesach, since practical questions go directly to the rabbi and the laws are in the piyyut.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפטירים ״וערבה״ רק כשערב פסח בשבת, זכר לביעור מעשרות בערב פסח בשנה רביעית ושביעית. למנהגנו מפטירים ״וערבה״ בכל שבת הגדול חוץ משבת ערב פסח, שאין מבערים בשבת, ואז מפטירים של הפרשה.**
+- **EN** — **Some read Ve’arvah only when Erev Pesach falls on Shabbos, recalling removal of tithes on Erev Pesach in the fourth and seventh years. Our custom reads Ve’arvah on every Shabbos Hagadol except Erev Pesach itself, when tithes could not be removed, and then reads the weekly portion’s haftarah.**
