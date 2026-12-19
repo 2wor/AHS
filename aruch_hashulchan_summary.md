@@ -47036,3 +47036,270 @@
 
 - **HE** — **יבשו המים בשבת, אסור לטלטל בין הפסין, שהם הותרו בשביל המים ולא כמחיצות גמורות להיתר הנמשך. באו המים מאליהם בשבת, מותר, שמחיצה שנעשית בשבת שמה מחיצה וכאן נעשית בהיתר.**
 - **EN** — **If the water dries up on Shabbos, carrying between the strips becomes prohibited, since they were permitted for water and are not full partitions for maintaining prior permission. If water comes in on its own during Shabbos, carrying is permitted because a partition formed on Shabbos can count, and here it took effect permissibly.**
+
+# Orach Chaim — סימן 366
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מן התורה מותר לטלטל בין חדרי שכנים בבית אחד, בין בתי חצר לחצר, ובחצר עצמה, שכולם רשות היחיד. כך גם בין מבוי מתוקן בלחי או קורה לחצרות ולבתים שבו, ובעיר מוקפת לדירה ודלתותיה נעולות בלילה או ראויות להינעל לרמב״ם.**
+- **EN** — **Torah law permits carrying between rooms occupied by different neighbors in one house, between homes and their courtyard, and throughout the courtyard, since all are private domains. The same applies between an alley repaired with a sidepost or beam and its homes and courtyards, and in a residentially walled city whose doors lock at night or can lock according to Rambam.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדברי סופרים אין השכנים מטלטלים בין דיוריהם ורשותם המשותפת עד שיעשו עירוב מערב שבת, במאכל אחד המונח באחד הבתים. בכך רואים אותם כדרים יחד במקום אחד, ושווים בזכות השימוש ברשויותיהם.**
+- **EN** — **Rabbinic law prohibits carrying between neighbors’ dwellings and their shared space until they make an eruv before Shabbos by placing shared food in one house. The arrangement treats them as residing together in one place and sharing use of their properties.**
+
+### טעם הדין / Rationale
+
+- **HE** — שלמה ובית דינו תיקנו עירוב, וחז״ל תיארו זאת כעשיית אוזניים לתורה, כלומר גדר השומר על מצוותיה.
+- **EN** — Shlomo and his court instituted eruv. The Sages describe the enactment as giving the Torah handles, a safeguard for its commandments.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — החשש הוא שידמו העברה מבית פרטי לחצר משותפת או לרחוב בעיר מוקפת חומה להוצאה מרשות היחיד לרשות הרבים. לכן נאסרה בלא עירוב העברה בין דיורים נפרדים או מהם לרשות המשותפת, אף שכולם רשות היחיד.
+- **EN** — The concern is that people will equate carrying from a private house to a shared courtyard or walled street with transfer from a private to a public domain. Without an eruv, the enactment therefore prohibits transfer among separate dwellings or between them and their common space even though all are private domains.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מחנה אוהלים או סוכות קבועים המוקף מחיצה צריך עירוב לטלטול מאוהל לאוהל. שיירא באוהלי עראי פטורה, שהכול מעורבים ואין האוהלים קבועים להם. מחנה היוצא למלחמה פטור, אבל מחנה רגיל העומד ימים רבים חייב.**
+- **EN** — **Rambam requires an eruv to carry between tents or booths in an enclosed camp where people stay for an extended period. A traveling party in temporary tents is exempt because the group lives together without fixed tents. A military camp on campaign is exempt, while an ordinary camp staying many days must make an eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור פוטר הולכי מדבריות, והמחבר מסביר בדרך של מחנה מלחמה או של מגורים ארעיים. בתוספתא גרסה המחייבת שיירא ופוטרת מחנה, והריטב״א מציע כן בירושלמי.
+- **EN** — Tur exempts desert travelers. The author explains the exemption by analogy to a military camp or because their residence is temporary. A Tosefta version requires an eruv for a party and exempts a camp, and Ritva proposes that reading in Yerushalmi.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתים נפרדים בספינה טעונים עירוב. אם יש בדפנותיה גובה י׳ מבפנים, היא רשות היחיד אף כשפחות מי׳ מפני המים לראש הדופן. בפחות מי׳ היא כרמלית, ואין מטלטלים בה חוץ לד׳ או בינה לבתים, ומותר בינה לים או לנהר בתוך ד׳.**
+- **EN** — **Separate dwellings on a boat require an eruv. If its sides provide ten tefachim of interior height it is private even if under ten from the waterline to the top. Below ten it is karmelis, so carrying beyond four amos or between it and the houses is forbidden, while carrying between it and the sea or river is permitted within four.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהספינה כרמלית, עירוב מבית לבית מועיל רק כשהבתים סמוכים ויש פתח ביניהם, בלי כרמלית מפסקת.
+- **EN** — On a boat that is karmelis, an eruv between houses works only if they adjoin and share an opening, without karmelis between them.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיבור בני חצר אחת נקרא עירוב חצרות, ונעשה בפת בלבד. חיבור כמה חצרות, דרך מבוי או דרך פתחים ישירים ביניהן, נקרא שיתוף, ומועיל גם שלא בפת.**
+- **EN** — **Joining residents of one courtyard is an eruv chatzeros and requires bread. Joining several courtyards, through an alley or through direct openings, is a shituf and can use food other than bread.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ההבחנה נוגעת גם לדין הסתמכות על עירוב במקום שיתוף או להיפך.
+- **EN** — The distinction also governs when one may rely on an eruv in place of a shituf or the reverse.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב משום דירה, שעיקר דירת אדם במקום פתו, ולכן צריך פת ולא קנין סודר. אין צריך שווה פרוטה, אפשר להניח בבית שבבעלות קטן, וקטן יכול לגבות את העירוב. מי שהעירוב מונח בביתו אינו צריך לתת פת.**
+- **EN** — **An eruv establishes shared residence, since one’s dwelling is where one’s bread is. It therefore requires bread and cannot be made by a symbolic transfer with a cloth. It need not be worth a perutah, may be placed in a house owned by a minor, and may be collected by a minor. The resident of the house where it is placed need not contribute bread.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעה שהעירוב משום קנין היו נצרכים שווה פרוטה וכוח הקנאה, והיה קנין סודר מועיל. הלכה משום דירה.
+- **EN** — The acquisition-based view would require a perutah’s worth and capacity to transfer ownership, and would allow symbolic acquisition with a cloth. The accepted ruling grounds an eruv in residence.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מניחים עירוב בחצר או במקום שאינו ראוי לדירה, כגון בית שער, אכסדרה ומרפסת, או בית שאין בו ד׳ אמות על ד׳. יש מכשיר באורך וצר כשיש כדי לרבע ד׳ על ד׳, והמחבר נוטה שלא להכשיר, כדין מזוזה.**
+- **EN** — **An eruv may not be placed in a courtyard or a place unsuitable for dwelling, such as a gatehouse, portico or balcony, or in a house under four by four amos. Some permit a long narrow house with equivalent area. The author leans against this, in line with the mezuzah rule.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב המונח בקביעות בבית אחד אין משנים בלא טעם גדול, מפני דרכי שלום וחשד שטלטלו בלא עירוב. לדעת המחבר אין לשנות אף אם בעל הבית מת או מכר. הצעת תשלום למצווה מבעל בית אחר אינה מתירה, אבל תנאי מתחילה או דרישת תשלום מבעל הבית הראשון מתירים.**
+- **EN** — **An eruv regularly kept in one house should not be moved without a substantial reason, for communal peace and to prevent suspicion of carrying without it. In the author’s view this applies even after the householder dies or sells. Another owner’s offer to pay toward a mitzvah does not permit moving it. A prior stipulation or a demand for payment by the first owner does.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הניחוהו בדיעבד בבית אחר, אין מוציאים ממנו, ולדעת המחבר אם הראשון מתרעם בתוקף מחזירים. עירוב העיר המונח בבית הכנסת דינו כשיתוף שאינו טעון בית דירה. צריך שיוכלו לטלטל ממקום הנחתו לכל העיר בלי הפסק כרמלית.
+- **EN** — If it was placed elsewhere, leave it there after the fact, although the author would return it if the first owner protests strongly. A town eruv kept in a synagogue functions as a shituf and need not be in a dwelling. Its location must be accessible for carrying from the entire town without an intervening karmelis.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר בלי עירוב, בית הכנסת כחצר רבים בלי דיורים נפרדים. מותר לטלטל בו ובין עזרת ישראל, עזרת נשים, חדרים בלי דיירים ובית השער. מקומות ישיבה מיוחדים וייסוד בידי יחיד שהקדישו אינם יוצרים רשות נפרדת.**
+- **EN** — **In a town without an eruv, a synagogue is like a common courtyard without separate dwellings. Carrying is permitted inside and between the men’s section, women’s section, unoccupied rooms and the entrance hall. Assigned seats and founding by an individual who dedicated the building do not create separate domains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לחצר בית הכנסת בלי דיורים מותר לדעת המחבר מצד הדין, ובשם מהרי״ל אסרו. אם יש דיורים בחצר, אסור בלא עירוב. באורחים האוכלים בחדר סמוך הוא מסתפק כשאין שם בעל בית קבוע.
+- **EN** — The author sees grounds to permit transfer to an unoccupied synagogue courtyard, while an opinion cited in Maharil’s name prohibits it. If the courtyard has dwellings, transfer without an eruv is prohibited. The author leaves open the case of guests eating in an adjacent room when there is no permanent proprietor.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע נותנים את העירוב בכלי אחד. אם נתמלא, מותר לחלק את היתר בכלי שני באותו בית. חלוקה מתוך הקפדה פוסלת. לדעת המחבר אף לשיטתם חלוקה בלא הקפדה, כגון לשמירת הפת, מועילה.**
+- **EN** — **Tur and Shulchan Aruch require putting the eruv in a single container. Once full, the balance may be placed in another container in the same house. Deliberate separation out of unwillingness to share invalidates the eruv. The author understands them to permit division without such reluctance, such as to preserve the bread.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר שכנים בחדרים או בתים נפרדים שכל מאכלי השבת שלהם בחדר בישול ובתנור משותפים אינם צריכים עירוב, שכל פתם במקום אחד הראוי לאכילה, אף שאינם אוכלים בו.**
+- **EN** — **In the author’s view, neighbors in separate rooms or houses who prepare and keep their Shabbos food in one shared kitchen and oven need no eruv, since their food is in one place suitable for eating, even if they do not eat there.**
+
+### טעם הדין / Rationale
+
+- **HE** — כלים נפרדים אינם מעכבים כשהחלוקה כדרך שימושם בלי הקפדה. כשהכנת מזונם בשבת ובחול שם, זהו מקום דירתם לעניין זה ואינו תלוי בכלי אחד.
+- **EN** — Separate vessels do not matter when used in the ordinary course without reluctance to share. When Shabbos and weekday food preparation takes place there, this is a shared dwelling for this purpose without dependence on a single vessel.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שמקפיד שחברו לא יאכל מן העירוב פוסלו. כשמזכה משלו לכל בני החצר לא ישתמש בדבר חשוב שהכין לשבת ושיסרב לתת אם יבקשוהו. לדעת המחבר ייקח לחם קטן שאינו חשוב כלחמי הסעודות.**
+- **EN** — **An eruv is invalid if someone objects to another participant eating from it. Someone granting all the courtyard residents a share in his own food should avoid a prized item prepared for Shabbos that he would refuse if requested. The author advises taking a small loaf less important than the meal loaves.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירובי חצרות בפת בלבד. פת אורז ועדשים כשרה, ופת דוחן פסולה. די שהפת ראויה לאחר, אף אם אסורה למערב, כגון תרומה לישראל או מאכל שנדר או נשבע שלא לאוכלו. בשיתוף גם יין לנזיר כשר.**
+- **EN** — **An eruv chatzeros requires bread. Rice and lentil bread qualify, while millet bread does not. It suffices that another person can eat it even when barred to the participant, such as terumah for an Israelite or food he vowed or swore not to eat. For a shituf wine is valid even for a nazir.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המאכל צריך להיות שלו או שיזכו בו עבורו. תרומה יכולה להגיע אליו בירושה מכהן, בקנייה או בזיכוי מן הכהן.
+- **EN** — He must own the food or have a share acquired for him. He may receive terumah by inheritance from a kohen, purchase or a grant of ownership from a kohen.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מערבים או משתתפים בטבל אפילו מדרבנן, במעשר ראשון שלא ניטלה תרומתו כדין, או במעשר שני והקדש שלא נפדו כהלכה. דמאי כשר מפני שראוי לעניים, וכן מעשר ראשון שניטלה תרומתו ומעשר שני והקדש שנפדו, אף בלי חומש.**
+- **EN** — **Untithed produce even under a rabbinic obligation, first tithe without proper terumah removed, and improperly redeemed second tithe or consecrated food are invalid for either arrangement. Demai qualifies since it is fit for the poor, as do first tithe after its terumah was taken and properly redeemed second tithe or consecrated food, even without the added fifth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלים מעשר שני כשר בלא פדיון, ובגבולין צריך פדיון. נכנס לירושלים ויצא, אין פדיון מועיל. הדרכי משה בשם רבנו ירוחם מתיר אף לחמניות שהן פת הבאה בכיסנין וברכתן מזונות.
+- **EN** — Second tithe qualifies in Jerusalem without redemption and requires redemption elsewhere. Once it enters Jerusalem and then leaves, redemption does not work. Darkei Moshe cites Rabbeinu Yerucham as permitting rolls classified as pas haba’ah bekisnin, which take a mezonos blessing.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשתורמים כמה בעלי בתים, כל אחד נותן פת שלמה, אפילו קטנה, ולא פרוסה גדולה, משום איבה. אף כשכולם רוצים לתת פרוסות אסור שמא ישתנה הדבר בשבת הבאה. אין צריך כיכרות שוות. כשאחד מזכה משלו לכולם מותר אף בפרוסה.**
+- **EN** — **When several households contribute, each gives a whole loaf, even a small one, rather than a large slice, to avoid resentment. Even unanimous agreement to give slices does not suffice because the arrangement might change the next Shabbos. Loaves need not be equal in size. Someone granting shares from his own bread to all may use a slice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חיסרון כשיעור חלת נחתום, אחד ממ״ח, אינו פוסל אף אם לא נתחייבה בחלה, שתולים שניטלה חלה. אפשר לחבר שתי פרוסות בקיסם אם החיבור אינו ניכר ונראית כיכר שלמה.
+- **EN** — A missing baker’s challah portion, one forty-eighth, does not invalidate even if no challah was due, because observers can attribute the missing piece to challah. Two pieces may be joined with a toothpick if the join is invisible and the loaf appears whole.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א הביא מנהג לאסוף קמח מכל בית ולאפות כיכר אחת שלמה בשיעור שבסימן שס״ח. אם נותר מקצת הקמח העירוב כשר, שלכך נתנוהו, וכדין יחיד המזכה לכולם.**
+- **EN** — **Rema records the practice of collecting flour from each house and baking one whole loaf of the size established in Siman 368. Leftover flour does not invalidate it, since it was given with that understanding, as with one person granting everyone a share.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום המחבר אפו מצה גדולה או כמה מצות מפני שמתקיימות. כשהשמש נותן משלו מזכה לעיר על ידי אחר, וכשהקמח של יחיד השמש זוכה בשביל בני העיר. שומרים בתיבה גלויה לעין בבית הכנסת, ומחליפים אם התעפשה או נכנסו בה נמלים.
+- **EN** — In the author’s locality they baked one large matzah or several because matzah keeps. If the attendant contributes his own, he grants the town shares through someone else. If an individual supplies flour, the attendant acquires shares for the town. They keep the matzah visible in a synagogue case and replace it if it molds or becomes infested with ants.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחד רשאי לתת פת משלו לכולם, וצריך לזכות להם על ידי אחר. הזוכה מגביה טפח מן הקרקע או מן השולחן, ובמסירה ליד מגביה את ידו טפח. הגבהה מכוחו, כגון בדחיפת הדף שהפת עליו עד שהתרוממה טפח, מועילה.**
+- **EN** — **One person may provide bread for everyone but must assign their shares through another person. The recipient lifts it a tefach from the ground or table, or raises his hand a tefach when it is handed to him. Lifting by indirect force also works, as by moving the board supporting the bread to raise it a tefach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקלו בעירוב בשיעור טפח אף שיש מצריכים ג׳ בהגבהה בקניינים. לדעת המחבר גם קנין סודר או אגב מועיל לזיכוי הפת.
+- **EN** — The Sages accepted a one-tefach lift for eruv even though some require three in ordinary acquisitions. In the author’s view, symbolic acquisition by cloth or acquisition together with land also transfers shares in the bread.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזכה לכל בני החצר, המבוי או העיר, ולמי שיתווסף אחר כך, שזכין לאדם שלא בפניו. יש אומרים שלב בית דין מתנה על המצטרפים אף שלא הזכירם. אם הצטרפו אחרי שנתמעט העירוב משיעורו, צריך להוסיף בשבילם. לוותיקים די בשיירי עירוב כלשהם.**
+- **EN** — **Confer shares on all residents of the courtyard, alley or town and on later arrivals, since a benefit may be granted in one’s absence. Some say the court implicitly includes later arrivals even if unmentioned. If they arrive after the eruv falls below its initial measure, add for them, since any remainder suffices only for existing members.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קטן שהגדיל בכלל הזיכוי. המחבר מסתפק בעבד שנשתחרר או בנכרי שנתגייר אחר כך, אם הזיכוי המוקדם חל עליהם.
+- **EN** — A minor who comes of age is included. The author leaves open whether an advance grant can apply to someone formerly enslaved who is later freed, or to someone who later converts.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אין מזכים באמצעות בנו או בתו הקטנים אף שאינם סמוכים על שולחנו, או באמצעות עבדו ושפחתו הכנענים, שידם כידו. באמצעות ילדיו הגדולים מותר אף כשהם סמוכים על שולחנו, וכן עבדו ושפחתו העברים אף בקטנותם, שקטן זוכה לאחרים בעירוב דרבנן.**
+- **EN** — **For Rambam one may not confer shares through one’s minor son or daughter even if they do not depend on him, or through one’s Canaanite bondservants, because their legal hand is his own. One may use adult children even if dependent on him, or Hebrew bondservants even if minors, since a minor can acquire for others in rabbinic eruv law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יכול לזכות גם באמצעות אשתו אף שמעלה לה מזונות ואין לה בית בחצר, שהרי רוצה להוציא את הפת מרשותו.
+- **EN** — One may also confer shares through his wife even if he supports her and she has no separate house in the courtyard, since he intends the bread to leave his ownership.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם המזכה נידון כבדין מציאה, ואינו מזכה באמצעות ילדיו הגדולים הסמוכים על שולחנו, או בתו שלא בגרה אף שאינה סמוכה. גם לא באמצעות אשתו שמעלה לה מזונות או שאמר לה שמעשה ידיה במזונותיה, אף כשיש לה בית בחצר, שאינה צריכה עירוב לעצמה.**
+- **EN** — **Rabbeinu Tam follows the rules for ownership of found property. One may not confer shares through dependent adult children, or through a daughter not yet of full majority even if independent. Nor may he use his wife if he supports her or she supports herself with her earnings under their arrangement, even if she has her own house in the courtyard, because she does not need an eruv for herself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אדם אחר הסמוך על שולחנו יכול לזכות. לדעת המחבר אף נכדים יכולים, אפילו כשהם סמוכים על שולחנו.
+- **EN** — An unrelated dependent may acquire shares for others. The author likewise permits grandchildren even if they depend on him.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה טוב לצאת ידי הרמב״ם ורבנו תם, ובדיעבד סומכים על המיקל. בן גדול נשוי שהוא ואשתו ניזונים אצל אביו מכוח התחייבות, אפשר לזכות באמצעותו לכתחילה. כשנסתיימה ההתחייבות ועדיין מפרנסו, אין לעשות כן לכתחילה.**
+- **EN** — **Initially it is preferable to satisfy Rambam and Rabbeinu Tam. After the fact one may rely on the lenient view. A married adult son who, with his wife, receives support from his father under a binding commitment may acquire for others from the outset. Once the commitment expires, continuing support makes this inadvisable initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין צריך להודיע לשכנים לפני שבת, שמזכים להם שלא בפניהם. מודיעים להם בשבת ואז רשאים לטלטל.
+- **EN** — The neighbors need not be told before Shabbos, since shares can be acquired on their behalf in their absence. Once told on Shabbos, they may carry.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבורה שישבה לסעודה וקידש היום, סומכת על הפת שבשולחן אם הם בבית הראוי להנחת עירוב, ולא בחצר. לרשב״א מועיל אף כשהפת של בעל הבית ומיועדת לכולם. המחבר מפרש ברמב״ם שצריך שתהא הפת משותפת, כי לאורח ניתנה לאכילה ולא להקנאה.**
+- **EN** — **A group dining at the onset of Shabbos may rely on the bread on the table if in a house suitable for an eruv, rather than in a courtyard. Rashba allows this even if the bread belongs to the host and is served to all. The author reads Rambam as requiring jointly owned bread, since a guest receives food to eat and cannot grant rights in it.**
+
+## סעיף 24 / Se’if 24
+
+### טעם הדין / Rationale
+
+- **HE** — כשישבו כולם בחדר אחד בכניסת שבת ופתם המשותפת שם, זהו עירוב אף שלא התכוונו להניחו בפירוש. לרמ״א די בפת משותפת באחד הבתים גם אם לא ישבו שם יחד. אין הברכה מעכבת, ובמקרה זה אין צריך לברך.
+- **EN** — When everyone sat in one room at Shabbos onset with their shared bread there, it serves as an eruv even without formally setting it aside. Rema accepts shared bread in one house even when the people did not sit there together. The blessing does not determine validity and is unnecessary for this case.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה לחזר אחר עירובי חצרות ולברך ״על מצות עירוב״ בשעת הקיבוץ או הזיכוי. אומר ״בהדין עירובא יהא שרא לן״, ומפרש היתר טלטול מן הבתים לחצר ובחזרה ומבית לבית לכל שבתות השנה. אין המנהג להוסיף יום טוב, ואין צורך לומר מגג לגג.**
+- **EN** — **It is a mitzvah to arrange an eruv chatzeros and say “al mitzvas eruv” when collecting the bread or conferring shares. Say “Bahadein eruva yehei shara lan” and specify permission to carry between houses and courtyard in both directions and from house to house for all Shabbosos of the year. The custom omits Yom Tov, and there is no need to include roof-to-roof transfer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הברכה אינה מעכבת, ולמחבר אפשר לברך לפני כניסת שבת גם לאחר הגבייה. מי שאינו מבני החצר ואינו עושה מעשה בעירוב לא יברך. זיכוי ביום טוב שחל בערב שבת אסור, כדלהלן בסימן תקכ״ח. אפוטרופוס נותן חלק בעירוב בשביל קטן, כדי שלא יטלטל באיסור ושביתו לא יאסור על בני החצר.
+- **EN** — The blessing does not affect validity, and in the author’s view may be said after collection before Shabbos begins. Someone outside the courtyard who does nothing to establish the eruv should not recite it. Conferring shares on Yom Tov that falls on Friday is prohibited as discussed in Siman 528. A guardian may contribute for a minor to avoid prohibited carrying and to keep the minor’s house from restricting the courtyard.

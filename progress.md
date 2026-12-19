@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 366
+- **Target:** Orach Chaim, Siman 367
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–365 passed editorial and structural review, totaling 4895 se’ifim.
+- **Review status:** Simanim 1–366 passed editorial and structural review, totaling 4920 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 366 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 367 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -827,3 +827,5 @@ Siman 363 is complete. All 63 se’ifim passed Hebrew source, bilingual, and str
 Siman 364 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled doors for a public domain, straight and bent alley endpoints, and branch and main alley repairs. Next is Orach Chaim 365:1.
 
 Siman 365 is complete. All 24 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled side and corner breaches, courtyard-alley eruv and through passage, failed repairs, and well enclosure limits. Next is Orach Chaim 366:1.
+
+Siman 366 is complete. All 25 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled residence and ownership transfer, shared food and placement, whole loaves, eligibility to acquire on behalf of residents, and blessing and informal shared bread. Next is Orach Chaim 367:1.
