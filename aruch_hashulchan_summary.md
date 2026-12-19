@@ -48371,3 +48371,64 @@
 
 - **HE** — **לדעת המחבר לטור, כשהאחת עירבה לעצמה ועשתה עוקה והשנייה לא עשתה ולא עירבה כלל, השנייה נידונה כחצר קטנה נפרדת בלי עוקה ואסורה מחשש יציאת המים לרשות הרבים. אם גם השנייה עירבה לעצמה, שתיהן יכולות לסמוך על העוקה האחת.**
 - **EN** — **In the author’s reading of Tur, if one side made its own eruv and a sump and the other did neither, the second counts as a separate small courtyard without a sump, and may not pour lest the water reach a public domain. If the second also made its own eruv, both may rely on the one sump.**
+
+# Orach Chaim — סימן 378
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוש חצרות פתוחות זו לזו ולכל אחת מוצא לעצמה, אם עירבו יחד מותר להעביר ביניהן גם כלי בית. בלי עירוב ביניהן אסורים כלי בית מחצר לחצר, אף אם עירבה כל אחת לעצמה. אם רק שתיים עירבו יחד, מותר ביניהן בלבד.**
+- **EN** — **Three interconnected courtyards, each with its own exit, may transfer even household items among them with a joint eruv. Without a joint eruv, household items may not pass from courtyard to courtyard even if each has its own eruv. If only two joined, transfer is permitted only between them.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירבה האמצעית בנפרד עם כל חיצונה והחיצונות לא עירבו יחד, מותר לכל חיצונה עם האמצעית, ואסור להעביר כלי בית בין החיצונות אף דרך האמצעית. אין חוששים שיבואו להחליף כלי חצר אחת באחרת.**
+- **EN** — **If the middle courtyard joined each outer courtyard separately, each outer may transfer with the middle, but household items cannot pass between the outer courtyards even via the middle. There is no added prohibition out of concern that they might confuse items from the two courtyards.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני החיבורים נפרדים כשהאמצעית הניחה עירוב בכל אחת מן החיצונות, או שהחיצונות הניחו עירוביהן בשני בתים באמצעית. הניחו כולם בבית אחד באמצעית, נעשו עירוב אחד, בכלי אחד או בשניים אם אין מקום או אין הקפדה לדעת המחבר.**
+- **EN** — **The two arrangements remain distinct if the middle put its eruv in each outer courtyard or the outer courtyards put theirs in two houses in the middle. If all place their eruv in one house in the middle, they form one eruv in a single container or in two if there is insufficient room or, in the author’s view, no objection to sharing.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — כשעירובי החיצונות בשני בתים באמצעית, אין דירתן מכוח העירוב אוסרת על האמצעית כאילו הן דיירות ממש. אמרו דיורין להקל בדרך זו. בפשיעה של אחת החצרות יש מקרים שגם אוסרים מכוח העירוב, כדלהלן.
+- **EN** — When the outer courtyards’ eruvin are in two houses in the middle courtyard, the resulting legal residence does not restrict the middle as actual residence would. The rule treats those residents as present for leniency. A courtyard’s own omission can sometimes bring a restriction through the eruv, as explained below.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשתי חצרות זו לפנים מזו, שהפנימית יוצאת רק דרך החיצונה, רגל המותרת במקומה אינה אוסרת. כשכל אחת עירבה לעצמה שתיהן מותרות לעצמן. אם הפנימית לא עירבה כראוי היא אוסרת גם על החיצונה. חיצונה שלא עירבה אינה אוסרת על הפנימית, שאין לה מעבר דרכה.**
+- **EN** — **Where an inner courtyard can exit only through an outer one, passage by residents permitted to carry in their own courtyard does not restrict the other. If each has its own eruv, each may carry within its area. If the inner lacks a valid eruv it also restricts the outer. The outer cannot restrict the inner by failing to make an eruv, since it does not pass through the inner.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אחד מן הפנימית שכח, ביטול רשותו לפנימית מחזיר את היתר החיצונה, ולדעת המחבר יכולים לכופו לבטל.
+- **EN** — If an inner resident omitted participation, renouncing his rights to the inner courtyard restores permission in the outer. The author would allow compelling him to renounce.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעירוב משותף המונח בחיצונה, שכח אחד משתי החצרות, שתיהן אסורות עד שיבטל. כשהעירוב בפנימית והשוכח מן החיצונה, הפנימית יכולה לסגור פתחה ולהתיר לעצמה, שהצטרפה לתועלת בלבד.**
+- **EN** — **With a joint eruv placed in the outer courtyard, an omission by a resident of either courtyard prohibits both until he renounces his rights. If the eruv is in the inner courtyard and someone from the outer forgot, the inner may close its entrance and carry independently, since it joined for its own benefit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם שכח אחד בפנימית, שתיהן אסורות אף כשהעירוב בפנימית. עליו לבטל לשתי החצרות, שביטול לפנימית בלבד אינו מועיל מחמת זיקת החיצונה דרך העירוב.
+- **EN** — If an inner resident forgot, both are prohibited even when the eruv is in the inner courtyard. He should renounce his rights to both courtyards. Renunciation to the inner alone does not suffice because the eruv gives the outer a claim there.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד בפנימית אינו אוסר על יחיד בחיצונה או על שניים שעירבו. כן ברבים הנחשבים כאחד שאינם צריכים עירוב. אף בשלוש חצרות זו לפנים מזו ויחיד בכל אחת, אין הפנימיות אוסרות על החיצונה. אם שניים בפנימית ולא עירבו, אוסרים על שתי החיצונות. שניים באמצעית שלא עירבו אוסרים על החיצונה.**
+- **EN** — **One person in the inner courtyard does not restrict an outer sole resident or two who made an eruv. The same applies to a group treated as one household. Even in three nested courtyards with one resident each, the inner residents do not restrict the outer. Two in the innermost who made no eruv restrict both outer courtyards. Two in the middle who did not join restrict the outer courtyard.**

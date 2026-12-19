@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 378
+- **Target:** Orach Chaim, Siman 379
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–377 passed editorial and structural review, totaling 5033 se’ifim.
+- **Review status:** Simanim 1–378 passed editorial and structural review, totaling 5040 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 378 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 379 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -855,3 +855,5 @@ Siman 375 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 376 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled water partition remedies, horizontal and vertical access, ownership, and the layout of shared ruins. Next is Orach Chaim 377:1.
 
 Siman 377 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked competing readings of the sump rule and direct versus indirect pouring in a shared courtyard. Next is Orach Chaim 378:1.
+
+Siman 378 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled independent outlets, separate joint arrangements, nested access, and the location of an eruv when participation is incomplete. Next is Orach Chaim 379:1.
