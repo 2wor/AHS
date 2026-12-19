@@ -51520,3 +51520,91 @@
 
 - **HE** — בשאר שבתות מפטירים מעין הפרשה, ובפרשיות מחוברות כשנייה, חוץ מאחרי מות וקדושים שמפטירים ״הלא כבני כושיים״ של אחרי מות. דין ״השמים כסאי״ ו״מחר חודש״ בסימן תכ״ה. יש נוהגים בחתונה ״שוש אשיש״, ולא נהגנו כן, ואין מדלגים מנביא לנביא.
 - **EN** — On other Shabbosos the haftarah follows the portion. For combined portions it follows the second, except for Acharei Mos and Kedoshim, when read Halo Chivnei Kushiyim for Acharei Mos. See Siman 425 for Hashamayim Kis’i and Machar Chodesh. Some read Sos Asis for a wedding. We do not follow that practice, and do not switch between prophets.
+
+# Orach Chaim — סימן 429
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ניסן ראשון למניין החודשים אף שמונים שנים מתשרי, מפני יציאת מצרים שגילתה השגחת ה׳, גמול לרשעים וטובה לישראל.
+- **EN** — Nisan is the first month even though years are counted from Tishrei. The Exodus revealed Hashem’s providence, retribution against the wicked, and goodness toward Israel.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המצרים עבדו לטלה, ופרעה בטח במזל טלה של ניסן ושב להקשות לבו. ה׳ בחר לגאול בחודש שפרעה סמך עליו, להראות שאין ממש במזלות וישראל עם סגולתו. משום כך ראש החודשים הוא.
+- **EN** — The Egyptians worshiped the ram and Pharaoh trusted in the zodiacal sign of Nisan, hardening his heart again. Hashem chose to redeem Israel in the very month Pharaoh relied on, showing the impotence of the signs and Israel’s status as His treasured people. Hence it heads the months.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכל ניסן אין תחינות, ״צדקתך״, הספד או צידוק הדין. לבית יוסף אין גוזרים תענית ציבור, ויחיד רשאי להתענות, ולמנהג הרמ״א אף יחיד אינו מתענה, אפילו ביום פטירת אביו או אמו. בכורות בערב פסח, חתן ביום חופתו ותענית חלום מותרים, ועל תענית חלום בחול אין צריך תענית נוספת.**
+- **EN** — **Throughout Nisan omit supplications, Tzidkascha, eulogies and Tzidduk Hadin. Beis Yosef bars a communal fast but permits an individual fast. Rema’s custom omits even private fasts, including a parent’s yahrzeit. Firstborns on Erev Pesach, a groom on his wedding day and a dream fast are permitted. A weekday dream fast needs no compensating fast.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — התענה תענית חלום בשבת, מתענה למחר לתעניתו אף בניסן. סמוך לעשירי ממתין לעשירי שהוא תענית צדיקים. יש מתענים גם בראש חודש, כמבואר בסי׳ תקע״ג.
+- **EN** — For a dream fast on Shabbos, fast the next day in compensation even in Nisan. Near the tenth, wait for that day, a traditional fast of the righteous. Some also fast on Rosh Chodesh, as explained in Siman 573.
+
+### טעם הדין / Rationale
+
+- **HE** — המשכן הוקם בראש חודש והנשיאים עשו יום טוב בהקריבם לחנוכה, ואף המקדש העתיד ייבנה בניסן. קדושת ניסן נמשכת אחר הפסח, ולמגן אברהם מפני שרוב החודש יצא בקדושה.
+- **EN** — The Mishkan was erected on Rosh Chodesh and each tribal leader observed a festive day when bringing his dedication offering. The future Temple will also be built in Nisan. The sanctity extends past Pesach. Magen Avraham explains that the greater part of the month has already been observed in sanctity.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אומרים ״מזמור לתודה״ ולא ״כאילו הקרבתי תודה״ בערב פסח ובפסח מפני חמץ שבתודה. אז אין אומרים ״אל ארך אפים״ ו״למנצח יענך״, והספרדים משמיטים את אלו כל ניסן. אין אומרים ״יהי רצון״ שאחר קריאת שני וחמישי ואין עושים הזכרה כל החודש.**
+- **EN** — **Omit Mizmor Lesodah and the formula “as though I offered a thanksgiving offering” on Erev Pesach and Pesach because that offering contained chametz. Omit Kel Erech Apayim and Lamnatzeach Yaancha then, and Sephardim omit them throughout Nisan. Omit the Yehi Ratzon following the Monday and Thursday Torah readings and memorial prayers throughout the month.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין קדיש של צידוק הדין, אבל נוהגים לומר מזמור מ״ט ועליו קדיש. חכם בפניו חייבים להספיד אף בניסן.
+- **EN** — There is no Tzidduk Hadin Kaddish, but the custom is to say Psalm 49 followed by Kaddish. Even in Nisan a sage must be eulogized in the presence of his remains.
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באסרו חג מרבים קצת באכילה ושתייה ונוהגים שלא להתענות. באסרו חג שבועות היה יום טבוח, וממנו נהגו קצת יום טוב גם באסרו חג של פסח וסוכות.
+- **EN** — On Isru Chag the custom is to eat and drink somewhat more and refrain from fasting. The day after Shavuos was a day of festival offerings, and a measure of festival observance was extended to Isru Chag of Pesach and Sukkos.
+
+### טעם הדין / Rationale
+
+- **HE** — חז״ל השוו איסור החג באכילה ושתייה לבניין מזבח והקרבת קרבן. המחבר ביאר שהמשך שמחת החג לשם שמים למחר, כשהשלמים עדיין ראויים לאכילה, נחשב תוספת על הקרבן.
+- **EN** — The Sages likened extending the festival by eating and drinking to building an altar and offering a sacrifice. The author explains that carrying festival joy forward for the sake of Heaven, while the peace offerings could still be eaten, adds to the offering itself.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שואלים ודורשים בהלכות פסח שלושים יום קודם, ושאלה בהלכות פסח קודמת לאחרת. בירושלמי שלושים יום בבית הוועד, וליחיד הלכות החג בחג. מנהג הדרשה בשבת הגדול ובשבת שובה, לדרוש מענייני היום ולעורר לתורה וליראה. שאלות פרטיות שואל כל אחד, ולכללים מקום בדרשה.**
+- **EN** — **Study and inquire about Pesach laws during the thirty days before it, and a Pesach question takes precedence over an unrelated one. The Yerushalmi assigns thirty days to the assembled study hall, and the festival’s own laws on the festival to each individual. The customary derashah on Shabbos Hagadol and Shabbos Shuvah addresses the occasion and encourages Torah and reverence. Individuals ask their own practical questions, and general matters may be treated in the derashah.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג מעות חיטים לתת קמח פסח לעניים או כסף לקנותו. הבא לדור זמנית חייב לאחר שנים עשר חודש, וכיום לאחר שלושים יום, ואף תלמיד חכם חייב שזו צדקה. הבא להשתקע חייב מיד.**
+- **EN** — **Ma’os chittim supplies the poor with Pesach flour or money to buy it. Temporary residents were obligated after twelve months, and current custom obligates them after thirty days. Torah scholars contribute because this is charity. Permanent settlers contribute immediately.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עני בעיר שלושים יום או הבא להשתקע מקבל קמח, והבא לזמן קצר ולא מלאו לו שלושים יום מקבל מצה לכל יום כתמחוי לנוסעים, כמבואר ביו״ד רנ״ו.
+- **EN** — A person in need who has lived in town for thirty days or is settling permanently receives flour. A temporary visitor of less than thirty days receives matzah for each day, as from the travelers’ charity provisions described in Yoreh Deah 256.
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לצורך גדול מותר להכריז בבית הכנסת בניסן, שלא כבתשרי. קוראים בכל יום מראש חודש פרשת נשיאו, ובי״ג ״זאת חנכת המזבח״ עד ״כן עשה את המנורה״ כנגד לוי. בערב פסח אחר חצות קוראים פרשת ״החדש הזה״ ופרשיות פסח, ואחר מנחה סדר קרבן פסח. משכימים בשחרית כדי לסיים סעודה עד שעה עשירית.
+- **EN** — An announcement of great need is allowed in the synagogue in Nisan, unlike in Tishrei. Beginning on Rosh Chodesh read each day’s tribal leader. On the thirteenth read from Zos Chanukas Hamizbe’ach to Ken Asah Es Hamenorah, corresponding to Levi. After midday on Erev Pesach read Hachodesh Hazeh and the Pesach passages, and after Minchah say the order of the Pesach offering. Pray Shacharis early to finish the meal by the tenth hour.
+
+### טעם הדין / Rationale
+
+- **HE** — מהרש״ל החמיר לאכול מעט מקמח פסח קודם החג לתלות בו חשש חמץ. אין מחזיקים איסור, ולמגן אברהם קמח בקמח כלח בלח ובטל בשישים או אינו מועיל בלא שישים. אפשר שמהרש״ל חשש לדעה שהוא יבש ביבש וחוזר וניעור. נהגו להכין קוגל שבת הגדול מקמח הפסח.
+- **EN** — Maharshal advised eating a little Pesach flour before the festival so any possible chametz could be attributed to the portion consumed. We do not presume a prohibition, and Magen Avraham treats mingled flour as a wet mixture: it is already nullified at sixty to one, and otherwise the measure cannot help. Maharshal may have considered the view that it is a dry mixture and reawakens on Pesach. The custom was to make the Shabbos Hagadol kugel from the Pesach flour.
