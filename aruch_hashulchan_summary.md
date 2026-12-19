@@ -52086,3 +52086,99 @@
 
 - **HE** — **מכבדים את החדרים לפני הבדיקה, ויש משתמשים בנוצות. רחיצה וגירוד עדיפים מכיבוד. כיסים ובתי יד של בגדים שמכניסים בהם לפעמים חמץ טעונים בדיקה בלילה וניעור יפה למחר.**
 - **EN** — **Sweep the rooms before searching. Some use feathers. Washing and scraping are more effective than sweeping. Pockets and sleeves that sometimes hold chametz require a nighttime search and thorough shaking the next day.**
+
+# Orach Chaim — סימן 434
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ המיועד לאכילת הלילה והבוקר יצניענו שלא יילקח בפניו בידי עכבר ולא יחסר, כגון שהניח עשר ומצא תשע. כשנצרך לבדוק שוב, חוזר ומבטל משום שחמץ זה לא נכלל בביטול הראשון, ואינו חוזר ומברך.**
+- **EN** — **Safeguard chametz kept for the evening and morning meals, so a mouse cannot take it in his sight or pieces go missing, such as leaving ten and finding nine. If another search is needed, renew the renunciation because this chametz was excluded the first time, but do not repeat the blessing.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יצניע את החמץ כבר קודם הבדיקה ובשעתה, שמא יחסר באמצע ויצטרך לבדוק שוב מה שבדק. המנהג לשים את כל השיירים לאכילה בכלי אחד במקום שמור קודם הבדיקה.**
+- **EN** — **Protect the retained chametz before and during the search, so nothing goes missing midway and forces a repeat search of places already checked. The custom is to put all chametz kept for eating in one vessel in a secure place beforehand.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיודע שנחסר מן החמץ השמור צריך לבדוק שוב. בסתם אין חוששים שחולדה העבירה חמץ מחדר לחדר, שאין לדבר סוף ואפשר שאכלה את מה שנטלה. אם ודאי גררה אין ספק אכילה מוציא מידי ודאי.**
+- **EN** — **Search again when some of the retained chametz is known to be missing. Ordinarily do not suspect a rodent carried chametz from room to room, because there would be no end to such concerns and it may have eaten what it took. If it definitely carried chametz away, possible consumption does not override certain presence.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמירה מעולה בתלייה באוויר או בתיבה סגורה שאין עכבר מגיע אליה. כפה כלי רחב שאין עכבר יכול לגלות, אם חסר תולה באדם ואינו בודק שוב. לטור זו שמירה בדיעבד, ולשולחן ערוך אף לכתחילה. במטפחת אין די, ואם הניח בלי כיסוי ונחסר צריך לבדוק שוב.**
+- **EN** — **The best protection is to hang it up or put it in a closed chest inaccessible to mice. If he inverted a broad vessel that a mouse cannot dislodge and some chametz is gone, attribute the removal to a person and do not search again. Tur accepts this protection after the fact, and the Shulchan Aruch permits it initially. A cloth is insufficient, and uncovered chametz that goes missing requires another search.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיד אחר בדיקת הלילה מבטל את החמץ והשׂאור שלא ראה ולא ביער, ולא את השמור לאכילה. אומר ״כל חמירא דאיתא ברשותי דלא חזיתיה ודלא בערתיה ליבטל וליהוי כעפרא דארעא״. ״חמירא״ כולל שניהם, ובסידורים מוסיפים ״וחמיעא״ ו״הפקר״ ואין הדבר מעכב.**
+- **EN** — **Immediately after the night search renounce all unseen and unremoved chametz and leaven, excluding what is being kept to eat. Say, “All chametz in my possession that I have not seen and have not removed shall be nullified and shall be like the dust of the earth.” Chamira covers both chametz and leaven. The siddur’s extra references to leaven and ownerless property are optional.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מבטל בכל לשון שמבין, והבנת הדברים מעכבת.
+- **EN** — He may renounce it in any language he understands. Understanding the words is indispensable.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוב לחזור ולבטל ביום י״ד קודם תחילת שעה שישית, לאחר השריפה, ולכלול מה שראה ושלא ראה, מה שביער ושלא ביער. משעה שישית אסור בהנאה מדרבנן ואין בידו לבטל. קודם הביטול שורף כדי לקיים השריפה בחמצו, ואם ביטל תחילה מועיל בדיעבד.**
+- **EN** — **It is proper to renounce again on the fourteenth before the sixth hour begins, after burning the chametz, including what he saw and did not see and what he removed and did not remove. Once the sixth hour begins, benefit is rabbinically forbidden and the chametz can no longer be renounced. Burn it first to fulfill the mitzvah with his own chametz. Renunciation first is effective after the fact.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביטול הלילה לא כלל את השיירים לאכילה, וביטול היום אינו מחליפו, שמא ישכח עד שיגיע האיסור.
+- **EN** — The nighttime declaration excludes food retained for meals, and the daytime declaration cannot replace it because he might forget until the prohibition begins.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — הטור הזכיר ביטול מחשש חמץ שנשאר. המחבר דוחה שהבודק כראוי עובר על חמץ שאינו ידוע, שהרי אנוס הוא. הגמרא חששה שימצא גלוסקה יפה ויחוס עליה במקום לבערה מיד. כשלא בדק במקום שדרכו בחמץ, עובר אם נמצא חמץ אף שלא ידע בו.
+- **EN** — Tur explains renunciation as covering chametz left behind. The author rejects liability for unknown chametz after a proper search because the person is blameless. The Gemara is concerned that he might find a fine loaf and hesitate to destroy it. When a place ordinarily used for chametz was left unchecked and chametz is found, he violates the prohibition even if he had no knowledge of it.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם כתב שעובר כשלא ביטל קודם שש, ואחר כך מצא חמץ שהיה דעתו עליו ושכחו בביעור. לדעת המחבר אף הטור דיבר בחמץ ידוע שלא נמצא בבדיקה, וזה ביאור הרמב״ם לגלוסקה יפה שחושש לה. בחמץ שלא נודע לאחר בדיקה ראויה אינו עובר קודם מציאתו.
+- **EN** — Rambam’s case of violation is someone who did not renounce before the sixth hour and later found chametz he had had in mind but forgot at destruction. The author understands Tur to refer likewise to known chametz that escaped detection, and understands Rambam to read the fine loaf in that sense. He has committed no violation before discovery for previously unknown chametz after a proper search.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך מתירים למנות שליח במישרין לביטול כבבדיקה, אף שהביטול בדיבור. אבל אין ממנים שליח שימנה שליח אחר לביטול, שמילי לא מימסרן לשליח.**
+- **EN** — **Tur and the Shulchan Aruch allow appointing an agent directly to renounce chametz as for a search, even though renunciation is verbal. One cannot appoint an agent to appoint another agent for the renunciation, because a verbal mandate cannot be delegated in that way.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מינוי לבדיקה בלבד אינו כולל ביטול. לדעת המחבר בלשון ימינו בקשה ל״בדיקת חמץ״ כוללת כרגיל גם ביטול. יש מצריכים שיעמוד המשלח אצל השליח, והמחבר חולק ואין נוהגים כן.**
+- **EN** — **Appointing someone for the search alone does not authorize renunciation. In the author’s view, ordinary contemporary usage of “searching for chametz” includes renunciation. Some require the principal to stand with the agent. The author disagrees and the practice does not require it.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח מבטל ממקום שהוא ואומר ״חמצו של פלוני יהא בטל״ או ״כל חמירא דאיתא ברשות הדין״. כשבעל הבית אינו מבטל, אשתו יכולה לבטל אף בלא דעתו, שזכות היא לו. אינו בביתו, נוהגת לבקש מאחר לבדוק ולבטל בשבילו.**
+- **EN** — **An agent can renounce from wherever he is, saying “Let the chametz of so-and-so be nullified” or “All chametz in this person’s possession.” If the owner is not doing it, his wife may renounce without his express consent as it benefits him. When he is away, the custom is for her to ask another person to search and renounce for him.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מהקדמונים שאינם מתירים ביטול בשליח, מפני שהוא כהפקר. עיקר שמועיל, שחמץ אינו ברשותו מפני האיסור והתורה העמידתו ברשותו לבל ייראה בלבד, ולכן די בגילוי דעת. אפוטרופוס של יתומים בודק ומבטל חמצם.**
+- **EN** — **Some early authorities disallow renunciation by an agent because it resembles declaring property ownerless. The ruling allows it because the prohibition removes chametz from his control and the Torah treats it as his only for bal yera’eh, so expressing intent suffices. An orphan’s guardian searches and renounces the orphan’s chametz.**

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 434
+- **Target:** Orach Chaim, Siman 435
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–433 passed editorial and structural review, totaling 5447 se’ifim.
+- **Review status:** Simanim 1–434 passed editorial and structural review, totaling 5459 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 434 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 435 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -971,3 +971,5 @@ Siman 431 is complete. All 31 se’ifim passed Hebrew source, bilingual, and str
 Siman 432 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the continuing mitzvah and blessing, interruptions, agency, optional custom and precleaning. Next is Orach Chaim 433:1.
 
 Siman 433 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled light sources, search locations, known versus possible chametz, physical danger, and precleaning. Next is Orach Chaim 434:1.
+
+Siman 434 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Verified safekeeping levels, original and renewed search, both nullifications, missed chametz and agency. Next is Orach Chaim 435:1.
