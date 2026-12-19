@@ -49276,3 +49276,31 @@
 
 - **HE** — הגמרא והרמב״ם נקטו פתח אחר. הטור והשו״ע הזכירו גם חלון, והמחבר משאיר בצריך עיון מניין שחלון שאינו ראוי לכניסה ויציאה מסלק מן המבוי.
 - **EN** — The Gemara and Rambam speak of a second entrance. Tur and Shulchan Aruch mention a window too. The author leaves open the basis for treating a window unsuitable for entry or exit as withdrawal from the alley.
+
+# Orach Chaim — סימן 390
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי שישראל ונכרי דרים משני צדדיו, ובית ישראל אחר פתוח לרשות הרבים ולא למבוי, אינו יכול לערב דרך חלון עם הישראלי שבמבוי כדי להוציא כליו למבוי דרך ביתו. אם יש פתח ביניהם, ר״י מתיר ורש״י אוסר, כדלעיל בסימן שפ״ב.**
+- **EN** — **If a Jew and non-Jew live on opposite sides of an alley and another Jewish home opens only to the public domain, the latter cannot join the alley resident through a connecting window to carry into the alley through his house. For an actual doorway Ri permits and Rashi prohibits, as discussed in Siman 382.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, ישראלים בצד מבוי אחד ונכרים בצד השני, יכולים לערב ולהעביר דרך חלונות שבין החצרות. אין מטלטלים דרך פתחיהם למבוי עד שישכרו, שאין העירוב עושה רבים כיחיד.**
+- **EN** — **For Rambam, several Jews on one side of an alley and non-Jews on the other may join and transfer through windows connecting the courtyards. They may not transfer into the alley through their doors without rental, because an eruv does not turn many residents into one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מבין שהרמב״ם חולק גם על איסור העירוב של רש״י במקרה הקודם, ותמה שהשו״ע הביא את שניהם.
+- **EN** — The author understands Rambam to disagree with Rashi’s restriction on joining in the preceding case, and questions why Shulchan Aruch cites both.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, חצר נכרי בעלת מוצא אחר אינה מפסקת בין שתי חצרות ישראל, ורשאים לערב דרך הפתחים ולטלטל דרכה. היא אוסרת במבוי שפתוחה אליו, ולא בחצרות שיש לה מוצא בלעדיהן. יש מחמירים אף בפתח או חלון בתוך י׳, ומתירים בחלון למעלה מי׳ בלבד כשאין לה פתח למבוי או לחצרות.**
+- **EN** — **In the author’s view a non-Jewish courtyard with its own exit does not separate two Jewish courtyards. They may join through the connecting openings and carry through it. It restricts an alley it opens into but not courtyards it need not cross. Some are stringent if even a door or window below ten tefachim connects them, and permit only with a window above ten and no door to the alley or courtyards.**
