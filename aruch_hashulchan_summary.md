@@ -46711,3 +46711,88 @@
 
 - **HE** — המגן אברהם דן אם צריך שלא יבקעו בו רבים. המחבר אינו מצריך זאת במצב המבואר בסעיפים מ״ט–נ׳.
 - **EN** — Magen Avraham considers whether it must be free of public passage. The author does not require this in the situation explained in se’ifim 49–50.
+
+# Orach Chaim — סימן 364
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רשות הרבים גמורה אינה ניתרת בטלטול בצורת הפתח, אף אם מן התורה פוטרת מחיוב זריקה לרשות היחיד. צריך מחיצות גמורות ודלתות הננעלות בלילה. לרמב״ם די בראויות להינעל, ומסירים עפר המעכב נעילה. לדעת המחבר, מניעת השר לנעול אינה פוסלת דלת הראויה לכך, ואפשר להקל כרמב״ם וכטור.**
+- **EN** — **A full public domain cannot be opened to carrying by frames, even if they remove Torah liability for throwing to a private domain. It needs full partitions and doors locked at night. Rambam accepts doors capable of locking, with obstructing earth cleared. In the author’s view government restrictions on locking do not invalidate usable doors, and one may follow Rambam and Tur leniently.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאחר תיקון הדלתות העיר כחצר אחת, ומבואותיה אינם טעונים לחי וקורה. המחבר מייחס את חיוב ירושלים בלי נעילה לר׳ יוחנן הסובר כר׳ יהודה שבקיעת הרבים מבטלת מחיצות. להלכה היתה בלי נעילה ככרמלית.
+- **EN** — After installing doors, the town is like a single courtyard and its alleys need no separate sideposts or beams. The author attributes liability in unlocked Jerusalem to R. Yochanan following R. Yehudah that public passage negates partitions. Under the accepted view, without locking it would be karmelis.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי מפולש משני ראשיו לרשות הרבים, או לכרמלית מצד אחד או משני הצדדים, טעון צורת הפתח בראש אחד ולחי או קורה בשני. כשאין בו תנאי מבוי, צד זה טעון פס ד׳ או שני פסין כחצר, וצורת הפתח בצד האחר נשארת נצרכת.**
+- **EN** — **An alley open at both ends to a public domain, a karmelis, or one of each requires a doorway frame at one end and a sidepost or crossbeam at the other. If it lacks alley status, the latter end requires a four-tefach strip or two strips as for a courtyard, with a doorway frame still necessary at the opposite end.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם צד אחד פתוח לחצר, אפילו שלא עירבה, הרי הוא כסתום מפני מחיצות החצר. די בלחי או קורה בכל צד, ותיקון צד החצר משום היכר. לב״ח בצד החצר צריך דווקא לחי משום מחיצה.
+- **EN** — If one end leads to a courtyard, even without an eruv, that end counts as closed because of the courtyard walls. A sidepost or beam at each end suffices, with the courtyard-side remedy serving as a marker. Bach requires specifically a sidepost on that side as a partition.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים דלת הראויה להינעל מצד אחד במבוי המפולש בשני ראשיו לרשות הרבים. יש מחשיבים מבוי כזה ברוחב י״ג אמה ושליש כרשות הרבים עצמה. להלכה כרי״ף, רמב״ם ורא״ש, שצורת הפתח מספיקה עם לחי או קורה.**
+- **EN** — **Some require a door capable of locking at one end of an alley leading into a public domain on both sides. Some classify such an alley thirteen and one-third amos wide as itself a public domain. The ruling follows Rif, Rambam and Rosh that a doorway frame with a sidepost or crossbeam suffices.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א גם ברשות הרבים עצמה, אם בצד אחד דלת כשירה הננעלת או ראויה להינעל כדעה המקילה, די בלחי או קורה בצד השני. לרש״י ולתוספות צריך דלת אף ברביעית כשהשלישית בדלת. מדברי ר״י נראה כרשב״א, אבל המחבר מעיר שאין הכרח גמור בדבריו.**
+- **EN** — **For Rashba, even in a public domain itself, once one side has a valid door that locks or is capable of locking under the lenient view, the other side requires only a sidepost or beam. Rashi and Tosafos require a door on the fourth side as well when the third is a door. Ri seems to agree with Rashba, but the author finds his wording inconclusive.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי עקום כמין דל״ת, ששני ראשיו פתוחים לרשות הרבים בכיוונים שונים, עושה צורת הפתח בעקמומית אפילו היא עד י׳, ולחי או קורה בכל ראש. אפשר להפוך ולעשות צורות הפתח בשני הראשים ולחי או קורה בעקמומית.**
+- **EN** — **An L-shaped alley with ends opening in different directions into a public domain requires a doorway frame at the bend even if it is up to ten amos wide, and a sidepost or beam at both ends. One may instead put frames at both ends and a sidepost or beam at the bend.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל חלק יכול לערב לעצמו, שניכר שהם שני מבואות, וכופים את בני המבוי השני שלא לעבור בו בשבת זו כדי שלא יאסרו עליו.
+- **EN** — Each section may make its own eruv because the bend distinguishes the two alleys. Residents of the other section must refrain from passing through that Shabbos so they do not restrict it.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למהרי״ו, בעקום ששני פילושיו לכרמלית די בלחי או קורה בכל ראש, בלי תיקון בעקמומית. יש מחמירים כבשני פילושים לרשות הרבים, והמחבר מכריע להקל. במבוי ישר ומפולש אין חילוק זה.**
+- **EN** — **For Mahariv a bent alley with both outlets in karmelis requires only a sidepost or beam at each outlet, with no remedy at the bend. Some apply the public-domain requirements, while the author rules leniently. The distinction does not apply to a straight through alley.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי עקום כמין חי״ת, שיש בו שתי עקמומיות ושני פתחים לרשות הרבים אחת, טעון צורת הפתח בשתי העקמומיות ולחי או קורה בשני הראשים, או להיפך, כדעת רש״י והשו״ע. יש אומרים שבשני פתחים לצד אחד אינו מבוי עקום לענין זה.**
+- **EN** — **A U-shaped alley with two bends and both outlets into one public domain needs frames at both bends and sideposts or beams at both outlets, or the reverse, following Rashi and Shulchan Aruch. Some hold that two outlets facing the same side do not create a bent alley for this purpose.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרבה מבואות המחוברים זה לזה בעקמומיות, אם הראשון והאחרון מפולשים לרשות הרבים, כולם נידונים כמפולשים אף שהאמצעיים פתוחים רק לחבריהם. לכל מבוי צורת הפתח בעקמומית ולחי או קורה בפילוש, או להפך.**
+- **EN** — **Several alleys connected at bends are all treated as having through access if the first and last open to a public domain, even though the middle ones open only into each other. Each needs a frame at the bend and a sidepost or beam at the other opening, or the reverse.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי כנדל, שמבואות קטנים יוצאים מצדדיו לרשות הרבים, נידון בכל ענף כמבוי עקום, בין שהענפים מכוונים זה מול זה ובין שאינם. עושה צורת הפתח בחיבור למבוי הגדול ולחי או קורה בראש החיצון, או להיפך.**
+- **EN** — **In a comb-shaped alley, with small side alleys leading to a public domain, each branch is treated as a bent alley whether the branches align across the main alley or are staggered. Place a frame at its connection to the main alley and a sidepost or crossbeam at the outer end, or reverse them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למבוי הגדול בעל פתח חיצון אחד די בלחי או קורה בראשו, שצורות הפתח שבחיבורי הענפים עולות גם לו. אם מפולש משני ראשיו, צריך צורת הפתח בראש אחד ולחי או קורה בשני.
+- **EN** — For the main alley with one outside outlet a sidepost or beam at that end suffices, since the frames at the branch connections also serve it. If it has two outside outlets, put a doorway frame at one and a sidepost or beam at the other.
