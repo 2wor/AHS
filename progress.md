@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 347
+- **Target:** Orach Chaim, Siman 348
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–346 passed editorial and structural review, totaling 4624 se’ifim.
+- **Review status:** Simanim 1–347 passed editorial and structural review, totaling 4643 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 347 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 348 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -785,3 +785,9 @@ Siman 344 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 345 is complete. All 46 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled open fourth sides, usable vessel walls, through streets and enclosures, variations in traffic, and domain transitions at holes, water, roofs, and pillars. Next is Orach Chaim 346:1.
 
 Siman 346 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled brief resting, intent, joining public-domain distances, and the distinction between pass-through and exchanges. Checked garden and threshold applications against 345. Next is Orach Chaim 347:1.
+
+Scheduled continuation checkpoint. Exactly 300 new Orach Chaim se’ifim were reviewed (330:1–347:14). The first 286, through 346:12, were published following full siman QA. Primary and private backup main both matched 9cc319cae2f6383918c99305f4313edf445fb270. The last 14, 347:1–14, are locally saved after batch Hebrew-source, bilingual and structural review, with 347:15–19 undrafted and full Siman 347 QA pending. Resume at 347:15. The official pinned Sefaria Hebrew Git blob c9485f1b75d369b5cca43a0a97918d449de63f54 furnished the source.
+
+The existing continuation was verified active for December 19, 2026 at 03:00:35 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 347:15 and uses the 300-entry checkpoint.
+
+Siman 347 is complete. All 19 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled intended and unintended placement, stopping to rest versus adjusting a load, and domain creation or loss at the moment of lifting or placement. Next is Orach Chaim 348:1.

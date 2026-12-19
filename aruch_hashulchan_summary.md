@@ -44276,3 +44276,203 @@
 
 - **HE** — עם זאת אין להעביר מן האסקופה לרשות היחיד או להיפך, שמא ייפחת הקירוי מד׳. גג קטן התלוי על מוטות ברזל לפני פתח וכן גשר קטן, כשאין תחת הגג מחיצה שיש בה השיעור וכשאין בגשר גובה י׳ ורוחב ד׳, דינם כדין הרחוב. המחבר מכריע כדין הרמ״א נגד הפקפוק שהובא בשם מהרי״ל.
 - **EN** — Transfer between the threshold and a private domain remains prohibited lest the roof narrow below four. A small canopy suspended on iron rods over a doorway without a partition of the required dimensions beneath it, and a small bridge without ten tefachim of height and four of width, take the status of the street. The author follows Rema despite the objection cited in the name of Maharil.
+
+# Orach Chaim — סימן 347
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חיוב בהוצאה מרשות היחיד לרשות הרבים או להיפך, וכן בהעברת ד׳ אמות ברשות הרבים, אלא בעקירה והנחה. עקירה לבדה או הנחה לבדה פטורה אבל אסורה מדרבנן, ואינה כשאר חצי שיעור. העברה פחות מד׳ אמות ברשות הרבים מותרת אף מדרבנן.**
+- **EN** — **Transferring between private and public domains or carrying four amos in a public domain incurs liability only with both lifting and setting down. Either act alone is exempt but prohibited rabbinically, and differs from an ordinary partial measure. Carrying less than four amos in a public domain is permitted even rabbinically.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העקירה וההנחה צריכות מקום חשוב של ד׳ על ד׳ טפחים. לדעתו שטח ארוך וצר שאין בו רוחב ד׳ אינו מספיק אף כשיש בו אותו שטח כולל, כדין מקום פטור בסימן שמ״ה.
+- **EN** — Lifting and setting down require a significant place four by four tefachim. In his view a narrow strip less than four wide does not suffice even with equal total area, as with an exempt place in Siman 345.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידו של אדם חשובה כד׳ על ד׳, בין ימין ובין שמאל, שבה הוא עושה מלאכותיו. העוקר מיד אדם ברשות אחת ומניח ביד אדם ברשות האחרת חייב.**
+- **EN** — **A person’s hand counts as four by four tefachim, right or left, because it serves for doing work. One who takes from another’s hand in one domain and places the object in someone’s hand in the other incurs liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נסתפק אם כן בשאר איברים, כגון ראש, זרוע או רגל שאין בהם ד׳ על ד׳, ונוטה שאין להם חשיבות זו.
+- **EN** — He questions whether this extends to other parts of the body, such as the head, arm or foot, when under four by four, and leans against giving them that status.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העומד ברשות אחת ומושיט יד לרשות האחרת, ועוקר משם חפץ או נוטלו מיד אדם שבה ומחזיר ידו אליו, חייב אף שהחפץ נשאר בידו.**
+- **EN** — **One standing in one domain who reaches into another, lifts an object there or takes it from someone’s hand, then brings the hand back, incurs liability even though the object remains in the hand.**
+
+### טעם הדין / Rationale
+
+- **HE** — היד הפשוטה אינה נגררת אחר רשות הגוף. עקירת היד והנחתה נחשבות עקירת החפץ והנחתו, אף שנשאר ביד אחת.
+- **EN** — The extended hand does not take the status of the body’s domain. Lifting and settling the hand count as lifting and placing the object even though it remains in the same hand.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחשבתו משווה מקום חשוב גם בפחות מד׳ על ד׳. הזורק בכוונה לפי כלב ונח שם חייב. האוכל ומתכוון להוציא את האוכל שבפיו לרשות אחרת חייב, שזו הוצאה כדרכה באכילה. וכן העומד ברשות אחת ומשתין או רוקק לרשות אחרת, כדלהלן בסימן ש״נ.**
+- **EN** — **A person’s intent can give significance to a place under four by four tefachim. One who aims a throw at a dog’s mouth and lands it there incurs liability. An eater who intentionally carries the food in his mouth to another domain incurs liability because this is a normal way to carry while eating. The same principle applies to someone standing in one domain and urinating or spitting into another, as explained in Siman 350.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים על גבי מים זו דרך הנחתם, ועקירתם או הנחתם שם נחשבת על מקום ד׳. אגוז וכיוצא בו הצף על המים אינו מונח על מקום ד׳, ואין נטילתו משם עקירה חשובה. לדעתו דבר שדרכו על המים, כגון ספינה, נחשב מונח ועקירתו משם עקירה.**
+- **EN** — **Water on water rests in its usual way, so lifting or placing it there counts as using a four-tefach place. A nut or similar object floating on water does not count as resting on such a place, and removing it does not count as lifting. In his view, an object meant to be on water, such as a boat, counts as resting, and removal counts as lifting.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אגוז בכלי הצף על המים, ספק אם דנים לפי האגוז הנח בכלי או לפי הכלי הנע, ולפיכך אין חיוב. תוספות חילקו בין קנין, שבו ספינה נחשבת נחה, לשבת הנלמדת מדרך ההצנעה במשכן. לדעת המחבר ספינה נחשבת מונחת אף לשבת, והספק בכלי שאין דרכו לצוף.**
+- **EN** — **A nut in a floating vessel may follow either the stationary nut within the vessel or the vessel’s motion, so there is no liability. Tosafos distinguish acquisition, for which a boat counts as stationary, from Shabbos, which follows the ordinary manner of storing objects in the Mishkan. In the author’s view a boat counts as resting for Shabbos too, and the uncertainty concerns vessels not normally floated.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקולט שמן הצף על המים ומוציאו פטור, שאינו מחובר למים. לדעתו משקה שמתערב במים נחשב עמם כדבר אחד.
+- **EN** — One who takes oil floating on water and carries it out is exempt because it does not join the water. In his view a liquid that mixes with water counts as one body with it.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפושט ידו לרשות אחרת וחברו נוטל ממנה חפץ, או חברו נותן לה חפץ והוא מחזירה, כשידו גבוהה מג׳ שניהם פטורים, שזה עקר וזה הניח. לרמב״ם יד שבתוך ג׳ לקרקע נחשבת כמונחת בארץ, והפושט יתחייב על ההנחה. לדעת המחבר חייב גם כשחברו הניח בה והוא החזירה, שעקירת ידו כמעל הקרקע.**
+- **EN** — **If one extends his hand into another domain and another person takes the object from it, or the other person places an object in it and he draws it back, both are exempt when the hand is above three tefachim, since lifting and placement were split. Rambam treats a hand within three tefachim of the ground as resting on the ground, so extending it incurs liability for placement. The author likewise imposes liability when the other places an object in that hand and he draws it back, since lifting his hand counts as lifting from the ground.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שהיד אינה כמונחת בארץ אף בפחות מג׳.
+- **EN** — Some hold that the hand does not count as resting on the ground even below three.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאחד עקר והאחר הניח, שניהם פטורים אבל אסורים מדרבנן. כשהאחד לבדו עקר והניח, כגון שנטל מיד העומד ברשות השנייה או הניח בידו, העושה חייב. העומד שלא עשה כלום פטור ומותר מצד מלאכת הוצאה.**
+- **EN** — **When one person lifts and the other places, both are exempt but their actions are prohibited rabbinically. When one person alone lifts and places, as when taking from or placing into a stationary person’s hand in the other domain, the active person incurs liability. The stationary person does nothing and is exempt and permitted as far as the Shabbos labor of transfer is concerned.**
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הראשונים הקשו מדין לפני עור ומסייע, שאף כשהשני יכול לעשות לבדו יש איסור מדרבנן. תוספות פירשו שמדובר בנכרי הנוטל חפץ שלו, שאין היתר לתת לו חפץ של ישראל להוציא. יש שפירשו שההיתר רק מצד שבת, והרא״ש חושש למראית עין אף כשחפצו של הנכרי, כדלעיל בסימן שכ״ה.
+- **EN** — The early authorities ask about placing a stumbling block and aiding a transgression, since the latter is prohibited rabbinically even if the other person can act alone. Tosafos explain that a non-Jew takes his own object, since one may not give him a Jew’s object to carry out. Others understand the permission as limited to the transfer rules. Rosh is concerned about appearances even for the non-Jew’s own object, as discussed in Siman 325.
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, המשנה עוסקת בשוגגים ולענין חטאת. כשהאחד עשה את כל המלאכה, השני פטור לגמרי, וכשחלקוה שניהם פטורים אבל עשו איסור דרבנן בשוגג. בנסיבות אלו אין לפני עור מענין המשנה.
+- **EN** — In the author’s view, the Mishnah deals with inadvertent acts and liability for a sin offering. When one person performed the entire labor, the other is fully exempt. When they split it, both are exempt but inadvertently acted against a rabbinic prohibition. He treats the stumbling-block question as outside the Mishnah’s case.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לירושלמי, לתוספות ולרשב״א, אין חיוב בנתינה ליד העומד ברשות הרבים אלא כשהיד בתוך י׳ טפחים לקרקע. למעלה מי׳ הוא מקום פטור. חיוב המעביר דרך למעלה מי׳, כמשא בני קהת, אינו חל כשמניח שם.**
+- **EN** — **Yerushalmi, Tosafos and Rashba impose liability for placing an object into the hand of someone in a public domain only when the hand is within ten tefachim of the ground. Above ten is exempt space. The liability for carrying via space above ten, as with the Kehathites’ loads, does not apply when the object is placed there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגיד משנה והמגן אברהם הזכירו חולקים, והמחבר לא מצא מי הם.
+- **EN** — Maggid Mishneh and Magen Avraham mention a dissent, but the author could not identify the dissenters.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטעינו חברו כשהוא עומד, ויצא עם המשא לרשות אחרת ועמד שם לנוח, חייב, שעקירת והנחת הגוף כעקירת והנחת החפץ. אם הטעינו בשעת הילוך אין עקירה, ואם לא עמד לנוח אין הנחה, אפילו נכנס ויצא כל היום או עמד לתקן את משאו.**
+- **EN** — **If another person loads him while he is standing and he walks into another domain and stops to rest, he incurs liability, because starting and stopping with the body count as lifting and placing the object. Loading him while walking provides no lifting. Without stopping to rest there is no placement, even if he goes in and out all day or stops to adjust his load.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העומד לפוש בתוך ד׳ אמות מפסיק את ההעברה, ופטור. עמידה לתקן משאו בתוך ד׳ אינה הפסק, וחייב אם השלים את ההעברה. מחוץ לד׳, העומד לפוש חייב, והעומד רק לתקן משאו פטור, שלא הניח.**
+- **EN** — **Stopping to rest within four amos interrupts the carrying and leaves one exempt. Stopping within four to adjust the load does not interrupt it, and one incurs liability if one completes the carrying. Beyond four, stopping to rest incurs liability. Stopping solely to adjust the load is exempt because there was no placement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי שקידש היום כשהחבילה על כתפו מערב שבת, רץ עמה עד ביתו וזורקה שם כלאחר יד. בהליכה איטית עלול לעצור בלי להרגיש ולשוב ולעקור, ובלשון הרמב״ם משמע שההולך חייב, אף שהמחבר מסתפק אם נאמר דווקא.
+- **EN** — If Shabbos begins while a bundle already rests on his shoulder from before Shabbos, he runs home with it and throws it down there in an unusual manner. Walking slowly risks an unnoticed stop and renewed lifting. Rambam’s wording suggests that walking incurs liability, although the author questions whether this is meant precisely.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגביה קצה קנה או רומח בעוד קצהו האחר בארץ והופכו לפניו שוב ושוב, פטור אף בכמה מילין, שלא עקר את כולו. אבל הגורר או המגלגל חפץ ד׳ אמות ברשות הרבים או מרשות לרשות חייב, כגון חבית או תיבה עגולה, שהגרירה והגלגול נחשבים עקירה והנחה.**
+- **EN** — **A person who repeatedly lifts one end of a reed or spear and flips it forward while the other end stays on the ground is exempt even over several mil, because he never lifts the whole object. Dragging or rolling something four amos in a public domain or between domains incurs liability, as with a barrel or round box, since dragging and rolling count as lifting and placement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תיבה מרובעת פטור בגלגולה, שאי אפשר שלא תנוח מעט בין ההיפוכים. אף שזו דרך הולכתה, וכן בקנה או רומח כבדים, פטור.
+- **EN** — Rolling a square box is exempt because it necessarily rests briefly between turns. The exemption applies even if that is its usual way of being moved, as with a heavy reed or spear.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העוקר חפץ להניחו בזווית אחרת באותו בית ונמלך בדרך להוציאו לרשות אחרת פטור אבל אסור, שלא עקר לשם הוצאה. אף העוקר ומניח על חברו המהלך, ונוטל ממנו לפני שיעמוד, פטור אבל אסור, שזו עקירה בלי הנחה.**
+- **EN** — **One who lifts an object intending to put it in another corner of the same house, then decides en route to take it into another domain, is exempt but prohibited because the original lifting was not for transfer. One who lifts an object, places it on another person who is walking, then removes it before that person stops likewise acts in a prohibited but exempt manner, because there was lifting without placement.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזורק מרשות לרשות או ד׳ אמות ברשות הרבים, וקודם הנחה קלטו אדם אחר או כלב או נשרף, פטור. אם לכך נתכוון בזריקתו חייב. כשהחפץ קשור בחבל שבידו ויכול למשכו אליו, פטור, שאין זו הנחה גמורה.**
+- **EN** — **One who throws between domains or four amos in a public domain is exempt if another person or a dog catches the object, or it burns, before landing. If he intended that outcome when throwing, he incurs liability. If the object is tied to a rope in his hand and he can pull it back, he is exempt because the placement is incomplete.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קיבלו חברו בעומדו במקומו חייב הזורק, ואם זז לקבלו פטור כשלא נתכוון לכך. אם הזורק רץ וקיבלו ברשות אחרת או חוץ לד׳, פטור לרמב״ם, והגמרא השאירה בספק. לדעת המחבר חייב אם מראש התכוון לרוץ ולקבלו.
+- **EN** — If his fellow catches it without moving, the thrower incurs liability. If the fellow moves to catch it and this was unintended, he is exempt. If the thrower runs and catches it himself in another domain or beyond four amos, Rambam exempts him and the Gemara leaves the case unresolved. In the author’s view he incurs liability if he meant from the start to run and catch it.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנה או רומח שנזרק מרשות היחיד ונתקע זקוף ברשות הרבים ומקצתו למעלה מי׳, פטור. כלי של ד׳ על ד׳ וגובה י׳ שנזרק מרשות היחיד פטור מפני שהוא רשות היחיד בפני עצמו. בפחות מי׳ גובה חייב, שאין כרמלית בכלים, וכן בכלי בגובה י׳ שאינו רחב ד׳ על ד׳.**
+- **EN** — **Throwing a reed or spear from a private domain so that it sticks upright in a public domain with part above ten tefachim is exempt. Throwing a vessel four by four and ten high from a private domain is exempt since the vessel itself forms a private domain. A vessel under ten high incurs liability because utensils do not become karmelis. The same applies to a vessel exactly ten high and under four by four.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הכלי גבוה מי׳, פטור משום שקצהו באוויר מקום פטור. אף כוורת קנים בגובה י׳ פטורה, שקרומי קנים בולטים ממנה למעלה מי׳, והמחבר תמה למה השמיטה הרמב״ם. לדעתו המושיט כלי שהוא רשות היחיד לחברו דרך רשות הרבים חייב כשעומדים זה אחר זה לאורך הרחוב.
+- **EN** — If the vessel is taller than ten, one is exempt because its top is in exempt airspace. A reed hive ten high is likewise exempt because reed tips extend above ten. The author questions Rambam’s omission of this case. In his view, handing a vessel that is itself private domain to another person through a public domain incurs liability when they stand in line along the street.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בור בעומק ט׳ ברשות הרבים, שעקר מקרקעיתו חוליה והשלימו לי׳ והניחה ברשות הרבים, פטור, שרשות היחיד באה עם העקירה. בור עמוק י׳ שזרק לתוכו חוליה ומיעטו מי׳ פטור, שביטול המחיצה בא עם ההנחה. הגמרא השאירה ספקות אלו בלי הכרעה.**
+- **EN** — **If one removes a clod from the bottom of a public-domain pit nine tefachim deep, making it ten deep, and sets it down in the public domain, he is exempt because the private domain is formed at the moment of lifting. Throwing a clod into a pit ten deep and thereby reducing it below ten is exempt because the partition is lost at the moment of placement. The Gemara leaves these cases unresolved.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דווקא בחוליה שמבטלה לבור. חפץ שעתיד להוציאו אינו מבטל את המחיצה וחייב.
+- **EN** — This applies to a clod left permanently in the pit. An object that will be removed does not negate the partition, and one incurs liability.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזורק דף שנח על יתדות ברשות הרבים ויצר שם רשות היחיד, פטור אף אם כלי נח על הדף, שהמחיצה וההנחה באות כאחת.**
+- **EN** — **One who throws a board that lands on pegs in a public domain and creates a private domain is exempt even if a vessel rests on the board, since the partition and placement occur simultaneously.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בין הביאורים: שתי מחיצות גמורות ופי תקרה, או לרשב״א סמיכות לרשות היחיד כדין חוריה. המחבר מציע יתדות סמוכות שאינן גבוהות י׳, ועובי הדף משלימן לי׳ בשעת הנחה. מחיצה נמוכה החוסמת בקיעת גדיים אינה מספיקה לעשות את החלל שתחת הדף רשות היחיד.
+- **EN** — Explanations include two full partitions completed by projecting the roof edge down, or, according to Rashba, adjacency to a private domain so the space counts as its recess. The author proposes closely spaced pegs under ten high, with the board bringing them to ten at the moment of placement. A low partition that merely blocks young goats is insufficient to make the space beneath the board private.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בור עמוק י׳ ורחב ח׳ טפחים ברשות הרבים, שזרק לתוכו מחצלת וביטלה שם לעולם, וחילקה אותו לשני מקומות שכל אחד פחות מד׳ על ד׳, פטור, שהרשות בטלה עם ההנחה. וכן אם הניחה בקרקעית ומיעטה את העומק מי׳.**
+- **EN** — **One who throws a mat into a pit in a public domain ten tefachim deep and eight wide, leaves it there permanently, and thereby divides the pit into two spaces each under four by four is exempt because the domain is lost at placement. The same applies if the mat lands on the bottom and reduces the depth below ten.**
