@@ -51186,3 +51186,55 @@
 
 - **HE** — מצות הלל מעומד, וסמיכה אינה כעמידה. מי שאינו בריא כראוי יכול לשבת אף שהוא מתאמץ לעמוד בשמונה עשרה, שהרי בליל פסח הלל מיושב.
 - **EN** — Hallel is to be said standing, and leaning does not qualify as standing. One who is unwell may sit even if he makes the effort to stand for the Amidah, as Hallel is said sitting on Pesach night.
+
+# Orach Chaim — סימן 423
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי הלל אומרים קדיש תתקבל, כבשאר ימים שיש בהם מוסף. קוראים ארבעה בתורה מפני קרבן המוסף, אין פוחתים ואין מוסיפים משום ביטול מלאכה, ואין מפטירים בנביא. אחר הקריאה חצי קדיש.**
+- **EN** — **After Hallel say Kaddish Tiskabel, as on other days with Musaf. Four people are called to the Torah on account of the additional offering. No fewer are called, and to avoid keeping people from work no more are called and there is no haftarah. Half Kaddish follows the reading.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרשת התמיד שמונה פסוקים, פרשת שבת שניים, ופרשת ראש חודש חמישה לרביעי. כהן קורא שלושה מ״וידבר״ ועד ״ואמרת״, ולוי חוזר על ״ואמרת״ ומוסיף ״את הכבש״ ו״ועשירית האיפה״. השלישי קורא שלושת פסוקי התמיד הנותרים ושני פסוקי שבת.**
+- **EN** — **There are eight verses on the daily offering, two on Shabbos, and five on Rosh Chodesh for the fourth aliyah. The kohen reads three beginning Vayedaber through Ve’amarta, and the levi repeats Ve’amarta and adds Es Hakeves and Va’asiris Ha’eifah. The third reads the remaining three daily-offering verses and two Shabbos verses.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין מתחילים ואין משיירים פחות משלושה פסוקים ליד גבול פרשה, משום הנכנסים והיוצאים. מוטב לחזור פסוק, שהנכנסים ישאלו ויבינו שכהן קרא שלושה, והיוצאים לא ישאלו אם יחשבו שנותרו לשלישי שניים.
+- **EN** — One may neither start fewer than three verses into a passage nor leave fewer than three at its end, because of observers entering and leaving. Repeating a verse is preferable. New arrivals will ask and learn that the kohen read three verses. Those leaving who think only two remain for the third reader will not ask.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — אין מחלקים שמונת פסוקי התמיד לכהן וללוי ושני פסוקי שבת ושני פסוקי ראש חודש לשלישי. הנכנסים ברביעי עלולים לחשוב שהשלישי קרא שניים בלבד, ולא ישאלו כי ידמו שהוצרך להשאיר שלושה לרביעי.
+- **EN** — The eight daily-offering verses are not divided between the kohen and levi with two Shabbos verses and two Rosh Chodesh verses for the third. Those entering at the fourth aliyah might think the third read only two verses and fail to inquire, assuming he needed to leave three for the fourth.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החלוקה הראשונה דעת הרי״ף, הרא״ש, הרמב״ם, הטור והשולחן ערוך. להגר״א הכהן קורא שלושה, הלוי משלים חמישה, והשלישי חוזר מ״עולת תמיד״ שלושה עם שני פסוקי שבת. במקומות רבים נהגו כן והמחבר מצדד בה. לרמב״ן קוראים כסדר, שלושה לכהן, שלושה ללוי, ושני הנשארים עם פסוקי שבת לשלישי.**
+- **EN** — **Rif, Rosh, Rambam, Tur and the Shulchan Aruch adopt the first division. The Vilna Gaon has the kohen read three, the levi finish the remaining five, and the third repeat the last three beginning Olas Tamid with the two Shabbos verses. Many communities follow this and the author favors it. Ramban keeps the sequence: three for the kohen, three for the levi, and the last two with the Shabbos verses for the third.**
+
+### טעם הדין / Rationale
+
+- **HE** — להגר״א ולרמב״ן חלוקת הש״ס נאמרה במעמדות, והגר״א מיישב שלא יתחיל השלישי בתוך שלושה פסוקים מסוף הפרשה.
+- **EN** — The Vilna Gaon and Ramban limit the Talmud’s division to the ma’amados readings. The Vilna Gaon’s division also avoids starting the third aliyah with fewer than three verses left in the passage.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״אשרי״ ו״ובא לציון״, אצלנו אחר החזרת הספר, ואין אומרים ״יענך״ שראש חודש יום שמחה. חצי קדיש, חולצים תפילין כמנהג שאין לשנות, ומתפללים מוסף. המתפלל שחרית במקום מוסף לא יצא אף אם אמר ״יעלה ויבוא״.**
+- **EN** — **Say Ashrei and Uva Letzion, locally after returning the scroll. Omit Yaancha because Rosh Chodesh is a joyous day. Say half Kaddish, remove tefillin in keeping with established custom, and pray Musaf. Praying Shacharis instead of Musaf does not fulfill the obligation, even with Yaaleh Veyavo.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אומרים ״נתת״ בקמץ. ב״ושעירי חטאת״ או ״חטאות״ וב״זכרון לכולם יהיו״ ושינויי ״לכולנו״ או ״היו״ ינהג כמנהגו. לדעת המחבר ״ולכפרת פשע״ כל שנת העיבור, ויש שאומרים רק עד אחר אדר שני. ״וחוקי ראשי חודשים להם קבעת״ על חשבון סיני. בקדושה מנהגנו ״נקדש״ וספרדים ״כתר״, בלי הוספות שבת ויום טוב. אחר החזרה קדיש שלם, ויש אומרים ״ברכי נפשי״ על שם ״עשה ירח למועדים״.
+- **EN** — Pronounce nasata with a kamatz. Follow custom for the variants ve-se’irei chatas or chata’os, and zikaron lechulam yihyu or the variants lechulanu or hayu. The author says ulechaparas pasha throughout a leap year, while some stop after Adar II. “You established for them the laws of the new months” refers to the calendar received at Sinai. In Kedushah our custom says Nekadesh and the Sephardic custom says Keser, without Shabbos and festival additions. Full Kaddish follows the repetition. Some say Borchi Nafshi for its verse “He made the moon for appointed times.”
