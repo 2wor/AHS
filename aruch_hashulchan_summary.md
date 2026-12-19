@@ -52463,3 +52463,94 @@
 
 - **HE** — לדעת המחבר דין בור ברמב״ם אף בשעת בדיקה, ויכוון עליו בביטול שאחריה. לראב״ד רק כשנמצא אחר בדיקה וביטול, ובשעת בדיקה חייב להעלותו. נפל לבאר מים נחשב כמבוער.
 - **EN** — The author reads Rambam’s pit ruling as applying even during the search, with the loaf included in subsequent renunciation. Raavad applies it only if it was found after search and renunciation. If found during the search, he requires retrieval. Chametz fallen into a well of water is deemed destroyed.
+
+# Orach Chaim — סימן 439
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשעה ציבורי מצה ואחד חמץ, וראה עכבר נוטל מאחד ונכנס לבית בדוק, צריך לבדוק, שכל קבוע כמחצה על מחצה. פירש ככר מן הציבור ומשם נטלו העכבר, הולכים אחר הרוב ואין צריך לבדוק כשהרוב מצה, כדין תשע חנויות ביו״ד ק״י.**
+- **EN** — **If nine piles hold matzah and one holds chametz and a mouse is seen taking from one and entering a searched house, search again, because something selected from a fixed place is treated as evenly doubtful. If a loaf separated first and the mouse took it after separation, follow the majority. When the majority is matzah no new search is required, as with the nine shops in Yoreh Deah 110.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, הראב״ד והטור, כשביטל ספק זה מדרבנן ולקולא. לדעת המחבר אף בתשעה ציבורי חמץ ואחד מצה, אם נטל ממקום הקביעות וביטל אין צריך לבדוק, שקבוע כמחצה על מחצה אף לקולא.**
+- **EN** — **According to Tosafos, Raavad and Tur, after renunciation the doubt is rabbinic and resolved leniently. The author would apply this even with nine chametz piles and one matzah pile, when the item was taken from a fixed place and he renounced, because the evenly balanced status applies for leniency as well.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות פירשו עוד שהדין נאמר באכילת הככר, אבל בחדר בדוק אין מחייבים בדיקה מכוח קבוע אף בלא ביטול, שיש חזקת בדוק. לפוסקים שמפרשים את הדין בבדיקה, לדעת המחבר קבוע גזירת הכתוב, ואינו נדחה מפני חזקה או מפני קרוב.
+- **EN** — Tosafos also interprets the rule as concerning eating the loaf. On that reading, a searched room remains presumed checked even without renunciation, and the fixed-place doubt does not require a new search. The author understands the authorities who apply the rule to searching to hold that the Torah’s fixed-place rule overrides presumptions and proximity.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בקבוע מחמיר אף אחר ביטול, שעיקר תקנת הבדיקה על ספק חמץ. אבל בספק דין שבאירוע שאירע לאחר בדיקה, כגון בעיות העכבר והנחש, הולכים אחר הביטול להקל. ספק מציאות בגוף הבדיקה משאיר את הבדיקה בלתי מבוררת.**
+- **EN** — **Rambam is stringent in the fixed-place case even after renunciation because the search itself addresses possible chametz. A doubtful legal rule about something that happens after the search, such as the mouse and snake questions, is resolved leniently after renunciation. An unresolved doubt about the facts of the search itself leaves it incomplete.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בככר קטנה מקילים אפילו בלא ביטול, שמא נטל מצה ואם חמץ שמא אכלו העכבר. כשודאי נטל חמץ אין ״שמא אכלו ושמא עכבר אחר הוציאו״ ספק ספיקא, ששניהם ספק אחד אם נשאר בבית.**
+- **EN** — **Tur is lenient for a small loaf even without renunciation. Perhaps it was matzah, and if chametz, perhaps the mouse ate it. Once the mouse certainly took chametz, possible consumption and possible removal by another mouse are not two independent doubts, as both concern whether the chametz remains in the house.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — שני הספקות מצטרפים, שבתחילת פסח כבר חלו שניהם, וכן בשעת הספק אם צריך לבדוק, לאחר שאין הככר נראית בפי העכבר, כבר קיימים שניהם. למקור חיים אכילת העכבר ספק קרוב לוודאי ולכן מצטרפת אף כשאין שני הספקות באים כאחד. המחבר מפקפק בראיה מתוספות, ששם בבשר ויש הבדל בינו ללחם.
+- **EN** — The two doubts can combine because both exist by the start of Pesach, and both already exist when the duty to search becomes doubtful once the loaf is no longer visible in the mouse’s mouth. Mekor Chaim treats consumption as nearly certain, so it can combine even if the doubts do not arise together. The author questions the proof from Tosafos, since that discussion concerns meat, which can differ from bread.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת הרמב״ם צריך בדיקה ברורה ואף בככר קטנה יש לחזור ולבדוק, וכן משמע בשולחן ערוך. המחבר דוחה השוואת הט״ז לככר גדולה מחשש שיקרא לעכברים אחרים, שאין ראיה מדין הפסד ממון בתבואה מרובה.**
+- **EN** — **For Rambam, a conclusive search is required and even a small loaf calls for another search, as the Shulchan Aruch implies. The author rejects Taz’s extension to a large loaf on the possibility that the mouse summoned others. A monetary case involving a heap of grain does not establish that inference here.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטל העכבר מתוך קופה אחת של חמץ ומצה שאינם ניכרים כל אחד לעצמו, הולכים אחר הרוב. רוב חמץ מחייב בדיקה ורוב מצה פוטר. אף שחתיכה הראויה להתכבד בתערובת נידונה כקבוע מדרבנן ביו״ד ק״י, אין מחילים דין זה כאן.**
+- **EN** — **If the mouse took from a single bin holding chametz and matzah that are not separately identifiable, follow the majority. A chametz majority requires a search and a matzah majority exempts. Though an individually significant piece in a food mixture is rabbinically treated as fixed in Yoreh Deah 110, that rule does not apply here.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני עכברים נטלו חמץ ומצה ונכנסו לשני בתים, בדוק ושאינו בדוק, ואין ידוע לאן נכנס כל אחד, אחר ביטול תולים שהחמץ נכנס לשאינו בדוק. בשני בתים בדוקים ועכבר אחד בחמץ, לטור אם נשאלו יחד שניהם בודקים, ואם נשאלו בזה אחר זה כל אחד תולה בחברו. הרמב״ם לא חילק, ופירוש המחבר בדבריו בסעיף י״ב.**
+- **EN** — **If two mice took chametz and matzah respectively into two houses, one searched and one not, without knowing which went where, after renunciation attribute the chametz to the unsearched house. For two searched houses and one mouse carrying chametz, Tur requires both to search if they ask together, but allows each to attribute entry to the other if they ask separately. Rambam makes no such distinction. See the author’s reading in se’if 12.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר ביטול, כשחיפש אחר העכבר ולא מצא, או בדק מקצת הבית ומצא ככר, אין צריך להמשיך. לדעת המחבר תלייה שלא נכנס כלל קלה מקבוע שיש בו ודאי כניסה.
+- **EN** — After renunciation, when he looked for the mouse’s loaf and found nothing, or searched part of the house and found a loaf, no further search is required. The author treats attribution to no entry as less stringent than the fixed-place case where entry is certain.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור הניח תשע ככרות ומצא עשר בודק אחר כל התשע, והניח עשר ומצא תשע כשהיו קשורות בודק אחר כל העשר, שמא אלו אחרות. בעשר שאינן קשורות די לבדוק אחר האחת החסרה. יש מפרשים שתנאי קשורות נאמר גם בהניח תשע ומצא עשר. הדין אף לאחר ביטול.**
+- **EN** — **Tur requires searching for all nine if nine loaves were left and ten found, and for all ten if ten were tied together and nine were found, because the ones found might be replacements. If the ten were not tied together, search only for the missing loaf. Some commentators limit the first case to tied loaves as well. The rule applies even after renunciation.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש ברמב״ם שבהניח עשר ומצא תשע שאינן קשורות מחפש רק את החסרה. הניח תשע ומצא עשר מחפש אחר כולן, כמו במצאן בזווית אחרת. השולחן ערוך מצריך לחפש אחר כל העשר, והמחבר פוסק שאין הרמב״ם והטור חלוקים כפי ביאורו, ואין חילוק אם ביטל.**
+- **EN** — **The author reads Rambam as requiring a search only for the missing loaf when ten untied loaves were left and nine found. If nine were left and ten found, search for all, as when the loaves are found in a different corner. The Shulchan Aruch requires searching for all ten. The author rules that Rambam and Tur agree on his reading, regardless of renunciation.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הניח חמץ בזווית ומצאו בזווית אחרת, הניח תשע ומצא עשר, או ראה עכבר נוטל חמץ וספק נכנס לבית, בודק. לדעת המחבר אף בשני בתים בדוקים, כשלא נודע לאיזה נכנס, הקל הרמב״ם רק כשחיפש ולא מצא או כשבדק מקצת ומצא ככר, ואילו בלא בדיקה חייב לבדוק.**
+- **EN** — **Rambam requires a search if chametz left in one corner was found in another, nine loaves were left and ten found, or a mouse took chametz and may have entered the house. The author holds that even with two searched houses and unknown entry, Rambam’s leniency applies only after a search found nothing or a partial search found a loaf. Without that search a further check is required.**
