@@ -48320,3 +48320,54 @@
 
 - **HE** — רש״י מבחין בין שימושים רבים בחורבה למילוי בלבד בבאר. המאור חושש בחורבה השלישית שמא החפץ ייפול לרשות הרבים ויביאנו. בעלים שאינם דרים בחורבה אינם אוסרים. בית הכיסא משותף לשני בתים אוסר בלי עירוב.
 - **EN** — Rashi distinguishes the multiple uses of a ruin from drawing water alone. Baal HaMaor fears an object might fall from the third ruin into the public domain and be retrieved. Owners who do not live in a ruin do not restrict carrying. A privy shared by two houses restricts them without an eruv.
+
+# Orach Chaim — סימן 377
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר פחותה מד׳ אמות טעונה עוקה לשופכין שלא יצאו לרשות הרבים, כדלעיל בסימן שנ״ז. לשתי דיוטאות זו כנגד זו, כשאחת עשתה עוקה ולא עירבו, זו שעשתה מותרת והשנייה אסורה. בעירוב משותף עוקה אחת מועילה לכולן.**
+- **EN** — **A courtyard under four amos requires a sump for wastewater lest it reach a public domain, as discussed in Siman 357. With two facing balconies, if one made a sump and they made no joint eruv, its users may pour and the others may not. A joint eruv allows one sump to serve everyone.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, לרא״ש ולריטב״א, גם בעלת העוקה שופכת על דיוטתה והמים יורדים לעוקה הסמוכה, ולא במישרין לחצר שלא עירבה. כוחו בחצר שלא עירבה מותר. הרחוקה אסורה, שמא תחוס על קלקול החצר ותישא את הכלי לעוקה.**
+- **EN** — **For Tosafos, Rosh and Ritva, even the balcony with a sump pours onto the balcony so the water runs into the nearby sump, rather than directly into the courtyard without an eruv. Indirect force in a courtyard without an eruv is permitted. The farther balcony may not pour because its residents might carry the vessel to the sump to avoid dirtying the courtyard.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התוספות, הרא״ש והריטב״א מעמידים את הדין בחצר פחותה מד׳ אמות. הרמב״ם לא חילק בגודל החצר: אם עשו עוקה רק מקצתן, אלו שופכות לעוקתן והשאר צריכות עירוב משותף. אם לכל אחת עוקה, כל אחת שופכת לשלה אף בלא עירוב.**
+- **EN** — **Tosafos, Rosh and Ritva apply the rule to a courtyard under four amos. Rambam draws no distinction by courtyard size. If only some residents made a sump, they may pour into theirs and the others need a joint eruv. If each side has a sump, each may pour into its own without an eruv.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, הרמב״ם גורס במשנה דין נפרד, שעניינו העברה ישירה לחצר שלא עירבה. העוקה הסמוכה לבית נידונה כבית, או כרשות היחיד לעצמה אם עמוקה י׳. הרחוקה צריכה לטלטל בחצר, או חוששים שתעשה כן אף אם תרצה לשפוך מרחוק. שפיכה בעקיפין דרך הדיוטא אינה נידונה כאן לרמב״ם.
+- **EN** — The author reads Rambam’s Mishnah text as a separate rule about direct transfer into a courtyard without an eruv. The sump adjoining a house follows the house or, if ten tefachim deep, may be an independent private domain. The farther group must carry through the courtyard or might do so even if it plans to pour from afar. Rambam is not addressing indirect pouring from the balcony here.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע, בחצר פחותה מד׳ אמות ועוקה אחת, בעירוב משותף שתיהן שופכות. אם בעלת העוקה עירבה לעצמה והשנייה לא עירבה כלל, הראשונה שופכת בעלייה והמים יורדים לעוקה, ולא לתוכה במישרין. הרמ״א מתיר כשיש בחצר שיעור ד׳ אמות אף בלא עוקה.**
+- **EN** — **For Tur and Shulchan Aruch, in a courtyard under four amos with one sump, both sides may pour if they made a joint eruv. If the side with the sump made its own eruv and the other made none, the first pours upstairs so the water runs down into the sump, rather than directly into it. Rema allows a courtyard meeting the four-amah measure even without a sump.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הב״ח והט״ז שואלים מה מועיל עירובה לעצמה כשההיתר הוא משום כוחו בחצר שלא עירבה. המגן אברהם מפרש שהעירוב מתיר לה לטלטל למרפסת. המחבר מקשה שלפי זה לא היה צורך לצייר שרק אחת עשתה עוקה, ושחשש טלטול הכלי שייך אף בחצר גדולה.
+- **EN** — Bach and Taz ask what a separate eruv adds when the permission rests on indirect force in a courtyard without an eruv. Magen Avraham explains that the eruv permits carrying to the balcony. The author asks why that reading requires just one sump, and why a large courtyard would remove the concern about carrying the vessel.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר לטור, כשהאחת עירבה לעצמה ועשתה עוקה והשנייה לא עשתה ולא עירבה כלל, השנייה נידונה כחצר קטנה נפרדת בלי עוקה ואסורה מחשש יציאת המים לרשות הרבים. אם גם השנייה עירבה לעצמה, שתיהן יכולות לסמוך על העוקה האחת.**
+- **EN** — **In the author’s reading of Tur, if one side made its own eruv and a sump and the other did neither, the second counts as a separate small courtyard without a sump, and may not pour lest the water reach a public domain. If the second also made its own eruv, both may rely on the one sump.**
