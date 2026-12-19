@@ -50148,3 +50148,26 @@
 
 - **HE** — סתם עיר מוקפת לדירה וסתם מבצר לא. כלי ששאל נכרי מישראל לפני שבת והחזיר מחוץ לתחומו נידון כשל השואל, ובמקום שאינו מוקף לדירה אינו זז חוץ לד׳.
 - **EN** — Ordinary towns are presumed enclosed for residence and fortresses are not. An item borrowed by a non-Jew from a Jew before Shabbos and returned from beyond its boundary follows the borrower’s status. In a place not enclosed for residence it may move only four amos.
+
+# Orach Chaim — סימן 402
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חריץ של מים מכונסים שחציו בתחום עיר אחת וחציו בתחום אחרת, שתיהן אסורות למלא אף בחלקן, שהמים מעורבים וכל חלק קנה שביתת עירו. מחיצה בגבול מתירה, אף של קנים ותלויה. במים נמשכים אין צריך תיקון והם כרגלי הממלא.**
+- **EN** — **If standing water in a trench straddles two towns’ boundaries, neither may draw even from its side because waters that acquired different boundaries mix. A partition at the boundary permits drawing even if made of reeds and suspended. Flowing water needs no remedy and follows the drawer.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שמחוץ לתחומי שתי העיירות אינם אוסרים בתערובת, שהפקר אינו קונה שביתה. המים שבתחום העיר קונים שביתה מחמת דעת בני העיר עליהם. המחיצה י׳ טפחים, ולפחות טפח בתוך המים וטפח מעליהם. אף מי מעיין שאינם יוצאים ממקום נביעתם נחשבים נעים.**
+- **EN** — **Water outside both towns’ boundaries does not prohibit a mixture because ownerless water acquires no resting place. Water within a town boundary takes that boundary because residents have it in mind. The partition requires ten tefachim, at least one below and one above the water. A spring counts as moving water even when its water stays near the source.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בור או חבילה של תבן בין שני תחומים, רשאים להעמיד בהמות שיאכלו כל קבוצה מצדה, ואין חוששים שיעברו לצד השני. המחבר מבין שאין אוספים לתוך קופה, כדין גדיש בין חצרות בסימן שע״ב.**
+- **EN** — **If a pit or bundle of hay lies between two boundaries, each group may let its animals eat from its own side without concern that someone will take from the other side. The author reads the rule as barring scooping into a basket, like hay dividing courtyards in Siman 372.**
