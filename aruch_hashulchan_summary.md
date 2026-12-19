@@ -44886,3 +44886,207 @@
 
 - **HE** — באשפה של יחיד אסור, שמא תפונה וימשיך לזרוק לרשות הרבים. כשהשלטון מחייב פינוי אשפה מן הרחוב, גם אשפה של רבים אסורה.
 - **EN** — A private refuse heap is prohibited because it may be removed and the person may continue throwing into the public domain. Where the authorities require refuse removed from the street, even a public heap is prohibited.
+
+# Orach Chaim — סימן 355
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שואבים מים בשבת מן הים או הנהר דרך גזוזטרא לרשות היחיד בלי מחיצה גבוהה י׳, בין מלמעלה ובין מלמטה. המים כרמלית, וגזוזטרא שמשתמשים עליה מחלון הבית היא כחורי רשות היחיד, וכל שכן אם היא עצמה גבוהה י׳ ורחבה ד׳.**
+- **EN** — **On Shabbos one may not draw water from a sea or river through a balcony into a private domain without a ten-tefach partition, above or below. The water is karmelis, and a balcony used through a house window is a recess of the private domain, all the more so if itself ten tefachim high and four wide.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גזוזטרא שאינה אצל חלון ואינה רשות היחיד לעצמה, ברחב ד׳ היא כרמלית ובפחות מד׳ מקום פטור, ומותר להעביר בינה למים.
+- **EN** — A balcony away from a window and not independently a private domain is karmelis if four wide and exempt if narrower. Transfer between it and the water is permitted.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להתיר שאיבה, עושה מחיצה גבוהה י׳ סביב הגזוזטרא או סביב נקב ד׳ על ד׳ בגזוזטרא. מחיצה המקיפה פחות מד׳ על ד׳ אינה מחיצה לרשות חשובה. המים שכנגד המחיצה נעשים רשות היחיד ומותר לשאוב דרך החלון לבית.**
+- **EN** — **To permit drawing, make a ten-tefach partition around the balcony or around a four-by-four opening in it. Enclosing less than four by four does not form a significant domain. The water within the projected enclosure becomes private domain, and one may draw it through the window into the house.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בדרך כלל מחיצה התלויה ג׳ טפחים ומעלה מן הקרקע נפסלת בבקיעת גדיים. במים הקילו חכמים במחיצה תלויה גבוהה י׳, שקשה להעמידה עד הקרקע שמתחת למים, והעברה מכרמלית אסורה רק מדבריהם.
+- **EN** — Ordinarily a partition hanging three tefachim or more above the ground is invalid because young goats can pass beneath. The Sages permitted a suspended ten-tefach partition for water since it is hard to extend it to the underwater ground and transfer from karmelis is only rabbinically prohibited.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, לטור ולשו״ע המחיצה יכולה להיות מעל נקב הגזוזטרא או מתחתיו, ובשניהם אומרים גוד אחית עד תחתית המים. לרמב״ם ״מלמעלה״ היינו מתחת לגזוזטרא, ו״מלמטה״ היינו על המים מול הנקב, שמעלים את המחיצות עד הגזוזטרא מדין גוד אסיק.**
+- **EN** — **For Rashi, Tur and Shulchan Aruch the partition may be above or below the balcony opening, and in either case it is projected down to the bottom. For Rambam, “above” means under the balcony and “below” means on the water opposite the opening, with the walls projected up to the balcony.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר שעשה מחיצה, מותר גם לשפוך שופכים לנקב. ואף שהמים מתפשטים בכוח שפיכתו לכרמלית, השפיכה עצמה לרשות היחיד, ולא גזרו על כוחו בכרמלית. כן משמע מהרמב״ם, וכן כתב הריטב״א.**
+- **EN** — **Once the partition is installed, one may also pour wastewater through the opening. Although the force of pouring carries the water onward into karmelis, the direct pouring is into a private domain, and the Sages made no decree against its indirect force in karmelis. Rambam implies this and Ritva states it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים אף סמוך לרקק שהוא רשות הרבים כשאין כוונתו להוציא, והמחבר מבאר שאין היתר זה אלא כשאפשר שלא יצאו המים לשם.
+- **EN** — Some permit it even near a shallow public-domain pool if one does not intend the water to reach it. The author explains that this permission applies only when the water might not reach it.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המים שמתחת לגזוזטרא מעורבים במי הכרמלית ואף פתוחים להם במלואם. חכמים לא חששו לכך במים, ורואים את המחיצה כיורדת עד התהום. אף מחיצת ברזל עד הקרקע אינה מונעת את כל חלחול המים, ולכן די במחיצה גבוהה י׳.
+- **EN** — The water under the balcony mixes with the karmelis water and is fully open to it. The Sages disregarded that intermingling for water and treat the partition as descending to the bottom. Even an iron partition reaching the ground cannot prevent all seepage, so a ten-tefach partition suffices.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספינה גבוהה י׳ ורחבה ד׳ היא רשות היחיד, והים כרמלית. בספינה הקילו כשקשה לעשות מחיצה כגזוזטרא: מחבר מבחוץ דף ד׳ על ד׳ מעל המים ועושה בו נקב, וממלא דרכו בלי מחיצה בנויה.**
+- **EN** — **A boat ten tefachim high and four wide is private domain, while the sea is karmelis. Because a balcony-style partition is hard to install on a boat, the Sages permit drawing through an opening in a four-by-four board attached to its outer side above the water, without building added walls.**
+
+### טעם הדין / Rationale
+
+- **HE** — רואים את צדי הדף כאילו נכפפים למחיצות ויורדים עד המים, וכך פירש הבית יוסף בדין הרמב״ם.
+- **EN** — The board’s sides are treated as bent down into partitions and then projected downward. Beis Yosef explains Rambam’s rule this way.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, ״כוף וגוד״ בספינה אינו כפשוטו. אילו צריך שיעור הראוי לכיפוף מחיצות י׳, היה צריך דף כ״ד על כ״ד עם ד׳ באמצעו, כשיעור גזוזטרא של ר׳ חנניא בן עקביא. כאן די בד׳ על ד׳, מפני שהקילו יותר בספינה.
+- **EN** — In the author’s view, applying “bend and project” to a boat is figurative. Literal application would require a board twenty-four by twenty-four tefachim with four left in the center after bending ten-tefach walls, as in R. Chananya ben Akavya’s balcony. A four-by-four board suffices because the boat allowance is more lenient.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור אין ממלאים מן הספינה אלא דרך נקב בדף ד׳ על ד׳ המוקף מחיצות. לרש״י ולגאון שהביא הר״ן די במחיצות קטנות לזכר, ולתוספות, לרא״ש ולטור צריך י׳. השו״ע הביא רק את קולת הרמב״ם, והמחבר תמה שלא הזכיר את החולקים הרבים.**
+- **EN** — **Tur permits drawing from a boat only through a hole in a four-by-four board surrounded by partitions. For Rashi and the Gaon cited by Ran, small partitions serving as a reminder suffice. Tosafos, Rosh and Tur require ten tefachim. Shulchan Aruch records Rambam’s leniency alone, and the author questions omitting the many dissenting authorities.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשראש הדופן גבוה י׳ מפני המים והדלי עובר באוויר מקום פטור, די בזיז כלשהו להיכר, וממלא בכל מקום בספינה. השו״ע הצריך נקב בזיז ומילוי דרכו, והאחרונים חלקו. אף כשהדלי נוגע בדופן למעלה, צריך זיז להיכר.**
+- **EN** — **When the top of the hull is ten tefachim above the water and the bucket passes through exempt airspace, any small projection serves as a reminder and one may draw anywhere on the boat. Shulchan Aruch requires a hole in the projection and drawing through it, which later authorities dispute. A projection is required even if the bucket touches the hull at the higher level.**
+
+### טעם הדין / Rationale
+
+- **HE** — בפחות מי׳ מעל המים הדלי עובר באוויר כרמלית ונדרשת התקנה שבסעיפים הקודמים. למעלה מי׳ הקילו מפני הדוחק בהיכר בלבד, אף שיש אוסרים בדרך כלל להעביר בין רשויות דרך מקום פטור.
+- **EN** — Below ten above the water the bucket passes through karmelis airspace and requires the arrangement in the preceding se’ifim. Above ten the Sages accepted a reminder due to the traveler’s difficulty, although some generally prohibit transfer between domains through an exempt place.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשפוך שופכים ולזרוק עצמות וקליפות על הדופן מבחוץ, אף שיורדים משם למים בכוחו, שלא גזרו על כוחו בכרמלית. אסור לזרוק ישירות מספינה שהיא רשות היחיד לים, אף דרך למעלה מי׳.**
+- **EN** — **One may pour wastewater or throw bones and peels onto the outside hull even though they then reach the water by indirect force, since the Sages did not prohibit indirect force in a karmelis. Throwing directly from a boat that is private domain into the sea is prohibited even through airspace above ten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ספינה שמחיצותיה פחותות מי׳ ורחבה ד׳ היא כרמלית, ומותר לטלטל בינה לים או לנהר בתוך ד׳ אמות.
+- **EN** — A boat with sides under ten tefachim high and four wide is karmelis. One may transfer between it and the sea or river within four amos.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שתי ספינות אינן מטלטלות מזו לזו אף בבעלות אחת, אלא אם קשורות וסמוכות בתוך ד׳ טפחים, או שגבוהות י׳ מן המים ומעביר דרך מקום פטור. אם הן של שניים צריכות גם עירוב, המועיל רק בקשורות. אם ניתק הקשר בשבת יש מחלוקת אם ההיתר נשאר.**
+- **EN** — **Rema prohibits transfer between two boats even under one ownership unless they are tied together and less than four tefachim apart, or stand ten tefachim above the water so transfer passes through exempt space. With separate owners they also require an eruv, effective only when tied. If the tie breaks on Shabbos, authorities disagree whether the permission remains.**
+
+### טעם הדין / Rationale
+
+- **HE** — חוששים שמא ייפול החפץ למים ויביאנו, וכן שהספינות יתרחקו ויפסיק אוויר כרמלית ביניהן.
+- **EN** — There is concern that the object will fall into the water and be retrieved, and that the boats will drift apart with karmelis airspace between them.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י בספינות המחודדות מלמטה, אם אין רוחב ד׳ בתוך ג׳ טפחים מן התחתית, אין מטלטלים אלא בתוך ד׳ אמות אף כשגבוהות י׳ ורחבות ד׳ למעלה. אם מתרחבות לד׳ בתוך ג׳, או מילא את החלק הצר בקנים שביטלם שם ונשאר גובה י׳ ברוחב ד׳, הן רשות היחיד.**
+- **EN** — **Rashi limits carrying to four amos in tapered boats that do not reach four tefachim in width within three of the bottom, even if ten high and four wide above. If they widen to four within three, or the narrow part is permanently filled with reeds leaving ten tefachim of height at four wide, they are private domains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תוספות ורשב״א מקשים שאין כרמלית פחותה מד׳. תוספות מפרשים בספינות העשויות חללים מלאי מים, והמחבר מבין כשיטתם את השמטת הדין בפוסקים. למעשה אינו מתחשב בחלק הצר: כשיש גובה י׳ ברוחב ד׳ הרי זו רשות היחיד, ואם אין, כרמלית. הגר״ז כתב כרש״י.
+- **EN** — Tosafos and Rashba object that no karmelis is narrower than four. Tosafos explain the case as boats with compartments filled with water, and the author takes other authorities’ omission to support that reading. In practice, he disregards the narrow base. A boat with a ten-tefach height that is four wide is private, and otherwise karmelis. Shulchan Aruch HaRav follows Rashi.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית הכיסא שהוא רשות היחיד מעל מים שהם כרמלית טעון מחיצות תלויות גבוהות י׳ שנעשו להיתר זה. מחיצות בית הכיסא הקיימות אינן מספיקות, שחכמים הקלו בתלויות רק כשנעשו לכך.**
+- **EN** — **A privy in a private domain over water that is karmelis requires suspended ten-tefach partitions specifically made to permit its use. The existing privy walls do not suffice, since the Sages accepted suspended partitions only when made for this purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — די בדף או קנה בתוך ג׳ לנקב, או בכותל, כשהיציאה נופלת עליו תחילה ומשם למים, שכוחו בכרמלית לא נאסר. אם נשבר הדף בשבת, מותר משום כבוד הבריות.
+- **EN** — A board or stick within three of the opening, or a wall, suffices if the waste lands there first and from there drops into the water, since its indirect movement into a karmelis is permitted. If the board breaks on Shabbos, use remains permitted for human dignity.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית הכיסא הבולט מעל חפירה שסביב העיר היתרה מבית סאתים, אין מחיצותיו או מחיצות תלויות שנעשו לכך מתירות, שלא התירו תלויות אלא במים. תיקון דף שהיציאה נופלת עליו תחילה מועיל גם שם, שכוחו מותר בכל כרמלית.**
+- **EN** — **A privy projecting over a town ditch larger than two se’ah is not permitted by its own walls or by suspended partitions made for it, since suspended partitions were permitted only over water. A board on which the waste first falls also works there because indirect force is permitted in any karmelis.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים כשבית הכיסא למעלה מי׳ משום העברה דרך מקום פטור, והדבר שנוי במחלוקת. יש מתירים על צואה שהיתה שם מבעוד יום כמקום פטור. המחבר דוחה הסתמכות על כך בכרמלית לדעה שאין בה מקום פטור, ובתוך מחיצות רשות היחיד לכל הדעות.
+- **EN** — Some permit use above ten tefachim as a transfer through an exempt place, which is disputed. Others permit relieving oneself onto excrement already present before Shabbos by treating it as exempt. The author rejects relying on this within a karmelis according to the view that it contains no exempt place, and within private-domain walls according to all views.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית הכיסא שבין בתי שני אנשים שלא עירבו צריך לכתחילה תיקון דף, שחצר שלא עירבה דינה לענין כוחו ככרמלית. בדיעבד מותר משום כבוד הבריות.**
+- **EN** — **A privy between houses whose two owners made no joint eruv initially requires the board arrangement, since a courtyard without an eruv follows karmelis for indirect force. In the absence of the arrangement, use is permitted for human dignity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו הולכי ספינות להיפנות מן המשוטה לים או לנהר. המשוטה שאינה גבוהה י׳, אף שהיא רחבה ד׳, היא כרמלית, ומותר להעביר בין מיני כרמלית, שלא כדעת הירושלמי.
+- **EN** — Boat travelers customarily relieve themselves from the small float into a sea or river. The float is under ten tefachim high and thus karmelis even if four wide. Transfer between kinds of karmelis is permitted, contrary to Yerushalmi.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע אין מחיצה תלויה מתירה במים שעומקם פחות מי׳, וכל שכן כשיבשו. הב״ח והמגן אברהם חולקים מכוח תוספות. המחבר מבאר שתוספות התירו בשטח רדוד שבים או בנהר, המחובר למים עמוקים, והשו״ע עוסק ברקק שאפשר להעמיד בו מחיצה עד הקרקע.**
+- **EN** — **Shulchan Aruch rules that a suspended partition does not permit pouring into water under ten tefachim deep, all the more so if it has dried. Bach and Magen Avraham disagree based on Tosafos. The author reads Tosafos as permitting it in a shallow part of a sea or river connected to deeper water, while Shulchan Aruch addresses a shallow pool where a partition can reach the ground.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי גזוזטראות זו מעל זו ממש, שעשו שתיהן מחיצות י׳ והדלי של העליונה עובר דרך התחתונה, אוסרות זו על זו בלי עירוב, אף אם הפער בגובה גדול. רשות התחתונה עולה למעלה, ולעליונה שימוש הכרחי בתחתונה.**
+- **EN** — **Two balconies directly above one another, both with ten-tefach partitions and with the upper bucket passing through the lower balcony, restrict each other without an eruv even if far apart vertically. The lower domain extends upward and the upper necessarily uses the lower.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשמופלגות לאורך הכותל יותר מד׳ טפחים, משתמש כל אחד בשלו. העליונה אינה אוסרת בזריקת דלי דרך אוויר של ד׳, שהוא שימוש בדוחק.
+- **EN** — If offset by more than four tefachim along the wall, each may use its own balcony. The upper does not restrict the lower through the inconvenient use of throwing a bucket across four tefachim of airspace.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשגזוזטראות אינן מכוונות זו מעל זו ממש, ואף ההיסט פחות מד׳, כל אחת שעשתה מחיצה לעצמה משתמשת לעצמה בלא עירוב, בין שיש י׳ טפחים ביניהן בגובה ובין שאין. שימוש מזדמן בשל השנייה אינו אוסר, שבעליה רשאים למחות.**
+- **EN** — **If balconies are offset rather than directly aligned, even by less than four tefachim, each may use its own without an eruv when it has its own partition, regardless of whether they are ten apart vertically. Occasional use of the other does not restrict it because its owner may object.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשו מחיצה משותפת לעליונה בלבד וההיסט פחות מד׳, שניהם אסורים למלא דרך העליונה עד שיערבו. אף אם העליונה גבוהה ממנה יותר מי׳, שימוש תחתונה בזריקה למעלה ושלשול למטה אוסר. רק שימוש דרך אוויר של ד׳ אינו אוסר, כדלהלן בסימן שע״ה.**
+- **EN** — **If they jointly build a partition for the upper balcony alone and the offset is under four tefachim, both are prohibited from drawing through it until they make an eruv. Even if the upper balcony is more than ten tefachim higher, the lower owner’s potential use by throwing up and lowering the bucket creates a restriction. Use across four tefachim of airspace does not, as discussed in Siman 375.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשעשו מחיצה רק לעליונה, התחתונה אסורה גם משום שאין לה מחיצה. עשו רק לתחתונה מחיצה משותפת, כל שכן שאוסרים זה על זה, ששימוש העליונה בשלשול נוח. עשו מחיצות לשתיהן ואינן מכוונות זו מעל זו, כל אחד משתמש בשלו אף כשמימנו את שתיהן יחד, שהשותפות להקל בהוצאות.**
+- **EN** — **If only the upper balcony has a partition, the lower is also prohibited on its own for lack of a partition. If they build a joint partition only for the lower balcony, all the more do they restrict each other, since lowering the bucket is convenient for the upper owner. If both offset balconies have partitions, each owner uses his own even if both were jointly funded, since the partnership was to reduce the cost.**
