@@ -52182,3 +52182,31 @@
 
 - **HE** — **יש מהקדמונים שאינם מתירים ביטול בשליח, מפני שהוא כהפקר. עיקר שמועיל, שחמץ אינו ברשותו מפני האיסור והתורה העמידתו ברשותו לבל ייראה בלבד, ולכן די בגילוי דעת. אפוטרופוס של יתומים בודק ומבטל חמצם.**
 - **EN** — **Some early authorities disallow renunciation by an agent because it resembles declaring property ownerless. The ruling allows it because the prohibition removes chametz from his control and the Torah treats it as his only for bal yera’eh, so expressing intent suffices. An orphan’s guardian searches and renounces the orphan’s chametz.**
+
+# Orach Chaim — סימן 435
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא בדק בליל י״ד, בודק בנר ביום כשיזכור. קודם שעה שישית בודק ומבטל, ומשעה שישית בודק ושורף ואין ביטול מועיל. לא בדק בי״ד, בודק כל הפסח אפילו ביום טוב אחרון ואף אם ביטל קודם, מחשש אכילה. מצא ביום טוב כופה כלי ושורף בלילה. הב״ח חולק על בדיקה ביום טוב ואין הלכה כמותו.**
+- **EN** — **If he missed the search on the night of the fourteenth, search by candle when he remembers during the day. Before the sixth hour, search and renounce. From the sixth hour, search and burn, as renunciation is ineffective. If he missed the fourteenth, search throughout Pesach, even on the last Yom Tov and even after prior renunciation, lest he eat chametz. If found on Yom Tov, cover it with an inverted vessel and burn it at night. Bach dissents about the Yom Tov search, but the ruling does not follow him.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא בדק בפסח, בודק אחריו לאור הנר כדי שלא ייכשל בחמץ שעבר עליו הפסח ואסור בהנאה. לבעל העיטור אם ביטל קודם הפסח החמץ מותר ואין צריך לבדוק, ואין הלכה כמותו.**
+- **EN** — **If he did not search on Pesach, he searches afterward by candlelight to avoid chametz kept over Pesach, from which benefit is forbidden. Baal Ha’ittur permits the chametz if renounced before Pesach and would dispense with the search. The ruling does not follow him.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בודק בערב פסח ובפסח בברכה אף אם ביטל. אחר הפסח בודק בלי ברכה אף אם לא ביטל. מצא חמץ או נתחמצה עיסתו בפסח לאחר שבדק וביטל כדין, יש מחייבים ברכה בביעור, ולמחבר ספק ברכות להקל וברכת הבדיקה חלה גם עליו.**
+- **EN** — **Bless over a search on Erev Pesach or Pesach even after renunciation. Search after Pesach without a blessing even if no renunciation was made. If he found chametz or his dough fermented on Pesach after a proper search and renunciation, some require a blessing when destroying it. The author omits a doubtful blessing and treats the earlier search blessing as covering it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מת בלא בדיקה בשעה שישית, היורשים בודקים בלי ברכה, שאינם חפצים לרשת איסור. אין מברכים על ביעור פחות מכזית.
+- **EN** — If he died in the sixth hour without searching, his heirs search without a blessing, as they have no intent to inherit prohibited chametz. No blessing is said for destroying less than a kezayis.
