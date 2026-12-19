@@ -47762,3 +47762,309 @@
 
 - **HE** — קטן שיש לו בית ולא עירב אוסר אף שאינו יכול לאכול כזית. אורח אינו אוסר עד ל׳ יום.
 - **EN** — A minor with a house restricts carrying without an eruv even if unable to eat a kezayis. A guest does not restrict carrying for up to thirty days.
+
+# Orach Chaim — סימן 372
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גגות, חצרות, קרפיפות ומבואות מתוקנים נחשבים רשות אחת לכלים ששבתו בהם, ומטלטלים ביניהם אף בלא עירוב. כלי ששבת בבית אינו בכלל ההיתר, אף שהוציאוהו אחר כך לחצר. כלי ששבת בחצר שומר את היתרו לשאר חצרות, גגות וקרפיפות אף אם הכניסוהו לבית והוציאוהו.**
+- **EN** — **Roofs, courtyards, enclosures and properly remedied alleys count as one domain for items that began Shabbos there and may be transferred between them without an eruv. An item that began Shabbos in a house does not share this permission even if later taken into a courtyard. An item that began Shabbos in a courtyard retains its permission for the other courtyards, roofs and enclosures even if subsequently taken indoors and brought back out.**
+
+### טעם הדין / Rationale
+
+- **HE** — גזירת שלמה ובית דינו נוגעת לבתים, שבהם שימוש תדיר ודיורים נפרדים. במקומות שתשמישם מזדמן, הדין נקבע לפי מקום הכלי בכניסת שבת.
+- **EN** — The enactment of Shlomo and his court concerns dwellings, with regular use and separate residents. In areas used only from time to time, the rule follows the item’s location at Shabbos onset.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם כשכל חצר עירבה לעצמה ומצויים בה כלי הבית, מותר לטלטל לחצר אחרת כלים ששבתו בחצר. יש שאסרו מחשש שיטלטלו כלי הבית, ורוב הפוסקים והשו״ע התירו, שאין גוזרים גזירה לגזירה.**
+- **EN** — **Even when a courtyard made its own eruv and household utensils are common there, items that began Shabbos in the courtyard may be transferred to another courtyard. Some prohibit this lest people also transfer household items. Most authorities and Shulchan Aruch allow it, since a safeguard is not added to a safeguard.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גגות אף שאינם בגובה שווה, חצרות, עובי הכתלים שביניהן, קרפיפות שלא הוקפו לדירה עד בית סאתים ומבואות שיש להם לחי או קורה, רשות אחת הם לכלים ששבתו בהם. כלי הבית טעונים עירוב.**
+- **EN** — **Rambam treats roofs even at different heights, courtyards, the tops of walls between them, nonresidential enclosures up to two se’ah, and alleys with a sidepost or beam as one domain for items that began Shabbos in them. Household items require an eruv.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי ששבת בחצר מותר להוליכו בכל העיר דרך גגות, ראשי כתלים, חצרות, קרפיפות ומבואות מתוקנים, בין עירבו אנשי החצר ובין לא. אין להכניסו לבית, ואין להעביר כלי ששבת בבית לחצר אחרת, לגג אחר, לראש הכותל או לקרפף, אלא אם כל המקומות הנוגעים בדבר עירבו יחד.**
+- **EN** — **An item that began Shabbos in a courtyard may be carried across town by roofs, wall tops, courtyards, enclosures and properly remedied alleys, whether its courtyard residents made an eruv or not. One may not take it into a house, or transfer an item that began Shabbos in a house to another courtyard, roof, wall top or enclosure, unless the relevant places have joined in one eruv.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מטלטלים ממקומות אלו לכרמלית, כגון מבוי בלי לחי או קורה, או קרפף יותר מבית סאתים שלא הוקף לדירה. בין שני קרפיפות גדולים כאלו מותר בתוך ד׳ אמות בסך הכול, וכן בתוכם. מקרפף כזה לחצר, גג או קרפף הניתר בטלטול, אסור להעביר אף בתוך ד׳.**
+- **EN** — **One may not transfer from these places to karmelis, such as an alley without a sidepost or beam or a nonresidential enclosure larger than two se’ah. Transfer between two such large enclosures is permitted only within four amos in total, as is carrying within either. Transfer from one to a courtyard, roof or permitted enclosure is prohibited even within four amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קרפף עד בית סאתים, או גדול יותר שהוקף לדירה, מצטרף לחצר ולגג לענין כלים ששבתו בהם. את לשון רש״י המתירה בין קרפף האסור לחצר המחבר רואה כטעות נוסח.
+- **EN** — An enclosure up to two se’ah, or a larger residential enclosure, joins courtyards and roofs for items that began Shabbos there. The author considers the wording in Rashi that permits transfer from a prohibited enclosure to a courtyard a textual error.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם אין מטלטלים כלי בית לקרפף שלא הוקף לדירה אף בפחות מבית סאתים ובבעלות אחת. לשיטתו אין עירוב מועיל לקרפף זה, ולשון הרמב״ם המתירה בעירבו אינה מוסבת עליו.**
+- **EN** — **For Magen Avraham, household items may not be transferred to a nonresidential enclosure even if smaller than two se’ah and under the same ownership. On his view an eruv does not include it, and Rambam’s allowance with an eruv does not refer to it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעה זו, חצר הפרוצה לקרפף כזה אינה פרוצה למקום האסור לכל דבר, שהרי מותרים ביניהם בכלים ששבתו בתוכם.
+- **EN** — On this view a courtyard open to such an enclosure still permits transfer between them of items that began Shabbos in either one. The enclosure therefore does not count as a prohibited place for all purposes.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר עירוב כולל גם קרפף קטן שלא הוקף לדירה ומתיר שם כלי בית, וכן הוא מפרש ברמב״ם. הוא מביא דמיון לגינה קטנה שהיא מיעוט החצר, שאף שבטלה בה הדירה, יכולה להיכלל בחצר.**
+- **EN** — **In the author’s view the eruv includes a small nonresidential enclosure and permits household items there, and he reads Rambam accordingly. He draws an analogy to a small garden making up a minority of a courtyard, which can remain part of the courtyard after its own residential status is lost.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הריטב״א בשם הרא״ה מתיר לר׳ שמעון בקרפף קטן של אותו בעלים אף בלא עירוב, ויש חולקים.
+- **EN** — Ritva cites Raah as reading R. Shimon to permit transfer to a small enclosure of the same owner even without an eruv. Others disagree.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי חצרות שעירבו כל אחת לעצמה, מניח שליח חצר אחת את עירובה בבית שבו עירוב השנייה, ומותר לטלטל בין בתיהן וחצרותיהן. אין צורך לגבות עירוב חדש.**
+- **EN** — **If two courtyards made separate eruvin, a representative can place one courtyard’s eruv in the house containing the other, permitting transfer between their houses and courtyards. A new collection is unnecessary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר שואלים את כל בני החצרות אם רוצים בחיבור, שמא אינם רוצים להוסיף דיורים, ומברכים בפני עצמה על העירוב המשותף ומפרשים היתר לשתי החצרות.
+- **EN** — In the author’s view, ask all residents whether they wish to join, since they may object to adding households. Recite a separate blessing on the joint eruv and specify that it permits transfer for both courtyards.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כששתי החצרות טרם עירבו, גובים פת מכולן או שאחד מזכה משלו. אם הוא מוליך את העירוב לחצר השנייה, יזכה תחילה לבני חצרו כדי שייעשה שלוחם. אם חצרו אינה צריכה עירוב, כגון שכולם אוכלים במקום אחד, יכול לזכות מתחילה לשתיהן בחצר השנייה, ויודיע להם.**
+- **EN** — **If neither courtyard has made an eruv, collect bread from both or let one person grant everyone shares in his own bread. To bring the eruv to the second courtyard, he must first grant shares to his own courtyard so that he acts as their representative. If his own courtyard needs no eruv because all eat together, he may start by granting shares to both in the second courtyard, with notice to the residents.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי חצרות יכולות לערב יחד או כל אחת לעצמה כשיש ביניהן פתח או חלון ד׳ על ד׳ ומקצת החלון בתוך י׳ טפחים לקרקע. בעירוב משותף מטלטלים גם דרך חורים או מעל הכותל. פתח מעל י׳ אמות בלי צורת הפתח מחייבן לערב יחד.**
+- **EN** — **Two courtyards may join together or each make its own eruv if they share an opening or four-by-four window, with part of the window within ten tefachim of the ground. A joint eruv permits transfer through holes or over the wall as well. An opening wider than ten amos without a doorway frame requires a joint eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חלון צר מד׳ אינו מועיל אף אם ארוך. בחלון עגול צריך היקף י״ז טפחים פחות חומש, ומתוכו טפח וד׳ חומשים ומשהו בתוך י׳ לקרקע.
+- **EN** — A window narrower than four tefachim does not suffice even if elongated. A round window needs a circumference of seventeen tefachim less one fifth, with one and four fifths and a fraction within ten of the ground.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין שני בתים חלון ד׳ על ד׳ מועיל אף כולו למעלה מי׳, שבית מקורה נחשב מלא. כן ארובה ד׳ על ד׳ בין בית לעלייה מועילה בלי סולם ביניהם.**
+- **EN** — **A four-by-four window between houses can support a joint eruv even entirely above ten tefachim, since a roofed house is treated as full. An opening four by four between a house and upper story likewise works without a ladder connecting them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א סריג בחלון מבטל אותו מתורת חלון. לדעת המחבר רק סריג המחובר בקביעות מבטל.
+- **EN** — For Rema a grille cancels the window’s status. In the author’s view only a permanently attached grille cancels it.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשעירבו הבתים דרך חצר או החצרות דרך מבוי, לדעת המחבר מותר לטלטל גם דרך חור ביניהם שאינו חלון או פתח כשיעור. המגן אברהם מתיר רק דרך החצר או המבוי שבאמצעותם עירבו, והאבן העוזר והמחבר חולקים.**
+- **EN** — **When houses join through a courtyard or courtyards through an alley, the author permits transfer even through a connecting hole smaller than a qualifying entrance or window. Magen Avraham permits only through the shared courtyard or alley, while Even HaOzer and the author disagree.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותל י׳ בלי פתח או חלון, הפרש קרקע י׳ או הפרש ה׳ ומחיצה ה׳, מחייבים כל חצר לערב לעצמה, אלא אם מצטרפות דרך מבוי בשיתוף המועיל גם לעירוב. כשהן פתוחות במילואן זו לזו או יותר מי׳ אמות, או שאין מחיצה י׳, צריכות לערב יחד.**
+- **EN** — **A ten-tefach wall without an opening or window, a ten-tefach difference in ground level, or a five-tefach difference with a five-tefach partition requires separate eruvin unless the courtyards can join through an alley with a shituf that also serves as an eruv. If fully open to each other or open wider than ten amos, or if the partition is below ten, they must join together.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מחיצה י׳ עם פתח עד י׳ אמות ובשיור פס ד׳ או שני פסין, או צורת הפתח אף ביותר ובמילואו, מאפשרת עירוב משותף או נפרד.
+- **EN** — A ten-tefach partition with an opening up to ten amos and a four-tefach strip or two remnants, or a doorway frame even across a wider or full-width opening, allows a joint or separate eruvin.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותל המפריד בין חצרות שלא עירבו יחד, מותר להעלות אליו מכל חצר ולהוריד ממנו כלים ששבתו בחצר או בכותל. כלי בית אינם בכלל, אלא כשאין בכותל רוחב ד׳ והוא מקום פטור, ובלבד שלא יחליפו דרכו ביניהם.**
+- **EN** — **When courtyards separated by a wall did not join in an eruv, items that began Shabbos in a courtyard or on the wall may be transferred between wall and either courtyard. This does not apply to household items unless the wall is under four tefachim wide and exempt, provided they do not use it to relay between domains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בכותל רחב ד׳ שהוא נמוך מי׳ לאחת החצרות וגבוה י׳ לשנייה, נותנים זכות שימוש לנמוכה, וכשעירבה משתמשת אף בכלי בית. הגבוהה אינה משתמשת אף בכלי חצר. בפחות מד׳ שתיהן מותרות אף בכלי בית.
+- **EN** — A wall four tefachim wide and under ten high relative to one courtyard but at least ten relative to the other belongs for use to the courtyard with easier access. If it made its own eruv it may use even household items, while the other courtyard may not use even courtyard items. A wall narrower than four is available to both even for household items.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל בית שבין שתי חצרות שעירב עם שתיהן רשאי לטלטל לכאן ולכאן, שיכול לקבוע דירה בשני מקומות. בני החצרות אינם מעבירים מחצר לחצר דרך ביתו כלים ששבתו בבית.**
+- **EN** — **Someone whose house stands between two courtyards and who joined both eruvin may transfer in either direction, since he can establish residence in both. Courtyard residents may not send items that began Shabbos in a house from courtyard to courtyard through his home.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני סולמות קבועים משני צדי כותל, שרוחב שליבותיהם ד׳ טפחים, עושים פתח לערב יחד. קבוע הוא בעל ד׳ שליבות לפחות, או סולם כבד שקובעו משקלו. בכותל צר מד׳ מעמידים אותם זה נגד זה או בפחות מג׳ ביניהם. בכותל רחב ד׳ אין קפידא בריחוק, שיכולים לעבור על ראשו.**
+- **EN** — **Two fixed ladders with rungs four tefachim wide on opposite sides of a wall form an entrance for a joint eruv. A fixed ladder has at least four rungs or is held in place by its weight. On a wall under four wide, align the ladders or offset them by less than three tefachim. On a wall four wide they may be farther apart because one can walk along its top.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סולם מועיל גם זקוף אם רוחבו ד׳ ומגיע לראש הכותל או לתוך ג׳ ממנו. לכותל של י׳ די בסולם ז׳ ומשהו. סולם אחד עושה את שימוש הכותל נוח לאותו צד. סולמות משני הצדדים מאפשרים עירוב משותף ומשווים את השימוש.**
+- **EN** — **A four-tefach-wide ladder works even vertically if it reaches the wall top or within three tefachim of it. For a ten-tefach wall, seven and a fraction suffice. One ladder makes the wall easy to use for that side. Ladders on both sides permit a joint eruv and give equal access.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נטל חוליה מראש כותל עפר והעמידו בפחות מי׳ לאורך ד׳ טפחים, אם המיעוט עובר את כל עובי הכותל הוא פתח לעירוב משותף. אם רק מצדו, רשאי להשתמש בכל הכותל משום נוחות תשמיש. בפחות מד׳ אינו פתח, ומשתמש רק כנגד מקום המיעוט.**
+- **EN** — **If one removes a clod from an earthen wall so it is under ten tefachim high along four tefachim, this forms an entrance for a joint eruv if it crosses the full wall thickness. If only on one side, it gives that side easy use of the whole wall. An indentation under four does not form an entrance and permits use only opposite the lowered portion.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סולם צר אינו קבוע ולכן אינו מועיל אף כנגדו. חקיקה בכותל מועילה כנגד מקומה מפני שאפשר לעמוד בארץ ולהשתמש.
+- **EN** — A narrow ladder lacks permanence and does not permit even local use. A cutout in the wall permits use directly opposite it because one can stand on the ground to use it.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איצטבא ד׳ על ד׳ הממעטת את גובה הכותל לפחות מי׳ מתירה שימוש בכל הכותל. בפחות מד׳ על ד׳ אינה מועילה אף כנגדה. לעשות פתח לעירוב, צריכה האיצטבא להגיע לראש הכותל או לתוך ג׳, כמו בסולם. חוליה שניטלה מגוף הכותל מועילה מעצם המיעוט מי׳.**
+- **EN** — **A platform four by four tefachim that reduces the effective wall height below ten permits use of the whole wall. A smaller platform does not even permit local use. To form an entrance for eruv, a platform must reach within three of the wall top, as with a ladder. A clod removed from the wall itself works by reducing the wall to below ten.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספל הפוך ד׳ על ד׳ הממעט את הכותל מי׳ מתיר שימוש כנגדו למגן אברהם, ולב״ח ולט״ז בכל הכותל. צריך לקבעו בטיט בחוזק עד שאי אפשר ליטלו בלי חפירה.**
+- **EN** — **For Magen Avraham an overturned bowl four by four that reduces the wall height below ten permits use directly opposite it, while Bach and Taz permit use of the whole wall. It must be set firmly in mortar so removing it requires digging.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טיט המונח עליו בלבד אינו מקבעו ואינו עושה את הספל בסיס לדבר האסור, שהטיט משמש את הספל.
+- **EN** — Mortar merely laid on it does not fix it in place or make it a base for a forbidden object, since the mortar serves the bowl.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איצטבא על איצטבא ממעטת כשבתחתונה ד׳ על ד׳ וממעטת מי׳, או כשהעליונה ד׳ על ד׳ ואין ביניהן ג׳. בג׳ ומעלה המיעוט העליון תלוי באוויר ואינו מועיל.**
+- **EN** — **Stacked platforms reduce the wall height if the lower one is four by four and reduces the effective height below ten, or if the upper one is four by four and there is less than three between them. With a gap of three or more the upper reduction is suspended and does not count.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור ולשו״ע מועיל לתשמיש בלבד עד שיגיע לראש הכותל או לתוך ג׳ ממנו. הרמב״ם כתב שאפשר לערב יחד, והמחבר מציע שמדובר במגיעה לראש.
+- **EN** — For Tur and Shulchan Aruch this permits use only unless the platform reaches within three of the wall top. Rambam allows a joint eruv, and the author suggests he refers to a platform that reaches the top.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיז ד׳ על ד׳ שמרחקו מראש הכותל פחות מי׳, וסולם קטן נשען עליו, מתיר שימוש בכותל. כדי לערב יחד צריך להגיע לראש הכותל או לתוך ג׳. בסולם זה צריך פחות מג׳ מן הארץ לשליבה הראשונה ובין השליבות.**
+- **EN** — **A four-by-four ledge less than ten tefachim below the top with a small ladder resting on it permits use of the wall. For a joint eruv the access must reach within three of the top. This ladder needs gaps under three from the ground to the bottom rung and between rungs.**
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — מסידור הטור והשו״ע נראה שהגבלת ג׳ נאמרה בסולם עראי תחת זיז. מרש״י משמע שהיא תלויה בשליבות צרות שיש אוויר ביניהן, בניגוד למדרגות רחבות הנוחות אף ברווח ג׳. המחבר אינו מכריע בטעם השמטת דין השליבות בפוסקים.
+- **EN** — The arrangement in Tur and Shulchan Aruch suggests the three-tefach gap rule applies to a temporary ladder under a ledge. Rashi implies it depends on narrow rungs with open gaps, unlike broad steps that remain easy to climb even at intervals of three. The author leaves open why the codifiers omit the separate rule about narrow rungs.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש הסולם צריך להישען על הזיז ולא לעמוד לידו. בכותל פחות מכ׳ טפחים די בזיז אחד בתוך י׳ הן לארץ והן לראשו. בכותל כ׳ צריך זיז בתוך י׳ התחתונים וזיז בתוך י׳ העליונים, עם סולם ביניהם.**
+- **EN** — **The ladder must lean on the ledge rather than stand alongside. For a wall under twenty tefachim, one ledge within ten of both ground and top suffices. At twenty, use one ledge within the lower ten and another within the upper ten, with a ladder between them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הזיז העליון צריך להיות משוך מן התחתון לאורך הכותל, כדי שיוכל להטות את הסולם ולעלות בנחת.
+- **EN** — Offset the upper ledge along the wall from the lower one so the ladder can lean for easy ascent.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני סולמות שביניהם קש למדרך הרגל אינם מועילים, שאין נוח לעלות על קש. סולם באמצע וקש לאחיזת ידיים בצדדים מצטרפים לד׳ טפחים, ומתירים שימוש בכותל, ואף עירוב יחד אם כך עשו משני הצדדים והסולמות מגיעים לראש הכותל כשיעור.**
+- **EN** — **Two ladders with straw between them as a foothold do not qualify because straw is hard to climb on. A ladder in the middle with straw on either side for handholds can make up four tefachim and permit use of the wall. It permits a joint eruv if arranged on both sides with ladders reaching the required distance from the top.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סולם צר המגיע לראש הכותל, אפשר להשלימו לד׳ בחקיקה משני צדדיו בגובה י׳, אף בכותל גבוה יותר. כשאין סולם וחוקק מדרגות בכותל עצמו, צריך רוחב ד׳ לכל הגובה עד ראש הכותל או לתוך ג׳ ממנו, שאין העלייה נוחה כסולם.**
+- **EN** — **A narrow ladder reaching the wall top can be widened to four tefachim by cutting into the wall at its sides for ten tefachim of height, even if the wall is higher. If there is no ladder and the footholds are carved into the wall itself, they must be four wide throughout the climb to within three of the top, since they are harder to climb than a ladder.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילן המשמש סולם מועיל לעירוב משותף לדעה ראשונה, ששבות שימוש באילן לא נאסרה בין השמשות. אשרה אינה מועילה לדעתה, שהנאתה אסורה מן התורה. הרא״ש חולק בשניהם: צריך פתח מותר לכל השבת, אבל איסור הנאה צדדי אינו פוסל אשרה יבשה.**
+- **EN** — **A tree used as a ladder permits a joint eruv under the first view because the rabbinic prohibition on using a tree does not apply at twilight. An asherah does not qualify on that view because deriving benefit from it is prohibited by Torah law. Rosh disagrees on both points: an entrance must be permitted all Shabbos, but the separate prohibition of benefit does not disqualify a dry asherah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מבאר שעיקר גזירת שימוש באילן נאמרה בלח. יבש נאסר בדרך כלל משום סייג, כדלעיל בסימן של״ו.
+- **EN** — The author explains that the original prohibition on using a tree concerns living wood. Dry wood is generally included as a safeguard, as discussed in Siman 336.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חריץ עמוק י׳ ורחב ד׳ בין החצרות שלא נותר בלעדיו מעבר ד׳ רצוף, מפריד ככותל ומחייב עירוב נפרד. תבן, קש ופירות אינם סותמים בלי ביטול לעולם. עפר וצרורות בטלים בסתם אף אם נפלו מאליהם, ואז מערבים יחד. ביטול לשבת אחת אינו מבטל מחיצה לדעה זו.**
+- **EN** — **A trench ten tefachim deep and four wide that leaves no clear passage four tefachim wide separates courtyards like a wall, requiring separate eruvin. Hay, straw and fruit do not fill it legally without being left there permanently. Earth and stones are presumed permanent even if they fell in on their own, in which case a joint eruv is required. Leaving fill for just one Shabbos does not negate a partition on this view.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א הביא דעה שפירות שמילאו חריץ בטלים בסתם כשדרך לעשות שם אוצר. לדעה זו די בביטול לשבת אחת, ואף שמותר ליטול מהם, אין דרך ליטול כדי לבטל את הסתימה.**
+- **EN** — **Rema cites a view treating fruit that fills a trench as left in place when people ordinarily use it for storage. This view accepts placement for one Shabbos. Though fruit may be taken, people do not normally take enough to undo the closure.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סתם חריץ בעפר דרך קבע לאורך ד׳ טפחים עד י׳ אמות, או הניח לרוחבו גשר ברוחב זה, הרי זה פתח ומערבים יחד או בנפרד. ביותר מי׳ מערבים רק יחד.**
+- **EN** — **If a trench is permanently filled along four tefachim to ten amos, or a bridge of that width spans it, it counts as an entrance and either a joint or separate eruv is possible. Beyond ten amos only a joint eruv is possible.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לוח לאורך כל החריץ הממעט את רוחבו מד׳ מבטל את המחיצה. לאורך מקצתו, מד׳ טפחים ועד י׳ אמות הוא פתח, ובפחות מד׳ אינו מועיל. הפרשי העומק משני הצדדים נידונים כהפרשי גובה בכותל.
+- **EN** — A board along the entire trench that reduces its width below four negates the partition. Along only part, from four tefachim to ten amos it forms an entrance, while a shorter span does not count. Differences in depth on the two sides follow the corresponding wall-height rules.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גדיש תבן, תבואה או זרעים בגובה י׳ מפריד בין חצרות ומערבים בנפרד. נתמעט קודם שבת לאורך יותר מי׳ אמות, מערבים יחד. נתמעט עד י׳ אמות, הוא פתח. נתמעט בשבת, ההיתר הראשון נמשך.**
+- **EN** — **A pile of hay, grain or seed ten tefachim high divides courtyards for separate eruvin. If reduced below ten before Shabbos over more than ten amos, they must join. A reduction up to ten amos forms an entrance. If reduced during Shabbos, initial permission continues.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשבת לא ייקח מן התבן בכלי להאכיל בהמתו, שמא ימעטנו, ולא יעמידנה שם בידים משום מוקצה. יכול לעמוד מרחוק שלא תלך למקום אחר, שאין חוששים שתאכל שיעור המבטל את המחיצה.
+- **EN** — On Shabbos one may not scoop hay to feed an animal lest he lower the partition, or place the animal there directly because of muktzeh. One may stand farther away so it does not wander, since it is unlikely to eat enough to invalidate the partition.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש בגדיש שבין חצרות לא ייתן לקופה ולא יעמיד בהמה אף בחול, שמא יתמעט מי׳ בערב שבת בלי שירגיש. לא אסר משום מוקצה. בגדיש שבין בתים רשאי להאכיל ממנו, שאובדן שיעור י׳ טפחים לאורך יותר מי׳ אמות ניכר כשיש תקרה ומחיצות, אף כשהגדיש אינו מגיע לתקרה.**
+- **EN** — **For Rosh one may not scoop from a pile dividing courtyards or bring an animal to it even on weekdays, lest it fall below ten unnoticed before Shabbos. His prohibition does not rest on muktzeh. From a pile dividing houses one may feed an animal, because with a roof and walls a drop below ten tefachim over more than ten amos is noticeable even when the pile falls short of the ceiling.**
