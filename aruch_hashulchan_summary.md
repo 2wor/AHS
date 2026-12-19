@@ -45090,3 +45090,69 @@
 
 - **HE** — **כשעשו מחיצה רק לעליונה, התחתונה אסורה גם משום שאין לה מחיצה. עשו רק לתחתונה מחיצה משותפת, כל שכן שאוסרים זה על זה, ששימוש העליונה בשלשול נוח. עשו מחיצות לשתיהן ואינן מכוונות זו מעל זו, כל אחד משתמש בשלו אף כשמימנו את שתיהן יחד, שהשותפות להקל בהוצאות.**
 - **EN** — **If only the upper balcony has a partition, the lower is also prohibited on its own for lack of a partition. If they build a joint partition only for the lower balcony, all the more do they restrict each other, since lowering the bucket is convenient for the upper owner. If both offset balconies have partitions, each owner uses his own even if both were jointly funded, since the partnership was to reduce the cost.**
+
+# Orach Chaim — סימן 356
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמת מים העוברת בחצר מצד לצד, בעומק י׳ וברוחב ד׳, היא כרמלית מפני שהיא נמשכת מחוצה לה, ואסור לטלטל בינה לחצר או לשאוב ממנה לחצר בלי תיקון. בפחות מעומק י׳ או מרוחב ד׳ בטלה לחצר ודינה כרשות היחיד.**
+- **EN** — **A channel running through a courtyard from one side to the other, ten tefachim deep and four wide, is karmelis because it continues outside the courtyard. Without a remedy, transfer between the channel and courtyard, including drawing water, is prohibited. A shallower or narrower channel follows the courtyard as a private domain.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתקנים במחיצה י׳ בכניסה וביציאה, ובה לפחות טפח בתוך המים וטפח מעליהם, כגון ט׳ וטפח בכל סדר. כך ניכר שנעשו המחיצות לשם היתר המים, אף שאין הן מונעות עירוב מים מתחתיהן.**
+- **EN** — **Install a ten-tefach partition at both entrance and exit, with at least one tefach in the water and one above, as with nine and one in either arrangement. This makes it apparent that the partitions were built to permit use of the water, even though water can mix beneath them.**
+
+### טעם הדין / Rationale
+
+- **HE** — בגזוזטרא ניכר ההיתר במחיצה סביב נקב השאיבה גם בלי שתגיע למים. באמת המים מחיצה שכולה מעל המים נראית כמחיצת חצר רגילה.
+- **EN** — On a balcony the purpose of a partition around the drawing hole is apparent even if the partition does not reach the water. At a channel, a partition entirely above water resembles an ordinary courtyard wall.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איסור השאיבה באמת מים חשובה העוברת מצד לצד חל אפילו בפתח שאינו יותר מי׳ אמות ונשתיירו גיפופים, וכל שכן בפרצה יתרה מי׳ או במילואה. מעבר המים משני הצדדים ניכר כרשות לעצמה.**
+- **EN** — **Drawing from a channel of the required dimensions that runs through the courtyard is prohibited even where the opening is no more than ten amos and wall remnants remain, all the more so at a wider or full-width breach. The through channel is recognizable as an independent domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשון ים הנכנסת מרוח אחת שונה, שפרצה שאינה במילואה ואינה יתרה מי׳ נידונה כפתח.
+- **EN** — An inlet entering from one side differs, since a breach that is less than the full width and no more than ten amos is treated as an entrance.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כניסה בפחות מג׳ טפחים אינה טעונה תיקון, אף בכמה פתחים שכל אחד פחות מג׳, מדין לבוד. כשעשה מחיצות ונשאר ביניהן פתח למים, בפחות מג׳ מועיל ובג׳ ומעלה אינו מועיל, אף שטרם הגיע לד׳, כשהאמה עצמה רחבה ד׳ ועמוקה י׳.**
+- **EN** — **An opening under three tefachim requires no remedy by lavud, even if there are several openings each under three. If partitions leave a gap for water, a gap under three is valid and one of three or more is invalid even before it reaches four, provided the channel itself is four wide and ten deep.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמת מים רחבה ד׳ ועמוקה י׳ אינה אוסרת את הטלטול בחצר עצמה אף בפרצה יתרה מי׳ או במילואה, שהאמה משמשת מחיצה. כן הדין כשמתלקט עומק י׳ בתוך ד׳ אמות אף שאינה עמוקה י׳ בתחילתה. אם אינה כן, פרצה יתרה מי׳ או במילואה אוסרת בטלטול בחצר.**
+- **EN** — **A channel four tefachim wide and ten deep does not prohibit carrying within the courtyard even with a breach wider than ten amos or across the full side, since the channel itself serves as a partition. The same holds if it reaches ten tefachim of depth within four amos even if shallower at the beginning. Otherwise a breach wider than ten or across the full side prohibits carrying in the courtyard.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשון ים הנכנסת לחצר בפרצה שאינה במילואה ואינה יתרה מי׳ אמות, מותר לשאוב ממנה ולהכניס לבית. במילואה או ביתרה מי׳, אם נותרו שרידי מחיצה גבוהים י׳ טפחים המכוסים במים, מותר לשאוב בחצר אבל לא לבית עד שיעשה מחיצה י׳ על המים. בלא שרידים אין שואבים אף לחצר.**
+- **EN** — **One may draw from an inlet entering a courtyard through a breach that is less than the full side and no wider than ten amos and bring the water into the house. With a full-width breach or one wider than ten, submerged wall remnants ten tefachim high permit drawing into the courtyard but not into the house until a ten-tefach partition is built on the water. Without remnants, drawing even into the courtyard is prohibited.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפרצה של צד אחד הנידונה כפתח, מי הלשון כבור בחצר. בפרצה יתרה מי׳ או במילואה, שרידי מחיצה נראים בגובה י׳ מתירים טלטול ושאיבה אף לבית. כשהם מכוסים, מתירים שאיבה לחצר משום שעשויים להיחשף, אבל לא לבית, ששם אין היכר.**
+- **EN** — **With a one-sided breach that counts as an entrance, the inlet is like a courtyard pit. In a full-width breach or one wider than ten amos, visible wall remnants ten tefachim high permit carrying and drawing even into the house. If submerged, they permit drawing into the courtyard because they may become exposed, but not into the house where there is no indication of them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשון עמוקה י׳ יכולה לשמש מחיצה להתיר טלטול בחצר אף בלי שרידים, אבל אינה מתירה שאיבה בלי הפסק מן הים. אין חוששים כאן לסחף כששרידי המחיצה גבוהים מאוד או רחוקים משפת הים. זו שיטת רש״י, תוספות, הראב״ד, הטור והשו״ע, ולרמב״ם שיטה אחרת.
+- **EN** — An inlet ten deep can serve as a partition to permit carrying within the courtyard even without remnants, but does not permit drawing without separation from the sea. Silting is not a concern here if the remnants are very high or far from the shore. This is the view of Rashi, Tosafos, Raavad, Tur and Shulchan Aruch. Rambam takes another approach.
