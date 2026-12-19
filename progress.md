@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 409
+- **Target:** Orach Chaim, Siman 410
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–408 passed editorial and structural review, totaling 5271 se’ifim.
+- **Review status:** Simanim 1–409 passed editorial and structural review, totaling 5288 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 409 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 410 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -921,3 +921,5 @@ Siman 406 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 407 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked rescue travel, overlapping boundaries, and return where remaining dangerous. Next is Orach Chaim 408:1.
 
 Siman 408 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled eruv placement and town measurements, lodging versus a separate town, and east-west and north-south coverage. Next is Orach Chaim 409:1.
+
+Siman 409 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled access at twilight, declaration and agency, and precise versus indefinite resting places for travelers. Next is Orach Chaim 410:1.

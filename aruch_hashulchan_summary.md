@@ -50464,3 +50464,139 @@
 
 - **HE** — **אם במקצת הרוחב יש עיר המובלעת כולה ובמקצתה אין עיר או שהמידה כלה בתוכה, אין משווים את התחום. עירוב בעיר אחרת, אף חרבה, או במערה ראויה לדירה, נותן את כולה ועוד אלפיים. עירוב בעיר שביתתו או בעיבורה אינו משנה את תחומו. עירוב מחוץ לתחום בטל ונשאר תחום ביתו.**
 - **EN** — **If along part of the width the measure includes an entire town, while elsewhere it includes no town or only part of one, do not equalize the boundary. An eruv in another town, even a ruined one, or in a cave suitable for dwelling, permits all of it and another two thousand amos. An eruv in his own town or its extension leaves his boundary unchanged. An eruv outside his techum is invalid and his home boundary remains.**
+
+# Orach Chaim — סימן 409
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב על קבר בנוי האסור בהנאה אינו עירוב לרמב״ם ולשו״ע, משום שנהנה משמירת האוכל גם לאחר הקנייה ואין קונים מקום שביתה באיסורי הנאה. לטור אינו עירוב לכהן שאינו יכול להגיע, אבל כשר לישראל. קבר של קרקע מותר בהנאה, ויש אוסרים בעפר שהניחו על הקבר.**
+- **EN** — **Rambam and Shulchan Aruch invalidate an eruv on a constructed grave from which benefit is forbidden. The food remains protected after the eruv takes effect, and prohibited benefit cannot provide a resting place. Tur invalidates it for a kohen unable to reach it, while allowing it for an Israelite. An earthen grave permits benefit, though some prohibit earth placed over a grave.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בבית הפרס שטומאתו מדרבנן, העירוב כשר אף לכהן. יכול להגיע בתיבה נישאת המחזקת מ׳ סאה, או לנפח ולבדוק שאין עצם כשעורה וליטול בפשוטי כלי עץ.
+- **EN** — An eruv in a field with rabbinic grave impurity is valid even for a kohen. He can approach in a carried enclosure holding forty se’ah, or blow away loose soil to check for barley-sized bone and retrieve the eruv with a flat wooden utensil.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך שהעירוב יהיה ראוי לאכילה במקום שביתתו בין השמשות. אם העירוב ברשות היחיד ושביתתו ברשות הרבים או להיפך, פסול. אם אחת הרשויות כרמלית, כשר, ששבות לצורך מצווה מותרת בין השמשות. הבאה בידי נכרי בין רשות היחיד לרשות הרבים אינה מספיקה, שהוא אינו יכול להביא בעצמו את סעודתו למקום דירתו.**
+- **EN** — **At twilight the food must be accessible where he establishes residence. If it is in a private domain and his residence is in a public domain, or the reverse, it is invalid. If one domain is karmelis, it is valid because a rabbinic restriction for a mitzvah is waived at twilight. Having a non-Jew bring it across between private and public domains does not suffice because he cannot bring his meal to his dwelling himself.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב בראש קנה מחובר פסול אף בין השמשות, שקרוב לקטום ולעבור מן התורה. בקנה תלוש הנעוץ בקרקע כשר. כשעירובו ושביתתו ברשות הרבים ובריחוק ח׳ אמות, פסול, שאין סומכים על טלטול במקטעים. בפחות מח׳ מוליכו פעם אחת פחות מד׳ ומשם הוא בתוך ד׳ למקום השביתה.**
+- **EN** — **An eruv atop a growing reed is invalid even at twilight because the reed may easily be cut, violating Torah law. A detached reed stuck into the ground is valid. If food and residence are eight amos apart in a public domain, repeated short transfers cannot make it accessible. Under eight, one transfer of less than four brings it within four of his resting place.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עירוב בארון שמפתחו אבד מבעוד יום, או תחת גל, כשר אם אפשר ליטלו בלי מלאכה מן התורה והרשויות מתאימות. ארון גבוה י׳ ורחב ד׳ ברשות הרבים טעון שביתה עליו או בכרמלית.
+- **EN** — Food in a locked cabinet whose key was lost beforehand or under rubble qualifies if retrievable without Torah-level labor and the domains permit access. With a cabinet ten high and four wide in a public domain, his resting place must be on it or in a karmelis.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למקום העירוב יש ד׳ אמות מלבד אלפיים שבכל רוח, שנחשב כביתו ואין בית פחות מד׳. לא הצריכו בית דירה ממש, כדי שלא תיבטל התקנה למי שאין לו בית בקצה התחום.**
+- **EN** — **The eruv site has four amos in addition to the two thousand in each direction because it serves as his home and a home is at least four amos. An actual dwelling is unnecessary so the enactment remains available even to someone with no house near the boundary.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב שהונח בסוף התחום ונתגלגל מעבר לד׳ אמות לפני בין השמשות פסול אף אם אפשר להחזירו בטלטול קצר, שאין קונים שביתה חוץ לתחום. נתגלגל בתוך ד׳ כשר. אם הונח בתוך התחום ונתגלגל למקום אחר שעדיין בתוכו, קונה שם, שמסתמא כך דעתו.**
+- **EN** — **An eruv at the boundary that rolled beyond its four amos before twilight is invalid even if retrievable by a short transfer, because one cannot establish residence outside the boundary. If it rolled within four amos it is valid. If laid inside the boundary and it rolled to another place still within it, residence takes effect there by presumed intent.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבד או נשרף העירוב, התגלגל מחוץ למקומו הכשר, או נטמאה תרומתו מבעוד יום, פסול. משחשכה אינו נפסל. בספק מתי אירע, כשר כשעמד בחזקת כשרות. בספק אם הונח כלל נשאר לו תחום ביתו. ספק טריפה אינו ראוי לסעודה ואינו עירוב.**
+- **EN** — **If the eruv was lost, burned, rolled beyond a valid location or its terumah became impure before nightfall, it is invalid. If this happened after nightfall it stays valid. If the time is doubtful, rely on its established validity. If uncertain it was ever laid, the home boundary remains. Meat of doubtful treifah status is unfit for the required meal.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל בית שעירובו נפסל שומר את שביתת ביתו, שמסתמא רוצה בה אם העירוב אינו מועיל. הבא בדרך שעקר את שביתתו למקום שאינו יכול לקנות בו, עשוי להישאר רק עם ד׳ אמות, כדלהלן.**
+- **EN** — **A householder whose eruv fails keeps his home boundary, since he is presumed to want it if the eruv does not work. A traveler who abandons his current site for a place where he cannot establish residence may be left with only four amos, as discussed below.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החשיך בסוף התחום או בתוכו לשם שביתה, קונה שם אף בשתיקה. בלי כוונה אינו קונה שם עירוב מיוחד אלא אם אמר ״שביתתי במקומי״. הבא בדרך וחשכה לו קונה שביתה במקומו בלי אמירה או כוונה, אף כשהוא ישן, ולדעת המחבר גם כשהמשיך ללכת.**
+- **EN** — **Someone who remains within or at the boundary at nightfall intending residence acquires it there even silently. Without intent he does not establish that special eruv unless he declares his residence there. A traveler overtaken by night acquires residence where he is without declaration or intent even if asleep and, in the author’s view, even while walking.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר עירוב ברגל, אבל אפשר להניח מבעוד יום, בעצמו או בשליח, מזון שתי סעודות. די בשתי סעודות בינוניות, כשש ביצים פת, אף לרעבתן, ולחולה די במזונו. כשר כל מאכל הראוי לשיתוף, וליפתן בשיעור שתי סעודות. אף כיכר שנשבע שלא ייהנה ממנה כשרה לעירוב מצווה.**
+- **EN** — **Establishing residence in person is primary, but one may place food for two meals before nightfall in person or through an agent. Two average meals, about six eggs of bread by volume, suffice even for a hearty eater. A sick person can use his smaller portion. Any food fit for a shituf qualifies, and an accompaniment requires enough for two meals. Even bread one swore not to benefit from may be used for a mitzvah eruv.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהנחת מזון צריך לומר שהעירוב יתיר לו לילך אלפיים אמה ממקומו, ומברך כדלהלן בסימן תט״ו. יכול ללון בביתו ומודד מן העירוב. תלמידים האוכלים אצל בעלי בתים בשדה ולנים בבית רבם מודדים מבית הרב, שאילו הביאו מזונם לשם היה נוח להם יותר.**
+- **EN** — **When placing food one declares that the eruv permits walking two thousand amos from that location and recites the blessing discussed in Siman 415. He may lodge at home and measure from the eruv. Students who eat at householders’ homes in the fields but lodge with their teacher measure from the teacher’s house, where they would prefer to have their meals brought.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח כשר מברך ואומר בהנחה שהעירוב יתיר לפלוני אלפיים אמה לכל רוח. אין שולחים להניח על ידי חרש, שוטה, קטן, נכרי או מי שאינו מודה בעירוב, אף כשרואה שהניח. אין זה כגביית עירוב חצרות שאין בה אמירה וקניית שביתה.**
+- **EN** — **A qualified agent recites the blessing and declares at placement that the eruv permits the named person to walk two thousand amos in each direction. An agent lacking halachic capacity, a minor, a non-Jew or someone who does not recognize eruv cannot place it even under observation. This differs from merely collecting a courtyard eruv, which requires no declaration establishing residence.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר למסור את האוכל אף ביד פסול לשליחות או בעל חיים מאולף לאדם כשר שיקבל ויניח, אבל צריך לראות את המסירה. לאחר שנמסר לשליח כשר שהבטיח להניחו סומכים שעשה שליחותו. רבים יכולים לשלוח שליח אחד.**
+- **EN** — **Food may be sent even with someone ineligible as an agent or a trained animal if a qualified person receives and places it, but the handoff must be observed. Once a qualified agent accepts it and agrees to place it, one may presume performance. Many people may use one agent.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה מורים לשליח לאיזו רוח לערב. אמרו סתם והוא בחר רוח, כשר מכוח ברירה בדרבנן. אם שינה מן הרוח, המאכל או מקום ההנחה שנקבעו, פסול אף אם נתן משלו. בלי הוראה בעניינים אלו רשאי לבחור, אף כשהמזון משל המשלחים.**
+- **EN** — **Preferably specify the direction to the agent. With a general assignment, his chosen direction works through retroactive determination in rabbinic law. Changing the specified direction, food or place invalidates it even if he supplies his own food. Where these are unspecified he may choose even when using the clients’ food.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא בדרך ומכיר אילן או גדר בתוך אלפיים יכול לקבוע שם שביתה באמירה במקום מסוים, כגון בעיקר האילן או בצד מזרח הגדר, אם יכול להגיע בין השמשות אפילו בריצה. אם אין דרך להגיע בזמן, לא קנה שם, ולדעה זו נשאר בד׳ אמותיו משום שעקר את שביתתו מכאן.**
+- **EN** — **A traveler who recognizes a tree or fence within two thousand amos can declare residence at a specific point, such as the tree’s base or east side of the fence, if he could reach it at twilight even by running. If he could not arrive in time, he acquires nothing there and on this view has only four amos where he stands because he abandoned that place.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר ״שביתתי תחת האילן״ ולא ייחד מקום, ומקצת האילן מעבר לאלפיים, אין לו אלא ד׳ אמות, שמא התכוון לחלק החיצון. כשכולו בתוך אלפיים, לשיטה זו הולך לכיוונו ד׳ אלפים פחות אורך המקום שלא נתברר, כגון פחות כ׳ באילן המשתרע כ׳ אמות.**
+- **EN** — **If he declares residence under the tree without specifying where, and part of it lies beyond two thousand amos, he has only four amos because he may have intended the portion farther away. If it lies wholly within two thousand, on this view he may walk four thousand in that direction less the span left unspecified, such as twenty less for a tree twenty amos across.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, אם לא ייחד מקום מרוחק, אף שהוא כולו בתוך אלפיים, קונה שביתה במקום שיהיה בו בין השמשות. כן אם ייחד מקום שמעבר לאלפיים.**
+- **EN** — **For Rambam, if a person does not specify a distant resting point even though the entire site lies within two thousand, he acquires residence where he is at twilight. The same applies when he specifies a site beyond two thousand.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיש תחת האילן ח׳ אמות ואין מקום מסוים, לא קנה שם לדעה זו. בפחות מח׳ יש מקצת מקום משותף לכל בחירה של ד׳ אמות, וקנה. יכול לייחד את עיקרו או ד׳ אמות לצד מסוים. מטייל שאינו מכיר יכול לסמוך על חברו המכיר, שיאמר ״שביתתנו במקום פלוני״.**
+- **EN** — **If the tree spans eight amos and no resting point was specified, no residence is established there on this view. With less than eight, all possible four-amah locations share some ground and the declaration works. He may designate the base or four amos on a specified side. A traveler unfamiliar with the location can rely on a companion who knows it and declares residence there for both.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קביעה מרחוק באמירה בלבד הותרה לבא בדרך. היושב בביתו צריך להגיע למקום בזמן קניית שביתה או להניח שם את המזון.
+- **EN** — A declaration alone at a distance is for travelers. Someone at home must be at the site when residence takes effect or place food there.
