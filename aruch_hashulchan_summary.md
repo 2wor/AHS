@@ -50722,3 +50722,31 @@
 
 - **HE** — **יכול להניח עירוב לכל השבתות ולהתנות שיסמוך עליו בשבתות שיבחר, אפילו יבחר בשבת. וכן מניח שני עירובין ומתנה שילך לצד שיבוא החכם, או לאיזה שירצה אם יבואו שני חכמים משני הצדדים, ואם לא יבוא שום חכם יהיה כבני עירו. אם באו שניים יכול לבחור אף למחר לפי תנאו. וכן המערב על אחד מכמה אנשים שיבחר, אף אם בחר לאחר חשיכה, עירובו עירוב מכוח ברירה.**
 - **EN** — **One may leave an eruv for all the Shabbosos of the year and stipulate that it applies on whichever ones he chooses, even choosing on Shabbos. He can also place two eruvin and stipulate that he will go toward the arriving sage, choose either direction if two sages arrive from opposite sides, and have the town’s boundary if neither arrives. If both arrive he may choose the next day under his stipulation. Likewise, an eruv on behalf of whichever of several people he chooses is valid through bereirah, even if he selects one after dark.**
+
+# Orach Chaim — סימן 414
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אב מערב תחומין לבנו ולבתו הקטנים אפילו אינם סמוכים על שולחנו, אף אם מיחו או עירבו לכיוון אחר. וכן מערב בלי דעת עבדו ושפחתו הכנענים.**
+- **EN** — **A father may make a techum eruv for his minor son or daughter even if they are not his dependents, even if they protest or make an eruv in another direction. He may also make one without the consent of his Canaanite servant or maidservant.**
+
+### טעם הדין / Rationale
+
+- **HE** — עירוב תחומין הוא לדבר מצוה, וחינוך הקטנים מוטל על האב.
+- **EN** — An eruv techumin is made for a mitzvah, and training the minors is the father’s duty.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבנו ולבתו הגדולים, אף אם סמוכים על שולחנו, לעבדו ולשפחתו העברים ולאשתו, צריך הסכמה. שתיקה מספיקה כל שלא מיחו ולא עירבו לעצמם. לאחרים צריך ריצוי מפורש.**
+- **EN** — **The consent of an adult son or daughter, even a dependent, a Hebrew servant or maidservant, or one’s wife is required. Silence suffices so long as they neither object nor make an eruv for themselves. Others must consent explicitly.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן בן שש וכל שכן פחות יוצא בעירוב אמו ואין צריך שתי סעודות לעצמו. לאחר שש אסור להוציאו חוץ לתחום. אם בן שש אינו יכול להיות בלא אמו עליה ליטלו, ואם הוא עצמאי ואינו צריך לה אף בבן חמש לא תיטלנו.**
+- **EN** — **A child of six or younger is covered by his mother’s eruv and needs no two meals of his own. After six he may not be taken outside the techum. A six-year-old who cannot manage without his mother must go with her. An independent child who no longer needs her should not be taken even at five.**
