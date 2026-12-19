@@ -50668,3 +50668,24 @@
 
 - **HE** — לרש״י אין מפסיד תחום ביתו מפני שאין אדם מסיח דעתו מביתו, וכך משמע מסימן ת״ח. לרבנו יונה השליח שינה משהרחיק כל כך והשליחות בטלה. הט״ז מציין נפקא מינה כשהניח בעצמו במערב ויצא למזרח.
 - **EN** — Rashi holds that he keeps his home boundary because a person never dismisses his home from consideration, as Siman 408 also implies. According to Rabbeinu Yonah the agent exceeded his instructions by going so far and thereby voided the agency. Taz notes a practical difference when the person himself placed the eruv west and went east.
+
+# Orach Chaim — סימן 412
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טעה והניח שני עירובים מנוגדים, לחצי יום לכל רוח, או ששני שלוחיו עירבו עליו לרוחות מנוגדות, והניחום בסוף אלפיים אמה, אין לו אלא ארבע אמות.**
+- **EN** — **If he mistakenly placed two opposing eruvin for half a day apiece, or his two agents placed opposing eruvin on his behalf, and both were set at the 2,000-amah limit, he has only four amos.**
+
+### טעם הדין / Rationale
+
+- **HE** — כשנודעה לו טעותו ניחא לו שאחד יקנה, אלא שאין ידוע איזה מהם. ארבע אמות נותנים לכל אדם.
+- **EN** — Once he learns of his mistake he wants one eruv to take effect, but which one is unknown. Everyone is entitled to four amos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם העירובים לא הונחו בסוף התחום, הולך בכל השטח המותר מכוח שניהם. אם כל אחד במרחק אלף מביתו, הולך אלף לכל צד. אם האחד אלף למזרח והאחר חמש מאות למערב, הולך אלף למערב ואלף וחמש מאות למזרח.**
+- **EN** — **If the eruvin were set short of the boundary, he may walk throughout the area permitted under both. If each was 1,000 amos from his house, he may walk 1,000 in each direction. If one was 1,000 east and the other 500 west, he may walk 1,000 west and 1,500 east.**
