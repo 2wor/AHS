@@ -50750,3 +50750,48 @@
 
 - **HE** — **קטן בן שש וכל שכן פחות יוצא בעירוב אמו ואין צריך שתי סעודות לעצמו. לאחר שש אסור להוציאו חוץ לתחום. אם בן שש אינו יכול להיות בלא אמו עליה ליטלו, ואם הוא עצמאי ואינו צריך לה אף בבן חמש לא תיטלנו.**
 - **EN** — **A child of six or younger is covered by his mother’s eruv and needs no two meals of his own. After six he may not be taken outside the techum. A six-year-old who cannot manage without his mother must go with her. An independent child who no longer needs her should not be taken even at five.**
+
+# Orach Chaim — סימן 415
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מערבין תחומין אלא לדבר מצוה, ואף עונג שבת ושמחת יום טוב בכלל. בשעת הדחק יש לסמוך על המתירים עירוב ברגל לדבר הרשות. בדיעבד עירוב הרשות פסול לבה״ג, ולרשב״א פסול בפת וכשר ברגל, ולרמב״ם כשר גם בפת וכן פסק השולחן ערוך. עירב למצוה יכול לילך אף לרשות.**
+- **EN** — **An eruv techumin is made only for a mitzvah purpose, which includes Shabbos enjoyment and Yom Tov rejoicing. In pressing circumstances one may rely on those permitting an eruv on foot for an optional purpose. After the fact, Behag invalidates an optional eruv. Rashba validates it on foot only. Rambam validates it even with bread, as does the Shulchan Aruch. An eruv made for a mitzvah also permits optional travel.**
+
+### טעם הדין / Rationale
+
+- **HE** — עירובי חצרות ומבואות מונעים איסור טלטול, ועירוב תחומין נתקן לצורך ההליכה, ולכן נצרך בו צורך מצוה.
+- **EN** — Courtyard and alley eruvin prevent forbidden carrying. The techum eruv serves a travel need and was consequently allowed for mitzvah needs.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכלל צורך מצוה ניחום אבלים, סעודת נישואין או מילה או שאר מצוה, הקבלת פני רבו או חברו הבא מן הדרך, טיפול בצרכי רבים, הליכה לביתו להיות עם אשתו וילדיו, טיול מהנה בשבת או ביום טוב כדברי הרמ״א, ובריחה מאנסים וליסטים.**
+- **EN** — **Mitzvah purposes include comforting mourners, attending a wedding, circumcision or other mitzvah meal, greeting one’s teacher or a friend arriving from travel, tending to communal needs, going home to one’s spouse and children, taking an enjoyable outing on Shabbos or Yom Tov as Rema rules, and fleeing violent people or robbers.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מערבין תחומין לכתחילה בין השמשות, ובדיעבד כשר לרש״י ולרמב״ם וחולק רבנו תם. שליח שעירב לאחד מבעוד יום ונאכל עירובו בין השמשות, ולאחר עירב בין השמשות ונאכל בלילה, שניהם קנו לדעה הראשונה.**
+- **EN** — **One should not make an eruv techumin at twilight. Rashi and Rambam validate it after the fact, while Rabbeinu Tam disagrees. If an agent placed one person’s eruv before twilight and it was eaten at twilight, and placed another’s at twilight and it was eaten after dark, both acquired residence according to the first opinion.**
+
+### טעם הדין / Rationale
+
+- **HE** — עירוב תחומין הוא תיקון חשוב שנסמך למקרא, שלא כעירוב חצרות. ביאור צירוף שני הספקות בסימן שצ״ג.
+- **EN** — A techum eruv is a significant legal adjustment with scriptural support, unlike a courtyard eruv. The treatment of the two uncertainties is explained in Siman 393.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המניח מברך ״אשר קידשנו במצותיו וצונו על מצות עירוב״ ואומר ״בהדין עירובא יהא מותר לי לילך ממקום פלוני אלפיים אמה לכל רוח״. לאחרים מזכיר את שמותיהם או אומר ״לכל בני העיר״. הברכה אינה מעכבת, והאמירה מעכבת. לדעת המחבר אם בירך ולא אמר ״בהדין״ העירוב חל.**
+- **EN** — **The person placing it recites the blessing ending “Who sanctified us with His commandments and commanded us concerning the mitzvah of eruv,” and says, “Through this eruv may I walk 2,000 amos in every direction from that place.” For others he names them or says “all the townspeople.” Omitting the blessing does not invalidate it, but omitting the declaration does. The author holds that reciting the blessing without “Through this eruv” suffices.**
+
+### טעם הדין / Rationale
+
+- **HE** — בעירוב ברגל עמידתו במקומו מספיקה, אבל בפת צריך שיהא ניכר שהיא לשם עירוב.
+- **EN** — For an eruv on foot his presence at the site suffices. With bread he must make clear that he set it out as an eruv.
