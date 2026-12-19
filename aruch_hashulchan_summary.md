@@ -48174,3 +48174,76 @@
 
 - **HE** — בגג בולט אין גוד אסיק כשהכתלים נסתרים. בבליטה רחבה ד׳ הגג פרוץ לכרמלית ונידון כמותה, אלא אם פתוח אליו חלון ד׳ על ד׳ מן הבית. המהרש״א תולה את הכרמלית בעצם אי־הכרת המחיצות.
 - **EN** — Where an overhang hides the walls, they do not project upward. With a four-tefach overhang the roof opens to a karmelis and is treated likewise unless a four-by-four window opens onto it from the house. Maharsha attributes the karmelis status to the walls no longer being recognizable.
+
+# Orach Chaim — סימן 375
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עליות הפתוחות למרפסת שממנה סולם לחצר, והחצר יוצאת לרשות הרבים, דינן כשתי חצרות ופתח ביניהן. יכולות לערב יחד או בנפרד. אם עירבו בנפרד, אין מעבירים ביניהן כלי בית. אם בני המרפסת לא עירבו, אוסרים על בני החצר שדרכם בה. בני החצר אינם אוסרים על המרפסת שאין עוברים בה.**
+- **EN** — **Upper dwellings opening to a balcony with steps down to a courtyard, which leads to the public domain, count as courtyards with a doorway between them. They may join together or separately. Separate eruvin do not permit moving household items between them. If the balcony residents make no eruv, they restrict the courtyard they pass through. Courtyard residents do not restrict a balcony they do not pass through.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהמרפסת יוצאת רק לרשות הרבים, ואין פתח לחצר או חלון כשיעור בתוך י׳, אין מערבים יחד. לרש״י, ולכאורה גם לרמב״ם ולרע״ב, דריסת רגל יכולה לאסור בחצר אחת אף כשהמרפסת עירבה לעצמה.
+- **EN** — If the balcony opens only to the public domain and lacks a connection to the courtyard through an entrance or a qualifying window within ten tefachim, they cannot join. For Rashi, and apparently Rambam and Bartenura, passage through the one shared courtyard can restrict it even when the balcony made its own eruv.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקומות שיש להן מרפסות נפרדות היוצאות לחצר, התחתונים והעליונים יכולים לערב בנפרד והחצר לתחתונים. אם העליונים לא עירבו לעצמם, אוסרים על החצר. המחבר מעדיף את המנהג לערב לכולם יחד, בגבייה או בזיכוי.**
+- **EN** — **Where floors have separate balconies opening to a courtyard, the lower and upper residents may make separate eruvin and the courtyard serves the lower residents. If the upper residents do not make their own eruv, they restrict the courtyard. The author favors the practice of a joint eruv for all, through collection or granting shares.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המרפסת שייכת לבני העליות. תל או עמוד בחצר הנשלט משני הצדדים ניתן למי שתשמישו נוח יותר. אם לשניהם בנחת או לשניהם בקושי, אין משתמשים בו בכלי בית בלא עירוב משותף.**
+- **EN** — **The balcony serves its upper residents. A courtyard mound or pillar accessible from both sides is assigned to whoever can use it more easily. If both have easy access or both have difficult access, neither may use it with household items without a joint eruv.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עמוד בחצר הנמוך מי׳ מהקרקע וגם מצוי בפחות מי׳ מגובה המרפסת, ועומד בתוך ד׳ מהמרפסת, נוח לשניהם ואסור לשניהם בכלי בית. שלשול מטה אינו מכריע מול העלאה כששניהם בתוך י׳.**
+- **EN** — **A courtyard pillar under ten tefachim from the ground and from balcony height, and less than four from the balcony horizontally, is easy for both and unavailable to either for household items. Lowering from above does not take precedence over raising when both distances are under ten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בריחוק ד׳ מן המרפסת, הטור נותנו לחצר, והמגן אברהם נוטה לדבריו. הבית יוסף אוסר לשניהם מפני ששניהם יכולים להשתמש בזריקה.
+- **EN** — At four tefachim from the balcony, Tur assigns it to the courtyard, and Magen Avraham leans that way. Beis Yosef prohibits it to both because either can access it by tossing.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמצד החצר אין י׳ ומצד המרפסת יש י׳, העמוד לחצר. כשמצד החצר יש י׳ ומצד המרפסת אין י׳ והוא סמוך לה בתוך ד׳, הוא למרפסת. אם מרוחק ממנה ד׳, הוא אסור לשניהם בכלי בית. כשיש י׳ לשניהם, שניהם אסורים, אלא אם למרפסת נוסף גם ריחוק ד׳, שאז ניתן לחצר.**
+- **EN** — **If the courtyard has under ten tefachim of height difference and the balcony has ten, the pillar is assigned to the courtyard. If the courtyard has ten and the balcony less than ten, and it is within four horizontally, it goes to the balcony. At four away it is prohibited to both for household items. If both height differences are ten, neither may use it unless the balcony also has a four-tefach horizontal gap, in which case it goes to the courtyard.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בור עמוק י׳ וגדרו גבוהה י׳, תשמיש החצר בזריקה ושלשול, ולמרפסת בשלשול בלבד. יש שמשמע להם ברא״ש שנותנים למרפסת. המחבר סבור שמסוגיית הגמרא והגהות אשר״י אין להעדיף, ושגם הרא״ש מודה.
+- **EN** — A pit ten tefachim deep with a ten-tefach rim requires raising and lowering from the courtyard but only lowering from the balcony. Some read Rosh as assigning it to the balcony. The author reads the Gemara and Hagahos Ashri as giving neither priority, and understands Rosh to agree.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע מצבה של ד׳ טפחים לפני המרפסת מסלקת את איסורה על החצר. המחבר מבאר שלרמב״ם אף במרפסת גבוהה ונפרדת, המצבה מסלקת את זכותה בחפצים שבחצר הנוחים לה, ומתירה את שימוש החצר בהם.**
+- **EN** — **For Shulchan Aruch a four-tefach barrier in front of the balcony removes its restriction on the courtyard. The author explains that for Rambam, even where the balcony is high and separate, the barrier relinquishes its claim to courtyard items easily used from it, leaving them for the courtyard.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיזים בתוך י׳ טפחים מן הארץ לבני החצר, ובתוך י׳ העליונים הסמוכים לעליות לבני העליות. זיזים שבאמצע אסורים לשניהם בכלי בית בלא עירוב משותף.**
+- **EN** — **Ledges within ten tefachim of the ground are for courtyard residents. Those within the upper ten near the dwellings are for the upper residents. Neither may move household items to intermediate ledges without a joint eruv.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרפסת בתוך י׳ לגובה החצר, אף שמוקפת גדר י׳ עם פתח עד י׳ אמות, טעונה עירוב עם החצר. אם עשו לפני הפתח מחיצה ברוחב ד׳ טפחים וגובה י׳, הרי זה סילוק ובני החצר מערבים לעצמם. המחבר נוטה להגביל סילוק זה למרפסת ולא לבית בחצר.**
+- **EN** — **A balcony less than ten tefachim above the courtyard requires a joint eruv even with a ten-tefach fence and an opening up to ten amos. A partition four tefachim wide and ten high before the opening shows withdrawal, allowing the courtyard to make its own eruv. The author leans toward limiting this rule to a balcony rather than a house opening to the courtyard.**
