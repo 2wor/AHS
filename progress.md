@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 381
+- **Target:** Orach Chaim, Siman 382
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–380 passed editorial and structural review, totaling 5054 se’ifim.
+- **Review status:** Simanim 1–381 passed editorial and structural review, totaling 5065 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 381 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 382 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -861,3 +861,5 @@ Siman 378 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 379 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked gateway and dwelling status, placement of joint and separate eruvin, and visitors from beyond enclosure limits. Next is Orach Chaim 380:1.
 
 Siman 380 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled wording, timing and recipients of relinquishment, house versus courtyard rights, and individual versus group permissions. Next is Orach Chaim 381:1.
+
+Siman 381 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Checked taking possession and retraction, transfers across courtyards and houses, retained rooms, heirs, and repeated relinquishment. Next is Orach Chaim 382:1.

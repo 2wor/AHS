@@ -48549,3 +48549,92 @@
 
 - **HE** — רבים המבטלים לרבים אינם נעשים אורחים. לדעת המחבר שניים נעשים אורחים אצל יותר משניים, אבל שלושה נחשבים רבים. מונים לפי בתים, ולא לפי מספר הנפשות.
 - **EN** — A group that relinquishes to another group does not become guests. In the author’s view two can become guests of more than two, but three count as a group. Count households independently of their population.
+
+# Orach Chaim — סימן 381
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המבטל רשותו והוציא מביתו לחצר בשוגג אינו אוסר, ובמזיד הרי זו חזרה ואוסר. אם קדמו המקבלים והחזיקו בהוצאה או הכנסה בין בתיהם לחצר, אינו חוזר. לרש״י חזקה מועילה רק משחשכה, ולדעת המחבר גם הוצאה של המבטל מבעוד יום אינה חזרה.**
+- **EN** — **If one relinquished his rights and thereafter carried from his house to the courtyard inadvertently, he does not restrict carrying. Doing so deliberately revokes the relinquishment and restricts carrying. Once the recipients exercised their rights by transferring between their houses and the courtyard, he cannot revoke it. For Rashi such use must come after nightfall. In the author’s view the relinquishing party’s use before nightfall likewise does not revoke it.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ביטול הוא סילוק בלא קנין, ולכן אפשר לחזור ולהחזיק לפני שהמקבלים זכו בשימוש. לרא״ש החזרה במזיד מגלה שלא ביטל באמת. הט״ז מבאר שאין כאן היתר הנמשך מכניסת שבת, שהביטול יכול לחול גם באמצע שבת וצריך להתקיים, והמחבר מצדד בו.
+- **EN** — Relinquishment is a withdrawal without formal acquisition, so the original holder can reassert his claim before the recipients exercise theirs. For Rosh a deliberate resumption shows he never sincerely relinquished. Taz explains that this permission does not depend on Shabbos onset, since relinquishment can take effect during Shabbos and must continue in force. The author favors Taz’s explanation.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם, הכנסה מן החצר לביתו אינה חזרה, אף שאסורה, אלא אם ביטל גם את ביתו. מתוספות משמע שאף הכנסה חזרה, והמחבר אינו מצמצם את דבריהם למי שביטל את ביתו.**
+- **EN** — **For Magen Avraham, taking an item from the courtyard into one’s house does not revoke relinquishment, though prohibited, unless he relinquished the house too. Tosafos imply that bringing in also revokes it. The author does not limit their words to someone who also relinquished the house.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש ביטול רשות מחצר לחצר. כששתי חצרות זו לפנים מזו עירבו יחד והעירוב בחיצונה, ושכח אחד מן הפנימית, מבטל לכל אחד מבני שתי החצרות. הם מותרים, ואחר שהחזיקו גם הוא מותר כאורח לפי דיני הסימן הקודם.**
+- **EN** — **Rights can be relinquished from one courtyard to another. If nested courtyards joined with the eruv in the outer one and an inner resident forgot to join, he relinquishes to each resident of both. They may then carry, and once they exercise their rights he may carry as a guest under the preceding siman’s rules.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם חצרות שיש לכל אחת מוצא ואינן אוסרות זו על זו יכולות לבטל. כל בני חצר אחת מבטלים את חצרם לבני השנייה, ובני השנייה רשאים להוציא מבתיהם אליה והמבטלים אסורים.**
+- **EN** — **Courtyards with separate exits that do not restrict one another can still relinquish rights. All residents of one courtyard may relinquish to the other, whose residents may then carry from their houses into that courtyard while the relinquishing residents may not.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פנימית שלא עירבה יכולה לבטל לחיצונה שעירבה את זכות מעברה בה ככל האפשר, בלי שימוש ומעבר אלא כשצריכה לצאת, והחיצונה מותרת.
+- **EN** — An inner courtyard without an eruv may relinquish passage rights to an outer courtyard that made an eruv, refraining from using or passing through it except as needed to exit. This permits the outer courtyard.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני בתים וחורבה משותפת ביניהם, שלא עירבו, יכול אחד לבטל חלקו בחורבה לאחר, אף שאין תשמישה גמור. המקבל מטלטל מביתו לחורבה ובחזרה והמבטל אסור.**
+- **EN** — **Where two houses share a ruin and made no eruv, one may relinquish his share in the ruin even though it is not fully usable. The recipient may transfer between his house and the ruin, while the relinquishing party may not.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני בתים שיש פתח ביניהם ולא עירבו, אחד יכול לבטל רשות ביתו לחברו. אף המבטל יכול להוציא מביתו לבית חברו, אך לא להכניס מבית חברו או מחדר שלו אל הבית שביטל, שנראה כחוזר ומחזיק בו.**
+- **EN** — **If two houses with a connecting doorway made no eruv, one may relinquish his house to the other. The person relinquishing may take items from his house into his neighbor’s. He may not take them into the relinquished house from the neighbor’s house or his own adjoining room, since this reasserts control.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא דעה שבביטול מבית לבית משייר חדר אחד, ואז מותר אף להכניס מבית חברו לבית שביטל, וטוב לחוש לכך לכתחילה.**
+- **EN** — **Rema cites a view requiring the relinquishing party to retain one room. He may then bring items in from his neighbor’s house to the relinquished one. It is preferable to follow this view initially.**
+
+### טעם הדין / Rationale
+
+- **HE** — השיור נועד שלא תשתכח תורת עירוב. המגן אברהם מקשה שיחיד אינו אורח אצל יחיד, וברבים המקבלים ממילא עשו עירוב.
+- **EN** — The retained room preserves the distinction from an eruv. Magen Avraham objects that one person does not become another’s guest, while a group receiving rights must already have made an eruv.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שבבית פרטי, שלא היה משותף קודם, המבטל ניכר כאורח אף כלפי יחיד, שלא כביטול חצר משותפת. הכנסת כלים לביתו אינה נראית כחזרה כשגם המקבלים משתמשים בו. לכן לדעה זו משיירים חדר אחד שאסור בטלטול לשאר הבתים, להיכר בין ביטול לעירוב.
+- **EN** — The author proposes that in a formerly private house, the person relinquishing visibly becomes a guest even of one recipient, unlike someone relinquishing rights in a shared courtyard. Bringing items to his former house does not appear to revoke relinquishment when the recipients also use it. On this view he retains a room from which transfer to the other houses is prohibited, distinguishing relinquishment from an eruv.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביטול בשבת מועיל רק במקום שהיה אפשר לערב מבעוד יום. לפיכך שני בתים משני צדי רשות הרבים שהוקפו במחיצה בשבת אינם יכולים לבטל זה לזה אף שהמחיצה כשרה. יורש האוסר כשנכנס לדור בשבת יכול לבטל, לפי שמורישו היה יכול לערב.**
+- **EN** — **Relinquishment on Shabbos works only where an eruv could have been made before Shabbos. Two houses on opposite sides of a public domain enclosed on Shabbos cannot relinquish to each other even if the partition is valid. An heir who restricts carrying by moving in on Shabbos may relinquish, because his predecessor could have made an eruv.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבטלים וחוזרים ומבטלים: כולם מבטלים ליחיד עד שיוציא צרכיו, ואחר כך מבטלים לאחר וכן הלאה. כך גם בשתי חצרות, מבטלת זו לזו ואחר כך השנייה לראשונה.**
+- **EN** — **Rights may be relinquished in succession. All may relinquish to one person until he has carried what he needs, then to another, and so on. The same applies between two courtyards, the first relinquishing to the second and then the second to the first.**
