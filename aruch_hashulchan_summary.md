@@ -51054,3 +51054,12 @@
 
 - **HE** — **לבית יוסף אומרים צידוק הדין וקדיש בראש חודש, ולמנהג הרמ״א אין אומרים צידוק הדין בכל יום שאין בו תחנון או בערב שבת ויום טוב אחר חצות. אומרים קדיש על מזמור, ומנהגנו על מזמור מ״ט. על אדם גדול אומרים צידוק הדין וקדיש כשם שמספידים אותו. בלילה אין אומרים לא צידוק הדין ולא קדיש.**
 - **EN** — **Beis Yosef rules to say Tzidduk Hadin and Kaddish on Rosh Chodesh. Rema’s custom omits Tzidduk Hadin on days without Tachanun and after midday on the eve of Shabbos or Yom Tov. Kaddish may follow a psalm, customarily Psalm 49. For an eminent person Tzidduk Hadin and Kaddish are said, just as he is eulogized. At night neither is said.**
+
+# Orach Chaim — סימן 421
+
+## סעיף 1 / Se’if 1
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהג אשכנז לומר ״ובראשי חדשיכם״ אחר פרשת התמיד בשחרית, כדי לפרסם ראש חודש ולהזכיר ״יעלה ויבוא״. בספרד אין אומרים מפני שקוראים בתורה, כמוספי יום טוב. פסוקי מוסף שבת אומרים, מפני שאין קוראים אותם בתורה בשבת.
+- **EN** — Ashkenaz recites “And on your new moons” after the daily offering passage at Shacharis to announce Rosh Chodesh and prompt Yaaleh Veyavo. Sephardic practice omits it because it will be read from the Torah, like the Yom Tov additional offerings. The verses of the Shabbos additional offering are recited because they are not read from the Torah on Shabbos.
