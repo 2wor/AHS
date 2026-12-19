@@ -48474,3 +48474,78 @@
 
 - **HE** — **הבאים להתפלל בעיר מעורבת מבתים שמעבר להיקף העירוב אינם אוסרים אותה, אף כשיש להם מקומות בבית הכנסת. יש להם דרכים אחרות ומעמדם כאורחים, שלא כחצר פנימית שאין לה מוצא אלא דרך החיצונה.**
 - **EN** — **People coming from homes beyond the eruv to pray in a town do not restrict its eruv, even if they have seats in its synagogue. They have other routes and count as guests, unlike residents of an inner courtyard with no exit except through the outer courtyard.**
+
+# Orach Chaim — סימן 380
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בן חצר שלא נתן חלקו בעירוב, בשוגג או במזיד, אוסר על כולם בין הבתים לחצר. מתיר בביטול רשות לכל בני החצר, באמירת ״רשותי מבוטלת לכם״ או ״רשותי קנויה לכם״. אין צריך קנין, ומותר בשבת שהוא סילוק רשות.**
+- **EN** — **A resident who omitted his eruv contribution, inadvertently or deliberately, restricts transfer between all houses and the courtyard. He can lift the restriction by telling all the residents, “My rights are relinquished to you” or “My rights are granted to you.” No formal acquisition is needed. This is permitted on Shabbos as a relinquishment of rights.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם מזכיר ״לך ולך״, והטור מתיר גם ״לכולכם״. לדעת המחבר אף לרמב״ם ״לכולכם״ מועיל. ביטל רק למקצתם, לא הועיל אף שאלו עירבו, שרשותו לא נכללה בעירוב הראשון.**
+- **EN** — **Rambam lists each recipient individually, while Tur also permits saying “to all of you.” The author reads Rambam as allowing collective wording too. Relinquishment to only some does not work even if they made an eruv, because his rights were not included when it took effect.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, אם ביטל רק למקצת בני החצר, אינו משלים בביטול לנשארים בלבד. חוזר ומבטל לכולם יחד.**
+- **EN** — **In the author’s view, if one initially relinquished rights to only some residents, he cannot merely add the others later. He must relinquish to all together again.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, ביטול באמירה נעשה בפני המקבלים. קודם שבת, כשאינו מערב, יכול להקנות רשותו באמצעות אחר בקנין. בשבת אין עושים קנין, אבל ביטול בעל פה מותר אף משחשכה וכל שכן מבעוד יום.**
+- **EN** — **In the author’s view, spoken relinquishment is made in the recipients’ presence. Before Shabbos one who is not joining the eruv can transfer his rights by formal acquisition through another person. Formal acquisition is prohibited on Shabbos, while a verbal relinquishment may be made then or beforehand.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרא״ש שכירות רשות מישראל מועילה כביטול. מהר״ם, המרדכי והרמב״ם מצריכים ביטול, וכן משמע בירושלמי. המחבר נוטה ששכירות גמורה מבעוד יום מועילה לכל הדעות. שכירות גמורה בשבת אסורה משום מקח וממכר.**
+- **EN** — **Tur and Rosh accept rental of a Jew’s rights as an alternative to relinquishment. Maharam, Mordechai and Rambam require relinquishment, as Yerushalmi implies. The author leans toward accepting a fully valid rental made before Shabbos under all views. Such a rental on Shabbos is prohibited as commerce.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביטול סתם חל על חלקו בחצר ולא על ביתו. אז כולם, אף המבטל כאורח, מטלטלים מבתי האחרים לחצר, אבל לא מביתו לחצר או לבתיהם. יש מצריכים שינעל את ביתו מלבד כניסה ויציאה, להיכר שלא יוציא ממנו.**
+- **EN** — **An unspecified relinquishment covers his share in the courtyard only. Everyone, including the person who relinquishes as a guest, can then carry from the other houses to the courtyard, but not from his house to the courtyard or their houses. Some require him to lock his house except while entering or leaving as a reminder not to carry out.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם ביטל גם ביתו, כולם מותרים אף בטלטול מביתו לחצר ולבתים. המבטל עצמו מותר רק לאחר שהאחרים החזיקו בחצר.
+- **EN** — If he relinquishes his house too, everyone may also carry from it to the courtyard and other houses. He himself may do so only after the others exercise their rights in the courtyard.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר גם שבני החצר יבטלו לאחד שלא עירב כשזקוק להוצאה מביתו, כגון בבית האבל או בבית המשתה. כך אין מחייבים אותו למסור את רשות ביתו לאחרים.**
+- **EN** — **The courtyard residents may instead relinquish their rights to the one who did not join when he needs to carry out of his home, as at a house of mourning or a feast. This avoids requiring him to cede his house to others.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשבני החצר מבטלים ליחיד, הוא מטלטל מביתו לחצר, ומבתיהם אם ביטלו גם את בתיהם. הם אסורים אפילו מביתו לחצר, אף לאחר שהחזיק, שאין רבים נעשים אורחים אצל יחיד. כן ביחיד המבטל ליחיד.**
+- **EN** — **When the residents relinquish to one person, he may carry from his house to the courtyard, and from their houses if they relinquished those as well. They may not carry even from his house to the courtyard after he takes possession, since a group does not become one resident’s guests. The same applies when one resident relinquishes to another individual.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כמה שלא עירבו יכולים לבטל כל אחד לכל מי שעירב. אפשר גם לבטל לאחד שלא עירב, ולא לשניים האוסרים זה על זה. אף ביטול לאחד בתנאי שיבטל לשני אינו מועיל, שלא הותר הטלטול בשעת קבלתו.**
+- **EN** — **Several nonparticipants may each relinquish to all who made the eruv. Rights can also be relinquished to one nonparticipant but not to two, who still restrict each other. Giving rights to one on condition that he pass them to the other likewise fails, since carrying was prohibited when he acquired them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רבים המבטלים לרבים אינם נעשים אורחים. לדעת המחבר שניים נעשים אורחים אצל יותר משניים, אבל שלושה נחשבים רבים. מונים לפי בתים, ולא לפי מספר הנפשות.
+- **EN** — A group that relinquishes to another group does not become guests. In the author’s view two can become guests of more than two, but three count as a group. Count households independently of their population.
