@@ -51033,3 +51033,24 @@
 
 - **HE** — אפשר שסמכו על הבבלי, שאינו מונה הוצאות ראש חודש עם הוצאות שבת ויום טוב ומבדיל סעודת עיבור מסעודת מצוה, והבית יוסף דחה ראיות הטור. דין הזכרות בסעודה שנמשכה ללילה בסימן קפ״ח.
 - **EN** — The custom may follow the Bavli, which does not list Rosh Chodesh expenses alongside Shabbos and Yom Tov and distinguishes an intercalation meal from a mitzvah meal. Beis Yosef rejects Tur’s proofs. See Siman 188 for insertions when the meal continues into the night.
+
+# Orach Chaim — סימן 420
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ראש חודש אסור בהספד, ולמחבר נראה שאף קודם קבורה, שהספדן מעורר לבכי כמקוננת. בפני חכם מותר להספידו ואף מצוה וחובה.**
+- **EN** — **Tur rules that eulogies are forbidden on Rosh Chodesh. The author holds that this apparently applies even before burial, because the eulogist prompts weeping like a leader of a lament. Eulogizing a sage in the presence of his remains is permitted and is a mitzvah and duty.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קודם הקבורה נשים מענות כולן יחד ומטפחות כף אל כף, אבל אינן מקוננות שאחת אומרת וכולן עונות. לאחר הקבורה אף ענייה וטיפוח אסורים.
+- **EN** — Before burial, women may chant in unison and clap palm to palm. They may not chant a lament led by one with the others responding. After burial even chanting in unison and clapping are forbidden.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אומרים צידוק הדין וקדיש בראש חודש, ולמנהג הרמ״א אין אומרים צידוק הדין בכל יום שאין בו תחנון או בערב שבת ויום טוב אחר חצות. אומרים קדיש על מזמור, ומנהגנו על מזמור מ״ט. על אדם גדול אומרים צידוק הדין וקדיש כשם שמספידים אותו. בלילה אין אומרים לא צידוק הדין ולא קדיש.**
+- **EN** — **Beis Yosef rules to say Tzidduk Hadin and Kaddish on Rosh Chodesh. Rema’s custom omits Tzidduk Hadin on days without Tachanun and after midday on the eve of Shabbos or Yom Tov. Kaddish may follow a psalm, customarily Psalm 49. For an eminent person Tzidduk Hadin and Kaddish are said, just as he is eulogized. At night neither is said.**

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 420
+- **Target:** Orach Chaim, Siman 421
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–419 passed editorial and structural review, totaling 5332 se’ifim.
+- **Review status:** Simanim 1–420 passed editorial and structural review, totaling 5334 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 420 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 421 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -943,3 +943,5 @@ Siman 417 is complete. All 11 se’ifim passed Hebrew source, bilingual, and str
 Siman 418 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Verified fast exceptions, public decree, private undertaking, oath dispute and compensating fast. Next is Orach Chaim 419:1.
 
 Siman 419 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked proofs, competing practice and enhanced meals on both weekday and Shabbos Rosh Chodesh. Next is Orach Chaim 420:1.
+
+Siman 420 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked mourning before and after burial, the sage exception, and practices for Tzidduk Hadin and Kaddish. Next is Orach Chaim 421:1.
