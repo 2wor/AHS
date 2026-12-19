@@ -47459,3 +47459,41 @@
 
 - **HE** — אפשר לערב מדי ערב שבת ולאכול את הפת בשבת, שהעירוב צריך להתקיים בכניסתה בלבד. המחבר מעדיף עירוב שנתי שמא ישכחו, ויש מעדיפים שבועי שמא השנתי יתקלקל. המחבר מפקפק בעירוב נוסף לצד השנתי מחשש חילוק דיורים, ומעלה תנאי שיהא הנוסף עירוב רק אם השנתי פסול.
 - **EN** — One may make the eruv each Friday and eat its bread on Shabbos, since it need exist only at Shabbos onset. The author prefers an annual eruv to avoid forgetting, while others prefer weekly renewal to avoid spoilage. He questions placing a second eruv alongside an annual one because this may divide the residences, and considers conditioning the second on the annual one being invalid.
+
+# Orach Chaim — סימן 369
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הנותן מעה לבעל הבית לקנות לו פת לעירוב, עושהו שליח ומועיל. אם נתן לחנוני או לנחתום ואמר ״זכה לי במעה זו״, אין זה עירוב. אמר ״ערב עלי במעה זו״, קונה בה פת ומערב לו. נתן כלי ואמר ״תן לי בזה אוכל וזכה לי בו״, קונה בקנין סודר ומערב בו.**
+- **EN** — **According to Rambam, giving a householder money to buy bread for an eruv appoints him as an agent and works. Giving money to a shopkeeper or baker and saying “Acquire a share for me with this coin” does not establish an eruv. If he says “Make an eruv for me with this coin,” the vendor buys bread with it and makes the eruv for him. If he gives a utensil and says “Give me food with this and acquire it for me,” symbolic acquisition with the utensil transfers the food and permits its use for the eruv.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״זכה לי״ לחנוני משמעו קנייה מן המלאי שלו, והמעות אינן קונות את הפת בלא משיכה. ״ערב עלי״ הוא לשון שליחות. המחבר שואל למה חילק הרמב״ם בין האנשים במקום בין הלשונות.
+- **EN** — “Acquire for me” addressed to a vendor implies a purchase from his stock, and payment alone does not transfer the bread without taking possession. “Make an eruv for me” appoints an agent. The author asks why Rambam distinguishes the people rather than the wording.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע, בבעל הבית גם ״זכה לי״ מועיל, שאין דרכו למכור פת, ולשון זו מתפרשת כשליחות.**
+- **EN** — **For Tur and Shulchan Aruch, even “Acquire for me” works with a householder. Since a householder does not usually sell bread, these words appoint him as an agent.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שגם הרמב״ם מודה, ודיבר בלשון המצויה בכל מקרה. לחנוני מבקש מפתו העומדת למכירה, ומבעל הבית מבקש שיקנה פת בעדו.
+- **EN** — The author suggests that Rambam agrees and describes the ordinary wording in each case. One asks a vendor for bread from stock held for sale and asks a householder to purchase bread on one’s behalf.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם כתב דין זה בעירובי תחומין. המחבר מציע שבעירובי חצרות ושיתופי מבואות, כשנחתום או חנוני זיכה לכולם משלו, אפשר שגם נותן המעה בכלל. לרש״י ולטור אין מניחים כן, שקבלת המעה מורה על מכירה שלא נגמרה במשיכה.**
+- **EN** — **Rambam states this rule for an eruv techumin. The author suggests that for a courtyard eruv or alley shituf, when a baker or shopkeeper grants everyone shares from his own bread, the payer might also be included. Rashi and Tur do not presume this, since taking payment indicates a sale that was not completed by taking possession.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות אפילו זיכה המוכר בפירוש משלו אינו מועיל, שהנותן התכוון לקנות בממונו. הרא״ש מתיר בזיכוי מפורש וכן פסקו הטור והשו״ע, שמוטב לו עירוב משל אחר משלא יהיה לו עירוב. לחכמים, מצוות עירוב אינה מבטלת את תקנת המשיכה.
+- **EN** — For Tosafos, even an express grant from the seller’s own bread does not work, since the payer intended to buy with his own money. Rosh accepts an express grant, as do Tur and Shulchan Aruch, since the person prefers an eruv made with someone else’s bread to having no eruv. The Sages do not waive the requirement of taking possession for the mitzvah of eruv.
