@@ -51433,3 +51433,19 @@
 
 - **HE** — למהרש״ל סומא חייב, כעין ברכת ״יוצר אור״, ויש מפקפקים שלשון הברכה תלויה בראייה. נשים פטורות כמצות עשה שהזמן גרמה ולא נהגו לברך, אף שבימי חז״ל משמע שבירכו ״ברוך מחדש חודשים״.
 - **EN** — Maharshal obligates a blind person, as with Yotzer Or, while some question this because the blessing is attached to sight. Women are exempt as from a time-bound positive commandment and have not adopted the blessing, although the Gemara implies that in its day they recited the short “Blessed is He Who renews the months.”
+
+# Orach Chaim — סימן 427
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני ימי ראש חודש היום הראשון הוא שלושים לחודש העבר ומונים מן השני, חוץ מתשרי שמונים מן הראשון, שאלול לעולם חסר ושני הימים משום ראש השנה. בשטר ובגט כותבים ״ביום הראשון של ראש חודש פלוני, שהוא יום שלושים לחודש פלוני שעבר״. בשטר די לכתחילה בשם ראש חודש בלבד, ובגט כשר בדיעבד.**
+- **EN** — **When Rosh Chodesh has two days, the first is day thirty of the preceding month and the new month counts from the second. Tishrei counts from the first day because Elul is always short and two days are kept on account of Rosh Hashanah. A deed or get states “on the first day of Rosh Chodesh [new month], which is day thirty of [the preceding month].” The Rosh Chodesh date alone suffices from the outset in a deed and after the fact in a get.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשנה מעוברת לרוב הפוסקים ולרמ״א אדר ראשון הוא אדר סתם, ובשני צריך לכתוב ״אדר שני״ ואם כתב סתם פסול. חוששים למה שמשמע ברמב״ם שהשני עיקר, ולכן מנהגנו לכתוב ולהכריז אף ״אדר ראשון״. לענין יארצייט העיקר אדר ראשון, כמבואר ביו״ד ר״כ.**
+- **EN** — **According to most authorities and Rema, unqualified Adar in a leap year means Adar I. A document for Adar II must specify “Adar II,” or it is invalid. Taking into account Rambam’s apparent view that Adar II is primary, the custom is to write and announce “Adar I” explicitly as well. Adar I is the primary month for a yahrzeit, as explained in Yoreh Deah 220.**
