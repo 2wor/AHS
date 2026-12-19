@@ -44777,3 +44777,77 @@
 
 - **HE** — הקורא על הגג גוללו אם לא הגיע לי׳ הטפחים הסמוכים לארץ, אף אם נח על שיפוע. בתוך י׳, אם נח על כותל משופע שהרבים מכתפים עליו, הופכו על הכתב. אם השיפוע כרמלית, או שהכותל זקוף והספר עודנו תלוי, גוללו. בזה אין מחלוקת עם הרמב״ם.
 - **EN** — A reader on a roof may roll the scroll back before it reaches the ten tefachim nearest the ground, even if it rested on a slope. Within ten, if it rests on a sloped wall used by the public to adjust shoulder loads, he turns it writing-side down. If the slope is karmelis or the wall is vertical and the scroll still hangs, he may roll it back. Rambam agrees on this case.
+
+# Orach Chaim — סימן 353
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני בתים זה כנגד זה משני צדי רשות הרבים, השייכים לאחד או שעירבו, מותר לזרוק מזה לזה למעלה מי׳, אף דבר שאינו נשבר. אם אינם בגובה שווה, מותר לכתחילה רק דבר הנשבר בנפילתו, שמא ייפול ויביאנו. למטה מי׳ אסור לכתחילה אף בגובה שווה. כשהכרמלית ביניהם לא גזרו שמא ייפול ויביאנו.**
+- **EN** — **Between houses directly opposite one another across a public domain, under one ownership or joined by an eruv, one may throw above ten tefachim even items that do not break. If the houses differ in height, only items that break on falling may be thrown initially, lest the object fall and be retrieved. Below ten, throwing is initially prohibited even at equal heights. If a karmelis intervenes, the Sages did not impose the safeguard against a fall and retrieval.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר שיהיה עירוב אף שרשות הרבים ביניהם, כגון שבקצה הרחוב ולשניהם פתחים למבוי מתוקן.
+- **EN** — They can have an eruv even with a public domain between them, as when both houses stand at the end of the street and open into a permitted alley.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם זיז יחיד לפני חלון למעלה מי׳ באוויר רשות הרבים מותר בשימוש, וכן הכותל עד י׳ התחתונים. בשני זיזים של שני בעלים זה למטה מזה, אם העליון ד׳ על ד׳ הם אוסרים זה על זה אף אם התחתון צר.**
+- **EN** — **According to Rambam, one may use a single ledge outside a window above ten tefachim over a public domain, and the wall down to its lowest ten tefachim. When two owners have ledges one below the other and the upper is four by four, they restrict each other even if the lower ledge is narrow.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהזיזים של בעל אחד אין איסור זה. בשני בעלים האיסור בכלים ששבתו בבית, כדלהלן בסימן שע״ב, לפי שהזיזים גלויים זה לזה בלי מחיצה.
+- **EN** — This restriction does not apply under single ownership. With two owners it applies to utensils that began Shabbos inside the house, as discussed in Siman 372, since no wall separates the ledges.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אין ד׳ באף זיז, משתמשים שניהם בזיזים ובכותל עד י׳ התחתונים. כשיש ד׳ באחד, אף בעל הזיז הקטן יכול לאסור.**
+- **EN** — **If neither ledge measures four tefachim, both owners may use both ledges and the wall down to its lowest ten tefachim. If one ledge measures four, even the owner of the narrower ledge can impose a restriction.**
+
+### טעם הדין / Rationale
+
+- **HE** — זיז קטן אינו מקום חשוב לעצמו. כשיש זיז חשוב, כל אחד יכול לעכב על השימוש בחלקו.
+- **EN** — A narrow ledge lacks independent significance. When one ledge is significant, each owner can restrict use of his own part.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כשבתחתון יש ד׳ ובעליון אין ד׳, העליון משתמש רק כנגד חלונו, שמקום זה בטל לחלון כחורי רשות היחיד. כשיש ד׳ בעליון, אינו בטל לחלון, והאיסור חל גם כנגד החלון.**
+- **EN** — **According to Rambam, when the lower ledge measures four tefachim and the upper does not, the upper owner may use only the part directly in front of his window, which follows the window as a recess of the private domain. If the upper ledge measures four, it is independent and the restriction extends even to the part in front of the window.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משמע מרמב״ם שאוסרים אף כשאינם מכוונים זה מול זה. הרשב״א מצריך שיהיו מכוונים, וחולק גם על ההיתר כנגד החלון.
+- **EN** — Rambam implies that ledges restrict each other even if misaligned. Rashba requires alignment and also disagrees with the permission to use the part in front of the window.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולרש״י, בזיז שמותר להשתמש בו מעל רשות הרבים נותנים ונוטלים רק כלי חרס, זכוכית וכיוצא בהם הנשברים בנפילה, ולא אוכל ושאר כלים. לתוספות ולרא״ש, ברחב ד׳ מותר בכל הכלים.**
+- **EN** — **For Rambam and Rashi, one may use an otherwise permitted ledge over a public domain only for clay, glass and similar vessels that break on falling. Food and other utensils are prohibited. Tosafos and Rosh permit all utensils on a ledge four tefachim wide.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר והרמ״א, משטח רחב כגג שהמשתמש עומד עליו עם הכלי מותר בכל הכלים, שאינו בכלל זיז.
+- **EN** — In the view of the author and Rema, all vessels are permitted on a broad surface like a roof where the person stands with the vessel, since this is no longer a ledge.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיז מעל כרמלית בגובה י׳, במקום שאין חילוק רשויות או שיש זיז יחיד, מותר בשימוש בין רחב ובין צר, אף בדברים שאינם נשברים. בפחות מד׳ בשני הזיזים אין חילוק רשויות.**
+- **EN** — **A ledge ten tefachim high over a karmelis is permitted for use when it is the only ledge or the ledges do not create separate domains. This applies whether wide or narrow, even for objects that do not break. If both ledges are under four wide, there are no separate domains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר זיז ד׳ על ד׳ נידון לעצמו. זיז צר מד׳ הוא כחורי רשות היחיד רק כנגד החלון.
+- **EN** — In the author’s view a four-by-four ledge is classified on its own. A narrower ledge is a recess of the private domain only directly in front of the window.
