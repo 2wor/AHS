@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 424
+- **Target:** Orach Chaim, Siman 425
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–423 passed editorial and structural review, totaling 5353 se’ifim.
+- **Review status:** Simanim 1–424 passed editorial and structural review, totaling 5356 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 424 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 425 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -951,3 +951,5 @@ Siman 421 is complete. All 1 se’ifim passed Hebrew source, bilingual, and stru
 Siman 422 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Verified Amidah omission branches, Hallel status and blessing customs, interruptions, and reading order. Next is Orach Chaim 423:1.
 
 Siman 423 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked four aliyos and all division alternatives, liturgical sequence, tefillin and Musaf wording. Next is Orach Chaim 424:1.
+
+Siman 424 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the bread obligation distinction, intermediate blessing, historical rite and proposed reading of Soferim. Next is Orach Chaim 425:1.

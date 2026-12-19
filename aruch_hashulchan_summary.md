@@ -51238,3 +51238,26 @@
 
 - **HE** — אומרים ״נתת״ בקמץ. ב״ושעירי חטאת״ או ״חטאות״ וב״זכרון לכולם יהיו״ ושינויי ״לכולנו״ או ״היו״ ינהג כמנהגו. לדעת המחבר ״ולכפרת פשע״ כל שנת העיבור, ויש שאומרים רק עד אחר אדר שני. ״וחוקי ראשי חודשים להם קבעת״ על חשבון סיני. בקדושה מנהגנו ״נקדש״ וספרדים ״כתר״, בלי הוספות שבת ויום טוב. אחר החזרה קדיש שלם, ויש אומרים ״ברכי נפשי״ על שם ״עשה ירח למועדים״.
 - **EN** — Pronounce nasata with a kamatz. Follow custom for the variants ve-se’irei chatas or chata’os, and zikaron lechulam yihyu or the variants lechulanu or hayu. The author says ulechaparas pasha throughout a leap year, while some stop after Adar II. “You established for them the laws of the new months” refers to the calendar received at Sinai. In Kedushah our custom says Nekadesh and the Sephardic custom says Keser, without Shabbos and festival additions. Full Kaddish follows the repetition. Some say Borchi Nafshi for its verse “He made the moon for appointed times.”
+
+# Orach Chaim — סימן 424
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר ״יעלה ויבוא״ בברכת המזון לפני ״ובנה ירושלים״. שכח ונזכר קודם ״הטוב והמטיב״ אומר בשם ״ברוך שנתן ראשי חודשים לעמו ישראל לזכרון״, כמבואר בסימן קפ״ח. התחיל ״הטוב והמטיב״ אינו חוזר, שאין חיוב אכילת פת בראש חודש.**
+- **EN** — **Say Yaaleh Veyavo in Birkas Hamazon before Uvnei Yerushalayim. If he omitted it and remembers before Hatov Vehameitiv, he says with Hashem’s name, “Blessed is He Who gave new months to His people Israel as a remembrance,” as explained in Siman 188. Once he has begun Hatov Vehameitiv he does not repeat, because eating bread is optional on Rosh Chodesh.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — במסכת סופרים מתואר מעמד זקנים, חשובים ותלמידים מן המנחה עד שקיעה. בירכו על היין וברכה על קביעת החודשים והמועדים, שסופה ״מקדש ישראל וראשי חודשים״. אחר כך אמרו דברי הודאה ובקשות לגאולה ולבניין המקדש, והעם ענו אמן וקראו ״מקודש״. לדעת המחבר כך נהגו בקידוש החודש.
+- **EN** — Maseches Soferim describes elders, dignitaries, and students gathering from Minchah until sunset. They blessed over wine and recited a blessing for fixing the months and festivals, ending “Who sanctifies Israel and the new months.” Thanks and prayers for redemption and the rebuilding of the Temple followed, and the people answered Amen and proclaimed “Sanctified.” The author understands this as part of the sanctification of the month.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע לתקן נוסח שירי המוספים במסכת סופרים: לראש חודש ״ברכי נפשי״, לראש השנה ״כל העמים תקעו כף״, וליום הכיפורים ״ממעמקים״. בכך נתיישב חסרון שיר ראש חודש והקושי בייחוס ״ברכי נפשי״ ליום הכיפורים, שמחקו הגר״א.
+- **EN** — The author proposes amending the list of Musaf songs in Maseches Soferim so that Borchi Nafshi is for Rosh Chodesh, Kol Ha’amim Tiku Chaf for Rosh Hashanah, and Mima’amakim for Yom Kippur. This supplies the missing Rosh Chodesh song and resolves the problem of assigning Borchi Nafshi to Yom Kippur, a reading the Gaon deleted.
