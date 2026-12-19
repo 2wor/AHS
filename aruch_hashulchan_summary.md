@@ -47303,3 +47303,88 @@
 
 - **HE** — הברכה אינה מעכבת, ולמחבר אפשר לברך לפני כניסת שבת גם לאחר הגבייה. מי שאינו מבני החצר ואינו עושה מעשה בעירוב לא יברך. זיכוי ביום טוב שחל בערב שבת אסור, כדלהלן בסימן תקכ״ח. אפוטרופוס נותן חלק בעירוב בשביל קטן, כדי שלא יטלטל באיסור ושביתו לא יאסור על בני החצר.
 - **EN** — The blessing does not affect validity, and in the author’s view may be said after collection before Shabbos begins. Someone outside the courtyard who does nothing to establish the eruv should not recite it. Conferring shares on Yom Tov that falls on Friday is prohibited as discussed in Siman 528. A guardian may contribute for a minor to avoid prohibited carrying and to keep the minor’s house from restricting the courtyard.
+
+# Orach Chaim — סימן 367
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרגיל להשתתף עם בני המבוי ואינו רוצה הפעם, נוטלים את חלקו בעל כרחו. כן בעירוב חצרות. לתוספות ולרא״ש צריך דעת אשתו או אחד מבני הבית, אף כשהוא מוחה, ובלי דעתם אין נוטלים.**
+- **EN** — **If someone who normally joins the alley’s shituf refuses this time, his share may be taken against his will. The same applies to a courtyard eruv. Tosafos and Rosh require consent from his wife or a member of his household even if he objects. Without their consent, the share may not be taken.**
+
+### טעם הדין / Rationale
+
+- **HE** — עירוב עושה את כולם כדרים יחד, ולשיטתם צריך שלפחות אחד מבני הבית יסכים להיכלל בדירה המשותפת.
+- **EN** — An eruv treats everyone as living together. On their view at least one household member must agree to be included in the common residence.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ולרמב״ם, בני מבוי נוטלים בעצמם חלק שיתוף מן הרגיל שאינו משתתף, ואת מי שאינו רוצה כלל כופים להשתתף. המגיד משנה והבית יוסף מפרשים שבאינו רגיל הכפייה על פי בית דין, ובני המבוי אינם נוטלים בעצמם.**
+- **EN** — **For Rif and Rambam the alley residents may themselves take a share from someone who usually joins but fails to do so, and compel a resident who refuses altogether to participate. Maggid Mishneh and Beis Yosef read compulsion of an irregular participant as requiring a beis din, rather than letting the residents take the share themselves.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי מפורש שנוטלים בעל כרחו כשממאן מחמת כילות, בלי להזכיר בית דין או דעת אשתו. הסירוב המונע נטילה הוא של צדוקי שאינו מודה בעירוב. המחבר רואה בזה סיוע לרי״ף ולרמב״ם שאין דעת האשה מעכבת, וקושי לפירוש שהכפייה רק בבית דין.
+- **EN** — Yerushalmi expressly permits taking a share against the will of someone refusing out of stinginess, without mentioning a beis din or consent of his wife. Refusal precludes taking where a Sadducee rejects the institution of eruv. The author sees support here for Rif and Rambam on consent and difficulty for a reading requiring a beis din.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר ברמב״ם, אם הדייר אוסר על בני המבוי, נוטלים ממנו גם כשאינו רגיל להשתתף, ורשאים לכופו שיתרום בקביעות. אם אינו אוסר עליהם, כגון שיש לו מוצא אחר ואינו אוסר כאן, אין כופים אף כשהוא רגיל.**
+- **EN** — **In the author’s reading of Rambam, residents may take a share from someone whose residence restricts the alley even if he does not normally participate, and may compel him to contribute regularly. If he does not restrict them, such as where he uses another outlet and poses no restriction here, they may not compel him even if he usually contributes.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם ״רגיל״ הוא לשון המקרה המצוי. המחבר למד כן מן הירושלמי, ומדין כפייה לעשות לחי וקורה גם בלא הרגל קודם.
+- **EN** — For Rambam “regular” describes the ordinary case. The author derives this from Yerushalmi and the rule allowing compulsion to make a sidepost or crossbeam without established practice.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ולרא״ש אין השכנים נוטלים בעצמם בלי דעת אשתו או אחד מבני ביתו, אף שהאיש רגיל ואוסר. ברגיל מועילה דעתה אף כשאינו אוסר. לרי״ף ולרמב״ם הקובע אם הוא אוסר, והנטילה מעצמם להבנת המחבר או על פי בית דין להבנת המגיד משנה והבית יוסף כשאינו רגיל.**
+- **EN** — **For Tosafos and Rosh neighbors cannot take a share on their own without consent of his wife or a household member, even if he usually joins and restricts them. For a regular participant, her consent works even if he does not restrict them. Rif and Rambam make the restriction decisive. When he does not regularly join, the author allows the neighbors to act themselves, while Maggid Mishneh and Beis Yosef require a beis din.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ולרא״ש אשתו מערבת אף נגד מחאתו אם הוא אוסר על החצר, אפילו אינו רגיל לערב בה. כשביתו פתוח לשתי חצרות, רגילות כניסה ויציאה קובעת באיזו הוא אוסר. בחצר שאינו אוסר עליה, מועילה דעתה כנגד מחאתו אם רגיל לערב עמה.**
+- **EN** — **For Tosafos and Rosh a wife may make an eruv for her husband over his objection if he restricts the courtyard, even if he does not normally join it. If his home opens to two courtyards, his usual entrance and exit determine where he restricts carrying. In a courtyard he does not restrict, she may act over his objection if he usually joins its eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאינו אוסר ואינו רגיל, מחאתו מונעת ממנה לערב. בלא מחאה מפורשת, מערבת בלא ידיעתו אף אז, שמסתמא נוח לו.
+- **EN** — When he neither restricts nor regularly joins, his objection prevents her from making the eruv. Without an express objection she may do so even then without his knowledge, since he is presumed to agree.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אשתו מערבת שלא בידיעתו כשאינו מוחה. אם אמר שאינו מערב או משתתף, אינה רשאית לערב בניגוד לדעתו, אף כשהוא רגיל ואוסר. באוסר השכנים עצמם רשאים ליטול חלקו בעל כרחו, ולא מכוחה.**
+- **EN** — **For Rambam a wife may make an eruv without her husband’s knowledge if he does not object. If he declares that he will not join the eruv or shituf, she cannot act against his wishes even if he usually joins and restricts others. If he restricts them, the neighbors may take his share by their own authority rather than through hers.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לתוספות ולרא״ש, האשה רשאית לתת חלקו של בעלה, אבל לא לזכות משלו לאחרים בלי ידיעתו. לדעת המחבר אם רגיל תמיד לזכות לאחרים ולא מיחה, רשאית לעשות כן. ממזונותיה רשאית לזכות.**
+- **EN** — **Even for Tosafos and Rosh, the wife may give her husband’s share but may not grant shares of his property to others without his knowledge. In the author’s view she may do this if he regularly does so and has not objected. She may grant shares from her own provisions.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשבעל הבית ואשתו אינם בעיר, בני הבית רשאים לערב בלי ידיעתו בחצר שהוא אוסר, בין כשהיא פתחו היחיד ובין כשהוא רגיל בה מבין שתיים. כשאינו רגיל ואינו אוסר, אין נותנים בלי דעתו. לתוספות ולרא״ש בני החצר עצמם אינם רשאים ליטול בעל כרחו.**
+- **EN** — **When the householder and his wife are away, household members may contribute without his knowledge to a courtyard he restricts, whether it is his sole outlet or the one he regularly uses among two. If he neither regularly uses that courtyard nor restricts it, they cannot give without his knowledge. For Tosafos and Rosh the other courtyard residents may not take a share against his will on their own.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א מי שאינו רגיל לערב והקנה עירוב וחזר בו לפני שבת, צריך לחזור ולזכות, וברגיל העירוב חל בעל כרחו. לדעת המחבר מדובר בפת שכבר מסר לכמה שבתות, ואף לתוספות ולרא״ש ההרגל מונע את ביטולה בחזרתו.
+- **EN** — According to Rema, someone who does not normally make an eruv and withdraws after granting a share before Shabbos must grant it anew, while a regular participant’s eruv remains effective against his wishes. The author reads this as bread already handed over for several Shabbosos. Even Tosafos and Rosh would hold that regular practice prevents his withdrawal from canceling it.
