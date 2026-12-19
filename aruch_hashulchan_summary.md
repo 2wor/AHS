@@ -50264,3 +50264,108 @@
 
 - **HE** — ממתין עד הלילה, אבל אם אינו יכול לסבול גשם או שמש או צריך לנקביו ונכנס לעיר בהכרח, העיר נחשבת לו כד׳ אמות, כדלהלן בסימנים ת״ה ות״ו. היציאה מן התחום בדרך זו נידונה כאונס.
 - **EN** — He waits until nightfall. If intolerable rain or sun or the need to relieve himself forces him to enter town, the whole town counts as his four amos, as discussed in Simanim 405–406. This manner of leaving the boundary is treated as involuntary.
+
+# Orach Chaim — סימן 405
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היוצא חוץ לתחום אפילו אמה אחת אינו חוזר לתחומו. המחבר שואל מדוע אין ד׳ אמותיו מובלעות בתחום הישן ומתירות חזרה, כמו היוצא למצווה שקיבל אלפיים ומקצתן מובלעות בתחומו הראשון.**
+- **EN** — **Someone who leaves his techum even by one amah may not return to it. The author asks why his four amos do not overlap his original boundary and permit return, as when a person who left for a mitzvah receives two thousand amos that overlap his original boundary.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרע״ב ולרבנו יהונתן התנא כאן אינו מקבל הבלעת תחומין. המחבר מבאר שלרש״י המשנה ביוצא במזיד שלא למצווה, ואילו באונס או למצווה הבלעת תחומין מועילה.
+- **EN** — Bartenura and Rabbeinu Yehonasan understand this tanna to reject overlapping boundaries. The author reads Rashi as applying the Mishnah to deliberate departure without a mitzvah, leaving overlap effective for involuntary departure or departure for a mitzvah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ד׳ אמותיו של היוצא מתחילות במקום רגליו כלפי חוץ, ולכן אינו חוזר. לדעת המחבר אין ללמוד מן הישן בדרך שיכול לבחור צד, שכן כאן כבר יצא מן התחום. משאיר פתוח אם הרמב״ם מחמיר גם באונס או מודה בו לרש״י.**
+- **EN** — **For Rambam the four amos of someone who left start at his feet and extend outward, so he cannot return. The author distinguishes a person asleep outdoors who can choose a direction, since here he has already gone beyond his boundary. He leaves open whether Rambam is stringent even when the departure was involuntary.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד יציאה מועטת נחשבת אונס, ויכול לבחור את ד׳ אמותיו כלפי התחום ולשוב. המשנה עוסקת בבחר את האמות לצד חוץ. המחבר מפרש את דברי ר״י שהיוצא אינו נידון כמי שלא יצא, אך לאחר שבחר לצד תחומו ונכנס בד׳ אמותיו, יכול להלך בכל התחום.**
+- **EN** — **For Raavad a slight departure counts as involuntary. The person can choose the four amos toward his boundary and return. The Mishnah concerns someone who already chose the outward direction. The author reads Ri as treating the departure as real but allowing the person to choose inward, enter his original boundary within his four amos and then walk throughout that boundary.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שבכניסת שבת היה אפילו אמה מחוץ לתחום העיר אינו מקבל את תחום העיר, אלא אלפיים אמה לכל רוח ממקומו. רגל אחת בתוך התחום ואחת בחוץ, דינו כמי שכולו בפנים.**
+- **EN** — **Someone even one amah outside the town’s boundary at Shabbos onset does not acquire the town’s boundary. He has two thousand amos in each direction from his own location. A person with one foot inside and one outside counts as entirely inside.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היוצא בשוגג או באונס, רשאים אנשים שעירבו לאותו צד להקיפו במחיצת בני אדם, בתנאי שאינם יודעים שהם משמשים מחיצה. אם ההיקף מגיע לתחומו, רשאי להיכנס אליו אף שההיקף גדול מאלפיים אמה. ביוצא במזיד אין מחיצה שנעשתה בשבת מתירה לו להלך בכולה.**
+- **EN** — **Someone who left inadvertently or involuntarily may be surrounded by people who made an eruv in that direction, provided they are unaware they serve as a partition. If this enclosure reaches his original boundary, he may reenter even across an enclosure larger than two thousand amos. A Shabbos enclosure does not let someone who left deliberately walk throughout it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליוצא מחוץ לתחום יש רק ד׳ אמות, בין במזיד ובין בשוגג או באונס. יצא באונס והוחזר באונס, הרי הוא כמי שלא יצא. אם חזר כך לעירו, כולה כד׳ אמות ועוד אלפיים לכל רוח. אם יצא במזיד או חזר במזיד, יש לו רק ד׳ אמות.**
+- **EN** — **Someone outside his boundary has only four amos whether he left deliberately, inadvertently or involuntarily. If taken out and brought back involuntarily, he is treated as though he never left. If returned that way to his town, the entire town counts as four amos with two thousand beyond it in each direction. A deliberate departure or return leaves him only four amos.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי ששבת בעיר מוקפת לדירה, יצא במזיד וחזר לעיר בין באונס ובין לדעת, רשאי להלך בכל העיר אך לא מחוצה לה. יצא וחזר באונס, אפילו הוחזר לעיר אחרת בתוך תחומו, מהלך בכולה ותחומו הראשון חוזר.**
+- **EN** — **Someone who began Shabbos in a residentially enclosed town, left deliberately and returned either involuntarily or deliberately may walk throughout the town but not beyond it. Someone taken out and returned involuntarily may walk throughout even a different town within his original boundary, which is restored.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהוציאוהו באונס והניחוהו בדיר, סהר, מערה או עיר מוקפת לדירה, הולך בכולה אף מחוץ לתחומו. היוצא במזיד מוגבל לד׳ אמות. עיבורה של עיר שאינו מוקף אינו כד׳ אמות אף למי שהוכנס אליו באונס.**
+- **EN** — **Someone taken outside involuntarily and placed in a pen, enclosure, cave or residentially walled town may walk throughout it even outside his boundary. Someone who went out deliberately is limited to four amos. An unenclosed town extension does not count as four amos even for someone brought there involuntarily.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השובת בספינה מבעוד יום מהלך בכולה גם לאחר שהפליגה. אם נפרצו דופנותיה בשבת, כשהיא נעה מהלך בכולה, שהיא מעבירה אותו בכל פעם לד׳ אמות אחרות. כשהיא עומדת והוא כבר מחוץ לתחומו, אין לו אלא ד׳ אמות.**
+- **EN** — **Someone aboard a boat at Shabbos onset may walk throughout it after departure. If the walls break on Shabbos, he may still walk throughout while it is moving because it continuously carries him into a new four-amah area. Once it stops, if he is already beyond his boundary, he has only four amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מעמיד את הדין במי שקנה שביתה ביבשה או במים רדודים. אם עבר לספינה אחרת או להיקף אחר, אינו מהלך בכולו כשלא שבת במחיצותיו.
+- **EN** — The author applies this to someone who acquired a resting place on land or in shallow water. If he moves to another boat or enclosure whose walls did not surround him at Shabbos onset, he is not permitted to walk throughout it.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמחיצות אמצע הספינה גבוהות י׳, הרמ״א מתיר גם בקצותיה הנחשבים כחורי רשות היחיד, כל שאין הפרוץ מרובה ואין פרצה יותר מי׳ אמות. כשהמחיצה חסרה, המחבר מבאר שחלל קיים מתחת לרצפה מצטרף לגובה י׳, אף שאין אומרים חוקקין להשלים בדרך כלל.**
+- **EN** — **Where the boat’s central walls reach ten tefachim, Rema permits its ends as recesses of the private domain, provided gaps do not predominate and no breach exceeds ten amos. Where the walls fall short, the author explains that existing space below the deck combines toward ten, though hypothetical carving normally does not complete a required dimension.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכנס לספינה בהיתר כדי לישב בה, ובעליה הפליגה מעבר לתחומו במים רדודים ושבה לנמל הראשון, הרי הוא כמי שהוציאוהו והחזירוהו באונס. וכן כשקנה שביתה בספינה במים רדודים בין השמשות והפליגה בשבת וחזרה.**
+- **EN** — **If someone boarded permissibly to sit on a boat and its owner sailed beyond his boundary in shallow water and returned to the first port, he counts as taken out and returned involuntarily. The same applies if he acquired residence in shallow water aboard at twilight and the boat sailed away and returned on Shabbos.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שהוצאו והוחזרו לתחומם, אף במזיד, לא הפסידו תחומם, שהפירות אנוסים. ביו״ט מוליכים אותם כבראשונה, ובשבת מותרים באכילה במקומם אף למי שהחזירם לצורכו במזיד. לא קנסו בתחומין כשהפירות לא נשתנו ושבו למקומם.**
+- **EN** — **Fruit taken out and returned to its boundary retains it even if the act was deliberate, since the fruit did not leave voluntarily. On Yom Tov it may be moved as before, and on Shabbos it may be eaten in place even by the person who deliberately returned it for himself. There is no penalty for this boundary violation when the fruit did not change and returned to its original place.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שעדיין מחוץ לתחומם, אם הוציאום בשוגג רשאים לאכלם מי שעירבו לאותו צד, ואין מטלטלים אותם חוץ לד׳. במזיד יש אוסרים באכילה לכולם, ויש מתירים למי שלא הוציאם וכן הכריעו אחרונים. מהירושלמי משמע להחמיר, ועל ידי נכרי המחבר מתיר.**
+- **EN** — **Fruit still outside its boundary after inadvertent removal may be eaten by those whose eruv reaches it, but may not be moved beyond four amos. If removed deliberately, some prohibit it to everyone, while others and later authorities permit it to someone who did not remove it. Yerushalmi implies the stricter view, and the author permits where a non-Jew took it out.**
