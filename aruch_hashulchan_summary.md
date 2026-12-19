@@ -52388,3 +52388,78 @@
 
 - **HE** — **אפילו ידוע שהבעלים לא בדקו, נאמנים לומר ״אנו בדקנוהו״ כשביטל את החמץ, וקטן צריך דעת לבדוק. בלא ביטול אין סומכים על נאמנות זו. למגן אברהם אין כדאי לסמוך לכתחילה על בדיקת נשים, ובמקומנו המחבר מעיד שנשים בודקות ומנקות ביתר דקדוק.**
 - **EN** — **Even where the owners are known not to have searched, these witnesses are trusted if they say “We searched it,” provided the chametz was renounced. A minor must understand how to search. Without renunciation this rule of reliance does not apply. Magen Avraham advises against relying on a woman’s search initially. The author reports that women in his community search and clean more meticulously.**
+
+# Orach Chaim — סימן 438
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חוששים שמא גררה חולדה חמץ למקום שאין מכניסים בו חמץ, אפילו חולדות מצויות שם. שאם חוששים מבית לבית, אין לדבר סוף.**
+- **EN** — **Do not suspect that a rodent carried chametz into a place where none is brought, even if rodents are common there. If movement from house to house were suspected, there would be no end to it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראה חולדה נוטלת חמץ, צריך בדיקה מחדש, שאין ספק אכילה מוציא מידי ודאי חמץ אף שדרכה לאוכלו.**
+- **EN** — **If he saw a rodent take chametz, he must search again. Possible consumption does not override certain chametz even though the animal generally eats it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החק יעקב מחמיר אף לאחר ביטול, כשהספק מדרבנן. המחבר מסתפק אם גם אז אין ספק מוציא מידי ודאי.
+- **EN** — Chok Yaakov is stringent even after renunciation, when the doubt is rabbinic. The author leaves open whether possible consumption still cannot override certain chametz in that case.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראה עכבר נכנס לחדר בדוק וככר בפיו, ומצא פירורים אפילו כדי ככר שלמה, בודק שוב אותו חדר בלבד, אף אם ביטל. אין עכבר, כלב או תרנגול דרכם לפרר, ופירורים אינם ראיה על ככר זו, גדולה או קטנה.**
+- **EN** — **If he sees a mouse enter a searched room carrying a loaf and finds crumbs, even the amount of a whole loaf, he searches that room again even after renunciation. Mice, dogs and chickens do not normally crumble bread, so crumbs do not account for that loaf, large or small.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תינוק שאינו נאמן לומר שאכל ונכנס בככר לחדר בדוק, אם נמצאו אחריו פירורים תולים שפירר את הככר או שאכל מקצתה. אם לא נמצאו פירורים צריך לבדוק. יש מחמירים גם בפירורים כשהם פחות מכדי הככר, שאין ספק אכילה מוציא מידי ודאי.**
+- **EN** — **If a child too young to be trusted to say he ate a loaf took it into a searched room and crumbs are found afterward, attribute them to his crumbling the loaf or eating part of it. If no crumbs are found, search again. Some require searching even when crumbs are found if they do not amount to the loaf, since possible consumption does not override certain chametz.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר כשאפשר לתלות אפילו בלא ביטול תולים, ולצד שאין תולים אף בביטול חוששים אם אומרים שאין ספק מוציא מידי ודאי בדרבנן.
+- **EN** — In the author’s view, where the inference is strong enough it applies even without renunciation. Where it fails, there is still concern after renunciation if possible consumption cannot override certainty in rabbinic cases.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכנס עכבר בככר ויצא עכבר בככר, תולים שהוא הראשון. היו שונים בצבעם או ניכר שאינו אותו עכבר, בודק. גם אם יצאה חולדה בככר בלבד בודק, ואין תולים שחטפה מן העכבר. יצאה החולדה עם העכבר והככר בפיה, לרמב״ם אינו צריך לבדוק.**
+- **EN** — **If a mouse enters carrying a loaf and a mouse exits carrying a loaf, assume it was the same mouse. If their colors differ or the mouse is otherwise recognizable as different, search. Likewise search if a rodent emerges with only a loaf, without assuming that it took the loaf from the mouse. If it emerges holding both mouse and loaf, Rambam exempts him from searching.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לגאונים ״אם תמצא לומר״ פושט את הבעיות הראשונות, ולכן לרמב״ם דינן אף בלי ביטול. כשהחולדה יצאה עם עכבר וככר נשאר בתיקו, והמגיד משנה מפרש שהקל הרמב״ם אחר ביטול משום ספק דרבנן. לטור כולן ספקות, ומקילים רק אם ביטל. לשון הרמב״ם המשווה את כולן נשארה למחבר בצריך עיון.
+- **EN** — For the Geonim, the Gemara’s “if you say” resolves the earlier questions, so on that reading Rambam applies their rulings even without renunciation. The case of a rodent leaving with both mouse and loaf was unresolved. Maggid Mishneh says Rambam is lenient after renunciation because the doubt is rabbinic. For Tur all these cases are unresolved, allowing leniency only if the chametz was renounced. The author questions Rambam’s wording, which seems to treat them alike.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נחש נכנס לחור ופת בפיו, אין מחייבים לשכור לוכד להוציאה כשביטל, שספק שמא הנחש יוציאה או יאכלנה, ולא הטריחוהו בהוצאה מספק דרבנן.**
+- **EN** — **If a snake enters a hole carrying bread, after renunciation there is no requirement to hire a snake-handler to retrieve it. The snake might carry it out or eat it, and the Sages did not impose that expense for a rabbinic doubt.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כזית חמץ על קורה גבוהה, לרמב״ם ולשולחן ערוך מביא סולם להורידו שמא ייפול ויאכלנו. בבור די בביטול. לטור גם על קורה הדבר ספק ובביטול אינו צריך להוריד. לפי נוסח הבבלי שלפנינו וכלל הגאונים אף בבור היה צריך להעלות, ולרמב״ם נוסח אחר.**
+- **EN** — **For a kezayis of chametz on a high beam, Rambam and the Shulchan Aruch require bringing a ladder to take it down, lest it fall and be eaten. For chametz in a pit renunciation suffices. Tur treats even the beam case as doubtful and allows leaving it there after renunciation. The extant Bavli and the Geonim’s rule would also require removing it from a pit, while Rambam had a different text.**
+
+## סעיף 9 / Se’if 9
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר דין בור ברמב״ם אף בשעת בדיקה, ויכוון עליו בביטול שאחריה. לראב״ד רק כשנמצא אחר בדיקה וביטול, ובשעת בדיקה חייב להעלותו. נפל לבאר מים נחשב כמבוער.
+- **EN** — The author reads Rambam’s pit ruling as applying even during the search, with the loaf included in subsequent renunciation. Raavad applies it only if it was found after search and renunciation. If found during the search, he requires retrieval. Chametz fallen into a well of water is deemed destroyed.
