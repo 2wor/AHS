@@ -49201,3 +49201,43 @@
 
 - **HE** — עירוב נפרד בחצר הכלולה בעירוב העיר עלול לחלק את העירוב, ולדעת המחבר אין לעשותו אלא בתנאי שיחול רק אם עירוב העיר בטל.
 - **EN** — In a courtyard covered by the town eruv, a separate eruv may divide the arrangement. In the author’s view one may make it only on condition that it take effect if the town eruv is invalid.
+
+# Orach Chaim — סימן 388
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלי עירוב ושיתוף אין מוציאים מן הבתים לחצרות או למבוי. כלי בית אסורים גם מחצר לחצר ולמבוי. כלי חצר ומבוי מותרים ביניהם, שגגות, חצרות, קרפיפות ומבואות רשות אחת לכלים ששבתו בהם.**
+- **EN** — **Without an eruv and shituf, one may not carry out of houses into courtyards or the alley. Household items also cannot pass between courtyards or from courtyards to the alley. Items that began Shabbos in the courtyard or alley may pass among them because roofs, courtyards, enclosures and alleys form one domain for these items.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב, אם כל חצר עירבה לעצמה אסור להעביר גם כלי חצר לחצר אחרת ולמבוי, שמא יטלטלו כלי בית המצויים בחצר. לשמואל ולר׳ יוחנן אין גוזרים כך, ורוב הפוסקים מתירים כלי חצר אף כשעירבו.**
+- **EN** — **Rav prohibits transfer of even courtyard items to another courtyard or the alley if each courtyard made its own eruv, lest readily available household items also be transferred. Shmuel and R. Yochanan impose no such safeguard. Most authorities permit courtyard items even when the courtyards made separate eruvin.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם במבוי שלא נשתתפו בו, אם החצרות עירבו עם הבתים, אין מטלטלים במבוי אלא בד׳ אמות, שנראה כאילו יש בו בתים בלי חצרות ואינו ניתר בלחי או קורה. אם לא עירבו, מטלטלים בכל המבוי כלים ששבתו בו.**
+- **EN** — **For Rambam, without a shituf, where the courtyards made eruvin with their houses, carrying in the alley is limited to four amos. It counts as having houses without distinct courtyards, so a sidepost or beam does not suffice. If the courtyards did not make eruvin, items that began Shabbos in the alley may be carried throughout it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י, תוספות והראב״ד מבינים שטעם הבתים בלי חצרות נדחה במסקנת הסוגיה. המגיד משנה מסביר שלרמב״ם הוא עומד למסקנה.
+- **EN** — Rashi, Tosafos and Raavad read the Gemara as setting aside the rationale about houses without courtyards. Maggid Mishneh explains that Rambam retains it in the conclusion.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר, הרמב״ם מחמיר רק כשכל החצרות עירבו ונשאר המבוי בלא חצר נפרדת. כשמקצתן עירבו, המבוי נשאר מוכשר, ואף לרמב״ם מותר לטלטל כלי חצר ומבוי כהלכת שמואל ור׳ יוחנן.**
+- **EN** — **In the author’s view Rambam is stringent only where every courtyard made an internal eruv, leaving the alley without a distinct courtyard. If only some did, the alley remains eligible for its remedy, and even Rambam permits courtyard and alley items in accordance with Shmuel and R. Yochanan.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מבוי המוכשר בצורת הפתח אינו טעון בתים וחצרות, ולכן מותר אף אם כולן עירבו לעצמן. המחבר מפקפק בהיתר המגן אברהם בשני פסין כשארכו יתר מרחבו.
+- **EN** — An alley remedied by a doorway frame needs no houses and courtyards, so carrying remains permitted even if all made separate eruvin. The author questions Magen Avraham’s allowance with two strips where the alley is longer than wide.
