@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 348
+- **Target:** Orach Chaim, Siman 349
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–347 passed editorial and structural review, totaling 4643 se’ifim.
+- **Review status:** Simanim 1–348 passed editorial and structural review, totaling 4649 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 348 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 349 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -791,3 +791,5 @@ Scheduled continuation checkpoint. Exactly 300 new Orach Chaim se’ifim were re
 The existing continuation was verified active for December 19, 2026 at 03:00:35 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 347:15 and uses the 300-entry checkpoint.
 
 Siman 347 is complete. All 19 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled intended and unintended placement, stopping to rest versus adjusting a load, and domain creation or loss at the moment of lifting or placement. Next is Orach Chaim 348:1.
+
+Siman 348 is complete. All 6 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the successive readings, penalty and karmelis distinctions, and intent versus actual resting across the four-amah boundary. Next is Orach Chaim 349:1.

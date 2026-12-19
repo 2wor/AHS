@@ -44476,3 +44476,67 @@
 
 - **HE** — **בור עמוק י׳ ורחב ח׳ טפחים ברשות הרבים, שזרק לתוכו מחצלת וביטלה שם לעולם, וחילקה אותו לשני מקומות שכל אחד פחות מד׳ על ד׳, פטור, שהרשות בטלה עם ההנחה. וכן אם הניחה בקרקעית ומיעטה את העומק מי׳.**
 - **EN** — **One who throws a mat into a pit in a public domain ten tefachim deep and eight wide, leaves it there permanently, and thereby divides the pit into two spaces each under four by four is exempt because the domain is lost at placement. The same applies if the mat lands on the bottom and reduces the depth below ten.**
+
+# Orach Chaim — סימן 348
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוציא מחצרו יד מלאה פירות לאוויר רשות הרבים למטה מי׳, בשוגג מותר להחזירה ובמזיד קנסוהו להשהותה עד שתחשך, מפני שהתחיל במעשה שאילו גמרו היה חייב. למעלה מי׳ אין אוויר רשות הרבים, ואף אם הוציא למטה מי׳ רשאי להחזיר למעלה מי׳.**
+- **EN** — **If one extends a hand full of fruit from his courtyard into public-domain airspace below ten tefachim, he may withdraw it if he acted inadvertently. If he acted deliberately, the penalty is to leave it there until nightfall, because completing the act would incur liability. Above ten there is no public-domain airspace, and even if he extended the hand below ten he may withdraw it above ten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי אוקימתא אחרת, משחשכה התירו להחזירה שמא ישליך את הפירות ויעבור איסור תורה. מבעוד יום קנסו, שאין חיוב תורה בהשלכה כשהעקירה קדמה לשבת.
+- **EN** — Another reading permits withdrawal when he extended it after nightfall, lest he throw the fruit and violate Torah law. If he extended it before nightfall, the penalty applies because throwing incurs no Torah liability when the lifting preceded Shabbos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאוקימתא האחרונה מותר להחזיר לאותה חצר, אבל לא להכניס לחצר סמוכה, שלא תתקיים מחשבתו להוציא מכאן ושמא בפעם אחרת ישליך לרשות הרבים. לתוספות, כשהחצרות זו אחר זו לאורך רשות הרבים, עשוי להתחייב משום מושיט אף שלא לחברו.**
+- **EN** — **The final reading permits withdrawal to the same courtyard but prohibits bringing the fruit into an adjoining courtyard, lest he fulfill his intention to remove it and throw it into the public domain another time. According to Tosafos, where the courtyards lie one after the other along a public domain, he can incur liability for passing even without another recipient.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, כשהיד באוויר רשות הרבים למטה מי׳ ובשוגג, מותר להחזיר לחצרו ואסור לחצר השנייה שהתכוון להכניס אליה. במזיד אינו מחזיר אף לחצרו עד שתחשך, בין הוציא מבעוד יום ובין משחשכה.**
+- **EN** — **According to Rambam, if he inadvertently extended his hand into public-domain airspace below ten tefachim, he may withdraw it to his own courtyard but may not bring it into the second courtyard he intended. If he acted deliberately, he may not withdraw it even to his own courtyard until nightfall, whether he extended it before nightfall or after.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש חולקים שאין קנס בהוציא משחשכה, מהטעם שבסעיף א׳. הבית יוסף הביא שתי הדעות.
+- **EN** — Some disagree and impose no penalty when he extended it after nightfall, for the reason in se’if 1. Beis Yosef cites both views.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם איסור החזרה לחצר אחרת תלוי בכוונתו להכניס דווקא לשם. לרש״י, לטור ולשו״ע די שהתכוון להוציא מחצרו.**
+- **EN** — **For Rambam the prohibition on withdrawing into another courtyard depends on intent to bring the fruit specifically there. For Rashi, Tur and Shulchan Aruch, intent to remove it from his own courtyard suffices.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השו״ע מתיר בהוציא לכרמלית, שאין גוזרים גזירה לגזירה. למגן אברהם היתר זה בשוגג, אבל במזיד קנסו גם בכרמלית. מתוספות משמע שגזרו בכרמלית גם בשוגג.
+- **EN** — Shulchan Aruch permits withdrawal from a karmelis because one does not add a safeguard to a safeguard. Magen Avraham limits this to inadvertent action, since the deliberate act carries a penalty even in a karmelis. Tosafos imply a restriction even for inadvertent action in a karmelis.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המתכוון לזרוק ח׳ אמות ברשות הרבים ונח בסוף ד׳ חייב, שהגיע לשיעור המלאכה ובכלל מחשבתו היה שיעבור שם. נתכוון לד׳ ונח בסוף ח׳ פטור, אלא אם התכוון שינוח בכל מקום. לרש״י ולרב האי גאון אף בכיוון לח׳ ונח בד׳ פטור אם לא התכוון שינוח בכל מקום.**
+- **EN** — **Rambam imposes liability if one aimed eight amos in a public domain and the object rested at four, since four fulfills the required measure and lay on the intended path. If one aimed four and it rested at eight, one is exempt unless one intended it to rest anywhere. Rashi and Rav Hai Gaon exempt even when one aimed eight and it rested at four, unless any resting place was intended.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מעלה אפשרות שלרמב״ם צריך שיעבור בתוך ג׳ לארץ, אך מעיר שלשיטתו גם שם נדרשת הנחה על משהו.
+- **EN** — The author considers whether Rambam requires the object to pass within three tefachim of the ground, while noting that Rambam requires rest on something even there.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זרק לתוך ד׳ אמות ונתגלגל לחוץ, פטור. זרק לחוץ ונתגלגל פנימה, אם נח על משהו בחוץ חייב, ואם לא נח פטור. עצירת הרוח לרגע נחשבת הנחה על משהו.**
+- **EN** — **A throw aimed within four amos that rolls beyond them is exempt. If aimed beyond four and it rolls back inside, one incurs liability if the object first rests on something beyond four and is exempt if it never rests. A momentary arrest by the wind counts as resting on something.**
