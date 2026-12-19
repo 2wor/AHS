@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 404
+- **Target:** Orach Chaim, Siman 405
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–403 passed editorial and structural review, totaling 5237 se’ifim.
+- **Review status:** Simanim 1–404 passed editorial and structural review, totaling 5245 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 404 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 405 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -907,3 +907,9 @@ Siman 401 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 402 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled standing and flowing water, town ownership, partition dimensions and feed at a shared boundary. Next is Orach Chaim 403:1.
 
 Siman 403 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked enclosure timing, fixed walking boundaries, throwing and carrying, and whose belongings follow the boundary. Next is Orach Chaim 404:1.
+
+Scheduled continuation checkpoint. Exactly 300 new Orach Chaim se’ifim were reviewed (369:3–404:1). The first 299, through 403:4, were published after full siman QA. Primary and private backup main matched 05034080741a42b49398bea8ad0b10fe1d1993a2. Se’if 404:1 was saved locally after Hebrew-source, bilingual and structural batch review. Resume at 404:2, with 2–8 undrafted and full Siman 404 QA pending. Source: official pinned Sefaria Hebrew blob c9485f1b75d369b5cca43a0a97918d449de63f54.
+
+The existing continuation was verified active for December 19, 2026 at 14:01:26 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 404:2 and uses the 300-entry checkpoint.
+
+Siman 404 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled rabbinic and Torah-level doubt, traversable surfaces, levels above the waterbed and acquisition of a resting place while traveling. Next is Orach Chaim 405:1.

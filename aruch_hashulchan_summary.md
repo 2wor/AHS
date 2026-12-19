@@ -50201,3 +50201,66 @@
 
 - **HE** — **לרמ״א ותוספות, טלטול ביד אסור חוץ לד׳ אף בתוך האלפיים, שהחלק המותר בהליכה פתוח במילואו לחלק האסור. לרש״י אין זה פתוח למקום האסור, שהזריקה מותרת גם לשם ורק ההליכה נאסרה. הט״ז ואחרונים הכריעו כרש״י.**
 - **EN** — **For Rema and Tosafos, carrying by hand is prohibited beyond four amos even inside the two thousand, because the walkable area opens fully into a prohibited place. For Rashi throwing is permitted there and only walking is restricted, so that place does not invalidate the adjoining area. Taz and later authorities follow Rashi.**
+
+# Orach Chaim — סימן 404
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא מסתפקת אם יש תחומין למעלה מי׳ טפחים. המחבר מסביר שתחומין נמדדים בדרך כלל ברשות הרבים ובכרמלית, שאינן תופסות למעלה מי׳. רשות היחיד עולה עד לרקיע, אך מקום מוקף לדירה נחשב כד׳ אמות ואינו בכלל המדידה. אפשר שמטעם זה אין תחומין למעלה מי׳, ואפשר שאין לחלק. טעם נוסף יתבאר בסעיף ז׳.
+- **EN** — The Gemara leaves open whether techum restrictions apply above ten tefachim. The author explains that boundaries are generally measured in public domains and karmelis, whose airspace ends at ten. A private domain extends indefinitely upward, but a residential enclosure counts as four amos and is excluded from the distance measurement. This may give grounds to exempt travel above ten, or the distinction may not affect techum. A further rationale appears in se’if 7.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולשו״ע, ספק תחומין למעלה מי׳ טפחים מוכרע להקל באלפיים אמה שהם מדרבנן. ביציאה מתוך י״ב מיל אל מעבר להם, מחמירים לפי הרמב״ם ודעימיה ששיעור זה מן התורה. לרוב הפוסקים שכל תחומין דרבנן, מקילים אף שם.**
+- **EN** — **According to Rambam and Shulchan Aruch, the doubt about techum above ten tefachim is resolved leniently for the rabbinic limit of two thousand amos. Crossing the twelve-mil boundary is treated stringently by Rambam and those who regard that limit as Torah law. Most authorities treat all techum restrictions as rabbinic and resolve the doubt leniently there too.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור החמיר בתחומין למעלה מי׳ בעקבות הרא״ש. המחבר דוחה את ההסבר שספק שלא נפשט בגמרא מחייב חומרא, ומציע שהרי״ף והרא״ש ראו במעשה ספינת רבן גמליאל ראיה לאיסור, ותירוץ המים הרדודים דחייה בלבד. למעשה פוסק להקל כרוב הפוסקים והשו״ע.**
+- **EN** — **Tur follows Rosh in applying techum restrictions above ten. The author rejects the explanation that an unresolved Talmudic doubt itself requires stringency. He suggests Rif and Rosh took the episode of Rabban Gamliel’s boat as evidence for the restriction, with the shallow-water explanation merely deflecting that proof. In practice he rules leniently with the majority and Shulchan Aruch.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מיקל בספק דרבנן אף כשלא ברור אם עבר למעלה מי׳, אף שיש צד לאסור גם אם עבר בגובה זה.**
+- **EN** — **Rema rules leniently in a rabbinic case even if it is uncertain whether the passage was above ten tefachim, despite the unresolved possibility of prohibition at that height.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום גבוה י׳ שאינו רחב ד׳, כגון דילוג על עמודים או הליכה על עמוד צר החוצה את התחום, נחשב למעלה מי׳. עמוד רחב ד׳ ונוח להילוך נחשב כקרקע, וכן גגות, הרים וגבעות. בהר זקוף הקשה לעלייה המחבר מעלה אפשרות לדונו כלמעלה מי׳ ומשאיר בצריך עיון.**
+- **EN** — **Travel on a surface ten tefachim high and under four wide counts as above ten, as when jumping across posts or crossing the boundary on one narrow pillar. A four-tefach-wide pillar suitable for walking counts as ground, as do roofs, hills and mountains. The author leaves open whether a mountain too steep to climb easily counts as above ten.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספינה השטה על מים שעומקם י׳ טפחים נידונה כהולכת למעלה מי׳ ביחס לקרקע שמתחת למים. המים עצמם נידונים כגוף אחד עד הקרקעית, ולכן תחומין עשויים לחול בהם גם על חלקם העליון, כדין מים מכונסים.**
+- **EN** — **A boat sailing on water ten tefachim deep is treated as traveling above ten, measured from the bed below the water. The water itself is one connected body down to the bed, so techum can apply even to its upper layers in the case of standing water.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מבאר שבתוך ימים ונהרות אין תחומין מן התורה אף לי״ב מיל, שהמים כרמלית והטלטול אסור בהם רק מדרבנן, וגם אינם דומים למחנה ישראל. לכן ספק למעלה מי׳ במים לקולא אף מעבר לי״ב מיל. ביבשה יש מקום לדמות מצד מקום פטור, אבל המעביר למעלה מי׳ יכול להתחייב שלא כזורק.
+- **EN** — Rambam explains that there is no Torah-level techum restriction on seas and rivers even at twelve mil. They are karmelis, where carrying is prohibited only rabbinically, and they do not resemble the Israelite camp. The doubt above ten is therefore resolved leniently on water even beyond twelve mil. On land, exempt airspace may seem analogous, but carrying above ten can incur liability unlike throwing.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא בספינה בשבת שהיתה כל הדרך למעלה מי׳ מן הקרקעית, יורד בנמל ומקבל אלפיים אמה לכל רוח, ובספק גובה מקילים. אם ירדה לתוך י׳, או שיצא ליבשה פעם אחת משחשכה, קנה שם שביתה אף לאחר כניסת שבת. אם הפליג אחר כך מעבר לתחומו, אין לו בנמל אלא ד׳ אמות.**
+- **EN** — **A traveler whose boat remained above ten tefachim from the bed throughout the voyage on Shabbos may go ashore at the port and has two thousand amos in each direction. Doubt about the height is resolved leniently. If the boat came within ten of the bed, or he went ashore once after nightfall, he acquired residence there even after Shabbos began. If he then sailed beyond that boundary, he has only four amos at the later port.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ממתין עד הלילה, אבל אם אינו יכול לסבול גשם או שמש או צריך לנקביו ונכנס לעיר בהכרח, העיר נחשבת לו כד׳ אמות, כדלהלן בסימנים ת״ה ות״ו. היציאה מן התחום בדרך זו נידונה כאונס.
+- **EN** — He waits until nightfall. If intolerable rain or sun or the need to relieve himself forces him to enter town, the whole town counts as his four amos, as discussed in Simanim 405–406. This manner of leaving the boundary is treated as involuntary.
