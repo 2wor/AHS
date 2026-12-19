@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 363
+- **Target:** Orach Chaim, Siman 364
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–362 passed editorial and structural review, totaling 4799 se’ifim.
+- **Review status:** Simanim 1–363 passed editorial and structural review, totaling 4862 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 363 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 364 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -821,3 +821,5 @@ Siman 360 is complete. All 13 se’ifim passed Hebrew source, bilingual, and str
 Siman 361 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fixed-ladder conditions, breach location and scale, and the distinction between roof-edge closure and reduction of roofed enclosure area. Next is Orach Chaim 362:1.
 
 Siman 362 is complete. All 37 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled temporary and restored partitions, human and animal partitions, perimeter open ratios, and the mechanics and scope of doorway frames. Next is Orach Chaim 363:1.
+
+Siman 363 is complete. All 63 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled posts and beams, measurement conventions, courtyard and alley bounds, natural partitions, and internal and lengthwise divisions. Next is Orach Chaim 364:1.

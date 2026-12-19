@@ -46083,3 +46083,631 @@
 
 - **HE** — **הקנה העליון צריך שלא יינטל ברוח. תנודה מועטת מותרת כשהוא קשור בשני קצותיו ונשאר במקומו, שלא כענפים הנעים הרבה. לרוקח וכלבו אפשר לעשות את הצדדים מחבלים כשאין קנים. לדעת המחבר צריך לקבעם במסמרים לדפנות, שלא יתנדנדו הרבה ברוח.**
 - **EN** — **The top member must withstand being blown away. Slight movement is permitted if it is tied at both ends and remains in place, unlike branches that sway substantially. Rokeach and Kol Bo allow ropes for the sides where no posts are available. In the author’s view they must be nailed to the walls so they do not sway substantially in the wind.**
+
+# Orach Chaim — סימן 363
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוש מחיצות עושות רשות היחיד מן התורה. בדעת הרמב״ם ביאר המחבר שאם הרוח הרביעית פתוחה לרשות הרבים ורבים נדחקים שם, דינה ככרמלית מן התורה, ואם אינה פתוחה לרשות הרבים, היא רשות היחיד. כן נראה לו בדעת הטור.**
+- **EN** — **Three walls form a private domain under Torah law. The author explains that for Rambam, if the open fourth side faces a public domain and people press into it, it is like karmelis under Torah law. If it does not open to a public domain, it is private. He reads Tur similarly.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חכמים אסרו טלטול עד תיקון הרוח הרביעית. במבוי די בלחי או קורה. בחצר צריך פס ד׳ טפחים מצד אחד או שני פסין דקים משני הצדדים.**
+- **EN** — **The Sages prohibited carrying without a remedy for the fourth side. In an alley a sidepost or crossbeam suffices. A courtyard needs a four-tefach strip on one side or two narrow strips, one on each side.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחצר משתמשים לדירה, לאכילה ולצניעות יותר מבמבוי, ולכן טעונה גדר ניכר יותר. לדעת המחבר כל הקרוב לבית מצריכים בו גדר הדומה יותר לבית, שלא יתחלף ברשות הרבים.
+- **EN** — A courtyard serves residential, eating and private uses more than an alley does, so it requires a more substantial boundary. The author adds that the closer an area is to a house, the more its boundary must resemble a house, to prevent confusion with a public domain.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברוח רביעית פרוצה עד י׳ אמות מועיל תיקון חצר או מבוי. ביותר מי׳ צריך צורת הפתח. בחצר הפרוצה במילואה עד י׳, מעמיד פס רחב ד׳ בתוך ג׳ טפחים מאחד הכתלים, או שני פסין כלשהם בתוך ג׳ משני הצדדים.**
+- **EN** — **The standard courtyard or alley remedy works when the fourth side is open up to ten amos. Above ten a doorway frame is required. For a courtyard fully open up to ten, install a four-tefach strip less than three tefachim from one wall or thin strips of any width less than three from both sides.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם נשאר מן הכותל פס ד׳ בגובה י׳ מצד אחד, מועיל. בשיור שני פסין, יש מצריכים טפח בכל צד מפני שאין היכר עשייה, וכן פסק הבית יוסף. מרש״י משמע שגם שיור כלשהו מועיל.
+- **EN** — A remnant four tefachim wide and ten high on one side works. Where two strips remain from the original wall, some require one tefach on each side since there is no deliberate installation to mark them. Beis Yosef rules this way. Rashi implies remnants of any width suffice.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר הפרוצה במילואה טעונה תיקון אף בפרצה צרה מד׳ טפחים, עד שתהא פחותה מג׳. למגן אברהם, כשכל החצר צרה מד׳ אין צריך תיקון. המחבר מכריע שפרצה במילואה מחייבת תיקון בכל חצר.**
+- **EN** — **A courtyard fully open on one side requires a remedy even when the opening is narrower than four tefachim, unless it is under three. Magen Avraham exempts a courtyard under four wide along its entire length. The author rules that a full-width opening requires a remedy in any courtyard.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפרצה יתרה מי׳ אמות אף שאינה במילואה, רק צורת הפתח מועילה. תנאי רוחב המבוי יתבארו להלן.
+- **EN** — A breach over ten amos requires a doorway frame even if short of the full width. The width rules for alleys are discussed below.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — מבוי הוא דרך מוקפת משלוש רוחות שכמה חצרות פתוחות לה, והוא נפתח לסרטיא, הרחוב הגדול המפולש. כיוון שגם במבוי הרבים משתמשים, תיקנו היכר ברוח הרביעית כדי שלא ידמוהו לרשות הרבים.
+- **EN** — A mavoi is a three-sided alley serving several courtyards and opening to the main through street. Because many people use the alley as well as the street, the Sages required a marker at its fourth side to prevent confusion with a public domain.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי הוא קרש או קנה גבוה י׳ טפחים בפתח המבוי סמוך לכותל, רחבו ועוביו כלשהו. אף בעל חיים כשר כשהוא קשור שלא ילך או ירבץ ויפחת מי׳.**
+- **EN** — **A sidepost is a board or rod ten tefachim high by the wall at the alley entrance, of any width or thickness. A live animal qualifies if secured against walking away or lying down and falling below ten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר אדם יכול לשמש לחי גם בידיעתו, אם יישאר שם כל השבת וקושרין אותו שלא יזוז. במחיצה מרובת אנשים צריך שלא ידעו, כדלעיל. המגן אברהם מצריך חוסר ידיעה גם בלחי.
+- **EN** — The author allows a person to serve as a sidepost even knowingly, if he stays throughout Shabbos and is secured against moving. A partition made of several people requires that they remain unaware, as above. Magen Avraham also requires unawareness for a sidepost.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיירי כותל גבוהים י׳ ברוח הרביעית מועילים כלחי כשיש ברוחבם טפח, שהשיור הצר אינו ניכר. לחי שהעמידו לשם כך די בכלשהו. גם לחי העומד בפני עצמו מאליו אינו צריך טפח, כשהוא ניכר וסמכו עליו מערב שבת.**
+- **EN** — **An original wall remnant ten high on the fourth side serves as a sidepost if one tefach wide, since a narrower remnant is inconspicuous. An installed sidepost needs only minimal width. An independent sidepost that happened to stand there likewise need not be a tefach wide when it is visible and was relied on before Shabbos.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי שרוח מצויה עוקרתו או מנענעתו בחזקה פסול. נדנוד מועט או חשש עקירה רק ברוח שאינה מצויה אינם פוסלים לדעת המחבר.**
+- **EN** — **A sidepost uprooted or made to sway strongly by an ordinary wind is invalid. Slight movement or risk of uprooting only in an unusual wind does not invalidate it in the author’s view.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי צריך להיות בתוך ג׳ טפחים לכותל. לטעם שאוויר משני צדדיו מבטלו, לחי רחב יותר מג׳ כשר אף במרחק ג׳. לטעם שאין היכר במרוחק, אף רחב הרבה פסול, וכן עיקר.**
+- **EN** — **A sidepost must stand less than three tefachim from the wall. On the rationale that open air on both sides cancels it, a sidepost wider than three qualifies even at a distance of three. On the rationale that a remote marker is inconspicuous, even a very wide one is invalid. The author follows the latter view.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי העשוי משברים דבוקים כשר. אבנים בולטות זו מעל זו ברווח פחות מג׳ מצטרפות לגובה י׳. לחי המוגבה ג׳ מן הארץ פסול מפני בקיעת גדיים.**
+- **EN** — **A sidepost assembled from joined fragments is valid. Projecting stones one above another with gaps under three combine to ten high. A sidepost raised three above ground is invalid because young goats can pass underneath.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א עושים לחי מסיד טחוי, וצריך שיגיע לתוך ג׳ לארץ ושיהא בו עובי ממשי. המרדכי מצריך בסיד עובי אצבע, ומשמע שלכל לחי צריך לפחות כעובי חוט הסרבל. יש לשמור שלא יוסר הסיד בגובה ג׳ מן הארץ. המחבר דוחה את הגבלת הט״ז לסיד בצורת הפתח בלבד.
+- **EN** — Rema permits plaster as a sidepost if it extends within three of the ground and has actual thickness. Mordechai specifies a fingerbreadth for plaster and implies every sidepost needs at least the thickness of a coat thread. The plaster must not be rubbed away for three tefachim above ground. The author rejects Taz’s restriction of plaster to doorway frames.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי מעצי אשירה כשר אף שקורה מהם פסולה. לקורה שיעור רוחב טפח, ועץ העומד לשריפה נחשב כתות. לחי שאין לו שיעור בעוביו וברוחבו כשר אף משברים, שאפשר לדבקם בכותל. שימוש זה למצווה אינו הנאת הגוף.**
+- **EN** — **A sidepost of asherah wood is valid though a crossbeam of it is invalid. A crossbeam needs one tefach of width, and wood destined for burning is deemed broken up. A sidepost has no minimum thickness or width and can be made of fragments attached to the wall. Using it for the mitzvah is not bodily benefit.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה מעמיד את הלחי מעט כלפי חוץ שיהיה ניכר לעומדים בתוך המבוי ומחוצה לו. בדיעבד לחי הנראה מבפנים ושווה מבחוץ, או הנראה מבחוץ ושווה מבפנים, כשר.**
+- **EN** — **Initially position the sidepost slightly outward so it is recognizable from both inside and outside the alley. A post visible only from inside and flush outside, or visible only from outside and flush inside, is nevertheless valid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות ולרא״ש, נראה מבחוץ פירושו שניכר לעומדים בחוץ כנגד חלל המבוי. היכר לעומדים מצדי המבוי בלבד אינו מספיק.
+- **EN** — For Tosafos and Rosh, being visible from outside means recognizable to someone outside facing the alley opening. Visibility only from beside the alley is insufficient.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי המוגבה ג׳ טפחים מן הארץ פסול משום בקיעת גדיים. בפחות מג׳ מועיל לבוד אף אם הקנה עצמו ז׳ ומשהו, ובלבד שהגובה הכולל י׳. גם מן הכותל צריך שיהא מרוחק פחות מג׳.**
+- **EN** — **A sidepost raised three tefachim above ground is invalid because young goats can pass underneath. With a smaller gap lavud works even if the post itself is seven and a fraction, provided the combined height reaches ten. The post must also be less than three from the wall.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי העומד מאליו כשר כמחיצה, אבל צריך לסמוך עליו מערב שבת להיכר. כשאין לחי אחר והשתמשו בו, מסתמא סמכו עליו. אם היה לחי אחר ונפל בשבת, אין סומכין עתה על הראשון, ואם לא טלטלו בשבת הקודמת צריך לסמוך עליו במפורש מערב שבת.**
+- **EN** — **An incidental sidepost qualifies as a partition but must be relied on before Shabbos for recognition. If there was no other post and they used it, reliance is presumed. If another sidepost fell on Shabbos, they cannot now rely on the incidental one. If they did not carry the previous Shabbos, explicit reliance before Shabbos is required.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נפל הלחי או הקורה בשבת, נאסר המבוי כשהוא פתוח במילואו לרשות הרבים או לכרמלית. אין אומרים שההיתר הראשון נשאר.
+- **EN** — If the sidepost or beam falls on Shabbos, the alley becomes prohibited when its open end faces a public domain or karmelis across its full width. Initial permission does not persist.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליטה העומדת מאליה לרוחב המבוי ברוחב ד׳ אמות אינה ניכרת כלחי, אף אם סמכו עליה. במבוי רחב מח׳ אמות צריך לחי אחר, ממול או אצלה כשהוא עב או דק ממנה וניכר לעצמו. כשהמבוי רחב ח׳ או פחות, ניתר מכוח עומד כפרוץ או עומד מרובה אף בלא סמיכה.**
+- **EN** — **A projection that already stands across four amos of the alley width is not recognizable as a sidepost even if relied on. In an alley over eight amos wide, a new sidepost is needed, opposite it or next to it with distinct thickness. In an alley eight amos wide or less, the solid portion equals or exceeds the opening, permitting carrying even without prior reliance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם העמיד את הבליטה לרוחב המבוי לשם לחי, מועילה אף ברחבה ד׳ אמות במבוי גדול, שיש קול והיכר לעשייתה. סמיכה בלבד אינה מועילה לכך.
+- **EN** — A projection erected across the alley specifically as a sidepost works even at four amos wide in a large alley because its installation is known and recognizable. Prior reliance alone does not suffice.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי הנמשך לצד אורך כותל המבוי, וניכר שחודו מכסה רק מקצת עובי הכותל, בפחות מד׳ אמות מועיל, ומשתמשים עד חודו הפנימי. באורך ד׳ אמות הוא נחשב המשך מבוי ואינו לחי אף אם העמידו לשם כך, ואין משתמשים בכל המבוי.**
+- **EN** — **A sidepost extending along the length of the alley wall, whose inner edge clearly covers only part of the wall thickness, works if under four amos long. Carrying extends only to its inner edge. At four amos it is treated as an extension of the alley rather than a sidepost even if installed for that purpose, and the alley remains prohibited.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה ברוחב טפח מתירה מבוי משום היכר. אינה מחיצה, ואין אומרים פי תקרה בפחות מד׳ טפחים. לחי משום מחיצה, אבל צריך גם היכר.**
+- **EN** — **A crossbeam one tefach wide permits an alley as a marker. It does not form a partition, since a roof edge under four tefachim is not projected downward. A sidepost counts as a partition but must also be recognizable.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר בודקים פרוץ ועומד בכל הרוחות יחד, וצריך מקצת מחיצה בכל רוח הנחשבת. במבוי מפולש לחי יכול להשלים רוח שלישית אם אין הפרוץ מרובה בכלל שלוש הרוחות, ולכן הזורק לתוכו חייב. ברוח רביעית עיקר תפקידו היכר מדרבנן.
+- **EN** — The author calculates standing and open portions across the sides as a whole, with some partition required on each side counted. A sidepost can complete a third side in a through alley if gaps do not predominate across the three, so throwing into it incurs liability. On the fourth side its principal function is as a rabbinic marker.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה צריכה להיעשות לשם היתר המבוי. אם לא נעשתה לכך, סמיכה מערב שבת אינה מועילה, שלא כלחי. קורה מעצי אשירה פסולה, שעומדת לשריפה ואין בה שיעור רוחב טפח.**
+- **EN** — **A crossbeam must be installed to permit the alley. Unlike a sidepost, prior reliance does not validate it when installed for another purpose. Asherah wood is invalid for a crossbeam because it is destined to be burned and cannot count for the required tefach of width.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה רחבה טפח ועוביה כלשהו, וחזקה לקבל לאורך כולה אריח שהוא חצי לבינה של ג׳ טפחים. ברחבה ד׳ אינה צריכה לקבל אריח, שלדעת המחבר היא מחיצה מדין פי תקרה.**
+- **EN** — **A crossbeam is one tefach wide with no minimum thickness, strong enough along its length to support half-bricks from three-tefach bricks. If four tefachim wide it need not support half-bricks because in the author’s view it forms a partition by downward projection.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ברוחב ד׳ נראה למחבר שאינה צריכה עשייה לשם היתר, אבל מסתבר שצריך לסמוך עליה מערב שבת כבלחי.
+- **EN** — For a beam four wide the author considers deliberate installation unnecessary, but leans toward requiring reliance before Shabbos just as for a sidepost.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להניח קורה על יתידות הבולטות מן הכותל פחות מג׳, אף שאין בהן רוחב טפח. מעמידיה צריכים לשאת את הקורה, ויש מצריכים שיישאו גם את האריחים. קורת קש או קנים רכים פסולה אף אם עשויה לקבל אריח, שמא תימעך.**
+- **EN** — **A crossbeam may rest on pegs projecting less than three tefachim from the wall even if the pegs are narrower than a tefach. Supports must carry the beam, and some require that they bear both beam and half-bricks. A beam of straw or soft reeds is invalid even if able to support a half-brick because it can be crushed.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקורה צריכה להיות בתוך כותלי המבוי, אף כשמניחים אותה על מעמידים. אם המעמידים בחוץ והקורה כולה בחוץ, אינה מועילה אף שחודה סמוך לכתלים.**
+- **EN** — **The crossbeam must be within the alley walls even if it rests on separate supports. It does not work if the supports and the entire beam are outside, even if its edge adjoins the walls.**
+
+### טעם הדין / Rationale
+
+- **HE** — קורה ניכרת כשמגביהים את הראש בתוך המבוי, וסדר הנחת תקרה על הכותלים. לחי ניכר לעוברים בהילוכם ויכול להימשך מעט מן הכותל.
+- **EN** — A crossbeam is noticeable when someone looks up inside the alley, and a ceiling normally rests on the walls. A sidepost is visible to people as they walk and can extend slightly from the wall.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה עגולה צריכה היקף ג׳ טפחים לשיעור רוחב טפח. אף שאין החשבון שווה למדידה גאומטרית מדויקת, כך שיעור ההלכה הנלמד מים של שלמה.**
+- **EN** — **A round crossbeam needs a circumference of three tefachim to meet the one-tefach width requirement. This is the halachic measure derived from Solomon’s Sea, though it differs from exact geometric measurement.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה עקומה שחלקה נוטה מחוץ למבוי, למעלה מכ׳ אמה או למטה מי׳ טפחים, כשרה אם לאחר סילוק החלק הפסול נשאר רווח פחות מג׳ המצטרף בלבוד. ברווח ג׳ פסולה.**
+- **EN** — **A bent crossbeam with a section outside the alley, above twenty amos or below ten tefachim is valid if removing the invalid section leaves a gap under three tefachim that lavud bridges. A gap of three invalidates it.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה בתוך המבוי הרחוקה מהכתלים פחות מג׳ כשרה מדין לבוד. כן קורה היוצאת מכותל אחד ומגיעה בתוך ג׳ לכותל השני, או שתי קורות היוצאות משני הכתלים ונפגשות באמצע בפחות מג׳. הפסק ג׳ פוסל.**
+- **EN** — **A crossbeam inside the alley separated from the walls by less than three tefachim is valid through lavud. The same holds for one extending from a wall to within three of the other wall or two from opposite walls coming within three at the center. A gap of three invalidates.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה קורה אחת רחבה טפח. שתי קורות של חצי טפח, החזקות יחד לקבל אריח לרוחבו, כשרות לדעה ראשונה כשאין ביניהן ג׳ טפחים. לדעה השנייה צריכות להיות סמוכות בתוך שיעור טפח.**
+- **EN** — **Initially use one beam a tefach wide. Two half-tefach beams together strong enough to bear a half-brick crosswise qualify under the first view when separated by less than three tefachim. The second view requires them to be within a tefach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעה השנייה גם קורות רבות שמרוחקות יותר מטפח אינן מועילות, אף שרוחבן המצטבר ד׳ ויותר, שאין עליהן מקום לאריח.
+- **EN** — Under the second view, even many beams spaced more than a tefach apart do not suffice, though their widths total four or more, because they provide no place for a half-brick.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעה המכשירה שתי קורות בתוך ג׳, מועילות אף זו גבוהה מזו אם פחות מג׳ ביניהן בגובה ובמשך. רואים את העליונה כיורדת או התחתונה כעולה, ובלבד שלא תהא העליונה למעלה מכ׳ אמה או התחתונה למטה מי׳ טפחים. החולקים מצריכים שיעור טפח גם כאן.**
+- **EN** — **The view permitting two beams within three also permits one above the other if they are less than three tefachim apart vertically and horizontally. Treat the upper one as lowered or the lower as raised, provided the upper does not exceed twenty amos and the lower is not below ten tefachim. The opposing view requires the tefach measure here too.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחצלת הפרושה על הקורה מבטלת את היכר הקורה. אם המחצלת מגיעה בתוך ג׳ מן הקרקע ועומדת ברוח, המבוי כשר מכוח המחיצה. אם תלויה בגובה ג׳ ומעלה, אין כאן מחיצה ולא קורה.**
+- **EN** — **A mat spread over the crossbeam conceals the marker. If the mat reaches within three tefachim of the ground and withstands wind, it permits the alley as a partition. If it hangs three or more above the ground, neither partition nor crossbeam remains effective.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרשב״א פוסל קורה שעוביה י׳ טפחים, שכבר יש בה שיעור מחיצה ואין לה דין קורה, ומחיצה אינה שהרי רחוקה ג׳ מן הקרקע. הרא״ש מכשיר, שאין עובי הקורה מבטל את היכרה כל זמן שאינה מכוסה במחצלת.**
+- **EN** — **Rashba invalidates a crossbeam ten tefachim thick because it has partition dimensions and loses crossbeam status, yet cannot serve as a partition while three or more above ground. Rosh permits it, since thickness does not remove its visibility unless concealed by a mat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בלשון הרא״ש הוזכר שנמשכת למטה מעשרה. המחבר מפרש שאין לדקדק בזה יותר משיעור עובי י׳.
+- **EN** — Rosh’s wording mentions extension below ten. The author reads it as describing the beam’s ten-tefach depth without an additional precise measure.
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז מפרש שהרא״ש והשו״ע מתירים אף כשהקצה התחתון מגיע לפחות מי׳ טפחים מהארץ, שרואים אותו כאילו ניטל. המחבר חולק על הפירוש ומעמיד את הדיון בעובי הקורה עצמה כשהוא כשיעור מחיצה.
+- **EN** — Taz reads Rosh and Shulchan Aruch as permitting even when the bottom reaches within ten tefachim of the ground, by disregarding the lower part. The author disagrees and understands their discussion to concern the beam’s own thickness when it reaches partition dimensions.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר קורה היורדת לתוך י׳ מן הארץ פסולה, שצריך גובה י׳ פנוי להילוך נוח, כדין סוכה שהוצין יורדים לתוכה. הט״ז והאליה רבה מכשירים, והאבן העוזר דוחה את הט״ז. הגר״א פירש כט״ז ודחה את הרא״ש.**
+- **EN** — **The author invalidates a beam extending within ten tefachim of the ground because ten clear tefachim are required for comfortable passage, like a sukkah with foliage hanging into its clearance. Taz and Eliyah Rabbah permit it, while Even HaOzer rejects Taz. Vilna Gaon explains it like Taz but rejects Rosh’s ruling.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה על שתי יתידות עקומות הפונות לפנים המבוי, שאין בהן רוחב טפח, כשרה כשאין הפרש ג׳ טפחים מן הכתלים לא בגובה ולא במשך. מצרפים לבוד לרוחב וחבוט רמי לגובה. אם יש ג׳ באחד הכיוונים פסולה.**
+- **EN** — **A crossbeam resting on two bent pegs under a tefach wide that face inward is valid when the gap from the walls is less than three tefachim both horizontally and vertically. Lavud bridges the horizontal gap and downward projection bridges the vertical one. A gap of three in either direction invalidates it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף שבסוכה וטומאה אומרים חבוט רמי ביותר מג׳ כשיש רוחב טפח, כאן צריך שהקורה תיחשב בתוך הכתלים.
+- **EN** — For sukkah and impurity laws a span a tefach wide may be projected down across more than three, but here the crossbeam must count as being within the alley walls.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אצבע היא רוחב גודל היד, טפח ד׳ אצבעות, ואמה ו׳ טפחים. בין אמה מצומצמת למורווחת כחצי אצבע. בשבת, סוכה וכלאים מודדים לחומרא: אורך מבוי ד׳ אמות מורווחות, וגובהו כ׳ ורוחב פרצתו י׳ אמות מצומצמות.**
+- **EN** — **For Rambam a fingerbreadth is a thumb’s width, a tefach four fingerbreadths, and an amah six tefachim. An exact and a generous amah differ by roughly half a fingerbreadth. In Shabbos, sukkah and mixed plantings the stricter measure applies: an alley’s length is four generous amos, while its height of twenty and breach width of ten use exact amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתחום אלפיים אמה ההפרש אלף אצבעות, שהן ר״נ טפחים, קרוב למ״ב אמות. המחבר שואל למה הטור והשו״ע לא הזכירו זאת בתחומין, ולמה בד׳ אמות של אדם פסקו מורווחות.
+- **EN** — Across a two-thousand-amah techum the difference is one thousand fingerbreadths, or two hundred fifty tefachim, nearly forty-two amos. The author asks why Tur and Shulchan Aruch omit this in the techum laws and use generous amos for an individual’s four amos.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המאור, הרא״ש, הטור והשו״ע פסקו כרמב״ם למדוד כל דין לחומרא. לרשב״א ולריטב״א כלאים לעולם במורווחות, וסוכה ומבוי במצומצמות, לפי החומרא ברוב דיני כל ענין. כך נראה גם מרש״י. הרי״ף השמיט את ההבחנה.**
+- **EN** — **Baal HaMaor, Rosh, Tur and Shulchan Aruch follow Rambam in measuring each rule stringently. Rashba and Ritva use generous amos throughout mixed plantings and exact amos throughout sukkah and alley law, following the stricter measure for most cases in each category. Rashi appears to agree. Rif omits the distinction.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל שאילו היה ספק בשיעור שנמסר בסיני, במבוי דרבנן היה ראוי להקל.
+- **EN** — The author asks why rabbinic alley law should not follow the lenient measure if the original Sinai measure were uncertain.
+
+## סעיף 34 / Se’if 34
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע ששתי המידות כשרות מיסוד הדין, מפני שבני אדם מודדים לפי כוחם והרגלם ואי אפשר לצמצם. ד׳ אמות של יחיד ותחומו נמדדים בריוח כדרכו למדוד לטובתו. במבוי לרבים מודדים לחומרא, לפי השיעור המחמיר שיש מבני האדם המודדים כך. סוכה וכלאים נוגעים אף הם לאחרים, ולכן החמירו.
+- **EN** — The author proposes that both measures are fundamentally valid because people measure according to their strength and habit, and precision is impossible. An individual’s four amos and techum are measured generously as one would normally measure for one’s own benefit. A public alley is measured stringently in recognition of those who measure that way. Sukkah and mixed plantings also affect others and receive a stringent standard.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעתו השמטת הרי״ף מובנת לפי ששתי המדידות מועילות מעיקר הדין. שאר הדעות נחלקו אם להחמיר בכל פרט או לפי רוב הדינים.
+- **EN** — In his view Rif can omit the distinction because either measure works at the basic level. The other views differ on applying the stricter measure to each rule or following the majority of rules within a category.
+
+## סעיף 35 / Se’if 35
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שבמבוי אחד יש למדוד במידה אחת, ואפשר שלשון הרמב״ם על חומרות שונות עוסקת במבואות שונים. מאחר שלשיטתו שתי המידות אמיתיות, הוא משאיר בצריך עיון אם יש להחמיר בשתיהן באותו מבוי. ר׳ עקיבא איגר, הרואה בזה ספק, קובע שבמבוי אחד נוקטים מידה אחת.
+- **EN** — The author suggests using one measure within a single alley and reads Rambam’s differing stringencies as possibly referring to separate alleys. Since he regards both measures as valid, he leaves open whether both stringencies should apply even within one alley. R. Akiva Eiger treats the measure as uncertain and requires a single measure for one alley.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי צריך שיהא ארכו יתר על רחבו וארכו לפחות ד׳ אמות. כשארכו כרחבו נידון כחצר לענין זה. רוחב המבוי עשוי להיות רק ד׳ טפחים או ג׳ כדלהלן, ולחצר אין שיעור אורך זה.**
+- **EN** — **An alley must be longer than it is wide and at least four amos long. If its length equals its width it follows courtyard law in this respect. An alley may be as narrow as four or three tefachim as discussed below. A courtyard has no such minimum length.**
+
+### טעם הדין / Rationale
+
+- **HE** — חצר של יחיד לרוב מרובעת, ומבוי העובר לפני חצרות עשוי להילוך רבים ולפיכך צריך אורך ניכר.
+- **EN** — A private courtyard is ordinarily square, while an alley serving several courtyards is for public passage and therefore needs appreciable length.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי הניתר בלחי או בקורה צריך דפנות גבוהות י׳, פתיחה ברוח רביעית שאינה יתרה מי׳ אמות, ואורך ד׳ אמות לפחות. ללחי אין גבול גובה עליון. בקורה חלל תחתיה אינו יתר על כ׳ אמה, והקורה עצמה יכולה להיות מעל כ׳.**
+- **EN** — **An alley remedied by a sidepost or crossbeam requires walls ten tefachim high, a fourth-side opening no wider than ten amos, and at least four amos of length. A sidepost has no upper height limit. Clearance under a crossbeam cannot exceed twenty amos, though the beam itself may lie above twenty.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחסרון התנאים מועילה צורת הפתח. הרשב״א חולק כשאין גובה י׳. המחבר מציע שגם לרמב״ם צורת הפתח עצמה צריכה י׳, והיתרו נאמר בדפנות הצד בלבד.
+- **EN** — A doorway frame can remedy missing conditions. Rashba disagrees in a case without ten tefachim of height. The author suggests that Rambam too requires the frame itself to reach ten and only relaxes the height requirement for the sidewalls.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה למעלה מכ׳ אמה שיש לה אמלתרא המושכת את העין כשרה. לדעת המחבר צריך קישוט בולט, כגון עץ או דמות קיני עופות. השו״ע מזכיר ציור סיד ואף ציור בכותל, והמחבר חולק על הראשון ותמה על השני.**
+- **EN** — **A crossbeam above twenty amos is valid if it has an ornament that draws the eye. The author requires a projecting decoration, such as a wooden feature or the appearance of birds’ nests. Shulchan Aruch mentions a plaster design, even on the wall. The author disagrees with the first allowance and questions the second.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה גבוהה מכ׳, מגביה תחתיה מקום ברוחב טפח עד שיישאר חלל כ׳ לכל היותר. רש״י והמגן אברהם מתירים גם עפר שאינו פוחת בדריסה. לדעת המחבר משמע מרמב״ם, טור ושו״ע שצריך בניין קבוע כגון עץ או אבן, כי עפר עלול להתמעט.**
+- **EN** — **For a crossbeam above twenty amos, raise the ground beneath it over a width of one tefach until the clearance is at most twenty. Rashi and Magen Avraham accept earth that does not diminish with trampling. The author reads Rambam, Tur and Shulchan Aruch as requiring a fixed construction such as wood or stone because earth can wear away.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — להשלמת גובה מבוי הפחות מי׳ חופר לאורך ד׳ אמות ובכל רוחבו. לדעת המחבר מועיל אף אם החקק מרוחק פחות מג׳ מן הדופן.
+- **EN** — To raise clearance in an alley below ten tefachim, excavate four amos in length over its full width. In the author’s view the excavation works even if less than three tefachim away from the wall.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להיתר לחי או קורה צריך שתי חצרות פתוחות למבוי ושני בתים לכל חצר, וכל פתח ברוחב ד׳ טפחים לפחות. צריך דיורין הטעונים עירוב לפי מקום אכילתם, אף אב ובן שהבן מקבל פרס ואוכל בבית נפרד. גם דיורי נכרים מצטרפים לענין ריבוי התשמישים.**
+- **EN** — **For a sidepost or crossbeam to suffice, two courtyards must open into the alley and two houses into each courtyard, with each opening at least four tefachim wide. The residents must be subject to eruv rules according to where they eat. This includes a father and a supported son who eats in his separate home. Non-Jewish residents also count toward the level of use required.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים שהחצרות יערבו דרך המבוי ולא שיהיו פתוחות זו לזו. הרא״ש, הטור והמרדכי מתירים גם בפתוחות זו לזו. בחסרון בתים וחצרות דינו כחצר וצריך פס ד׳ או שני פסין.
+- **EN** — Some require that the courtyards join through the alley rather than open directly into one another. Rosh, Tur and Mordechai allow even directly connected courtyards. Without the requisite homes and courtyards, it has courtyard status and needs a four-tefach strip or two strips.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי שפתחו פחות מג׳ טפחים אינו צריך תיקון לרמב״ם, אף אם תוכו רחב, שהפתח כסתום. לראב״ד, לרא״ש ולטור אין צריך תיקון אף בפחות מד׳. בחצר, לדעה זו, צריך תיקון כשהפרצה במילואה מג׳ ומעלה אף בפחות מד׳.**
+- **EN** — **For Rambam an alley with an opening under three tefachim needs no remedy even if it is wide inside, because the opening counts as closed. For Raavad, Rosh and Tur even an opening under four needs no remedy. Under that view a fully open courtyard still requires a remedy from three tefachim onward even below four.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר שארכה כרחבה דינה כחצר. כשהיא ארוכה מעט יותר מרחבה, ופתוחה למבוי ולא לרשות הרבים, ניתרת בלחי או קורה אף בלי בתים וחצרות אחרים פתוחים לתוכה. לרמ״א הדרישה לבתים ולחצרות היא במבוי הסמוך לרשות הרבים.**
+- **EN** — **A courtyard as long as it is wide follows courtyard rules. If slightly longer than wide and open to an alley instead of a public domain, a sidepost or crossbeam suffices without additional houses and courtyards opening into it. For Rema, the house and courtyard requirement applies to an alley adjoining a public domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ״אורך״ הוא דרך כניסתו. המגיד משנה הביא מחלוקת כשהרוחב יתר על האורך, ולדעת המחבר משמע שמשווים זאת לחצר שאינה ארוכה מרחבה.
+- **EN** — Length is measured along the direction of entry. Maggid Mishneh cites a dispute where width exceeds length, and the author treats it like a courtyard that is no longer than it is wide.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א כתב שנהגו לתקן את כל המבואות בצורת הפתח מפני שדינם כחצרות. חבל לרוחב אינו קורה מפני שאינו רחב טפח. מעמידים תחתיו שני קנים גבוהים י׳ מכוונים ממש כנגדו, ומועיל בחצר ובמבוי מפולש כשם שצורת הפתח מועילה שם.**
+- **EN** — **Rema records the practice of repairing all alleys with doorway frames because they have courtyard status. A rope across the alley is too narrow to count as a crossbeam. Set two posts ten tefachim high directly under it. It then works where a doorway frame is allowed, including courtyards and through alleys.**
+
+## סעיף 44 / Se’if 44
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא נתבררה למחבר תכונת רחובות זמנו של הרמ״א. יש שביארו שהערים היו מוקפות חומה לאחר יישובן, ופתח שאינו יותר מי׳ ניתר בשני פסין כחצר. יש שסוברים שגם בלי חומה דינם כחצר, אבל מצריכים צורת הפתח אף בפחות מי׳ מפני סמיכות לרשות הרבים.
+- **EN** — The author is uncertain about the street layout in Rema’s time. Some explain that towns were walled after settlement, so an opening up to ten amos could use two strips like a courtyard. Others give an unwalled town courtyard status yet require a doorway frame even below ten because of proximity to the public domain.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברחובות מקומו של המחבר, הפתוחים מן הבתים או החצרות לרחוב ורובם רחבים יותר מי׳ אמות, עושים צורות הפתח בקצות העיר. לא ישאיר מרווח מהן לבתים או לגדרים יותר מי׳. בפרצה עד י׳ די בשני פסין, ואחד מקני צורת הפתח עולה לפס, ומעמיד את השני מולו אצל הבית.**
+- **EN** — **In the author’s locality houses or courtyards open onto the street, and most streets are wider than ten amos, so doorway frames are placed at the ends of town. Leave no gap wider than ten from the frame to the houses or fences. Two strips suffice for a breach up to ten. One post of the frame may count as one strip, with the other set opposite it at the house.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — י׳ אמות במידות רוסיה שבזמנו הן שני סאזען וחצי. ההיתר מבוסס על שיטתו שאין שם רשות הרבים גמורה. המגן אברהם מצריך צורת הפתח גם בפחות מי׳, והמנהג במקומו להקל כדין חצר.
+- **EN** — Ten amos were two and a half sazhens in the Russian measures of his time. The permission follows his position that there was no full public domain there. Magen Avraham requires a doorway frame even below ten, but local practice applies the courtyard leniency.
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליטות מכותלים גבוהות י׳ ומתחילות בתוך ג׳ לקרקע, וכן קני גדר גינה, יכולים לשמש צדדי צורת הפתח או פסין בפתח שאינו יתר מי׳. מותח את העליון מכוון מעליהם.**
+- **EN** — **Wall projections reaching ten tefachim high and starting within three of the ground, or garden fence posts, can serve as the sides of a doorway frame or as strips for an opening no wider than ten amos. Stretch the top member directly above them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לט״ז בליטת גג בין קנה עליון לקנים פוסלת, והעושה נקב בבליטה מעל הקנים יוצא ידי דעתו. לתוספת שבת אין ההפסק פוסל, כבשער כיפה. לדעת המחבר אין לאסור מפני שקנה צד מרוחק ג׳ מן הכותל, כדלעיל בסימן שס״ב.
+- **EN** — For Taz an eave between the upper member and posts invalidates it, and making a hole in the eave directly over the posts addresses his view. Tosefes Shabbos permits the interruption, as with an arched entrance. The author permits a side post three tefachim away from the wall, as in Siman 362.
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי שצדו אחד כלה לים והאחר לאשפת רבים אינו צריך תיקון לשו״ע, שאשפת רבים אינה עומדת לפינוי ואין חוששים לשרטון. הרמ״א מביא דעה החוששת שהים יסוג ותיבטל המחיצה. אם נשאר תל המתלקט י׳ מתוך ד׳, הוא מחיצה. המגן אברהם מחמיר במחיצה גמורה במקום החוף הקודם שמא יטלטלו להלן, והמחבר רואה זאת כחומרא יתירה.**
+- **EN** — **An alley ending at the sea on one side and a public refuse heap on the other needs no adjustment for Shulchan Aruch. A public heap is not normally removed and silting is not presumed. Rema cites concern that the sea will recede and the boundary will disappear. A remaining slope rising ten tefachim within four amos serves as a partition. Magen Avraham requires a full partition at the former shore lest people carry beyond it, which the author regards as an excessive stringency.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנהר אין חוששים לשרטון, אבל צריך שיהא החוף סמוך ממש לראש המבוי. בין הנהר למבוי ובגשר, פרצה עד י׳ ניתרת בפסין, ויותר מי׳ בצורת הפתח. נהר העשוי להתייבש בקיץ אינו מחיצה, אלא אם נשאר שיפוע המתלקט י׳ מתוך ד׳.
+- **EN** — Silting is not presumed for a river, but the bank must adjoin the alley mouth. In a gap between river and alley, or at a bridge, up to ten amos is remedied by strips and a larger gap by a doorway frame. A river that regularly dries in summer is not a partition unless a slope rising ten in four remains.
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהר שנקרש בחורף והולכים עליו מאבד את מחיצתו. הט״ז ביקש לאסור גם בקיץ משום קרישתו בחורף, ויש מתירים אף בחורף. המחבר מכריע שבחורף אסור ובקיץ מותר. מעבר ספינות אינו מבטל מחיצה כהליכת רבים.**
+- **EN** — **A river frozen solid in winter and used as a walkway loses its boundary function. Taz proposes prohibiting even in summer because of the winter freeze, while others allow even in winter. The author rules that it is prohibited in winter and permitted in summer. Boat traffic does not negate a partition as pedestrian traffic can.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מפרשים בתוספות שהרבים מבטלים מחיצה טבעית אף לדעת חכמים, ויש מפרשים רק שאינה היקף לדירה ביותר מבית סאתים. יש אומרים ששימוש הרבים בדוחק אינו מבטל אותה.
+- **EN** — Some read Tosafos as saying that public passage negates a natural partition even according to the Sages. Others read them as saying only that it is not residential enclosure for more than two se’ah. Another view holds that burdensome public use does not negate it.
+
+## סעיף 49 / Se’if 49
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אף אם רבים מבטלים מחיצה טבעית, אין מבטלים מחיצה אחת כשהאחרות שלמות. תוספות כתבו שאף לר׳ יהודה אין מבטלים שלישית כששתיים שלמות, ומבעל המאור משמע שמחיצה אחת שנותרה בלי בקיעת רבים מספיקה למנוע את הביטול.
+- **EN** — The author holds that even if public passage can negate a natural partition, it does not negate one wall when the others remain intact. Tosafos say that even R. Yehudah does not negate a third when two are intact. Baal HaMaor implies that one wall left free of public passage suffices to prevent negation.
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בקיעת רבים מבטלת מחיצה רק בפילוש של רשות הרבים גמורה, ולא בכרמלית. לכן לשיטתו שבמקומו אין רשות הרבים גמורה, אין חוששים בזה מצד בקיעת הרבים.**
+- **EN** — **In the author’s view, public passage negates a partition only through a full public domain, not through a karmelis. Consequently, on his view that his locality had no full public domain, this ground for invalidation does not apply there.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרבנו יהונתן הרבים מבטלים מחיצות בין שני בתים משני צדי רשות הרבים, ואילו במבוי המפולש לרשות הרבים מועילה צורת הפתח עם לחי או קורה, וכל שכן בכרמלית. בעלי התוספות מנמקים דין שני הבתים מצד מספר המחיצות.
+- **EN** — For Rabbeinu Yehonasan public passage negates the partitions between two houses across a public domain, yet an alley opening through to a public domain can be permitted with a doorway frame and a sidepost or crossbeam, all the more so in karmelis. Tosafos explain the two-house case by the number of partitions.
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי שכותל אחד ארוך ואחד קצר, אף בהפרש פחות מד׳ אמות, מניח את הקורה כנגד הקצר ולא באלכסון, שהאלכסון אינו ניכר ועלולים לטעות בטלטול מעבר למבוי. שני לחיים באלכסון אינם מועילים לדעת המחבר מפני חסרון היכר, ויש מתירים.**
+- **EN** — **For an alley with one wall longer than the other, even by less than four amos, place the beam opposite the end of the shorter wall. A diagonal beam there does not mark the boundary clearly and could lead to carrying beyond the alley. The author disallows two sideposts placed diagonally for lack of a clear marker, while some permit them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צורת הפתח מועילה באלכסון, ומשתמש מכל צד עד קצהו. בתוך המבוי, כשיש כותל כנגד כותל, גם קורה באלכסון ניכרת ומותר להשתמש עד אלכסונה.
+- **EN** — A diagonal doorway frame works, and each side may be used up to its own endpoint. Inside the alley, where walls stand opposite one another, even a diagonal crossbeam is recognizable and carrying is permitted up to its line.
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחי באמצע המבוי אינו מחלקו לשני מבואות לעניין עירוב, אם יש חצרות משני עבריו ועשו גם לחי חיצון. אוסרים אלו על אלו עד שיערבו יחד. לחי משלים רוח רביעית, אך אינו מחיצה גמורה לחלוקה.**
+- **EN** — **An internal sidepost does not divide an alley into two eruv areas when courtyards open on both sides of it and there is a second post at the entrance. The residents restrict one another until they make a joint eruv. A sidepost completes the fourth side but does not form a full partition between groups.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין חצר לפנים מן הפתח ומחוץ ללחי הפנימי, מטלטלים רק עד הפנימי. לדעת המחבר אף לאחר שהעמידו חיצון, אין להרחיב את ההיתר עד שיעקרו את הפנימי או יבטלוהו בפירוש.
+- **EN** — If no courtyard opens between the inner sidepost and the entrance, carrying extends only to the inner post. In the author’s view even adding an outer one does not extend the permission until the inner post is removed or expressly disclaimed.
+
+## סעיף 53 / Se’if 53
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש בתים מחוץ ללחי הפנימי ולא עשו לחי בפתח המבוי, החיצונים אסורים בטלטול ואינם אוסרים על הפנימיים שעירבו ביניהם, מפני שנחשבים כמסתלקים מן המבוי. הפנימיים מטלטלים עד הלחי.**
+- **EN** — **If homes open onto the alley beyond an inner sidepost and no post was installed at the entrance, the outer residents cannot carry and do not restrict inner residents who made their own eruv, since they are regarded as withdrawing from use of the alley. The inner residents may carry up to their post.**
+
+### טעם הדין / Rationale
+
+- **HE** — בשתי חצרות זו לפנים מזו הדין שונה כשיש לבני הפנימית דריסת רגל בחיצונה, כדלהלן בסימן שע״ח.
+- **EN** — Adjoining courtyards one beyond the other differ when the inner residents pass through the outer courtyard, as discussed in Siman 378.
+
+## סעיף 54 / Se’if 54
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני פסין, פס ד׳ מצד אחד, או צורת הפתח כשהמבוי שם רחב יותר מי׳, מחלקים את המבוי. אף אם חצרות החיצונים עשו לחי או קורה בראש המבוי, כל חלק מערב לעצמו.**
+- **EN** — **Two strips, a four-tefach strip on one side, or a doorway frame where the alley is over ten amos wide there, divide the alley. Even if the outer residents put a sidepost or crossbeam at the entrance, each section makes its own eruv.**
+
+### טעם הדין / Rationale
+
+- **HE** — תיקון יתר על לחי מגלה שהם רוצים להתחלק, ואילו התיקון הרגיל אינו יוצר חלוקה לעצמו.
+- **EN** — A remedy beyond a sidepost shows intent to divide, while the ordinary remedy alone does not create a division.
+
+## סעיף 55 / Se’if 55
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה באמצע המבוי כלחי: משתמשים עד הקורה. אם החיצונים עשו קורה בראשו, אוסרים אלו על אלו עד שיערבו יחד. אם לא תיקנו, הרי הם כמסתלקים והפנימיים מערבים לעצמם.**
+- **EN** — **A crossbeam in the middle of the alley follows the sidepost rule, allowing use up to the beam. If the outer residents put another beam at the entrance, both groups restrict each other until they join in an eruv. Without an outer remedy, those residents are treated as withdrawing and the inner residents make their own eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — צריך שיהא בחלק המתוקן כל דין מבוי, ארכו יתר על רחבו, לא פחות מד׳ אמות, ובתים וחצרות פתוחים לתוכו. בלא זה דינו כחצר וטעון פס ד׳ או שני פסין דקים.
+- **EN** — The inner section must itself satisfy alley requirements: longer than wide, at least four amos long, with houses and courtyards opening into it. Otherwise it follows courtyard law and needs one four-tefach strip or two thin strips.
+
+## סעיף 56 / Se’if 56
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר שרוצים לחלק לשני עירובין טעונה תיקון העולה על ההכרחי, כגון שני פסין של ד׳ טפחים או צורת הפתח. עיר המוקפת בצורות הפתח מתחלקת במחיצה גמורה, או בצורת הפתח בפרצה שאינה יותר מי׳, שבה היו פסין מספיקים.**
+- **EN** — **Dividing a courtyard into two eruv areas requires more than its ordinary remedy, such as two strips each four tefachim wide or a doorway frame. A town enclosed by doorway frames can be divided by a full partition or by a doorway frame in a gap of up to ten amos, where strips would ordinarily suffice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם צורת הפתח מחלקת גם בפרצה יותר מי׳ מפני שהיא כמחיצה גמורה.
+- **EN** — The author leaves open whether a doorway frame can divide even across a breach wider than ten because it resembles a full partition.
+
+## סעיף 57 / Se’if 57
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי שרוחב פתחו כ׳ אמה, אין מחלקים אותו בקנה או בפס לרוחבו, אף ברחב ד׳ טפחים, שהאוויר משני צדדיו מבטלו. מעמידים פס גבוה י׳ באורך ד׳ אמות לאורכו של המבוי, והוא דופן שלישית לכל חלק, שאין האוויר מבטל מחיצה גמורה.**
+- **EN** — **An alley with a twenty-amah opening cannot be divided by putting a post or transverse strip in the middle, even four tefachim wide, because the open spaces on either side cancel it. Install a ten-tefach-high strip four amos long lengthwise. This serves as a third wall for each section, and open space does not cancel a full partition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל חלק טעון כל תנאי מבוי, לרבות הבתים והחצרות. בלחי צריך אחד לכל חלק. בקורה אפשר להניח אחת באורך כ׳ על שניהם, בתוך ג׳ טפחים מן הפס.
+- **EN** — Each part must meet all alley conditions, including the houses and courtyards. One sidepost is required for each section. If using a crossbeam, a single beam twenty amos long may span both if within three tefachim of the divider.
+
+## סעיף 58 / Se’if 58
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, לרא״ש, לטור ולשו״ע, אם הפס האורכי אינו מגיע עד הכותל האמצעי, החלק שמעבר לפס עשוי לחבר את שני הצדדים למבוי עקום הפתוח בשני ראשיו. אם דיירי המקום רוצים היתר טלטול ושיתוף, צריך צורת הפתח בעקמומית ולחי או קורה בצד השני כדלהלן. בלא השתתפותם, שני החלקים יכולים לערב כל אחד לעצמו.**
+- **EN** — **For Tosafos, Rosh, Tur and Shulchan Aruch, if the lengthwise divider does not reach the back wall, the area beyond it can connect both sides into a bent alley open at both ends. If occupants there want to carry and join the eruv, a doorway frame is required at the bend and a sidepost or beam at the other side, as discussed below. Without their participation, each divided section may join separately.**
+
+## סעיף 59 / Se’if 59
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לריצב״א, כששני הראשים יוצאים לאותו צד אין דין מבוי עקום, אף אם הרווח מן הפס לכותל יתר מי׳. לרמ״א אף לדעה הראשונה, עד י׳ אמות הרווח נחשב פתח בלבד, שלא כשני מבואות עקומים גמורים.**
+- **EN** — **For Ritzba, if both ends open in the same direction this is not a bent alley even if the gap between the divider and back wall exceeds ten amos. Rema limits even the first view to a gap wider than ten. Up to ten it is an ordinary opening, unlike two distinct alleys forming a true bend.**
+
+## סעיף 60 / Se’if 60
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לריטב״א הפס האורכי ממעט את הרוחב רק בפתח, והכול נשאר מבוי אחד. די בלחי אחד, והקורה אינה צריכה להיות תוך ג׳ לפס. לראב״ד, לתוספות ולרא״ש הפס מחלק לשניים, ולכן מצריכים קורה בתוך ג׳ ממנו.**
+- **EN** — **For Ritva the lengthwise divider only reduces the width of the opening and the whole space remains one alley. One sidepost suffices and the crossbeam need not be within three tefachim of the divider. For Raavad, Tosafos and Rosh the divider forms two alleys, requiring the crossbeam within three of it.**
+
+## סעיף 61 / Se’if 61
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוד דרך להכשיר פתח כ׳ אמה: משאיר מצד אחד רווח ב׳ אמות ומעמיד פס ג׳ אמות, וכן מצד השני, ונשאר פתח י׳. אפשר גם בכל צד שני פסין של אמה וחצי ושני רווחים של אמה, או רווח ב׳ אמות וב׳ טפחים ופס ב׳ אמות וד׳ טפחים. צריך לחי נוסף כדינו, שהפסין הללו רחוקים מן הכותל.**
+- **EN** — **Another way to remedy a twenty-amah opening is to leave a two-amah gap and install a three-amah strip on each side, leaving a ten-amah opening. On each side one may instead use two strips of one and a half amos with two one-amah gaps, or a gap of two amos and two tefachim with a strip of two amos and four tefachim. A separate valid sidepost is required because these strips stand away from the wall.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפס צריך להיות רחב מן הרווח שבינו לכותל, שאם אינו רחב ממנו מצטרפים האווירים לבטלו. כשגובר על הרווח מצד אחד, אין מצרפים את האווירים נגדו.
+- **EN** — The strip must exceed the gap between it and the wall. Otherwise the open spaces combine to cancel it. When it exceeds the gap on one side, the two gaps do not combine against it.
+
+## סעיף 62 / Se’if 62
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פס הממעט את הפתח יכול להיעשות מקנים בפחות מג׳ ביניהם מדין לבוד. אם עוזבים את הפתח הגדול ומשתמשים בקטנים שאין בהם היכר לחי או קורה, בטל התיקון. לריטב״א קורה המשתרעת מכותל לכותל מועילה אף כשעוברים בקטנים.**
+- **EN** — **A strip reducing the opening can consist of rods spaced under three tefachim through lavud. If residents abandon the large entrance for smaller ones unmarked by a sidepost or beam, the remedy lapses. For Ritva a beam spanning wall to wall works even if people walk through the smaller openings.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסתמא אין חוששים שיעזבו את הפתח הגדול כשאין בכך קיצור. בפרצה בצדדים המקצרת את הדרך חוששים, כדלהלן בסימן שס״ה.
+- **EN** — Absent evidence there is no concern that people will abandon the large entrance if doing so saves no distance. A breach in a sidewall that shortens the route does raise that concern, as discussed in Siman 365.
+
+## סעיף 63 / Se’if 63
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי ששיפועו כלפי רשות הרבים או כלפי פנים מתלקט י׳ טפחים בתוך ד׳ אמות, השיפוע מחיצה ואינו צריך תיקון אחר. אם מתלקט י׳ מתוך ה׳ אמות, נוח להילוך ואינו מחיצה.**
+- **EN** — **If an alley slopes out toward the public domain or slopes inward, a rise of ten tefachim within four amos forms a partition and no further remedy is needed. If it takes five amos to rise ten, it is easy to traverse and does not form a partition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם דן אם צריך שלא יבקעו בו רבים. המחבר אינו מצריך זאת במצב המבואר בסעיפים מ״ט–נ׳.
+- **EN** — Magen Avraham considers whether it must be free of public passage. The author does not require this in the situation explained in se’ifim 49–50.
