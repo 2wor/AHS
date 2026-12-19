@@ -49565,3 +49565,24 @@
 
 - **HE** — **צריך שהעירוב יתקיים בין השמשות בלבד, ומשחשכה ודאי אפשר לאוכלו. הרמ״א ממליץ לבצוע עליו בסעודת שחרית משום שכבר נעשתה בו מצווה. כשהסעודה הראשונה בלילה, המחבר מעדיף לבצוע אז. זה בעירוב שבועי, והמחבר מעדיף בדרך כלל עירוב שנתי.**
 - **EN** — **The eruv need exist only at twilight. Once certainly night, it may be eaten. Rema recommends using its bread for the morning meal since it already served one mitzvah. Where the first meal is at night, the author favors using it then. This concerns a weekly eruv, while the author generally prefers a yearly one.**
+
+# Orach Chaim — סימן 395
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצווה לעשות שיתוף מבואות. גובים פת או מאכל, או מזכה משלו על ידי אחר המגביה טפח עבור כולם. מברך ״על מצות עירוב״ ואומר ״בהדין עירובא יהא שרא לנא״ ומפרש היתר מבתים וחצרות למבוי ובחזרה.**
+- **EN** — **It is a mitzvah to arrange a shituf. Collect bread or food, or grant shares from one person’s food through another who raises it a tefach for all. Recite “al mitzvas eruv” and “Bahadein eruva yehei shara lana,” specifying permission to carry between the alley and its houses and courtyards in both directions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כוללים את הבתים כשסומכים על השיתוף לעירוב. בעירוב כל העיר מזכירים בתים, חצרות, רחובות ושווקים, ולכל הדרים בעיר.
+- **EN** — Include the houses where the shituf serves as an eruv. For a townwide eruv name the houses, courtyards, streets and markets, and include all town residents.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך בשעת הגבייה או הזיכוי, ואפשר לברך גם לאחריהם. שכח לברך אינו מעכב. לדעת המחבר, אמירת ההיתר נצרכת להיכר, אבל כששמש הציבור מזכה לכל העיר ותולה או מניח את העירוב בבית הכנסת, ההיכר שבמעשה מספיק בדיעבד גם בלא האמירה.**
+- **EN** — **Recite the blessing while collecting or granting shares, or afterward. Omitting it does not invalidate the eruv. In the author’s view the declaration is needed to identify the arrangement, but where the synagogue attendant grants shares for the town and places the eruv in the synagogue, the act sufficiently identifies it after the fact even without the declaration.**
