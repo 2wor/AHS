@@ -52210,3 +52210,125 @@
 
 - **HE** — מת בלא בדיקה בשעה שישית, היורשים בודקים בלי ברכה, שאינם חפצים לרשת איסור. אין מברכים על ביעור פחות מכזית. למקור חיים יכול למנות שליח אף לבטל חמץ שיקנה אחר כך, משום שחמץ די בסילוק וגילוי דעת.
 - **EN** — If he died in the sixth hour without searching, his heirs search without a blessing, as they have no intent to inherit prohibited chametz. No blessing is said for destroying less than a kezayis. Mekor Chaim allows appointing an agent to renounce even chametz that will be acquired later, since disavowing interest suffices for chametz.
+
+# Orach Chaim — סימן 436
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם המפליג בים או במדבר תוך שלושים יום צריך לבדוק קודם יציאתו. יצא מוקדם יותר, אם מתכוון לחזור קודם פסח בודק, שמא יתעכב עד בין השמשות, ואם אין דעתו לחזור אינו בודק. בנסיעה רגילה אין חוששים כדרך רחוקה, אבל כשמתכוון לחזור יום או יומיים קודם הפסח אף דרך קרובה עלולה להתעכב. הכל לפי הענין. אם מניח בביתו מי שיבדוק אינו צריך לבדוק קודם יציאתו.**
+- **EN** — **For Rambam, someone leaving on a sea or desert journey within thirty days must search before leaving. If leaving earlier and planning to return before Pesach, he searches in case he is delayed until twilight. If not planning to return, he need not search. Ordinary travel is less subject to delay, but when he plans to return only a day or two before Pesach, even a short trip can run late. Assess the circumstances. If he leaves someone at home to search, he need not search before departure.**
+
+### טעם הדין / Rationale
+
+- **HE** — משלושים יום דורשים בהלכות הפסח וחובת הבדיקה חלה.
+- **EN** — The obligation attaches thirty days before Pesach, when the study of Pesach law begins.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולטור, אם יוצא קודם שלושים יום ואין לו בודק בביתו ואינו חוזר בפסח, אינו צריך לבדוק ומבטל במקומו כשיגיע הזמן. בתוך שלושים כבר נתחייב בביעור, ואם דעתו לחזור בפסח נתחייב אף מתחילת השנה. שכח לבדוק יבטל קודם שיגיע פסח, שאחר כך אין ביטול מועיל.**
+- **EN** — **For Rashi and Tur, if he leaves more than thirty days earlier without anyone at home to search and will not return during Pesach, he need not search and instead renounces where he is when the time comes. Within thirty days the obligation has attached, and if planning to return during Pesach he must search even if leaving at the start of the year. If he forgot to search, he should renounce before Pesach, since afterward renunciation is ineffective.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקלו לסמוך על ביטול כשהחמץ במקום אחר. לא ביטל ולא בדק, אם יש חמץ במקום הטעון בדיקה עובר אף שלא ראהו.
+- **EN** — Where the chametz remains elsewhere, he may in this case rely on renunciation. If he neither renounced nor searched, chametz in a place requiring search causes a violation even if he did not see it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדעתו לחזור לפני פסח אף בתוך שלושים התירו הטור והט״ז להמתין עד שישוב, שאין חוששים לעיכוב. מדברי הבית יוסף והאחרונים משמע שתוך שלושים חייב לבדוק קודם יציאתו, שכבר חלה חובת הבדיקה.**
+- **EN** — **When he plans to return before Pesach, Tur and Taz let him wait until he returns even if leaving within thirty days, as they do not suspect delay. Beis Yosef and later authorities imply that once within thirty days he must search before leaving because the obligation has already attached.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — בבבלי דעתו לחזור מחמירה: לרמב״ם אפילו קודם הפסח, ולטור רק בתוך הפסח. בירושלמי קודם שלושים אין צריך בדיקה כשדעתו לחזור, אבל כשאין דעתו לחזור בודק אף קודם לכן בספק, ובוודאי אפילו מראש השנה. רבי בא חושש שיימלך ולא יחזור אף אם מתכוון לחזור.
+- **EN** — In the Bavli planning to return creates a stricter rule. Rambam includes a return before Pesach, while Tur specifies returning during Pesach. The Yerushalmi exempts a departure more than thirty days earlier if he plans to return, but otherwise requires search even earlier when chametz is possible and even from Rosh Hashanah when it is known. Rabbi Ba is concerned he may change his mind and not return even when he plans to.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ולטור אפשר לפרש ״דעתו לחזור״ בירושלמי שחוזר לפני פסח, ואז שני התלמודים מתיישבים. לר״ן בדעת הרמב״ם התלמודים חלוקים. המחבר מציע שהרמב״ם העמיד את הבבלי בחמץ ודאי ואת רש״י וטור בספק, ולפיכך אפשר שאינם חלוקים למעשה.
+- **EN** — For Rashi and Tur, the Yerushalmi’s plan to return can be read as before Pesach, reconciling both Talmuds. Ran treats the Talmuds as conflicting according to Rambam. The author suggests that Rambam reads the Bavli as concerning known chametz, while Rashi and Tur read it as possible chametz, which could reconcile their rulings.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה מחמירים בחמץ ידוע בכל ענין, ובספק מורים כרש״י והטור. כשאינו חוזר כלל אפשר שלירושלמי די בביטול במקומו קודם האיסור.**
+- **EN** — **In practice be stringent with known chametz in all cases, and follow Rashi and Tur for possible chametz. If he will not return at all, the Yerushalmi may agree that renouncing it where he is before the prohibition suffices.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החייב לבדוק לפני הנסיעה בודק בלילה שלפני יציאתו לאור הנר בלי ברכה. עיקר שיבטל בשעת הבדיקה, ויש משאירים ביטול לערב פסח. שכח לבדוק מבטל כשיגיע הזמן בלא ברכה, שאין מברכים על דברים שבלב.**
+- **EN** — **If a pre-departure search is required, search by candlelight the preceding night without a blessing. The main ruling is to renounce at the search, while some defer it until Erev Pesach. If he forgot to search, renounce when the time comes without a blessing because this is essentially mental.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהניח מי שיבדוק בליל י״ד, לדעת המחבר בעל החמץ מבטל במקום שהוא, וביטולו עדיף. הרמ״א הוסיף שאשתו תבדוק ותבטל גם היא בבית שמא ישכח. פירושים אחרים העמידו דבריו באשה שאינו סומך עליה לכתחילה, בשלא ציווה לבדוק, או בחדרים נפרדים.**
+- **EN** — **If he leaves someone to search on the night of the fourteenth, the author has the owner renounce where he is, as his own renunciation is preferable. Rema adds that his wife should also search and renounce at home in case he forgets. Other readings put Rema’s ruling in the case of a wife he does not rely on initially, a household he gave no instruction, or rooms kept separate.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העושה אוצר בבית שנשתמש בו חמץ תוך שלושים יום, בודק קודם שממלאו. אם לא בדק מפנהו ובודק אף שאינו מתכוון לפנותו לפני פסח. קודם שלושים לרמב״ם בודק אם מתכוון לפנותו לפני פסח, שמא ימעט כיסויו משלושה טפחים ויטרד. אם אין דעתו לפנותו קודם פסח פטור מטעם מפולת. לטור גם במפנה קודם פסח יבדוק בשעת פינוי, ורק אם יפנהו בפסח יבדוק מראש.**
+- **EN** — **If making a storage area in a room used for chametz within thirty days, search before filling it. If he failed to search, empty it and search even without plans to empty it before Pesach. More than thirty days earlier Rambam requires an advance search if he intends to empty it before Pesach, lest he leave less than three tefachim of cover and become distracted. If not planning to empty it before Pesach, he is exempt as with rubble. Tur allows waiting to search at clearance if it will be before Pesach. If clearance will be during Pesach, search first.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ ידוע תחת האוצר חייב לבער בכל ענין לפני שכיסהו בידיים. דין חמץ המכוסה במפולת נאמר כשנפל עליו הגל, ולא להטמין חמץ במתכוון.**
+- **EN** — **Remove known chametz under a planned storage pile in any case before covering it by hand. The rule for chametz covered by rubble applies when the debris fell on it, and does not permit deliberate concealment.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אוצר חיטים שהוקם קודם שלושים ועל קרקעיתו חיטים מחומצות, די בביטול ואחר הפסח אסור ליהנות מן המחומצות. בספק יכול למכור כל האוצר יחד. הט״ז מחייב בחמץ ידוע בכל זמן, ובחשש חימוץ באוצר עצמו אין חילוק בין תוך שלושים לקודם שלושים.**
+- **EN** — **For Rema, if a wheat store was set up more than thirty days in advance over fermented wheat, renunciation suffices, but after Pesach benefit from the fermented kernels is prohibited. If the chametz is in doubt, he may sell the whole store together. Taz requires removal of known chametz regardless of time. If fermentation is suspected in the store’s own stock, the thirty-day threshold makes no difference.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שהרמ״א עוסק בחיטים טובות שנערמו על מחומצות ישנות, והקל המגן אברהם בדיעבד כדין מפולת. יש מתירים לכסות לכתחילה קודם שלושים ולבטל כשיגיע הזמן, והמחבר דוחה מדברי הירושלמי שמחייב בוודאי אף קודם שלושים.
+- **EN** — The author reads Rema as discussing sound wheat piled over previously fermented wheat. Magen Avraham permits this after the fact as with rubble. Some allow covering it initially before thirty days and renouncing later. The author rejects that leniency because the Yerushalmi requires removal of known chametz even before thirty days.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הניח חיטים טובות בבור נקי, ואחר כך נתחמצו מהן מחמת לחות, אינו צריך לפנות ולבער אפילו בתוך שלושים יום. בשעת ההנחה לא היה שם חמץ והחימוץ המאוחר כמפולת. כל שכן בספק אם נתחמצו.**
+- **EN** — **If sound wheat was placed in a clean pit and moisture subsequently fermented some of it, no clearing or destruction is required even within thirty days. There was no chametz when he deposited it, and later fermentation is treated as covered by rubble. All the more so if the fermentation is doubtful.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל היוצא תוך שלושים מבית אינו יהודי ונכנס לבית אחר אינו צריך לבדוק את הראשון. הולך בדרך ולא ייכנס לבית אחר בפסח, יש מחייבים לבדוק את הבית הראשון אף שהאינו יהודי ייכנס בו בפסח, ויש פוטרים. הט״ז מצדד בפטור, שאין בדיקה חובת הגוף.**
+- **EN** — **A Jew leaving a non-Jew’s house within thirty days for another house need not search the first. If he travels and will not enter another house by Pesach, some require searching the former house even if a non-Jew will move in on Pesach, and others exempt him. Taz favors exemption because the search is not a personal duty independent of the chametz.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אם אינו יהודי נכנס קודם פסח פטור. אם ייכנס בפסח בלבד ואין ליוצא בית אחר לבדוק, הדעה המחייבת מצריכה בדיקה בחמץ שנקרא עדיין שלו בתחילת הפסח אף שאין בו בל ייראה. אם אחר מישראל נכנס לבית, הלה בודק. אם אין איש נכנס והראשון יצא תוך שלושים, חייב לבער.**
+- **EN** — **The author rules that if a non-Jew moves in before Pesach, the departing occupant is exempt. If the non-Jew moves in only during Pesach and the departing occupant has nowhere else to search, the stringent view requires searching for chametz still associated with him at the start of Pesach even though there is no bal yera’eh. If another Jew moves in, that person searches. If no one moves in and he left within thirty days, he must remove the chametz.**
+
+## סעיף 15 / Se’if 15
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נכון להיזהר בשלושים יום קודם פסח שלא יישאר חמץ דבוק במקום שקשה להסירו או טמון בגומה. מי שקורא בספר בשעת האכילה ישגיח מפורים שלא יישאר בו אפילו משהו חמץ.
+- **EN** — During the thirty days before Pesach it is proper to avoid leaving chametz stuck where it is difficult to remove or hidden in a crevice. From Purim someone reading a book while eating should see that no trace of chametz remains in it.
