@@ -50600,3 +50600,50 @@
 
 - **HE** — קביעה מרחוק באמירה בלבד הותרה לבא בדרך. היושב בביתו צריך להגיע למקום בזמן קניית שביתה או להניח שם את המזון.
 - **EN** — A declaration alone at a distance is for travelers. Someone at home must be at the site when residence takes effect or place food there.
+
+# Orach Chaim — סימן 410
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שגמר בדעתו לקנות שביתה במקום פלוני והחזיק בדרך לשם, והחזירו חברו או חזר מחמת חמה או צינה או נתעכב, דינו כבא בדרך. קונה שם שביתה, לן בביתו, ולמחר יש לו ממקום שביתתו אלפיים אמה לכל רוח.**
+- **EN** — **One who intended to establish a Shabbos residence at a specified place and started toward it has the status of a traveler if turned back by a friend, driven back by heat or cold, or delayed. He acquires residence there and can sleep at home. The next day he has 2,000 amos in each direction from that residence.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולרשב״א צריך לומר ״שביתתי במקום פלוני״ כשאינו עומד שם. לרמב״ם ולשולחן ערוך די בגמירות דעת ובהחזקה בדרך, וכל שכן בעומד במקום שביתתו.**
+- **EN** — **Rashi and Rashba require him to say “My Shabbos residence is at that place” when he is away from it. According to Rambam and the Shulchan Aruch, firm intent and starting out suffice, and certainly firm intent suffices when standing at the site.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם האמירה שבתחילת הפרק היא אורחא דמילתא, או מדובר במי שרק בדרך החליט ללכת לשם לשבות.
+- **EN** — Rambam’s reference to saying it at the beginning of the chapter describes ordinary practice or concerns someone who decided only en route to go establish residence there.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משולחן ערוך כאן משמע שלעני שאין מטריחים אותו להניח עירוב מותר לקנות שביתה מרחוק אף שלא החזיק בדרך, כדעת הרמב״ם. בסוף סימן ת״ט לא חילק ביושב בביתו בין עני לעשיר, כדעת הטור והרשב״א. והדבר צריך עיון.**
+- **EN** — **The Shulchan Aruch here implies, in accordance with Rambam, that a poor person, who is spared the burden of depositing an eruv, may establish residence remotely even before starting out. At the end of Siman 409 it makes no distinction between a poor and a wealthy person who remains at home, in accordance with Tur and Rashba. The discrepancy needs examination.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפילו ירד מן העלייה כדי לצאת לדרך והחזירו חברו קודם שיצא מפתח החצר, הרי זו החזקה בדרך. לשולחן ערוך כרמב״ם קונה בגמירות דעת בלבד כשהחזיק בדרך כל שהוא, וכל שכן כשעמד במקומו. לרש״י ולרשב״א צריך אמירה כשהוא מרוחק, ובמכיר אילן או גדר הכל מודים שצריך אמירה.**
+- **EN** — **Even coming downstairs to set out counts as starting on the road if a friend turns him back before he leaves the courtyard. In line with Rambam, the Shulchan Aruch holds that firm intent suffices once he has started out at all, and certainly when he stands at the site. Rashi and Rashba require a declaration when he is away. All require a declaration when designating a familiar tree or fence.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח אנשי העיר שהחזיק בדרך להניח עירובם וחזר בלי להניחו, הם נשארים בתחומם אלפיים אמה לכל רוח. הוא קונה במקום שנתכוון לשבות בו ויש לו משם אלפיים אמה לכל רוח, ולרש״י ולרשב״א דווקא אם אמר ״שביתתי במקום פלוני״.**
+- **EN** — **If a townspeople’s agent set out to deposit their eruv but returned without doing so, they retain their 2,000 amos in each direction from town. He acquires residence where he intended and has 2,000 amos in each direction from there. Rashi and Rashba require him to have said “My Shabbos residence is at that place.”**
+
+### טעם הדין / Rationale
+
+- **HE** — אמירה בעדם אינה מועילה, שביקשו עירוב בפת ולא ברגל.
+- **EN** — Declaring residence on their behalf is ineffective because they wanted an eruv of bread, not residence acquired by going on foot.
