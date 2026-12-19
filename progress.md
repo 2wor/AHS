@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 396
+- **Target:** Orach Chaim, Siman 397
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–395 passed editorial and structural review, totaling 5165 se’ifim.
+- **Review status:** Simanim 1–396 passed editorial and structural review, totaling 5168 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 396 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 397 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -891,3 +891,5 @@ Siman 393 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 394 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked initial fitness, doubtful timing, accessibility and use of the bread afterward. Next is Orach Chaim 395:1.
 
 Siman 395 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked collection and transfer of shares, the formula, blessing and intent for townwide eruv. Next is Orach Chaim 396:1.
+
+Siman 396 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked personal four-amah measures and a residential or nonresidential enclosure at Shabbos onset. Next is Orach Chaim 397:1.

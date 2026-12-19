@@ -49586,3 +49586,26 @@
 
 - **HE** — **מברך בשעת הגבייה או הזיכוי, ואפשר לברך גם לאחריהם. שכח לברך אינו מעכב. לדעת המחבר, אמירת ההיתר נצרכת להיכר, אבל כששמש הציבור מזכה לכל העיר ותולה או מניח את העירוב בבית הכנסת, ההיכר שבמעשה מספיק בדיעבד גם בלא האמירה.**
 - **EN** — **Recite the blessing while collecting or granting shares, or afterward. Omitting it does not invalidate the eruv. In the author’s view the declaration is needed to identify the arrangement, but where the synagogue attendant grants shares for the town and places the eruv in the synagogue, the act sufficiently identifies it after the fact even without the declaration.**
+
+# Orach Chaim — סימן 396
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלבד תחום שבת, לכל אדם ד׳ אמות, אף אם יצא מן התחום. לומדים מ״שבו איש תחתיו״, כמידתו כשהוא פושט ידיו ורגליו. מודדים באמותיו המורווחות, ואם איבריו קטנים נותנים אמות אדם בינוני.**
+- **EN** — **In addition to the Shabbos boundary, everyone has four amos even after leaving the boundary. “Let each person remain in his place” is read as the length of a person stretching out arms and legs. Use his own generous amos, or an average person’s amos if his limbs are disproportionately short.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בדעת הרי״ף ד׳ אמות והוא באמצען, שתיים לכל צד. לרז״ה להליכה ד׳ אמות לכל רוח, ריבוע ח׳ על ח׳, אבל לטלטול רק ד׳. לרמב״ם, וכפי שנפסק לענין טלטול בסימן שמ״ט, בוחר ד׳ אמות לאיזה צד שירצה. הט״ז מביא שאין הכרח שהרי״ף מצריך שיעמוד באמצע.**
+- **EN** — **Tur reads Rif as giving four amos with the person centered, two on either side. Razah allows four in each direction for walking, an eight-by-eight square, but only four for carrying. For Rambam, as ruled for carrying in Siman 349, one chooses four in any direction. Taz cites doubt whether Rif actually requires the person to be centered.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום המוקף לדירה שהאדם היה בו בכניסת שבת נחשב כולו כד׳ אמות, אף עיר גדולה ואף אם חרבה מדיוריה. מקום נפרד שלא הוקף לדירה, כגון תל או קרפף או שדה שיבולים שקיבען שלא ינועו ברוח, נחשב כד׳ אמות עד בית סאתים בכלל. ביותר יש לו רק ד׳ אמות.**
+- **EN** — **An area enclosed for residence where someone was at Shabbos onset counts wholly as four amos, even a large town whose dwellings now stand ruined. A distinct area not enclosed for residence, such as a mound, an enclosure or a field bordered by stalks secured against the wind, counts as four amos up to and including two se’ah. In a larger area he has only four amos.**
