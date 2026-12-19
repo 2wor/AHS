@@ -50979,3 +50979,31 @@
 
 - **HE** — **הרגיל להתענות וחושש לבריאותו צריך התרה, אבל אם באמת אינו בריא אינו צריך התרה, שאסור לו להתענות. מנהגנו לומר הפיוטים והווידויים אחר מנחה, אף שהמגן אברהם מעדיף קודם מנחה.**
 - **EN** — **A habitual faster who has concerns about his health needs annulment to stop. If he is actually unwell, he needs no annulment because fasting is forbidden to him. Our custom is to say the piyyutim and confessions after Minchah, although Magen Avraham prefers before Minchah.**
+
+# Orach Chaim — סימן 418
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש חודש אסור בתענית. לבית יוסף האיסור חמור ויש לו סמך בתורה מהיקשו למועד, אך אינו מן התורה ממש. אין חיוב פת, ולכן אם שכח ״יעלה ויבוא״ בברכת המזון אינו חוזר.**
+- **EN** — **Fasting is forbidden on Rosh Chodesh. Beis Yosef treats the prohibition as stringent and scripturally supported by the association with festivals, but rabbinic. There is no obligation to eat bread, so one who omits Yaaleh Veyavo in Birkas Hamazon does not repeat it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתחילים סדר תעניות ציבור על צרה בראש חודש, חנוכה או פורים. גזרו סדר ימים בלי להוציא ראש חודש והתחילו אפילו יום אחד קודם לכן, מתענים ומשלימים. יחיד שקיבל סתם תענית או סדר תעניות הכולל ראש חודש אינו צריך התרה. אמר בלשון נדר מפורש או ״הרי עלי״, צריך התרת חכם, כמבואר ביו״ד רט״ו.**
+- **EN** — **A communal fast series for distress may not begin on Rosh Chodesh, Chanukah or Purim. If the decree set a series without exempting Rosh Chodesh and at least one fast has already been observed, the community fasts and completes the day. A private person who simply accepted a fast or fast series that includes Rosh Chodesh needs no annulment. If he expressly vowed or used “I undertake,” he needs a sage’s annulment, as explained in Yoreh Deah 215.**
+
+### טעם הדין / Rationale
+
+- **HE** — גזירת ציבור ובית דין חמורה כנדר גמור, ונדר חל גם על מצוה.
+- **EN** — A decree of the court and community has the severity of a full vow, and vows take effect even with respect to a mitzvah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבועה להתענות מספר ימים ובתוכם ראש חודש חלה מדין כולל אף אם האיסור דאורייתא. בשבועה על ראש חודש בפירוש הבית יוסף סובר שחלה מפני שהאיסור דרבנן, אך מדברי הרמב״ם נראה לכאורה שהוא מן התורה, ועיין סימן תק״ע. המתענה תענית חלום בראש חודש, בחנוכה או בפורים צריך תענית נוספת על תעניתו.**
+- **EN** — **An oath to fast on a number of days that include Rosh Chodesh takes effect as an inclusive oath even if the prohibition is biblical. For an oath specifically to fast on Rosh Chodesh, Beis Yosef considers it effective because the prohibition is rabbinic, though Rambam appears to treat it as biblical. See Siman 570. One who fasts for a troubling dream on Rosh Chodesh, Chanukah or Purim needs another fast in atonement for that fast.**
