@@ -49241,3 +49241,38 @@
 
 - **HE** — מבוי המוכשר בצורת הפתח אינו טעון בתים וחצרות, ולכן מותר אף אם כולן עירבו לעצמן. המחבר מפקפק בהיתר המגן אברהם בשני פסין כשארכו יתר מרחבו.
 - **EN** — An alley remedied by a doorway frame needs no houses and courtyards, so carrying remains permitted even if all made separate eruvin. The author questions Magen Avraham’s allowance with two strips where the alley is longer than wide.
+
+# Orach Chaim — סימן 389
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי במבוי אוסר עד שישכרו ממנו. אם יש מחצרו פתח אחר לבקעה או לקרפף יתר מבית סאתים, אינו אוסר אף בפתח ד׳ על ד׳ בלבד ואף כשנראה משתמש במבוי כל היום, שנוח לו המרחב ברשותו לעצמו. לבית סאתים או פחות אינו מסתלק מן המבוי.**
+- **EN** — **A non-Jewish resident restricts the alley until his rights are rented. If his courtyard has a second outlet onto an open field or enclosure larger than two se’ah, he does not restrict the alley even with an opening just four by four and even if seen using the alley all day, since he prefers the ample space of his own outlet. An area of two se’ah or less does not draw him away.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל שלא שיתף ולא ביטל, פתח אחר לקרפף קטן מבית סאתים, שאפשר לטלטל בכולו, מסלק אותו מן המבוי. פתח לקרפף גדול יותר שלא הוקף לדירה אינו מסלקו, שהמבוי נוח ממנו לטלטול.**
+- **EN** — **For a Jew who neither joined the shituf nor relinquished rights, an alternate opening into an enclosure smaller than two se’ah where carrying is allowed throughout withdraws him from the alley. An opening into a larger enclosure not made for residential use does not, since the alley is more convenient for carrying.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, פתח למוקף לדירה מסלקו אף ביותר מבית סאתים. לתוספות אינו מסלקו אף בפחות מבית סאתים, שנחשב כחצרו הרגילה ולא כשטח נוסף.**
+- **EN** — **For Rashi an outlet into a residential enclosure withdraws him even if larger than two se’ah. For Tosafos it does not withdraw him even if smaller, since it is like his ordinary courtyard rather than extra space.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר קרפף שאינו מוקף לדירה ובו בית סאתים בדיוק נידון כאן כיתר מבית סאתים, משום איסור הטלטול אליו מהבית.
+- **EN** — In the author’s view a nonresidential enclosure of exactly two se’ah is treated here like one over two se’ah because transfer to it from the house is prohibited.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא והרמב״ם נקטו פתח אחר. הטור והשו״ע הזכירו גם חלון, והמחבר משאיר בצריך עיון מניין שחלון שאינו ראוי לכניסה ויציאה מסלק מן המבוי.
+- **EN** — The Gemara and Rambam speak of a second entrance. Tur and Shulchan Aruch mention a window too. The author leaves open the basis for treating a window unsuitable for entry or exit as withdrawal from the alley.
