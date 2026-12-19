@@ -48913,3 +48913,24 @@
 
 - **HE** — כשמסייעים בעסק הספינה יש לדונם כשכירו ולקיטו. המחבר מתאר את המנהג שלא לערב בספינות גדולות כשאין לישראלים חדרים נפרדים או שחדרי הנכרים מפסיקים ביניהם. כשיש לשני ישראלים שני חדרים נפרדים בלבד, הוא מזהיר שאין להעביר ביניהם בלי תיקון.
 - **EN** — Those who work in the boat’s operations can count as employees. The author records a practice of making no eruv on large boats without separate Jewish rooms or where non-Jewish rooms intervene. When two Jews have the only two separate rooms, he says transfer between them requires the prescribed arrangement.
+
+# Orach Chaim — סימן 383
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי הדר עם שני ישראלים ואינו בביתו, מערבים כשהיעדרו מתיר כדלהלן. בא בשבת אוסר והעירוב בטל. שוכרים ממנו בשבת ואחר כך מבטל אחד לחברו והמקבל מותר. מת בשבת ולא שכרו ממנו, מבטלים בלי שכירות.**
+- **EN** — **If a non-Jew sharing a courtyard with two Jews is away, they may make an eruv where his absence permits as explained below. If he arrives on Shabbos, he restricts carrying and the eruv lapses. They can rent from him on Shabbos and then one can relinquish rights to the other, who may carry. If he dies on Shabbos and they had not rented from him, they can relinquish without rental.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר ההיעדר כדעת הטור. לרמב״ם חוששים שיחזור בשבת אלא אם הרחיק יותר ממהלך יום. כשחזר, אין ההיתר נמשך ואין העירוב חוזר על ידי שכירות, שלא היה ראוי להתקיים כל השבת כספינות שדרכן להישאר קשורות.**
+- **EN** — **The allowance based on absence follows Tur. Rambam presumes he might return on Shabbos unless he is more than a day’s journey away. Upon return, permission does not persist or revive by rental because it was not expected to last the entire Shabbos, unlike boats expected to stay tied.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאחר השכירות מבטל אחד לאחר, והשני יכול לחזור ולבטל לו לפי הצורך. מת לאחר שכבר שכרו, לט״ז אם נתבטל ההיתר שוכרים מן היורש ומחזירים את העירוב, שהיה ראוי להתקיים. לדעת המחבר שכירות לזמן נמשכת גם אחרי המיתה.
+- **EN** — After renting, one relinquishes rights to the other, who may then relinquish back as needed. If the landlord dies after rental, Taz allows rental from the heir to restore the eruv if permission lapsed, since it was expected to last. The author holds that a fixed-term rental continues after death.
