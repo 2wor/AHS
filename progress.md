@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 407
+- **Target:** Orach Chaim, Siman 408
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–406 passed editorial and structural review, totaling 5261 se’ifim.
+- **Review status:** Simanim 1–407 passed editorial and structural review, totaling 5264 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 407 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 408 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -917,3 +917,5 @@ Siman 404 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 405 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled departure and return, prior and new enclosures, moving boats, and fruit taken outside its boundary. Next is Orach Chaim 406:1.
 
 Siman 406 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked privacy needs, movement away from odor, and voluntary versus involuntary departure. Next is Orach Chaim 407:1.
+
+Siman 407 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked rescue travel, overlapping boundaries, and return where remaining dangerous. Next is Orach Chaim 408:1.

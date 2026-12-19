@@ -50390,3 +50390,26 @@
 
 - **HE** — **יש מתירים לצאת למקום צנוע אף להשתנה, ויש מגבילים את ההיתר לגדולים. המחבר מעלה אפשרות להתיר כשצריך להתפלל או לברך ברכת המזון ואינו יכול בתוך ד׳ אמות של מי רגלים.**
 - **EN** — **Some allow going to a private spot even to urinate, while others limit this to defecation. The author considers an allowance where one needs to pray or recite Birkat Hamazon and cannot do so within four amos of the urine.**
+
+# Orach Chaim — סימן 407
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפיקוח נפש חייבים לצאת אף חוץ לי״ב מיל. היוצא ברשות, כגון מיילדת, מקבל אלפיים אמה לכל רוח ממקום שהגיע אליו. הגיע לעיר, מהלך בכולה ועוד אלפיים מחוצה לה. תיקנו כן שלא תהא ההצלה למשא.**
+- **EN** — **Saving life requires leaving even beyond twelve mil when necessary. Someone who leaves with authorization, such as a midwife, receives two thousand amos in every direction from the destination. If she reaches a town she may walk throughout it and two thousand beyond. The Sages instituted this so rescuers would not be burdened.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נודע למציל בדרך שהצורך כבר חלף, אינו ממשיך בחילול שבת ויש לו אלפיים אמה ממקום שהודיעוהו. אם מקצת התחום הראשון נבלע באלפיים החדשות, חוזר לתחומו הראשון כאילו לא יצא.**
+- **EN** — **If a rescuer learns en route that the need has passed, he stops any Shabbos violation and has two thousand amos from where he was informed. If part of his original boundary overlaps the new two thousand, he regains the first boundary as though he never left.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצילים מיד ליסטים, מנהר או ממפולת מקבלים אלפיים אמה ממקום ההצלה. אם יש חשש סכנה להישאר, חוזרים למקומם אף בכלי זיינם, שספק פיקוח נפש דוחה שבת. גם עדי ראיית הלבנה בזמן שקידשו על פי ראייה היו בכלל יוצאים ברשות.**
+- **EN** — **Those rescuing people from robbers, a river or a collapse receive two thousand amos from the rescue site. If staying there may be dangerous, they may return to their place even with their weapons, since possible danger to life overrides Shabbos. Witnesses to the new moon likewise counted as authorized travelers when the calendar was set by testimony.**
