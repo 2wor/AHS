@@ -48108,3 +48108,69 @@
 
 - **HE** — נסר עד י׳ אמות שאינו במילואן כפתח. נסר במילואן או יותר מי׳ מחייבן לערב יחד.
 - **EN** — A board up to ten amos that does not fill their width counts as an entrance. A board across their full width or wider than ten requires a joint eruv.
+
+# Orach Chaim — סימן 374
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר שחל בכניסת שבת נשאר כשהתקלקל דבר שאינו נוגע למחיצות או כשאין שינוי גדול בהן. כשנפלה מחיצה גמורה המפרידה מרשות הרבים, אין אומרים ״הואיל והותרה הותרה״.**
+- **EN** — **Permission in effect at the onset of Shabbos continues after a change unrelated to the partitions or a minor change to them. It does not continue when a full wall separating the area from a public domain falls.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירבו דרך פתח או חלון שנסתם בשבת, מותר עדיין לטלטל דרך סדקים או מעל הכותל. חצרות שעירבו בנפרד ונפרץ הכותל ביניהן בשבת, כל אחת מותרת לעצמה אף בכלי בית ששבתו בו, שהפרצה מחברת שתי רשויות היחיד.**
+- **EN** — **If a doorway or window through which they joined in an eruv closes on Shabbos, they may still transfer through cracks or over the wall. If the wall between courtyards with separate eruvin is breached on Shabbos, carrying within each remains permitted even for items that began Shabbos in a house because the breach joins two private domains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נפרצה חצר לרשות הרבים או לכרמלית, ההיתר אינו נמשך. בפרצה לכרמלית החצר נידונה ככרמלית. הבית יוסף מתיר לטלטל ב׳ אמות בזו וב׳ בזו, ויש מחמירים.
+- **EN** — If a courtyard wall is breached into a public domain or karmelis, the initial permission does not continue. Breached into a karmelis, the courtyard is treated as karmelis. Beis Yosef permits carrying two amos in one and two in the other, while some prohibit it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבית יוסף מבין ברמב״ם שכאשר הפתח נסתם בשבת, כל חצר מותרת לעצמה, אף זו שאין העירוב מונח בה, אבל אין מעבירים ביניהן. הראב״ד מתיר גם מזו לזו. המחבר מפרש שאף הרמב״ם מתיר מעבר דרך סדק כשיש דרך כזו.**
+- **EN** — **Beis Yosef reads Rambam as permitting use within each courtyard if the entrance closed on Shabbos, including the courtyard without the eruv, while prohibiting transfer between them. Raavad permits transfer as well. The author reads Rambam as likewise allowing transfer through a crack if one is available.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב שנתי ופתח שנסתם בחול, אין מטלטלים כל עוד הוא סתום. כשנפתח, אף בשבת, חוזר היתר העירוב, ואף אם נסתם בכוונה. הב״ח מצריך עירוב חדש כשפרץ את פצימי הפתח, והמחבר חולק.**
+- **EN** — **If an entrance serving an annual eruv closes during the week, carrying is prohibited while it remains closed. The eruv again permits carrying when it reopens, even on Shabbos and even if deliberately closed. Bach requires a fresh eruv if the doorway frame was dismantled, and the author disagrees.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגן אברהם מצמצם סתימה מכוונת למקרה שנפתח לפני שבת. מלשון הרמ״א המחבר למד שמותר אפילו כשנפתח בשבת, שסתימת הפתח אינה מבטלת את השיתוף בפת.**
+- **EN** — **Magen Avraham limits the allowance after intentional closure to reopening before Shabbos. The author infers from Rema that reopening even on Shabbos suffices, since closing the opening does not revoke the shared bread arrangement.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר קטנה שנפרצה לפני שבת במילואה לגדולה בפתח שאינו יותר מי׳ אמות, הגדולה שעירבה לעצמה מותרת בכלי בית, והקטנה אסורה בהם בלי עירוב משותף. זה כשכותלי הקטנה נכנסים לגדולה ומרוחקים ג׳ טפחים מגיפופיה.**
+- **EN** — **When a small courtyard opens before Shabbos across its full side into a larger one through a breach no wider than ten amos, the large one with its own eruv may use household items while the smaller one needs a joint eruv. This is when the smaller courtyard’s walls extend into the larger one and stand three tefachim from its remnants.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הכותלים אינם נכנסים או שהם בתוך ג׳, גיפופי הגדולה נראים מבחוץ גם לקטנה ומתירים אותה.
+- **EN** — If the walls do not extend inward or are within three of the remnants, the larger courtyard’s remnants are visible from outside for the smaller one and permit it too.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גג קטן שנפרץ לפני שבת במילואו לגדול, אין מעלים לקטן כלי בית בלי עירוב משותף. לגדול שעירב לעצמו מותר כשמחיצותיו ניכרות והגג שווה להן, מדין גוד אסיק, ויש לו גיפופים.**
+- **EN** — **If a small roof opens fully into a large roof before Shabbos, household items may not be taken to the small roof without a joint eruv. The larger roof with its own eruv is permitted where its visible walls are flush and project upward by gud asik, and remnants remain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגג בולט אין גוד אסיק כשהכתלים נסתרים. בבליטה רחבה ד׳ הגג פרוץ לכרמלית ונידון כמותה, אלא אם פתוח אליו חלון ד׳ על ד׳ מן הבית. המהרש״א תולה את הכרמלית בעצם אי־הכרת המחיצות.
+- **EN** — Where an overhang hides the walls, they do not project upward. With a four-tefach overhang the roof opens to a karmelis and is treated likewise unless a four-by-four window opens onto it from the house. Maharsha attributes the karmelis status to the walls no longer being recognizable.
