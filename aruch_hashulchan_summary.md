@@ -48978,3 +48978,165 @@
 
 - **HE** — **ישראל שנעשה עבריין בשכונה שעירבה וכל מוצאו דרך השכונה, אוסר בשבתות הבאות. אם יש לו מוצא לשכונת הנכרים, אף קטן ושאינו רגיל בו, דוחים אותו לשם. בעיר ששוכרים רשות לכל העיר אינו אוסר את העירוב הכללי. אם חצרו מערבת לעצמה, יש לשכור גם את רשותו בחצר.**
 - **EN** — **If a Jew becomes a transgressor of the kind specified above after a neighborhood made an eruv, and his only exit is through that neighborhood, he restricts subsequent Shabbosos. If he has an exit to the non-Jewish neighborhood, even a small one he seldom used, he is directed there. Where rights are rented for the entire town, he does not restrict the general eruv. If his courtyard makes its own eruv, his rights there must also be rented.**
+
+# Orach Chaim — סימן 386
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי לחצרות כחצר לבתים. מן התורה מעבירים גם כלי בית בין הבתים והחצרות למבוי, וחכמים אסרו עד שיעשו שיתוף מבואות, כדי שלא יבואו להעביר בין רשות היחיד לרשות הרבים.**
+- **EN** — **An alley relates to its courtyards as a courtyard relates to its houses. Torah law permits transfer even of household items between the alley and its houses and courtyards. The Sages require a shituf before doing so, to prevent confusion with transfer between public and private domains.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב חצרות בפת ומניחים אותו בבית שבחצר. לשיתוף גובים מכל החצרות פת, מאכל או משקה, ומניחים במקום משתמר בחצר, בבית, בבית שער או בבית קטן מד׳ אמות.**
+- **EN** — **A courtyard eruv uses bread and must be placed in a house within the courtyard. A shituf can use bread, food or drink collected from the courtyards and placed in a protected spot in a courtyard, house, gatehouse or house smaller than four amos.**
+
+### טעם הדין / Rationale
+
+- **HE** — העירוב מחבר בתים לבית אחד, והשיתוף מחבר חצרות לחצר אחת.
+- **EN** — The eruv joins houses into one household, while the shituf joins courtyards into one courtyard.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות שיתוף בחצר דווקא, שניכר יותר כשיתוף המבוי. לרש״י וכמפורש ברמב״ם אפשר גם בבית, אף קטן, או באכסדרה ומרפסת, וכן עיקר מלשון הטור והשו״ע והירושלמי.**
+- **EN** — **Tosafos require a courtyard, where the arrangement is more visibly an alley shituf. Rashi allows a house as well, which Rambam explicitly permits even if it is small, as he does a portico or balcony. The author follows this view based on Tur, Shulchan Aruch and Yerushalmi.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיתוף המונח במבוי פסול אף במקום משתמר. הירושלמי מביא היתר, אבל הבבלי והפוסקים פוסלים.**
+- **EN** — **A shituf placed in the alley itself is invalid even in a protected spot. Yerushalmi cites an allowance, but the Bavli and codifiers invalidate it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור שיתוף כמזון שתי סעודות כשיש י״ח משתתפים או יותר, אף אלף. שאר דיניו כעירוב: אשתו משתפת בשבילו, ובאין לחצר פתח אחר משתפים שלא מדעתו כדינו. קטן גובה ומניחים בחצרו, ואחר יכול לזכות לכולם.**
+- **EN** — **For eighteen or more participants the shituf requires food for two meals, even for a thousand. Other rules follow those of eruv: a wife may join on his behalf, and where the courtyard has no other outlet one may include him without his consent under the applicable rules. A minor may collect it and his courtyard can hold it, and another person can grant shares to all.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מאכל או משקה שכבר משותף לכולם יכול לשמש שיתוף. כששותף לזה ביין ולזה בשמן, צריך שכולם בכלי אחד. גם כשהם בכלי אחד, הרשב״א מצריך שיהיו ראויים להתערב.
+- **EN** — Food or drink already owned jointly may serve as a shituf. If one shares wine with one neighbor and oil with another, both must be in one container. Rashba requires their contents to be able to mix even when in one vessel.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה מקומות נפרדים שהדלתות של כל אחד נעולות בלילה, אין גובין מכולם לשיתוף אחד, אף שהם בתוך חומה אחת. מי שעירבו במקומם אינם נאסרים בידי השאר אם אין לאחרים מעבר הכרחי עליהם.**
+- **EN** — **Three separate areas whose gates lock at night cannot use one common shituf even within one city wall. The areas making their own eruv are not restricted by those without one if the latter have no necessary passage through them.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — כל חלק סגור ונפרד, והשיתוף המונח באחד אינו נגיש לשאר בשעת סגירתם. אף אם עוברים לפעמים בחלק אחר, יש להם דרך אחרת ואינם כחצר פנימית.
+- **EN** — Each area closes separately, so a shituf kept in one is inaccessible from the others when their gates close. Occasional passage through another area does not count as mandatory access where an alternative route exists.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משתתפים בכל מיני מאכל ומשקה, ומצרפים כמה מינים לשתי סעודות. מים לבדם ומלח לבדו אינם מועילים. מים ומלח יחד מועילים כליפתן. לרמב״ם ולריטב״א כמהין ופטריות אינם מועילים אף מבושלים, שאינם לסעודה או ללפת את הפת.**
+- **EN** — **Various foods and drinks may be used, and several kinds can combine for two meals. Water alone and salt alone do not qualify, but together they qualify as an accompaniment. For Rambam and Ritva, truffles and mushrooms are invalid even cooked because they are not used as a meal or to accompany bread.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגר״א חולק ומחשיבם מאכל חשוב. לשיטתו ההוצאה שבגמרא נאמרה לענין מעות מעשר שני, ולא לענין שיתוף.
+- **EN** — Vilna Gaon dissents and classifies them as a substantial food. He reads the exclusion in the Gemara as referring to second-tithe money rather than shituf.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, מאכל הנאכל לעצמו טעון כדי שתי סעודות, כגון פת דגן ובשר חי. ליפתן טעון כדי ללפת פת של שתי סעודות, כגון יין מבושל, צלי, חומץ, מורייס, זיתים ועיקרי בצלים. יין חי ושכר שיעורם שתי רביעיות, ביצים אפילו חיות שתיים, רימונים שניים, אתרוג אחד, אגוזים עשרה ואפרסקים חמישה.**
+- **EN** — **For Rambam, a food eaten alone requires enough for two meals, such as grain bread or raw meat. An accompaniment, such as cooked wine, roast meat, vinegar, fish brine, olives or onion bulbs, requires enough to accompany bread for two meals. Uncooked wine and beer each require two revi’iyos. The measures are two eggs, even raw, two pomegranates, one esrog, ten nuts or five peaches.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ירק, חי או שלוק, שיעורו ליטרא, ואם מבושל למחצה פסול, ולראב״ד דין זה רק בתרדין. חצי רביעית תבלין, קב תמרים, גרוגרות או תפוחים, מנה דבילה, מלוא היד כשות או פולים לחים, וליטרא חזיז. תרדין בכלל ירק. עלי בצל כשרים כשהגיע כל עלה לאורך זרת.
+- **EN** — Vegetables require a litra, raw or boiled. Half-cooked vegetables are invalid, though Raavad limits that rule to greens. Other measures are half a revi’is of seasoning, a kav of dates, dried figs or apples, a maneh of pressed figs, a handful of hops or fresh beans, and a litra of young grain greens. Spinach counts as vegetables. Onion leaves qualify once each is a span long.
+
+### טעם הדין / Rationale
+
+- **HE** — לרוב הפוסקים מצרפים מיני מאכל לשיתוף. הראב״ד מודה בצירוף רק לעירובי תחומין. אפשר להשתתף בפרוסה או במאכל שאינו שלם.
+- **EN** — Most authorities combine different foods for shituf, while Raavad allows combination only for eruv techumin. A piece of bread or other food that is not whole can be used.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולטור תבלין אינו מועיל, שהוא מלווה ליפתן ולא את הפת. אין משתמשים בירק שהתקשה לזרע, בתמרים שלא הבשילו כראוי, או בחיטים, שעורים ועדשים שאינן ראויות לאכילה כשהן כך. עדשים מבושלות כשרות.**
+- **EN** — **For Rosh and Tur seasoning does not qualify because it accompanies an accompaniment rather than bread. Greens hardened to seed, inadequately ripened dates, and wheat, barley or lentils that cannot be eaten as they are do not qualify. Cooked lentils do.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתוספות מים ומלח צריכים תוספת שמן, והם מצטרפים לשמן כשאין בו שיעור לבדו.
+- **EN** — Tosafos require oil in salt water, with the water and salt supplementing the oil if the oil alone falls short.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור ליפתן הוא כדי ללפת בו פת לשתי סעודות, ומאכל בפני עצמו כדי לאכול ממנו שתי סעודות. בשר חי לעצמו וצלי כליפתן. במקום שרגילים לאכול צלי בפני עצמו, שם משערים בו כשתי סעודות, ואין מנהגם משנה לשאר מקומות.**
+- **EN** — **An accompaniment requires enough for the bread of two meals, and a food eaten alone requires enough to constitute two meals. Raw meat counts as a food eaten alone and roast meat as an accompaniment. Where people customarily eat roast meat by itself, they measure it as two meals there. That custom does not govern elsewhere.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חומץ כדי לטבל בו ירק של שתי סעודות. יין מבושל כשיעור שמביאים לקינוח שתי סעודות, ויין חי ושאר משקים אינם ליפתן.
+- **EN** — Vinegar requires enough to dip the vegetables of two meals. Cooked wine requires the amount served to finish two meals. Uncooked wine and other drinks are not accompaniments.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל הראוי לאחר כשר לשיתוף אף אם אסור למשתתף, כגון יין לנזיר, תרומה לישראל או מאכל שאסר על עצמו באכילה. כשאסר את ההנאה, יש פוסלים לשיתוף ולעירוב חצרות אף שמתירים בעירובי תחומין של מצווה. יש מתירים משום שאין זו דרך ההנאה שהתכוון לאסור.**
+- **EN** — **Food another person may eat qualifies even if prohibited to the participant, as with wine for a nazir, terumah for an Israelite, or food one vowed not to eat. If he prohibited deriving benefit, some disallow it for shituf and courtyard eruv even if they allow a mitzvah-related eruv techumin. Others permit it because this is not the intended ordinary benefit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א בקונם הנאה או אכילה עלי אין משתתפים. המחבר מבאר שהדין תלוי אם קונם נחשב כהקדש לענין תחומין ואם משווים שיתוף לתחומין. לרמב״ם קונם אינו פוסל לתחומין.
+- **EN** — Rema rules against including someone through food subject to a konam prohibiting consumption or benefit. The author explains that the issue depends on whether konam is like consecration for techumin and whether shituf follows that rule. Rambam does not disqualify a konam for techumin.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיכר שהכריז עליה ״היום חול ולמחר קודש״ כשרה, וכן בקונם המתחיל למחר. אמר ״היום קודש ולמחר חול״ בפדיון, או שקונם עליו היום, אין משתתפים בה לדעה הפוסלת בקונם.**
+- **EN** — **A loaf declared ordinary today and sacred tomorrow qualifies, as does one subject to a konam beginning tomorrow. If sacred today and to be redeemed tomorrow, or if subject to a konam today that ends tomorrow, it is invalid under the applicable rule.**
+
+### טעם הדין / Rationale
+
+- **HE** — העירוב נקנה בין השמשות, ובספק זה הכיכר נשארת בחזקתה הקודמת.
+- **EN** — The eruv takes effect at twilight, when the loaf retains its previous status under doubt.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר הפתוחה לשני מבואות ושיתפה עם שניהם, מותרת עם כל אחד, והם עמה. אין להעביר כלי בית ממבוי למבוי דרכה, ואין גוזרים שמא יחליפו כליהם. לא שיתפה עם אף אחד והיא רגילה בשניהם, אוסרת על שניהם אף כשכל מבוי שיתף לעצמו.**
+- **EN** — **A courtyard opening to two alleys and joining both may transfer with either, and either with it. Household items may not be transferred from one alley to the other through it. There is no further safeguard against confusing the alleys’ items. If it joined neither and regularly uses both, it restricts both even if each alley made its own shituf.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, רגל המותרת במקומה אינה אוסרת בחצר אחרת, אך חצר יכולה לאסור במבוי שהיא זקוקה לו אף כשמותרת במקומה.
+- **EN** — The author distinguishes passage through another courtyard by residents permitted at home from use of an alley on which the courtyard depends, which can restrict the alley despite permission at home.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רגיל רק במבוי אחד ולא שיתף, אוסר על הרגיל בלבד. שיתף עם השני, הסתלק מן הראשון ואינו אוסר עליו. כן ברגיל בשניהם ושיתף רק עם אחד.**
+- **EN** — **A courtyard regularly using only one alley and joining neither restricts only its usual alley. If it joins the other, it withdraws from the first and no longer restricts it. The same applies if it normally uses both but joins only one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא שיתף עם אף אחד, כשהרגיל עשה שיתוף והשני לא, כופים אותו להשתמש בשני באותה שבת, שאין לו הפסד והראשון ניצל מן האיסור.
+- **EN** — If it joined neither, its usual alley made a shituf and the other did not, it must use the other that Shabbos. It loses nothing, and the usual alley remains permitted.

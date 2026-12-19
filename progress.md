@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 386
+- **Target:** Orach Chaim, Siman 387
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–385 passed editorial and structural review, totaling 5101 se’ifim.
+- **Review status:** Simanim 1–386 passed editorial and structural review, totaling 5116 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 386 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 387 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -871,3 +871,5 @@ Siman 383 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 384 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked authorization, duration and retained rights in lodgings under royal authority. Next is Orach Chaim 385:1.
 
 Siman 385 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked recognition of an eruv, the scope of relinquishment and rental, alternative outlets and townwide rental. Next is Orach Chaim 386:1.
+
+Siman 386 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled placement, shared food and quantities, vowed or consecrated food at twilight, and a courtyard with two alley outlets. Next is Orach Chaim 387:1.
