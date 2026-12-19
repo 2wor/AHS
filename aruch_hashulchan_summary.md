@@ -49609,3 +49609,149 @@
 
 - **HE** — **מקום המוקף לדירה שהאדם היה בו בכניסת שבת נחשב כולו כד׳ אמות, אף עיר גדולה ואף אם חרבה מדיוריה. מקום נפרד שלא הוקף לדירה, כגון תל או קרפף או שדה שיבולים שקיבען שלא ינועו ברוח, נחשב כד׳ אמות עד בית סאתים בכלל. ביותר יש לו רק ד׳ אמות.**
 - **EN** — **An area enclosed for residence where someone was at Shabbos onset counts wholly as four amos, even a large town whose dwellings now stand ruined. A distinct area not enclosed for residence, such as a mound, an enclosure or a field bordered by stalks secured against the wind, counts as four amos up to and including two se’ah. In a larger area he has only four amos.**
+
+# Orach Chaim — סימן 397
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תחום שבת הוא אלפיים אמה מחוץ לעיר לכל רוח. סמכוהו על ״אל יצא איש ממקומו״ ועל מדידת אלפיים אמה לכל צד מחוץ לערי הלוויים. אלפיים אמה הן מיל, ובמידת רוסיה שבזמן המחבר ורסט אחד, חמש מאות סאזען של ד׳ אמות.**
+- **EN** — **The Shabbos boundary extends two thousand amos outside the town in each direction. The Sages linked it to “Let no one leave his place” and the two thousand amos measured on every side of the Levite towns. Two thousand amos are one mil, or one verst in the Russian measures of the author’s day, five hundred sazhens of four amos each.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, על פי הירושלמי, חוץ לי״ב מיל, שלוש פרסאות כמחנה ישראל, אסור מן התורה ולוקה, וחוץ לאלפיים אמה עד שם אסור מדרבנן. רוב הפוסקים מבינים בבבלי שכל איסור תחומין מדרבנן. דין כלים בתחום זה יתבאר בסימן ת״ד.**
+- **EN** — **According to Rambam, following Yerushalmi, going beyond twelve mil, or three parsahs corresponding to the Israelite camp, is a Torah prohibition carrying liability to lashes. Beyond two thousand amos up to that distance the prohibition is rabbinic. Most authorities read the Bavli as making all techum restrictions rabbinic. The rule for belongings over that distance is discussed in Siman 404.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שקידש עליו היום בבקעה ואינו יודע תחומו, משער בפסיעות בינוניות, כשיעור שני מנעלים כולל מקום הרגל והמרווח. המחבר כתב אלפיים פסיעות והזכיר שפסיעה חצי אמה. את מרחק התחום מחשבים בקו ישר, בלי תוספת עקמומיות הדרך.**
+- **EN** — **Someone who begins Shabbos in an open area without knowing his boundary estimates it by average steps, each reckoned by two shoe lengths including the foot’s position and the gap. The author gives two thousand steps and mentions a step of half an amah. The boundary is measured in a straight line, without the extra distance added by bends in the road.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תחומין נוהגים ביום טוב כבשבת, אף שלא תיקנו בו עירובי חצרות ושיתוף. המחבר מסביר שביו״ט הטלטול נחוץ לאוכל נפש, ואילו הגבלת ההליכה מניחה זמן לעונג ולתורה בשני הימים.**
+- **EN** — **Techum restrictions apply on Yom Tov as on Shabbos, though courtyard eruvin and shitufin were not instituted for Yom Tov. The author explains that carrying is needed for food preparation, while limiting travel leaves time for enjoyment and Torah study on both days.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה וכלים כרגלי בעליהם בשבת וביו״ט. אם עירבו בעליהם לצד אחד, אין מוליכים אותם אף פסיעה מעבר למקום שבעליהם רשאים ללכת בצד האחר.**
+- **EN** — **Animals and utensils follow their owners’ boundaries on Shabbos and Yom Tov. If their owners established an eruv toward one direction, no one may take the items even one step beyond their owners’ limit in the other direction.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוסר בהמה לבנו, לאשתו או לבן ביתו, הרי היא כרגלי הבעלים, אלא אם מסרה בפירוש לרשות המקבל. לבן אין חילוק אם גדול, קטן או סמוך על שולחנו. מסרה לרועה אחד, אפילו בשבת או ביו״ט ואף לרועה נכרי, כרגלי הרועה, שכך עמדה מבעוד יום.**
+- **EN** — **An animal handed to a son, wife or household member follows the owner’s boundary unless expressly transferred to the recipient’s control. For a son this holds whether adult, minor or supported. An animal handed to one shepherd, even on Shabbos or Yom Tov and even to a non-Jewish shepherd, follows the shepherd’s boundary because that was the prior expectation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשמסר לשני רועים, אף מבעוד יום, הרי היא כרגלי הבעלים. בחירה באחד רק ביו״ט אינה מועילה.
+- **EN** — If given to two shepherds even before the day begins, it follows the owner. Choosing one for the first time on Yom Tov does not change this.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שור פטם העומד לשחיטה כרגלי הקונה ביו״ט, וכששחטו הבעלים וחילקו, כל חלק כרגלי קונהו, שכך עמד למכירה מבעוד יום. אין עושים מקח ביו״ט: מדובר בלא מעשה מקח, או במחיר שנקבע מערב יו״ט או היה ידוע.**
+- **EN** — **A fattened ox designated for slaughter follows its buyer’s boundary on Yom Tov. If its owners slaughter it and distribute it, each portion follows the buyer because the ox was already intended for sale. Bargaining or conducting a sale transaction on Yom Tov is prohibited. The case assumes no such transaction or a price fixed beforehand or already known.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה שנקנתה בשותפות מערב יו״ט ונשחטה וחולקה ביו״ט, הבשר כרגלי שניהם, שכל אבר יונק מחברו בבין השמשות. שור העומד למכירה אצל רועה העיר ונקנה ביו״ט, תחומו כתחום בני העיר, אף אם הרועה עירב לצד אחר.**
+- **EN** — **An animal purchased in partnership before Yom Tov, slaughtered and divided on Yom Tov, follows both owners’ boundaries because each limb drew nourishment from the others at twilight. An ox for sale with the town shepherd and bought on Yom Tov follows the town’s boundary even if the shepherd made an eruv in another direction.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחים היורשים בתפוסת הבית, כלי המיוחד לאחד כרגליו. כלי משותף אינו יוצא ממקום שכולם יכולים ללכת אליו. בחיי האב הכל כרגליו.**
+- **EN** — **Among brothers holding their inherited estate jointly, a utensil assigned to one follows his boundary. Shared utensils may only be taken where all can go. During their father’s lifetime everything follows his boundary.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלוק ששאלוהו שניים מערב יו״ט, אחד לבוקר ואחד לערב, כרגלי שניהם. אם עירבו אלפיים אמה לכיוונים הפוכים, אין מזיזים אותו מד׳ אמותיו או מחומת העיר. כלי שהובטח לשואל מערב יו״ט כרגליו אף אם נטלו בלילה והחזירו ביו״ט. אם הוסכם מראש על החזרה ביו״ט, כרגלי שניהם.**
+- **EN** — **A garment borrowed by two before Yom Tov, one for morning and one for evening, follows both their boundaries. If they made eruvin two thousand amos in opposite directions, it cannot be moved beyond its four amos or the city wall. An item promised to a borrower before Yom Tov follows him even if taken that night and returned on Yom Tov. If return that day was agreed in advance, it follows both parties.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שאל ביו״ט בלי הסכמה מבעוד יום, כרגלי הבעלים אף אם רגיל להשאילו.
+- **EN** — If the loan was first arranged on Yom Tov, the item follows the owner even if he regularly lends it.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השואלת מים ומלח לעיסה או תבלין לתבשיל ביו״ט, המאכל כרגלי שתיהן, ואין המרכיבים בטלים, שבאו לתיקונו והרי הם כדבר שיש לו מתירין. אם יתקלקל קודם שיותר בערב, בטלים לפי דינם. תבשיל שאול שמעורב בשלה כרגלי שתיהן, ואין הולכים אחר הרוב.**
+- **EN** — **If water and salt for dough or seasoning for a dish are borrowed on Yom Tov, the food follows both boundaries. The ingredients retain their status because they contribute to the mixture and will become unrestricted later. If it will spoil before becoming permitted that evening, they may be nullified under the ordinary rules. A borrowed dish mixed with one’s own follows both boundaries regardless of which is the majority.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גחלת שלקח מחברו כרגלי הנותן. נר או עץ שהדליק משלהבת חברו כרגלי המדליק, שאין בשלהבת ממש, אף שהחמירו בה באיסורי הנאה.**
+- **EN** — **An ember received from someone follows the giver’s boundary. A lamp or wood lit from another’s flame follows the person who lit it because the flame lacks substance, although a stringency applies to prohibited benefit.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים מכונסים בבור יחיד כרגלי הבעלים. בור העיר כרגלי בני העיר, אלפיים לכל רוח אף למי שעירב, לרש״י ולטור. לרשב״א ולר״ן בן עיר שעירב מוליך לכיוונו מדין ברירה, ואם מילא עבור אחר הרי הם כרגלי השואב. לדעתם זר שמילא לעצמו אינו מזיזם, והמחבר תמה מפני שרוב העיר אינם מערבים.**
+- **EN** — **Standing water in a private cistern follows its owner. Municipal water follows the town’s two thousand amos in each direction even for a person who made a personal eruv, for Rashi and Tur. Rashba and Ran allow a resident who made an eruv to take his share in its direction by retroactive determination. If a resident draws for another, the water follows the drawer. In their view an outsider drawing for himself cannot move it, which the author questions since most residents do not make personal eruvin.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בור של הפקר כרגלי הממלא. מעיין שונה ממים מכונסים מפני שמימיו נעים ואינם קונים שביתה.
+- **EN** — Water from an ownerless cistern follows the drawer. Spring water differs from standing water because its motion prevents it from acquiring a fixed Shabbos location.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהרות ומעיינות נובעים כרגלי הממלא אף אם יש להם בעלים, ואף אם המעיין אינו זורם חוצה לו, שאין מים נעים קונים שביתה. מותר למלא בשבת וביו״ט אף אם זרמו מחוץ לתחום לתוכו.**
+- **EN** — **Rivers and flowing springs follow the drawer even if owned and even when the spring does not flow beyond its source, since moving water acquires no fixed place of rest. Water may be drawn on Shabbos or Yom Tov even if it flowed into the boundary from outside.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גשמים אינם קונים שביתה בים או בעננים. בתוך תחום העיר הם כרגלי העיר, ולדעת המחבר דווקא בעונת הגשמים כשבני העיר מצפים להם. מחוץ לתחום כרגלי הממלא. יש שלמדו שביו״ט הם כרגלי כל ממלא.
+- **EN** — Rain acquires no resting place in the sea or clouds. Within the town boundary it follows the town’s boundary, in the author’s view specifically in the rainy season when residents expect it. Outside the boundary it follows the drawer. Some infer that on Yom Tov rainwater follows each drawer.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מילא מבור הפקר בשביל חברו, המים כרגלי הממלא, שזכות חברו באה מכוח יכולתו של הממלא לזכות לעצמו.**
+- **EN** — **If one draws from an ownerless cistern for another, the water follows the drawer’s boundary, since the recipient acquires through the drawer’s own ability to acquire it.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות המופקדים בעיר אחרת במקום מיוחד, ואחריותם אינה על הנפקד, כרגלי המפקיד. אפילו עירבו בני אותה עיר לבוא אצלו, אינם מביאים את הפירות מעבר לתחומו. אם לא ייחד מקום ואחריותם על הנפקד, כרגליו, כדי שיוכל לשומרם.**
+- **EN** — **Produce deposited in a designated place in another town without liability assumed by the keeper follows the depositor’s boundary. Even if the people in that town made an eruv to come to him, they may not bring it beyond his limits. If no place was designated and the keeper assumes liability, it follows his boundary so he can guard it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שאלה שונה מפקדון, שהשואל נוטל לשימושו ואילו פקדון מוחזק לטובת בעליו.
+- **EN** — A loan differs from a deposit because the borrower takes the item for personal use while a keeper holds it for the owner.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורחי יו״ט אינם מוליכים מנות מחוץ לתחום בעל הסעודה, אף שהזמינם מבעוד יום, אלא אם זיכה להם מנותיהם על ידי אחר קודם יו״ט. ביין, קמח ושאר חפצים דוממים שקנו בשותפות קודם יו״ט וחילקו ביו״ט, כל אחד מוליך את חלקו בתחומו, שיש ברירה בדרבנן. בבהמה אין החלוקה מנתקת תחומין שינקו זה מזה.**
+- **EN** — **Yom Tov guests may not take portions beyond their host’s boundary even if invited beforehand, unless he granted their portions through another person before Yom Tov. Wine, flour and other inanimate property bought jointly beforehand and divided on Yom Tov follow each owner’s boundary for his portion, because rabbinic law recognizes retroactive determination. With an animal, division does not separate boundaries that already drew from one another.**
