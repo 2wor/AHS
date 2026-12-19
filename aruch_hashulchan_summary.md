@@ -51007,3 +51007,29 @@
 
 - **HE** — **שבועה להתענות מספר ימים ובתוכם ראש חודש חלה מדין כולל אף אם האיסור דאורייתא. בשבועה על ראש חודש בפירוש הבית יוסף סובר שחלה מפני שהאיסור דרבנן, אך מדברי הרמב״ם נראה לכאורה שהוא מן התורה, ועיין סימן תק״ע. המתענה תענית חלום בראש חודש, בחנוכה או בפורים צריך תענית נוספת על תעניתו.**
 - **EN** — **An oath to fast on a number of days that include Rosh Chodesh takes effect as an inclusive oath even if the prohibition is biblical. For an oath specifically to fast on Rosh Chodesh, Beis Yosef considers it effective because the prohibition is rabbinic, though Rambam appears to treat it as biblical. See Siman 570. One who fasts for a troubling dream on Rosh Chodesh, Chanukah or Purim needs another fast in atonement for that fast.**
+
+# Orach Chaim — סימן 419
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מצוה להרבות בסעודת ראש חודש, ובראש חודש שחל בשבת עושים את סעודת ראש חודש ביום ראשון כבסעודת פורים.**
+- **EN** — **According to Tur there is a mitzvah to enhance the Rosh Chodesh meal. When Rosh Chodesh falls on Shabbos, its meal is held on Sunday, as is the Purim meal in the corresponding case.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור למד מהירושלמי המשווה לפורים, מהיקש למועד, מסעודת משפחת דוד, ומהפסיקתא שהוצאות ראש חודש אינן בכלל מזונות הקצובים לאדם בראש השנה.
+- **EN** — Tur cites the Yerushalmi’s comparison to Purim, the Scriptural association with festivals, David’s family meal, and the Pesikta, which excludes Rosh Chodesh expenses from the annual allotment set on Rosh Hashanah.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם הרוקח והכלבו כתבו על סעודת ראש חודש, והכלבו כתב שהיא לכבוד כפרת היום וזכר לסעודת עדי הלבנה, שלדעת המחבר היא סעודת עיבור החודש. אין מנהגנו לעשות סעודה קבועה ואף לא ביום ראשון כשחל בשבת. נכון לחוש לכך, והמהדרים מוסיפים מאכל בראש חודש ואף תבשיל בשבת ראש חודש.
+- **EN** — Rokeach and Kol Bo also discuss the Rosh Chodesh meal. Kol Bo says it honors the day’s atonement and recalls the feast for the new moon witnesses, which the author identifies with the intercalation meal. Our custom has no fixed meal, even on Sunday when Rosh Chodesh fell on Shabbos. It is proper to take the view into account, and those who are meticulous add a food on Rosh Chodesh and an extra dish on Shabbos Rosh Chodesh.
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שסמכו על הבבלי, שאינו מונה הוצאות ראש חודש עם הוצאות שבת ויום טוב ומבדיל סעודת עיבור מסעודת מצוה, והבית יוסף דחה ראיות הטור. דין הזכרות בסעודה שנמשכה ללילה בסימן קפ״ח.
+- **EN** — The custom may follow the Bavli, which does not list Rosh Chodesh expenses alongside Shabbos and Yom Tov and distinguishes an intercalation meal from a mitzvah meal. Beis Yosef rejects Tur’s proofs. See Siman 188 for insertions when the meal continues into the night.
