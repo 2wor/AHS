@@ -50689,3 +50689,36 @@
 
 - **HE** — **אם העירובים לא הונחו בסוף התחום, הולך בכל השטח המותר מכוח שניהם. אם כל אחד במרחק אלף מביתו, הולך אלף לכל צד. אם האחד אלף למזרח והאחר חמש מאות למערב, הולך אלף למערב ואלף וחמש מאות למזרח.**
 - **EN** — **If the eruvin were set short of the boundary, he may walk throughout the area permitted under both. If each was 1,000 amos from his house, he may walk 1,000 in each direction. If one was 1,000 east and the other 500 west, he may walk 1,000 west and 1,500 east.**
+
+# Orach Chaim — סימן 413
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המניח משלו עירוב תחומין לבני העיר אומר שהעירוב לכל בני העיר, נותן מזון שתי סעודות לכל אחד, ומזכה להם על ידי אחר כבסי׳ שס״ו.**
+- **EN** — **One who provides an eruv techumin for the townspeople from his own food declares it for all townspeople, supplies two meals per participant, and transfers a share to them through another person, as in Siman 366.**
+
+### טעם הדין / Rationale
+
+- **HE** — עירוב חצרות מאחד את האוסרים זה על זה ומספיקות בו שתי סעודות לכולם. בתחומין כל אחד קובע דירה לעצמו (ט״ז), והדין חמור יותר ונסמך למקרא (אליה רבה). לדעת המחבר הקלו במין המאכל מפני שעיקרו ברגל, וצריך שתי סעודות לכל אחד מפני שעוקר שביתתו לגמרי מעירו.
+- **EN** — A courtyard eruv joins those whose separate residences restrict each other, so two meals suffice for all. For techumin each person establishes his own residence (Taz), and the law is stricter and has scriptural support (Eliyah Rabbah). The author explains that other foods qualify because the primary eruv is on foot, and each needs two meals because he moves his residence entirely out of town.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מערבין תחומין לאחד או לרבים שלא מדעתם. צריך להודיעם מבעוד יום, ואם הודיעם יכולים להסכים לאחר חשיכה מכוח ברירה. בלי הודעה מבעוד יום אין ברירה חלה.**
+- **EN** — **An eruv techumin for an individual or a group requires their consent. They must hear of it while it is still day and can then consent after dark, with their choice taking effect retroactively through bereirah. Without prior notice bereirah cannot apply.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש בעירוב הפסד בכיוון הנגדי, ולכן אין בו זכות בלבד כעירובי חצרות ומבואות.
+- **EN** — A shift of the boundary entails a loss in the opposite direction, so it is not an unqualified benefit like courtyard and alley eruvin.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכול להניח עירוב לכל השבתות ולהתנות שיסמוך עליו בשבתות שיבחר, אפילו יבחר בשבת. וכן מניח שני עירובין ומתנה שילך לצד שיבוא החכם, או לאיזה שירצה אם יבואו שני חכמים משני הצדדים, ואם לא יבוא שום חכם יהיה כבני עירו. אם באו שניים יכול לבחור אף למחר לפי תנאו. וכן המערב על אחד מכמה אנשים שיבחר, אף אם בחר לאחר חשיכה, עירובו עירוב מכוח ברירה.**
+- **EN** — **One may leave an eruv for all the Shabbosos of the year and stipulate that it applies on whichever ones he chooses, even choosing on Shabbos. He can also place two eruvin and stipulate that he will go toward the arriving sage, choose either direction if two sages arrive from opposite sides, and have the town’s boundary if neither arrives. If both arrive he may choose the next day under his stipulation. Likewise, an eruv on behalf of whichever of several people he chooses is valid through bereirah, even if he selects one after dark.**
