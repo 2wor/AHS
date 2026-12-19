@@ -47388,3 +47388,74 @@
 
 - **HE** — לרמ״א מי שאינו רגיל לערב והקנה עירוב וחזר בו לפני שבת, צריך לחזור ולזכות, וברגיל העירוב חל בעל כרחו. לדעת המחבר מדובר בפת שכבר מסר לכמה שבתות, ואף לתוספות ולרא״ש ההרגל מונע את ביטולה בחזרתו.
 - **EN** — According to Rema, someone who does not normally make an eruv and withdraws after granting a share before Shabbos must grant it anew, while a regular participant’s eruv remains effective against his wishes. The author reads this as bread already handed over for several Shabbosos. Even Tosafos and Rosh would hold that regular practice prevents his withdrawal from canceling it.
+
+# Orach Chaim — סימן 368
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתמעט העירוב לפני שבת ראשונה, מוסיף עד השיעור. לאחר ששימש שבת אחת, כשר בשיירי עירוב כלשהם. המחבר סובר שצריך לפחות כזית, ומציע מן הירושלמי ששיירים צריכים כשני שלישים, כדין שיירי אזוב.**
+- **EN** — **If the eruv diminishes before its first Shabbos, restore the minimum measure. Once used on one Shabbos, any remnant can suffice. The author considers at least a kezayis necessary and suggests from Yerushalmi that the remainder should be about two-thirds, by analogy to leftover hyssop stalks.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשם מהרי״ל התירו עירוב שנשבר לפני שבת ראשונה אם הונח שלם, והמחבר מעיר שאין כן משמעות הפוסקים. היה שלם בכניסת שבת ונשבר בשבת, אינו נפסל. יש מצריכים שתישאר פת שלמה וממליצים להחליף עירוב שנשבר אף אחר שבת ראשונה, ומהפוסקים מבואר שאף פרוסה כשרה לשיירים.**
+- **EN** — **Maharil is cited as allowing an eruv that broke before its first Shabbos if initially placed whole, but the author finds the other authorities imply otherwise. Breaking during Shabbos does not invalidate a loaf whole at its onset. Some require a whole loaf to remain and recommend replacement even after the first Shabbos. The codifiers indicate that a piece qualifies as a remnant.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים שיתוף מבואות להתיר שיירי עירוב, וכן כתב רבנו יהונתן. הטור והשו״ע לא חילקו. הרמב״ם בפירוש המשנה והרע״ב דחו את דין שיירי עירוב מהלכה.
+- **EN** — Some allow relying on a remnant only where a shituf also exists, as Rabbeinu Yehonasan writes. Tur and Shulchan Aruch do not distinguish. Rambam’s Mishnah commentary and Bartenura reject the rule permitting a remnant.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתחילת העירוב עד י״ח בעלי בתים נותנים גרוגרת לכל אחד. ביותר מי״ח, אף אלף ויותר, די במזון שתי סעודות, י״ח גרוגרות, כשש ביצים ויש אומרים כשמונה.**
+- **EN** — **At the outset, up to eighteen households require one dried fig’s volume each. For more than eighteen, even a thousand or more, food for two meals suffices, meaning eighteen dried figs, approximately six eggs according to one view and eight according to another.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר תמה שגרוגרת גדולה מכזית, וכזית חצי ביצה. תוספות משערים בכיכרות גדולות ולא בביצים. לגר״א ולתוספת שבת השש נמדדות בקליפתן והזית בלא קליפה. המחבר מעלה גם אפשרות של ביצים גדולות וגרוגרות קטנות בשיעור זה.
+- **EN** — The author questions how this fits a dried fig exceeding a kezayis, if a kezayis is half an egg. Tosafos use large loaves rather than eggs. Vilna Gaon and Tosefes Shabbos measure the six eggs with their shells, and the kezayis without shell. The author also considers large eggs and small figs in this measure.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתקלקל העירוב, רשאי אחד לתקנו ממין הראשון אף משלהם בלי להודיעם, שמסתמא נוח להם. יש מצריכים דעת אחד מבני הבית כשיטת תוספות ורא״ש. לדעת המחבר אף לשיטתם אין צריך דעת בתיקון עירוב קודם, אפילו כלה לגמרי.**
+- **EN** — **If the eruv spoils, one may repair it with the same kind of bread even from the residents’ supplies without telling them, since they are presumed to agree. Some require a household member’s consent following Tosafos and Rosh. The author regards this as unnecessary for restoring an existing eruv even on their view and even if it was entirely lost.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתיקון במין אחר, כגון פת שעורים במקום פת חיטים, אם כלה הראשון ומערב משלהם צריך להודיע אפילו לרי״ף ולרמב״ם, שמא אין רצונם בשינוי. במערב משלו, או בנשתייר מן הראשון אף כשמערב משלהם, אין צריך הודעה.**
+- **EN** — **When repairing with another kind, such as barley bread in place of wheat, if the original is gone and one uses the residents’ property one must notify them even for Rif and Rambam, since they may object to the change. Notification is unnecessary when using one’s own bread, or if some of the original remains even when using theirs.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתוספו דיורים ולא היה בעירוב שיעור המספיק לכולם, צריך להוסיף להם כשיעור תחילת עירוב. כשיש להם פתח רק לחצר זו והם אוסרים עליה, לרי״ף ולרמב״ם אין צריך דעתם אף במערב משלהם, ולתוספות ולרא״ש צריך דעת אחד מבני הבית.**
+- **EN** — **When residents are added and the eruv lacked the amount sufficient for everyone, increase it to the initial measure for the newcomers. If their only opening is into this courtyard and they restrict it, Rif and Rambam dispense with their consent even when their food is used. Tosafos and Rosh require consent from a household member.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש להם פתח לחצר אחרת, יש מצריכים הודעה אף כשהמערב נותן משלו, שמא אינם רוצים להצטרף לכאן. לרבנו יהונתן ולמרדכי במערב משלו אין צריך הודעה, ורק במערב משלהם צריך.
+- **EN** — If they have an opening into another courtyard, some require notification even when the donor uses his own food, lest they prefer not to join here. Rabbeinu Yehonasan and Mordechai require notice only if the newcomers’ own food is used.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת שנתעפשה עד שאינה ראויה לאכילה, או שיש בה תולעים או נמלים הרבה, דינה ככלתה וצריך עירוב חדש. נהגו במצה המתקיימת, כשרה בפסח, ושומרים במקום יבש תחת זכוכית.**
+- **EN** — **Bread too moldy to eat or infested with many worms or ants counts as spent and requires a new eruv. The practice is to use matzah because it keeps and is usable on Pesach, storing it in a dry place under glass.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר לערב מדי ערב שבת ולאכול את הפת בשבת, שהעירוב צריך להתקיים בכניסתה בלבד. המחבר מעדיף עירוב שנתי שמא ישכחו, ויש מעדיפים שבועי שמא השנתי יתקלקל. המחבר מפקפק בעירוב נוסף לצד השנתי מחשש חילוק דיורים, ומעלה תנאי שיהא הנוסף עירוב רק אם השנתי פסול.
+- **EN** — One may make the eruv each Friday and eat its bread on Shabbos, since it need exist only at Shabbos onset. The author prefers an annual eruv to avoid forgetting, while others prefer weekly renewal to avoid spoilage. He questions placing a second eruv alongside an annual one because this may divide the residences, and considers conditioning the second on the annual one being invalid.
