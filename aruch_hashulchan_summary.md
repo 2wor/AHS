@@ -52208,5 +52208,5 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מת בלא בדיקה בשעה שישית, היורשים בודקים בלי ברכה, שאינם חפצים לרשת איסור. אין מברכים על ביעור פחות מכזית.
-- **EN** — If he died in the sixth hour without searching, his heirs search without a blessing, as they have no intent to inherit prohibited chametz. No blessing is said for destroying less than a kezayis.
+- **HE** — מת בלא בדיקה בשעה שישית, היורשים בודקים בלי ברכה, שאינם חפצים לרשת איסור. אין מברכים על ביעור פחות מכזית. למקור חיים יכול למנות שליח אף לבטל חמץ שיקנה אחר כך, משום שחמץ די בסילוק וגילוי דעת.
+- **EN** — If he died in the sixth hour without searching, his heirs search without a blessing, as they have no intent to inherit prohibited chametz. No blessing is said for destroying less than a kezayis. Mekor Chaim allows appointing an agent to renounce even chametz that will be acquired later, since disavowing interest suffices for chametz.
