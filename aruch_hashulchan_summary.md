@@ -44687,3 +44687,60 @@
 
 - **HE** — לטור, כשהצטבר רוק בפיו ברשות הרבים, לא ילך ד׳ אמות עד שירוק, שהרוק העומד להיזרק כמשא. הרמב״ם והרע״ב חולקים. בכיח וניע שכבר נתלשו ונחים בפה המחבר מחמיר, אף שאין ראיה גמורה, ובמקום שאין רשות הרבים מסתפק שמא הכל מודים להקל.
 - **EN** — Tur rules that one whose saliva has collected in his mouth in a public domain should spit before walking four amos, because saliva ready to expel counts as a load. Rambam and Bartenura disagree. The author is stringent about phlegm already loosened and resting in the mouth, although he finds no conclusive proof, and wonders whether all agree to be lenient where there is no public domain.
+
+# Orach Chaim — סימן 351
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע העומד ברשות הרבים לא יצמיד ידו למזחילה שבתוך ג׳ טפחים לגג, בין למעלה מי׳ ובין למטה, אבל רשאי לקלוט מן האוויר אף בתוך ג׳ למזחילה.**
+- **EN** — **Tur and Shulchan Aruch prohibit someone in a public domain from pressing a hand against a gutter within three tefachim of a roof, whether above or below ten. Catching the water in midair is allowed even within three of the gutter.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במזחילה או צינור המופלגים ג׳ מן הגג, מותר להצמיד את היד אם אין בהם ד׳ על ד׳ והם למטה מי׳. אם יש בהם ד׳ על ד׳, או שהם למעלה מי׳ גם בלא רוחב זה, אסור.
+- **EN** — A gutter or pipe separated from the roof by three tefachim may be touched to receive water if it is under four by four and below ten. If it is four by four, or if it is above ten even without that width, the direct catch is prohibited.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזחילה לאורך הכותל בתוך ג׳ לגג בטלה לגג שהוא רשות היחיד, אף למטה מי׳ ובלי ד׳ על ד׳. קליטה בהצמדה אליה היא הוצאה מרשות היחיד לרשות הרבים או לכרמלית. מן האוויר מותר, אף במזחילה רחבה ד׳ וגבוהה י׳: למעלה מי׳ הוא מקום פטור, ולמטה מי׳ קולטים בתוך ד׳ אמות ברשות שלפניה.**
+- **EN** — **A gutter along the wall within three tefachim of the roof follows the roof’s private-domain status even below ten and under four by four. Catching water against it transfers from a private domain into a public domain or karmelis. Catching it in the air is allowed even from a gutter four wide and ten high. Above ten the air is exempt, and below ten one catches it within four amos in the area in front.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם טיפות מן הגג עצמו מותר לקלוט באוויר. יש אוסרים בתוך ג׳ לגג או למזחילה, שנחשב כקולט מהם, ודעה זו לא הובאה בטור ובשו״ע.
+- **EN** — One may similarly catch drips from the roof itself in midair. Some prohibit catching within three tefachim of the roof or gutter because this counts as catching directly from it. Tur and Shulchan Aruch omit this view.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזחילה או צינור המופלגים ג׳ מן הגג נידונים לעצמם. למטה מי׳ ובפחות מד׳ על ד׳ הם מקום פטור ומותר לקבל מהם בהצמדת היד. בד׳ על ד׳ הם כרמלית, ואסור לקבל מהם לרשות הרבים, אבל מותר לכרמלית.**
+- **EN** — **A gutter or pipe separated three tefachim from the roof is classified independently. Below ten and under four by four it is exempt, and one may receive water directly from it. At four by four it is karmelis, so direct receipt into a public domain is prohibited and receipt into a karmelis is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למעלה מי׳ ובפחות מד׳ על ד׳ אסרו אף שהוא מקום פטור, שמא יקבל מצינור רחב ד׳ שהוא רשות היחיד לתוך רשות הרבים. המחבר מסתפק אם גזרו גם כשהמקבל בכרמלית.
+- **EN** — Above ten and under four by four they prohibited direct receipt despite its exempt status, lest one receive water in a public domain from a pipe four wide that is private domain. The author leaves open whether this safeguard applies to a person standing in a karmelis.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — צינור סמוך לגג אף כשהוא מופלג ג׳ ממנו, אם הוא גבוה י׳ ורחב ד׳, עשוי להיחשב כחורי רשות היחיד מפני שהוא טפל לגג. בקיעת גדיים תחתיו אינה מבטלת מעמד זה. כך מתבאר לשיטת רש״י ותוספות, ולרי״ף ולרמב״ם נוסח אחר בגמרא.
+- **EN** — A pipe near the roof can have the status of a recess of the private domain if ten high and four wide, even when three tefachim away, because it serves the roof. Room for young goats beneath it does not negate that status. This follows Rashi and Tosafos, while Rif and Rambam have another reading of the Gemara.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מותר לקלוט מן האוויר מים המקלחים מצינור או כותל. קליטה בהצמדה אסורה למעלה מי׳ בתוך ג׳ לגג, או בצינור ד׳ על ד׳ בכל גובה. אין חיוב, שהמים זורמים ואינם נחים. למטה מי׳ בפחות מד׳ מותר אף בתוך ג׳ לגג, ולמעלה מי׳ בפחות מד׳ מותר כשאינו צמוד לגג בתוך ג׳.**
+- **EN** — **Rambam permits catching water in midair as it streams from a pipe or wall. Direct receipt is prohibited above ten within three of the roof, or from a pipe four by four at any height. There is no liability because the water flows without resting. Below ten and under four, direct receipt is allowed even within three of the roof. Above ten and under four, it is allowed when the pipe is not within three of the roof.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר תמה שהשו״ע השמיט שיטה זו, ומציע שבמקום שאין רשות הרבים, בצינור הדבוק לגג ולכותל ובסופו בליטה, רשאי להצמיד ידו לבליטה שאורכה ג׳. בפחות מג׳ יקלוט מן האוויר בלי להצמיד.
+- **EN** — The author questions why Shulchan Aruch omitted this view. He suggests that where there is no public domain, if a pipe attached to the roof and wall ends in a projection three tefachim long, one may put a hand directly against the projection. If shorter, catch the water in the air without touching it.
