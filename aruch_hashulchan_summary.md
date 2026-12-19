@@ -50090,3 +50090,33 @@
 
 - **HE** — **עבד או שפחה נאמנים להעיד על גבול התחום. קטן אינו נאמן, שאין הדבר בידו, אבל גדול נאמן לומר שזכור לו עד היכן באו בשבת כשהיה קטן, שהקילו בעדות תחומין.**
 - **EN** — **A male or female slave is believed regarding the boundary. A minor is not believed because the matter is outside his control, but an adult may testify where people walked on Shabbos when he was a child, since the Sages relaxed the evidence requirements for boundaries.**
+
+# Orach Chaim — סימן 400
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אלפיים אמה ממקום שביתתו נקנות בלא אמירה ובלא כוונה. ההולך לעיר ונח בדרך בתחומה בלי לדעת זאת, קונה שביתה עם בני העיר, נכנס, הולך בכולה ועוד אלפיים אמה מחוצה לה. הקובע במקומו בטעות, אילו ידע היה קובע בעיר.**
+- **EN** — **A person acquires two thousand amos from his resting place without a declaration or intent. Someone traveling to a town who rests within its boundary without knowing it acquires residence with its residents, and may enter, walk throughout it and continue two thousand amos beyond it. His choice of the resting spot was mistaken because he would have chosen the town had he known.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא התכוון להיכנס לעיר, או שידע שהוא בתחומה ובחר בפירוש שביתה במקומו, מודד אלפיים ממקומו. אם המידה כלתה באמצע העיר אינו ממשיך. אם היא כוללת את העיר כולה, העיר נחשבת ד׳ אמות ומשלים את המידה מחוצה לה כדלהלן בסימן ת״ח.**
+- **EN** — **If he did not intend to enter the town, or knew he was within its boundary and explicitly chose his current place, measure two thousand from where he rested. If the measure ends within the town he may go no farther. If it encompasses the whole town, it counts as four amos and he completes the measure beyond it, as discussed in Siman 408.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הבא לעיר דרך ים או יבשה ונכנס לאלפיים שלה לפני שבת, נכנס בשבת ומהלך את כולה וחוצה לה אלפיים. גם מי שישן בדרך וניעור בשבת ומצא עצמו בתחומה בכלל זה, מפני שהתכוון ללכת לעיר.**
+- **EN** — **For Rambam one traveling by sea or land who reaches within two thousand amos of the town before Shabbos may enter that day, walk throughout the town and walk two thousand beyond it. Likewise, someone who fell asleep en route and woke on Shabbos within its boundary qualifies because he was heading there.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לקנות שביתה באמירה במקום שבתוך אלפיים ממקום עמידתו, כדלהלן בסימן ת״ט. ההולך לעיר ונמצא בתחומה זוכה בתחומה אף בלא אמירה ובלא ידיעה. קבע את מקומו בפירוש מחמת הטעות, רש״י, הרי״ף והריטב״א מתירים לו תחום העיר, והרמב״ם, הטור והשו״ע לא פירשו מקרה זה.**
+- **EN** — **A person can declare a resting location within two thousand amos of where he stands, as discussed in Siman 409. Someone heading to a town and within its boundary acquires the town’s boundary without knowledge or a declaration. If he expressly chose the spot because of his mistake, Rashi, Rif and Ritva grant him the town’s boundary. Rambam, Tur and Shulchan Aruch do not expressly address that case.**
