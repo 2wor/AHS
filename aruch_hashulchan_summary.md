@@ -52554,3 +52554,170 @@
 
 - **HE** — **לרמב״ם הניח חמץ בזווית ומצאו בזווית אחרת, הניח תשע ומצא עשר, או ראה עכבר נוטל חמץ וספק נכנס לבית, בודק. לדעת המחבר אף בשני בתים בדוקים, כשלא נודע לאיזה נכנס, הקל הרמב״ם רק כשחיפש ולא מצא או כשבדק מקצת ומצא ככר, ואילו בלא בדיקה חייב לבדוק.**
 - **EN** — **Rambam requires a search if chametz left in one corner was found in another, nine loaves were left and ten found, or a mouse took chametz and may have entered the house. The author holds that even with two searched houses and unknown entry, Rambam’s leniency applies only after a search found nothing or a partial search found a loaf. Without that search a further check is required.**
+
+# Orach Chaim — סימן 440
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם חמץ של ישראל עובר עליו בבל ייראה ובל יימצא אף אם טמנו, הרחיקו לשדה או לעיר אחרת, או הפקידו אצל אינו יהודי. חמץ של אינו יהודי או הקדש מותר להשהות בבית ישראל אף שידו שולטת בו, כשלא קיבל אחריות. לחמץ של אינו יהודי עושה מחיצה גבוהה עשרה טפחים שמא יאכל ממנו, ובהקדש אינו צריך, שהכל פורשים מחשש מעילה.**
+- **EN** — **Rambam holds that a Jew violates both possession prohibitions for his own chametz even if hidden, moved to a field or another town, or deposited with a non-Jew. Chametz of a non-Jew or consecrated property may be kept in a Jew’s house even under his control, if he accepted no liability. A ten-tefach partition is required for a non-Jew’s chametz lest he eat it, but a partition is unnecessary for consecrated property, from which people abstain for fear of misuse.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המגיד משנה למד חמצו שביד אינו יהודי בקל וחומר מחמץ אינו יהודי שקיבל עליו אחריות. המחבר מקשה שבאחריות החמץ כשלו וברשותו, ובפיקדון החמץ שלו אבל אינו ברשותו, והרמב״ם תלה את הדין במקרא. לכסף משנה מקום הפיקדון כבית המפקיד. המחבר מקשה שלפי זה אין צורך בפסוק להתיר חמצו של אינו יהודי בבית ישראל, ומקום סתם פיקדון אינו של המפקיד בלי הקנאה או ייחוד מקום.
+- **EN** — Maggid Mishneh reasons from a non-Jew’s chametz for which a Jew accepted liability to the Jew’s own chametz held by a non-Jew. The author objects that in the former case the chametz is treated as his and in his domain, while in the latter it is his but elsewhere. Rambam also grounds the ruling in Scripture. Kesef Mishneh treats the deposit site as the depositor’s home. The author objects that this would make a verse permitting a non-Jew’s chametz in a Jew’s house unnecessary, and an ordinary deposit does not assign the site to the depositor without a transfer or designation of space.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה עוד היאך לומד הרמב״ם מ״בכל גבולך״ שדה ועיר אחרת, שאין המקום צריך להיות שייך לישראל, ואף לא כתב ״בשדהו״.
+- **EN** — The author also asks how Rambam derives a field or another city from “throughout your territory” when the location need not belong to the Jew, and when Rambam says “a field” without specifying his own field.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן ולר״ן בל ייראה מן התורה רק בחמץ שלו וברשותו ממש. חמצו ברשות אינו יהודי צריך ביעור מדרבנן בלבד, מדרשת המכילתא המשווה גבולו לביתו. אין זו דעת הגאונים שתלו בקבלת אחריות של הנפקד.**
+- **EN** — **For Ramban and Ran, the Torah prohibition applies only to one’s own chametz in one’s own domain. One’s chametz held by a non-Jew requires destruction only rabbinically, based on the Mechilta’s comparison of territory to home. The Geonic exemption, by contrast, turns on the depositary accepting liability.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ״לא יימצא״ מרבה דבר טמון, ו״בכל גבולך״ מרבה חמץ שלו בכל מקום אף כשאין המקום שלו. ״בכל רשותך״ בלשון הרמב״ם מתאר חמץ שבשליטתו ויכול לעשות בו כרצונו. אילו מקום שלו בלבד, שדהו וחצרו בכלל ביתו לענין זה ולא היה צורך בריבוי.
+- **EN** — The author explains that “it shall not be found” includes hidden chametz, while “throughout your territory” includes chametz one owns wherever it is, even on someone else’s property. Rambam’s “throughout your domain” denotes chametz in one’s control and at one’s disposal. If the verse concerned his premises alone, his field and courtyard would already be equivalent to his house.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לשון ״גבול״ משמעה אף מדינה שלמה, והמכילתא מלמדת מ״בתיכם״ שתהא השליטה בחמץ כשליטתו בביתו. פיקדון ביד אחרים בלי חוב המוטל עליו בכלל שליטתו. חמץ שבידי אינו יהודי מחמת הלוואה ושעבוד יוצא מגדר זה, כדברי הרא״ש בביאור המכילתא.
+- **EN** — “Territory” can denote an entire country. The Mechilta uses “your houses” to require control over the chametz comparable to what one has at home. Depositing chametz with another without securing a debt against it remains within this control. Chametz held by a non-Jew under a loan and lien falls outside this derivation, as Rosh explains the Mechilta.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה כרמב״ם ורוב הפוסקים, חמצו של ישראל המופקד אצל אינו יהודי עובר עליו מן התורה כשלא קיבל הנפקד אחריות. לרמב״ן ולר״ן הביעור מדרבנן, וגם לדעתם אסור להשהותו, ולכן הטור והשולחן ערוך לא הביאו את שיטתם.**
+- **EN** — **The ruling follows Rambam and most authorities: a Jew’s chametz deposited with a non-Jew entails a Torah violation when the depositary accepted no liability. For Ramban and Ran destruction is rabbinic, but they too forbid keeping it. Tur and the Shulchan Aruch therefore did not give their separate view.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קיבל אחריות על פיקדון חמץ של אינו יהודי, עובר בבל ייראה ובל יימצא משום ״מצוי בידך״, אף אם אינו רואהו, מונח במקום אחר ברשותו, או חזר והפקידו ביד אינו יהודי שאינו הבעלים. החזיר לבעלים, למגן אברהם מותר אף כשאחריות גניבה ואבידה נותרה, שהחמץ בבית בעליו. החק יעקב אוסר, והעיקר להקל.**
+- **EN** — **If a Jew accepts liability for a non-Jew’s deposited chametz, it counts as available to him and is subject to both possession prohibitions, even out of sight, elsewhere in his domain, or redeposited with a non-Jew other than its owner. If returned to the owner, Magen Avraham permits even if theft and loss liability remains, because it is in the owner’s home. Chok Yaakov prohibits, but the main ruling is lenient.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחויב באחריות משגיח שלא יאבד ולא יתקלקל כדי שלא ישלם, ולכן החמץ מצוי בידו כשלו.
+- **EN** — Taking liability requires guarding against loss or spoilage to avoid payment, so the chametz is treated as available to him like his own.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העביר את הפיקדון לאינו יהודי אחר שקיבל כל האחריות, יש אוסרים, והעיקר שאינו עובר. לא מועיל ביטול לחמץ זה שאינו שלו. מחזירו לבעליו, ואם אינם בבית מוכרו או מבערו ומשלם להם. אם הפקידו אינו יהודי אצל אחר והישראל רק קיבל אחריות בלי חמץ ברשותו, מותר.**
+- **EN** — **If he transfers the deposit to another non-Jew who takes all liability, some prohibit, but the main ruling is that he does not violate. Renunciation does not work for chametz he does not own. He returns it to the owner, or, if the owner is absent, sells or destroys it and pays him. If the non-Jew deposits it with someone else and the Jew accepts liability without holding the chametz in his domain, it is permitted.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר על בל ייראה בפיקדון, יכול להחזירו לבעליו לאחר הפסח ואין זו הנאה מהאיסור. אפשר שאף בפסח יכול להניח לבעלים ליטלו. חוששים שמא ימכרנו לישראל אחר הפסח, אבל אינו חייב להפסיד ממון מפני חשש זה.**
+- **EN** — **If he violated bal yera’eh with a deposit, he may return it to the owner after Pesach, without this constituting forbidden benefit. He may possibly let the owner take it on Pesach itself. There is concern that the owner could sell it to a Jew after Pesach, but the depositary need not take a financial loss over this risk.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״י ולרמב״ם אחריות גניבה ואבידה מחייבת, כבשומר שכר. לבה״ג לפי הטור ולרא״ש אף אחריות פשיעה כשומר חינם. מרש״י שבתוספות בבבא מציעא משמע שרק אחריות אונסים מחייבת. הבית יוסף סתם כדעה ראשונה, ולמעשה מחמירים אף בפשיעה באיסור תורה.**
+- **EN** — **Ri and Rambam hold that liability for theft and loss, like a paid custodian’s, suffices. Behag as cited by Tur and Rosh include liability for negligence alone, like an unpaid custodian’s. Rashi as quoted by Tosafos in Bava Metzia implies that only liability for unavoidable accidents suffices. Beis Yosef’s primary ruling follows the first view. In practice one is stringent for negligence liability too, given the Torah prohibition.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפקפק אם הבה״ג שלפנינו התכוון לפשיעה בלבד, שהזכיר גניבה ואבידה.
+- **EN** — The author questions whether the extant Behag meant negligence alone since he mentions theft and loss.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם קיבל פיקדון חמץ מאנס ויודע שהלה יכפנו לשלם על גניבה ואבידה, חייב לבער אפילו לא התחייב בפירוש. הראב״ד וראשונים חולקים באונס, ומפרשים את הגמרא בחיוב על פי דין המלכות.**
+- **EN** — **For Rambam one who accepted chametz from a coercive depositor knowing he would be forced to pay for theft or loss must destroy it even without an express undertaking. Raavad and other early authorities disagree where it is coerced and understand the Gemara to refer to an obligation under civil law.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש ברמב״ם שקיבל את הפיקדון מרצון, ורק התשלום ייכפה עליו, והרי זו קבלת אחריות. לפי זה אפשר שאין מחלוקת כשהקבלה עצמה באונס.
+- **EN** — The author reads Rambam as concerning a deposit accepted voluntarily with compulsion only at payment, which counts as accepting liability. On this reading there may be no dispute if the deposit itself was forced on him.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למקור חיים במכירת חמץ שמקבלים מקצת דמים והשאר במלוה, אם ברור שהלוקח לא ישלם במקרה אובדן, נחשבת האחריות על ישראל, וצריך למכור גם מקום החמץ. במנהג המחבר יש ערב קבלן ישראל שניתן לתבוע ממנו, ומוכרים גם את החדר לצורך הקניין כמבואר בסימן תמ״ח. המגן האלף חולק על החשש.**
+- **EN** — **Mekor Chaim holds that when part of the price in a chametz sale is paid and the rest remains a loan, and the buyer clearly would not pay if the chametz were lost, liability is considered to remain with the Jewish seller. The location must therefore also be sold. The author’s practice has a Jewish guarantor directly liable for the price, and sells the room as well for purposes of acquisition, as in Siman 448. Magen Ha’elef disputes the concern.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר למפקיד ״הרי הבית לפניך, הנח במקום שתרצה״, לרש״י ולרמב״ם פטור מביעור רק בלא אחריות, ולרבנו תם והרא״ש אף באחריות, שבייחודו אינו מצוי בידו. ייחד קרן זווית מסוימת, אף לרש״י ולרמב״ם הרי היא כביתו של אינו יהודי, ואין עובר אף שקיבל אחריות.**
+- **EN** — **If he tells the non-Jewish depositor “The house is open to you, put it wherever you wish,” Rashi and Rambam exempt him only without liability, while Rabbeinu Tam and Rosh exempt even with liability because this designation makes the chametz unavailable to him. If he designates a specific corner, even Rashi and Rambam treat it as the non-Jew’s own premises and exempt him despite liability.**
+
+### טעם הדין / Rationale
+
+- **HE** — רק בחמץ החשיבה התורה את האחריות בעלת נפקות של בעלות משום ״לא יימצא״, אף שבעלמא גורם לממון אינו כממון. לפיכך אין איסור באחריות גרידא על חמץ בבית בעליו.
+- **EN** — Only for chametz does the Torah give liability the effect of ownership under “it shall not be found,” though ordinary contingent financial exposure is not treated as money in hand. Thus mere liability for chametz at its owner’s home does not violate the prohibition.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ן קבלת פיקדון סתם נחשבת קבלת אחריות, ולפיכך חייב לבער אף בלי תנאי מפורש. הר״ן ייחס כן לרש״י, אבל ברש״י שלפנינו משמע שצריך קבלת אחריות מפורשת, וכן משמע ברמב״ם וכן כתב הלבוש.**
+- **EN** — **Ran treats accepting a deposit without specifying terms as acceptance of liability, requiring destruction even without an express condition. Ran attributes that view to Rashi, but the extant Rashi implies liability must be expressly accepted. Rambam implies the same and Levush states it.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — קבלת פיקדון בסתם מחייבת בשמירה בישראל, אבל באינו יהודי אין דין שומרים הרגיל, ולפיכך צריך קבלת אחריות מפורשת. לרמב״ם שמחייב בפשיעה גם שם, ולבה״ג והרא״ש שמחמירים באחריות פשיעה בחמץ, אפשר שגם בסתם עובר. לדעת הר״ן צריך לפרש שאינו מקבל אחריות.
+- **EN** — Ordinary acceptance of a fellow Jew’s deposit entails custodial liability. Deposits from non-Jews are outside the ordinary custodial laws, so liability would need to be accepted explicitly. Under Rambam’s negligence rule there and Behag and Rosh’s stringency about negligence liability for chametz, even silent acceptance may suffice. According to Ran he must expressly disclaim liability.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלא אחריות אין חיוב ביעור, אף כשהאינו יהודי כפוף לו ודר עמו בחצר, אבל עושה מחיצה גבוהה עשרה טפחים, שמא יאכל חמץ שהוא רגיל בו כל השנה. הניחו ביום טוב כופה כלי, שסדין אינו היכר. בחול המועד עושה מחיצה, ובפיקדון לזמן מועט כחצי יום די בכלי.**
+- **EN** — **Without liability there is no duty to destroy the chametz even if the non-Jew is subordinate to him and lives in the same courtyard. Put up a ten-tefach partition lest he eat familiar year-round food. If it was left on Yom Tov, cover it with an inverted vessel. A sheet does not give an adequate reminder. On Chol Hamoed make a partition, but for a short deposit such as half a day an inverted vessel suffices.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכנס אינו יהודי לבית ישראל בפסח וחמצו בידו, אין מוציאים אותו, ואין חוששים לאכילה כשהבעלים עומד עליו. אסור לאכול עמו על אותו שולחן אף בהפסק מפה, שחמץ אוסר במשהו ועלול להתגלגל. כשהישראל אינו אוכל שם, או שהאינו יהודי אוכל בשולחן אחר, מותר.**
+- **EN** — **If a non-Jew enters a Jew’s house on Pesach carrying chametz, he need not be sent out. Eating it is not a concern while the owner is present. They may not eat at the same table even with a separate tablecloth, since a trace of chametz prohibits and crumbs can spread. If the Jew is not eating there, or the non-Jew eats at another table, it is allowed.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל שהפקיד חמצו אצל אחר וקיבל הנפקד אחריות, יש מהגאונים הפוטרים את המפקיד ומחייבים את הנפקד. העיקר כרבנו יונה והרא״ש שהמפקיד חייב לבער מן התורה, שעיקר הממון שלו. כשהנפקד ישראל וקיבל אחריות, שניהם עוברים, וכן פסק השולחן ערוך.**
+- **EN** — **If a Jew deposited his chametz with another and the depositary accepted liability, some Geonim exempt the depositor and hold the depositary responsible. The ruling follows Rabbeinu Yonah and Rosh that the depositor has a Torah duty to destroy it, since the property remains his. When a Jewish depositary accepted liability, both violate, as the Shulchan Aruch rules.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הגאונים פטרו משום צירוף ריחוק החמץ וקבלת אחריות, שמעותיו בטוחות ואינו מצוי בידו, ואין זו שיטת הרמב״ן והר״ן הפוטרים מן התורה אף בלא אחריות.
+- **EN** — The author understands the Geonim to exempt because the chametz is elsewhere and liability secures his money, so it is not available to him. Ramban and Ran would exempt by Torah law even without the other party’s liability.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח למכור עד חצות חייב לבער מיד, ומכר או מתנה לאחר האיסור אינם מועילים ועדיין עובר בבל ייראה. הוציאו לרחוב כדרך הפקר, ובא אינו יהודי המכירו וזכה מעצמו, אם מחזירנו אחר הפסח מותר אף באכילה.**
+- **EN** — **One who forgot to sell chametz by noon must destroy it immediately. A sale or gift after the prohibition is ineffective, and keeping it still violates bal yera’eh. If he put it out in the street like abandoned property and a non-Jew who knows him took possession independently, it may be eaten if that person chooses to return it after Pesach.**

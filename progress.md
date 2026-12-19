@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 440
+- **Target:** Orach Chaim, Siman 441
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–439 passed editorial and structural review, totaling 5505 se’ifim.
+- **Review status:** Simanim 1–440 passed editorial and structural review, totaling 5525 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 440 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 441 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -987,3 +987,5 @@ Siman 437 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 438 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled presumed and observed transport, crumbs, unresolved cases, expenditure and high or deep placement. Next is Orach Chaim 439:1.
 
 Siman 439 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Verified fixed-source and majority rules, double doubt, presumptions across houses, and altered counts. Next is Orach Chaim 440:1.
+
+Siman 440 is complete. All 20 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled ownership and location, deposit liability, custody and sales, partition and table rules, and transfer after the cutoff. Next is Orach Chaim 441:1.
