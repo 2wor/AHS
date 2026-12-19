@@ -52721,3 +52721,97 @@
 
 - **HE** — **שכח למכור עד חצות חייב לבער מיד, ומכר או מתנה לאחר האיסור אינם מועילים ועדיין עובר בבל ייראה. הוציאו לרחוב כדרך הפקר, ובא אינו יהודי המכירו וזכה מעצמו, אם מחזירנו אחר הפסח מותר אף באכילה.**
 - **EN** — **One who forgot to sell chametz by noon must destroy it immediately. A sale or gift after the prohibition is ineffective, and keeping it still violates bal yera’eh. If he put it out in the street like abandoned property and a non-Jew who knows him took possession independently, it may be eaten if that person chooses to return it after Pesach.**
+
+# Orach Chaim — סימן 441
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי שהלוה לישראל על חמצו והחמץ ביד המלוה, אם אמר לו ״מעכשיו יהא שלך אם לא אפרע לזמן פלוני״ ולא פרעו בזמן, נקנה לו למפרע ומותר אף אם הזמן לאחר הפסח. בלא ״מעכשיו״, או אם פרעו בזמן, או כשהחמץ ביד ישראל ובאחריותו, אסור. אינו יהודי אינו קונה משכון מישראל בלי הקנאה.**
+- **EN** — **If a non-Jew lends to a Jew against chametz and holds the collateral, and the Jew says “It is yours from now if I do not repay by the specified date,” failure to pay effects acquisition retroactively and the chametz is permitted even if the deadline fell after Pesach. It is prohibited without “from now,” if he paid on time, or if the collateral remained with the Jew under his liability. A non-Jew does not acquire a Jew’s pledge merely as collateral.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ההיתר כשהתנה ״מעכשיו״ והגיע הזמן קודם פסח. בלא ״מעכשיו״ נשאר פיקדון ואסור בהנאה לאחר פסח. לראב״ד, לטור ולרוב הפוסקים כשכבר הגיע הזמן קודם פסח ולא פרע, נקנה למלוה אף בלא ״מעכשיו״. כן הלכה.**
+- **EN** — **Rambam permits when the “from now” condition was made and the deadline was before Pesach. Without “from now,” it remains a deposit, forbidden for benefit after Pesach. Raavad, Tur and most authorities rule that when the deadline passed before Pesach without payment the lender acquires it even without “from now.” This is the accepted ruling.**
+
+### טעם הדין / Rationale
+
+- **HE** — למגיד משנה הרמב״ם לא חשש לאסמכתא במשכון, אלא שאינו יהודי אינו קונה משכון מישראל, וממשמעות ההיתר מיד לאחר הפסח למד שמדובר בזמן שקדם לפסח.
+- **EN** — Maggid Mishneh explains that Rambam does not treat a pledge as an unenforceable conditional undertaking, but holds that the non-Jew does not acquire it as a pledge. The permission immediately after Pesach implies that the deadline came before Pesach.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהגיע הזמן אחר הפסח בלא ״מעכשיו״ אין ההקנאה למפרע, שבעל חוב מכאן ולהבא גובה. אם הקנה לאינו יהודי בקניין תקף או אגב קרקע, ואינו באחריות ישראל, מותר אפילו נשאר ביד ישראל.**
+- **EN** — **Without “from now,” foreclosure after Pesach does not transfer ownership retroactively, since a creditor collects prospectively. If he conveyed the chametz to the non-Jew through a valid act of acquisition or together with land, without retaining liability, it is permitted even if he kept physical possession.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם בלי הלוואה, נתן חמץ ביד אינו יהודי ואמר ״אם לא אעשה לך דבר פלוני עד ניסן, יהא שלך מעכשיו״ ולא עשה, מותר לאחר פסח. ״מעכשיו״ מסלק אסמכתא לפי הדעה המועילה בו שלא במשכון. למחמירים יש לצרף ראב״ד שאין אסמכתא באינו יהודי, וכן כשבדיניהם קנה נמנעים מבל ייראה, כמבואר בסימן תמ״ח.**
+- **EN** — **Even without a loan, if he gives chametz to a non-Jew on the condition “If I do not perform a specified act by Nisan, it is yours from now,” and fails to perform, it is permitted after Pesach. “From now” overcomes the defect of a contingent undertaking according to the view that this works beyond pledges. For the stricter view, relevant considerations are Raavad’s rule that such a defect does not apply to a non-Jew and recognition of acquisition under their law for purposes of bal yera’eh, as discussed in Siman 448.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — אין אומרים שעובר מפני שהיה יכול לפדות, שהפדיון דורש הוצאת ממון ומעשה תשלום ונטילה. אין זה כמי שנתחמצה חלתו ביום טוב, שיכול להישאל על הפרשתה בלי הפסד ממון. לרש״י אין אומרים ״הואיל״ מסוג זה כלל.
+- **EN** — The ability to redeem does not cause a violation, because redemption costs money and requires the acts of payment and retrieval. This differs from challah that fermented on Yom Tov, whose designation can be annulled without financial loss. Rashi does not invoke this kind of “since he could” reasoning at all.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אין ללוות על חמץ מאינו יהודי ולקבוע פרעון אחר הפסח אף ב״מעכשיו״, שהחמץ תלוי ועומד בפסח. קבע כן יתאמץ לפדות ולבער קודם פסח. קבע קודם פסח ונתעכב מחמת סיבה עד לאחריו, אינו צריך להתאמץ לפדותו לפני פסח.**
+- **EN** — **Initially one may not borrow from a non-Jew against chametz and set the deadline after Pesach even with “from now,” because the status remains contingent during Pesach. If he set the deadline that way, he should make an effort to redeem and destroy the chametz beforehand. If the deadline was originally before Pesach but was extended due to circumstances, he need not make a special effort to redeem before Pesach.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחריות אונסים שנותרה ביד ישראל אינה אוסרת בחמץ שביד אינו יהודי הנחשב כשלו, כדין אחריות על חמצו בביתו.
+- **EN** — Liability for unavoidable loss that remains with the Jew does not prohibit chametz in the non-Jew’s possession treated as the latter’s, like accepting liability for his chametz at his home.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לוה בלא ״מעכשיו״, ישתדל לפדות ולבער קודם הפסח, ואם לא עשה עובר והחמץ אסור בהנאה אחר הפסח אף לקונה אחר מן המלוה. המחבר מסתפק אם חייב אחרי הפסח לפדות ולבער ולשלם במעות כדי שלא ייפרע חובו באיסורי הנאה, שהפרעון ממילא. בירושלמי משמע שאין כופים להפסיד.**
+- **EN** — **If he borrowed without “from now,” he must seek to redeem and destroy it before Pesach. Otherwise he violates the prohibition and no one may benefit from the chametz afterward, including a third-party purchaser from the lender. The author asks whether he must redeem it after Pesach, destroy it and pay in money to avoid satisfying the debt through prohibited benefit, since the collection happens without an act on his part. The Yerushalmi implies that one is not compelled to take the loss.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל שהלוה לאינו יהודי וקיבל משכון חמץ בתנאי ״מעכשיו״ אם לא יפרע, ולא פרע, החמץ אסור בהנאה אף שזמנו לאחר פסח, שלא קיבל אחריות או שחזר והפקידו בבית האינו יהודי. בלא ״מעכשיו״ ובלא אחריות מותר, שאין קונים משכון בין ישראל לאינו יהודי, ואף כשנראה שהלוה רוצה להשאירו אין קניין בלי מכירה מפורשת.**
+- **EN** — **If a Jew lent to a non-Jew and took chametz as collateral with “from now” if the debt went unpaid, nonpayment makes the chametz forbidden for benefit even if the deadline was after Pesach, the Jew accepted no liability, or he redeposited it in the non-Jew’s house. Without “from now” and liability, it is permitted because a pledge alone is not acquired between a Jew and a non-Jew. Even if the borrower seems willing to forfeit it, there is no transfer without an express sale.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ישראל שקיבל משכון מישראל קונה משכון, ושניהם עוברים בבל ייראה.
+- **EN** — A Jew acquires a pledge received from another Jew, and both violate bal yera’eh.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במשכון אצל ישראל בתנאי ״מעכשיו״ וזמן הפרעון אחר פסח, למגן אברהם אין חייב לבער בפסח שמא ייפדה. לט״ז ולחק יעקב חייב לבער, שאם לא ייפדה יעבור למפרע. לא ביער ובא האינו יהודי בפסח לפדות, מותר לקבל כסף ולהניחו ליטול מעצמו, אבל לא למסור לו ביד. הפדיון מברר שלא היה של ישראל.**
+- **EN** — **With chametz pledged to a Jew on a “from now” condition and a deadline after Pesach, Magen Avraham requires no destruction during Pesach because it may be redeemed. Taz and Chok Yaakov require destruction, because if unredeemed he violates retroactively. If he did not destroy it and the non-Jew comes to redeem it on Pesach, he may accept payment and let the borrower take it himself, without handing it to him. Redemption establishes that it was never the Jew’s.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשחמץ האינו יהודי נשאר בביתו ולא נמשך בידי המלוה הישראל, אלא שועבד לו ״מעכשיו״ אם לא יפרע עד אחר פסח ולא פרע, להגר״ז מותר ליטלו, שכסף ההלוואה לבדו אינו קונה בין ישראל לאינו יהודי בלי משיכה.**
+- **EN** — **If the non-Jew’s chametz stayed in his own home, and the Jewish lender did not draw it into his possession but received a claim to it “from now” upon nonpayment by a date after Pesach, the Alter Rebbe allows taking it after default. The loan money alone does not effect acquisition between a Jew and a non-Jew without taking possession.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י קונה בכסף ועובר בבל ייראה, ורוב הפוסקים חולקים. אם אותו ישראל סמך בשעת הדחק על כסף למכירת חמצו, לדעת המחבר לא ייטול חמץ ששועבד לו בכסף לאחר פסח, שלא יפסוק שני דינים סותרים לעצמו. הגיע זמן הפרעון קודם פסח ולא פרעו, החמץ של ישראל ואסור בהנאה אף אם נשאר בבית האינו יהודי.**
+- **EN** — **Rashi recognizes acquisition by money and therefore a violation of bal yera’eh, while most authorities disagree. If the same Jew relied on money for his own chametz sale in pressing circumstances, the author rules he may not collect the chametz pledged to him through money after Pesach, since the two rulings would contradict each other. If repayment was due before Pesach and was not made, the chametz is the Jew’s and benefit is forbidden even if it remained in the non-Jew’s house.**
