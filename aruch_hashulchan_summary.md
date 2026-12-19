@@ -50120,3 +50120,31 @@
 
 - **HE** — **אפשר לקנות שביתה באמירה במקום שבתוך אלפיים ממקום עמידתו, כדלהלן בסימן ת״ט. ההולך לעיר ונמצא בתחומה זוכה בתחומה אף בלא אמירה ובלא ידיעה. קבע את מקומו בפירוש מחמת הטעות, רש״י, הרי״ף והריטב״א מתירים לו תחום העיר, והרמב״ם, הטור והשו״ע לא פירשו מקרה זה.**
 - **EN** — **A person can declare a resting location within two thousand amos of where he stands, as discussed in Siman 409. Someone heading to a town and within its boundary acquires the town’s boundary without knowledge or a declaration. If he expressly chose the spot because of his mistake, Rashi, Rif and Ritva grant him the town’s boundary. Rambam, Tur and Shulchan Aruch do not expressly address that case.**
+
+# Orach Chaim — סימן 401
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הישן בדרך בכניסת שבת קונה שביתה במקומו ואלפיים אמה לכל צד. אם היה בתוך תחום עירו והתכוון להיכנס אליה לפני שנרדם, יש לו תחום העיר. החלטה לאחר שהתעורר בשבת אינה משנה את שביתתו.**
+- **EN** — **Someone asleep outdoors at Shabbos onset acquires residence where he is, with two thousand amos in each direction. If within his town’s boundary and planning to enter before falling asleep, he acquires the town’s boundary. A decision made after he wakes on Shabbos does not change it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חפצי הפקר אינם קונים שביתה, והזוכה בהם מוליכם בתחומו. אם זכה בשביל אחר, נידונים כרגלי האחר לפי הדין שבסימן שצ״ז. אדם ישן קונה שביתה לפי שהוא אדם הראוי לקנותה כשהוא ער.**
+- **EN** — **Ownerless objects do not acquire a resting location. The first acquirer may carry them within his boundary. Acquisition for another follows the rule in Siman 397. A sleeping person acquires a resting location because a person can acquire one when awake.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חפצי נכרי קונים שביתה במקומם מדרבנן משום חפצי ישראל. הביאם בשבת או ביו״ט מחוץ לתחומם לעיר המוקפת לדירה, מטלטלים בכל העיר. אם הוקפה לפני יישובה, רק בד׳ אמות. כשהכניסם לחצר, מטלטלים בכל החצר, וכן בעיר או במבוי המתוקנים בצורת הפתח.**
+- **EN** — **A non-Jew’s possessions acquire a resting place rabbinically to avoid confusion with Jewish possessions. If brought beyond their boundary into a town enclosed for residence on Shabbos or Yom Tov, they may be moved throughout it. If it was enclosed before settlement, they may move only four amos. They may move throughout a courtyard into which they were brought, or throughout a town or alley repaired with doorway frames.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סתם עיר מוקפת לדירה וסתם מבצר לא. כלי ששאל נכרי מישראל לפני שבת והחזיר מחוץ לתחומו נידון כשל השואל, ובמקום שאינו מוקף לדירה אינו זז חוץ לד׳.
+- **EN** — Ordinary towns are presumed enclosed for residence and fortresses are not. An item borrowed by a non-Jew from a Jew before Shabbos and returned from beyond its boundary follows the borrower’s status. In a place not enclosed for residence it may move only four amos.
