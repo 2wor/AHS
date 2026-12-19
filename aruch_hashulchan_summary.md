@@ -45512,3 +45512,146 @@
 
 - **HE** — הרמ״א כתב שסתם חצרות אחוריות בזמנו הוקפו לדירה. לדעת המחבר, במנהג מקומו החצר הרגילה נמצאת מאחורי הבית ומעמדה כחצר. דין קרפף נשאר למקום נפרד, ובכפרים יש לבדוק את צורת המגורים.
 - **EN** — Rema records that ordinary rear courtyards in his time were enclosed for residential use. In the author’s locality the normal courtyard stands behind the house and has courtyard status. A separate site retains the rules of an enclosure, and village layouts require individual consideration.
+
+# Orach Chaim — סימן 360
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחיצת שתי בלא ערב נעשית מקנים הגבוהים י׳ טפחים וביניהם פחות מג׳. מחיצת ערב בלא שתי נעשית משלושה חבלים, בפחות מג׳ מן הקרקע ובין חבל לחבל, ובעובי כולל מעט יותר מטפח, עד שגובה המחיצה י׳. שתיהן מועילות מדין לבוד, הלכה למשה מסיני.**
+- **EN** — **A vertical-only partition uses rods ten tefachim high spaced less than three apart. A horizontal-only partition uses three ropes, with gaps under three from the ground and between ropes, and a combined rope thickness slightly over one tefach so that the partition reaches ten. Both work through lavud, a law given to Moshe at Sinai.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שמחיצות אלו גמורות מן התורה, ביותר מבית סאתים אסרו חכמים לטלטל בהן אלא בד׳ אמות, אפילו פתח אוהל ואחר כך הקיף לשם שביתה בשבת.**
+- **EN** — **Although these partitions are fully valid under Torah law, the Sages restricted carrying to four amos within an enclosure larger than two se’ah made this way, even if one first opened a tent and then enclosed it for residence over Shabbos.**
+
+### טעם הדין / Rationale
+
+- **HE** — בקרפף אין היקף לדירה, וכאן המחיצות גרועות. בשניהם היקף גדול שאינו דומה לבית וחצר עלול להתחלף בכרמלית גמורה.
+- **EN** — An ordinary karpef lacks residential enclosure, while here the partitions are insubstantial. Either sort of large enclosure, which does not resemble a house and courtyard, could be confused with a full karmelis.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשיירא התירו במחיצות אלו אף שטח גדול מבית סאתים. שלושה נחשבים שיירא, ואין קטן או נכרי מצטרף. לדעת המחבר אף חרש ושוטה אינם מצטרפים, ואיש ואשתו כאחד.**
+- **EN** — **The Sages permit a traveling party to enclose even more than two se’ah with these partitions. Three qualify, excluding a minor or a non-Jew. In the author’s view a deaf-mute or a person lacking legal capacity likewise does not count, and spouses count as one.**
+
+### טעם הדין / Rationale
+
+- **HE** — לחבורה הנושאת משאות בדרך קשה לקבוע שיעור, והגבלת הטלטול לד׳ אמות עלולה להביא הפסד. ליחיד שיערו שבית סאתים מספיק.
+- **EN** — A fixed area is impractical for a traveling party with loads, and limiting carrying to four amos could cause loss. The Sages estimated two se’ah as enough for one person.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד או שניים ששבתו בבקעה במחיצות גרועות מטלטלים בכל ההיקף עד בית סאתים, וביותר רק בד׳ אמות. שיירא של שלושה ישראלים מטלטלת בכל צרכה, ובלבד שלא יישארו בית סאתים פנויים מתשמיש. אם נשארו בית סאתים פנויים, אסור בכל ההיקף חוץ לד׳ אמות.**
+- **EN** — **One or two people spending Shabbos in an open area with insubstantial partitions may carry throughout up to two se’ah, and beyond that size only within four amos. A party of three Jews may enclose all the space it needs, provided two se’ah are not left unused. If two se’ah remain unused, carrying beyond four amos is prohibited throughout.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פחות מבית סאתים פנויים אינו אוסר, שאי אפשר לצמצם, ורק שיעור חצר המשכן חשוב כאן.
+- **EN** — Unused space smaller than two se’ah does not prohibit carrying, since precise allocation is impractical and only the Mishkan courtyard measure counts as significant here.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם כתב שיחיד ששבת בבקעה והקיף מטלטל בכל ההיקף עד בית סאתים, וביותר רק בד׳ אמות, ושלושה נחשבים שיירא. לא הגביל דין זה למחיצות שתי או ערב, והמחבר עומד על ההבדל משאר הפוסקים.**
+- **EN** — **Rambam rules that an individual spending Shabbos in an open area may carry throughout an enclosure up to two se’ah, and beyond that size only within four amos, while three count as a party. He does not limit this to vertical-only or horizontal-only partitions, and the author notes the difference from the other authorities.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, הרמב״ם אוסר ליחיד או לשניים יותר מבית סאתים אפילו במחיצות טובות שנעשו לשעה, מפני שעתידים לפרצן בנסיעתם. לשיירא התירו לפי צרכה. רש״י מפרש את סוגיית שלושת הקרפיפות במחיצות שתי או ערב, והרמב״ם מפרש בסתם מחיצות.
+- **EN** — The author understands Rambam to restrict one or two people to two se’ah even with sound temporary partitions, since they will dismantle them when traveling on. A party may enclose what it needs. Rashi confines the passage about three enclosures to vertical-only or horizontal-only partitions, while Rambam reads it as applying to ordinary partitions.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתנא האחרון הותרו מחיצות אלו גם ליחיד ביישוב. המחבר מביא ראיה לשיטת הרמב״ם מן התוספתא המגבילה שיירא גם בתל גבוה י׳ ובנקע עמוק י׳, ומן הירושלמי שהעמיד כן לדברי חכמים.
+- **EN** — The last tanna allows these partitions even for an individual in a settled area. The author supports Rambam from the Tosefta, which limits a party even on a mound ten high or in a depression ten deep, and Yerushalmi, which applies that rule under the Sages’ view.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיירא שהקיפה כדין ואחד מת בשבת, ההיתר נשאר. שניים שהקיפו יותר מבית סאתים באיסור ונוסף להם אחד בשבת, נשארים באיסור. כשהמחיצות לא נשתנו, הקובע הוא המצב בכניסת שבת.**
+- **EN** — **If one member of a traveling party dies on Shabbos after they enclosed lawfully, the permission remains. If two enclosed more than two se’ah while prohibited and another joined on Shabbos, the prohibition remains. When the partitions themselves are unchanged, the state at the onset of Shabbos governs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשעצם המחיצות נשתנו אין מפעילים כלל זה, ומחיצה שנעשתה בשבת שמה מחיצה, כדלהלן בסימן שע״ד.
+- **EN** — This rule does not apply if the partitions themselves change. A partition made on Shabbos counts as a partition, as discussed in Siman 374.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשו״ע שיירא שהקיפה עד שש סאין מותרת אף כשבית סאתים פנויים, ורק ביותר משש אוסר שטח פנוי כזה. לרש״י, אפילו הקיפו ד׳ סאין ונצרכו לשתיים, בטלו המחיצות. המחבר מדייק שגם הרי״ף כרש״י.**
+- **EN** — **For Shulchan Aruch a party that encloses up to six se’ah is permitted even with two se’ah unused. That amount of unused area prohibits only when the enclosure exceeds six. For Rashi, even an enclosure of four se’ah fails when only two are needed. The author infers that Rif agrees with Rashi.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המרדכי בשם ר״י כדעת השו״ע, ואפשר שלשיטתו נותנים לכל אדם בית סאתים, ד׳ לשניים ושש לשלושה.
+- **EN** — Mordechai in the name of Ri agrees with Shulchan Aruch, perhaps because he allocates two se’ah per person, four for two and six for three.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלושה שהקיפו כל אחד לעצמו זה בצד זה ועירבו, אם כל היקף עד בית סאתים מותרים זה בזה. אם היקף אחד יתר מבית סאתים ויש גיפופים המחלקים ביניהם, נאסרו כולם. לדעת המחבר, אם שווים ברוחב ופרוצים זה לזה במילואם בלי גיפופים, הרי זו שיירא אחת ונותנים להם כל צרכם.**
+- **EN** — **If three people make separate adjoining enclosures and join in an eruv, they may carry between them when each is up to two se’ah. If one exceeds that area and wall remnants distinguish them, all are prohibited. In the author’s view, when equal in width and fully open to each other without remnants, they constitute one party and receive all the space needed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשיש גיפופים, פתח יותר מי׳ אמות אוסר כפרצה במילואה, אבל אינו מצרפם להקל לדעת המחבר והתוספת שבת. המגן אברהם מצרפם אף להקל.
+- **EN** — With wall remnants, an opening over ten amos prohibits as a full breach but does not unite the enclosures for leniency according to the author and Tosefes Shabbos. Magen Avraham unites them for leniency as well.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשלושה קרפיפות שעירבו, כשהאמצעי צר ופרוץ במילואו לכל אחד מן החיצונים הרחבים והמגופפים, דיורי החיצונים נחשבים גם באמצעי ונעשו בו שיירא. נותנים לאמצעי כל צרכו, ויש אומרים שגם לחיצונים, שהם כחצרותיו.**
+- **EN** — **If three enclosures share an eruv and the narrow middle enclosure is fully open to each wider outer enclosure, which retains wall remnants, the outer occupants count in the middle and form a traveling party there. The middle receives all the area needed. Some extend this to the outer enclosures as courtyards serving it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לחולקים, החיצונים אינם טפלים לאמצעי ואין לכל אחד מהם אלא בית סאתים. עבר אחד מהם את השיעור, גם האמצעי נאסר, שהוא פרוץ אליו במילואו.
+- **EN** — The dissenters consider the outer ones independent and allow only two se’ah each. If either exceeds that size, the middle is also prohibited because it is fully open to it.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהאמצעי רחב ומגופף והחיצונים פרוצים לו במילואם, ואדם אחד בכל היקף, אין לכל אחד אלא בית סאתים, שאין יותר משניים נחשבים בכל חיצון. חיצון יתר מבית סאתים אוסר רק את עצמו, כל עוד אין האמצעי פתוח אליו ביותר מי׳. אם האמצעי יתר מבית סאתים, גם שני החיצונים אסורים.**
+- **EN** — **When the middle enclosure is wider and retains wall remnants, the outer ones open fully to it, and one person occupies each, each enclosure receives only two se’ah, since no outer enclosure counts more than two occupants. An outer enclosure larger than two se’ah prohibits only itself if the middle has no opening into it wider than ten amos. If the middle exceeds two se’ah, both outer enclosures are prohibited too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר ששטח החיצון גדול ואף על פי כן אין פתח רחב מי׳, כגון שיש כמה פתחים צרים.
+- **EN** — An outer enclosure may be large without an opening wider than ten amos, as when there are several narrower openings.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהאמצעי רחב ומגופף והחיצונים פרוצים אליו, אם שניים באמצעי ואחד בכל חיצון, או אחד באמצעי ושניים בכל חיצון, נותנים לחיצונים כל צרכם. דיורי האמצעי נחשבים בשני החיצונים, ובכל אחד יש שלושה.**
+- **EN** — **If the larger middle enclosure retains wall remnants and the outer ones open fully to it, both outer enclosures receive all the space needed when two occupy the middle and one each outer enclosure, or one occupies the middle and two each outer enclosure. The middle occupants count in both outer enclosures, bringing each to three.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעה הראשונה בסעיף י׳ גם האמצעי מותר ביותר מבית סאתים כחצר לחיצונים. כשהאמצעי צר, די בסדר שבסעיף י׳.
+- **EN** — Under the first view in se’if 10 the middle enclosure may also exceed two se’ah as a courtyard serving the outer ones. If the middle is narrow, the arrangement in se’if 10 already suffices.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דין אחד מגופף ואחד פרוץ במילואו מתקיים כשכותלי הקטן נכנסים לגדול ג׳ טפחים. בלא זה, גיפופי הגדול נראים מבחוץ לקטן ועשויים להיחשב לו לחי או מחיצה, ונמצאו כולם מגופפים ואין לכל אחד אלא בית סאתים. פרטי הדין בסימן שע״ד.**
+- **EN** — **One enclosure retains wall remnants while the other is fully open when the smaller walls extend three tefachim into the larger. Otherwise the larger enclosure’s remnants are visible from outside the smaller one and may count for it as a sidepost or partition. Then all are treated as retaining remnants and each receives only two se’ah. Details appear in Siman 374.**
