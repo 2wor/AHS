@@ -47681,3 +47681,84 @@
 
 - **HE** — **בעשרה בתים זה לפנים מזה, כשכל הפנימיים עוברים דרך החיצוניים לצאת לחצר או לרחוב, רק שני הבתים הפנימיים צריכים לתת לעירוב. האחרים כבית שער של רבים.**
 - **EN** — **Where ten houses stand one beyond another and all inner residents pass through the outer houses to reach the courtyard or street, only the two innermost houses must contribute to the eruv. The rest are common gatehouses.**
+
+# Orach Chaim — סימן 371
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דירה בלא בעלים אינה אוסרת. ישראל שעזב מבעוד יום ולא הניח אדם בביתו ולא התכוון לחזור בשבת אינו אוסר, ואף אם נמלך וחזר, ההיתר נשאר. אם מראש התכוון לחזור, הוא עדיין דייר ואוסר כשלא עירב.**
+- **EN** — **An unoccupied dwelling does not restrict the courtyard. If a Jewish resident leaves before Shabbos, leaves no one in the house and does not plan to return that Shabbos, the courtyard remains permitted even if he changes his mind and returns. If he planned to return from the start, he remains a resident and restricts the courtyard if he did not join its eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי שיצא בשבת וחזר בה אוסר עם חזרתו, אף אם בעת יציאתו לא חשב לשוב, מפני שהיה שם בכניסת שבת.
+- **EN** — Someone who leaves on Shabbos and returns during it restricts carrying upon returning even if he planned to stay away when he left, because he was present at the onset of Shabbos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף הלך לחצר סמוכה, אם הסיח דעתו מלחזור בשבת אינו אוסר. הטור מחלק בין ההולך לבתו להולך לבנו, שחוששים שיתקוטט עם כלתו ויחזור. הרמב״ם והשו״ע השמיטו את החילוק, והמחבר פוסק להקל.**
+- **EN** — **Even if he left for a neighboring courtyard, he does not restrict carrying if he put aside any plan to return on Shabbos. Tur distinguishes visiting his daughter from visiting his son, when conflict with his daughter-in-law may bring him back. Rambam and Shulchan Aruch omit that distinction, and the author rules leniently.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שעזב לפני שבת למקום שאפשר לחזור ממנו באותו יום אוסר עד שישכרו רשותו. אם הרחיק ואינו יכול לחזור בשבת, אינו אוסר אף אם היה יכול לצאת ממקומו קודם שבת. יצא בשבת, הקובע אם שכרו ממנו מבעוד יום.**
+- **EN** — **A non-Jew who left before Shabbos for a place within a day’s return still restricts carrying until his rights are rented. If he went too far to return on Shabbos, he does not restrict it even if he could have set out before Shabbos. If he left on Shabbos, whether his rights were rented before Shabbos controls.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א, אם לא התכוון לחזור בשבת, אפשר לערב אף כשהלך לשכן. אם חזר אוסר, שההיתר לא היה ראוי להתקיים כל השבת. הט״ז והאליה רבה מתירים אף בחזרה כשברור שלא התכוון לשוב, והמחבר אינו מקבל חילוק זה.
+- **EN** — For Rema, if he did not intend to return on Shabbos, an eruv can take effect even if he only went next door. If he returns, he restricts carrying, since the initial permission was not assured for all of Shabbos. Taz and Eliyah Rabbah maintain permission after his return if his original intent to stay away was clear. The author rejects that distinction.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אדם מבחוץ שאכל בביתו שבחצר ולא עירב ומת, אם הוריש לבן החצר מבעוד יום, עירוב היורש חל גם על הבית שירש, אפילו נתן חלקו קודם הירושה. מת בשבת, הבית שירש אינו נכלל בעירובו ואוסר. אם המוריש לא אכל שם ולא אסר, ההיתר נמשך אף כשמת בשבת.**
+- **EN** — **An outsider who ate in his house in the courtyard without joining its eruv and died before Shabbos leaving it to a courtyard resident is covered by the heir’s eruv, even if the heir contributed before inheriting. If he dies on Shabbos, the newly inherited house is outside the heir’s eruv and restricts carrying. If the deceased did not eat there and had not restricted carrying, permission continues even if he dies on Shabbos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אחד מבני החצר שלא עירב מת בשבת ואין יורש האוסר, השאר מותרים, שעירובם חל מתחילה ורק הוא מנע את הטלטול, כשם שביטול רשות מסלק את האיסור.
+- **EN** — If a courtyard resident who did not join the eruv dies on Shabbos and no heir restricts carrying, the others may carry. Their eruv took effect at the start and only his residence barred carrying, just as renouncing rights would remove the restriction.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בן חצר שעירב, ומת בשבת בלי בני בית בביתו, ההיתר נמשך אף אם ירש בן השוק ונכנס לדור. אם לא עירב, יורש מבחוץ אוסר כשבא לדור, ויורש בן החצר אוסר אף בלא כניסה. אם היורש גר עם המוריש ועירב מכבר, הבית כבר נכלל בעירובו.**
+- **EN** — **If a courtyard resident who joined the eruv dies on Shabbos without household members remaining, permission continues even if an outside heir moves in. If the deceased did not join, an outsider restricts carrying upon moving in, and a courtyard resident who inherits restricts it even without moving in. If the heir lived with the deceased and already joined the eruv, the house was already included.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מת לפני שבת, יורש מבחוץ אוסר כשנכנס לדור בשבת. יורש בן החצר שעירב כולל גם את מה שירש מבעוד יום. יורש יכול לבטל רשות, כדלהלן בסימן שפ״א.
+- **EN** — If death occurred before Shabbos, an outside heir restricts carrying if he moves in on Shabbos. A courtyard heir who joined includes property inherited before Shabbos. An heir can renounce his rights as discussed in Siman 381.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גר שעירב ומת מבעוד יום, מי שהחזיק בנכסיו ונכנס לדור בהם אוסר, אף אם החזיק ונכנס בשבת, שכבר היו הנכסים עומדים לזכייה מבעוד יום. יכול לבטל רשות.**
+- **EN** — **If a convert joined the eruv and died before Shabbos, someone who acquired his property by taking possession and moved in restricts carrying even if he acquired it and moved in on Shabbos, since the property was available to acquire beforehand. He may renounce his rights.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מת הגר בשבת, המחזיק אינו אוסר אפילו נכנס לדור, שההיתר מכוח עירוב הגר נמשך. כשלא עירב, דינו כדינים הקודמים.
+- **EN** — If the convert died on Shabbos, the new occupant does not restrict carrying even if he moves in, because permission under the convert’s eruv continues. If the convert had not joined, the preceding rules apply.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גוסס בכניסת שבת כחי ואוסר, ומזכים לו פת מבעוד יום. אם מת בשבת, יורש בן החצר אוסר, וכן יורש מבחוץ שנכנס לדור, שהעירוב לא היה ראוי להתקיים כל השבת. בחולה שאינו גוסס ההיתר מכוח עירובו נמשך, שרוב חולים לחיים.**
+- **EN** — **A dying resident is treated as alive at Shabbos onset and restricts carrying, so a share in the bread should be acquired for him beforehand. If he dies on Shabbos, a courtyard heir restricts carrying, as does an outsider who moves in, because the eruv was not expected to last all Shabbos. If the deceased was ill but not dying, permission under his eruv continues, since most people who are ill survive.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קטן שיש לו בית ולא עירב אוסר אף שאינו יכול לאכול כזית. אורח אינו אוסר עד ל׳ יום.
+- **EN** — A minor with a house restricts carrying without an eruv even if unable to eat a kezayis. A guest does not restrict carrying for up to thirty days.
