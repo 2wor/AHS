@@ -46796,3 +46796,243 @@
 
 - **HE** — למבוי הגדול בעל פתח חיצון אחד די בלחי או קורה בראשו, שצורות הפתח שבחיבורי הענפים עולות גם לו. אם מפולש משני ראשיו, צריך צורת הפתח בראש אחד ולחי או קורה בשני.
 - **EN** — For the main alley with one outside outlet a sidepost or beam at that end suffices, since the frames at the branch connections also serve it. If it has two outside outlets, put a doorway frame at one and a sidepost or beam at the other.
+
+# Orach Chaim — סימן 365
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפרץ מבוי בצדו, אם רבים עוברים בפרצה, אפילו ד׳ טפחים טעונים תיקון. כשאין רבים עוברים בה, עד י׳ אמות נידון כפתח אף בלי גידודים, כל שנשאר מן הכותל ד׳ טפחים לצד ראש המבוי. אם לא נשארו ד׳, פרצה מג׳ טפחים טעונה תיקון, ופחות מג׳ כלבוד. מראשו שיעור הפרצה ד׳ טפחים.**
+- **EN** — **If an alley is breached in a sidewall and the public uses the breach, even four tefachim require a remedy. Without such use, a breach up to ten amos counts as an entrance even without a raised remnant, provided four tefachim of wall remain toward the alley mouth. If less remains, a breach of three requires correction, and under three joins through lavud. At the mouth the breach threshold is four tefachim.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — פרצת צד שהרבים עוברים בה מבטלת את היכר הלחי או הקורה שבפתח הראשי, מפני שמניחים את הפתח והולכים דרך הפרצה. כשאין עוברים בה, לטור אין חוששים שיסתלק הלכלוך או הקלקול המונע מעבר. יש מצריכים גידודי יסוד המעכבים הליכה.
+- **EN** — A side breach used by the public defeats the sidepost or beam at the main entrance because people bypass its marker. When people do not use the breach, Tur does not presume the dirt or damage preventing passage will be cleared. Some require a raised foundation remnant that prevents passage.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תחילת מבוי צריכה ד׳ אמות, אבל ד׳ טפחים דופן ליד ראש מבוי קיים מספיקים להחזיק את היכר התיקון. בפחות מד׳ אין הלחי או הקורה סמוכים לכותל חשוב, אלא כשהפרצה פחותה מג׳ ונחשבת סתומה.
+- **EN** — A new alley needs four amos of length, but four tefachim of wall at an existing alley mouth suffice to maintain the marker. With less, the marker is not supported by a significant wall unless the opening is under three and counts as closed.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — אין לפרש בפשטות ״מראשו״ בטור בכל פרצה ברוח הרביעית, כגון במחיצה שהצרה מבוי כ׳ אמה לי׳. הגמרא מגבילה את הדין לקרן זוית, שאין רגילים לעשות שם פתח. הרמב״ם והשו״ע לא הביאו דין נפרד בשם ״מראשו״.
+- **EN** — Tur’s phrase “at the mouth” cannot simply mean any breach in the fourth side, such as in a partition narrowing a twenty-amah opening to ten. The Gemara limits the rule to a corner where entrances are not normally made. Rambam and Shulchan Aruch do not state a separate rule under that phrase.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר, ״מצדו״ ו״מראשו״ בטור שניהם בכותל הצדדי. ״מראשו״ הוא בקצה הכותל הסמוך לפתח המבוי, וכיוון שהרוח הרביעית פתוחה, הפרצה שם היא פרצת קרן זוית.
+- **EN** — The author reads both “at the side” and “at the mouth” in Tur as referring to the sidewall. “At the mouth” means its end next to the alley opening. Since the fourth side is open, a breach there is a corner breach.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחיצה הממעטת פתח מבוי לעניין רוחב י׳ שנפרצה, דינה כפרצת צד אם קורת המבוי מגיעה רק מקצה המחיצה לכותל שכנגדה, או כשהכשיר בלחי בלבד, שהעוברים בפרצה עוקפים את ההיכר. אם הקורה מכותל לכותל, אין הליכה שם מבטלת את היכרה.**
+- **EN** — **A breach in a partition that narrows an alley opening to ten amos follows the side-breach rule if the beam is only between the new partition and the opposite wall, or if the alley uses only a sidepost. Passing through the breach bypasses the marker. A crossbeam that spans wall to wall remains visible to people passing there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בראש המבוי אין פרצה פחותה מד׳ פוסלת אף אם לא נשארו ד׳ ליד הכותל, מפני שפתח צר כזה אינו טעון תיקון לדעה זו.
+- **EN** — At the mouth of the alley a breach under four tefachim does not invalidate even if four tefachim do not remain alongside the wall, since an opening that narrow requires no remedy under this view.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרצת חצר עד י׳ אמות אינה אוסרת בדרך זו אף אם רבים עוברים בה. בחצר יש בדרך כלל ד׳ מחיצות, ואף ברוח רביעית מתוקנת יש פס ד׳ או שני פסין, ולא לחי אחד כלשהו כבמבוי.**
+- **EN** — **A courtyard breach up to ten amos is not prohibited on this account even if the public uses it. A courtyard normally has four walls, and even when the fourth is remedied it has a four-tefach strip or two strips rather than one sidepost of any width.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למנהג המחבר, ערים שבזמנו נידונות כחצרות גם לקולא, ולכן בפרצה עד י׳ די בפסין. המגן אברהם נוטה להצריך צורת הפתח אף בפחות מי׳ בעיר שאינה מוקפת חומה.
+- **EN** — In the author’s practice, towns of his time also follow courtyard law for leniencies, so strips suffice in a breach up to ten. Magen Avraham tends to require a frame even below ten in an unwalled town.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפרץ מבוי במילואו לחצר, ומולה פרצה כנגדו לרשות הרבים, המבוי אסור כמפולש. החצר מותרת כשהפתחים עד י׳ אמות ונשארו גיפופים משני צדדיה בכל אחד, שאף שרבים עוברים בה, היא רשות היחיד.**
+- **EN** — **If the full end of an alley opens into a courtyard with an aligned breach into a public domain, the alley is prohibited as a through alley. The courtyard remains permitted if both gaps are up to ten amos and it has remnants at the sides of both, since even public passage through it leaves it a private domain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גיפופי החצר יכולים לשמש הכשר למבוי כשהם נראים מבחוץ. כאן מדובר כשכותלי המבוי נכנסים לחצר וניכר שהגיפופים אינם שלו.
+- **EN** — The courtyard remnants can serve the alley when visible from outside in the appropriate configuration. Here the alley walls extend into the courtyard, showing the remnants do not belong to the alley.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם כאן דן בפילוש מצד המחיצות, ואת השאלה אם בני החצר והמבוי אוסרים אלו על אלו מחמת שלא עירבו כתב בהלכות עירובין. הטור והשו״ע מפרטים כאן יחד את המחיצות ואת העירוב.
+- **EN** — Here Rambam treats through passage as a partition issue. He addresses whether courtyard and alley residents restrict each other when they have not made a joint eruv in the laws of eruvin. Tur and Shulchan Aruch discuss the partition and eruv rules together here.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא עירבו בני החצר והמבוי יחד, החצר מותרת בזכות גיפופיה אף כשהפרצות מכוונות, והמבוי אסור מחמת שפתוח לחצר במילואו אף כשאינן מכוונות. עירבו והפרצות אינן מכוונות, שניהם מותרים. עירבו והן מכוונות, החצר מותרת והמבוי אסור משום פילוש.**
+- **EN** — **Without a joint eruv, wall remnants permit the courtyard even if the breaches align, while the alley is prohibited because it fully opens into the courtyard, even if the breaches are offset. With a joint eruv and offset breaches both are permitted. If aligned, the courtyard is permitted and the alley prohibited as open through.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשהחצר מותרת והמבוי אסור, מונעים מבני המבוי להשתמש בחצר, אף שהעירוב הרגילם לכך, כדי שלא יאסרו על בני החצר.
+- **EN** — When the courtyard is permitted and the alley prohibited, alley residents are kept from using the courtyard despite their prior shared use, lest they restrict the courtyard residents.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף בעירבו והפרצות אינן מכוונות, אם המבוי נפתח בקצה כותל החצר וכותל המבוי נמשך בשווה לכותל החצר, נראה כמפולש ואסור. בפתיחה באמצע הכותל ניכר שהחצר מפסקת. בחצר של יחיד גם אז אסור, שמא יבנה בצדדים וישווה את הכתלים. בחצר רבים אין חוששים לכך.**
+- **EN** — **Even with a joint eruv and offset breaches, if the alley opens at the edge of the courtyard wall and its wall runs flush with the courtyard wall, it appears open through and is prohibited. An opening in the middle shows that the courtyard interrupts it. If the courtyard has a single owner, it is still prohibited lest he build along its sides and align the walls. A jointly owned courtyard presents no such concern.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שהרמב״ם השמיט פרטים אלו מפני שלדעתו לא נאמרו למסקנת הגמרא.
+- **EN** — The author suggests Rambam omitted these details because he reads them as part of the Gemara’s preliminary reasoning rather than its conclusion.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי שנפרץ לרחבה שאינה יתרה מבית סאתים, או לגדולה יותר המוקפת לדירה, דינו כנפרץ לחצר. ביתר מבית סאתים בלא היקף לדירה, הרחבה ככרמלית. כשהמבוי נפרץ אליה במילואו או ביותר מי׳ אמות, אסור עד שיתקן.**
+- **EN** — **A breach from an alley into a rear yard up to two se’ah, or a larger one enclosed for residence, follows the courtyard rule. A larger rear yard without residential enclosure counts as karmelis. If the alley opens fully into it or has a breach wider than ten amos, carrying is prohibited until remedied.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוי פתוח לרחבה שלא הוקפה לדירה, והרחבה פתוחה בגיפופין לשביל כרמים המגיע לנהר ששפתו גבוהה י׳, מכשירים בלחי בין המבוי לרחבה. מתוך שמועיל למבוי, מועיל להחשיב את הרחבה כמוקפת לדירה, ומטלטלים ביניהם.**
+- **EN** — **If an alley opens to a nonresidential rear yard whose opening with wall remnants leads to a vineyard path ending at a riverbank ten tefachim high, place a sidepost between the alley and rear yard. As it permits the alley, it also makes the rear yard count as residential, and one may carry between them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשביל עצמו אין מטלטלים ואינו אוסר את הרחבה מחמת הגיפופין. לא התירו בלחי בין השביל לרחבה אף שבני המבוי משתמשים בשביל, שמא יתירו בשביל אחר שאין בו שימוש כזה.
+- **EN** — Carrying along the path remains prohibited, but its opening does not restrict the rear yard because of the remnants. The Sages did not permit putting the post between yard and path, though alley residents use it, lest people permit another path lacking such use.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במבוי פתוח לרשות הרבים מותר לטלטל תחת הקורה וכנגד הלחי. בפתוח לכרמלית האוויר הזה מצטרף לכרמלית, ואסור, אף שאין בו ד׳. בקורה רחבה ד׳ וחזקה לקבל מעזיבה מותר תחתיה אף בפתוח לכרמלית מדין פי תקרה.**
+- **EN** — **Where an alley opens to a public domain, carrying beneath the beam and alongside the sidepost is permitted. Where it opens to karmelis, that space merges with the karmelis and is prohibited, even if under four tefachim. Under a four-tefach beam strong enough to support a plaster layer, carrying is permitted even at a karmelis because the roof edge is projected down.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשיטת רש״י פי תקרה שייך גם בד׳ רוחות, ולתוספות ולרא״ש צריך לפחות שתי מחיצות סמוכות כמין ג״ם ולא זו כנגד זו. גג בולט בלי מחיצות צד אינו מועיל. במבוא בית שיש בו ג׳ מחיצות וגג רחב ד׳ המחבר מתיר, אף שהובאה חומרה בשם מהרי״ל.
+- **EN** — Rashi allows projected roof edges on all four sides. Tosafos and Rosh require at least two adjoining walls rather than opposed walls. An overhang without sidewalls does not suffice. The author permits a covered porch with three walls and a roof four wide, despite a stringency reported in Maharil’s name.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא ישב בראש מבוי הפתוח לרשות הרבים וחפץ בידו, אף שמותר להשתמש תחת הקורה, שמא יתגלגל ויביאנו. לדעת המחבר בפתוח לכרמלית או כשיש צורת הפתח מותר, והמגן אברהם מחמיר אף בזה. בפתח חצר המוכשר בפס ד׳ או בשני פסין מותר מפני ההיכר.**
+- **EN** — **One should not sit holding an object at the mouth of an alley open to a public domain even where carrying below the beam is permitted, lest it roll out and be retrieved. The author permits this at an outlet onto karmelis or with a doorway frame, while Magen Avraham is stringent even there. A courtyard entrance marked by a four-tefach strip or two strips is permitted because the marker is recognizable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשנשים יושבות בפתח עם כדיהן, מודיעים את האיסור תחילה. אם אינן נשמעות, אין ממשיכים למחות, שמוטב שיהיו שוגגות. בדבר המפורש בתורה אין אומרים כן.
+- **EN** — When women sit at the entrance with their jugs, inform them of the prohibition the first time. If they do not listen, do not keep protesting, so their violation remains inadvertent. This exception does not apply to a prohibition explicit in the Torah.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ניטלו לחי, קורה או פסי חצר בשבת, נאסר הטלטול משם ואילך, אף כשהפתח לכרמלית, שזה שינוי במחיצות. יש מתירים בעיר מוקפת חומה שהוקפה לדירה, שמחיצותיה החיצוניות קיימות, ויש לסמוך על כך.**
+- **EN** — **Removal of an alley’s sidepost or crossbeam or a courtyard’s strips on Shabbos prohibits subsequent carrying even at an outlet onto karmelis, because the partitions have changed. Some permit carrying in a town walled for residential use because the outer walls remain standing. One may rely on that view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם מראש לא היו ראויים לעמוד בשבת כולה, כגון שידעו שיקלקלום, אסור אחר נפילתם גם שם. בספק אם ניטלו בשבת או לפני שבת, כשנטילה בשבת היתה מתירה, מקילים בספק דרבנן.
+- **EN** — If the repair was not expected to last the entire Shabbos, for example because people were known to be about to remove it, carrying after its fall is prohibited even there. If unsure whether it was removed on or before Shabbos and removal on Shabbos would allow continued carrying, resolve the rabbinic doubt leniently.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשברה קורת מבוי שנשתתפו בו, החצר שבה העירוב והחצרות הפתוחות לה מותרות, ושאר החצרות אינן מחוברות לעירוב. כשהעירוב בבית הכנסת ונפגם התיקון המאפשר להגיע אליו, נאסר טלטול בכל העיר בין בתים או חדרים של בעלי בתים שונים אף שמבואותיהם תקינים.**
+- **EN** — **If the beam of an alley with a joint eruv breaks, the courtyard containing it and those opening directly into it remain permitted, but the others lose their connection to it. If the eruv is in the synagogue and the repair allowing access there fails, carrying between homes or rooms of different householders throughout town is prohibited even if their own alleys remain properly enclosed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם השלטון חתם את בית הכנסת ואין רשות לפתוח, העירוב בטל, ועושים עירוב במקום אחר מבעוד יום.
+- **EN** — If authorities seal the synagogue and opening it is prohibited, the eruv lapses, and a new eruv is placed elsewhere before Shabbos.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בארץ ישראל בזמן הבית התירו לעולי רגלים להקיף באר כדי להשקות בהמות: שני פסין מחוברים בכל אחת מד׳ הזוויות, כל פס רוחבו אמה, והפתח בין הזוויות עד י״ג אמה ושליש. היתר פתח יתר מי׳ הוא מדרבנן, שמן התורה די בזוויות שניכר בהן שם ד׳ מחיצות והפתחים ביניהן.**
+- **EN** — **In the Land of Israel in Temple times, pilgrims could enclose a well to water their animals using two joined one-amah strips at each of four corners, with openings up to thirteen and one-third amos between corners. The allowance for an opening beyond ten relaxes a rabbinic limit, since under Torah law the visible corners give the enclosure four walls with openings between them.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הזורק מרשות הרבים לבין הפסין חייב, שכל זוית גבוהה י׳ ויש בה יותר מד׳ על ד׳ והריבוע ניכר. כן הדין אף בבקעה בלי באר ואף שרבים עוברים ביניהם. היתר השקאת הבהמה תלוי בבאר.**
+- **EN** — **According to Rambam, throwing from a public domain into the strips incurs liability because each corner reaches ten tefachim and exceeds four by four, and the square is recognizable. This holds even in an open field without a well and even if the public passes through. Permission to water animals depends on having a well.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבן, אילן, תל המתלקט י׳ מתוך ד׳ אמות או חבילת קנים יכולים לשמש זוית, אם בחלוקה יש בהם אמה לכל צד בגובה י׳. גם קנים נפרדים שרווחיהם פחות מג׳, באמה לכל צד, כשרים.**
+- **EN** — **A stone, tree, mound rising ten tefachim in four amos, or bundle of rods can serve as a corner if it can be divided into two one-amah arms at ten-tefach height. Separate rods under three tefachim apart also qualify if arranged for an amah on each side.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משאירים מן הבאר לפס לפחות ב׳ אמות כדי שראש הפרה ורובה יהיו בפנים, שמא יימשך אחריה עם הכלי. מותר להרחיק אף ליותר מבית סאתים, כמוקף לדירה, ובלבד שכל פתח עד י״ג אמה ושליש. ביותר מעמיד דיומדין באמצע למעטו.
+- **EN** — Leave at least two amos between well and strips so the cow’s head and most of its body are inside, lest one follow it with the vessel. One may enclose even more than two se’ah as residential space, provided each opening is at most thirteen and one-third amos. Reduce a wider gap with additional corner strips.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור שתי אמות שווה בגמל ובגדי, ואין להקל בפחות ממנו גם אם מחזיק בכלי ובבהמה כאחד. כשהשיעור קיים, מותר אף כשאוחז רק בכלי והבהמה יכולה לצאת לאחור, שלא חילקו חכמים.**
+- **EN** — **The two-amah measure is the same for a camel and a kid. A smaller space is prohibited even if one holds both the animal and the vessel. With the required measure, it is permitted even if one holds only the vessel and the animal could back out, since the Sages gave a uniform rule.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר הפסין בארץ ישראל בזמן הבית לעולי רגלים להשקאת בהמות, בבאר של רבים של מים חיים. אדם יורד ושותה, ואם הבאר רחבה ואינו יכול לרדת, דולה ושותה בין הפסין. בבור של רבים, בבאר של יחיד ובשאר הארצות אין דולים לחוץ בלי מחיצות רגילות י׳ ופתח.**
+- **EN** — **The strip allowance in the Land of Israel in Temple times is for pilgrims watering animals at a public well of living water. A person descends and drinks, but if the well is too wide to descend, may draw and drink between the strips. From a public cistern, a private well or a well elsewhere, drawing outward requires ordinary ten-tefach partitions and an entrance.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממלא לבהמתו בין הפסין ונותן לפניה בכלי או אוחזו. אם אבוס גבוה י׳ ורחב ד׳ שרובו ברשות הרבים וראשו בין הפסין, שופך מן הכלי לתוך האבוס ואינו משקה בכלי עצמו, אף בלי לאחוז בו.**
+- **EN** — **One may draw for an animal within the strips and put the vessel before it or hold it. If a trough ten high and four wide stands largely in a public domain with its end within the strips, pour from the vessel into the trough. Do not let it drink from the vessel there even without holding it.**
+
+### טעם הדין / Rationale
+
+- **HE** — חוששים שיראה קלקול בצד החיצון, ילך עם הדלי לתקנו, יניחו ברשות הרבים ויחזירו לרשות היחיד.
+- **EN** — There is concern that he will see damage at the outer end, go with the bucket to fix it, set it down in the public domain and return it to the private domain.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חצר שפתוחה לבין הפסין, מותר לטלטל ממנה לשם ובחזרה. שתי חצרות שיש פתח ביניהן אסורות עד שיערבו.**
+- **EN** — **A courtyard opening into the well enclosure permits transfer in both directions. Two courtyards with an opening between them are prohibited until they join in an eruv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם ההיתר מוגבל לצורך השקאת הבהמה או לכל חפץ. מהריטב״א משמע שההיתר שנעשה לעולי הרגל מועיל אז לכל הבהמות, אבל אינו מכריע בשאר חפצים.
+- **EN** — The author leaves open whether the allowance covers only water for animals or all objects. Ritva implies that the pilgrims’ allowance at that time extends to all animals, but does not settle the rule for other objects.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יבשו המים בשבת, אסור לטלטל בין הפסין, שהם הותרו בשביל המים ולא כמחיצות גמורות להיתר הנמשך. באו המים מאליהם בשבת, מותר, שמחיצה שנעשית בשבת שמה מחיצה וכאן נעשית בהיתר.**
+- **EN** — **If the water dries up on Shabbos, carrying between the strips becomes prohibited, since they were permitted for water and are not full partitions for maintaining prior permission. If water comes in on its own during Shabbos, carrying is permitted because a partition formed on Shabbos can count, and here it took effect permissibly.**
