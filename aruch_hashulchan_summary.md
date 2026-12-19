@@ -45491,3 +45491,24 @@
 
 - **HE** — **המחיצה החדשה שאורכה יותר מי׳ אמות ומרחקה ג׳ טפחים מן הישנה מתירה רק בעודה קיימת. כשנפלה, חוזר הקרפף לאיסורו, שעכשיו נשען שוב על המחיצה הראשונה שלא נעשתה לדירה.**
 - **EN** — **The new partition more than ten amos long and three tefachim from the old one permits carrying only while standing. If it falls, the enclosure becomes prohibited again because it once more depends on the original nonresidential wall.**
+
+# Orach Chaim — סימן 359
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בזמן הגמרא עיקר השימוש היה בחצר שלפני הבתים הבנויים בתוכה. מאחורי הבתים היתה רחבה מוקפת ד׳ מחיצות, לעתים עם גורן בינה לבית, לאחסון עצים וסחורה. המחבר מבחין בין רחבה הסמוכה לחצר לקרפף המרוחק ממנה. כשהרחבה יתרה מבית סאתים צריך בה פתח ולבסוף הוקף כבקרפף.
+- **EN** — In Talmudic times the main work area was the courtyard in front of the homes built within it. Behind the homes was a rear yard enclosed by four walls for storing wood and merchandise, sometimes separated from the house by a threshing floor. The author distinguishes an adjacent rear yard from a more distant enclosure. A rear yard larger than two se’ah, like a distant enclosure, needs an opening before enclosure.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רחבה שאחורי הבתים, יתרה מבית סאתים שלא הוקפה לדירה, אין מטלטלים בה אלא בד׳ אמות. פתח מביתו לכיוון הרחבה ואחר כך הקיפה, מועיל אף כשגורן מפרידה ביניהם. ברחבה עד בית סאתים יש היתר טלטול לבית כדין חצר סמוכה, כשהפתח קודם להיקף.**
+- **EN** — **In a rear yard larger than two se’ah that was not enclosed for residential use, one may carry only within four amos. Opening a doorway toward it before enclosure works even if a threshing floor intervenes. In a rear yard up to two se’ah, transfer to the house is permitted as with an adjacent courtyard when the opening preceded enclosure.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א כתב שסתם חצרות אחוריות בזמנו הוקפו לדירה. לדעת המחבר, במנהג מקומו החצר הרגילה נמצאת מאחורי הבית ומעמדה כחצר. דין קרפף נשאר למקום נפרד, ובכפרים יש לבדוק את צורת המגורים.
+- **EN** — Rema records that ordinary rear courtyards in his time were enclosed for residential use. In the author’s locality the normal courtyard stands behind the house and has courtyard status. A separate site retains the rules of an enclosure, and village layouts require individual consideration.
