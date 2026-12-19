@@ -50413,3 +50413,54 @@
 
 - **HE** — **מצילים מיד ליסטים, מנהר או ממפולת מקבלים אלפיים אמה ממקום ההצלה. אם יש חשש סכנה להישאר, חוזרים למקומם אף בכלי זיינם, שספק פיקוח נפש דוחה שבת. גם עדי ראיית הלבנה בזמן שקידשו על פי ראייה היו בכלל יוצאים ברשות.**
 - **EN** — **Those rescuing people from robbers, a river or a collapse receive two thousand amos from the rescue site. If staying there may be dangerous, they may return to their place even with their weapons, since possible danger to life overrides Shabbos. Witnesses to the new moon likewise counted as authorized travelers when the calendar was set by testimony.**
+
+# Orach Chaim — סימן 408
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצורך מצווה או הכרח אפשר לקבוע שביתה בסוף אלפיים אמה מערב שבת ולקבל משם אלפיים לכל רוח. עיקר העירוב ברגל, שנמצא שם בזמן קניית השביתה ובוחר לשבות שם, אף שחוזר ללון בביתו. הקילו לקבוע גם על ידי מזון שתי סעודות שמניח שם, אף בשליח.**
+- **EN** — **For a mitzvah or pressing need, one may establish residence two thousand amos away before Shabbos and gain two thousand from there in each direction. The primary method is being there at the time residence takes effect and choosing that place, even if he returns home for the night. The Sages also allow placing food for two meals there, even through an agent.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המניח שתי סעודות בעירובו וקובע שביתה שם, מודד ממקום העירוב אף שלן בביתו. כשמידתו כלה בתוך העיר, לדעת הרמב״ם אינו מהלך אלא עד שם. כשהעיר מובלעת כולה במידה, נחשבת כד׳ אמות ומשלים את האלפיים מחוצה לה.**
+- **EN** — **Someone who places two meals and establishes residence measures from the eruv even if he sleeps at home. For Rambam, if the measure ends inside town, he may walk only that far. If the whole town lies within the measure, it counts as four amos and he completes the two thousand beyond it.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולשו״ע, עירוב שמונח אלף אמה מזרחה לביתו נותן אלפיים מזרחה ועוד אלפיים מערבה, שמתוכן אלף עד ביתו. אם האלף הנותרת מגיעה מעבר לעיר, העיר כד׳ אמות ומותר להלך עוד תתקצ״ו מעבר לה. אם העירוב אלפיים מביתו, אין לו היתר מערבה מביתו.**
+- **EN** — **For Rambam and Shulchan Aruch, an eruv one thousand amos east of his house gives two thousand farther east and two thousand west, including a thousand to reach home. If the remaining thousand reaches past town, the town counts as four amos and he may walk another nine hundred ninety-six beyond it. If the eruv lies two thousand from home, he may not walk farther west than his house.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרמ״א, העיר שלן בה כולה מותרת אף כשמידת העירוב כלה בתוכה, אבל אינו משלים מחוצה לה. עיר שלא לן בה, אם המידה כלה בתוכה אינו ממשיך. כשהמידה כלה בסוף העיר, אפילו קודם עיבורה, כולה כד׳ אמות.**
+- **EN** — **For Tur and Rema he may walk throughout the town where he sleeps even if the eruv measure ends inside it, but gains nothing beyond it. In a town where he did not sleep, a measure ending within the town does not permit him farther. When the measure reaches the end of town, even without its extension, the town counts as four amos.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מודדים אלפיים מכל רוח כנגד מקום העירוב, וממלאים את הקרנות בריבוע. כשמקום השביתה אינו אלא ד׳ אמות, רוחב קו המוצא הוא ד׳ אמות בכל צד.**
+- **EN** — **Measure two thousand amos in each direction from the sides of the eruv site and fill out the corners. If the resting place is only four amos square, each starting side is four amos wide.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, אם העיר כולה בתוך המידה ונחשבת כד׳ אמות, מהלך גם בכל רוחבה ויש לו אלפיים מצפון ומדרום לה, אף שמקום העירוב צר ממנה. המגן אברהם תמה, והאבן העוזר מבאר שלרמ״א העיר עצמה נכללת בתחום.**
+- **EN** — **For Rema, if the entire town counts as four amos within the measure, he may also walk its full width and two thousand amos north and south of it, even if it is wider than the eruv site. Magen Avraham questions this. Even HaOzer explains that Rema treats the town itself as part of the boundary.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם במקצת הרוחב יש עיר המובלעת כולה ובמקצתה אין עיר או שהמידה כלה בתוכה, אין משווים את התחום. עירוב בעיר אחרת, אף חרבה, או במערה ראויה לדירה, נותן את כולה ועוד אלפיים. עירוב בעיר שביתתו או בעיבורה אינו משנה את תחומו. עירוב מחוץ לתחום בטל ונשאר תחום ביתו.**
+- **EN** — **If along part of the width the measure includes an entire town, while elsewhere it includes no town or only part of one, do not equalize the boundary. An eruv in another town, even a ruined one, or in a cave suitable for dwelling, permits all of it and another two thousand amos. An eruv in his own town or its extension leaves his boundary unchanged. An eruv outside his techum is invalid and his home boundary remains.**
