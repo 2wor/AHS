@@ -47497,3 +47497,187 @@
 
 - **HE** — לתוספות אפילו זיכה המוכר בפירוש משלו אינו מועיל, שהנותן התכוון לקנות בממונו. הרא״ש מתיר בזיכוי מפורש וכן פסקו הטור והשו״ע, שמוטב לו עירוב משל אחר משלא יהיה לו עירוב. לחכמים, מצוות עירוב אינה מבטלת את תקנת המשיכה.
 - **EN** — For Tosafos, even an express grant from the seller’s own bread does not work, since the payer intended to buy with his own money. Rosh accepts an express grant, as do Tur and Shulchan Aruch, since the person prefers an eruv made with someone else’s bread to having no eruv. The Sages do not waive the requirement of taking possession for the mitzvah of eruv.
+
+# Orach Chaim — סימן 370
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית שער, אכסדרה ומרפסת אינם מקום להנחת עירוב, והדר בהם אינו אוסר. בית תבן, בקר, עצים או אוצר כשר להנחת עירוב, והאוכל בו אוסר, אבל הישן בו ואוכל במקום אחר אינו אוסר, שמקום הפת קובע.**
+- **EN** — **A gatehouse, portico or balcony cannot house an eruv, and someone living there does not restrict the courtyard. A hay barn, cattle shed, woodshed or storeroom can house an eruv, and a resident who eats there restricts the courtyard. Sleeping there while eating elsewhere does not restrict it, since the place where one eats determines residence.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סוכת החג היא דירת עראי, ואין הדר בה אוסר ואין מניחים בה עירוב. לדעת המחבר סוכה הבנויה כבית, שרק מחליפים את גגה בסכך בחג, נחשבת בית.
+- **EN** — A festival sukkah is temporary, so its resident does not restrict the courtyard and it cannot house an eruv. In the author’s view a house-like sukkah whose roof is replaced with s’chach for the festival counts as a house.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית שער של יחיד, שלרש״י ולתוספות מניחים בו עירוב והדר בו אינו אוסר, לרמב״ם הדין הפוך בשניהם. הבית יוסף מצדד ברמב״ם, והמחבר מתיר לסמוך על רש״י ותוספות כדעה המקילה בעירוב.**
+- **EN** — **A private gatehouse can hold the eruv and its resident does not restrict the courtyard according to Rashi and Tosafos. Rambam rules the opposite on both points. Beis Yosef favors Rambam, while the author allows reliance on Rashi and Tosafos as the lenient eruv view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באכסדרה ומרפסת אין חילוק בין יחיד לרבים.
+- **EN** — For a portico or balcony, the number of users makes no difference.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיירים השואלים או שוכרים בתי חצר מבעל הבית אוסרים עליו וזה על זה, שכל אחד שולט בביתו. כשבעל הבית משאיר לעצמו תפיסת יד בכל דירה, הם נחשבים כאורחיו ואינם אוסרים.**
+- **EN** — **Residents renting or borrowing courtyard houses restrict their landlord and one another because each controls his dwelling. If the landlord retains a foothold in each dwelling, they count as his guests and do not restrict him.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפיסת יד היא מקום שמור לבעל הבית להנחת כלים או סחורה שאסורים בטלטול אף לצורך מקומם, כגון טבל ועששיות. כלי שמותר להזיזו לצורך מקומו אינו מועיל. לטור ולשו״ע מועיל גם דבר קבוע מחמת כובדו, כגון תיבה גדולה, והמחבר אינו רואה טעם לחלק בזה ברמב״ם.**
+- **EN** — **A foothold is a space retained by the landlord to keep utensils or goods that cannot be moved even to use their place, such as untithed produce or metal ingots. An item movable to use its place does not suffice. Tur and Shulchan Aruch include items kept in place by their weight, such as a large chest, and the author sees no grounds for Rambam to distinguish these.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר תפיסת יד מועילה כששייר בעל הבית את זכות ההנחה בתנאי עם הדייר. הנחת כלים בלבד בלא זכות שמורה אינה עושה את הדייר לאורח.**
+- **EN** — **In the author’s view a foothold works when the landlord reserved a right to keep items there as part of the agreement. Leaving items without a reserved right does not make the resident his guest.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיירים הנחשבים אורחים מחמת תפיסת יד רשאים לטלטל מבתיהם לחצר בלא עירוב. יש אומרים שכשיש בחצר גם דיורים עצמאיים הטעונים עירוב והעירוב מונח אצלם, צריכים גם האורחים להשתתף. כשהעירוב בא אצלם, הם יוצאים בחלק בעל הבית.**
+- **EN** — **Residents treated as guests because of a landlord’s foothold may carry from their houses to the courtyard without an eruv. Some require them to contribute if independent courtyard residents need an eruv and it is placed with those residents. When the eruv is placed with the landlord’s group, his share covers the guests.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תפיסת יד מועילה לבעל כל החצר, אף ששכרה או שאלה תחילה ואחר כך מסר ממנה לשכנים. אין תפיסת יד לשכן על חברו, או לשותפים שקנו, שכרו או שאלו יחד. פינה מיוחדת מועילה רק כשיש בה כלים הראויים לתפיסת יד.**
+- **EN** — **A foothold works for the master of the whole courtyard even if he originally rented or borrowed it and later let neighbors use parts. It does not work between neighbors or partners who bought, rented or borrowed together. An assigned corner qualifies only if it holds items that give a valid foothold.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, השוכר בירה מנכרי לעצמו ואחר כך משכיר חלק לחברו, נחשב בעל הבית ותפיסת ידו מועילה. אם מראש הסכימו לשכור כדי שידורו שניהם, דינם כשני דיורים גם אם רק הראשון דיבר עם המשכיר, ואין תפיסת יד מועילה.**
+- **EN** — **For Rema, someone who rents a building from a non-Jew for himself and later sublets part to another is treated as the landlord and can retain a foothold. If they agreed from the outset that both would live there, they are separate residents even if only one dealt with the owner, and a foothold does not help.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבורות ששבתו בטרקלין, ומחיצות עראי בגובה י׳ ביניהן אינן מגיעות לתקרה ואינן בתוך ג׳ ממנה, נותנות פת אחת לכולן. כשהמחיצות מגיעות לתקרה או בתוך ג׳, כל חבורה נותנת לעצמה בתנאים שלהלן, אף במחיצות של יריעות.**
+- **EN** — **Groups spending Shabbos in one hall with temporary ten-tefach partitions between them contribute one loaf together if the partitions are at least three tefachim short of the ceiling. When the partitions reach the ceiling or within three of it, each group contributes separately under the conditions below, even if the partitions are curtains.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הבעלים שאינו שם אינו אוסר. החבורות משתמשות בטרקלין כבחצר משותפת. כשהמחיצות אינן מגיעות לתקרה הן כדרות בחדר אחד, אף כשהמחיצות גבוהות י׳ ויש לכל קבוצה פתח לחצר. כשעוברים זה דרך זה, חל דין בית שער.
+- **EN** — The absent owner does not restrict carrying. The groups share the hall like a courtyard. With partitions short of the ceiling they count as sharing one room, even when those partitions reach ten and each group has its own courtyard exit. If they pass through one another’s space, gatehouse rules apply.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם במחיצות המגיעות לתקרה כל חבורה כחדר או עלייה לעצמה ונותנת פת. במחיצות שאינן מגיעות, כולן כאנשי בית אחד ונותנות כיכר אחת כשיש דיורים אחרים בחצר.**
+- **EN** — **For Rambam, with partitions reaching the ceiling each group counts as living in a separate room or upper story and contributes bread. With partitions short of the ceiling they count as one household and give one loaf if other residents share the courtyard.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל מדוע המשנה מזכירה חדרים ועליות, אם גם מחיצות המגיעות לתקרה מספיקות לחייב כל חבורה.
+- **EN** — The author asks why the Mishnah mentions rooms and upper stories if partitions reaching the ceiling already require each group to contribute.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, לטור ולשו״ע, במחיצות עראי המגיעות לתקרה כל חבורה נותנת פת כשהעירוב מונח בבית אחר. כשהעירוב בא לטרקלין, כולן כבית אחד ואינן נותנות. בלא דיורים אחרים אין צריכות עירוב. בחדרים ועליות גמורים כל חבורה צריכה עירוב אף בלא דיורים אחרים, ואף אם העירוב מונח אצל אחת מהן.**
+- **EN** — **For Tosafos, Tur and Shulchan Aruch, temporary partitions reaching the ceiling require each group to contribute if the eruv is placed in another house. If it is placed in the hall, they count as one house and need not contribute. With no other residents they need no eruv. In permanent rooms or upper stories each group requires an eruv even without outside residents and even if the eruv is with one of the groups.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם עוברים זה דרך זה, רק שתי החבורות הפנימיות צריכות עירוב לשיטת הרמב״ם בבית שער של יחיד. אם לכל חבורה פתח ישיר לחצר או לבית שער משותף, כל חבורה שמחיצתה מגיעה לתקרה נותנת לעצמה לפי התנאים האמורים. אלו שמחיצותיהן אינן מגיעות מצטרפות.
+- **EN** — If the groups pass through one another, only the two innermost require an eruv under Rambam’s private gatehouse rule. If each group opens directly to the courtyard or to a common gatehouse, each whose partition reaches the ceiling contributes separately under the stated conditions. The groups with shorter partitions combine.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר ההקלה במחיצות עראי שאינן מגיעות לתקרה היא בשביתה ארעית בלבד. בדירות קבועות כל דייר צריך לתת פת אף במחיצות עראי שאינן מגיעות לתקרה.**
+- **EN** — **In the author’s view the allowance for temporary partitions that fall short of the ceiling applies to a temporary stay only. For permanent dwellings each resident must contribute even with temporary partitions that do not reach the ceiling.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדרים בחדרים או בעליות נפרדים הטרקלין המשותף כחצר. בלי עירוב אין מטלטלים מן החדרים אליו או מחדר לחדר. אם אוכלים יחד או שיש להם בית בישול אחד, מותר כדלעיל בסימן שס״ו.**
+- **EN** — **For residents of separate rooms or upper stories a common hall functions as a courtyard. Without an eruv they cannot carry from their rooms into it or from room to room. If they eat in one place or share one kitchen, carrying is permitted as explained in Siman 366.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלמד, סופר ותלמידי הרב שהושאלו להם חדרים בביתו ומשתמשים בכלי בעל הבית לאפייה ובישול אינם אוסרים אף שאוכלים וישנים בחדריהם ויש לכל אחד פתח לחצר. השימוש המשותף מצרפם, ואין משאיל להם על מנת שיאסרו עליו.**
+- **EN** — **A tutor, scribe or students lent rooms in the host’s home who use his baking and cooking utensils do not restrict him even if they eat and sleep in separate rooms and each has a courtyard exit. Their shared use joins them, and he does not lend them space on terms that would restrict him.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם שוכרים את החדרים בתשלום ואוכלים ושותים בפני עצמם, אף שמשתמשים בכלי הבית, אוסרים וצריכים עירוב.
+- **EN** — If they pay rent and eat and drink separately, they restrict one another and need an eruv even if they use the household utensils.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אנשי חצר האוכלים בחדר אחד הם כבית אחד אף שיש להם בתים נפרדים. בינם לבין עצמם אינם צריכים עירוב. עם חצר אחרת נותנים פת אחת, וכשהעירוב מונח אצלם אינם נותנים פת.**
+- **EN** — **Courtyard residents who eat in one room count as one household even if they have separate houses. They need no eruv among themselves. To join another courtyard they contribute one loaf, and if the eruv is placed with them they contribute none.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הסעודות הקבועות קובעות, אף כשכל אחד ישן, שותה ואוכל עראי בחדרו. האוכלים בקביעות בחדר אחד בשולחנות נפרדים אינם צריכים עירוב, אף אם לפעמים פורסים מחיצה קלה לצניעות, וכל שכן אם אינה מגיעה לתקרה.**
+- **EN** — **Regular meals determine residence even if each person sleeps, drinks and snacks in his own room. Those who regularly eat in one room at separate tables need no eruv even if a light screen is occasionally placed between them for privacy, especially if it does not reach the ceiling.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחים האוכלים אצל אביהם וישנים בבתיהם אינם אוסרים. אם מקבלים ממנו פת או מעות ואוכלים בנפרד, אינם צריכים חלק כשאין דיורים אחרים או כשהעירוב מונח אצלם. אם מניחים אותו בבית אחר או מערבים עם חצר אחרת, כל אחד נותן חלק.**
+- **EN** — **Brothers who eat with their father and sleep in their own houses do not restrict one another. If he gives them bread or money but they eat separately, they need no share when there are no other residents or when the eruv is placed with their group. If it is placed in another house or they join another courtyard, each contributes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כך גם בנשותיו, בעבדיו או בתלמיד לרבו המקבלים פרס ואוכלים בנפרד. זר שמקבל פרס כשכר מלאכה או מטעם אחר נחשב דייר בפני עצמו ואוסר.
+- **EN** — The same applies to wives, bondservants or a student supported by his teacher when they eat separately. An unrelated person who receives food or money as payment for work or for another reason is an independent resident and restricts the courtyard.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אורח שאינו בא דרך קבע אינו אוסר עד ל׳ יום בכלל, אף אם הוקצה לו בית, ומותר לטלטל בין ביתו לבתי האחרים ולחצר בשני הכיוונים. לאחר ל׳ יום נחשב דייר. עירוב כללי כולל מצטרפים אף כשישתקעו ליותר מל׳ יום, שלב בית דין מתנה עליהם.**
+- **EN** — **A temporary guest does not restrict carrying for up to thirty days even if given a separate house. Transfer is allowed between his house and the other houses or courtyard in both directions. After thirty days he counts as a resident. A townwide eruv includes newcomers even if they settle for longer than thirty days, through the court’s implied stipulation.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשבעל הבית הקבוע נמצא באכסניה, האורחים בטלים אליו ואינם אוסרים זה על זה. כשאין שם בעל בית קבוע, אורחים האוכלים איש בחדרו אוסרים מיד, והאוכלים בחדר אחד אינם אוסרים. המחבר פוסק כשו״ע שהאורח בטל לבעל הבית, והאבן העוזר חולק.**
+- **EN** — **Where a permanent proprietor is present, guests count as part of his household and do not restrict one another. Where no permanent proprietor is present, guests who eat in separate rooms restrict carrying immediately, while those who eat in one room do not. The author follows Shulchan Aruch on guests subordinate to their host, while Even HaOzer disagrees.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דייר נכרי בחצר טעון שכירות רשות. אורח נכרי אינו אוסר עד ל׳ יום, כדלהלן בסימן שפ״ד.
+- **EN** — A non-Jewish resident in the courtyard requires rental of rights. A non-Jewish guest does not restrict carrying for up to thirty days, as discussed in Siman 384.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעשרה בתים זה לפנים מזה, כשכל הפנימיים עוברים דרך החיצוניים לצאת לחצר או לרחוב, רק שני הבתים הפנימיים צריכים לתת לעירוב. האחרים כבית שער של רבים.**
+- **EN** — **Where ten houses stand one beyond another and all inner residents pass through the outer houses to reach the courtyard or street, only the two innermost houses must contribute to the eruv. The rest are common gatehouses.**
