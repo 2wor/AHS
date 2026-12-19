@@ -44851,3 +44851,38 @@
 
 - **HE** — לדעת המחבר זיז ד׳ על ד׳ נידון לעצמו. זיז צר מד׳ הוא כחורי רשות היחיד רק כנגד החלון.
 - **EN** — In the author’s view a four-by-four ledge is classified on its own. A narrower ledge is a recess of the private domain only directly in front of the window.
+
+# Orach Chaim — סימן 354
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בור ברשות הרבים עמוק י׳ ורחב ד׳ הוא רשות היחיד, ומותר למלא ממנו לרשות היחיד הסמוכה. אף אם יש הפסק פחות מד׳ טפחים, מותר, שאין המקום נוח לרבים והרי הוא מקום פטור. בהפסק ד׳ אין מעבירים לכתחילה דרך רשות הרבים, שמא ייפול החפץ ויביאנו. היתר כתבי הקודש בסימן שנ״ב משום ביזיונם.**
+- **EN** — **A pit in a public domain ten tefachim deep and four wide is private domain, and one may draw from it into a neighboring private domain. Even a gap of under four tefachim is permitted because the space is inconvenient for the public and exempt. With a gap of four, one may not initially transfer through the public domain, lest the object fall and be retrieved. The sacred writings exception in Siman 352 spares them indignity.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהפסק רשות הרבים, עושה חוליה גבוהה י׳ סביב הבור ומעביר את הדלי דרך האוויר שמעל י׳ לחלון הגבוה י׳. יש אומרים שדווקא כשהבור כנגד הרשות מעבר לרחוב. כשהם זה אחר זה לאורך הרחוב אסור מן התורה משום מושיט אף למעלה מי׳, לדעה שהושטה אינה דווקא לחברו.**
+- **EN** — **If a public domain intervenes, one builds a rim ten tefachim high around the pit and transfers the bucket via airspace above ten to a window ten high. Some allow this only when the pit is opposite the private domain across the street. If they lie one after another along the street, passing is prohibited by Torah law even above ten, according to the view that passing need not be to another person.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בור וחולייתו מצטרפים לעומק י׳ לעשות את פנים הבור רשות היחיד, אף שהחוליה בחוץ אינה גבוהה י׳ ודינה ככרמלית. חוליה גבוהה י׳ לעצמה נדרשת להעברת הדלי באוויר שמעל י׳. הממלא מן הבור לרשות הרבים חייב, שאף שהדלי אגוד בידו, עקר והניח את המים.**
+- **EN** — **The pit and its rim combine for ten tefachim of interior depth, making it private even if the rim is under ten on the outside and is karmelis. A rim ten high on its own is required to transfer the bucket via airspace above ten. Drawing from the pit into a public domain incurs liability. The bucket remains held, but the water has been lifted and placed.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשפה של רבים ברשות הרבים גבוהה י׳ ורחבה ד׳, מותר לזרוק אליה מרשות היחיד כשההפסק פחות מד׳ טפחים, אף למטה מי׳. בהפסק ד׳ זורק מחלון שמעל י׳. אין חוששים שיביא מה שיתגלגל ממנה לרחוב, שכן משליכים אליה דברים מאוסים או חסרי שימוש.**
+- **EN** — **A public refuse heap in a public domain, ten tefachim high and four wide, may receive refuse thrown from a private domain across a gap under four tefachim, even below ten. With a gap of four, one throws from a window above ten. There is no concern that one will retrieve refuse that rolls into the street, since people discard only repulsive or useless items there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באשפה של יחיד אסור, שמא תפונה וימשיך לזרוק לרשות הרבים. כשהשלטון מחייב פינוי אשפה מן הרחוב, גם אשפה של רבים אסורה.
+- **EN** — A private refuse heap is prohibited because it may be removed and the person may continue throwing into the public domain. Where the authorities require refuse removed from the street, even a public heap is prohibited.
