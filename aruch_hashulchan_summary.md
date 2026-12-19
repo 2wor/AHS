@@ -45707,3 +45707,379 @@
 
 - **HE** — בגג משופע אין פי תקרה לדעת השו״ע והמחבר, והט״ז מתיר ברחב ד׳. בקרפף המקורה בחלקו בסימן שנ״ח, ההקלה בשיפוע משום שהקירוי ממעט את הקרפף. בפרצת קרן זוית כשגם הקירוי נפרץ באלכסון, אין פי תקרה מועיל אף בפחות מי׳, שאינו עדיף מפתח.
 - **EN** — Shulchan Aruch and the author do not project the edge of a sloped roof, while Taz permits it when four wide. The allowance for a sloped roof over part of an enclosure in Siman 358 reflects the covering’s reduction of the enclosure. At a corner breach where the roof is also broken diagonally, projecting the edge does not work even under ten amos, since it has no greater force than a doorway.
+
+# Orach Chaim — סימן 362
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקיף ולבסוף פתח אינו היקף לדירה, וביותר מבית סאתים אין מטלטלים אלא בד׳ אמות. כך גם היקף שלא נעשה למגורים, כגון מחיצת בנאים לצל או מחיצה להגן על מה שמניחים שם.**
+- **EN** — **Opening after enclosing does not establish residential enclosure, so in an area larger than two se’ah one carries only within four amos. The same applies to an enclosure made for a nonresidential purpose, such as builders’ shade or protection for stored articles.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשו״ע מחיצה לצניעות, לאחסון או לשומר שדות מועילה עד בית סאתים, אבל אינה היקף לדירה. ענפים המגיעים לתוך ג׳ לקרקע ומקיפים מקום ד׳ בגובה י׳, כשרים אם מילא את הרווחים וקשרם שלא ינועו ברוח מצויה. אין מטלטלים בהיקף כזה ביותר מבית סאתים אף אם נטע את האילן לשם כך.**
+- **EN** — **For Tur and Shulchan Aruch a partition for privacy, storage or a field guard permits carrying up to two se’ah but does not count as residential. Tree branches reaching within three tefachim of the ground and enclosing a four-tefach area to a height of ten qualify if the gaps are filled and the branches tied against an ordinary wind. One may not carry throughout more than two se’ah even if the tree was planted for this purpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מחיצה שאינה עומדת ברוח מצויה אינה מחיצה כלל.
+- **EN** — A partition unable to withstand an ordinary wind is wholly invalid.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמב״ם פסל מחיצה שאינה עומדת ברוח מצויה, שאינה עשויה לנחת, או שעשויה לצניעות בלבד. מחיצה שגובהה פחות מי׳ אינה מחיצה גמורה. למגיד משנה, גירסתו ״שאינה עשויה לנחת״ מכוונת לדבר שאינו עשוי למנוחה ולדירה.**
+- **EN** — **Rambam disqualifies a partition that cannot withstand ordinary wind, is not made for settled use, or is made solely for privacy. A partition under ten tefachim high is not a full partition. Maggid Mishneh explains Rambam’s reading as referring to one not made for rest and dwelling.**
+
+### טעם הדין / Rationale
+
+- **HE** — מלשונו משמע שמחיצות אלו פסולות מעיקרן. המחבר שואל במה הן גרועות מתל או עמוד גבוה י׳ ורחב ד׳, שאינם לדירה ואף על פי כן הם רשות היחיד.
+- **EN** — His wording implies these partitions are invalid from the outset. The author asks how they differ from a mound or pillar ten high and four wide, which can be private domain despite serving no residential purpose.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שהרמב״ם עוסק במחיצת בנאים או אחסון שנעשית לזמן קצר ועומדת לסתירה, ולכן פסולה כמחיצה שאינה עומדת ברוח. תל ועמוד קיימים ולכן כשרים. בפחות מי׳ הרמב״ם כתב שאינה מחיצה גמורה, שהמקום יכול להיחשב כרמלית ברוחב ד׳ או מקום פטור כשהוא צר.
+- **EN** — The author explains Rambam as discussing a builders’ or storage partition made briefly and slated for demolition, which disqualifies it like a partition that cannot withstand wind. A mound or pillar is permanent and qualifies. Rambam calls a partition under ten incomplete because the area may still be karmelis if four wide or exempt if narrower.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הירושלמי הקשה למה הקמת המשכן היתה בניין והרי היתה לשעה, ותירץ מצד חנייתם על פי הדיבור או הבטחת הכניסה לארץ. בגירסה אחרת הסיק שבניין לשעה הוא בניין, וכן נפסק בסימן שי״ג. לדעת המחבר אף לפי זה יש יסוד לפסול מחיצה העשויה לשעה, ואפשר שגם שאר הפוסקים מודים לרמב״ם בזה.
+- **EN** — Yerushalmi asks how erecting the Mishkan counted as building if it was temporary, and answers by citing the command governing their encampments or the promise of entering the Land. In another version it concludes that temporary building counts as building, as ruled in Siman 313. The author finds grounds even then to reject a short-lived partition, and suggests other authorities may agree with Rambam on this point.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תל גבוה ה׳ טפחים ועליו מחיצה ה׳ מצטרפים למחיצה י׳ לטלטול ולכל דין. בשתי חצרות שגובה העליונה ה׳ מעל התחתונה, מחיצה ה׳ שעשתה העליונה עולה לשתיהן להלכה.**
+- **EN** — **A mound five tefachim high with a five-tefach wall combines into a ten-tefach partition for carrying and all related rules. If an upper courtyard is five tefachim above a lower one, a five-tefach partition built by the upper courtyard counts for both under the accepted ruling.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רב חסדא החשיב את הצירוף לתחתונה בלבד. ספק תוספות בזריקה בין תל כזה לרשות הרבים נאמר לפי שיטתו, ולא להלכה, וכן ביאר הריטב״א.
+- **EN** — Rav Chisda counts the combined partition only for the lower courtyard. Tosafos’ uncertainty about throwing between such a mound and a public domain follows his view, not the accepted ruling, as Ritva explains.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחיצה טבעית כגון הר, גבעה או תל מועילה בלא עשייה לשמה ובלא סמיכה מערב שבת. לחי העומד מאליו צריך סמיכה מערב שבת, שהוא תיקון דרבנן. מחיצה שעשה נכרי בשבת, או ישראל בשוגג, מועילה אף לטלטול.**
+- **EN** — **A natural partition such as a mountain, hill or mound works without deliberate construction or prior reliance before Shabbos. A naturally standing sidepost, a rabbinic remedy, requires prior reliance. A partition erected on Shabbos by a non-Jew or inadvertently by a Jew permits carrying.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עשאה ישראל במזיד, היא מחיצה מן התורה והזורק בינה לרשות הרבים חייב. חכמים אסרו לטלטל בה יותר מד׳ אמות, ולדעת המחבר הקנס חל גם על ישראל אחר.
+- **EN** — A Jew’s deliberate construction leaves a valid partition by Torah law, with liability for throwing between it and a public domain. The Sages prohibit carrying beyond four amos there. In the author’s view the penalty also applies to other Jews.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם יש מחיצה שנעשתה במזיד המועילה אף לטלטול. לר״ן, אם עמדה מחיצה קודם ונהרסה בשבת וחזר והקימה, הותר הטלטול אף במחיצה דאורייתא. לרא״ש היתר זה רק במחיצה הנצרכת מדרבנן.**
+- **EN** — **Rabbeinu Tam allows a deliberately built partition to permit carrying in some cases. For Ran, if a partition previously stood, fell on Shabbos and was restored, it permits carrying even where a Torah-level partition is needed. Rosh limits this to a partition required rabbinically.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כגון שתי חצרות שעירבה כל אחת לעצמה, ומחיצתן נפלה והן אוסרות זו על זו. החזירוה אף במזיד, חזר ההיתר בתוך כל חצר וממנה לבתיה.
+- **EN** — For example, two courtyards each made its own eruv, and the partition between them fell so each restricts the other. Restoring it even deliberately restores permission within each courtyard and between it and its houses.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשו״ע כתבו שמחיצה שהוסרה ונעשתה מחדש אף במזיד חוזרת להתירה. הדוגמה בשניים או שלושה שהוקפו במחצלאות, הפרידו ביניהם במחצלאות, עירבו יחד, ונגללו המחצלאות ושוב נפרשו.**
+- **EN** — **Tur and Shulchan Aruch say that a partition removed and rebuilt even deliberately restores the prior permission. Their example is two or three residents surrounded by mats and separated internally by mats, who made a joint eruv before the mats rolled up and were spread again.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הבית יוסף מפרש שהמחצלאות החיצוניות נגללו והוחזרו, כדעת הר״ן אף במחיצת תורה. המחבר תמה שלפי זה אין צורך להזכיר את העירוב, ושאם עירבו יחד גם אין צורך בהפרדה הפנימית.
+- **EN** — Beis Yosef understands the outer mats as the ones rolled up and restored, following Ran even for a Torah-level partition. The author asks why the eruv is then mentioned, and why internal separation would be needed if they joined in an eruv.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הב״ח פירש שהטור עוסק במחצלאות פנימיות בלבד כדעת הרא״ש, והמחבר עדיין תמה למה נזכר עירוב משותף והפרדה פנימית, במקום חצרות שעירבה כל אחת לעצמה. הט״ז דחה את הב״ח וגם את הבנת הבית יוסף בדעת הרא״ש.
+- **EN** — Bach reads Tur as discussing only inner mats, in line with Rosh. The author still asks why the example uses both a joint eruv and internal separation instead of courtyards with separate eruvin. Taz rejects Bach’s reading and Beis Yosef’s interpretation of Rosh.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המגן אברהם ביקש לפרש שהרא״ש עוסק במחיצות שנפלו לפני שבת והר״ן בנפלו בשבת. המחבר דוחה זאת, שהרא״ש דיבר במחיצה שעליה סמכו בכניסת שבת.
+- **EN** — Magen Avraham proposes that Rosh discusses partitions that fell before Shabbos and Ran partitions that fell on Shabbos. The author rejects this because Rosh discusses a partition relied on at the onset of Shabbos.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מכריע כרא״ש שרק מחיצה דרבנן שהוחזרה במזיד חוזרת להתירה, שהרי הרי״ף, רש״י והרמב״ם סתמו להחמיר. במחיצת תורה שנפלה אין אומרים ״הואיל והותרה הותרה״.**
+- **EN** — **The author follows Rosh in restoring permission after deliberate reconstruction only for a rabbinic partition, since Rif, Rashi and Rambam state the stricter rule without qualification. When a Torah-level partition falls, prior permission at the start of Shabbos does not continue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במחיצה דרבנן שנפלה, הדין בסימן שע״ד הוא שההיתר נשאר בשבת זו. מתוספות עולה שלפירושם ברבנו תם אף מחיצה גמורה דרבנן צריכה החזרה, ואין משם אלא לקולא בפתח או חלון שנסתמו.
+- **EN** — If a rabbinic partition falls, the ruling in Siman 374 maintains the permission for that Shabbos. Tosafos’ reading of Rabbeinu Tam implies that even a full rabbinic partition requires restoration, with the continuing-permission allowance reserved for a doorway or window that closed.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספינה מוקפת לדירה לעוברי ימים ונהרות, ומותר לטלטל בכולה אף ביתר מבית סאתים. כפאה לדור תחתיה, גם גבה רשות היחיד מדין גוד אסיק. לדעת המחבר אם תחתיתה עגולה, אין גוד אסיק, וביותר מבית סאתים אין מטלטלים על גבה אלא בד׳ אמות.**
+- **EN** — **A boat is residential for travelers by water, permitting carrying throughout even beyond two se’ah. If turned over to live beneath it, its top is also private by projecting the walls upward. In the author’s view a curved hull does not permit that projection, and on top of an area larger than two se’ah carrying is limited to four amos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כפאה לתיקון או לזיפות, בטל שימוש הדירה, וביותר מבית סאתים אין מטלטלים אף מתחתיה אלא בד׳ אמות. בספינה שיש בה בתי מגורים נפרדים ליהודים שונים טעונים עירוב, כדלהלן בסימן שפ״ב.
+- **EN** — If turned over for repair or tarring, its residential use lapses. When larger than two se’ah, carrying is limited to four amos even underneath. A boat with separate dwellings for different Jews requires an eruv, as discussed in Siman 382.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספינות של שניים הקשורות ועירבו מותרות זו עם זו. ניתקו בשבת נאסרו, שהמים מפרידים ואין אומרים שההיתר נשאר. חזרו ונקשרו בשבת אפילו במזיד, בשוגג, באונס או בטעות, חוזרות להתירן.**
+- **EN** — **Boats of separate owners that are tied and joined in an eruv permit transfer between them. If they separate on Shabbos, transfer is prohibited because the water divides them and initial permission does not persist. If retied on Shabbos, deliberately, inadvertently, under compulsion or by mistake, their permission returns.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר אם ניתקו לפני שבת ונקשרו בשבת, אין העירוב חל, אף אם הונח לשבתות רבות.
+- **EN** — In the author’s view, if they separated before Shabbos and were tied on Shabbos, the eruv does not take effect, even if laid for many Shabbosos.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עושים מחיצה מכל דבר, אף כלים המונחים זה על זה ואוכלים, ובלבד שתעמוד ברוח מצויה. סדינים צריכים להיות עבים או קשורים ליתדות, ולכתחילה אין ראוי לסמוך על קשירה שמא תיפתח בלי שירגיש.**
+- **EN** — **A partition may be made from anything, even stacked equipment and food, provided it withstands an ordinary wind. Sheets must be heavy or tied to stakes. Initially one should avoid relying on ties in case they come loose unnoticed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לעשות מחיצה מתבן, קש או עשבים ולהניח לבהמה לאכול ממנה, שאין דרכה להמעיטה מי׳. לא ייתן לה בידיו מתוך המחיצה, שמא ייקח הרבה וימעטה.
+- **EN** — A partition may be made of hay, straw or grass, and an animal may eat from it because it is unlikely to reduce it below ten. One should not take from it to feed the animal by hand, lest one remove enough to reduce it.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסתפק במחיצת שלג, כפור וקרח בחורף. מה שאינם ממעטים פותח טפח לטומאה אינו ראיה, ששם צריך ביטול עולמי, וכאן מחיצה לכמה ימים יכולה להועיל גם לרמב״ם. שמנונית נמסה בחמה מיד, שלא כשלג בחורף.
+- **EN** — The author leaves open whether a wall of winter snow, frost or ice qualifies. Its inability to narrow a one-tefach opening for impurity proves little, since that requires permanent placement, whereas a partition lasting several days can qualify even for Rambam. Fat melts promptly in the sun, unlike winter snow.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגאון המובא במרדכי דימה שלג לארץ לענין כיסוי הדם, והבית יוסף חלק משום שנדרש עפר. שלג אינו משקה עד שיחשוב עליו למשקה, ודינו במקווה כשהוא נמס לתוך המים אינו מכריע לענין מחיצה.
+- **EN** — The Gaon cited by Mordechai likens snow to earth for covering blood, while Beis Yosef disagrees because that rule requires earth. Snow is not considered liquid until designated as such, and its mikveh status once melted into the water does not settle the partition question.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים מחיצה משמנונית. ממלח סדומית קשה עושים, וממלח אסתרקנית המתפזר אין עושים, חוץ מתחת קורת מבוי המעמידתו. אין ללמוד מזה לפסול שלג בחורף, שאינו מתפזר. המחבר תמה שהרמב״ם, הטור והשו״ע השמיטו דיני מלח ושמנונית.**
+- **EN** — **Fat does not form a partition. Hard Sodom salt does, but loose Astrakhan salt does not, except beneath an alley crossbeam that keeps it in place. This does not disqualify winter snow, which stays in place. The author questions why Rambam, Tur and Shulchan Aruch omit the rules of salt and fat.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחיצת שתי או ערב בלבוד מועילה אפילו בעיר, ליחיד עד בית סאתים ולשיירא אף ביותר. בקנים הרווח פחות מג׳, ובשלושה חבלים כל רווח פחות מג׳ ועוביים יחד מעט יותר מטפח להשלים לי׳.**
+- **EN** — **A vertical-only or horizontal-only partition through lavud works even in a town, for one person up to two se’ah and for a party beyond that. Rods are spaced under three tefachim, and three ropes have gaps under three and a total thickness slightly over one tefach to reach ten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עושים מחיצה מבהמה כפותה או קשורה שלא תברח. אם בין הרגליים ג׳ ומעלה, צריך לסתום, אלא אם הכרס בתוך ג׳ לקרקע. צריך שתישאר גבוהה י׳ אף אם תיפול. תנועה רצונית אינה דומה למחיצה שהרוח מניעה.
+- **EN** — A restrained or tied animal that cannot escape may serve as a partition. Gaps of three or more between its legs must be closed unless its belly is within three of the ground. It must remain ten high even if it falls. Its voluntary movement differs from a partition moved by the wind.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עושים מחיצה מאנשים רק כשאינם יודעים שמשמשים מחיצה. אפילו אחד מהם יודע, אסור.**
+- **EN** — **People may serve as a partition only if they do not know that they are being used in this way. If even one of them knows, it is prohibited.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש שנתנו טעם של עשיית מחיצה במזיד או של זלזול בשבת. המחבר מבאר שכשהם יודעים הם עומדים במתכוון בצורה קבועה הדומה למחיצה, וכשאינם יודעים דרכם כעמידה או הילוך רגילים.
+- **EN** — Some explain this in terms of deliberately making a partition or treating Shabbos lightly. The author explains that when they know, they deliberately align and hold still like a partition. When unaware, they stand or walk in their ordinary manner.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שעשה פעם מחיצה מאנשים ונודע להם אחר כך, לא ישוב לעשות מהם מחיצה, שקרוב שיבינו מתחילה גם בלי הודעה. באנשים אחרים מותר, ובבית יוסף ספק אם אדם אחר רשאי להשתמש באותם אנשים. אם לא ידעו בתחילה והבינו רק לאחר שהתחיל להשתמש במחיצה, מותר להמשיך.**
+- **EN** — **Someone who once used people as a partition and they later found out may not use them again, since they are likely to recognize it immediately without being told. He may use other people. Beis Yosef leaves open whether a different person may use the same group. If they began unaware and understood only after use had started, one may continue.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, כפי שהובא בשו״ע, אחר יעמיד את האנשים בלי דעתם ולא מי שרוצה להשתמש במחיצה. הרשב״א חולק. המחבר מציע שהמעמיד לעצמו גורם שיבחינו מיד בכוונתו.**
+- **EN** — **According to Rambam, as cited in Shulchan Aruch, someone other than the person who will use the partition should position the people without their knowledge. Rashba disagrees. The author suggests that arranging them for oneself would make them notice the purpose immediately.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מתיר מחיצת אנשים רק לצורך ובשעת הדחק. בשכח דבר ברשות הרבים, טוב יותר שילדים יגביהוהו להנאת עצמם ויביאוהו בלי מחיצה. אין היתר כשפועלים לדעת אביהם.
+- **EN** — Rema allows a human partition only in a case of need and pressing circumstances. For an item forgotten in the public domain, it is preferable for children to pick it up for their own enjoyment and bring it without a partition. This does not permit them to act on their father’s behalf.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השו״ע מכשיר אנשים העומדים בפחות מג׳ זה מזה אף כשהם מהלכים. המחבר מקשה שפסיעה רגילה כחצי אמה, ג׳ טפחים, יוצרת פתח בין הרגליים. הוא מציע שורות אחדות, כשרגלי שורה אחת כנגד הרווחים שבאחרת, באופן שאין רווח ג׳.**
+- **EN** — **Shulchan Aruch accepts a row of people spaced less than three tefachim apart even when walking. The author objects that an ordinary step of half an amah, or three tefachim, opens a gap between the legs. He proposes several staggered rows with the legs of one row opposite the gaps of another so no gap reaches three.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה למשה מסיני שפרוץ כעומד מותר ופרוץ מרובה אסור. פחות מג׳ כלבוד ונחשב עומד. פרצה יותר מי׳ אמות אוסרת אף כשהעומד מרובה. לכן מונים לפרוץ פתחים מג׳ טפחים ועד י׳ אמות שאין להם צורת הפתח.**
+- **EN** — **A law given to Moshe at Sinai permits equal open and solid portions and invalidates predominating gaps. A gap under three tefachim counts as solid through lavud. A breach wider than ten amos invalidates even when the solid portion predominates. Thus gaps from three tefachim to ten amos count as open when they have no doorway frame.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במחיצה של ל׳ אמות פרצות שמצטברות עד ט״ו מותרות, אף כשהעומד עצמו נעשה בלבוד. צורת הפתח בשני צדדים ומשקוף מוציאה את המקום מכלל פרצה אף בלי דלתות.
+- **EN** — In a partition thirty amos long, gaps totaling up to fifteen are permitted even if the solid sections themselves rely on lavud. A doorway frame with two sides and a lintel removes that space from the breach count even without doors.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מחשבים עומד ופרוץ בכל ההיקף יחד ולא בכל רוח לחוד. אם באחת הפרוץ מרובה ובאחרת העומד מרובה, מצרפים את המידות. כך הוא מדייק מלשון המשנה, הגמרא ואפשר שגם מרש״י.**
+- **EN** — **The author calculates solid and open portions across the entire enclosure, so gaps predominating on one side may be offset by solid sections on another. He infers this from the Mishnah, Gemara and possibly Rashi.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרוץ כעומד מתיר אף כנגד הפרוץ. פרוץ מרובה אוסר אף כנגד העומד. היתר כנגד העומד בלבד נאמר בכלאים, לא בשבת.**
+- **EN** — **Equal solid and open sections permit carrying even opposite the gaps. Where gaps predominate, even the area opposite the standing wall is prohibited. Permission only opposite the standing portion applies to mixed plantings, rather than Shabbos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי הצריכו שפתחי רוחות נגדיות יעמדו מול חלק סתום ולא זה מול זה, שלא ייראה כמפולש. המחבר מקבל זאת אף שלא הוזכר בפוסקים. אין צורך שיהיו י׳ טפחים עומדים רצופים במקום אחד, אם בכלל ההיקף אין הפרוץ מרובה.
+- **EN** — Yerushalmi requires openings on opposing sides to face solid sections instead of one another, so the enclosure does not appear open through. The author adopts this despite its omission by the codifiers. A continuous ten-tefach solid section is unnecessary if the gaps do not predominate overall.
+
+## סעיף 25 / Se’if 25
+
+### טעם הדין / Rationale
+
+- **HE** — בפסי ביראות היו בכל צד שתי אמות עומדות ופתח י״ג אמה ושליש, ואף על פי כן הם רשות היחיד מן התורה. תוספות והריטב״א מבארים שדיומדין שיש בהם אמה בכל צד נחשבים שם ד׳ מחיצות גמורות, והפתחים שביניהם פתחים ולא פרצות בעלמא.
+- **EN** — A well enclosure had two amos of wall on each side and an opening of thirteen and one-third amos, yet it was private under Torah law. Tosafos and Ritva explain that the L-shaped corner pieces extending an amah on each side give it four full partitions, so the spaces between them are entrances.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיש שם ד׳ מחיצות גמורות והיתר פתחים שביניהן, אין לפתח שיעור מן התורה. פרצה יתרה מי׳ בפתח כזה אסורה מדרבנן. ההלכה שפרוץ מרובה אסור מן התורה נאמרה בפרצות בעלמא.**
+- **EN** — **With four full partitions and openings between them that count as entrances, Torah law imposes no width limit on the entrances. An entrance wider than ten amos of this kind is subject to a rabbinic prohibition. The Torah rule prohibiting predominating gaps applies to mere breaches.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפסי ביראות הקילו באיסור דרבנן של פרוץ מרובה, אך הצריכו דיומדין של ו׳ טפחים ולא פסין פשוטים, ובחצר פס ד׳ מספיק.
+- **EN** — The Sages waived the rabbinic restriction on predominating gaps for well enclosures but required six-tefach L-shaped corners rather than plain strips, whereas a four-tefach strip suffices in a courtyard.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרוץ כעומד מותר בין בשתי ובין בערב. רווחים פחות מג׳ אינם בכלל החשבון, שהם כלבוד.**
+- **EN** — **Equal gaps and solid sections are permitted in vertical or horizontal construction. Gaps under three tefachim are excluded from the calculation through lavud.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דוגמת ערב: מחצלת ז׳ ומשהו שנחקקו ממנה ג׳, והעמיד ד׳ שלמים למעלה ומשהו למטה בתוך ג׳ לארץ. בין המשהו לד׳ נשארים ג׳ פרוצים והד׳ מרובים עליהם. ביטול חלק עומד על ידי אוויר משני צדדיו יתבאר בסימן שס״ג.
+- **EN** — A horizontal example uses a mat seven tefachim and a fraction high with three cut out. Four full tefachim remain above and a fraction below, within three of the ground. The gap between the lower piece and the upper four is three, which the solid four exceed. When open space on both sides cancels a solid portion is discussed in Siman 363.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרצה יותר מי׳ אמות אוסרת את כל ההיקף בחצר או במבוי. חכמים סמכו על פתח ההיכל שרוחבו י׳. צורת הפתח מועילה אף בפתח רחב הרבה יותר. הרמב״ם מצריך שלא יהא הפרוץ מרובה, והטור חולק.**
+- **EN** — **A breach wider than ten amos invalidates an enclosure, whether a courtyard or alley. The Sages based this measure on the ten-amah Sanctuary entrance. A doorway frame works for an opening much wider than ten. Rambam requires that gaps not predominate, while Tur disagrees.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם פרצה יותר מי׳ שיש לה צורת הפתח דינה כפרצה קטנה בלי צורת הפתח לענין חשבון עומד ופרוץ, ובלבד שלא יהא הפרוץ מרובה.**
+- **EN** — **For Rambam a breach wider than ten with a doorway frame counts like a smaller unframed breach in the solid-to-open calculation, provided gaps do not predominate.**
+
+### טעם הדין / Rationale
+
+- **HE** — במבוי מפולש מועילים צורת הפתח מצד אחד ולחי או קורה מצד אחר. לדעת המחבר, גם לרמב״ם הרי זה מובן לפי חשבון כל הרוחות יחד, שבכולן הפרוץ אינו מרובה. רוח רביעית של מבוי אינה טעונה מחיצה כשירה לעצמה.
+- **EN** — A through alley is permitted with a doorway frame at one end and a sidepost or crossbeam at the other. The author explains that even for Rambam the combined count across all sides keeps gaps from predominating. An alley’s fourth side does not require its own full partition.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, רשב״א, רא״ש וטור, צורת הפתח מועילה אף בפרוץ מרובה מכל ארבע הרוחות. בחצר או במבוי שיש בהם דיורין אפשר להעמיד ארבעה קונדיסין וצורת הפתח ביניהם. הלכה כרוב הפוסקים.**
+- **EN** — **According to Tosafos, Rashba, Rosh and Tur, a doorway frame works even when gaps predominate on all four sides. An inhabited courtyard or alley may be enclosed by four posts with frames between them. The ruling follows the majority.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בבקעה אין מקיפים את כל ארבע הרוחות בצורת הפתח בלבד, שנראה כרשות הרבים או כרמלית. בהיקף העשוי כתקנו שיש בו פרצות יתרות מי׳, צורת הפתח מועילה אף בפרוץ מרובה. לרמב״ם כשאין הפרוץ מרובה מועילה גם בבקעה.
+- **EN** — In an open field, a frame-only enclosure on all four sides is not allowed because it still looks like a public domain or karmelis. In an otherwise properly built enclosure breached beyond ten, doorway frames work even when gaps predominate. For Rambam they work even in an open field if gaps do not predominate.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צורת הפתח היא קנה גבוה י׳ מכל צד וקנה, חבל או גמי מעליהם. הצדדים אינם צריכים לגעת בעליון אף כשהוא גבוה מהם כמה אמות, ובלבד שיעמדו תחתיו ממש. קנה עליון המחובר מצד אחד מן הקנים או משניהם מן הצד פסול, וכן כשהקנים אינם מכוונים ממש תחתיו אף בסטייה כלשהי.**
+- **EN** — **A doorway frame has a post ten tefachim high on each side and a rod, rope or reed above. The posts need not touch the top member even if it is several amos higher, provided they stand directly beneath it. A top member attached to the side of either post is invalid, as are posts offset from the overhead member even slightly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מעמיד קנים כשרים תחת העליון, ונכון להסיר את הקנה הפסול מפני הרואים, אך השארתו אינה פוסלת. הטור הביא צורך בהיכר ציר, ולמעשה אין צריך כדעת רוב הפוסקים.
+- **EN** — Set valid posts directly under the upper member. It is proper to remove the invalid post for the sake of observers, though leaving it does not invalidate the construction. Tur cites a requirement for a place for a hinge, but the practical ruling follows most authorities in dispensing with it.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנה עליון המונח בחריץ בתוך רוחב הקנים כשר אף שהם בולטים מעליו. פסול מן הצד הוא כשצמוד לצדם. גם חוט ברזל הנכרך לתוך אמצע רוחב הקנים כשר אף שהם ממשיכים למעלה.**
+- **EN** — **A top member resting in grooves cut into the width of the side posts is valid even when the posts project above it. Side attachment is invalid when it lies against their sides. An iron wire seated within the width of the posts likewise works even if they extend above it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הט״ז מיקל בחבל הקשור בצד קצה הקנה כשאין הקנה בולט מעליו. התוספת שבת והאליה רבה פוסלים אף בזה משום שהחיבור מן הצד.
+- **EN** — Taz permits a rope tied to the very top side of the post when no part projects above it. Tosefes Shabbos and Eliyah Rabbah reject even that arrangement because it is a side attachment.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צורך במגע בין הקנים בגובה, אבל הקנה העליון צריך להתמשך עד כנגד שני הקנים. אם חסרים ג׳ טפחים אף בצד אחד, פסול. הקנים הצדדיים צריכים להיות זה כנגד זה.**
+- **EN** — **The posts need not reach the top member, but it must extend to the positions of both posts. A shortfall of three tefachim even at one end invalidates it. The side posts must stand opposite one another.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנים צדדיים יכולים להיות שונים בגובה, ובלבד שכל אחד גבוה י׳. עליהם להיות חזקים לקבל דלת כלשהי אף של קש או קנים. בקנה העליון די בכל שהוא, ואף גמי מועיל.**
+- **EN** — **Side posts may differ in height so long as each reaches ten tefachim. They must be strong enough to support even a light door of straw or reeds. The top member can be thin, and even a reed works.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פתחי בתים ושערים שיש להם שתי מזוזות ומשקוף הם צורת הפתח. גם שער כיפה כשר אם מתחת לתחילת העיגול יש גובה י׳ ברוחב ד׳. אין צורך שהמשקוף העליון ייגע בחלקים הישרים של הצדדים.**
+- **EN** — **House and gateway entrances with two doorposts and a lintel form a doorway frame. An arched entrance also qualifies if it has ten tefachim of height at a width of four before the curve begins. The lintel above need not touch the straight side sections.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים שקני הצדדים יהיו בתוך ג׳ טפחים לכותל, ויש מצריכים כן מצד אחד. המחבר מכשיר אף במרחק ג׳ או יותר, עד י׳ אמות כפתח, שצורת הפתח כמחיצה גמורה ולא כלחי. אם קנה הצד מוגבה ג׳ מן הקרקע, פסול מחמת בקיעת גדיים.**
+- **EN** — **Some require the side posts within three tefachim of a wall, and some require this on one side only. The author permits separation of three or more, up to ten amos as an opening, since a doorway frame is a full partition unlike a sidepost. A side post raised three above the ground is invalid because young goats can pass beneath.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקנה העליון צריך שלא יינטל ברוח. תנודה מועטת מותרת כשהוא קשור בשני קצותיו ונשאר במקומו, שלא כענפים הנעים הרבה. לרוקח וכלבו אפשר לעשות את הצדדים מחבלים כשאין קנים. לדעת המחבר צריך לקבעם במסמרים לדפנות, שלא יתנדנדו הרבה ברוח.**
+- **EN** — **The top member must withstand being blown away. Slight movement is permitted if it is tied at both ends and remains in place, unlike branches that sway substantially. Rokeach and Kol Bo allow ropes for the sides where no posts are available. In the author’s view they must be nailed to the walls so they do not sway substantially in the wind.**
