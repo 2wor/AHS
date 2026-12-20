@@ -55832,3 +55832,33 @@
 
 - **HE** — **בוררים חיטים מן המלח לפני פסח, שהמלח הלח עלול להחמיצן. נמצא גרעין במלח בפסח, משליך כדי נטילה ומשהה את השאר לאחר הפסח. אם נתן ממנו לתבשיל אינו אוסר. בטור יש צד להתיר מלח מחצוב כמי פירות, ומלח ים נראה כמים.**
 - **EN** — **Check salt for wheat before Pesach because damp salt might ferment the grain. If found on Pesach, discard a local thickness and keep the rest until after Pesach. Salt already put into a dish does not prohibit it. Tur gives grounds to treat mined salt like fruit liquid. Sea salt appears to be like water.**
+
+# Orach Chaim — סימן 463
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לחרוך שיבולים יחד או לייבשן בקדירה בתנור, שהלחלוחית היוצאת מהן מי פירות. אף למנהג שנזהרים במי פירות אין חוששים כאן, שפליטה זו אינה מצויה. קליית שיבולים לא נהגה במקומו.**
+- **EN** — **Ears of grain may be singed together or dried in a pot in an oven, since the moisture they release is fruit liquid. Even where fruit liquids are avoided this is allowed, because such discharge is uncommon. Roasting ears of grain was not practiced locally.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיבולים או חיטים שנקלו ונטחנו אין מבשלים במים, שמא לא נקלו היטב. אף בקמח עצמו שנקלה יש חוששים, ויש מתירים כי האש שולטת בו יותר. בדיעבד אפשר לסמוך על המתירים בקמח קלוי.**
+- **EN** — **Do not cook roasted and ground grain or ears in water, lest they were insufficiently roasted. Some apply the concern even if the flour itself was roasted. Others permit because heat penetrates flour better. One may rely on them after the fact for roasted flour.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצה אפויה וטחונה מותרת בשרייה ובישול, ואין חוששים שיחליפוה בקמח. הטור העלה חשש במקום מזלזלים, והמחבר תמה שהגמרא עוסקת בקמח מקליות לרש״י או קמח עדשים לתוספות, ואין ראיה למצה אפויה.**
+- **EN** — **Baked ground matzah may be soaked or cooked without concern that it will be confused with flour. Tur raises concern where people are lax. The author questions this because the Gemara concerns roasted-grain flour according to Rashi or lentil flour according to Tosafos, and supplies no proof for baked matzah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **וותיקא של שמן, מעט מלח וקמח מותר בלי שום מים. מעט מלח אף שמקורו במים נשתנה ואינו גובר על השמן, ובמלח מרובה חוששים כמי פירות עם מים. המחזק קדירה חדשה בבישול קמח, מים וחומץ ישתמש בפסח רק בקמח מצה אפויה.**
+- **EN** — **Vasika made with oil, a little salt and flour is permitted without any water. A little salt has changed form even if it came from water and does not outweigh the oil. With substantial salt there is concern as with fruit liquid and water. If strengthening new pots by boiling flour, water and vinegar in them, use only baked matzah meal on Pesach.**
