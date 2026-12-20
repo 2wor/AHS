@@ -3494,8 +3494,8 @@
 - **HE** — ישראל שאינו חשוד נאמן מעיקר הדין (יו״ד קי״ט). בתגר כותי סומכים שקנה מישראל, שאינו מסכן את אמינותו במסחר.
 - **EN** — Jewish sellers not under suspicion are ordinarily trusted (Yoreh De’ah 119). A Kuti merchant is presumed to have bought the tallit from a Jew, since he would not risk his commercial reputation.
 
-- **HE** — המחבר מבאר שהחידוש בלקיחה מישראל הוא שתכלת לבדה קונים רק ממומחה, ואילו טלית שכבר הוטלה בה ציצית קונים גם מישראל שאינו מומחה, בחזקה שמטיל הציצית קנה את התכלת ממומחה. דברי הב״ח בזה צריכים עיון לדעתו.
-- **EN** — The author explains that standalone tekhelet must come from an expert. A tallit already fitted with tzitzit may be bought from a Jewish seller who is not an expert, on the presumption that whoever attached the tzitzit bought the tekhelet from an expert. The author questions Bach’s treatment of this point.
+- **HE** — בעל ערוך השולחן מציע שהחידוש בלקיחה מישראל הוא שתכלת לבדה קונים רק ממומחה, ואילו טלית שכבר הוטלה בה ציצית קונים גם מישראל שאינו מומחה, בחזקה שמטיל הציצית קנה את התכלת ממומחה. הוא משאיר את דברי הב״ח בצריך עיון.
+- **EN** — The Aruch HaShulchan suggests that the ruling addresses a case where standalone tekhelet must come from an expert. A tallit already fitted with tzitzit may be bought from a Jewish seller who is not an expert, on the presumption that whoever attached the tzitzit bought the tekhelet from an expert. The author questions Bach’s treatment of this point.
 
 - **HE** — בזמן שאין תכלת אין חידוש בנאמנותו של המוכר הישראלי, ואף על פי כן הטור והשולחן ערוך העתיקו את דין הגמרא כדרכם.
 - **EN** — In the absence of tekhelet, the permission to trust the Jewish seller adds no special rule. Tur and Shulchan Aruch still record the Talmudic ruling, as is their practice.
@@ -3504,8 +3504,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **טלית מצוייצת הנקנית מכותי שהוא תגר כשרה אף אם עיקר מסחרו בדברים אחרים. מהדיוט פסולה, שמא נעשתה שלא לשמה. מגן אברהם והט״ז אוסרים לקנות מן התגר חוטי ציצית בפני עצמם. יש אומרים שגם בקנייה מתגר צריך להתיר את הציצית, והמחבר סובר שאין זה מוכרח.**
-- **EN** — **A fringed tallit bought from a Kuti merchant is valid even if he ordinarily deals in other goods. One bought from a nonmerchant is invalid because it may have been made without lishmah. Magen Avraham and Taz prohibit buying loose tzitzit strands from the merchant. Some require untying the tzitzit even when buying from a merchant, a requirement the author does not consider established.**
+- **HE** — **טלית מצוייצת הנקנית מכותי שהוא תגר כשרה אף אם עיקר מסחרו בדברים אחרים. מהדיוט פסולה, שמא נעשתה שלא לשמה. מגן אברהם והט״ז אוסרים, מטעמים שונים, לקנות מן התגר חוטי ציצית בפני עצמם. יש אומרים שגם בקנייה מתגר צריך להתיר את הציצית, והמחבר סובר שאין זה מוכרח.**
+- **EN** — **A fringed tallit bought from a Kuti merchant is valid even if he ordinarily deals in other goods. One bought from a nonmerchant is invalid because it may have been made without lishmah. For different reasons, Magen Avraham and Taz prohibit buying loose tzitzit strands from the merchant. Some require untying the tzitzit even when buying from a merchant, a requirement the author does not consider established.**
 
 ### טעם הדין / Rationale
 
@@ -3516,8 +3516,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמ״א מאמין לתגר האומר שקנה את הטלית מישראל. לדעת המחבר, נאמנות זו שייכת מעיקר הדין אף בציצית הנמכרת בפני עצמה, אבל למעשה קשה לו לחלוק על גדולי האחרונים שאסרו.**
-- **EN** — **Rema trusts a merchant who says he bought the tallit from a Jew. In the author’s view, that basis for trust applies in principle even to tzitzit sold separately, though in practice he finds it difficult to depart from the leading later authorities who prohibit the purchase.**
+- **HE** — **הרמ״א מאמין לתגר האומר שקנה את הטלית מישראל. לדעת בעל ערוך השולחן, נאמנות זו שייכת מעיקר הדין אף בציצית הנמכרת בפני עצמה, אבל למעשה קשה לו לחלוק על גדולי האחרונים שאסרו.**
+- **EN** — **Rema trusts a merchant who says he bought the tallit from a Jew. In the Aruch HaShulchan’s view, that basis for trust applies in principle even to tzitzit sold separately, though in practice he finds it difficult to depart from the leading later authorities who prohibit the purchase.**
 
 ### טעם הדין / Rationale
 
@@ -3538,8 +3538,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — שולחים תכלת ביד כותי בשני חותמות, כבשר וחלב (עבודה זרה ל״ט ע״א). יש אומרים שרק תכלת יקרה צריכה שניים ולציצית שלנו די באחד, ויש מצריכים שניים מפני שהחשש נוגע לאיסור תורה (מגן אברהם ס״ק א׳). צריך חותמות כשיש לחוש שירוויח מחילוף. בלי חשש הנאה מהחילוף אינו חשוד להכשיל. כן בישראל חשוד ובפיקדון בידם (יו״ד קי״ח). יש אומרים שאולי מותר כשהחוטים שזורים ומופסקים, שניכר שהם של ציצית.
-- **EN** — Tekhelet sent through a Kuti requires two seals, like meat and milk (Avodah Zarah 39a). Some require two only for expensive tekhelet and accept one for the tzitzit used today. Others require two because the concern involves Torah law (Magen Avraham, subpar. 1). Seals are needed where there is reason to suspect that the person could gain by substituting the goods. With no such benefit, he is not suspected of deliberately causing a violation. The same applies to a Jew under suspicion and to deposits left in their custody (Yoreh De’ah 118). Some suggest permission when the strands are already plied and cut to length, since they are recognizably tzitzit.
+- **HE** — שולחים תכלת ביד כותי בשני חותמות, כבשר וחלב (עבודה זרה ל״ט ע״א). יש אומרים שרק תכלת יקרה צריכה שניים ולציציות הלבנות שבזמנו די באחד, ויש מצריכים שניים מפני שהחשש נוגע לאיסור תורה (מגן אברהם ס״ק א׳). צריך חותמות כשיש לחוש שירוויח מחילוף. בלי חשש הנאה מהחילוף אינו חשוד להכשיל. כן בישראל חשוד ובפיקדון בידם (יו״ד קי״ח). יש אומרים שאולי מותר כשהחוטים שזורים ומופסקים, שניכר שהם של ציצית.
+- **EN** — Tekhelet sent through a Kuti requires two seals, like meat and milk (Avodah Zarah 39a). Some require two only for expensive tekhelet and accept one for the white tzitzit used in the Aruch HaShulchan’s time. Others require two because the concern involves Torah law (Magen Avraham, subpar. 1). Seals are needed where there is reason to suspect that the person could gain by substituting the goods. With no such benefit, he is not suspected of deliberately causing a violation. The same applies to a Jew under suspicion and to deposits left in their custody (Yoreh De’ah 118). Some suggest permission when the strands are already plied and cut to length, since they are recognizably tzitzit.
 
 # Orach Chaim — סימן 21
 
