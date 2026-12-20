@@ -41,7 +41,7 @@
 ## סעיף 5 / Se’if 5
 ### הלכה למעשה / Halacha L’Ma’aseh
 - **HE** — **לכתחילה מצוה לאגוד לולב, הדס וערבה יחד (״זה אלי ואנוהו״), ואף במין אחר שפיר דמי. לא אגדו מבעוד יום או שהותר אגדו ביום טוב — לא יקשור בקשר גמור, אלא כורכו כאגודת ירק ותוחב ראשו לתוכה או עושה עניבה (רש״י).**
-- **EN** — ***Lechatchilah*, it is a mitzvah to bind the *lulav*, *hadas*, and *aravah* together (*“zeh E-li ve’anveihu”*), even using another species or material. If it was not bound before Yom Tov, or became untied on Yom Tov, one may not tie a permanent knot; instead, wrap it like a vegetable bundle tucking the end inside, or tie a bow/slip-knot (Rashi).**
+- **EN** — **It is a mitzvah, *lechatchilah*, to bind the *lulav*, *hadas*, and *aravah* together (*“zeh E-li ve’anveihu”*), even using another species or material. If it was not bound before Yom Tov, or became untied on Yom Tov, one may not tie a permanent knot; instead, wrap it like a vegetable bundle tucking the end inside, or tie a bow/slip-knot (Rashi).**
 ### טעם הדין / Rationale
 - **HE** — הטור מבאר שאין חציצה בקשר כיון שנעשה לנאותו; ומין במינו אינו חוצץ, כך שעלי לולב או הדס שנשרו ונשארו באגד אינם מפריעים. נחלקו רש״י והטור (בית יוסף): לטור ״זה אלי ואנוהו״ הוא הידור מצוה בעלמא, ולרש״י הוא חובה לכתחילה שאינה מעכבת.
 - **EN** — The *Tur* explains that the binding creates no *chatzitzah* (interposition) because it serves to beautify the bundle; likewise, same-species material does not interpose, so fallen *lulav* or *hadas* leaves caught inside the bundle pose no concern. Rashi and the *Tur* differ (*Beis Yosef*): the *Tur* views *“zeh E-li ve’anveihu”* as mere embellishment (*hiddur mitzvah*), whereas Rashi holds binding is a *lechatchilah* obligation though not indispensable if omitted.
@@ -49,7 +49,7 @@
 ## סעיף 6 / Se’if 6
 ### הלכה למעשה / Halacha L’Ma’aseh
 - **HE** — **לכתחילה קושרים בשני קשרים זה על גבי זה (אף שלא במינו). יש להסיר חוטים ישנים הכרוכים סביב ההדסים שלא יהוו חציצה בתוך האגד; אך כריכה חיצונית לשם נוי מותרת אף שלא במינם.**
-- **EN** — ***Lechatchilah*, tie the bundle with a full double knot (two knots one atop the other, even of a different material). Be careful to remove any old string previously wrapped around the *hadassim*, so it will not interpose inside the bundle; external wrapping for beauty, however, is permitted even in another material.**
+- **EN** — **Tie the bundle, *lechatchilah*, with a full double knot (two knots one atop the other, even of a different material). Be careful to remove any old string previously wrapped around the *hadassim*, so it will not interpose inside the bundle; external wrapping for beauty, however, is permitted even in another material.**
 ### טעם הדין / Rationale
 - **HE** — רק מין במינו אינו חוצץ בתוך האגד, ולא דבר זר כחוט (טור); מנגד כל דבר הנעשה לנוי אינו חוצץ כיון שאין צריך אגד מן הדין.
 - **EN** — Inside the bundle, only the same species fails to interpose, unlike foreign material such as string (*Tur*); conversely, anything wrapped for beauty does not interpose, because binding is not strictly required by law.
