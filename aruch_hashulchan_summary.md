@@ -54172,3 +54172,110 @@
 
 - **HE** — המחבר מפקפק בצורך ברוב, שהרי ספק אם הוא של אינו יהודי, ואם של ישראל שמא נעשה הפקר קודם הפסח.
 - **EN** — The author questions requiring a majority because it may belong to a non-Jew, and even if it belonged to a Jew it may have become ownerless before Pesach.
+
+# Orach Chaim — סימן 450
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לוה ככר מישראל קודם פסח חייב לפרוע, ואחר פסח יכול לפרוע בככר חמץ, ובפסח בדבר אחר. אף כשהככר המקורי בעין מותר, כי המלוה להוצאה ניתנה והלוה כבר קנהו ונתחייב בדמיו. בחליפי חמץ ממש יש איסור כשהחמץ בעין, וכל שכן שקונה חמץ קודם פסח חייב לשלם.**
+- **EN** — **A Jew who borrowed a loaf from another Jew before Pesach must repay. After Pesach he may repay with a chametz loaf, and during Pesach with something else. This holds even if the original loaf still exists, because a consumable loan was already acquired by the borrower and created a debt. Direct exchange for chametz still present is forbidden. A purchase made before Pesach must of course be paid for.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המקבל מאינו יהודי ככר חמץ לשבוע בתורת ריבית, יתנה קודם פסח שבשבוע החג יקבל קמח או מעות. אחר פסח יכול לקבל ככר במקום הקמח או המעות. בדיעבד אם לא התנה וקיבל ככר רק אחר הפסח, העיקר שמותר משום שלא זכה בה בפסח, והט״ז מחמיר. כן המקבל זכות למנות לחם של משרתים רשאי לקבל אחר החג מה שחסר בחג.**
+- **EN** — **If a non-Jew pays a Jew weekly interest in chametz bread, stipulate before Pesach that flour or money be paid for the festival week. A loaf may then be received afterward in exchange for the flour or money. If no stipulation was made and the loaf arrived only after Pesach, the main ruling permits it because the Jew did not acquire it during Pesach. Taz is stringent. Likewise one entitled to servants’ bread allotments may receive the missing portions after Pesach.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנור בשותפות ישראל ואינו יהודי, אומר קודם פסח ״טול אתה של פסח ואני אחר כך״, אף בלי תנאי בתחילת השותפות. אפיית מצה אפשרית בפסח. אסור לומר שיאפה דווקא חמץ, או שיאפה הישראל לאחר פסח כמניין הככרות שאפה האינו יהודי בחג.**
+- **EN** — **For an oven jointly owned by a Jew and a non-Jew, the Jew may say before Pesach, “Take the Pesach period and I will take a later one,” even without a stipulation when the partnership began. Matzah can be baked on Pesach. He may not tell the partner to bake chametz specifically, or promise to bake as many loaves after Pesach as the partner bakes during it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השבת שבתוך פסח אסורה בחלוקה זו, כדין סימן רמ״ה. בימי יום טוב המחבר מתיר, שאפשר לאפות לצורך המותר ואינו מצווה לאפות בשביל האסורים. יש מצריכים שהישראל יקבל דמי חלקו קודם הפסח, והמחבר אינו רואה הכרח.**
+- **EN** — **The Shabbos during Pesach is excluded from this allocation under Siman 245. The author permits Yom Tov days, since baking for an allowed food need is possible and the Jew does not instruct baking for prohibited recipients. Some require the Jew to receive his share in cash before Pesach, but the author does not require it.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפו אינו יהודים חמץ בפסח בתנור שכולו של ישראל, לא יקבל שכר אף במעות. ככרות שנקנו לו בפסח בשכרו אסורות בהנאה גם לאחריו. אם כבר קיבל מעות, מותר ליהנות מהן בדיעבד, שאין החמץ תופס דמיו ואין כאן חליפי גוף החמץ.**
+- **EN** — **If non-Jews baked chametz on Pesach in an oven fully owned by a Jew, he must not accept wages, even in cash. Loaves acquired as payment on Pesach are forbidden for benefit afterward. If he already received cash it may be used, since chametz does not confer its status on its proceeds and this was not an exchange of the chametz itself.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משכיר תנור לאינו יהודי לזמן קצוב כדי לאפות מצה, ואף אם אפה חמץ נוטל דמי שכירותו, שהלה חייב אף אם לא אפה כלל. אם הותנה שישלם רק אם יאפה, אסור ליטול שכר כשאפה חמץ. אין מצוה שתנורו ישבות מאפיית חמץ, ושכירות סתם אינה שכר חמץ.**
+- **EN** — **One may rent an oven to a non-Jew for a fixed period for baking matzah. Even if the renter bakes chametz, the Jew may take the rent because it is due even if nothing was baked. If payment was contingent on actually baking, he may not take payment for chametz baking. There is no obligation for one’s oven to rest from chametz baking, and ordinary rent is not payment for chametz.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפסח או בערב פסח אין להשכיר בית בפירוש להכנסת חמץ. בשכירות סתם מותר אף אם השוכר מכניס חמץ. קודם פסח מותר להזכיר הכנסת חמץ כשלא אמר בפירוש שיכניס בפסח, ויש מחמירים בתוך שלושים. בפסח אסור לשמור חמצו של אינו יהודי אף בחינם, משום שרוצה בקיומו, ויש חולקין.**
+- **EN** — **On Pesach or Erev Pesach do not lease a house specifically to store chametz. An ordinary lease is permitted even if the tenant brings chametz in. Before Pesach he may mention storing chametz without explicitly stipulating storage during the festival. Some are stringent within thirty days. On Pesach one may not guard a non-Jew’s chametz even without payment, because he then wants its continued existence. Some disagree.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לקנות חמץ בפסח לאינו יהודי אף בכספו, משום שרוצה בקיומו, שמא יאכל, ומשום שאין שליחות לאינו יהודי ונמצא שקונה לעצמו. אסור לסייע בטעינתו אפילו שלא בפני הבעלים. אם הבהמה רובצת תחתיו, פורק משום מצות פריקה וצער בעלי חיים, כשהנאת הכרת הטובה אינה מכוונת.**
+- **EN** — **Do not buy chametz on Pesach for a non-Jew even with that person’s money, because it creates an interest in preserving it, risks eating, and the absence of agency means the Jew acquires it himself. Do not help load the chametz even outside the owner’s presence. If an animal collapses under it, unload it to fulfill the command and relieve the animal, without intending the incidental benefit of gratitude.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להשכיר כלי לבישול חמץ בפסח, אבל שכירות סתם מותרת בכלי שאין דרכו לחמץ בלבד. תנור דרכו לחמץ ולכן יתנה שיאפה מצה. הטור מוסיף שבכלי יש הנאה מקיום החמץ המגן עליו מן האש, ועוד שהכלי בלוע מחמץ. מותר להשכיר חמור או סוס למשא סתם אף אם יישא חמץ, ולא בפירוש למשא חמץ.**
+- **EN** — **Do not rent out a utensil for cooking chametz on Pesach. Ordinary rental is allowed for a utensil with other uses, while an oven ordinarily suits chametz and must be rented on condition that the renter bake matzah. Tur adds that the chametz can protect the pot from the fire and that absorbed chametz can be present in the utensil. A donkey or horse may be rented for an unspecified load, even if it carries chametz, but not explicitly for chametz transport.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ שנמכר והנהר מאיים לשטפו בפסח, יכול לומר לקונה האינו יהודי שיציל סחורתו, או לומר לאינו יהודי אחר שסחורת הקונה עומדת לאבד. הישראל עצמו לא יציל את החמץ.**
+- **EN** — **If rising water threatens chametz sold before Pesach, the Jew may tell the non-Jewish buyer to save his goods, or tell another non-Jew that the buyer’s goods are about to be lost. The Jew does not rescue the chametz himself.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א עיקר הדין שמותר להחם מים לרחיצה בכלי חמץ שאינו בן יומו, וכן שימוש צונן ויבש באקראי או שימוש לח שאינו לצורך אכילה. יש אוסרים משום הבליעה, והמחבר מתיר מעיקר הדין. במקומו נהגו שלא להשתמש אף בכלים ששימשו לחמץ בצונן.**
+- **EN** — **Rema permits heating bathwater in a chametz utensil unused for at least twenty-four hours, and likewise occasional cold dry use or wet nonfood use. Some prohibit it because of absorption, but the author permits by strict law. His community avoided even utensils previously used with cold chametz.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת למשרת אינו יהודי דינר ולומר ״קנה ואכול״, אף שיודע שיקנה חמץ. לא יאכל בבית ישראל מפני החשד. אם ודאי יאכילוהו חמץ, לטור ולדעה ראשונה בשולחן ערוך לא יאמר ״צא ואכול ואני פורע״. למרדכי ולכמה אחרונים אסור רק אם הקדים כסף לחנווני או מסר את החמץ בידיו.**
+- **EN** — **One may give a non-Jewish servant a coin and say “Buy and eat,” even knowing he will buy chametz. The servant should not eat it in the Jew’s house because of suspicion. If he will certainly be fed chametz, Tur and the first view in the Shulchan Aruch forbid saying “Go eat and I will pay.” Mordechai and several later authorities forbid this only if the Jew paid the shopkeeper in advance or handled and handed over the chametz.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקיים דעת הטור משום שרוצה בקיום החמץ כדי שלא יצטרך לספק מזון אחר. ביין נסך אין השותה זקוק בהכרח למשקה חלופי, ולכן לא נחשב רוצה בקיומו. אין כאן בהכרח ערבות לחמץ.
+- **EN** — The author upholds Tur because the employer wants the chametz to be provided so he does not have to supply other food. In the corresponding case of forbidden wine no replacement drink is necessarily owed. This does not depend on the employer being a guarantor for the chametz.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תינוק המצטער ורוצה חמץ בלא סכנה, יש מתירים לומר לאינו יהודי ״האכילהו חמץ ואני פורע״. המחבר מורה לומר ״תן לו לאכול״ בלי לפרט חמץ או לתת לו כסף להאכילו. בספק סכנה מאכילו אפילו בעצמו, שכן פיקוח נפש דוחה איסורים. במנהגו למי שהיו זקוקים לכך הכינו קודם הפסח, שמרו במקום מוצנע ובכלי וכף מיוחדים ונזהרו בפירורים. כשאפשר בידי אינו יהודי עדיף.**
+- **EN** — **If an infant is distressed and wants chametz without danger, some allow telling a non-Jew “Feed the child chametz and I will pay.” The author says to ask him to feed the child without specifying chametz, or give him money to provide food. If there is possible danger, feed the child even personally, as preserving life overrides prohibitions. In the author’s community the necessary food for such infants was set aside before Pesach, kept separate with a dedicated vessel and spoon, and handled carefully to avoid crumbs. Use a non-Jew’s help if possible.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל ריחיים המקבל כשכר מידה מן התבואה הנטחנת, וכשטוחנים חמץ כגון לתת עלול לזכות בחמץ בפסח, מוכר את העסק קודם החג. מקנה את הזכות המסחרית ולא רק דגן עתידי, כמנהג הסוחרים ודין המלכות. ועוד יש כאן סילוק מן העסק, המועיל גם לדבר שלא בא לעולם.**
+- **EN** — **A mill operator paid with a measure of the grain ground may acquire chametz during Pesach if the mill grinds items such as malt. He sells the business before the festival. The transfer concerns the commercial right, beyond just future grain, and follows commercial custom and civil law. It also removes his interest from the business, which can work even for property not yet in existence.**
