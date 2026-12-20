@@ -57367,3 +57367,31 @@
 
 - **HE** — **יש לו שלוש מצות לשני הלילות, יברך בליל ראשון המוציא ועל אכילת מצה על אחת, וישאיר שתיים ללחם משנה בליל שני. אם אחת אינה מספיקה לכל הכזיתים, ליל ראשון קודם.**
 - **EN** — **With three matzos for both nights, use one for Hamotzi and Al Achilas Matzah on the first night and reserve two for lechem mishneh on the second. If one does not cover all the required kezaysim, the first night takes precedence.**
+
+# Orach Chaim — סימן 483
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתאמץ להשיג יין לארבע כוסות. כשאין לו, ישתמש במי דבש במקום שהם חמר מדינה. אפשר לסמוך בפסח על המקדשים על משקה זה, מפני צורך הכוסות ומנהגנו גם כל השנה.**
+- **EN** — **Make every effort to obtain wine for the four cups. Failing that, use mead where it is a customary local beverage. One may rely on authorities permitting Kiddush on it because the cups are needed and our custom allows such Kiddush year-round.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כוס אחת לקידוש, שתיים לקידוש ולברכת המזון, ושלוש כסדר ומשמיט כוס הלל. אם משלים במי דבש, מקדים את היין לקידוש ואחר כך לברכת המזון ואחר כך להגדת יציאת מצרים. ליל ראשון קודם לשני בכל הכוסות.
+- **EN** — With one cup use it for Kiddush, with two for Kiddush and Birkat Hamazon, and with three follow the usual order and omit the Hallel cup. When supplementing with mead, prefer wine for Kiddush, then Birkat Hamazon, then the Haggadah cup. The first night takes priority for all cups.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לו יין או משקה ראוי, פוסק בית יוסף כרי״ף: המוציא על המצה לפני קידוש, ועל אכילת מצה ואוכל אחר קידוש, ואז כרפס והגדה עד גאל ישראל, ומרור וכורך. הרי״ץ גיאת דוחה ברכת מצה והאכילה לשם חובה לאחר ההגדה. בעל העיטור מקדים גם מרור מיד אחר מצה, והטור מקדים כרפס והגדה לפני המוציא וקידוש על המצה. למחבר עדיף הפסק ההגדה בין מצה למרור דרבנן.**
+- **EN** — **With neither wine nor suitable drink, Beis Yosef follows Rif. Say Hamotzi over matzah before Kiddush, say Al Achilas Matzah and eat afterward, then karpas and Haggadah through Gaal Yisrael, followed by maror and korech. Ritz Gias delays the mitzvah blessing and its eating until after Haggadah. Baal Ha’itur places maror immediately after matzah. Tur prefers karpas and Haggadah before Hamotzi and Kiddush on matzah. The author prefers allowing Haggadah to intervene before rabbinic maror.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר אפשר להשתמש ביין שרוף הכשר לפסח כשאין יין ומי דבש ראויים, אם אינו חזק מכדי לשתות רוב רביעית. וכן משקה ראוי לפסח שהועמד על פירות וסוכר. המחבר מסתפק בהיתרים שנאמרו בליקריץ, קוואס תפוחים ובארשט.**
+- **EN** — **The author permits Pesach spirits when wine and suitable mead are unavailable, provided they are weak enough to drink most of a revi’is. The same applies to a suitable Pesach beverage made with fruit and sugar. The author questions permissions for licorice drink, apple kvass and borscht.**
