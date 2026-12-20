@@ -62745,3 +62745,103 @@
 
 - **HE** — **מי״ז בתמוז עד ט׳ באב לא ילך יחידי בדרך מן השעה הרביעית עד התשיעית מפני קטב מרירי, ולמחבר החשש בדרך ולא בעיר. אין מכים תלמידים אף ברצועה. יש נוהגים תיקון חצות אחר חצות היום, חוץ מערב שבת, ערב ראש חודש, ראש חודש וערב ט׳ באב.**
 - **EN** — **From 17 Tammuz to 9 Av do not travel alone from the fourth to the ninth hour because of Ketev Meriri. The author applies this on the road, not in town. Do not strike students even with a strap. Some say Tikkun Chatzos after midday except on Friday, the eve of Rosh Chodesh, Rosh Chodesh and the eve of 9 Av.**
+
+# Orach Chaim — סימן 552
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה מפסקת בערב ט׳ באב אחר חצות אין אוכלים שני תבשילים או בשר ואין שותים יין. סעודה לפני חצות או שעתיד לאכול אחריה סעודת קבע אינה בכלל. למנהג שנמנעים מבשר ויין מראש חודש ניכר השינוי בעיקר בשני תבשילים.**
+- **EN** — **At the pre-fast meal after midday on the eve of 9 Av, do not eat two cooked dishes or meat or drink wine. A meal before midday or followed by another substantial meal does not qualify. Where meat and wine are avoided from Rosh Chodesh, the distinctive restriction is primarily on a second cooked dish.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — מדין הגמרא בשר מלוח מיום שלישי לשחיטה ויין תוך שלושה ימים לדריכתו מותרים, שאינם כשלמים ונסכים. יש שהתירו מטעם זה אף עוף שאינו תור ובן יונה ובשר צבי.
+- **EN** — The Talmud permits salted meat from the third day after slaughter and wine within three days of pressing, since they fall outside the rules for peace offerings and libations. Some likewise permit poultry other than sacrificial birds and venison.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור טעם נוסף הוא ריבוי האבל, ולכן אסור אף עוף. הסמ״ק החמיר בבשר ישן אבל התיר יין מגתו, ובית יוסף מביא מנהג לאסור אף יין זה. המחבר והגר״א דוחים נוסח האוסר דגים, וכן המנהג להתירם.**
+- **EN** — **Tur includes intensifying mourning as another reason, and therefore forbids poultry. Semak also prohibits older meat but allows freshly pressed wine, while Beis Yosef records prohibiting even that wine. The author and Vilna Gaon reject a textual reading prohibiting fish, which custom permits.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף משקים מותרים יש למעט מן הרגילות, ושכר רק לחלוש. לא יאכל אחרי סעודתו צנון או מליח כהרגלו. חסידים ראשונים אכלו לבד פת ומלח במים באבל, והרמב״ם רואה בזה הנהגה ראויה לחכמים.**
+- **EN** — **Even with permitted drinks, take less than usual. Beer is for someone weak. Do not follow the meal with usual extras such as radish or salted fish. The early pious ate alone, taking bread soaked in water with salt in grief. Rambam presents this as a model for scholars.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו בעדשים או ביצים, כמאכלי אבלים, ויש אוכלים ביצים קשות קרות ופת עגולה לזכר שגלגל האבלות חוזר. יש טובלים פת באפר, ונזהר שלא יהא אפר מתערובת בשר וחלב.**
+- **EN** — **Lentils or eggs are customary foods of mourning. Some eat cold hard-boiled eggs and round bread as a reminder that mourning comes around to everyone. Some dip bread in ash, taking care that it does not come from a mixture of meat and dairy.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יושבים על הקרקע בסעודה בלי לחלוץ נעליים, ואחריה יושב על ספסל. כל אחד אוכל לבד שלא יתחייבו בזימון. אכלו שלושה יחד בקביעות מזמנים, ויש שאינם מזמנים כשאכלו בנפרד בלי קביעות.**
+- **EN** — **Sit on the ground for the meal without removing shoes, and sit on a bench afterward. Each eats separately to avoid becoming obligated in zimun. Three who actually ate together as a group make zimun, while some omit it where they ate separately without forming a group.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות וירקות חיים אינם תבשיל, אבל בבישול נחשבים תבשיל אף הראויים חיים. למחבר כבוש ומליח אינם תבשיל כאן, ויש אוסר בכבוש. דייסה תבשיל אף שאינה ראויה לעירוב תבשילין.**
+- **EN** — **Raw fruit and vegetables are not cooked dishes. If cooked they count even when edible raw. The author does not count pickled or salted food as cooked here, while some are strict for pickling. Porridge counts despite being unsuitable for eruv tavshilin.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני מינים שבושלו יחד נחשבים שני תבשילים אם אין זו דרכם. הרגילים להתבשל יחד, כגון דגים ותפוחי אדמה או גריסים וקטניות, נחשבים אחד. למחבר גם כיסונים ולביבות במילוי כרגילותם תבשיל אחד.**
+- **EN** — **Two foods cooked together count as two dishes if they are not normally combined. Usual combinations, such as fish with potatoes or groats with legumes, count as one. The author likewise counts dumplings and pancakes with their customary filling as one dish.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מין אחד שבושל בדרכים שונות או במרקם אחר נחשב שני תבשילים, ובשתי קדרות זהות אינו אלא אחד. טיגון בחמאה וחלב כדרכו אחד. כשאוכל ביצים לא מוסיף תבשיל, אבל מוסיף פירות וירקות חיים. למחבר תה וקפה משקים ולא תבשיל, ויש מסתפקים.**
+- **EN** — **One food prepared in different ways or textures counts as two dishes, while duplicate pots count as one. Ordinary frying with butter and milk counts as one. If eating eggs, add no cooked dish, though raw fruit and vegetables are allowed. The author treats tea and coffee as drinks rather than dishes, while some are unsure.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההגבלות חלות רק על סעודת הקבע האחרונה אחר חצות. לרמ״א נוהגים סעודה קבועה קודם מנחה ומרבים מעט כדי שלא יזיק הצום, ואחר מנחה סעודה מפסקת. מי שיכול להחמיר בלי חשש נזק ראוי לכך.**
+- **EN** — **The restrictions apply only to the final substantial meal after midday. Rema records eating a substantial meal before Minchah and taking a little extra to keep the fast from causing harm, followed by the final meal after Minchah. Someone able to be stricter without harm may do so.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר ורמב״ן מתנגדים לריבוי בסעודה הראשונה משום הערמה. מנהג המחבר סעודה פשוטה על הקרקע של לחם, דבר חי וביצים, בלי תבשיל נוסף כגון אטריות בחלב. את הראיה מהמדרש מפרש על ימי בית שני.**
+- **EN** — **The author and Ramban object to eating extra at the earlier meal as a pretense. The author’s custom is to eat a simple meal on the ground of bread, something raw and eggs, without another cooked dish such as noodles in milk. He reads the midrash cited in support as describing the Second Temple era.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בין שהצום בראשון ובין שט׳ באב בשבת ונדחה, מותר בשבת בשר ויין וסעודה כסעודת שלמה אף בסעודה המפסקת. לא יעשה סעודת חברים ולא ירבה שמחה. סעודת מילה קודם מנחה, ומפסיק לאכול לפני השקיעה.**
+- **EN** — **Whether 9 Av falls on Sunday or is postponed from Shabbos, meat, wine and even a royal meal are permitted on Shabbos, including at the final meal. Avoid a feast with friends or exceptional rejoicing. Hold a bris meal before Minchah and stop eating before sunset.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הנוהג תענית שני קבועה וקשה לו להתענות גם בט׳ באב שלישי, מוטב להתיר נדרו, או לדחות את הצום ליום אחר. לגאונים מתענה עד אחר מנחה ואוכל רק סעודה מפסקת בהגבלותיה. כן בתענית חלום או יום השנה, ויש מצריכים השלמת יום אחר בנדר.**
+- **EN** — **Someone who regularly fasts Monday and cannot readily also fast Tuesday on 9 Av should preferably have the vow released, or defer the personal fast to another day. The Geonim fast until after Minchah and eat only the final meal with its restrictions. This also applies to a dream or anniversary fast. Some require making up the day when under a vow.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תחנון במנחה בערב ט׳ באב, ואין ״צדקתך״ בשבת שלפניו במנחה. כן בט׳ באב עצמו שנקרא מועד, לאות שיהפך לשמחה.**
+- **EN** — **Omit Tachanun at Minchah on the eve of 9 Av and Tzidkascha at Minchah on the preceding Shabbos when it is the eve. The fast itself is called a festival, a sign it will become a day of joy.**
