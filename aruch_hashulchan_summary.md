@@ -55165,3 +55165,101 @@
 
 - **HE** — לדעת המחבר אין זו ברירה רגילה, שמתחילה עשאם לשם מצוה ורק נתברר לאיזו מצוה.
 - **EN** — The author distinguishes ordinary retroactive designation. The baker intended a mitzvah from the outset, and only which mitzvah becomes clear afterward.
+
+# Orach Chaim — סימן 455
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשים למצה אלא מים צוננים, אפילו בשאר ימי הפסח. אף חמימות כרוק מזרזת חימוץ, וזריזות הכהנים שמרו על המנחות שנלושו בפושרין. גם בצוננים תיקנו מים שלנו לאחר השאיבה.**
+- **EN** — **Knead matzah only with cold water, even for the rest of Pesach. Even the warmth of saliva hastens fermentation. The vigilance of the kohanim allowed Temple offerings to be kneaded with lukewarm water. The Sages required even cold water to rest overnight after drawing.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י המעיינות בניסן חמים עדיין, ומי הנהר מתחממים מן השמש, ולכן צריך לילה של צינון לאחר השאיבה. מותר לשאוב בשעות היום ולהמתין עד אור הבוקר. יש אומרים שעיקר הצינון מחצות עם רוח צפונית, ובדיעבד מתירים כששאב קודם חצות הלילה.
+- **EN** — Rashi explains that springs are still warm in Nisan and that the sun warms rivers, so they must cool for a night after drawing. Water can be drawn during the day and used at dawn. Some place the principal cooling from midnight, with the north wind, and accept drawing before midnight after the fact.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרבנו אליעזר ממיץ השמש מחממת את המים במקור בלילה, והם מתקררים שם במשך היום. שואב דווקא בבין השמשות, ולא ביום קודם שנשלם הצינון ולא בלילה כשכבר הוחמו. לשיטתו לאחר שאיבה זו אפשר ללוש מיד.
+- **EN** — Rabbeinu Eliezer of Metz explains that on his account the sun warms water at its source at night and it cools there during the day. He requires drawing specifically at twilight, neither earlier before cooling is complete nor at night after warming has begun. On this view water drawn then can be used immediately.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כדי לצאת לשתי הדעות שואב בבין השמשות או סמוך לו, וממתין עד אור הבוקר, בין מבאר, מעיין או נהר. יכול לשאוב לכמה ימים. בזמן חם מניח במקום קר כגון מרתף, ובזמן קר במקום שהקור שולט. מנהג המחבר להחזיקם במבואה קרה מקורה שלא תזרח עליהם השמש, ולהכניס ללישה מעט בכל פעם.**
+- **EN** — **To follow both views, draw at or near twilight and wait until dawn, whether using a well, spring or river. Water can be drawn for several days. In warm weather keep it somewhere cool such as a cellar, and in cold weather where the cold reaches. The author’s custom used a cold, roofed entryway out of the sun and brought in only small amounts at a time for kneading.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוב להכניס את המים מיד למקום לינתם, ולכסותם בהעברתם תחת כיפת השמים שלא ייפול בהם דבר. אם נשארו בחוץ מכניסם לפני הזריחה אף ביום מעונן. בדיעבד אפילו עמדו מגולים בשמש, אם לא התחממו לפי הראות מותרים. בבית יש מעדיפים להניחם מגולים לצינון באוויר.**
+- **EN** — **Prefer to bring the water promptly to its overnight place, covering it while carrying it outdoors to keep things from falling in. If left outside, bring it in before sunrise even on a cloudy day. If it stood uncovered in sunlight but did not become perceptibly warm, it is permitted after the fact. Some prefer leaving it uncovered indoors so air can cool it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שאב בלילה או בעוד היום גדול ואין מים אחרים, אפשר להקל בדיעבד אחר שתים עשרה שעות. כשאינו יכול לצמצם בבין השמשות עדיף להקדים מעט. כשפסח ביום ראשון שואבים בחמישי בין השמשות. שכח, יכול לשאוב מעט מבעוד יום בשישי או לומר לאינו יהודי לשאוב בבין השמשות. באפייה רגילה מוקדמת המחבר מעדיף לדחות את האפייה ליום שני ולשאוב בראשון, ויש מקילים.**
+- **EN** — **If water was drawn at night or well before twilight and there is no alternative, it may be used after twelve hours. If twilight cannot be timed precisely, draw slightly early. When Pesach begins on Sunday, draw Thursday at twilight. If forgotten, draw shortly before Shabbos on Friday or ask a non-Jew to draw at twilight. For routine baking well before Pesach, the author prefers delaying Sunday baking until Monday and drawing Sunday at twilight. Some are lenient.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכתחילה מעדיפים מי נהר על באר כשהבארות חמות בניסן, ובנהר שנפח משלגים וגשמים מעדיפים באר. במקום שאין אלא אחד מהם שואבים ממנו. אין שופכים מים שלנו מחמת מת או תקופה. הנוהגים להניח ברזל בשעת תקופה לא יחזיקוהו ביד בשעת נתינה, שלא יתחמם.
+- **EN** — Prefer river water when wells are warm in Nisan, and prefer a well when the river is swollen by snowmelt and rain. If only one source is available, use it. Do not pour away overnight water because of a death or the seasonal turning point. Those who place iron in it at the turning point should avoid warming it by hand before putting it in.
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהדרים שישאב ישראל גדול, בפרט למצת מצוה, ויאמר ״לשם מצת מצוה״. אין מוסרים לכתחילה את השאיבה לאינו יהודי או לקטן. מייחדים מים וכלי למצת מצוה. לרמ״א נהגו בכלי חרס חדשים, וכלי עץ מותרים. במקומו משתמשים אף בדליי מתכת צבועים, ששימושם קר וקצר ואין חשש במלאכת הצביעה.
+- **EN** — Prefer a competent adult Jew to draw the water, especially for mitzvah matzah, saying that it is for mitzvah matzah. Do not initially assign this to a non-Jew or a minor. Set aside water and a vessel for mitzvah matzah. Rema records the use of new earthenware and permits wood. The author’s community also uses painted metal buckets because use is cold and brief and the paint process poses no chametz concern.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים צוננים שבמאגר בעל גג, רצפה ודפנות אפשר ללוש בהם מיד בשעת הדחק בלבד. אם אינם קרים אסורים. מי צינורות בערים ומים הנשאים במשאבה נידונים כמי באר לעניין בין השמשות, ושופך את המים הראשונים שנתחממו בשהייתם בצינור.**
+- **EN** — **Cold water stored in a reservoir with a roof, floor and walls may be used immediately only in pressing circumstances. If it is not cold, it is forbidden. Urban piped water and water drawn through pumps are treated like well water for twilight drawing. Discard the initial water that may have warmed while standing in the pipes.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים שלא לנו שנתערבו ברוב מים שלנו כשרים ללישה. אין צריך דווקא שני חלקים כנגד אחד. יש מתירים לערב לכתחילה, שעיקר העניין הצינון. במקומו הקלו בתערובת כשלא הספיקו המים באפייה מרובה, והמים הנשאבים קרים מאוד קודם החג.**
+- **EN** — **Water that did not rest overnight may be used when mixed with a majority of overnight water. A two-to-one ratio is unnecessary. Some permit making this mixture deliberately because the purpose is cooling. The author’s community was lenient about mixing when overnight water ran short during extensive baking and drawn water was already very cold before Pesach.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לש במים שלא לנו, הרי״ף, הרמב״ם ובה״ג אוסרים אף בדיעבד, ורש״י והרא״ש מתירים. יש מתירים שוגג ואוסרים מזיד. בשעת הדחק כשאין אחרים סומכים בשוגג, ואם כבר לש בשוגג מותר אף כשיש מצה אחרת, אך לא יקח למצת מצוה. יש ראשונים המחילים את עיקר הדין רק במצת מצוה. מי גשמים צריכים לדעת המחבר שתים עשרה שעות.**
+- **EN** — **If kneaded with water not rested overnight, Rif, Rambam and Behag forbid the result even after the fact, while Rashi and Rosh permit it. Some distinguish inadvertent use from deliberate use. In pressing circumstances with no other water one may be lenient in an inadvertent case. Once kneaded inadvertently, it is permitted even if other matzah is available, but it should not be used for the mitzvah. Some early authorities apply the requirement only to mitzvah matzah. The author requires twelve hours for rainwater.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשים במים חמים אף אם הוחמו בשמש בלבד, ואף לאחר שנצטננו. וכן אין משתמשים במים שבדוד נחושת עבה התלוי על מקום האש ושומר חום, או במים פושרים. אם לש בהם, אסור אף בשוגג, בשעת הדחק ולשאר ימי הפסח, מחשש חימוץ ממש.**
+- **EN** — **Do not knead with heated water even if warmed only by the sun or if it already cooled. Nor use water placed in a thick copper boiler that stays warm over a hearth, or lukewarm water. Dough kneaded with these is prohibited even when accidental, in pressing circumstances and for ordinary days of Pesach, because of a real concern for fermentation.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוסיפים מלח או פלפל, ואוסרים אם נילושו בעיסה אף בדיעבד. נפל גרגיר מלח, אופה מיד ואין העיסה נאסרת. לכתחילה אין מוסיפים תבלינים כלל, ובשומשום או תבלין בלתי חריף שיש עמו טעם מצה מותר בדיעבד, אך אינו לחם עוני ואין יוצאים בו.**
+- **EN** — **Do not add salt or pepper. If kneaded into the dough they prohibit even after the fact. A fallen grain of salt does not prohibit, but bake immediately. Initially add no seasonings. Sesame or mild seasoning is allowed after the fact when the taste of matzah remains, but the result is not poor bread and does not fulfill the mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים אפילו קורט פלפל או סיד שנילוש בעיסה. פלפל שנפל מעליה מסלקו. זנגביל, ציפורן וכרכום חריפים ואוסרים אף במעט שנילוש בה.
+- **EN** — Some prohibit even a pinch of pepper or lime kneaded into the dough. Remove pepper that fell on its surface. Ginger, cloves and saffron are very sharp and prohibit even in small kneaded amounts.
