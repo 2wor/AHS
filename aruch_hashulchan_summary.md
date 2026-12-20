@@ -60229,3 +60229,134 @@
 
 - **HE** — מכינים פתילות ועששיות רק להדלקה בו ביום, ולא מעמידים נרות לצורך הלילה בלבד. בבית הכנסת מדליקים קודם שיבוא הציבור אם יבוא מבעוד יום.
 - **EN** — Prepare wicks and lamps only when they will be lit that day. Do not set up lights solely for the following night. In the synagogue one may light before the congregation arrives if they will come before nightfall.
+
+# Orach Chaim — סימן 515
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי שהביא לישראל ביום טוב ממין שיש ממנו במחובר, או חיה, עוף ודגים שאפשר שניצודו היום, אסורים משום מוקצה גמורה אף לשיטת רבי שמעון. הכנת נכסי אינו יהודי אינה נצרכת במה שכבר בידו, אבל לא במחובר ובמחוסר צידה. לרש״י ורמב״ם ממתינים במוצאי ראשון כדי שיעשו, אף בליל שני של גלויות, שלא ליהנות ממלאכת היום.**
+- **EN** — **A non-Jew’s gift to a Jew on Yom Tov of a kind that is still growing, or of animals, birds or fish that could have been caught that day, is fully muktzeh even for Rabbi Shimon. Non-Jewish property already in hand needs no designation, but that does not extend to attached produce or creatures still needing capture. Rashi and Rambam require waiting on the first evening for the time needed to do the work, even on the second Diaspora night, to avoid benefiting from festival labor.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות אסורים גם ביום השני עד מוצאי יום טוב בכדי שיעשו, שלא יבקש מאינו יהודי שיביא מן המחובר או מן הצידה כדי לאכול בשני.**
+- **EN** — **Tosafos forbid the items on the second festival day as well, until enough time has passed after it to do the work. This prevents a Jew from asking a non-Jew to harvest or catch food on the first day to eat it on the second.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י בכדי שיעשו חל גם על מי שלא הובא בשבילו. לרא״ש בשיטת תוספות לאחר מותר מיד במוצאי ראשון, שאין אדם חוטא בשביל זולתו. לסמ״ק גם לאחר אסור עד מוצאי שני בכדי שיעשו, שהחמירו במלאכה גמורה שנעשתה בשביל ישראל.
+- **EN** — Rashi requires the waiting period for someone other than the intended recipient too. Rosh reads Tosafos as allowing others immediately after the first day, since a person is not expected to transgress on behalf of someone else. Semak requires others to wait after the second day as well because the Sages imposed a broader safeguard for full labor done for a Jew.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף ממתינים רק עד מוצאי ראשון בכדי שיעשו. לרמ״א נהגו להחמיר אף לאחר עד מוצאי שני, ובצורך יום טוב סומכים על הרא״ש להתיר לאחר בשני. בשעת הדחק של אורחים מתירים לבשל להם בשני אף שהם כבני ביתו, והבעלים אוכל עמם, על סמך רש״י ורמב״ם. בטלטול בשני אפשר לסמוך על המקילים.**
+- **EN** — **Beis Yosef waits only until after the first day for the time needed to do the work. Rema records waiting after the second day even for others, but relies on Rosh for another person on the second day where needed for the festival. In pressing circumstances with guests, one may cook for them on the second day even though they count as household members, and the host eats with them, relying on Rashi and Rambam. For handling on the second day one may rely on the lenient view.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ״כדי שיעשו״ כדי תלישה או צידה בלבד. לבית יוסף כולל הליכה למקום, עשיית המלאכה וחזרה, אף לשיטת רש״י. כשהמקום מסופק, משער כדי הבאה מחוץ לתחום. אם בא ברכיבה או בעגלה משער לפי דרך זו.**
+- **EN** — **Tur measures the wait by harvesting or trapping alone. Beis Yosef includes reaching the place, doing the work and returning, even under Rashi’s reasoning. If the place is unknown, estimate transport from beyond the boundary. If the delivery was by mount or wagon, estimate accordingly.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שאסור באכילה אסור לבלוע אפילו לעס, וגם אסור לטלטל כמוקצה. לתוספות כך גם ביום שני. ההיתר בטלטול בשני בסעיף ד׳ סומך על רש״י ורמב״ם, ואפשר שאף לרא״ש מותר משום שראוי לאחרים.**
+- **EN** — **An item forbidden to eat may not be swallowed even if already chewed, and may not be handled because it is muktzeh. Tosafos apply this on the second day too. The second-day handling leniency in se’if 4 relies on Rashi and Rambam, and may also follow Rosh since others may eat it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הביא בשני, ממתין למוצאיו בכדי שיעשו. בראש השנה ובשבת ויום טוב הסמוכים לכל הדעות ממתין למוצאי השני בכדי שיעשו. בראש השנה קדושה אחת, ובסמוכים אסרו משום הכנה מדרבנן. יש אומרים שתלישת פרי היא הכנה דאורייתא.**
+- **EN** — **If brought on the second day, wait afterward for the time needed to do the work. On Rosh Hashanah and consecutive Shabbos and Yom Tov, all views require waiting this long after the second day. Rosh Hashanah is one sanctity. The consecutive days involve rabbinic preparation, though some regard detaching fruit as Torah preparation.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תלש או צד לצורך עצמו ואחר כך נתן לישראל, או שנתלשו מאליהם, אסורים באותו יום משום מוקצה ומותרים בערב מיד. בראש השנה ובשבת ויום טוב סמוכים אסורים בשניהם. מתוך התחום מותר בהגיע הזמן גם למי שהובא בשבילו, ומחוצה לו דין אחר בסעיף י״ב.**
+- **EN** — **If the non-Jew picked or caught it for himself and then gave it to a Jew, or it detached on its own, it is muktzeh that day and permitted immediately at night. On Rosh Hashanah and consecutive Shabbos and Yom Tov it remains forbidden both days. From within the boundary it is then allowed even for the intended recipient. From outside it follows se’if 12.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק אם נתלש או ניצוד היום או בשביל ישראל אסור משום דבר שיש לו מתירין, אף בשני לתוספות. הב״ח מיקל בספק אם היה לצורך ישראל. כשניכר שנעשה מקודם, אף בהיכר שאינו ברור, או כשהביא בתחילת הלילה וסביר שנעשה מבעוד יום, מותר אף למי שהובא בשבילו אם בא מתוך התחום.**
+- **EN** — **Uncertainty whether it was harvested or caught that day or for a Jew is treated strictly because it will later be permitted, even on day two for Tosafos. Bach is lenient about uncertainty whether it was for a Jew. Some indication it was prepared earlier suffices, as does arrival early at night when earlier preparation is more likely. This permits it even for the intended recipient if from within the boundary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מחבר מאמין למסיח לפי תומו שלא נתלש או ניצוד היום בספק דרבנן, אף ביום טוב שאחר שבת, ואף כשהוא יודע שאסור לישראל. הט״ז חושש אם הוא יודע.
+- **EN** — The author accepts a casual statement that it was not harvested or caught that day in a doubtful rabbinic case, even on Yom Tov after Shabbos and even if the speaker knows it is forbidden to Jews. Taz is concerned if he knows that rule.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קצץ שכר קודם החג להביא דגים ופירות מערב יום טוב, והביאם ביום טוב, עשה לדעת עצמו בשביל שכרו. אם נתלשו או ניצודו ביום טוב, אסורים משום מוקצה אבל מותרים במוצאי ראשון של גלויות מיד לכל הדעות. אם נלקטו וניצודו קודם היום ורק הובאו מחוץ לתחום, מותרים אף ביום עצמו. נר שיוחד לשימוש מיד אסור אף בקצץ, שלא כמאכל הראוי גם לאחר החג.**
+- **EN** — **If a fixed fee was set before the festival for delivery of fish or fruit before Yom Tov, but delivery occurred on Yom Tov, the worker is acting for his own pay. If detached or caught on Yom Tov, it is muktzeh but permitted immediately after the first Diaspora day on all views. If harvested or caught beforehand and merely brought across the boundary, it is permitted even that day. A lamp lit specifically for immediate use is forbidden even with a set fee, unlike food usable after the festival.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הובאו בראש השנה ביום חמישי ממין שיש בו תלישה או צידה, יש אוסרים גם בשבת שאחריו משום הכנה ויש מתירים לאחר הפרש שני ימים. לרמ״א בראש השנה מחמירים ובגלויות מקילים בשבת. המחבר מקל בגלויות אף בדגים ובשר הצריכים בישול מערב שבת, שסומכים על ההיתר בשני לעניין טלטול וכבוד שבת, וכל שכן בטלטול בידי אינו יהודי.**
+- **EN** — **If an item subject to harvesting or trapping was brought on Thursday Rosh Hashanah, some prohibit it on the following Shabbos because of preparation, while others permit after two festival days. Rema is strict for Rosh Hashanah and lenient for Shabbos after two Diaspora days. The author allows even fish or meat needing cooking before Shabbos in the Diaspora, relying on the second-day handling leniency and Shabbos honor, especially if a non-Jew handles it.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדבר שנלקט או ניצוד מבעוד יום ובא מחוץ לתחום, אם הובא שלא לצורך ישראל מותר מיד. הובא לישראל, אסור לו ולבני ביתו באותו יום ואף לאורחיו, ויש מתירים לאורחים. לאחרים מותר מיד אף מחוץ לי״ב מיל, וילדים שאינם סמוכים על שולחנו כאחרים.**
+- **EN** — **If harvested or caught in advance and brought across the boundary for a non-Jew, it is permitted immediately. If brought for a Jew, it is forbidden to him, his household and his guests that day, though some allow guests. Others may eat it immediately even if it came from beyond twelve mil. Children not supported at his table count as others.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לר״י ולרא״ש בערב מותר מיד למי שהובא בשבילו. לשולחן ערוך ימתין כדי הבאתו, כפי שבא ברגל, ברכיבה או בעגלה. גם לתוספות אין מחמירים בתחום עד אחר יום שני.
+- **EN** — Ri and Rosh allow the intended recipient to eat it immediately at night. Shulchan Aruch requires waiting for the delivery time, calculated on foot, by mount or by wagon as applicable. Even Tosafos do not extend a boundary violation until after the second day.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין אלא איסור תחום, מה שהובא בראשון מותר בשני אף בראש השנה ובשבת ויום טוב הסמוכים, שאין בו הכנה והאיסור כקנס. בספק תחום, לבית יוסף מותר רק כשהמביא דר בעיר והפירות מצויים בה. יש מקילים, ובספק כשהובא ביום טוב שני יש להקל.**
+- **EN** — **When only a boundary violation is involved, an item brought on day one is permitted on day two even on Rosh Hashanah or consecutive Shabbos and Yom Tov. It does not involve preparation and the restriction resembles a penalty. Beis Yosef permits an uncertain boundary case only when the deliverer lives in town and the produce is available there. Some are lenient, and an uncertain boundary case may be allowed when delivered on the second day.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל שניצוד או נלקט מקודם והובא מחוץ לתחום לעיר שרובה אינם יהודים מותר, שתולים שהובא בשביל הרוב. ברוב ישראל או במחצה, או כשהובא בפירוש לישראל, אסור. חוששים לריבוי בשביל ישראל כשניכר שמרבים, לפי ראות המורה, ולא בסתם.**
+- **EN** — **Food caught or harvested earlier and brought from beyond the boundary into a town with a non-Jewish majority is permitted, since it was likely brought for the majority. If the town is mostly or half Jewish, or it was expressly brought for Jews, it is prohibited. When suppliers are seen increasing quantities for Jews, the ruling depends on the visible circumstances. Do not presume this without evidence.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל הבא מחוץ לתחום בכל העיר מותר בטלטול אם יש עירוב או חומה ומבצר שהוקף לדירה. במקום שאין מטלטלים בשבת, מותר בתוך הבית והחצר שאליהם הובא ולא מעבר להם, ולעניין זה אין הבדל בין המקבל לאחרים. בדין ארבע אמות עיין סימן ת״ה.**
+- **EN** — **Food brought beyond the boundary may be moved throughout a town with an eruv or walls erected for residential use. Where Shabbos carrying is prohibited, it may be moved within the house and courtyard to which it was brought but no farther. The same applies to the recipient and everyone else. See Siman 405 for the four-cubit rule.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל ששיגר דורון לחברו בידי אינו יהודי קודם החג והשליח התעכב ובא מחוץ לתחום ביום טוב, מותר לאכול גם למקבל. איסור טלטול חוץ לארבע אמות או למקום המוקף חל על כולם. במין המחובר צריך סימן שלא הוחלף אם יש חשש. שלח וידע שיובא בהכרח ביום טוב, אסור למי שהובא בשבילו.**
+- **EN** — **If a Jew sent a gift to another Jew through a non-Jew before the festival and the courier was delayed and came across the boundary on Yom Tov, even the recipient may eat it. Limits on moving it beyond four cubits or the enclosed area apply to everyone. For a kind that grows attached, require identification if substitution is suspected. If the sender knew that it would necessarily be brought on Yom Tov, it is prohibited for the intended recipient.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א פירות ישראל שהיו מחוץ לתחום צריכים שיהיו בדעתו מבעוד יום, ואם לאו מוקצים אף לאחרים. המגן אברהם והט״ז אינם רואים בפירות אלה מוקצה, שלא כבהמות השוהות זמן רב בחוץ. לדעת המחבר ביום טוב שני יש להתיר.**
+- **EN** — **Rema requires advance intent for Jewish-owned fruit outside the boundary. Otherwise it is muktzeh even for others. Magen Avraham and Taz distinguish such fruit from animals that remain outside a long time and do not treat it as muktzeh. The author permits it on the second festival day.**
