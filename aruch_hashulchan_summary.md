@@ -53133,3 +53133,61 @@
 
 - **HE** — כלי נסרים שהבצק אינו יוצא מהם נותנם לאינו יהודי. טוב לעשות כן בכלי קמח סדוקים ובכלי לחם מנצרים שקשה לנקרם. מפה שעל שק קמח צריך לכבס בחמין ואפר ולחבוט בה לשימוש בפסח, ולא די בניעור. במפות שולחן רגילות די ברחיצה, ועיין סימן תנ״א.
 - **EN** — Give board-built vessels with inaccessible dough to a non-Jew. It is proper to do the same with cracked flour containers and wicker bread containers that are difficult to clean. A cloth used over a flour sack needs laundering in hot water and ash and beating before Pesach use. Shaking alone is insufficient. For ordinary tablecloths, washing suffices. See Siman 451.
+
+# Orach Chaim — סימן 443
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כאן הכריע המחבר שהאוכל חמץ בערב פסח מחצות עובר בלאו, כרמב״ם, הרא״ש, הטור והגאונים, שלא כראב״ד, המאור והעיטור. וכן פשט שאסור בהנאה מן התורה מחצות. לראב״ד אין בל ייראה עד הלילה, ולרמב״ם ולרש״י בבבא קמא עובר מחצות. ועיין סימן תל״א, שבו הובאה הכרעה אחרת בעניינים אלה.**
+- **EN** — **Here the author rules that eating chametz from midday on Erev Pesach violates a Torah prohibition, following Rambam, Rosh, Tur and the Geonim against Raavad, Baal HaMaor and Baal Ha’ittur. The established ruling also prohibits benefit by Torah law from noon. Raavad starts bal yera’eh at night, and Rambam and Rashi in Bava Kamma at noon. See Siman 431, where the author gave different conclusions on these issues.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חכמים אסרו אכילה מתחילת שעה חמישית והנאה מתחילת שישית, אף מחמץ של אינו יהודי, תערובת חמץ וחמץ נוקשה. הטעות בין שש לשבע שכיחה יותר, ואילו בין חמש לשבע אינה מצויה אלא ביום מעונן, ולכן בחמישית אסרו אכילה בלבד.**
+- **EN** — **The Sages prohibited eating from the start of the fifth hour and benefit from the start of the sixth, including a non-Jew’s chametz, chametz mixtures, and inferior chametz. Mistaking the sixth hour for the seventh is common. Confusing the fifth with the seventh is generally possible only on a cloudy day, so the fifth-hour restriction covers eating alone.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעה חמישית מותר למכור לאינו יהודי אף כמות גדולה שלא תאכל קודם הפסח, ואף חמץ המזוהה עם בעליו כגון כותח של פלוני לרש״י ולרמב״ם. תוספות אסרו מכירה של חמץ מזוהה בתוך שלושים יום, והב״ח חשש להם, אולם שאר הפוסקים לא הביאו כן.**
+- **EN** — **In the fifth hour one may sell a non-Jew even a large quantity he will not finish before Pesach. Rashi and Rambam include chametz identified by its owner, such as a person’s kutach. Tosafos forbids selling identifiable chametz within thirty days. Bach took that view into account, while the other authorities did not adopt it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעה חמישית מותר להאכיל לבהמה, לחיה ולעוף, כשעומד ומשגיח שלא יצניעו ומבער השיירים. מתחילת שישית אסור בהנאה, וקידש אשה בחמץ גמור אינה מקודשת. בחמץ נוקשה בשעה זו לרש״י אינה מקודשת, ולרבנו תם חוששים לקידושין מפני ששני האיסורים דרבנן, כמבואר באבן העזר נ״ח.**
+- **EN** — **In the fifth hour one may feed chametz to livestock, wild animals or birds while monitoring them so they do not hide it and destroying what they leave. From the sixth hour benefit is prohibited, and full chametz does not effect betrothal. For inferior chametz at that time, Rashi invalidates the betrothal, while Rabbeinu Tam treats it as doubtful because both restrictions are rabbinic. See Even HaEzer 58.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולכים אחר שליש היום בשעות זמניות, אף ביום ארוך, ולא אחר שתי שעות קבועות לפני חצות. יש מחשבים מעלות השחר עד צאת הכוכבים, והעיקר מנץ החמה עד שקיעה, כהגר״א והגר״ז. ביום של חמש עשרה שעות כל שעה זמנית שעה ורבע.**
+- **EN** — **The cutoff is one third of the day measured in seasonal hours, even on a long day, rather than two fixed hours before midday. Some measure from dawn to nightfall. The ruling follows the Vilna Gaon and Alter Rebbe, measuring from sunrise to sunset. For a fifteen-hour day each seasonal hour is seventy-five minutes.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפקד ישראל ממתין בחמץ של ישראל עד שעה חמישית, ואם הבעלים לא באו מוכרו לאינו יהודי, אפילו בהוזלה. אם קשה למצוא קונה אז מוכרו קודם. אם אפשר למכור באופן שהקונה צפוי להחזיר לאחר הפסח, חייב לעשות כן אף כשיכול למכור לחלוטין במחיר שווה.**
+- **EN** — **A Jewish depositary waits until the fifth hour for the Jewish owner to come. If he does not, he sells the chametz to a non-Jew even at a discount. He may sell earlier if buyers will be hard to find then. If he can sell in a manner in which the buyer is expected to return it after Pesach, he must do that even if an outright sale would bring full price.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא מכר, מבער בזמן האיסור אפילו לא קיבל אחריות, ואין סומכים על ספק שמכר המפקיד או על ביטולו בלי ביעור. עיקר שאין הנפקד חייב לשלם אף שביער, ויש מחייבים. אם החמץ בעין אומר ״הרי שלך לפניך״ אף לדעה זו. במשכון שהחמץ נאסר יכול להחזירו כל שהוא והלווה חייב לפרוע חובו. לכתחילה ישתדל למכור בזמן.**
+- **EN** — **If he did not sell, he destroys it at the cutoff even without custodial liability. Possible sale by the depositor or renunciation without destruction does not excuse this. The ruling exempts a depositary who destroyed it from payment, while some impose payment. If it remains intact, even they allow returning it as is. Forbidden collateral can be returned intact and the borrower must pay his debt. Initially the depositary must try to sell on time.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך תמורת חמץ לאחר שש שעות מותרת, ולדעת המחבר אסורה למוכר או למחליף עצמו מדרבנן, בין כסף בין כסות וכלים. אם שפחה החליפה שלא מדעתו או שהחליף שוב את התמורה, מותר. כשמשך האינו יהודי תחילה ורק אחר כך שילם יש להקל למוכר. בהפסד גדול אפשר לסמוך על המתירים גם תמורה ישירה.**
+- **EN** — **The Shulchan Aruch permits proceeds exchanged for chametz after six hours. The author prohibits them rabbinically to the seller or person who exchanged it himself, whether money, clothing, or goods. If a maidservant exchanged it without his knowledge, or if the proceeds were exchanged again, the result is permitted. The seller may rely on leniency when the non-Jew took possession before paying. For major loss one may rely on those permitting even direct proceeds.**

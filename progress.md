@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 443
+- **Target:** Orach Chaim, Siman 444
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–442 passed editorial and structural review, totaling 5569 se’ifim.
+- **Review status:** Simanim 1–443 passed editorial and structural review, totaling 5577 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 443 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 444 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -997,3 +997,5 @@ Scheduled session checkpoint. Drafted and batch-checked 300 distinct new se’if
 The existing continuation was verified active for December 19, 2026 at 19:29:17 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 442:3 and uses the 300-entry checkpoint.
 
 Siman 442 is complete. All 33 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled mixture measures and divergent liabilities, inferior chametz, additives and successive starters, surface residues, and kneading implements. Next is Orach Chaim 443:1.
+
+Siman 443 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed daytime restrictions and hour computation, consigned chametz, substitutes, and the different rulings stated in Siman 431. Next is Orach Chaim 444:1.
