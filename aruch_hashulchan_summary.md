@@ -53337,3 +53337,92 @@
 
 - **HE** — המחבר מסתפק מדוע אין נצרך הפקר גמור כשעוד לא החמיצה. אפשר שכיוון שעומדת להחמיץ, די בגילוי דעת שלא יזכה בה כחמץ.
 - **EN** — The author questions why formal abandonment is unnecessary before fermentation. Since the dough is liable to ferment, declaring that he does not wish to acquire it as chametz may suffice.
+
+# Orach Chaim — סימן 445
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבי יהודה ביעור חמץ בשריפה בלבד, וכן פסקו רש״י ותוספות. לחכמים אף מפרר וזורה לרוח או מטיל לים, וכן פסקו הרמב״ם והגאונים. מנהג ישראל לשרוף.**
+- **EN** — **Rabbi Yehudah requires burning to destroy chametz, and Rashi and Tosafos rule accordingly. The Sages also permit crumbling and scattering to the wind or casting into the sea, as Rambam and the Geonim rule. The Jewish custom is to burn it.**
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י ותוספות סמכו על המשנה הסתמית בתמורה המונה חמץ בין הנשרפים. לרמב״ם אין סדר למשנה בשתי מסכתות.
+- **EN** — Rashi and Tosafos rely on the anonymous Mishnah in Temurah listing chametz among things to be burned. Rambam does not apply the Mishnah’s ordering across separate tractates.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לנוסח הרי״ף, הרא״ש והטור חכמים אמרו ״מפרר״ בלי ״אף״. המחבר שואל כיצד שורפים לשיטתם, הרי מה שדינו בקבורה אין לשרוף שמא ייהנה מאפרו, והרמב״ם מתיר שריפה. המגן אברהם הציע שיש להיזהר שלא להשתמש באפר.
+- **EN** — Rif, Rosh and Tur read the Sages as saying “crumble,” without “also.” The author asks why burning is permitted on their view, since items designated for burial may not be burned lest their ashes be used, yet Rambam permits burning. Magen Avraham suggests guarding against use of the ashes.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר חמץ אינו כשאר נקברים, כי אף בהשבתה שלא בשריפה מתקיימת המצוה, ואין מניעה לשרפו. דין שימוש באפר ובגחלים תלוי אם נשרף לפני איסור ההנאה או אחריו.
+- **EN** — The author distinguishes chametz from other items designated for burial, since eliminating it by other means also fulfills the command, and burning remains permitted. Use of ashes and coals depends on whether the chametz was burned before or after benefit became forbidden.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לרבי יהודה בשעת ביעורו משבית בכל דרך. לרש״י שעה שישית נחשבת שלא בשעת ביעורו וצריכה שריפה, ומתחילת שביעית בכל דבר. לרבנו תם שעה שישית היא שעת ביעורו, ומותר בה בכל דבר. הרא״ש פירש שלרש״י קודם שישית אין חובה בשריפה, והטור חולק מן היוצא בשיירה תוך שלושים יום. מנהג השריפה מתאים לכל השיטות.**
+- **EN** — **Even Rabbi Yehudah accepts any effective method at the time of removal. For Rashi the sixth hour falls outside that time and calls for burning, while from the seventh hour any method suffices. For Rabbeinu Tam the sixth hour is the removal time, when any effective method suffices. Rosh reads Rashi as not requiring burning before the sixth hour, and Tur disagrees based on the traveler who leaves within thirty days. The custom to burn fits all these views.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א טוב לשרוף ביום כדין נותר, וכן הקפיד מהרי״ל. הרוצה לשרוף מיד אחר הבדיקה מחשש גרירת חולדה רשאי, ומקיים השבתה כשמגיע הזמן ואין לו חמץ. יש שכתבו לשרוף בערבות של סוכות, ואין נוהגים לשמרן במקומנו.
+- **EN** — Rema prefers burning by daylight, by analogy to nosar, and Maharil insisted on that practice. One may burn immediately after searching to prevent a rodent from dragging the chametz away. The duty is fulfilled when the deadline comes and he has no chametz. Some use the Sukkos willow branches, which are not kept that long locally.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולבית יוסף שורף, או מפרר וזורה לרוח, או זורק לים. בזריקה לים חמץ קשה שאינו מתפרק במהרה טעון פירור. לטור בשם הגאונים כל חמץ טעון פירור לים, ולמעשה מפררים גם לחם וגם חיטים. בהשלכה לבית הכיסא אין צריך לפורר.**
+- **EN** — **Rambam and Beis Yosef permit burning, crumbling and scattering to the wind, or casting into the sea. Hard chametz that would not disintegrate quickly must be crumbled before casting it into the sea. Tur cites the Geonim that all chametz must first be crumbled. In practice, break up both bread and wheat. Discarding it into a privy does not require crumbling.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם אין מתחילים מלאכה מתחילת שישית עד ששרף את החמץ. מלאכה השייכת לפסח מותרת, שאינו עתיד לשכוח בעודו עוסק בענייני הפסח.**
+- **EN** — **Magen Avraham prohibits working from the start of the sixth hour until the chametz has been burned. Pesach-related work is permitted, since dealing with Pesach preparations will remind him to burn it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתן חמץ לאינו יהודי קודם שעה שישית פטור מביעור. לעבד ושפחה שמזונותיהם עליו נותן רק מה שיכולים לאכול מיד, שלא ייראה כפורע חובו בחמץ בפסח. כן בשכיר שמזונותיו עליו. אם נותן מעות למזונותיהם ואינם ניזונים ממנו, רשאי לתת אף הרבה כל שאינו מנכה מן המעות.**
+- **EN** — **Chametz given to a non-Jew before the sixth hour need not be removed. A servant or maidservant supported by the giver may receive only what can be eaten immediately, so he does not appear to discharge a debt with chametz on Pesach. The same holds for hired workers he is obligated to feed. When they purchase their own food with cash he pays, he may give them a larger quantity so long as he does not deduct it from that money.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שרפו לפני שעה שישית מותר ליהנות מן הפחמים בפסח. משעה שישית אסורים הפחמים והשלהבת בהנאה, ואין מסיקים בו תנור וכיריים. אם אפה או בישל בהם, הפת והתבשיל אסורים בהנאה.**
+- **EN** — **Coals from chametz burned before the sixth hour may be used on Pesach. From the sixth hour both the coals and flame are forbidden for benefit. Do not heat an oven or stove with it. Bread baked or food cooked with it is forbidden for benefit.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שפת נאסרת רק כשאבוקת החמץ כנגדה. בלא אבוקה התנור והחמץ שניהם גורמים, ומותר, אבל בבישול התבשיל אינו צריך לתנור ואסור. למגן אברהם אין היתר זה וזה גורם בחמץ האוסר במשהו. דין השלכת דמי האיסור או מכירה בלעדיהם ביו״ד קמ״ב.**
+- **EN** — **Some prohibit bread only while a chametz flame directly heats it. Without that flame, the oven and chametz are both causes, so it is permitted. A cooked dish does not need the oven itself and remains forbidden. Magen Avraham does not permit joint causation for chametz, which prohibits in any amount. See Yoreh Deah 142 for discarding the value of the prohibition or selling exclusive of that value.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפני האיסור מותר להשליך חמץ במקום שהעורבים מצויים. אם מצאו אחר זמן האיסור מבערו. כאן מפרש המחבר שהשליכו במקום פתוח לעורבים בחצרו, ולא בהפקר גמור שיצא מרשותו, ועיין סימן תל״ג שפירש אחרת. משעת האיסור אין להאכיל אף לכלבים של אחרים או לבהמת הפקר.**
+- **EN** — **Before the prohibition one may cast chametz where ravens frequent. If found after the cutoff, destroy it. Here the author understands that it was left where ravens can reach it in his own courtyard, rather than fully abandoned on public property. See Siman 433 for his different explanation. Once the prohibition begins, do not feed it even to someone else’s dogs or ownerless animals.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א מי שלא מצא חמץ ישרוף את הכלי שלקח לבדיקה, שלא תישכח חובת הביעור.
+- **EN** — Rema directs someone who found no chametz to burn the vessel used for the search so the duty of removal is not forgotten.
