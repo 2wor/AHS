@@ -378,11 +378,11 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כל אדם יקפיד לכתחילה ללבוש את בגדיו כדרכם, אפילו חלוק שצדדיו דומים. תלמיד חכם שלבשו הפוך יטרח לפושטו ולהחזירו כדרכו. שאר אדם אינו צריך לטרוח כך בדיעבד.**
-- **EN** — **Everyone should initially put garments on right side out, even a tunic whose two sides look similar. A Torah scholar who put it on inside out should take it off and put it back on correctly. Others need not go to that trouble once dressed.**
+- **HE** — **לדברי הט״ז, כל אדם יקפיד לכתחילה ללבוש את בגדיו כדרכם, אפילו חלוק שצדדיו דומים. תלמיד חכם שלבשו הפוך יטרח לפושטו ולהחזירו כדרכו. שאר אדם אינו צריך לטרוח כך בדיעבד.**
+- **EN** — **The Taz says that everyone should initially put garments on right side out, even a tunic whose two sides look similar. A Torah scholar who put it on inside out should take it off and put it back on correctly. Others need not go to that trouble once dressed.**
 
-- **HE** — **לתלמיד חכם לא ייראה חלוקו טפח מתחת לבגד העליון. בגדיו יהיו נקיים מחלב, שומן ושאר לכלוך מאוס. חז״ל אמרו שתלמיד שנמצא רבב על בגדו חייב מיתה, שמשניא את התורה.**
-- **EN** — **A Torah scholar’s tunic should not show a tefach below the outer garment. His clothes should be clean of fat, grease, and other unsightly dirt. The Sages said that a scholar with such a stain on his garment is liable to death, because he makes the Torah repugnant to others.**
+- **HE** — **לתלמיד חכם לא ייראה חלוקו טפח מתחת לבגד העליון. בגדיו יהיו נקיים מכתמי חֵלֶב, שומן ושאר לכלוך מאוס. חז״ל אמרו שתלמיד שנמצא רבב על בגדו חייב מיתה, שמשניא את התורה בעיני הבריות (שבת קיד ע״א).**
+- **EN** — **A Torah scholar’s tunic should not show a tefach below the outer garment. His clothes should be clean of stains from fat, grease, and other unsightly dirt. The Sages said that a scholar with such a stain on his garment is liable to death because he brings the Torah into disrepute (Shabbat 114a).**
 
 ### טעם הדין / Rationale
 
@@ -391,8 +391,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לרשב״ם, חלוק תלמיד חכם מגיע לארץ כשהוא יחף כדי שלא ייראה בשרו מתחתיו, והמחבר אומר שבמנהג לבושנו אין קפידא זו. הרמב״ם מפרש שלא יהא החלוק שקוף מרוב דקותו.
-- **EN** — For Rashbam, a scholar’s tunic reaches the ground when he walks barefoot so that no flesh shows below it. The author says this is not a concern in their manner of dress. Rambam understands the rule as excluding cloth so thin that flesh shows through it.
+- **HE** — לרשב״ם, חלוק תלמיד חכם מגיע לארץ כשהוא יחף כדי שלא ייראה בשרו מתחתיו, ובעל ערוך השולחן אומר שבלבוש הנהוג במקומו אין קפידא זו. הרמב״ם מפרש שלא יהא החלוק שקוף מרוב דקותו.
+- **EN** — For Rashbam, a scholar’s tunic reaches the ground when he walks barefoot so that no flesh shows below it. The Aruch HaShulchan says this is not a concern in his community’s manner of dress. Rambam understands the rule as excluding cloth so thin that flesh shows through it.
 
 - **HE** — תלמיד חכם לא ילך במנעלים שטלאי על גבי טלאי באופן שמתגנה, ובטיט ורפש בימות הגשמים אין קפידא.
 - **EN** — A scholar may not wear shoes patched over earlier patches when doing so is unbecoming. There is no concern when walking through mud and mire in the rainy season.
@@ -401,18 +401,18 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם, בגד תלמיד חכם יהא נאה ונקי, בלי כתם או שמנונית. ילבש בגדים נאים ובינוניים, בלי ארגמן המושך מבטים או לבוש עניים המבזהו. בשרו לא ייראה דרך הבגד כדרך פשתן מצרי דק, הבגד יגיע עד עקבו ולא ייגרר, והשרוול עד ראשי אצבעותיו.**
-- **EN** — **Rambam requires a Torah scholar’s dress to be attractive and clean, free of stains and grease. He should wear attractive, moderate clothing and avoid attention-drawing purple garments and poor clothing that debases him. His flesh should not show through the cloth, as it does through lightweight Egyptian linen. His garment should reach his heel without dragging, and the sleeve should reach his fingertips.**
+- **HE** — **לרמב״ם (דעות ה, ט), בגד תלמיד חכם יהא נאה ונקי, בלי כתם או שמנונית. ילבש בגדים נאים ובינוניים, בלי ארגמן המושך מבטים או לבוש עניים המבזהו. בשרו לא ייראה דרך הבגד כדרך פשתן מצרי דק, הבגד יגיע עד עקבו ולא ייגרר, והשרוול עד ראשי אצבעותיו.**
+- **EN** — **Rambam (Hilchot De’ot 5:9) requires a Torah scholar’s dress to be attractive and clean, free of stains and grease. He should wear attractive, moderate clothing and avoid attention-drawing purple garments and poor clothing that debases him. His flesh should not show through the cloth, as it does through lightweight Egyptian linen. His garment should reach his heel without dragging, and the sleeve should reach his fingertips.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
 - **HE** — לא יצא לשוק מבושם או בבגדים מבושמים, ולא יתן בושם בשערו. מותר למשוח את בשרו כדי להסיר זוהמה. לא יצא יחידי בלילה, אלא בזמן קבוע לתלמודו.
-- **EN** — He should avoid going to the marketplace perfumed or in perfumed clothing and avoid putting perfume in his hair. He may anoint his skin to remove grime. He should refrain from going out alone at night except at a fixed time for his studies.
+- **EN** — He may neither go to the marketplace perfumed or in perfumed clothing nor put perfume in his hair. He may anoint his skin to remove grime. He may go out alone at night only at a regular time for Torah study.
 
 ### טעם הדין / Rationale
 
-- **HE** — הרמב״ם תולה את הדינים הללו בחשד. המחבר מפנה לברכות מג ע״ב ומעיר שבחולין צא ע״א ניתן ליציאה יחידית טעם של מזיקים, ומשאיר זאת בצריך עיון.
-- **EN** — Rambam attributes these restrictions to suspicion. The author points to Berakhot 43b and notes that Chullin 91a gives harmful spirits as the reason for the rule about going out alone and leaves the point for further study.
+- **HE** — הרמב״ם תולה את הדינים הללו בחשד. בעל ערוך השולחן מפנה לברכות מג ע״ב ומעיר שבחולין צא ע״א ניתן ליציאה יחידית טעם של מזיקים, ומשאיר זאת בצריך עיון.
+- **EN** — Rambam attributes these restrictions to suspicion. The Aruch HaShulchan points to Berakhot 43b and notes that Chullin 91a gives harmful spirits as the reason for the rule about going out alone and leaves the point for further study.
 
 ## סעיף 4 / Se’if 4
 
@@ -421,18 +421,18 @@
 - **HE** — **לרמב״ם, תלמיד חכם ידבר בנחת עם כל הבריות, בלי צעקה, הגבהת קול מופרזת או ריחוק הנראה כגסות רוח. יקדים שלום לכל אדם, ידונו לכף זכות, יספר בשבח חברו ויימנע מגנותו. יאהב שלום וירדפהו. ידבר כשדבריו מועילים ונשמעים, ואם לאו ישתוק. יעסוק בדיבורו בחכמה, בגמילות חסדים וכיוצא בהן.**
 - **EN** — **According to Rambam, a Torah scholar should speak gently to everyone, avoiding shouting, raising his voice excessively, or sounding aloof or arrogant. Greet everyone first, judge each person favorably, speak in praise of others, and avoid disparaging them. Love and pursue peace. Speak when the words will help and be heeded, and otherwise remain silent. Speak about wisdom, acts of kindness, and similar matters.**
 
-- **HE** — **לא ישוחח עם אישה בשוק, אפילו אשתו, אחותו או בתו. לא יהא רגיל בשבועות ונדרים, לא ירבה בסעודות בכל מקום, ויתרחק ממושב לצים ומבני אדם שאינם הגונים.**
-- **EN** — **He should avoid conversing with a woman in the marketplace, even his wife, sister, or daughter. He should avoid habitual oaths and vows, frequent dining in all sorts of places, and the company of scoffers and people of improper conduct.**
+- **HE** — **לא ישוחח עם אישה בשוק, אפילו אשתו, אחותו או בתו. בעל ערוך השולחן מוסיף שלא יהא רגיל בשבועות ונדרים, לא ירבה בסעודות בכל מקום, ויתרחק ממושב לצים ומבני אדם שאינם הגונים.**
+- **EN** — **He should avoid conversing with a woman in the marketplace, even his wife, sister, or daughter. The Aruch HaShulchan adds that he should avoid habitual oaths and vows, frequent dining in all sorts of places, and the company of scoffers and people of improper conduct.**
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **בסוף הוריות מנו חמישה משכחי לימוד: אכילה ממה שאוכל עכבר או חתול, אכילת לב בהמה, הרגל בזיתים, שתיית שיירי מי רחיצה ורחיצת רגל על גבי רגל. יש מוסיפים הנחת בגדים תחת מראשותיו.**
-- **EN** — **The end of Horayot lists five things that cause one to forget learning: eating what a mouse or cat eats, eating an animal’s heart, regularly eating olives, drinking leftover wash water, and washing one foot over the other. Some add placing clothes under one’s head.**
+- **EN** — **The end of Horayot lists five things that cause one to forget learning: eating from food a mouse or cat eats, eating an animal’s heart, regularly eating olives, drinking leftover wash water, and washing one foot over the other. Some add placing clothes under one’s head.**
 
 - **HE** — **חמישה משיבים את הלימוד: פת פחמין, וכל שכן פחמין עצמם, ביצה צלויה מעט בלי מלח, הרגל בשמן זית, הרגל ביין ובבשמים ושתיית שיירי מי עיסה. יש מוסיפים טבילת האצבע במלח ואכילתו.**
-- **EN** — **Five restore learning: charcoal bread (pat pechamin), and all the more so charcoal itself, a lightly roasted egg without salt, regular use of olive oil, regular use of wine and spices, and drinking leftover dough water. Some add dipping a finger in salt and eating it.**
+- **EN** — **Five restore learning: bread baked on coals, and all the more so charcoal itself, a lightly roasted egg without salt, regular use of olive oil, regular use of wine and spices, and drinking leftover dough water. Some add dipping a finger in salt and eating it.**
 
 ## סעיף 6 / Se’if 6
 
@@ -443,27 +443,27 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — יש שכתבו שלבישת שני מלבושים בבת אחת קשה לשכחה. לדעת המחבר נראה שבמנעלים אין קפידא.
-- **EN** — Some write that putting on two garments at once leads to forgetfulness. The author inclines to see no such concern with shoes.
+- **HE** — מגן אברהם מביא בשם הכוונות שלבישת שני מלבושים בבת אחת קשה לשכחה. לדעת בעל ערוך השולחן נראה שבמנעלים אין קפידא.
+- **EN** — Magen Avraham cites the Kavanot that putting on two garments at once promotes forgetfulness. The Aruch HaShulchan inclines to see no such concern with shoes.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ינעל ימין בלי לקשור, אחר כך ינעל שמאל ויקשרנו, ואז יקשור ימין. במנעלים בלי קשירה ינעל ימין תחילה. בחליצה יחלוץ שמאל תחילה. כן בגרביים לפי שולחן ערוך הגרש״ז, ואם קושרים אותן לרגל ילבש ימין בלי לקשור, ילבש ויקשור שמאל, ואז יקשור ימין. ארצות החיים חולק בגרביים, והמחבר פוסק כמנהג האמור ואין לשנות.**
-- **EN** — **Put on the right shoe without tying it, then put on and tie the left shoe, then tie the right shoe. With shoes that have no fastenings, put the right on first. When removing shoes, remove the left first. Shulchan Aruch HaRav applies the same order to stockings. If they are tied to the legs, put on the right stocking without tying it, put on and tie the left, then tie the right. Artzot HaChaim disagrees about stockings, but the author upholds the stated custom and says it should be followed.**
+- **HE** — **לטור ולשולחן ערוך, ינעל ימין בלי לקשור, אחר כך ינעל שמאל ויקשרנו, ואז יקשור ימין. במנעלים בלי קשירה ינעל ימין תחילה. בחליצה יחלוץ שמאל תחילה. כן בגרביים לפי שולחן ערוך הגרש״ז, ואם קושרים אותן לרגל ילבש ימין בלי לקשור, ילבש ויקשור שמאל, ואז יקשור ימין. ארצות החיים חולק בגרביים, ובעל ערוך השולחן פוסק כמנהג האמור ואין לשנות.**
+- **EN** — **The Tur and Shulchan Aruch direct one to put on the right shoe without tying it, then put on and tie the left shoe, then tie the right shoe. With shoes that have no fastenings, put the right on first. When removing shoes, remove the left first. Shulchan Aruch HaRav applies the same order to stockings. If they are tied to the legs, put on the right stocking without tying it, put on and tie the left, then tie the right. Artzot HaChaim disagrees about stockings, but the Aruch HaShulchan upholds the stated custom and says it should be followed.**
 
 ## סעיף 8 / Se’if 8
 
 ### טעם הדין / Rationale
 
 - **HE** — התורה מכבדת את הימין, שכן במקדש רק ימין כשרה לעבודה, וכן בהזאות על בוהן יד ורגל במצורע. לכן ימין קודמת בלבישה ונשארת מכוסה יותר בחליצה. בקשירה מכבדים את השמאל, שעליה קושרים תפילין.
-- **EN** — The Torah honors the right, as only the right is valid for Temple service, and it is specified for the application to the right thumb and big toe of the metzora. The right is therefore clothed first and remains covered longer when undressing. Tying gives precedence to the left, on which tefillin are bound.
+- **EN** — The Torah honors the right, as only the right is valid for Temple service, and it is specified for the application to the right thumb and big toe of the metzora. Put on the right first and remove the left first, so the right remains covered longer. Tying gives precedence to the left, on which tefillin are bound.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הרי״ף, הרמב״ם, הרא״ש, המרדכי והסמ״ג השמיטו דין זה. לדעת המחבר סמכו על רב אשי, שראה שרב כהנא לא הקפיד. הטור והשולחן ערוך חששו לדברי רב נחמן בר יצחק על הנהגת ירא שמים, והמחבר מורה לקיים דבריהם.
-- **EN** — Rif, Rambam, Rosh, Mordechai, and Semag omit this rule. The author understands them to rely on Rav Ashi’s report that Rav Kahana was unconcerned about the order. Tur and Shulchan Aruch took account of Rav Nachman bar Yitzchak’s instruction for a person who fears Heaven, and the author directs readers to follow their ruling.
+- **HE** — הרי״ף, הרמב״ם, הרא״ש, המרדכי והסמ״ג השמיטו דין זה. לדעת בעל ערוך השולחן סמכו על רב אשי, שראה שרב כהנא לא הקפיד. הטור והשולחן ערוך חששו לדברי רב נחמן בר יצחק, שהנהיג ירא שמים לעשות כמר בריה דרבנא. בעל ערוך השולחן מדגיש שמר בריה דרבנא קדם לרב אשי, ומורה לקיים את דברי הטור והשולחן ערוך.
+- **EN** — Rif, Rambam, Rosh, Mordechai, and Semag omit this rule. The Aruch HaShulchan understands them to rely on Rav Ashi’s report that Rav Kahana was unconcerned about the order. Tur and Shulchan Aruch followed Rav Nachman bar Yitzchak’s counsel for a person who fears Heaven to follow Mar son of Rabbana’s practice. The Aruch HaShulchan notes that Mar preceded Rav Ashi and directs readers to follow Tur and Shulchan Aruch.
 
 ## סעיף 9 / Se’if 9
 
@@ -474,8 +474,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — מלא כל הארץ כבוד ה׳, וההולך בגאווה כאילו דוחק רגלי השכינה. מהליכת אדם ניכר אם הוא חכם או סכל.
-- **EN** — Hashem’s glory fills the earth, and one who walks arrogantly is as though crowding out the Divine Presence. A person’s gait can reveal wisdom or folly.
+- **HE** — מלא כל הארץ כבוד ה׳, וההולך בגאווה כאילו דוחק רגלי השכינה. מהליכת אדם ניכר אם הוא חכם או סכל (קהלת י, ג).
+- **EN** — Hashem’s glory fills the earth, and one who walks arrogantly is as though crowding out the Divine Presence. A person’s gait can reveal wisdom or folly (Ecclesiastes 10:3).
 
 ## סעיף 10 / Se’if 10
 
@@ -486,8 +486,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — השכינה למעלה מראשו. הראש הוא מקום המוח, מקור החכמה והיראה. כדרך שאין עומדים במקום קדוש בגלוי ראש, כך ראוי לכסות את הראש לפני ה׳. כיסויו מעורר יראת שמים, וגילויו עלול להגביר את עזות היצר בלא שירגיש.
-- **EN** — The Divine Presence is above one’s head. The head holds the mind, the source of wisdom and fear of Heaven. Just as one does not stand bareheaded in a sacred place, it is fitting to cover one’s head before Hashem. Covering it fosters that fear, while going bareheaded can embolden one’s inclination without one realizing it.
+- **HE** — השכינה למעלה מראשו. הראש הוא מקום המוח, מקור החכמה והיראה. כדרך שאין עומדים במקום קדוש בגלוי ראש, כך ראוי לכסות את הראש לפני ה׳. כיסויו מעורר יראת שמים (שבת קנו ע״ב), וגילויו עלול להגביר את עזות היצר בלא שירגיש.
+- **EN** — The Divine Presence is above one’s head. The head holds the mind, the source of wisdom and fear of Heaven. Just as one does not stand bareheaded in a sacred place, it is fitting to cover one’s head before Hashem. Covering it fosters that fear (Shabbat 156b), while going bareheaded can embolden one’s inclination without one realizing it.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -498,8 +498,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יבדוק נקביו לפני התפילה. קבלת עול מלכות שמים בשלמות כוללת פינוי, נטילת ידיים, הנחת תפילין, קריאת שמע ותפילה. ירגיל עצמו לפנות בבוקר ובערב לשם זהירות, זריזות ונקיות. לא ילך כשמקצת גופו ערום או כשהוא יחף, שהליכה יחף מגונה ביותר.**
-- **EN** — **Check whether you need to relieve yourself before prayer. Fully accepting the yoke of Heaven involves relieving oneself, washing the hands, putting on tefillin, reciting Shema, and praying. Make a practice of relieving oneself morning and evening for care, readiness, and cleanliness. Avoid walking with part of the body exposed or walking barefoot, which the author calls especially unbecoming.**
+- **HE** — **יבדוק נקביו לפני התפילה. לדברי רבי יוחנן (ברכות טו ע״א), קבלת עול מלכות שמים בשלמות כוללת פינוי, נטילת ידיים, הנחת תפילין, קריאת שמע ותפילה. ירגיל עצמו לפנות בבוקר ובערב לשם זהירות, זריזות ונקיות. לא ילך כשמקצת גופו ערום או כשהוא יחף, שהליכה יחף מגונה ביותר.**
+- **EN** — **Check whether you need to relieve yourself before prayer. Rabbi Yochanan teaches that fully accepting the yoke of Heaven involves (Berakhot 15a) relieving oneself, washing the hands, putting on tefillin, reciting Shema, and praying. Make a practice of relieving oneself morning and evening for care, readiness, and cleanliness. Avoid walking with part of the body exposed or walking barefoot, which the Aruch HaShulchan calls especially unbecoming.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
