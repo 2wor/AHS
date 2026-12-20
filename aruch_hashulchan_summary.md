@@ -60740,3 +60740,162 @@
 
 - **HE** — **גבאי צדקה אוספים בחצרות בצינעה בלי הכרזת חול, נותנים לחיקם ומחלקים לכל שכונה לעצמה. כשאין דרך בצינעה מותר להכריז ולאסוף בפרהסיא, כדי שיהיה לעניים לשמחת יום טוב.**
 - **EN** — **Charity collectors gather contributions in courtyards privately without weekday announcements, placing them in their laps and distributing separately in each neighborhood. If private collection is infeasible, they may announce and collect publicly so the poor can enjoy Yom Tov.**
+
+# Orach Chaim — סימן 526
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב ראשון אין ישראל עושים מלאכת קבורה, אף שאין אינו יהודי, ואף אם מת מבעוד יום, למחר שבת או עלול להסריח. קבורה אינה דוחה עשה ולא תעשה של יום טוב. ישהה במקום קר, ויש מתירים טהרה והכנסה לארון כשחוששים לקלקול.**
+- **EN** — **On the first day Jews may not perform burial labor even if no non-Jew is available, the death occurred earlier, Shabbos follows, or deterioration is feared. Burial does not override the festival’s positive and negative commands. Keep the body cool. Some allow washing and placing it in the coffin if deterioration is feared.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לקבור בראשון בידי אינם יהודים אף שמת היום, למחר חול או שני ואין חשש קלקול, ואין להלינו כדי שיקברוהו ישראל בשני. אינם יהודים חופרים ותופרים ועושים ארון ומכסים בעפר. ישראל מחממים מים, מטהרים, מלבישים, מוציאים ומניחים בקבר, ולעניין חימום עיין סעיף הבא. טוב לטהר בקש על עור או נסר ולא בבד מחשש סחיטה.**
+- **EN** — **Bury on the first day through non-Jews even if death occurred that day and tomorrow is available without deterioration. Do not leave the deceased overnight to have Jews bury on the second day. Non-Jews dig, sew, make the coffin and fill the grave. Jews heat the water, wash and dress the deceased, carry the body and place it in the grave. See the next se’if for heating. Prefer straw on hide or board, avoiding cloth that might be squeezed.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — משום כבוד המת מתירים שבות, טלטול ואמירה לאינו יהודי, ומתוך מתיר הוצאה. מילוי הגומא בעפר בונה, ולכן גם הוא בידי אינו יהודי. למחבר ראוי גם שיבשל המים, כי לרמב״ם מתוך אינו בבישול, אלא אם ישתמשו במים גם להדחת כלים ביום טוב.
+- **EN** — The deceased’s dignity warrants suspending rabbinic restrictions, including handling and instruction to a non-Jew. Mitoch allows carrying. Filling the grave is building, so it also requires a non-Jew. The author prefers that a non-Jew also heat the water, since Rambam does not apply mitoch to cooking, unless the water also serves to wash dishes that day.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ויום הכיפורים אין קוברים אפילו על ידי אינו יהודי ובקבר מוכן, שאין זה כבודו שיתחלל היום עליו. ביום טוב מלאכות רבות הותרו ממילא ואין החילול ניכר כך. בשבת התירו טלטול מחמה לצל בכיכר או תינוק, כסימן שי״א.**
+- **EN** — **On Shabbos and Yom Kippur do not bury even through a non-Jew in a ready grave, since profaning the day for the deceased would dishonor the deceased. On Yom Tov many kinds of labor are already permitted, so the desecration is less apparent. On Shabbos one may move a body from sun to shade with bread or a child, as in Siman 311.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצמצמים קבורה בראשון למת שכבר שהה או יצטרך לשהות או יש חשש קלקול, ויש מחמירים במיוחד בילד קטן אף לאחר שלושים. רוב הראשונים ושולחן ערוך מתירים בידי אינו יהודי גם בלי דיחוי קודם, וכן המנהג ואין לשנות. דין נפל בסעיף י״ז.**
+- **EN** — **Some limit first-day burial to a case of prior delay, further delay or concern for deterioration, with particular stringency for a small child even beyond thirty days. Most early authorities and Shulchan Aruch allow burial through a non-Jew even without prior delay, which is the accepted custom. See se’if 17 for a nonviable infant.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב שני, אף בראש השנה, עשאוהו כחול לצורכי קבורה בו ביום אף שלא שהה. ישראל חופרים ועושים ארון ותכריכים, מחממים ומגלחים כמנהג, ואף חותכים הדס כשנהגו. אין בונים כיפה על הקבר שאפשר לאחר. כשאין קברות בעיר, מוליכים אף מעבר לי״ב מיל ובבהמה, ושוכרים ספינה כשצריך.**
+- **EN** — **On the second day, even Rosh Hashanah, same-day burial needs are treated as weekday matters even without prior delay. Jews may dig and make the coffin and shrouds, heat water, trim hair according to custom and cut myrtle if customary. Do not build a vault over the grave, which can wait. If there is no Jewish cemetery in town, transport is allowed even beyond twelve mil and by animal, and a boat may be hired if necessary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מגביל למי ולמה שנחוצים לקבורה, אף בקרובים ובהוצאה מחוץ לתחום או בהפלגה. אין להרבות אנשים בלא צורך.
+- **EN** — The author limits involvement to people and tasks necessary for burial. This includes relatives and anyone traveling beyond the boundary or by boat. Do not involve extra people without a need.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם לא יקברוהו היום, אין מחללים אפילו יום טוב שני ואף לא באמירה לאינו יהודי. רק טלטול הותר ויש מפקפקים, וטוב בכיכר או תינוק. אין מוציאים לכרמלית ואין מחממים מים.**
+- **EN** — **If burial will not take place that day, no festival labor is permitted even on the second day, including through instructions to a non-Jew. Only handling is allowed, and some question even that. Prefer moving the deceased with bread or a child. Do not move the body into a karmelis or heat water.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שהותר לישראל מותר לקרובים ורחוקים, לאנשי החברה ולאחרים. הגר״ז מתיר להרבות במתעסקים, והמחבר מגביל לצורך המת. דיני תפילה בסימן ע״א, ואנינות ואבלות בסימן תקמ״ח וביורה דעה שמ״א ושצ״ט.**
+- **EN** — **What Jews may do applies equally to relatives, burial society members and others. Rav Shneur Zalman permits adding attendants, while the author limits this to the deceased’s needs. See Siman 71 for prayer, and Siman 548 and Yoreh De’ah 341 and 399 for the mourner’s status.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — במקום שאינם בני תורה הגבילו קבורת ישראל בשני שלא יזלזלו ביום, ובמקום שכפיית מלאכה מן השלטון היתה מצויה חששו שיחייבום לעבוד. רבינו תם החמיר מכוח שניהם, ור״י לא חשש שאינם בני תורה במקומו. הרי״ף, הרמב״ם ורוב הראשונים פסקו היתר בידי ישראל בסתם.
+- **EN** — Where people were not versed in Torah, Jewish burial on the second day was restricted lest they disregard it. Under coercive rulers there was concern that authorities would force Jews to work. Rabbeinu Tam invoked both concerns. Ri did not regard his communities as lacking Torah knowledge. Rif, Rambam and most early authorities state the permission without those qualifications.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א באשכנז ובמדינותיו קבר, ארון ותכריכים בידי אינו יהודי כשאפשר גם בשני, והשאר בידי ישראל. אין אפשרות, ישראל עושים הכול. בשני אפשר לטהר בסדינים בלי לסחוט בכוונה. למעשה חופרים בידי אינו יהודי כשמשיגים, ובשני אין טורחים הרבה להכשירו לתפור כשאינו יודע.**
+- **EN** — **Rema’s communities use non-Jews for the grave, coffin and shrouds where possible even on the second day. Jews do the rest and may do all the work when no alternative is available. On the second day one may wash with sheets without intentionally squeezing. In practice a non-Jew digs if available. On the second day they need not go to great lengths to teach someone unfamiliar how to sew shrouds.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים מילוי הקבר בשני ולא תל עפר למעלה. לרמ״א מותר לכסות כבחול גם בתל, שגמר קבורה הוא. בראשון בידי אינו יהודי, ולמגן אברהם כן בשני במקום שנהגו לחפור על ידו. המחבר מגביל חפירה וסתימה לעוסקים הנצרכים, ויש מתירים לאחרים.**
+- **EN** — **Some permit filling the grave on the second day but not heaping a mound above it. Rema allows covering as on a weekday, including a mound, because this completes burial. On the first day this is done through a non-Jew, and Magen Avraham says so on the second where non-Jews customarily dig. The author limits digging and covering to necessary workers, though some allow others to participate.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף חופר בשני רשאי ליטול שכר. יש אוסר ומציע להבטיח ולא לשלם. המחבר מתיר כשאין קברנים קבועים, שלא יימנעו בעתיד, וגם שכר מצוה מותר. קברנים קבועים חייבים לחפור, ונוהגים לשלם להם לאחר החג.**
+- **EN** — **Beis Yosef allows a gravedigger on the second day to be paid. Some prohibit payment and suggest promising it without paying. The author allows payment where there are no assigned gravediggers, to ensure future availability, and because payment for a mitzvah is allowed. Assigned gravediggers must dig, and are customarily paid after the festival.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מחנוני ישראל נוטל תכריכים בלי מידה ומקח. כשאין דרך אחרת, בשני קונה מאינו יהודי אף במידה, קביעת מחיר ותשלום. בראשון המחבר מסתפק אם התירו מקח, וטוב לתת משכון ולשלם אחר היום.
+- **EN** — Take shrouds from a Jewish seller without measuring or setting a price. If no alternative is available, on day two buy them from a non-Jew even with measuring, setting a price and paying. The author is unsure whether buying is allowed on day one. Prefer giving collateral and paying after the day.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלווים ביום ראשון בתוך התחום ובשני אף מחוץ לתחום וחוזרים למקומם בו ביום, אף מרחק כמה תחומים, שלא יימנעו בעתיד מללוות. כשיש דרך מותרת הולכים בה.**
+- **EN** — **Escort the deceased on the first day within the boundary and on the second even beyond it. The escort may return home that day even from several boundaries away, so people will not avoid escorting in future. Use a permitted route if available.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחזירים כלי קבורה שהוציאו חוץ לתחום, שלא יימנעו מהבאתם מחשש גניבה. לטעם זה די להניח במקום שמור סמוך לעיר, ולפי הרמב״ן אפשר להחזירם לביתם, שאינם מוקצים משום שאולי יידרשו היום למת אחר.**
+- **EN** — **Burial equipment taken beyond the boundary may be returned so fear of theft does not deter bringing it. On that rationale, leaving it in a secure place near town suffices. For Ramban it may be taken home because it may serve another burial that day and is therefore not muktzeh.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלווים אינם רוכבים או נוסעים בספינה או בקרון אפילו בשני, משום זלזול היום. לצורך הקוברים עצמם התירו בשני אם אי אפשר בלא כך, ולא בראשון מפני הפרסום. גם בשני אין רוכבים בעיר כשאפשר ללכת ברגל.**
+- **EN** — **Those escorting the deceased may not ride or travel by boat or wagon even on the second day because it slights the festival. The actual burial workers may do so on the second day if indispensable, but not on the first because it is conspicuous. Even on the second day, do not ride in town where walking is possible.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מת המוטל בביזיון במרחק כמה ימים, מותר לצאת בשני למהר קבורתו אף שלא יגיעו עד אחר המועד, וכל שכן בחשש שיאכלוהו כלבים. יש אוסרים מפני שאין קבורה היום, והמחבר מיקל כשיש בזיון.**
+- **EN** — **For an unburied Jew lying exposed several days away, one may set out on the second festival day to hasten burial even if arrival will be after the festival, certainly if dogs might consume the body. Some prohibit because burial cannot occur that day. The author permits where the deceased lies in disgrace.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין קוברין נפל אף בשני וממתינים ליום הבא. למחבר יש חובת קבורה מדרבנן, אבל אינה דוחה אפילו יום טוב דרבנן.**
+- **EN** — **Rema postpones burial of a nonviable infant even on the second festival day. The author recognizes a rabbinic obligation to bury but holds that it does not override even a rabbinic festival day.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תינוק שמת תוך שלושים וגמרו שערו וצפרניו בחזקת בן קיימא אף כשלא ידוע שכלו חודשיו, ודינו כמת גדול. יש אוסרים והמחבר מכריע להקל בקבורה.**
+- **EN** — **An infant who died within thirty days with developed hair and nails is presumed viable even if full term is unknown, and has the burial status of an adult. Some prohibit, but the author adopts the lenient burial ruling.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הסרת ערלת תינוק שמת קודם מילה אינו דוחה אף שני של גלויות, ומשהים למחר. בנפל גמור המחבר מתיר קבורה בידי אינו יהודי, אולם בזכר הטעון הסרת ערלה משהים, שאין עושים אותה ביד אינו יהודי שהוא גנאי לו.**
+- **EN** — **The custom of removing the foreskin of a child who died uncircumcised does not override even the Diaspora’s second day, so burial waits. The author permits burial of a definitively nonviable infant by a non-Jew. Delay for a male whose foreskin should be removed, since doing that through a non-Jew would dishonor him.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני מביאים מת מחוץ לתחום לקברי ישראל אף שאפשר לקברו בשדה במקומו, ומעיר אחרת כשאין בה בית קברות יהודי. אם יש שם בית קברות והצוואה לקברי אבותיו בלבד, ימתין לאחר יום טוב. בחשש קלקול יקברוהו שם ויעבירוהו אחר יום טוב.**
+- **EN** — **On the second day the deceased may be brought from beyond the boundary to a Jewish cemetery even if burial in a field is possible where the body lies. This includes another town without a Jewish cemetery. If there is one and the will only requests ancestral graves, wait until after Yom Tov. If deterioration is feared, bury locally and transfer afterward.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קורעים אפילו קרובים ביום טוב שני, אלא לאחר החג. נהגו לקבור מת הלילה של יום טוב שני לפני תפילה כדי שהאוננים יתפללו, ומת היום אחר הסעודה. במדינת המחבר קוברים אחר התפילה אף במת בלילה, ולפני הסעודה במת ביום. עושים כמנהג המקום. צידוק הדין ביורה דעה ת״א ואבלות בסימן תקמ״ח.**
+- **EN** — **Even relatives do not tear their clothes on the second day, but wait until after the festival. Some bury a person who died on the second night before prayer so the mourners may pray, and someone who died by day after the meal. In the author’s community burial follows prayer even for a death at night, and precedes the meal for a daytime death. Follow local custom. See Yoreh De’ah 401 on Tzidduk Hadin and Siman 548 on mourning.**
