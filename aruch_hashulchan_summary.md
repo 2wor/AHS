@@ -55405,3 +55405,33 @@
 
 - **HE** — **לרמ״א אפשר לאפות חלה כשיש כהן קטן שלא ראה קרי או גדול שטבל לקריו. יש אומרים שאין נותנים חלה לכהן בזמן הזה, ואין נוהגים כן במקומו. יש מתירים ללוש ביום טוב פחות מכשיעור כדי שלא להתחייב. במקומו לא אפו ביום טוב.**
 - **EN** — **Rema allows baking challah for a young kohen who has never had a seminal emission or an adult kohen who immersed afterward. Some do not give challah to a kohen nowadays, and the author’s community did not. Some permit kneading less than the measure on Yom Tov to avoid the obligation. His community did not bake on Yom Tov.**
+
+# Orach Chaim — סימן 458
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור הביא אוסרים מצה שנאפתה לפני חצות י״ד מכוח היקשה לפסח. רבנו אליעזר הגדול ורבנו שמואל הכהן מתירים, ולכתחילה יש להמתין משום חביבות מצוה בשעתה. אבי העזרי רצה להחמיר מכוח הירושלמי, ואם חל י״ד בשבת לאפות במוצאיה. הרא״ש אפה ביום שישי, וכן מסקנת המרדכי ואור זרוע להיתר.**
+- **EN** — **Tur records a view disqualifying matzah baked before noon on the fourteenth by analogy to the Pesach offering. Rabbeinu Eliezer HaGadol and Rabbeinu Shmuel HaKohen permit it, while preferring to wait out of regard for a mitzvah in its time. Avi HaEzri favored stringency from the Yerushalmi and baking Saturday night when the fourteenth was Shabbos. Rosh baked Friday, and Mordechai and Or Zarua conclude leniently.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה שההיקש נאמר באכילה, וחלות תודה הכשרות למצה אינן נאפות בערב פסח. בירושלמי מצה ישנה כשרה אם דקדק בה. אפשר שהאוסרים סמכו על רבי אלעזר בן עזריה המצריך היקש לזמן אכילה עד חצות, והרחיבוהו לאפייה. לרבי עקיבא הפסח נאכל כל הלילה ואין צורך בהיקש. אפייה אינה דוחה שבת, כשאר מנחות.
+- **EN** — The author objects that the analogy concerns eating and that thanksgiving loaves eligible for matzah are not baked on Erev Pesach. The Yerushalmi allows old matzah made with proper care. The stringent view may follow Rabbi Elazar ben Azaryah, who uses the analogy to limit eating to midnight, and extend it to baking. Rabbi Akiva allows the offering throughout the night, so no such analogy is needed. Baking does not override Shabbos, as with other meal offerings.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — נראה למחבר שבזמן שאפו מצות עבות מדי יום, הידרו לאפות מצת מצוה סמוך לסדר כשהיא חמה וטובה, וההיקש אסמכתא וזכר לפסח. מנהג ברצלונה שבטור, כמנהגנו, לאפות קודם החג כדי שמשהו חמץ יתבטל. בזמנו נשאר המנהג להמתין רק אצל מקצת המדקדקים.
+- **EN** — The author understands that when thick matzos were baked daily, baking mitzvah matzah near the Seder made it warm and palatable. The analogy supported the practice as a remembrance of the offering. Tur reports the Barcelona practice, like the author’s, of baking before Pesach so a trace of chametz can be nullified. In the author’s day only some particularly meticulous people still waited.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשולחן ערוך נוהגים ללוש מצת מצוה אחר חצות ערב פסח, ואם י״ד בשבת, אחר חצות יום שישי. היו עושים שלוש מצות הסדר מעישרון ומסמנים סדרן, ומכינים מצות חלופיות. כשאפו ביום טוב אין אופים מראשון לשני. מנהגים אלו לא נהגו במקומו.
+- **EN** — The Shulchan Aruch records kneading mitzvah matzah after noon on Erev Pesach, or after noon Friday if the fourteenth is Shabbos. Earlier practice made the three Seder matzos from one issaron, marked their order, and prepared spares. When baking on Yom Tov one may not bake on the first day for the second. These practices were no longer common locally.
