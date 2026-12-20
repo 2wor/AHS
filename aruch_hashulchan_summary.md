@@ -58265,3 +58265,55 @@
 
 - **HE** — לרמב״ם והמחמירים מציין גם מקום הנטילה באוצר, וכל שכן בפירות שאינם ראויים לגמרי. המחבר מצריך כן לכתחילה, ובדיעבד סומך על המקילים לשמחת יום טוב.
 - **EN** — Rambam and the stricter authorities require marking the place in the store from which he will take, all the more for fruit not fully ready. The author requires that initially and relies on the lenient view after the fact for festival enjoyment.
+
+# Orach Chaim — סימן 496
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יום טוב שני של גלויות כחומרת ראשון, לבד מצרכי המת והחולה שיתבארו. המזלזל בו מקללים אותו, ולתלמיד חכם נותנים מכת מרדות במקום קללה. יש אומרים שלוש עשרה מכות, שהקללה חמורה מהכאה.**
+- **EN** — **The Diaspora’s second festival day has the same stringency as the first, apart from the needs of the deceased and the ill. One who treats it with contempt is subject to a curse. For a Torah scholar, disciplinary lashes are substituted. Some specify thirteen lashes, as the curse is more severe.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בעבירה על איסור דרבנן שעיקר עניינו מן התורה די במכת מרדות. המזלזל בדבר שעיקרו מדרבנן ובא לעקרו חמור יותר, כגון יום טוב שני ונטילת ידים. כן היה בכלאי זרעים בחוץ לארץ לשיטה שאוסרתם שם, שאין הלכה כמותה.
+- **EN** — Disciplinary lashes suffice for breaching a rabbinic rule attached to a Torah institution. Contempt that undermines a wholly rabbinic institution, such as the second festival day or handwashing, is treated more severely. The same would apply to mixed seeds outside Eretz Yisrael under the view prohibiting them there, which is not followed.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יום טוב שני לגבי המת כחול משום כבודו, ופרטיו בסימן תקכ״ו. לחולה שאין בו סכנה מותר לישראל לעשות שבות כגון כחילת עין. יש מתירים כל צרכיו בידי ישראל, ולהלכה מלאכה גמורה רק בידי אינו יהודי, כבשבת ויום טוב ראשון. הקלות יום טוב שני אינן בראש השנה, ששני ימיו קדושה אחת.**
+- **EN** — **For the deceased, the second festival day is treated as a weekday out of respect. See Siman 526. A Jew may perform a rabbinic act for someone ill without danger, such as applying eye medicine. Some permit all needed care directly, but the ruling reserves Torah-prohibited labor for a non-Jew, as on Shabbos and the first festival day. These second-day dispensations do not apply on Rosh Hashanah, whose two days share one sanctity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מילה שלא בזמנה אינה דוחה יום טוב שני, אפילו ספק שמיני ספק תשיעי, ויש מתירים. המחבר מתיר בידי אינו יהודי גם בשבת ויום טוב ראשון הוצאת דם שנצרר מחמת נפילה, אלא אם הרופא אומר שאין חשש בהמתנה.
+- **EN** — A delayed bris does not override the second day even if it is uncertain whether it is the eighth or ninth day, though some permit it. The author allows a non-Jew to perform cupping to draw blood pooled after a fall even on Shabbos or the first festival day, unless a physician says it is safe to wait.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בן ארץ ישראל שבא לחוץ לארץ ודעתו לחזור אסור במלאכה בתוך תחום יישוב משום מחלוקת. יש מתירים בצינעה, ולהכרעת המחבר אסור אף בצינעה, שקשה להסתיר ויש בזה פריצת גדר. קודם שנכנס לתחום מותר אף אם אינו מתכוון לחזור.**
+- **EN** — **A visitor from Eretz Yisrael who intends to return may not do labor within a settlement’s boundary, to prevent discord. Some permit it in private. The author forbids it even privately since it is hard to conceal and undermines a practice accepted throughout the Diaspora. Before entering the boundary, labor is permitted even if he does not plan to return.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נכנס לתחום ואין דעתו לחזור, נעשה כבן חוץ לארץ גם בעיר שאינה של ישראל, ונוהג יום טוב שני במלאכה, תפילה, קידוש וברכת המזון.
+- **EN** — If he enters the boundary without intending to return he becomes a Diaspora resident, even in a non-Jewish town, and observes the second day for labor, prayer, Kiddush and Birkat Hamazon.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בן ארץ ישראל השוהה בחוץ לארץ לזמן קצר ומתכוון לחזור מתפלל של חול בלחש, לובש בגדי יום טוב בפרהסיא, ואם יום טוב שני בערב שבת מבשל בלי עירוב תבשילין. יש אוסרים עליו חמץ באחרון של פסח אף שדעתו לחזור, וכן נראה למחבר. כהן כזה לא יעלה לדוכן, ואם הוכרח יאמר ״יברכך״ בלי ברכה.**
+- **EN** — **A short-term visitor from Eretz Yisrael prays the weekday prayer quietly, wears festival clothes publicly and may cook without an eruv tavshilin when the second day is Friday. Some forbid him chametz on the final day of Pesach even if he will return, and the author agrees. Such a kohen should not join the priestly blessing, but if compelled he recites Yevarechecha without the preceding blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — העוקר עם אשתו נחשב קבוע אף שיחזור בעתיד. למחבר אף הבא לבדו ואינו חוזר עד אחר שנה, וכן מי שהחליט עתה לא לחזור אף שמניעה עשויה לשנות דעתו. בן חוץ לארץ בארץ ישראל שאינו חוזר נוהג מיד כאנשי הארץ, ואם דעתו לחזור נוהג יום טוב שני לכל דבר.
+- **EN** — One who moves with his wife is considered settled even if he expects to return someday. The author similarly treats someone alone who does not plan to return until after a year, and someone currently resolved to remain even though an obstacle may change his plans. A Diaspora resident who moves permanently to Eretz Yisrael immediately follows its observance. If he intends to return, he observes the second day in full.
