@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 531
+- **Target:** Orach Chaim, Siman 532
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–530 passed editorial and structural review, totaling 6605 se’ifim.
+- **Review status:** Simanim 1–531 passed editorial and structural review, totaling 6613 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 531 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 532 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1185,3 +1185,5 @@ Siman 528 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 529 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the operative distinctions, prevailing customs, and source disagreements throughout the siman. Next is Orach Chaim 530:1.
 
 Siman 530 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the operative distinctions, prevailing customs, and source disagreements throughout the siman. Next is Orach Chaim 531:1.
+
+Siman 531 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed necessary and publicly recognizable exceptions, differing customs, and which acts are permitted during Chol Hamoed. Next is Orach Chaim 532:1.

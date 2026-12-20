@@ -61281,3 +61281,61 @@
 
 - **HE** — **מכבדים חול המועד במאכל ומשתה ובגד נאה משל חול, ונוהגים במפת שולחן כל הימים. מצות שמחה ואסור להתענות. פת אינה חובה אך ראויה לכבוד היום. חכם שיש בידו מחזק איסור מלאכה, ואם אסר אף דבר האבד מפני פריצות במלאכות אין חכם אחר מתיר.**
 - **EN** — **Honor Chol Hamoed with food, drink and finer clothes than on weekdays. The custom keeps a tablecloth on throughout. Rejoicing applies and fasting is forbidden. Bread is optional but suits the honor of the day. An authority should uphold labor restrictions when able. If one prohibited even work to prevent loss because people disregarded the rules, another authority may not permit it for them.**
+
+# Orach Chaim — סימן 531
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מגלחים ומסתפרים בחול המועד אף לצורך הרגל, מפני שאפשר היה להקדים. האיסור מזרז להסתפר מערב הרגל לכבודו ולא לדחות מפני הטרדה.**
+- **EN** — **Do not shave or take a haircut on Chol Hamoed even for festival needs, since it could be done beforehand. The restriction encourages honoring the festival by taking care of it before the festival despite distractions.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם מי שגילח קודם ונצרך שוב, או שהיה אנוס או חולה ונתרפא, אינו מגלח בחול המועד. מפני מראית העין לא חילקו כשהרבים אינם יודעים את סיבתו.**
+- **EN** — **Even someone who shaved beforehand and needs it again, or was prevented or sick and recovered, may not shave on Chol Hamoed. The rule accounts for appearances where observers do not know his reason.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגלח מי שיצא מן השבי או מבית האסורים ולא היה לו פנאי קודם, אפילו ממאסר ישראל שהתיר גילוח, שצער המאסר ידוע. מנודה שהתירוהו במועד מותר לרמב״ם אף שהיה יכול לבקש קודם. לטור מותר רק כשלא היה אפשר להתיר קודם, כגון שנידויו נמשך למועד.**
+- **EN** — **One released from captivity or prison without time beforehand may shave, even from a Jewish prison where grooming was allowed, since the distress of prison is known. Rambam allows one whose ban was lifted on Chol Hamoed even if he could have requested release earlier. Tur allows only where release was unavailable before the festival, as when the ban would last into it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נדר שלא לגלח והתיר במועד, לרמב״ם מותר אף שהיה יכול להישאל קודם, ולטור רק כשלא יכול, כגון שלא מצא מתיר. למחבר אף הטור מודה כשהחליט קודם לקיים ובמועד הכביד עליו. יש מחמירים אף בזה לדעת הטור, ומעדיפים אז למעשה דעת הרמב״ם.**
+- **EN** — **If a vow against shaving was released on Chol Hamoed, Rambam permits even if release was available before the festival. Tur permits only if he could not secure it earlier. The author reads Tur as allowing when he previously meant to keep the vow and found it too difficult only on the festival. Some read Tur as strict even there and favor Rambam in practice in that case.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא ממרחק במועד או בערבו בלי פנאי לגלח מותר, כשלא היה ביישוב שבו יכול להסתפר בערב הרגל. הבא מקרוב אסור שאין הדבר ידוע. היוצא מארץ ישראל לחוץ לארץ לטיול בלבד אינו נהנה מהיתר זה, אבל לעסק, לביקור חבר או למצוה מותר, וכן בשאר כיווני הנסיעה אף לטיול. בעלי ההיתר יגלחו בצינעה.**
+- **EN** — **One arriving from far away on Chol Hamoed, or just before it without time, may shave if no settlement was available for a haircut on the eve. A short trip does not qualify because it is not public knowledge. Travel from Eretz Yisrael abroad solely for pleasure does not qualify, but business, visiting a friend or a mitzvah does. In other directions even a leisure trip qualifies. Those permitted should shave privately.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטן קודם בר מצוה מותר לספר אפילו בפרהסיא כשיש לו הרבה שיער ומצטער, לרבות תינוק שנולד במועד. אין מספרים אינו יהודי אלא כשאין לישראל מה יאכל כדין שאר מלאכות. אבל ששביעי שלו בשבת ערב הרגל מותר, וכן בעלי תשובה שנוהגים לגלח בכניסתם לתשובה.**
+- **EN** — **A minor below bar mitzvah may receive a haircut even publicly if excessive hair troubles him, including a child born during the festival. Do not cut a non-Jew’s hair unless the Jewish worker lacks food, under the general labor rule. A mourner whose seventh day fell on Shabbos before the festival may shave, as may penitents who customarily shave when undertaking repentance.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נזיר ומצורע שהגיע זמן תגלחתם לפני המועד או בתוכו מגלחים שלא ישהו קרבנותיהם. כן היוצאים מטומאה לטהרה ואנשי משמר שסיימו במועד, שנאסרו בגילוח במשמרתם.**
+- **EN** — **A nazir or metzora whose time to shave arrived before or during the festival may do so to avoid delaying offerings. So may those emerging from impurity and Temple watch members whose rotation ended on the festival, since they could not shave during their rotation.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לקצץ שפה אף מה שאינו מעכב אכילה, בתער או במספריים ובפרהסיא. מותר לגלח לצורך מכה, ולחוף ולסרוק אף אם נושר שיער.**
+- **EN** — **One may trim the mustache even where it does not interfere with eating, using a razor or scissors, even publicly. One may shave where needed for a wound and wash or comb hair even if some falls out.**
