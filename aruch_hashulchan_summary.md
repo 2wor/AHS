@@ -63287,3 +63287,24 @@
 
 - **HE** — **אין חתן מניח כליל בראשו, ואין כלה מניחה עטרת כסף, אבל עטרת גדיל מותרת. בשאר אנשים ונשים לא גזרו. אין למלא פיו שחוק אף בזמן המקדש, במשתה שחוק ממושך, ולא בשחוק קל בלבד. לשמוע זמר אשה אסור.**
 - **EN** — **A groom may not wear a crown, and a bride may not wear a silver crown, though a braided ornament is allowed. This restriction is specific to the couple. Even in Temple times, prolonged group frivolity was forbidden, while ordinary laughter is allowed. The author prohibits listening to a woman sing.**
+
+# Orach Chaim — סימן 561
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרואה סמוך לערי יהודה בחורבנן אומר ״ערי קדשך היו מדבר״ וקורע, ובירושלים ״ציון מדבר היתה ירושלים שממה״, ובמקדש ״בית קדשנו ותפארתנו״ וקורע. תחילת חיוב מן הצופים, מקום ראייה או מקום מסוים לפי הדעות. כל קרע טפח. ראה מקדש תחילה קורע עליו טפח ומוסיף כל שהוא לירושלים. ראה ירושלים תחילה קורע שוב טפח למקדש.**
+- **EN** — **On coming close enough to see ruined Judean towns, say “Your holy cities became a wilderness” and tear. For Jerusalem say “Zion became a wilderness, Jerusalem a desolation,” and at the Temple site say “Our holy and glorious House” and tear. The duty starts at Tzofim, which may mean any viewpoint or a particular location. Each tear is a handbreadth. If the Temple is seen first, make a handbreadth tear and add a little for Jerusalem. If Jerusalem is first, make a separate handbreadth tear for the Temple.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קרע לעיר יהודה אחת אינו קורע לאחרות, אבל קורע לירושלים. קרע לירושלים תחילה אינו קורע לשאר הערים. קורע ביד ומעומד משמאל בכל בגדיו עד שמגלה לבו. אין מאחים בתפירת אומן, ויש לתפור תפירה רפויה.**
+- **EN** — **One tear for a Judean city covers other Judean cities, but not Jerusalem. A tear for Jerusalem first covers the other cities. Tear by hand while standing on the left side through all garments to bare the heart. Do not mend with a skilled seam, though loose stitching is allowed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין קורע שוב על ראייה בתוך שלושים, אבל לאחר שלושים קורע. יליד ירושלים אינו קורע בהגדילו, ואם יצא ושהה שלושים קורע בחזרתו כסדר. ביציאתו מירושלים אינו קורע לשאר הערים.
+- **EN** — Do not tear again for another sight within thirty days, but tear after thirty. A person born in Jerusalem does not tear on coming of age. After leaving for thirty days, tear on return in the usual order. Going out from Jerusalem does not require tearing for the other cities.
