@@ -63139,3 +63139,88 @@
 
 - **HE** — בסעודת מצוה במוצאי הצום כל הקרואים מותרים בבשר ויין. סעודה שלפני החתונה אינה בכלל, וכל שכן שאין משמיעים בה כלי שיר.
 - **EN** — At a mitzvah meal after the fast, all regular guests may have meat and wine. A pre-wedding gathering does not qualify, and certainly should not have instrumental music.
+
+# Orach Chaim — סימן 559
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בט׳ באב בשבת או בראשון אין ״צדקתך״ במנחת שבת. למחבר פרקי אבות נאמרים כשחל בראשון. אין צידוק הדין, ומהרש״ל מתיר כקינות. מותר להספיד חכם. במוצאי שבת אומר ״אתה חוננתנו״ אף שאין מבדיל על הכוס.**
+- **EN** — **When 9 Av falls on Shabbos or Sunday omit Tzidkascha at Shabbos Minchah. The author recites Pirkei Avos when the fast is Sunday. Omit Tzidduk Hadin, though Maharshal allows it as a lament. A scholar may be eulogized. Say Atah Chonantanu on Saturday night even without Havdalah over a cup.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתפללים ערבית וקוראים איכה בנחת ובבכייה. מגביה קולו בכל פרק ובפסוק אחרון, ומפסיק בין הפסוקים ובסופי פרקים יותר. בסוף הקהל אומר ״השיבנו״ בקול, הקורא מסיים ואומרים אותו שוב. יש מברכים ״על מקרא מגילה״ ואין מנהגנו. יחיד קורא גם ביום, ובמקומנו קוראים בציבור אחר התפילה והקינות.**
+- **EN** — **Pray Maariv and read Eichah softly and mournfully. Raise the voice with each chapter and at its final verse, pausing briefly between verses and longer between chapters. At the end the congregation says Hashiveinu aloud, the reader finishes and it is repeated. Some bless Al Mikra Megillah, which is not our practice. An individual reads again by day, and the author’s community also reads publicly after prayer and Kinos.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג לומר קדיש תתקבל לאחר עמידת ערבית, ואחרי איכה וקינות וכן בשחרית בלא תתקבל. המחבר מצדד להשמיט תתקבל גם אחרי עמידת ערבית. כשחל במוצאי שבת אין מברכים את הבנים.**
+- **EN** — **The customary Maariv Kaddish after the Amidah includes Tiskabel. Omit it after Eichah and Kinos and at Shacharis. The author favors omitting it after the Maariv Amidah too. When the fast starts Saturday night, omit the blessing of children.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר איכה וקינות מתחיל ״ואתה קדוש״, בלי ויהי נועם, ויתן לך ולמנצח בנגינות. מסירים פרוכת. יושבים על הקרקע, על מצע או בספסל נמוך. יש עד מנחה, ומנהגנו עד חצות ואחר קינות. בשחרית מדלגים ״ואני זאת בריתי״.**
+- **EN** — **After Eichah and Kinos begin Ve’Atah Kadosh, omitting Vihi Noam, Veyiten Lecha and Lamenatze’ach Binginos. Remove the Ark curtain. Sit on the ground, a mat or a low bench, some until Minchah and in our custom until midday and after Kinos. At Shacharis omit Va’ani Zos Berisi.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מאירים בלילה רק ככל שנצרך לקריאה. כשהקהל רק שומעים, נר החזן ועוד אחד שממנו יוכל להדליק אם כבה.
+- **EN** — At night use only enough light to read. If the congregation only listens, use the leader’s lamp and one spare from which to relight it if needed.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תחנון וסליחות מפני שנקרא מועד. אומרים מזמור לתודה, בלי יענך ואל ארך אפים. משכימים, קוראים ״כי תוליד בנים״ ומפטירים ״אסוף אסיפם״ בניגון איכה חוץ מהסוף. אין נוהגים לברך דיין האמת לפני העלייה, ואם אומר בלי שם ומלכות. אחר הקריאה מחזירים את הספר ואומרים קינות בישיבה נמוכה.**
+- **EN** — **Omit Tachanun and Selichos because the day is called a festival. Say Mizmor Lesodah, but omit Ya’ancha and El Erech Apayim. Attend early, read Ki Solid Banim and the haftarah Asof Asifeim to the Eichah melody except the closing verses. The customary practice omits Dayan Ha’emes before an aliyah. Anyone saying it omits Hashem’s name and kingship. Return the scroll and say Kinos while seated low.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין פיטום הקטורת שאחר התפילה. המחבר מקיים את סדר הקרבנות שלפניה ואינו מחייב שינוי מקום.
+- **EN** — Omit Pitum Haketores after prayer. The author retains the customary offerings before prayer and does not require changing seats.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — במסכת סופרים יש קוראים איכה בלילה ויש בבוקר אחר התורה, בבכי ובתרגום שיבינו גם נשים וקטנים. יש אומרים דיין האמת, מניחים תיק הספר על הקרקע ואומרים ״נפלה עטרת ראשנו״, ויש משנים מקום או יורדים מספסל ומעלים אפר. אין שואלים בשלום.
+- **EN** — Maseches Sofrim records reading Eichah at night or after the morning Torah reading, with weeping and translation so women and children understand too. Some say Dayan Ha’emes, place the scroll’s case on the ground and say “the crown of our head has fallen.” Some change seats or sit low with ashes. No greetings are exchanged.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקינות אין מדברים או יוצאים כדי שלא להסיח דעת. מסיימים במקצת פסוקי נחמה. אבל אף תוך שלושה ימים הולך לבית הכנסת בלילה וביום עד סוף הקינות. יש נוהגים ללכת לקברי ישראל, והאריז״ל מסתייג חוץ מהלוויה. למחבר עדיף להימנע כשנגררים לשיחת חולין.**
+- **EN** — **During Kinos avoid talking or leaving, to keep attention on mourning. Conclude with a few verses of consolation. Even a mourner within three days attends synagogue at night and by day through the end of Kinos. Some visit Jewish graves, which Arizal discouraged except for a funeral. The author prefers avoiding visits that lead to idle conversation.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלין אחר קינות, ויש מחכים לחצות ואין מנהגנו כן. אין ברכת בשמים. מוהל, סנדק ואבי הבן לובשים טלית ויכולים להחליף בגדים לאחר קינות לצורך המילה, בלי בגדי שבת ולבנים ממש למחבר.**
+- **EN** — **Perform a circumcision after Kinos. Some wait until midday, which is not our practice. Omit the spice blessing. The mohel, sandek and father wear a tallis and may change clothing after Kinos for the bris. The author excludes Shabbos clothes and wholly white garments.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המוהל מברך על הכוס. בבית היולדת שותה היא כששמעה ולא הפסיקה, ובמקום אחר נותן לקטנים.
+- **EN** — The mohel blesses over the cup. At the mother’s home she drinks after hearing the blessing without interruption. Elsewhere give it to children.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בט׳ באב נדחה, מעיקר הדין בעלי ברית מתפללים מנחה מוקדם, רוחצים פני ידיים ורגליים ואוכלים בשר ויין. המנהג לדחות סעודת מילה ופדיון הבן ללילה אפילו בצום נדחה.**
+- **EN** — **When the fast is postponed, the strict law allows the principals at a bris to say Minchah early, wash face, hands and feet and eat meat and wine. The established custom delays circumcision and redemption meals until night even on a postponed fast.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין שוחטים ומכינים סעודה לפני חצות אלא לצורך סעודת מצוה שלא תספיק ההכנה. אין מציעים מיטות ומכבדים לפני חצות, וראוי שלא לכבד כל היום.
+- **EN** — Do not slaughter or prepare a meal before midday unless a mitzvah meal cannot otherwise be readied. Do not make beds or sweep before midday, and preferably avoid sweeping all day.
