@@ -55305,3 +55305,103 @@
 
 - **HE** — **יש מתירים למדוד קמח ביום טוב של פסח כדי לא לעבור שיעור חלה, שמדידה של מצוה היא. יש אוסרים שהדיוק אינו מעכב, ומודדים באומד, וכן נוהגים.**
 - **EN** — **Some allow measuring flour on Yom Tov of Pesach to avoid exceeding the challah measure, treating it as measurement for a mitzvah. Others forbid it because exact measurement is not indispensable. The custom is to estimate.**
+
+# Orach Chaim — סימן 457
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפרישים חלה אפילו בלי ברכה מעיסת מצה שאין בה כשיעור, שמא יצטרפו המצות אחר כך ויאכל טבל בסברו שהפריש. אפשר להדביק שתי עיסות במקצת, ובעיסות קשות להניח קצה על קצה ולחתוך משתיהן חלה בברכה ולשרוף. אף שמצוה להפריש בעיסה, במצה נהגו אחר האפייה מפני חשש חימוץ בשעת העיכוב.**
+- **EN** — **Do not separate challah, even without a blessing, from a matzah dough below the required measure. The matzos may later be combined and he might eat untithed matzah thinking he had separated challah. Two doughs can be joined at an edge, or if firm, overlapped and a portion cut from both with a blessing and burned. Although separation from dough is preferred, customary matzah practice waits until after baking to avoid delaying the dough.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות מכמה עיסות פחותות מכשיעור מצרפן בסל או בכלי בעל דפנות ומפריש ממצה אחת על כולן. מה שבולט מעל הכלי אינו מצטרף, אלא אם מכסה את כולן בסדין המקיף אותן, ואף בלי כלי מועיל. אם כל עיסה כבר היתה כשיעור, די לסמוך את המצות זו לזו ולהפריש מאחת על כולן.**
+- **EN** — **Join matzos from several undersized batches in a basket or a vessel with sides, then separate from one for all. Anything projecting above the vessel does not combine unless a sheet encloses all the matzos, which may suffice even without a vessel. If each batch already met the measure, bring the matzos together and separate from one for all.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחוץ לארץ בעיסה אחת כשיעור אוכל מן האפוי ואחר כך מפריש. בכמה עיסות כשיעור, אם מפריש מאחת על כולן, מסמיכן ומפריש לפני האכילה. בעיסות פחותות מותר לאכול קודם הצירוף, ואחר צירוף בכלי או בסדין מפריש תחילה. היתר חלת חוץ לארץ בלא הקפה נאמר בעיסה אחת.**
+- **EN** — **Outside Eretz Yisrael, for one full-size batch one may eat some of the baked matzah and separate afterward. For several full-size batches, if separating from one for all, bring them together and separate before eating. Undersized batches may be eaten before combination, but after joining them by vessel or sheet separate first. The exemption from proximity outside Eretz Yisrael applies to a single dough.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכניסים את המצות מכל העיסות לכלי אחד. כשאינן נכנסות, מסמיכים את שני הכלים ופורשים סדין על שניהם, ומפרישים חלה אחת. מפרישים מיד ולא ממתינים לערב פסח, שמא ישכח וביום טוב לא יוכל להפריש.**
+- **EN** — **Place the matzos from all the batches in one vessel. If they do not fit, bring the two vessels together and spread a sheet over both, then separate once. Do so promptly rather than waiting until Erev Pesach, lest he forget and be unable to separate on Yom Tov.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הופרשה חלה מכלי אחד ולא משני שנתערבו בו מצות מכמה עיסות, אין להפריש ממצה שאינה ידועה, שמא היא מן העיסה שנפטרה. אם נטל בראשון ממצה אחת, יכול בשני ליטול מיותר מצות ממה שיצא מעיסה אחת, כגון מאחת עשרה כשכל עיסה נותנת עשר. אם נטל מכמה מצות, מצרף עיסה חדשה אפויה לכלי השני ונוטל ממנה על כולו.**
+- **EN** — **If challah was separated from one vessel but not from another containing a mix of batches, do not select an unknown matzah from the second. It could be from the already-exempt batch. If challah was taken from one matzah in the first vessel, take from more matzos in the second than any single batch yielded, for example eleven when each yields ten. If it was taken from several matzos, join a newly baked batch to the second vessel and separate from it for all.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במצות שחלקן נפטרו וחלקן חייבות ונתערבו, יכול ליטול מכל מצה, או לצרף עיסה חדשה ולהפריש ממנה על כולן, או ליטול ממצה שידוע שהיא חייבת. כן בין שהיה בעיסות שיעור חלה ובין שלא היה.**
+- **EN** — **If exempt and still-obligated matzos were mixed, take from every matzah, join a new batch and take from it for all, or take from a matzah known to be obligated. This applies whether or not each original batch had the measure.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במצות הנקבצות מבעלי בתים למעות חיטים, כשחלק כבר הפרישו, מצרפים עיסה אפויה חדשה ומפרישים ממנה על כולן, שלא להפריש מן הפטור על החיוב.**
+- **EN** — **When collecting matzos from households for Pesach charity and some households already separated challah, join a newly baked batch and separate from it for all, so an exempt matzah is not used for obligated ones.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים בחוץ לארץ לאכול מעיסות שנתחייבו בצירוף סל ולהפריש אחר כך. העיקר כדעה המחייבת להפריש מן המוקף קודם אכילה, שצירוף סל מחייב בחלה ואינו עושה את המצות כעיסה אחת לכל דין.**
+- **EN** — **Some allow eating matzos outside Eretz Yisrael after baskets combined the batches and separating afterward. The principal ruling requires separation from matzos brought together before eating. The basket creates an obligation without treating them as one dough for all purposes.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם צירף עיסות קטנות רק ביום טוב, יכול להפריש אז מפני שאז חל החיוב. אם צירף לפני יום טוב אסור להפריש ביום טוב. גם למתיר לאכול ואחר כך להפריש בצירוף סל, אם חלק לשני כלים יש להפריש במוצאי יום טוב מהכלי שממנו אכל.**
+- **EN** — **If undersized batches were joined only on Yom Tov, challah may be separated then because the obligation arose that day. If joined before Yom Tov, do not separate on Yom Tov. Even under the lenient view permitting eating before separation when joined in a basket, if there were two vessels he must separate after Yom Tov from the vessel he ate from.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחוץ לארץ כששכח להפריש, אוכל ביום טוב ומשייר מכל מצה או מכל חתיכה גדולה שאכל ממנה. במוצאי יום טוב מצרף שיירים וכל המצות בכלי או בסדין ומפריש. עדיף ליטול מן השיירים עצמם, ואינו מעכב.**
+- **EN** — **Outside Eretz Yisrael, if he forgot to separate, he may eat on Yom Tov while leaving a little of every matzah or large piece he eats from. After Yom Tov join the leftovers and other matzos in a vessel or sheet and separate. Taking from the leftovers is preferable, but not essential.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במצה כתושה עדיף לשאול משכן ולהחזיר בחול המועד לאחר הפרשה. אם אי אפשר, אוכל ומשייר מן הכתושים ומצרפם למצות להפרשה במוצאי יום טוב. המחבר סומך אז על בלילה בדבר דק שנחשב כחתיכה אחת.**
+- **EN** — **For crushed matzah, preferably borrow from a neighbor and repay during Chol Hamoed after separation. If unavailable, eat and retain part of the crushed matzah, then join it to the other matzos and separate after Yom Tov. The author then relies on the fine pieces being evenly mixed and counted as one.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצירוף סל המנהג שיגעו המצות זו בזו. אם אין בכל עיסה שיעור, מעיקר הדין אין צורך בנגיעה. אם יש במקצתן שיעור צריכות נגיעה. מברכים כרגיל ״להפריש חלה״, ויש אומרים בפסח ״להפריש תרומת חלה״ ואינו מנהגנו.**
+- **EN** — **Custom has matzos touching when joined in a basket. If all batches are undersized, touching is not essential. If some have the measure, touching is required. Say the usual blessing “to separate challah.” Some say “to separate terumas challah” on Pesach, but that is not the author’s custom.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלש ביום טוב של פסח אינו מפריש עד אחר האפייה, שחלה טמאה אינה נאכלת ואינה נשרפת ביום טוב, ובעודה בצק תחמיץ. יכול להפריש מכל מצה, ולכן מותר לאפות את כולן, ואחר כך יכול ליטול מצה שלמה על הכול. קרא שם בעודה עיסה, מטילה לצונן ושומר את המים במקום קר.**
+- **EN** — **When kneading on Pesach Yom Tov, separate after baking. Impure challah cannot be eaten or burned on Yom Tov, and raw dough would ferment. Since a portion could be separated from each matzah, all may be baked. A whole matzah may then be designated for all. If he designated challah while raw, put it into cold water and keep that water in a cool place.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אפשר לאפות חלה כשיש כהן קטן שלא ראה קרי או גדול שטבל לקריו. יש אומרים שאין נותנים חלה לכהן בזמן הזה, ואין נוהגים כן במקומו. יש מתירים ללוש ביום טוב פחות מכשיעור כדי שלא להתחייב. במקומו לא אפו ביום טוב.**
+- **EN** — **Rema allows baking challah for a young kohen who has never had a seminal emission or an adult kohen who immersed afterward. Some do not give challah to a kohen nowadays, and the author’s community did not. Some permit kneading less than the measure on Yom Tov to avoid the obligation. His community did not bake on Yom Tov.**
