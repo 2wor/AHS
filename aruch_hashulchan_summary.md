@@ -64141,3 +64141,50 @@
 
 - **HE** — **נודע שהצרה עברה או שהחולה מת קודם קבלת התענית, זו קבלה בטעות. אף יחיד אינו משלים ואינו חייב בצדקה שנדר בטעות, וכל שכן ציבור, אף שנודע להם אחרי חצות.**
 - **EN** — **If it turns out the crisis passed or the patient died before acceptance, the commitment was made in error. An individual need not complete the fast or pay an erroneous charitable pledge. This certainly applies to a congregation even if it learns the facts after midday.**
+
+# Orach Chaim — סימן 570
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם נדר צום חל בשבת ויום טוב, וכן בערב יום הכיפורים ובראש חודש, אף בנדר קבוע על יום בשבוע. בחנוכה ופורים נדחה מפני שדברי סופרים צריכים חיזוק. לטור אף בהם חל וטעון התרה. בקבלת תענית בעלמא כל אלו נדחים בלי התרה.**
+- **EN** — **For Rambam a vow to fast takes effect on Shabbos, Yom Tov, Erev Yom Kippur and Rosh Chodesh, even under a recurring vow to fast on a weekday. Chanukah and Purim override it because rabbinic requirements need reinforcement. Tur holds that it also takes effect then and requires annulment. An ordinary fast acceptance yields to all these days without annulment.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד שקיבל כמה ימים ונזדמנו בהם ימים אסורים בתענית, אם אמר לשון נדר, כגון ״הרי עלי אכילת יום פלוני קונם״, צריך התרת חכם. פותחים בשאלה אם היה נודר אילו נתן לבו לימים אלה. ״הרי עלי להתענות״ היא קבלת תענית בלבד ואינה צריכה התרה.**
+- **EN** — **If one accepted several fast days and they include days on which fasting is forbidden, a vow such as “Eating on that date is forbidden to me as a konam” requires annulment by a sage. The sage asks whether one would have vowed had one considered those dates. “I undertake to fast” is an ordinary fast acceptance requiring no annulment.**
+
+### טעם הדין / Rationale
+
+- **HE** — נדר טעון איסור חפצא. להרמב״ם נדר גמור מחייב בימים אלו עד התרה, חוץ מחנוכה ופורים שהנדר נדחה בהם.
+- **EN** — A vow must forbid an object or its use. Rambam treats a full vow as binding on such days pending annulment, except on Chanukah and Purim, which override it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר כדעת רוב הפוסקים שנדר חל גם בחנוכה ופורים וטעון התרה. ״חוץ מימים טובים״ כולל ראש השנה, חול המועד וערב יום הכיפורים. חנוכה, פורים וראש חודש אינם בכלל לשון בני אדם, ואם אמר שהתכוון גם להם נאמן.**
+- **EN** — **The ruling follows most authorities that a vow applies even on Chanukah and Purim and requires annulment. “Except Yom Tov” includes Rosh Hashanah, Chol Hamoed and Erev Yom Kippur. Ordinary speech excludes Chanukah, Purim and Rosh Chodesh, but the person is believed if they say they meant to include them.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המפרש בנדרו שיצום בשבת, ביום טוב, בערב יום הכיפורים, בחנוכה, בפורים או בראש חודש, דינו כנודר סתם ופגע בהם. לשון נדר טעונה התרה, ולשון קבלת תענית אינה חלה ואין צריך להתירה.**
+- **EN** — **Expressly naming Shabbos, Yom Tov, Erev Yom Kippur, Chanukah, Purim or Rosh Chodesh has the same rule as a general commitment that happens to include them. Vow language requires annulment. Ordinary fast acceptance takes no effect and needs no annulment.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבועה על כמה ימים חלה אף אם בכלל יש ימים אסורים בתענית, מטעם כולל. שבועה לצום בפירוש בשבת או ביום טוב אינה חלה על המצוה, ולוקה משום שבועת שוא ואוכל.**
+- **EN** — **An oath to fast several days binds even if the set includes days on which fasting is forbidden, because it encompasses ordinarily permitted days too. An oath expressly to fast on Shabbos or Yom Tov does not override a mitzvah. It is a vain oath, subject to lashes, and one eats.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שבועה על חנוכה ופורים חלה מפני שאיסורם מדרבנן, ויתירה ולא יתענה. בראש חודש ובערב יום הכיפורים יש מחלוקת אם איסורם מן התורה, ולכן יתיר שניהם לצאת ידי כל הדעות.
+- **EN** — An oath expressly naming Chanukah or Purim binds because the prohibition is rabbinic, so obtain annulment and do not fast. The prohibitions for Rosh Chodesh and Erev Yom Kippur have disputed Torah status, so obtain annulment for either date to satisfy all views.
