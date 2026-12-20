@@ -13,6 +13,7 @@
 | 9 | 28 | 21 | 3377 | 1628 → 1690 | 2498 → 2589 | 48.2% → 50.0% |
 | 10 | 22 | 20 | 3409 | 1755 → 1795 | 2710 → 2759 | 51.5% → 52.7% |
 | 11 | 26 | 22 | 3973 | 2388 → 2377 | 3804 → 3826 | 60.1% → 59.8% |
+| 12 | 12 | 10 | 1500 | 989 → 974 | 1527 → 1533 | 65.9% → 64.9% |
 
 ## Siman 1
 
@@ -67,3 +68,12 @@ Reconciled the definition of a corner in 1–4 with the curve measure in 22, and
 ## Siman 11
 
 Reconciled plying and intent in 1–8, the three measures in 11 with the customary proportions in 18, and the position of the holes in 13–20. Distinguished ownership, acquisition, and lishmah in 22–25. Structural QA passed.
+
+## Consistency checks for the second session
+
+- **First half.** Compared halachic force in 8:14–15, the distinction between customary and preferred practice in 8:10–12, and the preparation and sourcing of tekhelet in 9:5–12. Restored missing attributions at 8:14 and kept the historical claims in 9:12 tied to the Aruch HaShulchan’s account.
+- **Second half.** Compared when a repair can validate existing tzitzit in 10:10–14 and 11:13–17. Checked the plying, placement, and length vocabulary in 11:1–19 against the remnant discussion at 12:1–5. Retained distinct procedures where needed and compressed repetitive setup instructions in 11:18 and 11:21.
+
+## Siman 12
+
+Reconciled the draft’s presentation of the apparent contradiction in Rambam at 5–7, the practical status of the first view and Rabbeinu Tam in 8–12, and the distinction between repairs prior to attachment and after invalidation. Preserved the Aruch HaShulchan’s open question in 10. Structural QA passed.

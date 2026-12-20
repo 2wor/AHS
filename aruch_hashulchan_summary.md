@@ -2513,32 +2513,32 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בשעת העשייה אורך החוטים שנים עשר גודלים, כדעת רבנו תם שנפסקה לעיקר, והחלוקה הראויה היא שליש גדיל ושני שלישים פתיל. נפסקו לאחר העשייה, הגרדומים כשרים אם נשתייר בהם כדי עניבה (מנחות, ראש פרק התכלת).**
-- **EN** — **When the tzitzit are made, the strands must measure twelve thumbbreadths, following Rabbeinu Tam’s accepted ruling, with the standard proportions of one-third wrapped and two-thirds loose. If they break afterward, the remnants are valid if enough remains to make a loop (kedei anivah, Menachot, beginning of HaTekhelet).**
+- **HE** — **לעשייה שיעור שנים עשר גודלים כרבנו תם, ורצוי שליש גדיל ושני שלישים פתיל. נפסקו אחר כך, הגרדומים כשרים בשיור כדי עניבה (מנחות, ראש התכלת).**
+- **EN** — **When the tzitzit are made, the strands must measure twelve thumbbreadths, following Rabbeinu Tam’s accepted ruling, with the standard proportions of one-third wrapped and two-thirds loose. If they break afterward, the remnants are valid if enough remains to tie a loop (kedei anivah, Menachot, beginning of HaTekhelet).**
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מציע שהתורה הקפידה על השיעור בשעת העשייה, כדין קשר אגודל שבסימן הקודם. ללבוש, מן התורה די בכלשהו, וחכמים שקבעו את השיעור הקלו בנפסקו. המחבר תולה את הטעמים במחלוקת הראשונים.
-- **EN** — The author suggests that the Torah requires the full measure at the time of making, as with the thumb-joint measure in the previous siman. According to Levush, Torah law accepts even a minimal length. The Sages set the measure and were lenient when the strands broke. The author links these explanations to the dispute among the early authorities.
+- **HE** — בעל ערוך השולחן מציע שהתורה הקפידה על השיעור בשעת העשייה, כדין קשר אגודל שבסימן הקודם. ללבוש, מן התורה די בכלשהו, וחכמים שקבעו את השיעור הקלו בנפסקו. המחבר תולה את הטעמים במחלוקת הראשונים.
+- **EN** — The Aruch HaShulchan suggests that the Torah requires the full measure at the time of making, as with the thumb-joint measure in the previous siman. According to Levush, Torah law accepts even a minimal length. The Sages set the measure and were lenient when the strands broke. The author links these explanations to the dispute among the early authorities.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הגמרא משאירה בתיקו אם די בכדי עניבה לכל חוט בפני עצמו או שצריך כדי לענוב את כולם יחד, שהוא שיעור גדול יותר. הרי״ף והרמב״ם מקילים בשיעור של כל חוט לבדו. הרא״ש, הטור והשולחן ערוך מחמירים ומצריכים שיעור לעניבה יחד.**
-- **EN** — **The Talmud leaves unresolved whether the length needed to loop around one strand at a time suffices or whether the larger measure for looping around all of them together is required. Rif and Rambam accept the measure for an individual strand. Rosh, Tur, and Shulchan Aruch require the combined measure.**
+- **HE** — **הגמרא מסתפקת אם כדי עניבה הוא שיעור לחוט יחיד או לעניבת כולם יחד. הרי״ף והרמב״ם מקילים בשיעור היחיד, והרא״ש, הטור והשולחן ערוך מצריכים עניבה יחד.**
+- **EN** — **The Talmud leaves unresolved whether the length needed to tie an individual strand suffices or whether the larger measure for looping around all of them together is required. Rif and Rambam accept the measure for an individual strand. Rosh, Tur, and Shulchan Aruch require the combined measure.**
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מבין שהרי״ף והרמב״ם מקילים בספק דרבנן, כשיטת הלבוש, וכן משמע מכסף משנה. הרא״ש, הטור והשולחן ערוך מחמירים בספק דאורייתא. לשיטתם ההקלה בגרדומים היא משום שהתורה הקפידה על מלוא השיעור בשעת העשייה בלבד.
-- **EN** — The author understands Rif and Rambam to treat the unresolved question leniently as one of rabbinic law, consistent with Levush. Kesef Mishneh also implies this. Rosh, Tur, and Shulchan Aruch treat it stringently as a question of Torah law. On their view, remnants are allowed because the Torah requires the full length only when the tzitzit are made.
+- **HE** — בעל ערוך השולחן מבין שהרי״ף והרמב״ם מקילים בספק דרבנן, כשיטת הלבוש, וכן משמע מכסף משנה. הרא״ש, הטור והשולחן ערוך מחמירים בספק דאורייתא. לשיטתם ההקלה בגרדומים היא משום שהתורה הקפידה על מלוא השיעור בשעת העשייה בלבד.
+- **EN** — The Aruch HaShulchan understands Rif and Rambam to treat the unresolved question leniently as one of rabbinic law, consistent with Levush. Kesef Mishneh also implies this. Rosh, Tur, and Shulchan Aruch treat it stringently as a question of Torah law. On their view, remnants are allowed because the Torah requires the full length only when the tzitzit are made.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור ולשולחן ערוך, אפילו נפסקו כל החוטים, כשר כשנשאר כדי לענבם יחד. אם לא נשאר כדי עניבה אפילו בחוט אחד, הציצית פסולה. כל חוט כפול לשני ראשים. נפסק ראש אחד בלבד, כשר. נפסקו שני ראשים ואין כדי עניבה באף אחד מהם, פסול מחשש ששניהם מאותו חוט.**
-- **EN** — **According to Tur and Shulchan Aruch, even if all the strands break, the tzitzit are valid if enough remains to loop around them together. If even one original strand lacks kedei anivah, the set is invalid. Each original strand is doubled into two ends. If only one end breaks, the set is valid. If two ends break and neither retains kedei anivah, the set is invalid when both ends could belong to the same original strand.**
+- **HE** — **לטור ולשולחן ערוך, אפילו נפסקו כל החוטים, כשר כשנשאר בכל אחד כדי לענוב את האחרים יחד. אם לא נשאר כדי עניבה אפילו בחוט אחד, הציצית פסולה. כל חוט כפול לשני ראשים. נפסק ראש אחד בלבד, כשר. נפסקו שני ראשים ואין כדי עניבה באף אחד מהם, פסול מחשש ששניהם מאותו חוט.**
+- **EN** — **According to Tur and Shulchan Aruch, even if all the strands break, the tzitzit are valid if each has enough remaining to tie around the others together. If even one original strand lacks kedei anivah, the set is invalid. Each original strand is doubled into two ends. If only one end breaks, the set is valid. If two ends break and neither retains kedei anivah, the set is invalid when both ends could belong to the same original strand.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2549,52 +2549,48 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשיעור העניבה יחד, מכל חוט שנפסק צריך להישאר כדי לענוב את שאר הנפסקים יחד. אם נפסקו מקצתם, אין מצרפים את השלמים לשיעור. אם נפסקו כל השמונה, כל אחד צריך כדי לענוב את שבעת האחרים.**
+- **HE** — **לשיעור העניבה יחד, מכל קצה שנפסק צריך להישאר כדי לענוב את שאר הנפסקים יחד. אם נפסקו מקצתם, אין מצרפים את השלמים לשיעור. אם נפסקו כל השמונה, כל אחד צריך כדי לענוב את שבעת האחרים.**
 - **EN** — **Under the combined measure, each broken end must retain enough length to loop around the other broken ends as a group. If only some ends break, the intact ends do not enter the measure. If all eight break, each must be long enough to loop around the other seven.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — המגן אברהם (ס״ק ב׳) מצריך בכל חוט אורך לענוב כל אחד מהנפסקים בפני עצמו, לפי קריאתו במרדכי. המחבר דוחה חומרה זו, שכן שאר הראשונים חולקים אף אם זו דעת המרדכי, ובפרט הרי״ף והרמב״ם שהקלו גם בעצם הספק. בית יוסף לא קרא כך במרדכי, וכן כתבו מהר״ם בנעט, סידור דרך החיים ומשנה ברורה.
-- **EN** — Magen Avraham (subpar. 2) reads Mordechai as requiring enough length on each strand to loop separately around every other broken strand. The author rejects this stringency. Even if Mordechai held it, the other early authorities disagree, especially Rif and Rambam, who ruled leniently on the underlying question. Beit Yosef reads Mordechai differently, as do Maharam Banet, Siddur Derech HaChaim, and Mishnah Berurah.
+- **HE** — המגן אברהם (ס״ק ב׳) מצריך בכל חוט אורך לענוב כל אחד מהנפסקים בפני עצמו, לפי קריאתו במרדכי. המחבר דוחה חומרה זו, שכן שאר הראשונים חולקים אף אם זו דעת המרדכי, ובפרט הרי״ף והרמב״ם שהקלו גם בעצם הספק. גם בית יוסף לא פירש כך את המרדכי. וראו מהר״ם בנעט, דרך החיים ומשנה ברורה.
+- **EN** — Magen Avraham (subpar. 2) reads Mordechai as requiring enough length on each strand to loop separately around every other broken strand. The author rejects this stringency. Even if Mordechai held it, the other early authorities disagree, especially Rif and Rambam, who ruled leniently on the underlying question. Beit Yosef reads Mordechai differently. The Aruch HaShulchan also cites Maharam Banet, Siddur Derech HaChaim, and Mishnah Berurah.
 
 - **HE** — לחיי אדם כדי עניבה הוא ארבעה גודלים. המחבר תמה שהרי לרמב״ם זה מלוא אורך הציצית, וסובר שלכל היותר יש להחמיר עד שני גודלים, וכן כתב משנה ברורה.
 - **EN** — Chayei Adam gives four thumbbreadths for kedei anivah. The author objects that this is the entire length of tzitzit according to Rambam. He limits any stringency to two thumbbreadths at most, as does Mishnah Berurah.
 
 ## סעיף 5 / Se’if 5
 
-### הלכה למעשה / Halacha L’Ma’aseh
-
-- **HE** — **הרמב״ם (ציצית א׳ ד׳) מכשיר כשנפסק הלבן עד הכנף ונשארה התכלת לבדה. בסוף הפרק הוא מכשיר שיור כדי עניבה ופוסל כשאפילו חוט אחד נפסק מעיקרו.**
-- **EN** — **Rambam (Hilchot Tzitzit 1:4) rules that if the white strands break down to the corner and only the tekhelet remains, the tzitzit are valid. At the end of the chapter he accepts a remnant of kedei anivah, enough to form a loop, and rules that even one strand breaking at its base invalidates the tzitzit.**
-
 ### טעם הדין / Rationale
 
-- **HE** — המחבר תמה על היחס בין הדברים. לשון הסיום במקור כופלת את התנאי, ״ואם נפסק החוט מעיקרו – אפילו חוט אחד פוסל בחוט אחד כשנפסק מעיקרו״. קושיות נוספות נידונות בכסף משנה.
-- **EN** — The author finds the relationship between the two rulings difficult. The export’s wording repeats both the reference to a single strand and the condition that it broke at its base. Kesef Mishneh discusses further objections.
+- **HE** — הרמב״ם (ציצית א׳ ד׳) מכשיר תכלת שנותרה כשנפסק הלבן עד הכנף. בסוף הפרק הוא מכשיר שיור כדי עניבה, אך פוסל בנפסק אף חוט אחד מעיקרו.
+- **EN** — Rambam (Hilchot Tzitzit 1:4) rules that if the white strands break down to the corner and only the tekhelet remains, the tzitzit are valid. At the end of the chapter he accepts a remnant of kedei anivah, enough to form a loop, and rules that even one strand breaking at its base invalidates the tzitzit.
+
+- **HE** — בעל ערוך השולחן תמה כיצד ההיתר הראשון מתיישב עם הפסול שבסוף הפרק. לקושיות נוספות ראו כסף משנה.
+- **EN** — The Aruch HaShulchan asks how the first ruling can be reconciled with the disqualification at the end of the chapter. Kesef Mishneh discusses further objections.
 
 ## סעיף 6 / Se’if 6
 
-### הלכה למעשה / Halacha L’Ma’aseh
-
-- **HE** — **בית יוסף, בספרו הגדול ובכסף משנה, מציע שלושה פירושים ברמב״ם. בראשון, פסול רק כשכל חוטי מין אחד נפסקו לגמרי וגם חוט אחד מהמין השני נפסק מעיקרו. בשני, ״עד הכנף״ משאיר כדי עניבה, והכשר כדי עניבה נאמר כשמין אחד נפסק והמין השני קיים. חוט אחד שנפסק מעיקרו לגמרי פוסל. בשלישי, ״עד הכנף״ אינו כולל את הכנף ממש, ונשאר מעט פחות מכדי עניבה. כשנתמעטו כולם נדרש כדי עניבה, וחוט אחד שנפסק לגמרי פוסל.**
-- **EN** — **R. Yosef Karo offers three readings of Rambam in Beit Yosef and Kesef Mishneh. On the first, the tzitzit become invalid only when all strands of one kind break completely and one strand of the other kind also breaks at its base. On the second, “down to the corner” leaves kedei anivah, and that remnant suffices when only one kind has broken and the other remains intact. Even one strand breaking completely at its base invalidates the tzitzit. On the third, “down to the corner” excludes the corner itself, leaving slightly less than kedei anivah. When all strands are shortened, kedei anivah is required, and one strand breaking completely invalidates the tzitzit.**
-
 ### טעם הדין / Rationale
 
-- **HE** — בפירוש השני כל אחד משני המקומות סומך על האחר. המחבר סובר שכל שלושת הפירושים דחוקים.
-- **EN** — On the second reading, each passage relies on the qualification given in the other. The author finds all three readings strained.
+- **HE** — רבי יוסף קארו בבית יוסף ובכסף משנה, מציע שלושה פירושים ברמב״ם. בראשון, פסול רק כשכל חוטי מין אחד נפסקו לגמרי וגם חוט אחד מהמין השני נפסק מעיקרו. בשני, ״עד הכנף״ משאיר כדי עניבה, והכשר כדי עניבה נאמר כשמין אחד נפסק והמין השני קיים. חוט אחד שנפסק מעיקרו לגמרי פוסל. בשלישי, ״עד הכנף״ אינו כולל את הכנף ממש, ונשאר מעט פחות מכדי עניבה. כשנתמעטו כולם נדרש כדי עניבה, וחוט אחד שנפסק לגמרי פוסל.
+- **EN** — Rabbi Yosef Karo offers three readings of Rambam in Beit Yosef and Kesef Mishneh. On the first, the tzitzit become invalid only when all strands of one kind break completely and one strand of the other kind also breaks at its base. On the second, “down to the corner” leaves kedei anivah, and that remnant suffices when only one kind has broken and the other remains intact. Even one strand breaking completely at its base invalidates the tzitzit. On the third, “down to the corner” excludes the corner itself, leaving slightly less than kedei anivah. When all strands are shortened, kedei anivah is required, and one strand breaking completely invalidates the tzitzit.
+
+- **HE** — בפירוש השני כל אחד משני המקומות סומך על האחר. בעל ערוך השולחן סובר שכל שלושת הפירושים דחוקים.
+- **EN** — On the second reading, each passage relies on the qualification given in the other. The Aruch HaShulchan finds all three readings strained.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, הרמב״ם מכשיר כשמין אחד נפסק עד הכנף אך ראש החוט המחובר לטלית נשאר מעל הגדיל, וכן כשנפסקו כולם ונשאר בכולם כדי עניבה. אם החוט נפסק לגמרי מתוך הנקב, אפילו חוט אחד פוסל. בזה הרמב״ם מקל מן הרא״ש ורוב הפוסקים, הפוסלים כשאין כדי עניבה אפילו בצירוף שני קצות חוט אחד, גם אם חיבורו בנקב נשאר.**
-- **EN** — **On the author’s reading, Rambam accepts tzitzit when one kind breaks down to the corner but the part attached to the tallit remains above the windings. He also accepts them if all the strands break and all retain kedei anivah. If a strand breaks entirely out of the hole, even one strand invalidates them. Rambam is more lenient than Rosh and most authorities, who invalidate the tzitzit if the two ends of one original strand together fall short of kedei anivah, even though it still holds at the hole.**
+- **HE** — **בקריאת בעל ערוך השולחן, הרמב״ם מכשיר כשמין אחד נפסק עד הכנף אך ראש החוט המחובר לטלית נשאר מעל הגדיל, וכן כשנפסקו כולם ונשאר בכולם כדי עניבה. אם החוט נפסק לגמרי מתוך הנקב, אפילו חוט אחד פוסל. בזה הרמב״ם מקל מן הרא״ש ורוב הפוסקים, הפוסלים כשאין כדי עניבה אפילו בצירוף שני קצות חוט אחד, גם אם חיבורו בנקב נשאר.**
+- **EN** — **On the Aruch HaShulchan’s reading, Rambam accepts tzitzit when one kind breaks down to the corner but the part attached to the tallit remains above the windings. He also accepts them if all the strands break and all retain kedei anivah. If a strand breaks entirely out of the hole, even one strand invalidates them. Rambam is more lenient than Rosh and most authorities, who invalidate the tzitzit if the two ends of one original strand together fall short of kedei anivah, even though it still holds at the hole.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בית יוסף הבין ״מעיקרו״ כ״עד הכנף״. לרש״י (מנחות ל״ט ע״א) ולנימוקי יוסף, הכוונה לראש המחובר לטלית, החלק שעל הכנף מעל הגדיל. בזה מיישב המחבר את הרמב״ם, ותמה מדוע הטור והשולחן ערוך לא הביאו את דבריו.
-- **EN** — Beit Yosef understood “at its base” as “down to the corner.” For Rashi (Menachot 39a) and Nimukei Yosef it means the attached part, which rests on the corner above the windings. This is how the author reconciles Rambam’s rulings. He wonders why Tur and Shulchan Aruch omit them.
+- **HE** — רבי יוסף קארו הבין בבית יוסף ״מעיקרו״ כ״עד הכנף״. לרש״י (מנחות ל״ט ע״א) ולנימוקי יוסף, הכוונה לראש המחובר לטלית, החלק שעל הכנף מעל הגדיל. בזה מיישב המחבר את הרמב״ם, ותמה מדוע הטור והשולחן ערוך לא הביאו את דבריו.
+- **EN** — Rabbi Yosef Karo understood in Beit Yosef “at its base” as “down to the corner.” For Rashi (Menachot 39a) and Nimukei Yosef it means the attached part, which rests on the corner above the windings. This is how the author reconciles Rambam’s rulings. He wonders why Tur and Shulchan Aruch omit them.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2622,8 +2618,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — שאר הראשונים מפרשים ״גרדומי תכלת כשרין״ על כל הציצית. רבנו תם מפרש תכלת דווקא, כששני חוטי הלבן שלמים ושני חוטי התכלת נפסקו ונשאר בכל אחד כדי עניבה. כיום שני חוטים עומדים במקום הלבן ושניים במקום התכלת.
-- **EN** — The other early authorities take “remnants of tekhelet are valid” to refer to tzitzit generally. Rabbeinu Tam takes “tekhelet” literally. Both white strands remain whole, and each of the two damaged tekhelet strands retains kedei anivah. Today two of the white strands count as the original white pair and two stand in for tekhelet.
+- **HE** — שאר הראשונים מפרשים ״גרדומי תכלת כשרין״ על כל הציצית. רבנו תם מפרש תכלת דווקא, כששני חוטי הלבן שלמים ושני חוטי התכלת נפסקו ונשאר בכל אחד כדי עניבה. בהיעדר תכלת שני חוטים עומדים במקום הלבן ושניים במקום התכלת.
+- **EN** — The other early authorities take “remnants of tekhelet are valid” to refer to tzitzit generally. Rabbeinu Tam takes “tekhelet” literally. Both white strands remain whole, and each of the two damaged tekhelet strands retains kedei anivah. When tekhelet is unavailable, two of the white strands count as the original white pair and two stand in for tekhelet.
 
 ## סעיף 10 / Se’if 10
 
@@ -2639,7 +2635,7 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — לתוספות ולרא״ש, נפסק מעיקרו כשלא נשאר כדי עניבה. לרש״י ולרמב״ם, כשנפסק הראש המחובר לטלית. המחבר תמה מניין שרבנו תם חולק על האחרונים, ומדוע דבריהם לא הובאו. אולי יש לסמוך עליהם בשעת הדחק, והדין נשאר בצריך עיון.
+- **HE** — לתוספות ולרא״ש, נפסק מעיקרו כשלא נשאר כדי עניבה. לרש״י ולרמב״ם, כשנפסק הראש המחובר לטלית. המחבר תמה מניין שרבנו תם חולק על רש״י והרמב״ם, ומדוע דבריהם לא הובאו. אולי יש לסמוך עליהם בשעת הדחק, והדין נשאר בצריך עיון.
 - **EN** — For Tosafot and Rosh, “broken at its base” means that less than kedei anivah remains. For Rashi and Rambam it means that the part attached to the tallit broke. The author questions what establishes that Rabbeinu Tam disagrees with Rashi and Rambam, and why their views are omitted. It may be possible to rely on them in pressing circumstances, but the author leaves the practical ruling unresolved.
 
 ## סעיף 11 / Se’if 11
@@ -2658,8 +2654,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **המנהג כרש״י, שצריך כדי עניבה מן הענף. ר״י מכשיר גם כשכל הענף נחתך ורק מן הגדיל נשאר כדי עניבה. סומכים עליו בשעת הדחק רק כשאי אפשר כלל להשיג ציצית אחרות, בלי ברכה ובלי לצאת בהן בשבת. לשיטת רבנו תם יש לחוש הרבה כשאפשר להשיג אחרות בקלות, ואין צורך לחזר אחריהן (מגן אברהם ס״ק ז׳).**
-- **EN** — **The custom follows Rashi in requiring kedei anivah in the loose fringe. Ri accepts it in the windings even if the entire loose fringe was cut off. One may rely on Ri only when replacement tzitzit are altogether unavailable, without reciting a blessing or going out wearing them on Shabbat. Take particular care to follow Rabbeinu Tam’s view when replacements are readily available. There is no requirement to seek them out (Magen Avraham, subpar. 7).**
+- **HE** — **המנהג כרש״י, שצריך כדי עניבה מן הענף. ר״י מכשיר גם כשכל הענף נחתך ורק מן הגדיל נשאר כדי עניבה. סומכים עליו בשעת הדחק רק כשאי אפשר כלל להשיג ציצית אחרות, בלי ברכה ובלי לצאת בהן בשבת למקום שאסור לטלטל בו. לשיטת רבנו תם יש לחוש הרבה כשאפשר להשיג אחרות בקלות, ואין צורך לחזר אחריהן (מגן אברהם ס״ק ז׳).**
+- **EN** — **The custom follows Rashi in requiring kedei anivah in the loose fringe. Ri accepts it in the windings even if the entire loose fringe was cut off. One may rely on Ri only when replacement tzitzit are altogether unavailable, without reciting a blessing or wearing them on Shabbat where carrying is prohibited. Take particular care to follow Rabbeinu Tam’s view when replacements are readily available. There is no requirement to seek them out (Magen Avraham, subpar. 7).**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
