@@ -61930,3 +61930,31 @@
 
 - **HE** — **מותר לשכור למלאכה פועל שאין לו מה יאכל. משהותרה מלאכה זו יכול להרבות בה ולא לעבור לאחרת, ואינו צריך למכור ביתו וכליו. יש מחשיבים לחם ומים כדי אכילה, והמחבר מצדד במקילים לצרכי החג ברווח. למחבר מלאכה מפורסמת וגילוח אסורים אף בידי עני זה, שלא תתבטל תקנת ערב הרגל.**
 - **EN** — **One may hire a worker who lacks food. Once that job is permitted he may take more work in it, but not switch to another kind, and need not sell his home or belongings. Some regard bread and water as sufficient. The author favors allowing fuller festival needs. He prohibits conspicuous work and haircutting even by such a worker, so as not to undermine the eve-of-festival enactment.**
+
+# Orach Chaim — סימן 543
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שאסור לישראל לעשות בחול המועד, מלאכה או מסחר, אסור לומר לאינו יהודי לעשות, שהטרדה תישאר על ישראל ותגרע משמחה ותורה. מה שמותר בעצמו מותר גם באמירה.**
+- **EN** — **On Chol Hamoed one may not instruct a non-Jew to perform labor or commerce forbidden to a Jew, since the responsibility still distracts from festival joy and Torah study. What a Jew may do personally may also be requested.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בניין ישראל בקבלנות בידי אינו יהודי אסור במועד אף מחוץ לכל תחום יישוב, מפני מראית העין כשאנשים יכולים להגיע לשם. בשבת ויום טוב, כשמחוץ לתחום כל היישובים, מותר כדין סימן רמ״ד.**
+- **EN** — **Contracted building for a Jew by a non-Jew is prohibited during Chol Hamoed even beyond the boundary of every town, because people can go there and see. On Shabbos or Yom Tov, outside all town boundaries it may be allowed under Siman 244.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נבנה באיסור, לטור ראוי שלא להיכנס אף שמותר מעיקר הדין, ויש אוסרים מעיקר הדין. מסר תלוש קודם המועד בקבלנות בבית האומן ולא ייחד למועד, מותר. מותר לשכור אף במועד, לישראל או אינו יהודי, למלאכה לאחריו, גם במחובר, בלי מדידה ומשקל כדרך חול.**
+- **EN** — **For building done in violation, Tur advises avoiding entry though it is strictly permitted, while some prohibit it. One may give a detached item to a non-Jewish contractor before the festival at the contractor’s premises without specifying festival work. One may hire even during the festival for work afterward, attached or detached, Jewish or non-Jewish, without weekday-style measuring or weighing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — התנה לאחר המועד ועשה במועד, מותר בדיעבד ואין מוחים אלא כשהדבר מפורסם. במלאכת מצוה יש מתירים אמירה בתלוש, ולמחבר לא במחובר אף בבית כנסת. אריס מותר לעבוד בשדה.
+- **EN** — If instructed to work after the festival but the contractor did it during the festival, it is permitted after the fact and no protest is required unless conspicuous. Some permit instructing a non-Jew for a mitzvah on detached property, while the author excludes attached construction even for a synagogue. A sharecropper may work the field.
