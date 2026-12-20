@@ -2138,8 +2138,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חוטי הציצית, של תכלת ושל לבן, צריכים להיות טוויים ושזורים, שכמה חוטים דקים נשזרים לחוט אחד. שניים לכל הפחות מעכבים, ודי בשניים. יש שוזרים ארבעה, ויש שוזרים שמונה ורואים בכך הידור.**
-- **EN** — **Both tekhelet and white tzitzit strands must be spun and plied, with several fine threads twisted together into one strand. Two threads are required and suffice. Some use four plies, and others use eight as a hiddur.**
+- **HE** — **לדעת רוב הפוסקים, חוטי הציצית של תכלת ושל לבן צריכים להיות טוויים ושזורים, שכמה חוטים דקים נשזרים לחוט אחד. שניים לכל הפחות מעכבים, ודי בשניים. יש שוזרים ארבעה, ויש שוזרים שמונה ורואים בכך הידור.**
+- **EN** — **Most authorities require both tekhelet and white tzitzit strands to be spun and plied, with several fine threads twisted together into one strand. Two threads are required and suffice. Some use four plies, and others use eight as a hiddur.**
 
 ### טעם הדין / Rationale
 
@@ -2151,7 +2151,7 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **מלשון הספרי משמע ששזירה שלא לשם ציצית פוסלת כטווייה שלא לשמה, וכן כתבו הנימוקי יוסף ומגן אברהם (ס״ק ג׳). לרמב״ם שזירת חוטי לבן ותכלת רשות. אפילו שמונה חוטים שנשזרו לפתיל אחד נחשבים חוט אחד.**
-- **EN** — **Sifrei appears to equate plying without intent for tzitzit with spinning without that intent, making both invalid. Nimukei Yosef and Magen Avraham (subpar. 3) rule accordingly. For Rambam, plying the white and tekhelet strands is optional. Even eight threads plied into a single cord count as one strand.**
+- **EN** — **Sifrei appears to equate plying without intent for tzitzit with spinning without that intent, making both invalid. Nimukei Yosef and Magen Avraham (subpar. 3) likewise require plying for the sake of tzitzit. For Rambam, plying the white and tekhelet strands is optional. Even eight threads plied into a single cord count as one strand.**
 
 ### טעם הדין / Rationale
 
@@ -2179,8 +2179,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמ״א מביא שיש מחמירים לנפץ את הצמר לשם ציצית. המנהג להקל, והמחבר סובר שנכון להיזהר בכך כחומרא.**
-- **EN** — **Rema records a stringency to card wool for the sake of tzitzit. The custom is lenient, and the author considers it proper to observe the stringency.**
+- **HE** — **הרמ״א מביא שיש מחמירים לנפץ את הצמר לשם ציצית. המנהג להקל, ובעל ערוך השולחן סובר שנכון להיזהר בכך כחומרא.**
+- **EN** — **Rema records a stringency to card wool for the sake of tzitzit. The custom is lenient, and the Aruch HaShulchan considers it proper to observe the stringency.**
 
 ### טעם הדין / Rationale
 
@@ -2192,7 +2192,7 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **בתחילת הטווייה יאמר שהיא לשם ציצית. אם אשה טווה, יאמר לה ״טווי לי ציצית לטלית״, וכל שכן אם היא אומרת כן בעצמה. גם בהמשך למחרת טווים על דעת הראשונה. אמירה רק באמצע או בסוף אינה מכשירה את הטווייה.**
-- **EN** — **At the start of spinning, say it is for tzitzit. If a woman is spinning, tell her, “Spin tzitzit for my tallit.” All the more so if she says it herself. Spinning resumed the next day continues with the original intent. A declaration made only midway or at the end does not validate the spinning.**
+- **EN** — **At the start of spinning, say it is for tzitzit. If a woman is spinning, tell her, “Spin tzitzit for my tallit.” Her own declaration certainly suffices. Spinning resumed the next day continues with the original intent. A declaration made only midway or at the end does not validate the spinning.**
 
 ### טעם הדין / Rationale
 
@@ -2208,8 +2208,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף מביא שאם טוואן כותי וישראל עומד על גביו ומורה לו לטוות לשמן, לרמב״ם פסול ולרא״ש כשר. הרמ״א מביא מנהג שישראל יסייע מעט, כבעיבוד עורות לתפילין ולספר תורה (סימן ל״ב ויו״ד רע״א). המחבר וגדולים נוספים מפקפקים בהסתמכות על כך.**
-- **EN** — **Beit Yosef records a dispute where a non-Jew (termed Kuti in the cited ruling) spins while a Jew stands over him and directs him to spin lishmah. Rambam rules the strands invalid and Rosh rules them valid. Rema records the custom for the Jew to help a little, as in preparing hides for tefillin and a Torah scroll (Siman 32 and Yoreh De’ah 271). The author and other leading authorities question relying on that practice.**
+- **HE** — **בשולחן ערוך מובא שאם טוואן כותי וישראל עומד על גביו ומורה לו לטוות לשמן, לרמב״ם פסול ולרא״ש כשר. הרמ״א מביא מנהג שישראל יסייע מעט, כבעיבוד עורות לתפילין ולספר תורה (סימן ל״ב ויו״ד רע״א). בעל ערוך השולחן וגדולים נוספים מפקפקים בהסתמכות על כך.**
+- **EN** — **Shulchan Aruch records a dispute where a non-Jew (termed Kuti in the cited ruling) spins while a Jew stands over him and directs him to spin lishmah. Rambam rules the strands invalid and Rosh rules them valid. Rema records the custom for the Jew to help a little, as in preparing hides for tefillin and a Torah scroll (Siman 32 and Yoreh De’ah 271). The author and other leading authorities question relying on that practice.**
 
 ### טעם הדין / Rationale
 
@@ -2225,8 +2225,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חוטי לבן שנמצאו בשוק פסולים אפילו הם שזורים ומופסקים. תכלת שנמצאה כך פסל הרמב״ם תחילה (פרק ב), וחזר בו והכשיר, כמבואר בסימן ט, סעיף י״א.**
-- **EN** — **White strands found in the market are invalid even if twisted and cut into lengths. Rambam initially ruled that tekhelet found in that condition was invalid (chapter 2), then reversed his ruling and accepted it, as discussed in Siman 9, se’if 11.**
+- **HE** — **חוטי לבן שנמצאו בשוק פסולים אפילו הם שזורים ומופסקים. לדברי בעל ערוך השולחן, בתכלת שנמצאה כך הרמב״ם פסל תחילה וחזר בו והכשיר, כמבואר בסימן ט, סעיף י״א.**
+- **EN** — **White strands found in the market are invalid even if twisted and cut into lengths. The Aruch HaShulchan reports that Rambam initially ruled that tekhelet found in that condition was invalid and later accepted it, as discussed in Siman 9, se’if 11.**
 
 ### טעם הדין / Rationale
 
@@ -2238,11 +2238,11 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **אם כל שמונת החוטים היו שזורים משני דקים כל אחד ונפרמו לשישה עשר, פסולים אלא אם סומכים על הרמב״ם. אם נשאר כדי עניבה בשזירה, כשרים. הרמ״א ממליץ לקשור לכתחילה כל חוט בקצהו התחתון כדי שלא ייפרם.**
-- **EN** — **If all eight strands were each made from two fine threads and unravel into sixteen, they are invalid unless one relies on Rambam. They are valid if a length sufficient for a loop (kedei anivah) remains plied. As a preventive measure, Rema recommends tying each strand at its lower end so it does not unravel.**
+- **EN** — **If all eight strands were each made from two fine threads and unravel into sixteen, they are invalid unless one relies on Rambam. They are valid if a length sufficient to tie a loop (kedei anivah) remains plied. As a preventive measure, Rema recommends tying each strand at its lower end so it does not unravel.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — נתפרק חוט אחד בלבד, כשר. היו שזורים משלושה דקים או יותר ונפרמו קצת, כשרים כל עוד נשארו שני דקים שזורים בכל חוט. כשחוזר ושוזר לאחר שבטלה השזירה, המשנה ברורה פוסל משום תעשה ולא מן העשוי. המחבר סומך בזה על הרמב״ם, שלשיטתו החוטים נותרו כשרים.
+- **HE** — נתפרק חוט אחד בלבד, כשר. היו שזורים משלושה דקים או יותר ונפרמו קצת, כשרים כל עוד נשארו שני דקים שזורים בכל חוט. כשחוזר ושוזר את החוטים לאחר שנתפרקו, המשנה ברורה פוסל משום תעשה ולא מן העשוי. המחבר סומך בזה על הרמב״ם, שלשיטתו החוטים נותרו כשרים.
 - **EN** — If only one strand unravels, the tzitzit remain valid. If strands made from three or more fine threads partially unravel, they remain valid as long as two threads in each strand remain plied. Mishnah Berurah rules that re-plying strands after they have lost their plying is invalid under ta’aseh velo min ha’asuy. The author relies here on Rambam, on whose view the strands remained valid throughout.
 
 ### טעם הדין / Rationale
@@ -2259,20 +2259,20 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — לשון ״גדיל״ היינו שגודלים את החוטים יחד. אונקלוס מתרגם ״פתיל תכלת״ כ״חוטא דתכלתא״, שחוטי הפתיל נפרדים זה מזה.
-- **EN** — Gadil denotes threads bound together. Onkelos renders “a cord of tekhelet” as “a thread of tekhelet,” reflecting that each patil strand hangs separately.
+- **HE** — אונקלוס מתרגם ״פתיל תכלת״ ״חוטא דתכלתא״, לפי שכל חוט בפתיל עומד לעצמו.
+- **EN** — Onkelos renders “a cord of tekhelet” as “a thread of tekhelet,” reflecting that each patil strand hangs separately.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — בזמן התכלת היו שני חוטי לבן, מצמר או מפשתן, ושני חוטי תכלת. לרמב״ם שלושה של לבן ואחד של תכלת, ובו כורכים. בזמן שאין תכלת, כל הארבעה לבן.
-- **EN** — When tekhelet was available, there were two white threads, of wool or linen, and two tekhelet threads. Rambam’s count here is three white and one tekhelet, with the tekhelet used for winding. When tekhelet is unavailable, all four are white.
+- **HE** — בזמן התכלת היו שני חוטי לבן, מצמר או מפשתן, ושני חוטי תכלת. לרמב״ם שלושה של לבן ואחד של תכלת, ובחוט התכלת כורכים. בהיעדר תכלת בזמנו של בעל ערוך השולחן, כל הארבעה לבן.
+- **EN** — When tekhelet was available, there were two white threads, of wool or linen, and two tekhelet threads. Rambam counts three white threads and one tekhelet thread, using tekhelet for winding. In the Aruch HaShulchan’s time, when tekhelet was unavailable, all four were white.
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **צריך מקצת גדיל ומקצת פתיל. מן התורה אין שיעור לחלקים, וכשר בין בכריכת רוב האורך ובין בחוליה אחת בלבד (מנחות לט ע״א). לנוי, שליש גדיל ושני שלישים ענף, ונהג בתכלת ונוהג בלבן.**
-- **EN** — **The tzitzit must have a wrapped section and loose strands. Torah law sets no proportion for the two. Winding most of the length or making just one group of windings is valid (Menachot 39a). For beauty, make one-third wrapped and two-thirds loose, a practice that applied to tekhelet and applies to white strands.**
+- **HE** — **צריך מקצת גדיל ומקצת פתיל. מן התורה אין שיעור לחלקים, וכשר בין בכריכת רוב האורך ובין בחוליה אחת בלבד (מנחות לט ע״א). לנוי, שליש גדיל ושני שלישים ענף. שיעור זה נאמר בתכלת והוא הדין בלבן.**
+- **EN** — **The tzitzit must have a wrapped section and loose strands. Torah law sets no proportion for the two. Winding most of the length or making just one group of windings is valid (Menachot 39a). For beauty, make one-third wrapped and two-thirds loose, a proportion stated for tekhelet that also applies to white strands.**
 
 ### טעם הדין / Rationale
 
@@ -2288,7 +2288,7 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מודדים מתחת לכנף, בלי החלק שעליה. הגודל כרוחב אגודל של אדם בינוני, כאורך שתי שעורים. אין שיעור מרבי או מצווה בעודף. מותר לקצצו אף לאחר העשייה, שהציצית הייתה כשרה ואין כאן תעשה ולא מן העשוי.
+- **HE** — מודדים מתחת לכנף, בלי החלק שעליה. גודל נמדד לרוחב אגודלו של אדם בינוני, כאורך שתי שעורים. אין שיעור מרבי או מצווה בעודף. מותר לקצצו אף לאחר העשייה, שהציצית הייתה כשרה ואין כאן תעשה ולא מן העשוי.
 - **EN** — Measure the length below the corner, excluding the part that rests on it. A thumbbreadth is the width of an average person’s thumb, the length of two barley grains. There is no maximum and no mitzvah to exceed the measure. Excess length may be cut even after the tzitzit are made, since they were valid throughout and ta’aseh velo min ha’asuy does not apply.
 
 ### טעם הדין / Rationale
@@ -2305,8 +2305,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — בזמן התכלת עשו מקצת הכריכות בתכלת ומקצתן בלבן, כמבואר ברמב״ם. המחבר מגיה את הביאור הנדפס בשולחן ערוך סעיף ד על ״גדיל״, מ״שאינו ארוג״ ל״שנעשה כאריג״, שהכריכה עושה אותו דומה לאריג. הביאור נצרך כי המונח עוד לא התבאר שם ובסעיף י״א משמש במשמעות אחרת.
-- **EN** — When tekhelet was used, some turns were made with tekhelet and others with white, as Rambam explains. The author corrects “unwoven” in the printed gloss on gadil in Shulchan Aruch, se’if 4, to “made like woven fabric,” because the windings give it that form. The term needed explaining because it had yet to be defined there and has another meaning in se’if 11.
+- **HE** — בזמן התכלת עשו מקצת הכריכות בתכלת ומקצתן בלבן, כמבואר ברמב״ם. בעל ערוך השולחן מציע להגיה את הביאור הנדפס בשולחן ערוך סעיף ד על ״גדיל״, מ״שאינו ארוג״ ל״שנעשה כאריג״, שהכריכה עושה אותו דומה לאריג. הביאור נצרך כי המונח עוד לא התבאר שם ובסעיף י״א משמש במשמעות אחרת.
+- **EN** — When tekhelet was used, some turns were made with tekhelet and others with white, as Rambam explains. The Aruch HaShulchan proposes correcting “unwoven” in the printed gloss on gadil in Shulchan Aruch, se’if 4, to “made like woven fabric,” because the windings give it that form. The term needed explaining because it had yet to be defined there and has another meaning in se’if 11.
 
 ## סעיף 13 / Se’if 13
 
@@ -2329,8 +2329,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — נעשו בשיעור ואחר כך נקרע הנקב והציצית ירדה למטה מקשר אגודל, כשר (מנחות מ״ב ע״א). וכן אם נפרמו חוטי הערב והשפה התקרבה עד פחות מהשיעור. בקריעת הנקב השינוי הוא כלפי מטה בלבד. להידור תופרים אימרה סביב הנקב למנוע קריעה, וכן בשפה התחתונה למנוע פרימת הערב.
-- **EN** — If they were attached within the limits and the hole later tore so that the tzitzit dropped below the thumb-joint minimum, they remain valid (Menachot 42a). The same applies when weft threads come loose and bring the edge within less than the minimum distance. A tear at the hole can only shift the tzitzit downward. For hiddur, stitch around the hole to prevent tearing and hem the lower edge to keep the weft from coming loose.
+- **HE** — נעשו בשיעור ואחר כך נקרע הנקב והציצית ירדה למטה מקשר אגודל, כשר (מנחות מ״ב ע״א). וכן אם נפרמו חוטי הערב והשפה התקרבה עד פחות מהשיעור. השינוי המתואר מקרב את הציצית לשפה, ולא מרחיק אותה מעבר לשלושה גודלין. להידור תופרים אימרה סביב הנקב למנוע קריעה, וכן בשפה התחתונה למנוע פרימת הערב.
+- **EN** — If they were attached within the limits and the hole later tore so that the tzitzit dropped below the thumb-joint minimum, they remain valid (Menachot 42a). The same applies when weft threads come loose and bring the edge within less than the minimum distance. In these cases the distance from the edge decreases. The tzitzit do not move beyond the maximum. For hiddur, stitch around the hole to prevent tearing and hem the lower edge to keep the weft from coming loose.
 
 ### טעם הדין / Rationale
 
@@ -2353,13 +2353,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אימרת ערב בלא שתי (שליא״ק, ולפנים אורילאיי״ו) אינה מגוף הטלית, והמטיל בה פסול אף כשהיא רחבה. כשהנקב בבגד, טוב ששיעור קשר אגודל יהיה בלעדיה, ושלושה גודלין עמה. אם היא רחבה הרבה, יחתכנה לגמרי בכנפות, וכן מנהגנו. כן יחתוך שם בליטות של שתי בלא ערב או ערב בלא שתי.**
-- **EN** — **Tallit weavers customarily leave an edge of weft without warp, called shliak and formerly called orilayyo. This edge is outside the body of the garment, and tzitzit inserted there are invalid even if it is wide. When the hole is in the garment itself, it is preferable to meet the thumb-joint minimum excluding the edge and to include the edge when measuring the three-thumbbreadth maximum. If the edge is very wide, trim it away completely at the corners, as the author’s community does. Also trim any protrusions there consisting of warp alone or weft alone.**
+- **HE** — **אימרת ערב בלא שתי אינה גוף הטלית, והמטיל בה פסול גם כשהיא רחבה. אם הנקב בבגד, טוב למדוד קשר אגודל בלעדיה ושלושה גודלין עמה. אימרה רחבה או בליטות שתי בלא ערב או להפך יחתוך לגמרי בכנפות, כמנהג מקומו.**
+- **EN** — **An edge of weft without warp is outside the body of the tallit. Tzitzit attached there are invalid even if the edge is wide. When the hole is in the garment itself, it is preferable to meet the thumb-joint minimum excluding the edge and to include the edge when measuring the three-thumbbreadth maximum. Trim away a wide edge or protrusions of warp alone or weft alone at the corners, as practiced in the Aruch HaShulchan’s community.**
 
 ### טעם הדין / Rationale
 
-- **HE** — ״על כנפי בגדיהם״ מצריך הטלה בגוף הבגד. כשהנקב בגוף הבגד, דרך האורגים להשאיר את האימרה מצדיקה לצרפה לשני השיעורים, אך ההיתר אינו ברור. החיתוך מוציא מן הספק. השולחן ערוך (סעיף י״א) מכנה את האימרה ״גדיל״, וטעמו אינו ברור למחבר.
-- **EN** — “On the corners of their garments” requires attachment to the body of the garment. When the hole is there, the customary edge can be included in both measurements, though the author finds that permission uncertain. Trimming removes the doubt. Shulchan Aruch (se’if 11) calls the edge a gedil, a usage the author leaves unexplained.
+- **HE** — ״על כנפי בגדיהם״ מצריך הטלה בגוף הבגד. כשהנקב בגוף הבגד, דרך האורגים להשאיר את האימרה, ולכן יש מקום לצרפה לשני השיעורים. בעל ערוך השולחן אינו רואה היתר זה כברור. החיתוך מוציא מן הספק. השולחן ערוך (סעיף י״א) מכנה את האימרה ״גדיל״, וטעמו אינו ברור למחבר.
+- **EN** — “On the corners of their garments” requires attachment to the body of the garment. When the hole is there, its customary construction provides grounds for including it in both measurements. The Aruch HaShulchan leaves this possibility in doubt. Trimming removes the doubt. Shulchan Aruch (se’if 11) calls the edge a gedil, a usage the author leaves unexplained.
 
 ## סעיף 17 / Se’if 17
 
@@ -2370,7 +2370,7 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — כרך אפילו חוליא אחת, היינו קבוצת כריכות שבין קשר לקשר, וקשר אפילו קשר אחד כשהחוטים מחוברים, פסול. גם שני קשרים בלי כריכה פוסלים. בשני נקבים, אפילו קשר אחד שיכול להתקיים פוסל.
+- **HE** — כרך אפילו חוליא אחת, היינו קבוצת כריכות שבין קשר לקשר, וקשר אפילו קשר אחד כשהחוטים מחוברים, פסול. גם שני קשרים בלי כריכה פוסלים. כשעושה שני נקבים (סעיף כ), אפילו קשר אחד שיכול להתקיים פוסל.
 - **EN** — With the strands still joined, even one winding section, a group of turns between knots, together with one knot invalidates the tzitzit. Two knots alone also invalidate them. When using two holes, even a single knot that can hold is enough to invalidate them.
 
 ### טעם הדין / Rationale
@@ -2382,16 +2382,16 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מחלק בידו את שמונת הקצוות ארבעה לכל צד וקושר שני קשרים זה על זה. כורך את החוט הארוך סביב שבעת האחרים ושוב קושר שני קשרים זה על זה. חוזר כך עד חמישה קשרים כפולים וארבע חוליות של כריכות ביניהם. מדינא אין שיעור לכריכות ולקשרים. כרך רוב האורך או חוליה אחת בלבד, כשר. כרך כולו, פסול מפני שאין פתיל.**
-- **EN** — **Hold the eight ends in two groups of four and tie two knots, one atop the other. Wind the long strand around the other seven and again tie two knots, one atop the other. Repeat until there are five double knots with four groups of windings between them. The law sets no fixed measure for windings or knots. Winding most of the length or making only one group is valid. Winding the entire length is invalid because it leaves no loose strands.**
+- **HE** — **מחלק שמונה קצוות לארבעה מכל צד וקושר קשר כפול. כורך את הארוך סביב השבעה וחוזר וקושר, עד חמישה קשרים כפולים וארבע חוליות. אין שיעור לכריכות ולקשרים. חוליה אחת מספיקה, וכן כריכת הרוב כשרה. כרך הכול, פסול מחסרון פתיל.**
+- **EN** — **Divide the eight ends into two groups of four and tie a double knot. Wind the long strand around the other seven and tie another double knot. Repeat until there are five double knots and four groups of turns. There is no fixed measure for turns or knots. One group suffices, and winding most of the length is valid. Winding the whole length is invalid because it leaves no loose strands.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
 - **HE** — להידור, שליש גדיל ושני שלישים פתיל, ארבעה ושמונה גודלים בהתאמה, כרבנו תם בסעיף י״א. המנהג לעשות בחוליות כסדרן שבע, שמונה, אחת עשרה ושלוש עשרה כריכות שלמות, כמניין ״ה׳ אחד״. ראוי שכל רווח בין קשר לקשר יהיה כרוחב אגודל ושווה לאחרים. מרווחים מעט את הכריכות בחוליה הראשונה ומצופפים אותן הרבה באחרונה.
 - **EN** — For hiddur, follow Rabbenu Tam (se’if 11) with one-third wrapped and two-thirds loose, four and eight thumbbreadths respectively. The custom is to make seven, eight, eleven, and thirteen complete turns in the successive groups, totaling the Hebrew numerical value of “Hashem is one.” Ideally, the spaces between knots are equal and measure one thumbbreadth each. Space the turns slightly farther apart in the first group and much closer together in the last.
 
-- **HE** — יש קושרים את קצה כל חוט כדי שלא ייפרם השיזור, וסוברים שאין בכך הוספה על הקשרים. יש מקפידים משום מוסיף (לבוש ומגן אברהם ס״ק כ״ג). מנהגנו שלא לקשור, כי חוטינו שזורים היטב ואינם נפרמים.
-- **EN** — Some tie the tip of each strand to prevent it from unraveling and hold that this does not count as adding to the knots. Others refrain because it counts as an extra knot (Levush and Magen Avraham, subsection 23). Our custom is to leave the tips untied because our strands are plied securely and do not unravel.
+- **HE** — יש קושרים את קצה כל חוט כדי שלא ייפרם השיזור, וסוברים שאין בכך הוספה על הקשרים. יש מקפידים משום מוסיף (לבוש ומגן אברהם ס״ק כ״ג). במקומו של בעל ערוך השולחן לא קשרו, שחוטיהם שזורים היטב ואינם נפרמים.
+- **EN** — Some tie the tip of each strand to prevent it from unraveling and hold that this does not count as adding to the knots. Others are concerned it could count as an extra knot (Levush and Magen Avraham, subsection 23). The Aruch HaShulchan reports that his community left the tips untied because their strands were plied securely and did not unravel.
 
 ## סעיף 19 / Se’if 19
 
@@ -2405,8 +2405,8 @@
 - **HE** — מודדים את הכנף כשהיא פרושה. אם הקשר מכווץ אותה לפחות מקשר אגודל, כשרה כשבפרישתה יש שיעור. למעלה משלושה גודלים כשהיא פרושה פסולה, אף שכיווצה לתוך השיעור.
 - **EN** — Measure the corner when spread flat. If the knot bunches it to less than the thumb-joint measure, it is valid if it meets the measure when spread flat. A hole beyond three thumbbreadths when flat is invalid even if bunching the corner brings it within the limit.
 
-- **HE** — יש אוסרים לשים דבר כלשהו בנקבי הציצית משום ״מעל דמעל״. יש מתירים וכן המנהג, והמחבר מתיר בלי פקפוק אף תפירת עור בנקבים כשהיא לחיזוק בלבד.
-- **EN** — Some forbid putting anything in the tzitzit holes on the grounds that the tzitzit would then sit on an intervening layer. Others permit it, and that is the custom. The author permits even sewing leather at the holes when it serves only as reinforcement.
+- **HE** — יש אוסרים לשים דבר כלשהו בנקבי הציצית משום ״מעל דמעל״. יש מתירים וכן המנהג, ובעל ערוך השולחן מתיר בלי פקפוק אף תפירת עור בנקבים כשהיא לחיזוק בלבד.
+- **EN** — Some forbid putting anything in the tzitzit holes on the grounds that the tzitzit would then sit on an intervening layer. Others permit it, and that is the custom. The Aruch HaShulchan permits even sewing leather at the holes when it serves only as reinforcement.
 
 ## סעיף 20 / Se’if 20
 
@@ -2429,20 +2429,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מצווה לעשות ציצית מצמר משובח משום ״ואנוהו״. צמר גרוע שאינו ראוי לאריגת בגד פסול אפילו בדיעבד, ובכלל זה צמר שנתפס בקוצים כשהצאן רובצים בהם ונימים שנתלשו מהבהמה. גם שיירי שתי מסוף האריג וכיוצא בהם פסולים, אף אם נטוו תחילה לשם ציצית ואחר כך נמלך לעשות מהם בגד.**
-- **EN** — **It is a mitzvah to use fine wool for tzitzit, in keeping with “and I will glorify Him.” Wool too inferior for weaving a garment is invalid even if the tzitzit have already been made. Examples include wool caught on thorns when the sheep lie among them and fibers pulled from the animal. Leftover warp threads at the end of the fabric and the like are invalid even if first spun for tzitzit and later repurposed for a garment.**
+- **HE** — **משום ״ואנוהו״ יעשה ציצית מצמר משובח. צמר שאינו ראוי לאריגה, כגון הנאחז בקוצים או הנימים שנתלשו מהבהמה, פסול. גם שיירי שתי וכיוצא בהם פסולים אף אם נטוו לשמה ואחר כך נועדו לאריגה.**
+- **EN** — **It is a mitzvah to use fine wool for tzitzit, in keeping with “and I will glorify Him.” Wool too inferior for weaving a garment is invalid even if the tzitzit have already been made. Examples include wool caught on thorns when the sheep lie among them and fibers pulled from the animal. Leftover warp threads at the end of the fabric and the like are invalid even when they were first spun for tzitzit and then repurposed for a garment.**
 
 ### טעם הדין / Rationale
 
-- **HE** — צמר שאינו ראוי לבגד אינו מין כנף, ויש בעשייה ממנו גם ביזוי מצווה. הדוגמאות לצמר הפסול מובאות במנחות מ״ב ע״א, ולעניין ביזוי עיין מגן אברהם ס״ק ט׳. גם שיירי שתי פסולים משום ביזוי. אם לא נטוו לשם ציצית, פסולים גם מחמת כן (ט״ז ס״ק ד׳).
-- **EN** — Wool unsuitable for clothing is outside the category of garment material, and using it also demeans the mitzvah. Menachot 42a lists the examples of invalid wool. See Magen Avraham, subsection 9, on demeaning the mitzvah. Leftover warp threads are also invalid on that ground. If the threads were spun without intent for tzitzit, that independently invalidates them (Taz, subsection 4).
+- **HE** — בצמר זה חסר מין כנף ויש בו ביזוי מצווה (מנחות מ״ב ע״א ומגן אברהם סק״ט). שיירי שתי פסולים משום ביזוי. אם לא נטוו לשמה, זהו פסול נוסף (ט״ז סק״ד).
+- **EN** — Wool unsuitable for clothing is outside the category of garment material, and using it also demeans the mitzvah. See Menachot 42a and Magen Avraham, subsection 9. Leftover warp threads are also invalid on that ground. If the threads were spun without intent for tzitzit, that independently invalidates them (Taz, subsection 4).
 
 ## סעיף 22 / Se’if 22
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ציצית שנעשתה מצמר גזול פסולה, ש״ועשו להם״ משמע משלהם. טלית גזולה פסולה אף שהציציות שלו, משום ״כסותך״ (פרי מגדים). הקונה טלית או ציצית והמוכר דוחק לקבל מעות באופן שהקניין עדיין לא חל (חו״מ ק״צ), אינו מברך עליה (משנה ברורה), אלא אם ידוע שהמוכר לא ייטול אותה בחזרה וימתין למעות כדרך הסוחרים.**
-- **EN** — **Tzitzit made from stolen wool are invalid, since “they shall make for themselves” implies they must be made from their own material. A stolen tallit is invalid even if the tzitzit belong to the wearer, because the Torah says “your garment” (Pri Megadim). If the seller of a tallit or tzitzit presses for payment and ownership has yet to pass (Choshen Mishpat 190), the buyer cannot recite a blessing (Mishnah Berurah), unless it is known that the seller will leave the item with the buyer and wait for payment, as merchants commonly do.**
+- **HE** — **ציצית מממון גזול שלא נקנה לגזלן פסולה (ראו המחלוקת בסעיפים כ״ג–כ״ד), ש״ועשו להם״ משמע משלהם. טלית גזולה פסולה אף שהציציות שלו, משום ״כסותך״ (פרי מגדים). הקונה טלית או ציצית והמוכר דוחק לקבל מעות באופן שהקניין עדיין לא חל (חו״מ ק״צ), אינו מברך עליה (משנה ברורה), אלא אם ידוע שהמוכר לא ייטול אותה בחזרה וימתין למעות כדרך הסוחרים.**
+- **EN** — **Tzitzit made from stolen material that has not passed into the maker’s ownership are invalid (see the dispute in se’ifim 23–24), since “they shall make for themselves” implies they must be made from their own material. A stolen tallit is invalid even if the tzitzit belong to the wearer, because the Torah says “your garment” (Pri Megadim). If the seller of a tallit or tzitzit presses for payment and ownership has yet to pass (Choshen Mishpat 190), the buyer cannot recite a blessing (Mishnah Berurah), unless it is known that the seller will leave the item with the buyer and wait for payment, as merchants commonly do.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2453,8 +2453,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמ״א, ציצית מחוטים גזולים פסולה אף לאחר יאוש. אם גזל צמר וטוואו לחוטים, הציצית כשרה ללבישה כשקנה את הצמר בשינוי, אבל לכתחילה אסור לעשותה. אין לברך עליה אפילו כשקנה בשינוי (סימן תרמ״ט).**
-- **EN** — **According to Rema, tzitzit made from stolen strands are invalid even after the owner gives up hope of recovery. If one stole raw wool and spun it into strands, the tzitzit are valid to wear once the wool is acquired through a change, though one may not make them this way in the first place. A blessing is forbidden even after acquisition through a change (Siman 649).**
+- **HE** — **לרמ״א, ציצית מחוטים גזולים פסולה אף לאחר יאוש, כשאין בהם שינוי הקונה. אם גזל צמר וטוואו לחוטים, הציצית כשרה ללבישה כשקנה את הצמר בשינוי, אבל לכתחילה אסור לעשותה. אין לברך עליה אפילו כשקנה בשינוי (סימן תרמ״ט).**
+- **EN** — **According to Rema, tzitzit made from stolen strands remain invalid even after the owner gives up hope of recovery if there has been no change sufficient to give the thief ownership. If one stole raw wool and spun it into strands, the tzitzit are valid to wear once the wool is acquired through a change, though one may not make them this way in the first place. A blessing is forbidden even after acquisition through a change (Siman 649).**
 
 ### טעם הדין / Rationale
 
@@ -2475,15 +2475,15 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — אם הרמב״ם פוסל גם לאחר יאוש, המחבר מציע שהטווייה צריכה להתחיל לשמה. אז עדיין לא קנה ביאוש לבדו, ואף אם קנה בגמר הטווייה ביאוש ושינוי, כוונת לשמה אינה חלה בתחילתה בלי דעת הבעלים.
-- **EN** — If Rambam invalidates the wool even after ye’ush, the author suggests that spinning must begin lishmah while the wool is still another’s, since ye’ush alone does not confer ownership. Even if ye’ush and the change confer ownership once spinning is complete, the initial intent cannot take effect without the owner’s consent.
+- **HE** — אם הרמב״ם פוסל גם לאחר יאוש, בעל ערוך השולחן מציע שהטעם הוא שכוונת לשמה צריכה לחול בתחילת הטווייה. אז עדיין לא קנה ביאוש לבדו, ואין הכוונה חלה בלי דעת הבעלים אף אם קנה בגמר הטווייה.
+- **EN** — If Rambam invalidates the wool even after ye’ush, the Aruch HaShulchan suggests a reason: the lishmah intention must take effect at the start of spinning. At that point, ye’ush alone has not transferred ownership, and the intention cannot take effect without the owner’s consent even if ownership passes by the end of the spinning.
 
 ## סעיף 25 / Se’if 25
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, חוטי ציצית שאולים נחשבים בדרך כלל הלוואה. מחזיר חוטים אחרים, והראשונים כשׁלו. אם התנה להחזיר אותם חוטים, לדעת המחבר מטילם בטליתו בלי ברכה. בכך הוא מסיר איסור לבישת בגד ארבע כנפות בלי ציצית, ולקיום המצווה צריך ציצית משלו.**
-- **EN** — **According to Beit Yosef, borrowed tzitzit strands are ordinarily treated as a loan to be repaid with equivalent strands, and the original strands count as the borrower’s own. If the lender stipulates that the same strands must be returned, the author permits attaching them without a blessing. This removes the prohibition of wearing a four-cornered garment without tzitzit. Fulfilling the mitzvah requires tzitzit of one’s own.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, חוטי ציצית שאולים נחשבים בדרך כלל הלוואה. מחזיר חוטים אחרים, והראשונים כשׁלו. אם התנה להחזיר אותם חוטים, לדעת המחבר מטילם בטליתו בלי ברכה. בכך הוא מסיר איסור לבישת בגד ארבע כנפות בלי ציצית, ולקיום המצווה צריך ציצית משלו.**
+- **EN** — **According to Rabbi Yosef Karo in the Shulchan Aruch, borrowed tzitzit strands are ordinarily treated as a loan to be repaid with equivalent strands, and the original strands count as the borrower’s own. If the lender stipulates that the same strands must be returned, the author permits attaching them without a blessing. This removes the prohibition of wearing a four-cornered garment without tzitzit. Fulfilling the mitzvah requires tzitzit of one’s own.**
 
 ### טעם הדין / Rationale
 
@@ -2499,13 +2499,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף בשם הרמב״ם, צמר בהמה שהשתחוו לה פסול לציצית, ופשתן שהשתחוו לו בעודו נטוע כשר לאחר שנשתנה. בדיעבד אפשר שגם הצמר כשר (מגן אברהם סימן תקפ״ו ס״ק ו׳). מתוספות בעבודה זרה משמע ששניהם פסולים, ואולי אף בדיעבד. המחבר משאיר זאת בצריך עיון.**
-- **EN** — **According to Beit Yosef, following Rambam, wool from an animal that was worshipped is invalid for tzitzit, and flax worshipped while planted is valid once it has changed form. The wool too may be valid after the fact (Magen Avraham, Siman 586, subpar. 6). Tosafot in Avodah Zarah appears to invalidate both materials, possibly even after the fact. The author leaves the question unresolved.**
+- **HE** — **לשולחן ערוך כדעת הרמב״ם, צמר בהמה שהשתחוו לה פסול לציצית, ופשתן שהשתחוו לו בעודו נטוע כשר לאחר שנשתנה. בדיעבד אפשר שגם הצמר כשר (מגן אברהם סימן תקפ״ו ס״ק ו׳). מתוספות בעבודה זרה משמע ששניהם פסולים, ואולי אף בדיעבד. המחבר משאיר זאת בצריך עיון.**
+- **EN** — **According to Shulchan Aruch, following Rambam, wool from an animal that was worshipped is invalid for tzitzit, and flax worshipped while planted is valid once it has changed form. The wool too may be valid after the fact (Magen Avraham, Siman 586, subpar. 6). Tosafot in Avodah Zarah appears to invalidate both materials, possibly even after the fact. The author leaves the question unresolved.**
 
 ### טעם הדין / Rationale
 
 - **HE** — שינוי עשוי לקנות בגזל, אבל צמר או פשתן האסורים בהנאה, וכל שכן כשנעבדו בעצמם, אוסרים גם את הנעשה מהם בכל שינוי (רש״י עבודה זרה מ״ו ע״א). ההשתחוויה לבעל חיים או למחובר אוסרת לגבוה בלבד (עבודה זרה מ״ה ע״א ותמורה פרק ו׳). לכן מעיקר הדין, לאחר שינוי, צמר הבהמה והפשתן הנטוע מותרים לציצית. בצמר שנותר ניכר פוסלים משום ביזוי מצווה, ובפשתן שהפך מצמח לחוטים אין מקורו ניכר (מגן אברהם ס״ק י״ב).
-- **EN** — A change can confer ownership of stolen material. Wool or flax prohibited for benefit, especially when the fibers themselves were worshipped, remains prohibited in every form made from it (Rashi, Avodah Zarah 46a). Worshipping a living animal or a plant still rooted bars it only from use for the altar (Avodah Zarah 45a and Temurah, ch. 6). In principle, their wool and flax can therefore be used for tzitzit after a change. Wool remains recognizable as wool, so using it debases the mitzvah, whereas flax is no longer recognizable as the plant once it has become thread (Magen Avraham, subpar. 12).
+- **EN** — A change can confer ownership of stolen material. Wool or flax prohibited for benefit, especially when the fibers themselves were worshipped, remains prohibited in every form made from it (Rashi, Avodah Zarah 46a). Worshipping a living animal or a plant still rooted bars it only from use for the altar (Avodah Zarah 45a and Temurah, ch. 6). In principle, their wool and flax can therefore be used for tzitzit after a change. The wool is still recognizable in its new form, so using it debases the mitzvah, whereas flax is no longer recognizable as the plant once it has become thread (Magen Avraham, subpar. 12).
 
 # Orach Chaim — סימן 12
 

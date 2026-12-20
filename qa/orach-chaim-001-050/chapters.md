@@ -12,6 +12,7 @@
 | 8 | 23 | 22 | 3400 | 1634 → 1785 | 2613 → 2817 | 48.1% → 52.5% |
 | 9 | 28 | 21 | 3377 | 1628 → 1690 | 2498 → 2589 | 48.2% → 50.0% |
 | 10 | 22 | 20 | 3409 | 1755 → 1795 | 2710 → 2759 | 51.5% → 52.7% |
+| 11 | 26 | 22 | 3973 | 2388 → 2377 | 3804 → 3826 | 60.1% → 59.8% |
 
 ## Siman 1
 
@@ -62,3 +63,7 @@ Checked the Rambam’s disagreement on tekhelet alone against 2–3, and reconci
 ## Siman 10
 
 Reconciled the definition of a corner in 1–4 with the curve measure in 22, and distinguished garment folds, stitched corners, and closing a majority of the sides. Kept Rambam’s replacement case separate from intentional addition in 12–14. The wrapping question in 20 was checked against 8:4 and remains open in the source. Structural checks passed.
+
+## Siman 11
+
+Reconciled plying and intent in 1–8, the three measures in 11 with the customary proportions in 18, and the position of the holes in 13–20. Distinguished ownership, acquisition, and lishmah in 22–25. Structural QA passed.
