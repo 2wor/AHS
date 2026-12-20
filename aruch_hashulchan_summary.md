@@ -59576,3 +59576,19 @@
 
 - **HE** — יש מתירים לגבל אפר לסתימה מפני ששומר החום לאוכל נפש או שאינו בר גיבול. לר״י רק כשנתן מים מערב יום טוב, ולרבינו תם אף אז אינו מגבל אלא מניח בלי גיבול. מנהגנו לאסור אף באפר משום ספק איסור תורה.
 - **EN** — Some allow mixing ash for a seal because it preserves heat for food or does not undergo halachic kneading. Ri allows only if water was added before Yom Tov. Rabbeinu Tam forbids mixing even then and only allows placing it unmixed. The custom prohibits mixing ash because of a possible Torah prohibition.
+
+# Orach Chaim — סימן 508
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מלבנים רעפים או אבנים לצלות ולאפות עליהם מפני שמחסמם ומתקן כלי. לרשב״א ורבינו ירוחם נאסרו חדשים בלבד, וסתימת רמב״ם, טור ושולחן ערוך אף בישנים שמתחזקים עוד. המחבר תמה על שינוי הלשון לאבנים, אך אוסר גם בהן.**
+- **EN** — **Do not heat roof tiles or stones to roast or bake on them, since heating hardens and finishes them. Rashba and Rabbeinu Yerucham forbid only new tiles. Rambam, Tur and Shulchan Aruch speak without qualification, implying that old ones also harden further. The author questions the change from tiles to stones in the wording but prohibits stones too.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שוברים חרס, חותכים נייר או מבקעים קנה להכנת שימוש לצליית מליח, שהרי מתקן כלי. לרש״י משמשים כחציצה על האסכלה, ולרמב״ם הקנה נעשה כשיפוד. מותר לשבור אגוזים במטלית בלי לחוש שמא תיקרע, שקריעתה קלקול ואינה על מנת לתפור.**
+- **EN** — **Do not break pottery, cut paper or split a reed to prepare it for roasting salted fish, since that makes an implement. Rashi describes a barrier on the metal grill, while Rambam describes turning a reed into a spit. One may crack nuts wrapped in cloth without concern that it will tear, since that would damage it and is not tearing in order to sew.**
