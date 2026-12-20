@@ -61958,3 +61958,54 @@
 
 - **HE** — התנה לאחר המועד ועשה במועד, מותר בדיעבד ואין מוחים אלא כשהדבר מפורסם. במלאכת מצוה יש מתירים אמירה בתלוש, ולמחבר לא במחובר אף בבית כנסת. אריס מותר לעבוד בשדה.
 - **EN** — If instructed to work after the festival but the contractor did it during the festival, it is permitted after the fact and no protest is required unless conspicuous. Some permit instructing a non-Jew for a mitzvah on detached property, while the author excludes attached construction even for a synagogue. A sharecropper may work the field.
+
+# Orach Chaim — סימן 544
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עושים צרכי רבים במועד: מתקנים קלקולי מים, דרכים ורחובות, חופרים מקורות שתייה, מכנסים להם מים ומתקנים סדקים, מסירים קוצים ומודדים מקוואות. נמצא מקווה חסר, ממשיכים אליו מים להשלימו.**
+- **EN** — **Public needs may be met on Chol Hamoed. Repair public water systems, roads and streets, dig drinking-water sources, gather water and repair cracks, remove thorns, and measure mikvaos. If a mikveh is deficient, channel water into it to complete its measure.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוחי בית דין מפקירים כלאים, ופודים שבויים, ערכים, חרמים והקדש. עושים מעשי סוטה, פרה, עגלה ערופה, רציעת עבד וטהרת מצורע, ומציינים קברים שנמחה סימונם. אלה צרכי רבים, ורבים מהם מתאימים לחילופי העונות או לקיבוץ העם בירושלים.**
+- **EN** — **Court agents declare mixed crops ownerless. The public may redeem captives, valuation pledges, dedicated property and Temple property, carry out the laws of sotah, the red heifer, the heifer for an unsolved killing, piercing a servant’s ear and purifying a metzora, and restore washed-away grave markers. These serve the public, and many fit seasonal changes or the people’s gathering in Jerusalem.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעשה הדיוט לציבור מותר אף שלא לצורך המועד ואף כשהתכוונו לדחותו למועד. מעשה אומן לצורך הרבים במועד מותר אף כשנדחה במכוון. צריך זמן שהציבור פנוי ומתאסף, שאחרת כל אחד סומך על חברו.**
+- **EN** — **Unskilled public work may be done even without a festival need and even if deliberately postponed to the festival. Skilled public work required during the festival is also permitted despite deliberate postponement. A time when people gather and are free is needed because otherwise each relies on others to act.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסלקים עפר ואבנים מבורות ומעיינות ציבוריים ומכינים חריץ מעשה הדיוט למים אף כשאין צורך מיידי, גם בטורח ובפרסום. בורות חדשים מעשה אומן עושים רק לצורך הרבים במועד, אף כשהמלאכה נדחתה במכוון.**
+- **EN** — **Clear debris from public wells and springs and make an unskilled channel for water even without immediate need, despite effort and publicity. New wells requiring skilled work are allowed only when the public needs them during the festival, even if deliberately scheduled then.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חופרים בור חדש ליחיד אף לצורך היום כשלא דחה במכוון, אלא בפיקוח נפש. בור קיים מתקנים כשצריך היום. מי גשמים מן הגגות אפשר להמשיך אף בלא צורך מיידי, בלי טרחה מרובה. לא יביא דרך חריץ.**
+- **EN** — **Do not dig a new private well even for immediate use and without deliberate postponement, except to save life. An existing well may be repaired when needed then. Rainwater may be directed from roofs even without immediate need, where it takes little effort, but not through a ditch.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים עבודת רבים כשיש ממונה היכול לעשותה על דעתו. המחבר חולק, שמינויים היו גם בזמן חז״ל ולא ביטלו את ההיתר, ואף לממונה יש מניעות.**
+- **EN** — **Some prohibit public work if an official can arrange it on his own authority. The author disagrees. Such appointments existed in Talmudic times without removing the allowance, and officials also face obstacles.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א היתר הרבים במלאכת אומן הוא לצרכי הגוף, לא לבניין בית כנסת או לשאר מצוה. יש מתירים לבנות כשיש חשש שימנעו אחר כך, לתקן ספסלים למנוע מחלוקת או לבנות מרחץ מעשה הדיוט. המחבר אינו מכיר מנהג תיקונים כאלה ומורה לשקול לפי צורך המקום ולהתרחק מהיתרים הגורמים זלזול.**
+- **EN** — **Rema permits skilled public work for bodily needs, but not for building a synagogue or other mitzvah work. Some permit construction if permission is likely to be withdrawn, repairing benches to avoid discord, or unskilled construction of a bathhouse. The author did not observe such repairs and leaves exceptional needs to local judgment, urging restraint where the festival would be slighted.**
