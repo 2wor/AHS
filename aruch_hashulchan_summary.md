@@ -56964,3 +56964,146 @@
 
 - **HE** — המחבר מבאר בדעת מהרי״ל שלעניין ברכה אחרונה ספק אם הגדה והלל מפסיקים, ומקילים שלא לברך. בכוס החובה אי אפשר להימנע משתייה, ולכן התקנה מחייבת לברך לפניה כדי שלא ייהנה מספק בלי ברכה.
 - **EN** — The author explains Maharil’s distinction. Haggadah and Hallel are doubtful interruptions for the concluding blessing, which is omitted. For each required cup one cannot avoid drinking. The enactment therefore allows and requires a blessing before it, avoiding doubtful benefit without a blessing.
+
+# Orach Chaim — סימן 475
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר כוס שני נוטל ידיו בברכת ״על נטילת ידים״, שמא הסיח דעתו בשעת ההגדה. אילו כיוון בנטילה הראשונה לסעודה, בירך ושמר ידיו, יש מקום לפטור נטילה שנייה, שאין הנטילה צריכה כוונה גמורה מלכתחילה לשם פת. למעשה עיין סעיף הבא.**
+- **EN** — **After cup two, wash with the blessing Al Netilas Yadayim, since attention may have lapsed during Haggadah. If at the first washing he intended to cover the meal, blessed and kept his hands clean, there are grounds to dispense with a second washing, since the original washing need not be specifically for bread. See the next se’if for practice.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף ולמחבר אין לכוון בנטילה הראשונה לפטור את השנייה, כדי שלא לבטל את שתי הנטילות שקבעו חכמים. כן המנהג ואין לשנות.**
+- **EN** — **Beis Yosef and the author rule against intending the first washing to replace the second, so as to preserve both washings fixed by the Sages. Follow the custom.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוחז שלוש מצות, הפרוסה בין השלמות, ומברך המוציא ועל אכילת מצה לצאת ידי החולקים איזו מהן לכל ברכה. בוצע מן העליונה והפרוסה יחד ואוכל כזית מכל אחת בהסיבה. אם אינו יכול שתיהן יחד, אוכל תחילה מן השלמה להמוציא ואחר כך מן הפרוסה למצה, כדעת רוב הפוסקים.**
+- **EN** — **Hold the three matzos, the broken one between the whole ones, and bless Hamotzi and Al Achilas Matzah to accommodate the dispute over which matzah takes each blessing. Break from the top and broken matzos together and eat a kezayis from each while reclining. If unable to eat them together, eat from the whole one first for Hamotzi and then from the broken one for matzah, following most authorities.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מהדר לבלוע שני זיתים יחד, ולפחות כזית כאחד אם אפשר. למהרי״ל יכול לאכול מעט מעט ברצף. בדיעבד אף בהפסק יצא אם מתחילת האכילה עד סופה לא עבר כדי אכילת פרס.**
+- **EN** — **The Shulchan Aruch prefers swallowing both kezaysim together, or at least one at once if possible. Maharil allows eating small amounts in succession. After the fact a pause does not invalidate if the time from starting to finishing is within the time to eat a pras.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מצריך כזית גם מן המוציא, שהאכילה הראשונה כבר יכולה לקיים מצה, והכזית השני נאכל בכוונה מיוחדת למצה לפי סדר הברכות.
+- **EN** — The author requires a kezayis from the Hamotzi matzah because the first eating can already fulfill matzah, and the second kezayis is then eaten with specific mitzvah intent according to the order of the blessings.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשולחן ערוך טובל במלח. לרמ״א אין נוהגים כך בשני הלילות, לחיבוב המצה בלא תערובת. המחבר מציין שאפשר שנהגו בזמנו לטבול לטעם טוב. הרמב״ם טובל בחרוסת, ואין המנהג כן.
+- **EN** — The Shulchan Aruch dips in salt. Rema’s custom omits it both nights to cherish the pure matzah. The author notes that people may now dip it for better flavor. Rambam dips in charoses, which the custom does not follow.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקע כזית מרור בחרוסת, אינו משהה ומנערה כדי לשמור את המרירות. מברך ״על אכילת מרור״ ואוכל בלי הסיבה זכר לעינוי, ואם הסב יצא. בזמן הזה אין יוצאים במצה בכריכה תחילה, שמרור דרבנן מבטל מצה דאורייתא אף לשיטת הלל.**
+- **EN** — **Dip a kezayis of maror fully in charoses, without leaving it there, and shake it off to preserve bitterness. Say Al Achilas Maror and eat without reclining to recall suffering. Reclining does not invalidate. Today the initial matzah cannot be fulfilled in a sandwich because rabbinic maror would nullify Torah matzah even for Hillel.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכל מצה ומרור לחוד ואחר כך כורך מהמצה השלישית עם מרור, אומר ״זכר למקדש כהלל״ ואוכל בהסיבה. אי אפשר לסמוך על מרור שבכריכה בלבד, שמא הלכה כחכמים והמצה הרשות מבטלת מרור מצוה.**
+- **EN** — **Eat matzah and maror separately, then make a sandwich of the third matzah and maror, say “in remembrance of the Temple, following Hillel,” and eat reclining. One cannot rely on the sandwich for maror alone, because the Sages may rule that the sandwich is optional and its nonrequired matzah could nullify the required maror.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך טובל כורך בחרוסת, ולרמ״א יש נוהגים שלא. המחבר ורוב האחרונים טובלים. אין מברכים האדמה על מרור, שהוא בסעודה וברכת כרפס פוטרתו. לא יפסיק בדיבור שאינו מן העניין עד כורך, שברכות מצה ומרור יחולו עליו. אם הפסיק אינו חוזר ומברך.**
+- **EN** — **The Shulchan Aruch dips korech in charoses, while Rema cites a custom not to. The author and most later authorities dip. Do not say Ha’adamah on maror, which is part of the meal and covered by karpas. Avoid unrelated speech until korech so the matzah and maror blessings cover it. If he spoke, do not repeat the blessings.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בזמן המקדש כורך מצה ומרור, טובל בחרוסת ומברך ״על אכילת מצות ומרורים״, ואם אוכלן לחוד מברך על כל אחד. אחר כך אוכל חגיגת י״ד בברכת הזבח ואחריה פסח בברכת הפסח, ואין ברכה אחת פוטרת חברתה. בזמן הזה מברך המוציא ועל אכילת מצה, טובלה בחרוסת ואוכלה, ואחריה מרור דרבנן בברכתו ובחרוסת. חוזר וכורכן בחרוסת בלי ברכה זכר למקדש.**
+- **EN** — **Rambam rules that in Temple times one wrapped matzah and maror, dipped them in charoses and blessed Al Achilas Matzos Umerorim. If eaten separately, each took its own blessing. Then came the fourteenth-day chagigah with its blessing, followed by the Pesach offering with its own blessing. Neither blessing covered the other. Today one blesses Hamotzi and Al Achilas Matzah and eats the matzah dipped in charoses, then eats the rabbinic maror with its blessing and charoses. Finally one dips both together and eats without a blessing in remembrance of the Temple.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על הרמב״ם: להלל היו שלושה בכריכה ואין יוצאים בנפרד, ולחכמים עיקר הדין לאכלם בנפרד גם אם יוצא בכריכה. ואם פסק כהלל, למה מצריך מרור בפני עצמו כיום?
+- **EN** — The author asks how to read Rambam. Hillel combined all three and would not allow them separately, while the Sages preferred them separately even if the wrap sufficed. If Rambam follows Hillel, why does he require maror separately today?
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמב״ם נסמך על הירושלמי, שלרבי יוחנן חכמים חולקים רק על כריכת שלושה בזמן המקדש, שהשניים רבים על האחד ומבטלים אותו. מצה ומרור לבדם אינם מבטלים זה את זה, והפסח נאכל לחוד. בזמן הזה פסק כבבלי, שמרור דרבנן מבטל מצה דאורייתא, ולכן אוכל כל אחד לחוד ואחר כך בכריכה.
+- **EN** — The author reads Rambam as following Rabbi Yochanan in the Yerushalmi. The Sages opposed wrapping all three in Temple times because two outnumber and nullify one. Matzah and maror alone do not nullify one another and the Pesach offering is eaten separately. Today he follows the Bavli that rabbinic maror nullifies Torah matzah, so each is eaten separately before the wrap.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אין לכרפס אלא מרור, בטיבול הראשון מברך האדמה ועל אכילת מרור בלי חרוסת ובלי ברכה אחרונה. אחר המצה טובלו בחרוסת ואוכל בלי ברכה. אין לברך לראשונה אחר שכבר אכל ממנו.**
+- **EN** — **If only maror is available for karpas, at the first dipping say Ha’adamah and Al Achilas Maror, without charoses or an after-blessing. After matzah eat it dipped in charoses without a blessing. One should not first bless for maror after already eating it.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר יוצא כבר באכילה הראשונה, שאין הסדר מעכב, וחוזר ואוכל להיכר לתינוקות. מן הרא״ש משמע שעיקר המצוה בשנייה, משום הסדר או שצריך כוונה, ולפיכך רק בשנייה הזהירו חכמים בחרוסת משום הארס. הברכה הראשונה מכוונת גם לשנייה.
+- **EN** — The author holds that the first eating fulfills maror since the order does not invalidate, and the second draws the children’s attention. Rosh implies that the second fulfills the mitzvah, whether because of the order or because intent is required. Thus the Sages required charoses for the plant’s harmful effect only at that eating. The first blessing also applies to the second.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יתאמץ להשיג ירק אחר לכרפס. המגן אברהם מציע לפת כשאין ירקות והמחבר תמה. לחריין שאינו ראוי לבדו אומר המגן אברהם רק על אכילת מרור בטיבול הראשון, והחק יעקב והאליה רבה מצריכים גם האדמה, שהטיבול בחומץ או במי מלח מכשירו לאכילה ושברכה זו חלק מתקנת חכמים.**
+- **EN** — **Make an effort to obtain another vegetable for karpas. Magen Avraham proposes turnip where none is available, which the author questions. For horseradish, which is inedible alone, Magen Avraham says only Al Achilas Maror at the first dipping. Chok Yaakov and Eliyah Rabbah require Ha’adamah too, since vinegar or salt water makes it edible and this blessing is part of the Sages’ enactment.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה לועס את המצה לטעום טעמה, ואם בלע יצא. מצה מבושלת כבר איבדה טעמה ומעמדה קודם האכילה, מה שאין כן כשמצה שלמה בטעמה נכנסת למעיו.**
+- **EN** — **Preferably chew the matzah to taste it. Swallowing it whole suffices after the fact. Cooked matzah already lost its taste and status before eating, whereas matzah swallowed whole reaches the stomach with its character intact.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלע מרור לא יצא, שצריך לחוש בפיו את טעם המין שאוכל, גם בחזרת. בלע מצה ומרור יחד יצא במצה בלבד, שאין המרור מבטלה בלא לעיסה. כרך מצה או מרור בסיב ובלע לא יצא, שאין זו דרך אכילה, ובמרור חסר גם הטעם.**
+- **EN** — **Swallowing maror whole does not fulfill the mitzvah because one must taste the chosen species, even lettuce. Swallowing matzah and maror whole together fulfills matzah alone since the unchewed maror does not nullify it. If either is wrapped in a fiber and swallowed, the eating is abnormal and does not fulfill the mitzvah. Maror additionally requires taste.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר בשולחן ערוך, אכל מצה באונס וידע שליל פסח ושהוא חייב במצה, יצא, שבאכילה ידיעה זו מספקת אף בלי כוונה מפורשת. חשב שהוא חול או שאין זו מצה, לא יצא. אין כן בשופר, ומדברי הרא״ש והטור אין נראה לחלק כך.**
+- **EN** — **The Shulchan Aruch rules that one forced to eat matzah has fulfilled the obligation if he knew it was Pesach night and he was obligated in matzah. For eating, such awareness suffices without express intent. Thinking it was an ordinary night or that this was not matzah invalidates. Shofar differs, though Rosh and Tur do not appear to accept this distinction.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל כזית מצה בשעה שלא היה בר דעת והבריא באותו לילה, חייב לאכול שוב מפני שהיה פטור בעת האכילה. כיוון בפירוש שלא לצאת לא יצא אף לדעה שאין מצוות צריכות כוונה. כפייה לבדה אינה כוונה שלא לצאת, שאפשר שרצה לאכול בעצמו.**
+- **EN** — **One who ate a kezayis while mentally incapacitated and recovered that night must eat again because he was exempt at the time. Explicit intent not to fulfill invalidates even according to the view that mitzvos do not require intent. Coercion alone does not indicate such intent, since he may have wanted to eat on his own.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חובת אכילת מצה מן התורה היא כזית בלילה הראשון. בשאר החג רשאי לאכול מאכלים אחרים, ובשבת ויום טוב צריך פת מדין הסעודה. מקובל אצל המחבר שמכל מקום אכילת מצה כל שבעה היא מצוה ורצון ה׳ בלי חיוב עשה.**
+- **EN** — **The Torah obligates one kezayis of matzah on the first night. Other foods suffice during the rest of the festival, with bread on Shabbos and Yom Tov for the meal obligation. The author received a tradition that eating matzah all seven days is still a mitzvah and Hashem’s will, without being a positive obligation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א נהגו לעשות שלוש מצות מעשרון זכר ללחמי תודה, לסמנן ולאפותן ולהניחן בסדרן. שינוי אינו מעכב, ונשברה אחת לוקחים אותה לאמצע. אין נוהגים כן עתה מחשש שהיית העיסה.
+- **EN** — Rema records making the three matzos from an issaron in remembrance of the todah loaves, marking, baking and placing them in order. A change does not invalidate, and a broken one is used in the middle. This practice is no longer followed because it may delay the dough.
