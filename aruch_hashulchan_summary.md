@@ -53527,3 +53527,380 @@
 
 - **HE** — **פת שאינה ניכרת אם מצה או חמץ ונמצאה בפסח בתיבת מאכלים, אפילו בגומה, מותרת, שסומכים על הבדיקה ועל המאכל שניתן אחרון. נמצאה על הרצפה או במקום אחר אסורה. אם עיפשה מעבר למה שאפשר בימי הפסח הרי היא חמץ. כשעברו ימים ונוהגים להוסיף פת חמה בכל יום אפשר לתלות שאדי הפת החמה ריבו את העיפוש. במקום שניכר היטב ההבדל בין חמץ למצה אין ספק זה מצוי.**
 - **EN** — **Bread indistinguishable as chametz or matzah found on Pesach in a food chest, even in a recess, may be eaten, relying on the search and the presumption that the latest food remains. Bread found on the floor or elsewhere is forbidden. If too moldy to have been there only since Pesach began, it is chametz. Once several days have passed, where hot bread is added daily one may attribute even substantial mold to the repeated addition of hot bread. Where chametz and matzah are plainly distinguishable this doubt is uncommon.**
+
+# Orach Chaim — סימן 447
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ בפסח אוסר במשהו בין במינו ובין בשאינו מינו. לרמב״ם התערובת היא דבר שיש לו מתירין לאחר פסח, אף שהחמץ בעין נאסר משום קנס, ועל זה השיג הר״ן. בחמץ החמירו אף בשאינו מינו, שלא כשאר דבר שיש לו מתירין.**
+- **EN** — **On Pesach even a trace of chametz prohibits whether mixed with its own kind or another kind. Rambam treats the mixture as something that will be permitted after Pesach even though plain chametz remains forbidden as a penalty. Ran challenges this rationale. The Sages extended the rule for chametz even to a different kind of food, unlike other things that will become permitted.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר שני טעמי הרא״ש מצטרפים: חמץ ענוש כרת ואין בדלים ממנו במשך השנה, ולכן החמירו בו יותר מחלב ודם, שכרת בהם אבל בדלים מהם. כך מבואר ברש״י, ואין צורך לתלות את החומרא בבל ייראה.
+- **EN** — The author combines Rosh’s two reasons: chametz carries kares and people are accustomed to eating it throughout the year. It is therefore treated more stringently than forbidden fat or blood, which carry kares but are habitually avoided. Rashi gives this rationale, which does not require invoking bal yera’eh.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטעם הרמב״ם, אף חמץ נוקשה או תערובת שנתערבה קודם פסח בלי שישים ובלי כזית בכדי אכילת פרס, שנפלו לתערובת חדשה בפסח, אינם בטלים בשישים. לטעם הרא״ש בטלים בשישים מפני שאין בהם כרת, ורוב הפוסקים הביאו טעמו.
+- **EN** — On Rambam’s rationale, neither inferior chametz nor a mixture made before Pesach without sixty to one and below a kezayis per pras is nullified at sixty to one if introduced into a new mixture on Pesach. On Rosh’s rationale they are nullified at sixty to one because they carry no kares. Most authorities cite his reason.
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטעם הרמב״ם יש להקל בביטול תבשיל שיתקלקל לפני אחר הפסח, שאין לו מתירין בפועל. לרא״ש חומרת משהו קיימת גם בו.
+- **EN** — On Rambam’s rationale there is room for ordinary nullification in a dish that will spoil before the end of Pesach, because it will have no practical time of permission. On Rosh’s rationale the trace rule still applies.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר שחמץ אוסר במשהו גם בהנאה, כרש״י, תוספות, רי״ף ורמב״ם, ולא כראב״ד, רמב״ן ורשב״א המחמירים כך באכילה בלבד. דעת רבנו תם והנוסח שהובא מהשאילתות להקל בשישים נדחתה, ואף רבנו תם לא הורה כן למעשה. כשיש צד היתר נוסף סומכים עליהם בשישים, כדברי המרדכי.**
+- **EN** — **The ruling follows Rashi, Tosafos, Rif and Rambam that a trace also prohibits benefit, against Raavad, Ramban and Rashba, who restrict that stringency to eating. The view of Rabbeinu Tam and the cited version of the She’iltos permitting at sixty to one was rejected, and Rabbeinu Tam himself did not rule that way in practice. Mordechai allows relying on it at sixty to one when another basis for leniency exists.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שורף את כל התערובת, כגון חיטה בתרנגולת. אין די בהשלכת דמי חמץ לאיבוד או במכירה לאינו יהודי חוץ מדמיו. יש מתירים, והחק יעקב מקל בהפסד גדול בהנאה לאחר השלכת הדמים, והאליה רבה חולק. במיני חמץ נוקשה או במי פירות עם מים, המחבר מצדד בקולת מקור חיים.**
+- **EN** — **Rema requires burning the whole mixture, as with a wheat kernel in a chicken. Discarding the value of the chametz or selling it to a non-Jew excluding that value is insufficient. Some permit this. Chok Yaakov allows benefit in a major loss after discarding the value, while Eliyah Rabbah disagrees. For inferior chametz or fruit juice with water the author favors Mekor Chaim’s leniency.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הכלים שבישלו בהם מותרים לאחר הפסח בלי שבירה או הגעלה. כלי חמץ שנתערב בכלי פסח, לב״ח אינו בטל ומניח כולם עד אחר פסח. בכלי שאינו בן יומו, למתיר נותן טעם לפגם, המחבר מצדד לסמוך על ביטול חד בתרי.
+- **EN** — Utensils used to cook the mixture may be kept and used after Pesach without breaking or boiling them. Bach does not nullify a chametz utensil mixed with Pesach utensils, and sets them all aside until after Pesach. For a utensil unused for twenty-four hours, the author inclines to rely on nullification of one among two for those who allow detrimental flavor.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חומרת חמץ היא בכמות הביטול בלבד, ולא בשיעור התפשטות האיסור. במקום ששאר איסורים טעונים קליפה או נטילת מקום בלבד, כגון חם בחם בלא רוטב בכחוש, אף בחמץ כן. בשמן המפעפע אוסר בכולו, אף כשהאיסור כחוש ונתפטם מן ההיתר, כביו״ד ק״ה.**
+- **EN** — **Chametz is stricter in the quantity needed for nullification, while the ordinary rules govern its spread. If other prohibitions call only for removing a peel or a thicker local layer, as with lean hot foods touching without liquid, so does chametz. Where fat spreads, the whole piece is prohibited even if the forbidden part is lean but absorbs fat from the permitted part, as in Yoreh Deah 105.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רקיק מצה חם שנגע בחמץ חם די לו בקליפה. אם בישלו בלא קליפה, למחבר אסור בחמץ אף שבשאר איסורים יש שישים נגד הקליפה, שחמץ אוסר במשהו. החק יעקב מתיר בהנאה, והמחבר תמה על היתרו.**
+- **EN** — **A hot matzah wafer that touched hot chametz requires only peeling. If cooked without peeling, the author forbids it even though ordinary prohibitions would be nullified by sixty to one against the peel, because a trace of chametz prohibits. Chok Yaakov permits benefit, which the author questions.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנגיעת מצה חמה בחמץ חם כשאחד משוח בשמן או שומן, הכול נאסר, שמפעפע אף כשהשומן מן ההיתר והחמץ כחוש. המחבר מחמיר בחמץ אף במקום שהאיסור עצמו אינו מפעפע כדרך שאר איסורים, שאף משהו אוסר.**
+- **EN** — **When hot matzah touches hot chametz and either has oil or fat, the whole is forbidden. Fat carries flavor through it even if the fat came from the permitted food and the chametz was lean. The author applies this even where the forbidden substance on its own would not spread under ordinary rules, since a trace suffices.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצה כפולה ושמנה אסורה כולה. אם נגעה מצה אחרת בחלק שלא נכפל, המחבר מתיר בלא רוטב, שאין איסור עובר בלא רוטב דרך היתר לחתיכה אחרת. אפשר שלמחמירים בתרי משהו גם זו אסורה, והניח בצריך עיון.
+- **EN** — A fatty folded matzah is entirely prohibited. If another matzah touched its unfolded part, the author permits the second matzah where there was no liquid, because the prohibition does not travel through a permitted intermediary into another piece without liquid. He leaves open whether authorities who forbid a second transfer of a trace would also prohibit this case.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ אוסר במשהו רק בפסח, ובערב פסח אף אחר חצות בטל בשישים מפני שאין כרת. חיטה שנמצאה בתרנגולת בערב פסח, אם הוציאוה התרנגולת מותרת בשישים. אם חיממוה בפסח כשהחיטה בתוכה, נותנת טעם חדש ואוסרת במשהו אף למתירים חוזר וניעור.**
+- **EN** — **Chametz prohibits in any amount only on Pesach. Even after noon on Erev Pesach it is nullified at sixty to one because there is no kares. If a wheat kernel was found in a chicken on Erev Pesach and removed, the chicken is permitted at sixty to one. Reheating it on Pesach with the kernel still inside imparts fresh flavor, prohibiting in any amount even for those who hold that prior nullification remains effective.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מעיקר הדין אין חוששים לחימום בכלי שני, וטוב להחמיר כשהיד סולדת בו כדעת הרשב״א. לדעת המחבר עירוי אוסר מעיקר הדין כדי קליפה בלבד גם בחמץ. למעשה כל שכן שיש להחמיר בו, ואפשר לסמוך על עיקר הדין בהפסד מרובה וכבוד יום טוב, והניח לעיון.**
+- **EN** — **Rema does not prohibit reheating in a secondary vessel by strict law. It is preferable to be stringent when the contents are hot enough to scald, in deference to Rashba. The author holds that pouring from a primary vessel ordinarily prohibits only to the depth of a peel even for chametz. Stringency is preferable here all the more, but he leaves for consideration reliance on the basic law for substantial loss and Yom Tov needs.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — בסימן תנ״א הרמ״א מחמיר בכלי שני, והמחבר מחלק ששם כל הכלי בלוע מחמץ ואינו משהו. בסימן תס״ז מחמיר אף בצונן. אין ליישב שכאן חוזר וניעור, שבחימום עם החיטה היא בליעה חדשה.
+- **EN** — Rema is stringent about a secondary vessel in Siman 451. The author distinguishes that case because the whole utensil absorbed chametz, beyond a trace. In Siman 467 Rema is stringent even with cold food. The difference cannot be that the present case concerns earlier nullification reasserting itself, because reheating with the kernel causes new absorption.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר כאן הקל הרמ״א מעיקר הדין בכלי שני כשחימם תרנגולת בלי מים, כצלייה, ואילו בסימן תס״ז אסר מליגה במים בכלי שני. בצונן נראה שאוסר רק לאחר שהייה ממושכת כגון שעתיים או שלוש, ובכלי שני שהיד סולדת בו אוסר מיד כשיש מים.**
+- **EN** — **The author explains that Rema’s basic leniency here concerns a chicken reheated without liquid in a secondary vessel, like roasting. In Siman 467 he prohibits scalding in water even in a secondary vessel. With cold water, the author understands the prohibition to require prolonged contact such as two or three hours. In a secondary vessel with water hot enough to scald, it applies immediately.**
+
+### טעם הדין / Rationale
+
+- **HE** — צלי קל מבישול במים. יש אומרים שבכחושה אינו אוסר אלא כדי נטילה, ויש אוסרים כולה כשהשיפוד מתהפך. בשמינה כולה אסורה.
+- **EN** — Roasting transmits less than cooking in water. Some prohibit only a local layer in a lean chicken, while others prohibit the whole when the spit turns. A fatty chicken is prohibited throughout.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך בסתם, חמץ שנתבטל בשישים קודם פסח אינו חוזר וניעור בפסח, ויש חולקים. בכלל ההיתר חיטה שהוצאה מתרנגולת לפני חימומה בפסח, ואף יבש ביבש שהתערב לגמרי ואינו ניכר, כגון פירורי חמץ במצה, לדעת הרא״ש והטור.**
+- **EN** — **The Shulchan Aruch’s primary view is that chametz nullified at sixty to one before Pesach does not reassert itself on Pesach. Some disagree. Rosh and Tur’s leniency includes a kernel removed from a chicken before reheating it on Pesach and even a dry mixture where the chametz is no longer distinguishable, as with chametz crumbs mixed into matzah crumbs.**
+
+### טעם הדין / Rationale
+
+- **HE** — הביאו ראיה מצמר רחלים שבטל בצמר גמלים ומותר לחברו לפשתן. המחבר מציין שכאן לא ניתוסף חומר אלא חלה חומרת משהו עם כניסת החג.
+- **EN** — The supporting example is sheep’s wool nullified in camel hair, which may then be combined with linen. The author notes that here no substance was added, although the stricter threshold takes effect at the start of Pesach.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — האוסרים מדמים למים שנתבטלו בציר וחזרו וניעורו כשניתוספו מים, או לאיסור שנתבטל בשישים וניתוסף מאותו איסור, כמבואר ביו״ד צ״ט. המחבר מחלק שבפסח אין תוספת חמץ ממש. הוא מדמה לחלב שנתבטל במים ומותר להוסיפם לבשר, שכבר בטל קודם שנתחדש האיסור.
+- **EN** — The stringent view compares water nullified in brine that reasserts itself when more water is added, or a prohibition nullified at sixty to one when more of it is added, as in Yoreh Deah 99. The author distinguishes Pesach because no actual chametz was added. He compares milk nullified in water, which may then be added to meat because the milk was nullified before the combination became forbidden.
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — ראבי״ה סובר שאין ביטול קודם זמן האיסור. המחבר משיב שלכל הפחות מתבטל בערב פסח בשעה שישית, ושביטול כשעודנו היתר אף עדיף, כדין חלב במים. רבנו תם, ר״י, ספר התרומה ורב פלטוי אומרים שאינו חוזר וניעור, וכן עיקר בדעת השולחן ערוך. המנהג כהכרעת הרמ״א שבהמשך.
+- **EN** — Raavyah holds that nullification cannot precede the prohibition. The author replies that it would at least take effect in the sixth hour of Erev Pesach, and that nullification while still permitted is preferable, as with milk in water. Rabbeinu Tam, Ri, Sefer HaTerumah and Rav Paltoi hold that it does not reassert itself. This is the Shulchan Aruch’s main view. The practice follows Rema’s ruling below.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרמ״א שאין חוזר וניעור בלח בלח, אבל בתערובת יבשה או בחשש פירורים ממש, כגון פת שהוצאה מיין, אוסרים בפסח. בטעם שנבלע בלבד אף המחמירים מודים שאינו חוזר וניעור, כגון תרנגולת שהוציאו ממנה את החיטה קודם פסח.**
+- **EN** — **Rema’s custom is that a liquid mixture does not reassert its prohibition on Pesach. Dry mixtures and suspected actual crumbs, as when bread was removed from wine, are prohibited. For absorbed flavor alone, even the stringent view agrees that prior nullification remains effective, as with a chicken whose kernel was removed before Pesach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר לסנן יין קודם פסח, אבל לא בפסח ולא במשקה עבה. הט״ז חושש לפירורים דקים העוברים במסננת, והמחבר דוחה חשש זה. אינו מחמיר גם ביין שנתערב ביין אחר לאחר הוצאת הפת כדעת הרשב״א.
+- **EN** — Wine may be strained before Pesach, but not on Pesach and not if the liquid is thick. Taz fears very fine crumbs could pass through the strainer, which the author rejects. He also declines Rashba’s stringency when the wine was mixed into more wine after the bread was removed.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתרי משהו, כשהועבר משהו מתבשיל לח שנאסר במשהו לתבשיל לח אחר, השני אסור אף לט״ז. כשהועבר משהו מחתיכה מוצקה שנאסרה לתבשיל אחר, הט״ז והאליה רבה מקילים והמגן אברהם, החק יעקב ומקור חיים אוסרים, וכן מנהג בעלי הוראה.**
+- **EN** — **For a second transfer of a trace, if a small amount from a prohibited liquid dish enters another liquid dish, even Taz forbids the second. If a trace from a solid piece made forbidden by a trace enters another dish, Taz and Eliyah Rabbah are lenient. Magen Avraham, Chok Yaakov and Mekor Chaim forbid it, as is customary among halachic authorities.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בריחא כשהחמץ ותבשיל ההיתר מגולים בתנור קטן וסתום שאין בו שנים עשר עשרונים, יש מקילים בדיעבד כמו בשאר איסורים ויש מחמירים משום משהו. בתנור גדול או כשאחד מכוסה אין חשש גם בחמץ. באפיית פת חמץ ומצה לא אמרו ריחא אפילו בתנור קטן וסתום.**
+- **EN** — **Where chametz and a permitted dish are both uncovered in a closed oven too small to hold twelve isaron measures, some apply the ordinary after-the-fact leniency for aroma and others are stringent because a trace suffices. In a large oven or if one dish is covered, even chametz raises no such concern. Baking chametz bread and matzah together does not raise the aroma issue, even in a small closed oven.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר על משטח אחד אסור משום בליעה מן המשטח, ואף זיעה מחמץ למצה אוסרת במשהו.
+- **EN** — The author forbids baking on the same surface because it transfers absorbed chametz. Steam from chametz reaching the matzah also prohibits even in a trace.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ביו״ד ק״ח בהפסד סומכים על המתירים בריח חמץ. המגן אברהם מגביל לתנור פתוח מעט ולא סתום לגמרי בצלי בלי כלי, אבל בתבשיל בקדרה אף מגולה מקל, חוץ מחמין מוטמנים שריחם ניכר. יש מקילים אף באלו, והתירו תבשילים כשהתנור נסגר בלוח חמץ של כל השנה.**
+- **EN** — **Rema in Yoreh Deah 108 allows relying on those who permit chametz aroma when there is a loss. Magen Avraham limits it for uncovered roasting without a vessel to an oven vented somewhat, rather than fully closed. He is lenient for cooking in a pot even if the pot is uncovered, except for buried Shabbos stew with perceptible aroma. Others allow even these cases, and dishes were permitted in an oven closed with its year-round chametz board.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מצדד שריח אינו ממשות אפילו במשהו. כשהמאכל הכשר חריף מחמיר, שחריף בולע. כשהאיסור בלבד חריף מתיר כדברי החק יעקב.
+- **EN** — The author holds that aroma itself does not constitute even a trace of substance. He is stringent when the permitted food is sharp, because sharp food absorbs. Like Chok Yaakov, he permits when only the prohibited item is sharp.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך נותן טעם לפגם מותר אף בפסח, ולרמ״א מנהג מדינות אלו לאסור אף במשהו. כשמצטרף ריח בלבד מותר. במקום שאין מנהג, מעיקר הדין מקילים אף בפחות משישים, ובתבשיל שנתבשל בכלי חמץ שאינו בן יומו המחבר מורה כן לעני ולא לעשיר. בכלי שעברו עליו שנים עשר חודש מותר לכולם.**
+- **EN** — **The Shulchan Aruch permits detrimental flavor even on Pesach. Rema records the local custom to prohibit it in any amount, though the combination with mere aroma is permitted. Where there is no custom, the basic law permits even below sixty to one. For food cooked in a chametz utensil unused for twenty-four hours, the author applies this leniency to a poor person only. A utensil left unused for twelve months is permitted to all.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בערב פסח אחר חצות נותן טעם לפגם מותר בכל מקום. חמץ שנפסד לגמרי כעפר מותר כשנתערב אף בפסח. יש אומרים שחמץ נוקשה בטל בשישים.
+- **EN** — After noon on Erev Pesach detrimental flavor is permitted everywhere. Chametz degraded entirely to dust does not prohibit a mixture even on Pesach. Some nullify inferior chametz at sixty to one.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יבש ביבש בפסח לרי״ף אינו בטל אף באלף, וכן פסקו למעשה. לרש״י, רא״ש וטור בטל ברוב כמו בשאר איסורים כשאינו חתיכה חשובה או דבר שבמניין. לרש״י משליך אחד לנהר ולרא״ש אינו צריך. ככר שלם אינו בטל אף בשאר איסורים.**
+- **EN** — **A dry mixture on Pesach is not nullified even at a thousand to one according to Rif, whom the practical ruling follows. Rashi, Rosh and Tur allow nullification by majority like other prohibitions when the item is neither individually significant nor sold by count. Rashi requires discarding one piece and Rosh does not. A whole loaf is not nullified even under ordinary rules.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בערב פסח עד הלילה יבש ביבש בטל ברוב לכולי עלמא, ואוכלים את המותר מבעוד יום. אם נפל אחד לנהר, מותר בערב פסח אפילו בככר שלם.
+- **EN** — Until night on Erev Pesach all agree to majority nullification for the ordinary dry mixture, and the permitted food is eaten before evening. If one piece fell into the river, the mixture is permitted on Erev Pesach even with a whole loaf.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחמירים בכלי שני שהיד סולדת בו, בעיקר בלח כגון מים, וכל שכן בעירוי מכלי ראשון. אין להחמיר בעירוי מכלי שני או בכלי שלישי. בשר רותח שהוא גוש הבלוע מחמץ אוסר אף בצלחת, שלעניין חמץ מחמירים בגוש ככלי ראשון.**
+- **EN** — **We are stringent with a secondary vessel hot enough to scald, particularly with liquids such as water, and certainly when pouring from a primary vessel. Do not extend the stringency to pouring from a secondary vessel or to a third vessel. A scalding solid piece of meat that absorbed chametz prohibits even on a plate, because for chametz a hot solid is treated like a primary vessel.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשר יבש, גבינה ודגים שנמלחו קודם פסח בלי זהירות ממלח שיש בו פירורים מותרים, שאין מחזיקים איסור מספק אף למחמיר בחוזר וניעור. דגים מלוחים השרויים בפסח במים בכלי חמץ ראוי להימנע מהם, שבולעים אז מן הכלי וחמץ אוסר במשהו.**
+- **EN** — **Dried meat, cheese and fish salted before Pesach without screening the salt for crumbs are permitted. Even the stringent view about earlier nullification does not presume contamination. It is proper to avoid salted fish soaked in water in a chametz utensil on Pesach, because they absorb from the utensil then and a trace prohibits.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מעיקר הדין דגים שנשרו בפסח בכלי חמץ מותרים, שסתם כלים אינם בני יומם ונותן טעם לפגם מותר. מחמירים שמא הציר חריף, אף שיש לומר שמים מבטלים חריפותו. נשרו קודם הפסח אין להחמיר גם בכבישה מעת לעת, שהכלי אינו בן יומו ועוד שהחמץ קודם זמנו היתר. בפסח בכלי שאינו של חמץ אין חוששים לפירורים מספק.**
+- **EN** — **For Beis Yosef the basic law permits fish soaked on Pesach in a chametz utensil, since ordinary utensils are presumed unused for twenty-four hours and detrimental flavor is permitted. Stringency accounts for possibly sharp brine, although water may neutralize its sharpness. If soaked before Pesach there is no need for stringency even with twenty-four hours of soaking, because the utensil is presumed stale and the chametz is still permitted at the time. On Pesach in a non-chametz utensil, crumbs are not suspected without evidence.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרמ״א שלא לאכול לכתחילה גבינות, דגים ובשר יבש שלא נשמרו לפסח. בשר שהודח שלוש פעמים קודם פסח מותר. בכרכשות אין הדחה מועילה, ובדיעבד אין להחמיר במלוחים אלו. שומן מהותך, יין מבושל ומרקחת שבושלו בכלי חמץ ולא נשמרו, אסורים. ביום טוב אחרון מקילים וכן במשהו שנפל מהם למאכל.**
+- **EN** — **Rema’s custom avoids cheese, fish and dried meat not prepared for Pesach. Meat rinsed three times before Pesach is permitted. Rinsing does not help stuffed casings, though these salted foods are not prohibited after the fact. Rendered fat, cooked wine and preserves prepared in chametz utensils without precautions are prohibited. The last day of Yom Tov is treated leniently, as is a trace of these foods mixed into another dish.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחמירים במלוחים חוששים לפירורי חמץ שיחזרו וניעורו. שלוש הדחות להידור, ומעיקר הדין אף בכלי חמץ בצונן, ולכתחילה בכלי פסח. יש מתירים בהדחה רק בשר ודגים יבשים שדרכם להדיחם, ובגבינה ודגים אחרים ולימונים מלוחים שלא נשמרו מחמירים אף אם רוצה להדיח. בדיעבד התיר מהרי״ל להדיח אף בפסח.**
+- **EN** — **The stringent custom for salted foods takes account of possible chametz crumbs that reassert themselves. Three rinses are preferred. Cold rinsing in a chametz utensil technically suffices, but a Pesach utensil is preferred. Some allow rinsing only for meat and dried fish customarily rinsed and are stringent with cheese, other fish, and salted lemons not prepared for Pesach even if a rinse is intended. Maharil permits rinsing on Pesach when it was not done earlier.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כרכשות ממולאות אינן מתנקות בהדחה מבחוץ. כשיש בהן שום שנחתך בסכין חמץ אסורות באכילה משום חריפות, ומותר להשהותן.
+- **EN** — Rinsing the outside of stuffed casings does not clean the filling. If they contain garlic cut with a chametz knife they are forbidden to eat because of the garlic’s sharpness, but they may be kept.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א תבשיל שנעשה בכלי חמץ אסור, שאין סומכים לפסח על סתם כלים שאינם בני יומם או על נותן טעם לפגם. בידוע שהכלי אינו בן יומו מקילים בדיעבד. בדגים שנכבשו מעת לעת בכלי חמץ אף לפני פסח יש מקום לאסור, והמחבר מסתפק אם אפשר להקל מפני שבסוף מעת לעת הטעם כבר פגום. ביום טוב אחרון מקילים, חוץ ממרקחת חריפה לט״ז.**
+- **EN** — **Rema prohibits food cooked in a chametz vessel, because for Pesach one does not rely on the ordinary presumption of a vessel unused for twenty-four hours or on detrimental flavor. If the vessel was definitely unused that long, there is leniency after the fact. Fish soaked in a chametz vessel for twenty-four hours may be prohibited even before Pesach. The author leaves open whether soaking can be treated leniently because the flavor has already deteriorated when the twenty-four hours elapse. On the last day of Yom Tov one is lenient, except for sharp preserves according to Taz.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין המחבר מתיר בפסח טעם שני של חמץ אפילו נתבשל בכלי קודם פסח, ששם חמץ עליו ואינו כנותן טעם בר נותן טעם של היתר, ואף טעם חלש אוסר במשהו. ביום טוב אחרון מקילים. נפל מן התבשיל לקדרה אחרת, המחבר מתיר רק במשהו. יש מתירים אפילו הרבה ביין מבושל וכיוצא בו, ומגבילים את החומרא לשומן מהותך שיש חשש פירורים.**
+- **EN** — **The author does not permit secondary chametz flavor on Pesach even if the food was cooked in the utensil before the festival. It retains the name chametz rather than qualifying as a second transfer of permitted flavor, and even weak flavor can prohibit in a trace. The last day of Yom Tov is treated leniently. When some of the cooked food falls into another pot, the author permits only a trace. Some permit larger amounts of cooked wine and the like, limiting the stringency to rendered fat because of possible crumbs.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר הרינג מחבית שלמה כשנמלח בכלים חדשים ובמקום שנשמר מנפילת חמץ, ולא מחבית פתוחה בחנות. מנהגו להדיח שלוש פעמים קודם פסח, ואם חסר ממה שהוכן מדיחים גם בפסח.**
+- **EN** — **The author permits herring from an intact barrel when salted in new vessels at premises protected from chametz crumbs, and forbids herring from an open barrel in a shop. His custom is three rinses before Pesach. If the prepared supply runs out, rinse more on Pesach.**
+
+## סעיף 31 / Se’if 31
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים בחומץ יין של כל השנה שמא חיזקוהו בשיירי סעודה שיש בהם פירורים. במקומות שאין חומץ יין מצוי ולא נהגו להוסיף שיירים אין נוהגים כן. חומץ שנוטלים ממנו מעט מעט בשעת סעודה אסור גם מחשש שנפלו פירורים בשעת הנטילה.
+- **EN** — Some avoid year-round wine vinegar because meal leftovers containing crumbs may have been added to strengthen it. This is not the custom where wine vinegar is uncommon and leftovers are not added. Vinegar drawn in small amounts during meals is also forbidden because crumbs may have fallen in during use.
+
+## סעיף 32 / Se’if 32
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים שלא למלא יין וחומץ יין בכלי חמץ תוך שלושים לפסח ולא לשתותם בפסח אם מילא. המיקל לא הפסיד, בפרט כשקשה להשיגם, ובכלי מורק ושטוף מותר. בחומץ חזק יש אוסרים כששהה כדי שיתנוהו על האש ויתחיל להרתיח, שיעור כבישה בציר. יש אוסרים אף באינו בן יומו משום חריפות, ויש מחמירים רק בבן יומו. בפחות משיעור זה אין חשש.
+- **EN** — Some avoid filling chametz vessels with wine or wine vinegar within thirty days and drinking their contents on Pesach if they were filled. Leniency is defensible, especially where wine is scarce, and a scoured, rinsed utensil is permitted. Some prohibit strong vinegar after contact lasting as long as it takes to put it on a fire and bring it to a simmer, the brine-soaking measure. Some forbid even a stale utensil because of sharpness, while others are strict only with a utensil used within twenty-four hours. Shorter contact raises no concern.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבית יין שנאטמה בבצק בתוך שני חודשים לפסח, היין אסור בשתייה ומותר להשהותו. אם נאטמה קודם לכן, הבצק כבר יבש ואינו נותן טעם. יש מקילים בשלושים יום, והמחבר מחמיר שהיין מעכב את הייבוש. כזית בצק במקום אחד חייב לבער אף שנעשה לחזק, אלא אם טחו בטיט. לכתחילה אין מדבקים חבית בבצק אף זמן רב קודם פסח.**
+- **EN** — **Wine from a barrel sealed with dough within two months of Pesach may be kept but not drunk. If sealed earlier, the dough has dried and no longer imparts flavor. Some accept thirty days, while the author is stringent because wine retards drying. A kezayis of dough in one place must be removed even if it strengthens the barrel, unless it was coated with clay. Do not seal a barrel with dough for Pesach even long beforehand.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין מכאן ראיה שחמץ נוקשה אוסר במשהו אם נפל בדיעבד, שהדיבוק נעשה לכתחילה.
+- **EN** — This case does not show that a trace of inferior chametz prohibits a dish it fell into after the fact, because the seal was applied deliberately.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלח שהונח במדוכת חמץ ולא נדוך בה מותר אף לכתחילה למליחה בפסח, שאין פליטה בצונן ויבש. נדוך בה אסור משום דוחק הדיכה. נדוך קודם פסח במדוכה שאין רגילים להשתמש בה חמץ, מותר בדיעבד שמאומה שנבלעה כבר בטלה. לכתחילה אין דכים בה מלח לפסח אף קודם החג.**
+- **EN** — **Salt merely placed in a chametz mortar without pounding may be used initially on Pesach, since cold dry contact does not extract flavor. If pounded there, the pressure makes it forbidden. Salt pounded before Pesach in a mortar not normally used for chametz is permitted after the fact because any trace was already nullified. Do not choose to pound Pesach salt in it even beforehand.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בוסר ופירות שלא הבשילו שנדוכו קודם פסח במדוכת חמץ נקייה מותר, שהחשש במדוכה כזו למשהו שכבר בטל. המגן אברהם מחמיר גם בזה. לרמ״א בכלי נקי מותר אף אם נעשה בפסח, והמחבר חולק להלכה מחמת חריפות ודוחק, ואף פרי לח מעט עשוי להפליט.**
+- **EN** — **Unripe grapes and other unripe fruits crushed before Pesach in a clean chametz mortar are permitted, since the trace suspected in such a mortar was already nullified. Magen Avraham is stringent even there. Rema permits it with a clean utensil even when done on Pesach, but the author rules against this because pressure and sharpness can draw out flavor, as can pressure with slightly moist fruit.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בוסר שנחתך בפסח בסכין חמץ אסור, שסתם סכין אינו מקונח. אם נתערב בתבשיל הרמ״א אינו אוסר מספק, והמחבר אינו מיקל בפסח מפני פירורים וחריפות. נחתך קודם פסח בסכין נקי יש להקל.**
+- **EN** — **Unripe fruit cut on Pesach with a chametz knife is prohibited, since a knife is not presumed wiped clean. If mixed into another dish, Rema does not prohibit the dish on this doubt. The author is stringent on Pesach because of crumbs and sharpness. One may be lenient when it was cut before Pesach with a clean knife.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר יבש שאינו חריף שנחתך בפסח בסכין חמץ נקי מותר אף בלא הדחה. בסכין שאינו נקי, אף בן יומו, שוטף היטב ומגרד מעט את מקום החתך. בדבר לח מעט שחתך בסכין נקי מדיח. צנון, בצל, תמכא ושאר חריפים אסורים אף בסכין נקי שאינו בן יומו, ואפילו נחתכו קודם החג. בשעת הדחק מקילים בנחתכו קודם פסח, ובפסח עצמו אסור.**
+- **EN** — **Dry, non-sharp food cut on Pesach with a clean chametz knife is permitted even without rinsing. With an unwiped knife, even one used within twenty-four hours, rinse the cut thoroughly and scrape a little off. Rinse slightly moist food cut with a clean knife. Radish, onion, horseradish and other sharp foods are forbidden even with a clean stale knife and even if cut before Pesach. In pressing circumstances one may be lenient if cut beforehand, but not if cut on Pesach.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר הדחה בסכין ביתי הוא בחיתוך אקראי. דגים שאינם מלוחים שנחתכו בחנות בפסח בסכין המשמשת בקביעות גם ללחם, יש להחמיר אף בהדחה. נחתכו קודם פסח מותרים בהדחה, ובסכין מיוחדת מותרים גם בפסח. דגים מלוחים אין קונים בפסח מחשש למלח.**
+- **EN** — **Rinsing suffices for an occasional cut with a household knife. For unsalted fish cut on Pesach in a shop with a knife regularly used for bread, be stringent even after rinsing. If cut before Pesach, rinsing suffices, and a dedicated knife is permitted even on Pesach. Salted fish is not purchased on Pesach because of concern about the salt.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיתים חריפים שנחתכו בסכין חמץ אסורים אף כשנחתכו קודם פסח בסכין שאינה בת יומה. אין מצרפים את כולם לשישים נגד הסכין, שכל חתיכה בלעה לעצמה, שלא כבצל שנתבשל ברוטב או בוסר שנידוך יחד. אם כבש את כולם במים לפני פסח יש סברה להתיר שפליטותיהם מתערבות, ועיין בסעיף הבא.**
+- **EN** — **Sharp olives cut with a chametz knife are prohibited even if cut before Pesach with a stale knife. The olives do not combine to sixty to one against the knife because each piece absorbed flavor independently, unlike onions cooked in liquid or fruit crushed together. Soaking them all together in water before Pesach gives grounds for leniency because the flavor they release can mingle. See the next se’if.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיתים שנחתכו בסכין חדשה ונכבשו קודם הפסח בקדרת חמץ שאינה בת יומה מותרים, שהמים מפיגים חריפותם והטעם פגום. בפסח אסור. נחתכו בסכין חמץ ואחר כך נכבשו במים, יש אומרים שרק בישול מערב את הפליטות, ויש אוסרים בזיתים אפילו בבישול ומתירים רק את המים אם יש שישים. המחבר מכריע להקל בבישול ולהחמיר בכבישה בלבד.**
+- **EN** — **Olives cut with a new knife and soaked before Pesach in a stale chametz pot are permitted. The water tempers their sharpness, leaving detrimental flavor. During Pesach this is prohibited. For olives cut with a chametz knife and subsequently soaked, some hold that only cooking distributes the absorbed flavor. Others forbid the olives even after cooking and permit only the water at sixty to one. The author allows the olives after cooking but rules stringently for soaking alone.**
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי פסח חמץ בתערובת בטל בשישים. מותר לערב לפני פסח ולהשהות כשהתערובת אינה בבל ייראה מן התורה, אף אם מדרבנן היה צריך לבער, שאין זה ביטול איסור לכתחילה. בפסח או לאחריו אסור לערב לכתחילה, ועירב במזיד אינו בטל.**
+- **EN** — **After Pesach, chametz in a mixture is nullified at sixty to one. One may mix it before Pesach and keep it when the mixture is not subject to bal yera’eh by Torah law, even if rabbinic law would require removal, since it is not yet a prohibition being intentionally nullified. Deliberate mixing during or after Pesach is forbidden and ineffective.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נתערב בשוגג בפסח בשישים, והשהה במזיד, מותר אחר הפסח אם לא עבר בבל ייראה, כגון פחות מכזית או נוקשה. חמץ שנתערב אחר פסח בשוגג בטל בשישים אף אם עבר עליו בבל ייראה.
+- **EN** — If it was accidentally mixed in on Pesach at sixty to one and deliberately retained, it is permitted afterward if no bal yera’eh was violated, as with less than a kezayis or inferior chametz. Chametz accidentally mixed in after Pesach is nullified at sixty to one even if keeping it violated bal yera’eh.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר פסח יבש ביבש בטל ברוב. בלח בלח יש מצריכים שישים, ורבים מתירים ברוב אף באכילה. לרמ״א אף לדעה הראשונה אם אין שישים מוליך דמי האיסור לאיבוד. בהפסד מרובה או שעת הדחק סומכים על רוב. לפני הפסח בתערובת הצריכה שישים מותר להוסיף עד שישים, כגון בחיטים מחומצות.**
+- **EN** — **After Pesach a dry mixture is nullified by majority. For liquid mixtures some require sixty to one, while many permit by majority even for eating. Rema allows discarding the forbidden component’s value even on the first view when sixty to one is lacking. In substantial loss or pressing circumstances one may rely on the majority. Before Pesach one may add permissible material up to sixty to one where that ratio is required, as with sprouted wheat.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמרי שכר שעבר עליהם הפסח והעמידו עיסה או מי דבש, או חומץ חמץ שהעמיד גבינה, אוסרים כל התערובת בהנאה אפילו באלף, כדבר המעמיד. לדעה הראשונה אין מועיל להשליך דמי האיסור או למכור בלעדיהם, ולחולקים מועיל, ובהפסד מרובה סומכים עליהם. היה גם מעמיד היתר, זה וזה גורם מותר.**
+- **EN** — **Beer yeast kept over Pesach that leavens dough or ferments mead, or chametz vinegar kept over Pesach that sets cheese, prohibits benefit from the entire mixture even at a thousand to one as a setting agent. One view does not permit discarding its value or selling exclusive of it. Other authorities allow these, and one may rely on them for substantial loss. If an independent permitted agent also contributed, the product is permitted.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנס חמץ שעבר עליו הפסח אינו תלוי בביטול בי״ד. כשמותר בתערובת מותר אף בלי ביטול, וקנס חמץ בעין חל גם אם ביטל ולא ביער, ואף בשוגג או באונס, כמבואר בסימן תמ״ח.**
+- **EN** — **The post-Pesach chametz penalty does not turn on renouncing chametz on the fourteenth. Where a mixture is permitted, renunciation is unnecessary. The penalty on plain chametz applies even if it was renounced but not destroyed, including inadvertently or under compulsion, as in Siman 448.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ נוקשה אף בעין מותר לאחר פסח באכילה ובהנאה, שאינו בכלל בל ייראה, אלא שאינו ראוי לאכילה. הרמ״א הזכיר נמנעים ממשחק קלפים על השולחן בפסח מחשש נפילת נוקשה. לשולחן ערוך פידיאו״ש חמץ גמור ואסורים בהנאה אחר פסח, והמחבר לא ידע מהו מאכל זה.**
+- **EN** — **Inferior chametz is permitted in principle even to eat or benefit from after Pesach, because bal yera’eh never applied, though it is not fit to eat. Rema mentions those who avoid playing cards on the table on Pesach lest inferior chametz fall into the food. The Shulchan Aruch classifies fide’os as full chametz and forbids benefit after Pesach. The author did not identify the food.**
