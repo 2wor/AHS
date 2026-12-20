@@ -61914,3 +61914,19 @@
 
 - **HE** — **צריך בגד במועד ואין לו מה ללבוש בחוץ, הדיוט תופר כדרכו ואומן עושה תפירות רחבות ולא שוות כשיני כלב. שינוי באחיזת המחט בלבד אינו מספיק. היודע למלא מחט או לכוון אימרה נחשב אומן. אין תופרים בגדי ברית חדשים לתינוק שנולד במועד, ויכול לכורכו בבגד נאה שבידו.**
 - **EN** — **With no garment to wear out during the festival, an unskilled person may sew normally, and an expert must make wide uneven stitches like a dog’s teeth. Merely changing the grip on the needle does not suffice. Someone who can fill a needle with stitches or align a hem counts as skilled. Do not sew new bris clothes for a child born during the festival. One may wrap him in fine cloth already available.**
+
+# Orach Chaim — סימן 542
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה המותרת במועד עושה בעצמו או בידי אחרים בחינם. אפשר לתת ארוחה במקום שכר קצוב, שאינו כדרך חול. בדבר האבד כשאין דרך אחרת רשאי לשכור אף בשכר קצוב. המחבר מסתפק אם לפועל שיש לו מה יאכל ראוי ליטול שכר או שמותר מפני היתר המלאכה.**
+- **EN** — **Perform permitted work personally or through unpaid help. A meal may be given instead of fixed wages, a departure from ordinary weekday practice. To prevent loss, fixed wages may be offered if there is no other way. The author is unsure whether a worker with food should take the wages or is permitted because the work is allowed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשכור למלאכה פועל שאין לו מה יאכל. משהותרה מלאכה זו יכול להרבות בה ולא לעבור לאחרת, ואינו צריך למכור ביתו וכליו. יש מחשיבים לחם ומים כדי אכילה, והמחבר מצדד במקילים לצרכי החג ברווח. למחבר מלאכה מפורסמת וגילוח אסורים אף בידי עני זה, שלא תתבטל תקנת ערב הרגל.**
+- **EN** — **One may hire a worker who lacks food. Once that job is permitted he may take more work in it, but not switch to another kind, and need not sell his home or belongings. Some regard bread and water as sufficient. The author favors allowing fuller festival needs. He prohibits conspicuous work and haircutting even by such a worker, so as not to undermine the eve-of-festival enactment.**
