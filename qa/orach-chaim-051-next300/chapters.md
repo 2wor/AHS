@@ -28,3 +28,9 @@ Reconciled the prohibition on ordinary speech with communal mitzvah interruption
 
 Sampled heavily condensed argument (51:3 and 53:15), dense practice and dispute (53:6, 53:8 and 53:14), a suitable unchanged instruction (53:10), historical custom (53:19–21), devotional rationale (51:1), and the transition from earlier to local practice (54:4). These 53 entries retain 47.01% of source Hebrew against 39.31% at baseline. The principal expansions restore omitted reasoning and conditions. Scope, historical setting, and legal force were compared in both languages. See the editorial style guide for decisions carried into the next batch.
 
+## Siman 55
+
+26 reviewed. 22 revised. Hebrew 1329 → 1524 words against 3443 source words. English 2052 → 2350.
+
+Reconciled the number and place of Kaddishes with the different rule for the study quorum. Checked the initiation and completion rules across 55:6–9, including the six-person minimum. Cross-checked age, competency and participation across 55:10–16. Reconciled spatial combination, responding from outside, and location exceptions in 55:17–24 without extending personal response into counting for a quorum. Checked the relationship between paying for High Holy Day quorum substitutes and the distinct rules for compelling attendance and hiring a leader. Structural QA passed.
+
