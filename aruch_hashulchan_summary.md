@@ -57395,3 +57395,33 @@
 
 - **HE** — **למחבר אפשר להשתמש ביין שרוף הכשר לפסח כשאין יין ומי דבש ראויים, אם אינו חזק מכדי לשתות רוב רביעית. וכן משקה ראוי לפסח שהועמד על פירות וסוכר. המחבר מסתפק בהיתרים שנאמרו בליקריץ, קוואס תפוחים ובארשט.**
 - **EN** — **The author permits Pesach spirits when wine and suitable mead are unavailable, provided they are weak enough to drink most of a revi’is. The same applies to a suitable Pesach beverage made with fruit and sugar. The author questions permissions for licorice drink, apple kvass and borscht.**
+
+# Orach Chaim — סימן 484
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הצריך לסדר לשכנים שאינם יודעים, רשאי לעשות סעודתו ולברך ברכת המזון בביתו תחילה. לא יעקור לפניה כי יכול לילך אחריה. כדי שלא יעבור חצות וכדי שיאכלו, יכול ללכת קודם הלל, לחזור ולגומרו עם כוס רביעי, וההפסק והאיחור עד אחר חצות אינם מעכבים. יכול גם לגמור הלל בביתו קודם שילך.**
+- **EN** — **One who must lead for neighbors who do not know the Seder may eat and bench at home first. He should not leave before Birkat Hamazon since he can go afterward. To let them eat and avoid missing midnight, he may leave before Hallel and return for it and the fourth cup. The interruption and finishing Hallel after midnight do not invalidate. He may also complete his own Hallel before leaving.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם יצא בעצמו, יכול להוציאם בקידוש ובהגפן הנצרך לו וכן בהמוציא של מצה, שערבות נוהגת בברכות המצוה. גם ברכת האדמה של כרפס בכלל זה להכרעת הרא״ש, ויש מפקפקים. אינו שותה או אוכל עמם אחר אפיקומן, ולא יוציאם בברכת המזון בלא שאכל עמם, שנאמר ״ואכלת ושבעת וברכת״.**
+- **EN** — **Even if he fulfilled his own obligation, he can recite Kiddush and its Hagafen and the Hamotzi for matzah on their behalf, since mutual responsibility applies to mitzvah blessings. Rosh includes Ha’adamah for karpas, which some questioned. He does not drink or eat with them after afikoman, and cannot fulfill their Birkat Hamazon unless he ate with them, as Scripture requires eating and being satisfied before blessing.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקדש והם שותים, רוחצים ומטבלים כרפס, והוא מברך האדמה והם עונים ואוכלים. מסביר הגדה בלשון שמבינים עד גאל ישראל, מברך על כוס שני והם שותים, ונוטלים ואוכלים אחר ברכותיו על מצה ומרור ועושים כורך. הם מברכים ברכת המזון, ואם אינם יודעים יקרא להם מילה במילה והם חוזרים אחריו.**
+- **EN** — **He says Kiddush and they drink, wash and dip karpas. He says Ha’adamah and they answer and eat. He explains Haggadah through Gaal Yisrael in a language they understand, blesses on the second cup and they drink, then they wash, eat after his matzah and maror blessings and make korech. They say Birkat Hamazon themselves, repeating after him word by word if necessary.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכול ללמד כך בכמה בתים ולגמור הלל בביתו, והם רשאים לבוא אליו להלל. אפשר גם לסדר להם תחילה בלי לטעום ולערוך סדרו אחר כך. קודם אפיקומן יש מתירים אכילה במקום אחר ואחרים אוסרים אף בשאר הסעודה.**
+- **EN** — **He may teach in several homes and finish Hallel at home, and they may join him there for Hallel. He may instead lead theirs first without tasting and then hold his own. Before afikoman some permit eating elsewhere, while others prohibit this even during the rest of the meal.**

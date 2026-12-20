@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 484
+- **Target:** Orach Chaim, Siman 485
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–483 passed editorial and structural review, totaling 6109 se’ifim.
+- **Review status:** Simanim 1–484 passed editorial and structural review, totaling 6113 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 484 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 485 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1083,3 +1083,5 @@ Siman 481 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 482 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled one and two guarded kezaysim, the sequence for maror and illness, and the priority of the first night. Next is Orach Chaim 483:1.
 
 Siman 483 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed beverage eligibility, prioritization of scarce wine and the competing sequences with matzah Kiddush. Next is Orach Chaim 484:1.
+
+Siman 484 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Seder timing in multiple homes, mutual responsibility for blessings, and word-by-word prompting for Birkat Hamazon. Next is Orach Chaim 485:1.
