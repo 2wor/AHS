@@ -64729,3 +64729,139 @@
 
 - **HE** — המחבר מציע שיורדי הים לא נזכרו מפני שיצאו מרצונם כדרך העולם, ומודים אחר הצלתם.
 - **EN** — The author suggests seafarers were omitted because they undertake an ordinary voyage voluntarily and give thanks after rescue.
+
+# Orach Chaim — סימן 579
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבע תעניות אחרונות של גשמים או שאר צרות כשנוהג סדר זה, מוציאים את ארון הקודש, ולדעת המחבר עם ספר התורה, לרחובה של עיר או למקום אחר כשאי אפשר. מתקבצים בשקים, ונותנים אפר מקלה על הארון ועל ספר התורה.**
+- **EN** — **On the final seven rain fasts or other emergency fasts that follow this order, take the ark, with the Torah scroll in the author’s view, into the town square or another place if the square is unavailable. Assemble in sackcloth and place ashes from burned material on the ark and scroll.**
+
+### טעם הדין / Rationale
+
+- **HE** — הוצאת הארון מבזה בפרהסיא ומדמה גלות. האפר מרבה בכייה והכנעה ומזכיר אפרו של יצחק.
+- **EN** — Bringing out the ark expresses public humiliation and exile. The ashes deepen grief and contrition and recall the ashes of Yitzchak.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחד מן העם נותן אפר על ראש הנשיא ואב בית דין במקום תפילין, וכל אחד נותן אפר על ראשו שם.**
+- **EN** — **One member of the public places ashes on the heads of the nasi and av beis din at the site of the tefillin. Everyone then puts ashes on their own head at that site.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביוש מאחרים גדול יותר, ומנהיגי הדור נושאים בעוונותיו כשלא הספיק זכותם לעצור הרעה.
+- **EN** — Receiving ashes from another intensifies the humiliation. The leaders bear responsibility for their generation’s sins when their merit has not sufficed to avert the calamity.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעמידים זקן חכם, ובהעדרו חכם אף שאינו זקן, ובהעדרו אדם של צורה, והקהל יושב. אומר דברי כיבושין שמעשי תשובה מבטלים גזירה, כמעשי נינוה ו״קרעו לבבכם״, ומוסיף עד שיכניע לבם. אחר כך עומדים לתפילה.**
+- **EN** — **Appoint an elder scholar, a younger scholar if necessary, or otherwise a respected figure, while the congregation sits. He urges repentance, teaching that changed conduct averts a decree, as with Nineveh and “rend your hearts,” and continues to awaken contrition. The congregation then stands to pray.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף בשאר תעניות או בערב ראש חודש, כשאומרים דברי מוסר מקדימים למנחה.
+- **EN** — The same placement applies to admonition on other fasts or Erev Rosh Chodesh: deliver it before Minchah.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם המוכיח ראוי לעמוד לפני התיבה יתפלל, ואם לאו אחר. מחפשים רגיל בתפילת ציבור ובמקרא, בעל בנים קטנים שאינו עשיר ומתייגע לפרנסתו ולבו נשבר. ביתו, קרוביו והנלווים אליו נקיים מעבירות, ולא יצא עליו שם רע מילדותו.**
+- **EN** — **If the speaker is qualified to lead the prayer, he does so. Otherwise choose another. Seek someone practiced in leading and in Scripture, with young children, modest means, a livelihood that requires toil and a contrite heart. His household, relatives and associates should be free from transgression, and he should have no bad reputation from his youth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יהא שפל ברך ומרוצה לעם, בנעימה מושכת וקול ערב. זקן עם כל המידות משובח, ואף צעיר שיש בו כולן כשר. כשאין מוצאים כולן, בוחרים במעולה במעשים טובים.
+- **EN** — Seek humility, acceptance by the congregation, an engaging melody and a pleasant voice. An elder with all the traits is ideal, and a younger person with them may lead. If no one meets every qualification, appoint the person foremost in good deeds.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח הציבור מתפלל עד גואל ישראל. לרמב״ם קודם החתימה אומר זכרונות ושופרות כראש השנה, ״אל ה׳ בצרתה לי״, ״אשא עיני״, ״ממעמקים״ ו״תפילה לעני״, ותחנונים כפי כוחו. חוזר ״ראה נא בעניינו״ ומסיים ״מי שענה לאברהם אבינו בהר המוריה״ וחותם גואל ישראל, ועונים אמן.**
+- **EN** — **The leader prays through Go’el Yisrael. Rambam places the Rosh Hashanah passages of Zichronos and Shofaros before its conclusion, followed by “El Hashem Betzarasah Li,” “Esa Einai,” “Mima’amakim,” “Tefillah Le’ani” and supplications as able. He then returns to “Re’eh Na Ve’onyeinu,” closes with “He Who answered Avraham our father at Mount Moriah” and Go’el Yisrael, and the congregation answers amen.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור בסלח לנו סליחות ווידוי עד ״עזרא הסופר״, ואומר עננו עם ״ראה בעניינו״. אחר גואל ישראל תוקעים תקיעה תרועה תקיעה ואומרים היום הרת עולם. לרמב״ם שש הברכות במקום עננו, ובגבולין מריעים בחצוצרות אחר התפילה.
+- **EN** — Tur puts Selichos and confession through “Ezra HaSofer” in Selach Lanu and Aneinu with “Re’eh Ve’onyeinu.” After Go’el Yisrael sound tekiah-teruah-tekiah and say Hayom Haras Olam. In Rambam the six additional blessings replace Aneinu, and outside the Temple trumpet blasts follow the prayer.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם זכרונות, שופרות וארבעת המזמורים קודם גואל ישראל. לטור, וכן משמע מרש״י, מפזרים אותם בשש ברכות שאחריו: זכרונות בראשונה וחתימתה זוכר הנשכחות, שופרות בשנייה וחתימתה שומע תרועה, ״בצרתה״ בשלישית, ״אשא עיני״ ברביעית, ״ממעמקים״ בחמישית ו״תפילה לעני״ בששית.**
+- **EN** — **Rambam places Zichronos, Shofaros and the four psalms before Go’el Yisrael. Tur, as also implied by Rashi, distributes them among the subsequent six blessings: Zichronos in the first, ending Zocher Hanishkachos, Shofaros in the second, ending Shomea Teruah, “Betzarasah” in the third, “Esa Einai” in the fourth, “Mima’amakim” in the fifth and “Tefillah Le’ani” in the sixth.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי גואל ישראל מוסיף שש ברכות בתחנונים ובפסוקים. בראשונה ״מי שענה את משה ואבותיכם על ים סוף״ וחותם זוכר הנשכחות. עונים אמן, ולטור תוקעים תקיעה תרועה תקיעה.**
+- **EN** — **After Go’el Yisrael add six blessings with supplications and verses. In the first say “He Who answered Moshe and your ancestors at the Sea of Reeds” and conclude Zocher Hanishkachos. The congregation answers amen, and according to Tur, sound tekiah-teruah-tekiah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במשנה ובסליחות מזכירים את האבות בלי משה. המחבר תמה על הזכרתו ברמב״ם ובטור, שהרי אמר ״ה׳ ילחם לכם ואתם תחרישון״.
+- **EN** — The Mishnah and Selichos mention the ancestors without Moshe. The author questions including Moshe as Rambam and Tur do, since he told the people “Hashem will fight for you and you will remain silent.”
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשנייה יהושע בגלגל וחותם שומע תרועה, בשלישית שמואל במצפה ושומע צעקה, ברביעית אליהו בכרמל ושומע תפילה, בחמישית יונה במעי הדגה והעונה בעת צרה, ובששית דוד ושלמה בירושלים והמרחם על הארץ.**
+- **EN** — **In the second mention Yehoshua at Gilgal and conclude Shomea Teruah; in the third Shmuel at Mitzpah and Shomea Tze’akah; in the fourth Eliyahu at Carmel and Shomea Tefillah; in the fifth Yonah inside the fish and Ha’oneh Be’eis Tzarah; in the sixth David and Shlomo in Jerusalem and Hamerachem Al Ha’aretz.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר כל ברכה אמן, ולטור תקיעות. מרפאנו ממשיכים כסדר. לרמב״ם מריעים בחצוצרות לאחר התפילה, ולטור אין תקיעות אז.
+- **EN** — Answer amen after each blessing and, according to Tur, sound the blasts. Continue from Ref’a’einu as usual. Rambam has trumpet blasts after the prayer. Tur has none at that point.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מוסיף בשומע תפילה ״עננו בורא עולם״ ו״תן טל ומטר״ עד ״כי אתה שומע״, כנוסח עצירת גשמים. קוראים תוכחת בחוקותי ומפטירים ״על דברי הבצרות״ בירמיה, ואומרים ״לך דומיה״ לקדיש.**
+- **EN** — **Tur adds the drought prayer “Aneinu Borei Olam” and “Ten Tal Umatar” in Shomea Tefillah before “Ki Atah Shomea.” Read the admonition in Bechukosai and the passage about droughts in Yirmeyahu, then say “Lecha Dumiyah” for Kaddish.**
+
+### טעם הדין / Rationale
+
+- **HE** — מזמור זה מענין תפילה וגשמים, ומסתבר שהוא במקום שיר של יום.
+- **EN** — This psalm addresses prayer and rainfall and likely replaces the ordinary daily psalm.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור במנחה קוראים ויחל ומפטירים שובה, והמחבר תמה למה לא דרשו. בחזרה וידוי ושבע ברכות מגואל ישראל בכלל, ואין נשיאת כפיים במנחה. אומרים פזמונים, סליחות ותהילים עד נעילה.**
+- **EN** — **Tur assigns Vayechal and the haftarah Shuvah to Minchah. The author asks why Dirshu is not read. The repetition includes confession and the seven blessings counting Go’el Yisrael, with no priestly blessing at Minchah. Say refrains, Selichos and psalms until Ne’ilah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנעילה שמונה עשרה ועננו ויחיד מתוודה ״מה אנו״. בחזרה וידויים בסלח לנו ו״אתה הבדלת״ כיום הכיפורים, ויעבור, עזרא הסופר, ראה בעניינו ושבע הברכות, ואחר כך רצה, מודים, ברכת כהנים, שים שלום, קדיש תתקבל ובקשה שתתקבל צעקתם, וערבית.
+- **EN** — Ne’ilah has the ordinary Amidah with Aneinu, and each person confesses with “Mah Anu.” The repetition includes confessions in Selach Lanu and “Atah Hivdalta” as on Yom Kippur, Vaya’avor, Ezra HaSofer, Re’eh Ve’onyeinu and the seven blessings. Continue with Retzei, Modim, the priestly blessing, Sim Shalom, Kaddish Tiskabal, a prayer for their cry to be heard, and Maariv.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בהר הבית כנגד שער המזרח חותמים בכל אחת מן השבע בנוסח ״מן העולם ועד העולם״, והעם עונה ״ברוך שם כבוד מלכותו לעולם ועד״ במקום אמן. חזן הכנסת מכריז לסירוגין ״תקעו בני אהרן״ ו״הריעו בני אהרן״. שליח הציבור חוזר ״מי שענה״, והכהנים תוקעים בשופר ובחצוצרות כאחת, פעם תקיעה תרועה תקיעה ופעם תרועה תקיעה תרועה.**
+- **EN** — **Rambam places the service on the Temple Mount facing the eastern gate. Each of the seven blessings concludes with the formula “from eternity to eternity,” and the people answer “Blessed is the name of His glorious kingdom forever and ever” instead of amen. The synagogue attendant alternately calls Aharon’s descendants to sound a tekiah or teruah. The leader repeats “He Who answered,” and the kohanim sound shofar and trumpets together, alternating tekiah-teruah-tekiah with teruah-tekiah-teruah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סדר זה רק בהר הבית. לראב״ד תוקעים תקיעה לבד או תרועה לבד לסירוגין, והמחבר אומר שנוסח הגמרא שלפנינו כרמב״ם.
+- **EN** — This order applies only on the Temple Mount. Raavad understands the alternating calls as tekiah alone or teruah alone. The author finds that the received Talmudic text supports Rambam’s series.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבע תעניות אלו יוצאים אחר התפילה לבית הקברות, בוכים ומתחננים. לטעם שהוא לעוררם שהם כמתים בלי תשובה, בהעדר קברי ישראל הולכים לקברים אחרים. לטעם שהמתים יתפללו עלינו, דווקא לקברי ישראל.**
+- **EN** — **After prayer on these seven fasts, the community goes to the cemetery to weep and plead. If the purpose is to show that without repentance they are like the dead, other graves may be visited if Jewish graves are unavailable. If the purpose is for the dead to pray for us, use Jewish graves.**
