@@ -17,6 +17,7 @@
 | 13 | 7 | 5 | 1208 | 762 → 781 | 1196 → 1217 | 63.1% → 64.7% |
 | 14 | 14 | 10 | 1843 | 1128 → 1161 | 1820 → 1856 | 61.2% → 63.0% |
 | 15 | 16 | 10 | 2270 | 1391 → 1428 | 2148 → 2198 | 61.3% → 62.9% |
+| 16 | 5 | 5 | 917 | 601 → 555 | 899 → 836 | 65.5% → 60.5% |
 
 ## Siman 1
 
@@ -92,3 +93,7 @@ Reconciled spinning and attachment in 1–7, contrasted the loan and presumed gi
 ## Siman 15
 
 Checked the sequence of sewing, joining, and attachment in light of Simanim 10–12. Preserved the difference between Rashi’s sewing-thread concern and the loss of existing tzitzit in Nimukei Yosef’s reading of Rav Amram. Reconciled the original garment, larger and smaller pieces, and fresh attachment across 7–15. Structural QA passed.
+
+## Siman 16
+
+Checked both points at which adult wear enters the analysis and preserved the Aruch HaShulchan’s distinction between an outer tallit and a tallit katan. The undersize discussion in 13:2 assumes a garment outside a definite obligation; 16:5 supplies his view of the distinct case of an inner tallit. Structural QA passed.

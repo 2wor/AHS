@@ -3163,13 +3163,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **במנחות מ׳ ע״ב, טלית שקטן יכול לכסות בה ראשו ורוב גופו וגדול יוצא בה דרך עראי חייבת בציצית. אם אינה מכסה את ראשו ורוב גופו של הקטן, פטורה אף אם גדול יוצא בה עראי. המחבר נוקט כשיעור המפורש בטור, קטן בן תשע.**
-- **EN** — **Menachot 40b requires tzitzit on a tallit large enough to cover a child’s head and most of the child’s body and that an adult wears outside on occasion. If it cannot cover the child’s head and most of the child’s body, it is exempt even if an adult occasionally wears it outside. The author follows Tur’s explicit standard of a nine-year-old child.**
+- **HE** — **במנחות מ׳ ע״ב, טלית שקטן יכול לכסות בה ראשו ורוב גופו וגדול יוצא בה דרך עראי חייבת בציצית. אם אינה מכסה את ראשו ורוב גופו של הקטן, פטורה אף אם גדול יוצא בה עראי. בעל ערוך השולחן נוקט כשיעור המפורש בטור, קטן בן תשע.**
+- **EN** — **Menachot 40b requires tzitzit on a tallit large enough to cover a child’s head and most of the child’s body and fit for an adult to wear outside on occasion. If it cannot cover the child’s head and most of the child’s body, it is exempt even if an adult occasionally wears it outside. The author follows Tur’s explicit standard of a nine-year-old child.**
 
 ### טעם הדין / Rationale
 
-- **HE** — השיעור אינו בתינוק בן שנה או שנתיים ואף לא בגדול מהם מעט. הרמב״ם (תחילת פרק ג׳) כתב קטן המהלך לבדו בשוק ואינו צריך שומר. לדעת המחבר, אילו התכוון לקטן שאינו צריך לאמו, כבן ארבע או חמש (עירובין תחילת פרק ח׳), היה כותב כך, ולשונו מורה על גדול יותר. הנימוקי יוסף כתב קטן המתבייש לצאת לחוץ בלי כסות. שני הסימנים אינם קובעים גיל ברור, ואפשר שגם הרמב״ם והנימוקי יוסף מסכימים לטור.
-- **EN** — The standard is older than a one- or two-year-old or a slightly older toddler. Rambam (beginning of chapter 3) describes a child who walks through the marketplace alone and needs no one to watch him. The author reasons that Rambam would have said “a child who no longer needs his mother” if he meant a child around four or five (Eruvin, beginning of chapter 8). Rambam’s wording points to an older child. Nimukei Yosef describes a child embarrassed to go outside without clothing. Neither description sets a precise age, and Rambam and Nimukei Yosef may agree with Tur.
+- **HE** — לרמב״ם, קטן המהלך בשוק בלי שומר, והוא מבוגר מקטן שאינו צריך לאמו (כבן ארבע או חמש). לנימוקי יוסף, קטן הבוש לצאת בלי כסות. שני הסימנים אינם קובעים גיל, ואפשר ששניהם מסכימים לטור.
+- **EN** — Rambam describes a child who can walk through the market unaccompanied, which the Aruch HaShulchan takes to mean older than the four- or five-year-old who no longer needs his mother. Nimukei Yosef describes a child embarrassed to go outside without clothing. Neither sets a precise age, and both may agree with Tur.
 
 - **HE** — המחבר משער שהטור למד מיבמות צ״ו ע״ב, שבן תשע ראוי לביאה ונכנס במידת מה לכלל גדלות. הט״ז מביא משיעור פעוטות, והמחבר משאיר זאת בצריך עיון.
 - **EN** — The author suggests that Tur’s standard comes from Yevamot 96b, which gives a boy’s intercourse legal significance from age nine, indicating a degree of halachic maturity. Taz draws on the measure of pe’utot, which the author leaves for further study.
@@ -3178,8 +3178,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמב״ם הזכיר כיסוי ראשו ורובו של קטן בלבד. הטור כתב שבן תשע יכול לכסות בה ראשו ורובו, וגדול אינו מתבייש לצאת בה באקראי לשוק. בלי שיעור הקטן היא פטורה אפילו אם גדול יוצא בה באקראי. הרמ״א הוסיף על לשון בית יוסף שגדול לובשה לפעמים באקראי ויוצא בה לשוק.**
-- **EN** — **Rambam mentions only coverage of a child’s head and most of his body. Tur specifies a nine-year-old whose head and most of his body can be covered, and an adult who would not be embarrassed to wear it to the market occasionally. Without the child-size measure, the garment is exempt even if an adult wears it occasionally. Rema adds to Beit Yosef’s wording that an adult sometimes wears it out to the market.**
+- **HE** — **הרמב״ם הזכיר כיסוי ראשו ורובו של קטן בלבד. הטור כתב שבן תשע יכול לכסות בה ראשו ורובו, וגדול אינו מתבייש לצאת בה באקראי לשוק. בלי שיעור הקטן היא פטורה אפילו אם גדול יוצא בה באקראי. הרמ״א הוסיף על לשון השולחן ערוך שגדול לובשה לפעמים באקראי ויוצא בה לשוק.**
+- **EN** — **Rambam mentions only coverage of a child’s head and most of his body. Tur specifies a nine-year-old whose head and most of his body can be covered, and an adult who would not be embarrassed to wear it to the market occasionally. Without the child-size measure, the garment is exempt even if an adult wears it occasionally. Rema adds to the wording of the Shulchan Aruch that an adult sometimes wears it out to the market.**
 
 ### טעם הדין / Rationale
 
@@ -3188,15 +3188,15 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הב״ח, מגן אברהם ואליה רבה מחייבים כשהגדול לובשה בקביעות אף שאין הקטן מתכסה בה. המחבר מסכים שבגד שדרכם של גדולים לצאת בו בקביעות חייב.
-- **EN** — Bach, Magen Avraham, and Eliyah Rabbah rule that if an adult wears the garment regularly, it is obligated even if the child-size measure is unmet. The author agrees that a garment adults regularly wear out is subject to tzitzit.
+- **HE** — הב״ח, מגן אברהם ואליה רבה מחייבים כשהגדול לובשה בקביעות אף שאין הקטן מתכסה בה. בעל ערוך השולחן מסכים שבגד הראוי לגדולים בקביעות חייב. בסעיף הבא הוא דן בלבישת יחיד שלא כדרך הרגילה.
+- **EN** — Bach, Magen Avraham, and Eliyah Rabbah rule that if an adult wears the garment regularly, it is obligated even if the child-size measure is unmet. The Aruch HaShulchan agrees that a garment fit for regular adult wear requires tzitzit. See the next se’if for his view of a single adult’s unusual practice.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, שיעור כיסוי ראשו ורובו של הקטן קובע לבדו, והרמב״ם והטור מסכימים. חכמים קבעו שבגד כזה ראוי לגדול באקראי. בושת גדול מסוים אינה פוטרת, בניגוד למגן אברהם (ס״ק ב׳). בגד הקטן מן השיעור פטור אף אם גדול יוצא בו באקראי. המחבר שולל שבגד כזה ראוי ללבישת קבע של גדול, ואם יחיד לובשו בקביעות בטלה דעתו.**
-- **EN** — **For the author, the measure of covering the child’s head and most of his body is decisive, and Rambam and Tur agree. The Sages deemed any garment of that size fit for occasional wear by an adult. An individual adult’s embarrassment does not exempt it, contrary to Magen Avraham (subpar. 2). Below the measure, a garment is exempt even if an adult sometimes wears it out. The author considers a garment that small unfit for regular adult wear and gives no weight to one person’s unusual practice of wearing it regularly.**
+- **HE** — **לדעת בעל ערוך השולחן, שיעור כיסוי ראשו ורובו של הקטן קובע לבדו, והרמב״ם והטור מסכימים. חכמים קבעו שבגד כזה ראוי לגדול באקראי. בושת גדול מסוים אינה פוטרת, בניגוד למגן אברהם (ס״ק ב׳). בגד הקטן מן השיעור פטור אף אם גדול יוצא בו באקראי. המחבר שולל שבגד כזה ראוי ללבישת קבע של גדול, ואם יחיד לובשו בקביעות בטלה דעתו.**
+- **EN** — **For the Aruch HaShulchan, the measure of covering the child’s head and most of his body is decisive, and Rambam and Tur agree. The Sages deemed any garment of that size fit for occasional wear by an adult. An individual adult’s embarrassment does not exempt it, contrary to Magen Avraham (subpar. 2). Below the measure, a garment is exempt even if an adult sometimes wears it out. The author considers a garment that small unfit for regular adult wear and gives no weight to one person’s unusual practice of wearing it regularly.**
 
 ### טעם הדין / Rationale
 
@@ -3213,7 +3213,7 @@
 ### טעם הדין / Rationale
 
 - **HE** — לשיטה זו, הלובש טלית קטנה מן השיעור נחשב כלובש בגד הפטור מציצית ואינו מקיים את המצווה. אין לצאת בה לרשות הרבים בשבת, מפני שהציציות חשובות בפני עצמן ואינן בטלות לבגד ונחשבות משא. משום כך המחבר תמה על המגן אברהם בשם הרמ״א, שכתב שמוטב ללבוש טלית זו מללכת בלי ציצית כלל.
-- **EN** — On this view, wearing an undersized tallit is like wearing a garment exempt from tzitzit, so it does not fulfill the mitzvah. One may not wear it into a public domain on Shabbat, because the tzitzit retain independent significance, are not subordinate to the garment, and count as a load. The author therefore questions Magen Avraham’s statement in Rema’s name that wearing such a tallit is preferable to going without tzitzit at all.
+- **EN** — On this view, wearing an undersized tallit is like wearing a garment exempt from tzitzit, so it does not fulfill the mitzvah. One may not wear it into a public domain on Shabbat, because the tzitzit retain independent significance, are not subordinate to the garment, and count as a load. The Aruch HaShulchan therefore asks how the Shabbat case fits Magen Avraham’s statement in Rema’s name that wearing such a tallit is preferable to going without tzitzit at all.
 
 - **HE** — לדעת המחבר, דין האוויר המבטל את העומד שייך רק למחיצות ולמקום הנחשב כסתום. כוונת המגן אברהם כאן שהכתפיים הצרות גורמות לבגד להיראות ככולו פתוח, וכן כתב מחצית השקל.
 - **EN** — The author holds that the rule of open space nullifying the standing portion applies only to partitions and areas treated as closed. He understands Magen Avraham’s concern here to be that narrow shoulders make the garment appear entirely open, as Machatzit HaShekel also explains.
@@ -3222,13 +3222,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, שיעור העיטוף נאמר בטלית עליונה שלובשים על הבגדים. טלית קטן שלובשים תחת הבגדים אינה צריכה שיעור גודל כלל. כשהיא בגד בן ארבע כנפות הנלבש על הגוף היא חייבת מן התורה, ומקיימים בה מצוות ציצית אף כשהיא קטנה מאוד.**
-- **EN** — **According to the author, the minimum size for wrapping applies to a tallit worn over one’s clothes. A tallit katan worn beneath the clothes has no minimum size. As a four-cornered garment worn on the body, it is obligated by Torah law and fulfills the mitzvah of tzitzit even if very small.**
+- **HE** — **לדעת בעל ערוך השולחן, שיעור העיטוף נאמר בטלית עליונה שלובשים על הבגדים. טלית קטן שלובשים תחת הבגדים אינה צריכה שיעור גודל כלל. כשהיא בגד בן ארבע כנפות הנלבש על הגוף היא חייבת מן התורה, ומקיימים בה מצוות ציצית אף כשהיא קטנה מאוד.**
+- **EN** — **According to the Aruch HaShulchan, the minimum size for wrapping applies to a tallit worn over one’s clothes. A tallit katan worn beneath the clothes has no minimum size. As a four-cornered garment worn on the body, it is obligated by Torah law and fulfills the mitzvah of tzitzit even if very small.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בסימן ח׳ סעיף ד׳ הובאה מן הנימוקי יוסף בשם הריטב״א דעת ראשונים שמצריכה עיטוף הראש ורוב הגוף. לשיטה זו הטליתות הקטנות שלנו פטורות. דעה זו נדחתה, וגם בית יוסף מחייב כל בגד ארבע כנפות הנלבש על הגוף. הטלית העליונה דומה לסודר שהתעטפו בו בזמן הגמרא, ועליה מברכים ״להתעטף בציצית״. המחבר רואה בדברי הריטב״א והנימוקי יוסף ראיה להבחנה בין טלית עליונה לטלית קטן.
-- **EN** — Siman 8, se’if 4 cites Nimukei Yosef in the name of Ritva for the view of some early authorities requiring a wrap around the head and most of the body. On that view, the small tallitot in common use are exempt. That view was rejected, and Beit Yosef also requires tzitzit on every four-cornered garment worn on the body. The outer tallit resembles the sudar used as a wrap in talmudic times and takes the blessing “lehit’atef batzitzit.” The author finds support in Ritva and Nimukei Yosef for distinguishing an outer tallit from a tallit katan.
+- **HE** — הטלית העליונה כסודר שהתעטפו בו בזמן הגמרא, ולכן ברכתה ״להתעטף בציצית״. בעל ערוך השולחן מבסס את הבחנת השיעור על דברי הריטב״א בנימוקי יוסף (ח׳, ד׳), הדוחה חיוב עיטוף בכל בגד. גם בשולחן ערוך חייב בגד ארבע כנפות הנלבש בלי עיטוף.
+- **EN** — An outer tallit resembles the sudar used as a wrap in talmudic times and takes the blessing “lehit’atef batzitzit.” The Aruch HaShulchan bases his distinction in size on Ritva’s rejection, cited in Nimukei Yosef, of a requirement to wrap in every garment (8:4). Shulchan Aruch also obligates a four-cornered garment worn without wrapping.
 
 # Orach Chaim — סימן 17
 
