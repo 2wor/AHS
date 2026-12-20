@@ -57955,3 +57955,313 @@
 
 - **HE** — אין תחנון מראש חודש סיון עד אחר אסרו חג, משום ראש חודש וימי הגבלה. היום שביניהם בכלל השמחה ונקרא יום המיוחס, שבו אמר משה להתקדש, וגם חל בו יום הכיפורים באותו יום בשבוע.
 - **EN** — Omit Tachanun from Rosh Chodesh Sivan through Isru Chag because of Rosh Chodesh and the preparatory days. The day between them shares the rejoicing and is called Yom Hameyuchas because Moshe told the people to sanctify themselves then. It also falls on the weekday of Yom Kippur.
+
+# Orach Chaim — סימן 495
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ששה ימי יום טוב מן התורה: ראשון ושביעי של פסח, שבועות, ראש השנה, ראשון של סוכות ושמיני עצרת. בחוץ לארץ עושים שני ימים לכל אחד, ועתה גם בארץ ישראל ראש השנה שני ימים.**
+- **EN** — **There are six Torah festival days: the first and seventh of Pesach, Shavuos, Rosh Hashanah, the first day of Sukkos and Shemini Atzeres. Outside Eretz Yisrael each is observed for two days. Today Rosh Hashanah is two days in Eretz Yisrael too.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התורה אסרה מלאכה ביום טוב חוץ מאוכל נפש. ״מלאכת עבודה״ מוציאה מלאכה לתענוג האכילה. אף בשביעי של פסח שמשנה תורה אומר ״לא תעשה מלאכה״, סמך על הפירוט במקומות האחרים.**
+- **EN** — **The Torah forbids labor on Yom Tov apart from preparing food. “Work of labor” excludes work for the enjoyment of eating. The unqualified prohibition for the seventh day of Pesach in Devarim relies on the fuller wording elsewhere.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השובת ממלאכת עבודה מקיים עשה של ״שבתון״. העושה אותה מבטל עשה ועובר על לאו של ״כל מלאכת עבודה לא תעשו״.**
+- **EN** — **Resting from forbidden labor fulfills the positive command of Shabbason. Performing it violates that positive command and the prohibition on work of labor.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״מקרא קודש״ מצריך קידוש היום בקידוש, בתפילה ובברכת המזון, והיכר בפועל במאכל, משקה וכסות נקייה כראוי ליום טוב. לפי המחבר עונג יום טוב כמצוה מן התורה.**
+- **EN** — **Mikra Kodesh calls for sanctifying the day in Kiddush, prayer and Birkat Hamazon and visibly marking it with festival food, drink and clean clothing. The author views enjoyment of Yom Tov as akin to a Torah obligation.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשוגג ביום טוב אין קרבן על מלאכה, שהמזיד בלאו בלבד לעניין העונש. עשה מלאכות שונות בהתראה אחת לוקה אחת בלבד, שאין חילוק מלאכות ביום טוב כבשבת.**
+- **EN** — **Unintentional labor on Yom Tov incurs no offering, since deliberate labor is punishable as a prohibition without a more severe sanction. Different labors performed under one warning incur one set of lashes, since Yom Tov lacks the separate liability for each labor found on Shabbos.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צדים דגים מן הביברים ביום טוב. לרש״י שחיטה אפייה ובישול הותרו מפני יתרון הכנתם ביום טוב, כגון בשר העלול להתקלקל. דגים אפשר לצוד קודם ולהשאירם חיים במים, ואיכותם נשמרת.**
+- **EN** — **Do not catch fish from ponds on Yom Tov. Rashi explains that slaughtering, baking and cooking were permitted because preparing them that day makes a difference, as meat could spoil. Fish can be caught earlier and kept alive in the water without losing quality.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — יש מפרשים שלרש״י איסור הכנה שאפשר לעשותה מערב יום טוב בלי הפסד הוא מדרבנן, ורבים מפרשים שהוא מן התורה. לסמ״ג בשם ר״י הזקן, אוכל נפש עצמו אסור מן התורה כשאין קלקול מאתמול, ואילו מכשירין היו מותרים אלמלא מיעוט הכתוב. הר״ן מביא ראיה מן הירושלמי, וברייתת חיוב מלקות ברדיית דבש מסייעת.
+- **EN** — Some understand Rashi’s prohibition against preparation that could be done before Yom Tov with no loss as rabbinic. Many read it as Torah law. Semag cites Ri that food preparation itself is forbidden by Torah law if advance preparation causes no deterioration, while preparatory implements would be permitted apart from a textual exclusion. Ran cites the Yerushalmi, and the baraisa imposing lashes for extracting honey supports that reading.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי יש לימוד אחר: אוכל נפש הותר משעת לישה ואילך, כשימור מצה, ולא מלאכות הנעשות זמן רב קודם אכילה כגון קצירה, טחינה והרקדה. בברירה נחלקו.
+- **EN** — The Yerushalmi offers a different derivation. Food preparation is permitted from kneading onward, the stage of guarding matzah. Earlier work normally done well before a meal, such as reaping, grinding and sifting, remains prohibited. Sorting is disputed.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — דיכת תבלין לבית הלל היא טחינה שלא כדרכה, ולירושלמי ברירת קטניות שנויה במחלוקת. מן הרא״ש ואף מלשון הראב״ד משמע שלימוד הירושלמי אסמכתא, והמחבר תמה שהירושלמי מחייב מלקות. לפי הירושלמי מובן איסור תלישה אף שפירות בני יומם טובים יותר, שאינה מלאכה הסמוכה לסעודה.
+- **EN** — For Beis Hillel, crushing spices is grinding in an unusual manner, and the Yerushalmi treats sorting legumes as disputed. Rosh and the wording of Raavad suggest that the Yerushalmi’s derivation is scriptural support for a rabbinic rule. The author questions this because the Yerushalmi imposes lashes. Under the Yerushalmi’s approach picking fruit is forbidden even though it is better freshly picked, because picking is work from an earlier stage than preparing a meal.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למהרש״ל ותוספות בביצה, מלאכות הנעשות לימים רבים כקצירה, טחינה, תלישה וצידה אסורות מן התורה, ושינוי אינו מועיל אפילו לא היה אפשר להקדימן. מלאכות להכנת האכילה מיד כשחיטה ומלישה ואילך מותרות מן התורה. אם אפשר היה להקדימן בלי הפסד, אסורות מדרבנן ומותרות בשינוי. אם מפיג טעם מותר אף בלי שינוי.**
+- **EN** — **Maharshal and Tosafos in Beitzah prohibit by Torah law work generally done for many days, such as reaping, grinding, picking and trapping. An unusual method does not help even when advance preparation was impossible. Work for immediate eating, such as slaughtering and work from kneading onward, is Torah-permitted. Where it could be done in advance without loss, rabbinic law requires an unusual method. If flavor would diminish, no unusual method is needed.**
+
+### טעם הדין / Rationale
+
+- **HE** — טחינת תבלין אינה ראיה לטחינה רגילה, שטעמו פג. אף מלח שאין טעמו פג אינו נידוך לאוצר אלא ליום או יומיים.
+- **EN** — Grinding spices differs from ordinary grinding because their flavor fades. Salt retains its flavor but is crushed for a day or two rather than for storage.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, לרא״ש ולתוספות בשבת כל מלאכת אוכל נפש מותרת מן התורה אף קצירה וטחינה. חכמים אסרו קצירה, דישה, זרייה, ברירה, טחינת חיטים והרקדה וכיוצא בהן כשאפשר להקדים בלי הפסד, שלא יבלה את יום טוב בהכנות וימנע משמחתו. הוצאה הותרה להרבות בשמחה אף שאפשר להקדימה.**
+- **EN** — **Rambam, Rosh and Tosafos in Shabbos hold that the Torah permits all food preparation, including reaping and grinding. The Sages forbade reaping, threshing, winnowing, sorting, grinding wheat, sifting and similar tasks that can be done earlier without loss, so preparation does not consume the festival and detract from its rejoicing. Carrying was allowed because it adds to the enjoyment even if it could have been done earlier.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — למגיד משנה הולכים אחר עיקר המלאכה, ולכן איסור קצירה כולל תלישת פירות אף שבני יומם עדיפים. הוא מסביר שתבלין כמכשירין, והמחבר מפקפק למה הקלו במכשירין יותר. לרי״ף ולרמב״ם תבלין אינו צריך שינוי, והשינוי נאמר במלח.
+- **EN** — Maggid Mishneh follows the main activity within a labor. The ban on reaping therefore includes picking fruit even if it is better fresh. He classifies spices with preparatory aids, and the author questions why those would be treated more leniently. For Rif and Rambam, spices require no unusual method, while salt does.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מעדיף כר״ן: אסרו מלאכה כדרכה לימים רבים אף אם חלקה נפסד, והתירו דיכת תבלין במדוכה לצורך קרוב מפני הפגת הטעם. היתר הדיכה אינו מתיר את מלאכת הטחינה מדין ״מתוך״, שעיקרה לא הותר.
+- **EN** — The author favors Ran’s explanation. The Sages banned ordinary work done for many days even if some instances would suffer from delay. They allowed crushing spices in a mortar for current use because their flavor fades. This does not extend to ordinary grinding by mitoch, since ordinary grinding itself was never permitted.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י מן התורה ״מתוך״ מתיר מלאכה שהותרה לאוכל נפש אף בלי צורך כלל. לתוספות ולרא״ש צריך לפחות קצת צורך היום, ובלעדיו אסור מן התורה.**
+- **EN** — **For Rashi, the Torah rule of mitoch permits labor authorized for food even with no need at all. Tosafos and Rosh require at least some need of the day. With none, it is forbidden by Torah law.**
+
+### טעם הדין / Rationale
+
+- **HE** — התוספות והרא״ש הביאו ראיה מאופה לחול וממיעוט ״לכם״, ולא לאחרים או לבהמה. לרש״י יש לחלק בין היעדר צורך לאיסור מפורש, ובאופה לחול עדיין נצרך דין ״הואיל״.
+- **EN** — Tosafos and Rosh cite baking for weekdays and the restriction “for you,” excluding others and animals. Rashi can distinguish absence of need from explicit exclusions, so baking for weekdays still requires the separate principle of ho’il.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, תוספות ורא״ש, ״מתוך״ חל בכל מלאכה שהותרה לאוכל נפש. לרמב״ם הוא חל רק בהוצאה ובהבערה, כגון הוצאת קטן, ספר תורה או מפתח, והבערה שלא לאכילה. שחיטה, אפייה ובישול מותרים לצורך אכילה בלבד. מלאכה שחייבים עליה בשבת ונעשתה שלא לצורך אכילה, חוץ מהוצאה והבערה, מחייבת מלקות.**
+- **EN** — **Rashi, Tosafos and Rosh apply mitoch to any labor permitted for food preparation. Rambam applies it only to carrying, such as a child, Torah scroll or key, and kindling, which may be done for nonfood purposes. Slaughtering, baking and cooking require a food purpose. Otherwise labor that incurs liability on Shabbos incurs lashes on Yom Tov, apart from carrying and kindling.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שלרמב״ם הוצאה והבערה מיוחדות, שהגמרא מזכירה בהן ״מתוך״ ושיש להן מקראות בפני עצמן בשבת. הוצאה מלאכה גרועה, ובהבערה נחלקו אם ללאו יצאת או לחלק. אף כששתיהן בכלל מלאכות שבת, שינוי זה מייחדן ביום טוב.
+- **EN** — The author explains that Rambam singles out carrying and kindling because the Gemara applies mitoch to them and each has its own Shabbos verse. Carrying is an atypical labor, while the separate verse for kindling is disputed as reducing its penalty or distinguishing individual labors. Both remain among the Shabbos labors, but these features distinguish them on Yom Tov.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר ברמב״ם, גם אבנים וכל דבר שאין בו צורך כלל מותרים בהוצאה מן התורה, ואסורים מדרבנן. קטן, ספר תורה ומפתח הם דוגמאות להיתר בפועל.**
+- **EN** — **The author reads Rambam as allowing even stones and objects with no purpose to be carried under Torah law, with a rabbinic prohibition. A child, Torah scroll and key are examples of what may actually be carried.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפקפק בפירוש המגיד משנה המשווה הוצאה והבערה לכתיבה ואריגה, ומפרש בסעיף הבא.
+- **EN** — The author questions Maggid Mishneh’s comparison between carrying and kindling on the one hand and writing and weaving on the other, and explains his reading in the next se’if.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר, ברמב״ם הוצאה והבערה הותרו אף שלא לצורך אכילה. שחיטה, אפייה ובישול הותרו רק לאוכל נפש ישראל הנצרך ביום טוב. שלא לצורך זה דינם לענין איסור ככתיבה, אריגה ובניין.**
+- **EN** — **The author reads Rambam as permitting carrying and kindling for purposes other than eating, while slaughtering, baking and cooking were permitted only for Jewish food needs on Yom Tov. Outside that purpose their prohibition is like that of writing, weaving and building.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה כרבה שהאופה לחול אינו לוקה, הואיל ואם יבואו אורחים ראוי להם. לרמב״ם אף כשפירש שמבשל לחול, לאחרים או לבהמה אינו לוקה. למחבר בדעת רש״י, אם פירש לוקה, והפטור רק כשמשתמע שהוא לחול כגון שגמר סעודתו. סמוך לחשיכה לוקה לכל הדעות שאין שהות לאורחים.**
+- **EN** — **The law follows Rabbah that baking for a weekday does not incur lashes, since any guests who arrive could eat it. Rambam exempts even one who explicitly cooks for a weekday, non-Jews or an animal. The author reads Rashi as imposing lashes for explicit intent and exempting only when a weekday purpose is inferred, as when the meal has ended. Near nightfall he incurs lashes on either view because there is no time for guests.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ״מתוך״ אינו דוחה איסור מפורש לחול, לאחרים או לבהמה. לרמב״ם ״מתוך״ אינו באפייה ובישול כלל.
+- **EN** — For Rashi, mitoch does not override explicit exclusions of weekdays, non-Jews or animals. For Rambam, mitoch does not apply to baking or cooking.
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — הגמרא בכתובות תולה איסור מוגמר באינו שווה לכל נפש, וכן פירשו רש״י והר״ן, ותוספות נתנו טעם זה בחימום מים לרחיצת כל הגוף. המחבר תמה שהרמב״ם לא הזכירו, ותלה מוגמר בכיבוי וחימום לרחיצת כל הגוף בגזירת מרחצאות, כמשתמע גם מהרי״ף.
+- **EN** — Kesubos explains the incense prohibition by its appeal only to some people, as do Rashi and Ran. Tosafos apply that reason to heating water for a full bath. The author asks why Rambam omits this requirement. Rambam attributes incense to extinguishing and bathwater to the bathhouse decree, which is also implied by Rif.
+
+## סעיף 20 / Se’if 20
+
+### טעם הדין / Rationale
+
+- **HE** — לרב פפי ביאה ראשונה מותרת אף בשבת, וכן הלכה. רב פפא אסר בשבת והתיר ביום טוב. רב פפי שאל לשיטתו, אם ״מתוך״ מועיל בחבורה, למה לא יתיר מוגמר בהבערה, והשיב רב פפא שצריך דבר השווה לכל נפש. תוספות הקשו על יחס שאלתו להיתר הוצאה של בית הלל, והמחבר מקשה גם מהיתר מוגמר לרבן גמליאל.
+- **EN** — Rav Papi allows first marital intercourse even on Shabbos, and the law follows him. Rav Papa allows it on Yom Tov but forbids it on Shabbos. Rav Papi asks on Rav Papa’s premise why mitoch would allow wounding but not kindling incense. Rav Papa answers that the benefit must suit everyone. Tosafos ask how that question relates to Beis Hillel’s leniency on carrying. The author also asks why incense presents a difficulty given Rabban Gamliel’s permission.
+
+## סעיף 21 / Se’if 21
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר, רב פפי מתיר ביאה ראשונה שאין בה חבורה או פתח, ו״מתוך״ אצלו רק בהוצאה ובהבערה. מוגמר מותר מן התורה בהבערה ונאסר מחשש כיבוי. לרב פפא שהקל בחבורה ובחשש פתח ביום טוב, היה מקום להקל גם בחשש כיבוי, אלא שהוא אוסר מוגמר מן התורה מפני שאינו שווה לכל נפש. המחבר מסביר שלרמב״ם הלכה כרב פפי ואין תנאי זה.
+- **EN** — The author explains that Rav Papi finds neither wounding nor making an opening in first intercourse and applies mitoch only to carrying and kindling. The Torah allows kindling incense, but it was forbidden out of concern for extinguishing. If, like Rav Papa, one permits wounding and the concern about an opening on Yom Tov, one might likewise disregard concern for extinguishing. Rav Papa instead prohibits incense under Torah law because its benefit is not universal. The author reads Rambam as following Rav Papi and dispensing with that requirement.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חכמים אסרו מכשירי אוכל נפש מ״הוא״ ולא מכשיריו. רבי יהודה מתיר כשאי אפשר היה להכינם מערב יום טוב מ״לכם״ לכל צורכיכם, ואוסר כשאפשר. מסוגיית רב חסדא נראה שהלכה כרבי יהודה, וכן הטור, שולחן ערוך, סמ״ג ורא״ש, אבל היישום אינו ברור בכל מקרה.**
+- **EN** — **The Sages exclude food-preparation aids from the Torah’s permission. Rabbi Yehudah reads “for you” to include aids that could not be prepared before Yom Tov and excludes those that could. Rav Chisda’s discussion appears to follow Rabbi Yehudah, as do Tur, Shulchan Aruch, Semag and Rosh, though application is unclear in some cases.**
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — רב חסדא תלה במחלוקת תיקון סכין פגומה ושיפוד שנפגם, גריפת תנור וכיריים והשחזת סכין במשחזת. אף כיבוי נר לתשמיש וכיבוי שלא יתעשן בית או קדרה תלויים בה. לכאורה לרבי יהודה היה להתיר, והטור ושולחן ערוך פסקו בהם לאיסור, חוץ מגריפה כשאי אפשר לאפות בלעדיה.
+- **EN** — Rav Chisda associates the dispute with repairing a damaged knife or spit, clearing an oven or stove, and whetting a knife on a sharpening stone. Extinguishing a lamp for marital relations or preventing smoke damage to a house or pot also depends on it. Rabbi Yehudah would appear to allow these, yet Tur and Shulchan Aruch prohibit them, except clearing when baking is otherwise impossible.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסימן תקי״ד נפסק שאין מכבים בקעת אף שלא יתעשן בית או קדרה או לצורך תשמיש. בסימן תק״ט אין מתקנים שיפוד שנפגם ואין משחיזים במשחזת. בסימן תק״ז מותר לגרוף תנור וכיריים כשאי אפשר לאפות בלי זה. המחבר שואל במה שונה גריפה ומפנה לסימן תק״ט.**
+- **EN** — **Siman 514 prohibits extinguishing a firebrand even to prevent smoke in the house or pot, or for marital relations. Siman 509 prohibits repairing a damaged spit and using a sharpening stone. Siman 507 allows clearing an oven or stove when baking otherwise cannot proceed. The author asks why clearing differs and refers to Siman 509.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״הלכה כרבי יהודה ואין מורין כן״, ולכן פסקו לאסור מכשירין כרגיל, והתירו כשהמכשיר נוגע לאוכל עצמו, כגון דיכת תבלין המפיג טעמו או גריפת תנור שאין אופים בלעדיה. לדעת המחבר כך גם הרי״ף והרמב״ם, שלא כמגיד משנה המפרש שהרמב״ם פסק כחכמים. היחיד רשאי להקל כרבי יהודה בשעת הדחק. יש אוסרים משחזת אבן גם לרבי יהודה.**
+- **EN** — **The law follows Rabbi Yehudah but his leniency is not publicly taught. Thus preparatory aids are ordinarily ruled forbidden, with allowances where the aid directly affects the food, such as crushing spices that lose flavor or clearing an oven when baking is otherwise impossible. The author reads Rif and Rambam this way, against Maggid Mishneh’s view that Rambam follows the Sages. An individual may rely on Rabbi Yehudah in pressing circumstances. Some prohibit a stone sharpener even under Rabbi Yehudah.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיבוי הנצרך לאוכל נפש ממש מותר כהבערה, כגון בשר על גחלים, עישון פירות וגריפת אפר וגחלים כשאי אפשר לאפות בלעדיה. מוגמר להנאה אחרת אסור מחמת כיבוי, אף אם עצם ההנאה מותרת ביום טוב. הפרטים בסימן תקי״א.**
+- **EN** — **Extinguishing necessary for preparing food is permitted like kindling, as with meat on coals, smoking fruit, and clearing ashes and coals when baking would otherwise be impossible. Incense for another enjoyment is forbidden because of extinguishing, even if the enjoyment itself is permitted on Yom Tov. See Siman 511.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, לשאילתות ולרמב״ם מוקצה ביום טוב כרבי יהודה, אף שבשבת כרבי שמעון, לחיזוק יום טוב. לבה״ג, רש״י, ר״י ורבינו תם כרבי שמעון בשניהם, אך רבינו תם מחמיר בנולד, ורבינו חננאל מחמיר ביום טוב בנולד ובמוקצה מחמת איסור.**
+- **EN** — **Rif, She’iltos and Rambam follow Rabbi Yehudah on Yom Tov muktzeh, though they follow Rabbi Shimon on Shabbos, as a safeguard for Yom Tov. Behag, Rashi, Ri and Rabbeinu Tam follow Rabbi Shimon for both, but Rabbeinu Tam rules strictly for newly formed items. Rabbeinu Chananel rules strictly on Yom Tov for those and for muktzeh due to a prohibition.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם שבות וטלטול האסורים בשבת אסורים גם ביום טוב, חוץ מצורך אכילה וכיוצא בו וממה שהותר בפרט. נולד אסור. חומרת מוקצה ביום טוב היא בדבר ראוי לאוכל שהקצה מדעתו, כגון תרנגולת לביצים, שור לחרישה, יוני שובך ופירות לסחורה, וצריך להזמינם לאכילה מבעוד יום.**
+- **EN** — **Rambam applies Shabbos restrictions on rabbinically prohibited acts and handling to Yom Tov, with exceptions for food and similar needs and specific permissions. Newly formed items are prohibited. The added Yom Tov restriction covers potential food deliberately set aside, such as a laying hen, plowing ox, breeding pigeons or produce for sale, which must be designated for food before the festival.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עלי חיים העומדים לאכילה, אש, גחלים ועצים הנצרכים לאוכל נפש מותרים ביום טוב אף שהם מוקצה בשבת. ובשבת דבר הראוי לשבת, כגון פירות לסחורה, אינו צריך הזמנה.
+- **EN** — Animals intended for food, fire, coals and wood needed for food preparation are permitted on Yom Tov though muktzeh on Shabbos. On Shabbos suitable items such as produce for sale need no designation.
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — בשבות מקרית החמירו יותר בשבת משום חומרת סקילה, כגון השלת פירות מפני הגשם, קדשים שנשחטו שלא לשמן, ויניקה כלאחר יד לצער. חומרת יום טוב בהזמנה קבועה נועדה שלא ייקח מן הבא בידו כבחול ויזלזל בו מפני היתר אוכל נפש. בספק איסור תורה חוששים גם ללאו, אבל בגדרים יש מקום להבחין בחומר העונש.
+- **EN** — For occasional rabbinic safeguards, the Sages were stricter on Shabbos because of its more severe penalty. Examples include lowering produce from the rain, sacrifices slaughtered with the wrong intent, and obtaining milk in an unusual manner to relieve pain. The ongoing Yom Tov requirement of advance designation guards against taking whatever comes to hand as on weekdays and slighting the day because food preparation is allowed. A doubtful Torah prohibition is taken seriously even where it is a negative command, while safeguards may reflect the severity of the penalty.
+
+## סעיף 30 / Se’if 30
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על הרי״ף והרמב״ם, שהותר ביום טוב לקחת פירות מבית שנפחת אף שהם מוקצה, ולא בשבת. תוספות כתבו שמוקצה הותר לצורך אוכל נפש.
+- **EN** — The author asks how Rif and Rambam fit the permission to take muktzeh produce when the house containing it became breached on Yom Tov, though not on Shabbos. Tosafos say muktzeh was permitted for food needs.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר מוקצה לאוכל נפש הוא במאורע מזדמן, כגון בית פירות שנפחת או טיח שנפל לתנור ולא נודע מערב יום טוב ואי אפשר לאפות בלעדיו. דרך קבע, אוכל שהקצה אסור אלא אם הזמינו מערב יום טוב, להיכר קדושת היום.**
+- **EN** — **The dispensation for muktzeh for food needs applies to unforeseen circumstances, such as a breached produce store or plaster that fell into an oven unbeknownst to him before Yom Tov and must be cleared to bake. In ordinary meal preparation, food he set aside is forbidden unless designated before Yom Tov to mark the day’s sanctity.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משא על בהמה ברשות הרבים מותר מצד שביתת בהמתו, שהאדם עצמו מותר בהוצאה. ברמ״א אין ביום טוב גם חיוב שביתת בהמה ממלאכה או שביתת עבד ואמה, שנאמרו בשבת. יש משווים יום טוב לשבת, ובירושלמי אסרו רכיבה משום שביתת בהמתו. פרטי ההכרעה ומחמר בסימן רמ״ו, ולהלן סעיף ל״ז לאיסורים למעשה.**
+- **EN** — **A load on an animal in public is not barred by the animal’s duty of rest, since the owner may carry. Rema likewise finds no Yom Tov duty to rest one’s animal from labor or to rest one’s male and female servants, since those duties are stated for Shabbos. Others equate the days, and the Yerushalmi prohibits riding on account of the animal’s rest. See Siman 246 for the ruling and driving a laden animal, and se’if 37 below for restrictions in practice.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מלאכות שבת אסורות ביום טוב חוץ מאוכל נפש, הוצאה והבערה, ומכשירין שאי אפשר היה להקדים. קצירה, טחינה, בצירה, סחיטה וצידה אסרו חכמים אף לאוכל נפש. זו שיטת הרמב״ם, שאפשר להקדימן בלי קלקול וחששו שבמלאכות גדולות יתבטל משמחת יום טוב.**
+- **EN** — **Beis Yosef bars Shabbos labors on Yom Tov except food preparation, carrying, kindling and aids that could not be prepared in advance. The Sages banned reaping, grinding, harvesting grapes, squeezing and trapping even for food. This follows Rambam, since they can be done in advance without deterioration and undertaking such large tasks could detract from festival joy.**
+
+## סעיף 34 / Se’if 34
+
+### טעם הדין / Rationale
+
+- **HE** — לבית יוסף מכשירין שאי אפשר היה לעשותם מאתמול מותרים מעיקר הדין, והיחיד סומך על כך בשעת הדחק. בהלכות הפרט אסר מפני ש״אין מורין כן״, כמבואר בסעיף כ״ה.
+- **EN** — Beis Yosef states the underlying permission for aids that could not be prepared earlier, on which an individual may rely in pressing circumstances. He rules against particular applications because the permission is not taught publicly, as explained in se’if 25.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מחמירים גם באוכל נפש אם אין הפגת טעם כשנעשה מערב יום טוב. כשלא הכין וצריך ביום טוב יעשה בשינוי. כך עולה מרש״י, סמ״ג ומהרש״ל. לתוספות אוכל נפש עצמו מותר אף בלי הפגת טעם.**
+- **EN** — **Rema cites authorities who are strict even for food preparation when doing it in advance would preserve its flavor. If he did not prepare it and needs it on Yom Tov, use an unusual method. This accords with Rashi, Semag and Maharshal. Tosafos allow food preparation itself even without loss of flavor.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי זה מבשלים קומפוט פירות יבשים רק בשינוי, שטוב יותר מאתמול, ומותר לכתחילה להניחו ליום טוב כדי להכינו בשינוי. כן מיני מרקחת ומאפי סוכר כגון לעקא״ך וטארטים. דיכת שקדים להוצאת חלב מותרת רק בשינוי אף שפג מעט טעמו, שדומה לסחיטת פירות. גיבון גבינה אסור, עיין סימן תק״י.**
+- **EN** — **Accordingly, cook dried-fruit compote only in an unusual way because it is better made the day before. One may deliberately leave it until Yom Tov to make it that way. The same applies to preserves and sweet baked goods such as honey cake and tarts. Crushing almonds to extract milk requires an unusual method even if flavor is slightly lost, because it resembles squeezing fruit. Making cheese is forbidden. See Siman 510.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוציאים משא על בהמה ביום טוב. אף שאין כאן דין שביתת בהמתו, אסור משום דרך חול וכן משום שימוש בבעלי חיים.**
+- **EN** — **Do not take out a load on an animal on Yom Tov. Even without the animal-rest obligation, this is forbidden as a weekday practice and as using an animal.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית יוסף אוסר ביום טוב מוקצה של הכנה אף שמותר בשבת. הרמ״א מביא מתירים מוקצה, שרובם אוסרים נולד אפילו בשבת. יש מתירים גם נולד.**
+- **EN** — **Beis Yosef requires advance designation on Yom Tov for what is muktzeh on that account even if allowed on Shabbos. Rema cites those who permit muktzeh here, most of whom forbid newly formed items even on Shabbos. Some permit newly formed items too.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למתירים מוקצה אין צריך להזמין אלא כגון גרוגרות וצימוקים שדחה בידיים. לאוסרים, בפירות אוצר או עצים די לרמ״א ״מכאן אני נוטל״, ומותר לומר מיום טוב ראשון לשני של גלויות שזו הכנה קלה. בעופות צריך ״זה וזה אני נוטל״, ואסור להזמינם מיום טוב לחבירו משום הכנה גמורה.**
+- **EN** — **Those who allow muktzeh require designation only for actively rejected items such as drying figs and raisins. Those who prohibit it require designation. For stored fruit or wood, Rema accepts “I will take from here,” which may be said on the first festival day for the second in the Diaspora because the preparation is slight. With fowl specify “I will take this one and that one,” which is substantial preparation and cannot be done from one festival day for the next.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם והמחמירים מציין גם מקום הנטילה באוצר, וכל שכן בפירות שאינם ראויים לגמרי. המחבר מצריך כן לכתחילה, ובדיעבד סומך על המקילים לשמחת יום טוב.
+- **EN** — Rambam and the stricter authorities require marking the place in the store from which he will take, all the more for fruit not fully ready. The author requires that initially and relies on the lenient view after the fact for festival enjoyment.
