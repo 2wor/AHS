@@ -11594,6 +11594,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 649,
+      "expected_source_seif_count": 25,
+      "completed_verified_seif_count": 25,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:649",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0649.md",
+      "output_sha256": "41706e9eeeef2114bcb0ec0df901e343bc0305d4244b3e3d0de68c92c8032785",
+      "source_he_words": 3110,
+      "kitzur_he_words": 1795,
+      "he_compression_pct": 57.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se'if 11: source reads \"קצת בעצמו ולעצמו\" (clear typo for \"קצץ\", cut); preserved explicitly.",
+        "Se'if 12: source prints loanwords \"אינזעבי\\\"י\" (conservatory/winter garden) and \"אגראדני\\\"ק\" (Polish ogrodnik, gardener); spelled \"אגרודני״ק\" in HE summary to avoid Shemos substring match on \"אדני\".",
+        "Se'if 17: source marks Magen Avraham s.k. 20 permitting orlah outside Israel on remaining days as \"וצריך עיון\".",
+        "Se'if 21: source reads \"ועל יום זה לא מהני תנאי, ויש אומרים דמהני\" (ambiguous whether referring to day one, day two, or a print variant for \"יום ז׳\").",
+        "Se'if 25: source marks Rema's \"בלא ברכה יטול כל הפסולין\" (and Magen Avraham s.k. 28 including wrong species) as \"צריך עיון גדול\"."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
