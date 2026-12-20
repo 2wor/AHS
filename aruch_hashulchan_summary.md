@@ -63668,3 +63668,79 @@
 
 - **HE** — יש אוסרים אף שתייה אחר שינת קבע, והמנהג להתיר בלי תנאי מפני שרגילים לשתות אחר השינה. בתענית חלום יש אומרים שצריך להתחיל מיד כשמקיץ.
 - **EN** — Some also forbid drinking after regular sleep. The custom allows it without a condition because people normally drink after sleeping. Some say that a bad-dream fast begins immediately upon waking.
+
+# Orach Chaim — סימן 565
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד, ואף שליח ציבור בלחש, אומר עננו בשומע תפילה קודם ״כי אתה שומע״, בתענית יחיד או ציבור ואף כשמתפלל ביחידות. אומר ״בכל עת צרה וצוקה״ כמנהג, וממשיך ״כי אתה שומע״ בלי חתימת ״העונה בעת צרה״.**
+- **EN** — **An individual, including the leader in the silent Amidah, adds Aneinu in Shomea Tefillah before “Ki Atah Shomea” on either an individual or communal fast, even if praying alone. As customary, include “bechol eis tzarah vetzukah” and continue “Ki Atah Shomea” without the separate conclusion “Ha’oneh be’eis tzarah.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שליח ציבור המתענה תענית יחיד אינו מזכיר עננו בחזרה.
+- **EN** — A prayer leader observing an individual fast omits Aneinu in the repetition.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו מתענה בתענית ציבור אינו אומר עננו כמנהג, אף שהב״ח התיר בנוסח ״ביום תענית זה״. בתענית יחיד המנהג כרמ״א לומר ״ביום צום תעניתנו״ בלי לשנות, אף שהב״ח והט״ז כתבו ״תעניתי״.**
+- **EN** — **The custom is for a person who is not fasting on a communal fast to omit Aneinu, though Bach permits it with “on this fast day.” On an individual fast the custom follows Rema to retain “on the day of our fast,” though Bach and Taz write “my fast.”**
+
+### טעם הדין / Rationale
+
+- **HE** — אף היחיד מצטרף למתענים אחרים שבעולם, כדוגמת תפילת הדרך בלשון רבים.
+- **EN** — An individual joins other people fasting elsewhere, as in the plural wording of the traveler’s prayer.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח עננו ונזכר לאחר ״ברוך אתה ה׳״ בשומע תפילה, יאמרנו בלי חתימה לאחר תפילתו קודם שיעקור רגליו, ולדעת המחבר אף קודם ״יהיו לרצון״. משעקר רגליו אינו חוזר.**
+- **EN** — **If one forgot Aneinu and remembered after saying “Baruch Atah Hashem” in Shomea Tefillah, add it without a separate conclusion after the Amidah before stepping back. The author also allows saying it before “Yihyu Leratzon.” Once one has stepped back, one does not repeat the Amidah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לגאונים היחיד אומר עננו רק במנחה, אף במנחה גדולה, שמא יצטרך לאכול ולשונו תהא שקר, ובמנחה כבר התענה עד חצות. מדין הגמרא אומרו אף בערבית שלפני הצום.**
+- **EN** — **The Geonim have an individual say Aneinu only at Minchah, including early Minchah, lest sudden illness require eating and render the prayer inaccurate. By Minchah one has already fasted through midday. Under the Talmudic rule it would be said even at Maariv the preceding evening.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שליח הציבור אומרו בשחרית בחזרה בברכה בפני עצמה בשביל הציבור, אף אם הוא עצמו אינו מתענה לפי דין זה.
+- **EN** — The leader includes it as a separate blessing in the Shacharis repetition on behalf of the congregation, even if not personally fasting under this rule.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר היחיד אומר עננו בכל תפילות ארבעת הצומות, שהם קבועים אף אם יצטרך לאכול. מסתבר לומר ״ביום צום התענית הזה״. המנהג כרמ״א שהיחיד אומרו בכל הצומות רק במנחה, ושליח הציבור אומרו אף בחזרת שחרית.**
+- **EN** — **Shulchan Aruch has an individual say Aneinu at all services of the four communal fasts because the day was established as a fast even if that person needs to eat. The author favors the wording “on this fast day.” The custom follows Rema for an individual to say it only at Minchah on all fasts, while the leader includes it also in the Shacharis repetition.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכון לומר במנחה אחר ״אלוקי נצור״ את תפילת ״רבון כל העולמים״, שיתקבל מיעוט חלבו ודמו בתענית כקרבן. אף שאין נוהגים כן עתה, כך בברכות ובטור ושולחן ערוך.**
+- **EN** — **It is proper after “Elokai Netzor” at Minchah to say “Master of all worlds,” asking that the loss of fat and blood through fasting be accepted as an offering. Though it was no longer customary, Berachos, Tur and Shulchan Aruch record the prayer.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד אינו אומר י״ג מידות כבקשה, שצריכות עשרה, אבל רשאי לקוראן בניגון ובטעמים. יפריד ״בשם״ מן ה׳ כטפחא, והבי״ת רפה.**
+- **EN** — **An individual may not recite the Thirteen Attributes as a supplication, which requires ten, but may read them with cantillation. At the tipcha, pause between “veshem” and Hashem, and pronounce the initial letter of “veshem” softly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קודם חצות לילה אין אומרים סליחות או י״ג מידות אלא ביום הכיפורים. ״האדרת והאמונה״ רק ביום הכיפורים, ומנהג הספרדים בכל שבת אף ביחיד. יחיד אומר סליחות אחר תפילתו ומדלג על י״ג מידות שבבקשה.
+- **EN** — Before midnight, Selichos and the Thirteen Attributes are recited only on Yom Kippur. “Ha’aderes Veha’emunah” is reserved for Yom Kippur, while Sephardim say it every Shabbos, even individually. An individual says Selichos after the Amidah and skips the Thirteen Attributes where used as a supplication.
+
+### טעם הדין / Rationale
+
+- **HE** — המתפאר בתעניתו נענש, ואם שואלים אותו רשאי להשיב באמת בלי התפארות.
+- **EN** — Boasting about fasting incurs punishment. If asked, one may answer truthfully without boasting.
