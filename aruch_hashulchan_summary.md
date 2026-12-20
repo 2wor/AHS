@@ -60397,3 +60397,45 @@
 
 - **HE** — **מה שמותר שולחים אף ברשות הרבים. איסור משלוח לצורך חול בלבד בלי שמחת יום טוב הוא ברשות הרבים. בכרמלית מותר לשלוח כל שאינו מוקצה.**
 - **EN** — **Permitted items may be sent even through a true public domain. The restriction on sending solely for weekday needs with no festival joy applies in that domain. Through a karmelis one may send anything that is not muktzeh.**
+
+# Orach Chaim — סימן 517
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר למוכר הרגיל אצלו ״תן לי גדי״, ״כתף״, ״כיכר״ או ״חמש ביצים״. אין מזכירים שם מידה, סכום דמים, או סכום מצטבר של מניין קודם וחדש. פרטי הדין בסימן שכ״ג.**
+- **EN** — **Ask a seller with whom one regularly deals for a kid, shoulder, loaf or five eggs. Do not name a unit of measure, state a price or tally the new quantity with a previous balance. See Siman 323.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחנוני אינו יהודי אין לוקחים ממין המחובר, מצידה או ביצים אלא כשניכר שלא נעשו היום. דבר שאין בו חששות אלה מותר גם מחוץ לתחום כשלא הובא לישראל, כגון בעיר שרובה אינם יהודים.**
+- **EN** — **Do not take from a non-Jewish shopkeeper produce of a kind still growing, trapped goods or eggs unless it is evident they were not harvested, caught or laid that day. Where none of these concerns apply, even goods brought from beyond the boundary are permitted if not brought for Jews, as in a predominantly non-Jewish town.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קמח שנטחן היום לעיר שרובה אינם יהודים מותר במקום שחיטים ראויות לקליות, ולמחבר במדינתו חיטים חיות אינן ראויות והן מוקצה. במקום שאוכלים פת פלטר מותר פת שנאפתה היום או בשבת שלפני יום טוב כשידוע שלא נטחנו לישראל.
+- **EN** — Flour milled that day in a mainly non-Jewish town is permitted where the wheat is fit for eating as parched grain. The author treats uncooked local wheat as inedible and muktzeh. Where commercial bread is permitted, bread baked that day or on the preceding Shabbos may be taken if its flour was not milled for Jews.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קונים בקביעת מחיר או במשקל אף על ידי אינו יהודי, ולא מראים לו מעות ואומרים שייקח, אפילו במחיר ידוע. מבקש כיכר בלי משקל ומעות. בקמח או דגים שקנה והניח בחנות מערב יום טוב, אין חושש להחלפה כשאין למוכר רווח ממנה.**
+- **EN** — **Do not acquire with a stated price or by weight even through a non-Jew, or show him money and tell him to take payment, even when the price is known. Ask for a loaf without weight or cash. Flour or fish bought and left at the shop before Yom Tov are not suspected of substitution if the seller would gain nothing.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יאמר מערב יום טוב לאינו יהודי לקנות לו למחר. קנה, בדיעבד מותר כל שאין חשש תחום או שהעיר רובה אינם יהודים, וביונים רק בקטנות שאינן פורחות, שאין חשש צידה. אם רגיל לעשות כך, אסור גם בדיעבד.**
+- **EN** — **Do not ask a non-Jew before Yom Tov to buy something the next day. If already done, it is permissible after the fact where there is no boundary concern or the town is mostly non-Jewish, and with pigeons only if they are young and cannot fly, eliminating concern for trapping. If he regularly does this it is forbidden even after the fact.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר ״מלא לי כלי זה״ שלא לשם מדידה. גורל וחבורה המקפידה כדיני שבת בסימן שכ״ג. שעורים לבהמתו נותן באומד, ולא במידה.**
+- **EN** — **One may say “Fill this vessel for me” without using it to measure. Lots and groups particular about their shares follow the Shabbos rules in Siman 323. Give an animal barley by estimate, without measuring.**

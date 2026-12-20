@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 517
+- **Target:** Orach Chaim, Siman 518
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–516 passed editorial and structural review, totaling 6487 se’ifim.
+- **Review status:** Simanim 1–517 passed editorial and structural review, totaling 6492 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 517 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 518 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1157,3 +1157,5 @@ Siman 514 is complete. All 19 se’ifim passed Hebrew source, bilingual, and str
 Siman 515 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled harvest or trapping with boundary violations, waiting periods and intended recipients, consecutive days, and advance arrangements. Next is Orach Chaim 516:1.
 
 Siman 516 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the scope of festival use, restrictions on transport and acquisition, and the distinctions for prior preparation. Next is Orach Chaim 517:1.
+
+Siman 517 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the scope of festival use, restrictions on transport and acquisition, and the distinctions for prior preparation. Next is Orach Chaim 518:1.
