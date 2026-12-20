@@ -59385,3 +59385,68 @@
 
 - **HE** — בחמישי ושישי של גלויות, חלב של חמישי מותר בשישי וכל שכן בשבת. כששני ימי יום טוב חלים בראשון ובשני, חלב של שבת שלפניהם מותר ביום שני. אין זה נוהג בראש השנה.
 - **EN** — When the Diaspora festival is Thursday and Friday, Thursday’s milk is allowed Friday and certainly Shabbos. When the two days are Sunday and Monday, milk from the preceding Shabbos is allowed Monday. This does not apply to Rosh Hashanah.
+
+# Orach Chaim — סימן 506
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מודדים קמח ללישה אלא משערים, גם לשיעור חלה, שאין מרבים חלה הנשרפת ואין במדידה צורך לשמחת יום טוב. אף שותפים מחלקים באומד או בכלי שאינו של מידה. יש מתירים למדוד במצות פסח למניעת חימוץ, ולרי״ף, רמב״ם ובית יוסף גם שם אין למדוד. נוטל קמח מן הכלי אף שנעשית גומא, שאינה בקרקע.**
+- **EN** — **Do not measure flour for kneading, even to establish the challah minimum. Estimate, since challah now burned need not be increased and measuring does not enhance festival enjoyment. Partners also divide by estimate or with a nonmeasuring vessel. Some permit measuring flour for Pesach matzah to avoid a batch that might leaven. Rif, Rambam and Beis Yosef imply no permission even then. Scooping flour is allowed even if it leaves a depression, since this is not the ground.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מרקדים קמח בתחילה ביום טוב אף בשינוי, שזו מלאכה הנעשית לימים רבים ודרך חול. אף אם נאנס ולא סינן מקודם יאפה בלא ריקוד. יש מתירים בשינוי, והמחבר סומך עליהם לעשות בשינוי על ידי אינו יהודי.**
+- **EN** — **Do not sift flour for the first time on Yom Tov even with an unusual method, since this work is ordinarily done for many days and resembles weekday work. Even if prevented from sifting earlier, bake with unsifted flour. Some allow an unusual method, and the author relies on them when a non-Jew does it in that manner.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קמח שרוקד מקודם ונפל בו צרור או קיסם, מרקד שנית בלי שינוי. ליפות הפת, צריך שינוי קל כגון ריקוד על השולחן, ולא שינוי גדול. להפריד חלקי קמח שלא הופרדו מקודם, אפילו אחרי הוצאת הסובין, הרי זה ריקוד ראשון ואסור.**
+- **EN** — **Flour sifted before Yom Tov into which a pebble or splinter fell may be sifted again normally. Resifting for finer bread needs a slight change, such as sifting onto the table, rather than a major change. Separating parts of the flour not previously separated counts as first sifting even after removing bran and is forbidden.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ושולחן ערוך אין נוטלים את הצרור ביד משום בורר, ולרשב״א ולמגיד משנה בדעת הרמב״ם מותר, שהוא ניכר בפני עצמו או שאי אפשר היה לסלקו אתמול. אין כאן מוקצה לצורך אוכל נפש. במקום שרגילים לרקד על השולחן, צריך שינוי אחר לריקוד שני הצריך שינוי, כגון שינוי בצד הנפה.**
+- **EN** — **Tur and Shulchan Aruch bar removing the pebble by hand as sorting. Rashba and Maggid Mishneh’s reading of Rambam allow it because it is distinct or could not have been removed earlier. Muktzeh does not prevent this for food needs. Where sifting onto the table is normal, use another change for resifting that requires one, such as changing the side of the sieve used.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפרישים תרומות ומעשרות ביום טוב אבל מוליכים לכהן מה שהופרש מבעוד יום. מעיסה שנלושה היום מפרישים חלה, ומעיסה שנלושה מאתמול אין מפרישים. מוליכים חלה ומתנות אף כשהופרשו מאתמול. בחלה שהיא פת אפויה ראויה לאכילה מותר למסרה לכהן אף בשבת שהרי היא שלו.**
+- **EN** — **Do not separate terumah or ma’aser on Yom Tov, but take portions separated beforehand to the kohen. Separate challah from dough kneaded that day, but not from dough kneaded beforehand. Challah and priestly portions may be delivered even if set aside before the festival. Baked challah fit to eat may be delivered to a kohen even on Shabbos, since it belongs to him.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה מאתמול שלא הופרשה, בארץ ישראל ילוש היום עיסה אחרת, יקיפנה לראשונה ויפריש מן החדשה על שתיהן. בחוץ לארץ יאפה הכול ויאכל, וישייר יותר מכדי חלה להפריש בערב ולתת לכהן או לשרוף כמנהג. אין אוסרים לאפות את החלק שאינו מבורר. הפריש מעט קודם יום טוב, אסור לאפותו כיון שאינו ראוי לאכילה.**
+- **EN** — **If challah was not separated from earlier dough in Eretz Yisrael, knead another batch that day, bring the batches together and separate from the new batch for both. In the Diaspora bake and eat, leaving more than the challah portion for separation that evening and delivery to the kohen or customary burning. Baking is permitted while the portion is unassigned. If dough was set aside beforehand, do not bake that portion since it is unfit to eat.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלה טמאה שהופרשה ביום טוב אין אופים ואין שורפים, שאין שריפת קדשים ביום טוב. מניחה לערב ושורפה. המחבר מבחין משריפת קדשים בלילה, שהרי מצאנו הדלקה בשמן תרומה טמאה בלילה, וכן בחלה.**
+- **EN** — **Impure challah separated on Yom Tov may neither be baked nor burned, since sacred material is not burned then. Leave it until evening and burn it. The author distinguishes the ban on nighttime burning of consecrated offerings, since impure terumah oil may be burned at night and the same applies to challah.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לאפות כיכרות גדולות בלי לחשוש לריבוי. קמח או עיסה המשותפים עם אינו יהודי מחלק ואופה את שלו בלבד, אף כשמילוי התנור משביח, שאין בידו לאכול מכל הפת. כשיש לו פת נקייה מרובה לא יאפה אחרת, אלא לבני ביתו הרגילים לגרועה וצריכים לה. מפת גרועה יכול לעבור לפת נקייה, ומפת אתמול לפת טרייה.**
+- **EN** — **Large loaves may be baked without concern that one will bake too much. Divide flour or dough shared with a non-Jew and bake only the Jewish share, even if a full oven improves the bread, since not all the bread is available to him. With ample fine bread, do not bake more unless household members accustomed to inferior bread need it. One may bake fine bread when only coarse bread is available, or fresh bread in place of yesterday’s.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים שאור ביום טוב אלא בשינוי מפני שהיה אפשר להקדימו. זרוע לחיים וקיבה מפריש אף מנשחטה מערב יום טוב, שאין הפרשתן מעכבת אכילה והן ניכרות בעצמן.**
+- **EN** — **Make starter on Yom Tov only by an unusual method because it could have been prepared earlier. The foreleg, cheeks and stomach may be separated even from an animal slaughtered beforehand, since separation does not affect permission to eat and these portions are recognizable.**
