@@ -61637,3 +61637,54 @@
 
 - **HE** — **כרם שעלול להיפסד כששכנו האינו יהודי בוצר, מותר לבצור, לדרוך ולעשות חביות מיד בלי שינוי ולשכור פועלים ישראלים, שהענבים יתקלקלו אם ימתין. בתנאי שלא היה יכול להקדים או שטרם הבשיל, ולא כשדחה בכוונה. כך בשאר גידולים.**
 - **EN** — **If one’s vineyard risks loss when the neighboring non-Jew harvests, harvest, press and make barrels immediately without a change and hire Jewish workers if needed. The grapes would spoil if left waiting. This applies when earlier work was impossible or the grapes unripe, not when the work was deliberately deferred. Other crops follow the same principle.**
+
+# Orach Chaim — סימן 538
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זיתים שנהפכו או ענבים ויין הנפסדים בלי טיפול, מותר לדרוך, להכניס לחביות ולסתום כדרכו אם לא כיוון למועד. כגון שציפה לגמור לפני החג ונאנס, או חשב שיוכלו להמתין ונולד חשש הפסד. אף שכח או התעצל מתוך מחשבה שיעשה אחר החג, נחשב אונס. התחיל בידיעה שלא יספיק וגמר במועד בכוונה, אסור.**
+- **EN** — **Olives already turned, or grapes or wine liable to spoil without treatment, may be pressed, barreled and sealed normally if the work was not scheduled for the festival. For example, he expected to finish earlier but was prevented, or expected the crop could wait and a risk arose. Forgetting or delaying in the expectation of doing it after the festival likewise counts as unavoidable. Deliberately starting when there is no time to finish beforehand is forbidden.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לא הקלו באונס בגילוח רגיל, שהוא צער לשעתו, אבל בהפסד ממון הקלו כשלא כיוון מלאכתו במועד, שהתורה חסה על ממונם של ישראל.
+- **EN** — Ordinary shaving remains restricted despite unavoidable delay because its discomfort is temporary. For financial loss the rules allow work not deliberately deferred, because the Torah safeguards people’s property.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זופתים חבית כדי שלא יתקלקל היין ובקבוק מפני מיעוט הטרחה. סותמים חבית שכר שלא תיפסד ומתקנים מגופתה כדרכה.**
+- **EN** — **Pitch a barrel to keep wine from spoiling and a bottle because the effort is slight. Seal a beer barrel to prevent spoilage and repair its stopper in the ordinary way.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתקנים חשוקי חבית ולוחותיה שלא יזוב המשקה, ומוציאים פשתן ממשרתו. כל אלה מותרים כשלא ידע מראש שצריך או לא יכול להקדים. דחה בכוונה למועד, אסור אף בדבר האבד ומשום קנס.**
+- **EN** — **Repair barrel hoops and staves to prevent leakage and lift flax out of its soaking water. This is permitted if the need was unknown or earlier action impossible. Work deliberately deferred to the festival is forbidden even for a loss, as a penalty.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכניסים פירות ממקום שאינו שמור מפני גניבה, בצינעה כגון בלילה. אם בלילה ייראה או יישמע יותר, יכניס ביום אף בגלוי. ביום טוב עצמו אין מכניסים, אלא מעמיד שומר או פועל בידי אינו יהודי.**
+- **EN** — **Bring fruit in from an unguarded place to prevent theft, preferably discreetly at night. If doing so at night would be more visible or noisy, bring it by day even in public. On Yom Tov itself do not bring it in personally. Arrange a guard or have a non-Jew bring it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מעבירים ממון מעיר לעיר בלי חשש הפסד. תאנים הפרושות לייבוש מכסים בקש מפני מטר, אף בכיסוי עב. סחורה שתתקלקל בלי היפוך, הופכים במועד, ובשבת ויום טוב רק בידי אינו יהודי משום שבות דשבות במקום הפסד.**
+- **EN** — **Do not transport property between towns absent risk of loss. Cover figs spread to dry against rain even with a thick layer of straw. Merchandise that will spoil unless turned may be turned on Chol Hamoed. On Shabbos or Yom Tov have a non-Jew turn it under the doubly rabbinic allowance to prevent loss.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיוון מלאכתו למועד ועשאה, בית דין מפקירים תוצרתו. בעבודת אחרים שאי אפשר לקנסו בתוצרת, מנדין ומלקים. מת העובר, אין קונסים את בנו בדבר האבד. בדבר שאינו אבד יש שקונסים לשיטת האיסור דאורייתא, ולשיטת דרבנן או לדעה נוספת לכל הדעות אין קונסים בנו.**
+- **EN** — **If one deliberately defers work and performs it on Chol Hamoed, the court declares its product ownerless. If he worked for others and the product cannot be forfeited, he is subject to excommunication and lashes. If he dies, the penalty does not extend to his son where loss is at stake. With no risk of loss, some extend it under the Torah-prohibition view. Under the rabbinic view, or according to another view on all opinions, the son is not penalized.**
