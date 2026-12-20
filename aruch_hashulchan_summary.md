@@ -59592,3 +59592,134 @@
 
 - **HE** — **אין שוברים חרס, חותכים נייר או מבקעים קנה להכנת שימוש לצליית מליח, שהרי מתקן כלי. לרש״י משמשים כחציצה על האסכלה, ולרמב״ם הקנה נעשה כשיפוד. מותר לשבור אגוזים במטלית בלי לחוש שמא תיקרע, שקריעתה קלקול ואינה על מנת לתפור.**
 - **EN** — **Do not break pottery, cut paper or split a reed to prepare it for roasting salted fish, since that makes an implement. Rashi describes a barrier on the metal grill, while Rambam describes turning a reed into a spit. One may crack nuts wrapped in cloth without concern that it will tear, since that would damage it and is not tearing in order to sew.**
+
+# Orach Chaim — סימן 509
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיפוד שנשבר ביום טוב ואינו ראוי לצלייה מותר לתקנו כשאין יכול לשאול אחר. נתעקם מעט ועדיין ראוי אסור לתקן אף ביד. נשבר מערב יום טוב וידע והיה לו זמן, אסור אף אם שכח. לא ידע או לא היה זמן, כנשבר ביום טוב. נשבר בראשון, אפילו אחר הסעודה, אין מתקנים בשני, שהראשון כחול לגבי השני לענין זה.**
+- **EN** — **A spit that broke on Yom Tov and cannot be used may be repaired if another cannot be borrowed. If slightly bent and still usable, do not repair it even by hand. If it broke beforehand and he knew and had time, do not repair even if he forgot. If he did not know or lacked time, treat it as broken that day. One that broke on the first day, even after eating, may not be fixed on the second, since for this purpose the first counts as a weekday relative to the second.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במכשיר שאי אפשר להקדים ״הלכה ואין מורין כן״, שמא יתירו כשנשבר מבעוד יום. הרמב״ם והטור הזכירו זאת רק בהשחזה הנראית כמעשה חול. הרמ״א החיל על שיפוד ושאר מכשירין, ומשמע שאין מורין לרבים אבל אפשר ליחיד. לבית יוסף אין מורין אף ליחיד.
+- **EN** — A preparatory aid that could not be made earlier falls under the rule that the leniency is law but is not publicly instructed, lest it be extended to earlier breakage. Rambam and Tur state this only for sharpening because it looks like weekday work. Rema applies it to spits and other aids, implying instructions may be given privately. Beis Yosef bars instructions even to an individual.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ן בדעת הרי״ף, ולר״ן בשם הרשב״א וסמ״ג, מכשיר הנוגע לגוף האוכל כגריפה כשוודאי ייחרך מותר ומורין כן. כיבוי להצלת הבית או לתשמיש אסור אף ליחיד. מכשיר אוכל שאפשר להסתדר בלעדיו, כגון סכין שאפשר לשאול, מותר בשינוי ואין מורין. לעיל סימן תצ״ה ביאור דעת הרמב״ם.
+- **EN** — Ramban’s reading of Rif, and Ran citing Rashba and Semag, allow publicly teaching a preparation directly affecting the food, such as clearing an oven where it would certainly scorch. Extinguishing to save the house or for marital relations is forbidden even privately. A food aid that can be dispensed with, such as a knife when one can be borrowed, may be repaired with an unusual method, without instruction. See Siman 495 for Rambam’s approach.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ורא״ש מורין להתיר תיקון שיפוד שאינו ראוי וכן חידוד סכין שנפגמה בעץ או על סכין אחרת. במשחזת אבן אין מורין על חידוד, אבל מורין להסיר שמנונית. מותר לכבות בקעת להציל קדרה מעשן. כיבוי לתשמיש אסור, שיכול היה להיערך מראש ואינו לצורך אכילה.**
+- **EN** — **Tur and Rosh allow instructing someone to repair an unusable spit or sharpen a nicked knife against wood or another knife. Do not instruct sharpening on a stone sharpener, but instructions may be given for removing grease. A firebrand may be extinguished to keep smoke from the pot. Extinguishing for marital relations is forbidden because it could be avoided in advance and is not a food need.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין מתקנים שיפוד שנעקם אף ביד, ואין מקצרים שיפוד ארוך בחיתוך או בשריפה משום תיקון כלי. שריפת פתילה לשניים נראית כהדלקת שני נרות. יש מעמידים באפשר להקדים, ולמחבר בשיטת הבית יוסף אסור אף כשאי אפשר היה להקדים.**
+- **EN** — **Beis Yosef forbids straightening a bent spit even by hand and shortening an overly long spit by cutting or burning because this makes a utensil. Burning a wick into two appears instead to light two candles. Some limit the spit ruling to what could be done earlier, but the author reads Beis Yosef as prohibiting even otherwise.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין משחיזים במשחזת המיוחדת. סכין שנפגמה או חותכת בדוחק מחדד בעץ, חרס, אבן או סכין אחרת, ואין מורין לרבים. כשאינה חותכת כלל, אינו מחדד אף בעץ שמא יעבור למשחזת. בפני רבים לא יעשה אלא אם יכול לומר שמסיר שמנונית, ובמשחזת אף להסרת שמנונית אין מורין.**
+- **EN** — **Beis Yosef forbids the dedicated sharpener. For a nicked knife or one that cuts with difficulty, use wood, clay, a stone or another knife, without public instruction. If it cannot cut at all, do not sharpen even with wood lest he switch to the sharpener. Do not do this publicly unless he can say he is removing grease. Do not instruct using the sharpener even to remove grease.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית יוסף אוסר כיבוי בקעת אף כשאין דרך אחרת להציל הקדרה, וכן כיבוי לתשמיש. הרמ״א כטור מתיר להציל הקדרה כשאין דרך אחרת, וכן לתקן שיפוד שנשבר היום ואינו ראוי. בעקבות רבינו ירוחם מוסיף שאין מורין כן לרבים.**
+- **EN** — **Beis Yosef bars extinguishing a firebrand even if there is no other way to save the pot, and also extinguishing for marital relations. Rema follows Tur in permitting saving the pot when there is no alternative, and repairing an unusable spit that broke that day. Following Rabbeinu Yerucham, he adds that these instructions are not given publicly.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מסביר שהרמ״א לא התיר משחזת כטור, שלדעת הר״ן סוף הסוגיה אוסר אף לרב יוסף. למעשה מורים להעביר סכין על אבן להסרת שמנונית בלבד. חידוד קל על עץ או שולחן מותר מעצמו ואין מוחין, אבל אין מורין כן. במשחזת מוחין.**
+- **EN** — **The author explains that Rema does not allow sharpening with Tur because Ran reads the end of the discussion as forbidding it even for Rav Yosef. In practice one may instruct passing a knife over a stone only to remove grease. Light sharpening on wood or a table may be done without an instruction and should not be stopped, but is not taught. Intervene when a sharpener is used.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתפור עוף ממולא או סוף דקין ממולאים, שתפירתם אינה מתקיימת ונצרכת לאוכל נפש. חיתוך חוט וקשירתו קודם תפירה אסורים, וראוי להשחילו מאתמול. יש אוסר להשחיל ביום טוב, והמחבר מתיר בדיעבד אם לא השחיל. שיירי חוט אחר תפירה מותר להסיר מעיקר הדין, ונהגו לשרוף לשינוי.**
+- **EN** — **One may stitch a stuffed bird or the end of a stuffed casing. The seam is temporary and necessary for food. Cutting thread and knotting it before sewing are prohibited. Preferably thread the needle before Yom Tov. Some forbid threading on the day, but the author allows it if not done earlier. Extra thread may be removed after stitching, and the customary change is to burn it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לחתוך אגד גדי או עוף וחוטי תפר שבמאכל, ולשרוף פתילה או סמרטוט שקשרו בהם עוף. מחט עקומה דינה כשיפוד עקום ואין מיישרים אותה בלא התנאים של סעיף א׳.
+- **EN** — One may cut bindings around a kid or bird and stitching threads in food, or burn a wick or rag tied around a bird. A bent needle has the law of a bent spit and may be straightened only under the conditions in se’if 1.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר ליבון קל בכלי ברזל הבלוע מגבינה לצורך פשטידת בשר, ומשתמש בו מיד למאכל, שנראה כחימום לבישול. ליבון חזק מבליעת איסור אסור, שניכר כתיקון הכלי. מדין זה מבואר שעצם ההכשרה מבשר לחלב או להיפך מותרת.**
+- **EN** — **An iron utensil that absorbed cheese may be lightly heated to kasher it for a meat pie if used for the food immediately, since this looks like heating for cooking. Strong heating to purge a prohibited absorption is forbidden, since it plainly reconditions the utensil. This ruling also establishes that kashering between meat and dairy is itself permitted.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מגעילים כלי טריפה כדרך שאין מלבנים. המחבר מקבל היתר כשהמים נשארים ראויים לשימוש, כגון עירוי או שישים נגד האיסור, וכן בכלי שאינו בן יומו שמימיו מותרים. נטרף מאתמול או יש כלי אחר, אסור. נטרף ביום טוב ואין אחר, למחבר יכול היחיד להכשיר בעצמו כמכשיר שלא היה אפשר להקדימו, ואין מורין כן לשיטת הרמב״ם.**
+- **EN** — **Do not kasher a nonkosher utensil by boiling, as with strong heating. The author accepts a leniency where the water remains available for use, such as pouring rather than submerging or sixty parts against the prohibition. Water is also permitted where the vessel was not used in the past day. If the vessel became nonkosher earlier or another is available, kashering is forbidden. If it became nonkosher on Yom Tov and no alternative is available, the author permits an individual to kasher it as unavoidable preparation, while Rambam’s approach withholds instruction.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מלבנים שיפוד שצלו בו בשר לא מלוח כדי לשוב לצלות בו ביום. יש מעמידים בנטרף ביום, ויש מתירים אף כשאפשר להקדים, שמעיקר הדין כבולעו כך פולטו ואין צריך ליבון, ואין תיקון ניכר. נקב חדש בחבית אסור אלא כשלא היה אפשר להקדימו, ואין מורין כן. טבילת כלים חדשים והדחתם ושפשופם כדין שבת בסימן שכ״ג.**
+- **EN** — **Rema permits heating a spit previously used for unsalted meat to roast with it again that day. Some limit it to a spit made unfit that day. Others permit even if it could have been heated earlier because ordinary roasting expels what was absorbed and no kashering is strictly needed or apparent. A new barrel opening is forbidden unless advance preparation was impossible, and is not instructed. Immersing new utensils, washing and scouring follow the Shabbos rules in Siman 323.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מטבילים כלי שנטמא מערב יום טוב, גזירה שמא ישהה בטומאתו. כשצריך לטהר את מימיו בהשקה למקווה לצורך אוכל נפש, מטביל את הכלי עם מימיו באותה פעולה.**
+- **EN** — **Do not immerse a vessel rendered impure before Yom Tov lest one postpone its purification. When its water must be purified for food by contact with mikveh water, immerse the vessel with its water in the same action.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי טהור לתרומה מותר להטביל לקודש, וכן מטהרה לחולין לתרומה, שאין זה תיקון גמור אלא מעלה. המחבר משער שצריך שיהיה לו שימוש בו ביום בלי להמתין להערב שמש, ומבאר בסעיף הבא שאפשר גם בטומאה דאורייתא.**
+- **EN** — **A vessel pure for terumah may be immersed for sacred food, and a vessel pure for ordinary food may be immersed for terumah, since higher purity standards do not amount to full repair. The author suggests that it must have a use that day without waiting for sunset, and explains in the next se’if how this can apply even to Torah impurity.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כלי שנטמא ביום טוב מטבילים אף מאב הטומאה. נטמא מבעוד יום במשקין שהם ולד הטומאה מטבילים, שטהור מן התורה. שואב בדלי טמא הנטהר מאליו, ונידה שאין לה בגדים מערימה וטובלת בבגדיה.**
+- **EN** — **Rambam permits immersion of a vessel rendered impure on Yom Tov even by a primary source of impurity. A vessel rendered impure beforehand by impure liquids of derivative status may be immersed because it is pure under Torah law. One may draw with an impure bucket that thereby becomes pure, and a niddah with no spare clothing may immerse in her clothes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר ההיתר כשיכול להשתמש בכלי בו ביום, כגון למעשר הצריך טבילה ולא הערב שמש. השאגת אריה מסיק לאסור טבילת כלים בשבת ויום טוב.
+- **EN** — The author explains permission where same-day use is possible, such as for ma’aser, which requires immersion but not sunset. Shaagas Aryeh concludes that vessel immersion is prohibited on Shabbos and Yom Tov.
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מתיר לטלטל מוקצה לאוכל נפש ושמחת יום טוב, כתוספות ומרדכי באפר או טיח המעכבים אפייה ואבנים המעכבות נטילת פירות. המחבר מקשה מביצה, פירות שנשרו ובעלי חיים שלא הוכנו, ודוחה שהכל תלוי בגודל הצורך או בהבחנה פשוטה בין אכילה לטלטול.
+- **EN** — Rema allows handling muktzeh for food and festival joy, following Tosafos and Mordechai regarding ash or plaster obstructing baking or stones blocking access to produce. The author raises the forbidden cases of an egg, fallen fruit and undesignated animals, and rejects resolving them solely by the amount of need or by distinguishing eating from handling.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר אוכל מוקצה אסור גם בטלטול. מותר לסלק מוקצה חיצוני המפריע למאכל מותר, כאפר, טיח או אבנים. אין לבשל בעצי מוקצה או לשחוט כשאין לכיסוי הדם אלא עפר מוקצה, שנצרכים לעיקר הכנת האוכל. עבר ושחט, מכסה לפי ההיתר בסימן תצ״ח כדי שלא לבטל מצות כיסוי.**
+- **EN** — **The author prohibits even handling muktzeh food itself. One may move external muktzeh obstructing permitted food, such as ash, plaster or stones. Do not cook with muktzeh wood or slaughter when only muktzeh earth is available to cover the blood, because these supplies are intrinsically needed for preparation. If he slaughtered anyway, cover under the allowance in Siman 498 to avoid losing the mitzvah.**
