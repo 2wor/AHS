@@ -16,6 +16,7 @@
 | 12 | 12 | 10 | 1500 | 989 → 974 | 1527 → 1533 | 65.9% → 64.9% |
 | 13 | 7 | 5 | 1208 | 762 → 781 | 1196 → 1217 | 63.1% → 64.7% |
 | 14 | 14 | 10 | 1843 | 1128 → 1161 | 1820 → 1856 | 61.2% → 63.0% |
+| 15 | 16 | 10 | 2270 | 1391 → 1428 | 2148 → 2198 | 61.3% → 62.9% |
 
 ## Siman 1
 
@@ -87,3 +88,7 @@ Checked the distinction between wearing an invalid set and carrying its threads,
 ## Siman 14
 
 Reconciled spinning and attachment in 1–7, contrasted the loan and presumed gift in 8–10, and read the consent and storage rules in 11–13 together. Retained the source reservation on mixed ownership. Structural checks passed.
+
+## Siman 15
+
+Checked the sequence of sewing, joining, and attachment in light of Simanim 10–12. Preserved the difference between Rashi’s sewing-thread concern and the loss of existing tzitzit in Nimukei Yosef’s reading of Rav Amram. Reconciled the original garment, larger and smaller pieces, and fresh attachment across 7–15. Structural QA passed.

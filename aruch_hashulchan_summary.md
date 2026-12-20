@@ -2974,8 +2974,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — קשירה אינה מכשירה אחרי ההטלה. כגון שכבר הוטלו בטלית ונפסקו בלי כדי עניבה, אין קשירת חוטים נוספים במקומם מועילה, משום ״תעשה ולא מן העשוי״ (שם, ועיין סוף סימן י״ב).
-- **EN** — Tying cannot validate strands after attachment. For example, if the strands break without retaining kedei anivah, tying on additional strands in place does not validate them, because of ta’aseh velo min ha’asuy (ibid., and see the end of Siman 12).
+- **HE** — קשירה אינה משיבה כשרות לציצית שנפסלה לאחר ההטלה. כגון שכבר הוטלו בטלית ונפסקו בלי כדי עניבה, אין קשירת חוטים נוספים במקומם מועילה, משום ״תעשה ולא מן העשוי״ (שם, ועיין סוף סימן י״ב).
+- **EN** — Tying cannot restore validity to tzitzit that became invalid after attachment. For example, if the strands break without retaining kedei anivah, tying on additional strands in place does not validate them, because of ta’aseh velo min ha’asuy (ibid., and see the end of Siman 12).
 
 ## סעיף 3 / Se’if 3
 
@@ -3001,8 +3001,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — חשש חוט התפירה לרש״י שייך בחוטים ממין שעושים ממנו ציצית. בחוטי משי וכיוצא בהם, שאין אנו עושים מהם ציצית, מותר לתפור.
-- **EN** — Rashi’s sewing-thread concern applies to material used for tzitzit. Sewing with silk or a similar thread that we do not use for tzitzit is permitted.
+- **HE** — חשש חוט התפירה לרש״י שייך בחוטים ממין שעושים ממנו ציצית. בחוטי משי וכיוצא בהם, שלא עשו מהם ציצית במקומו של בעל ערוך השולחן, מותר לתפור.
+- **EN** — Rashi’s sewing-thread concern applies to material used for tzitzit. Sewing with silk or a similar thread that was not used for tzitzit in the Aruch HaShulchan’s community is permitted.
 
 ## סעיף 5 / Se’if 5
 
@@ -3025,15 +3025,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — כשכנף הבגד נקרעה לגמרי חוץ לשלוש ותופרים אותה עם ציציתה בחזרה, היא חוזרת לקדמותה, כי הציצית נעשתה בכשרות בכנף של אותו בגד. בכנף מבגד אחר, עשיית הציצית פסולה ביחס לבגד שאליו מחברים אותה. כך מבאר המחבר את דברי המגן אברהם (ס״ק ג׳).
-- **EN** — If the original corner tore off completely beyond the corner zone, sewing it back with its tzitzit restores it to its former state. The tzitzit were originally made validly on a corner of this very garment. When the corner comes from another garment, the original making is invalid in relation to the receiving garment. This is how the author understands Magen Avraham (subpar. 3).
+- **HE** — בעל ערוך השולחן מבאר שכשכנף הבגד נקרעה לגמרי חוץ לשלוש ותופרים אותה עם ציציתה בחזרה, היא חוזרת לקדמותה, כי הציצית נעשתה בכשרות בכנף של אותו בגד. בכנף מבגד אחר, עשיית הציצית פסולה ביחס לבגד שאליו מחברים אותה. כך מבאר המחבר את דברי המגן אברהם (ס״ק ג׳).
+- **EN** — The Aruch HaShulchan explains that if the original corner tore off completely beyond the corner zone, sewing it back with its tzitzit restores it to its former state. The tzitzit were originally made validly on a corner of this very garment. When the corner comes from another garment, the original making is invalid in relation to the receiving garment. This is how the author understands Magen Avraham (subpar. 3).
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יש מתירים לתפור לטלית אחרת כנף מצוייצת שיש בה כשיעור טלית החייבת. לדעת המחבר, במיעוט המחובר לרוב נפסלות ציציות המיעוט אף אם יש בו כשיעור. אם החלק המצוייץ הוא הרוב ומחברים לו מיעוט, ציציותיו כשרות, ובלבד שאין ציצית במיעוט.**
-- **EN** — **Some permit sewing a corner with tzitzit onto another tallit if the corner itself is large enough to require tzitzit. The author invalidates the original tzitzit of the smaller piece when it is joined to a larger garment, even if the smaller piece meets the minimum size. If the piece with tzitzit is the larger one and a smaller piece is added, its tzitzit remain valid, provided the smaller piece has no tzitzit.**
+- **HE** — **יש מתירים לתפור לטלית אחרת כנף מצוייצת שיש בה כשיעור טלית החייבת. בעל ערוך השולחן מציע שבמיעוט המחובר לרוב נפסלות ציציות המיעוט אף אם יש בו כשיעור. אם החלק המצוייץ הוא הרוב ומחברים לו מיעוט, ציציותיו כשרות, ובלבד שאין ציצית במיעוט.**
+- **EN** — **Some permit sewing a corner with tzitzit onto another tallit if the corner itself is large enough to require tzitzit. The Aruch HaShulchan proposes that the original tzitzit of the smaller piece become invalid when it is joined to a larger garment, even if the smaller piece meets the minimum size. If the piece with tzitzit is the larger one and a smaller piece is added, its tzitzit remain valid, provided the smaller piece has no tzitzit.**
 
 ### טעם הדין / Rationale
 
@@ -3044,8 +3044,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **טלית מצוייצת כהלכה שנחלקה לשניים, ובכל חלק שיעור להתעטף ונשארה בו ציצית אחת או שתיים, ציציותיו כשרות כשהחלק עומד לעצמו. מטילים שתי ציציות בקצוות שנוצרו בחלוקה (בית יוסף מתשובת הרשב״א רי״ז). בחיבור לחתיכה אחרת, הב״ח פוסל ומגן אברהם מתיר לכתחילה. המחבר פוסל את הציציות אם חיבר את חלק הטלית לחתיכה גדולה ממנו, ומכשיר בחיבור לקטנה ממנו, כדלעיל.**
-- **EN** — **If a properly fringed tallit is divided in two, each part large enough to wrap in and retaining one or two tzitzit, those fringes remain valid while each part stands alone. Attach two fringes at the corners created by the division (Beit Yosef, citing Rashba’s responsum 217). For joining a part to a different piece, Bach invalidates the existing fringes and Magen Avraham permits the join in the first instance. The author invalidates the fringes if the part is joined to a larger piece and accepts them if it is joined to a smaller one, as above.**
+- **HE** — **טלית מצוייצת כהלכה שנחלקה לשניים, ובכל חלק שיעור להתעטף ונשארה בו ציצית אחת או שתיים, ציציותיו כשרות כשהחלק עומד לעצמו. משלימים את הציציות החסרות, ובכללן השתיים בקצוות החלוקה (שולחן ערוך על פי תשובת הרשב״א רי״ז). בחיבור לחתיכה אחרת, הב״ח פוסל ומגן אברהם מתיר לכתחילה. המחבר פוסל את הציציות אם חיבר את חלק הטלית לחתיכה גדולה ממנו, ומכשיר בחיבור לקטנה ממנו אם אין בה ציצית, כדלעיל.**
+- **EN** — **If a properly fringed tallit is divided in two, each part large enough to wrap in and retaining one or two tzitzit, those fringes remain valid while each part stands alone. Complete the missing fringes, including the two at the new corners (Shulchan Aruch, based on Rashba’s responsum 217). For joining a part to a different piece, Bach invalidates the existing fringes and Magen Avraham permits the join in the first instance. The author invalidates the fringes if the part is joined to a larger piece and accepts them if it is joined to a smaller one without tzitzit, as above.**
 
 ### טעם הדין / Rationale
 
@@ -3078,8 +3078,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרב עמרם גאון, כנף מצוייצת שנקרעה לגמרי בתוך שלושה גודלין פסולה בציצית שהייתה בה. אם נשארה מחוברת במקצת, מותר לתופרה. אף בניתקה לגמרי, לאחר תפירתה מותר להטיל בה ציצית מחדש.**
-- **EN** — **According to Rav Amram Gaon, if a fringed corner tears off completely within three thumbbreadths, its existing tzitzit are invalid. If the corner remains attached at all, it may be sewn. Even if it detached completely, tzitzit may be attached afresh after it is sewn back.**
+- **HE** — **לרב עמרם גאון בפירוש הנימוקי יוסף, כנף מצוייצת שנקרעה לגמרי בתוך שלושה גודלין פסולה בציצית שהייתה בה. אם נשארה מחוברת במקצת, מותר לתופרה. אף בניתקה לגמרי, לאחר תפירתה מותר להטיל בה ציצית מחדש.**
+- **EN** — **On Nimukei Yosef’s reading of Rav Amram Gaon, if a fringed corner tears off completely within three thumbbreadths, its existing tzitzit are invalid. If the corner remains attached at all, it may be sewn. Even if it detached completely, tzitzit may be attached afresh after it is sewn back.**
 
 ### טעם הדין / Rationale
 
@@ -3100,8 +3100,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הרא״ש בפירוש רב עמרם אומר שחוץ לשלושה, כשיש בחתיכה שלושה גודלין על שלושה, תורת בגד עליה ותופרה. בתוך שלושה אין לה תורת בגד, ואף בתפירה היא נחשבת מנותקת וציציתה אינה פוטרת את הטלית. הבית יוסף הבין שאפילו ציצית שהוטלה לאחר התפירה פסולה. המחבר מקשה שכל הפוסקים רואים בתפירה חיבור גמור.
-- **EN** — In his account of Rav Amram, Rosh says that a piece detached beyond three thumbbreadths and measuring three thumbbreadths square counts as a garment and may be sewn back. A piece within three lacks garment status, is treated as detached even after sewing, and its tzitzit do not serve for the tallit. Beit Yosef takes this to invalidate even tzitzit attached after sewing. The author objects that all authorities regard sewing as a full join.
+- **HE** — הרא״ש בפירוש רב עמרם אומר שחוץ לשלושה, כשיש בחתיכה שלוש על שלוש, תורת בגד עליה ותופרה. בתוך שלושה אין לה תורת בגד, ואף בתפירה היא נחשבת מנותקת וציציתה אינה פוטרת את הטלית. הבית יוסף הבין שאפילו ציצית שהוטלה לאחר התפירה פסולה. המחבר מקשה שכל הפוסקים רואים בתפירה חיבור גמור.
+- **EN** — In his account of Rav Amram, Rosh says that a piece detached beyond three thumbbreadths counts as a garment because it has the requisite three-by-three measure and may be sewn back. A piece torn within three thumbbreadths lacks garment status, is treated as detached even after sewing, and its tzitzit do not serve for the tallit. Beit Yosef takes this to invalidate even tzitzit attached after sewing. The author objects that all authorities regard sewing as a full join.
 
 - **HE** — המחבר מפרש בדוחק שגם הרא״ש מדבר בציצית שהוטלה קודם התפירה. התפירה אינה מכשירה את מה שנעשה כשהחתיכה הייתה מנותקת, אבל הטלה חדשה אחריה כשרה. כך פירש הט״ז (ס״ק ד׳), וכן פסק הב״ח, והמחבר סובר שכך מוכח מן הסוגיה.
 - **EN** — The author proposes a less literal reading in which Rosh too refers to tzitzit attached before sewing. Sewing fails to validate what was done while the piece was detached, and a new attachment afterward is valid. Taz (subpar. 4) reads Rosh this way, Bach rules accordingly, and the author finds this conclusion compelled by the Talmudic discussion.
@@ -3115,8 +3115,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, אם נקרע מנקב הציצית ולמטה אחרי שהציצית כבר הוטלה, הציצית כשרה. אם נקרע ונשאר מחובר כל שהוא, תפרו ואחר כך הטיל ציצית, בטלית צמר כשר לכל הדעות. במינים שדרך לתפור בחוטים מאותו המין, לדעת רש״י לא יתפור בהם. במקרה הנוסף שנקרע, תפרו והטיל אחר כך, בית יוסף מסתפק.**
-- **EN** — **According to Beit Yosef, if the tallit tears downward from the tzitzit hole after the tzitzit were attached, the tzitzit remain valid. If it tears but remains attached at any point, and one sews it and then attaches tzitzit, a wool tallit is valid on all views. For materials customarily sewn with thread of the same kind, Rashi’s view rules out using that thread. In a further case of a tear that is sewn before tzitzit are attached, Beit Yosef leaves the ruling doubtful.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, אם נקרע מנקב הציצית ולמטה אחרי שהציצית כבר הוטלה, הציצית כשרה. אם נקרע ונשאר מחובר כל שהוא, תפרו ואחר כך הטיל ציצית, בטלית צמר כשר לכל הדעות. במינים שדרך לתפור בחוטים מאותו המין, לדעת רש״י לא יתפור בהם. במקרה הנוסף שנקרע, תפרו והטיל אחר כך, בית יוסף מסתפק.**
+- **EN** — **According to Rabbi Yosef Karo in the Shulchan Aruch, if the tallit tears downward from the tzitzit hole after the tzitzit were attached, the tzitzit remain valid. If it tears but remains attached at any point, and one sews it and then attaches tzitzit, a wool tallit is valid on all views. For materials customarily sewn with thread of the same kind, Rashi’s view rules out using that thread. In a further case of a tear that is sewn before tzitzit are attached, Beit Yosef leaves the ruling doubtful.**
 
 ### טעם הדין / Rationale
 
@@ -3127,7 +3127,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אם הציצית הוטלה בשיעור קשר אגודל ואחר כך נקרע מהנקב ולמטה, כשרה אף שהיא תלויה כעת מתחת לשיעור. אם הקרע קדם להטלה, יש לתפור להשיב את השיעור, בין שנשאר חיבור כלשהו ובין שלא. במצב של חיבור חלקי, בטלית צמר כשר לכל הדעות. בשאר מינים שדרך לתפור בהם והם כשרים לציצית, רש״י אוסר לתפור בחוטים אלו. למנהגנו שעושים ציצית רק מצמר ואין תופרים בו, החשש אינו קיים גם בשאר טליתות. ליתר ביטחון אפשר לתפור בחוט צבוע, שהציציות שלנו לבנות.**
+- **HE** — **אם הציצית הוטלה בשיעור קשר אגודל ואחר כך נקרע מהנקב ולמטה, כשרה אף שהיא תלויה כעת מתחת לשיעור. אם הקרע קדם להטלה, יש לתפור להשיב את השיעור, בין שנשאר חיבור כלשהו ובין שלא. במצב של חיבור חלקי, בטלית צמר כשר לכל הדעות. בשאר מינים שדרך לתפור בהם והם כשרים לציצית, רש״י אוסר לתפור בחוטים אלו. במקום שעושים ציצית רק מצמר ואין תופרים בו, החשש אינו קיים גם בשאר טליתות. ליתר ביטחון אפשר לתפור בחוט צבוע, שהציציות שלנו לבנות.**
 - **EN** — **If the tzitzit were attached at the required thumb-joint distance and the tallit subsequently tears downward from the hole, they remain valid even if they now hang below that minimum. If the tear precedes attachment, sew to restore the minimum distance, whether some attachment remains or none. With a partially attached corner, a wool tallit is valid on all views. For other materials customarily used both for sewing and for valid tzitzit, Rashi forbids sewing with those threads. Where tzitzit are made exclusively from wool and wool thread is not used for sewing, the concern falls away for other tallitot too. Colored thread offers added assurance where all the tzitzit are white.**
 
 ### טעם הדין / Rationale
@@ -3137,15 +3137,15 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — ספק בית יוסף הוא בנקרעה הכנף לגמרי, תפרה ואחר כך הטיל. לפי הנימוקי יוסף, רב עמרם מכשיר. לפי קריאת בית יוסף ברא״ש, פסול, ולפי קריאת המחבר גם הרא״ש מכשיר. הגר״א מסתפק אם חשש רש״י פוסל גם בדיעבד.
-- **EN** — Beit Yosef’s doubt concerns a completely detached corner sewn back before tzitzit were attached. On Nimukei Yosef’s reading, Rav Amram validates the new attachment. Beit Yosef reads Rosh as invalidating it, whereas the author reads Rosh as permitting it as well. Gra is unsure whether Rashi’s concern invalidates the tzitzit after the fact.
+- **HE** — לדעת בעל ערוך השולחן, ספקו של רבי יוסף קארו בשולחן ערוך הוא בנקרעה הכנף לגמרי, תפרה ואחר כך הטיל. לפי הנימוקי יוסף, רב עמרם מכשיר. לפי קריאת בית יוסף ברא״ש, פסול, ולפי קריאת המחבר גם הרא״ש מכשיר. הגר״א מסתפק אם חשש רש״י פוסל גם בדיעבד.
+- **EN** — The Aruch HaShulchan reads Rabbi Yosef Karo’s doubt in the Shulchan Aruch as concerning a completely detached corner sewn back before tzitzit were attached. On Nimukei Yosef’s reading, Rav Amram validates the new attachment. Beit Yosef reads Rosh as invalidating it, whereas the author reads Rosh as permitting it as well. Gra is unsure whether Rashi’s concern invalidates the tzitzit after the fact.
 
 ## סעיף 16 / Se’if 16
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, כשתופרים טלאי בכנף או מחזקים את הנקב בטלית משי בחוט משי לבן, יש לחשוש לרש״י ולהימנע מתפירה בחוט זה בתחום שבין קשר אגודל לשלושה גודלין משפת הבגד. כן בכל תפירה שם בחוט הראוי לציצית. בטלית צמר, וכן בשאר טליתות למנהגנו שעושים ציצית רק מצמר ואין תופרים בחוט צמר, אין חשש. אם עושים ציצית משאר מינים, יתפור בחוט צבוע.**
-- **EN** — **According to Beit Yosef, when using white silk thread on a silk tallit to sew a corner patch or reinforce the hole, Rashi’s concern calls for keeping those stitches outside the zone between the thumb-joint minimum and three thumbbreadths from the edge. The same applies to any sewing there with thread used for tzitzit. This is no concern for a wool tallit, or for tallitot of other materials where tzitzit are always wool and wool thread is not used for sewing. Where other materials are used for tzitzit, sew with colored thread.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, כשתופרים טלאי בכנף או מחזקים את הנקב בטלית משי בחוט משי לבן, יש לחשוש לרש״י ולהימנע מתפירה בחוט זה בתחום שבין קשר אגודל לשלושה גודלין משפת הבגד. כן בכל תפירה שם בחוט הראוי לציצית. בטלית צמר, וכן בשאר טליתות במקום שעושים ציצית רק מצמר ואין תופרים בחוט צמר, אין חשש. כשמטילים ציצית לבנה ממינים אחרים, יתפור בחוט צבוע.**
+- **EN** — **According to Rabbi Yosef Karo in the Shulchan Aruch, when using white silk thread on a silk tallit to sew a corner patch or reinforce the hole, Rashi’s concern calls for keeping those stitches outside the zone between the thumb-joint minimum and three thumbbreadths from the edge. The same applies to any sewing there with thread used for tzitzit. This is no concern for a wool tallit, or for tallitot of other materials where tzitzit are always wool and wool thread is not used for sewing. Where white tzitzit are made of other materials, sew with colored thread.**
 
 ### טעם הדין / Rationale
 
