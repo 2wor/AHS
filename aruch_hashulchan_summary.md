@@ -55067,3 +55067,101 @@
 
 - **HE** — חום בלי מים אינו מחמיץ. החשש בחום הקמח הוא כשהוא מצטרף למים בלישה.
 - **EN** — Heat without water does not cause fermentation. The concern arises when warm flour is mixed with kneading water.
+
+# Orach Chaim — סימן 454
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצת מצוה יכולה להיעשות מסולת נקייה ומשובחת או מקמח גס. לחם עוני אינו מחייב קמח גרוע, אלא לישה, עריכה ואפייה מקמח ומים ואפייה מיד. לרי״ף ולרמב״ם אין יוצאים בפת סובין או מורסן בלבד, אבל יוצאים בקמח שלא הסירו ממנו את סובינו ומורסנו.**
+- **EN** — **Mitzvah matzah may be made of fine, clean flour or coarse flour. Poor bread does not require inferior flour. It calls for preparation with flour and water and prompt baking. Rif and Rambam do not accept bread of bran or coarse bran alone, but accept flour made without removing its natural bran.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י פירש ״פת הדראה״ פת שכולה סובין. הב״ח מפרש שכוונתו להרבה סובין והפת עוד ראויה לאדם, שאם כולה סובין אינה לחם אף לעניין חלה. הרא״ש פירש ברי״ף כרמב״ם, והר״ן פירשו כרש״י עם סובין מרובים.
+- **EN** — Rashi glosses coarse bread as bread entirely of bran. Bach understands him to mean much bran while still edible to people, since pure bran is not bread even for challah. Rosh reads Rif like Rambam, and Ran reads him like Rashi as referring to bread with much bran.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א טוב לכתחילה שלא לעשות מצה רחבה מאוד כדוגמת אשישה, וכן מנהג מצות הסדר, ואינו מעכב. אשישה שיעורה שישית האיפה, כמעט שתי עיסות של שיעור חלה. המחבר מציע שמשום שאין לשים במצה יותר משיעור חלה לא הוצרכו הפוסקים להזכירה, או שלא פסקו כברייתא הפוסלת.
+- **EN** — Rema prefers that the matzah not be very wide like an ashishah. This is the Seder custom and does not invalidate after the fact. An ashishah measures one sixth of an ephah, nearly two doughs of the challah measure. The author suggests the authorities omitted it because matzah dough may not exceed one challah measure or because they did not adopt the baraisa that disqualifies it.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה המיועדת לכלבים, אם דרך הרועים באותו מקום לאכול ממנה, חייבת בחלה וכשרה למצת מצוה. אם אין הרועים אוכלים ממנה פטורה ואינו יוצא בה, שאינה לחם מאכל אדם.**
+- **EN** — **Dough intended for dogs is subject to challah and qualifies as mitzvah matzah if local shepherds ordinarily eat from it. If they do not eat it, it is exempt and does not fulfill the mitzvah because it is not bread for human consumption.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם משנת עיסת כלבים מדברת בכוונת העושה. לרבנו שמשון בריבוי מורסן עד שאינה ראויה לאדם, ולרמב״ן בירושלמי בצורה שאינה צורת לחם, אפילו מסולת. לדעת המחבר אין מחלוקת למעשה, כמבואר ביו״ד ש״ל.
+- **EN** — Rambam explains the Mishnah of dog dough by the maker’s intention. Rabbeinu Shimshon explains it as excess bran making the dough unfit for people, and Ramban cites the Yerushalmi on dough not shaped as bread even when made with fine flour. The author sees no practical disagreement, as in Yoreh Deah 330.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סובין ומורסן שנשארו בקמח מצטרפים לכזית, ואם הוציאם וחזר ועירבם אינם מצטרפים, כדין חלה. רש״י והרע״ב נחלקו איזו פסולת היא הקליפה ואיזו הנשארת בנפה. לערוך סובין דקים ומורסן גס, והקליפה אינה מהם. לשיטתו מובן המנהג שלא לאסור תבשיל שנמצאה בו קליפה.**
+- **EN** — **Bran left in the flour counts toward the kezayis. If removed and then added back, it does not, as for challah. Rashi and Bartenura differ as to which term denotes the husk and which denotes sieve residue. Aruch takes subin as fine bran and mursan as coarse bran, excluding the husk from both. This accounts for the custom not to forbid a dish in which a husk was found.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חליטת קמח ברותחים פסולה למצת מצוה כלחם עשירים. לעניין הדין הקדום, בלילה רכה שנחלטה אינה לחם, ואם נאפתה בתנור נעשית לחם להמוציא, לחלה ולמצה. בלילה עבה שחלוטה ואפויה לחם להמוציא ולחלה, ולרב האי גם למצה. הגאונים אסרו כל חליטה בזמננו מחוסר בקיאות. נפלה חיטה, שעורה או חתיכת בצק לרותחים, אפשר לצרף חליטה להיתר התבשיל.**
+- **EN** — **Flour scalded in boiling water is disqualified as mitzvah matzah because it is rich bread. Under the earlier law, scalded thin batter is not bread, but oven baking afterward makes it bread for Hamotzi, challah and matzah. Thick dough scalded and baked counts as bread for Hamotzi and challah, and Rav Hai also accepts it for matzah. The Geonim banned all scalding in practice due to lack of expertise. If a wheat or barley kernel or piece of dough fell into boiling food, scalding may be considered alongside another basis for leniency.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יוצאים במצה גזולה. לרמב״ם גם טבל ומעשר ראשון שלא ניטלה תרומתו פסולים, שהעיקר אם יכול לברך ברכת המזון. לרא״ש צריך ״משלכם״ כבחלה, ומצה שאולה נחשבת שלו. גזל חיטים או קמח ועשה מצה, לרא״ש יוצא שקנאה בשינוי וחייב רק דמים.**
+- **EN** — **Stolen matzah does not fulfill the obligation. Rambam also excludes untithed produce and first tithe from which its terumah was not separated. His test is whether Birkas Hamazon may be recited on it. Rosh requires ownership as for challah, and borrowed matzah counts as one’s own. If he stole grain or flour and made matzah, Rosh validates it because he acquired it by transformation and owes only payment.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסתפק אם לרמב״ם יוצא כשקנה בשינוי, שהברכה על גזול אסורה אף אחר שינוי בדין לולב, והרמב״ם אוסר אף ברכת המזון על איסור. המגיד משנה משמע שגם לרמב״ם מועיל שינוי. השולחן ערוך פסק כאן כרא״ש ובברכת המזון כרמב״ם, והדבר צריך עיון.
+- **EN** — The author questions whether Rambam validates matzah acquired through transformation. For lulav the blessing is prohibited even after transformation, and Rambam forbids even Birkas Hamazon on prohibited food. Maggid Mishneh implies transformation works for Rambam too. The Shulchan Aruch rules here like Rosh and on Birkas Hamazon like Rambam, a difference the author leaves open.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שלא תלו פסול מצה גזולה במצוה הבאה בעבירה משום שאפשר שאינה אלא מדרבנן. הירושלמי אסר לברך בתחילה והתיר בסוף כשחייב רק דמים. הרא״ש מפרש לכתחילה ובדיעבד, המגיד משנה מפרש אחר שינוי, ולדעת המחבר ההיתר הוא בברכת המזון כשכבר אכלה.
+- **EN** — The author suggests they may have avoided the rationale of a mitzvah performed through transgression because that principle may be rabbinic. The Yerushalmi forbids a blessing at the beginning and permits it at the end when only payment is owed. Rosh reads this as before versus after the fact. Maggid Mishneh reads it as after transformation. The author understands the permitted blessing as Birkas Hamazon once the matzah has been eaten.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — דברי האמוראים בירושלמי שמצוה שלא נעשתה כמצותה אינה מצוה, אפשר שחולקים לפי הרא״ש ופוסלים גם בדיעבד. למחבר משמע מזה שמצוה הבאה בעבירה פסולה מן התורה.
+- **EN** — The Yerushalmi’s statements that a mitzvah not performed as commanded is no mitzvah may, under Rosh, disagree with the preceding view and invalidate even after the fact. The author takes this as an indication that performing a mitzvah through transgression invalidates it by Torah law.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כהנים יוצאים בחלה ותרומה אף שאינן ראויות לכל אדם. יוצאים במעשר שני בירושלים, ששם נחשב ממון הדיוט ויש לו היתר בגבולין על ידי פדיון. אין יוצאים מביכורים אף בירושלים, שאינם נאכלים בכל מושבות.**
+- **EN** — **Kohanim may fulfill the obligation with challah and terumah although those are not available to everyone. Second tithe may be used in Jerusalem where it is treated as private property, and it can be permitted elsewhere through redemption. Bikkurim do not qualify even in Jerusalem, because they may not be eaten in all places.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלות תודה ורקיקי נזיר שנעשו לעצמו פסולים, שנשמרו לשם זבח ולא לשם מצה בלבד. עשאם למכור בשוק יוצא בהם, כי דעתו להשתמש לשם מצה אם לא יימכרו.**
+- **EN** — **Thanksgiving loaves and nazir wafers made for one’s own offering are disqualified because they were guarded for the offering instead of solely for matzah. If made for sale, they may fulfill the obligation because the baker intended to use them for matzah if unsold.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אין זו ברירה רגילה, שמתחילה עשאם לשם מצוה ורק נתברר לאיזו מצוה.
+- **EN** — The author distinguishes ordinary retroactive designation. The baker intended a mitzvah from the outset, and only which mitzvah becomes clear afterward.
