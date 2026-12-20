@@ -59263,3 +59263,59 @@
 
 - **HE** — **קודם הסעודה יש מצריכים צורך אמיתי במנת היום. המנהג לבשל אף כשיש לו מאכלים אחרים, ולאכול מעט מן החדש כדרך אכילה ולא טעימה בלבד. למקילים יכול להכין כמה קדרות ולאכול כזית מכל אחת. יש מגבילים מיום טוב ראשון לשני, והמחבר אינו מחלק כשמותר לבשל ולאכול מן התבשיל ביום עצמו.**
 - **EN** — **Before the meal some require genuine need for today’s portion. The practice allows cooking even when other food is available, eating some of the new food in the ordinary manner rather than merely tasting. The lenient view allows several pots with a kezayis eaten from each. Some limit the practice to the first festival day for the second. The author sees no distinction when the cooking is permitted and some is eaten on the day itself.**
+
+# Orach Chaim — סימן 504
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תבלין שמפיג טעמו כשנדוך מערב יום טוב מותר לדוכו ביום טוב כדרכו, אף שדיכה תולדת טחינה, ואף אם ידע שיצטרך לו. הפסד הטעם עושה אותו כאי אפשר להקדימו אף לדעה שמכשירין הם.**
+- **EN** — **Spices whose flavor would fade if crushed in advance may be crushed normally on Yom Tov, despite this being a derivative of grinding and even if their need was known. Loss of flavor makes advance preparation infeasible even if spices are treated as preparatory aids.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלח שאינו מפיג טעמו דך בשינוי על שולחן או בקערה, ואם צריך מכתשת יטנה. כן בתבלין שאינו מתקלקל כגון כרכום, פלפל וכיוצא בו כשידע שיצטרך. שום ובצל המתקלקלים מותרים כדרכם.**
+- **EN** — **Crush salt, which does not lose flavor, using a change such as a table or bowl. If a mortar is needed, tilt it. Similarly use an unusual method for a spice that retains flavor, such as saffron or pepper, when he knew it would be needed. Garlic and onions whose flavor deteriorates may be crushed normally.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים שינוי קצת גם בתבלין שמפיג טעם כשידע שיצטרך, ויש חוששים אף כשלא ידע. נכון לחוש כדי לזכור שלא לדוך יותר מהנצרך ליום טוב, ועיקר הדין כדעה המקילה.
+- **EN** — Some require a slight change even for a spice that loses flavor if its need was known. Some are strict even without such knowledge. It is worthwhile as a reminder to prepare only what Yom Tov requires, though the author rules according to the lenient view.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יטחן פלפל, חרדל או קפה בריחיים המיוחדות להם אף בשינוי, שזו דרך חול, אלא ידוך במדוכה. מותר להוליך תבלין ומדוך אל המדוכה או להיפך אף ברשות הרבים ואף שהיה אפשר מערב יום טוב, משום היתר הוצאה.**
+- **EN** — **Do not grind pepper, mustard or coffee in their dedicated mills even with a change because this follows weekday practice. Crush them with a mortar instead. One may carry the spices and pestle to the mortar, or the mortar to them, even in public and even if possible beforehand, under the permission to carry.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כותשים ריפות רק במכתשת קטנה משום שינוי, ובארץ ישראל אף זו אסורה שהתבואה אינה נפסדת מאתמול. יש מחמירים במקום שפרוצים באיסורים. לטור ושולחן ערוך אין בקיאים בגדולה וקטנה, ולכן נוהגים לאסור כתישת גריסים בכל עניין.**
+- **EN** — **Rambam permits pounding groats only in a small mortar as a change. In Eretz Yisrael even that was prohibited because its grain could be prepared in advance without deterioration. A locality prone to violating restrictions also warrants stringency. Tur and Shulchan Aruch say the sizes cannot be identified reliably, so pounding groats is prohibited in practice.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מגרדים גבינה במגררת בשינוי מעט כדיכת מלח. מצה מגרדים בלי שינוי, שאין טחינה אחר טחינה וכבר נטחנה לקמח.**
+- **EN** — **Rema permits grating cheese with a slight change, like crushing salt. Matzah may be grated without a change, since the grain has already been ground into flour.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגן אברהם אוסר לגרד חזרת מפני שדרך לגרר לכמה ימים, כטחינה בריחיים. המחבר והאליה רבה מתירים כמנהג, שמפיגה טעמה מאוד ומגררת אינה כריחיים של פלפל וחרדל.**
+- **EN** — **Magen Avraham forbids grating horseradish because people usually grate several days’ supply, comparing it to grinding in a mill. The author and Eliyah Rabbah permit it in keeping with practice, since it loses much of its flavor and a grater differs from a pepper or mustard mill.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למדוד תבלין, מלח ופלפל לקדרה כדי שלא יקלקל את התבשיל, במקום שדרך למדוד בחול. במקום שנותנים באומד גם ביום טוב אין מודדים.**
+- **EN** — **One may measure spices, salt or pepper for a pot to prevent ruining the dish if they are normally measured on weekdays. Where they are usually estimated, do not measure on Yom Tov either.**
