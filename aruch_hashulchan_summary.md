@@ -55862,3 +55862,26 @@
 
 - **HE** — **וותיקא של שמן, מעט מלח וקמח מותר בלי שום מים. מעט מלח אף שמקורו במים נשתנה ואינו גובר על השמן, ובמלח מרובה חוששים כמי פירות עם מים. המחזק קדירה חדשה בבישול קמח, מים וחומץ ישתמש בפסח רק בקמח מצה אפויה.**
 - **EN** — **Vasika made with oil, a little salt and flour is permitted without any water. A little salt has changed form even if it came from water and does not outweigh the oil. With substantial salt there is concern as with fruit liquid and water. If strengthening new pots by boiling flour, water and vinegar in them, use only baked matzah meal on Pesach.**
+
+# Orach Chaim — סימן 464
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוסיפים בפסח קמח לחרדל שיש בו חומץ ומים, שמי פירות עם מים ממהרים להחמיץ. אם הוסיף, מעיקר הדין יאכל מיד לפני שיחמיץ.**
+- **EN** — **Do not add flour on Pesach to mustard containing vinegar and water, since fruit liquid and water hasten fermentation. If added, by strict law eat it immediately before it ferments.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר אכילה מיד נאמר בחרדל החזק שקשה להחמיץ בו במהרה. בשאר טיבולים אין סומכים על אכילה מיד, אפילו נראה הטיבול חריף כחרדל, ושורף או משליך למקום מטונף.**
+- **EN** — **Immediate eating was allowed for strong mustard, in which fermentation is slowed. For other dips there is no reliance on immediate eating, even if they seem just as sharp. Burn the mixture or throw it into a filthy place.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג קטניות אין אוכלים חרדל גם אם הכינוהו קודם פסח. היתר מעט קטניות בתערובת אינו חל כשהחרדל עיקר התערובת.**
+- **EN** — **Under the kitniyos custom, mustard is avoided even if prepared before Pesach. The leniency for a bit of kitniyos in a mixture does not apply when mustard is the principal ingredient.**
