@@ -53426,3 +53426,104 @@
 
 - **HE** — לרמ״א מי שלא מצא חמץ ישרוף את הכלי שלקח לבדיקה, שלא תישכח חובת הביעור.
 - **EN** — Rema directs someone who found no chametz to burn the vessel used for the search so the duty of removal is not forgotten.
+
+# Orach Chaim — סימן 446
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המוצא חמץ ביום טוב כופה עליו כלי. לרש״י מדובר בביטל קודם החג, שאין בל ייראה וחמץ מוקצה, והכיסוי למנוע אכילה. לרבנו יחיאל ולסמ״ג אם לא ביטל מוציא ושורף ביום טוב כדי שלא יעבור במזיד, שמצוות הביעור היא צורך להיתר ״מתוך״.**
+- **EN** — **Cover chametz found on Yom Tov with an inverted vessel. Rashi applies this when renounced before Pesach, so the chametz is muktzeh and the cover prevents eating. Rabbeinu Yechiel and Semag say that if it was not renounced, he may take it out and burn it on Yom Tov to avoid a deliberate violation, because destruction serves a mitzvah purpose for the rule of mitoch.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לסמ״ג ולר״ן בלא ביטול הביעור הוא צורך יום טוב קצת, ולכן הבערה מותרת מכוח ״מתוך״, ואיסור מוקצה דרבנן נדחה מפני בל ייראה.
+- **EN** — For Semag and Ran, without renunciation destruction meets the minimum Yom Tov need for burning under mitoch, and rabbinic muktzeh yields to bal yera’eh.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעה הראשונה בטור כופה כלי עד הערב אף אם לא ביטל, שאין טלטול והבערה לצורך ביעור הותרו בלי צורך היום עצמו. לדעה זו ביעור כדינו טעון שריפה. וכן נותן כלי על שיירי חמץ כשערב פסח בשבת אחר חמש שעות.**
+- **EN** — **According to Tur’s first view, he covers it until night even if he did not renounce it. Moving it and burning it for destruction were not permitted without a need of Yom Tov itself. This view requires burning for proper elimination. Likewise cover chametz remaining after five hours when Erev Pesach is Shabbos.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — טעם הטור תלוי בביעור בשריפה דווקא לאחר השעה השישית כפירוש רבנו תם. אבל הרמב״ם מצריך כפיית כלי עד הערב גם בלא ביטול, אף שהוא מכשיר ביעור בלא שריפה, וטעמו טעון ביאור.
+- **EN** — Tur’s rationale depends on Rabbeinu Tam’s view that burning specifically is needed after the sixth hour. Rambam requires covering it until night even without renunciation although he allows other ways of destroying chametz. This requires a further explanation.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז והמגן אברהם תלו במוקצה, והמגן אברהם הוסיף שאנוס בתקנה או שאין הביעור בשעת הטלטול. המחבר מקשה שאין מוקצה לבדו דוחה בל ייראה, ומציע חשש מלאכת תורה בפירור וזֵרייה, שגם הטלה לים טעונה פירור בחמץ קשה.
+- **EN** — Taz and Magen Avraham cite muktzeh. Magen Avraham adds that he is prevented by the enactment or that moving the chametz does not destroy it at that moment. The author questions setting aside bal yera’eh for muktzeh alone and suggests the risk of Torah-level grinding or winnowing, since even casting hardened chametz into the sea requires crumbling.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה שנתחמצה ביום טוב לא נכללה בביטול שקודם שעה שישית, ועובר עליה בבל ייראה.**
+- **EN** — **Dough that fermented on Yom Tov was not included in renunciation before the sixth hour and is subject to bal yera’eh.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם הציע שהמכסה ומתכוון לבער אינו עובר, שבל ייראה ניתק לעשה לפי תוספות. יש מקשים ממלקות שקבע הרמב״ם לקונה חמץ בפסח. המחבר מיישב שאף הרמב״ם יכול להודות שהוא ניתק לעשה, כמבואר בסימן תל״א סעיף ט׳.
+- **EN** — Magen Avraham suggests that one who covers chametz intending to destroy it does not violate, because Tosafos links bal yera’eh to the corrective command. Rambam’s lashes for acquiring chametz on Pesach seem to contradict this. The author explains in Siman 431:9 how Rambam can also accept the link.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים לבקש מאינו יהודי שיוציא חמץ אף אם ביטל. בהוצאה בלבד לא התקיים ביעור, אבל להטילו לנהר מותר משום שבות דשבות במקום מצוה, ולמחבר אף להשליכו לבית הכיסא. זרייה לרוח קרובה למלאכת תורה.**
+- **EN** — **Some permit asking a non-Jew to remove chametz even after renunciation. Taking it out alone does not destroy it, but casting it into a river is allowed as a double rabbinic restriction for a mitzvah. The author likewise permits having it thrown into a privy. Scattering it to the wind approaches a Torah-level labor.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו להשליך חמץ שנמצא ביום טוב אף בעצמו לנהר או למקום מטונף, וכן תבשיל שנמצאה בו חיטה. במקום שאין מנהג כתב המגן אברהם שעדיף שלא לעשות מעשה.
+- **EN** — The prevalent practice was to discard chametz found on Yom Tov in a river or filthy place oneself, including a dish in which wheat was found. Where no such custom exists, Magen Avraham prefers inaction.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול המועד מבער מיד אפילו משהו ואפילו ביטל, וכן בערב פסח אחר חצות. לשיטת רבנו תם הביעור בשריפה. יש מצריכים ברכה, והמחבר מקל בספק ברכות שברכת ליל י״ד חלה גם עליו. ביום טוב בפחות מכזית כופה כלי עד הלילה, וכן בשבת ערב פסח לאחר שעה חמישית.**
+- **EN** — **On Chol Hamoed destroy even a trace immediately, even after renunciation, and likewise on Erev Pesach after midday. Rabbeinu Tam requires burning. Some require a blessing, while the author omits a doubtful blessing and relies on that of the night of the fourteenth. On Yom Tov cover less than a kezayis until night, and likewise on Shabbos Erev Pesach after the fifth hour.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשעה חמישית כשמותר בהנאה יש אוסרים טלטול, ולדעת המחבר אם יש למי ליתנו יכול לטלטלו ולהוציאו.
+- **EN** — Some forbid moving it in the fifth hour even though benefit remains permitted. The author allows moving it and taking it out when there is someone who can receive it.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מקילים ביום טוב שני לבער בטלטול והטלה לנהר ולא בשריפה. למחבר מצד חשש פירור וזרייה עדיף להשליכו לבית הכיסא. מן הטור ומשמעות הגמרא אין חילוק בין שני לראשון, וכן פסקו החק יעקב והאליה רבה.**
+- **EN** — **Some are lenient on the second Yom Tov and allow moving the chametz and throwing it into a river without burning. The author prefers throwing it into a privy to avoid crumbling and winnowing. Tur and the plain reading of the Gemara treat both days alike, as Chok Yaakov and Eliyah Rabbah rule.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתגלגל חמץ מגג אינו יהודי לגג ישראל, בחול המועד דוחפו בקנה ולא ייגע ביד שמא יאכל. וכן לא ייטול ביד חמץ שאינו שלו ברחוב. בחמצו שלו העוסק בביעור לא יבוא לאכול. בשבת ויום טוב כופה כלי ולא דוחפו אף בקנה, שטלטול מן הצד לצורך המוקצה אסור.**
+- **EN** — **If chametz rolled from a non-Jew’s roof onto a Jew’s, on Chol Hamoed he pushes it away with a stick and does not touch it lest he eat. Likewise he should not pick up another person’s chametz in the street. Handling one’s own chametz to destroy it does not raise that concern. On Shabbos and Yom Tov cover it, without moving it even with a stick, because indirect handling for the muktzeh item is forbidden.**
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דין זה בגג שטוח שמשתמשים בו. בגג משופע שאין משתמשים בו מניחו, וכן דין הדחיפה והכיסוי בחצר או בית סמוכים כשהחמץ נתגלגל לתוכם.
+- **EN** — This applies to a flat roof in use. On an unused sloping roof, leave it alone. The pushing and covering rules also apply to chametz that rolled into an adjoining courtyard or house.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פת שאינה ניכרת אם מצה או חמץ ונמצאה בפסח בתיבת מאכלים, אפילו בגומה, מותרת, שסומכים על הבדיקה ועל המאכל שניתן אחרון. נמצאה על הרצפה או במקום אחר אסורה. אם עיפשה מעבר למה שאפשר בימי הפסח הרי היא חמץ. כשעברו ימים ונוהגים להוסיף פת חמה בכל יום אפשר לתלות שאדי הפת החמה ריבו את העיפוש. במקום שניכר היטב ההבדל בין חמץ למצה אין ספק זה מצוי.**
+- **EN** — **Bread indistinguishable as chametz or matzah found on Pesach in a food chest, even in a recess, may be eaten, relying on the search and the presumption that the latest food remains. Bread found on the floor or elsewhere is forbidden. If too moldy to have been there only since Pesach began, it is chametz. Once several days have passed, where hot bread is added daily one may attribute even substantial mold to the repeated addition of hot bread. Where chametz and matzah are plainly distinguishable this doubt is uncommon.**
