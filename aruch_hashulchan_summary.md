@@ -54279,3 +54279,409 @@
 
 - **HE** — **בעל ריחיים המקבל כשכר מידה מן התבואה הנטחנת, וכשטוחנים חמץ כגון לתת עלול לזכות בחמץ בפסח, מוכר את העסק קודם החג. מקנה את הזכות המסחרית ולא רק דגן עתידי, כמנהג הסוחרים ודין המלכות. ועוד יש כאן סילוק מן העסק, המועיל גם לדבר שלא בא לעולם.**
 - **EN** — **A mill operator paid with a measure of the grain ground may acquire chametz during Pesach if the mill grinds items such as malt. He sells the business before the festival. The transfer concerns the commercial right, beyond just future grain, and follows commercial custom and civil law. It also removes his interest from the business, which can work even for property not yet in existence.**
+
+# Orach Chaim — סימן 451
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי חרס של חמץ, אף קדרות שבישלו בהן דייסה נדבקת, משפשפים עד שלא נשאר חמץ ניכר ומצניעים בפסח. אחריו מותר להשתמש בהם במינו ובשאינו מינו.**
+- **EN** — **Scrub chametz earthenware, even pots used for sticky porridge, until no visible chametz remains, and store it on Pesach. Afterward it may be used for the same kind of food or a different kind.**
+
+### טעם הדין / Rationale
+
+- **HE** — הבלוע אינו נראה וטעמו נפגם אחר מעת לעת, ולא קנסוהו אחר הפסח. בשעת הבליעה היה החמץ היתר, ועוד שאין מפסידים כך את כל הקדירות מדי שנה.
+- **EN** — Absorbed flavor is invisible and becomes detrimental after twenty-four hours, so the post-Pesach penalty was not imposed. The chametz was permitted when absorbed, and requiring all pots to be discarded annually would cause widespread loss.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחכם צבי המאכל שבושל בפסח בכלי שלא בישלו בו חמץ שנים עשר חודש מותר, שהטעם פג לגמרי. הרשב״א מצריך הכשר ואינו מועיל יישון אלא בכלי יין. כאן המחבר סומך על יישון רק בצירוף קולא אחרת, ועיין סימן תמ״ז סעיף כ״א.**
+- **EN** — **Chacham Tzvi permits food cooked on Pesach in a vessel unused for chametz for twelve months because its flavor has entirely dissipated. Rashba requires kashering and accepts aging only for wine vessels. Here the author relies on aging only together with another basis for leniency. See Siman 447:21.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצניעים כלי חמץ במקום שאין רגילים ללכת אליו, וטוב לנעול בחדר ולהצניע את המפתח. יש מניחים בגובה שאין היד מגעת, ואף שהב״ח מחה, מדינא אין למחות, בפרט בכלי שני או באינם בני יומם. המחמיר תבוא עליו ברכה.**
+- **EN** — **Store chametz utensils somewhere not regularly visited, preferably in a locked room with the key put away. Some place them out of reach overhead. Though Bach objected, the author sees no need to protest, especially with secondary vessels or vessels not used within twenty-four hours. Stringency is commendable.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי חרס שנשתמש בהם חמץ בחמין, אף בעירוי מכלי ראשון, אינם מוכשרים בהגעלה או במילוי גחלים, שמא יחוס עליהם שלא ייסדקו וימעט בהיסק. בכלי שני יש מחלוקת, ומנהג להחמיר בחמץ כדעת הרשב״א. בכלי שלישי אין מחמירים בדיעבד.**
+- **EN** — **Earthenware used with hot chametz, including pouring from a primary vessel, cannot be kashered by boiling or filling with coals, because concern for cracking may lead to insufficient heat. Authorities dispute secondary vessels, and chametz practice follows Rashba’s stringent view. A third vessel is not treated stringently after the fact.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **החזרת כלי חרס לכבשן שבו צורפים חדשים מועילה, שאין חוששים שיחוס עליו בהיסק כזה. תנור רגיל אינו ככבשן. כלי מתכת אפשר למלא גחלים עד שיד סולדת בצדו החיצון, בליבון קל המועיל במקום הגעלה אף בלי ניצוצות.**
+- **EN** — **Earthenware may be returned to a kiln used to fire new vessels, where concern for cracking is no longer presumed. An ordinary oven does not count as that kiln. A metal vessel may be filled with coals until the outside is hot enough to scald. This light firing works in place of boiling, even without sparks.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר מנהג ליבון קדרות מתכת המצופות מבפנים, אף אם עלולות להתפקע. במנהגם היו ממלאים אותן אפר, מסיקים תנור בהיסק גדול ומשאירים עד שיצטננו יום ויותר, שלא יישברו. ועוד שלכלי מתכת מועילה הגעלה והליבון אינו גרוע ממנה.**
+- **EN** — **The author permits his community’s firing of lined metal pots even though they can crack. They filled them with ash, heated the oven intensely, and left them for a day or longer to cool and avoid breakage. Also metal can be kashered by boiling, and this firing is at least as effective.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליבון מועיל לתנור. דברי התוספות שחזרת כבשונות אינה מועילה לתנור נאמרו בטומאה ולא באיסור והיתר. התנור מוסק מבפנים, ותנוריהם היו קטנים ומיטלטלים כקדירה, אבל תנור המחובר כבניין ודאי מוכשר בליבון.**
+- **EN** — **Firing works for an oven. Tosafos’ rule that refiring does not help concerns impurity rather than absorbed food. The oven is heated from inside. The older ovens were small and portable like pots, while the author’s ovens were built structures and certainly could be kashered by firing.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוביא מלבנים ועפר ותנור קטן שהוסקו מבחוץ אסורים לפסח עד שימלאו גחלים מבפנים. לבנים צרופות בכבשן ככלי חרס, ואם נשפך עליהן רותח טעונות ליבון. לבנה שיובשה בחמה ככלי אדמה. כלי גללים ואבן לרב האי טעונים ליבון ככלי חרס, ולהרי״ף מועילה הגעלה, וכן עיקר. באריחי התנור שבמקומנו מכשירים במילוי גחלים.**
+- **EN** — **A baking or frying vessel made of bricks and earth, or a small oven heated from outside, requires filling with coals from inside. Kiln-fired bricks are earthenware, and if hot liquid was spilled on them they require firing. Sun-dried bricks are treated as earthen implements. Rav Hai treats dung and stone vessels like earthenware requiring firing. Rif allows boiling, and his view is accepted. The local stove tiles were kashered by filling with coals.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלים הנמכרים בשוק ונראים חדשים, בין חרס, מתכת וזכוכית, אין חוששים שנשתמש בהם. בכלים שבבית אינו יהודי נצרך שיהא ידוע שהם חדשים, או שיאמר לפי תומו שלא השתמש בהם. כלי זכוכית הנראים צלולים וחדשים מותרים גם בלי אמירה. כוסות זכוכית מיוחדות לחמין נהגו להתיר אצלו כל השנה לפי רוב שימושן, ובפסח אין שותים בהן שמא שרו בהן פת.**
+- **EN** — **Vessels sold at market that look new, whether earthenware, metal or glass, are presumed unused. For vessels in a non-Jew’s home, they must be known to be new or he must mention unprompted that they are unused. Clear, new-looking glass may be accepted without such a statement. Glass cups dedicated to hot drinks are used at that home during the year based on their usual use, but not on Pesach in case bread was soaked in them.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכיני חמץ צריכים הגעלה בכלי ראשון. ממידת חסידות קונים חדשים, או מלבנים את הברזל ומגעילים את הקת, שמא יש סדקים או נשתמש בברזל על האש. כשקשה ללבנו מגעיל כולו כרוב תשמישו בחמין. בקת עץ המחוברת במסמרים יש מחמירים משום גומות, והמנהג להגעיל כשהחיבור מהודק בלי סדקים. מסיר חלודה תחילה.**
+- **EN** — **Chametz knives require boiling in a primary vessel. Preferred practice is to buy new ones or fire the blade and boil the handle, because of possible crevices or direct fire use. If firing is difficult, boil the entire knife to match its predominant use with hot food. Some are stringent with a wooden handle attached by pins because of gaps. The practice allows boiling if it fits tightly without gaps. Remove rust first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתנור חימום שבבית אפשר להשתמש על ידי טיח טיט לדעת המתירים, וכל שכן בהנחת לוח חדש. במקום שמשתמשים על התנור כל השנה קשה להכשיר ואין משתמשים בפסח.
+- **EN** — According to the lenient view, a household heating stove may be used by applying a clay coating, and certainly by laying a new board on it. Where the top is in use throughout the year, it is difficult to kasher and is not used on Pesach.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי הצריך ליבון או הגעלה אין משתמשים בו אפילו בצונן בלי הכשר, ובדיעבד מותר שימוש עראי כשהיה נקי או הודח. מה שטעון ליבון והגעילו, שימוש רותח אסור אף בדיעבד. נדן סכינים אינו מוכשר בהגעלה כשאי אפשר להוציא חמץ הדבוק בו, ואם פתח תפריו וגירדו היטב אינו צריך הגעלה, שלא השתמש בו בחמין.**
+- **EN** — **A vessel requiring firing or boiling may not be used even cold without kashering. An occasional cold use is permitted after the fact if the vessel was clean or rinsed. Where firing is required and only boiling was done, hot use is forbidden even after the fact. A knife sheath cannot be kashered by boiling when stuck chametz cannot be removed. If its seams are opened and it is scraped thoroughly, boiling is unnecessary, since it was never used hot.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי שנתחמם אצל האש נשאר כלי ראשון גם כשסילקו כל עוד היד סולדת בו. קודם הגעלה מסירים חלודה שיש בה ממש, ובסכין משייפים במשחזת או באבן. בגומות שאינן מתנקות צריך ליבון מקומי בגחלים. שחרות או רושם אדמומי בלי ממשות אינם מעכבים.**
+- **EN** — **A vessel heated on a fire remains a primary vessel after removal while its contents are still hot enough to scald. Remove real rust before boiling. File a knife with a sharpener or stone. Pits that cannot be cleaned require local firing with coals. Black discoloration or a reddish stain without residue does not impede kashering.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפודים, אסכלאות ותבניות שאופים בהן פת או פשטידה בלי נוזל טעונים ליבון, שכדרך שבלעו באש כך פולטים. מחבת שמטגנים בה בשומן, שמן או חמאה, מעיקר הדין דיה בהגעלה. יש מצריכים ליבון שמא נתייבש השומן, ומנהג לכתחילה בליבון קל שקש נשרף מבחוץ. בדיעבד הגעלה מועילה כשאין גומות.**
+- **EN** — **Spits, grills and pans used to bake bread or pie without liquid require firing, matching their absorption over fire. A pan used to fry with fat, oil or butter can by strict law be kashered by boiling. Some require firing in case the fat dried up. The usual initial practice is light firing sufficient to burn straw on the outside. Boiling works after the fact if there are no pits.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליבון גמור עד ניצוצות, ויש מקילים עד שקש נשרף מבחוץ, בפרט בחמץ שנבלע כשהיה היתר. יש רואים בו איסורא בלע, ומנהג להצריך ליבון גמור במה שטעון ליבון ודאי. בחומרא כמחבת, או בסדק, גומה וחלודה, די בליבון קל. חצובה טעונה ליבון שמא נשפך עליה בצק, ולמחבר די בליבון קל.**
+- **EN** — **Full firing reaches the point of sparks. Some accept heat that burns straw on the outside, particularly for chametz absorbed while permitted. Others classify chametz as initially forbidden absorption. Custom requires full firing where firing is unquestionably needed. For extra stringency, as with a frying pan, or for cracks, pits and rust, light firing suffices. A trivet is fired in case dough spilled onto it, and the author accepts light firing.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכשר לפי תשמישו. כף שמגיסים בה וקערה ששואבים בה מכלי ראשון נצרכות להגעלה בכלי ראשון. קדירה המתבשלת על האש טעונה לדעת המחבר הרתחה על האש עצמה, שכן כלי ראשון שסולק מן האש מדרגה פחותה. כך מפרש ״מרתיחן בתוכו״ ברמב״ם.**
+- **EN** — **Kashering matches use. A stirring spoon and a vessel used to draw from a primary vessel require boiling in a primary vessel. The author requires boiling over the fire itself for a pot used to cook over fire, because a primary vessel removed from heat has a lower degree of heat. He reads Rambam’s “boil them in it” in this sense.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור והשולחן ערוך כללו קדירה וכף בלשון ״כלי ראשון״. לדעת המחבר כשהשתמש בהם על האש אין להגעיל אלא במים שעל האש. אפשר שאבן מלובנת בתוך המים מועילה כעל האש, והמחבר מסתפק משום שהב״ח אינו מחשיבה אפילו ככלי ראשון.**
+- **EN** — **Tur and the Shulchan Aruch describe the preparation of pots and spoons as in a “primary vessel.” The author holds that if they were used over fire, they must be boiled in water over fire. A glowing stone placed in the water may work like direct heat. The author leaves this open because Bach does not consider it even a primary vessel.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכשר לפי תשמיש: מה ששימש על האש מכשירים על האש, מה ששימש בכלי ראשון מסולק מכשירים בו, ומה ששימש בכלי שני מכשירים בכלי שני. כלי שקיבל עירוי מכלי ראשון טעון עירוי מכלי ראשון, ולא די לטובלו בכלי שני אף שהיד סולדת. סדק, גומה או חלודה שאינם מתנקים טעונים ליבון בגחלים במקום הבליעה.**
+- **EN** — **Kashering matches prior use: direct heat, a primary vessel off the fire, or a secondary vessel, respectively. A utensil into which liquid was poured from a primary vessel requires that same pouring, and immersion in a secondary vessel does not suffice even if scalding. Uncleanable cracks, pits, or rust require local firing with coals.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין הולכים אחר רוב התשמיש, ולכן לקערה שרגילה בעירוי די בעירוי. המנהג להגעיל קערות בכלי ראשון, שהציבור אינו מבחין, וכל שכן כפות ומזלגות הנכנסים לקדירה. אף כלי שתייה שניתנים להגעלה נהגו להגעיל מחשש חמין או כבישת פת מעת לעת. בדיעבד די בשטיפה.**
+- **EN** — **Strict law follows predominant use, so a bowl normally served into by pouring can be kashered by pouring. Custom boils bowls in a primary vessel because people are not always able to distinguish the cases, and certainly does so for spoons and forks put in pots. Drinking vessels that can be boiled are customarily boiled because of possible hot use or twenty-four-hour bread soaking. After the fact, rinsing suffices.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לקערה גדולה שאינה נכנסת לכלי ראשון, לרמ״א מניח אבן מלובנת ומערה רותחין מכלי ראשון ומעביר האבן על כולה. לב״ח אינו ככלי ראשון במקום שהגעלה נצרכת מן הדין. במקום בליטה שאין האבן מגיעה אינה מועילה. במנהג המחבר הניחו אבנים מלובנות במים והרתיחו היטב, עירו והעבירו האבן, והמחבר מתיר אף כשצריך הגעלה מן הדין.**
+- **EN** — **For a bowl too large to fit in a primary vessel, Rema calls for a heated stone, pouring boiling water from a primary vessel, and moving the stone across the whole bowl. Bach does not treat this as a primary vessel where full boiling is required. It fails at a raised spot the stone cannot reach. The author’s community used heated stones in the water to make it boil vigorously, then poured and moved the stone over the surface. He accepts this even where boiling is required by law.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי עץ, אבן, מתכת ועצם מוכשרים בהגעלה. כפות קרן, קת שיש בה קרן או שקבועה בדבק, יש מחמירים שמא יחוס על הכלי, ולמחבר הגעלה מועילה בדיעבד. בסלי מליחה יש מצריכים הגעלה, ויש אומרים שאינה מועילה מחשש חמץ בעין בנקבים. העיקר שאין צריכים, וטוב להגעיל או לקנות חדשים.**
+- **EN** — **Wood, stone, metal and bone utensils may be kashered by boiling. Some are stringent with horn spoons and handles made partly from horn or glued on, fearing insufficient heat to protect them. The author accepts boiling after the fact. Some require boiling salting baskets, while others hold this cannot remove chametz lodged in the holes. The principal view exempts, but boiling or buying new baskets is preferable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדיעבד בשר שנמלח בסל או על דף של כל השנה, או נשרה והודח בכלי השרייה של כל השנה, מותר. אין מחזיקים חמץ במלח, ומליחה אינה מפליטה מכלים.
+- **EN** — Meat salted in a year-round basket or on a year-round board, or soaked and rinsed in a year-round soaking vessel, is permitted after the fact. Salt is not presumed to contain chametz, and salting does not draw flavor from vessels.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי גדול ניתן להגעיל בשני חצאים. אם אמצעו אינו נכנס כלל לכלי ההגעלה, מלבן את האמצע ומגעיל את הצדדים. לפני שעה חמישית מותר להגעיל יחד כלי ראשון ושני וכלים שבלעו הרבה או מעט, וכן לחזור ולהגעיל כלי. לאחר שעה חמישית עיין פרטי ההגבלות בסימן תנ״ב.**
+- **EN** — **A large vessel may be boiled in two halves. If its middle cannot enter the kashering vessel, fire the middle and boil the ends. Before the fifth hour one may boil primary and secondary vessels together, along with utensils that absorbed more or less chametz, and repeat the boiling of a utensil. After the fifth hour, see the limits detailed in Siman 452.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגעילים גם ידיות, מחשש שקיבלו טעם במגע במשך השנה, ודי בעירוי. בדיעבד אין חסרון ידית מעכב לרוב הכלים, ולמחבר אף קודם שימוש. בכף ההגעלה כולה מעכבת מפני שנכנסת כולה לקדירה, וכן יש להחמיר בידית סכין. הגעיל רק מקצת כלי שנשתמש בו בכולו, בדיעבד שימוש במקום שהוכשר מותר, ובאחר אסור.**
+- **EN** — **Kasher handles too, because of possible contact with chametz over the year. Pouring suffices. Omission does not invalidate most vessels after the fact, in the author’s view even before actual use. The whole spoon must be boiled because it can enter the pot completely, and a knife handle also warrants stringency. If only part of a fully used utensil was kashered and he used that part, the use is permitted after the fact, but use on the other side is forbidden.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טלאי בדיל מותך שהונח באש אינו מעכב הגעלה, שחום ההיתוך שרף את האיסור שמתחתיו. בטלאי מתכת המחובר במסמרים יש לחלק כדלקמן.**
+- **EN** — **A patch applied with molten tin does not impede boiling because the heat burns away what was beneath it. A metal patch attached by rivets follows the distinctions below.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טלאי במסמרים שנקבע לפני הבליעה או אחרי הגעלה, אין צריך להסירו, ומנקר נקבים קטנים או נותן גחלים אם אינם מתנקים. אם קדם האיסור לטלאי, מסירו קודם הגעלה, או מלבן את מקומו עד ניצוצות ואחר כך מגעיל את כל הכלי. המחבר אינו מקבל את החומרא ללבן קל תמיד במקום הטלאי.**
+- **EN** — **A riveted patch put on before absorption or after kashering need not be removed. Clean small crevices, or apply coals if they cannot be cleaned. If the absorption preceded the patch, remove it before boiling or fire the patched area until it sparks and then boil the whole vessel. The author does not require light firing there in every case.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלים ישנים שחופו במתכת מותכת באש, יש מצריכים עוד הגעלה, והעיקר שליבון החיפוי מועיל. לר״א מזרחי בלא זה הגעלה לא תפליט מה שתחת החיפוי, והחיפוי עצמו מפסיק ועושהו ככלי חדש. וכן מורה המחבר למעשה.**
+- **EN** — **For old utensils relined with molten metal, some require subsequent boiling, but the author rules that the heat of relining suffices. R. Eliyahu Mizrachi explains that boiling could not extract what is beneath the lining and that the lining itself provides a new surface. The author rules accordingly in practice.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אותיות החקוקות בידי האומן אינן כסדקים לעניין ליבון, שהן ישרות ונעשו לפני השימוש. מנקרן ומגעילן, ואם אינן מתנקות נותן מעט גחלים. מנקר היטב סביב אוזני הכלים ומסמרי הידיות, שיש בהם גומות דקות.**
+- **EN** — **A maker’s engraved lettering does not require firing like cracks, because the marks are smooth and predate use. Clean and boil them, or apply a few coals if they cannot be cleaned. Carefully clean around lugs and handle rivets, where small recesses occur.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיסוי קדירה טעון הגעלה כקדירה, שזיעת המאכל נבלעת בו. כשכיסה בכיסוי חמץ בפסח נאסר התבשיל מזיעתו, ואם עבר זמן רב והכיסוי יבש לגמרי אין לאסור. כיסוי שעל לחם ותבנית מתכת של אפיית חמץ טעונים ליבון. אפה בהם מצה קודם ליבון, אפילו הגעיל והכלי אינו בן יומו, המצה אסורה.**
+- **EN** — **A pot lid requires boiling like the pot because it absorbs vapor from the food. Using a chametz lid on Pesach prohibits the dish through condensation, but if much time has passed and the lid is completely dry the dish is not prohibited. A bread cover or metal chametz baking pan requires firing. Matzah baked in such equipment before firing is forbidden even after boiling and even if the equipment was unused for twenty-four hours.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדוכת עץ, אבן או מתכת שדכו בה חמץ עם שום ובצל טעונה הגעלה, שדוחק וחריפות מבליעים אף בצונן. מנקר חורים וסדקים. אם גדולה מכדי להיכנס ליורה, ממלא מים רותחים ומוסיף אבנים מלובנות עד רתיחה רבה בכל שפתה.**
+- **EN** — **A wood, stone or metal mortar used to pound chametz with garlic or onions requires boiling. Pressure and sharp foods cause absorption even cold. Clean holes and cracks. If too large to fit into the boiling vat, fill it with hot water and add heated stones until it boils vigorously around the entire rim.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י מדוכה כבית שאור וטעונה ליבון קל. לרמ״א מלבנה לכתחילה, והגעלה מועילה אם אין גומות. בעץ יש להקציע ואחר כך להגעיל מחשש גומות. במדוכות שבמקומנו, שרוב תשמישן מלח ותבלין והחמץ אקראי, די בהגעלה לכל היותר.**
+- **EN** — **Rashi treats a mortar like a leaven receptacle and requires light firing. Rema calls for firing initially and accepts boiling if there are no pits. Plane wood first and then boil because of possible pits. For local mortars mainly used for salt and spices, with only occasional chametz contact, boiling suffices at most.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מלח ובשמים שנדוכו בהן קודם פסח בלא הגעלה מותרים. נדוכו בפסח, אין נותנים מהם לתבשיל לכתחילה, ואם נתנו באלו מותר בדיעבד מפני שהוא חשש בלבד.
+- **EN** — Salt or spices ground in those mortars before Pesach without kashering are permitted. If ground on Pesach, do not add them to a dish initially. If added, the dish remains permitted because there is only a concern.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דף עריכה ועריבת לישה של חמץ טעונים הגעלה מעיקר הדין, ששימוש מתמיד בבצק ושאור מבליע גם בצונן. קילוף אינו במקום הגעלה, ובלא הכשר נאסר אף שימוש רותח או לישת מצה ועריכתה בדיעבד. המנהג להצניעם ולא להשתמש אף בהגעלה או במפה, משום סדקים ודמיונם לבית שאור.**
+- **EN** — **A chametz work board and kneading trough require boiling by strict law, since repeated contact with dough and leaven causes absorption even cold. Planing cannot substitute for boiling, and hot use or kneading or shaping matzah without kashering is forbidden even after the fact. Custom is to store them away and avoid use even after boiling or with a cloth barrier because of cracks and their similarity to a leaven receptacle.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבית שהחזיקו בה קמח או משקה סובין ופת אין מגעילים מחשש חמץ בסדקיה, אלא אם שהו בה מים קודם פסח ושטפו את הסדקים. חבית מים של כל השנה די לה בניקוי, אף ששאבו ממנה לפעמים בכלי חמץ. חבית של אופה ששוטף ידיים מלאות בצק או שאבק קמח נכנס בה טעונה הגעלה או עירוי שלושה ימים.**
+- **EN** — **A barrel holding flour or a bran-and-bread drink is not kashered by boiling for fear of chametz in cracks, unless water kept in it before Pesach flushed them. Clean an ordinary year-round water barrel, even if a chametz vessel was occasionally used to draw water. A baker’s barrel, used to rinse dough from his hands or exposed to flour dust, requires boiling or three days of soaking.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבית חרס ששמרו בה שכר שעורים בצונן מועילה לה הגעלה או מילוי מים שלושה ימים. ממלאים למשך מעת לעת ומחליפים מים בכל פעם, ואף בימים שאינם רצופים. כבישת צונן מבליעה בכלי פחות מבישול, ולכן יש תקנה אף לחרס, כדין כלי יין נסך שביו״ד קל״ה.**
+- **EN** — **An earthenware barrel used for cold barley beer can be kashered by boiling or by three days of soaking. Fill it for twenty-four hours and replace the water each time, even on nonconsecutive days. Cold soaking causes less vessel absorption than hot cooking, so even earthenware can be kashered, as with wine vessels in Yoreh Deah 135.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להגעלת חבית מניח בה אבנים מלובנות ומערה רותחים מכלי ראשון, ומגלגלה כדי שיגיעו לכל מקום. אם רק הדיח היטב ונתן בה יין או דבש קודם פסח, מותר בדיעבד לשתות בפסח, שבליעת צונן אינה בכולה ובטלה בשישים, והטעם נפגם באינה בת יומה ואף שכר פוגם ביין.**
+- **EN** — **To kasher a barrel, put heated stones in it, pour hot water from a primary vessel over them, and roll the barrel so the water reaches throughout. If it was only rinsed well and filled with wine or honey before Pesach, the drink may be consumed on Pesach after the fact. Cold absorption does not reach the whole vessel and is nullified at sixty to one, stale absorbed flavor is detrimental, and beer flavor detracts from wine.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו שלא להגעיל חבית שכר או כלי עץ עם גומות שאין לנקותן. אם חבית שכר עמדה במים אפשר להגעילה. לחבית יין שרוף אין מועילה שהייה במים, ולמחבר אם לא השתמש בה שנים עשר חודש יכול להגעילה. עירוי שלושה ימים רק לכלים שתשמישן בצונן.**
+- **EN** — **Custom avoids boiling beer barrels and wooden vessels with uncleanable pits. A beer barrel previously left full of water may be boiled. Standing water does not help a spirits barrel, but the author allows boiling if it has been unused for twelve months. The three-day soak is available only for cold-use vessels.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכלי שתייה קרה עדיף עירוי מהגעלה עם כלי חמין אם עדיין בני יומם. אחר מעת לעת מגעילים יחד, וכן המנהג שמגעילים זמן רב אחר השימוש וקודם האיסור.
+- **EN** — For cold drink vessels, a three-day soak is preferable to boiling together with hot-use vessels while the latter are still within twenty-four hours of use. Once they are stale, they may be boiled together, as is customary well after use and before the prohibition.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש לנקות נפה מפתיתי חמץ שבאריגה ובעץ ולשפשף במים. אם באו עליה מים בשעת שימוש חמץ אין להכשירה. המנהג שלא להשתמש בנפת חמץ אף בהגעלה, ועדיף שלא לנפות כלל. גם מגררת שמשתמשים בה ללחם או לתמכא שנחתכה בסכין חמץ אסורה. גירר בה בפסח אסור אף בדיעבד, ובערב פסח מותר בשישים. במגררת מיוחדת לתמכא שנחתכה בסכין נקי המחבר מתיר בדיעבד גם בפסח.**
+- **EN** — **Clean a sieve of chametz lodged in its mesh and frame and scrub with water. If it got wet in chametz use it cannot be kashered. Custom avoids a chametz sieve even after boiling, and leaving the flour unsifted is preferable. A grater used for bread or horseradish cut with a chametz knife is likewise prohibited. Grating on it on Pesach is prohibited after the fact. On Erev Pesach, nullification at sixty to one applies. The author permits after the fact even on Pesach when the grater was dedicated to clean-cut horseradish.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים קמח פסח שלא נופה שמא יש שברי חיטים, והמחבר דוחה, שאם באו מן הקמח ולא מן המים אין חשש חימוץ מיוחד. ניפה בנפת חמץ בפסח מותר בדיעבד אם לא באו עליה מים. ניפה קודם פסח מותר בדיעבד אף אם נרטבה, שכבר נתבטל.**
+- **EN** — **Some forbid unsifted Pesach flour for fear of broken kernels. The author rejects this where the kernels came from the flour rather than the water, since there is no particular concern they fermented. If chametz sieving was done on Pesach, the flour is permitted after the fact if the sieve was not wetted in chametz use. Before Pesach the flour is permitted after the fact even if it was wetted, because the trace was nullified.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סלי חמץ כנפה. שקים ישנים אפשר להתיר את תפריהם ולכבסם היטב, ולגרד מקומות שנדבק בהם יבש. הב״ח מחמיר אף בכיבוס, והמחבר מכריע להקל, וכל שכן כשאופים קודם פסח. בדיעבד אפילו הדחה אינה אוסרת, שהשימוש בצונן.**
+- **EN** — **Chametz baskets follow the rule for sieves. Old sacks may be used after opening their seams, laundering thoroughly and scraping dried residue. Bach is stringent even after laundering, and the author permits, all the more when baking before Pesach. Even rinsing suffices after the fact because the use was cold.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מפה או נייר שדבק בהם בצק אין עורכים עליהם מצה נוספת. עדיף שולחן עץ חלק שנוח לגרדו, או משטח מתכת המחובר היטב לשולחן.
+- **EN** — Do not shape a second matzah on cloth or paper with dough sticking to it. Prefer a smooth wooden table that can be scraped easily, or a metal surface firmly attached to the table.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיס הריחיים המנוקב של מתכת אינו מוכשר בהגעלה. כיס משי מתירים את תפריו, מכבסים, מנקים ותופרים מחדש. את השאר מנקים היטב, ושומרים את הטחינה הראשונה עד לאחר פסח. בריחיים של קיטור נזהרים מזיעה יתרה, ובפראג התקינו להסיר את הכיסוי העליון למנוע חימוץ.**
+- **EN** — **Boiling does not kasher the mill’s perforated metal screen. Open the seams of a silk bag, wash and clean it, and sew it anew. Clean the other parts thoroughly and set the first grinding aside until after Pesach. Steam mills require care against excess condensation. Prague instituted removing the upper cover to prevent fermentation from that condensation.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רחת חמץ שמכניסים בה ככרות לתנור טעונה ליבון כשימוש על האש, וברחת עץ אין הגעלה מועילה וצריך חדשה. רחת וכלי פסח שנשמרו לשנה הבאה אינם צריכים הכשר, אלא בדיקה וניקוי. יש למנוע הגעלת רחת פסח, שלא יסמכו עליה במקום לנקר ושלא יבואו ללמוד להגעיל רחת חמץ.**
+- **EN** — **A chametz peel used to put loaves in the oven requires firing like other dry use over fire. Boiling a wooden peel does not work and a new one is required. A Pesach peel and other Pesach utensils stored until next year need inspection and cleaning only. Do not boil a Pesach peel, lest cleaning be neglected or an observer infer that a chametz peel can be kashered that way.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים הגעלת רחת פסח לשנה הבאה, והעיקר שאינה צריכה. רחת חמץ אינה מוכשרת אף בקילוף והגעלה. מצה שנגעה בה חמה, יש שהתירו בקליפה. במצות דקות שאינן נקלפות המחבר מחמיר בפסח אם אפו אחת או שתיים, ומקל ברבות כשהרחת יבשה ואינה בת יומה, וקודם פסח מתיר.**
+- **EN** — **Some require boiling a Pesach peel for the following year, but the principal ruling exempts. Planing and boiling do not kasher a chametz peel. Some permit hot matzah that touched it after the surface is removed. With thin matzos that cannot be peeled, the author is stringent on Pesach if only one or two were baked, and permits a large batch if the peel was dry and unused for twenty-four hours. He allows it before Pesach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשמשתמשים ברחת רק להוצאה מהירה מן התנור, המחבר מתיר. רדה בה מצה כפולה או נפוחה שאיסורה מחומרא, אינה נאסרת. רדה בה חמוצה ממש, אין לרדות אחריה, ואם רדה ונתערבו באלו שקדמו, בטלים ברוב מפני שהאיסור בלוע ומועט.
+- **EN** — When the peel is used only to remove matzos quickly from the oven, the author is lenient. Removing a folded or swollen matzah prohibited out of stringency does not prohibit the peel. After removing actual chametz, do not use it again. Matzos subsequently removed that mixed with the earlier ones are nullified by majority, since the absorption is slight.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שולחנות, תיבות וספסלים שמעמידים עליהם סירי חמץ חמים אינם טעונים הגעלה מעיקר הדין, שהסיר מפסיק. נהגו לערות רותחים מכלי ראשון מחשש שנשפך מרק. מעבירים גם אבן מלובנת אך אין זה הכרח. כשניקה וגירד היטב אין צריך לכסותם בלוחות או סמרטוטים.**
+- **EN** — **Tables, chests and benches that hold hot chametz pots need not be boiled by strict law because the pot intervenes. Custom pours hot water from a primary vessel in case soup spilled. Some also use a heated stone, which is not indispensable. After thorough cleaning and scraping, no boards or cloth coverings are needed.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלים ששימשו לחמץ צונן בלבד, אף חרס, מותרים למצֵה אף חמה אחר שטיפה, ניקוי וגירוד הפירורים. בית שאור ובית חרוסת, שהחמץ בהם תדיר וחריף, אסורים לשימוש חם. מצה אפויה צוננת מותר להניח בהם באקראי מעיקר הדין, ואין לעשות כן לכתחילה או בקביעות.**
+- **EN** — **Utensils used only with cold chametz, even earthenware, can hold even hot matzah after rinsing, cleaning and scraping out crumbs. Receptacles for leaven or for sharp charoses mixed with chametz may not be used hot. Occasional cold storage of baked matzah is permitted by strict law, but is to be avoided initially or as regular practice.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ושולחן ערוך, ר״י ורא״ש, הגעלה מועילה לבית שאור ובית חרוסת מפני שתשמישם בצונן. לרש״י טעונים ליבון במתכת, משום בליעתם התמידית והחריפה, וכן המנהג. כלי חרס ישנים מצניעים בלי להשתמש אף בצונן. חיפוי דק של חול, מעט עופרת או זכוכית אינו מכשיר חרס בהגעלה, שכלי החרס עצמו בלוע.**
+- **EN** — **For Tur, the Shulchan Aruch, Ri and Rosh, boiling works for leaven or charoses receptacles because they are used cold. Rashi requires firing if they are metal, due to repeated exposure to sharp chametz, and that is the custom. Old earthenware is stored away without even cold use. A thin coating of sand, some lead, or glass does not make earthenware kasherable by boiling, since the earthenware itself absorbs.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין מניחים דבר על גב תנור חימום ששימש לחמץ. ליבון מבפנים מכשיר את תוכו ואינו מכשיר את גבו. ליבון גב התנור בגחלים מועיל, אלא שקשה בפועל בשטח גדול. דין טיחת טיט בסעיף י׳.**
+- **EN** — **Rema prohibits placing things on top of a heating stove formerly used for chametz. Firing its interior kashered the inside but not the top. Firing the top with coals works, though not easily on a large surface. See se’if 10 regarding a clay coating.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדירה חמה שהניחוה בפסח על גבי התנור או בתוך אריחי התנור ששימשו לחמץ, יש אוסרים בדיעבד מחשש חמץ בעין, והעיקר להקל כשהקדירה מפסקת כשתי קדרות שנגעו. מצה שהונחה ישירות על המקום אסורה.**
+- **EN** — **Some forbid a hot pot set on or within stove tiles used for chametz, because actual chametz might have been there. The main ruling permits it when the pot intervenes, as with two pots touching. Matzah placed directly on that surface is prohibited.**
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי חרס המצופים זכוכית דינם כחרס. יש מקומות שנהגו לא להשתמש אפילו בכלי חרס מזוגגים חדשים מחשש סובין בעיבודם. הרמ״א הגביל למקום המנהג, ובמקום המחבר הותרו כלי הזיגוג החדשים כדרך עשייתם.**
+- **EN** — **Glass-glazed earthenware has the law of earthenware. Some communities avoid even new glazed earthenware because bran may be used in processing. Rema confines this stringency to places with that custom. In the author’s community new glazed vessels were used, given the production method.**
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי עץ מצופים ברני״ס דינם כחרס לשולחן ערוך, והמחבר לא הכיר ציפוי זה. במקומות שנהגו חוששים אף בכלים חדשים צבועים, לרבות כרכום, או מחופים בבדיל, שמא חידשו כלי ישן. אין להחמיר במקום שאין מנהג. במקומו השתמשו בכלים צבועים שנודעו כחדשים מבית החרושת, ולא התיר כלי חרס מצופים בדיל.**
+- **EN** — **The Shulchan Aruch treats wood coated with the varnish called barnis as earthenware. The author was unfamiliar with this coating. Communities with a stringent custom avoid even apparently new painted vessels, including saffron-colored ones, and tin-coated vessels, lest old vessels have been refinished. This is confined to places with the custom. His community used painted factory vessels known to be new, but he did not allow tin-coated earthenware.**
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צלוחיות וכוסות של זכוכית, עץ, מתכת וחרס המשמשות בעיקר בצונן למים ויין, די להן בשטיפה אף שניתן בהן לפעמים לחם חם. נהגו להגעיל הראויים לכך. המשמשות לשכר או יין שרוף טעונות הכשר, ובעץ ומתכת אפשר בהגעלה.**
+- **EN** — **Bottles and cups of glass, wood, metal or earthenware used mainly for cold water or wine need only rinsing even if hot bread was occasionally placed in them. Custom is to boil those that can be boiled. Those used for beer or spirits require kashering, which can be done by boiling for wood and metal.**
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך כלי זכוכית חלקים אינם בולעים, ודי בשטיפה אף בתשמיש חמין או בהכנסה לקיום. המחבר מפקפק בבקבוק יין שרוף, שריחו נשאר, ומצריך עירוי שלושה ימים אף לשיטה זו.**
+- **EN** — **The Shulchan Aruch holds that smooth glass does not absorb, so rinsing suffices even after hot use or long-term storage. The author questions spirits bottles whose odor remains, and requires a three-day soak even under this view.**
+
+## סעיף 50 / Se’if 50
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מנהג אשכנז שאין הגעלה מועילה בזכוכית שבלעה בחמין, שדינה כחרס. המחבר מתיר בכלי שתייה בצונן עירוי שלושה ימים, ואף בכוס ששתו בה יין שרוף לזמן קצר. בבקבוק של יין שרוף העומד בו ימים רבים אין מתירים בעירוי משום חריפותו.**
+- **EN** — **Rema records the Ashkenazic custom treating glass used hot as earthenware that cannot be kashered by boiling. The author permits a three-day soak for cold drinking vessels, including glasses used briefly for spirits. He disallows soaking to kasher bottles in which sharp spirits were stored for many days.**
+
+## סעיף 51 / Se’if 51
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כלי כסף עם ציפוי זכוכית מבפנים אינו מוכשר בהגעלה. ציפוי חיצוני אינו מזיק, ובכלים אלו שאין דרכם בחמין יש עוד טעם להקל. כלים אלו לא היו ידועים למחבר במקומו.**
+- **EN** — **Rema does not allow boiling a silver vessel lined internally with glass. An outer coating is no impediment. The fact that such vessels are not normally used hot provides an additional basis for leniency. These vessels were not familiar to the author locally.**
+
+## סעיף 52 / Se’if 52
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפוד ששימש לצליית חמץ טעון ליבון. אם שימש רק לבשר, אף כשנמלח במלח שלא נבדק, לכל היותר צריך הגעלה, ובשר שנצלה בו בפסח בלא הכשר מותר בדיעבד. כלי מתכת שמכניסים בהם קדרות לתנור טעונים הגעלה משום שפיכה, וידות העץ הרחוקות אינן צריכות הכשר. נהגו ללבנם או לעשות חדשים. דף שסוגר את התנור טעון הגעלה או החלפה.**
+- **EN** — **A spit used to roast chametz requires firing. If used only for meat, even meat salted with unchecked salt, it needs boiling at most, and meat roasted on it on Pesach without kashering is permitted after the fact. Metal implements for placing pots in the oven require boiling because of spills. Distant wooden handles need no kashering. The custom is to fire the implements or obtain new ones. The oven door board requires boiling or replacement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ברזי יין, פקקי כלי שתייה וכיסויים שלא נשתמשו בהם ממש די בהדחה. ברזים וכיסויים של שכר או יין שרוף טעונים הכשר או החלפה מפני הריח החזק.
+- **EN** — Rinse wine spigots, stoppers and covers without direct food use. Beer and spirits spigots and covers require kashering or replacement because of the strong absorbed odor.
