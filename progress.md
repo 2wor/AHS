@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 480
+- **Target:** Orach Chaim, Siman 481
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–479 passed editorial and structural review, totaling 6096 se’ifim.
+- **Review status:** Simanim 1–480 passed editorial and structural review, totaling 6099 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 480 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 481 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1075,3 +1075,5 @@ Siman 477 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 478 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled rules about preserving taste, drinks, moving places, and interruption by sleep. Next is Orach Chaim 479:1.
 
 Siman 479 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the third cup, the distinction between Birkat Hamazon and Hallel participation, and drinking between cups. Next is Orach Chaim 480:1.
+
+Siman 480 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the fourth-cup sequence, Hallel endings, the prevailing blessing custom, reclining and the placement of poems. Next is Orach Chaim 481:1.

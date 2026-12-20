@@ -57276,3 +57276,36 @@
 
 - **HE** — יגמור את הסדר במקומו, ואחריו רשאי לענות בבית אחר. יחיד אומר הלל בעצמו, ואומר ״הודו״ פעם אחת, וכן ביום טוב ובראש חודש.
 - **EN** — Finish the Seder in its place. He may go elsewhere afterward to respond. One alone may read Hallel, saying Hodu once, likewise on Yom Tov and Rosh Chodesh.
+
+# Orach Chaim — סימן 480
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר כוס שלישי אומרים ״שפוך חמתך״ ופותחים את הדלת לזכר ליל שימורים. מעמידים כוס של אליהו שעתיד לבוא קודם משיח, ויש שנהגו לעמוד ולומר ״ברוך הבא״. המנהגים מחזקים אמונת הגאולה בניסן.**
+- **EN** — **After the third cup say Shefoch Chamascha and open the door to recall the night of protection. Set out Elijah’s cup, since he is to precede the Messiah. Some had the custom of standing and saying Baruch Haba. These practices strengthen faith in redemption in Nisan.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוזג כוס רביעי, מתחיל ״לא לנו״ וגומר הלל. בהגיעו ל״יהללוך״ אומר הלל הגדול, מזמור כ״ו ״הודו״, ואחריו ״נשמת״ שהיא ברכת השיר.**
+- **EN** — **Pour the fourth cup, start Lo Lanu and finish Hallel. At Yehalelucha recite the Great Hallel, the psalm of twenty-six refrains, then Nishmas, the blessing of song.**
+
+### טעם הדין / Rationale
+
+- **HE** — כ״ו פסוקים כנגד דורות שקודם מתן תורה שניזונו בחסד ה׳. הלל הגדול משבח את ה׳ הנותן לחם לכל בשר, ועל חסד זה אומרים אותו בסדר.
+- **EN** — The twenty-six verses correspond to the generations before the Torah that Hashem sustained through kindness. The Great Hallel praises Hashem for feeding all creatures, the kindness recalled by reciting it at the Seder.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו כבית יוסף לומר נשמת וישתבח עד ״כי מעולם ועד עולם אתה אל״, ואחר כך יהללוך בחתימת ״מלך מהולל בתשבחות״. לטור ולתוספות אומר יהללוך בלי חתימה לאחר הלל וחותם בישתבח.**
+- **EN** — **Our practice follows Beis Yosef, saying Nishmas and Yishtabach through “for from eternity to eternity You are Hashem,” then Yehalelucha ending with “King praised in songs.” Tur and Tosafos put Yehalelucha after Hallel without its conclusion, and close with Yishtabach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מיד אחרי הלל מברך הגפן כמנהגנו, שלא כבית יוסף, ושותה את כוס רביעי כולו בהסיבה לברך על הגפן. דין חסרון הסיבה בסימן תע״ב. אחר כך אומר הפיוטים. לרמ״א אפשר לומר הלל שלא במקום סעודה, ועדיף לגמור שם ולשתות כל הכוסות במקום אחד.
+- **EN** — Immediately after Hallel say Hagafen according to our practice, which differs from Beis Yosef, and drink the full fourth cup reclining to say Al Hagefen. See Siman 472 if he did not recline. Recite the poems afterward. Rema permits Hallel away from the meal, though it is preferable to finish there and drink all the cups in one place.
