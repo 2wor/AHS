@@ -59919,3 +59919,82 @@
 
 - **HE** — **אין מבשמים בגד אף שכבר יש בו ריח, שמוליד ריח שאינו מעצמותו. אתרוג שהיה מונח על בגד מותר להחזירו, שאינו מחדש דבר. מותר למלול עשב ריחני שמוסיף בריחו הטבעי. ריח במי שתייה להשביחם מותר, ולריח בלבד או למי נטילת כהנים אסור.**
 - **EN** — **Do not perfume fabric even if already scented, since this introduces fragrance from outside. An esrog previously resting on a garment may be returned, since it adds nothing new. One may rub fragrant herbs to intensify their natural scent. Flavoring drinking water to improve it is allowed. Adding scent solely for fragrance or to the kohanim’s handwashing water is forbidden.**
+
+# Orach Chaim — סימן 512
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״לכם״ ולא לאינו יהודי, ולכן אין מבשלים ואופים בשבילו. לרמב״ם אינו לוקה משום ״הואיל״ שאם יזדמנו אורחים המאכל ראוי להם. ״מתוך״ אינו מתיר, שלרמב״ם אינו בבישול, לתוספות צריך קצת צורך ישראל, ואף לרש״י צורך אינו יהודי הוצא בפירוש.**
+- **EN** — **“For you” excludes cooking and baking for a non-Jew. Rambam rules there are no lashes under ho’il, since guests who arrive could eat the food. Mitoch does not permit it. Rambam does not apply mitoch to cooking, Tosafos require some Jewish need, and even for Rashi food preparation expressly for a non-Jew is excluded.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להזמין אינו יהודי בשבת, וביום טוב אסור שמא ירבה בשבילו. לרא״ש החשש במוזמן שחפץ לכבדו. עבד ושפחה, שליח או מי שבא מאליו רשאים לאכול עמו, שאין חשש שירבה בשבילם.**
+- **EN** — **A non-Jew may be invited on Shabbos but not on Yom Tov, lest one cook extra for him. Rosh identifies this concern with an invited guest whom one wishes to honor. Servants, a messenger or someone who comes uninvited may share the meal, since one is not expected to cook extra for them.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אורח שבא מאליו אוכל ממה שכבר הוכן. לטור אומר לו ״אם יספיק לך מה שהכינונו לעצמנו, בוא ואכול״. המחבר מפרש שלרמב״ם האמירה דרך ארץ בלבד, שההיתר תלוי בכך שלא הוזמן.**
+- **EN** — **Rambam allows an uninvited guest to eat from food already prepared. Tur says to tell him, “If what we prepared for ourselves is sufficient for you, come and eat.” The author reads Rambam as treating those words as courtesy rather than a requirement, since permission follows from his being uninvited.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשלוח מאכל לבית אינו יהודי, שאין חשש ריבוי כאורח בביתו. במקום שמותר לטלטל בשבת שולח בידי ישראל, וברשות הרבים גמורה על ידי אינו יהודי. בכרמלית מותר אף בידי ישראל ביום טוב.**
+- **EN** — **One may send food to a non-Jew’s home because it does not raise the same concern of extra cooking as hosting him. Where carrying is allowed on Shabbos a Jew may deliver it. In a true public domain it goes through a non-Jew. In a karmelis a Jew may deliver it on Yom Tov.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים להזמינו סמוך לסעודה כשכבר תיקן כל צרכיה ולא היה בדעתו להזמינו קודם. המחבר מעמיד כשבא אז מאליו ולא חשב עליו בזמן ההכנה. אם תכנן להזמינו, עדיין חוששים שהרבה בשבילו.
+- **EN** — Some permit inviting him just before the meal once preparations are complete if he had not planned the invitation in advance. The author applies this to an unexpected arrival after preparation. If he had planned to invite him, there is still concern that he increased the quantity for him.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מרבה בשביל עבדו ושפחתו באותה קדרה שמבשל לעצמו, ולא בקדרה אחרת. לאורח מוזמן אין מקילים אפילו באותה קדרה, שמא יבשל לו מאכלים נוספים בקדרה נפרדת. המחבר מפרש שבהעדר חשש זה עצם הריבוי באותה קדרה מותר.**
+- **EN** — **Rema allows increasing the contents of one’s own pot for one’s servants, but not cooking a separate pot. Do not allow even a shared pot for an invited guest, lest one prepare additional dishes for him separately. The author explains that without this concern, increasing a single pot is itself permissible.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסה המשותפת לישראל ולאינו יהודי מחלק קודם אפייה ואופה את שלו. לרמב״ם בקמח שנתנו בני החיל לאפות להם, אם אינם מקפידים שייתן לאחר האפייה פת לתינוק, מותר לאפות הכול, שכל כיכר ראויה לתינוק ואין בידו לחלק מקודם. תוספות, ר״ן ומגיד משנה מסבירים שבזה שונה מעיסה משותפת.**
+- **EN** — **Divide dough shared by a Jew and a non-Jew before baking and bake the Jewish share. Rambam permits baking all the flour given by soldiers if they let him hand a loaf to a Jewish child after baking, since each loaf might be the one and he cannot divide the flour first. Tosafos, Ran and Maggid Mishneh distinguish it on that basis from jointly owned dough.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רש״י והרי״ף לפי פירוש אחד, והטור להלכה, אוסרים אפייה לבני החיל, שרבי יהושע בן לוי משווה להזמנת אינו יהודי. הר״ן מפרש שאף הרי״ף מודה כשאין בידו ליטול חלק קודם אפייה. לרמב״ם וראב״ד אין זה כזימון שיכול לבשל רק חלקו. הבית יוסף פוסק כרמב״ם, וכן הלכה.**
+- **EN** — **Rashi and one reading of Rif, and Tur in practice, forbid baking for soldiers, taking Rabbi Yehoshua ben Levi to equate it with an invitation. Ran says Rif agrees when a Jewish share cannot be taken before baking. Rambam and Raavad distinguish hosting, where one could cook only his own share. Beis Yosef follows Rambam, and that is the ruling.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לעבד ושפחה אין מוסיפים כיכר בתנור, שכל כיכר מלאכה לעצמה, אלא נותנים ממה שאפה לעצמו. האופה בתנור של אינו יהודי וצריך לתת לו כיכר בשכרו, לא ייחדה קודם אפייה. אופה בסתם ואחר כך נותן לו אחת.**
+- **EN** — **Do not bake an extra loaf for servants, because each loaf involves separate labor. Give from what was baked for oneself. When baking in a non-Jew’s oven in exchange for one loaf, do not designate his loaf before baking. Bake without designation and give him one afterward.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״לכם״ ולא לבהמה, ולכן אין מבשלים או אופים בשבילה, ואין הלכה כמתירים. לא יחמם מים לבהמה בלבד. יחמם להדחת כלים וייתן גם לבהמה, ומותר להרבות באותה קדרה בין שיש לו מזון בשבילה ובין שאין לו.**
+- **EN** — **“For you” excludes baking or cooking for animals, and the lenient view is not followed. Do not heat water solely for an animal. One may heat it for washing dishes and give some to the animal, adding more to the same pot whether or not other feed is available.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוציאים דרך רשות הרבים לצורך בהמה, ובכרמלית מותר. אין מגבלים מורסן לעופות אלא בשינוי. מטלטלים ונותנים מזונות ראויים לבעלי חיים שמזונותיהם עליו, אבל מזון שאינו ראוי מוקצה אף שיכול להכשירו. יש מחמירים אף בראוי בדוחק.**
+- **EN** — **Do not carry through a true public domain for an animal, but a karmelis is permitted. Mix bran for birds only with an unusual method. One may handle and give suitable food to animals dependent on him. Unsuitable food is muktzeh even if it can be made suitable. Some are strict even regarding feed the animals can eat with difficulty.**
