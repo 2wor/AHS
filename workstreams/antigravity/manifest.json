@@ -10760,6 +10760,32 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 618,
+      "expected_source_seif_count": 17,
+      "completed_verified_seif_count": 17,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:618",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0618.md",
+      "output_sha256": "bd5a02cf29a9483e56d97d877402e0db107ca3e4eb6a594171ba4acf8cd20c73",
+      "source_he_words": 2071,
+      "kitzur_he_words": 1228,
+      "he_compression_pct": 59.3,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
