@@ -980,15 +980,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ״ברוך אתה״ מעורר את השפעת ברכת ה׳ אלינו, כאור חוזר, ככתוב ״ומברכתך יבורך בית עבדך לעולם״. במעשינו אנו מוסיפים כוח בפמליה של מעלה, ומכוח זה יורדת אלינו הברכה. כך מבאר המחבר ״תנו עוז לה׳״ ו״רוכב שמים בעזרך״.
-- **EN** — “Blessed are You” calls forth Hashem’s blessing upon us, like reflected light, as in “Through Your blessing may Your servant’s house be blessed forever.” Our deeds add strength to the heavenly court, from which blessing descends to us. The author reads “Ascribe strength to Hashem” and “Who rides the heavens to your aid” in this light.
+- **HE** — ה׳ אינו זקוק לברכתנו. ב״ברוך אתה״ אנו מעוררים את ברכתו אלינו, כאור חוזר (שמואל ב ז, כט). במעשינו אנו מוסיפים כוח בפמליה של מעלה, ומכוח זה יורדת אלינו הברכה. כך מבאר בעל ערוך השולחן ״תנו עוז לה׳״ ו״רוכב שמים בעזרך״.
+- **EN** — Hashem has no need of our blessing. Saying “Blessed are You” calls forth His blessing upon us, like reflected light (II Samuel 7:29). Our deeds add strength to the heavenly court, from which blessing descends to us. The Aruch HaShulchan reads “Ascribe strength to Hashem” and “Who rides the heavens to your aid” in this light.
 
 ## סעיף 2 / Se’if 2
 
 ### טעם הדין / Rationale
 
-- **HE** — אומרים ״אתה״ בברכות ובתפילות מפני שפונים אל ה׳ מצד פעולותיו: בבקשות, בברכות על הנאה מבריאתו, על מצוותיו ועל מראות ותופעות כגון ימים ונהרות, רעמים וברקים. עצמותו נעלמת אף מן השרפים והאופנים, המשיגים את כבודו מצד פעולותיו. לכן במזמורים ובהודאות יש ״אתה הוא״: ״אתה״ מצד הפעולות, ״הוא״ מצד העצמות הנסתרת.
-- **EN** — Blessings and prayers address Hashem as “You” because they concern His actions. This applies to requests, blessings over enjoyment of His creation, mitzvah blessings, and blessings over sights and phenomena such as seas, rivers, thunder, and lightning. His essence is hidden even from the seraphim and ofanim, who apprehend His glory through His actions. Hence some psalms and expressions of thanks use “You are He.” “You” refers to His actions, and “He” to His hidden essence.
+- **HE** — אומרים ״אתה״ בברכות ובתפילות מפני שפונים אל ה׳ מצד פעולותיו: בבקשות, בברכות על הנאה מבריאתו, על מצוותיו ועל מראות ותופעות כגון ימים ונהרות, רעמים וברקים. עצמותו נעלמת אף מן השרפים והאופנים, המשיגים את כבודו מצד פעולותיו, כעניין ״ברוך כבוד ה׳ ממקומו״. לכן במזמורים ובהודאות יש ״אתה הוא״: ״אתה״ מצד הפעולות, ״הוא״ מצד העצמות הנסתרת.
+- **EN** — Blessings and prayers address Hashem as “You” because they concern His actions. This applies to requests, blessings over enjoyment of His creation, mitzvah blessings, and blessings over sights and phenomena such as seas, rivers, thunder, and lightning. His essence is hidden even from the seraphim and ofanim, who know His glory through His actions, as expressed in “Blessed is the glory of Hashem from His place.” Hence some psalms and expressions of thanks use “You are He.” “You” refers to His actions, and “He” to His hidden essence.
 
 ## סעיף 3 / Se’if 3
 
@@ -999,8 +999,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — העולם אינו ראוי עתה לקריאת השם המפורש. השם המורה על כוח עניינו תוקף וחוזק.
-- **EN** — The world is presently unworthy of the explicit pronunciation. The name that denotes strength expresses might and power.
+- **HE** — העולם אינו ראוי עתה לקריאת השם המפורש (פסחים נ ע״א). השם המורה על כוח עניינו תוקף וחוזק.
+- **EN** — The world is presently unworthy of hearing the Name pronounced as written (Pesachim 50a). The name that denotes strength expresses might and power.
 
 ## סעיף 4 / Se’if 4
 
@@ -1011,8 +1011,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — כשהשם כתוב בצורת האדנות, קוראים את האל״ף בחטף פתח. בשם בן ארבע האותיות יש שקוראים את האל״ף בשווא, כנקודת היו״ד בכתיבתו, ויש שקוראים בחטף פתח. מנהגנו בחטף פתח.
-- **EN** — For the name written in the lordship form, pronounce the opening aleph with a chataf patach. When reading the four-letter name, some pronounce the aleph with a sheva, corresponding to the vowel under the written yod, and others use a chataf patach. Our custom is to use a chataf patach.
+- **HE** — כשהשם כתוב בצורת האדנות, קוראים את האל״ף בחטף פתח. בשם בן ארבע האותיות יש שקוראים את האל״ף בשווא, כנקודת היו״ד בכתיבתו, ויש שקוראים בחטף פתח (הגרש״ז). כך המנהג שמביא בעל ערוך השולחן.
+- **EN** — For the name written in the lordship form, pronounce the opening aleph with a chataf patach. When reading the four-letter name, some pronounce the aleph with a sheva, corresponding to the vowel under the written yod, and others use a chataf patach (Shulchan Aruch HaRav). The Aruch HaShulchan reports the latter as his community’s custom.
 
 - **HE** — אלו כוונות לפי הפשט. מקובלים הזכירו מעלת הכוונה בשילוב שני השמות.
 - **EN** — These are intentions according to the plain meaning. Kabbalists also note the significance of contemplating the two names in combination.

@@ -6,6 +6,7 @@
 | 2 | 11 | 10 | 1479 | 803 → 863 | 1249 → 1307 | 54.3% → 58.4% |
 | 3 | 13 | 10 | 1774 | 964 → 1010 | 1515 → 1558 | 54.3% → 56.9% |
 | 4 | 21 | 20 | 2841 | 1539 → 1599 | 2312 → 2377 | 54.2% → 56.3% |
+| 5 | 4 | 4 | 400 | 222 → 237 | 370 → 392 | 55.5% → 59.2% |
 
 ## Siman 1
 
@@ -28,3 +29,7 @@ Read the formula in 1 against the custom in 2, and read the daytime and nighttim
 ## Siman 4
 
 Reconciled the purpose of washing, water quality, the use of a vessel and the choice and timing of the blessing across 1–14 and 19–20. Checked the separate requirements for removing the harmful spirit and preparing for prayer. Retained the open questions about the Ra’ah and the three changes of water. Structural validation reported zero errors and warnings.
+
+## Siman 5
+
+Checked the distinction between divine action and essence, and reconciled the intentions for the written and pronounced forms of the Name. Retained the vowel dispute and the local practice. Structural validation reported zero errors and warnings.
