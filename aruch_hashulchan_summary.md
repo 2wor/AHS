@@ -1575,29 +1575,29 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחייבים דורשים ״על כנפי בגדיהם״ לכל הבגדים. החולקים לומדים שבגד סתם הוא צמר או פשתים מן הכתוב בנגעים, המפרט את שני המינים. בשעטנז אף הם מפורשים, אבל אין שם לשון ״בגד״.
-- **EN** — Those who find a Torah obligation read “on the corners of their garments” to include all fabrics. The opposing view infers from the laws of garment afflictions, where both materials are specified, that an unqualified reference to a garment means wool or linen. The shaatnez verse also specifies both materials, but does not use the word “garment.”
+- **HE** — המחייבים דורשים ״על כנפי בגדיהם״ לכל הבגדים. החולקים לומדים שבגד סתם הוא צמר או פשתים מן הכתוב בנגעים, המפרט את שני המינים. בשעטנז שני המינים מפורשים בלי לשון ״בגד״. בעל ערוך השולחן משאיר את רש״י בצריך עיון ומעלה אפשרות של טעות הדפוס.
+- **EN** — Those who find a Torah obligation read “on the corners of their garments” to include all fabrics. The opposing view infers from the laws of garment afflictions, where both materials are specified, that an unqualified reference to a garment means wool or linen. The shaatnez verse specifies both materials without using the word “garment.” The Aruch HaShulchan leaves Rashi’s wording open and suggests a possible printing error.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ציצית נעשית מחוטי לבן ותכלת. לרש״י ותוספות שניים לבן ושניים תכלת, ולרמב״ם שלושה לבן ואחד תכלת. הסמ״ג מביא את שני השיעורים ונראה שמכשיר את שניהם, אך מתוספות משמע ששני חוטי תכלת מעכבים בסדר זה. מצווה להקדים לבן לתכלת. הקדים תכלת, יצא בדיעבד ולא קיים מן המובחר.**
-- **EN** — **Tzitzit uses white and tekhelet strands. Rashi and Tosafot prescribe two white and two tekhelet, and Rambam prescribes three white and one tekhelet. Semag lists both counts and appears to accept either, while Tosafot implies that two tekhelet strands are essential to this arrangement. Place white before tekhelet as the preferred order. Reversing the order fulfills the mitzvah bedi’eved.**
+- **HE** — **ציצית בצורתה השלמה נעשית מחוטי לבן ותכלת. לרש״י ותוספות שניים לבן ושניים תכלת, ולרמב״ם שלושה לבן ואחד תכלת. הסמ״ג מביא את שני השיעורים ונראה שמכשיר את שניהם, אך מתוספות משמע ששני חוטי תכלת מעכבים בסדר זה. מצווה להקדים לבן לתכלת. הקדים תכלת, יצא בדיעבד ולא קיים מן המובחר.**
+- **EN** — **The complete form of tzitzit has white and tekhelet strands. Rashi and Tosafot prescribe two white and two tekhelet, and Rambam prescribes three white and one tekhelet. Semag lists both counts and appears to accept either, while Tosafot implies that two tekhelet strands are essential to this arrangement. Place white before tekhelet as the preferred order. Reversing the order fulfills the mitzvah bedi’eved.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבן ותכלת מצווה אחת. לרש״י, ארבעה חוטי לבן או ארבעה חוטי תכלת כשרים. לרמב״ם, לבן בלא תכלת כשר, אבל אם עשה תכלת בלי לבן לא יצא. עשה תחילה לבן ותכלת ונפסקו חוטי הלבן, התכלת שנותרה כשרה.**
-- **EN** — **White and tekhelet together constitute one mitzvah. According to Rashi, four white strands alone or four tekhelet strands alone are valid. Rambam accepts white without tekhelet, while tekhelet put in without white does not fulfill the mitzvah. If both were originally attached and the white strands broke, the remaining tekhelet is valid.**
+- **HE** — **לבן ותכלת מצווה אחת, כדברי הרמב״ם על ״והיה לכם לציצית״. לרש״י, ארבעה חוטי לבן או ארבעה חוטי תכלת כשרים. לרמב״ם, לבן בלא תכלת כשר, אבל אם עשה תכלת בלי לבן לא יצא. עשה תחילה לבן ותכלת ונפסקו חוטי הלבן, התכלת שנותרה כשרה.**
+- **EN** — **Rambam derives from “it shall be tzitzit for you” that white and tekhelet constitute one mitzvah. According to Rashi, four white strands alone or four tekhelet strands alone are valid. Rambam accepts white without tekhelet, while tekhelet put in without white does not fulfill the mitzvah. If both were originally attached and the white strands broke, the remaining tekhelet is valid.**
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם, תכלת היא צמר בגוון כחול כעין רקיע בהיר. לתכלת של ציצית צריך את הצביעה הידועה בדם חלזון, המתקיימת בלי שינוי. אסטיס, שחור ושאר צבעים פסולים אף כשהגוון דומה לרקיע. אף צמר רחל בת עז פסול לציצית.**
-- **EN** — **Rambam describes tekhelet as wool dyed blue like a clear sky. For tzitzit, it must have the prescribed durable dye from the chilazon, retaining its appearance. Woad, black dye, or other dyes are invalid even if the color resembles the sky. Wool from a ewe born of a goat is likewise invalid for tzitzit.**
+- **HE** — **לרמב״ם, תכלת היא צמר בגוון כחול כעין רקיע בהיר. לתכלת של ציצית צריך את הצביעה הידועה בדם חלזון, המתקיימת בלי שינוי. אסטיס, שחור ושאר צבעים פסולים אף כשהגוון דומה לרקיע. צמר רחל בת עז פסול כצמר לציצית, ולעניין פטור במינו ראו סעיף כ״ז.**
+- **EN** — **Rambam describes tekhelet as wool dyed blue like a clear sky. For tzitzit, it must have the prescribed durable dye from the chilazon, retaining its appearance. Woad, black dye, or other dyes are invalid even if the color resembles the sky. Wool from a ewe born of a goat cannot serve as sheep’s wool for tzitzit. See se’if 27 for its use with its own kind.**
 
 ## סעיף 5 / Se’if 5
 
@@ -1615,8 +1615,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יצבע תכלת לשם ציצית ויאמר כן בפירוש, כבטווייה בסימן י״א. צביעה שלא לשמה או בסתם פסולה. המחבר מסתפק אם מחשבה מפורשת בלב מספיקה. צמר שנצבע בצבע שהוציא מן היורה לניסיון פסול, ואם חזר אפילו מעט ממנו ליורה, נפסל כל הצבע שבה.**
-- **EN** — **Dye tekhelet for the sake of tzitzit and say so explicitly, as with spinning in Siman 11. Dyeing for another purpose or with no stated or intended purpose is invalid. The author suggests that explicit mental intent may suffice. Wool dyed with dye removed from the vat for testing is invalid, and if even a little of the sample returns to the vat, all the dye in it becomes invalid.**
+- **HE** — **יצבע תכלת לשם ציצית ויאמר כן בפירוש, כבטווייה בסימן י״א. צביעה שלא לשמה או בסתם פסולה. בעל ערוך השולחן מעלה אפשרות שדי בכוונה מפורשת בלב. צמר שנצבע בצבע שהוציא מן היורה לניסיון פסול, ואם חזר אפילו מעט ממנו ליורה, נפסל כל הצבע שבה.**
+- **EN** — **Dye tekhelet for the sake of tzitzit and say so explicitly, as with spinning in Siman 11. Dyeing for another purpose or with no stated or intended purpose is invalid. The Aruch HaShulchan suggests that explicit mental intent may suffice. Wool dyed with dye removed from the vat for testing is invalid, and if even a little of the sample returns to the vat, all the dye in it becomes invalid.**
 
 ### טעם הדין / Rationale
 
@@ -1651,8 +1651,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לקלא אילן יש בדיקה. שורים את החוט מעת לעת במגביא גילי, מי שבלילתא ומי רגליים שהחמיצו ארבעים יום. לרש״י שני הראשונים הם אלום ומי תלתן, ולרמב״ם תבן וריר שבלול. אם לא כהה, כשר.**
-- **EN** — **There is a test for kala ilan. Soak the strand for twenty-four hours in magbiya gili, mei shablilta, and urine that has soured for forty days. Rashi identifies the first two as alum and fenugreek water, and Rambam as straw and snail slime. If the color has not faded, the strand is valid.**
+- **HE** — **אפשר להבחין בין תכלת לקלא אילן בבדיקה זו. שורים את החוט מעת לעת במגביא גילי, מי שבלילתא ומי רגליים שהחמיצו ארבעים יום. לרש״י שני הראשונים הם אלום ומי תלתן, ולרמב״ם תבן וריר שבלול. אם לא כהה, כשר.**
+- **EN** — **This test distinguishes tekhelet from kala ilan. Soak the strand for twenty-four hours in magbiya gili, mei shablilta, and urine that has soured for forty days. Rashi identifies the first two as alum and fenugreek water, and Rambam as straw and snail slime. If the color has not faded, the strand is valid.**
 
 - **HE** — **אם כהה, ישים אותו בבצק שעורים שמעפשים למורייס, יאפה בתנור ויוציאו. אם כהה יותר, פסול. אם הוסיף גוון והושחר לעומת מצבו לפני האפייה, כשר. אם הבדיקה נכשלה, פסול אפילו נקנה ממומחה.**
 - **EN** — **If the color faded, put the strand into barley dough left to spoil for making fish brine, bake it, and remove it. If it faded further, it is invalid. If the color deepened and became darker than before baking, it is valid. If it fails the test, it is invalid even when purchased from an expert.**
@@ -1661,8 +1661,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מחצר המוחזקת בכשרות למכירת תכלת קונים בלי בדיקה כל עוד לא נחשדה. לדעת המחבר החזקה נאמרה באנשים שהוחזקו בכשרות ובבני ביתם, כל עוד לא הוחלפו באחרים.**
-- **EN** — **Buy tekhelet without testing from a premises established as reliable until a basis for suspicion arises. The author takes this presumption to apply to the people whose reliability was established and their households, so long as others have not replaced them.**
+- **HE** — **מחצר המוחזקת בכשרות למכירת תכלת קונים בלי בדיקה כל עוד לא נחשדה. בעל ערוך השולחן מציע שהחזקה נאמרה באנשים שהוחזקו בכשרות ובבני ביתם, כל עוד לא הוחלפו באחרים.**
+- **EN** — **Buy tekhelet without testing from a premises established as reliable until a basis for suspicion arises. The Aruch HaShulchan suggests that the presumption applies to the people whose reliability was established and their households, so long as others have not replaced them.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -1678,19 +1678,19 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — צירוף החיתוך והשזירה מראה שהטרחה הייתה לשם ציצית, וסומכים שנפלו ממומחה, שאינו מומחה אינו רגיל לטרוח בדבר שלא יקנו ממנו. בטלית שכבר הוטלו בה ציציות מניחים שנעשו בהכשר, ובתגר מניחים שקנה מישראל מפני שאינו מסכן את אמינותו.
-- **EN** — Cutting and twisting together show the effort was for tzitzit. One may presume that they fell from an expert, since a nonexpert would not ordinarily go to such trouble for goods people would not buy from him. Tzitzit already affixed to a tallit are presumed valid. The merchant is presumed to have bought the tallit from a Jew, since he would not jeopardize his reputation.
+- **HE** — צירוף החיתוך והשזירה מראה שהטרחה הייתה לשם ציצית, וסומכים שנפלו ממומחה, שאינו מומחה אינו רגיל לטרוח בדבר שלא יקנו ממנו (תוספות). בטלית שכבר הוטלו בה ציציות מניחים שנעשו בהכשר, ובתגר מניחים שקנה מישראל מפני שאינו מסכן את אמינותו.
+- **EN** — Cutting and twisting together show the effort was for tzitzit. One may presume that they fell from an expert, since a nonexpert would not ordinarily go to such trouble for goods people would not buy from him (Tosafot). Tzitzit already affixed to a tallit are presumed valid. The merchant is presumed to have bought the tallit from a Jew, since he would not jeopardize his reputation.
 
 ## סעיף 12 / Se’if 12
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדברי המחבר, מאז הפיזור אין לנו תכלת ידועה, ובזמנו מטילים חוטי לבן בלבד. מקיימים בכך את המצווה כתיקונה, שתכלת אינה מעכבת את הלבן.**
-- **EN** — **The author says that tekhelet had been unavailable since the dispersion and that in his time only white strands were used. This fulfills the mitzvah properly because the absence of tekhelet does not invalidate the white.**
+- **HE** — **לדברי בעל ערוך השולחן, מאז הפיזור לא הייתה בידיהם תכלת ידועה. חוטי הלבן שבמנהגם מקיימים את המצווה, שתכלת אינה מעכבת אותם.**
+- **EN** — **The Aruch HaShulchan reports that they had lacked known tekhelet since the dispersion. With only white strands, their practice fulfills the mitzvah because tekhelet is not essential to the validity of the white.**
 
 ### טעם הדין / Rationale
 
-- **HE** — רבי מאיר אומר שעונש ביטול הלבן גדול מביטול התכלת, שלבן מצוי ונוח להשיג ותכלת יקרה וקשה להשיג. לפיכך המחבר מדגיש שעונש המבטל את המצווה בזמן הזה מרובה. הוא מספר על מי שטען בזמנו שמצא את החלזון והפיק ממנו תכלת. מקצת אנשים הלכו אחריו, אבל היוזמה לא התקבלה אצל גדולי הדור או בכלל ישראל, ונתבטלה.
+- **HE** — רבי מאיר אומר שעונש ביטול הלבן גדול מביטול התכלת, שלבן מצוי ונוח להשיג ותכלת יקרה וקשה להשיג. לכן עונש המבטל את המצווה בזמנו מרובה. מי שטען שמצא את החלזון והפיק ממנו תכלת משך מקצת אנשים, אך לא התקבל אצל גדולי הדור וכלל ישראל והדבר נתבטל.
 - **EN** — Rabbi Meir says neglecting white incurs greater punishment than neglecting tekhelet because white is readily available, while tekhelet is costly and difficult to obtain. The author therefore stresses the gravity of neglecting tzitzit in his time. He records that someone in his time claimed to have found the chilazon and produced tekhelet. Some followed him, but the initiative gained no acceptance among the leading authorities or the broader community and came to an end.
 
 ## סעיף 13 / Se’if 13
@@ -1714,27 +1714,27 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — רבא מיישב בין ״צמר ופשתים״ הסמוך ל״גדילים״ ובין ״הכנף״, שמשמעו מין הכנף. דבריו נאמרו לשיטתו ששאר בגדים חייבים מן התורה. לפי הרי״ף והרמב״ם, שחיובם מדרבנן, הרשב״א מבאר שדורשים ״הכנף״ להתחיל בלבן, ומסיימים בלבן משום מעלין בקודש ואין מורידין.
-- **EN** — Rava reconciles the juxtaposition of wool and linen with the command to make fringes and the word “corner,” understood to require its material. His derivation follows his view that other fabrics are obligated by Torah law. On Rif and Rambam’s view that their obligation is rabbinic, Rashba explains “corner” as prescribing that one start with white. One ends with white because holiness is increased and not diminished.
+- **HE** — רבא מיישב בין ״צמר ופשתים״ הסמוך ל״גדילים״ ובין ״הכנף״, שמשמעו מין הכנף. דבריו נאמרו לשיטתו ששאר בגדים חייבים מן התורה. לפי הרי״ף והרמב״ם, שחיובם מדרבנן, הרשב״א (תשובות ג, ר״פ) מבאר שדורשים ״הכנף״ להתחיל בלבן, ומסיימים בלבן משום מעלין בקודש ואין מורידין.
+- **EN** — Rava reconciles the juxtaposition of wool and linen with the command to make fringes and the word “corner,” understood to require its material. His derivation follows his view that other fabrics are obligated by Torah law. On Rif and Rambam’s view that their obligation is rabbinic, Rashba (Responsa 3:280) explains “corner” as prescribing that one start with white. One ends with white because holiness is increased and not diminished.
 
 ## סעיף 15 / Se’if 15
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמב״ם מכשיר לשאר בגדים חוטי לבן ממינם, כגון משי למשי ונוצה לנוצה, או חוטי צמר או פשתים. חוטים משאר מינים אינם פוטרים בגד ממין אחר. לפי המחבר דין זה מוסכם בין שחיוב שאר בגדים מן התורה ובין שהוא מדרבנן.**
-- **EN** — **Rambam accepts white strands of the garment’s own material for other fabrics, such as silk on silk and feather fiber on feather fabric, or strands of wool or linen. Strands of other materials do not fulfill the obligation on a garment of a different kind. The author explains that this rule holds whether other fabrics are obligated by Torah or by rabbinic law.**
+- **HE** — **הרמב״ם מכשיר לשאר בגדים חוטי לבן ממינם, כגון משי למשי ושיער עיזים לשיער עיזים, או חוטי צמר או פשתים. חוטים משאר מינים אינם פוטרים בגד ממין אחר. לפי המחבר דין זה מוסכם בין שחיוב שאר בגדים מן התורה ובין שהוא מדרבנן.**
+- **EN** — **Rambam accepts white strands of the garment’s own material for other fabrics, such as silk on silk and goat hair on goat-hair fabric, or strands of wool or linen. Strands of other materials do not fulfill the obligation on a garment of a different kind. The author explains that this rule holds whether other fabrics are obligated by Torah or by rabbinic law.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הגמרא מניחה שאם חיוב שאר בגדים מדרבנן, פשוט שחוטים ממינם פוטרים. על כך סומך הרמב״ם, ולא על דרשת רבא. לכן גם בית יוסף פסק כן אף שהולך בשיטת הרמב״ם.
-- **EN** — The Gemara assumes that if other fabrics are obligated rabbinically, strands of their own material plainly suffice. Rambam relies on that premise independently of Rava’s derivation. Beit Yosef can therefore give the same ruling while following Rambam.
+- **HE** — הגמרא מניחה שאם חיוב שאר בגדים מדרבנן, פשוט שחוטים ממינם פוטרים. על כך סומך הרמב״ם, ולא על דרשת רבא. לכן גם רבי יוסף קארו פסק כך בשולחן ערוך אף שהולך בשיטת הרמב״ם.
+- **EN** — The Gemara assumes that if other fabrics are obligated rabbinically, strands of their own material plainly suffice. Rambam relies on that premise independently of Rava’s derivation. Rabbi Yosef Karo can therefore give the same ruling in the Shulchan Aruch while following Rambam.
 
 ## סעיף 16 / Se’if 16
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **לרמב״ם אין מטילים חוטי לבן מפשתים בבגד צמר או מצמר בבגד פשתים כשאפשר לעשות את הלבן ממין הבגד.**
-- **EN** — **Rambam says to avoid linen strands for the white component on a wool garment or wool strands on a linen garment when the white can be made from the garment’s own material.**
+- **EN** — **Rambam rules against linen strands for the white component on a wool garment or wool strands on a linen garment when the white can be made from the garment’s own material.**
 
 ### טעם הדין / Rationale
 
@@ -1769,15 +1769,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ביבמות צ ע״ב מבואר שביד חכמים לעקור עשה בשב ואל תעשה. לתוספות, אף שהלבישה מעשה, חובת ציצית חלה רק לאחר העיטוף, ואז אי הטלתה היא שב ואל תעשה. המחבר משאיר בצריך עיון למה לרמב״ם נחשב דין זה לעקירה, שהרי בחוטי לבן של פשתים כבר מקיימים עשה.
-- **EN** — Yevamot 90b explains that the Sages may suspend a positive commandment by requiring inaction. Tosafot says that putting on the garment is an act, but the obligation begins only after one has wrapped in it. At that point, refraining from attaching tzitzit is inaction. The author leaves unresolved why the Gemara calls this a suspension on Rambam’s view, since white linen strands already fulfill the positive commandment.
+- **HE** — ביבמות צ ע״ב מבואר שביד חכמים לעקור עשה בשב ואל תעשה. לתוספות, אף שהלבישה מעשה, חובת ציצית חלה רק לאחר העיטוף, ואז אי הטלתה היא שב ואל תעשה. בעל ערוך השולחן משאיר בצריך עיון גדול למה לרמב״ם נחשב דין זה לעקירה, שהרי בחוטי לבן של פשתים כבר מקיימים עשה.
+- **EN** — Yevamot 90b explains that the Sages may suspend a positive commandment by requiring inaction. Tosafot says that putting on the garment is an act, but the obligation begins only after one has wrapped in it. At that point, refraining from attaching tzitzit is inaction. The Aruch HaShulchan raises a serious unresolved question about why the Gemara calls this a suspension on Rambam’s view, since white linen strands already fulfill the positive commandment.
 
 ## סעיף 20 / Se’if 20
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **המחבר מציע, על פי סברה שמצא ברא״ש, שאף לרבנו תם אפשר להטיל ציצית פשתים בטלית פשתים בזמן שאין תכלת.**
-- **EN** — **The author suggests, based on reasoning he finds in Rosh, that even on Rabbeinu Tam’s view linen tzitzit may be attached to a linen tallit when tekhelet is unavailable.**
+- **HE** — **המחבר מציע, על פי סברה שמצא ברא״ש, שאף לרבנו תם אפשר להטיל ציצית פשתים בטלית פשתים בהיעדר תכלת בדורו.**
+- **EN** — **The author suggests, based on reasoning he finds in Rosh, that even on Rabbeinu Tam’s view linen tzitzit may be attached to a linen tallit in his era, when tekhelet was unavailable.**
 
 ### טעם הדין / Rationale
 
@@ -1788,7 +1788,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטלית צמר מטילים חוטי צמר. לטלית פשתים, לרש״י, לרי״ף ולרמב״ם מטילים חוטי פשתים. לרבנו תם ולמאור אסור לעשות כן בזמן התכלת, ובזמן שאין תכלת אפשר שמותר. לשאר בגדים, כגון כותנה, משי, צמר גמלים ושיער עיזים, שתי השיטות מכשירות חוטים ממין הבגד או חוטי צמר או פשתים.**
+- **HE** — **לטלית צמר חוטי צמר. לטלית פשתים חוטי פשתים לרש״י, לרי״ף ולרמב״ם. לרבנו תם ולמאור אסורים אלו בזמן התכלת, ובהיעדרה אפשר שמותרים. לשאר בגדים, כגון כותנה, משי, צמר גמלים ושיער עיזים, שתי השיטות מכשירות חוטים ממינם, מצמר או מפשתים.**
 - **EN** — **Use wool strands on a wool tallit. Rashi, Rif, and Rambam allow linen strands on a linen tallit. Rabbeinu Tam and Ba’al HaMaor forbid this when tekhelet is in use, and it may be permitted when tekhelet is unavailable. For other fabrics, such as cotton, silk, camel hair, or goat hair, both approaches accept strands of the garment’s material, wool, or linen.**
 
 ## סעיף 22 / Se’if 22
@@ -1800,63 +1800,63 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — יש ראשונים המפרשים שצמר ופשתים פוטרים שלא במינם רק יחד, שני חוטי צמר ושני חוטי פשתים. לשיטה זו חוטים ממין הבגד הם האפשרות בשאר בגדים. יש גאונים הסוברים שפשתים לבדם אינם פוטרים בשום מקום, והרי״ף דוחה דעתם.
-- **EN** — Some early authorities understand wool and linen as effective on another fabric only when combined, with two strands of each. On that view, the option for other garments is strands of the same material. Some Geonim hold that linen alone never fulfills the obligation. Rif rejects that view.
+- **HE** — תרומת הדשן מביא בשם מהר״ם ששצמר ופשתים פוטרים שלא במינם רק יחד, שני חוטי צמר ושני חוטי פשתים. לשיטה זו חוטים ממין הבגד הם האפשרות בשאר בגדים. יש גאונים הסוברים שפשתים לבדם אינם פוטרים בשום מקום, והרי״ף דוחה דעתם.
+- **EN** — Terumat HaDeshen cites Maharam’s view that wool and linen are effective on another fabric only when combined, with two strands of each. On that view, the option for other garments is strands of the same material. Some Geonim hold that linen alone never fulfills the obligation. Rif rejects that view.
 
 ## סעיף 23 / Se’if 23
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמ״א מביא מנהג שלא לעשות חוטי ציצית מפשתים כלל, אפילו לשאר מיני בגדים. המחבר מפרש שהמנהג חושש לרבנו תם בבגד פשתים, ולשיטה המצריכה צמר ופשתים יחד בשאר מינים.**
-- **EN** — **Rema records the custom of avoiding linen tzitzit even on garments made of other materials. The author explains the custom as accounting for Rabbeinu Tam’s view on linen garments and for the view requiring wool and linen together on other materials.**
+- **HE** — **הרמ״א מכריע כמנהג שלא לעשות חוטי ציצית מפשתים כלל, אפילו לשאר מיני בגדים. המחבר מפרש שהמנהג חושש לרבנו תם בבגד פשתים, ולשיטה המצריכה צמר ופשתים יחד בשאר מינים.**
+- **EN** — **Rema adopts the custom of avoiding linen tzitzit even on garments made of other materials. The author explains the custom as accounting for Rabbeinu Tam’s view on linen garments and for the view requiring wool and linen together on other materials.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בית יוסף ומגן אברהם מביאים חשש שיחליפו משי בצמר הדומה לו ויטילו פשתים בבגד צמר. בית יוסף חושש גם להחלפת קנבוס בפשתים כשמטילים צמר בקנבוס. יש אומרים שבודקים ומבחינים בין קנבוס לפשתים, אבל צמר הבא מחוף הים דומה למשי. המחבר דוחה פירוש זה לטעם המנהג הכללי.
-- **EN** — Beit Yosef and Magen Avraham cite concern that wool resembling silk could be mistaken for silk and fitted with linen strands. Beit Yosef raises a corresponding concern about confusing hemp and linen when using wool on hemp. Another view says people check and distinguish hemp from linen, whereas wool from the coast can resemble silk. The author rejects this as the explanation of the general custom.
+- **HE** — בית יוסף ומגן אברהם מביאים חשש שיחליפו משי בצמר הדומה לו ויטילו פשתים בבגד צמר. בית יוסף חושש גם להחלפת קנבוס בפשתים כשמטילים צמר בקנבוס. מגן אברהם מביא הבחנה: בקנבוס ופשתים אנשים בודקים ומכירים, אך צמר הבא מחוף הים עלול להידמות למשי. המחבר דוחה פירוש זה לטעם המנהג הכללי.
+- **EN** — Beit Yosef and Magen Avraham cite concern that wool resembling silk could be mistaken for silk and fitted with linen strands. Beit Yosef raises a corresponding concern about confusing hemp and linen when using wool on hemp. Magen Avraham cites a distinction: people check and distinguish hemp from linen, whereas wool from the coast can resemble silk. The author rejects this as the explanation of the general custom.
 
 ## סעיף 24 / Se’if 24
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף ספק אם יוצאים בטלית משאר מינים כשחלק מהחוטים ממין הטלית וחלק מצמר או מפשתים.**
-- **EN** — **Beit Yosef leaves unresolved whether tzitzit on a garment of another material are valid when some strands match the garment and others are wool or linen.**
+- **HE** — **רבי יוסף קארו מסתפק בשולחן ערוך אם יוצאים בטלית משאר מינים כשחלק מהחוטים ממין הטלית וחלק מצמר או מפשתים.**
+- **EN** — **Rabbi Yosef Karo leaves unresolved in the Shulchan Aruch whether tzitzit on a garment of another material are valid when some strands match the garment and others are wool or linen.**
 
 ### טעם הדין / Rationale
 
-- **HE** — אין כאן מערכת שלמה ממין הכנף או מצמר או פשתים. המחבר אומר שהספק קיים גם לדעה שחיוב שאר הבגדים מדרבנן, שכן הגמרא הכשירה כל דרך בפני עצמה ולא הכריעה בצירופן.
-- **EN** — There is no complete set of the garment’s own material or of wool or linen. The author says the doubt applies even on the view that other fabrics are obligated rabbinically. The Gemara accepts either approach on its own and does not resolve their combination.
+- **HE** — אין כאן מערכת שלמה ממין הכנף או מצמר או פשתים. מגן אברהם הקשה שלשיטת רבי יוסף קארו החיוב בשאר בגדים מדרבנן. בעל ערוך השולחן משיב שהספק קיים גם לדעה שחיוב שאר הבגדים מדרבנן, שכן הגמרא הכשירה כל דרך בפני עצמה ולא הכריעה בצירופן.
+- **EN** — There is no complete set of the garment’s own material or of wool or linen. Magen Avraham objects that Rabbi Yosef Karo holds the obligation for other fabrics to be rabbinic. The Aruch HaShulchan answers that the doubt applies even on the view that other fabrics are obligated rabbinically. The Gemara accepts either approach on its own and does not resolve their combination.
 
 ## סעיף 25 / Se’if 25
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יש אומרים שלא לעשות טלית פשתים. אף שאין הלכה כן, ירא שמים יעשה מצמר רחלים, שחיובו מן התורה לכל הדעות. אם אין לו אלא טלית פשתים, מוטב להטיל בה חוטי פשתים מלהתבטל מן המצווה. לטלית משאר מינים יעשה חוטי צמר. אם יש לו רק חוטי פשתים, ישתמש בהם אף בטלית משי, שאין אצלנו צמר הדומה למשי.**
+- **HE** — **יש אומרים שלא לעשות טלית פשתים. אף שאין הלכה כן, ירא שמים יעשה מצמר רחלים, שחיובו מן התורה לכל הדעות. אם אין לו אלא טלית פשתים, מוטב להטיל בה חוטי פשתים מלהתבטל מן המצווה. לטלית משאר מינים יעשה חוטי צמר. אם יש לו רק חוטי פשתים, ישתמש בהם אף בטלית משי, שלדברי בעל ערוך השולחן, במקומו לא היה צמר הדומה למשי.**
 - **EN** — **Some say to avoid a linen tallit. Though this is not the accepted ruling, a person who fears Heaven should make one of sheep’s wool, which all views obligate by Torah law. If only a linen tallit is available, using linen strands is preferable to forgoing the mitzvah. For a tallit of another material, use wool strands. If only linen strands are available, use them even on silk, since the author’s community had no wool resembling silk.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מגן אברהם הציע לעשות כנפות עור בטלית פשתים ולהטיל בהן צמר. המחבר אומר שהדבר קשה ועלול להביא לידי קלקול, ואינו המנהג. אליה רבה ותבואות שור דחו הצעה זו.
+- **HE** — מגן אברהם הציע לעשות כנפות עור בטלית פשתים ולהטיל בהן צמר. המחבר אומר שהתקנה קשה ועלולה להביא לידי קלקול, ואינו המנהג. אליה רבה ותבואות שור דחו הצעה זו.
 - **EN** — Magen Avraham proposes making leather corners to a linen tallit and attaching wool strands there. The author considers this cumbersome and liable to cause problems, and says it is not customary. Eliyah Rabbah and Tevuot Shor reject the proposal.
 
 ## סעיף 26 / Se’if 26
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם, חוטי הלבן יהיו כצבע הטלית, כגון אדום לאדומה וירוק לירוקה. בטלית שכולה תכלת עושה חוטים משאר צבעים חוץ משחור הדומה לתכלת. בית יוסף מביא שיש מצריכים התאמת צבע, וכן נוהגים המדקדקים. הרמ״א פוסק כמנהג אשכנז בחוטים לבנים אף בטלית צבועה, ואין לשנות. המחבר מעדיף טלית לבנה כדי לצאת גם לדעת הרמב״ם.**
-- **EN** — **Rambam requires the white component to match the tallit’s color, such as red strands for red or green for green. For an entirely tekhelet-colored tallit, use another color, excluding black because it looks like tekhelet. Beit Yosef cites a view requiring the colors to match and says that those who are meticulous follow it. Rema upholds the Ashkenazic custom of using white strands even on dyed garments. The author prefers a white tallit to satisfy Rambam as well.**
+- **HE** — **לרמב״ם, חוטי הלבן יהיו כצבע הטלית, כגון אדום לאדומה וירוק לירוקה. בטלית שכולה תכלת עושה חוטים משאר צבעים חוץ משחור הדומה לתכלת. בשולחן ערוך מובאת הדעה המצריכה התאמת צבע, וכן נוהגים המדקדקים. הרמ״א פוסק כמנהג אשכנז בחוטים לבנים אף בטלית צבועה, ואין לשנות. המחבר מעדיף טלית לבנה כדי לצאת גם לדעת הרמב״ם.**
+- **EN** — **Rambam requires the white component to match the tallit’s color, such as red strands for red or green for green. For an entirely tekhelet-colored tallit, use another color, excluding black because it looks like tekhelet. Shulchan Aruch cites the view requiring the colors to match and says that those who are meticulous follow it. Rema upholds the Ashkenazic custom of using white strands even on dyed garments. The author prefers a white tallit to satisfy Rambam as well.**
 
 ### טעם הדין / Rationale
 
-- **HE** — לתוספות ההתאמה מדרבנן משום הידור מצווה. המחבר מציע שלרמב״ם ״הכנף מין כנף״ נדרש לצבע, שכן אינו דורש אותו כרבא למין החוט בשאר בגדים. ר״י חולק על עצם ההתאמה. פסי צבע כעין רקיע שבשולי הטלית הם לנוי, ועיקר הטלית לבן.
-- **EN** — Tosafot treats matching as a rabbinic requirement to beautify the mitzvah. The author suggests that Rambam applies the requirement to match the corner to color, since he does not apply it as Rava does to the strand material for other garments. Ri disputes color matching. Sky-colored stripes at the edges are decorative, while the main body of the tallit is white.
+- **HE** — לתוספות ההתאמה מדרבנן משום הידור מצווה. המחבר מציע שלרמב״ם ״הכנף מין כנף״ נדרש לצבע, שכן אינו דורש אותו כרבא למין החוט בשאר בגדים. ר״י חולק על עצם ההתאמה, והרשב״א ותרומת הדשן העידו שלא נהגו כרמב״ם. פסי צבע כעין רקיע שבשולי הטלית הם לנוי, ועיקר הטלית לבן.
+- **EN** — Tosafot treats matching as a rabbinic requirement to beautify the mitzvah. The author suggests that Rambam applies the requirement to match the corner to color, since he does not apply it as Rava does to the strand material for other garments. Ri disputes color matching. Rashba and Terumat HaDeshen record that people did not follow Rambam’s ruling. Sky-colored stripes at the edges are decorative, while the main body of the tallit is white.
 
 ## סעיף 27 / Se’if 27
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **״צמר״ הוא צמר רחלים ואילים, ולא צמר גמלים, ארנבים, שיער עיזים וכיוצא בהם. סיבי צמר רחלים שנטרפו בסיבים אחרים נידונים לפי הרוב. צמר רחל בת עז אינו נידון כצמר לעניין לפטור מינים אחרים, ופוטר רק את מינו. בשתי של צמר וערב של משי או להיפך, אין הולכים אחר הרוב, שכל מין ניכר לעצמו.**
-- **EN** — **“Wool” here means sheep’s wool. Camel hair, rabbit fiber, goat hair, and the like fall outside that category. When sheep’s wool fibers are blended with other fibers, follow the majority. Wool from a ewe born of a goat does not count as wool that can fulfill the obligation on other materials. It fulfills the obligation only on its own kind. When wool forms the warp and silk the weft or vice versa, majority does not decide the garment’s status, since each material is separately recognizable.**
+- **HE** — **״צמר״ הוא צמר רחלים ואילים, ולא צמר גמלים, ארנבים, שיער עיזים וכיוצא בהם. סיבי צמר רחלים שנטרפו בסיבים אחרים נידונים לפי הרוב (יורה דעה רצ״ח). צמר רחל בת עז אינו נידון כצמר לעניין לפטור מינים אחרים, ופוטר רק את מינו. בשתי של צמר וערב של משי או להיפך, אין הולכים אחר הרוב, שכל מין ניכר לעצמו.**
+- **EN** — **“Wool” here means sheep’s wool. Camel hair, rabbit fiber, goat hair, and the like fall outside that category. When sheep’s wool fibers are blended with other fibers, follow the majority (Yoreh De’ah 298). Wool from a ewe born of a goat does not count as wool that can fulfill the obligation on other materials. It fulfills the obligation only on its own kind. When wool forms the warp and silk the weft or vice versa, majority does not decide the garment’s status, since each material is separately recognizable.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 

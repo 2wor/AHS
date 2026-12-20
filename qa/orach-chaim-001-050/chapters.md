@@ -10,6 +10,7 @@
 | 6 | 13 | 9 | 2011 | 968 → 1023 | 1503 → 1540 | 48.1% → 50.9% |
 | 7 | 5 | 4 | 825 | 398 → 434 | 560 → 615 | 48.2% → 52.6% |
 | 8 | 23 | 22 | 3400 | 1634 → 1785 | 2613 → 2817 | 48.1% → 52.5% |
+| 9 | 28 | 21 | 3377 | 1628 → 1690 | 2498 → 2589 | 48.2% → 50.0% |
 
 ## Siman 1
 
@@ -52,3 +53,7 @@ Across the first 50 entries, the siman reports cover compact explanations (1:19)
 ## Siman 8
 
 Reconciled fitting and wrapping in 4–10, the difference between a pious inspection and separation during manufacture in 13–15, and the blessing cases in 16–23. The unresolved Sifrei question in 8:4 remains linked to 10:20. Paired source and bilingual review and structural validation passed.
+
+## Siman 9
+
+Checked the Rambam’s disagreement on tekhelet alone against 2–3, and reconciled the Torah permission for mixed fibers with the restrictions and fallback cases in 13–27. Distinguished the author’s historical account from his legal analysis. Formal verification passed.
