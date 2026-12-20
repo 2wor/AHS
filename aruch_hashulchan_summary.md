@@ -61523,3 +61523,19 @@
 
 - **HE** — **זבל שבחצר מסלק לצדדים, ולא מוציא. נתרבה עד שהחצר כרפת, מותר להוציא לאשפה.**
 - **EN** — **Move dung in the yard aside without removing it. If it builds up until the courtyard resembles a stable, it may be taken to the refuse heap.**
+
+# Orach Chaim — סימן 536
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצורך רכיבה במועד או טיול מותר לטפל בפרסות הסוס ולתקן פרסה, אוכף ורסן כשלא ידע שיצטרך. ידע ודחה בכוונה אסור. כן בתיקון עגלה. הרמ״א מתיר רכיבה אף מעיר לעיר בלא צורך, אבל לא מתיר תיקון אלא לצורך או לטיול. בטיול מארץ ישראל לחוץ לארץ אין מתקנים.**
+- **EN** — **For riding or an outing on Chol Hamoed, one may trim hooves, shoe the horse or repair the saddle and reins if the need was unexpected. Deliberate postponement of a known need is prohibited. The same applies to wagon repair. Rema allows riding even between towns without a specific need, but limits repair to a need or an outing. No repair is allowed for an outing from Eretz Yisrael abroad.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסרוק סוס לייפותו אף שסירקו קודם. אין מרביעים בהמה, אבל מותר לטפל בה ולתת לה כל רפואה גם במלאכה כדי למנוע הפסד. אין מושיבים תרנגולת על ביצים במועד. אם הושיב קודם וברחה, מחזירה תוך שלושה ימים לבריחה כדי למנוע הפסד, אפילו לא ישבה שלושה ימים. לרמ״א אין מושיבים אחרת אף אם הראשונה מתה.**
+- **EN** — **One may groom a horse even if groomed earlier. Do not breed animals, but necessary treatment is allowed even if it entails labor, to prevent loss. Do not set a hen on eggs on Chol Hamoed. If set before the festival and it abandoned them, return it within three days of departure to prevent loss, even if it had not yet sat three days. Rema prohibits setting another hen even if the first died.**
