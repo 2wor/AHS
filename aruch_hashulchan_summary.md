@@ -64274,3 +64274,43 @@
 
 - **HE** — **חתן אינו מתענה בחנוכה. בניסן מתענה ביום חופתו אף בראש חודש ניסן, וכן בל״ג בעומר, בימי הגבלה ובין יום הכיפורים לסוכות. באסרו חג, בט״ו באב ובט״ו בשבט אינו מתענה, שהם נזכרים בגמרא.**
 - **EN** — **A groom does not fast on Chanukah. He observes the wedding-day fast in Nisan even on Rosh Chodesh Nisan, and likewise on Lag Ba’Omer, the three preparatory days before Shavuos and between Yom Kippur and Sukkos. He does not fast on Isru Chag, 15 Av or 15 Shevat because those days are mentioned in the Gemara.**
+
+# Orach Chaim — סימן 574
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היוצא מעיר מתענה, אם לא היה בה בשעת הקבלה אינו חייב. היה בה וקיבל, משלים אף שאינו חוזר. היה בה ולא קיבל בפירוש, חייב אם דעתו לחזור משום חומרי מקומו, ואם לאו פטור.**
+- **EN** — **Someone leaving a fasting town is exempt if absent when the fast was accepted. If present and personally accepted it, one completes it even without plans to return. If present without explicit acceptance, one is bound by the home town’s stringency when intending to return, and otherwise exempt.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא ביום התענית לעיר מתענה ודעתו לחזור, לא חלה עליו התענית, אבל אינו אוכל אף בצינעא בעיר ובתחומה כדי להשתתף בצרתה. יצא חוץ לתחום או עברה הצרה, אוכל, ובתוך התחום רק בצינעא כשעברה. אין דעתו לחזור, חייב אף חוץ לתחום ואף לאחר שעברה הצרה.**
+- **EN** — **A visitor who arrives on the fast day and intends to return home is not bound by the fast but refrains from eating even privately in the town and its techum to share its distress. Outside the techum one may eat, and when the crisis passes one may eat privately within it. One who does not intend to return home is bound even beyond the techum and after the crisis passes.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא קודם הקבלה חייב לקבל עם הציבור ולהשלים, אף אם יוצא מן התחום או דעתו לחזור. לא קיבל ודעתו לחזור, נמנע מאכילה בעיר ובתחומה בלבד משום השתתפות.**
+- **EN** — **One who arrived before acceptance must join the community in accepting and completing the fast, even if subsequently leaving the techum or intending to return home. If one did not accept and intends to return home, one refrains from eating only inside the town and its techum to share the distress.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאיסורו משום השתתפות ושכח ואכל, לא ייראה כאילו אכל, ויפסיק מיד כשנזכר. אף מחוץ לתחום יאכל רק כדי קיום הנפש וימנע משאר תענוגים.
+- **EN** — If one was refraining from eating to share the distress but forgot and ate, avoid appearing before them as someone who ate, and stop immediately upon remembering. Even outside the techum eat only for sustenance and avoid other pleasures.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה להשתתף בצרת הציבור, ואף להרעיב עצמו בשנת רעבון. אם יכול להושיע חייב, אבל אינו חייב להסתכן כשאין בכך טובה לציבור.**
+- **EN** — **It is a mitzvah to share communal distress, even to go hungry in a famine. One must help when able, but need not incur danger that would bring the community no benefit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשנות רעבון אין לשמש מטתו, חוץ מליל טבילה ולמי שלא קיים פריה ורביה. יש אומרים שזו מידת חסידות, ולכן כשיש חשש עבירה ישמש. בזמננו שנות רעבון אינן מצויות.
+- **EN** — During famine refrain from marital relations except on immersion night or for someone who has yet to fulfill the mitzvah of procreation. Some consider this a pious practice, so relations are permitted where refraining may lead to transgression. The author says famine years are uncommon in his time.
