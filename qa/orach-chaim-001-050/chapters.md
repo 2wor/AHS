@@ -4,6 +4,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 1 | 29 | 23 | 4388 | 1843 → 1953 | 2958 → 3073 | 42.0% → 44.5% |
 | 2 | 11 | 10 | 1479 | 803 → 863 | 1249 → 1307 | 54.3% → 58.4% |
+| 3 | 13 | 10 | 1774 | 964 → 1010 | 1515 → 1558 | 54.3% → 56.9% |
 
 ## Siman 1
 
@@ -18,3 +19,7 @@ The ledger includes editorial dispositions and reasons for significant retention
 ## Siman 2
 
 Checked the dress rules against Rambam, restored named authorities for the order of dressing and the preparation for prayer, and kept the necessity exception to head covering. Read 7–8 together to reconcile the ordering rule with the authorities who omit it. Structural validation reported zero errors and warnings.
+
+## Siman 3
+
+Read the formula in 1 against the custom in 2, and read the daytime and nighttime privacy rules alongside the geographic and partition exceptions in 9–13. Restored the Aruch HaShulchan’s uncertainty about Rambam in 3. Retention remains higher in technical passages with multiple cases. Structural validation reported zero errors and warnings.

@@ -510,22 +510,20 @@
 
 ## סעיף 1 / Se’if 1
 
-### הלכה למעשה / Halacha L’Ma’aseh
-
-- **HE** — **חז״ל בברכות ס ע״ב תיקנו שיאמר לפני כניסתו לבית הכסא: ״התכבדו מכובדים קדושים, משרתי עליון, שמרוני שמרוני, עזרוני עזרוני […] המתינו לי עד שאכנס ואצא, שכן דרכם של בני אדם״.**
-- **EN** — **The Sages in Berakhot 60b instituted the following before entering the privy: “Be honored, honored and holy servants of the Most High. Guard me, guard me. Help me, help me […] Wait for me until I enter and come out, for this is the way of human beings.”**
-
 ### טעם הדין / Rationale
 
-- **HE** — פונה לשני המלאכים המלווים אותו ומעידים עליו, שימתינו בחוץ מחמת קדושתם וישמרוהו מן המזיקים אף במקום שאינם נכנסים. מבקש גם עזרה בנקיות, שהוצאת הפסולת עיקר לבריאות והיא צורך האדם.
-- **EN** — The request addresses the two angels who accompany a person and testify about their conduct. It asks them to wait outside because of their holiness and to guard the person from harmful spirits even in a place they cannot enter. It also asks their help with evacuation, a human necessity on which health depends.
+- **HE** — חז״ל בברכות ס ע״ב תיקנו שיאמר לפני כניסתו לבית הכסא: ״התכבדו מכובדים קדושים, משרתי עליון, שמרוני שמרוני, עזרוני עזרוני […] המתינו לי עד שאכנס ואצא, שכן דרכם של בני אדם״.
+- **EN** — The Sages in Berakhot 60b instituted the following before entering the privy: “Be honored, honored and holy servants of the Most High. Guard me, guard me. Help me, help me […] Wait for me until I enter and come out, for this is the way of human beings.”
+
+- **HE** — פונה לשני המלאכים המלווים אותו ומעידים עליו, שימתינו בחוץ מחמת קדושתם וישמרוהו מן המזיקים אף במקום שאינם נכנסים, כדברי תהלים צא, יא. מבקש גם עזרה בנקיות, שהוצאת הפסולת עיקר לבריאות והיא צורך האדם.
+- **EN** — The request addresses the two angels who accompany a person and testify about their conduct. It asks them to wait outside because of their holiness and to guard the person from harmful spirits even in a place they cannot enter (Psalms 91:11). It also asks their help with evacuation, a human necessity on which health depends.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מנהגנו שלא לומר נוסח זה, וכן עיקר לאדם רגיל. לדעת המחבר, אדם קדוש היושב על התורה בקדושה ובטהרה צריך לאומרו.**
-- **EN** — **Our custom is to omit this formula, and the author adopts that practice for ordinary people. In his view, a holy person who devotes himself to Torah in holiness and purity should say it.**
+- **HE** — **המנהג שמביא בעל ערוך השולחן הוא שלא לומר נוסח זה, וכן עיקר לאדם רגיל. לדעת בעל ערוך השולחן, אדם קדוש היושב על התורה בקדושה ובטהרה צריך לאומרו.**
+- **EN** — **The Aruch HaShulchan records and endorses the custom among ordinary people of omitting this formula. In his view, a holy person who devotes himself to Torah in holiness and purity should say it.**
 
 ### טעם הדין / Rationale
 
@@ -542,14 +540,19 @@
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
 - **HE** — יתרחק מבני אדם וייכנס לחדר לפנים מחדר או למערה לפנים ממערה. מאחורי גדר יתרחק עד שלא ישמע חברו את עיטושו, ובבקעה עד שלא יראה את גילוי גופו.
-- **EN** — Move away from other people and use an inner room or an inner cave. Behind a fence, go far enough that another person cannot hear a sneeze. In an open valley, go far enough that the other person cannot see the exposure.
+- **EN** — Move away from other people and use an inner room or an inner cave. Behind a fence, go far enough that another person cannot hear a sneeze. In an open valley, go far enough that the other person cannot see what is exposed.
+
+### טעם הדין / Rationale
+
+- **HE** — בעל ערוך השולחן אינו יודע מדוע הרמב״ם השמיט כמה דינים המתבארים בהמשך.
+- **EN** — The Aruch HaShulchan does not know why Rambam omitted several rules discussed below.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **יסגור את הדלת ולא ייכנסו שני אנשים יחד. תקנת השיחה בין נשים משום ייחוד נאמרה בבית הכסא שבשדה. בעיר, ובזמן הזה, לפי מגן אברהם גם נשים לא ייכנסו שתיים כאחת.**
-- **EN** — **Close the door and avoid having two men enter together. The enactment for women to speak together to avoid yichud applied to privies in the fields. In town, and thus in the author’s time, two women should also refrain from entering together, following Magen Avraham.**
+- **EN** — **Close the door and avoid having two men enter together. The enactment for women to speak together to avoid yichud applied to privies in the fields. In town, and thus in the Aruch HaShulchan’s time, two women should also refrain from entering together, following Magen Avraham.**
 
 - **HE** — **הרוצה למשמש בצרור או בקיסם כדי לפתוח נקביו יעשה כן קודם שישב. הנצרך ואינו יכול יעמוד וישב חליפות, או יזוז הצדה, או ימשמש שם בצרור, או יסיח דעתו משאר דברים ויתרכז בצורך.**
 - **EN** — **One who uses a pebble or splinter to stimulate evacuation should do so before sitting. If one needs to relieve oneself and cannot, alternate standing and sitting, move to the side, stimulate the area with a pebble, or turn attention away from other matters and focus on the need.**
@@ -573,25 +576,25 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — עמידה עלולה להחליש את הגוף. האיש עשוי להטיל מים בשעת הדחקת הגדולים וצריך מקום לקילוח, ואצל אישה הקילוח יורד למטה. ישיבה בחוזק ודחיקה מרובה עלולות לפגוע בשיני הכרכשתא, ודחיקה אינה מועילה לפסולת שאינה מוכנה לצאת.
-- **EN** — The author suggests that standing can weaken the body. A man may urinate while bearing down and needs room for the stream. A woman’s stream goes downward. Sitting down forcefully and straining hard can injure the tissue of the rectum, and straining does not help waste that is not ready to pass.
+- **HE** — לדעת בעל ערוך השולחן, העמידה עלולה להחליש. קילוח האיש צריך מרווח, ושל האישה יורד למטה. דחיקה וישיבה בחוזק מזיקות לשיני הכרכשתא. דחיקה אינה מועילה לפסולת שאינה מוכנה לצאת.
+- **EN** — The Aruch HaShulchan suggests that standing can weaken the body. A man may urinate while bearing down and needs room for the stream. A woman’s stream goes downward. Sitting down forcefully and straining hard can injure the tissue of the rectum, and straining does not help waste that is not ready to pass.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בזמן הש״ס הזהירו מקינוח בחרס, בעשבים יבשים, בדבר שהאש שולטת בו ובצרור שקינח בו חברו. צרור שקינח בו עצמו מותר. במנהג זמנו של המחבר משתמשים בחרס, ועיקר הקינוח בנייר.**
-- **EN** — **In Talmudic times the Sages warned against wiping with a potsherd, dry grasses, combustible material, or a pebble someone else had used. One’s own previously used pebble was permitted. In the author’s time people used potsherds and primarily cleaned themselves with paper.**
+- **HE** — **בזמן הש״ס הזהירו מקינוח בחרס, בעשבים יבשים, בדבר שהאש שולטת בו ובצרור שקינח בו חברו. צרור שקינח בו עצמו מותר. במנהג זמנו של בעל ערוך השולחן משתמשים בחרס, ועיקר הקינוח בנייר.**
+- **EN** — **In Talmudic times the Sages warned against wiping with a potsherd, dry grasses, combustible material, or a pebble someone else had used. One’s own previously used pebble was permitted. In the Aruch HaShulchan’s time people used potsherds and primarily cleaned themselves with paper.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בגמרא דבר שהאש שולטת בו נקשר לנשירת שיני הכרכשתא, וצרור של חברו למחלת תחתוניות. המחבר מתיר נייר אף שהאש שולטת בו, משום שאין דרך אחרת, רבים רגילים בכך ו״שומר פתאים ה׳״. עוד כתב, על פי מגן אברהם, שעיקר החשש משום כשפים שאינם שכיחים בזמנו.
-- **EN** — The Talmud associates combustible material with damage to the tissue of the rectum and another person’s pebble with hemorrhoidal illness. The author permits paper despite its combustibility because there is no other practicable option, it is widely used, and “Hashem guards the simple.” Following Magen Avraham, he adds that the principal concern involved sorcery, which was uncommon in his time.
+- **HE** — בגמרא דבר שהאש שולטת בו נקשר לנשירת שיני הכרכשתא, וצרור של חברו למחלת תחתוניות. בעל ערוך השולחן מתיר נייר אף שהאש שולטת בו, משום שאין דרך אחרת, רבים רגילים בכך ו״שומר פתאים ה׳״. עוד כתב, על פי מגן אברהם, שעיקר החשש משום כשפים שאינם שכיחים בזמנו.
+- **EN** — The Talmud associates combustible material with damage to the tissue of the rectum and another person’s pebble with hemorrhoidal illness. The Aruch HaShulchan permits paper despite its combustibility because there is no other practicable option, it is widely used, and “Hashem guards the simple.” Following Magen Avraham, he adds that the principal concern involved sorcery, which was uncommon in his time.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — בבתי הכסא שבשדה השתמשו בשלוש אבנים רכות: קטנה מאוד להסרת הצואה הדבוקה בפתח, גדולה ממנה לקינוח המקום, וגדולה יותר לניקוי גמור של המקום וסביבותיו.
-- **EN** — At the privies in the fields, three soft stones were used: a very small one to remove matter stuck at the opening, a somewhat larger one to wipe the area, and a larger one to finish cleaning the area and its surroundings.
+- **HE** — בשדה קינחו בשלוש אבנים רכות, מן הקטנה לגדולה: להסרת הצואה הדבוקה, לקינוח המקום ולניקוי המקום וסביבתו.
+- **EN** — In the field they used three soft stones in ascending size to remove matter stuck at the opening, wipe the area, and clean it and its surroundings thoroughly.
 
 ## סעיף 7 / Se’if 7
 
@@ -609,13 +612,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **באיטר המשתמש בשתי ידיו למעשים שונים נחלקו הפוסקים. המחבר מכריע שיקנח בשמאל של כל אדם, אף אם הוא כותב בשמאל, מפני שהתורה ניתנה בימינו של ה׳. גם אישה תיזהר בכך, שכמה מן הטעמים שייכים בה.**
-- **EN** — **Authorities differ about a left-handed person who uses both hands for different tasks. The author rules that such a person should wipe with the ordinary left hand, even if that is the writing hand, because the Torah was given from Hashem’s right hand. A woman should also observe the rule, since several reasons apply to her.**
+- **HE** — **באיטר המשתמש בשתי ידיו למעשים שונים נחלקו הפוסקים. בעל ערוך השולחן מכריע שיקנח בשמאל של כל אדם, אף אם הוא כותב בשמאל, מפני שהתורה ניתנה בימינו של ה׳. גם אישה תיזהר בכך, שכמה מן הטעמים שייכים בה.**
+- **EN** — **Authorities differ about a left-handed person who uses both hands for different tasks. The Aruch HaShulchan rules that such a person should wipe with the ordinary left hand, even if that is the writing hand, because the Torah was given from Hashem’s right hand. A woman should also observe the rule, since several reasons apply to her.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — טוב להימנע מקינוח באצבע האמצעית של השמאל, שעליה כורך רצועת תפילין. אם לא יוכל להתנקות היטב בלעדיה, יקנח כדרכו.
-- **EN** — It is preferable to avoid wiping with the middle finger of the left hand, around which the tefillin strap is wound. If adequate cleaning is otherwise impossible, wipe as usual.
+- **HE** — לפי השל״ה טוב להימנע מקינוח באצבע האמצעית של השמאל, שעליה כורך רצועת תפילין. אם לא יוכל להתנקות היטב בלעדיה, יקנח כדרכו.
+- **EN** — The Shelah advises against wiping with the middle finger of the left hand, around which the tefillin strap is wound. If adequate cleaning is otherwise impossible, wipe as usual.
 
 ## סעיף 9 / Se’if 9
 
@@ -633,19 +636,19 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לא ישתין מעומד, אלא ממקום גבוה או לתוך עפר תיחוח שאין בהם התזה על רגליו. אם שני אלה אינם אפשריים, יסייע בביצים להגביה קצת את האבר ולהרחיק את הקילוח, וישפשף את מעט הניצוצות שנפלו על רגליו, שמצווה לשפשפם.**
-- **EN** — **One should refrain from urinating standing, except from an elevated place or onto loose earth where urine will not splash onto the feet. If neither is possible, one may support the testicles to raise the organ slightly and direct the stream farther away, then fulfill the instruction to rub away any few drops that splash onto the feet.**
+- **HE** — **לא ישתין מעומד, אלא ממקום גבוה או לתוך עפר תיחוח כל עוד לא יינתזו מים על רגליו. אם שני אלה אינם אפשריים, יסייע בביצים להגביה קצת את האבר ולהרחיק את הקילוח, וישפשף את מעט הניצוצות שנפלו על רגליו, שמצווה לשפשפם.**
+- **EN** — **Do not urinate standing, except from an elevated place or onto loose earth where urine will not splash onto the feet. If neither is possible, one may support the testicles to raise the organ slightly and direct the stream farther away, then fulfill the instruction to rub away any few drops that splash onto the feet.**
 
 - **HE** — **לא יאחוז באבר להשתין אלא מעטרה ולמטה, או אם הוא נשוי ויש לו פת בסלו. מידת חסידות להיזהר אף בנשוי. גם לנשוי האחיזה מותרת לצורך השתנה בלבד ולא להתחכך. דרך בגד עב מותר, ולסייע בביצים מותר לכל.**
-- **EN** — **Avoid holding the organ to urinate except at or below the corona, or if married with marital relations available. Even a married man should abstain as a matter of piety. The married man’s allowance to hold it is for urination alone and excludes rubbing. Holding it through thick cloth is permitted, and all may support the testicles.**
+- **EN** — **Do not hold the organ to urinate except at or below the corona, or if married with marital relations available. Even a married man should abstain as a matter of piety. The married man’s allowance to hold it is for urination alone and excludes rubbing. Holding it through thick cloth is permitted, and all may support the testicles.**
 
 - **HE** — **המשהה נקביו עובר על ״בל תשקצו״, ובקטנים גם על ״לא יהיה בך עקר״. מותר להמתין עד שימצא מקום ראוי לגדולים או לקטנים, וכן מותר להשהות הפחה. יקנח היטב פי הטבעת, שצואה במקומה אוסרת קריאת שמע, כמבואר בסימן ע״ו.**
 - **EN** — **Delaying elimination transgresses bal teshaktzu, and delaying urination also transgresses “There shall be no sterile person among you.” One may wait until a suitable place is found for either need and may also hold back flatulence. Clean the anal opening thoroughly, since fecal matter remaining there precludes reciting Shema, as explained in Siman 76.**
 
 ### טעם הדין / Rationale
 
-- **HE** — ההתזה המרובה אינה מסתלקת בשפשוף, והרואים עלולים לחשוד שהוא כרות שפכה, שאינו מקלח ואינו מוליד, ולהוציא לעז על זרעו. האחיזה באבר עלולה להביא להוצאת זרע לבטלה.
-- **EN** — Rubbing does not suffice for heavy splashing. Onlookers might suspect he has an injury that causes a dribbling stream and incapacity to father children, and cast aspersions on his children’s parentage. Holding the organ may lead to emission of semen in vain.
+- **HE** — לדברי התוספות המובאים במגן אברהם, שפשוף אינו מספיק בהתזה מרובה, והרואים עלולים לחשוד שהוא כרות שפכה, שאינו מקלח ואינו מוליד, ולהוציא לעז על זרעו. האחיזה באבר עלולה להביא להוצאת זרע לבטלה.
+- **EN** — Magen Avraham cites Tosafot that rubbing does not suffice for heavy splashing. Onlookers might suspect he has an injury that causes a dribbling stream and incapacity to father children, and cast aspersions on his children’s parentage. Holding the organ may lead to emission of semen in vain.
 
 ## סעיף 11 / Se’if 11
 
@@ -668,13 +671,13 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — לבית יוסף, השכינה במערב. לרמב״ם, ההיכל במערב, והוא לא הזכיר היתר במחיצות. המחבר אינו מקבל את החשש מישיבה כשאחוריו לדרום, ומסכים להשמטת ההבחנה שהציע הרמ״א בדרכי משה בין מדינות שמצפון ומדרום לשאר מדינות.
-- **EN** — Beit Yosef explains that the Divine Presence is in the west. Rambam gives the Temple sanctuary’s position in the west and states no allowance for partitions. The author rejects the concern about having one’s back to the south and approves omitting the geographic distinction Rema proposed in Darkei Moshe for lands to the north or south.
+- **HE** — לבית יוסף, השכינה במערב. לרמב״ם, ההיכל במערב, והוא לא הזכיר היתר במחיצות, שלדעתו הבבלי אינו מחלק בכך. בעל ערוך השולחן אינו מקבל את החשש מישיבה כשאחוריו לדרום, ומסכים להשמטת ההבחנה שהציע הרמ״א בדרכי משה בין מדינות שמצפון ומדרום לשאר מדינות.
+- **EN** — Beit Yosef explains that the Divine Presence is in the west. Rambam gives the Temple sanctuary’s position in the west and gives no allowance for partitions because he reads the Bavli as drawing no such distinction. The Aruch HaShulchan rejects the concern about having one’s back to the south and approves omitting the geographic distinction Rema proposed in Darkei Moshe for lands to the north or south.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לטור ולבית יוסף, מחיצות מתירות, כגון בבית הכסא שבבית או בחצר מוקפת. די בכותל אחד מאחוריו, לפי מגן אברהם. היקף חומות העיר אינו מועיל מפני שהמחיצות אינן ניכרות במקום.
-- **EN** — For Tur and Beit Yosef, partitions permit the other orientation, as in an indoor privy or an enclosed courtyard. According to Magen Avraham, a single wall behind the person suffices. The walls enclosing a city do not count because the partitions are not apparent at the place of use.
+- **HE** — הטור, ובעקבותיו רבי יוסף קארו בשולחן ערוך, מתירים כשיש מחיצה, כגון בבית הכסא שבבית או בחצר מוקפת. די בכותל אחד מאחוריו, לפי מגן אברהם. היקף חומות העיר אינו מועיל מפני שהמחיצות אינן ניכרות במקום.
+- **EN** — The Tur, followed by Rabbi Yosef Karo in the Shulchan Aruch, permits the other orientation where there is a partition, as in an indoor privy or an enclosed courtyard. According to Magen Avraham, a single wall behind the person suffices. The walls enclosing a city do not count because the partitions are not apparent at the place of use.
 
 - **HE** — בקטנים מותר בכל כיוון. ממקום שרואים ממנו את המקדש ולפנים לא ישתין כשפניו אל הקודש, אלא יפנה לצפון או לדרום או יניח את הקודש מצדו.
 - **EN** — Urination is permitted in any direction. From the point where the Temple becomes visible inward, one should avoid urinating while facing it. Face north or south or place the sacred site to one side.
@@ -683,18 +686,18 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמב״ם אוסר לישון בציר מזרח–מערב אף כשהוא לבדו. לתוספות הכיוון צפון–דרום נדרש כשאשתו עמו. בית יוסף פוסק כתוספות וממליץ להיזהר כרמב״ם. מנהגנו כדעת הטור, שאינו מביא דין זה מפני שהוא זריזות בעלמא.**
-- **EN** — **Rambam forbids sleeping on an east–west axis even when alone. Tosafot require a north–south orientation when one’s wife is with him. Beit Yosef rules like Tosafot and recommends following Rambam as a precaution. Our custom follows the Tur, who omits the rule as a practice of extra care.**
+- **HE** — **הרמב״ם אוסר לישון בציר מזרח–מערב אף כשהוא לבדו. לתוספות הכיוון צפון–דרום נדרש כשאשתו עמו. רבי יוסף קארו פוסק בשולחן ערוך כתוספות וממליץ להיזהר כרמב״ם. בעל ערוך השולחן מעיד שנהגו כדעת הטור, שאינו מביא דין זה מפני שהוא זריזות בעלמא.**
+- **EN** — **Rambam forbids sleeping on an east–west axis even when alone. Tosafot require a north–south orientation when one’s wife is with him. Rabbi Yosef Karo rules like Tosafot in the Shulchan Aruch and recommends taking the additional care Rambam requires. The Aruch HaShulchan reports that his community follows the Tur, who omits the rule as a practice of extra care.**
 
 ### טעם הדין / Rationale
 
-- **HE** — חז״ל קשרו קביעת המיטה מצפון לדרום לבנים זכרים. המחבר מוסיף שנחלקו אם הכוונה לאורך המיטה, מראש למרגלות, או לרוחבה, ולכן אין כיוון מוסכם לקיים בו את ההקפדה.
-- **EN** — The Sages associated placing the bed north–south with having sons. The author adds that authorities differ over whether that means the head-to-foot axis or the width of the bed, leaving no agreed orientation for observing the practice.
+- **HE** — חז״ל קשרו קביעת המיטה מצפון לדרום לבנים זכרים. בעל ערוך השולחן מוסיף שנחלקו אם הכוונה לאורך המיטה, מראש למרגלות, או לרוחבה, ולכן אין כיוון מוסכם לקיים בו את ההקפדה.
+- **EN** — The Sages associated placing the bed north–south with having sons. The Aruch HaShulchan adds that authorities differ over whether that means the head-to-foot axis or the width of the bed, leaving no agreed orientation for observing the practice.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לפי מגן אברהם ולבוש, מחיצות אינן מועילות למיטה מפני שאין בהן היכר. המחבר אומר שמקור דין המיטה ברמב״ם, שלשיטתו מחיצות אינן מועילות אף בבית הכסא.
-- **EN** — According to Magen Avraham and Levush, partitions provide no allowance for the bed because they make no recognizable distinction. The author notes that the bed rule comes from Rambam, who gives no allowance for partitions even for a privy.
+- **HE** — לפי מגן אברהם ולבוש, מחיצות אינן מועילות למיטה מפני שאין בהן היכר. בעל ערוך השולחן אומר שמקור דין המיטה ברמב״ם, שלשיטתו מחיצות אינן מועילות אף בבית הכסא.
+- **EN** — According to Magen Avraham and Levush, partitions provide no allowance for the bed because they make no recognizable distinction. The Aruch HaShulchan notes that the bed rule comes from Rambam, who gives no allowance for partitions even for a privy.
 
 # Orach Chaim — סימן 4
 
