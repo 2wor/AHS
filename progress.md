@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 575
+- **Target:** Orach Chaim, Siman 576
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–574 passed editorial and structural review, totaling 6965 se’ifim.
+- **Review status:** Simanim 1–575 passed editorial and structural review, totaling 6980 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 575 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 576 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1277,3 +1277,5 @@ Siman 572 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 573 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the surviving calendar restrictions, surrounding dates and wedding-day exceptions. Next is Orach Chaim 574:1.
 
 Siman 574 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked direction of travel, acceptance and intent, the town boundary and crisis relief, and shared distress duties. Next is Orach Chaim 575:1.
+
+Siman 575 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the three public fast stages, stringencies and exemptions, local seasons and rainfall measurements, and thanksgiving timing. Next is Orach Chaim 576:1.

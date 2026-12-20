@@ -64314,3 +64314,160 @@
 
 - **HE** — בשנות רעבון אין לשמש מטתו, חוץ מליל טבילה ולמי שלא קיים פריה ורביה. יש אומרים שזו מידת חסידות, ולכן כשיש חשש עבירה ישמש. בזמננו שנות רעבון אינן מצויות.
 - **EN** — During famine refrain from marital relations except on immersion night or for someone who has yet to fulfill the mitzvah of procreation. Some consider this a pious practice, so relations are permitted where refraining may lead to transgression. The author says famine years are uncommon in his time.
+
+# Orach Chaim — סימן 575
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בארץ ישראל מבקשים גשמים מג׳ מרחשון וממתינים עד י״ז שאין ההפסד בתבואה קודם לו. לא ירדו גשמים, תלמידי חכמים מתענים שני וחמישי ושני. תלמיד היודע להשיב הלכה בכל מקום חייב, ושאר תלמידים רשאים. סתם בני אדם אינם צמים משום יוהרא.**
+- **EN** — **In Eretz Yisrael prayers for rain begin on 3 Marcheshvan, and fasts wait until the seventeenth because the crops are still unaffected before then. If rain has not fallen, Torah scholars fast Monday, Thursday and Monday. Students able to answer halachic questions in any area must join, and other students may join. Ordinary people should refrain from joining because it would appear presumptuous.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צומות החכמים כדין יחיד, בלי הפסק מבעוד יום. הגיע ראש חודש כסלו ולא ירדו גשמים, בית דין גוזרים בה״ב לכל הציבור, ונאספים בבתי הכנסת לויחל, עננו, אבינו מלכנו וזעקה.**
+- **EN** — **The scholars’ fasts follow the individual rule and do not begin before nightfall. If rain has not fallen by Rosh Chodesh Kislev, the court decrees a Monday-Thursday-Monday series for the entire community, which gathers in synagogues for Vayechal, Aneinu, Avinu Malkeinu and supplication.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף בשלוש הראשונות של הציבור מתחילים ביום בלבד, שעוד יש תקנה לתבואה ואין מטריחים יותר מדי.
+- **EN** — The first three public fasts also begin by day. The crops can still be saved and the court avoids excessive imposition.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא נענו, גוזרים עוד בה״ב ומפסיקים מבעוד יום כתשעה באב, ובין השמשות אסור בלי תוספת כיום הכיפורים. מלאכה אסורה ביום ולא בלילה, כדי שיפקחו במעשיהם.**
+- **EN** — **If unanswered, the court decrees another Monday-Thursday-Monday series beginning before nightfall like Tishah B’Av. Twilight is prohibited, without the extra time added on Yom Kippur. Work is forbidden by day, leaving people free to examine their conduct, and permitted at night.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נועלים מרחצאות לרחיצת כל הגוף בחמין. פנים, ידיים ורגליים בחמין וכל הגוף בצונן מותרים. סיכה רק להעביר זוהמה, ותשמיש המטה ונעילת הסנדל בעיר אסורים. מתפללים בבתי הכנסת בלי תוספת ברכות חוץ מעננו.
+- **EN** — Bathhouses are closed, as full-body warm bathing is prohibited. The face, hands and feet may be washed in warm water and the whole body in cold water. Anointing is allowed only to remove grime, and marital relations and wearing shoes in town are forbidden. Services remain in the synagogues, with no additional blessings beyond Aneinu.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא נענו, גוזרים שבע תעניות, שלוש פעמים שני וחמישי ועוד שני, בכל חומרות הקודמות. מוסיפים תקיעות בשופר על הברכות הנוספות ומתפללים ברחוב העיר לזעקה.**
+- **EN** — **If unanswered, the court decrees seven fasts, three Monday-Thursday pairs and a final Monday, with all preceding restrictions. Sound the shofar with the added blessings and pray in the town square to give voice to the distress.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מוכיח זקן וחכם, ובהעדרו חכם שאינו זקן, ובהעדרו אדם של צורה שמקבלים דבריו, ואומר ״אחינו, לא שק ותענית גורמין״, כמבואר בסימן תקעט.
+- **EN** — An elder scholar admonishes the community, or a younger scholar if unavailable, or a respected person whose words carry weight. He says “Our brethren, it is not sackcloth and fasting that bring the result,” as discussed in Siman 579.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבע האחרונות נועלים חנויות. בשני לפנות ערב פותחים מעט חנויות מאכל ומשקה לסעודת הלילה, ובחמישי כל היום לכבוד שבת. בשני פתחים בחמישי פותח אחד, ובפתח אחד פותח כדרכו.**
+- **EN** — **On the final seven fasts shops close. Food and drink shops open partially on Monday toward evening for the evening meal and on Thursday all day for Shabbos. On Thursday a shop with two entrances opens just one, and a shop with a single entrance opens normally.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באצטבה המסתירה את הפתח לרשות הרבים פותח כדרכו, אף שני פתחים. לרש״י אפילו בשני, ולמחבר כרמב״ם דווקא בחמישי.
+- **EN** — When a bench or platform screens the entrance from the street, the shop can open normally, including both entrances. Rashi allows this even on Monday. Shulchan Aruch follows Rambam in allowing it only on Thursday.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוברות ומניקות מתענות בשלוש האמצעיות, ולא בראשונות הקלות ולא בשבע האחרונות משום ריבוי הצומות. אסור להחמיר ולהתענות מפני הסכנה, ואוכלות כדי קיום הולד. בתענית שגוזרים על הציבור אין החלושים בכלל, וכל שכן עוברות ומניקות.**
+- **EN** — **Pregnant and nursing women fast on the middle three, with exemption from the lighter first three and from the final seven because of the cumulative burden. They may not take on the exempt fasts because of danger and eat what is needed for the child. The weak are excluded from ordinary fasts the community decrees, and all the more so pregnant and nursing women.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם מתענות רק בשבע האחרונות, ובירושלמי בראשונות ובאמצעיות ולא באחרונות. נוסח הבבלי שלפנינו כדעה הראשונה.
+- **EN** — Rambam requires them to fast only on the final seven. The Yerushalmi requires the first and middle sets and exempts the final seven. The author’s text of the Bavli supports the first ruling.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקדש אנשי המשמר ואנשי בית האב אינם מתענים בראשונות. באמצעיות אנשי המשמר צמים מקצת היום ובית האב העובד בו ביום פטור. באחרונות אנשי המשמר משלימים ובית האב צם מקצת היום.**
+- **EN** — **In Temple times neither the weekly priestly watch nor the family assigned to that day fasted on the first three days. On the middle three, the watch fasted part of the day and the family on duty was exempt. On the final seven the watch completed the fast and the family on duty fasted part of the day.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר שלוש עשרה תעניות גשמים אין גוזרים עוד, אף שלא נענו, שעבר זמן תועלת הגשמים. בשאר פורענויות ממשיכים עד שיענו מן השמים.**
+- **EN** — **After thirteen public rain fasts no further fasts are imposed even if unanswered, because the time when rain could help has passed. For other calamities, continue fasting until answered from Heaven.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עברו י״ג תעניות ולא נענו, ממעטים בבניין ובמשא ומתן של שמחה, כגון לצורך נישואין, ומתקנים כותל הנוטה ליפול. אין מארסים ונושאים אלא כשלא קיים פריה ורביה. ממעטים בשאילת שלום, ותלמידי חכמים אינם פותחים בשלום ומשיבים לעמי הארץ בשפה רפה ובכובד ראש.**
+- **EN** — **After thirteen unanswered fasts, reduce building and business for festive purposes such as marriage, but repair an unsafe wall. Avoid betrothals and weddings unless the mitzvah of procreation has yet to be fulfilled. Minimize greetings. Torah scholars do not initiate greetings and respond softly and solemnly to ordinary people.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תלמידי חכמים ממשיכים בה״ב עד סוף ניסן של תקופה, שלושים יום מתקופת ניסן ותחילת מזל שור. מותר בלילה ובמלאכה ומפסיקים בראש חודש ובפורים. אחר כך אינם צמים, שגשם ראשון מאוחר כל כך סימן קללה.
+- **EN** — Torah scholars continue alternating Monday and Thursday until the end of seasonal Nisan, thirty days after the Nisan equinox at the beginning of Taurus. They eat at night, may work, and skip Rosh Chodesh and Purim. They stop then because first rain coming that late is a sign of curse.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדר זה כשלא ירדו גשמים כלל. ירדה רביעה והצמחים התחילו להתייבש, או הגיע סמוך לפסח זמן פריחת האילנות, צמים וזועקים עד שירד הדרוש או יעבור זמן תועלתו. הגיע סוכות וחסר לבורות ולמערות, צמים עד שירד שיעור הדרוש להם.**
+- **EN** — **That sequence applies when no rain fell at all. If the first soaking rain fell but the plants began to dry, or the trees are approaching flowering around Pesach, fast and cry out until the needed rain falls or the opportunity passes. If Sukkos arrives with insufficient water for cisterns and caves, fast until enough falls.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מים לשתייה, מתענים בכל עונה אף בקיץ. הפסק של ארבעים יום בין גשמים בעונתם הוא בצורת, ומתענים עד שיירד או יעבור זמנו.
+- **EN** — If drinking water is unavailable, fast in any season, even summer. A forty-day interval between rains in the rainy season is a drought, and one fasts until rain comes or its season passes.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדר הזמנים הנזכר בארץ ישראל וסביבותיה. במקום אחר מחכים לעונת הגשם המקומית. לא ירד, יחידים מתענים בה״ב ומפסיקים בראש חודש, חנוכה ופורים, וממתינים כששה ימים. לא נענו, בית דין גוזר י״ג תעניות באותו סדר.**
+- **EN** — **The dates given apply in and around Eretz Yisrael. Elsewhere follow the local rainy season. If no rain comes, individuals fast Monday, Thursday and Monday, skipping Rosh Chodesh, Chanukah and Purim, and wait about six days. If unanswered, the court decrees thirteen fasts in the same sequence.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחוץ לארץ אוכלים בלילה וכל התעניות כדין יחיד. רק בארץ ישראל על גשמים נוהגים חומרי ציבור בשלוש אמצעיות ושבע אחרונות.
+- **EN** — Outside Eretz Yisrael one eats at night and all these fasts follow the individual rules. The public stringencies apply only in Eretz Yisrael for rain, on the middle three and final seven fasts.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור הענייה עד שייכנסו הגשמים בקרקע יבשה טפח, בבינונית שניים ובעבודה שלושה. הגיע השיעור אחר חצות, משלימים. קודם חצות אוכלים ושותים ועושים יום טוב, ובערב מתקבצים ואומרים הלל הגדול, כ״ו ״כי לעולם חסדו״.**
+- **EN** — **The rain is sufficient when it penetrates one tefach into dry soil, two into ordinary soil, or three into cultivated soil. If that amount falls after midday, complete the fast. Before midday, eat, drink and celebrate, then gather in the evening for Hallel HaGadol with its twenty-six repetitions of “Ki Le’olam Chasdo.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דרך אמירתו מתוך שובע, מלבד פסוקי דזמרה שהם חלק מהתפילה. במקום שכרות מצויה אומרים קודם האכילה. וכן לדעת המגן אברהם אם רצו רוב הציבור להשלים, והאליה רבה חולק.
+- **EN** — It is ordinarily said after eating, apart from its regular place in Pesukei Dezimrah. Where drunkenness is common, say it before eating. Magen Avraham likewise has it said before eating when the majority chooses to complete the fast, and Eliyah Rabbah disagrees.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אין מפסיקים אלא כשהגיע שיעור הגשמים קודם חצות, ולא אם רק התחילו אז. הוא מפרש כך לשון הטור והשולחן ערוך ״התחילו״, ומניח את דיוק הלשון בצריך עיון.**
+- **EN** — **The author holds that one stops fasting only if the required rainfall was reached before midday, regardless of when the rain began. He reads Tur and Shulchan Aruch’s word “began” in that sense, while leaving the precise wording open for examination.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלל הגדול נאמר על גשמים שנענו בהם ביום התענית דווקא, לא למחרת ולא בליל הצום קודם עלות השחר. טעם דין הלילה אינו ברור למחבר.**
+- **EN** — **Hallel HaGadol is said when rain answers the fast on the fast day itself, with no recital for rain the next day or the preceding night before dawn. The author is unsure of the reason for the nighttime rule.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שמוסיפים אחר הלל הגדול ״מודים אנחנו לך על כל טיפה וטיפה״, ושוב אין כל יחיד מברך ברכת הגשמים.**
+- **EN** — **Some add “We thank You for every drop” after Hallel HaGadol, after which each individual need not recite the rain blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פסקי תוספות מקדימים ״שיר המעלות הנה ברכו״ ומזכירים ״מעלה נשיאים״. המחבר מקשר זאת לברכת ירידת הגשמים בלילה, ומסתבר לו שהירושלמי מכוון למזמור ״הללויה הללו עבדי ה׳״ שבו נאמר ״מעלה נשיאים״.
+- **EN** — Piskei Tosafos prefaces it with “Shir Hama’alos Hinei Barchu” and mentions “Ma’aleh Nesi’im.” The author links this to the blessing of rainfall at night and thinks the Yerushalmi points to “Hallelu-yah, Hallelu Avdei Hashem,” which contains “Ma’aleh Nesi’im.”
