@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 513
+- **Target:** Orach Chaim, Siman 514
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–512 passed editorial and structural review, totaling 6434 se’ifim.
+- **Review status:** Simanim 1–513 passed editorial and structural review, totaling 6446 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 513 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 514 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1145,3 +1145,9 @@ Siman 510 is complete. All 14 se’ifim passed Hebrew source, bilingual, and str
 Siman 511 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled common benefit and the bathhouse decree, bodily warmth and immersion, incense and food, and scent introduced into articles or liquids. Next is Orach Chaim 512:1.
 
 Siman 512 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled exclusions for non-Jews and animals, inviting versus serving prepared food, one-pot additions, divided dough and compulsory baking, and the public-domain distinction. Next is Orach Chaim 513:1.
+
+This session drafted and checked 300 distinct new se’ifim, Orach Chaim 489:12–513:4, against the pinned official Sefaria Hebrew Git blob `c9485f1b75d369b5cca43a0a97918d449de63f54`. Of these, 296 passed final siman QA and were published. Both GitHub main refs were verified at `6167362c169b7326253743dc57ba62ef19383ee7`, with 6,434 published se’ifim. The local edition contains 6,438 including 513:1–4, which passed batch QA. Resume at 513:5 and review all 12 se’ifim before publishing Siman 513.
+
+The existing continuation was verified active for December 20, 2026 at 16:44:54 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 513:5 and uses the 300-entry checkpoint.
+
+Siman 513 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled preparation and laying across consecutive holy days, mixtures and their exceptions, evidence of laying time, and the distinctions between unlaid eggs and hatched chicks. Next is Orach Chaim 514:1.

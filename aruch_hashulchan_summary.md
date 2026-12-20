@@ -59998,3 +59998,94 @@
 
 - **HE** — **אין מוציאים דרך רשות הרבים לצורך בהמה, ובכרמלית מותר. אין מגבלים מורסן לעופות אלא בשינוי. מטלטלים ונותנים מזונות ראויים לבעלי חיים שמזונותיהם עליו, אבל מזון שאינו ראוי מוקצה אף שיכול להכשירו. יש מחמירים אף בראוי בדוחק.**
 - **EN** — **Do not carry through a true public domain for an animal, but a karmelis is permitted. Mix bran for birds only with an unusual method. One may handle and give suitable food to animals dependent on him. Unsuitable food is muktzeh even if it can be made suitable. Some are strict even regarding feed the animals can eat with difficulty.**
+
+# Orach Chaim — סימן 513
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה שנולדה ביום טוב אין מטלטלים. למחבר זהו גם טעם לשון ״אסור ליגע״, שנגיעה בביצה עגולה מנידה אותה, אף שמוקצה מותר בדרך כלל בנגיעה. הט״ז מבאר שהרמ״א מחלק בין נגיעה לטלטול. יש אוסרים נגיעה אף בלי נענוע כשהיא לצורך המוקצה, עיין סימן ש״י.**
+- **EN** — **Do not handle an egg laid on Yom Tov. The author reads the ban on touching as a consequence of movement, since touching a round egg shifts it, even though ordinary muktzeh may be touched. Taz understands Rema as distinguishing touching from moving. Some forbid touching even without movement when done for the muktzeh item itself. See Siman 310.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה שנולדה ביום טוב אסורה באכילה. בתרנגולת לביצים יש מוקצה ונולד, ואף בעומדת לאכילה אסורה משום הכנה. ביצה נגמרת יום לפני לידתה, וחול מכין לשבת ויום טוב אבל שבת ויום טוב אינם מכינים זה לזה. לכן גזרו על כל שבת ויום טוב משום הסמוכים, ואיסור האכילה עושה אותה מוקצה לטלטול.**
+- **EN** — **An egg laid on Yom Tov may not be eaten. From a laying hen it is muktzeh and newly formed. Even from a hen kept for food it is forbidden because of preparation. An egg finishes forming one day before it is laid. A weekday may prepare for Shabbos or Yom Tov, but Shabbos and Yom Tov may not prepare for each other. The Sages therefore prohibited it on all Shabbosos and festivals because of consecutive cases. Being forbidden to eat also makes the egg muktzeh.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נולדה ביום השני של שבת ויום טוב הסמוכים, אסורה מן התורה משום גמרה ביום הקודם. בשבת או ביום טוב שאינם סמוכים אסורה מדרבנן. נולדה בראשון ואסורה בשני, אין הלידה עצמה הכנה לאסור מן התורה, אלא שתי הקדושות כאחת לעניין ביצה. הכנה היא גמר בריאתה, לא יציאתה.
+- **EN** — An egg laid on the second of consecutive Shabbos and Yom Tov is forbidden by Torah law because it finished forming on the preceding holy day. On a Shabbos or Yom Tov that stands alone, the restriction is rabbinic. An egg laid on the first of the two is forbidden on the second because the days are treated as one sanctity for eggs. Laying itself is not Torah-level preparation, which occurs when the egg finishes forming.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לצורך חול אין דין הכנה כלל, שאין סעודת חול חשובה לכך. לפיכך ביצה הנולדת ביום חול שאחר שבת או יום טוב מותרת אף שנגמרה ביום הקודש.
+- **EN** — Preparation law does not govern a weekday meal, which lacks the required significance. An egg laid on a weekday following Shabbos or Yom Tov is therefore permitted even though it finished forming on the holy day.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה שנולדה ביום טוב אינה בטלה אפילו באלף, שהיא דבר שיש לו מתירין. אף ספק אם נולדה ביום טוב אסור, גם כשנתערב באלף. המחבר מסתפק אם ביום טוב רגיל מועיל ספק ספיקא בדרבנן, שאחד בגוף הביצה ואחד בתערובת, וביום טוב שאחר שבת יסוד האיסור מן התורה.**
+- **EN** — **An egg laid on Yom Tov is not nullified even in a thousand because it will later be permitted. An egg whose laying time is uncertain is likewise forbidden even when mixed into a thousand. The author is unsure whether on ordinary Yom Tov the two rabbinic doubts suffice, one about the egg itself and one about the mixture. On Yom Tov following Shabbos the underlying prohibition is from the Torah.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה קלופה שנולדה ביום טוב ונתבשלה בשוגג בתבשיל, בשישים כנגדה מותר התבשיל והביצה אסורה. באינו מינו דבר שיש לו מתירין בטל בשישים. בקליפתה אין מי ביצה נותנים טעם. לרמ״א הטעם בטל אפילו במינה, כגון נתבשלה עם שאר ביצים.**
+- **EN** — **If a peeled egg laid on Yom Tov was cooked inadvertently in a dish, sixty times its volume permits the dish while the egg remains forbidden. In a dissimilar mixture even something that will later be permitted is nullified at sixty to one. In its shell, the egg water imparts no taste. For Rema absorbed taste nullifies even with the same kind, such as when cooked with other eggs.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה הנותנת גם מראה וגם טעם בתבשיל אינה בטלה, שאז דינה כמינה. לטעם בלבד בטלה אף שמתקנת התבשיל. למחבר בטלה גם כשיתקלקל התבשיל עד שתותר. מותר לכפות עליה כלי בלי לגעת בה ולהנידה.**
+- **EN** — **An egg contributing both appearance and taste is treated as the same kind and is not nullified. If it contributes taste alone it is nullified even if it improves the dish. The author permits nullification if the dish would spoil before the egg becomes permitted. One may cover the egg with a vessel without touching and shifting it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נולדה בראשון של גלויות מותרת בשני, שאחד חול. בראש השנה אסורה בשני ששניהם קדושה ארוכה. בשבת ויום טוב צמודים נולדה בזה אסורה בזה מדרבנן, שאם תותר בשני נמצא הראשון מכין לו, אף שאין לידה הכנה דאורייתא.**
+- **EN** — **An egg laid on the first Diaspora day is permitted on the second, since one of the days counts as a weekday. On Rosh Hashanah it is forbidden both days because they share one extended sanctity. When Shabbos and Yom Tov are consecutive, an egg laid on the first is rabbinically forbidden on the second, since allowing it would have the first prepare for the second, even though laying itself is not Torah-level preparation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נולדה בשבת שלפני שני ימי גלויות, מותרת ביום שני; נולדה ביום חמישי של יום טוב לפני שבת מותרת בשבת. בראש השנה אסורה בכל שלושת הימים.
+- **EN** — If laid on Shabbos before Sunday and Monday Diaspora Yom Tov, it is permitted Monday. If laid on Thursday before Friday Yom Tov and Shabbos, it is permitted on Shabbos. With Rosh Hashanah in the corresponding sequence, it is forbidden all three days.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יצאה רוב הביצה קודם יום טוב וחזרה, הרי היא כילודה ומותרת. בדק הקן מבעוד יום סמוך לחשכה ומצא למחר בהשכמה, אם תרנגול זכר בתוך שישים בתים ואין נהר בלי גשר ביניהם, מותרת, שתולים שנולדה או יצאה רובה ביום, שאין מטילה ממנו בלילה. בלי זכר נגיש אסורה כשבדק, ומותרת כשלא בדק, שרובן מטילות ביום. מצא לאחר ההשכמה, אסורה מספק שמא נולדה היום.**
+- **EN** — **If most of an egg emerged before Yom Tov and went back in, it counts as laid and is permitted. If the nest was checked by daylight just before nightfall and an egg found early next morning, it is permitted when a rooster is within sixty houses and no unbridged river separates them. Presume it was laid or mostly emerged by daylight, since a hen fertilized by a rooster does not lay at night. Without an accessible rooster, it is forbidden if the nest was checked and permitted if it was not, since most hens lay by day. If found later in the day, it is forbidden because it may have been laid that day.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לוקחים ביצים מאינו יהודי בליל ראשון ובליל שני של גלויות, ולא בליל שני של ראש השנה או של שבת ויום טוב סמוכים. ביום ראשון נאמן במסיח לפי תומו שנולדו מאתמול, שהטריות משביחה מקחו, אלא אם יודע שלישראל אסורות של היום. בביצי ישראל שאין לו נגיעה נאמן אף שיודע, ויש אוסרים.**
+- **EN** — **One may obtain eggs from a non-Jew on the first night and the second Diaspora night, but not on the second night of Rosh Hashanah or of consecutive Shabbos and Yom Tov. On the first day a casual statement that they were laid yesterday can be accepted because freshness would increase their value, unless he knows Jews may not buy eggs laid that day. For eggs owned by a Jew, with no stake of his own, he is believed even if he knows the rule, though some disagree.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום השני של שבת ויום טוב הסמוכים אין סומכים על מסיח לפי תומו מפני הכנה דאורייתא. בשני של ראש השנה נאמן באיסור דרבנן. כשהנסיבות מעידות שנולדו מקודם, כגון שיש לו ביצים מרובות, אפשר לסמוך אף בסמוכים, שרוב המוכרים מוכרים ביצים שכבר נולדו.**
+- **EN** — **On the second of consecutive Shabbos and Yom Tov, do not rely on a casual statement because preparation is a Torah prohibition. On the second day of Rosh Hashanah the statement is accepted since the prohibition is rabbinic. If circumstances indicate earlier laying, such as an ample stock of eggs, it may be relied on even on consecutive days, since sellers usually hold eggs already laid.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שחט תרנגולת ביום טוב ומצא ביצים גמורות בתוכה, מותרות אף אחר שבת, שהן כאיבריה ולא נגמרו בשלמות כביצה שיצאה. אפרוח שבקע ביום טוב אסור, וכן ביום טוב שאחר שבת אם בקע בשבת. אינו כעגל המוכן אגב אמו, שהאפרוח בקליפתו אינו ראוי אפילו לכלב. למחבר איסור הכנה ליום הבא מדרבנן כמו בביצה, ולט״ז יש צד דאורייתא.**
+- **EN** — **Fully formed eggs found inside a hen slaughtered on Yom Tov are permitted even after Shabbos. They count as part of the hen and are not fully mature like laid eggs. A chick hatched on Yom Tov is forbidden, as is one hatched on Shabbos for the following Yom Tov. Unlike a calf prepared through its mother, a chick inside its shell is unfit even for a dog. The author treats preparation for the next day as rabbinic as with an egg. Taz considers a Torah prohibition.**
