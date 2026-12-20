@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 564
+- **Target:** Orach Chaim, Siman 565
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–563 passed editorial and structural review, totaling 6900 se’ifim.
+- **Review status:** Simanim 1–564 passed editorial and structural review, totaling 6902 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 564 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 565 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1255,3 +1255,5 @@ Siman 561 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 562 is complete. All 33 se’ifim passed Hebrew source, bilingual, and structural QA. Checked all 33 se’ifim, including vows versus fast acceptance, sunset versus nightfall, individual and congregational Aneinu, customary limits, daytime acceptance and partial-day fasts. Next is Orach Chaim 563:1.
 
 Siman 563 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Distinguished mental intent from verbal acceptance and preserved the author’s discussion of repetition. Next is Orach Chaim 564:1.
+
+Siman 564 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled public-fast classifications, sleep, prior stipulation, and the bad-dream fast exception. Next is Orach Chaim 565:1.

@@ -63642,3 +63642,29 @@
 
 - **HE** — חשש האיסור לרמב״ם הוא משום נדר, ונדר טעון ביטוי שפתיים.
 - **EN** — Rambam’s possible prohibition stems from a vow, which must be spoken.
+
+# Orach Chaim — סימן 564
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית יחיד מתחילה ביום. תענית ציבור במלוא דינה מתחילה מבעוד יום, ולמעשה החמירו כן בתשעה באב ובתעניות הגשמים האחרונות בארץ ישראל. שאר תעניות ציבור מתחילות כתענית יחיד.**
+- **EN** — **An individual fast begins by day. A public fast in the full legal sense begins before nightfall, a rule applied in practice to Tishah B’Av and the later rain fasts in Eretz Yisrael. Other communal fasts begin like an individual fast.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקבלה יאמר ״הריני בתענית יחיד למחר״. אמר ״תענית״ סתם דינה כיחיד, ואם פירש ״תענית ציבור״ מפסיק מבעוד יום.
+- **EN** — One should say “I accept an individual fast for tomorrow.” An unspecified “fast” has the same rule. If one specified “a public fast,” one stops eating before nightfall.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית המתחילה ביום אוכל ושותה עד עלות השחר, אף לאחר סעודת הלילה. שינת קבע מפסקת לאכילה אלא אם התנה שעדיין יאכל. נמנום, או אפילו שינת קבע בתוך הסעודה, אינו מפסיק.**
+- **EN** — **On a fast that begins by day one may eat and drink until dawn even after the evening meal. Regular sleep ends permission to eat unless one stipulated that one would eat again. A brief doze, or even regular sleep during the meal, does not end it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים אף שתייה אחר שינת קבע, והמנהג להתיר בלי תנאי מפני שרגילים לשתות אחר השינה. בתענית חלום יש אומרים שצריך להתחיל מיד כשמקיץ.
+- **EN** — Some also forbid drinking after regular sleep. The custom allows it without a condition because people normally drink after sleeping. Some say that a bad-dream fast begins immediately upon waking.
