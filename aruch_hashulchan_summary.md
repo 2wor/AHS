@@ -61416,3 +61416,73 @@
 
 - **HE** — אין חופרים בריכה לנקז את המים ולהשאיר הדגים, שאין עושים כן לצורך המועד בלבד. חולבים אף בהמות רבות משום קלקול החלב וצער בעלי חיים.
 - **EN** — Do not dig a pond open to drain it and leave the fish, which is not normally done for the festival alone. One may milk even many animals to prevent spoilage and animal suffering.
+
+# Orach Chaim — סימן 534
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מכבסים בחול המועד כדי שיכבסו קודם הרגל וייכנסו בבגדים נקיים. גם בשכח או נאנס אסור מפני מראית עין, אלא כשהסיבה ניכרת ואין חשש שילמדו היתר.**
+- **EN** — **Do not launder on Chol Hamoed, so people will wash beforehand and enter the festival in clean clothes. The rule includes forgetfulness and unavoidable delay because of appearances, unless the reason is evident and will not lead observers to assume a general permission.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא ממרחקים, היוצא משבי או מאסר, מי שחכמים התירו נידויו או נדרו שלא לכבס, מכבסים בפרטי היתר גילוח. כן אבל ששביעי שלו ביום טוב או בשבת ערב יום טוב, וזבים וזבות נדות ויולדות העולים לטהרה. מצאה כתם בחלוקה במועד מכבסת בגדי נידתה כדרכה.**
+- **EN** — **A distant traveler, one released from captivity or prison, and one whose ban or vow against laundering was lifted may launder under the grooming conditions. This also applies to a mourner whose seventh day falls on Yom Tov or the preceding Shabbos, and to zavim, zavos, niddos and women after childbirth reaching purity. A woman who found a stain during the festival may wash her menstrual garments as usual.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לכבס מטפחות ידיים אפילו הרבה כשצריכים להן, שמתלכלכות תדיר. אם יש לו די אסור. ״מטפחות ספרים״: לפירוש אחד סינרי ספרים למי שמותר להסתפר, ולמחבר עדיף לפרש כיסויי ספרי קודש משום כבודם.**
+- **EN** — **One may launder even many hand towels when needed because they soil frequently. If there are enough clean ones, do not. “Cloths of sefarim” can mean barber’s capes for people allowed to take haircuts, but the author prefers sacred-book covers, which may be cleaned out of respect.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכבסים סדיני רחצה ובגדי קטנים הניכרים שמתלכלכים במהרה, וכן בעל חלוק אחד שאין לו להחליף.**
+- **EN** — **One may launder bathing sheets and young children’s clothes, which are known to soil quickly. Someone with only one shirt may wash it because there is no spare.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבעל חלוק אחד אזורו על בגדו החיצוני מוכיח שמכבס את היחיד. המחבר מפרש שההיכר קיים כשמכבס בעצמו בלי חלוק, ולכן אינו מוסרו לאחר לכבס.
+- **EN** — The belt on the sole shirt owner’s outer garment shows that the shirt he is washing is his only one. The author takes the indication to exist when he washes it himself with no shirt on. He therefore should not have another person wash it.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר כיבוס אסור אף בידי אינו יהודי בבית ישראל, ואין נוהגים כמקילים בידי שפחות. כלי פשתן הותרו מפני קלות כיבוסן לדעה אחת, אבל מנהגנו לאסור, ואפשר שהוא מעיקר הדין לדעה המחמירה ולא מנהג הניתר.**
+- **EN** — **The author prohibits laundering even by a non-Jew in a Jewish home, despite a practice elsewhere allowing servants to do it. One view permits linen because washing it is easy. The local custom prohibits it, possibly as an adoption of the stricter legal view, in which case the custom cannot be released.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למותר לכבס מותר בנתר ואהל. בגיהוץ המחבר מסתפק. כביסה על הנהר מותרת בגלוי כשהיא טובה יותר ומוכרחת להיות שם, ויש מגבילים לפשתן. בגדי קטנים ודברים שהיתרם ניכר מותר בגלוי. במקרים אישיים שאינם ידועים מכבס בצינעה שלא על הנהר.**
+- **EN** — **Permitted laundering may use cleansing agents. The author is unsure about pressing. Washing at the river may be public where cleaning is better there and publicity unavoidable, though some limit this to linen. Children’s clothes and other visibly permitted items may be washed openly. Where the personal justification is not known, wash privately away from the river.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף המותרים מכבסים רק כפי הצורך במועד. חיתולים שקטנים מטנפים כל שעה מותר לכבס הרבה יחד בלי שיעור קבוע. לבגדי ילדים רגילים יש גבול, ואין להוסיף על הנצרך.**
+- **EN** — **Even those allowed to launder wash only what the festival requires. Many diapers that become soiled continually may be washed together without a fixed limit. Ordinary children’s clothes have a predictable need, and do not wash more.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מביאים מן האומן מה שצריך במועד, כגון מצעים וכלי אוכל. מה שאינו צריך אין מביאים אף בתוך החצר או מאומן אינו יהודי, משום טרחה וחשד שניתנו ותוקנו במועד. שכר האומן מותר לשלם, וכשאין לו מה לאכול חייב לשלם, ומשאיר את הכלים אצלו.**
+- **EN** — **Retrieve festival needs from an artisan, such as bedding and tableware. Do not retrieve unneeded goods even within the same courtyard or from a non-Jewish artisan, because of needless effort and suspicion they were given and repaired during the festival. One may pay the artisan, and must if he lacks food, while leaving the items there.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אינו מאמינו מניח בבית הסמוך, ואם חושש לגניבה יעביר לחצר אחרת. אין לו מקום אחר, יביא לביתו בצינעה בלבד.
+- **EN** — If he does not trust the artisan, leave them in a nearby house. If theft there is feared, move them to another yard. If there is nowhere else, bring them home privately.
