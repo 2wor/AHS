@@ -55885,3 +55885,40 @@
 
 - **HE** — **למנהג קטניות אין אוכלים חרדל גם אם הכינוהו קודם פסח. היתר מעט קטניות בתערובת אינו חל כשהחרדל עיקר התערובת.**
 - **EN** — **Under the kitniyos custom, mustard is avoided even if prepared before Pesach. The leniency for a bit of kitniyos in a mixture does not apply when mustard is the principal ingredient.**
+
+# Orach Chaim — סימן 465
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המזין בהמה, חיה או עוף בחמצו בפסח עובר באיסור הנאה ובבל ייראה ובל יימצא, אף אם עשה כן דרך אינו יהודי או מחוץ לחצר. מכירה אינה מועילה לבהמה שנשארה ברשותו, כבסי׳ תמ״ח. מאכיל תפוחי אדמה, קטניות, כוסמת, תבן קצוץ או מוץ. לבישול תבן ומוץ נהגו בידי אינו יהודי ובתנור אחר מחשש גרעין.**
+- **EN** — **Feeding one’s chametz to an animal or bird on Pesach violates the prohibition of benefit and both possession prohibitions, even through a non-Jew or outside one’s courtyard. A sale does not solve this for an animal remaining on the Jew’s premises, as in Siman 448. Feed potatoes, kitniyos, buckwheat, chopped straw or chaff. For cooking straw or chaff, the local practice used a non-Jew and another oven because of possible stray grain.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לתת תבואה, קמח או סובין יבשים במקום יבש. אחר האכילה מטאטא שיירים פן יירטבו. משעה שישית בערב פסח אין שורים מורסן לעופות, אף אם רוצה להאכיל מיד, מחשש חימוץ.**
+- **EN** — **Dry grain, flour or bran may be given in a dry place. Sweep leftovers afterward lest they become wet. From the sixth hour on Erev Pesach, do not soak bran for poultry, even for immediate feeding, because of fermentation.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חליטה ברותחים מותרת מעיקר הדין והגאונים אסרו. נכון שלא לתת מים לשתייה כל עוד התבואה היבשה לפניהם, שמא יטפטפו עליה מפיהם. אחר האכילה מכבד היטב ואז נותן לשתות.**
+- **EN** — **Scalding in boiling water is permitted by strict law but the Geonim forbade it. Preferably keep drinking water away while the animals have dry grain before them, so it does not get wet from their mouths. Sweep the site thoroughly afterward, then provide water.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משעה שישית בערב פסח אין שורים סובין לשפשוף הגוף. מעיקר הדין אפשר לשפשף ביבשים על גוף מזיע, שאין זיעה כמים, אך לא לאחר רחיצת הגוף. מסירים את הסובין ומשליכים למקום מטונף לפני רחיצה. בזמנו אין בקיאים בכך ואין לעשות כן כלל.**
+- **EN** — **From the sixth hour on Erev Pesach, do not soak bran for rubbing on the body. Strict law allows dry bran on perspiring skin, since sweat is not water, but not on skin wetted by bathing. Remove the bran and discard it in a filthy place before washing. The author rules against doing this at all in his day because the necessary care is no longer familiar.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפשף אווז לח במורסן בפסח, כולו אסור מחשש משהו שנשאר בנקבים. בערב פסח מותר לאוכלו בשישים. אין מהבהבים עוף בקש בפסח שמא יש בו גרעין שיתן טעם. בדיעבד מותר, אף אם נמצאו גרעינים מחומצים במקום אחר מאותו קש.**
+- **EN** — **If a damp goose was rubbed with bran on Pesach, it is entirely forbidden because a trace may remain in pores. On Erev Pesach it may be eaten at sixty to one. Do not singe poultry with straw on Pesach lest a kernel impart flavor. After the fact it is permitted even if fermented kernels were found in another part of that straw.**
