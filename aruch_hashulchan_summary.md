@@ -59212,3 +59212,54 @@
 
 - **HE** — **שולחן רגיל על רגליו מותר. שולחן בעל דפנות המגיעות לארץ צריך שינוי כשצריך לאוויר מתחתיו. אם אין צריך לאוויר, המחבר מכריע שמותר אפילו בדפנות. כשנשאר פחות משלושה טפחים לקרקע, יש מחמירים משום לבוד ויש אומרים שאין לבוד להחמיר.**
 - **EN** — **A regular table may be placed on its legs. A table with sides reaching the ground requires an unusual order if the space underneath is needed. The author permits even sides reaching the ground when the space is unnecessary. Where the gap is under three handbreadths, some apply lavud stringently and others apply it only for leniency.**
+
+# Orach Chaim — סימן 503
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מכינים מיום טוב לחבירו אף בטרחה שאינה מלאכה, וכל שכן אפייה ובישול, שמא השני חול ולמעשה אנו בקיאים בקביעת החודש. אף בשני ימי ראש השנה קדושה אחת לחומרא, ואין להקל בהכנה כשם שהקלו בעירוב תחומין. מיום טוב לשבת צריך עירוב תבשילין, ומיום טוב שני לחול אסור.**
+- **EN** — **Do not prepare from one festival day to the next even by effort that is not labor, and certainly do not bake or cook, since the second day may be a weekday and the calendar is now known. Rosh Hashanah’s two days are one sanctity for stringency, so the boundary eruv leniency does not extend to preparation. From Yom Tov to Shabbos an eruv tavshilin is needed. Preparation from the second day for a weekday is forbidden.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממלא קדרה בשר או חבית מים אף שצריך רק חלק, שכולה מתבשלת בטרחה אחת, אפילו כשהתוספת אינה משביחה, כמים. והלכה כרבי שמעון בן אלעזר שהתיר גם ריבוי מלאכות באפייה כשהתנור המלא משביח את הפת הנצרכת. מילוי הכלי בכמה נתינות מותר למחבר, אבל שאיבה חוזרת מן הבאר אסורה.**
+- **EN** — **Fill a pot with meat or a barrel with water even if only part is needed, since all cook in one effort, even where the excess brings no improvement, as with water. The law follows Rabbi Shimon ben Elazar, allowing extra baking acts where a full oven improves the bread needed that day. The author allows filling the vessel in several pours, but prohibits repeated drawing from the well.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשחוט בשביל מקצת בשר, שאי אפשר לכזית בלי שחיטת כולה. יכול לבשל כמה קדרות ולאכול מעט מכל אחת, בכפוף לדיני הערמה. כשההיתר רק משום טרחה אחת, אין להוסיף מים אחרי שהעמיד על האש. בבשר ובפת אפשר להוסיף אז כשהתוספת משביחה את הנצרך, ואף להעביר בשר לקדרה גדולה. בתנורים שלנו ריבוי פת אינו משביח, ואין לאפות יותר מצורך היום.**
+- **EN** — **One may slaughter an animal for a portion of meat because even a kezayis requires slaughtering it all. One may cook several pots and eat some from each, subject to limits on circumvention. If the permission rests only on one effort, do not add water once the pot is on the fire. Add meat or bread then where it improves what is needed, and even transfer meat to a larger pot to add more. Our ovens do not improve bread by being full, so bake only what is needed that day.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מותר למלא קדרה המשביחה את מנת היום אף שאמר בפירוש שהיתר למחר. לרוקח אין לומר שהחלק האחר למחר, שהדיבור מגלה את ההערמה, אף שכוונה שאינה גלויה אינה מעכבת.**
+- **EN** — **Tur permits filling a pot that improves the day’s portion even if one expressly says the rest is for tomorrow. Rokeach prohibits saying that the extra is for tomorrow, since the statement exposes the device, though a purpose kept to oneself does not invalidate.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר הסעודה אין לבשל ולומר שיאכל כזית, שההערמה ניכרת. המחבר מסביר שלטור קודם הסעודה הבישול עצמו אינו נראה כהערמה, ולכן אף אמירה רגעית על צורך מחר אינה אוסרת.**
+- **EN** — **After the meal do not cook on the stated ground that one will eat a kezayis, since the device is obvious. For Tur, the author explains that before the meal the cooking itself does not reveal a device, so even a fleeting statement about tomorrow does not prohibit it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר ובישל או שחט אחר הסעודה ואכל כזית, מותר לאכול את הנותר בערב אף בשני ימי ראש השנה. יש אוסרים אף בדיעבד, והמחבר אינו פוסק כן, שהרי במסוכנת התירו את המעשה לכתחילה.**
+- **EN** — **If he went ahead and cooked or slaughtered after the meal and ate a kezayis, the remainder may be eaten that evening even over Rosh Hashanah. Some prohibit even after the fact. The author does not follow them, citing the initial permission with an endangered animal.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קודם הסעודה יש מצריכים צורך אמיתי במנת היום. המנהג לבשל אף כשיש לו מאכלים אחרים, ולאכול מעט מן החדש כדרך אכילה ולא טעימה בלבד. למקילים יכול להכין כמה קדרות ולאכול כזית מכל אחת. יש מגבילים מיום טוב ראשון לשני, והמחבר אינו מחלק כשמותר לבשל ולאכול מן התבשיל ביום עצמו.**
+- **EN** — **Before the meal some require genuine need for today’s portion. The practice allows cooking even when other food is available, eating some of the new food in the ordinary manner rather than merely tasting. The lenient view allows several pots with a kezayis eaten from each. Some limit the practice to the first festival day for the second. The author sees no distinction when the cooking is permitted and some is eaten on the day itself.**

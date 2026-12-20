@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 503
+- **Target:** Orach Chaim, Siman 504
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–502 passed editorial and structural review, totaling 6331 se’ifim.
+- **Review status:** Simanim 1–503 passed editorial and structural review, totaling 6338 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 503 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 504 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1125,3 +1125,5 @@ Siman 500 is complete. All 13 se’ifim passed Hebrew source, bilingual, and str
 Siman 501 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the source distinctions for preparing and collecting wood, splitting methods, vessel fragments and shells, and relighting wicks on consecutive holy days. Next is Orach Chaim 502:1.
 
 Siman 502 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled generating and transferring fire, wet and dry wood uses, unseasoned pottery, and temporary structures with needed space below. Next is Orach Chaim 503:1.
+
+Siman 503 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked increased quantities versus fresh labor, improvement to present portions, and the timing, intent and actual eating needed for each exception. Next is Orach Chaim 504:1.
