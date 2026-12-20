@@ -57220,3 +57220,31 @@
 
 - **HE** — אבד האפיקומן יאכל כזית ממצה אחרת השמורה לפחות משעת לישה, ועדיף מן השמורה מקצירה כשיש לו.
 - **EN** — If the afikoman was lost, eat a kezayis of another matzah guarded at least from kneading, using matzah guarded from harvest when available.
+
+# Orach Chaim — סימן 478
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אוכלים אחר האפיקומן, ואין שותים אלא מים ושתי כוסות הסדר הנותרות, כדי לשמור טעם המצה כדרך הפסח. אין אוכלים אפיקומן בשני מקומות, כשם ששינה מפסקת.**
+- **EN** — **After afikoman, do not eat, and drink only water and the remaining two Seder cups, to preserve the taste of matzah as with the offering. Do not eat it in two places, just as sleep interrupts it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אוכלים אפיקומן בשני שולחנות אף בחדר אחד. יחיד שישן משהתחיל אינו חוזר לאכול. בחבורה שישנו מקצתם חוזרים, ואם נרדמו כולם לא יחזרו. נתנמנמו אף כולם, עונים לקורא ואינם משיבים סברה, חוזרים. אין מקפידים על מעבר מקום או שינה בשאר הסעודה.**
+- **EN** — **Do not eat afikoman at two tables even in one room. A lone eater who fell asleep after starting does not resume. If some members of a group slept they may resume, but if all fell asleep they may not. Mere dozing, when they respond to a call but cannot answer a question requiring thought, allows resumption even if everyone dozed. The rest of the meal is unaffected by changing places or sleeping.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — שם ״אפיקומן״ על המצה האחרונה רומז שזה המאכל האחרון ואין להביא עוד.
+- **EN** — Calling the last matzah afikoman alludes to its being the final food, after which nothing further is served.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכל אחריה אינו חייב לחזור ולאכול. יש מתירים כל משקה, והמחבר מתיר מיני מים כסודה ולימונדה, וכן משקה ליקריץ וכיוצא בו אחר הסדר. עיין סימן תפ״א.**
+- **EN** — **If he ate afterward, he need not eat afikoman again. Some permit all beverages. The author permits types of water such as seltzer and lemonade, and licorice drinks and similar drinks after the Seder. See Siman 481.**
