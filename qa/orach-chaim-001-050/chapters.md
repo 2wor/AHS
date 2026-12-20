@@ -25,6 +25,7 @@
 | 21 | 7 | 7 | 929 | 616 → 640 | 1002 → 1035 | 66.3% → 68.9% |
 | 22 | 3 | 3 | 360 | 311 → 236 | 470 → 434 | 86.4% → 65.6% |
 | 23 | 4 | 4 | 345 | 281 → 274 | 444 → 432 | 81.4% → 79.4% |
+| 24 | 4 | 2 | 336 | 298 → 269 | 479 → 435 | 88.7% → 80.1% |
 
 ## Siman 1
 
@@ -132,3 +133,7 @@ Verified the prior audit example in 22:1 and condensed it while retaining the re
 ## Siman 23
 
 Checked 23:3 independently and reduced repetition without dropping the three objections. Distinguished ordinary fringed clothes from a tallit dedicated to the mitzvah, and the pallbearers’ custom from the rule in a cemetery. Structural QA passed.
+
+## Siman 24
+
+Checked the procedure of holding the tzitzit and distinguished requirements from customs. Tightened the flagged symbolic passage in 24:4 while preserving its textual anchors, numerical argument, ethical consequence, and final prohibition. Structural QA passed.

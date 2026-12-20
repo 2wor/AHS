@@ -3752,8 +3752,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הלובש בגד שחייב בציצית בלי ציצית עובר בחמישה עשה (מנחות מ״ד ע״א), והוא מן השבעה שנחשבים כמורחקים (פסחים קי״ג ע״ב). החיוב הוא בלבישת בגד החייב בציצית, ומכל מקום טוב ונכון לכל אדם ללבוש טלית קטן כל היום וטלית גדול בשעת התפילה על כל בגדיו, כדי שיראה את הציציות.**
-- **EN** — **Someone who wears a garment that requires tzitzit without them transgresses five positive commands (Menachot 44a) and is among the seven considered as if shunned (Pesachim 113b). The obligation applies when one wears a garment that requires tzitzit. It is nevertheless proper for everyone to wear a tallit katan all day and to wear a tallit gadol over all one’s clothes during prayer so one can see the tzitzit.**
+- **HE** — **הלובש בגד שחייב בציצית בלי ציצית עובר בחמישה עשה (מנחות מ״ד ע״א), והוא מן השבעה שנחשבים כמורחקים (פסחים קי״ג ע״ב). וטוב ונכון לכל אדם ללבוש טלית קטן כל היום וטלית גדול בשעת התפילה על כל בגדיו, כדי שיראה את הציציות.**
+- **EN** — **Someone who wears a garment that requires tzitzit without them transgresses five positive commands (Menachot 44a) and is among the seven considered as if shunned (Pesachim 113b). It is proper for everyone to wear a tallit katan all day and to wear a tallit gadol over all one’s clothes during prayer so one can see the tzitzit.**
 
 ### טעם הדין / Rationale
 
@@ -3781,11 +3781,11 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — עשרת הקשרים בשתי הציציות רומזים לעשר הספירות הקשורות והמאוחדות זו בזו, שכולן מאורו הגדול של ה׳ וקשורות כשלהבת בגחלת. שישה עשר קצות חוטים ועשרה קשרים עולים לעשרים ושש, כמניין השם בן ארבע האותיות של ה׳. בשוחר טוב יש רמז לאחיזה כנגד הלב, ״והיו הדברים האלה אשר אנכי מצוך היום על לבבך״.
-- **EN** — The ten knots of the two tzitzit allude to the ten sefirot, bound and united with one another, all from Hashem’s great light and linked like a flame to a glowing coal. Sixteen strand ends and ten knots total twenty-six, the numerical value of the four-letter Name of Hashem. Shocher Tov finds an allusion to holding the fringes against the heart in “These words which I command you today shall be upon your heart.”
+- **HE** — עשרת הקשרים רומזים לעשר הספירות, המאוחדות באור ה׳ כשלהבת בגחלת. עם שישה עשר קצות החוטים מניינם כ״ו, כמניין שם ה׳ בן ארבע האותיות. שוחר טוב רומז לאחיזתן כנגד הלב מן ״על לבבך״.
+- **EN** — The ten knots allude to the ten sefirot, united in Hashem’s light like a flame bound to a coal. With the sixteen strand ends, they total twenty-six, the numerical value of Hashem’s four-letter name. Shocher Tov sees “upon your heart” as an allusion to holding the fringes against the heart.
 
-- **HE** — גדול עונשו של המבטל מצוות ציצית, ועליו נאמר ״לאחוז בכנפות הארץ, וינערו רשעים ממנה״ (איוב ל״ח י״ג). הזהיר במצווה זוכה ורואה פני שכינה.
-- **EN** — The punishment for neglecting the mitzvah of tzitzit is severe. The author applies to it the verse “to take hold of the corners of the earth, so the wicked are shaken out of it” (Job 38:13). One who observes the mitzvah carefully merits beholding the Divine Presence.
+- **HE** — המבטל את המצווה נענש בחומרה, כעניין ״לאחוז בכנפות הארץ, וינערו רשעים ממנה״ (איוב ל״ח י״ג). הזהיר בה זוכה לראות פני שכינה.
+- **EN** — Neglecting the mitzvah has severe consequences, as indicated by “to take hold of the corners of the earth, so the wicked are shaken out of it” (Job 38:13). One who observes it carefully merits to behold the Divine Presence.
 
 # Orach Chaim — סימן 25
 
