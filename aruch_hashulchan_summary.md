@@ -59079,3 +59079,136 @@
 
 - **HE** — **לרמ״א מותר להדליק שוב לפידים ופתילות שכבו ביום הראשון, גם בשני של ראש השנה ומיום שבת ליום טוב, שגוף הפתילה כבר בעולם. הטור ומהרש״ל אוסרים משום הכנה. לפתילות שלנו אין יתרון מכיבוין, ולמחבר מותר לכל הדעות.**
 - **EN** — **Rema allows relighting torches and wicks that went out on the first day, even on the second day of Rosh Hashanah or on Yom Tov after Shabbos, since the wick already existed. Tur and Maharshal prohibit because the first lighting improved it for the next day. The author permits modern wicks on either view since prior use does not improve them.**
+
+# Orach Chaim — סימן 502
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוציאים אש חדשה ביום טוב מעצים, אבנים, עפר, רעפים ומים. בכלל זה חיכוך עצים ואבנים, האור היוצא מקרקע קשה או מחומר הטמון בעפר, רעפים מלובנים והדלקה בריכוז חום השמש דרך זכוכית ומים.**
+- **EN** — **Do not produce new fire on Yom Tov from wood, stones, earth, tiles or water. This includes friction from wood or stones, flame produced by hard ground or material buried in earth, heated tiles, and ignition by focusing sunlight through glass and water.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י, ר״ן וראב״ד הטעם משום נולד. הרמב״ם אוסר גם בחיכוך מתכות וכיוצא בו, ומנמק שהותר להבעיר מאש מצויה בלבד, ויצירת אש אפשר להקדים. המחבר תמה למה שינה מטעם הגמרא ״דקא מוליד״.
+- **EN** — Rashi, Ran and Raavad attribute the restriction to newly produced fire. Rambam includes striking or rubbing metals and similar means, explaining that kindling from an existing flame alone was authorized because new fire can be produced beforehand. The author asks why Rambam used language differing from the Gemara’s reference to producing a new flame.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר הרמב״ם מבאר למה היתר בישול והבערה אינו מתיר יצירת אש: אפשר לבשל מאש מצויה מנר או גחלת, והכנת אש אפשרית מאתמול. במכשיר שאפשר להקדים האיסור מן התורה, ואף אם כאוכל נפש עצמו אסור מדרבנן. ״מתוך״ שייך בהבערה מאש מצויה בלבד.
+- **EN** — The author reads Rambam as explaining why the cooking and kindling permissions stop short of creating fire. Cooking can use an existing lamp or coal, and fire could be prepared in advance. This is forbidden by Torah law if classified as preparatory, or at least rabbinically if classified as food preparation itself. Mitoch applies only to kindling from an existing fire.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגיד משנה האיסור להוליד אש, אבל אם הוציאה מותר להשתמש בה בדיעבד. המחבר מסביר ששלהבת אין בה ממש לחול עליה איסור נולד, שלא כשברי כלים וגרעינים. הט״ז אוסר אף בדיעבד, והמחבר מכריע כמגיד משנה.**
+- **EN** — **Maggid Mishneh prohibits creating the flame but allows using it after the fact. The author explains that a flame has no substance on which the status of a newly formed object could attach, unlike fragments and pits. Taz forbids even after the fact. The author follows Maggid Mishneh.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים פחמים ביום טוב, לרש״י משום הכנת כלי לצורפים ולר״ן משום כיבוי. מותר להדליק פחמים צוננים. אין נופחים במפוח אומן אלא בשפופרת. הרא״ש מתיר מפוח קטן של בעל הבית, הטור אוסר, והמנהג כבית יוסף להשתמש בו בהיפוך.**
+- **EN** — **Do not make charcoal on Yom Tov. Rashi treats this as preparing a tool for smiths, and Ran as extinguishing. One may kindle cold charcoal. Do not blow with a professional bellows, but use a tube. Rosh allows a small household bellows, Tur prohibits, and the custom follows Beis Yosef in using it inverted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר ללבות בפה או בנוצות קשות קשורות. שלהבת היוצאת מגחלת בוערת בליבוי אינה נולד, שכבר מצויה בה.
+- **EN** — One may fan the fire by mouth or with hard feathers tied together. A flame emerging through fanning an already burning coal is not newly produced, since it was already present.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מציתים גפרור בחיכוך. נהגו להציתו בנגיעה בגחלת בוערת. המחבר מעלה ספק אם האש יוצאת מן הגחלת או שהגחלת מעוררת את כוח הגפרור, ומצדד בהיתר מפני סיוע האש המצויה, ובפרט לרמב״ם. משום שימוש זה אין הגפרורים מוקצים.**
+- **EN** — **Do not strike a match. The accepted practice lights one by touching it to a burning coal. The author considers whether the flame passes from the coal or the coal activates the match, and favors the leniency because existing fire contributes, especially under Rambam’s reasoning. This permitted use keeps matches from being muktzeh.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לכסות אש בכלי או בעפר מוכן לצורך היום כשאין כיבוי ודאי. אם כבתה במקרה, אינו מתכוון ואינו צריך לכיבויה. לא יכסה לצורך יום טוב שני או לחול, ולא בכיסוי שבוודאי מכבה חלק גם לצורך היום. פרטי כיבוי בסימן תקי״ד.**
+- **EN** — **One may cover a fire with a vessel or prepared earth for the same day if extinguishing is not inevitable. If it happens, it was neither intended nor needed. Do not cover for the second festival day or a weekday, and do not cover in a manner that certainly extinguishes part even for the same day. See Siman 514.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לשמוט מתוך המדורה עץ שהאש עדיין לא אחזה בו, שהעצים נפרדים. אין זה כשמן שבנר שכולו מחובר, ואסור להסתפק ממנו משום כיבוי. כן דעת הרמב״ם והטור.**
+- **EN** — **One may withdraw wood from a fire before that piece catches, since the pieces are separate. Lamp oil is a single connected supply and drawing from it is forbidden as extinguishing. Rambam and Tur agree.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מדייקים היתר לסלק עץ דולק כשהעצים אינם אגודים או בעצים גסים. המחבר דוחה, ו״אגודה״ ברמב״ם אף במונחים יחד. כל עץ שהאש אחזה בו אסור לסלק משום כיבוי, דק או גס, אגוד או נפרד.**
+- **EN** — **Some infer that a burning piece may be removed when the wood is unbound or coarse. The author rejects this, reading Rambam’s bundle as including pieces simply lying together. Removing any piece that already caught is extinguishing, regardless of its size or whether it is bound.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר להעביר עץ דולק מצד לצד במדורה, שאינו מתכוון לכבות ואין הכיבוי ודאי. להסירו מן המדורה לגמרי כשעתיד לכבות אסור. פתילה שמוציא מנר כדי ליתנה באחר נכבית מיד ואסורה.**
+- **EN** — **Rema allows transferring a burning log within the fire, because extinguishing is unintended and not inevitable. Removing it altogether when it will go out is forbidden. Moving a wick from a lamp to another is forbidden because it goes out immediately.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים ליטול אוד להאיר כשכיבויו אינו אלא גרמא ואינו ודאי. המנהג להיזהר, ומותר להעביר בתוך המדורה או למדורה אחרת. המחבר מבחין בין עץ עבה העתיד לכבות בחוץ, שאסור להוציאו להאיר, ובין עצים דקים ורחבים הצפויים לדלוק עד תומם, שמותר.**
+- **EN** — **Some permit taking a firebrand for light if extinguishing is merely indirect and uncertain. The practice is to avoid it, although transferring within a fire or to another fire is allowed. The author distinguishes a thick log expected to go out outside the fire, which may not be taken for light, from very thin broad slats expected to burn through, which are permitted.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור עצים לחים שאינם ראויים להסקה מוקצים כאבנים אף למתירי מוקצה, ואין סומכים בהם קדרה או דלת. יבשים הראויים להסקה מותרים לכל שימוש.**
+- **EN** — **For Tur, wet wood unfit to burn is muktzeh like stones even for authorities lenient about muktzeh, and may not prop a pot or door. Dry wood suitable for fuel may be put to any use.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ולרמב״ם אין מטלטלים עצים לתשמיש כגון סמיכת קדרה אף כשהם יבשים, אלא להסקה. המחבר מסביר שהגבילו לשימוש זה כדי שלא יבואו לטלטל גם עצים לחים וצרורות.**
+- **EN** — **Rif and Rambam bar moving wood for uses such as propping pots even when dry, reserving it for fuel. The author explains this safeguard as preventing people from handling wet wood and stones as well.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענף חד יבש מותר כשיפוד, ולח אסור. לטור מכאן שכל שימוש ביבש מותר, ולרמב״ם היתר זה דווקא לצלייה משום אוכל נפש, ושאר תשמיש אסור.**
+- **EN** — **A sharp dry twig may serve as a roasting spit, but a wet twig may not. Tur derives permission for other uses of dry wood, while Rambam limits this permission to roasting because it is food preparation.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין סומכים קדרה ודלת בבקעת, כדרך הרמב״ם. הרמ״א מתיר לצלות בענף יבש, ולהסיק אף עץ לח עם שאר עצים בהיסק גדול. כשאינו ראוי להסקה בפני עצמו אין משתמשים בו כשיפוד. כך מפרש המחבר על פי הר״ן.**
+- **EN** — **Beis Yosef forbids propping a pot or door with a log, following Rambam. Rema allows roasting with a dry twig and burning even wet wood with other fuel in a large fire. Wood unfit to burn on its own may not be used as a spit. The author reads Rema this way on the basis of Ran.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור אין מבשלים בקדרת חרס חדשה קודם שהרתיחוה מערב יום טוב, שהבישול הראשון מחזק אותה. יש חולקים, ולבית יוסף בקדרות שלנו שנגמרו אצל היוצר מותר. לרמ״א נהגו להחמיר אלא בשעת הדחק, ומבשלים בהן קודם החג. יש מחלקים בין מזוגגות שכבר נתחזקו לשאינן מזוגגות. אין לו קדרה אחרת, מותר לבשל בחדשה.**
+- **EN** — **Tur bars cooking in a new clay pot unless boiled before Yom Tov, since first cooking strengthens it. Some disagree, and Beis Yosef permits pots fully finished by the maker. Rema records a stricter practice except in pressing circumstances, so people cook in the pots before the festival. Some distinguish already hardened glazed pots from unglazed ones. If there is no other pot, the new one may be used.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים אוהל עראי ביום טוב. עצי מדורה ייתן בערבוב או יסדר מלמעלה למטה, בלי להעמיד תחילה צדדים ואחריהם גג. יחזיק קדרה וייתן אבנים תחתיה, ולוחות מיטה יחזיק ויכניס רגליים בעלות דפנות תחתיהם. אף ביצים המסודרות כמגדל לצלייה יסדר מלמעלה למטה. באלו צריך לאוויר שתחתיהם, לאש או להנחת מנעלים.**
+- **EN** — **Do not construct a temporary shelter on Yom Tov. Pile firewood loosely or assemble from the top down, without setting up sides and then a roof. Hold the pot and place its stones below it. Hold the bedboards and insert supports with sides beneath them. Even eggs stacked in tiers for roasting should be arranged from the top down. These cases make use of the space beneath, for fire or for storing shoes.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שולחן רגיל על רגליו מותר. שולחן בעל דפנות המגיעות לארץ צריך שינוי כשצריך לאוויר מתחתיו. אם אין צריך לאוויר, המחבר מכריע שמותר אפילו בדפנות. כשנשאר פחות משלושה טפחים לקרקע, יש מחמירים משום לבוד ויש אומרים שאין לבוד להחמיר.**
+- **EN** — **A regular table may be placed on its legs. A table with sides reaching the ground requires an unusual order if the space underneath is needed. The author permits even sides reaching the ground when the space is unnecessary. Where the gap is under three handbreadths, some apply lavud stringently and others apply it only for leniency.**
