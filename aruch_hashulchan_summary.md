@@ -53904,3 +53904,236 @@
 
 - **HE** — **חמץ נוקשה אף בעין מותר לאחר פסח באכילה ובהנאה, שאינו בכלל בל ייראה, אלא שאינו ראוי לאכילה. הרמ״א הזכיר נמנעים ממשחק קלפים על השולחן בפסח מחשש נפילת נוקשה. לשולחן ערוך פידיאו״ש חמץ גמור ואסורים בהנאה אחר פסח, והמחבר לא ידע מהו מאכל זה.**
 - **EN** — **Inferior chametz is permitted in principle even to eat or benefit from after Pesach, because bal yera’eh never applied, though it is not fit to eat. Rema mentions those who avoid playing cards on the table on Pesach lest inferior chametz fall into the food. The Shulchan Aruch classifies fide’os as full chametz and forbids benefit after Pesach. The author did not identify the food.**
+
+# Orach Chaim — סימן 448
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ של אינו יהודי שעבר עליו הפסח מותר אף באכילה, בכפוף לדין פת עכו״ם שביו״ד קי״ב. חמץ של ישראל שעבר עליו הפסח אסור בהנאה מדרבנן אף אם ביטלו. גם חמץ של ישראל עבריין אסור לכל ישראל, ומכירה לו כמכירה לישראל, שהרי ישראל הוא. בן לאם שאינה יהודייה דינו כמותה.**
+- **EN** — **A non-Jew’s chametz kept over Pesach may even be eaten, subject to the rules for non-Jewish bread in Yoreh Deah 112. A Jew’s chametz kept over Pesach is rabbinically prohibited for benefit even if renounced. This also binds all Jews for chametz of a Jew who has abandoned observance, and a sale to him is a sale to a Jew. A child of a non-Jewish mother has her status.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ בשותפות ישראל ואינו יהודי שחלקו אחר פסח, חלק האינו יהודי מותר משום ברירה בדרבנן, ושל ישראל אסור. השאגת אריה הציע להקל גם לישראל מספק, והמחבר דוחה שאי אפשר להתיר שני חלקים כשבאירוע אחד ודאי אחד מהם אסור.**
+- **EN** — **When a Jew and a non-Jew divide jointly held chametz after Pesach, the non-Jew’s share is permitted by retroactive designation in rabbinic law, and the Jew’s share is forbidden. Shaagas Aryeh suggests leniency for the Jew’s share on grounds of doubt. The author rejects permitting both portions in one transaction when one is certainly forbidden.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני ישראלים שותפים שרק אחד מכר חלקו לאינו יהודי, אחר החלוקה חלקו של המוכר מותר מדין ברירה, והשני אסור. גר שמת קודם האיסור ובזזו נכסיו ונמצא בהם חמץ לאחר הפסח, החמץ מותר. מת לאחר זמן האיסור אסור.**
+- **EN** — **If two Jews shared chametz and only one sold his portion to a non-Jew, after division the seller’s portion is permitted through retroactive designation, and the other portion is prohibited. If a convert died before the cutoff and chametz was found after Pesach in the estate that others took, it is permitted. If he died after the cutoff it is prohibited.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגוזל חמץ מן הגר קודם מותו וזכה בו במותו קודם הפסח, החמץ אסור מפני שעבר עליו הגזלן. אף מכירת חמצו של הגר אינה כוללת חמץ שנגזל קודם שנתייאש, שאין הבעלים יכולים למכור דבר שאינו ברשותם.
+- **EN** — If someone robbed the convert of chametz and acquired it when the convert died before Pesach, the chametz is prohibited because the robber kept it over Pesach. Selling the convert’s chametz does not include stolen chametz he had not given up on, because the owner cannot sell property outside his control.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי המביא דורון חמץ אפילו ביום טוב אחרון, לא יקבל ולא יראה שחפץ בו. קיבלו אסור בהנאה, ואם רק הניחו בביתו בלא קבלה מותר לזכות בו לאחר פסח. המביא למכור צריך למונעו מלהניח חמץ בבית, חוץ מאלם שמתיירא למחות בו, שדינו כמתנה.**
+- **EN** — **If a non-Jew brings a gift of chametz even on the final Yom Tov, do not accept it or show that it is wanted. If accepted, benefit is forbidden. If it was only left inside without acceptance, it may be acquired after Pesach. If brought for sale, prevent its being left in the house, except where the seller is intimidating and it is unsafe to object, as with a gift.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במתנה או במכירה כפויה טוב לומר שאין רצונו שתקנה לו רשותו. אף אם לא אמר אינו קונה, שאין אדם רוצה לקנות איסור.
+- **EN** — For a gift or imposed sale it is proper to say that he does not want his property to acquire it for him. Even if he said nothing, he does not acquire it, as one does not wish to acquire a prohibited item.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם חמץ שעבר עליו הפסח אסור בהנאה לעולם, ואף אם הניחו בשוגג או באונס או ביטל ולא ביער. עיקר הקנס מפני בל ייראה ובל יימצא, והרחיבו כדי שלא ישהה חמץ במתכוון להנאתו לאחר הפסח.**
+- **EN** — **Rambam forbids benefit permanently from chametz kept over Pesach, even if it was retained inadvertently, under compulsion, or after renunciation without destruction. The penalty begins with violation of the possession prohibitions and extends further so people will not intentionally retain chametz for later use.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הטור והשולחן ערוך אוסרים חמץ שנמצא לאחר פסח אף אם ביטלו, על פי הירושלמי החושש להערמה שיאמר שביטל ולא ביטל. זה משלים טעם הבבלי שקנסו משום בל ייראה, וכן ברמב״ם.
+- **EN** — Tur and the Shulchan Aruch prohibit chametz found after Pesach even if renounced, following the Yerushalmi’s concern that someone might falsely claim to have renounced it. This supplements the Bavli’s rationale for penalizing bal yera’eh, as Rambam reflects.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציין נוסח בירושלמי שהפקיר בי״ג, הפקר גמור ולא ביטול שבבדיקת י״ד, ולכן נצרך טעם הערמה. האור זרוע הביא היתר להפקיר בשביעית על מנת לחזור ולזכות, ודחהו.
+- **EN** — The author notes a version of the Yerushalmi in which chametz was formally abandoned on the thirteenth, apart from renunciation at the search on the fourteenth, so the danger of evasion is relevant. Or Zarua quotes and rejects allowing abandonment in the seventh hour with intent to reacquire after Pesach.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקנס אוסר לכל ישראל, לא רק למי שעבר. בחמץ הנצרך מדי שנה חששו להערמה אם ייאסר רק לבעליו. מוכח מכך שחמץ של עוברי עבירה הותר לאחר הפסח בחילוף, ולא בעין.**
+- **EN** — **The penalty forbids the chametz to all Jews, including those who did not transgress. Because chametz is needed every year, limiting the penalty to its original owner would invite evasion. The proof is that chametz kept by transgressors was permitted after Pesach on the understanding that they exchanged it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביטל את החמץ וגם נאנס או שגג ולא ביערו, לדעת המחבר והחק יעקב מותר לאחר הפסח. מקור חיים אוסר, והמחבר אינו מחמיר כל כך בקנס דרבנן.**
+- **EN** — **If he renounced the chametz and also failed to destroy it through compulsion or inadvertence, the author and Chok Yaakov permit it after Pesach. Mekor Chaim forbids it, but the author declines to extend a rabbinic penalty that far.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתשב״ץ תבואה שהוצנעה בקרקע ונמצאה שרויה במים בערב פסח, ולא היה זמן למכור, אם נתבקעה אסורה באכילה ומותרת במכירה לאינו יהודי. המחבר מפרש שההיתר בהנאה משום צירוף אונס וביטול, ולא מחלוקת על הרמב״ם.**
+- **EN** — **In Tashbetz’s case of buried grain found waterlogged on Erev Pesach when there was no time to sell, split grain may not be eaten but may be sold to a non-Jew. The author explains that benefit is permitted because compulsion and renunciation coincide, consistently with Rambam.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מאכילים חמץ בפסח אפילו לבהמת אחרים או הפקר, וכן חמץ שעבר עליו הפסח. אין מוסרים בהמה לאינו יהודי אם ודאי יאכילנה חמץ, אף בלי הוראה מפורשת. כשיכול להאכילה בדבר אחר ולא סוכם על חמץ, מותר והוא עושה מדעתו. אם יש לו שותפות בבהמה או מגדלה למחצית שכר, מותר אף אם ידוע שיאכיל חמץ, וישראל יוליך את דמי הנאתו לאיבוד.**
+- **EN** — **Do not feed chametz on Pesach even to someone else’s or ownerless animals. The same applies to prohibited chametz kept over Pesach. Do not entrust an animal to a non-Jew who will certainly feed it chametz, even without explicit instructions. If the caretaker can feed it other food and no chametz was stipulated, he acts independently and the arrangement is allowed. If he has a share in the animal or raises it for half the profits, the arrangement is allowed even if he will feed it chametz, and the Jew should discard the value of his own benefit.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי השוכר בהמת ישראל בפסח, אף כשמזונותיה עליו, לדעת המחבר אסור להניחו להאכילה חמץ כשידוע שיעשה כן. יש מתירים משום שהוא חוסך לעצמו בהוצאה, והמחבר מחלק בין שוכר לשותף כדין תרומה. חלב בהמה שאכלה חמץ בהיתר, כגון בהמת אינו יהודי, מותר בפסח.**
+- **EN** — **When a non-Jew rents a Jew’s animal on Pesach and is responsible for its feed, the author forbids letting him feed it chametz if this is known in advance. Some permit it because the renter is saving his own expense, but the author distinguishes a renter from a partner by analogy to terumah. Milk from an animal fed chametz permissibly, such as a non-Jew’s animal, is permitted on Pesach.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתבואות שור אין להאכיל בהמה חמץ על ידי אינו יהודי אף שמכרו לו את החמץ והבהמה, שהערמת המכירה הגלויה מועילה לקנס דרבנן לאחר הפסח, ולא לאיסור תורה של הנאה בפסח. רבים חולקים ומביאים ראיה שהערמה מועילה גם בדאורייתא, וכן נהגו רבים.
+- **EN** — Tevuos Shor forbids having a non-Jew feed chametz to an animal even after selling him the chametz and animal. The transparent arrangement is effective regarding the rabbinic post-Pesach penalty but not the Torah prohibition on benefit during Pesach. Many disagree, citing cases where indirect arrangements work even for Torah restrictions, and many follow that practice.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר אוסר להאכיל כך בהמה שנמכרה ונשארה ברשות ישראל, וכן הורה במקומו. לשיטתו הערמה שאינה ניכרת מועילה אף בדאורייתא, אבל גלויה מועילה רק בדרבנן. אפשר לדון אחרת כשהבהמה בחצר האינו יהודי, שיש מקום לומר שהמכר ממשי, שאם ישלם מחירו יטלנה.**
+- **EN** — **The author forbids this feeding arrangement when the animal was sold but remains on the Jew’s premises, and so ruled locally. In his view an indirect arrangement that is not apparent works even for Torah law, but a transparent one works only for rabbinic law. A separate argument applies when the animal is on the non-Jew’s premises, since the sale may be real and the buyer can keep it by paying the price.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר למכור חמץ לאינו יהודי או לתת לו במתנה גמורה בשעה חמישית, כגון בספינה, ולקנותו ממנו אחר פסח. מותר להציע מראש שאולי יחזור ויקנה. מכירה או מתנה על תנאי אינן מועילות ועובר בבל ייראה ובל יימצא.**
+- **EN** — **During the fifth hour one may sell chametz to a non-Jew or give it outright, as when aboard a ship, and buy it back after Pesach. He may say beforehand that he might buy it back. A conditional transfer is ineffective and entails both possession prohibitions.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — החידוש במכירה הוא שאף כשהקונה מבין שמוכרו להינצל מאיסור ומתכוון לקנות בחזרה, המכירה מותרת אם נעשה קניין ממש. במתנה שאין דמים צריך לכוון במפורש שתהא מתנה גמורה.
+- **EN** — The sale is permitted even when the buyer understands that it is made to avoid the chametz prohibition and that the seller intends to buy it back, provided a real act of acquisition takes place. A gift has no payment, so the giver must intend an outright transfer.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לומר לקונה שיקנה יותר מצרכו ויקנה דווקא מישראל, שמא יצטרך המוכר לקנותו ממנו אחר הפסח. אסור לקבוע שהחזרה מחויבת. מכירת חמץ זו מיוסדת בתוספתא ובירושלמי.**
+- **EN** — **The seller may encourage the buyer to buy more than he needs and specifically from the Jew, since the seller may want to buy it back after Pesach. He may not make the return obligatory. This form of chametz sale is based on the Tosefta and Yerushalmi.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ שנמכר לפני פסח במכר גמור אף בדבר מועט, או ניתן במתנה גמורה בלי תנאי, מותר אחרי פסח. כן אפילו מכיר את הקונה ויודע שישמרנו ויחזירנו, והקונה יודע שהמכר להצלה מן האיסור. מתנה על מנת להחזיר אינה מועילה.**
+- **EN** — **Chametz genuinely sold before Pesach, even for a small payment, or given unconditionally, is permitted afterward. This applies even if the seller knows the buyer will hold and return it, and the buyer knows that the sale is to avoid the prohibition. A gift conditional on return is ineffective.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה יוציא הקונה את החמץ מבית ישראל, שאם נשאר שם נראה כפיקדון באחריות ישראל. מעיקר הדין יכול להשאירו כשאינו מקבל אחריות. ייחד לו קרן זווית, כמבואר בדיני פיקדון, אינו עובר אף שקיבל אחריות.**
+- **EN** — **Initially the buyer should remove the chametz from the Jew’s house, so it does not look like a deposit under the Jew’s liability. Strict law permits leaving it there if the Jew does not accept liability. If he designated a particular corner for it, the deposit rules exempt him even with liability.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהחמץ רב מכדי להוציאו, מוכר גם את החדר. לדעת הרמב״ם אינו יהודי קונה קרקע בשטר, ואף לרשב״ם ותוספות במקום שכותבים שטר אין די בכסף. אם אין בידו לכתוב שטר, מתנה בתחילת המקח שיקנה בכסף לחוד, ומועיל מצד סמיכות דעתו כמבואר בחו״מ קצ״ד.**
+- **EN** — **When the chametz is too extensive to move, sell the room as well. Rambam requires a deed for a non-Jew’s acquisition of land. Even Rashbam and Tosafos do not suffice with money where a deed is customary. If he cannot write a deed, specify at the outset that money alone effects the acquisition. His reliance on that agreement makes it effective, as discussed in Choshen Mishpat 194.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכול להשכיר את מקום החמץ בכסף. מקום שבעצמו שוכר אינו יכול למכור אלא משכיר לקונה את זכויותיו. פועלים שאינם יהודים מעביר לשירות הקונה ועל חשבונו, ודי באמירה כבשכירות פועלים. סוסים ובהמות של העסק מוכר במחיר מוסכם.**
+- **EN** — **The place holding the chametz may be leased for money. Where the Jew is himself a tenant, he can lease his rights to the buyer. Non-Jewish workers are assigned to the buyer’s employment and account. A verbal agreement suffices as for hiring workers. Horses and other animals used in the business are sold at an agreed price.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חסרון שליחות בפועלים, שדינם כשכירות פעולה, ואף שליחות בשכר נידונה כפעולה.
+- **EN** — The rules barring agency do not prevent this arrangement because the workers are employees. Paid agency is also treated as employment for this purpose.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקניין מטלטלין לאינו יהודי, רש״י מצריך כסף ורבנו תם ורוב הפוסקים משיכה. לרמב״ם מועיל כל אחד מהם. כשאי אפשר למשוך חמץ רב, אפשר לצרף קניין סודר, שהקונה נותן סודרו למוכר, ואגב קרקע ששכר, וקניין חצר בתנאיו. טוב לעשות גם כסף, וכן כותבים שטר מכירה כמנהג הסוחרים.**
+- **EN** — **For a non-Jew acquiring movable property, Rashi requires money, and Rabbeinu Tam and most authorities require taking possession. Rambam accepts either. Where a large stock cannot be moved, one can add the symbolic transfer of an article from buyer to seller, acquisition together with leased premises, and acquisition by his premises if its conditions are met. It is proper to use money as well and to draw up the customary commercial contract.**
+
+### טעם הדין / Rationale
+
+- **HE** — שטר על מטלטלין מועיל לפי מנהג הסוחרים כסיטומתא, וכן משום חיוב הגוף שמתחייב בו. בעלי חיים נקנים כשאר מטלטלין.
+- **EN** — A contract for movable property works as a customary commercial acquisition and because of the personal undertaking recorded in it. Animals are acquired like other movable property.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נותן הקונה מקצת דמים בתורת תחילת פרעון והשאר זוקף עליו במלווה. המחבר מחזיק שמקצת כסף קונה, ויש דורשים ערב קבלן. טוב לעשותו, וכן המנהג, וכן לעשות תקיעת כף כמנהג הסוחרים. בקניין חצר נצרך שיהא המקום משתמר לדעת הקונה או שיהא עומד בצדו, מה שקשה בחמץ רב.**
+- **EN** — **The buyer pays part of the price as a down payment and owes the balance as a debt. The author holds that partial payment suffices for acquisition. Some require a guarantor directly liable for the price, and the custom is to add one. Use the merchants’ customary handshake as well. Acquisition through premises requires a place kept secure for the buyer or his presence alongside it, which can be difficult for a large stock.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך לאפשר לקונה להיכנס למקום החמץ מעצמו. נהגו למסור מפתח, אבל המסירה אינה קניין ואינה מעכבת אם ידוע לו היכן המפתח ויכול ליטלו בכל עת, או שיכול להחזיק לפי דין המקום. אסור להסתירו כדי למונעו. אין נכון לסגור או לחתום לאחר המכירה נגד רצונו.**
+- **EN** — **The buyer must be able to access the chametz independently. Handing over the key was customary, but it is not an act of acquisition and is unnecessary if the buyer knows its location and may take it whenever he wishes, or can take possession under local law. The key may not be hidden to keep him out. It is improper to lock or seal the premises after the sale against his wishes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו להודיע לקונה או לפועלו היכן המפתח ולהתיר כניסה בכל עת, ולהשאיר במקום חפצים הנצרכים בפסח, כדי שהישראל יוכל ללוות בלקיחת חפציו. לא ידבר אז עם הקונה על החמץ.
+- **EN** — The custom was to tell the buyer or his employee where the key was kept and allow access at all times, leaving items needed on Pesach so that the Jew could accompany him to collect those items. He should not discuss the chametz with the buyer then.
+
+## סעיף 24 / Se’if 24
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת הלבוש ועוד, איסור מתנה על מנת להחזיר הוא חומרא ולכן בדיעבד מועיל. הרדב״ז סובר שעד קיום התנאי נחשב פיקדון ועובר אף שלמפרע נקנה. המחבר מקשה שגילוי למפרע מועיל בכמה מדיני חמץ.
+- **EN** — Levush and others treat the restriction on a gift conditional on return as a stringency and validate it after the fact. Radbaz treats it as a deposit until the condition is fulfilled and counts a violation even if ownership later vested retroactively. The author objects that retroactive clarification is recognized in other chametz laws.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מתנה על מנת להחזיר כשאין המקבל נוטל את החמץ אינה העברה ממשית. כשנטלו לביתו יש מקום להכשיר מעיקר הדין, אבל למעשה אין ליתן בתנאי זה אף אז מחמת חומרת חמץ. אפשר שהרמב״ם והטור לא דייקו מ״מתנה גמורה״ לאסור תנאי זה מצד עצמו.**
+- **EN** — **The author holds that a gift conditional on return is no real transfer when the recipient never takes the chametz. If he takes it home, the basic law gives room to validate the transaction, but in practice chametz stringency precludes this condition even then. Rambam and Tur may not have read “outright gift” as categorically barring such a condition.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הניח חמצו בחדר שחברו מכר כדין לאינו יהודי, אין החמץ שלו נמכר בכך ואסור בהנאה אחר פסח. הודיע לחברו שהניחו שם אינו מועיל בלי מינוי לשליחות מכירה או הקנאה לחברו במתנה.**
+- **EN** — **Putting one’s chametz in a room another Jew validly sold to a non-Jew does not sell the chametz, which is then forbidden for benefit after Pesach. Even telling the first seller that it is there does not help without appointing him to sell it or transferring the chametz to him as a gift.**
+
+## סעיף 27 / Se’if 27
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במנהג המחבר בעלי החמץ חותמים על הרשאה לרב למכור במחיר שיקבע. מפרטים מיני לחם, קמח, משקאות, חומץ ושמרים, מרשים מכירה והשכרת מקומות, סוסים ובהמות, והשכרת ריחיים וחצר עם כל הזכויות. מעבירים פועלים לחשבון הקונה, ומכלילים גם חמץ שייקנה עד הזמן הנקוב בי״ד בנוסח ההרשאה.
+- **EN** — In the author’s custom, owners sign an authorization for the rabbi to sell at a price he sets. It itemizes breads, flour, drinks, vinegar and yeast, and covers selling or leasing premises, selling animals, and leasing mills and courtyards with their rights. Employees go onto the buyer’s account, and the authorization includes chametz acquired through the stated time on the fourteenth.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למקור חיים אפשר למנות שליח למכור או לבטל גם חמץ שטרם נרכש, שבחמץ די בגילוי דעת. נהגו להוסיף קבלה בשבועה שלא לבטל השליחות ולהתרצות למעשיו. הרב מפרט בשטר את המינים והמחירים, או קובע כמחיר השוק, ואי ידיעת המידה אינה מעכבת. טוב לקבל ערבון פרוטה לכל בעלים, לזקוף היתרה במלווה לאחר פסח, ולקבל ערב קבלן.**
+- **EN** — **Mekor Chaim allows agency to sell or renounce chametz not yet acquired because a declaration of intent suffices in chametz. The custom adds an oath to maintain the agency and accept the agent’s acts. The rabbi lists the items and prices or sets the market price in the sale contract. An unknown quantity does not invalidate the transaction. The down payment should provide a perutah for each owner, the remaining debt should fall due after Pesach, and a directly liable guarantor should be added.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מסביר לקונה ועושה כמה דרכי קניין לחיזוק, כסף וסודר ושטר ותקיעת כף, ושוכר לו מקומות כדי להקנות את החמץ והבהמות אגבם, ומשכיר העסקים בפרטיות. לאחר ההבדלה של יום טוב אחרון ראוי לקנות בחזרה מיד, שלא יפתחו הבעלים קודם הקנייה.
+- **EN** — Explain the transaction to the buyer and reinforce it through money, a symbolic exchange, a contract and a handshake. Lease the sites and transfer the chametz and animals together with them, and lease each business explicitly. Repurchase promptly after Havdalah on the final day of Yom Tov so owners do not open their businesses before reacquisition.
