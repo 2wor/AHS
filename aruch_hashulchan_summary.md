@@ -60623,3 +60623,12 @@
 
 - **HE** — **אין עושים קמטים מדויקים בבתי זרועות, גרביים או צווארון משום תיקון כלי. קיפול רגיל בלי יצירת קמטים מותר. דין קיפול טליתות בסימן ש״ב.**
 - **EN** — **Do not make precise creases in sleeves, stockings or collars because this finishes the garment. Ordinary folding without forming creases is permitted. See Siman 302 for folding prayer shawls.**
+
+# Orach Chaim — סימן 520
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיבוד הבית ביום טוב כדינו בשבת בסימן של״ז, וברצפה מרוצפת מותר.**
+- **EN** — **Sweeping the house on Yom Tov follows the Shabbos rules in Siman 337. A paved floor may be swept.**

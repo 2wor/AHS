@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 520
+- **Target:** Orach Chaim, Siman 521
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–519 passed editorial and structural review, totaling 6517 se’ifim.
+- **Review status:** Simanim 1–520 passed editorial and structural review, totaling 6518 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 520 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 521 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1163,3 +1163,5 @@ Siman 517 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 518 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled carrying purpose and public use, key exceptions, ladders and emergency handling, and distinctions between shelter components, fallen shelters and prepared produce. The wording preserves the stricter domain rule here alongside earlier formulations. Next is Orach Chaim 519:1.
 
 Siman 519 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked scope, conditions, exceptions and cited Shabbos comparisons against the whole siman. Next is Orach Chaim 520:1.
+
+Siman 520 is complete. All 1 se’ifim passed Hebrew source, bilingual, and structural QA. Checked scope, conditions, exceptions and cited Shabbos comparisons against the whole siman. Next is Orach Chaim 521:1.
