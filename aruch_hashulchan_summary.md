@@ -56573,3 +56573,45 @@
 
 - **HE** — **בכור רשאי לאכול בסעודת ברית או פדיון הבן. יש מגבילים לבעלי המצוה, ויש מתירים לכל משתתף בסעודת מצוה. נתפשט לאכול בסיום מסכת אף אם לא למד, כשהצטרף למסיים. המחבר משאיר את יסוד ההיתר בצריך עיון, ומציע שהקלו מחולשה וטרחת ערב פסח בתענית שמקורה במנהג.**
 - **EN** — **A firstborn may eat at a bris or redemption meal. Some limit this to those directly involved, while others allow any participant at a mitzvah meal. The widespread practice allows joining a siyum meal even without having studied the tractate. The author leaves its basis open, suggesting that weakness and Erev Pesach demands led authorities to tolerate leniency for a customary fast.**
+
+# Orach Chaim — סימן 471
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב פסח סמוך למנחה אין אוכלים עד שתחשך, כדי לאכול מצת מצוה לתיאבון. בשובע יוצא בדיעבד אם אינה אכילה גסה שנפשו קצה בה, אבל ההידור לאכול ברעב קל.**
+- **EN** — **On Erev Pesach do not eat close to Minchah until dark, to eat mitzvah matzah with appetite. Someone already satisfied fulfills the mitzvah after the fact if not so full that food repels him, but the preferred practice is to eat somewhat hungry.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הזמן מתחילת שעה עשירית, חצי שעה קודם מנחה קטנה. יש מחמירים מסמוך למנחה גדולה. לדעת המחבר תלוי באדם, ומי שאכילת חצות תקלקל תיאבונו למצה אסור כבר מחצות.**
+- **EN** — **The main cutoff is the start of the tenth hour, half an hour before Minchah Ketanah. Some are stringent from near Minchah Gedolah. The author takes personal appetite into account. Someone whose midday meal would spoil his appetite for matzah must abstain from noon.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ ומצת מצוה אסורים כבר בערב פסח. האיסור מסמוך למנחה חל על מצה עשירה ושאר מין פת, לא על בשר, דגים, פירות, ירקות או מצה מבושלת, כל שאינו ממלא כרסו. איסטניס שמעט אוכל מקלקל תיאבונו נמנע מכולם.**
+- **EN** — **Chametz and matzah suitable for the mitzvah are already prohibited on Erev Pesach. The late-afternoon restriction applies to enriched matzah or other bread-type foods, but allows meat, fish, fruit, vegetables and cooked matzah without filling oneself. A person whose appetite is spoiled by even a little avoids them all.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף ישתה יין בכמות המעוררת תיאבון ולא מעט שמסעד. הטור מתיר מעט והרבה, והמחבר מסביר שבפסחים לא חילקו כך לעניין תיאבון. מעט יין שרוף מעורר תיאבון לדעתו.**
+- **EN** — **Beis Yosef permits enough wine to stimulate appetite and advises against a small amount that satisfies. Tur permits a large or small amount, and the author notes that Pesachim makes no such distinction for appetite. In his view a little spirits stimulates appetite.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכילים מצה לקטן שאינו מבין את סיפור יציאת מצרים. המבין אינו אוכל, כדי שלא יישן, ומסבירים לו את הסיפור אף אם אינו יודע לשאול. מצה אפויה שנתפוררה ונילושה ביין, שמן ודבש אינה מצה עשירה ואסורה בערב פסח, אלא אם נתבשלה. התחיל לפני שעה עשירית ונמשך עד הלילה, דינו בסימן רע״א.**
+- **EN** — **A child too young to understand the Exodus account may be given matzah. A child who understands should not eat it, lest he fall asleep, and should hear the story even if unable to ask. Baked matzah crumbled and kneaded with wine, oil and honey does not become enriched matzah and remains forbidden on Erev Pesach unless cooked. For a meal begun before the tenth hour and continuing after nightfall, see Siman 271.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נמנעים מחזרת לפני הסדרים, וממעטים במצה וביין ביום ראשון לתיאבון בליל שני. המחבר אינו מצריך הימנעות מחזרת או מפירות לחרוסת, ואינו חושש לפירור מצה בערב פסח. מצוה להתרחץ, להסתפר וללבוש בגדים נאים לכבוד יום טוב.
+- **EN** — Some avoid lettuce before the Sedarim or eat less matzah and drink less wine on the first day to preserve appetite for the second night. The author does not require avoiding lettuce or charoses fruit, and does not prohibit breaking matzah on Erev Pesach. Bathe, take a haircut and wear proper clothing for Yom Tov.
