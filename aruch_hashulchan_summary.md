@@ -60572,3 +60572,54 @@
 
 - **HE** — **בית מלא פירות שנפחת, לטור ורשב״א נוטל אם לבניו מסודרות בלי טיט, שאינה אלא סתירה דרבנן. לרמב״ם ושולחן ערוך נוטל פירות מוכנים אף מבית בנוי גמור שנפחת, שאין מוקצה בגוף הפירות. לפת שנפתחה בידי אינו יהודי שלא בשביל ישראל מותרת, וכן פרי שהביא מחוץ לתחום שלא בשבילו לפי סימן תקט״ו.**
 - **EN** — **If a storehouse full of fruit is breached, Tur and Rashba allow taking the fruit if its bricks were laid without mortar, so breaking it open is only rabbinically forbidden. Rambam and Shulchan Aruch permit prepared fruit even from a fully built storehouse after it is breached, since the fruit itself is not muktzeh. A turnip uncovered by a non-Jew is permitted if he did not act for a Jew, as is fruit brought across the boundary without acting for him under Siman 515.**
+
+# Orach Chaim — סימן 519
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תריס של חנות תלושה העשויה ככלי אינו כבניין גמור בהסרתו והחזרתו. בדלת בית או חנות המחוברים לקרקע אסור לסלקה וכל שכן להחזירה.**
+- **EN** — **Removing or replacing a shutter on a freestanding stall does not amount to full building work. Do not remove a door from a house or shop attached to the ground, and certainly do not put it back.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתריס חנות תלושה שמחוץ לבית התירו להסיר ולהחזיר לצורך מאכלי היום, שלא יימנע מלפתוח אם לא יוכל לסגור מחמת גנבים. בבית מותר לסלק ואסור להחזיר כשאין הכרח כזה.**
+- **EN** — **An outdoor freestanding stall may have its shutter removed and replaced for festival foods, so fear of theft does not deter opening. Inside the house one may remove it, but not replace it where no such need exists.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצירים למעלה ולמטה אין מסירים או מחזירים אפילו בחנות תלושה, שדומה לבניין ושמא יתקע. בציר אמצעי הקלו בחנות כאמור. בלא צירים, כשהתריסים סובבים במגרעות בלבד, התירו אף בתריסי בית. פתיחה כשהדלת נשארת על ציריה מותרת.**
+- **EN** — **With top and bottom hinges do not remove or replace the shutter even on a detached shop, because it resembles construction and may lead to fastening. A central hinge qualifies for the shop allowance above. Without hinges, where shutters merely turn in sockets, even household shutters may be removed and replaced. A door may be opened normally while it remains on its hinges.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לירושלמי אין מחזירים תריסים כל צורכם, והפוסקים השמיטו. המחבר מפרש שמדובר בקרשים התחובים במגרעות, שאין ליישרם ולהדקם כבניין, ואם יש פתח אחר משתמש בו. לפי פירוש זה ראוי להורות כירושלמי.**
+- **EN** — **The Yerushalmi forbids putting shutters back fully, though the authorities omit this. The author reads it as referring to boards fitted into grooves, which should not be aligned and secured like construction. If a separate door exists, use it. On this reading, the Yerushalmi’s rule applies in practice.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרכיבים מנורה, כיסא או שולחן של חוליות ביום טוב בלי לתקוע בחוזק, ואף בחיבור שאינו רפוי, שלא כבשבת. כשפירוק והרכבה מפרידים אותיות ומחזירים אותן, אסור משום דמיון לכתיבה ומחיקה.**
+- **EN** — **Assemble a sectional lamp, chair or table on Yom Tov without tight fastening, even when the fit is not loose, unlike on Shabbos. If disassembly and assembly separate and restore letters, this is forbidden as resembling writing and erasing.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיני התרת חותמות, חיתוכן ושבירת מנעולים כדיני שבת בסימן שי״ד, וקטימת קיסם וענפי בשמים בסימן שכ״ב. מכתב חתום שהביא אינו יהודי, שובר חותם בלי אותיות, אבל לא כשיש אותיות ולא בקריעת הנייר, שקלקול אסור לכתחילה.**
+- **EN** — **Untying or cutting seals and breaking locks follow Shabbos rules in Siman 314, and snapping sticks or spices follows Siman 322. For a sealed letter brought by a non-Jew, one may break a seal with no letters, but not one bearing letters, and may not tear the paper because damaging is prohibited initially.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים קמטים מדויקים בבתי זרועות, גרביים או צווארון משום תיקון כלי. קיפול רגיל בלי יצירת קמטים מותר. דין קיפול טליתות בסימן ש״ב.**
+- **EN** — **Do not make precise creases in sleeves, stockings or collars because this finishes the garment. Ordinary folding without forming creases is permitted. See Siman 302 for folding prayer shawls.**
