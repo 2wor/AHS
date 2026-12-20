@@ -52815,3 +52815,321 @@
 
 - **HE** — **לרש״י קונה בכסף ועובר בבל ייראה, ורוב הפוסקים חולקים. אם אותו ישראל סמך בשעת הדחק על כסף למכירת חמצו, לדעת המחבר לא ייטול חמץ ששועבד לו בכסף לאחר פסח, שלא יפסוק שני דינים סותרים לעצמו. הגיע זמן הפרעון קודם פסח ולא פרעו, החמץ של ישראל ואסור בהנאה אף אם נשאר בבית האינו יהודי.**
 - **EN** — **Rashi recognizes acquisition by money and therefore a violation of bal yera’eh, while most authorities disagree. If the same Jew relied on money for his own chametz sale in pressing circumstances, the author rules he may not collect the chametz pledged to him through money after Pesach, since the two rulings would contradict each other. If repayment was due before Pesach and was not made, the chametz is the Jew’s and benefit is forbidden even if it remained in the non-Jew’s house.**
+
+# Orach Chaim — סימן 442
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על חמץ דגן גמור חייב כרת. בתערובת חמץ שיש בה כזית בכדי אכילת פרס הכל מודים שחייב. בפחות משיעור זה לרבי אליעזר יש לאו, ולחכמים אסור בלא לאו. הלכה כחכמים, וכן כתבו הרמב״ם בפירוש המשנה והרע״ב.**
+- **EN** — **Eating actual grain chametz incurs kares. In a chametz mixture containing a kezayis per pras, all agree that liability applies. Below that concentration Rabbi Eliezer imposes a negative commandment, while the Sages prohibit it without a separate negative commandment. The ruling follows the Sages, as Rambam in his Mishnah commentary and Bartenura state.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ולרמב״ם כרבנן, האוכל בפסח כזית חמץ מתוך תערובת בכדי אכילת פרס לוקה מן התורה משום ״כל מחמצת לא תאכלו״ ואינו חייב כרת. ברמב״ם פרס כאן שלוש ביצים. כשאין בתערובת כזית בכדי אכילת שלוש ביצים אסור לאכול, והאוכל מקבל מכת מרדות ולא מלקות התורה.**
+- **EN** — **Rif and Rambam follow the Sages. On Pesach, someone who consumes a kezayis of chametz in a mixture within the time to eat a pras incurs Torah lashes under “You shall not eat any leavened mixture,” without kares. Rambam measures a pras here as three eggs. A mixture with less than a kezayis per three egg-volumes is forbidden to eat, and eating it incurs disciplinary lashes rather than Torah lashes.**
+
+### טעם הדין / Rationale
+
+- **HE** — הראב״ד העיר שבכותח הבבלי אין כזית בכדי אכילת פרס. לדעת המחבר והמגיד משנה הרמב״ם הזכיר כותח הבבלי ושכר המדי כדוגמאות לתערובת, והחיוב תלוי בשיעור בפועל.
+- **EN** — Raavad notes that Babylonian kutach does not contain a kezayis per pras. The author and Maggid Mishneh read Rambam as citing Babylonian kutach and Median beer as examples of mixtures, with liability determined by the actual concentration.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — רבי אליעזר למד מ״כל מחמצת לא תאכלו״ לאו אף בתערובת שאין בה כזית בכדי אכילת פרס. הרמב״ן והמגיד משנה הקשו על הרמב״ם: בשיעור זה אין צורך בפסוק מיוחד לחייב מלקות, ובדומה לשאר איסורים היה צריך לחייב כרת כאילו אכל חמץ בפני עצמו.
+- **EN** — Rabbi Eliezer derives from “You shall not eat any leavened mixture” a negative command even below a kezayis per pras. Ramban and Maggid Mishneh object to Rambam that no special verse is needed for lashes at that concentration, and that, as with other prohibitions, eating it should incur kares as if he ate the chametz by itself.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר שיטת הרמב״ם בכל איסורי כרת שבתערובת כזית בכדי אכילת פרס לוקה ואינו חייב כרת. כגון כזית חלב בכל שלוש ביצים של גריסים, שאכל מהן שלוש ביצים, לוקה משום שטעמו וממשו קיים. המקור בעבודה זרה ״כל שטעמו וממשו אסור ולוקין עליו״, שלא הזכירו כרת, ועיין יו״ד צ״ח.
+- **EN** — The author understands Rambam to apply lashes without kares to all mixtures of kares-level prohibitions at a kezayis per pras. Thus someone who eats three egg-volumes of grits containing a kezayis of forbidden fat is lashed because both substance and flavor are present. The source in Avodah Zarah states that the presence of both substance and flavor entails prohibition and lashes, without mentioning kares. See Yoreh Deah 98.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר אף לרבנן ״כל מחמצת לא תאכלו״ מלמד שתערובת כזית בכדי אכילת פרס בלאו ובלי כרת. אזהרת אכילת חמץ כבר נאמרה ב״ולא יאכל חמץ״. ״כי כל אוכל חמץ ונכרתה״ על חמץ גמור, ו״כי כל אוכל מחמצת ונכרתה״ מרבה חמץ שנתחמץ מחמת דבר אחר. מכאן למד הרמב״ם לשאר איסורי כרת.
+- **EN** — In the author’s reading, the Sages too use “You shall not eat any leavened mixture” to distinguish mixtures at a kezayis per pras as punishable without kares. The general warning already appears in “Chametz shall not be eaten.” Kares for eating chametz refers to actual chametz, and the separate verse imposing kares for eating leavened food includes dough leavened by another substance. Rambam extends this distinction to other kares-level prohibitions.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הטור, הרמ״ך והכסף משנה הבינו שהרמב״ם פוסק כרבי אליעזר. המחבר מפרשו כרבנן, כדבריו המפורשים בפירוש המשנה.
+- **EN** — Tur, Ramach and Kesef Mishneh understand Rambam to follow Rabbi Eliezer. The author reads him as following the Sages, as he explicitly says in his Mishnah commentary.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — רבי אליעזר דורש ״כל״, ורבנן לדעת הרמב״ם לומדים מלשון ״מחמצת״ את דין התערובת. משום שהתורה הזכירה תערובת בחמץ, החמירו חכמים שאפילו בשאינו מינו אוסר במשהו, אף ששאר דבר שיש לו מתירין אוסר במשהו רק במינו.
+- **EN** — Rabbi Eliezer expounds “any,” while the Sages, as Rambam understands them, derive the mixture rule from the word machmetzes. Since Scripture singles out chametz mixtures, the Sages made even a trace prohibit a mixture with a different kind of food. Other items that will become permitted have this stringency only when mixed with their own kind.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירושלמי בתערובת חמץ ומצה יש כרת ברוב חמץ, שהמיעוט בטל לרוב, ולא בכזית בכדי אכילת פרס בלבד. עיסת חיטים ואורז שונה, שהאורז נגרר אחר החיטים, כמבואר ביו״ד צ״ח.
+- **EN** — In the Yerushalmi, a mixture of chametz and matzah carries kares when chametz is the majority, since the minority is nullified, but not merely at a kezayis per pras. Wheat-and-rice dough is a separate case because the rice follows the wheat, as in Yoreh Deah 98.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם ״מחמצת״ כוללת חמץ שאינו גמור, והזכרת תערובת בתורה היא יסוד חומרת הביטול. המחבר מדייק שגם הרי״ף כתב שבכזית בכדי אכילת פרס לוקה ולא הזכיר כרת, כדעת הרמב״ם.
+- **EN** — Rambam reads machmetzes to include forms other than plain chametz, and Scripture’s discussion of mixtures underlies the stringent nullification rule. The author also notes that Rif mentions lashes for a kezayis per pras without mentioning kares, consistent with Rambam.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן, למגיד משנה ולרוב הפוסקים תערובת שיש בה כזית בכדי אכילת פרס מחייבת כרת בחמץ וכן בשאר חייבי כריתות. לרי״ף ולרמב״ם ההלכה מסיני על שיעור הזמן אינה מחייבת כרת בתערובת. בפחות מכזית בכדי אכילת פרס יש פוסקים כרבי אליעזר שיש לאו מכוח סתם המשנה, ויש פוסקים כחכמים שהוא כחצי שיעור, אסור מן התורה בלא מלקות.**
+- **EN** — **Ramban, Maggid Mishneh and most authorities impose kares at a kezayis per pras for chametz mixtures and other kares-level prohibitions. For Rif and Rambam, the law from Sinai establishing the consumption interval does not impose kares on mixtures. Below this concentration, some follow Rabbi Eliezer in recognizing a negative command, based on the anonymous Mishnah. Others follow the Sages and treat it as a partial measure, prohibited by Torah law without lashes.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דין שאין בו כזית בכדי אכילת פרס נאמר כשאין החמץ נותן טעם, כגון יבש ביבש. בנותן טעם, לרש״י ולרמב״ם טעם כעיקר דרבנן, ולרבנו תם, לרא״ש ולטור דאורייתא, כמבואר ביו״ד צ״ח. הטור מחייב בנתינת טעם אף בלי כזית בכדי אכילת פרס, ובשיעור זה מחייב כדעת הרמב״ן והמגיד משנה גם בלי נתינת טעם.**
+- **EN** — **The rule below a kezayis per pras concerns a mixture without imparted chametz flavor, such as dry pieces mixed together. Where flavor is imparted, Rashi and Rambam treat flavor like substance by rabbinic law, and Rabbeinu Tam, Rosh and Tur by Torah law, as in Yoreh Deah 98. Tur imposes liability where the chametz imparts flavor even below a kezayis per pras. At that concentration, he imposes liability even without imparted flavor, in line with Ramban and Maggid Mishneh.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — אם חומרת משהו בחמץ תלויה בכרת, כדברי הרא״ש על ערב פסח, תערובת לרי״ף ולרמב״ם בטלה בשישים אפילו בכזית בכדי אכילת פרס או בנתינת טעם, שאין בה כרת. כך התיר מהרי״ל חמץ נוקשה בשישים. לטעם הרא״ש שאין בדלים מחמץ כל השנה, ולטעם הרמב״ם שיש לו מתירין, כל מין חמץ אוסר במשהו.
+- **EN** — If the rule that even a trace prohibits depends on kares, as Rosh explains for Erev Pesach, a chametz mixture under Rif and Rambam is subject to nullification at sixty to one even where a kezayis per pras or imparted flavor establishes liability, since the liability is not kares. Maharil thus nullifies inferior chametz at sixty to one. On Rosh’s rationale that people eat chametz throughout the year, or Rambam’s rationale that it will later be permitted, any form of chametz prohibits even in a trace.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטעם הרמב״ם יש להקל בתבשיל שיתקלקל עד סוף פסח, שאין לו מתירין למעשה. מנהגנו להחמיר בתערובות, כמבואר בסימנים תמ״ז ותס״ז.
+- **EN** — On Rambam’s rationale there is room for leniency with cooked food that would spoil before Pesach ends, because there is no practical prospect of later permission. Our practice is stringent with mixtures, as explained in Simanim 447 and 467.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם כתב ששיאור שהכסיפו פניו אסור באכילה ואין בו כרת. היה מקום לדייק שיש בו לאו משום ״מחמצת״. אולם לדעת הרי״ף, הרא״ש והטור אין לאו בחמץ נוקשה, שהוא קל מתערובת, וכן מפרש המחבר ברמב״ם. הרמב״ם הזכיר כרת להבדילו מבצק ששהה כדי הילוך מיל ונעשה חמץ גמור.
+- **EN** — Rambam forbids eating dough whose surface has turned pale and says there is no kares. This could imply a negative command under machmetzes. But Rif, Rosh and Tur impose no negative command for inferior chametz, which they treat as less stringent than a mixture, and the author reads Rambam the same way. Rambam mentions kares to distinguish it from dough that rested for the time to walk a mil and became full chametz.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתערובת שיש בה כזית חמץ בסך הכול, לרש״י ולרמב״ם לפי רבנו משה הכהן, הכסף משנה ושאר הפוסקים עוברים בבל ייראה ובל יימצא אף בלא כזית בכדי אכילת פרס. למגיד משנה ברמב״ם נצרך כזית בכדי אכילת פרס, ולרבנו תם אין בל ייראה בתערובת.**
+- **EN** — **For a mixture containing a total kezayis of chametz, Rashi and, as read by Rabbeinu Moshe HaKohen, Kesef Mishneh and others, Rambam impose both possession prohibitions even below a kezayis per pras. Maggid Mishneh reads Rambam as requiring a kezayis per pras. Rabbeinu Tam holds that bal yera’eh does not apply to mixtures.**
+
+### טעם הדין / Rationale
+
+- **HE** — שיעור פרס נצרך לצירוף באכילה, אבל בשהייה כל הכזית מצוי אצלו כאחד, כמו שני חצאי זיתים המצטרפים לטומאת משא ולא למגע בזה אחר זה.
+- **EN** — The consumption interval determines whether portions combine when eaten. When the mixture is kept, the entire kezayis is present at once, like two half-kezaysim that combine for impurity through carrying, although successive touches do not combine.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ נוקשה אינו בבל ייראה לרמב״ם ולטור בדעת חכמים. מרש״י על משנת ״אלו עוברין״ משמע שיש בו בל ייראה, אבל פירש שם לשיטת רבי אליעזר, ואין ראיה להלכה.**
+- **EN** — **Inferior chametz is not subject to bal yera’eh according to Rambam and Tur’s reading of the Sages. Rashi’s commentary on the Mishnah of Elu Ovrin implies that it is, but he explains that Mishnah according to Rabbi Eliezer, which does not establish the ruling.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך תערובת ראויה לאכילה, כגון מורייס, כותח הבבלי ושכר המדי, עוברים עליה בבל ייראה ובל יימצא. תערובת שאינה ראויה לאכילה מותר לקיים, כגון קמח ועורות בעריבת עבדנים אפילו הונחו שעה לפני הביעור. בלי עורות, אם הקמח הונח קודם שלושה ימים לשעת הביעור מותר, שכבר נבאש. בתוך שלושה ימים חייב לבער.**
+- **EN** — **The Shulchan Aruch applies both possession prohibitions to edible mixtures, such as fish brine, Babylonian kutach, and Median beer. An inedible mixture may be kept. Flour and hides in a tanner’s trough are permitted even if placed an hour before the removal deadline. Without hides, flour added more than three days before that deadline may be kept because it has spoiled. Within three days it must be removed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קילור, אספלנית, רטייה ותריאק״ה שיש בהם חמץ מותר לקיים, שנפסדה צורת החמץ.
+- **EN** — Eye salve, plasters, dressings and theriac containing chametz may be kept because the chametz has lost its form.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מעיר שלא נתפרש מורייס בתלמוד, ושכר המדי כולל גם מינים אחרים, שאם נעשה ממי שעורים בלבד הרי הוא חמץ גמור.
+- **EN** — The author notes that the Talmud does not specify fish brine here, and understands Median beer to contain other ingredients, because a barley-water brew alone would be actual chametz.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שמחייבים רוב הפוסקים לבער אף בפחות מכזית בכדי אכילת פרס הוא במין בשאינו מינו. מין במינו, כגון קמח חמץ בקמח פסח, בטל ברוב מן התורה ומותר להשהותו, אף שקמח דינו כלח בלח ומדרבנן צריך שישים לאכילה.**
+- **EN** — **Most authorities require removal even below a kezayis per pras when the ingredients are of different kinds. In a same-kind mixture, such as chametz flour mixed into Pesach flour, the minority is nullified by Torah law and the mixture may be kept, although flour is treated as a wet mixture and rabbinic law requires sixty to one for consumption.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מה שאינו אסור באכילה מן התורה מותר לערב ולהשהות לכתחילה. לתוספות ולשולחן ערוך בסימן תמ״ז אין להשהות אף חמץ נוקשה דרבנן, וכל שכן תערובת שקיבלה טעם חמץ. אם השהה, מותר בהנאה לאחר הפסח. דבר שנאסר מפליטת כלי חמץ מותר להשהות, אבל כבוש אסור.**
+- **EN** — **Tur allows initially mixing and keeping what is not forbidden to eat by Torah law. Tosafos and the Shulchan Aruch in Siman 447 forbid keeping even rabbinically prohibited inferior chametz, and certainly a mixture that acquired chametz flavor. If it was kept, benefit is permitted after Pesach. Food prohibited through absorbed chametz from a utensil may be kept, but not if it was soaked in the utensil to the point of kavush.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ נוקשה אינו חמץ גמור מתחילתו, כגון דבק קמח ומים, בצק שהכסיפו פניו או חמץ גרוע לאכילה מתחילתו. חמץ גמור אינו יוצא מגדרו עד שנפסל מאכילת כלב. פת שעיפשה ונפסלה לכלב או מלוגמא שנסרחה אין חייבים לבער, ואסור לאכול.**
+- **EN** — **Inferior chametz was never full chametz, as in flour paste, dough whose surface turned pale, or chametz unfit for normal eating from the start. Full chametz retains its status until unfit for a dog. Moldy bread unfit for a dog or a spoiled poultice need not be removed, but may not be eaten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נפסלה הפת לאחר זמן איסורה, חייב לבער. המחבר מסתפק אם גם לסוברים שאין בל ייראה עד הלילה חייב כשהתקלקלה אחר שש שעות ולפני הלילה.
+- **EN** — If the bread became unfit after the prohibition began, he must destroy it. The author leaves open whether this applies to bread that spoiled between noon and nightfall according to those who start bal yera’eh only at night.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר ללבוש בגד שכובס בחלב חיטה או נשרה במי סובין, ולקיים ניירות שכבר הודבקו בחמץ. דבק קמח שטרם השתמשו בו אסור להשהות. מותר לדבק נייר בחלון אף בתוך שלושים, ויש מחמירים אז כשהדבק נראה מבחוץ, שקודם שלושים הוא מתקשה.**
+- **EN** — **Clothes washed in wheat starch or soaked in bran water may be worn, and papers already pasted with chametz may be kept. Unused flour paste may not be kept. Paper may be pasted to a window even within thirty days, though some are strict then if the paste remains visible, as paste applied earlier will have hardened.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים במפות ובצעיפים שכובסו בחלב חיטה, ולדעת המחבר במקום שאין נשארים פירורים מותר אף על השולחן.
+- **EN** — Some are stringent with tablecloths and scarves washed in wheat starch. The author permits them even on the table where the process leaves no crumbs.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תערובת שאינה מאכל אדם רגיל, כגון תריאק״ה לרפואה, מותר לקיים ואסור לאכול בפסח. למקור חיים אף משהו חמץ אוסר באכילה ובהנאה, ויש מתירים אפילו באכילה כשהמשהו נתבטל קודם הפסח, וכן דעת המחבר, כמבואר בסימן תמ״ז.**
+- **EN** — **A mixture not ordinarily eaten, such as medicinal theriac, may be kept but may not be eaten on Pesach. Mekor Chaim prohibits eating and benefit even for a trace of chametz. Others permit even eating when that trace was nullified before Pesach. The author favors this view, as explained in Siman 447.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכר שעורים ויין שרוף מדגן הם חמץ גמור וחייבים עליהם כרת, אף לדעה שאין כרת בתערובת, שתמצית הדגן נבלעת במשקה כחמץ שהמחהו ושתהו. זיקוקו אינו זיעה בלבד. גם ביין שרוף מתפוחי אדמה המעורב בדגן בשיעור כזית בכדי אכילת פרס חייב כרת לרוב הפוסקים, ועוד שלתת השעורים הוא עיקר המעמיד.**
+- **EN** — **Barley beer and grain spirits are full chametz and carry kares even under the view exempting mixtures, since the grain extract is incorporated into the drink like chametz that was dissolved and drunk. The distillate is not regarded as mere vapor. Potato spirits with grain at a kezayis per pras also carry kares according to most authorities, and barley malt is the principal fermenting agent.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גבינות שהועמדו בחומץ שכר שעורים או חיטים חייב לבער, שאין מעמיד בטל אף באלף. גם כשהגבינה כבר הועמדה בקיבה והוסיפו חמץ, שכר או יין שרוף לחריפות, אינו בטל לפי שניתן לטעם. אסור אף בדיעבד ולאחר הפסח, ויש מקילים בהפסד מרובה בהשלכת דמי האיסור לים המלח.**
+- **EN** — **Cheese set with vinegar made from barley or wheat beer must be removed, since a setting agent is not nullified even in a thousand. If the cheese had already been set with rennet and chametz, beer or spirits were then added to make it sharp, the flavoring is likewise not nullified. It remains forbidden after the fact and after Pesach. Some permit it in case of major loss if the value of the forbidden component is discarded.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עיסה שהחמיצה אחר פסח בשמרים שעבר עליהם הפסח אסורה כולה. הרשב״א אסר להשהות חומץ שהחמיץ בשמרי שכר. מהרש״ל התיר להשהות מעמיד שנתבטל, והמחבר אינו מקבל דעתו.
+- **EN** — Dough fermented after Pesach with yeast kept over Pesach is forbidden in its entirety. Rashba forbids keeping vinegar fermented with beer yeast. Maharshal permits keeping a mixture in which the setting agent was nullified, a view the author rejects.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי דבש שהועמדו בשמרי שכר ובשמריהם העמידו עוד מי דבש, חייב לבער אף דור רביעי וחמישי, ואם השהה אסורים בהנאה. בהפסד מרובה יש להקל בהולכת דמי האיסור לים המלח, או במכירה לאינו יהודי בלי דמי האיסור כשאין חשש שיימכר לישראל.**
+- **EN** — **Mead set with beer yeast, whose yeast was then used for successive batches, must be removed even in the fourth or fifth generation. Benefit is prohibited if it was kept over Pesach. In substantial loss, one may discard the value of the forbidden component or sell the product to a non-Jew excluding that value where resale to a Jew is not a concern.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים מן הדור הרביעי שכלה כוח המעמיד לאחר שלוש פעמים, ויש לסמוך בהפסד מרובה, שאיסור מעמיד מדרבנן.
+- **EN** — Some permit from the fourth generation because the original agent has lost its force after three uses. One may rely on this in substantial loss because the setting-agent prohibition is rabbinic.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זה וזה גורם מותר אף במעמיד ואף באכילה, כגון שמרי דבש של היתר יחד עם שמרי שכר. מקור חיים הקשה מדורות מאוחרים של מעמיד. המחבר מחלק ששם שורש ההיתר מן האיסור, וכאן יש גורם היתר עצמאי, כמשנת ערלה אף באיסורי הנאה.**
+- **EN** — **A product with independent permitted and forbidden causes is permitted even for eating, including when set with permitted mead yeast together with beer yeast. Mekor Chaim objects from successive batches. The author distinguishes later batches derived from the forbidden starter from a mixture with a genuinely independent permitted cause, as the Mishnah in Orlah allows even for items forbidden for benefit.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גבינה שהועמדה בקיבה ששהתה מעת לעת בכלי חמץ אסורה באכילה ומותרת בהשהייה. יש מסבירים שאינה נפגמת משום חריפות, והמחבר מציין את הקושי. מי דבש שבושלו ביורת שכר בת יומה אסורים לגמרי, ובשאינה בת יומה מותרים בהשהייה שנותנת טעם לפגם. בספק מקילים שסתם כלים אינם בני יומם. אין לסמוך על שתיית מי דבש של כל השנה ביום טוב אחרון.**
+- **EN** — **Cheese set with rennet that spent twenty-four hours in a chametz utensil may be kept but not eaten. Some explain that the sharp rennet prevents the flavor from degrading, an explanation the author finds strained. Mead cooked in a beer kettle used in the preceding twenty-four hours is prohibited outright. If the kettle was not used within that time, the mead may be kept because the absorbed flavor is detrimental. In doubt the kettle is presumed not to have been used within twenty-four hours. Do not rely on the practice of drinking year-round mead on the last day of Pesach.**
+
+## סעיף 25 / Se’if 25
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו לגרד חמץ הדבוק בכתלים וכיסאות, שמא ייפול פירור בפסח אף לאחר ביטול. בסדק שאינו יכול לחטט בו נותן מעט טיט להפסיד צורת החמץ. המנהג לרחוץ, לשפשף ולחטט אפילו אחר משהו.
+- **EN** — The custom is to scrape chametz stuck to walls and chairs lest a crumb fall on Pesach even after renunciation. Where a crack cannot be scraped out, apply a little clay to spoil the chametz. The custom is to wash, scrub, and scrape for even a trace.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ולרמב״ם כזית בצק במקום אחד בסדקי עריבה חייב לבער ועובר עליו בבל ייראה, אף אם עשוי לחזק. בפחות מכזית, אם מחזק סדק או סותם נקב בטל לעריבה, ואם לאו חייב לבער.**
+- **EN** — **Rif and Rambam require removing a kezayis of dough in one spot in a trough’s cracks, even if it reinforces the trough, and keeping it violates bal yera’eh. Less than a kezayis is subordinate to the trough when it reinforces a crack or plugs a hole. Otherwise it must be removed.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י בשוליים אין צריך לבער אף כזית, בשפה העליונה חייב אף בפחות מכזית, ובדפנות חייב בכזית במקום אחד בלבד. לר״י במקום לישה, בכל העריבה חוץ מהשפה, חייב בכזית אף אם עשוי לחזק, ובפחות מכזית אם אינו עשוי לחזק. בשפה חייב רק בכזית שאינו עשוי לחזק.**
+- **EN** — **Rashi exempts even a kezayis at the bottom, requires removal even below a kezayis on the upper rim, and requires removal on the walls only for a kezayis in one spot. Ri requires removing a kezayis anywhere used for kneading, meaning all but the rim, even if it reinforces the trough, and less than a kezayis where it does not reinforce the trough. On the rim only a kezayis that does not reinforce it must be removed.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין חוששים שיאכל בצק ישן זה, שאינו ראוי לאכילה ואף לאפייה, אבל שם חמץ עליו.
+- **EN** — Eating is not a concern because this old dough is unfit to eat and apparently unfit to bake, though it still counts as chametz.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לסמ״ק חיוב ביעור בפחות מכזית הוא רק כשבצירוף כל החלקים יש כזית. יש חולקים והמחבר מצדד בסמ״ק. פחות מכזית המטונף קצת אינו טעון ביעור, וכזית טעון ביעור עד שייפסל מאכילת כלב. המנהג לחטט ולבער אף משהו.**
+- **EN** — **Semak requires removing less than a kezayis only when the pieces together total a kezayis. Some disagree, and the author favors Semak. A piece under a kezayis that is somewhat soiled need not be removed. A kezayis requires removal unless unfit for a dog. The custom is to scrape out and remove even a trace.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שצריך כזית, שני חצאי זיתים בעריבה וחוט בצק ביניהם מצטרפים רק אם בהגבהת החוט שניהם ניטלים. בבית אחד חייב אף אם אינם ניטלים כך, שמא יתקבצו בכיבוד.**
+- **EN** — **Where a kezayis is required, two half-kezaysim connected by a strand of dough in a trough combine only if both rise when the strand is lifted. In one room they require removal even without this connection, as sweeping may bring them together.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחצי זית בבית וחצי בעלייה, באכסדרה או בחדר פנימי, הספק לא נפשט. אחר ביטול מקילים בספק דרבנן. אם לא ביטל, קודם שעה שישית מבטל, ומשעה שישית חייב לבער.
+- **EN** — The doubt was left unresolved when one half is in a room and the other upstairs, in a portico, or in an inner room. After renunciation the rabbinic doubt is treated leniently. If he has not renounced, he may do so before the sixth hour and must remove the chametz from the sixth hour onward.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, לרא״ש ולטור ספק הצירוף בין מקומות גם בחצאים מונחים. לרמב״ם ולשולחן ערוך רק בדבוקים לכתלים, לקורות או לקרקע, ובמונחים חוששים ודאי שיתקרבו. בבית אחד אף בדבוקים חוששים שיסירם ויקרבם בניקוי.**
+- **EN** — **Rashi, Rosh and Tur apply the doubt between separate places even to loose pieces. Rambam and the Shulchan Aruch apply it only to pieces stuck to walls, beams or ground, since loose pieces warrant concern that they will surely come together. In a single room even stuck pieces may be scraped off and gathered during cleaning.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמץ שנתעפש או נחרך עד שנפסל לכלב קודם האיסור, או ייחדו לישיבה וטח בטיט, מותר לקיימו. אסור לאוכלו מדרבנן משום שמחשיבו למאכל.**
+- **EN** — **Chametz that became moldy or charred and unfit for a dog before the prohibition, or was designated as a seat and coated with clay, may be kept. Eating it is rabbinically prohibited because he thereby treats it as food.**
+
+### טעם הדין / Rationale
+
+- **HE** — בחמץ אין די שנפסל לאדם, שעדיין עשוי להחמיץ עיסה אחרת כשאור, עד שנפסל גם לכלב.
+- **EN** — Chametz remains useful as leaven even after it is unfit for people. It must become unfit for a dog as well.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מורייס שנותנים בו לחם קלוי אסרו הרא״ש לאחר הפסח. היתר תערובת שעבר עליה הפסח נאמר בעירוב שלא במתכוון, וחריכה מועילה רק כשנפסל לגמרי. כאן אוכלים אותו כדרכו ואין ידוע שנחרך היטב. הרמב״ם מונה מורייס בבל ייראה.**
+- **EN** — **Rosh forbids fish brine containing toasted bread after Pesach. The leniency for chametz mixtures kept over Pesach applies to unintended mixing, and charring helps only if it renders the bread completely unfit. It is normally eaten in this brine and may not have been thoroughly charred. Rambam lists such brine under bal yera’eh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מדברי הרא״ש לא מוכח שעובר בבל ייראה, אך משמע שאסור גם בהנאה. הטור אסר אכילה בלבד לשיטתו שמותר לערב ולהשהות לכתחילה, כמבואר בסימן תמ״ז.
+- **EN** — Rosh does not expressly establish a violation of bal yera’eh, but implies benefit is also forbidden. Tur forbids only eating in accordance with his view that one may mix and keep it initially, as in Siman 447.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לכתוב בחול המועד פסח בדיו שבושל בשכר שעורים קודם הפסח, ואסור להכינו בפסח. אין חוששים שיכניס לפיו את קצה הקולמוס המלוכלך בדיו, ואף אם יכניס לא החשיבו לאכילה.**
+- **EN** — **On Chol Hamoed Pesach one may write with ink cooked with barley beer before Pesach, but may not prepare it on Pesach. He is not expected to place the inked end of the pen in his mouth, and if he does, he does not thereby treat it as food.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיני הסדקים האמורים בעריבה שמחזיקים בה לחם. בעריבת לישה העשויה נסרים אי אפשר לנקות לגמרי אף בחמין, והכלי מצרף את שיירי הבצק לכזית. אין להשתמש בה וקרוב לעבור בבל ייראה, ולכן נותנה או מוכרה לאינו יהודי עד אחר הפסח או טחה בטיט. בעריבה מחתיכה אחת בלי סדקים אפשר לרחוץ ולנקר ולהשהות, אבל אין משתמשים בה בפסח כדין בית שאור.**
+- **EN** — **The preceding rules concern a trough used to store bread. A kneading trough made of boards cannot be cleaned completely even with hot water, and the vessel combines the dough remains to a kezayis. It may not be used and is likely to entail bal yera’eh, so one gives or sells it to a non-Jew until after Pesach or coats it with clay. A seamless trough made from one piece may be scrubbed, washed and kept, but may not be used on Pesach, like a receptacle for leaven.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלי נסרים שהבצק אינו יוצא מהם נותנם לאינו יהודי. טוב לעשות כן בכלי קמח סדוקים ובכלי לחם מנצרים שקשה לנקרם. מפה שעל שק קמח צריך לכבס בחמין ואפר ולחבוט בה לשימוש בפסח, ולא די בניעור. במפות שולחן רגילות די ברחיצה, ועיין סימן תנ״א.
+- **EN** — Give board-built vessels with inaccessible dough to a non-Jew. It is proper to do the same with cracked flour containers and wicker bread containers that are difficult to clean. A cloth used over a flour sack needs laundering in hot water and ash and beating before Pesach use. Shaking alone is insufficient. For ordinary tablecloths, washing suffices. See Siman 451.

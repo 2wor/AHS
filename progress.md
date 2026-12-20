@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 442
+- **Target:** Orach Chaim, Siman 443
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–441 passed editorial and structural review, totaling 5536 se’ifim.
+- **Review status:** Simanim 1–442 passed editorial and structural review, totaling 5569 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 442 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 443 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -991,3 +991,9 @@ Siman 439 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 440 is complete. All 20 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled ownership and location, deposit liability, custody and sales, partition and table rules, and transfer after the cutoff. Next is Orach Chaim 441:1.
 
 Siman 441 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Verified pledge direction, ownership dates, allocation of risk, conditional transfer, redemption, and inconsistent reliance on acquisition rules. Next is Orach Chaim 442:1.
+
+Scheduled session checkpoint. Drafted and batch-checked 300 distinct new se’ifim from Orach Chaim 404:2 through 442:2 against the official pinned Sefaria Hebrew export at upstream commit 3f1013631fdfe452e953a93a2c5f921319e394ed and local Git blob c9485f1b75d369b5cca43a0a97918d449de63f54. The primary and backup main branches were verified at eea47024b64a4b62f03883ecbc646cf718537831 through final-reviewed Siman 441, totaling 5,536 published se’ifim. Siman 442:1–2 is batch-checked in the original checkout, totaling 5,538 entries including the partial draft. Resume at 442:3. Se’ifim 442:3–33 and final review of all 33 entries are pending.
+
+The existing continuation was verified active for December 19, 2026 at 19:29:17 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 442:3 and uses the 300-entry checkpoint.
+
+Siman 442 is complete. All 33 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled mixture measures and divergent liabilities, inferior chametz, additives and successive starters, surface residues, and kneading implements. Next is Orach Chaim 443:1.
