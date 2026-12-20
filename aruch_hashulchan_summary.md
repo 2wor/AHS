@@ -57457,3 +57457,64 @@
 
 - **HE** — **ממעך חלל שבין עלי מרור, ואין חלל במצה מצטרף. מרקם ספוגי בלי חלל אינו צריך מעיכה. מצוה לאכול הכזית יחד או ברצף, והמתקשה אוכל מעט מעט בתוך כדי אכילת פרס. חריין מפיגים ממרירותו מעט, ואם ניטלה כולה אינו יוצא.**
 - **EN** — **Compress the gaps between maror leaves, and exclude cavities in matzah from the measure. Spongy texture without a cavity needs no compression. Prefer to eat the kezayis together or continuously. Someone who finds this hard may eat small amounts within the time to eat a pras. Reduce horseradish’s bitterness slightly. If none remains, it does not fulfill maror.**
+
+# Orach Chaim — סימן 487
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני ימים הראשונים מדליקים משום כבוד יום טוב ומברכים ״להדליק נר של יום טוב״, והנשים מברכות שהחיינו אז. בערבית חותמים ״הפורס סוכת שלום״ ואומרים ״וידבר משה״. בעמידה שלוש ראשונות ואחרונות וקדושת היום ״אתה בחרתנו״, ״יום חג המצות הזה, זמן חרותנו מקרא קודש זכר ליציאת מצרים״. בשבת מוסיף ״את יום השבת הזה״ ו״באהבה מקרא קודש״, כנגד שבת שקיבלנו באהבה.**
+- **EN** — **On the first two days light for the honor of Yom Tov, saying Lehadlik Ner Shel Yom Tov. Women say Shehecheyanu then. At Maariv conclude Haporeis Sukas Shalom and say Vayedaber Moshe. In the Amidah say the first and last three blessings and the festival blessing Atah Vechartanu, naming the Festival of Matzos, the season of freedom, a sacred convocation and remembrance of the Exodus. On Shabbos add “this day of Shabbos” and “with love, a sacred convocation,” for Shabbos received with love.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ספרדים מוסיפים סמוך לשם החג ״ואת יום טוב מקרא קודש הזה״, ובחול המועד ״את יום מקרא קודש הזה״. אשכנזים אומרים ״מקרא קודש״ רק לאחר ״זמן חרותנו״, וכן בשאר מועדים, שלמחבר די בפעם אחת. ספרדים אומרים ״על שבת יום המנוח הזה״, והמחבר מעדיף ״יום השבת״ כלשון תורה.
+- **EN** — Sephardim add “and this Yom Tov, a sacred convocation” after naming the festival, and on Chol Hamoed say “this sacred convocation.” Ashkenazim say “sacred convocation” only after “the season of our freedom,” with the same placement on other festivals. The author finds one mention sufficient. Sephardim say “on Shabbos, this day of rest.” The author prefers the Torah’s wording “the day of Shabbos.”
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר יעלה ויבוא והשיאנו וחותם ״מקדש ישראל והזמנים״. התורה כללה המועדות בקדושה אחת, ולפיכך החתימה אינה מפרטת שם החג.**
+- **EN** — **Say Yaaleh Veyavo and Vehasi’einu, ending Mekadesh Yisrael Vehazmanim. The Torah groups all the festivals under one sanctity, so the conclusion does not name the individual festival.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חתם ״מקדש השבת״ ביום טוב ותיקן תוך כדי דיבור יצא, ואחריו חוזר. יש מצריכים שידע שהוא יום טוב ויש מקילים גם כשלא ידע. בשבת ויום טוב חותם ״מקדש השבת וישראל והזמנים״.**
+- **EN** — **On Yom Tov, if he ended Mekadesh Hashabbos and corrected himself within the time for a brief utterance, he fulfilled. After this interval he repeats. Some require that he knew it was Yom Tov, while others accept the correction even if he did not know. On Shabbos and Yom Tov conclude Mekadesh Hashabbos Veyisrael Vehazmanim.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למגן אברהם די בהזכרת יום טוב בגוף או בחתימה, ואף חתם ״מקדש ישראל״ יצא. לאליה רבה יצא אם הזכיר שבת בגוף ושכחה בחתימה. הפרי חדש ורבי עקיבא איגר מחמירים בחסרון הזכרת יום טוב בגוף או בחתימה, ואף ״מקדש ישראל״ לבדו אינו מספיק, וכן נראה למחבר.
+- **EN** — Magen Avraham accepts mention of Yom Tov in either the body or conclusion, and accepts a conclusion of Mekadesh Yisrael alone. Eliyah Rabbah accepts mention of Shabbos in the body if omitted from the conclusion. Pri Chadash and Rabbi Akiva Eiger rule strictly when Yom Tov is missing from the body or conclusion, and Mekadesh Yisrael alone does not suffice. The author favors the stricter ruling.
+
+### טעם הדין / Rationale
+
+- **HE** — העומד ברצה ומסופק אם אמר והשיאנו או המשיך כהרגלו אחר יעלה ויבוא, חוזר לאתה בחרתנו, ובעקר רגליו חוזר לראש. אמר ״יום טוב מקרא קודש הזה״ בלי שם החג יצא, והזכיר חג אחר לא יצא.
+- **EN** — If in Retzeh he doubts whether he said Vehasi’einu or continued as usual after Yaaleh Veyavo, return to Atah Vechartanu. After stepping back, return to the beginning. Saying “this Yom Tov, a sacred convocation” without naming the festival suffices. Naming another festival does not.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפסח ראשון שחל בשבת אין אומרים מעין שבע, שנתקנה מפני המזיקים והלילה ליל שימורים. אין הש״ץ מקדש בבית הכנסת אפילו אין יין מצוי, שכל עני מקבל ארבע כוסות והקידוש צריך להיות על הסדר.**
+- **EN** — **When the first night is Shabbos, omit the abridged seven blessings. They were instituted because of harmful spirits, and this is a night of protection. The leader does not say Kiddush in the synagogue even where wine is scarce, because the poor receive four cups and Kiddush belongs at the Seder.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח אתה בחרתנו והזכיר יום טוב ביעלה ויבוא יצא, וכן בשבת אם הזכיר שם גם שבת. לרמ״א מזכיר שבת ביעלה ויבוא לכתחילה אף שהזכירה באתה בחרתנו, ואם לא הזכירה שם אינו חוזר. מנהגנו שלא להזכיר שבת ביעלה ויבוא בתפילה ובברכת המזון, שללבוש זכירה נאמרה ביום טוב ובראש חודש.**
+- **EN** — **If he omitted Atah Vechartanu but mentioned Yom Tov in Yaaleh Veyavo, he fulfilled. On Shabbos this also applies if he mentioned Shabbos there. Rema preferably mentions Shabbos in Yaaleh Veyavo even after mentioning it in Atah Vechartanu, but omission does not require repeating. Our practice omits Shabbos in Yaaleh Veyavo in prayer and in Birkat Hamazon. Levush explains that remembrance is stated for Yom Tov and Rosh Chodesh.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף גומרים הלל בנעימה בציבור בברכה תחילה וסוף בלילה ראשון, וכן בלילה שני בחוץ לארץ, ויש קריאת הלל בבית הכנסת בירושלמי. מנהג המחבר שלא לומר הלל בבית הכנסת בליל פסח, שלא נזכר בבבלי.**
+- **EN** — **Beis Yosef prescribes full Hallel sung in congregation with blessings before and after on the first night, and on the second night outside Eretz Yisrael. The Yerushalmi mentions Hallel in synagogue. The author’s custom omits synagogue Hallel on Pesach night, since it is absent from the Bavli.**
