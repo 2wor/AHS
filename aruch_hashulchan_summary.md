@@ -7875,51 +7875,51 @@
 - **HE** — מקדימים שבח לתפילה כמשה (ברכות ל״ב ע״א). לפני שמע ותפילה אומרים מזמורי דוד מתהילה לדוד עד כל הנשמה. גומרי הזמירות ראויים לשבח, והאומר תהילה לדוד ג׳ פעמים ביום מובטח לו שהוא בן העולם הבא, משום סדר האל״ף בי״ת ו״פותח את ידיך״ (שבת קי״ח ע״ב וברכות ד׳ ע״ב).
 - **EN** — Follow Moshe by praising Hashem before petitioning (Berachot 32a). Before Shema and prayer, say David’s psalms from Tehillah LeDavid through Kol HaNeshamah. The Sages praise those who finish the daily psalms and promise the World to Come to one who recites Tehillah LeDavid three times daily, for its alphabetic order and the verse Pote’ach Et Yadecha (Shabbat 118b and Berachot 4b).
 
-- **HE** — ״אשרי יושבי ביתך״ קודם המזמור מלמד על שהייה לפני תפילה, ו״אשרי העם״ לשבח ישראל. בסוף מוסיפים ״ואנחנו נברך״ לסיים בהללויה כשאר המזמורים. יש סומכים הללויה שבסוף לזו שבתחילה בלי הפסק (טור בשם רב עמרם גאון). עשר אמירות הללויה רומזות לעניינים גבוהים.
-- **EN** — Ashrei Yoshvei Veitecha teaches pausing before prayer, and Ashrei Ha’am praises Israel. Add VaAnachnu Nevarech so the psalm ends with Halleluyah like the others. Some join each closing Halleluyah to the next opening without pause (Tur citing Rav Amram Gaon). The ten instances allude to higher matters.
+- **HE** — שני פסוקי ״אשרי״ קודמים למזמור כבר בימי התלמוד, המכנה אותו ״אשרי״. מ״אשרי יושבי ביתך, עוד יהללוך סלה״ למדו לשהות קודם תפילה, ו״אשרי העם״ משבח את ישראל. בסוף מוסיפים ״ואנחנו נברך״ לסיים בהללויה כשאר המזמורים. יש סומכים הללויה שבסוף לזו שבתחילה בלי הפסק (טור בשם רב עמרם גאון). עשר אמירות הללויה רומזות לעניינים גבוהים.
+- **EN** — The two verses already preceded the psalm in Talmudic times, when it was called Ashrei. Ashrei Yoshvei Veitecha, which goes on to say “they will yet praise You,” teaches pausing before prayer. Ashrei Ha’am praises Israel. Add VaAnachnu Nevarech so the psalm ends with Halleluyah like the others. Some join each closing Halleluyah to the next opening without pause (Tur citing Rav Amram Gaon). The ten instances allude to higher matters.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ברוך שאמר נתקנה לפני הזמירות. אומרים בנעימה ובעמידה אף ביחיד, ונוהגים לאחוז שתי ציציות. אומרים ״בפֶה עמו״ ולא ״בפִי״, ו״בתִשבחות״ בחיריק. עיקר הנוסח הישן והספרדי ״ונגדלך ונשבחך ונפארך ונמליכך, ונזכיר שמך מלכנו״, ולא ״ונזכיר שמך ונמליכך מלכנו״.**
-- **EN** — **Baruch She’amar was instituted before the psalms. Say it melodiously and standing, even alone. The custom is to hold two tzitzit. Say BeFeh Amo rather than BeFi, and pronounce the tav of BeTishbachot with a chiriq. The author favors the older and Sephardic wording, which places VeNamlichecha before VeNazkir Shimcha Malkeinu.**
+- **HE** — **ברוך שאמר נתקנה לפני הזמירות, וישתבח לאחריהן. אומרים בנעימה ובעמידה אף ביחיד, ונוהגים לאחוז שתי ציציות. אומרים ״בפֶה עמו״ ולא ״בפִי״, ו״בתִשבחות״ בחיריק. עיקר הנוסח הישן והספרדי ״ונגדלך ונשבחך ונפארך ונמליכך, ונזכיר שמך מלכנו ה׳״, ולא ״ונזכיר שמך ונמליכך מלכנו״.**
+- **EN** — **Baruch She’amar was instituted before the psalms, and Yishtabach after them. Say it melodiously and standing, even alone. The custom is to hold two tzitzit. Say BeFeh Amo rather than BeFi, and pronounce the tav of BeTishbachot with a chiriq. The Aruch HaShulchan favors the older and Sephardic wording: VeNgadlelcha VeNeshabechacha VeNefa’ercha VeNamlichecha, VeNazkir Shimcha Malkeinu Hashem. This places VeNamlichecha before VeNazkir Shimcha.**
 
 ### טעם הדין / Rationale
 
-- **HE** — פ״ז תיבות כסימן ״ראשו כתם פז״ (ספר היכלות בטור). י״ג ״ברוך״ כנגד י״ג מידות להמשיך ברכה, ולמחבר גם כנגד י״ג חלקי השבח מהודו, תודה, יהי כבוד ואשרי עד חמשת מזמורי הללויה, ברוך ה׳ לעולם, ויברך, וכרות ושירת הים.
-- **EN** — It has 87 words, recalled by the numerical value of paz (Sefer Heichalot in Tur). Its thirteen instances of Baruch draw blessing from the thirteen attributes. The author also relates them to the thirteen sections of praise: Hodu, Mizmor LeTodah, Yehi Chevod, Ashrei, five Halleluyah psalms, Baruch Hashem LeOlam, VaYevarech David, VeCharot, and the Song at the Sea.
+- **HE** — לפי בעל ערוך השולחן, ״ונמליכך מלכנו״ נולד מהגהה שגויה שנועדה להסמיך את המילים. פ״ז תיבות כסימן ״ראשו כתם פז״ (ספר היכלות בטור). י״ג ״ברוך״ כנגד י״ג מידות להמשיך ברכה, ובעל ערוך השולחן מציע שהן גם כנגד י״ג חלקי השבח מהודו, תודה, יהי כבוד ואשרי עד חמשת מזמורי הללויה, ברוך ה׳ לעולם, ויברך, וכרות ושירת הים.
+- **EN** — The Aruch HaShulchan traces the variant that joins VeNamlichecha to Malkeinu to a mistaken editorial change. The blessing has 87 words, recalled by the numerical value of paz (Sefer Heichalot in Tur). Its thirteen instances of Baruch draw blessing from the thirteen attributes. The Aruch HaShulchan suggests that they also correspond to the thirteen sections of praise: Hodu, Mizmor LeTodah, Yehi Chevod, Ashrei, five Halleluyah psalms, Baruch Hashem LeOlam, VaYevarech David, VeCharot, and the Song at the Sea.
 
 ## סעיף 3 / Se’if 3
 
 ### טעם הדין / Rationale
 
-- **HE** — לדעת המחבר עיקר הברכה מתחיל ״האב הרחמן המהולל״, ולכן ״ברוך אתה״ באמצע. אנשי כנסת הגדולה הקדימו מאמרי בריאה במאמר ה׳, חידושה מדי יום, רחמיו, שכרו וקיומו. בספרד ״עושה בראשית״ אחר ״אומר ועושה״ ו״גוזר ומקיים״, ששניהם על שעת בריאה וזו על חידושה. מנוסח ״בשירי דוד נהללך״ מתחיל עניין הזמירות. אפשר להפסיק בצורך לפני ״ברוך אתה״, ולמעשה צריך להתיישב.
-- **EN** — The author places the beginning of the blessing proper at HaAv HaRachaman HaMehulal, explaining why Baruch Atah occurs midway. The Men of the Great Assembly prefaced it with creation by Hashem’s word, its daily renewal, His mercy, reward, and enduring life. The Sephardic rite puts Oseh Bereishit after Omer VeOseh and Gozer UMeKayem, since the latter refer to creation itself and Oseh Bereishit to its renewal. The blessing proper concerns praise in David’s songs. An interruption for a need before Baruch Atah may be permissible, but the author leaves practice unsettled.
+- **HE** — בעל ערוך השולחן מציע שעיקר הברכה מתחיל ב״האב הרחמן המהולל״, ולכן ״ברוך אתה״ באמצע. ברכה צריכה להיות מעין עניינה, ועד שם אין זכר להילול ולזמירות. אנשי כנסת הגדולה הקדימו מאמרי בריאה במאמר ה׳, חידושה מדי יום, רחמיו על בריותיו, שכר לעושי רצונו וקיומו לעד. בספרד ״עושה בראשית״ אחר ״אומר ועושה״ ו״גוזר ומקיים״, ששניהם על שעת בריאה וזו על חידושה. מנוסח ״בשירי דוד נהללך״ מתחיל עניין הזמירות. אפשר להפסיק בצורך לפני ״ברוך אתה״, ולמעשה צריך להתיישב.
+- **EN** — The Aruch HaShulchan suggests that the blessing proper begins at HaAv HaRachaman HaMehulal, which explains why Baruch Atah occurs midway. A blessing should reflect its subject, and the preface has yet to mention praise or psalms. The Men of the Great Assembly prefaced it with creation by Hashem’s word, its daily renewal, His mercy for creation, His reward for those who do His will, and His enduring life. The Sephardic rite puts Oseh Bereishit after Omer VeOseh and Gozer UMeKayem, since the latter refer to creation itself and Oseh Bereishit to its renewal. The blessing proper concerns praise in David’s songs. An interruption for a need before Baruch Atah may be permissible, but the author leaves practice unsettled.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **סיים ברוך שאמר לפני החזן עונה אמן אחריו. סיים עמו אותה ברכה, לבית יוסף לא יענה כעונה אחר עצמו. המחבר מתקשה אך מקבל ההוראה. אם החזן סיים ברכה אחרת, עונה. בסיום ישתבח עם החזן מותר לענות. על ברכת עצמו אחר ישתבח השולחן ערוך מתיר כסיום סדר ברכות, אך המנהג לענות על עצמו רק בבונה ירושלים (סימן רט״ו).**
-- **EN** — **If one finishes Baruch She’amar before the leader, answer amen to the leader. If both finish the same blessing together, Beit Yosef forbids answering as though to one’s own blessing. The author questions the reasoning but accepts the ruling. Answer if the leader finished a different blessing. One may answer when finishing Yishtabach with the leader. Shulchan Aruch permits amen to one’s own Yishtabach as the final blessing of a series, but the custom allows answering oneself only at Boneh Yerushalayim (Siman 215).**
+- **HE** — **סיים ברוך שאמר לפני החזן עונה אמן אחריו. סיים עמו אותה ברכה, לדעת רבי יוסף קארו לא יענה כעונה אחר עצמו. בעל ערוך השולחן מתקשה בטעם אך מקבל את ההוראה (מגן אברהם סק״ב). אם החזן סיים ברכה אחרת, עונה. בסיום ישתבח עם החזן מותר לענות. על ברכת עצמו אחר ישתבח השולחן ערוך מתיר כסיום סדר ברכות, אך המנהג לענות על עצמו רק בבונה ירושלים (סימן רט״ו).**
+- **EN** — **If one finishes Baruch She’amar before the leader, answer amen to the leader. If both finish the same blessing together, Rabbi Yosef Karo forbids answering as though to one’s own blessing. The Aruch HaShulchan follows the ruling despite questioning its reasoning (Magen Avraham, subpar. 2). Answer if the leader finished a different blessing. One may answer when finishing Yishtabach with the leader. Shulchan Aruch permits amen to one’s own Yishtabach as the final blessing of a series, but the custom allows answering oneself only at Boneh Yerushalayim (Siman 215).**
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **נזהרים מדיבור מברוך שאמר עד סוף העמידה. אין מפסיקים לצורך מצוה בין ברוך שאמר לישתבח, ואין מפסיקים בין ישתבח ליוצר (סימן נ״ד). בין המזמורים שואל מפני הכבוד ומשיב שלום לכל. באמצע שואל מפני היראה ומשיב מפני הכבוד (סימן ס״ו).**
-- **EN** — **Avoid speech from Baruch She’amar through the Amidah. Do not interrupt between Baruch She’amar and Yishtabach even for a mitzvah need, or between Yishtabach and Yotzer (Siman 54). Between psalms one may greet for honor and return anyone’s greeting. Mid-psalm one may greet for fear and respond for honor (Siman 66).**
+- **HE** — **נזהרים מדיבור מברוך שאמר עד סוף העמידה. אין מפסיקים לצורך מצוה בין ברוך שאמר לישתבח, וככלל אין מפסיקים בין ישתבח ליוצר (לפרטים ראו סימן נ״ד). בין המזמורים שואל מפני הכבוד ומשיב שלום לכל. באמצע שואל מפני היראה ומשיב מפני הכבוד (סימן ס״ו).**
+- **EN** — **Avoid speech from Baruch She’amar through the Amidah. Do not interrupt between Baruch She’amar and Yishtabach even for a mitzvah need. As a rule, do not interrupt between Yishtabach and Yotzer. See Siman 54 for the details. Between psalms one may greet for honor and return anyone’s greeting. Mid-psalm one may greet for fear and respond for honor (Siman 66).**
 
-- **HE** — **לאר״י מותר לענות אמן אף באמצע הפרק ואף באמצע ברוך שאמר. המחבר מפרש שגם הטור והשולחן ערוך החמירו רק בדברי חול, ואמן בכלל השבח. כן המנהג, אבל ״ברוך הוא וברוך שמו״ אסור שאינו חיוב.**
-- **EN** — **Arizal permits amen even mid-psalm and during Baruch She’amar itself. The author reads Tur and Shulchan Aruch as restricting ordinary speech, while amen is praise. This is the practice. Baruch Hu UVaruch Shemo is forbidden there, since it is not required.**
+- **HE** — **לאר״י מותר לענות אמן אף באמצע הפרק ואף באמצע ברוך שאמר. בעל ערוך השולחן מציע שגם הטור והשולחן ערוך החמירו רק בדברי חול, ואמן בכלל השבח. כך נהגו בקהילתו, אבל ״ברוך הוא וברוך שמו״ אסור שאינו חיוב.**
+- **EN** — **Arizal permits amen even mid-psalm and during Baruch She’amar itself. The Aruch HaShulchan suggests that Tur and Shulchan Aruch restrict ordinary speech because amen itself is praise. That was his community’s practice. Baruch Hu UVaruch Shemo is forbidden there, since it is not required.**
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **באמצע פסוקי דזמרה מותר לברך אשר יצר וברכה שעוברת, כגון על רעם, ולענות מודים דרבנן ושמע עם הציבור. יסיים הפסוק תחילה. לא היו לו טלית ותפילין, מניח ומברך באמצע. וכל שכן שמותר לעלות לתורה.**
-- **EN** — **During Pesukei DeZimrah one may say Asher Yatzar or a time-sensitive blessing, such as for thunder, and respond with Modim DeRabbanan or Shema with the congregation. Finish the verse first. If tallit or tefillin were initially unavailable, put them on and bless during Pesukei DeZimrah. An aliyah is likewise permitted.**
+- **HE** — **באמצע פסוקי דזמרה מותר לברך אשר יצר וברכה שעוברת, כגון על רעם, ולענות מודים דרבנן ושמע עם הציבור. ישתדל לסיים הפסוק תחילה. לא היו לו טלית ותפילין, מניח ומברך באמצע. וכל שכן שמותר לעלות לתורה. ההשוואה לברכות שמע נאמרה בדברי רשות.**
+- **EN** — **During Pesukei DeZimrah one may say Asher Yatzar or a time-sensitive blessing, such as for thunder, and respond with Modim DeRabbanan or Shema with the congregation. One should try to finish the verse first. If tallit or tefillin were initially unavailable, put them on and bless during Pesukei DeZimrah. An aliyah is all the more clearly permitted. The comparison to the blessings of Shema concerns discretionary speech.**
 
 ## סעיף 7 / Se’if 7
 
@@ -7935,25 +7935,25 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מפסיק מעט בין ״אלילים״ ל״וה׳ שמים עשה״ ובין ״כי״ ל״כל״, והכ״ף דגושה. יפריד ״העמים אלילים״ ו״שמים עשה״ שלא יבלע מ״ם. יכוון בתהילה לדוד, ולפחות ב״פותח את ידיך״. לא כיוון שם חוזר עליו. מוסיף ״ואנחנו נברך״, וכופל ״כל הנשמה״ ו״ה׳ ימלוך״ מפני סיום הזמירות והשירה. להגר״א אומר ״כי לה׳ המלוכה״ בלי ״כי בא סוס פרעה״, ויש אומרים ״כי בא״ בשם האר״י.**
-- **EN** — **Pause briefly between Elilim and VaHashem Shamayim Asah and between Ki and Kol, with a dagesh in the kaf. Separate HaAmim from Elilim and Shamayim from Asah so the mems are audible. Concentrate throughout Tehillah LeDavid, at least at Pote’ach Et Yadecha. Repeat that verse if said without concentration. Add VaAnachnu Nevarech. Repeat Kol HaNeshamah and Hashem Yimloch as the conclusions of the psalms and the Song at the Sea. The Vilna Gaon proceeds to Ki LaHashem HaMeluchah without Ki Va Sus Paroh. Some say Ki Va following Arizal.**
+- **HE** — **נכון להפסיק מעט בין ״אלילים״ ל״וה׳ שמים עשה״ ובין ״כי״ ל״כל״, והכ״ף דגושה. יפריד ״העמים אלילים״ ו״שמים עשה״ שלא יבלע מ״ם. יכוון בתהילה לדוד, ולפחות ב״פותח את ידיך״. לא כיוון שם חוזר עליו. מוסיף ״ואנחנו נברך״, וכופל ״כל הנשמה״ ו״ה׳ ימלוך״ מפני סיום הזמירות והשירה. להגר״א אומר ״כי לה׳ המלוכה״ בלי ״כי בא סוס פרעה״, ויש אומרים ״כי בא״ בשם האר״י.**
+- **EN** — **It is proper to pause briefly between Elilim and VaHashem Shamayim Asah and between Ki and Kol, with a dagesh in the kaf. Separate HaAmim from Elilim and Shamayim from Asah so the mems are audible. Concentrate throughout Tehillah LeDavid, at least at Pote’ach Et Yadecha. Repeat that verse if said without concentration. Add VaAnachnu Nevarech. Repeat Kol HaNeshamah and Hashem Yimloch as the conclusions of the psalms and the Song at the Sea. The Vilna Gaon proceeds to Ki LaHashem HaMeluchah without Ki Va Sus Paroh. Some say Ki Va following Arizal.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — זכות תהילה לדוד בכוונה מכריעה זכויות (בית יוסף). אין שוחים ב״מודים אנחנו לך״ שבויברך דוד או ב״וכל קומה״ שבנשמת. יש עומדים בויברך דוד, בשירה ובישתבח, ויש יושבים על פי הקבלה, ומדינא אין קפידא. עומדים בעמידה, קדושה, קדיש וברכו. לזוהר, מיוצר אור עד תהלות לאל עליון יושב דווקא.
-- **EN** — Tehillah LeDavid with concentration tips the balance of merit (Beit Yosef). Do not bow at Modim Anachnu Lach in VaYevarech David or VeChol Komah in Nishmat. Some stand for VaYevarech David, the Song, and Yishtabach. Some sit for kabbalistic reasons, and either is permitted under the basic law. Stand for the Amidah, Kedushah, Kaddish, and Barechu. The Zohar calls for sitting from Yotzer Or through Tehillot LeEl Elyon.
+- **HE** — זכות תהילה לדוד בכוונה מכריעה זכויות (בית יוסף). אין שוחים ב״מודים אנחנו לך״ שבויברך דוד או ב״וכל קומה״ שבנשמת, כי שוחים רק במקום שתיקנו חכמים. יש עומדים בויברך דוד, בשירה ובישתבח, ויש יושבים על פי הקבלה, ומדינא אין קפידא. עומדים בעמידה, קדושה, קדיש וברכו. לזוהר, מיוצר אור עד תהלות לאל עליון יושב דווקא.
+- **EN** — Tehillah LeDavid with concentration tips the balance of merit (Beit Yosef). Do not bow at Modim Anachnu Lach in VaYevarech David or VeChol Komah in Nishmat, because bowing is confined to the points specified by the Sages. Some stand for VaYevarech David, the Song, and Yishtabach. Some sit for kabbalistic reasons, and either is permitted under the basic law. Stand for the Amidah, Kedushah, Kaddish, and Barechu. The Zohar calls for sitting from Yotzer Or through Tehillot LeEl Elyon.
 
 ## סעיף 9 / Se’if 9
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אומר הזמירות מילה במילה. כדי להתפלל בציבור מוטב לדלג מלמהר בלי כוונה. מזמור לתודה בנגינה, ששאר שירות עתידות ליבטל והוא נשאר. אין אומרו בשבת, יום טוב, כל הפסח וערב פסח, שאין תודה קריבה בהם וחלותיה חמץ. בערב יום הכיפורים יש משמיטים מפני קיצור זמן אכילתה, ובתשעה באב המנהגים חלוקים. והוא רחום שבהודו וביהי כבוד יש משמיטים בשבת ויום טוב, ומנהגנו לאומרו.**
-- **EN** — **Recite the psalms word by word. To pray with the congregation, skipping is preferable to rushing without concentration. Sing Mizmor LeTodah, which will endure when other songs cease. Omit it on Shabbat, Yom Tov, all of Pesach, and its eve, when the thanksgiving offering was not brought and its loaves include leaven. Some omit it on Yom Kippur eve because the eating period would be cut short. Tisha B’Av customs differ. Some omit VeHu Rachum in Hodu and Yehi Chevod on Shabbat and Yom Tov. The author’s custom retains it.**
+- **HE** — **אומר הזמירות מילה במילה. כדי להתפלל בציבור מוטב לדלג מלמהר בלי כוונה. מזמור לתודה בנגינה, ששאר שירות עתידות ליבטל והוא נשאר. אין אומרו בשבת, יום טוב, כל הפסח וערב פסח, שאין תודה קריבה בהם, ובפסח ובערבו מפני החמץ שבלחמיה. בערב יום הכיפורים יש משמיטים שלא לקצר את האכילה ולהביא קודשים לידי פסול, ובתשעה באב המנהגים חלוקים. והוא רחום שבהודו וביהי כבוד יש משמיטים בשבת ויום טוב, ובקהילת בעל ערוך השולחן נהגו לאומרו.**
+- **EN** — **Recite the psalms word by word. To pray with the congregation, skipping is preferable to rushing without concentration. Sing Mizmor LeTodah, which will endure when other songs cease. Omit it on Shabbat, Yom Tov, all of Pesach, and its eve. The thanksgiving offering was not brought on these days. Its loaves include leaven, which accounts for the omissions at Pesach and on its eve. Some omit it on Yom Kippur eve because shortening the eating period would put the consecrated meat at risk of becoming unfit. Tisha B’Av customs differ. Some omit VeHu Rachum in Hodu and Yehi Chevod on Shabbat and Yom Tov. The Aruch HaShulchan’s community retained it.**
 
 ### טעם הדין / Rationale
 
-- **HE** — ״כל פסוק דלא פסקיה משה״ אמור כשקורא בתורה מסיים באמצע פסוק ויש הפסק עד הבא. אין מזה איסור כשחזן וקהל משלימים מיד יחד, כגון יהללו וקדושה. אף שמסיימים קריאת שני וחמישי באמצע פרשה, המחבר מציע שגמר הקריאה בשבת מיישב זאת.
-- **EN** — The restriction on splitting a verse concerns Torah reading when one reader ends midway and there is a gap before the next. It does not prohibit the leader and congregation immediately completing a verse together, as in Yehalelu and Kedushah. The author suggests that completing the reading on Shabbat explains why the Monday and Thursday readings can stop partway through a passage.
+- **HE** — בעל ערוך השולחן משיב לתמיהת המגן אברהם על חלוקת פסוק בין המוהל לשאר הציבור. ״כל פסוק דלא פסקיה משה״ אמור כשקורא בתורה מסיים באמצע פסוק ויש הפסק עד הבא. אין מזה איסור כשחזן וקהל משלימים מיד יחד, כגון יהללו וקדושה. אף שמסיימים קריאת שני וחמישי באמצע פרשה, בעל ערוך השולחן מציע שגמר הקריאה בשבת מיישב זאת, ומבדיל בין הקריאה הזו לבין קביעת פרשה לאמירה תמיד (ברכות י״ב ע״ב).
+- **EN** — The Aruch HaShulchan answers Magen Avraham’s objection to splitting a verse between a mohel and the congregation. The restriction on splitting a verse concerns Torah reading when one reader ends midway and there is a gap before the next. It does not prohibit the leader and congregation immediately completing a verse together, as in Yehalelu and Kedushah. The Aruch HaShulchan suggests that completing the reading on Shabbat explains why the Monday and Thursday readings can stop partway through a passage. He distinguishes these readings from instituting a passage for regular recitation (Berachot 12b).
 
 # Orach Chaim — סימן 52
 

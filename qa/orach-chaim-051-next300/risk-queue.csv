@@ -1,0 +1,287 @@
+source_ref,source_words,he_words,en_words,he_retention_pct,flags,flag_details
+51:1,240,88,108,36.67,ethical_or_explanatory,
+51:2,163,75,109,46.01,loss_uncertainty; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_authorities=Magen Avraham/Tur
+51:3,198,57,91,28.79,below30; loss_uncertainty; loss_force; ethical_or_explanatory,loss_uncertainty=יש לומר/לעניות דעתי; loss_force=מותר
+51:4,147,57,83,38.78,loss_force; loss_authorities; custom_or_historical,loss_force=אסור; loss_authorities=Magen Avraham
+51:5,149,73,92,48.99,loss_uncertainty; loss_authorities; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_authorities=Magen Avraham
+51:6,84,34,50,40.48,ethical_or_explanatory,
+51:7,125,74,88,59.20,ethical_or_explanatory,
+51:8,212,107,157,50.47,loss_uncertainty; ethical_or_explanatory,loss_uncertainty=יש לומר
+51:9,254,101,152,39.76,loss_uncertainty; loss_dispute; loss_authorities; custom_or_historical; ethical_or_explanatory,loss_uncertainty=יש לומר; loss_dispute=תמה; loss_authorities=Magen Avraham
+52:1,140,39,59,27.86,below30; loss_uncertainty; custom_or_historical; ethical_or_explanatory,loss_uncertainty=אולי/יש לומר
+52:2,71,37,54,52.11,loss_uncertainty; multi_authority,loss_uncertainty=יש לומר; multi_authority=Rambam/Rashi/Rif
+52:3,142,57,93,40.14,loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_authorities=Karo
+52:4,94,34,50,36.17,ethical_or_explanatory,
+52:5,220,80,112,36.36,loss_uncertainty; loss_dispute; ethical_or_explanatory,loss_uncertainty=אפשר לומר; loss_dispute=יש אומרים/תמוה
+52:6,82,31,49,37.80,custom_or_historical,
+52:7,198,68,104,34.34,loss_uncertainty; loss_force; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=אפשר לומר; loss_force=פטור; loss_authorities=Magen Avraham
+52:8,134,45,62,33.58,loss_uncertainty; loss_dispute,loss_uncertainty=לעניות דעתי/נראה לי/צריך עיון; loss_dispute=יש מי שאומר
+53:1,167,55,75,32.93,loss_force; loss_qualification; loss_authorities; custom_or_historical,loss_force=אסור; loss_qualification=אלא אם כן; loss_authorities=Taz/Magen Avraham
+53:2,113,39,62,34.51,loss_force; ethical_or_explanatory,loss_force=אסור/מותר
+53:3,106,50,75,47.17,loss_uncertainty; technical_or_measurement,loss_uncertainty=אפשר לומר
+53:4,84,36,49,42.86,loss_uncertainty; loss_force,loss_uncertainty=נראה לי; loss_force=לכתחילה
+53:5,136,48,78,35.29,custom_or_historical,
+53:6,108,66,96,61.11,above60,
+53:7,116,51,82,43.97,loss_qualification; loss_authorities; ethical_or_explanatory,loss_qualification=אלא אם כן; loss_authorities=Magen Avraham
+53:8,208,62,93,29.81,below30; loss_uncertainty; loss_qualification; loss_authorities; ethical_or_explanatory,loss_uncertainty=יש להסתפק; loss_qualification=דווקא; loss_authorities=Magen Avraham
+53:9,119,72,111,60.50,above60; loss_force; loss_authorities,loss_force=אסור; loss_authorities=Magen Avraham
+53:10,137,42,64,30.66,loss_qualification; loss_authorities; ethical_or_explanatory,loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham
+53:11,129,53,80,41.09,loss_force; loss_dispute; loss_qualification; loss_authorities,loss_force=מותר; loss_dispute=יש אומרים; loss_qualification=אלא אם כן; loss_authorities=Magen Avraham
+53:12,207,75,113,36.23,loss_authorities; multi_authority; custom_or_historical; ethical_or_explanatory,loss_authorities=Rema/Taz/Magen Avraham; multi_authority=Karo/Rema/Taz/Magen Avraham
+53:13,94,41,63,43.62,ethical_or_explanatory,
+53:14,125,63,102,50.40,loss_qualification; loss_authorities; custom_or_historical,loss_qualification=ובלבד; loss_authorities=Magen Avraham
+53:15,216,46,83,21.30,below30; loss_uncertainty; loss_authorities; multi_authority; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=אולי/לעניות דעתי; loss_authorities=Rashi/Gra/Tosafot; multi_authority=Rashi/Gra/Tosafot
+53:16,170,52,82,30.59,loss_uncertainty; loss_authorities; ethical_or_explanatory,loss_uncertainty=יש לומר/צריך עיון; loss_authorities=Taz/Magen Avraham
+53:17,97,42,73,43.30,loss_uncertainty; loss_force; technical_or_measurement,loss_uncertainty=נראה לי; loss_force=מותר
+53:18,90,49,71,54.44,ethical_or_explanatory,
+53:19,87,32,51,36.78,loss_qualification; technical_or_measurement; ethical_or_explanatory,loss_qualification=דווקא
+53:20,197,57,92,28.93,below30; technical_or_measurement; ethical_or_explanatory,
+53:21,199,79,134,39.70,loss_qualification; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_qualification=דווקא; loss_authorities=Magen Avraham/Levush
+53:22,109,46,73,42.20,loss_force; loss_authorities; technical_or_measurement,loss_force=אסור; loss_authorities=Karo
+53:23,154,51,82,33.12,loss_dispute; loss_authorities; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_dispute=יש אומרים; loss_authorities=Magen Avraham
+53:24,131,55,84,41.98,loss_qualification; loss_authorities; custom_or_historical,loss_qualification=במקום שאין; loss_authorities=Magen Avraham
+53:25,100,45,71,45.00,technical_or_measurement; ethical_or_explanatory,
+53:26,115,67,100,58.26,loss_qualification; loss_authorities,loss_qualification=אלא אם כן; loss_authorities=Magen Avraham
+53:27,148,64,89,43.24,custom_or_historical; ethical_or_explanatory,
+53:28,122,43,65,35.25,loss_uncertainty; custom_or_historical; ethical_or_explanatory,loss_uncertainty=נראה לי
+53:29,85,39,64,45.88,loss_qualification; loss_authorities; custom_or_historical,loss_qualification=אלא אם כן; loss_authorities=Rema/Magen Avraham
+53:30,91,42,79,46.15,loss_authorities; ethical_or_explanatory,loss_authorities=Magen Avraham
+53:31,82,34,55,41.46,loss_authorities; custom_or_historical,loss_authorities=Karo
+53:32,139,60,87,43.17,technical_or_measurement,
+54:1,122,46,66,37.70,loss_qualification; loss_authorities; custom_or_historical,loss_qualification=אלא אם כן; loss_authorities=Karo
+54:2,97,36,54,37.11,loss_uncertainty; loss_force; loss_authorities,loss_uncertainty=צריך עיון; loss_force=אסור; loss_authorities=Magen Avraham
+54:3,130,49,70,37.69,loss_force; loss_dispute; custom_or_historical,loss_force=מותר; loss_dispute=יש מי שאומר
+54:4,186,53,80,28.49,below30; loss_force; loss_authorities; custom_or_historical; ethical_or_explanatory,loss_force=אסור; loss_authorities=Magen Avraham
+55:2,69,33,56,47.83,loss_authorities; ethical_or_explanatory,loss_authorities=Tosafot
+55:3,104,24,31,23.08,below30; loss_uncertainty,loss_uncertainty=יש לומר
+55:4,146,71,104,48.63,loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_authorities=Magen Avraham
+55:5,136,48,67,35.29,loss_force; loss_qualification; loss_authorities; custom_or_historical,loss_force=אסור; loss_qualification=דווקא; loss_authorities=Magen Avraham
+55:6,128,46,64,35.94,loss_force; loss_authorities; technical_or_measurement,loss_force=מותר; loss_authorities=Rema
+55:7,193,92,140,47.67,loss_dispute; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_dispute=תמוה
+55:8,66,43,77,65.15,above60; loss_uncertainty; loss_authorities; technical_or_measurement,loss_uncertainty=נראה לי; loss_authorities=Magen Avraham
+55:9,189,60,95,31.75,loss_authorities; multi_authority; ethical_or_explanatory,loss_authorities=Rambam/Taz/Magen Avraham; multi_authority=Rambam/Taz/Magen Avraham
+55:10,168,55,81,32.74,loss_authorities; multi_authority; technical_or_measurement,loss_authorities=Rambam/Magen Avraham; multi_authority=Rambam/Rosh/Magen Avraham/Tosafot/Levush
+55:11,118,49,80,41.53,loss_authorities; technical_or_measurement,loss_authorities=Rambam
+55:12,92,39,59,42.39,ethical_or_explanatory,
+55:13,205,70,110,34.15,loss_uncertainty; multi_authority; ethical_or_explanatory,loss_uncertainty=נראה לי; multi_authority=Karo/Taz/Magen Avraham
+55:14,166,60,87,36.14,loss_qualification; loss_authorities; technical_or_measurement,loss_qualification=דווקא; loss_authorities=Magen Avraham/Levush
+55:15,134,43,70,32.09,loss_authorities,loss_authorities=Magen Avraham
+55:18,117,29,46,24.79,below30; loss_authorities,loss_authorities=Magen Avraham
+55:20,217,72,121,33.18,loss_uncertainty,loss_uncertainty=אולי/לעניות דעתי
+55:21,78,30,50,38.46,technical_or_measurement; ethical_or_explanatory,
+55:22,137,49,81,35.77,loss_uncertainty; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=נראה לי
+55:24,144,56,80,38.89,loss_uncertainty; loss_dispute; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_dispute=חולק/יש מי שאומר
+55:25,218,89,140,40.83,loss_uncertainty; loss_dispute; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=אולי; loss_dispute=יש מי שאומר; loss_authorities=Taz/Magen Avraham
+55:26,153,68,109,44.44,loss_uncertainty; loss_qualification; loss_authorities; custom_or_historical,loss_uncertainty=נראה לי; loss_qualification=אלא אם כן/במקום שאין; loss_authorities=Magen Avraham
+56:1,142,44,67,30.99,loss_dispute; technical_or_measurement,loss_dispute=יש אומרים
+56:2,103,44,83,42.72,loss_dispute,loss_dispute=יש אומרים
+56:3,217,75,118,34.56,loss_dispute; loss_authorities; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_dispute=יש אומרים; loss_authorities=Magen Avraham
+56:4,163,33,56,20.25,below30; loss_force; loss_dispute; multi_authority; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_force=אסור; loss_dispute=יש אומרים; multi_authority=Karo/Rambam/Gra
+56:5,103,41,62,39.81,loss_dispute; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_dispute=יש אומרים
+56:6,175,65,92,37.14,loss_uncertainty; loss_authorities; custom_or_historical; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_authorities=Rambam
+56:7,89,43,66,48.31,loss_uncertainty; custom_or_historical,loss_uncertainty=לעניות דעתי
+56:8,143,35,56,24.48,below30; loss_uncertainty; technical_or_measurement,loss_uncertainty=נראה לי
+56:9,157,60,89,38.22,loss_uncertainty; loss_dispute; loss_authorities; custom_or_historical,loss_uncertainty=יש לומר; loss_dispute=יש אומרים; loss_authorities=Magen Avraham
+57:1,208,75,109,36.06,loss_uncertainty; loss_authorities; multi_authority; custom_or_historical; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_authorities=Magen Avraham; multi_authority=Rema/Rambam/Magen Avraham
+57:2,43,31,44,72.09,above60; loss_force; custom_or_historical,loss_force=אסור
+58:1,180,58,101,32.22,technical_or_measurement; ethical_or_explanatory,
+58:2,101,43,65,42.57,loss_force; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_force=בדיעבד; loss_authorities=Tosafot
+58:3,143,63,99,44.06,multi_authority; technical_or_measurement; ethical_or_explanatory,multi_authority=Rambam/Rosh/Tosafot
+58:4,111,34,46,30.63,loss_force; technical_or_measurement; ethical_or_explanatory,loss_force=לכתחילה
+58:5,242,48,73,19.83,below30; loss_force; technical_or_measurement; ethical_or_explanatory,loss_force=לכתחילה
+58:6,147,37,59,25.17,below30; loss_authorities; multi_authority; technical_or_measurement; ethical_or_explanatory,loss_authorities=Karo/Taz/Magen Avraham; multi_authority=Karo/Taz/Magen Avraham
+58:7,117,38,57,32.48,loss_authorities; technical_or_measurement,loss_authorities=Magen Avraham
+58:8,266,71,102,26.69,below30; loss_uncertainty; loss_authorities; technical_or_measurement,loss_uncertainty=לעניות דעתי/צריך עיון; loss_authorities=Magen Avraham
+58:9,203,76,112,37.44,loss_force; loss_authorities; ethical_or_explanatory,loss_force=אסור; loss_authorities=Magen Avraham
+58:10,112,40,58,35.71,technical_or_measurement,
+58:11,156,39,44,25.00,below30; loss_force; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_force=אסור/מותר; loss_authorities=Magen Avraham
+58:12,108,29,34,26.85,below30; technical_or_measurement,
+58:13,241,45,57,18.67,below30; technical_or_measurement; custom_or_historical,
+58:14,175,54,74,30.86,loss_dispute; loss_qualification; loss_authorities; multi_authority; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_dispute=יש מי שאומר; loss_qualification=דווקא; loss_authorities=Taz; multi_authority=Taz/Magen Avraham/Gra/Levush
+58:15,147,49,80,33.33,loss_dispute; loss_authorities; multi_authority; technical_or_measurement,loss_dispute=יש אומרים; loss_authorities=Rambam/Magen Avraham; multi_authority=Rambam/Rashi/Rosh/Magen Avraham/Tosafot
+58:16,233,56,80,24.03,below30; loss_uncertainty; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_authorities=Rashi
+58:17,222,61,93,27.48,below30; loss_uncertainty; loss_dispute; loss_authorities; multi_authority; ethical_or_explanatory,loss_uncertainty=אפשר לומר; loss_dispute=תמוה; loss_authorities=Magen Avraham; multi_authority=Karo/Rambam/Magen Avraham
+58:18,177,68,101,38.42,loss_uncertainty; loss_dispute; loss_authorities; multi_authority; technical_or_measurement,loss_uncertainty=צריך עיון; loss_dispute=הקשו; loss_authorities=Rashi; multi_authority=Rambam/Rashi/Rosh/Tosafot
+58:19,183,48,66,26.23,below30; loss_qualification; technical_or_measurement,loss_qualification=דווקא
+58:20,171,51,77,29.82,below30; loss_uncertainty; loss_force,loss_uncertainty=צריך עיון; loss_force=אסור
+59:1,57,28,44,49.12,loss_authorities,loss_authorities=Rashi
+59:2,101,32,49,31.68,custom_or_historical,
+59:3,135,38,53,28.15,below30; ethical_or_explanatory,
+59:4,49,22,31,44.90,ethical_or_explanatory,
+59:5,133,68,98,51.13,ethical_or_explanatory,
+59:6,154,34,59,22.08,below30; loss_authorities; ethical_or_explanatory,loss_authorities=Rambam
+59:7,165,47,66,28.48,below30; loss_authorities; ethical_or_explanatory,loss_authorities=Rashi/Tosafot
+59:9,302,62,102,20.53,below30; loss_authorities; ethical_or_explanatory,loss_authorities=Magen Avraham
+59:10,86,40,54,46.51,loss_authorities; multi_authority; ethical_or_explanatory,loss_authorities=Karo/Tosafot/Tur; multi_authority=Karo/Tosafot/Tur
+59:11,156,60,95,38.46,multi_authority; custom_or_historical,multi_authority=Karo/Rema/Rambam/Rosh
+59:12,103,38,61,36.89,loss_authorities; multi_authority,loss_authorities=Tur; multi_authority=Rashi/Rosh/Tur
+59:13,167,51,78,30.54,loss_uncertainty; ethical_or_explanatory,loss_uncertainty=אולי/נראה לי
+59:14,256,57,84,22.27,below30; loss_uncertainty; loss_qualification; loss_authorities; multi_authority; custom_or_historical; ethical_or_explanatory,loss_uncertainty=צריך עיון; loss_qualification=דווקא; loss_authorities=Rambam/Rashi/Magen Avraham/Tosafot; multi_authority=Karo/Rema/Rambam/Rashi/Magen Avraham/Tosafot
+59:15,73,34,58,46.58,loss_force; loss_authorities; ethical_or_explanatory,loss_force=אסור; loss_authorities=Magen Avraham
+60:1,173,45,65,26.01,below30; loss_uncertainty; ethical_or_explanatory,loss_uncertainty=אפשר לומר/יש לומר
+60:2,155,51,76,32.90,loss_qualification; loss_authorities; technical_or_measurement,loss_qualification=דווקא; loss_authorities=Karo/Taz
+60:3,159,52,78,32.70,loss_authorities; technical_or_measurement,loss_authorities=Magen Avraham
+60:4,130,38,53,29.23,below30; loss_force; loss_authorities,loss_force=חייב; loss_authorities=Magen Avraham
+60:5,252,59,88,23.41,below30; ethical_or_explanatory,
+60:6,150,44,66,29.33,below30; loss_dispute; loss_authorities; ethical_or_explanatory,loss_dispute=יש אומרים; loss_authorities=Karo/Tosafot
+60:7,186,55,78,29.57,below30; multi_authority; technical_or_measurement; ethical_or_explanatory,multi_authority=Karo/Taz/Magen Avraham
+60:8,196,41,58,20.92,below30; loss_authorities; ethical_or_explanatory,loss_authorities=Rashi
+60:9,34,24,39,70.59,above60,
+61:1,157,37,60,23.57,below30; ethical_or_explanatory,
+61:2,76,29,41,38.16,technical_or_measurement; ethical_or_explanatory,
+61:3,146,60,88,41.10,technical_or_measurement; custom_or_historical; ethical_or_explanatory,
+61:4,149,44,69,29.53,below30; loss_uncertainty; ethical_or_explanatory,loss_uncertainty=לעניות דעתי
+61:5,101,45,58,44.55,custom_or_historical; ethical_or_explanatory,
+61:6,104,39,65,37.50,loss_uncertainty; loss_authorities; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_authorities=Magen Avraham
+61:7,119,52,70,43.70,loss_authorities,loss_authorities=Taz
+61:10,115,53,91,46.09,loss_qualification; custom_or_historical; ethical_or_explanatory,loss_qualification=ובלבד
+61:11,160,48,79,30.00,loss_uncertainty; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=יש לומר
+61:12,166,55,92,33.13,loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_authorities=Magen Avraham
+61:13,105,40,59,38.10,loss_force; loss_dispute; ethical_or_explanatory,loss_force=אסור; loss_dispute=יש מי שאומר
+61:14,164,53,85,32.32,loss_force; loss_dispute; loss_qualification; loss_authorities; multi_authority; custom_or_historical; ethical_or_explanatory,loss_force=אסור; loss_dispute=חולק/יש אומרים; loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham; multi_authority=Rambam/Taz/Magen Avraham
+62:1,154,48,68,31.17,loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_authorities=Rambam/Rashi
+62:2,117,39,63,33.33,ethical_or_explanatory,
+62:3,105,42,56,40.00,loss_dispute; loss_qualification; loss_authorities,loss_dispute=יש מי שאומר; loss_qualification=דווקא; loss_authorities=Magen Avraham
+62:4,156,44,62,28.21,below30; loss_force,loss_force=אסור
+62:5,96,28,42,29.17,below30,
+62:6,189,42,53,22.22,below30; loss_uncertainty; loss_force; loss_qualification; multi_authority; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_force=אסור/לכתחילה; loss_qualification=ובלבד; multi_authority=Rambam/Rosh/Tosafot
+62:7,184,49,81,26.63,below30; loss_uncertainty; loss_force; loss_authorities; ethical_or_explanatory,loss_uncertainty=לעניות דעתי; loss_force=בדיעבד/מותר; loss_authorities=Taz
+62:8,87,43,72,49.43,loss_dispute,loss_dispute=יש מי שאומר
+63:2,151,29,46,19.21,below30; loss_qualification,loss_qualification=דווקא
+63:3,192,35,46,18.23,below30; loss_qualification; ethical_or_explanatory,loss_qualification=דווקא
+63:4,116,37,56,31.90,ethical_or_explanatory,
+63:5,166,52,81,31.33,loss_dispute; loss_qualification; loss_authorities; multi_authority; technical_or_measurement; ethical_or_explanatory,loss_dispute=יש אומרים; loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham/Levush; multi_authority=Rema/Rambam/Rashi/Taz/Magen Avraham/Levush
+63:6,194,47,71,24.23,below30; loss_uncertainty; loss_authorities; ethical_or_explanatory,loss_uncertainty=צריך עיון; loss_authorities=Taz/Magen Avraham
+63:7,84,30,34,35.71,loss_authorities; ethical_or_explanatory,loss_authorities=Taz
+63:8,99,32,49,32.32,ethical_or_explanatory,
+63:9,143,44,74,30.77,loss_force; loss_qualification; ethical_or_explanatory,loss_force=אסור; loss_qualification=דווקא
+64:1,70,25,37,35.71,loss_qualification,loss_qualification=דווקא
+64:2,203,39,62,19.21,below30; loss_uncertainty; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=אולי; loss_authorities=Taz
+64:3,122,44,65,36.07,ethical_or_explanatory,
+64:4,96,41,62,42.71,loss_qualification,loss_qualification=דווקא
+64:5,54,21,33,38.89,loss_qualification; loss_authorities,loss_qualification=דווקא; loss_authorities=Rambam
+65:1,128,32,53,25.00,below30; loss_force; technical_or_measurement,loss_force=אסור
+65:2,164,37,46,22.56,below30; loss_dispute; technical_or_measurement,loss_dispute=חולק
+65:3,70,25,36,35.71,loss_qualification; multi_authority; ethical_or_explanatory,loss_qualification=דווקא; multi_authority=Karo/Rambam/Rif
+65:4,118,42,52,35.59,loss_qualification; loss_authorities; multi_authority; technical_or_measurement,loss_qualification=אלא אם כן/דווקא; loss_authorities=Magen Avraham/Tosafot; multi_authority=Rambam/Magen Avraham/Rif/Tosafot
+65:5,171,34,46,19.88,below30; loss_authorities; multi_authority; technical_or_measurement; ethical_or_explanatory,loss_authorities=Rambam/Magen Avraham/Rif/Tosafot; multi_authority=Rambam/Magen Avraham/Rif/Tosafot
+65:6,215,51,75,23.72,below30; loss_authorities; ethical_or_explanatory,loss_authorities=Karo/Magen Avraham
+65:7,89,25,32,28.09,below30; loss_force; custom_or_historical,loss_force=חייב
+66:1,118,28,38,23.73,below30; loss_force; ethical_or_explanatory,loss_force=מותר
+66:2,139,44,69,31.65,loss_dispute; loss_authorities; multi_authority; ethical_or_explanatory,loss_dispute=הקשו/תמוה; loss_authorities=Magen Avraham; multi_authority=Karo/Rambam/Rashi/Rosh/Magen Avraham
+66:3,108,31,45,28.70,below30; loss_qualification; multi_authority; ethical_or_explanatory,loss_qualification=דווקא; multi_authority=Rambam/Rashi/Taz
+66:4,191,52,73,27.23,below30; loss_force; loss_dispute; loss_authorities; custom_or_historical; ethical_or_explanatory,loss_force=אסור; loss_dispute=יש אומרים; loss_authorities=Magen Avraham
+66:5,140,32,47,22.86,below30; loss_force; loss_dispute; loss_authorities; multi_authority; ethical_or_explanatory,loss_force=חייב; loss_dispute=יש אומרים; loss_authorities=Magen Avraham; multi_authority=Karo/Rema/Magen Avraham
+66:6,202,52,67,25.74,below30; loss_uncertainty; loss_dispute; loss_authorities; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_dispute=יש אומרים; loss_authorities=Magen Avraham
+66:7,114,39,46,34.21,loss_force; loss_dispute; ethical_or_explanatory,loss_force=אסור; loss_dispute=יש אומרים
+66:8,225,43,66,19.11,below30; loss_uncertainty; loss_force; loss_dispute; loss_qualification; loss_authorities; multi_authority; ethical_or_explanatory,loss_uncertainty=צריך עיון; loss_force=אסור; loss_dispute=יש אומרים; loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham/Levush; multi_authority=Karo/Rema/Taz/Magen Avraham/Levush
+66:9,195,63,93,32.31,loss_dispute; loss_qualification; loss_authorities; multi_authority; ethical_or_explanatory,loss_dispute=יש מי שאומר; loss_qualification=דווקא; loss_authorities=Magen Avraham/Levush; multi_authority=Karo/Taz/Magen Avraham/Levush
+66:10,133,33,51,24.81,below30; loss_uncertainty; ethical_or_explanatory,loss_uncertainty=צריך עיון
+66:11,125,39,55,31.20,loss_uncertainty; loss_force; loss_authorities; technical_or_measurement; custom_or_historical,loss_uncertainty=יש לומר; loss_force=אסור; loss_authorities=Magen Avraham
+66:12,114,39,54,34.21,loss_dispute; loss_qualification; loss_authorities,loss_dispute=יש מי שאומר/תמה; loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham
+66:13,145,36,50,24.83,below30; loss_force; loss_authorities,loss_force=אסור; loss_authorities=Karo/Tosafot
+66:14,150,36,52,24.00,below30; loss_dispute; custom_or_historical,loss_dispute=חולק/יש אומרים
+66:15,244,48,75,19.67,below30; loss_uncertainty; loss_force; loss_dispute; loss_authorities,loss_uncertainty=אולי/נראה לי; loss_force=אסור; loss_dispute=חולק/יש מי שאומר/תמה/תמוה; loss_authorities=Magen Avraham
+66:16,168,37,51,22.02,below30; loss_dispute; loss_authorities; multi_authority; custom_or_historical,loss_dispute=יש אומרים/תמוה; loss_authorities=Levush; multi_authority=Karo/Rema/Levush
+66:17,134,49,75,36.57,loss_qualification; loss_authorities; ethical_or_explanatory,loss_qualification=ובלבד; loss_authorities=Magen Avraham
+66:18,105,35,55,33.33,loss_authorities,loss_authorities=Rema/Magen Avraham
+67:1,183,52,76,28.42,below30; loss_force; loss_authorities; ethical_or_explanatory,loss_force=חייב; loss_authorities=Rambam
+67:2,105,28,42,26.67,below30; loss_uncertainty,loss_uncertainty=יש לומר
+67:3,117,31,41,26.50,below30; loss_force; loss_authorities; multi_authority,loss_force=חייב; loss_authorities=Magen Avraham; multi_authority=Rosh/Magen Avraham/Gra
+67:4,53,29,41,54.72,loss_uncertainty; ethical_or_explanatory,loss_uncertainty=אולי/צריך עיון
+67:5,127,39,56,30.71,loss_dispute; loss_authorities,loss_dispute=יש אומרים; loss_authorities=Rashi
+67:7,153,42,70,27.45,below30; loss_uncertainty; loss_force; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_force=חייב
+68:1,145,38,48,26.21,below30; custom_or_historical,
+68:2,128,37,52,28.91,below30; loss_authorities; ethical_or_explanatory,loss_authorities=Tosafot
+68:3,142,35,53,24.65,below30; loss_authorities; technical_or_measurement; custom_or_historical,loss_authorities=Magen Avraham
+68:4,197,61,80,30.96,loss_uncertainty; loss_force; loss_dispute; loss_authorities; multi_authority; technical_or_measurement; custom_or_historical,loss_uncertainty=נראה לי/צריך עיון; loss_force=אסור; loss_dispute=יש אומרים; loss_authorities=Magen Avraham; multi_authority=Karo/Rema/Magen Avraham
+69:1,140,48,62,34.29,loss_uncertainty; loss_authorities; multi_authority; technical_or_measurement,loss_uncertainty=יש לומר; loss_authorities=Karo; multi_authority=Karo/Rema/Rashi
+69:2,71,21,23,29.58,below30; custom_or_historical; ethical_or_explanatory,
+69:3,178,43,63,24.16,below30; loss_dispute; loss_authorities; multi_authority,loss_dispute=תמוה; loss_authorities=Magen Avraham; multi_authority=Karo/Rema/Magen Avraham
+69:4,83,22,32,26.51,below30; ethical_or_explanatory,
+69:5,186,50,78,26.88,below30; loss_authorities; multi_authority; custom_or_historical; ethical_or_explanatory,loss_authorities=Rema/Taz; multi_authority=Rema/Rambam/Taz
+69:6,107,30,51,28.04,below30; loss_qualification,loss_qualification=דווקא
+69:7,90,38,58,42.22,technical_or_measurement; ethical_or_explanatory,
+69:8,101,37,41,36.63,loss_force; technical_or_measurement,loss_force=מותר
+69:9,130,49,73,37.69,loss_uncertainty; loss_force; loss_qualification; technical_or_measurement; custom_or_historical; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_force=מותר; loss_qualification=דווקא
+69:10,74,27,45,36.49,loss_authorities; custom_or_historical,loss_authorities=Magen Avraham
+69:11,144,33,50,22.92,below30; loss_uncertainty; loss_dispute; loss_qualification; loss_authorities; custom_or_historical,loss_uncertainty=נראה לי; loss_dispute=יש אומרים; loss_qualification=אלא אם כן/דווקא; loss_authorities=Magen Avraham
+69:12,73,28,42,38.36,loss_force; custom_or_historical,loss_force=אסור
+69:13,176,41,63,23.30,below30; loss_uncertainty; loss_qualification; loss_authorities; custom_or_historical,loss_uncertainty=נראה לי; loss_qualification=דווקא; loss_authorities=Rashi
+69:14,185,37,54,20.00,below30; loss_uncertainty; loss_force; loss_dispute; loss_authorities; ethical_or_explanatory,loss_uncertainty=אולי/לעניות דעתי/נראה לי; loss_force=חייב; loss_dispute=תמוה; loss_authorities=Magen Avraham
+70:1,124,32,50,25.81,below30; loss_force; loss_authorities; technical_or_measurement,loss_force=חייב; loss_authorities=Magen Avraham
+70:2,129,31,51,24.03,below30; loss_force; loss_authorities,loss_force=פטור; loss_authorities=Karo
+70:3,46,25,39,54.35,loss_qualification; ethical_or_explanatory,loss_qualification=דווקא
+70:4,174,44,60,25.29,below30; loss_dispute,loss_dispute=יש מי שאומר
+70:5,188,46,79,24.47,below30; loss_authorities; multi_authority; custom_or_historical,loss_authorities=Karo/Rambam/Rosh/Taz/Magen Avraham/Rif/Tosafot/Tur; multi_authority=Karo/Rambam/Rosh/Taz/Magen Avraham/Rif/Tosafot/Tur
+70:6,156,43,64,27.56,below30; loss_force; loss_authorities; ethical_or_explanatory,loss_force=פטור; loss_authorities=Rambam
+70:7,73,26,46,35.62,loss_force; loss_authorities,loss_force=חייב; loss_authorities=Karo/Magen Avraham
+70:8,230,40,64,17.39,below30; loss_uncertainty; loss_dispute; loss_authorities; multi_authority; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_dispute=חולק; loss_authorities=Magen Avraham; multi_authority=Karo/Rambam/Magen Avraham
+71:1,106,37,55,34.91,loss_force; loss_authorities; multi_authority,loss_force=אסור; loss_authorities=Taz/Levush; multi_authority=Karo/Rema/Taz/Levush
+71:2,120,50,65,41.67,loss_force; loss_dispute; loss_authorities,loss_force=אסור/חייב; loss_dispute=יש מי שאומר; loss_authorities=Taz/Magen Avraham
+71:3,151,47,67,31.13,loss_uncertainty; loss_qualification; loss_authorities; multi_authority,loss_uncertainty=צריך עיון; loss_qualification=במה דברים אמורים; loss_authorities=Karo/Taz/Magen Avraham; multi_authority=Karo/Taz/Magen Avraham
+71:4,134,50,76,37.31,loss_qualification; loss_authorities; technical_or_measurement,loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham
+72:1,87,28,44,32.18,loss_authorities; ethical_or_explanatory,loss_authorities=Magen Avraham
+72:2,143,49,80,34.27,loss_force; loss_authorities; multi_authority; custom_or_historical,loss_force=מותר/פטור; loss_authorities=Karo/Taz/Magen Avraham; multi_authority=Karo/Rambam/Taz/Magen Avraham
+72:3,74,36,62,48.65,loss_force; loss_authorities; ethical_or_explanatory,loss_force=פטור; loss_authorities=Taz
+72:4,207,53,83,25.60,below30; loss_uncertainty; loss_force; loss_dispute; loss_qualification; loss_authorities; custom_or_historical; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_force=לכתחילה; loss_dispute=יש אומרים; loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham
+73:1,151,53,72,35.10,loss_uncertainty; loss_dispute; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=יש לומר; loss_dispute=יש מי שאומר
+73:2,123,43,64,34.96,loss_force; loss_dispute; technical_or_measurement,loss_force=אסור; loss_dispute=יש אומרים
+73:3,154,37,55,24.03,below30; loss_uncertainty; loss_dispute; loss_authorities; technical_or_measurement,loss_uncertainty=נראה לי; loss_dispute=יש מי שאומר; loss_authorities=Magen Avraham
+73:4,110,37,50,33.64,loss_uncertainty; loss_force; loss_qualification; technical_or_measurement,loss_uncertainty=נראה לי; loss_force=מותר; loss_qualification=דווקא
+73:5,153,56,92,36.60,loss_force; loss_authorities; technical_or_measurement,loss_force=מותר; loss_authorities=Magen Avraham
+74:1,112,37,59,33.04,loss_force; ethical_or_explanatory,loss_force=אסור
+74:2,129,42,64,32.56,loss_force; ethical_or_explanatory,loss_force=מותר
+74:3,94,43,60,45.74,ethical_or_explanatory,
+74:4,53,33,47,62.26,above60,
+74:5,177,39,60,22.03,below30; loss_uncertainty; loss_force; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=לעניות דעתי/נראה לי; loss_force=אסור
+74:6,102,32,56,31.37,loss_force; loss_authorities; ethical_or_explanatory,loss_force=אסור; loss_authorities=Karo
+74:7,115,31,52,26.96,below30; loss_force; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_force=אסור/מותר; loss_authorities=Karo/Taz
+74:8,124,37,52,29.84,below30; loss_force; ethical_or_explanatory,loss_force=אסור
+74:9,82,31,50,37.80,loss_dispute; multi_authority; ethical_or_explanatory,loss_dispute=תמוה; multi_authority=Rashi/Magen Avraham/Tosafot
+74:10,128,34,50,26.56,below30; loss_uncertainty; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=לעניות דעתי
+74:11,208,47,82,22.60,below30; loss_uncertainty; loss_force; loss_dispute; loss_authorities; multi_authority; technical_or_measurement,loss_uncertainty=אולי/צריך עיון; loss_force=אסור; loss_dispute=חולק; loss_authorities=Rosh/Magen Avraham/Tosafot; multi_authority=Rosh/Magen Avraham/Tosafot
+74:12,182,57,94,31.32,loss_force; loss_dispute; loss_qualification; ethical_or_explanatory,loss_force=אסור/מותר; loss_dispute=חולק; loss_qualification=דווקא
+74:13,147,29,48,19.73,below30; loss_uncertainty; loss_qualification; loss_authorities; multi_authority; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_qualification=דווקא; loss_authorities=Taz/Magen Avraham; multi_authority=Karo/Taz/Magen Avraham
+74:15,82,33,55,40.24,loss_authorities; ethical_or_explanatory,loss_authorities=Karo/Magen Avraham
+74:16,86,35,56,40.70,loss_force; loss_dispute; loss_qualification; loss_authorities,loss_force=מותר; loss_dispute=חולק; loss_qualification=אלא אם כן; loss_authorities=Taz
+75:1,110,24,45,21.82,below30; loss_force; technical_or_measurement,loss_force=מותר
+75:2,86,27,47,31.40,loss_force; loss_dispute; loss_qualification; technical_or_measurement,loss_force=אסור; loss_dispute=יש אומרים; loss_qualification=דוקא
+75:3,180,34,60,18.89,below30; loss_force; loss_dispute; loss_authorities; multi_authority; technical_or_measurement,loss_force=אסור; loss_dispute=יש אומרים/תמוה; loss_authorities=Rema/Rambam; multi_authority=Karo/Rema/Rambam/Taz
+75:4,158,37,63,23.42,below30; loss_force; loss_dispute; loss_qualification; loss_authorities; multi_authority; technical_or_measurement,loss_force=אסור; loss_dispute=יש אומרים; loss_qualification=דוקא; loss_authorities=Levush; multi_authority=Rema/Rosh/Gra/Levush
+75:5,45,26,44,57.78,loss_uncertainty; loss_force; technical_or_measurement,loss_uncertainty=יש להסתפק; loss_force=אסור
+75:6,129,55,89,42.64,loss_force; loss_dispute; loss_authorities; technical_or_measurement,loss_force=אסור; loss_dispute=יש אומרים; loss_authorities=Magen Avraham
+75:7,123,41,51,33.33,loss_force; loss_qualification; multi_authority; technical_or_measurement,loss_force=מותר; loss_qualification=דוקא; multi_authority=Karo/Rambam/Rif
+75:8,91,35,51,38.46,loss_force; loss_qualification,loss_force=אסור; loss_qualification=דוקא
+75:9,62,35,52,56.45,loss_force; technical_or_measurement,loss_force=אסור
+75:10,53,27,40,50.94,loss_force; loss_authorities; ethical_or_explanatory,loss_force=אסור; loss_authorities=Levush
+75:11,115,37,48,32.17,loss_dispute; loss_authorities; multi_authority; technical_or_measurement; ethical_or_explanatory,loss_dispute=חולק; loss_authorities=Taz/Magen Avraham; multi_authority=Karo/Taz/Magen Avraham
+76:1,73,27,36,36.99,loss_force; technical_or_measurement,loss_force=אסור
+76:2,81,35,57,43.21,loss_force; loss_qualification,loss_force=אסור/מותר; loss_qualification=דווקא
+76:3,117,28,51,23.93,below30; loss_force; loss_authorities; multi_authority; technical_or_measurement,loss_force=אסור; loss_authorities=Karo/Taz/Magen Avraham; multi_authority=Karo/Taz/Magen Avraham
+76:4,62,36,49,58.06,loss_force; loss_qualification,loss_force=אסור; loss_qualification=אלא אם כן/דווקא
+76:5,101,44,66,43.56,loss_force; multi_authority; technical_or_measurement,loss_force=אסור/מותר; multi_authority=Rambam/Rosh/Rif
+76:6,90,27,46,30.00,loss_dispute; loss_authorities; ethical_or_explanatory,loss_dispute=יש אומרים; loss_authorities=Levush
+76:7,117,40,61,34.19,loss_force,loss_force=אסור/מותר
+76:8,210,66,106,31.43,loss_force; loss_authorities; ethical_or_explanatory,loss_force=אסור; loss_authorities=Magen Avraham
+76:9,72,29,46,40.28,loss_force; technical_or_measurement,loss_force=אסור
+76:10,98,39,48,39.80,loss_authorities,loss_authorities=Magen Avraham
+76:11,61,28,43,45.90,loss_qualification; technical_or_measurement,loss_qualification=אלא אם כן/דווקא
+76:12,98,29,48,29.59,below30,
+76:13,83,29,40,34.94,loss_uncertainty; loss_force; technical_or_measurement,loss_uncertainty=צריך עיון; loss_force=אסור/מותר
+76:14,61,31,41,50.82,loss_force,loss_force=מותר
+76:15,81,24,40,29.63,below30; loss_force; loss_qualification; technical_or_measurement,loss_force=מותר; loss_qualification=במקום שאין
+76:16,114,29,44,25.44,below30; loss_force; ethical_or_explanatory,loss_force=חייב/מותר
+76:17,112,33,49,29.46,below30; loss_uncertainty; loss_force; technical_or_measurement,loss_uncertainty=לעניות דעתי; loss_force=מותר
+76:18,113,39,45,34.51,loss_uncertainty; loss_qualification; loss_authorities; technical_or_measurement,loss_uncertainty=לעניות דעתי/נראה לי; loss_qualification=דווקא; loss_authorities=Rashi
+76:19,109,44,66,40.37,loss_force; loss_dispute,loss_force=חייב; loss_dispute=יש אומרים
+76:20,77,43,58,55.84,loss_uncertainty; loss_authorities; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=יש להסתפק; loss_authorities=Magen Avraham
+76:21,85,35,47,41.18,loss_uncertainty; loss_force; loss_qualification; technical_or_measurement; ethical_or_explanatory,loss_uncertainty=נראה לי; loss_force=אסור; loss_qualification=אלא אם כן
+77:1,87,37,42,42.53,technical_or_measurement,
+77:2,77,38,46,49.35,loss_qualification; technical_or_measurement,loss_qualification=אלא אם כן/ובלבד
+77:3,80,38,56,47.50,loss_dispute; loss_authorities; technical_or_measurement,loss_dispute=יש אומרים/יש מי שאומר; loss_authorities=Magen Avraham
+77:4,65,30,44,46.15,loss_dispute; loss_qualification; technical_or_measurement,loss_dispute=יש מי שאומר; loss_qualification=אלא אם כן
+78:1,110,35,57,31.82,loss_dispute; loss_authorities; multi_authority,loss_dispute=חולק; loss_authorities=Karo/Rema; multi_authority=Karo/Rema/Rambam/Rosh/Rif/Tosafot
+78:2,83,26,37,31.33,loss_dispute,loss_dispute=יש אומרים
+78:3,178,46,67,25.84,below30; loss_authorities; multi_authority; technical_or_measurement,loss_authorities=Rosh/Magen Avraham/Tosafot; multi_authority=Rosh/Magen Avraham/Tosafot
+78:4,125,37,56,29.60,below30; loss_authorities,loss_authorities=Karo/Magen Avraham
