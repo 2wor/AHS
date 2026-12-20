@@ -63744,3 +63744,134 @@
 
 - **HE** — המתפאר בתעניתו נענש, ואם שואלים אותו רשאי להשיב באמת בלי התפארות.
 - **EN** — Boasting about fasting incurs punishment. If asked, one may answer truthfully without boasting.
+
+# Orach Chaim — סימן 566
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית ציבור שליח הציבור אומר עננו בברכה בפני עצמה בין גואל ישראל לרפאנו. ראוי לחתום כטור ושולחן ערוך ״ברוך אתה ה׳ העונה לעמו ישראל בעת צרה״. לרמב״ם ״העונה בעת צרה״. שכח, עיין סימן קיט.**
+- **EN** — **On a public fast the leader says Aneinu as a separate blessing between Go’el Yisrael and Ref’a’einu. The preferred conclusion follows Tur and Shulchan Aruch, “Blessed are You, Hashem, Who answers His people Israel in a time of distress.” Rambam has “Who answers in a time of distress.” If omitted, see Siman 119.**
+
+### טעם הדין / Rationale
+
+- **HE** — כמו בברכות גאולה ורפואה מזכירים ישראל, וסמיכות ״צורי וגואלי״ ל״יענך ה׳ ביום צרה״ רומזת למקומה.
+- **EN** — As in the blessings of redemption and healing, Israel is named. The juxtaposition of “my Rock and my Redeemer” with “May Hashem answer you in a time of distress” alludes to its placement.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים ״ויחל משה״ עד ״לעמו״, והלוי והישראל מ״פסל לך״ עד אחר ״הנה אנכי כורת ברית״. לרמב״ם בתענית על צרה הבאה, כגון בצורת ודבר, קוראים ברכות וקללות לעורר תשובה, ובתענית על העבר קוראים ויחל.**
+- **EN** — **Read from “Vayechal Moshe” through “le’amo,” and for Levi and Yisrael from “Pesol Lecha” through the verse beginning “Hinei Anochi Kores Beris.” Rambam assigns the blessings and curses to fasts called for a developing crisis such as drought or plague, to awaken repentance, and Vayechal to retrospective fasts.**
+
+### טעם הדין / Rationale
+
+- **HE** — בויחל נזכרים כפרת העגל ולוחות אחרונות, ואנו מקווים לבנין בית המקדש.
+- **EN** — Vayechal recalls forgiveness for the Golden Calf and the second tablets, expressing hope for the rebuilding of the Temple.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים ויחל בשחרית ובמנחה, ודוחים פרשת השבוע בשני וחמישי. הציבור אומר ״שוב מחרון אפך״, י״ג מידות ו״וסלחת לעוננו״, והקורא חוזר וקורא בתורה ובטעמים.**
+- **EN** — **Vayechal is read at Shacharis and Minchah and supersedes the weekly reading on Mondays and Thursdays. The congregation says “Shuv mecharon apecha,” the Thirteen Attributes and “Vesalachta la’avoneinu,” and the reader repeats each from the Torah with cantillation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במנחה השלישי מפטיר ״דרשו״ עד ״לנקבציו״ לעורר תשובה בסוף היום. בתשעה באב קוראים בשחרית ״כי תוליד בנים״. גם בערב שבת קוראים במנחה. בתענית גזירה בראש חודש קוראים בשחרית של ראש חודש ובמנחה של תענית.
+- **EN** — At Minchah the third reader reads the haftarah from “Dirshu” through “lenikbatzav” to awaken repentance near the end of the day. On Tishah B’Av the morning Torah reading is “Ki Solid Banim.” Read at Minchah even on Erev Shabbos. If an emergency fast is observed on Rosh Chodesh, read the Rosh Chodesh portion in the morning and the fast portion at Minchah.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג בתענית שגזרו על צרה ובבה״ב שאחר פסח וסוכות לומר עננו בפני עצמו ולקרוא ויחל. לרמ״א בתענית גזירה בשני וחמישי שחרית פרשת השבוע ומנחה ויחל, ובבה״ב גם בשחרית ויחל. עתה גם בבה״ב אין דוחים פרשת השבוע בשחרית, שנתמעטו המתענים.**
+- **EN** — **The custom for an emergency fast and the Monday-Thursday-Monday fasts after Pesach and Sukkos is a separate Aneinu blessing and Vayechal. Rema assigns the weekly portion at Shacharis and Vayechal at Minchah to an emergency fast on Monday or Thursday, and Vayechal at both on the post-festival fasts. The weekly portion is now retained at Shacharis even on those post-festival fasts because few observe them.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הקדמונים תמהו על ויחל ועננו כברכה בתענית גזירה, שהרי אפילו נינוה כיחידים לענין גשמים. הראב״ד החשיב בה״ב כיחידים מפני שיש שאינם צמים, והרא״ש יישב שבאשכנז כולם צמו. המחבר שואל כיצד המנהג עומד עתה כשרק מעטים צמים.
+- **EN** — Earlier authorities questioned Vayechal and a separate Aneinu blessing on emergency fasts, since even Nineveh was treated as individuals for rain. Raavad regarded the post-festival fasts as individual because some did not fast, and Rosh replied that all observed them in Germany. The author asks how the custom stands when few now fast.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשרה המתענים בתענית שקבע ציבור לעצמו אומרים עננו בפני עצמו וקוראים ויחל, כגון בה״ב, ערב ראש חודש או תענית החברה קדישא בט״ו בכסלו. בעשרת ימי תשובה יש שעושים כן, אבל הרוב אינם נוהגים, שכל יחיד מתענה לתשובתו.**
+- **EN** — **Ten observing a fast established by their community say a separate Aneinu and read Vayechal, such as on the post-festival fasts, Erev Rosh Chodesh or the burial society’s fast on 15 Kislev. Some do likewise during the Ten Days of Repentance, but most do not because each person fasts for personal repentance.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש דין נינוה נאמר בשינוי מטבע ברכת הגשמים כשהצורך אינו לכל העולם. ציבור מקומי יכול לקבוע תענית בפני עצמו.
+- **EN** — Rosh limits Nineveh’s rule to modifying the established rain prayer when rain is not needed everywhere. A local community can establish its own public fast.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית שאינה קבועה לכל ישראל צריך עשרה מתענים בבית הכנסת עצמו לעננו כברכה. בארבעה צומות ובתענית אסתר לדעת המחבר, אף במקצת מתענים אומרים עננו וקוראים ויחל והמתענים עולים. אם אין מתענים כלל, אין עננו ואין ויחל.**
+- **EN** — **For a fast not fixed for all Israel the separate Aneinu blessing requires ten fasting in the synagogue itself. On the four fixed fasts and Ta’anis Esther the author permits Aneinu and Vayechal when some are fasting, with those fasting receiving aliyos. If nobody is fasting, omit Aneinu and Vayechal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שערי תשובה מצריך שבעה מתענים, והמחבר מניח זאת בצריך עיון.
+- **EN** — Sha’arei Teshuvah requires seven fasting, and the author leaves that position under consideration.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים סליחות בסלח לנו קודם החתימה, ואחרי הווידוי חותמים ״חנון המרבה לסלוח״ וממשיכים ״ואל רחום ועננו״. ״מי שענה״ נאמר אחרי התפילה, וכן כל הסליחות אם כבר חתם.**
+- **EN** — **Some say Selichos in Selach Lanu before its conclusion. After confession they conclude “Chanun Hamarbeh Lisloach” and continue with “Ve’el Rachum Ve’aneinu.” “Mi She’anah” is said after the Amidah, as are all the Selichos if the blessing has already been concluded.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהג ארץ ישראל ורוב מקומותינו לומר אחר התפילה כדי שלא להפסיק הרבה, ובבית הכנסת נהגו בסלח לנו. אבינו מלכנו אחר התפילה.
+- **EN** — Eretz Yisrael and most local congregations say Selichos after the Amidah to avoid a long interruption, while the synagogue custom was to include them in Selach Lanu. Avinu Malkeinu follows the Amidah.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב נטרונאי מנהג שתי הישיבות שבע סליחות בשחרית ושלוש במנחה, או חמש כשיש פנאי. מנהגנו במנחה רק אבינו מלכנו, ובשחרית שתי סליחות ופזמון, ״אל נא רפא נא״, ״זכור לנו ברית אבות״, שמע קולנו, וידוי, אל רחום, עננו, מי שענה ואבינו מלכנו.**
+- **EN** — **Rav Natronai records the two academies’ custom of seven Selichos at Shacharis and three at Minchah, or five when time allows. Our Minchah custom is Avinu Malkeinu alone. At Shacharis the order is two Selichos and a refrain, “El Na Refa Na,” “Zechor Lanu Beris Avos,” Shema Koleinu, confession, El Rachum, Aneinu, Mi She’anah and Avinu Malkeinu.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב נתן ולשון המחבר אין מי שאינו מתענה יורד לפני התיבה. לטור עדיף מתענה ואם אין אחר יכול להתפלל, ומגן אברהם מתיר כדי שלא יתבטלו קדיש וברכו. לדעת המחבר כאן גם השולחן ערוך מונעו רק מעננו, ובצומות הקבועים סומכים על הטור ואומר אף ״צום תעניתנו״.**
+- **EN** — **Rav Nasan and the wording of Shulchan Aruch bar a person who is not fasting from leading. Tur prefers a fasting leader but permits another if necessary, and Magen Avraham allows this so Kaddish and Barchu can be heard. The author reads Shulchan Aruch as restricting only Aneinu, and on the fixed fasts follows Tur and allows even the wording “our fast.”**
+
+### טעם הדין / Rationale
+
+- **HE** — צום קבוע חל על כלל ישראל, ומי שאינו מתענה כלול בתפילת הציבור.
+- **EN** — A fixed fast applies to all Israel, and a person who is not fasting shares in the congregation’s prayer.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שאין מעלים מי שאינו מתענה. כהן שאינו מתענה יוצא ועולה ישראל שמתענה, ואם הכהן עלה בטעות ובירך קוראים אחריו ללוי אף כשאינו מתענה.**
+- **EN** — **Some say someone who is not fasting may not receive an aliyah. A kohen who is not fasting leaves, and a fasting Yisrael is called. If the kohen was called by mistake and said the blessing, call a Levi afterward even if he is not fasting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשחייבים בקריאה ממילא, כגון שני וחמישי, יכול לעלות אף שאינו מתענה, ואם קראוהו יכול לסרב באמירת ״איני מתענה״. לדעת המחבר בצומות הקבועים מותר לו לעלות מפני חובת היום.
+- **EN** — When a Torah reading is independently required, such as on Monday or Thursday, someone who is not fasting may receive an aliyah. If called, he may decline by saying “I am not fasting.” The author allows him to receive an aliyah on fixed fasts because the day itself requires a reading.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית ציבור עומדים שניים משני צדי שליח הציבור בסליחות ואומרים עמו, כדוגמת אהרן וחור. אין מנהגנו כן, ויש לומר שכך עושים רק בתענית ציבור גמורה שבה מפסיקים מבעוד יום ונוהגים כל חומריה.**
+- **EN** — **On a communal fast two people should stand on either side of the prayer leader during Selichos and join him, as Aharon and Chur supported Moshe. This was not our custom, possibly because the practice applies only to a full public fast that begins before nightfall and has all its stringencies.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתענית ציבור נושאים כפיים במנחה, חוץ מיום הכיפורים משום נעילה. מנהגנו לשאת כפיים רק ביום טוב.
+- **EN** — The kohanim bless the congregation at Minchah of a communal fast except on Yom Kippur, when there is Ne’ilah. The local custom limits the priestly blessing to Yom Tov.
