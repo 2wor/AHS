@@ -57804,3 +57804,83 @@
 
 - **HE** — **בשבת ראשונה אחר ראש חודש אייר או מרחשון מכריזים במי שבירך, ובמילה או חתונה מכריזים במנחה. העונה אמן אינו צריך קבלה נוספת במנחה שלפני התענית, אבל רשאי שלא להתענות, שאין הברכה אלא למתנדבים. נחלשו הדורות ונתמעטו המתענים.**
 - **EN** — **On the first Shabbos after Rosh Chodesh Iyar or Marcheshvan announce with a Mi Shebeirach. With a bris or wedding, announce at Minchah. Answering Amen suffices in place of personally accepting at Minchah before the fast, but one may opt out because the blessing applies to volunteers. As later generations grew weaker, fewer people fasted.**
+
+# Orach Chaim — סימן 493
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — הימים שבין פסח לעצרת מוחזקים ימי דין ואבל, שמתו בהם באסכרה שנים עשר אלף זוגות תלמידי רבי עקיבא. גם עיקר הגזירות בצרפת ובאשכנז בא בימים אלו, כעולה מפיוטי השבתות.
+- **EN** — The days between Pesach and Shavuos are regarded as days of judgment and mourning. Twelve thousand pairs of Rabbi Akiva’s students died of askara, and the piyyutim of these Shabbosos recall that major persecutions in France and Germany also fell then.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מימות הגאונים נהגו שלא לשאת אשה בימי האיסור אף מי שלא קיים פריה ורביה. אם נשא אין עונשין אותו שעשה מצוה, וכל שכן בחשש ביטול השידוך. אירוסין וקידושין, שידוכים ותנאים מותרים שמא יקדמנו אחר. סעודת שידוכין וסעודת רשות מותרות בלי ריקודים ומחולות, וכלי זמר אסורים.**
+- **EN** — **Since Geonic times the custom has barred weddings on the restricted days even for someone who has yet to fulfill the duty to have children. If he married, there is no penalty since he fulfilled a mitzvah, especially if the match risked falling through. Kiddushin, arranging a match and writing tena’im are permitted lest another person get there first. A meal for a match or an optional social meal is permitted without dancing. Instrumental music is forbidden.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במדינות אלו אין מסתפרים בימי האיסור, וקונסים את העובר שלא לצורך מצוה. לצורך בריאות מותר. מוהל, סנדק ואבי הבן רשאים להסתפר סמוך לערב שלפני המילה, שיום טוב שלהם הוא.**
+- **EN** — **In these communities haircuts are avoided on the restricted days and one who violates the custom incurs a penalty, since no mitzvah was fulfilled. A health need permits a haircut. The mohel, sandek and child’s father may take a haircut late on the day before the bris, since it is their festive occasion.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למנהג בית יוסף אוסרים נישואין ותספורת מיד אחר פסח עד בוקר יום ל״ד, שאז מקצת היום ככולו. לפי המדרש פסקו מלמות ט״ו יום לפני עצרת, ונשארו ל״ד ימי אבל. כשחל ל״ג בערב שבת מסתפרים בו לכבוד שבת. למנהג זה אין להסתפר בראש חודש אייר, שאי אפשר להקל משני הצדדים.**
+- **EN** — **Beis Yosef’s custom bars weddings and haircuts from after Pesach until the morning of day thirty-four, when part of the day counts as the whole. The Midrash places the end of the deaths fifteen days before Shavuos, leaving thirty-four days of mourning. If Lag Ba’omer is Friday, take a haircut then for Shabbos. This custom precludes a haircut on Rosh Chodesh Iyar, since one cannot adopt both leniencies.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מאריכים את האיסור עד עצרת או שלושת ימי הגבלה, שבפשט הגמרא מתו עד עצרת. בל״ג עצמו מותרים נישואין ותספורת ומרבים מעט בסעודה, שמחזיקים בו כיום טוב ואומרים שלא מתו בו, וחזרו למות אחריו. ל״ג גם סימן למספר הימים, בחשבון המתחיל בשני של ראש חודש אייר וכולל את ל״ג.
+- **EN** — Some continue the restrictions until Shavuos or the three preparatory days, since the Gemara implies that deaths continued until Shavuos. Lag Ba’omer itself allows weddings and haircuts and a somewhat festive meal. It is regarded as a festive day, when the deaths are said to have halted and then resumed. Thirty-three also marks the count of days, calculated from the second day of Rosh Chodesh Iyar and including Lag Ba’omer.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו להתיר עד יום ראשון של ראש חודש אייר, ולאסור מאז עד יום ראשון של שלושת ימי הגבלה שמקצת היום ככולו, חוץ מל״ג בעומר עצמו. חל ל״ג ביום ראשון, מסתפרים בערב שבת שלפניו לכבוד שבת.**
+- **EN** — **Our custom permits until the first day of Rosh Chodesh Iyar, then restricts through part of the first of the three preparatory days, except for Lag Ba’omer itself. When Lag Ba’omer is Sunday, haircuts are permitted the preceding Friday to honor Shabbos.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מתיר אחר ל״ג למקומות שאסרו מאחר הפסח, ואוסר אחר ל״ג למקומות שהתירו עד ראש חודש אייר. במדינות אלו מתיר ביום ל״ג עצמו, שלא כבית יוסף שממתין לבוקר ל״ד. מרבים קצת שמחה ואין אומרים תחנון גם במנחה שלפניו.**
+- **EN** — **Rema permits after Lag Ba’omer where the restrictions started after Pesach, and restricts after Lag Ba’omer where the period before Rosh Chodesh Iyar was permitted. He allows Lag Ba’omer itself in these communities, while Beis Yosef waits until the morning of day thirty-four. Increase rejoicing slightly and omit Tachanun, including the preceding Minchah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קוראים לו הילולת רבי שמעון בר יוחאי. בארץ ישראל מרבים תפילה והדלקת נרות על קברו, ואומרים שנסתלק ויצא מהמערה ביום זה.
+- **EN** — It is called the celebration of Rabbi Shimon bar Yochai. In Eretz Yisrael many pray and light candles at his grave. His death and his emergence from the cave are associated with this day.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין לנהוג בעיר אחת בשני המנהגים משום ״לא תתגודדו״, והמיעוט נגרר אחר הרוב. כל שכן שאין לצרף היתר עד ראש חודש אייר עם היתר מל״ג ואילך, שהם סותרים.**
+- **EN** — **Rema bars the two customs within one city under Lo Sisgodedu, and the minority follows the majority. One certainly may not combine the leniency before Rosh Chodesh Iyar with the leniency from Lag Ba’omer onward, since they conflict.**
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר אף שני בתי דין בעיר אחת אינם מתירים פילוג במנהגים, אף שלרבא יכולים הם להורות הוראות שונות. בהוראה אחת הולכים אחר הרוב מדין ״אחרי רבים להטות״, ואיסור ההתגודדות נוגע למנהגי הציבור. בזה מיישב המחבר גם את הרמב״ם.
+- **EN** — The author applies this to custom even with two courts in town, though Rava allows two courts to issue different legal rulings. A single court follows its majority under the Torah’s majority rule, while Lo Sisgodedu applies to divisions in public custom. The author also uses this distinction to explain Rambam.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים נהגו שלא לעשות מלאכה מפסח לעצרת משקיעה עד אחר ערבית וספירה, ויש מרחיבים גם לאנשים. יש נשים הנוהגות כן גם עתה.**
+- **EN** — **Women customarily refrain from work between Pesach and Shavuos from sunset until after Maariv and counting. Some extend this to men. Some women still observe the custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — זכר לנשים שטיפלו בתלמידי רבי עקיבא שמתו אחר השקיעה. הטור מרמז מ״שבע שבתות״ לשביתה בשעת הספירה.
+- **EN** — This recalls the women who attended to Rabbi Akiva’s students, who died after sunset. Tur sees a hint in “seven Sabbaths” to resting while the count is due.
