@@ -12147,6 +12147,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 669,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:669",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0669.md",
+      "output_sha256": "9ef9ffd989c6ce0085a43cf64bd67e18a067cc83de5b44964375d625333a4fe3",
+      "source_he_words": 288,
+      "kitzur_he_words": 179,
+      "he_compression_pct": 62.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se’if 1: Sefaria source quotes \"אשר ברא אלקים לעשות\"; rendered as \"ה׳\" / \"Hashem\" per Shemos policy. Se’if 3 closing colophon \"בסייעתא דשמיא סליק הלכות לולב\" omitted as editorial meta-text."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
