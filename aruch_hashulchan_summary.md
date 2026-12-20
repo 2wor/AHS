@@ -61688,3 +61688,148 @@
 
 - **HE** — **כיוון מלאכתו למועד ועשאה, בית דין מפקירים תוצרתו. בעבודת אחרים שאי אפשר לקנסו בתוצרת, מנדין ומלקים. מת העובר, אין קונסים את בנו בדבר האבד. בדבר שאינו אבד יש שקונסים לשיטת האיסור דאורייתא, ולשיטת דרבנן או לדעה נוספת לכל הדעות אין קונסים בנו.**
 - **EN** — **If one deliberately defers work and performs it on Chol Hamoed, the court declares its product ownerless. If he worked for others and the product cannot be forfeited, he is subject to excommunication and lashes. If he dies, the penalty does not extend to his son where loss is at stake. With no risk of loss, some extend it under the Torah-prohibition view. Under the rabbinic view, or according to another view on all opinions, the son is not penalized.**
+
+# Orach Chaim — סימן 539
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין סוחרים בחול המועד אפילו מעט. מותר בדבר האבד, כשבאה שיירה מזדמנת, או כשהמתנה תפסיד מן הקרן. וכן קונים בגד לצורך המועד ומוכרים כדי שיוכל להוציא ברווח על החג כשדחוק בהוצאותיו, בכפוף לפרטים להלן.**
+- **EN** — **Do not trade on Chol Hamoed even in a small amount. Trading is permitted to prevent loss, when a rare caravan arrives, or when waiting would cause loss of principal. One may buy a garment needed for the festival or sell when short of money in order to spend more freely on the festival, subject to the details below.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — משא ומתן אסור אף בשבת מדברי קבלה, והמחבר שואל למה החמירו בו אף בכל שהוא במועד יותר מתיקוני מלאכה קלים.
+- **EN** — Commerce is restricted even on Shabbos by a prophetic text. The author asks why the Sages forbade even small transactions on Chol Hamoed while allowing some minor work.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שאיסור מסחר מפנה זמן לשמחה ולתורה, ושאין שיעור לטרדה זו: היתר למעט יגרור עוד. הירושלמי מכנה גם עסקי מסחר ״מלאכה״ ומציין שהפנאי נועד לתורה.
+- **EN** — The author explains that restricting business leaves time for rejoicing and Torah study. Allowing a little trade would lead to more because it has no natural stopping point. The Yerushalmi speaks of business as work and identifies Torah study as the use for the time it frees.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש טרחת המסחר היא דקדוק בשווי ובמקח, ומתוכה ימנע משמחת המועד, הכוללת גם לימוד תורה כחציו לה׳.
+- **EN** — Rosh identifies the exertion of trade with close attention to valuation and bargaining, which interferes with festival enjoyment, including Torah study as the portion devoted to Hashem.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קונים או מוכרים, ואף אין תובעים חוב שהותנה במתן סחורה כדי להרוויח, אלא כשלא יהיו זמינים לאחר החג ויש הפסד. חוב כסף רגיל מותר לגבות אף מישראל ואף כשיש משכון. הלוואה רגילה אינה כמסחר.**
+- **EN** — **Do not buy or sell, or collect a loan repayable in goods for profit, unless the debtors will be unavailable after the festival and loss is feared. An ordinary money debt may be collected even from a Jew and even if collateral is held. An ordinary loan is distinct from trade.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים גם שלא היה אפשר לתבוע חוב הסחורה לפני המועד. המחבר אינו מחיל תכנון מלאכה על גבייה, שאדם נוטה לתבוע מיד והתביעה אינה מבטיחה תשלום. מכירת משכון שנדחתה בכוונה אסורה.
+- **EN** — Some also require that one could not demand the debt payable in merchandise before the festival. The author does not apply deliberate scheduling to collecting debts, since creditors tend to act promptly and demands do not ensure payment. Deliberately postponing the sale of collateral is prohibited.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הט״ז מפרש איסור תביעת סחורה כשנצרך דין או נסיעה לעיר אחרת. באותה עיר בלי דין מותר כמנהג. כשקלקול חובות מצוי נוהגים לתבוע אף בדין על חוב מסחר, שהוא כהפסד.**
+- **EN** — **Taz limits restrictions on collecting goods owed to cases requiring litigation or travel to another town. Collection in the same town without litigation is customarily permitted. When defaults are frequent, the custom permits litigation even for commercial debts to prevent loss.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש קדמונים האוסרים מסחר רק בפרהסיא ומתירים בבית, ורמב״ם ורא״ש וטור ושולחן ערוך לא חילקו. ברווח מרובה מזדמן מתיר הרמ״א מכירה בצינעה כשבאמת יוסיף בהוצאות שמחת יום טוב, וכן קנייה.**
+- **EN** — **Some early authorities prohibit business only in public and allow it at home. Rambam, Rosh, Tur and Shulchan Aruch do not distinguish. For an unusually large profit, Rema permits selling privately if one will actually spend more on Yom Tov enjoyment, and buying is similar.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשלום על סחורה שנמכרה קודם המועד, לבית יוסף מותר לגבות אף מלוקח מקומי כשהמחיר נזקף כחוב. יש אוסרים אלא אם הלוקח אינו מצוי ונזדמן במועד. חוב המותר בתביעה, אם אי אפשר בבית דין מותר לתבוע בערכאות לפי חושן משפט כ״ו, וכן מותר לערוך חשבון ושטר להבטחתו.**
+- **EN** — **Beis Yosef allows collecting payment for goods sold before Yom Tov, even from a local buyer, when the price was posted as a debt. Some prohibit unless the buyer is normally unavailable and present during the festival. For a permitted debt, if a beis din cannot collect, seek civil proceedings under Choshen Mishpat 26. One may document the balance to secure recovery.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם המתנה עד אחר המועד תפחית מן הקרן מותר למכור. החמצת רווח בלבד אינה בכלל להלכה זו, ויש מפרשים שגם פחת רווח נחשב הפסד. כשמכירה תוסיף בפועל לשמחת יום טוב, מותר משום צורך המועד.**
+- **EN** — **One may sell if waiting would diminish principal. Under this ruling merely missing profit does not qualify, though some count a reduction in profit as loss. If the sale will actually increase festival enjoyment, it is permitted for that need.**
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבית יוסף היתר תוספת שמחה למי שמעותיו מצומצמות ויוציא יותר כשיהיו לו ברווח. מי שעשיר מאוד וכבר יכול להוציא כל שירצה, אינו מוכר מכוח זה. עשיר רגיל בכלל ההיתר כשבאמת מוסיף לשמחה.
+- **EN** — Beis Yosef applies the allowance to someone short of cash who will spend more if he has funds. Someone very wealthy who can already spend as much as he wants may not invoke this reason. An ordinarily wealthy person qualifies if he will in fact increase festival enjoyment.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיירה או ספינה מזדמנת, יריד תקופתי או שוק שנתי מיוחד מתירים קנייה ומכירה במסחר במחיר המשתלם שרק עתה מצוי, ואפשר אף לנסוע מעיר לעיר. שוק שבועי אינו כן, שאפשר להמתין לשבוע הבא, אלא אם יפסיד מן הקרן.**
+- **EN** — **An occasional caravan or ship, periodic fair or special annual market permits buying and selling for business at an advantageous price available now, even with travel to another town. A weekly market can wait until after the festival, unless waiting costs principal.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוכרי תבלין, ירק ופירות שידוע שהם לצורך המועד מוכרים כדרכם בגלוי. במאכל שאין מטרתו ניכרת, כסות וכלים, מוכרים לצורך המועד בצינעה. בחנות שבמבוי פותח כרגיל, וברשות הרבים פותח דלת אחת וסוגר אחת. בעל הבית המוכר לצורך המועד אינו צריך צינעה.**
+- **EN** — **Shops selling spices, produce or other foods plainly for festival needs may operate openly. Where the festival use is unclear, as with some food, clothes and utensils, sell privately and only for festival use. A shop in an alley opens normally, while a shop facing a public domain opens one door and closes the other. A householder selling for a festival need need not sell privately.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בערב אחרון של סוכות מעטרים את השוק בפירות לכבוד יום טוב. קנייה לצורך יום טוב שני האחרון מותרת כשאר צורך המועד.
+- **EN** — On the eve of the final festival of Sukkos, display fruit in the market to honor Yom Tov. Buying for its second day is permitted as a festival need.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הרמ״א מתיר לתגר שקונה ומוכר במחזור קבוע משום הפסד. המפרשים מקשים שאם כן כל חנות מותרת, ויש מחלקים בין מסחר בבית לבין פתיחת חנות. המחבר מפקפק בחילוק זה, שדבר האבד אינו טעון צינעה מעיקרו כשאין דרך אחרת.
+- **EN** — Rema permits a trader who makes repeated purchases and sales because stopping would cause loss. Commentators ask whether this would permit every shop, and some distinguish selling at home from opening a shop. The author questions that distinction since preventing loss is not confined to private acts where no alternative exists.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מלמד זכות על חנות שפרנסת בעליה היומיומית תלויה בה, שסגירתה מפסידה וממעטת הוצאות שמחת יום טוב, וזהו היתר הרמ״א בתגר. מסחר מזדמן שאפשר לדחותו ומלאכת אומנים בכלל איסורם. בחנות הפונה לרשות הרבים גמורה יפתח רק דלת אחת.**
+- **EN** — **The author justifies the practice of shops on which owners depend for daily income, because closing would cause loss and reduce festival spending. He connects it to Rema’s rule for a trader. Occasional business that can wait and professional labor remain subject to their ordinary restrictions. A shop facing a true public domain should open only one door.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין טורחים לאסוף מציאה כגון דגים שנשטפו לחוף כדי לכבשן לאחר המועד. כשמקצתם ראויים אחרי כבישה של יום או יומיים ויכול לאכלם במועד, מותר גם אם יישארו. למחבר סוחר דגים יכול לסמוך על היתר מסחר שאינו מצוי.**
+- **EN** — **Do not exert oneself to gather a windfall such as beached fish merely to preserve them for after the festival. If some will be edible after a day or two of curing and can be eaten during the festival, gathering is allowed even if some remain. The author allows a fish merchant to rely on the exceptional trade opportunity.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהלוואה המקנה חפץ למלווה אם לא יפרע אחר המועד, יש מתירים כי הקניין מאוחר, והטור אוסר משום הערמה. יש אומרים שבאינו יהודי גם הטור מודה. אינו יהודי הפורע סחורה במועד, מותר לקבל משום הפסד.**
+- **EN** — **For a loan under which collateral becomes the lender’s if payment fails after the festival, some allow it because acquisition is later. Tur prohibits it as circumvention. Some read Tur as conceding when the borrower is a non-Jew. If a non-Jew repays with goods during the festival, one may accept to prevent loss.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קונה יין בבציר לשתיית ביתו לכל השנה כשלא ישיג יין זה או מחירו אחר המועד, ועושה ומתקן חביות בלי שיכוון מלאכתו למועד. אין לקנות יותר מצורך הבית, בלי לצמצם במדויק. למסחר אסור אלא כשהרווח הוא הזדמנות שאינה חוזרת. כך בשאר אוכל ומשקה.**
+- **EN** — **Buy vintage wine for the household’s annual consumption if that wine or price will be unavailable after the festival. One may prepare and repair the barrels if the work was not deliberately deferred. Do not buy more than the household needs, without requiring exact calculation. Commercial buying is prohibited unless the profit opportunity will not recur. The same applies to other foods and drinks.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קונים בתים, אבנים, עבדים ובהמה אלא לצורך המועד או כשמוכר או פועל המוביל חסר מזון. רוב הראשונים כן בכל מקח. לרמ״א בשאר כלים נהגו לקנות בצינעה, ולא התירו במקום שאין המנהג. המחבר מתיר לקנות מאינו יהודי, וכן כל קנייה לצורך המועד.**
+- **EN** — **Do not buy houses, stones, servants or animals except for festival need or when the seller or transport worker lacks food. Most early authorities apply this to all purchases. Rema records buying other utensils privately, which does not create a permission where no such custom exists. The author permits buying from a non-Jew and any purchase for festival needs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מלוה בריבית לאינו יהודי הרגיל אצלו שלא יפסידו לאחר. לחדש, רק אם מוותר על ריבית השבוע או מוסיפה לשמחת יום טוב. מותר ליטול ערבות להלוואה שלאחר החג. שולחני העוסק בקביעות בהלוואה וחילוף אינו עושה אלא בהפסד.
+- **EN** — Lending on interest to a regular non-Jewish borrower is allowed lest the borrower go elsewhere. For a new borrower, waive that week’s interest or spend it on added festival enjoyment. One may take a guarantor for a post-festival loan. Professional moneylending and exchange are prohibited except to prevent loss.
