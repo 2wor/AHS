@@ -12266,6 +12266,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 673,
+      "expected_source_seif_count": 17,
+      "completed_verified_seif_count": 17,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:673",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0673.md",
+      "output_sha256": "322c7fb93eb4a155439d29b979d1c14b3dc970e677ab4c73e1cc8b9e2801a822",
+      "source_he_words": 2319,
+      "kitzur_he_words": 1301,
+      "he_compression_pct": 56.1,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "673:2 — Author notes Magen Avraham s.k. 1 refers to Shabbat, though its wording is somewhat garbled (מגומגם קצת).",
+        "673:8 — Source prints סימן ערה (apparent typographical transposition for סימן רעה, laws of reading by lamplight on Shabbat). Author also leaves Taz s.k. 4’s question on the Tur as צריך עיון.",
+        "673:9 — Author expresses surprise that Shulchan Aruch commentators did not note the tension between Rav Yosef Karo’s directive to place the extra lamp slightly apart and the Tur’s query to Rabbeinu Yechiel.",
+        "673:11 — Source prints obscure abbreviation/typo רי\"ו וצל\"ד (preserved verbatim without speculative expansion).",
+        "673:13 — Author leaves Magen Avraham’s attribution to Ba’al HaMa’or and Ri’u as צריכים עיון, noting it is absent from Ba’al HaMa’or when a shammash stands beside the lamps."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
