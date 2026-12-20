@@ -56941,3 +56941,26 @@
 
 - **HE** — **מחלקים הלל לפני הסעודה עד ״למעינו מים״ ואחר הסעודה, כדי שברכת ״אשר גאלנו״ תסוב גם על ההלל. יש אומרים הלל בבית הכנסת בברכה, ועל שולחן הסדר אין נוהגים לברך אף כשלא קראו שם. הלל בסדר בישיבה, שלא כבבית הכנסת.**
 - **EN** — **Divide Hallel before and after the meal, ending the first part at Lema’yeno Mayim, so Asher Ge’alanu also relates to Hallel. Some say Hallel in synagogue with a blessing. Custom omits a blessing at the table even where it was not said in synagogue. Hallel at the Seder is said seated, unlike in synagogue.**
+
+# Orach Chaim — סימן 474
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מברכים הגפן בראשונה ובשלישית בלבד, שהגדה והלל אינם הפסק. ״על הגפן״ לאחר רביעית בלבד. יין שלפני המזון פוטר את היין שבסעודה, וברכת המזון פוטרת מברכה אחרונה.**
+- **EN** — **The Shulchan Aruch requires Hagafen on cups one and three only. Haggadah and Hallel do not interrupt. Say Al Hagefen only after the fourth. Premeal wine covers wine during the meal, while Birkas Hamazon covers the concluding blessing.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ולאשכנזים מברכים הגפן על כל כוס, וברכה אחרונה רק אחר הרביעית. המגן אברהם תלה בייחודה של כל כוס למצוה והט״ז בכעין תנאי שכל ברכה תחול רק על כוסה. המחבר מקשה על שני הטעמים.**
+- **EN** — **Rema and Ashkenazic practice require Hagafen on every cup and the concluding blessing only after the fourth. Magen Avraham attributes this to each cup being its own mitzvah. Taz treats it like an implicit stipulation that each blessing applies to its own cup alone. The author questions both explanations.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר בדעת מהרי״ל שלעניין ברכה אחרונה ספק אם הגדה והלל מפסיקים, ומקילים שלא לברך. בכוס החובה אי אפשר להימנע משתייה, ולכן התקנה מחייבת לברך לפניה כדי שלא ייהנה מספק בלי ברכה.
+- **EN** — The author explains Maharil’s distinction. Haggadah and Hallel are doubtful interruptions for the concluding blessing, which is omitted. For each required cup one cannot avoid drinking. The enactment therefore allows and requires a blessing before it, avoiding doubtful benefit without a blessing.
