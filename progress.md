@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 578
+- **Target:** Orach Chaim, Siman 579
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–577 passed editorial and structural review, totaling 7004 se’ifim.
+- **Review status:** Simanim 1–578 passed editorial and structural review, totaling 7006 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 578 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 579 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1283,3 +1283,5 @@ Siman 575 is complete. All 15 se’ifim passed Hebrew source, bilingual, and str
 Siman 576 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled blasts and added blessings, crisis definitions and geographic scope, immediate rescue, fixed fast exemptions, and prayer versus fasting where the author leaves a question. Next is Orach Chaim 577:1.
 
 Siman 577 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked excessive rain, urgent crisis, verbal versus instrumental alarm, and the limited scope of the current custom. Next is Orach Chaim 578:1.
+
+Siman 578 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked personal distress prayer, fast interruption and Rambam’s reasoning with the author’s qualified suggestions. Next is Orach Chaim 579:1.

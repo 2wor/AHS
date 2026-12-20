@@ -64708,3 +64708,24 @@
 
 - **HE** — אין הציבור יכול בתעניות רצופות בשאר צרות דחופות, אך המחבר מצדד שאפשר לגזור בהן תענית אחת ומניח הדבר לעיון.
 - **EN** — Communities cannot sustain consecutive fasts in other urgent crises. The author suggests that one fast might still be decreed in those cases and leaves the point for consideration.
+
+# Orach Chaim — סימן 578
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם יחיד מתענה על צרתו, כגון על חולה, תועה במדבר או אסור בבית האסורים, מבקש רחמים ואומר עננו. מפסיק אף שכבר התחיל בשבת, מועד, ראש חודש, חנוכה ופורים. דין נדר מפורש בסימן תקע.**
+- **EN** — **For Rambam an individual fasts over personal distress, such as a sick person, someone lost in the wilderness or a prisoner, asks for mercy and says Aneinu. An ongoing series skips Shabbos, festivals, Rosh Chodesh, Chanukah and Purim. For an explicit vow see Siman 570.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שחיוב תענית יחיד אינו מפורש בש״ס, והרמב״ם למד מחובת תפילה על הצרה ומכוח תענית לבטלה, כדוגמת תענית חלום. אפשר ש״רעבים גם צמאים״ רומז לזה.
+- **EN** — The author explains that the Gemara does not state the individual obligation explicitly. Rambam reasons from the duty to pray in distress and the role of fasting in averting trouble, as with a bad-dream fast. “Hungry and thirsty” may allude to this as well.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שיורדי הים לא נזכרו מפני שיצאו מרצונם כדרך העולם, ומודים אחר הצלתם.
+- **EN** — The author suggests seafarers were omitted because they undertake an ordinary voyage voluntarily and give thanks after rescue.
