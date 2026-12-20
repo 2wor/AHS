@@ -59450,3 +59450,129 @@
 
 - **HE** — **אין עושים שאור ביום טוב אלא בשינוי מפני שהיה אפשר להקדימו. זרוע לחיים וקיבה מפריש אף מנשחטה מערב יום טוב, שאין הפרשתן מעכבת אכילה והן ניכרות בעצמן.**
 - **EN** — **Make starter on Yom Tov only by an unusual method because it could have been prepared earlier. The foreleg, cheeks and stomach may be separated even from an animal slaughtered beforehand, since separation does not affect permission to eat and these portions are recognizable.**
+
+# Orach Chaim — סימן 507
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אופים בפורני, תנור גדול שפתחו בצדו, ומחממים מים ביורה גדולה, אף שטורחם רב והחום עשוי להישאר למחר. תנור חדש העלול להיפחת ולהפסיד לחם אסור. בתנורי המחבר אין חשש זה, וגם מסיקים בהם כמה פעמים לפני האפייה לייבשם.**
+- **EN** — **One may bake in a large side-opening oven and heat water in a large boiler despite the effort and heat lasting until tomorrow. Do not use a new oven that might collapse and spoil the bread. The author’s ovens do not present that risk and are also fired several times to dry them before baking.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצים שנשרו ביום טוב לתנור אסורים משום מוקצה ונולד. מוסיף עצים מוכנים ברוב בלי לנדנד את האסורים עד שנתבטלו. אף שאין מבטלים איסור לכתחילה ואף שיש לו מתירין, הקלו בדרבנן כשהאיסור נשרף וההנאה באה לאחר מכן. נגיעה בלבד אינה טלטול.**
+- **EN** — **Wood that falls into an oven on Yom Tov is forbidden as muktzeh and newly formed. Add a majority of prepared wood without shifting the forbidden pieces until nullified. Despite the ordinary bar to deliberate nullification and the item’s later permissibility, the Sages allowed it in this rabbinic case because the wood burns before the benefit arrives. Mere touching is not handling.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א צריך שעצי האיסור לא יהיו ניכרים, שאיסור ניכר אינו בטל. למהרש״ל ולרשב״א אפשר לבטל אף כשהם ניכרים, משום שעומדים להישרף.**
+- **EN** — **Rema requires that the forbidden wood cease to be recognizable, since a recognizable item is not nullified. Maharshal and Rashba allow nullification even when it can be recognized, since it is going to burn.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — יש אוסרים להתחמם או להאיר מן העצים בשעת שריפתם, שההנאה באה קודם כלותם. המחבר טוען שהנאה הבאה מאליה ממוקצה אינה אסורה, כגון נר שהדליק אינו יהודי לצורכו, והנאה כשהדליק לישראל אסורה משום מלאכה בשבילו. לדעה שמוקצה אסור בהנאה נשאר הדבר בצריך עיון.
+- **EN** — Some prohibit using the wood’s heat or light while it burns, since benefit comes before it is consumed. The author argues that incidental benefit from muktzeh is allowed, as when a non-Jew lights for himself. If lit for a Jew it is forbidden because labor was done on his behalf. The question remains open under the view that muktzeh is forbidden for benefit.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשרו לתנור בשבת, אסורים ביום טוב הסמוך אף ברוב, משום הכנה מן התורה. נשרו ביום טוב שלפני שבת ונצרכה הסקה בשבת בידי אינו יהודי לחולה, מותר מצד הכנה, שיום טוב הכין לעצמו. יש מצדדים שגם שבת מכינה לעצמה לצורך חולה מסוכן, והמחבר אוסר למעשה בנשרו בשבת.**
+- **EN** — **Wood falling into the oven on Shabbos is forbidden on the following Yom Tov even in a majority because of Torah-level preparation. If it fell on Friday Yom Tov and a non-Jew must heat on Shabbos for an ill person, preparation is no bar since Yom Tov prepared for itself. Some say Shabbos likewise prepared for itself because of a possible dangerously ill patient, but the author prohibits wood that fell on Shabbos in practice.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למגן אברהם ההיתר כשהעצים נפלו לתנור והיו שם עצי היתר מקודם. המחבר חולק על תנאי תערובת קודמת, שהטעם להיתר בתנור הוא שמוכרח לאפות שם ואינו יכול להוציא מוקצה, ובחוץ ייקח עצים אחרים. למהרש״ל כדבריו, בתשובת הרשב״א כמגן אברהם, והר״ן כמסתפק.
+- **EN** — Magen Avraham limits the permission to wood falling into an oven that already contained permitted wood. The author disputes requiring an existing mixture. The oven case arises because one needs to bake there and cannot remove muktzeh, whereas outdoors one can select permitted wood. Maharshal agrees with the author, a responsum of Rashba supports Magen Avraham, and Ran seems uncertain.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין בורר עץ מתוך העצים לחתות בו בתנור או להבריח דלת, אפילו יבש, בלא הכנה לכך מערב יום טוב. יש מפרשים שנראה כמתקן או שמא יתקן, ולמחבר הברירה של עץ הראוי לכך היא עצמה כעשיית כלי.**
+- **EN** — **Do not select a stick from the woodpile to rake the fire or bar a door, even if dry, unless prepared for that purpose before Yom Tov. Some explain that it resembles or could lead to making a tool. The author treats selecting a suitable stick as itself akin to making one.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנור שאופים בקרקעיתו מותר לגרוף אפר וגחלים כשאי אפשר לאפות בלעדיו, אף שמכבה. יגרוף במגרף יבש ולא יטבלנו במים להוסיף כיבוי שאינו נחוץ. בגריפה אחת יכול לגרוף כולו כדרכו. אם כבר גרף די מקום והפסיק, לא יחזור לגרוף מחשש שמא ייחרך הפת, שאין ״מתוך״ בכיבוי.**
+- **EN** — **An oven whose floor is used for baking may be cleared of ash and coals if baking otherwise cannot proceed, even though some coals are extinguished. Use a dry rake without wetting it, which would add unnecessary extinguishing. In one normal clearing one may clear the whole oven. If he cleared enough and stopped, he may not resume because bread could brush against a hot area, since mitoch does not extend to extinguishing.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ורמב״ם צלייה על גחלים מותרת אף שכיבוי גמור, שהותר אוכל נפש כפי דרך אכילתו גם אם יכול לצלות על שפוד. לרמב״ן ור״ן הצלייה שם אינה כיבוי גמור שהאש תתחדש מיד, ובצלייה שאפשר בלעדיו דקדקו. בגריפה הכרחית לדעת המחבר מודים שמתירים אף כיבוי גמור.
+- **EN** — For Rashi and Rambam one may roast directly on coals even if this is full extinguishing, since food may be prepared the way one prefers despite the option of a spit. Ramban and Ran explain that roasting on coals does not fully extinguish because they soon reignite, and take note of alternatives for roasting. The author takes them to agree that necessary oven clearing permits even full extinguishing.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם כיבוי לצורך אכילה הותר רק בשעת תיקון המאכל. המחבר מכריע שמותר גם קודם כשנחוץ לאוכל נפש, כגריפת תנור לאפייה. כיסוי אש כדי שתישמר לאחר זמן אינו צורך זה, שיכול להבעיר עצים אחרים אז, ולכן אינו מכבה אפילו לצורך היום.**
+- **EN** — **Magen Avraham confines extinguishing for food to the time the food itself is being prepared. The author permits it earlier too when needed for the food, as in clearing an oven for baking. Covering a fire to preserve it for later is different because other wood can then be kindled, so do not extinguish for that purpose even on the same day.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנור ישן שאופים בדפנותיו, נפל טיח ואין צורך בגריפה ולא ייחרך הפת או הצלי, לא יגרוף משום טלטול שלא לצורך. מותר להשכיב אש ואפר כדי שלא יגעו בפת, אף בלי חשש חירוך. אם הטיח עלול לחרוך את המאכל בנגיעה, מותר לגרפו אף שיכול לאפות בלי גריפה.**
+- **EN** — **In the older oven design, where bread adhered to the sides, do not clear fallen plaster if unnecessary for baking and the bread or roast will not scorch. One may level the fire and ash to avoid contact even if there is no danger of scorching. If the fallen plaster can scorch the food on contact, clear it even if baking could technically proceed.**
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפר חם דינו כאש ומותר בהשכבה. צונן מוקצה ואם חזר והתחמם מותר. עפר מוקצה. בטיח די בחשש קרוב שייגע בפת או בצלי ויחרכם אף שאינו ודאי, ונחשב צורך אוכל נפש.
+- **EN** — Hot ash is treated as fire and may be leveled. Cold ash is muktzeh, but permitted again if reheated. Dirt is muktzeh. A significant possibility of plaster touching and scorching the bread or roast suffices even without certainty, since this is a food need.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין סכים או משפשפים תנור וכיריים חדשים לצחצוח, ואין מצננים במים אחר היסק ראשון לחזקם, משום מתקן כלי. היסק ראשון מותר שאינו הגמר. הוסק חזק מדי ואי אפשר לאפות בלי צינון, מטביל את המכבדת במים ומכבד אף שמכבה, שנצרך לאפייה ואין החיזוק ודאי.**
+- **EN** — **Do not oil or polish new ovens or stoves or cool them with water after the first firing to harden them, because that finishes the utensil. The first firing itself is allowed. If it was overheated and baking is otherwise impossible, one may dip the broom in cold water and sweep despite extinguishing, since it is necessary for baking and hardening is not inevitable.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשארו גחלים קטנות לאחר גריפה, לא ישרה את המכבדת במים לגרפן כשאפשר בלעדיהם. אין מטבילה אחר הגריפה להצילה משריפה, אף כשלא תישאר לו מכבדת אחרת, שהגריפה הנצרכת כבר נגמרה ואין הפסד מתיר כיבוי.**
+- **EN** — **If small coals remain after clearing, do not wet the broom to remove them where it can be done otherwise. Do not dip the broom after clearing to save it from burning, even if there will be no replacement. The necessary clearing is finished and avoiding the loss does not permit extinguishing.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנור שמילויו משביח פת של היום, יש מתירים למלאו אף כשצריך כיכר אחת. לרא״ה צריך לכוון לשבח אותה. אף שמסתימת הפוסקים נראה שאינו צריך, נכון להחמיר באפייה שכל כיכר טרחה לעצמה, שלא כבישול בקדרה אחת.**
+- **EN** — **In an oven whose being full improves today’s bread, one may fill it even if only one loaf is needed. Ra’ah requires intent to improve that loaf. Although other authorities do not appear to require it, the author advises stringency for baking because each loaf takes its own effort, unlike cooking in one pot.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר מילוי היה בתנורים קטנים שהפת דבוקה בדפנות והמילוי מונע התפשטות החום. בתנורים גדולים שלנו אין השבח, ואין לאפות יותר מהנצרך, בלי צורך לצמצם בדיוק. יש מתירים גם בהם והמחבר אוסר. הערמה באפייה אסורה, שאין כל הכיכרות בטרחה אחת.**
+- **EN** — **Filling was permitted in small ovens where the loaves adhered to the sides and filling kept the heat from spreading. In our large ovens there is no such improvement, so bake only what is needed, without measuring with exact precision. Some allow filling these ovens too, but the author prohibits. A device to bake extra is forbidden because the loaves are not prepared in one effort.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סותם פי תנור בטיט מגובל משפת נהר שהכינו בריכוך או בסימון והפרדה מבעוד יום. בטיט שברחוב די במחשבה מראש. מותר לרכך טיט מגובל, אבל אין מגבלים טיט ביום טוב שנראה כמתקן לבניין.**
+- **EN** — **Seal the oven mouth with already kneaded river mud prepared in advance by softening it or marking and separating it. For street mud, advance intent suffices. One may soften clay already kneaded, but may not knead clay on Yom Tov because it looks like preparing for construction.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים לגבל אפר לסתימה מפני ששומר החום לאוכל נפש או שאינו בר גיבול. לר״י רק כשנתן מים מערב יום טוב, ולרבינו תם אף אז אינו מגבל אלא מניח בלי גיבול. מנהגנו לאסור אף באפר משום ספק איסור תורה.
+- **EN** — Some allow mixing ash for a seal because it preserves heat for food or does not undergo halachic kneading. Ri allows only if water was added before Yom Tov. Rabbeinu Tam forbids mixing even then and only allows placing it unmixed. The custom prohibits mixing ash because of a possible Torah prohibition.

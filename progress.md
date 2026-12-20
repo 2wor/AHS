@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 507
+- **Target:** Orach Chaim, Siman 508
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–506 passed editorial and structural review, totaling 6361 se’ifim.
+- **Review status:** Simanim 1–507 passed editorial and structural review, totaling 6378 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 507 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 508 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1133,3 +1133,5 @@ Siman 504 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 505 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked milking into food versus an empty vessel, the animal’s designation and milk quantity, and consecutive-day applications. Next is Orach Chaim 506:1.
 
 Siman 506 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked measurement and first and second sifting, challah by place and timing, jointly owned dough, and priestly gifts. Next is Orach Chaim 507:1.
+
+Siman 507 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled adding prepared wood and consecutive-day preparation, necessary oven clearing and extinguishing, added baking in differing ovens, and sealing materials. Next is Orach Chaim 508:1.
