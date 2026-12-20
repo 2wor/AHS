@@ -58862,3 +58862,101 @@
 
 - **HE** — **מותר לטלטל כלי מוקצה מחמת חסרון כיס כגון עלי לכתישת תבואה כדי לקצב עליו בשר לשמחת יום טוב. אחר הקיצוב מותר לטלטלו לצורך גופו או מקומו משום סופו מפני תחילתו, אבל לא מחמה לצל, שיכול להיזהר שלא יצטרך לכך.**
 - **EN** — **One may move a valuable tool ordinarily set aside, such as a heavy board for pounding grain, to cut meat on it for festival enjoyment. Afterward, one may move it for another permitted use or for its space, so the initial permission remains usable. One may not move it from sun to shade because that need can be avoided.**
+
+# Orach Chaim — סימן 500
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקח וממכר אסור ביום טוב כבשבת. בקניית בשר אין מזכירים סכום כסף, אפילו בלשון שותפות בלי לשון מקח ובלי משקל.**
+- **EN** — **Commerce is forbidden on Yom Tov as on Shabbos. When obtaining meat, do not mention an amount of money, even as a share and without speaking of a purchase or using a weight.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבקש שליש או רביע בהמה, או חלק בשמו המקובל בעיר, ומקבל באומד בלי משקל ודמים. אחר החג משלם כפי הטבח או מחיר העיר. לחבורה בחלקים שווים יכול להעמיד שתי בהמות שוות ולומר ״זו כזו״, לשחוט אחת ולחלקה, ולגבות אחר כך לפי שומת השנייה, בניכוי שומת הנותר. לא יפרש שישלמו עבור זו כמחיר חברתה.**
+- **EN** — **Request a third or quarter of the animal, or a portion by its customary local name, and receive it by estimate without weighing or setting a price. Pay after the festival according to the butcher’s or local price. For a group taking equal shares, the butcher may show two comparable animals and say “this is like that,” slaughter and divide one, and collect afterward according to the valuation of the other, deducting what remained. Do not expressly promise the same price for both.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לקנות מטבח אינו יהודי אף בלי סכום, בלשון חלק או ״זו כזו״, וכן לטבח ישראל למכור לו בשר כשר בכך, שאינם רגילים להשתתף וניכר כמקח. יש חולקים, ויש להחמיר.**
+- **EN** — **Some prohibit obtaining meat from a non-Jewish butcher even by shares or by saying “this is like that” without a price, and prohibit a Jewish butcher selling kosher meat to a non-Jew this way. Since they do not usually share with each other, it looks like a sale. The author advises stringency despite disagreement.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחלקים באומד בלי גורל כשאין מקפידים על הפרש בחלקים. במקפידים אסור בגורל שמא ישקלו, ובחבורה גם בלי גורל אסור. שכנים מקפידים רשאים לחלוק בלי גורל.**
+- **EN** — **Divide by estimate without drawing lots when the recipients do not mind small differences. Those who care may not draw lots lest they weigh the portions. An ordinary group that cares is prohibited even without lots, but neighbors who care may divide without lots.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לבבלי ״אין נמנין״ אוסר פיסוק דמים, ואפשר לייסד חבורת בשר ביום טוב בלי מחיר. לירושלמי עושים חבורה מבעוד יום ורק מוסיפים לה ביום טוב, והרשב״א חושש לשיטתו.
+- **EN** — The Bavli understands the Mishnah to forbid setting prices, and allows forming a group for meat on Yom Tov without a price. The Yerushalmi requires forming it in advance and permits only adding members on Yom Tov. Rashba takes that view into account.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משתמשים בכפות מאזנים כלל, אף בבית כדי לדעת כמה יבשל בלא דיוק, או להשוות חלקים בלי לדעת משקלם. אף להניח בשר בכף לשמרו מעכברים אסור כשהמאזניים תלויים במקומם, שנראה כשוקל. מידת כלי עשויה להיראות כשימוש רגיל, ומשקל ניכר.**
+- **EN** — **Do not use scales at all, even at home for an approximate cooking quantity or to compare portions without finding their weight. Even putting meat on a pan to guard it from mice is forbidden when the scales hang ready for use, since it looks like weighing. An ordinary measuring vessel may look like a container, while a scale visibly serves to weigh.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומד משקל הבשר בהרמה ביד בלי משקולת. טבח אומן היודע לכוון בידו לא יאמוד כך למכירה, אבל בביתו מותר. רשאי לחתוך כדרכו אף שיודע לכוון למשקל. יש מתיר לבקש ״ליטרא בשר״ לציון הכמות, והמחבר אוסר הזכרת משקל.**
+- **EN** — **Estimate meat by lifting it without a counterweight. An expert butcher who can estimate precisely may do this at home but not for sale. He may cut as usual even if he can cut a precise weight. Some allow asking for a litra as a quantity, but the author prohibits mentioning a weight.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הירושלמי והרשב״א מתירים שקילה ביתית לצורך הסעודה. הטור ושולחן ערוך אוסרים, כדין מדידת קמח להלכה. המחבר אינו מורה להיתר, אבל אין גוערים בשוקל בביתו. אומן לא ישקול למכירה אף על ידי סימני עליית המים בכלי.**
+- **EN** — **The Yerushalmi and Rashba permit weighing at home for the meal. Tur and Shulchan Aruch forbid it, following the practical ruling on measuring flour. The author would not instruct someone to do it, but does not rebuke someone who weighs at home. A professional may not weigh for sale even by using marks showing water displacement.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקב לתלות בו בשר באצבע עושה ביד בשינוי ולא בסכין, להיכר איסור מקח. נקב או חיתוך לסימן שלא יתחלף מותר אפילו בסכין.**
+- **EN** — **Make a hole for carrying meat on a finger by hand, using an unusual method to mark the restriction on commerce, rather than with a knife. A hole or cut to identify the meat may be made even with a knife.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מולגים ראש ורגליים, מהבהבים באש וטומנים ברמץ לצורך האכילה. אין טופלים בסיד, חרסית או אדמה שנראה כעיבוד, ואין גוזזים שיער במספריים שנראה לצורך השיער. המחבר מסתפק בחיתוך שיער בסכין, ותלישה ביד מותרת.**
+- **EN** — **One may scald the head and feet, singe them in fire or bury them in embers for food preparation. Do not coat them with lime, clay or earth because it looks like processing. Do not cut hair with shears because it appears to be for the hair’s sake. The author is uncertain about a knife. Pulling hair by hand is permitted.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מולח כמה חתיכות יחד אף שצריך רק אחת. למחבר מפזר מלח על כולן בפעולה אחת בכל צד. בפעמים נפרדות אסור משום טרחה יתירה ומליחה הדומה לעיבוד מדרבנן כשאינה לצורך היום.**
+- **EN** — **Salt several pieces together even if only one is needed. The author reads this as spreading salt over all of them with one action on each side. Separate actions are prohibited as needless effort and because salting beyond the day’s needs rabbinically resembles processing.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש מולח כל חתיכה לבדה בהמשך אחד. רב אדא היה אומר אחר מליחת אחת שחברתה חביבה לו, וזה הובא ברי״ף וברא״ש. למחבר, לרמב״ם וטור דרך זו קולא נוספת שלא פסקוה, שמתירים רק באותה פעולה. לרי״ף ולרא״ש זו הגבלה, שמליחה נפרדת מותרת רק בהערמה.
+- **EN** — Rosh reads the allowance as salting each piece separately in one continuous session. Rav Ada said after salting one piece that he preferred the next, a device cited by Rif and Rosh. The author reads Rambam and Tur as rejecting this added leniency and requiring one action. For Rif and Rosh it is a limitation, since separate salting requires the device.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש מתירים הערמה רק לפני סעודת שחרית. מותר למלוח להכשרת הבשר אף שהיה יכול להקדים, מחשש קלקול במליחה מוקדמת. נשחט היום וחושש שיסריח, מותר אף אחר הסעודה. דגים וכיוצא בהם מולח מערב יום טוב; באו היום, מולח רק לצורך אותו יום.**
+- **EN** — **Rema cites a view allowing the device only before the morning meal. One may salt meat to remove its blood even if it could be done beforehand, since early salting may spoil it. Meat slaughtered that day may be salted after the meal too if spoilage is feared. Fish and similar foods should be salted before Yom Tov. If they arrived that day, salt only what is needed that day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נוהגים לנקר בשר אף שנשחט בערב יום טוב וטוב לשנות כשאפשר, ויש מצריכים שינוי משום בורר. מנהג המחבר שלא לנקר ולא לשחוט בהמות ביום טוב, ובעופות אין ניקור. הדחה לאחר שלושה ימים בסימן שכ״א.
+- **EN** — Some remove forbidden portions from meat even if it was slaughtered before Yom Tov, preferably with an unusual method where possible. Some require that change because of sorting. The author’s custom avoids this process and animal slaughter on Yom Tov. Poultry does not require this removal. See Siman 321 for rinsing meat after three days.
