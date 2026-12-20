@@ -57248,3 +57248,31 @@
 
 - **HE** — **אכל אחריה אינו חייב לחזור ולאכול. יש מתירים כל משקה, והמחבר מתיר מיני מים כסודה ולימונדה, וכן משקה ליקריץ וכיוצא בו אחר הסדר. עיין סימן תפ״א.**
 - **EN** — **If he ate afterward, he need not eat afikoman again. Some permit all beverages. The author permits types of water such as seltzer and lemonade, and licorice drinks and similar drinks after the Seder. See Siman 481.**
+
+# Orach Chaim — סימן 479
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר אפיקומן מוזגים שלישית ומברכים עליה ברכת המזון. הצריכו שטיפת הכוס והדחתה אף למי שאינו רגיל, ומנהגנו לנקותה לראשונה ולהשתמש בה לכל הארבע. מחזרים אחר שלושה לעניית ״הודו״ ו״אנא״ בהלל, ואם אין לו אשתו ובניו ובנותיו עונים.**
+- **EN** — **After afikoman pour the third cup and say Birkat Hamazon over it. Rinsing the cup was prescribed even for those unaccustomed to it, and our practice is to rinse it for the first cup and reuse it for all four. Seek three for the Hodu and Ana responses in Hallel. A wife, sons and daughters can respond when needed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגדול קורא ״הודו״ ו״אנא״ והאחרים עונים, ורשאי לכבד קטן ולצרף אף מי שלא אכל עמהם להלל. בעל הבית מברך ברכת המזון כמנהג, מפני שהזמין רעבים, ורשאי לכבד אורח נכבד. נוהגים להוסיף ב״הרחמן״ ״ליום שכולו ארוך״ והישיבה וההנאה מזיו השכינה.**
+- **EN** — **The senior participant leads Hodu and Ana, and the others respond. He may give the lead to a junior participant and include someone who did not eat with them for Hallel. The host customarily leads Birkat Hamazon because he invited the hungry, and may honor a distinguished guest. The customary Harachaman adds the day that is wholly long, when the righteous sit and enjoy the radiance of the Shechinah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר ברכת המזון מברך הגפן ושותה בהסיבה בלא ברכה אחרונה. דין חסרון הסיבה בסימן תע״ב. לא ישתה בין שלישית לרביעית שמא ישתכר, ומשמע לט״ז שמשקה שאינו משכר מותר. מאותה כוס שלישית רשאי לשתות בכמה פעמים אף בהפסק.**
+- **EN** — **After Birkat Hamazon say Hagafen and drink reclining without an after-blessing. See Siman 472 if he did not recline. Avoid drinking between cups three and four lest he become intoxicated. Taz infers that a nonintoxicating drink is permitted. He may drink more of that same third cup in several sittings even after a pause.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יגמור את הסדר במקומו, ואחריו רשאי לענות בבית אחר. יחיד אומר הלל בעצמו, ואומר ״הודו״ פעם אחת, וכן ביום טוב ובראש חודש.
+- **EN** — Finish the Seder in its place. He may go elsewhere afterward to respond. One alone may read Hallel, saying Hodu once, likewise on Yom Tov and Rosh Chodesh.
