@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 581
+- **Target:** Orach Chaim, Siman 582
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–580 passed editorial and structural review, totaling 7022 se’ifim.
+- **Review status:** Simanim 1–581 passed editorial and structural review, totaling 7035 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 581 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 582 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1289,3 +1289,5 @@ Siman 578 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 579 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the six added blessings with Go’el Yisrael, Rambam versus Tur on placement and sounds, Har HaBayis, and the afternoon and cemetery practices. Next is Orach Chaim 580:1.
 
 Siman 580 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the optional historical fasts, calendar variants, Chanukah and Rosh Chodesh, the Chukas fast, and the future status of the four fasts. Next is Orach Chaim 581:1.
+
+Siman 581 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the regional Selichos customs, when extra fasts fall, leader and shofar precedence, the fast’s liturgy, and Erev Rosh Hashanah practices. Next is Orach Chaim 582:1.

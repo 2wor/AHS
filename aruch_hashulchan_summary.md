@@ -64910,3 +64910,161 @@
 
 - **HE** — לרמב״ם לעתיד יהיו הצומות ששון ושמחה ומועדים טובים, כדברי זכריה על צום הרביעי, החמישי, השביעי והעשירי.
 - **EN** — Rambam teaches that the fasts will become days of joy and celebration in the future, as Zechariah says of the fasts of the fourth, fifth, seventh and tenth months.
+
+# Orach Chaim — סימן 581
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים לתקוע אחר התפילה בחודש אלול, מיום שני של ראש חודש, תקיעה שברים תרועה תקיעה. יש תוקעים שחרית וערבית, ומנהגנו שחרית בלבד. אין תוקעים בשבת ובערב ראש השנה, שמפסיקים בין תקיעת רשות לחובה.**
+- **EN** — **The Elul custom is to sound tekiah, shevarim, teruah and tekiah after prayer starting on the second day of Rosh Chodesh. Some sound the shofar morning and evening, and our custom is mornings alone. It is omitted on Shabbos and Erev Rosh Hashanah, with a break between voluntary blasts and the obligatory ones.**
+
+### טעם הדין / Rationale
+
+- **HE** — בראש חודש אלול עלה משה ללוחות אחרונות והעבירו שופר למנוע טעות העגל. השופר מעורר לתשובה, ו״אני לדודי ודודי לי״ רומז לאלול ולהתקרבות לפני הדין.
+- **EN** — Moshe ascended to receive the second tablets on Rosh Chodesh Elul, and the camp sounded a shofar to prevent a repetition of the error that led to the Golden Calf. The blasts stir repentance, and the initials of “Ani Ledodi Vedodi Li” allude to Elul and drawing close before judgment.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרבים סליחות באשמורת הבוקר שהיא עת רצון. לספרדים כל אלול עד אחר יום הכיפורים, ולאשכנזים מתחילים לפני ראש השנה בארבעה ימים לפחות.**
+- **EN** — **Increase Selichos in the predawn watch, a favorable time. Sephardim say them throughout Elul until after Yom Kippur. Ashkenazim begin at least four days before Rosh Hashanah.**
+
+### טעם הדין / Rationale
+
+- **HE** — ארבעה צומות קודם ראש השנה משלימים ארבעה ימים שאינם ראויים לצום בעשרת ימי תשובה: שני ימי ראש השנה, שבת תשובה וערב יום הכיפורים. מי שנוהג לצום בראש השנה משלים בשניים, ואם התחיל לצום גם ארבעה לפניהם וגם בראש השנה, מקיים מנהגו. אין נכון להתענות בראש השנה, כמבואר בסימן תקצז.
+- **EN** — Four fasts before Rosh Hashanah replace the four days unsuitable for fasting during the Ten Days of Repentance: both days of Rosh Hashanah, Shabbos Shuvah and Erev Yom Kippur. One who fasts on Rosh Hashanah makes up only two beforehand, unless already accustomed to both four beforehand and Rosh Hashanah itself. Fasting on Rosh Hashanah is improper as explained in Siman 597.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתחילים סליחות ביום ראשון. חל ראש השנה בחמישי או בשבת, מתחילים בראשון של אותו שבוע, ארבעה או ששה ימים. חל בשני או בשלישי, מתחילים בראשון של השבוע הקודם.**
+- **EN** — **Selichos begin on Sunday. If Rosh Hashanah falls on Thursday or Shabbos, begin the preceding Sunday, four or six days beforehand. If it falls on Monday or Tuesday, start on Sunday of the previous week.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בין כל סליחה אומרים י״ג מידות, ושליח הציבור מתעטף בטלית אף קודם אור היום.
+- **EN** — Recite the Thirteen Attributes between the Selichos, and the leader wraps himself in a tallis even before daylight.
+
+### טעם הדין / Rationale
+
+- **HE** — יום ראשון תחילת מעשה בראשית, ופותחים בו בתשובה לעבודת ה׳.
+- **EN** — Sunday begins the work of Creation, so repentance for the service of Hashem begins then.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסליחות אלו ובבה״ב, מי שאינו צם אומר ״תפילה״ במקום ״תענית״ או ״צום״. כשאומרים סליחות ביום מדלגים על לשונות לילה ואשמורת כדי שלא לומר שקר.**
+- **EN** — **In these Selichos and those of the post-festival fasts, those who are not fasting say “prayer” in place of “fast.” When Selichos are said by day, omit language about night or the predawn watch to avoid saying what is untrue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבל אינו יוצא מביתו לסליחות חוץ מערב ראש השנה, וערב יום הכיפורים במקום שמרבים. בתוך י״ב חודש על אב ואם לא יעבור לפני התיבה בימים נוראים אלא אם הוא שליח ציבור קבוע או שאין אחר היכול.
+- **EN** — A mourner does not leave home for Selichos except on Erev Rosh Hashanah, and on Erev Yom Kippur where longer Selichos are said. During the twelve months after a parent’s death, a mourner does not lead on the High Holy Days unless he is the regular prayer leader or no one else can lead.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לסליחות ולימים נוראים מחזרים אחר הגדול וההגון בתורה ובמעשים, בן שלושים ונשוי כדוגמת כהן גדול. אין אלו לעיכובא, ובלבד שמרוצה לציבור. המתפלל באלמות אין עונים אחריו אמן, והולכים אחר רוב הציבור ולא אחר התנגדות היחיד.**
+- **EN** — **For Selichos and the High Holy Days, seek a prayer leader distinguished in Torah and conduct, thirty years old and married in the likeness of the Kohen Gadol. These qualities are preferable, while communal acceptance is required. Do not answer amen to someone who imposes himself by force. Follow the majority of the congregation rather than an individual’s objection.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א שליח הציבור צריך להוציא את כולם, ואם מכוון שלא להוציא שונאו גם אוהביו אינם יוצאים. לדעת המחבר דין זה בעיקר כשיש מי שתלויים בתפילתו, ולא לקדיש, קדושה, ברכו ואמן למתפללים בעצמם. אפשר שאף עתה שייך במוסף ראש השנה מפני התקיעות שבברכות, ובמוסף יום הכיפורים מפני העבודה, וצריך עיון.
+- **EN** — Rema requires the leader to include everyone in discharging their obligation. If he deliberately excludes an enemy, even his friends do not fulfill their obligation. The author limits this chiefly to those relying on the repetition, with Kaddish, Kedushah, Barchu and amen unaffected for those who pray themselves. He leaves open whether Rosh Hashanah Musaf still qualifies because of the blasts during the blessings, and Yom Kippur Musaf because of the Avodah.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהחזיק בתפילה או בתקיעה ואין בו פסול נשאר במצוה. כשחל יום ראשון בשבת, בעל תקיעה של ראשון תוקע בשני ודוחה את של שני כמנהג, אף שיש מפקפק. העדר או חולי פעם או פעמיים אינם מבטלים חזקה, ובשלוש לדעת המחבר בטלה. סירב מרצונו, אף פעם אחת מבטלת.**
+- **EN** — **One who holds an established role leading prayers or sounding the shofar retains it absent disqualification. If the first day falls on Shabbos, the first-day blower takes the second day under the custom, displacing the second-day blower, though some question this. One or two absences or illnesses do not end the claim, and the author considers it lost after three. A voluntary refusal ends it even once.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מקומות ששליח ציבור סליחות מתפלל כל היום אף ערבית, ודוחה אבל ויארצייט. אין מנהגנו כן, ויש לוותר כדי שלא יבואו למחלוקת.
+- **EN** — Some communities have the Selichos leader lead all services including Maariv, ahead of a mourner or someone observing yahrzeit. This is not our custom. One should yield to avoid disputes.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזוהר מזהיר שליח ציבור ותוקע של ימים נוראים לפרוש שלושה ימים, להיזהר מטומאה ולבדוק במעשיו. המחבר כתב שאין ביכולתם להדר בזה בזמנו.**
+- **EN** — **The Zohar urges the High Holy Day leader and shofar blower to set themselves apart for three days, take care to avoid impurity and examine their deeds. The author reports that in his time they could not observe this extra practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המתעטף בטלית לסליחות קודם אור היום לא יברך. טוב ליטול טלית של אחר מפני ספק ברכה בשלו, ויברך ברכת התורה קודם סליחות.
+- **EN** — Do not say the blessing when putting on a tallis for Selichos before daylight. Borrowing another person’s tallis is preferable because the blessing on one’s own is uncertain. Say the Torah blessings before Selichos.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — במדרש גדולי הדור צמים בערב ראש השנה וה׳ מוותר שליש עוונותיהם. מראש השנה עד יום הכיפורים היחידים צמים, וה׳ אומר ״מה דאזיל אזיל״. אחר יום הכיפורים עוסקים בסוכה ובלולב, ובראשון של חג כולם עומדים בלולב ואתרוג ושוב מתחדש החשבון, וזהו ״ולקחתם לכם ביום הראשון״.
+- **EN** — The Midrash says that the leaders fast on Erev Rosh Hashanah and Hashem releases a third of their sins. Select individuals fast from Rosh Hashanah until Yom Kippur, and Hashem says that what has passed has passed. After Yom Kippur people prepare their sukkos and lulavim. On the first festival day all stand with lulav and esrog and the reckoning starts afresh, as expressed by “You shall take for yourselves on the first day.”
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבים מתענים בערב ראש השנה, ואין זו יוהרא שהרי מתענים על חטאיהם ביום האחרון של השנה. יש צמים ביום ראשון של סליחות, ויש מקדימים ארבעה צומות לתשלומי עשרת ימי תשובה. חל ראש השנה בחמישי, צמים ארבעת הימים הרצופים. חל בשבת, שני או שלישי, צמים ראשון, שני וחמישי שבימי הסליחות וערב ראש השנה. הצמים בראש השנה מקדימים רק שניים.**
+- **EN** — **Many fast on Erev Rosh Hashanah. This is not presumptuous, since they fast over their sins on the last day of the year. Some fast on the first day of Selichos, and some observe four preceding fasts to make up for days missed during the Ten Days of Repentance. When Rosh Hashanah falls on Thursday, fast four consecutive days. When it falls on Shabbos, Monday or Tuesday, fast on the Sunday, Monday and Thursday of Selichos and on Erev Rosh Hashanah. Those who fast on Rosh Hashanah observe only two beforehand.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצומות אלו אף בערב ראש השנה אין צריך להשלים עד צאת הכוכבים. אין קוראים ויחל, ואין שליח ציבור אומר עננו או ברכת כהנים במנחה. היחיד אומר עננו בשומע תפילה במנחה.**
+- **EN** — **These fasts need not last until nightfall even on Erev Rosh Hashanah. Vayechal is omitted, and the leader does not say Aneinu or the priestly blessing at Minchah. The individual says Aneinu in Shomea Tefillah at Minchah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסעודת מצוה כגון ברית או פדיון הבן מותר לאכול אף בערב ראש השנה, ולשייכים לברית מצוה לאכול. בערב ראש השנה עורכים הסעודה קודם חצות.
+- **EN** — Eating at a mitzvah meal such as a bris or pidyon haben is permitted even on Erev Rosh Hashanah. For those connected to the bris it is a mitzvah to eat. On Erev Rosh Hashanah hold the meal before midday.
+
+### טעם הדין / Rationale
+
+- **HE** — טוב לומר או להחליט בתחילה שהוא בלי נדר ושלא יתחייב לשנה אחרת. התכוון לנהוג לעולם צריך התרה אף אחרי פעם אחת. נהג בסתם, שלוש פעמים צריכות התרה ושתי פעמים אינן צריכות.
+- **EN** — At the outset one should say or resolve that it is without a vow and imposes no obligation for later years. Intent to continue permanently requires annulment after even one fast. Without any stated intention, three observances require annulment while two do not.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נכון לאכול בערב ראש השנה קודם עלות השחר מחמת דרכי האמורי. צום ערב ראש השנה מותר, כבירושלמי ובדוגמת בכורי ערב פסח. במקצת חולי מקילים בצומות אלו בלי התרה, שעל דעת כן נהגו.**
+- **EN** — **Eating before dawn on Erev Rosh Hashanah to distinguish oneself from heathen practices is improper. The Erev Rosh Hashanah fast itself is permitted, as the Yerushalmi attests and as with the firstborn on Erev Pesach. Even slight illness permits omitting these fasts without annulment because the custom was accepted on that basis.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב ראש השנה אין אומרים תחנון בשחרית, אף שנופלים על פניהם בסליחות הנמשכות ביום. אין תוקעים בו להבדיל בין רשות לחובה, אבל מותר להתלמד בביתו ביום. בלילה אין תוקעים כל אלול אף להתלמד.**
+- **EN** — **On Erev Rosh Hashanah omit Tachanun at Shacharis even if the Selichos prostrations continued into daylight. The shofar is omitted to distinguish voluntary and obligatory blasts, though one may practice at home during the day. Do not sound it at night throughout Elul, even for practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהג התרת נדרים בערב ראש השנה, ואין לעשות מנהג נזיפה שבסידורים.
+- **EN** — Annulment of vows is customary on Erev Rosh Hashanah. Do not perform the ritual of rebuke printed in some siddurim.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב ראש השנה מכבסים, מסתפרים וקוצצים צפרניים, כמדרש על ישראל הבאים לדין בלבנים מתוך ביטחון. נוהגים לטבול משום קרי, ומי ששימש בראש השנה כגון בליל טבילה או בבא מן הדרך טובל בשחרית כמנהג.**
+- **EN** — **On Erev Rosh Hashanah launder clothes, take a haircut and trim nails, following the Midrash that Israel comes to judgment dressed in white with confidence. Immersion on Erev Rosh Hashanah is customary on account of a seminal emission. Someone who has marital relations on Rosh Hashanah, such as on immersion night or after returning from travel, customarily immerses in the morning.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש הולכים לבית הקברות, מרבים תחנונים ונותנים צדקה לעניים. יש להרבות בזכויות ביום זה.
+- **EN** — Some visit the cemetery, increase supplications and give charity to the poor. Increase meritorious deeds that day.
+
+### טעם הדין / Rationale
+
+- **HE** — לענין י״ג מידות ביחיד כתב להתחיל ״אל רחום״ כדעת האריז״ל, והביא אמירת שני השמות בחילוף אתב״ש ״מצפץ מצפץ״.
+- **EN** — For the Thirteen Attributes when alone, he records beginning at “El Rachum” following the Ari, and cites substituting the two names with “Matzpatz Matzpatz” using the Atbash letter exchange.
