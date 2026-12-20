@@ -53191,3 +53191,149 @@
 
 - **HE** — **לשולחן ערוך תמורת חמץ לאחר שש שעות מותרת, ולדעת המחבר אסורה למוכר או למחליף עצמו מדרבנן, בין כסף בין כסות וכלים. אם שפחה החליפה שלא מדעתו או שהחליף שוב את התמורה, מותר. כשמשך האינו יהודי תחילה ורק אחר כך שילם יש להקל למוכר. בהפסד גדול אפשר לסמוך על המתירים גם תמורה ישירה.**
 - **EN** — **The Shulchan Aruch permits proceeds exchanged for chametz after six hours. The author prohibits them rabbinically to the seller or person who exchanged it himself, whether money, clothing, or goods. If a maidservant exchanged it without his knowledge, or if the proceeds were exchanged again, the result is permitted. The seller may rely on leniency when the non-Jew took possession before paying. For major loss one may rely on those permitting even direct proceeds.**
+
+# Orach Chaim — סימן 444
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — במשנה בערב פסח שחל בשבת, לרבי מאיר מבערים הכול קודם שבת, לחכמים מבערים בזמנו, ולרבי אלעזר ברבי צדוק תרומה קודם שבת מפני שמעטים אוכליה וחולין בזמנם. בשבת אין שורפים, אלא זורים לרוח או מטילים לים.
+- **EN** — In the Mishnah, when Erev Pesach falls on Shabbos, Rabbi Meir requires removing everything beforehand. The Sages require removal at the usual time, and Rabbi Elazar ben Rabbi Tzadok says to remove terumah in advance because fewer people can eat it, and ordinary chametz on time. On Shabbos removal is by scattering to the wind or casting into the sea, since burning is forbidden.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, לטור ולשולחן ערוך בודקים בליל י״ג, שומרים חמץ לאכילה עד סוף שעה רביעית בשבת, ומבערים את השאר לפני שבת. שיירים אחר ארבע שעות מבטל וכופה עליהם כלי עד מוצאי יום טוב ראשון ואז מבערם. כן המנהג, כברייתא שקבעה הלכה כרבי אלעזר איש ברתותא משום רבי יהושע.**
+- **EN** — **Rambam, Tur and the Shulchan Aruch require searching on the night of the thirteenth, keeping enough chametz to eat through the fourth hour on Shabbos, and destroying the rest beforehand. Anything left after four hours is renounced and covered until the first Yom Tov ends, then destroyed. That is the custom, based on the baraisa adopting Rabbi Elazar of Bartosa’s ruling in Rabbi Yehoshua’s name.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרי״ף פסק כרבי אלעזר ברבי צדוק. לפי המחבר בחולין כוונתו כחכמים, ובתרומה קיבל את הפסק להקדים.
+- **EN** — Rif rules like Rabbi Elazar ben Rabbi Tzadok. The author explains that for ordinary chametz this follows the Sages, while for terumah it adopts the ruling requiring earlier removal.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שהטור הקדים ביעור אף מפני שפירש ברש״י כרבי יהודה, שביעור חמץ דווקא בשריפה אפילו קודם זמנו, ואי אפשר בשבת. הרא״ש פירש שברש״י שריפה נצרכת רק בערב פסח. הרמב״ם פוסק כחכמים שאין שריפה מעכבת.
+- **EN** — The author explains that Tur advanced the removal because he reads Rashi, following Rabbi Yehudah, to require burning even before the deadline, which cannot be done on Shabbos. Rosh reads Rashi as requiring burning only on Erev Pesach. Rambam follows the Sages, for whom burning is not indispensable.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב פסח שחל בשבת בודקים בחמישי בלילה בברכה ובביטול, ומשיירים חמץ לאכילת הלילה, ליום שישי ולשתי סעודות שבת. סעודה שלישית זמנה אחר חצות, כשחמץ אסור, ואף מצת מצוה אסורה בערב פסח. מצה עשירה במי פירות מותרת לסעודה שלישית, שאינה לחם עוני, ויאכלנה קודם שעה עשירית כדי לאכול מצת מצוה לתיאבון.**
+- **EN** — **When Erev Pesach falls on Shabbos, search on Thursday night with a blessing and renunciation. Retain chametz for that night, Friday, and two Shabbos meals. The third meal falls after midday when chametz is forbidden, and matzah fit for the Seder is also forbidden on Erev Pesach. Enriched matzah made with fruit juice is permitted for the third meal because it is not poor bread. Eat it before the tenth hour to retain an appetite for the mitzvah matzah.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקומות שאין נוהגים במצה עשירה, לרמ״א מקיימים סעודה שלישית בפירות או בבשר ודגים. לדעת המחבר אין זה איסור מצה עשירה בערב פסח אלא שאין רגילים להכינה. רבים עושים סעודה זו במצה מבושלת. יש מחלקים סעודת שחרית לשתיים.**
+- **EN** — **Where enriched matzah is not customary, Rema calls for fruit or meat and fish at the third meal. In the author’s view, enriched matzah is permitted on Erev Pesach but is not usually prepared. Many have the third meal with cooked matzah. Some split the morning meal into two.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שבשר ודגים עדיפים בדרך כלל מפירות, פירות עדיפים בערב פסח משום תיאבון המצה, ואפשר שמשום כך לא הזכיר הרמ״א מצה מבושלת המשביעה.
+- **EN** — Although meat and fish are normally preferred to fruit, fruit is preferable on Erev Pesach to preserve appetite for matzah. That may also explain why Rema did not mention filling cooked matzah.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — בזוהר רבי שמעון בר יוחאי עסק בתורה תחת סעודה שלישית. המחבר סובר שבשבת זו אין חיוב סעודה שלישית כשאי אפשר בסעודה גמורה, כעין יום הכיפורים בשבת, והחלופות אינן חובה. גם אכילת מצת מצוה לתיאבון מצדיקה את הימנעותו.
+- **EN** — In the Zohar, Rabbi Shimon bar Yochai studied Torah in place of the third meal. The author holds that no third meal is obligatory this Shabbos when a proper meal is unavailable, comparable to Yom Kippur on Shabbos. The alternatives are optional. Preserving an appetite for the mitzvah matzah also explains his abstention.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שריפה מותרת בכל יום שישי, וטוב קודם חצות כשאר שנים כדי שלא יטעו. אין אומרים אז ביטול הכולל את החמץ שנשמר לאכילה. מבטלים בשבת לאחר סעודת שחרית, אף אם לא נשאר חמץ.**
+- **EN** — **One may burn chametz at any time Friday. Preferably do so before midday, as in other years, to avoid confusion. Do not make the comprehensive renunciation then, since chametz is being kept to eat. Make it on Shabbos after the morning meal even if no chametz is left.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מבשלים לשבת זו דייסה, פת שרויה בחמין או חמץ הדבוק בכלי, שלא יצטרך להדיח ולשפשף שלא לצורך שבת. במנהג המחבר מבשלים אורז, קטניות או תפוחי אדמה, וקוגל מקמח מצה בקדרות חדשות הכשרות לפסח, ומערים לכלי חמץ. אם כבר בישל ואי אפשר לקנח את הדבוק, מדיח מעט כדי להעבירו, שזה צורך שבת זו.**
+- **EN** — **Do not cook porridge, bread soaked in hot water, or other chametz that sticks to the pot, lest it require washing and scrubbing unrelated to a Shabbos need. The author’s community prepared rice, legumes, or potatoes, and matzah-meal kugel in new Pesach pots, transferring it to chametz dishes. If he already cooked and cannot wipe off the stuck residue, he may rinse it lightly to remove it, which is a need of this Shabbos.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר סעודת שחרית מנער את המפה. מעיקר הדין אפשר בבית כשהפירורים נדרסים ובטלים, ומנהג לנער בחצר במקום מלוכלך שאין הולכים בו. מקנח קערות באצבעות ומצניען עם כלי חמץ.**
+- **EN** — **After the morning meal, shake out the tablecloth. By strict law this may be done indoors, where crumbs are trampled and insignificant. Custom is to shake it outside in a soiled spot out of foot traffic. Wipe dishes with the fingers and put them away with the chametz utensils.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שיירי פת נותן לאינו יהודי. כשאין רשות הרבים, וכל שכן כשיש עירוב, יכול לומר שיוליכם. ברשות הרבים לא יאמר להוציא ולא יתן בבת אחת יותר משיכול לאכול שם, אלא מעט מעט והוא יוציא מעצמו. אין למי לתת, מבטל ומכסה בכלי עד מוצאי יום טוב ראשון ואז מבער.
+- **EN** — Leftover bread may be given to a non-Jew. Where there is no public domain, and certainly with an eruv, he may tell the recipient to take it away. Where there is a public domain he may not tell him to take it out or give more at once than he could eat there. He gives a little at a time and the recipient takes it out on his own initiative. If there is no recipient, renounce and cover it with a vessel until after the first Yom Tov, then destroy it.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח להפריש חלת חוץ לארץ לפני שבת זו, יש אוסרים לאכול מפני שאי אפשר להשאיר חמץ להפרשה אחר כך. כשאין תקנה אחרת סומך המחבר על ייחוד מקצת הפת לחלה במחשבה בלי ברכה והאכלתו לכהן קטן שלא ראה קרי. אין מאריכים בתפילה כדי שלא יאחר זמן האכילה.**
+- **EN** — **If one forgot to separate challah outside Eretz Yisrael before this Shabbos, some prohibit eating the bread because chametz cannot be kept for later separation. Where there is no other solution, the author relies on mentally designating a portion as challah without a blessing and feeding it to a young kohen who has never had a seminal emission. Do not prolong prayers lest the eating deadline pass.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף לרי״ף תרומת חמץ נשרפת ביום שישי כשערב פסח בשבת, ומשייר רק לשתי סעודות. לרמב״ם שורף טהורה, טמאה ותלויה כל אחת לעצמה בי״ג לפני האיסור.**
+- **EN** — **Even Rif requires burning terumah chametz on Friday when Erev Pesach falls on Shabbos, leaving only enough for two meals. Rambam requires burning pure, impure, and doubtfully impure terumah separately on the thirteenth, before the prohibition.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שבערב פסח רגיל מותר לשרוף יחד אפילו בשעה שישית, שהאיסור דרבנן עושה אותה כטמאה, כדרך שבשביעית הכל מודים ששורפים יחד, וכבית הלל בפיגול ונותר עם טמא. הרמב״ם לא כתב זאת במפורש כי אינו מפורש בגמרא.
+- **EN** — The author suggests that on a regular Erev Pesach they may be burned together even in the sixth hour, because the rabbinic prohibition treats the chametz like impure terumah. All agree they may be burned together in the seventh hour, and Beis Hillel likewise allows burning piggul and nosar with impure offerings. Rambam did not state the proposed extension explicitly because the Gemara does not state it explicitly.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההולך לשחוט פסחו, למול בנו או לסעודת אירוסין בבית חמיו, ונזכר בחמץ, חוזר ומבער אם יספיק לחזור למצוותו. אם לאו מבטלו בלבו. ההולך להציל מסכנה מבטל ואינו חוזר אף כשיש שהות. ההולך לדבר הרשות חוזר מיד אף כשאין שהות.**
+- **EN** — **If someone on his way to slaughter his Pesach offering, circumcise his son, or attend his betrothal meal at his father-in-law’s home remembers chametz, he returns to destroy it if he can still reach his mitzvah. Otherwise he renounces it. Someone going to rescue people in danger renounces without returning even if there seems to be time. Someone going for an optional purpose returns immediately even if he cannot resume afterward.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהגיע זמן שאין ביטול מועיל, ההולך למצוה חוזר אף אם יפסידנה, שעובר על בל ייראה או לכל הפחות על ״תשביתו״ בכל רגע. בהצלה חוזר רק אם ברור שעדיין יוכל להציל. ספק פיקוח נפש דוחה הכול, וכן מת מצוה דוחה.**
+- **EN** — **When renunciation is no longer effective, a person traveling for a mitzvah returns even if he will miss it, since each moment violates bal yera’eh or at least the duty to eliminate the chametz. In a rescue he returns only if certain he can still rescue afterward. Possible danger to life overrides all, and so does tending to an unattended corpse.**
+
+## סעיף 14 / Se’if 14
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר סעודת אירוסין שבמשנה מותרת בערב שבת רק בצורך, כגון חתן ההולך לבית חמיו שאינו יכול לדחותה, כמבואר בסימן רמ״ט. דין ביטול במקום לחזור נאמר דווקא בחתן, ויש אחרונים שאינם מחלקים.
+- **EN** — The author permits the betrothal meal on Erev Shabbos only when necessary, as when a groom travels to his father-in-law and cannot postpone it, as explained in Siman 249. Only the groom may renounce instead of returning under this rule. Some later authorities do not make this distinction.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף ההולך ללמוד אצל רבו חוזר לבער, שכנגד מצוה שאינה יכולה להיעשות בידי אחרים המעשה קודם לתלמוד, כדברי הירושלמי. אם יש לו מי שיבער במקומו, הולך ללמוד.**
+- **EN** — **Even someone traveling to study with his teacher returns to destroy the chametz. The Yerushalmi gives performance precedence over study when the mitzvah cannot be done by another. If someone else will destroy it for him, he may continue to his study.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שצריך לחזור, חוזר בכביצה, ובפחות מבטל בלבו ואין מטריחים אותו לחזור. בפחות מכזית אינו חוזר אף כשאינו יכול לבטל, שאין בו בל ייראה.**
+- **EN** — **Where returning is required, he returns for a kebeitza. For less, he renounces mentally without being required to return. For less than a kezayis he need not return even when renunciation is no longer effective, as bal yera’eh does not apply.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טרוד במקום אחר וחושש שעיסה בביתו תחמיץ, מבטלה בלבו קודם שתחמיץ. אם כבר החמיצה, ביטול מועיל רק לפני שעה שישית, ומכאן ואילך ילך לבערה.**
+- **EN** — **Someone occupied elsewhere who fears that dough at home will ferment renounces it mentally before fermentation. If it already fermented, renunciation works only before the sixth hour, after which he must go destroy it.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסתפק מדוע אין נצרך הפקר גמור כשעוד לא החמיצה. אפשר שכיוון שעומדת להחמיץ, די בגילוי דעת שלא יזכה בה כחמץ.
+- **EN** — The author questions why formal abandonment is unnecessary before fermentation. Since the dough is liable to ferment, declaring that he does not wish to acquire it as chametz may suffice.
