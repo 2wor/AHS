@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 498
+- **Target:** Orach Chaim, Siman 499
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–497 passed editorial and structural review, totaling 6237 se’ifim.
+- **Review status:** Simanim 1–498 passed editorial and structural review, totaling 6275 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 498 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 499 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1115,3 +1115,5 @@ Siman 495 is complete. All 39 se’ifim passed Hebrew source, bilingual, and str
 Siman 496 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Compared first and second days, medical and burial exceptions, and residency, private observance, and visible practice for visitors. Next is Orach Chaim 497:1.
 
 Siman 497 is complete. All 25 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled trapping and designation distinctions for fish and birds, the rules for uncertain and mixed captures, gifts, and the slaughter and sale exceptions. Next is Orach Chaim 498:1.
+
+Siman 498 is complete. All 38 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed slaughter and examination timing, designated animals and firstborns, the limited loss exceptions, and the distinct grounds for covering blood with prepared earth or ash. Next is Orach Chaim 499:1.

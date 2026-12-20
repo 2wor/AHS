@@ -58509,3 +58509,291 @@
 
 - **HE** — משום הפסד מותר למכור טריפה לאינו יהודי בלי משקל וסכום דמים, ויכול לקחת משכון. יש אוסרים והמחבר דוחה. כן מוכר אחוריים במקום שאין מנקר ויחשוש לקלקול. בנשחט מערב יום טוב אסור, אלא אם לא היה שהות למכור קודם או שמוכרח לספק היום לשר או לפקיד, בלי משקל וסכום דמים.
 - **EN** — To avoid a loss, the tereifah may be sold to a non-Jew without weighing or stating the price, and collateral may be taken. Some prohibit and the author rejects that view. Hindquarters may likewise be sold where no one is available to remove the forbidden parts and spoilage is feared. If slaughtered before Yom Tov, sale is forbidden unless there was no time earlier or meat must be furnished that day to a ruler or official, without weight or stated price.
+
+# Orach Chaim — סימן 498
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול מראה הטבח סכינו לחכם קודם שחיטה משום כבודו, וביום טוב אינו מראה. לרש״י נראה כמכירת חול, לרמב״ם שמא ישחיז פגימה במשחזת, לרי״ף שמא ילך אחר החכם חוץ לתחום, ולבעל המאור הוראת ההיתר נראית כתיקון כראיית מום בכור. בית יוסף מביא טעם הרמב״ם.**
+- **EN** — **On weekdays a butcher shows his knife to a sage before slaughter out of respect. On Yom Tov he does not. Rashi says it looks like weekday commerce, Rambam fears he will sharpen a nick with a sharpening stone, Rif fears he will follow the sage beyond the boundary, and Baal Hamaor treats the approval as a repair, as with inspecting a firstborn animal for a blemish. Beis Yosef cites Rambam’s rationale.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למחבר בדעת רש״י והרי״ף האיסור בטבח הרגיל בכך, ובזמננו שהחכמים מחלו על כבודם אין טעמים אלה שייכים. לרמב״ם ולמאור אסור גם לאחר וגם בזמננו. כששוחט תלמיד חכם, חששות הרמב״ם והרי״ף אינם שייכים, ושל רש״י והמאור שייכים.
+- **EN** — The author reads Rashi and Rif as applying to the butcher accustomed to this procedure, and finds their concerns inapplicable now that sages waive their honor. Rambam and Baal Hamaor apply the restriction to others and today too. With a learned slaughterer, Rambam’s and Rif’s concerns fall away, while Rashi’s and Baal Hamaor’s still apply.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תלמיד חכם בודק סכינו לעצמו ומשאילה לאחרים, שאין בדיקתו לעצמו תיקון. לרמ״א בזמננו יבדוק מערב יום טוב מחשש שישחיז, ובשעת הדחק אם לא בדק יכול לבדוק ביום טוב, אף שאינו תלמיד חכם לדעת המחבר, שמסתמא הכין כהרגלו. אחרי שחיטה חייב לבדוק, ומותר לכרוך מטלית על פגימה כדין יורה דעה סימן ו׳.**
+- **EN** — **A sage may inspect his own knife and lend it to others, since checking for himself is not repair. Rema requires advance inspection in current practice, lest he sharpen the blade. If he omitted it and the need is pressing, he may inspect on Yom Tov, even if not a scholar according to the author, since he presumably prepared it as usual. Inspection after slaughter is obligatory. A cloth may be wrapped over a nick as in Yoreh De’ah 6.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להביא בהמה ועוף וסכין לשוחט, או שיביא השוחט סכינו אליהם, אף שיכול היה להכינם יחד מערב יום טוב. מותר גם לשאת גדי על כתפו. בהוצאה הקלו לשמחת יום טוב, אף שבשאר הכנות לא הקלו במה שאפשר להקדים.**
+- **EN** — **One may bring an animal or bird and knife to the slaughterer, or the slaughterer may bring the knife to them, even if they could have been assembled earlier. A kid may even be carried on one’s shoulder. Carrying is permitted to promote festival enjoyment, though other advance preparation is restricted.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמות ישראל הרועות חוץ לתחום ולנות בתוכו מוכנות. הרועות ולנות בחוץ ובאו ביום טוב, לרי״ף ולרמב״ם מוקצות אף לאחרים, שאין דעת אנשי העיר עליהן. למתירי מוקצה מותרות לאחרים, שאיסור תחום הוא למי שבאו בשבילו. יש מחמירים אף לשיטתם כדחייה בידיים, והרא״ש מיקל בספק דרבנן. מסתימת הרמ״א נראה שמחמיר כאן.**
+- **EN** — **Jewish-owned animals grazing beyond the boundary and brought within it to sleep are prepared. If they graze and sleep outside and arrive on Yom Tov, Rif and Rambam consider them muktzeh even for others because residents did not have them in mind. Authorities who permit such muktzeh allow them for others, since the boundary restriction applies to the intended recipient. Some still treat them as actively rejected. Rosh is lenient on the rabbinic doubt, while Rema’s silence here suggests stringency.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמת אינו יהודי אינה צריכה הכנה. הובאה מחוץ לתחום לישראל, אסורה לו ומותרת לאחרים. הביאה למכירה בעיר שרובה ישראל אסורה לכולם, וברוב אינו יהודי או כשהביא לצורכו מותר. ספק אם באה מחוץ לתחום מותר למחבר אף כשהובאה לישראל, שרק ספק תחום דרבנן, ויש אוסרים.**
+- **EN** — **A non-Jew’s animal needs no designation. If brought beyond the boundary for a Jew, it is forbidden to that recipient and allowed to others. If brought for sale to a mostly Jewish town, it is forbidden to all. If most residents are non-Jews or it was brought for a non-Jew’s own use, it is permitted. The author permits an uncertain boundary case even when brought for a Jew, since the boundary doubt is rabbinic. Some prohibit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נוטל ממנו בלא קביעת מקח ובלא משקל או מקבל במתנה.
+- **EN** — Take it without stating a price or weighing it, or receive it as a gift.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמות הידועות ללון מחוץ לתחום ונמצאו בעיר ביום שני, לבית יוסף תולים שהוכנסו לתחום מבעוד יום ולנו חוץ לחומה, וכל שכן כשנמצאו שחוטות בבוקר. יש מתירים ספק תחום אף בראשון, ויש מפרשים שהבית יוסף מחמיר בראשון. עיין סימן תקט״ו.**
+- **EN** — **When animals known to sleep beyond the boundary are found in town on the second day, Beis Yosef allows presuming they entered the boundary in advance and spent the night just outside the wall, especially if found slaughtered in the morning. Some permit even a first-day boundary doubt, while others read Beis Yosef as strict on the first day. See Siman 515.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עגל שנולד ביום טוב וידוע שכלו חודשיו, אם אמו מוכנה לאכילה מותר לשחטו, שכבר היה מוכן בשחיטת האם כבן פקועה ואינו נולד. אף נמצאה האם טריפה המחבר מתיר, שמוכן לכלבים מוכן לאדם. כשאינה עומדת לאכילה אסור למוקצה, ולמתירים מוקצה יש סברה להתיר אף אם אוסרים נולד, שכבר היה שייך היתר קודם לידתו.**
+- **EN** — **A calf born on Yom Tov known to have reached full term may be slaughtered if its mother was designated for food, since it could already have been permitted by her slaughter and does not count as newly formed. The author permits even if the mother was found tereifah, since readiness for dogs suffices for people. If the mother was not designated for food it is forbidden as muktzeh. Those who permit such muktzeh have grounds to allow the calf even if they prohibit newly formed items, since it had a possible route to permission before birth.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ויום טוב סמוכים, עגל שנולד באחד מותר באחר אם האם לאכילה וכלו חודשיו. אין לידתו הכנה כביצה שנגמרת מאתמול ונעשית ראויה לאפרוח ביציאתה, שהעגל היה במעי אמו כפי שהוא אחר הלידה.**
+- **EN** — **With Shabbos and Yom Tov consecutive, a calf born on one is permitted on the other if its mother was designated for food and it reached full term. Its birth is not preparation like that of an egg, completed the preceding day and fit to hatch upon laying. The calf is the same before and after birth.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הטור דורש בעגל שנולד ביום טוב שכלו חודשיו ושהפריס על הקרקע. הקשו שמפורש בחולין שאין הלידה מחשיבה ריסוק איברים, והטור ביורה דעה נ״ח מתיר בחול לשחוט מיד בכלו חודשיו אף כשאינו עומד.
+- **EN** — Tur requires a full-term calf born on Yom Tov to have set its hooves on the ground. The objection is that Chullin rules that birth is not cause to suspect crushed organs, and Tur in Yoreh De’ah 58 permits immediate weekday slaughter of a full-term calf even if it cannot stand.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ביום טוב מצריכים שהפריס על הקרקע שלא יימצא פגם פנימי ונמצא שוחט שלא לצורך, אף שבחול אפשר לשחוט ולבדוק אחר כך. עוף שנדרס קל יותר כששהה מעת לעת. כיום אין בקיאים בכלו חודשיו ואין שוחטים עגל עד ליל שמיני.**
+- **EN** — **Rema requires the calf to have set its hooves on the ground on Yom Tov lest an internal defect make the slaughter needless, though one may slaughter and inspect afterward on weekdays. A trampled bird is a more lenient case after surviving twenty-four hours. Today we cannot establish full term and do not slaughter a calf before the night beginning day eight.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה מסוכנת שחושש שתמות וכבר סעד, מותר לשוחטה להציל הפסדו רק אם עוד יכול לאכול ממנה כזית צלי מבעוד יום, אף שלבסוף אינו אוכל. התירו כאן ״הואיל ויכול לאכול״ משום הפסד, אף שאין סומכים עליו לכתחילה לבשל לחול.**
+- **EN** — **If the animal may die and he has eaten his meal, slaughter to avoid a loss is permitted only while there is time to eat a roasted kezayis that day, even if he does not ultimately eat. Potential eating permits it here because of the loss, though one cannot initially rely on that principle to cook for a weekday.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר אין הטור מחייב לאכול, אלא מתיר אם ירצה לאכול כזית אף בלי ניתוח ובדיקת הריאה, כשאין שהות לבדוק, משום הפסד. כך גם כוונת הרמ״א. יש מדקדקים בטור שצריך לאכול בפועל.**
+- **EN** — **The author reads Tur as permitting actual eating of a kezayis without cutting up the carcass or examining the lungs if time is short, on account of the loss, without requiring that he eat. He reads Rema similarly. Some infer from Tur that he must actually eat.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההיתר משום הפסד במסוכנת ולא בבריאה. יש מתירים להפשיט אם הבשר יתקלקל, אבל העור מוקצה ואין לטלטלו אלא אגב בשר או אבר שנשאר עליו. אין כאן היתר סופן מפני תחילתן שבשחיטה לשמחת יום טוב. לרמ״א יש אוסרים אף הפשטה שלא נשחטה לשמחת יום טוב, וכן ראוי להורות.**
+- **EN** — **The dispensation for loss is confined to an endangered animal. Some allow skinning if the meat would deteriorate, but the hide is muktzeh unless carried with a limb or meat still attached. The permission to finish the process so people will slaughter for festival enjoyment does not apply here. Rema cites a prohibition even on skinning when slaughter was not for festival joy. The author recommends ruling accordingly.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שחט בשדה, אף בריאה לשמחת יום טוב, לא יביא במוט או במוטה כדרך חול. יביא בידו איברים איברים אף בכמה הליכות, וכל שכן במסוכנת שנשחטה משום הפסד.**
+- **EN** — **If he slaughtered in the field, even a healthy animal for festival enjoyment, do not transport it on a pole or carrying frame in the weekday manner. Take it by hand, limb by limb, even if this entails several trips, certainly when slaughter was to prevent loss of an endangered animal.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוף שנדרס ויש חשש ריסוק איברים מותר לשחוט ביום טוב אחרי שהייה מעת לעת, וצריך בדיקה אחר השחיטה. הריעותא אינה מוציאה מחזקת כשרות כל עוד לא נתבררה. גזירת עגל שלא שהה שבעה ימים כללית ונוהגת אף בחול, ואינה דומה לחשש מקרי זה.**
+- **EN** — **A trampled bird suspected of crushed organs may be slaughtered on Yom Tov after surviving twenty-four hours and requires examination afterward. The concern does not overturn presumed fitness before it is established. The rule for a calf that has not survived seven days is a general decree that applies even on weekdays, unlike this specific concern.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים שחיטה ביום טוב כשנמצאה ריעותא, וכן כשטריפות שכיחות ככשרות. המנהג שלא לשחוט בהמות ביום טוב אלא בהכרח, ולמחבר הטעם שקשה למכור בלי מקח ומשקל, שהרי עופות שוחטים כרגיל. מי שלא שחט מעולם לא יתחיל ביום טוב שמא יטריף.**
+- **EN** — **Some prohibit Yom Tov slaughter where a defect is suspected, or where animals are as often tereifah as kosher. The custom is to avoid slaughtering animals on Yom Tov unless necessary. The author attributes this to the difficulty of selling without prices or weights, since poultry is regularly slaughtered. A first-time slaughterer should not begin on Yom Tov, lest he render it unfit.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכור שלא הותר במומו מערב יום טוב, מותר לראות את מומו להוראה לאחר היום, אבל אין להתירו ביום טוב, שהוא כתיקון וכדין, ואף אם התירוהו אסור לשחטו משום מוקצה. נולד ביום טוב במומו, מאם המוכנת לאכילה וכלו חודשיו, ועברו וראוהו והתירוהו, שוחטים, שהיה מוכן בין השמשות אגב אמו ואין מוקצה לחצי שבת.**
+- **EN** — **A firstborn animal not released on account of its blemish before Yom Tov may be inspected for a ruling after the day, but cannot be released on Yom Tov because the ruling resembles repair and adjudication. Even if released, it may not be slaughtered because of muktzeh. If born on Yom Tov with the blemish, full term from a mother prepared for food, and it was inspected and released in violation of the rule, it may be slaughtered. At twilight it was prepared through its mother and muktzeh does not arise for part of the day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראו מערב יום טוב שהוא מום הראוי לשחיטה, נסתלק המוקצה אף שלא אמרו ״מותר אתה לשחוט״, ואף כשנותרה חקירה אם המום נעשה בכוונה במקום שיש חשד. פרטי ההיתר ביורה דעה שי״ד.
+- **EN** — If the inspectors saw before Yom Tov that the blemish qualifies, muktzeh is removed even without formally permitting slaughter, and even if they still need to investigate whether it was deliberately inflicted in a case of suspicion. See Yoreh De’ah 314.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכור שאינו ראוי לשחיטה, וכן בהמה העומדת לחלב, שנפלו לבור אין מעלים, אלא מאכילים ומשקים במקומם. המחבר מתיר העלאה בידי אינו יהודי משום שבות דשבות, צער בעלי חיים והפסד.**
+- **EN** — **If a firstborn unfit for slaughter or an animal kept for milk falls into a pit, do not lift it out. Feed and water it there. The author permits having a non-Jew lift it because the act is doubly rabbinic, the animal is suffering and a loss is feared.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נפלו אותו ואת בנו, מעלה ראשון לשחיטה, ויכול להימלך ולהעלות השני לשחיטה. התירו הערמה לצער בעלי חיים והפסד. אחר כך שוחט איזה שירצה או אינו שוחט כלל.
+- **EN** — If a parent animal and its offspring fall in, lift one out for slaughter, then reconsider and lift the other for slaughter. This device is permitted to relieve their suffering and avoid loss. He may then slaughter whichever he wants, or neither.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה משותפת לישראל ולאינו יהודי מותר לשחוט לצורך חלק ישראל, שאי אפשר לכזית בלי שחיטת כולה. עיסה משותפת מחלק קודם אפייה. אף בשתי בהמות מותר לשחוט שתיהן אם רוצה חלק מכל אחת.**
+- **EN** — **An animal jointly owned by a Jew and a non-Jew may be slaughtered for the Jewish share, since even a kezayis requires slaughtering the entire animal. Divide jointly owned dough before baking. With two animals, one may slaughter both if he wants his share of each.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מציע לו השותף את הטובה והשמנה, למגן אברהם אין שוחט שתיהן, וללבוש ואליה רבה יכול לרצות גם מן השנייה. הט״ז מצריך חלוקה בשוות, והמחבר דוחה, ששחיטה אחת מתירה כולה ואף טעמי הבהמות אינם שווים לגמרי.
+- **EN** — If the partner offers him the better and fatter animal, Magen Avraham bars slaughtering both. Levush and Eliyah Rabbah allow it if he wants some of the second as well. Taz requires dividing equal animals first. The author disagrees, since the single slaughter permits the whole animal and the two do not taste quite alike.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם תולש ביד צמר במקום השחיטה, שלא כדרך גזיזה, ומשאירו מסובך במקומו שלא תיראה התלישה. בסכין אסור. בעוף מריטה היא דרך המלאכה ואסורה לפני שחיטה, שאינה אלא מכשיר שאפשר להקדים. אחר שחיטה מותר משום אוכל נפש.**
+- **EN** — **Rambam permits pulling wool by hand at the slaughter site, an unusual method of shearing, leaving it tangled in place so removal is not apparent. A knife is forbidden. Plucking is the usual labor for birds and is forbidden before slaughter because it is preparatory work that can be done earlier. After slaughter it is permitted as food preparation.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן מותר למרוט נוצות במקום השחיטה משום אוכל נפש. לשולחן ערוך אסור, ואף בצמר אין תולשים בכוונה אלא מפנים ביד, ואם נתלש לא נתכוון. בסכין הפינוי בהכרח תולש. אם אי אפשר לשחוט בהכשר בלי מריטה, המחבר מתיר לסמוך על הרמב״ן.**
+- **EN** — **Ramban allows plucking at the slaughter site as food preparation. Shulchan Aruch forbids it and forbids even deliberately pulling wool. Move wool aside by hand, where pulling some out is unintentional. Using a knife inevitably pulls some out. The author allows relying on Ramban if valid slaughter is otherwise impossible.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יכין עפר או אפר לכיסוי דם חיה ועוף מבעוד יום. אין לו מוכן לא ישחוט, שמא יכלה הדם לפני הלילה ויבטל הכיסוי. עבר ושחט, ממתין עד הלילה, ואם נותר דם יכסה. לא התירו מוקצה של מי שלא הכין, וחפירה או כתישה אסורות אף כשוודאי יתייבש הדם, שאין עשה של כיסוי דוחה עשה ולא תעשה של יום טוב.**
+- **EN** — **Prepare earth or ash before Yom Tov to cover the blood of a wild animal or bird. Without prepared material do not slaughter, since the blood may disappear before night and the mitzvah be lost. If he slaughtered, wait until night and cover any blood that remains. Muktzeh is not permitted for one who failed to prepare. Digging or crushing is forbidden even if the blood will surely dry, since the command to cover does not override the festival’s positive and negative commands.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר ושחט, בדקר שנעץ מבעוד יום בתוך עפר תיחוח שאינו צריך כתישה מותר לכסות אף שנעשית גומא, שאינו צריך אלא לעפרה. לכתחילה לא ישחוט אם עושה גומא. כשיש עפר תיחוח הרבה ולא תיעשה גומא, במוכן שוחט לכתחילה, ובדיעבד מכסה אף כשלא הכין בדקר, שהקלו במוקצה כשאין איסור גומא.**
+- **EN** — **If he already slaughtered, he may cover using a spade inserted before the day in loose earth requiring no crushing, even if this leaves a hole, since he only needs the dirt. Initially do not slaughter if this would leave a hole. With abundant loose earth and no hole, prepared earth permits slaughter initially. After slaughter he may cover even without designation by a spade, since muktzeh is relaxed where no hole is made.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שוחטים על דעת לכסות בלילה, שמא יתכלה הדם. נפל דם מרובה על קרקע קשה, יטול מעט ממנו לעפר תיחוח ויכסה, שבדיעבד אין צריך כל הדם. נתייבש, לא יגררנו שהדבר עושה גומא וקרוב לאיסור תורה. בעפר מוכן ישים גם למטה לפני השחיטה, ואין חוששים שיימלך.**
+- **EN** — **Do not slaughter intending to cover at night, lest the blood disappear. If much blood fell on hard ground, transfer some to loose earth and cover it, since covering all the blood is unnecessary after the fact. Do not scrape up dried blood because it makes a hole and approaches a Torah prohibition. With prepared earth, put some below before slaughter too, without concern that he will change his mind.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשכבר שחט ויש דקר נעוץ מבעוד יום בעפר תיחוח, לרמ״א מותר אף בכמה דקירות. יש מתירים דקירה אחת בלבד, שלנעוץ במקום חדש כחפירה חדשה, ואין זו דעת רוב הפוסקים.**
+- **EN** — **If he already slaughtered and a spade was inserted into loose earth before Yom Tov, Rema permits more than one thrust. Some allow only one, treating insertion in a fresh place as fresh digging, which is not the prevailing ruling.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפר שהוסק מערב יום טוב מוכן לכיסוי לכתחילה. הוסק היום אסור משום נולד גמור, אלא אם עדיין חם כדי לצלות ביצה. אפר היום שנתערב באפר אמש קודם שניכר בפני עצמו בטל ברוב, ואין צריך שישים באיסור זה. אם כבר שחט ואין אפר חם, מכסה אף באפר קר מהיום כשאין חשש נוסף, שהתירו איסור דרבנן אחד.**
+- **EN** — **Ash from before Yom Tov is prepared for covering from the outset. Ash made today is forbidden as a newly formed item unless still hot enough to roast an egg. Today’s ash that mixed with yesterday’s before it stood separately visible is nullified in a majority, without requiring sixty to one for this prohibition. If he already slaughtered and no hot ash is available, he may cover with cold ash made today when this is the only issue, since one rabbinic prohibition is waived.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א עדיף דקר נעוץ בעפר תיחוח מאפר קר שנולד, שאיסור מוקצה ונולד כולל וחמור מגומא שאינו צריך לה. יש מעדיפים אפר משום שמוקצה הותר לצורך אוכל נפש. המחבר מכריע כרמ״א ומפרש שהירושלמי המעדיף אפר עסק בחפירה האסורה מן התורה.**
+- **EN** — **Rema prefers a spade already inserted in loose earth to cold ash created on the day, since muktzeh and newly formed items are a general prohibition weightier than a hole one does not need. Some prefer ash because muktzeh was relaxed for food needs. The author favors Rema, explaining that the Yerushalmi’s preference for ash concerned digging prohibited by Torah law.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עפר תיחוח מרובה שהכניס לבית לצורך גינה או חורבה, בעודו צבור מותר לכסות בו, שדעתו גם לשאר צרכים. אין בו חפירה וגומא כשאינו במקומו. בגוש שלם שאינו תיחוח שייך גומא אף שלא במקומו, ולמחבר עפר תיחוח שנדבק במים כטיט אין בו גומא.**
+- **EN** — **One may cover with a large pile of loose earth brought indoors for a garden or ruin, since while piled it is also intended for other needs. Removing it apart from its original place involves neither digging nor a hole. An intact compact clod can have a hole made in it even away from its place. The author finds no such concern when loose earth has only stuck together with water like mud.**
+
+## סעיף 30 / Se’if 30
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור ושולחן ערוך ההיתר בהכניס לבית לצורך הגינה והחורבה. הכניס לשם ממש, העפר בטל להן. מלא קופה בלבד שהכניס לבית לצורך גינתו אסור, שלמחבר במועט מסתמא ייחדו לצורך זה בלבד. הרי״ף הביא היתר העפר והרמב״ם השמיטו.
+- **EN** — Tur and Shulchan Aruch allow earth brought indoors for the garden or ruin. Earth brought directly there becomes part of that place. A single basket brought indoors for the garden is forbidden because, the author explains, so little was presumably reserved for that use alone. Rif includes the permission for the earth and Rambam omits it.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלא קופה עפר שהכניס בסתם לבית או לחצר וייחד לו מקום, מותר לכל צרכיו, ולכיסוי כשהוא תיחוח. שטחו על הקרקע הרי הוא בטל לה, ולפי זה אין ליטול חול שפוזר על הרצפה. המחבר מציין שהמנהג להקל ברצפה יכול לסמוך על כך שעפר אינו בטל לרצפה, וייחוד קרן זווית נצרך בקרקע שאינה מרוצפת.**
+- **EN** — **A basket of earth brought to a house or yard without a fixed purpose and set aside in a particular place may be used as needed, including for covering if loose. Spread on the ground it becomes part of it, which would forbid using sand scattered on the floor. The author notes that lenient practice on a paved floor can rely on earth not merging with paving, with a designated corner required for an unpaved surface.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבא עפר שהכין מספק לצואת תינוק מותר לכיסוי דם ציפור ודאי, אבל הכין לדם אינו מותר לצואה. לנהרבליים הכנה לצורך אחד מועילה לכל הצרכים, ספק או ודאי. המחבר מבין מסתימת הפוסקים שהלכה כמותם לקולא בדרבנן, אף שמהרש״ל פוסק כרבא.**
+- **EN** — **Rava allows earth set aside for possible infant soiling to cover bird blood known to need covering, but not the reverse. The scholars of Nehardea treat designation for one purpose as effective for all needs, contingent or certain. The author infers from the authorities’ silence that they follow the lenient rabbinic ruling, though Maharshal follows Rava.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוי ספק חיה ספק בהמה אין שוחטים ביום טוב, שאין מכסים דמו. שחט, אף בעפר מוכן לא יכסה, שמא הרואה יתיר חלבו כשל חיה. בחול תולים שעושה לנקות חצרו, ואין זו דרך יום טוב. ממתין לערב ומכסה אם רישומו ניכר, והכיסוי אינו מעכב אכילה.**
+- **EN** — **Do not slaughter a koy, whose classification as wild or domesticated is uncertain, because its blood is not covered on Yom Tov. If he slaughtered, do not cover even with prepared earth, lest observers conclude that its forbidden fat is permitted like that of a wild animal. On weekdays observers may presume he is cleaning the yard, which is not ordinary festival practice. Cover after nightfall if the trace remains. Covering does not affect permission to eat.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א הגזירה בקרן זווית וכיוצא בה. באמצע חצר מותר בעפר מוכן לכסות אף דם בהמה, כדבר מאוס שמסלקים שלא ילכלך את הכלים. במקום גלוי תולים בניקיון גם ביום טוב.**
+- **EN** — **For Rema the restriction applies in an out-of-the-way corner. In the middle of a yard prepared earth may cover even a domestic animal’s blood, since a repulsive substance is removed so it does not soil utensils. In a conspicuous spot, observers assume cleaning even on Yom Tov.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתערב דם בהמה בדם חיה או עוף, לבית יוסף גם בעפר מוכן או אפר מכסה רק כשיכול בדקירה אחת בלי להוסיף טרחה בשביל דם הבהמה. אין גוזרים דקירה אחת משום שתיים.**
+- **EN** — **If domestic animal blood mingled with the blood of a wild animal or bird, Beis Yosef allows covering even with prepared earth or ash only if a single thrust suffices, without additional effort for the domestic animal’s blood. A single thrust is not prohibited out of concern for two.**
+
+## סעיף 36 / Se’if 36
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה בעפר מוכן למה משהים מצות כיסוי משום טרחה קלה, אף שיש לחכמים כוח להורות שב ואל תעשה. הוא שואל מדוע נאמר ״דקירה״ המתאים לדקר, ומדוע השוו לכוי שטעמו היתר חלבו. אפשר שלברייתא אף בכוי האיסור משום טרחה.
+- **EN** — The author asks why slight effort with prepared earth warrants deferring the mitzvah, even if the Sages can suspend it through inaction. He also asks why the language refers to a thrust with a spade and why mixed blood is compared to koy when the latter raises concern about permitting its fat. The baraisa may regard effort as the issue with koy too.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור דם מעורב מכסה בדקירה אחת בדקר נעוץ מבעוד יום ובעפר תיחוח גם בלי עפר מוכן. בעפר מוכן מכסה אף בכמה דקירות. למחבר ההגבלה בדקר היא משום איסור גומא דרבנן, שעליו העמידו דבריהם כשצריך להוסיף בשביל דם הבהמה.**
+- **EN** — **Tur permits covering mixed blood in one thrust of a spade left in loose earth before Yom Tov even without prepared earth. With prepared earth he allows several thrusts. The author explains that the restriction on a spade concerns the rabbinic prohibition on making a hole, retained where extra strokes are also needed for the domestic animal’s blood.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בדם מעורב ממתין לערב, ואם יש עפר מוכן או אפר ודי בדקירה אחת מכסה ביום טוב. למחבר אין כאן ביטול כיסוי, שמסתמא הדם המרובה יישאר עד הערב. שחט ציפור מערב יום טוב ולא כיסה, אינו מכסה ביום טוב אף אם ודאי יכלה הדם, משום טרחה מיותרת בפשיעתו. אין הכיסוי מעכב את האכילה.**
+- **EN** — **Rambam waits until night for mixed blood, but covers on Yom Tov with prepared earth or ash if one thrust suffices. The author explains that the larger quantity will presumably last until night, so the mitzvah is not lost. If a bird was slaughtered before Yom Tov and its blood negligently left uncovered, do not cover it on Yom Tov even if it will surely disappear. The avoidable effort is forbidden and the omission does not interfere with eating.**
