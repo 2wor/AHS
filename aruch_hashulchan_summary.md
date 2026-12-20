@@ -8034,19 +8034,19 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **טוב לומר ט״ו שבחי ישתבח מ״שיר ושבחה״ עד ״ברכות והודאות״ בנשימה אחת אם יכול. החזן אומרו מעומד משום הקדיש שאחריו. אין אומר ישתבח בלא ברוך שאמר ומקצת הזמירות, ולכל הפחות יאמר ברוך שאמר ואשרי אף אם הציבור ימתינו מעט.**
-- **EN** — **If able, say the fifteen praises of Yishtabach from Shir UShvachah to Berachot VeHoda’ot in one breath. The leader stands because of the Kaddish that follows. He may not say Yishtabach without Baruch She’amar and some psalms. Say at least Baruch She’amar and Ashrei even if the congregation must wait briefly.**
+- **HE** — **טוב לומר ט״ו תיבות השבח שבישתבח מ״שיר ושבחה״ עד ״ברכות והודאות״ בנשימה אחת אם יכול. החזן אומרו מעומד משום הקדיש שאחריו. אין החזן אומר ישתבח בלא ברוך שאמר ומקצת הזמירות, ולכל הפחות יאמר ברוך שאמר ואשרי אף אם הציבור ימתינו מעט.**
+- **EN** — **If able, say the fifteen words of praise in Yishtabach from Shir UShvachah to Berachot VeHoda’ot in one breath. The leader stands because of the Kaddish that follows. He may not say Yishtabach without Baruch She’amar and some psalms. Say at least Baruch She’amar and Ashrei even if the congregation must wait briefly.**
 
 ### טעם הדין / Rationale
 
-- **HE** — לפנים אמר כל אחד זמירות במקומו, והחזן ניגש בישתבח. לכן דיניו אחר הזמירות, וישתבח היא חתימתן.
-- **EN** — Formerly each person recited the psalms in his place, and the leader approached at Yishtabach. His laws therefore follow the psalms, which Yishtabach concludes.
+- **HE** — לפנים אמר כל אחד את הזמירות וישתבח במקומו עד ״חי העולמים״, והחזן ניגש ומתחיל ישתבח. לכן נקבעו דיני החזן לאחר דיני הזמירות. אין ראוי להפסיק אפילו בנשימה בשבח ה׳, וישתבח היא חתימת הזמירות.
+- **EN** — Formerly each person recited the psalms and Yishtabach through Chai HaOlamim in his place. The leader approached and began Yishtabach. The laws of the prayer leader therefore follow those of the psalms. Even a breath is best avoided in this praise of Hashem. Yishtabach concludes the psalms.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בין הזמירות לישתבח לא יפסיק אף למצוה, מלבד אמן שהוא שבח (נ״א:ה׳). הביאו טלית ותפילין, יחיד יאמר ישתבח ויניח בברכה קודם יוצר. החזן מניח ומברך קודם ישתבח, שלא להפסיק את הציבור לפני קדיש וברכו, ודינו כמפני היראה (סימן ס״ו).**
+- **HE** — **בין הזמירות לישתבח לא יפסיק אף למצוה, מלבד אמן שהוא שבח (נ״א:ה׳). הביאו טלית או תפילין, יחיד יאמר ישתבח ויניח בברכה קודם יוצר. החזן מניח ומברך קודם ישתבח, שלא להפסיק את הציבור לפני קדיש וברכו, ודינו כמפני היראה (סימן ס״ו).**
 - **EN** — **Do not interrupt between the psalms and Yishtabach even for a mitzvah, except for amen, which is praise (51:5). If tallit or tefillin arrive then, an individual says Yishtabach and puts them on with blessings before Yotzer. The leader does so before Yishtabach to avoid delaying the congregation before Kaddish and Barechu. This is treated like an interruption for fear (Siman 66).**
 
 ## סעיף 3 / Se’if 3
@@ -8060,41 +8060,41 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יחיד אומר ישתבח מיד אחר הזמירות, אף בשבת כשהחזן מאריך בנשמת או בשוכן עד. בין ישתבח לקדיש אין מפסיקים, חזן או יחיד. לדעת המחבר, יחיד שכבר סיים והחזן מאריך בניגון יכול לעיין בספר וללמוד עד הקדיש.**
-- **EN** — **An individual says Yishtabach immediately after the psalms, even on Shabbat when the leader prolongs Nishmat or Shochen Ad. Neither leader nor individual interrupts between Yishtabach and Kaddish. The author permits an individual who has finished to study from a book while the leader prolongs the melody, until Kaddish.**
+- **HE** — **יחיד אומר ישתבח מיד אחר הזמירות, אף בשבת כשהחזן מאריך בנשמת או בשוכן עד. בין ישתבח לקדיש אין מפסיקים, חזן או יחיד. בעל ערוך השולחן מציע שיחיד שכבר סיים והחזן מאריך בניגון יכול לעיין בספר וללמוד עד הקדיש.**
+- **EN** — **An individual says Yishtabach immediately after the psalms, even on Shabbat when the leader prolongs Nishmat or Shochen Ad. Neither leader nor individual interrupts between Yishtabach and Kaddish. The Aruch HaShulchan suggests that an individual who has finished may study from a book while the leader prolongs the melody, until Kaddish.**
 
 ## סעיף 5 / Se’if 5
 
 ### טעם הדין / Rationale
 
-- **HE** — לפנים היה חזן קבוע בחול, שבת ויום טוב, ירא ה׳ ובקי בסדר, שלא האריך ולא חטף. המחבר מתאר שבימיו גם אבל או בעל יארצייט שאינו מבין את המילים יורד לפני התיבה, והתפילה משתבשת. מנהג זה כבר נשתרש ואין בידו למחות. הציבור הבקי מתפלל בעצמו ואינו זקוק לחזן להוציאו.
-- **EN** — Formerly a permanent leader served on weekdays, Shabbat, and festivals. He feared Hashem, knew the service, and neither rushed nor prolonged it. The author reports that in his day even a mourner or someone observing a parent’s death anniversary who did not understand the words would lead, disrupting the service. The custom was already entrenched and beyond his power to protest. Congregants who know the service pray for themselves and need no leader to discharge their prayer obligation.
+- **HE** — לפנים היה חזן קבוע בחול, שבת ויום טוב, ירא ה׳ ובקי בסדר, שלא האריך ולא חטף. בעל ערוך השולחן מספר שבזמנו אין במדינתו חזן קבוע לחול, וכל החפץ ניגש. גם אבל על הוריו או בעל יארצייט שאינו ראוי ואינו מבין את המילים ניגש, והתפילה משתבשת בחטיפה ובדילוג. מנהג זה כבר נשתרש ואין בידו למחות. הציבור הבקי מתפלל בעצמו ואינו זקוק לחזן להוציאו.
+- **EN** — Formerly a permanent leader served on weekdays, Shabbat, and festivals. He feared Hashem, knew the service, and neither rushed nor prolonged it. The Aruch HaShulchan reports that in his region weekday services no longer had a designated leader. Anyone who wished could lead. Even a mourner for a parent or someone observing a parent’s death anniversary would lead despite being unqualified and unable to understand the words. Rushing and skipping disrupted the service. The custom was already entrenched and beyond his power to protest. Congregants who know the service pray for themselves and need no leader to discharge their prayer obligation.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חזן הגון נקי מעבירות ומשם רע אף בילדותו, שפל ברך, רצוי לעם, בעל נעימה וקול ערב, ורגיל בתורה נביאים וכתובים. אם אין בו כל אלו, בוחרים בטוב שבציבור בחכמה ובמעשים. בן י״ג המבין תפילתו קודם לזקן עם הארץ שקולו ערב והקהל חפץ בו.**
-- **EN** — **A worthy leader is free of transgression and of a bad reputation even from childhood, humble, acceptable to the congregation, able to chant pleasantly, and familiar with Torah, Prophets, and Writings. If none meets every qualification, choose the best in wisdom and deeds. A thirteen-year-old who understands the prayer takes precedence over an unlearned elder with a pleasing voice whom the congregation prefers.**
+- **HE** — **חזן הגון נקי מעבירות ומשם רע אף בילדותו, שפל ברך, רצוי לעם, בעל נעימה וקול ערב, ורגיל בתורה נביאים וכתובים. אם אין מוצאים מי שיש בו כל אלו, בוחרים בטוב שבציבור בחכמה ובמעשים. בן י״ג המבין תפילתו, אף אם אין קולו נעים, קודם לזקן עם הארץ שקולו ערב והקהל חפץ בו.**
+- **EN** — **A worthy leader is free of transgression and of a bad reputation even from childhood, humble, acceptable to the congregation, able to chant pleasantly, and familiar with Torah, Prophets, and Writings. If none meets every qualification, choose the best in wisdom and deeds. A thirteen-year-old who understands the prayer takes precedence, even without a pleasing voice, over an unlearned elder with a pleasing voice whom the congregation prefers.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בתענית י״ז ע״ב דרשו ״נתנה עלי בקולה על כן שנאתיה״ על חזן שאינו הגון. המחבר מציין שבימיו אין כוח למחות בהמון בענייני חזנות.
+- **HE** — בתענית י״ז ע״ב דרשו ״נתנה עלי בקולה על כן שנאתיה״ על חזן שאינו הגון. בעל ערוך השולחן מציין שבימיו אין כוח למחות בהמון בענייני חזנות.
 - **EN** — Ta’anit 17b applies the verse about the hated voice raised against Hashem to an unworthy prayer leader. The author reports that in his day he could not prevail against popular choices of leaders.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **שם רע מונע מינוי לכתחילה. חזן מכהן אין מעבירים בקול בעלמא, אלא בקול שאינו פוסק וידוע שלא הוציאוהו אויביו, כקול שחוששים לו באשת איש (אבן העזר י״א). אף יחיד יכול לעכב ולהעביר כשהכוונה לשמים ידועה. הועבר לזמן רב, החזרתו כמינוי חדש. מנהיגי העיר שסומכים עליהם בשאר ענייניה קובעים גם במינוי החזן.**
-- **EN** — **A bad reputation bars initial appointment. A serving leader is not removed for rumor alone, unless it is persistent and known not to have been spread by enemies, at the level taken seriously in a case involving a married woman (Even HaEzer 11). Even an individual may block or secure removal when known to act for the sake of Heaven. Reinstating a leader after a long absence is a new appointment. The town’s trusted leaders also direct selection of the prayer leader.**
+- **HE** — **שם רע מונע מינוי לכתחילה. חזן מכהן אין מעבירים בקול בעלמא, אלא בקול שאינו פוסק וידוע שלא הוציאוהו אויביו, כקול שחוששים לו באשת איש (אבן העזר י״א). אף יחיד יכול לעכב ולהעביר כשהכוונה לשמים ידועה. הועבר מכהונתו ועמד כך זמן רב, החזרתו כמינוי חדש. מנהיגי העיר שסומכים עליהם בשאר ענייניה קובעים גם במינוי החזן.**
+- **EN** — **A bad reputation bars initial appointment. A serving leader is not removed for rumor alone, unless it is persistent and known not to have been spread by enemies, at the level taken seriously in a case involving a married woman (Even HaEzer 11). Even an individual may block or secure removal when known to act for the sake of Heaven. Reinstating a leader who was removed and remained out of office for a long time counts as a new appointment. The town’s trusted leaders also direct selection of the prayer leader.**
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמ״א, שעבר בשוגג ושב מותר למנותו, ובמזיד שם רע מונעו. המחבר מפרש שאף במזיד פעם אחת תשובה מבטלת שם רע. במזיד כמה פעמים פסול אף ששב כל פעם, ובשוגג אף כמה פעמים כשר בתשובה. הריגה בשוגג דוגמה בלבד, ולדעת המחבר אף בעבירות דרבנן הדין כן.**
-- **EN** — **Rema permits appointment after an inadvertent transgression and repentance, while a deliberate offense gives a disqualifying reputation. The author reads this as allowing repentance to clear the reputation after a single deliberate offense. Repeated deliberate offenses disqualify even if he repented each time. Repeated inadvertent offenses do not disqualify after repentance. Accidental killing is an example, and the author applies the rule to rabbinic offenses too.**
+- **HE** — **לרמ״א, שעבר בשוגג ושב מותר למנותו, ובמזיד שם רע מונעו. בעל ערוך השולחן מקשה מדוע מקרה שוגג חוזר יפסול, ומפרש שגם במזיד פעם אחת תשובה מבטלת את השם הרע מיד (וכן משמע מדרכי משה). במזיד כמה פעמים פסול אף ששב כל פעם, ובשוגג אף כמה פעמים כשר בתשובה. הריגה בשוגג דוגמה בלבד, והוא מסתפק בעבירות דרבנן ונוטה להחיל עליהן אותו דין.**
+- **EN** — **Rema permits appointment after an inadvertent transgression and repentance, while a deliberate offense gives a disqualifying reputation. The Aruch HaShulchan asks why repeated inadvertent offenses would disqualify. He reads Rema as saying that repentance immediately clears the reputation even after a single deliberate offense, as Darkhei Moshe also implies. Repeated deliberate offenses disqualify even if he repented each time. Repeated inadvertent offenses do not disqualify after repentance. Accidental killing is an example, and the Aruch HaShulchan raises the question of rabbinic offenses and inclines to apply the same rule.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -8106,12 +8106,12 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **עבירה באונס אינה פוסלת. חזן שהוא גם שוחט ובודק ויצאה טריפה מתחת ידו אינו משמש לפי פרטי יורה דעה ב׳, המבחינים בין פעם אחת לרבות. יבחרו במי שמבין בענייני הציבור. תפילת צדיק בן צדיק מועילה יותר משל צדיק בן רשע.**
-- **EN** — **An offense under compulsion does not disqualify. A prayer leader who also serves as a slaughterer and inspector and passed a tereifah may not lead according to the particulars in Yoreh De’ah 2, which distinguish isolated and repeated cases. Choose someone able to understand communal affairs. The prayer of a righteous person with a righteous parent is considered more effective than that of a righteous person with a wicked parent.**
+- **EN** — **An offense under compulsion does not disqualify. A prayer leader who also serves as a slaughterer and inspector and passed a tereifah may not lead according to the particulars in Yoreh De’ah 2, which distinguish isolated and repeated cases. Choose someone able to understand communal affairs. The prayer of a righteous person with a righteous father is considered more effective than that of a righteous person with a wicked father.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מהרש״ל מכשיר בעל מום כגון קטוע ידיים או חיגר, שה׳ משתמש בכלים שבורים, וכן השל״ה בשם מהר״ם ואליה רבה. הזוהר אמור אוסר, ומפרש ״כלים שבורים״ על שפלות הרוח ולא על מום גופני.
-- **EN** — Maharshal permits a person with a physical impairment such as loss of the arms or lameness, since Hashem uses “broken vessels.” Shelah, citing Maharam, and Eliyah Rabbah also permit. Zohar, Emor, forbids it and interprets “broken vessels” as humility of spirit.
+- **HE** — מהרש״ל מכשיר בעל מום כגון קטוע ידיים או חיגר, שה׳ משתמש בכלים שבורים, וכן השל״ה בשם מהר״ם מרוטנבורג ואליה רבה. הזוהר אמור אוסר, ומפרש ״כלים שבורים״ על שפלות הרוח ולא על מום גופני.
+- **EN** — Maharshal permits a person with a physical impairment such as loss of the arms or lameness, since Hashem uses “broken vessels.” Shelah, citing Maharam of Rothenburg, and Eliyah Rabbah also permit. Zohar, Emor, forbids it and interprets “broken vessels” as humility of spirit.
 
 ## סעיף 10 / Se’if 10
 
@@ -8125,14 +8125,14 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **באקראי יורד משהביא שתי שערות. מגיל י״ג ויום אחד מחזיקים שהביא אלא אם ידוע שלא. קודם י״ג אינו יורד. בתענית ציבור אף באקראי צריך שנתמלא זקנו. בן כ׳ כשר אף בלי זקן. מגיל י״ח די במעט זקן, ולפניו צריך שערות רבות. בסריס שנראו סימניו יש מתירים בגיל כ׳ ויש מקפידים שלא למנותו בקביעות.**
-- **EN** — **An occasional leader may serve once two hairs have appeared. At thirteen years and one day this is presumed unless known otherwise. Before thirteen he may not lead. Even an occasional leader on a public fast must have reached beard maturity. At twenty one qualifies without a beard. From eighteen a sparse beard suffices, while below eighteen substantial beard hair is required. Some allow appointment at twenty for a saris with the identifying signs. Others object to a permanent appointment.**
+- **EN** — **An occasional leader may serve once two hairs have appeared. At thirteen years and one day this is presumed unless known otherwise. Before thirteen he may not lead. Even an occasional leader on a public fast must have reached beard maturity. At age twenty, a candidate qualifies without a beard. From eighteen a sparse beard suffices, while below eighteen substantial beard hair is required. Some allow appointment at twenty for a saris with the identifying signs. Others object to a permanent appointment.**
 
 ## סעיף 12 / Se’if 12
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין ראוי אחר מלבד בן י״ג ויום אחד, ממנים אותו שלא יתבטלו מקדושה וקדיש. אין קטן יורד אף לערבית במקום שלא נהגו. לקטנים יתומים שהנהיגום בערבית מוצאי שבת לימד הבית יוסף זכות שאין חזרת העמידה, ושיש תיקון לנשמה (יורה דעה שע״ו). הגדולים מיחו והמחבר לא ראה מנהג זה.**
-- **EN** — **If the only eligible candidate is thirteen years and one day old, appoint him so the community does not miss Kedushah and Kaddish. Where no contrary custom exists, a minor may not lead even Maariv. Beit Yosef defends places that let orphaned minors lead on Saturday night because Maariv has no repeated Amidah and the practice benefits the departed soul (Yoreh De’ah 376). Authorities protested, and the author did not see the custom.**
+- **HE** — **אין ראוי אחר מלבד בן י״ג ויום אחד, ממנים אותו שלא יתבטלו מקדושה וקדיש. לרמ״א, במקום שאין מנהג כזה אין קטן יורד אף לערבית. בשולחן ערוך לימד רבי יוסף קארו זכות על הנהגת קטנים בערבית מוצאי שבת, שאין בה חזרת העמידה. הנהיגוה בשביל יתומים לתיקון הנשמה (יורה דעה שע״ו). גדולים מיחו, ובעל ערוך השולחן לא ראה מנהג זה.**
+- **EN** — **If the only eligible candidate is thirteen years and one day old, appoint him so the community does not miss Kedushah and Kaddish. Rema bars a minor from leading even Maariv where there is no custom to allow it. Rabbi Yosef Karo defends the Saturday night practice in the Shulchan Aruch on the basis that Maariv has no repeated Amidah. The custom was introduced for orphans, to benefit the departed soul (Yoreh De’ah 376). Authorities protested, and the Aruch HaShulchan had never seen it practiced.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -8143,48 +8143,53 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בעל קול ערב ישיר לה׳ ולשמחת מצוה, לא לדברי רשות וכל שכן לא לשירי עגבים. המנעים בתפילתו מתוך שמחת הודאה ובאימה וכובד ראש, תבוא עליו ברכה. המתכוון להראות קולו מגונה. אף בכוונה טובה לא יאריך מפני טורח הציבור, ואסור לכפול תיבות.**
-- **EN** — **Use a pleasing voice to sing to Hashem and for the joy of a mitzvah, avoiding ordinary songs and especially amorous songs. One who chants out of joy in giving thanks, with reverence and seriousness, is worthy of blessing. Singing to display one’s voice is improper. Even with good intent, do not prolong the service at the congregation’s expense. Repeating words is forbidden.**
+- **HE** — **בעל קול ערב ישיר לה׳ ולשמחת מצוה, לא לדברי רשות וכל שכן לא לשירי עגבים, שעוונם חמור. המנעים בתפילתו מתוך שמחת הודאה ובאימה וכובד ראש, תבוא עליו ברכה. המתכוון להראות קולו מגונה. אף בכוונה טובה לא יאריך מפני טורח הציבור, ואסור לכפול תיבות.**
+- **EN** — **Use a pleasing voice to sing to Hashem and for the joy of a mitzvah, avoiding ordinary songs and especially lustful songs, which he treats as a grave offense. One who chants out of joy in giving thanks, with reverence and seriousness, is worthy of blessing. Singing to display one’s voice is improper. Even with good intent, do not prolong the service at the congregation’s expense. Repeating words is forbidden.**
 
 ## סעיף 14 / Se’if 14
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין ממנים המחליף אל״ף בעי״ן או חי״ת בה״א ולהפך. במדינת המחבר לא ידעו להבחין באל״ף ועי״ן, אבל חי״ת וה״א היו מובחנות. קרוע בגדים וזרועותיו גלויות, או רגליו גלויות, לא ירד. ראוי לחזן בגדים ארוכים, להיכנס ראשון ולצאת אחרון.**
-- **EN** — **Do not appoint someone who interchanges alef and ayin or chet and heh. In the author’s region people did not distinguish alef and ayin but pronounced chet and heh distinctly. A person in torn clothes with exposed arms, or with exposed legs, may not lead. A leader should wear long garments, arrive first, and leave last.**
+- **HE** — **אין ממנים המחליף אל״ף בעי״ן או חי״ת בה״א ולהפך. עי״ן נהגית בעומק ובחוזק מאל״ף. במדינת בעל ערוך השולחן לא ידעו להבחין באל״ף ועי״ן, אבל חי״ת וה״א היו מובחנות. קרוע בגדים וזרועותיו גלויות, או רגליו גלויות, לא ירד. ראוי לחזן בגדים ארוכים, להיכנס ראשון ולצאת אחרון.**
+- **EN** — **Do not appoint someone who interchanges alef and ayin or chet and heh. Ayin is pronounced more deeply and emphatically than alef. In the Aruch HaShulchan’s region people did not distinguish alef and ayin but pronounced chet and heh distinctly. A person in torn clothes with exposed arms, or with exposed legs, may not lead. A leader should wear long garments, arrive first, and leave last.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לשולחן ערוך סומא יורד אבל לא יקרא בתורה בעל פה. לפי הזוהר שבסעיף ט׳ אין נכון שיֵרד, ועלייתו לתורה בסימן קמ״א. לחרש קשה לשמש חזן.
-- **EN** — Shulchan Aruch permits a blind leader, but he may not read from the Torah by heart. Following the Zohar in se’if 9, the author considers it improper for him to lead. His aliyah is discussed in Siman 141. Serving as leader is difficult for a cheresh.
+- **HE** — רבי יוסף קארו מתיר לסומא לרדת לפני התיבה אך לא לקרוא בתורה, שדברים שבכתב אין אומרים בעל פה. לפי הזוהר שבסעיף ט׳ אין נכון שיֵרד, ועלייתו לתורה בסימן קמ״א. לחרש קשה לשמש חזן.
+- **EN** — Rabbi Yosef Karo permits a blind person to lead prayers, but excludes Torah reading, since one may not recite the written text from memory. Following the Zohar in se’if 9, the author considers it improper for him to lead. His aliyah is discussed in Siman 141. Serving as leader is difficult for a cheresh.
 
 ## סעיף 15 / Se’if 15
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חזן קבוע יורד בלי להמתין להזמנה, וכשמזמינים אותו אינו מסרב. כשלא ברור שהציבור רוצה להתחיל, ייטול רשות. חזן שאינו קבוע מסרב בראשונה, מכין עצמו בשנייה, ועומד בשלישית. לגדול אינו מסרב, אלא שבשררה מסרב מעט. גם המחליף חזן שטעה או נשתתק אינו מסרב, שלא להפסיק באמצע התפילה.**
-- **EN** — **A regular leader approaches without waiting to be asked and does not refuse if asked. If it is unclear whether the congregation is ready, obtain its permission. An occasional leader declines the first request, prepares at the second, and rises at the third. Do not decline a distinguished person, except for a brief show of reluctance when a position of authority is involved. One replacing a leader who erred or became unable to continue does not decline, to avoid delaying the service mid-prayer.**
+- **HE** — **חזן קבוע יורד בלי להמתין להזמנה, וכשמזמינים אותו אינו מסרב. כשלא ברור שהציבור רוצה להתחיל, ייטול רשות. חזן שאינו קבוע מסרב בראשונה, מכין עצמו בשנייה, ועומד בשלישית. לגדול אינו מסרב, אלא שבשררה מסרב מעט דרך ארץ, להראות שאינו מניח שהוא ראוי לה. גם המחליף חזן שטעה או נשתתק אינו מסרב, שלא להפסיק באמצע התפילה.**
+- **EN** — **A regular leader approaches without waiting to be asked and does not refuse if asked. When the leader initiates and the congregation’s readiness is unclear, he should obtain permission. An occasional leader declines the first request, prepares at the second, and rises at the third. Do not decline a distinguished person, except for a brief show of reluctance when a position of authority is involved, out of courtesy and humility. One replacing a leader who erred or became unable to continue does not decline, to avoid delaying the service mid-prayer.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגר״א מקשה מערכין י״א ע״ב, ששם החזן נמלך. בעל ערוך השולחן מבאר ברש״י שנוטלים רשות כשהחזן יוזם ואין ברור שהציבור מוכן להתחיל, אבל כשהוזמן אינו מסרב.
+- **EN** — The Vilna Gaon objects that Arakhin 11b requires the leader to consult the congregation. The Aruch HaShulchan understands Rashi to require permission when the leader initiates and the congregation’s readiness is unclear. Once asked, the leader proceeds without refusing.
 
 ## סעיף 16 / Se’if 16
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **האומר ״איני עובר בצבועין״ לא יעבור אף בלבנים, והאומר ״איני עובר בסנדל״ לא יעבור אף יחף, מחשש מינות (מגילה כ״ד ע״ב). כך אף כשאפשר שכוונתו לצניעות או לנקיות, ואף אם חזר בו מחשש הבריות או נתן אמתלא אחר כך. החשש לאותה תפילה בלבד. אם נתן אמתלא יחד עם דבריו, רשאי לירד מיד.**
-- **EN** — **One who says he will not lead in colored clothes may not lead even in white. One who refuses to lead in sandals may not lead even barefoot, since such refusals raise suspicion of sectarian practice (Megillah 24b). This applies even if modesty or cleanliness could explain the refusal, or if he retracts, possibly from fear of others, or gives a reason afterward. The restriction is limited to that service. A reason given together with the refusal permits him to lead then.**
+- **HE** — **האומר ״איני עובר בצבועין״ לא יעבור אף בלבנים, והאומר ״איני עובר בסנדל״ לא יעבור אף יחף, מחשש מינות (מגילה כ״ד ע״ב). כך אף כשאפשר שכוונתו לצניעות או לנקיות, ואף אם חזר בו, שמא עשה כן מיראת הבריות. גם אמתלא לאחר מעשה אינה מועילה. החשש לאותה תפילה בלבד. אם נתן אמתלא יחד עם דבריו, רשאי לירד מיד.**
+- **EN** — **One who says he will not lead in colored clothes may not lead even in white. One who refuses to lead in sandals may not lead even barefoot, since such refusals raise suspicion of sectarian practice (Megillah 24b). This applies even if modesty or cleanliness could explain the refusal, or if he retracts, since he may have retracted out of fear of others. An explanation given afterward does not lift the restriction. The restriction is limited to that service. A reason given together with the refusal permits him to lead then.**
 
 ## סעיף 17 / Se’if 17
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **גר בזמן הקדמון כשר לחזנות ואומר ברכת האבות, שאברהם אב לגרים (ירושלמי ביכורים א׳). ממזר אינו כדאי לחזנות, ולמחבר אף חלל אינו ראוי, שנולד באיסור. העובר עבירה אסור להעמידו, והמחזיק בידו חוטא ומחטיא את הרבים. אין קטיגור נעשה סניגור (אור זרוע קי״ב).**
-- **EN** — **A convert in former times may lead and say the blessing that invokes the ancestors, since Avraham is the ancestor of converts (Yerushalmi Bikkurim 1). A mamzer is considered unsuitable, and the author also considers a chalal unsuitable because of the prohibited union. A person who transgresses may not be appointed. Supporting him is itself a transgression and causes the public to sin. An accuser cannot serve as an advocate (Or Zarua 112).**
+- **HE** — **גר בזמן הקדמון רשאי לשמש חזן ולהזכיר את ״אבותינו״ בברכה הראשונה. הדעה שמנעה זאת מפני לשון הברכה נדחית, שאברהם אב לגרים (ירושלמי ביכורים א׳). ממזר אינו כדאי לחזנות, ובעל ערוך השולחן סבור שאף חלל אינו ראוי, שנולד באיסור. העובר עבירה אסור להעמידו, והמחזיק בידו חוטא ומחטיא את הרבים. אין קטיגור נעשה סניגור (אור זרוע קי״ב).**
+- **EN** — **A convert in former times may lead and refer to “our ancestors” in the first blessing. The view barring this because of that wording is rejected, since Avraham is the ancestor of converts (Yerushalmi Bikkurim 1). A mamzer is considered unsuitable, and the Aruch HaShulchan also considers a chalal unsuitable because of the prohibited union. A person engaged in transgression may not be appointed. Supporting him is itself a transgression and causes the public to sin. An accuser cannot serve as an advocate (Or Zarua 112).**
 
 ## סעיף 18 / Se’if 18
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חזן עומד כעומד לפני המלך, בטלית על ראשו, בלא תנועות משונות והבטה לצדדים או לאחור. לא יגהק, יפהק, ירוק או יקנח חוטמו. אם מוכרח יעשה בחשאי תחת טליתו ויקנח קודם שימשיך. יכין גופו שלא יצטרך לצאת באמצע משום כבוד הציבור. אם חייב לצאת, מעמיד אחר ויוצא. וכן בקריאת התורה.**
-- **EN** — **The leader stands as before a king, with his tallit over his head, without unusual gestures or looking aside or back. Do not burp, yawn, spit, or blow the nose. If unavoidable, do it discreetly under the tallit and wipe before continuing. Prepare beforehand to avoid leaving during the service out of respect for the congregation. If he must leave, appoint a substitute. The same rules apply to the Torah reader.**
+- **HE** — **חזן עומד כעומד לפני המלך, בטלית על ראשו, בלא תנועות משונות והבטה לצדדים או לאחור. לא יגהק, יפהק, ירוק או יקנח חוטמו. אם מוכרח יעשה בחשאי תחת טליתו ויקנח פיו וחוטמו קודם שימשיך. יכין גופו שלא יצטרך לצאת באמצע משום כבוד הציבור. אם חייב לצאת, מעמיד אחר ויוצא. וכן בקריאת התורה.**
+- **EN** — **The leader stands as before a king, with his tallit over his head, without unusual gestures or looking aside or back. Do not burp, yawn, spit, or blow the nose. If unavoidable, do it discreetly under the tallit and wipe the mouth and nose before continuing. Prepare beforehand to avoid leaving during the service out of respect for the congregation. If he must leave, appoint a substitute. The same rules apply to the Torah reader.**
 
 ## סעיף 19 / Se’if 19
 
@@ -8193,12 +8198,17 @@
 - **HE** — **לשולחן ערוך ולרמ״א, יחיד יכול לעכב מינוי חזן קודם שהסכים לו אם יש טעם הגון בעיני שבעה טובי העיר. שונא יכול לעכב קודם שהסכים. שונא החזן לא יעלה כשהחזן קורא את התוכחה.**
 - **EN** — **Shulchan Aruch and Rema allow an individual who has not agreed to a leader’s appointment to object for a reason deemed proper by the town’s seven officials. Personal enmity can be grounds before consent. A person hostile to the leader should not receive the aliyah when the leader reads the rebuke.**
 
+### טעם הדין / Rationale
+
+- **HE** — בעל ערוך השולחן מקשה מדוע אין הולכים אחר הרוב, ומברר את היקף הדין בסעיפים כ׳–כ״א.
+- **EN** — The Aruch HaShulchan asks why the majority does not decide. He examines the limits of the rule in se’ifim 20–21.
+
 ## סעיף 20 / Se’if 20
 
 ### טעם הדין / Rationale
 
-- **HE** — אור זרוע קי״ד מביא מנהג ריינוס שהמיעוט מעכב אף חזן הגון, שאין מוציאים מי שלא הסכים, ככוהן שאינו מכפר בקרבן שהקריב שלא ברצון בעליו. זהו כשיצאו בתפילת החזן ולא התפללו בעצמם. צריך טעם הגון, ואין חוזר מהסכמתו, שאם לא כן אין לדבר סוף. אף בשנאה אין חוזר בו, והחזן מסיר שנאתו ומוציאו. בתוכחה רשאי הלה להימנע מעלייה.
-- **EN** — Or Zarua 114 reports the Rhineland practice that a minority could block even a qualified leader, since he could not discharge those who did not accept his representation. It resembles a priest offering a sacrifice against the owner’s will. This applies where the congregation relied on the leader rather than praying themselves. A proper reason is needed, and one cannot withdraw after consenting, lest appointments be endlessly disputed. Even in enmity one cannot withdraw. The leader must put aside hostility and include the person, who may decline an aliyah for the rebuke.
+- **HE** — אור זרוע קי״ד מביא את הוראת רבו הר״ש ואת מנהג ריינוס שהמיעוט מעכב אף חזן הגון, שאין מוציאים מי שלא הסכים, ככוהן שאינו מכפר בקרבן שהקריב שלא ברצון בעליו. זהו כשיצאו בתפילת החזן ולא התפללו בעצמם. צריך טעם הגון, ואין חוזר מהסכמתו, שאם לא כן אין לדבר סוף. אף בשנאה אין חוזר בו, והחזן חייב להסיר את השנאה מלבו ולהוציאו בתפילתו. בתוכחה רשאי הלה להימנע מעלייה.
+- **EN** — Or Zarua 114 cites the ruling of its author’s teacher and the Rhineland practice that a minority could block even a qualified leader, since he could not discharge those who did not accept his representation. It resembles a priest offering a sacrifice against the owner’s will. This applies where the congregation relied on the leader rather than praying themselves. A proper reason is needed, and one cannot withdraw after consenting, lest appointments be endlessly disputed. Even in enmity one cannot withdraw. The leader must put aside hostility and discharge the person’s prayer obligation, who may decline an aliyah for the rebuke.
 
 ## סעיף 21 / Se’if 21
 
@@ -8209,36 +8219,36 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — בחול לא ירד הקבוע ובשבת באקראי, וברגלים ובימים נוראים בעיקר לניגון. יש שאינם מתפללים בבית הכנסת שלו, ועבודתו כוללת שירה לחתן ולכלה וברית. המחבר מגביל חזרת הרוב מהסכמתו לפסול שנתגלה, כשאין כתב או שפג זמנו, או כשמשלמים עד תום זמנו. יחיד אינו מעכב בשאר המינויים.
-- **EN** — The regular cantor did not lead on weekdays, led only occasionally on Shabbat, and served mainly for chant on festivals and the High Holy Days. Some residents prayed elsewhere, and his work included singing for a wedding couple and at a circumcision. After consent, the majority can reverse itself if a disqualification is discovered, if there is no written agreement or it has expired, or if they pay him through the agreed term. An individual cannot veto other appointments either.
+- **HE** — בחול לא ירד הקבוע ובשבת באקראי, וברגלים ובימים נוראים בעיקר לניגון. יש שאינם מתפללים בבית הכנסת שלו, ועבודתו כוללת שירה לחתן ולכלה וברית. בעל ערוך השולחן מפרש את דברי המגן אברהם ומגביל חזרת הרוב מהסכמתו לפסול שנתגלה, כשאין כתב או שפג זמנו, או כשמשלמים עד תום זמנו. יחיד אינו מעכב בשאר המינויים.
+- **EN** — The regular cantor did not lead on weekdays, led only occasionally on Shabbat, and served mainly for chant on festivals and the High Holy Days. Some residents prayed elsewhere, and his work included singing for a wedding couple and at a circumcision. The Aruch HaShulchan reads Magen Avraham as saying that after consent the majority can reverse itself if a disqualification is discovered, if there is no written agreement or it has expired, or if they pay him through the agreed term. An individual cannot veto other appointments either.
 
 ## סעיף 22 / Se’if 22
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין ממנים חזן בכוח שרי העיר אף אם רוב הציבור רוצה בו. אין מתפללים שלא מרצון הציבור, ואין עונים אמן למי שיורד בחזקה. ירא שמים נמנע אף כשיחידים מתנגדים, ולא יתקוטט על מצוה שאינה מוטלת עליו, כצנועים שמשכו ידיהם מלחם הפנים בשעת מריבה (יומא ל״ט ע״א).**
-- **EN** — **Do not appoint a leader by coercion from town authorities, even if the majority favors him. Do not lead without public consent or answer amen to someone who forces his way to the lectern. A Hashem-fearing person abstains even when only a few oppose him. Do not quarrel over a mitzvah that is not incumbent on oneself, as the modest priests drew back from the showbread when its distribution became contentious (Yoma 39a).**
+- **HE** — **אין ממנים חזן בכוח שרי העיר אף אם רוב הציבור רוצה בו. אין מתפללים שלא מרצון הציבור, ואין עונים אמן למי שיורד בחזקה. ירא שמים נמנע אף כשיחידים מתנגדים, כי מצוה הבאה במחלוקת אינה מצוה. לא יתקוטט על מצוה שאינה מוטלת עליו, כצנועים שמשכו ידיהם מלחם הפנים בשעת מריבה (יומא ל״ט ע״א).**
+- **EN** — **Do not appoint a leader by coercion from town authorities, even if the majority favors him. Do not lead without public consent or answer amen to someone who forces his way to the lectern. A Hashem-fearing person abstains even when only a few oppose him. The Aruch HaShulchan says a mitzvah performed through contention does not count as a mitzvah. Do not quarrel over a mitzvah that is not incumbent on oneself, as the modest priests drew back from the showbread when its distribution became contentious (Yoma 39a).**
 
 ## סעיף 23 / Se’if 23
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חזן בשכר עדיף מבעל חינם, שהוצאה על מצוה עדיפה, יעבוד ביתר שמירה ולא ידחקנו בלתי ראוי. השכר מקופת הקהל לפי יכולת, אף שמוציא עשיר ועני בשווה. לרמ״א יש גובים חצי לפי ממון וחצי לפי נפשות, וכך מנהג קהילותיו. אצל המחבר משלמים שכר קבוע מקופה שהכנסותיה לפי ממון, וכן לרבנים, דיינים ושמשים.**
-- **EN** — **A paid leader is preferable to a volunteer. Spending for a mitzvah is preferable, he takes greater care in the work, and an unsuitable person is less likely to displace him. Pay comes from communal funds according to means, although rich and poor are represented equally. Rema records a communal compromise of half by wealth and half per person. In the author’s community regular wages came from a fund supported according to wealth, as did the wages of rabbis, judges, and attendants.**
+- **HE** — **חזן בשכר עדיף מבעל חינם, שהוצאה על מצוה עדיפה, יעבוד ביתר שמירה ולא ידחקנו בלתי ראוי. השכר מקופת הקהל לפי יכולת, אף שמוציא עשיר ועני בשווה. לרמ״א יש גובים חצי לפי ממון וחצי לפי נפשות, והוא מביא זאת כמנהג הקהילות, ובעל ערוך השולחן רואה בכך פשרה. בקהילת בעל ערוך השולחן משלמים שכר קבוע מקופה שהכנסותיה לפי ממון, וכן לרבנים, דיינים ושמשים.**
+- **EN** — **A paid leader is preferable to a volunteer. Spending for a mitzvah is preferable, he takes greater care in the work, and an unsuitable person is less likely to displace him. Pay comes from communal funds according to means, although rich and poor are represented equally. Rema reports a communal practice of assessing half by wealth and half per person, which the Aruch HaShulchan calls a compromise. In the Aruch HaShulchan’s community regular wages came from a fund supported according to wealth, as did the wages of rabbis, judges, and attendants.**
 
 ## סעיף 24 / Se’if 24
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כשאין חזן קבוע, מתפלל מי שהציבור רוצה. קדימת אבל על אב ואם בקדיש אינה קדימה בחזנות, אף שמנהג אבלים ובעלי יארצייט להתפלל ויש בכך תיקון כשמתפלל כראוי. אם הציבור מעדיף אבל, הוא קודם למוהל אף במקום שמוהל דוחה אבל. בעל יארצייט קודם למוהל כששניהם רצויים בשווה. אצל המחבר המוהל רק מנגן וכרות פסוק אחר פסוק.**
-- **EN** — **Where there is no regular leader, the congregation chooses who leads. A mourner’s precedence at Kaddish for a parent does not give precedence in leading. Mourners and those observing a death anniversary customarily lead, which benefits the departed when the prayer is proper. If the congregation prefers the mourner, he precedes a mohel even where the mohel ordinarily displaces him. If equally acceptable, a person observing a death anniversary precedes a mohel. In the author’s community the mohel only chanted VeCharot verse by verse.**
+- **HE** — **כשאין חזן קבוע או שהקבוע אינו מתפלל בחול, מתפלל מי שהציבור רוצה. כך פסק רבי יוסף קארו כששניים מבקשים להתפלל בעבור נפטרים. קדימת אבל על אב ואם בקדיש אינה קדימה בחזנות, אף שמנהג אבלים ובעלי יארצייט להתפלל ויש בכך תיקון כשמתפלל כראוי. אם הציבור מעדיף אבל, הוא קודם למוהל אף במקום שמוהל דוחה אבל. בעל יארצייט קודם למוהל כששניהם רצויים בשווה. בקהילת בעל ערוך השולחן המוהל רק מנגן וכרות פסוק אחר פסוק.**
+- **EN** — **Where there is no regular leader, or the regular leader does not lead on weekdays, the congregation chooses who leads. Rabbi Yosef Karo accordingly gives the congregation the choice when two people want to lead for the benefit of the departed. A mourner’s precedence at Kaddish for a parent does not give precedence in leading. Mourners and those observing a death anniversary customarily lead, which benefits the departed when the prayer is proper. If the congregation prefers the mourner, he precedes a mohel even where the mohel ordinarily displaces him. If equally acceptable, a person observing a death anniversary precedes a mohel. In the author’s community the mohel only chanted VeCharot verse by verse.**
 
 ## סעיף 25 / Se’if 25
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ציבור שאינו יכול להתפלל בעצמו חייב לשכור חזן שיתפלל בעדו בכל יום, ואף המיעוט כופה את הרוב. כופים גם לשכור רב להוראה. אין ממון לשניהם, רב מובהק גדול ובקי בהוראה קודם. בלאו הכי החזן קודם כשהציבור זקוק לו לצאת. במקום שמתפללים בעצמם הרב קודם תמיד.**
-- **EN** — **A congregation unable to pray for itself must hire a leader to discharge its obligation daily. Even a minority may compel the majority. The community can likewise compel hiring a rabbi to give rulings. If it cannot afford both, an outstanding rabbi skilled in practical rulings takes precedence. Otherwise, the leader comes first when the congregation needs him to discharge its obligation. Where people pray themselves, the rabbi always takes precedence.**
+- **HE** — **ציבור שאינו יכול להתפלל בעצמו חייב לשכור חזן שיתפלל בעדו בכל יום, ואף המיעוט כופה את הרוב. כופים גם לשכור רב להוראה. אין ממון לשניהם, רב מובהק גדול ובקי בהוראה קודם. בלאו הכי החזן קודם כשהציבור זקוק לו לצאת. בקהילת בעל ערוך השולחן, שבה כל אחד מתפלל בעצמו, הרב קודם תמיד.**
+- **EN** — **A congregation unable to pray for itself must hire a leader to discharge its obligation daily. Even a minority may compel the majority. The community can likewise compel hiring a rabbi to give rulings. If it cannot afford both, an outstanding rabbi skilled in practical rulings takes precedence. Otherwise, the leader comes first when the congregation needs him to discharge its obligation. In the Aruch HaShulchan’s community, where congregants pray for themselves, the rabbi always takes precedence.**
 
 ## סעיף 26 / Se’if 26
 
@@ -8248,14 +8258,14 @@
 - **EN** — **Do not dismiss a leader unless a disqualification is established. He is then disqualified until his repentance is apparent to all. A rumor, such as informing or being found with a non-Jewish woman, does not suffice without witnesses. If the report is very strong, convene a court to investigate its source (see se’if 7).**
 
 - **HE** — **שוחט ובודק לא יתפלל בבגדיו המטונפים והמסריחים, ואף בין הבריות לא ילך בהם. מסרב להחליפם לתפילה, מעבירים אותו. חזן המנבל פיו או שר שירי עגבים מוחים בו, ואם לא שמע מעבירים אותו.**
-- **EN** — **A slaughterer and inspector may not lead in soiled, foul-smelling work clothes and should not wear them among people either. If he refuses to change for prayer, remove him. Protest a leader’s obscene speech or amorous songs. Remove him if he does not heed the objection.**
+- **EN** — **A slaughterer and inspector may not lead in soiled, foul-smelling work clothes or wear them in public. If he refuses to change for prayer, remove him. Protest a leader’s obscene speech or lustful songs. Remove him if he does not heed the objection.**
 
 ## סעיף 27 / Se’if 27
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמ״א, חזן שהזקין ומבקש שבנו יסייע לפרקים, בנו קודם אף שקולו פחות ערב, אם ראוי למלא מקומו בשאר הדברים. הציבור אינו יכול למחות.**
-- **EN** — **According to Rema, an aging leader who wants occasional help from his son may give him priority even if his voice is less pleasant, provided he meets the other qualifications. The congregation cannot object.**
+- **HE** — **לרמ״א, חזן שהזקין ומבקש שבנו יסייע לפרקים, בנו קודם אף שקולו פחות ערב, אם ראוי למלא מקומו בשאר הדברים. הציבור אינו יכול למחות. ליישום דברי הרמ״א ראו סעיף כ״ט.**
+- **EN** — **According to Rema, the son of an aging leader takes precedence when the leader seeks occasional help even if his voice is less pleasant, provided he meets the other qualifications. The congregation cannot object. See se’if 29 for the conditions the Aruch HaShulchan places on this rule.**
 
 ### טעם הדין / Rationale
 
@@ -8266,15 +8276,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — למחבר הספרי עוסק בפרנסים המתמנים לכבוד, ולא בשכירות רב או חזן. הציבור רשאי לומר שלא התחייב לשלם לבנו, אף אם ממלא מקומו, וכל שכן בשכירות קצובה. כעין כתובות פרק ו׳, שאין התחייבות לחתן שמת עוברת לאחיו המייבם. הכרעת הרשב״א מן המנהג, והספרי לסיוע.
-- **EN** — The author limits Sifrei to honorary leadership rather than paid rabbinic or cantorial work. The community’s promise of wages need not transfer to the son even if qualified, especially in a fixed-term contract. Similarly, in Ketubot chapter 6, money promised to a deceased groom need not go to his brother who performs yibbum. Rashba ruled on the strength of custom and cited Sifrei for support.
+- **HE** — לדעת בעל ערוך השולחן הספרי עוסק בפרנסים המתמנים לכבוד, ולא בשכירות רב או חזן. הציבור רשאי לומר שלא התחייב לשלם לבנו, אף אם ממלא מקומו, וכל שכן בשכירות קצובה. כעין כתובות פרק ו׳, שאין התחייבות לחתן שמת עוברת לאחיו המייבם. הכרעת הרשב״א מן המנהג, והספרי לסיוע.
+- **EN** — The Aruch HaShulchan limits Sifrei to honorary leadership rather than paid rabbinic or cantorial work. The community’s promise of wages need not transfer to the son even if qualified, especially in a fixed-term contract. Similarly, in Ketubot chapter 6, money promised to a deceased groom need not go to his brother who performs yibbum. Rashba ruled on the strength of custom and cited Sifrei for support.
 
 ## סעיף 29 / Se’if 29
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקדמת הבן נאמרה כסיוע לאב שנתמנה לכל חייו, או שמנהג המקום להשאירו אחר הזמן והרי כשכירות לעולם. נחשב כאילו התנו שיבחר עוזר בעת זקנה או חולי. משמת האב אין חייבים לקבל את הבן בירושה, ורשאים לבחור בו כשאר מועמד.**
-- **EN** — **The son’s priority is for assisting a father appointed for life or ordinarily retained after his term under local custom, as with a lifetime position. The arrangement implicitly permits the incumbent to choose help in old age or illness. Upon the father’s death, the community need not accept the son as an heir. It may choose him as a candidate in his own right.**
+- **HE** — **לפי ביאור בעל ערוך השולחן, הבן קודם אם הוא ראוי וכשהוא בא לסייע לאב שנתמנה לכל חייו, או שמנהג המקום להשאירו אחר הזמן והרי כשכירות לעולם. נחשב כאילו התנו שיבחר עוזר בעת זקנה או חולי. משמת האב אין חייבים לקבל את הבן בירושה, ורשאים לבחור בו כשאר מועמד.**
+- **EN** — **On the Aruch HaShulchan’s reading, a qualified son has priority in assisting a father appointed for life or ordinarily retained after his term under local custom, as with a lifetime position. The arrangement implicitly permits the incumbent to choose help in old age or illness. Upon the father’s death, the community need not accept the son as an heir. It may choose him as a candidate in his own right.**
 
 ## סעיף 30 / Se’if 30
 
@@ -8285,22 +8295,22 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מביא ראיה מהזוגות ומרב הונא שאחריו רב חסדא ולא רבה בנו. ירושת הנשיאות מבית הלל תקנה מיוחדת להעמדת התורה מפני הורדוס וסיעתו.
-- **EN** — The author points to the pairs of early leaders and to Rav Huna, whom Rav Chisda succeeded rather than his son Rabbah. Hereditary leadership in Hillel’s house was a special measure to safeguard Torah in the face of Herod and his supporters.
+- **HE** — בעל ערוך השולחן מביא ראיה מהזוגות ומרב הונא שאחריו רב חסדא ולא רבה בנו. ירושת הנשיאות מבית הלל תקנה מיוחדת להעמדת התורה מפני הורדוס וסיעתו.
+- **EN** — The Aruch HaShulchan points to the pairs of early leaders and to Rav Chisda’s succession of Rav Huna, whose son Rabbah did not inherit the office. Hereditary leadership in Hillel’s house was a special measure to safeguard Torah in the face of Herod and his supporters.
 
 ## סעיף 31 / Se’if 31
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מקום שנהגו להחליף בעלי תפקיד אחר זמן, אף מינוי סתם כמפורש לזמן. כן בחזן, צדקה ושאר צורכי הציבור, בשכר ובחינם. לרמ״א יש מצריכים סידור מיוחד לציבור שנכתב לשמו, ובסידורים נדפסים אין דין זה שייך.**
-- **EN** — **Where communal officeholders are customarily replaced at the end of a term, even an appointment without an express term follows the custom. This applies to a prayer leader, charity administration, and other public offices, paid or unpaid. Rema cites requiring a prayer book written specifically for the congregation. This does not apply to printed siddurim.**
+- **HE** — **לשולחן ערוך, מקום שנהגו להחליף בעלי תפקיד אחר זמן, אף מינוי סתם כמפורש לזמן. כן בחזן, צדקה ושאר צורכי הציבור, בשכר ובחינם. הרמ״א מביא דעה שהחזן מתפלל מתוך ספר מיוחד שנכתב לציבור. בעל ערוך השולחן אומר שאין זה שייך בסידורים הנדפסים.**
+- **EN** — **Shulchan Aruch rules that where communal officeholders are customarily replaced at the end of a term, even an appointment without an express term follows the custom. This applies to a prayer leader, charity administration, and other public offices, paid or unpaid. Rema cites a view that the leader uses a prayer book written specifically for the congregation. The Aruch HaShulchan says this does not apply to printed siddurim.**
 
 ## סעיף 32 / Se’if 32
 
 ### טעם הדין / Rationale
 
-- **HE** — בגמרא שליח ציבור היה ממונה לצורכי העיר והוציא את הרבים בשלוש תפילות כל יום (רש״י חולין כ״ד ע״ב). במשנה ״חזן״ גם מלמד תינוקות, שמש או שליח בית דין. בערוך הוא שליח ציבור מלשון חוזה, שרואה איך יקרא. בימינו חזן ושליח ציבור אחד הם, בעיקר לתפילה ולניגון בשבתות ובמועדים, והקהל מתפלל בעצמו. לכן אין מדקדקים כבעבר, אך חובה שיהא ירא ה׳.
-- **EN** — In the Gemara, the community’s representative managed town affairs and discharged the public obligation in the three daily prayers (Rashi, Chullin 24b). In the Mishnah, chazzan can also mean a teacher, attendant, or court officer. Aruch derives it from seeing how the reading should be done and identifies it with the prayer leader. In the author’s time the terms converged for someone appointed principally to pray and chant on Shabbat and festivals. Since people pray for themselves, selection is less exacting, but fear of Hashem remains obligatory.
+- **HE** — בגמרא שליח ציבור היה ממונה לצורכי העיר והוציא את הרבים בשלוש תפילות כל יום (רש״י חולין כ״ד ע״ב). במשנה ״חזן״ גם מלמד תינוקות (רע״ב, שבת א׳), שמש או שליח בית דין (מכות ג׳ ותמיד ה׳). בערוך הוא שליח ציבור מלשון חוזה, שרואה איך יקרא. בזמן בעל ערוך השולחן השמות חזן ושליח ציבור אחד הם, ועיקר תפקידו תפילה וניגון בשבתות ובמועדים מסוימים, והקהל מתפלל בעצמו. לכן אין מדקדקים כבעבר, אך חובה שיהא ירא ה׳, שאם לא כן, תפילתו תועבה ומעוררת קטרוגים.
+- **EN** — In the Gemara, the community’s representative managed town affairs and discharged the public obligation in the three daily prayers (Rashi, Chullin 24b). In the Mishnah, chazzan can also mean a teacher (Bartenura, Shabbat chapter 1), an attendant, or a court officer (Makkot chapter 3 and Tamid chapter 5). Aruch derives it from seeing how the reading should be done and identifies it with the prayer leader. In the author’s time the terms converged for someone appointed principally to pray and chant on certain Shabbatot and festivals. Since people pray for themselves, selection is less exacting, but fear of Hashem remains obligatory. The Aruch HaShulchan warns that the prayer of a leader lacking it is abhorrent and arouses accusations.
 
 # Orach Chaim — סימן 54
 
