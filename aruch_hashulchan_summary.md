@@ -63090,3 +63090,31 @@
 
 - **HE** — **במוצאי הצום מבדיל על הכוס בלי נר ובשמים. למחבר על משקה אחר ולא יין אף בנדחה. גם למי שמגביל תשלומי הבדלה לראשון, כאן מבדיל בתחילת שני. המתענה יומיים ישמע הבדלה מאחרים. ברכת האש רק בליל מוצאי שבת.**
 - **EN** — **After the fast say Havdalah over a cup without flame or spices. The author uses another appropriate beverage instead of wine even when the fast was postponed. Even the view that usually limits delayed Havdalah to Sunday accepts Sunday night here. Someone fasting two days should hear another person’s Havdalah. The flame blessing is only on Saturday night.**
+
+# Orach Chaim — סימן 557
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירושלמי אומר נחם בעבודה. מנהגנו בברכת ירושלים לפני החתימה, וחותם ״מנחם ציון ובונה ירושלים״. הרי״ף מסביר שמוסיפים בסוף ברכה בקשה מעין עניינה.**
+- **EN** — **The Yerushalmi places Nechem in the service blessing. Our custom places it before the conclusion of the Jerusalem blessing, ending Menachem Tziyon Uvoneh Yerushalayim. Rif explains that an appropriate petition can be added at the end of its corresponding blessing.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר, כשצמח דוד ובונה ירושלים היו ברכה אחת עיקרה במלכות דוד, ונחם שאינו מזכירה נאמר בעבודה. כשהופרדו, עיקר ברכת ירושלים על העיר וראוי לומר נחם שם מוקדם יותר.
+- **EN** — The author explains that when the Davidic petition and Jerusalem formed one blessing, David’s kingship was central and Nechem, which omits it, belonged in the service blessing. Once separate, the Jerusalem blessing is mainly about the city, and Nechem fits there earlier.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים נחם במנחה בלבד, שאז ראויים לקבל תנחומים ובאותה שעה הוצת ההיכל. שכח בברכת ירושלים אומר בעבודה, ואם שכח גם שם אומר בסוף בלי חתימה ואינו חוזר. האוכל אומר נחם לפני ובנה ירושלים, ואם שכח אינו חוזר.**
+- **EN** — **Say Nechem only at Minchah, when consolation is appropriate and the Temple was set ablaze. If omitted in the Jerusalem blessing, say it in the service blessing. If omitted there too, say it at the end without its blessing and do not repeat the Amidah. One who eats says Nechem before Uvneh Yerushalayim, without repeating Birkat Hamazon if omitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היחיד אומר עננו במנחה בשומע תפילה, והש״ץ בשחרית ובמנחה בין גואל לרופא. המתענה גם בעשירי אומר עננו בכל תפילותיו.
+- **EN** — An individual says Aneinu at Minchah in Shomea Tefillah. The leader says it at Shacharis and Minchah between redemption and healing. One fasting on the tenth too says Aneinu in all prayers.
