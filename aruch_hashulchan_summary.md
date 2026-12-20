@@ -64865,3 +64865,48 @@
 
 - **HE** — **בשבע תעניות אלו יוצאים אחר התפילה לבית הקברות, בוכים ומתחננים. לטעם שהוא לעוררם שהם כמתים בלי תשובה, בהעדר קברי ישראל הולכים לקברים אחרים. לטעם שהמתים יתפללו עלינו, דווקא לקברי ישראל.**
 - **EN** — **After prayer on these seven fasts, the community goes to the cemetery to weep and plead. If the purpose is to show that without repentance they are like the dead, other graves may be visited if Jewish graves are unavailable. If the purpose is for the dead to pray for us, use Jewish graves.**
+
+# Orach Chaim — סימן 580
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגאונים כתבו שראוי לצום בימי הצרות שלהלן ולא גזרו על כלל ישראל. בזמננו לא שמענו שנהגו בצומות אלו. בראש חודש יש מתירים, אבל הגאונים עצמם הורו שלא להתענות בו, וטוב שלא להשלים. מנהג וורמייזא בראש חודש סיון מחמת גזירותיה ואינו ראיה.**
+- **EN** — **The Geonim considered fasting on the following days of calamity appropriate, without imposing it on all Israel. The author had not heard of their observance in his time. Some allow these fasts on Rosh Chodesh, but the Geonim themselves directed that one not fast then, and it is better not to complete a fast. Worms’s Rosh Chodesh Sivan fast commemorated its own persecutions and does not establish a general rule.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחר חתימת התלמוד אין גוזרים לכל ישראל. הלשון המובאת בשם בה״ג שצומות אלו ״מן התורה״ נשארת בצריך עיון.
+- **EN** — After the closing of the Talmud a decree cannot be imposed on all Israel. The wording attributed to Behag calling these fasts “from the Torah” remains difficult.
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — א׳ ניסן מתו בני אהרן, י׳ בו מתה מרים ונסתלק הבאר, וכ״ו בו מת יהושע. י׳ אייר מתו עלי ובניו ונשבה ארון ה׳, וכ״ח בו מת שמואל, ויש אומרים כ״ט. כ״ג סיון בטלו ביכורים לירושלים בימי ירבעם, כ״ה בו נהרגו רשב״ג, רבי ישמעאל ורבי חנינא סגן הכהנים, ובכ״ז נשרף רבי חנניא בן תרדיון עם ספר תורה. א׳ אב מת אהרן, י״ח בו כבה נר מערבי בימי אחז. י״ז אלול מתו מוציאי דיבת הארץ, ויש אומרים ז׳.
+- **EN** — On 1 Nisan Aharon’s sons died, on the tenth Miriam died and the well disappeared, and on the twenty-sixth Yehoshua died. On 10 Iyar Eli and his sons died and the Ark of Hashem was captured. Shmuel died on the twenty-eighth, or the twenty-ninth according to some. On 23 Sivan the first fruits ceased to be brought to Jerusalem under Yeravam. On the twenty-fifth Rabban Shimon ben Gamliel, Rabbi Yishmael and Rabbi Chanina Segan HaKohanim were killed, and on the twenty-seventh Rabbi Chananya ben Teradyon was burned with a Torah scroll. On 1 Av Aharon died and on the eighteenth the western lamp went out in the days of Achaz. On 17 Elul the spies who slandered the land died, or on the seventh according to some.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ה׳ תשרי מתו עשרים איש ונחבש רבי עקיבא, ובז׳ נגזרה גזירה בחרב וברעב ובדבר על חטא העגל שעוונו שמור לדורות. ז׳ מרחשון, ויש אומרים ו׳, עורו עיני צדקיהו ונשחטו בניו לעיניו. כ״ח כסלו שרף יהויקים מגילת ברוך מפי ירמיהו, ויש אומרים ז׳, ח׳ או ה׳, ואין צמים בכ״ח מפני חנוכה.
+- **EN** — On 5 Tishrei twenty Israelites died and Rabbi Akiva was imprisoned. On the seventh came a decree of sword, famine and plague for the Golden Calf, whose guilt endures for generations. On 7 Marcheshvan, or the sixth according to some, Tzidkiyahu was blinded after his sons were slaughtered before him. On 28 Kislev Yehoyakim burned the scroll Baruch wrote at Yirmeyahu’s dictation, with variant dates of the seventh, eighth or fifth. Do not fast on the twenty-eighth because it is Chanukah.
+
+### טעם הדין / Rationale
+
+- **HE** — ח׳ טבת תורגמה תורה ליוונית בימי תלמי והיה חושך שלושה ימים. בט׳ נודע לימים שמת עזרא. ה׳ שבט, ויש אומרים ח׳, מתו זקני יהושע. בכ״ג נקהלו על בנימין במעשה פילגש בגבעה. ז׳ אדר, ובמעוברת ראשון, מת משה. בט׳ נחלקו בתי שמאי והלל וגזרו צום מחמת הקושי לישראל.
+- **EN** — On 8 Teves the Torah was translated into Greek under Ptolemy, and darkness lasted three days. The ninth was later identified as Ezra’s death. The elders of Yehoshua’s generation died on 5 Shevat, or the eighth according to some. On the twenty-third Israel assembled against Binyamin over the incident of the concubine at Givah. Moshe died on 7 Adar, observed in Adar I in a leap year. On the ninth, Beis Shammai and Beis Hillel divided, and the distress to Israel prompted a fast.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שגזרו תענית בכל שני וחמישי על החורבן, שריפת התורה וחילול השם. בקדמונים תענית בערב שבת חוקת על שריפת עשרים קרונות ספרים בצרפת, ונקבעה בפרשה ולא בתאריך על פי חלום על ״דא גזירת אורייתא״.**
+- **EN** — **Some record a decree to fast on Mondays and Thursdays for the destruction of the Temple, the burning of Torah and the desecration of Hashem’s name. Earlier sources record a fast on the Friday of Parashas Chukas for twenty wagonloads of books burned in France, tied to the weekly portion rather than the date through a dream about “Da gezeiras oraysa.”**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם לעתיד יהיו הצומות ששון ושמחה ומועדים טובים, כדברי זכריה על צום הרביעי, החמישי, השביעי והעשירי.
+- **EN** — Rambam teaches that the fasts will become days of joy and celebration in the future, as Zechariah says of the fasts of the fourth, fifth, seventh and tenth months.
