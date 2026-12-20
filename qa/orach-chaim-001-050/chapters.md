@@ -23,6 +23,7 @@
 | 19 | 3 | 3 | 395 | 279 → 286 | 440 → 442 | 70.6% → 72.4% |
 | 20 | 4 | 4 | 547 | 427 → 435 | 713 → 729 | 78.1% → 79.5% |
 | 21 | 7 | 7 | 929 | 616 → 640 | 1002 → 1035 | 66.3% → 68.9% |
+| 22 | 3 | 3 | 360 | 311 → 236 | 470 → 434 | 86.4% → 65.6% |
 
 ## Siman 1
 
@@ -122,3 +123,7 @@ Checked the distinction between sales of a fringed garment and loose strands aga
 ## Siman 21
 
 Read the ordinary-disposal permission together with the prohibition on degrading use, distinguished the small tallit from one worn for prayer, and checked that the warning about dragging retains both its contextual uncertainty and the exception for accidental trailing. Structural QA passed.
+
+## Siman 22
+
+Verified the prior audit example in 22:1 and condensed it while retaining the reason for the inferred new-garment blessing. Checked the distinction between purchase, completion, and first wrapping, including the alternative interpretations of Rambam and Tur. Structural checks passed.

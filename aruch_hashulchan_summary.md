@@ -3638,20 +3638,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הטור כותב שהעושה ציצית לעצמו מברך ״שהחיינו״. לפי בית יוסף, ברכתו על הטלית החדשה כדין בגד או כלי חדש (סימן רכ״ג).**
-- **EN** — **Tur says that a person who makes tzitzit for their own use recites Shehecheyanu. According to Beit Yosef, the blessing is for the new tallit, under the rule for a new garment or article (Siman 223).**
+- **HE** — **לטור, העושה ציצית לעצמו מברך ״שהחיינו״. בית יוסף מפרש שהברכה על הטלית כבגד חדש (סימן רכ״ג).**
+- **EN** — **Tur prescribes Shehecheyanu for making tzitzit for oneself. Beit Yosef reads this as a blessing for the tallit as a new garment (Siman 223).**
 
 ### טעם הדין / Rationale
 
-- **HE** — הרמב״ם (הלכות ברכות פרק י״א) מחייב ״שהחיינו״ על מצוות ציצית ותפילין. בית יוסף מסביר שאילו התכוון הטור לברך משום המצווה עצמה כשיטת הרמב״ם, היה כותב כן גם בתפילין. הטור הזכיר רק ציצית, והטעם הוא חידוש הטלית.
-- **EN** — Rambam (Hilchot Berachot, chapter 11) requires Shehecheyanu for the mitzvot of tzitzit and tefillin. Beit Yosef explains that if Tur followed Rambam and based the blessing on the mitzvah itself, he would have included tefillin. Tur mentions tzitzit alone because his blessing is for the new tallit.
+- **HE** — אילו בירך על המצווה עצמה, היה מזכיר גם תפילין, כדרך הרמב״ם (ברכות י״א).
+- **EN** — If Tur meant a blessing over the mitzvah itself, he would also have mentioned tefillin, as Rambam does (Hilchot Berachot 11).
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשולחן ערוך, הקונה טלית ומטיל בה ציצית מברך ״שהחיינו״ כדין כלים חדשים. לדעת המחבר, מברך בגמר עשיית הציצית, כשהטלית נעשית ראויה ללבישה.**
-- **EN** — **According to Shulchan Aruch, one who buys a tallit and attaches tzitzit recites Shehecheyanu, as for new articles. The author rules to recite it when the tzitzit are finished and the tallit is ready to wear.**
+- **HE** — **לשולחן ערוך, הקונה טלית ומטיל בה ציצית מברך ״שהחיינו״ כדין כלים חדשים. לדעת בעל ערוך השולחן, מברך בגמר עשיית הציצית, כשהטלית נעשית ראויה ללבישה.**
+- **EN** — **According to Shulchan Aruch, one who buys a tallit and attaches tzitzit recites Shehecheyanu, as for new articles. The Aruch HaShulchan rules to recite it when the tzitzit are finished and the tallit is ready to wear.**
 
 ### טעם הדין / Rationale
 
@@ -3662,23 +3662,23 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **העיקר כבית יוסף, שברכת שהחיינו היא על הטלית כבגד חדש. העושה ציצית בבגד ישן אינו מברך מצד העשייה. לפי הרמ״א, אם לא בירך כשהציצית הושלמה בטלית החדשה, יברך בעיטוף הראשון. בשעת העיטוף מקדים ״להתעטף בציצית״ ואחר כך ״שהחיינו״.**
+- **HE** — **העיקר כבית יוסף, ש״שהחיינו״ על הטלית החדשה, ולא על עשיית ציצית בבגד ישן. לרמ״א, אם לא בירך בגמר העשייה, יברך בעיטוף הראשון, ״להתעטף״ ואחריה ״שהחיינו״.**
 - **EN** — **The author follows Beit Yosef, who bases Shehecheyanu on the tallit as a new garment. Attaching tzitzit to an old garment does not itself warrant the blessing. According to Rema, if one did not say Shehecheyanu when the new tallit’s tzitzit were completed, one says it on the first wrapping. At that wrapping, recite lehit’atef batzitzit first, then Shehecheyanu.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הב״ח מפרש שהטור מחייב שהחיינו משום המצווה, אף בבגד ישן, ותולה את הזכרת ציצית בלבד בתוספתא ברכות פרק ו׳. המחבר מקשה שהתוספתא מזכירה במפורש גם תפילין. הט״ז מפרש שהטור אמר ציצית והוא הדין תפילין, ופירוש זה תמוה למחבר עוד יותר.
+- **HE** — הב״ח מפרש שהטור מחייב ״שהחיינו״ מצד המצווה, אף בבגד ישן, והט״ז מחיל פירוש זה גם על תפילין. בעל ערוך השולחן דוחה את הפירושים ומקשה על ראיית הב״ח מהתוספתא, המזכירה גם תפילין.
 - **EN** — Bach reads Tur as requiring Shehecheyanu for the mitzvah itself, even with an old garment. He explains Tur’s mention of tzitzit alone by reference to Tosefta Berachot, chapter 6. The author objects that the Tosefta explicitly mentions tefillin too. Taz reads Tur as mentioning tzitzit while intending the same rule for tefillin, a reading the author finds even more difficult.
 
-- **HE** — המחבר מציע שגם הרמב״ם מברך מצד קניין החפץ, כלשונו ״כל מצוה ומצוה שהוא קנין לו, כגון ציצית ותפילין״. לשיטת הרמב״ם גם תפילין הן קניין לעניין זה. הטור רואה בהן חפץ המיועד רק למצווה, ואילו טלית נשארת בגדר בגד אף שהיא מיועדת למצווה.
-- **EN** — The author suggests that Rambam too bases the blessing on acquiring the object, as his wording indicates, “every mitzvah that is an acquisition for him, such as tzitzit and tefillin.” For Rambam, tefillin also count as an acquisition for this purpose. Tur treats tefillin as an object solely for the mitzvah, while a tallit retains its status as clothing even when designated for the mitzvah.
+- **HE** — בעל ערוך השולחן מציע שגם לרמב״ם הברכה על הקניין, כלשונו ״כל מצוה ... שהוא קנין לו, כגון ציצית ותפילין״. לטור, הטלית היא גם בגד, ואילו תפילין הן למצווה בלבד.
+- **EN** — The Aruch HaShulchan suggests that Rambam too bases the blessing on acquiring the object, as his wording indicates, “every mitzvah that is an acquisition for him, such as tzitzit and tefillin.” For Rambam, tefillin also count as an acquisition for this purpose. Tur treats tefillin as an object solely for the mitzvah, while a tallit retains its status as clothing even when designated for the mitzvah.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
 - **HE** — הגר״א (ס״ק א׳) מחלק בין העושה בעצמו לאחרים העושים לו. המחבר תמה מה ההבדל, ומפרש ״לעצמו״ בגמרא כעושה לצורך עצמו ולא לצורך אחרים, וכן פירש רש״י.
 - **EN** — Gra (subpar. 1) distinguishes making the tzitzit oneself from having others make them. The author questions the distinction. Following Rashi, he understands the Gemara’s “for himself” to distinguish making an item for one’s own use from making it for someone else.
 
-- **HE** — הרמ״א (יו״ד כ״ח) פוסק לברך שהחיינו בכיסוי הדם. המחבר משאיר בצריך עיון מדוע לא פסק כן בתפילין. מגן אברהם מסביר שכיסוי הדם אינו שכיח, והמחבר אומר שטעם זה מתאים למילה ולפדיון הבן, אך לא לכיסוי הדם. למעשה הכריע שם המחבר כש״ך שלא לברך על הכיסוי (יו״ד כ״ח סעיף י׳).
+- **HE** — הרמ״א מחייב בכיסוי הדם ולא בתפילין, וצריך עיון. מגן אברהם תולה זאת בנדירות, טעם המתאים למילה ולפדיון הבן, אך לדעת בעל ערוך השולחן לא לכיסוי. הוא מכריע כש״ך שלא לברך על הכיסוי (יו״ד כ״ח, י׳).
 - **EN** — Rema (Yoreh De’ah 28) rules to recite Shehecheyanu when covering the blood. The author leaves open why Rema did not rule likewise for tefillin. Magen Avraham explains that covering the blood is infrequent. The author finds infrequency a fitting explanation for circumcision and redemption of the firstborn, but not for covering the blood. In practice, the author rules with Shach to omit Shehecheyanu when covering the blood (Yoreh De’ah 28, se’if 10).
 
 # Orach Chaim — סימן 23
