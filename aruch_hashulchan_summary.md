@@ -56536,3 +56536,40 @@
 
 - **HE** — **צלי על שפוד בליל הסדר לפי מנהג המקום. שה צלוי כולו אסור בכל מקום משום מראית קדשים בחוץ. כשהוא חתוך, חסר אבר או אבר נלקה בעודו מחובר, מותר במקום שנוהגים צלי. ״על פסח״ מובן על החג ומותר.**
 - **EN** — **Spit-roasted meat at the Seder follows local custom. A lamb roasted whole is forbidden everywhere because it looks like an offering eaten outside its place. A cut-up animal, one missing a limb, or one with a damaged limb still attached is allowed where roast meat is customary. Saying “for the festival of Pesach” is permitted.**
+
+# Orach Chaim — סימן 470
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — במסכת סופרים בכורות מתענים בערב פסח זכר למכת בכורות, והצנועים נמנעים מאכילה כדי לאכול מצה בתיאבון. רב ששת ורבי היו איסטניסים, שאכילה ביום הפסידה תיאבונם בלילה. לתוספות רשאים לפרוש מאכילה או לקבל תענית כדי לזכור.
+- **EN** — Maseches Soferim records the firstborn fast on Erev Pesach in remembrance of the plague, and abstaining to eat matzah with appetite. Rav Sheshes and Rabbi had delicate appetites and daytime food spoiled their appetite at night. Tosafos allows either abstaining without a formal fast or accepting a fast as a reminder.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתענה בכור מאב, שהוא בכור לנחלה, או מאם, שהוא פטר רחם, שבמצרים לקו שניהם. קדושת בכורה נצטוותה רק בפטר רחם, כדרך בכור בהמה.**
+- **EN** — **A paternal firstborn, firstborn for inheritance, and a maternal firstborn, first to open the womb, both fast because both were struck in Egypt. Consecration of firstborns was commanded only for the first to open the womb, as with animals.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מחייבים בכורה בתענית, ואין המנהג כן, שקדושת בכורה בזכרים. הבא אחר נפל וכן בכור כהן ולוי מתענים. גם בעשרה בכורים אין השליח ציבור אומר ״עננו״ ואין קוראים ״ויחל״, שאין עושים תענית ציבור בניסן. יחיד אומר ״עננו״ בשומע תפילה.**
+- **EN** — **Some include a firstborn woman, but the custom does not, since firstborn consecration applies to males. A firstborn after miscarriage and firstborn kohanim and leviim fast. Even with ten firstborns the leader does not say Aneinu and the congregation does not read Vayechal, because Nisan has no public fast. The individual adds Aneinu in Shomea Tefillah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ערב פסח בשבת, המנהג להתענות בחמישי, ויש אומרים שהתענית נדחית לגמרי. אין מתענים בשישי כדי שלא להיכנס לשבת מעונה. כשקשה לצום עד בדיקת חמץ בחמישי, יכול לטעום קודם. לרמ״א אב מתענה עבור בנו הקטן, ואם האב בכור אמו מתענה. מנהג זה לא היה נהוג במקומו.**
+- **EN** — **When Erev Pesach falls on Shabbos, the custom is to fast Thursday, though some dispense with the fast. Do not fast Friday so as not to enter Shabbos fasting. One struggling to fast until the Thursday chametz search may taste food beforehand. Rema records the father fasting for his minor son, or the mother when the father is a firstborn. This custom was no longer observed locally.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכור רשאי לאכול בסעודת ברית או פדיון הבן. יש מגבילים לבעלי המצוה, ויש מתירים לכל משתתף בסעודת מצוה. נתפשט לאכול בסיום מסכת אף אם לא למד, כשהצטרף למסיים. המחבר משאיר את יסוד ההיתר בצריך עיון, ומציע שהקלו מחולשה וטרחת ערב פסח בתענית שמקורה במנהג.**
+- **EN** — **A firstborn may eat at a bris or redemption meal. Some limit this to those directly involved, while others allow any participant at a mitzvah meal. The widespread practice allows joining a siyum meal even without having studied the tractate. The author leaves its basis open, suggesting that weakness and Erev Pesach demands led authorities to tolerate leniency for a customary fast.**
