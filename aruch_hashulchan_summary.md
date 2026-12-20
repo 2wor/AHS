@@ -1187,17 +1187,17 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **ברכת ״על נטילת ידיים״ נתקנה פעם ביום בשחרית, מלבד נטילת סעודה. למנחה ולערבית נוטל ידיו בלי ברכת הנטילה. כן אחר עשיית צרכיו ביום, אף כשידיו מלוכלכות או כשבא ללמוד או להתפלל מיד.**
-- **EN** — **Apart from washing for a meal, Al Netilat Yadayim was instituted once a day, at Shacharit. Wash for Minchah and Maariv without that blessing. The same applies after relieving oneself during the day, even if the hands are soiled or one will immediately study or pray.**
+- **EN** — **Apart from washing for a meal, Al Netilat Yadayim was instituted once a day for the morning washing. Wash for Minchah and Maariv without that blessing. The same applies after relieving oneself during the day, even if the hands are soiled or one will immediately study or pray.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הראב״ד מחייב ברכת נטילה מפני שצריך ליטול כדי לברך ״אשר יצר״. יש מחייבים רק אחר גדולים, ויש מחלקים לפי לכלוך הידיים. הרא״ש מחייב לאחר עשיית צרכים לפני מנחה. המחבר מכריע כשולחן ערוך שאין ברכת נטילה בכל אלו, כמבואר גם בסימן רל״ג.
-- **EN** — Raavad requires the handwashing blessing because one must wash before saying Asher Yatzar. Some require it only after defecation, and some distinguish according to whether the hands are soiled. Rosh requires it after relieving oneself before Minchah. The author follows Shulchan Aruch in omitting the handwashing blessing in all these cases, as also explained in Siman 233.
+- **HE** — הראב״ד (הובא בתשובות הרמב״ן קצ״ג) מחייב ברכת נטילה מפני שצריך ליטול כדי לברך ״אשר יצר״. יש מחייבים רק אחר גדולים, ויש מחלקים לפי לכלוך הידיים. הרא״ש מחייב לאחר עשיית צרכים לפני מנחה. בעל ערוך השולחן מכריע כשולחן ערוך שאין ברכת נטילה בכל אלו, כמבואר גם בסימן רל״ג.
+- **EN** — Raavad (cited in Responsa of Ramban 193) requires the handwashing blessing because one must wash before saying Asher Yatzar. Some require it only after defecation, and some distinguish according to whether the hands are soiled. Rosh requires it after relieving oneself before Minchah. The Aruch HaShulchan follows Shulchan Aruch in omitting the handwashing blessing in all these cases, as also explained in Siman 233.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — גדול הנוהג בעצמו לברך אחר שנפנה לפני מנחה רשאי, אבל לא יורה כן לאחרים. אף אם עומד לאכול דבר שטיבולו במשקה ולהתפלל מנחה אחר כך, המחבר מכריע שלא יברך.
-- **EN** — A leading scholar who applies the view requiring the blessing after relieving himself before Minchah may do so personally, but may not instruct others to follow it. Even if one will eat food dipped in liquid and then pray Minchah, the author rules to omit the blessing.
+- **HE** — ארצות החיים מביא רבים המצריכים ברכה לאחר שנפנה לפני מנחה. בעל ערוך השולחן מתיר לגדול לנהוג כך בעצמו, אבל לא יורה כן לאחרים. אף בצירוף הספק של פרי מגדים, כשרוצה לאכול דבר שטיבולו במשקה ולהתפלל מנחה לאחר מכן, מכריע בעל ערוך השולחן שלא יברך.
+- **EN** — Artzot HaChaim cites many authorities who require the blessing after relieving oneself before Minchah. The Aruch HaShulchan allows a leading scholar to follow that view personally and directs him to refrain from teaching it as the rule for others. Pri Megadim asks about a case with another ground for blessing, when one will also eat food dipped in liquid before Minchah. The Aruch HaShulchan rules to omit the blessing even then.
 
 ## סעיף 3 / Se’if 3
 
@@ -1208,20 +1208,20 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — נוטלים משום נקיות או משום ״הכון״ לכבוד ה׳. בנקיות שייך ״הכון״ גם בברכות, ואילו דין ״הכון״ לעניין חגורה שייך רק בתפילה, כמבואר בסימן צ״א.
-- **EN** — The custom serves cleanliness or the duty to prepare out of respect for Hashem. Preparation by cleaning applies even before blessings. The preparation involving a belt applies only to prayer, as explained in Siman 91.
+- **HE** — השולחן ערוך מנמק את הנטילה בנקיות או ב״הכון״ לכבוד ה׳. בנקיות שייך ״הכון״ גם בברכות, ואילו דין ״הכון״ לעניין חגורה שייך רק בתפילה, כמבואר בסימן צ״א.
+- **EN** — Shulchan Aruch explains the washing as a matter of cleanliness or preparation out of respect for Hashem. Preparation by cleaning applies even before blessings. The preparation involving a belt applies only to prayer, as explained in Siman 91.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — יש מצריכים שלוש נטילות ביציאה מבית הכסא ויש מדקדקים בכך. בית יוסף אינו מצריכן בסוף סימן ד, וכן כתב מגן אברהם.
-- **EN** — Some require washing three times upon leaving the privy, and some take care to do so. Beit Yosef does not require this at the end of Siman 4, and Magen Avraham agrees.
+- **HE** — יש מצריכים שלוש נטילות ביציאה מבית הכסא ויש מדקדקים בכך. רבי יוסף קארו אינו מצריכן בשולחן ערוך (סוף סימן ד), וכן כתב מגן אברהם.
+- **EN** — Some require washing three times upon leaving the privy, and some take care to do so. Rabbi Yosef Karo does not require this in the Shulchan Aruch (end of Siman 4), and Magen Avraham agrees.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הטיל מים, הסיח דעתו ונמלך והטיל שוב קודם הברכה, לבית יוסף מברך ״אשר יצר״ פעמיים, שכבר נתחייב בראשונה. רבים חולקים, והמנהג לברך פעם אחת בלבד. שכח לברך ונזכר כשהוא שוב נצרך לנקביו, ייפנה ויברך פעם אחת על שתיהן.**
-- **EN** — **If one urinated, set aside the thought of urinating again, then changed one’s mind and urinated before blessing, Beit Yosef requires Asher Yatzar twice because the first obligation had already arisen. Many disagree, and the custom is to say it once. If one forgot the blessing and remembered when needing to relieve oneself again, do so first and say one blessing for both occasions.**
+- **HE** — **הטיל מים, הסיח דעתו ונמלך והטיל שוב קודם הברכה, לרבי יוסף קארו בשולחן ערוך מברך ״אשר יצר״ פעמיים, שכבר נתחייב בראשונה. רבים חולקים, ובהם הב״ח והגר״א, והמנהג לברך פעם אחת בלבד. לשערי תשובה, שכח ונזכר כשהוא שוב נצרך לנקביו, ייפנה ויברך פעם אחת על שתיהן.**
+- **EN** — **If one urinated, set aside the thought of urinating again, then changed one’s mind and urinated before blessing, Rabbi Yosef Karo requires Asher Yatzar twice in the Shulchan Aruch because the first obligation had already arisen. Many disagree, including Bach and the Gra. The custom is to say it once. According to Sha’arei Teshuvah, if one forgot the blessing and remembered when needing to relieve oneself again, do so first and say one blessing for both occasions.**
 
 ### טעם הדין / Rationale
 
@@ -1237,8 +1237,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין שיעור לגדולים או לקטנים, ואף על טיפה אחת מברך. ספק אם בירך, לא יברך. אם גם נתחייב בברכה אחרונה על אכילה, ייטול ידיו ויברך ״אשר יצר״ תחילה, מפני שהיא תדירה יותר.**
-- **EN** — **There is no minimum quantity for defecation or urination. Say the blessing even after a single drop. If unsure whether it was said, omit it. If a food after-blessing is also due, wash the hands and say Asher Yatzar first because it occurs more frequently.**
+- **HE** — **אין שיעור לגדולים או לקטנים, ואף על טיפה אחת מברך. ספק אם בירך, לא יברך. אם גם נתחייב בברכה אחרונה על אכילה, ייטול ידיו ויברך ״אשר יצר״ תחילה, מפני שהיא תדירה יותר (מהרש״ל).**
+- **EN** — **There is no minimum quantity for defecation or urination. Say the blessing even after a single drop. If unsure whether it was said, omit it. If a food after-blessing is also due, wash the hands and say Asher Yatzar first because it occurs more frequently (Maharshal).**
 
 ### טעם הדין / Rationale
 
@@ -1247,8 +1247,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הטיל מים פעמיים וספק אם בירך, המחבר מעלה אפשרות לברך: שמא לא בירך כלל, ואף אם בירך פעם אחת שמא הלכה כבית יוסף שצריך שתיים. ברכי יוסף מסתייג אף כאן מלברך.
-- **EN** — If one urinated twice and is unsure whether a blessing was said, the author raises the possibility of reciting it. Perhaps none was said, and even if one was said, Beit Yosef may be correct that two are needed. Birkei Yosef hesitates to allow a blessing even here.
+- **HE** — הטיל מים פעמיים וספק אם בירך, בעל ערוך השולחן מעלה אפשרות לברך: שמא לא בירך כלל, ואף אם בירך פעם אחת שמא הלכה כשולחן ערוך, המצריך שתיים. ברכי יוסף מסתייג אף כאן מלברך.
+- **EN** — If one urinated twice and is unsure whether a blessing was said, the Aruch HaShulchan raises the possibility of reciting it. Perhaps none was said, and even if one was said, the Shulchan Aruch may be correct that two are needed. Birkei Yosef hesitates to allow a blessing even here.
 
 # Orach Chaim — סימן 8
 

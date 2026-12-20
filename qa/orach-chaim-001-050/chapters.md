@@ -8,6 +8,7 @@
 | 4 | 21 | 20 | 2841 | 1539 → 1599 | 2312 → 2377 | 54.2% → 56.3% |
 | 5 | 4 | 4 | 400 | 222 → 237 | 370 → 392 | 55.5% → 59.2% |
 | 6 | 13 | 9 | 2011 | 968 → 1023 | 1503 → 1540 | 48.1% → 50.9% |
+| 7 | 5 | 4 | 825 | 398 → 434 | 560 → 615 | 48.2% → 52.6% |
 
 ## Siman 1
 
@@ -38,3 +39,7 @@ Checked the distinction between divine action and essence, and reconciled the in
 ## Siman 6
 
 Read 4:14 and 6:1 together to preserve the distinction between the ruling about when to say Asher Yatzar and the suggested rationale for Rema. Reconciled the two approaches to adjoining the blessing over the soul in 8–9 and the separate rules for first and second rising in 11. Structural validation reported zero errors and warnings.
+
+## Siman 7
+
+Checked the distinct washing and blessing requirements against Simanim 4 and 6. Preserved the competing rulings about two visits, the one-blessing custom, and the distinction between ordinary doubt and the two-visit doubt. Structural validation reported zero errors and warnings.
