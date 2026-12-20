@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 554
+- **Target:** Orach Chaim, Siman 555
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–553 passed editorial and structural review, totaling 6814 se’ifim.
+- **Review status:** Simanim 1–554 passed editorial and structural review, totaling 6836 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 554 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 555 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1235,3 +1235,5 @@ Siman 551 is complete. All 39 se’ifim passed Hebrew source, bilingual, and str
 Siman 552 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the final meal’s timing and definition, food combinations, practices of restraint, Shabbos exceptions, and personal fasts. Next is Orach Chaim 553:1.
 
 Siman 553 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed acceptance, no obligation to start early, twilight, removing shoes after Shabbos and the dispute on pre-fast Torah study. Next is Orach Chaim 554:1.
+
+Siman 554 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled study and prayer exceptions, health and washing distinctions, shoes and private mourning, greetings and work customs. Next is Orach Chaim 555:1.

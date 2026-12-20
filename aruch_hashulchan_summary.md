@@ -62880,3 +62880,174 @@
 
 - **HE** — **לרמ״א אחר חצות בערב הצום לומדים רק מה שמותר בט׳ באב, ובשבת אין פרקי אבות. אין מטיילים בערב הצום. יש אוסרים לימוד כל השבת כשהצום נדחה, ולט״ז מותר כל השבת. למהרש״ל מותר ללמוד אף בערב הצום בחול אחרי חצות, והמחבר סומך עליו מפני ביטול תורה.**
 - **EN** — **Rema limits study after midday on the eve to material permitted on 9 Av, omitting Pirkei Avos on Shabbos. Avoid outings on the eve. Some restrict study all Shabbos when the fast is postponed, while Taz permits it throughout Shabbos. Maharshal allows weekday study even after midday on the eve, and the author relies on him to avoid neglecting Torah study.**
+
+# Orach Chaim — סימן 554
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בט׳ באב אסורים אכילה, שתייה, רחיצה, סיכה, נעליים ותשמיש. אין לומדים מקרא, משנה, מדרש, גמרא, הלכה ואגדה משום ״פקודי ה׳ ישרים משמחי לב״, ואף תינוקות של בית רבן בטלים. הט״ז תולה בשמחת המלמד, והמחבר מפקפק שאי אפשר לבטל לימוד ילדים רק מטעם זה.**
+- **EN** — **On 9 Av eating, drinking, washing, anointing, wearing shoes and marital relations are forbidden. Do not study Scripture, Mishnah, Midrash, Gemara, law or aggadah because Hashem’s precepts gladden the heart. Children’s classes also stop. Taz attributes this to the teacher’s joy, which the author considers insufficient to suspend children’s study.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רבי מאיר מתיר ללמוד עניין שאינו רגיל בו מחמת צער היגיעה, ולגרסת הרי״ף והרא״ש מתיר גם לתינוקות. רבי יהודה אוסר והלכה כמותו. יש מפרשים שהלומד שמח כשיבין, והמחבר מפקפק בהסבר זה לעניין תינוקות.
+- **EN** — Rabbi Meir allows unfamiliar material because the effort is difficult, and under Rif and Rosh’s text also allows children to study. Rabbi Yehudah prohibits, and the law follows him. Some attribute this to joy once the student understands, which the author finds insufficient to explain the rule for children.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר, לרבי יהודה אף הצער והיגיעה אינם מבטלים שמחת הנפש שבתורה, גם לילדים ולמלמדיהם. דברי צרות ישראל מותרים מפני שהצער על הצרות עצמן מגיע גם לנפש.
+- **EN** — The author explains Rabbi Yehudah as holding that effort does not cancel the inner joy of Torah even for children and their teachers. Study of Israel’s calamities is allowed because grief over the calamities reaches the soul itself.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים בעניינים הרעים קריאה בלבד בלי עיון ופלפול. המחבר מצדד להתיר עיון וחידוש בהם, שאין הבנתם מבטלת צער הצרות. חשש עיון בפירוש איוב נאמר מפני עומק חקירתו, ואין המחבר רואה ממנו ראיה לכלל.**
+- **EN** — **Some allow reading distressing material without in-depth analysis. The author favors allowing analysis and new insights in those topics, since understanding does not cancel grief. He reads the concern about studying Iyyov in depth as specific to its philosophical difficulty, rather than a general prohibition.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לומדים איוב, איכה ומדרשה, וצרות ישראל בירמיה ובשאר נביאים, ומדלגים נחמות וצרות האומות. מותר פרק ״אלו מגלחין״ ופירושי איכה ואיוב. יש אוסרים אף הרהור בשאר תורה. פסוקי נחמה אחרי קינות מותרים כתפילה. אין מורים אלא לפי צורך השעה. לדין תורה כשבעלי הדין נחוצים לדרכם או לצורך מצוה, אפשר אחר חצות לפי ראות המורה.**
+- **EN** — **Study Iyyov, Eichah and its Midrash, and Israel’s calamities in Yirmeyahu or other prophets, skipping comforts and the calamities of other nations. The chapter Elu Megalchin and commentaries on Eichah and Iyyov are allowed. Some prohibit even mentally studying other Torah. Consolation verses after Kinos are permitted as prayer. Issue only rulings needed immediately. A case may be heard after midday if parties must leave or for a mitzvah, as judged locally.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדר התפילה כרגיל, גם עקדה, קרבנות, איזהו מקומן, ברייתא דרבי ישמעאל ושירת הים. יש משמיטים ״שעשה לי כל צרכי״ מחמת אי נעילת נעליים. תהילים שאחר התפילה ושיר היחוד אין אומרים, ויש אומרים במנחה דרך בקשה. היתר חזרת הפרשה מסתבר למחבר בשבת ולא בחול.**
+- **EN** — **Use the ordinary prayer service, including the Akeidah, offerings, Eizehu Mekoman, Rabbi Yishmael’s baraisa and the Song at the Sea. Some omit She’asah Li Kol Tzorki because shoes are not worn. Omit the daily psalms after prayer and Shir Hayichud, though some say them at Minchah as petitions. The author sees the permission to review the weekly portion as fitting Shabbos, rather than a weekday fast.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוברות ומניקות בריאות משלימות ט׳ באב, ובשאר הצומות ובתענית אסתר פטורות ולא יחמירו. קרובות לחלות אינן מתענות בט׳ באב אף בלי סכנה. חולה הצריך לאכול ויולדת תוך שלושים אוכלים מיד בלי אומד ובלי שיעורים. בעלי מיחוש בלבד מתענים. האוכל לא יאכל לתענוג.**
+- **EN** — **Healthy pregnant and nursing women complete the fast of 9 Av. They are exempt from the other fasts, including Esther, and should not be strict. Those likely to become ill do not fast on 9 Av even without danger. An ill person who needs food or a woman within thirty days of childbirth eats immediately without an assessment or limited quantities. Minor complaints do not exempt. An exempt person eats for sustenance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קטנים אינם מתענים אף לשעות. המתאושש מהפרעה בדעתו אינו מתענה או נמנע מבשר ויין ושאר צרכיו עד החלמה, מחשש שיחזור לחלות.
+- **EN** — Children do not fast even for part of the day. Someone recovering from mental impairment does not fast or withhold meat, wine or other needed relief until well, lest the illness return.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מנהג יולדות להתענות כשאין צער גדול, והמיקל לא הפסיד. יש מחייבים אחר שבעה אם לא אמרה שצריכה, ויש חולקים. המחבר אוסר בזמנו להניח ליולדת להתענות תוך שלושים מחמת חולשתה.**
+- **EN** — **Rema records postpartum women fasting without severe distress but allows leniency. Some require fasting after seven days unless she says she needs food, while others disagree. The author rules that a woman within thirty days of childbirth in his time should not be allowed to fast because of weakness.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רחיצה בחמין ובצונן אסורה אף באצבע. בזמננו אשה אינה טובלת בט׳ באב, שאין טבילה בזמנה. הצריכה לטבול במוצאי הצום רוחצת וחופפת בערב הצום, ובמוצאיו חוזרת ורוחצת וחופפת מעט סמוך לטבילה.**
+- **EN** — **Washing is forbidden in warm or cold water even with a finger. A woman does not immerse on 9 Av in current practice, when immersion on the first possible day is no longer observed. If immersing after the fast, prepare by washing and cleaning her hair beforehand, and repeat a little after the fast immediately before immersion.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוטל ידיים לתפילה או אחר בית הכסא לפי הנצרך, וכן מנקה טיט וצואה אפילו שלא לתפילה. רחיצה שאינה לתענוג מותרת, ולכן המבשלת ושוטפת מאכל בידיה אינה חוששת.**
+- **EN** — **Wash hands as needed for prayer or after using the bathroom, and remove mud or filth even apart from prayer. Washing without pleasure as its purpose is permitted, so someone cooking may rinse food by hand.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבוקר נוטל עד קשרי האצבעות. אחר ניגוב מעביר ידיים לחות מעט על העיניים, ולא רוחץ פניו. כשיש לפלוף ורגיל להסירו במים, רוחץ כפי הנצרך לנקות.**
+- **EN** — **In the morning wash to the finger joints. After drying, pass slightly damp hands over the eyes without washing the face. If eye discharge is normally washed away, use the water needed to remove it.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך לרבו, לאביו, לגדול ממנו או למצוה, עובר במים עד הצוואר כשצריך, וגם בחזרה שלא יימנע מהמצוה. לשמירת פירות או למסחר עובר בהליכה ולא בחזרה. הבא מן הדרך ורגליו כואבות רשאי לרוחצן להסרת צער.**
+- **EN** — **One traveling to see his teacher, father or someone greater, or to perform a mitzvah, may cross water to the neck when necessary, including on the way back so the mitzvah is not deterred. For safeguarding produce or commerce, cross on the way there only. A traveler may wash sore feet to relieve pain.**
+
+## סעיף 13 / Se’if 13
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים לאיסטניס לקנח עיניים, פנים, ידיים ורגליים במטפחת שהושרתה קודם ונשארה לחה מעט. המחבר מבין שההיתר להסיר צער או ליישב דעת, ותמה על היתר לתענוג ממש.
+- **EN** — Some permit a sensitive person to wipe eyes, face, hands and feet with a cloth soaked beforehand and left only slightly damp. The author understands this as relief of distress or discomfort and questions extending it to actual pleasure.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין סכים את הראש או הגוף לתענוג, אבל לצורך פצע או מחלת עור סך כדרכו. מותר לסרוק ראש יבש לצורך, ולא לרחוץ שערו אף במעט מים.**
+- **EN** — **Do not anoint the head or body for pleasure, but apply treatment normally for sores or a skin condition. One may comb dry hair as needed, without washing it even with a little water.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור מנעל עור ואף נעל עץ, גמי או שעם המחופה עור, וכן בית שוק המכוסה מקצתו עור. בגד, עץ, שעם וגמי בלי עור מותרים. למחבר דבק שנימוח מעור איבד שם עור ומנעל ממנו מותר, אבל קלף עדיין עור למנעל.**
+- **EN** — **Leather shoes are forbidden, including wood, reed or cork shoes covered in leather and leggings partly covered with leather. Cloth, wood, cork and reeds without leather are permitted. The author permits shoes made of adhesive produced by dissolving leather, which loses its identity, but parchment still counts as leather for shoes.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך בדרך יכול לנעול וחולץ בהגיעו לעיר. לשדה סמוך או לבית הקברות אין היתר. בעיר מעורבת נהגו להקל בהליכה בין ריבוי אינם יהודים, והמחבר מגביל לעיר גדולה. בגשם מותר לכל בט׳ באב.**
+- **EN** — **A traveler may wear shoes and remove them upon reaching town. A nearby field or cemetery does not qualify. In mixed towns people were lenient walking among many non-Jews, which the author limits to large towns. In rain, anyone may wear shoes on 9 Av.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שלא יישן עם אשתו במיטה אחת בליל הצום, וכן נכון. יש נמנעים ממגע בלילה לצעירים, ואין מנהג להיזהר כך. בט׳ באב שחל בשבת ונדחה, יש מתירים תשמיש ויש אוסרים דברים שבצינעה, וכן המנהג. בליל טבילה המחבר מכריע שחייב בתשמיש.**
+- **EN** — **Some advise against sharing a bed with one’s wife on the fast night, which the author accepts. Some restrict touching at night for young couples, though this is not customary. When 9 Av falls on Shabbos and is postponed, some allow marital relations and others retain private restrictions, as is the custom. The author treats the immersion night as an exception requiring marital relations.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין צדקתך במנחה בשבת שט׳ באב בה או למחרתה. אב הרחמים כמנהג המקום.
+- **EN** — Omit Tzidkascha at Minchah on Shabbos if 9 Av falls then or the next day. Av Harachamim follows local custom.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שואלים בשלום, גם ״שלום עליכם״ או ברכת בוקר. למי שאינו יודע ומשיב שלום, מחזירים בשפה רפה כדי שלא יתבייש. אין מטיילים בשוק, ואם מוכרח לצאת יעשה צרכיו וישוב. המחבר מסתייג מהליכה בחבורות לבית הקברות.**
+- **EN** — **Do not initiate a greeting, including Shalom Aleichem or good morning. If someone unaware greets you, answer quietly to spare embarrassment. Do not stroll through the market. If going out is necessary, attend to the task and return. The author discourages group visits to the cemetery.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה בט׳ באב תלויה במנהג, כדי שלא יסיח דעתו מאבלות, ולמגן אברהם גם בלילה. פעולה קצרה מותרת. תלמידי חכמים בטלים בכל מקום, וכל הרוצה להימנע כמותם רשאי ואין זו יוהרה.**
+- **EN** — **Work on 9 Av follows local custom and is restricted to prevent distraction from mourning. Magen Avraham extends the restriction to night. Brief acts are allowed. Torah scholars abstain everywhere, and anyone may follow them without appearing pretentious.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום האוסר מלאכה מותר בידי אינו יהודי חוץ מדבר מפורסם כגון בניין. מסחר רווחי בכלל מלאכה לפתיחת חנויות. גם במקום שעושים מלאכה ממעטים בכל מסחר בט׳ באב.**
+- **EN** — **Where work is restricted, a non-Jew may do it except for conspicuous activities such as building. Business to make a profit and keeping a shop open also count as work. Even where work is allowed, reduce all trading on 9 Av.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו שלא לעשות מלאכה או לפתוח חנות עד חצות, ויש מתחילים אחרי קינות, והיראים ממתינים לחצות. האיסור בפעולה שיש בה שיהוי, לא בהדלקה וקשירה. אין מציעים מיטות קודם חצות ואין מכבדים הבית.**
+- **EN** — **The custom is not to work or open a shop before midday. Some begin after Kinos, while the scrupulous wait until midday. The restriction covers tasks that take time, not brief acts like lighting and tying. Do not make beds before midday or sweep the house.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דבר האבד מותר, כגון חליבה ועדיף בידי אינו יהודי, או אפייה בבוקר ליום שוק וקנייה ומכירה ביריד או בשיירה. במקום שאפשר יעשה בצינעה.
+- **EN** — Work to prevent loss is permitted, such as milking, preferably through a non-Jew, morning baking for market day, or buying and selling at an unusual fair or caravan. Prefer privacy when possible.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף במקום שעושים מלאכה אין סימן ברכה, ולכן יימנע מעסקים ככל האפשר. המתאבל על ירושלים זוכה לשמחתה. אין כותבים חידושי תורה בט׳ באב.**
+- **EN** — **Even where work is allowed it is said to bring no blessing, so abstain from business as far as possible. Mourning Jerusalem allows one to share in its rejoicing. Do not write Torah insights on 9 Av.**
