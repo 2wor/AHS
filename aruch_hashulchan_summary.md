@@ -60360,3 +60360,40 @@
 
 - **HE** — **לרמ״א פירות ישראל שהיו מחוץ לתחום צריכים שיהיו בדעתו מבעוד יום, ואם לאו מוקצים אף לאחרים. המגן אברהם והט״ז אינם רואים בפירות אלה מוקצה, שלא כבהמות השוהות זמן רב בחוץ. לדעת המחבר ביום טוב שני יש להתיר.**
 - **EN** — **Rema requires advance intent for Jewish-owned fruit outside the boundary. Otherwise it is muktzeh even for others. Magen Avraham and Taz distinguish such fruit from animals that remain outside a long time and do not treat it as muktzeh. The author permits it on the second festival day.**
+
+# Orach Chaim — סימן 516
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית הלל שולחים דורון ביום טוב גם בהמה חיה ועוף חיים או שחוטים, כשיש שהות לשחוט, למלוח, לבשל ולאכול. שולחים יין, שמן, סולת וקטניות אף בכמות לימים רבים אם ראויים למקצת שימוש היום. תבואה הטעונה טחינה אין שולחים.**
+- **EN** — **Beis Hillel permits gifts on Yom Tov of livestock, game and poultry, alive or slaughtered, when time remains for slaughter, salting, cooking and eating. Wine, oil, flour and legumes may be sent in quantities for many days if usable in part that day. Grain requiring grinding may not be sent.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתבואה שניתן להכין ממנה מאכל בלי טחינה יש מתירים, ויש אוסרים שרובה לטחינה. בהמה לחלב אין שולחים לשחיטה מפני מוקצה, ויש מקום לשולחה לחלוב לתוך אוכל. במאכל בהמה יש אוסרים מפני טרחה ויש מתירים.
+- **EN** — Some permit grain usable without grinding, while others prohibit because most grain is for grinding. A dairy animal may not be sent for slaughter because of muktzeh, though it may be sent for milking into food. Some prohibit sending animal feed because of the effort, while others allow it.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין שולחים בפרסום על ידי שלושה הנושאים מין אחד והולכים יחד. ילכו בנפרד ברווח, או כל אחד יישא מין אחר. יש אוסרים כשהולכים זה אחר זה אף בשלושה מינים.**
+- **EN** — **Do not send a gift conspicuously through three people traveling together with the same kind of item. Have them walk apart, or carry different kinds. Some prohibit walking one behind another even with three different kinds.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שולחים בגד לא תפור הראוי להישען עליו, אף כלאים כשהוא קשה ומותר להישען עליו. שולחים תפילין, ששמח שהם מוכנים מיד לחול. לפיכך שולחים יין ושמן כשהם מוכנים אף אם לא ישתמש בהם ביום טוב, אבל בהמה וסולת כשלא ישתמש בהם היום אסורים מפני שטרם הוכנו לאכילה.**
+- **EN** — **One may send unsewn clothing that can be leaned on, even mixed fabric sufficiently stiff that leaning on it is permitted. One may send tefillin because having them ready for weekday use brings joy. Prepared wine and oil may likewise be sent even if not used that day. Animals and flour, still requiring preparation to be eaten, may not be sent if no use is intended that day.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מה שמותר שולחים אף ברשות הרבים. איסור משלוח לצורך חול בלבד בלי שמחת יום טוב הוא ברשות הרבים. בכרמלית מותר לשלוח כל שאינו מוקצה.**
+- **EN** — **Permitted items may be sent even through a true public domain. The restriction on sending solely for weekday needs with no festival joy applies in that domain. Through a karmelis one may send anything that is not muktzeh.**
