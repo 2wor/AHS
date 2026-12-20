@@ -55922,3 +55922,136 @@
 
 - **HE** — **שפשף אווז לח במורסן בפסח, כולו אסור מחשש משהו שנשאר בנקבים. בערב פסח מותר לאוכלו בשישים. אין מהבהבים עוף בקש בפסח שמא יש בו גרעין שיתן טעם. בדיעבד מותר, אף אם נמצאו גרעינים מחומצים במקום אחר מאותו קש.**
 - **EN** — **If a damp goose was rubbed with bran on Pesach, it is entirely forbidden because a trace may remain in pores. On Erev Pesach it may be eaten at sixty to one. Do not singe poultry with straw on Pesach lest a kernel impart flavor. After the fact it is permitted even if fermented kernels were found in another part of that straw.**
+
+# Orach Chaim — סימן 466
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים, טל, ברד, כפור וקרח שנמסו מחמיצים. תולדות מים הן הפרשות מעין, אוזן, אף ופה ומי רגליים. לדעת המחבר דין הפרשות אלו דווקא מאדם ולא מבהמה. צואה, זיעה, חלב, שומן, חֵלב, מרה ודם כמי פירות, ועם מים ממהרים להחמיץ.**
+- **EN** — **Water, dew, and melted hail, frost or ice cause fermentation. Discharges from the eye, ear, nose or mouth and urine are derivatives of water. The author applies this classification to human rather than animal discharges. Excrement, perspiration, milk, fat, suet, bile and blood have the law of fruit liquids and hasten fermentation when mixed with water.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי פירות שנפלו על קמח והתייבשו אינם מצטרפים למים. דם שמצץ בשיניו וירק נידון כמי פירות עם מים משום תערובת רוק.
+- **EN** — Fruit liquids that fell onto flour and dried do not combine with water added later. Blood sucked from the teeth and spat out is treated as fruit liquid mixed with water because it contains saliva.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ללעוס חיטים להניח על מכה, שרוק מחמיץ. יש מתירים ללעוס ולבלוע מיד, והמחבר אוסר מפני שאריות בין השיניים. רטייה ראויה לכלב שהונחה קודם פסח מסירים בערב פסח בשעה שישית. בסכנה אף אכילת חמץ מותרת.**
+- **EN** — **Do not chew wheat to put on a wound, as saliva causes fermentation. Some permit chewing and immediately swallowing it, while the author forbids it because of traces between the teeth. Remove a poultice still fit for a dog in the sixth hour on Erev Pesach, even if applied earlier. In danger eating chametz is also permitted.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לחולה שאין בו סכנה מותר לשים על מכה רטייה מחמצו של אינו יהודי, שהנאתה שלא כדרך. חמץ שלו אסור משום בל ייראה. בסכנה מותר ואף חובה להאכיל חמץ לצורך רפואה, וכן לתינוק הזקוק לכך.**
+- **EN** — **A patient not in danger may use a non-Jew’s chametz as a poultice, because this is an atypical benefit. Using one’s own chametz is forbidden under bal yera’eh. In danger one may and must feed chametz if needed for treatment, including to an infant.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתן שעורים לבהמה ומצא בהן ריר, לטור ולשולחן ערוך מבער, שחששו לחימוץ מריר בהמה. בסתם אין חוששים, שמבטל ומפקיר בעצם הנתינה. יש מחמירים לבער כל השיירים, ויש נותנים מעט מעט שלא יישאר.**
+- **EN** — **If barley given to an animal is found with drool on it, Tur and the Shulchan Aruch require destruction because they regard animal saliva as able to ferment it. In the ordinary case there is no concern, since the giver relinquished it by feeding. Some remove all leftovers. Others feed in small amounts so none remain.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולבית יוסף אדי בית, קיר, בור ומערה אינם כמים ואינם מחמיצים קמח שנרטב מחמתם. הרוקח אוסר. המחבר מחמיר במקומות צפוניים בימי גשמים והפשרת שלגים, שהלחות באה מן המים. זיעת בשר כמים.**
+- **EN** — **Rosh and Beis Yosef hold that condensation from a house, wall, pit or cave is not water for fermenting flour, while Rokeach prohibits. The author is stringent in northern climates during rain and snowmelt because the dampness derives from water. Moisture from meat counts as water.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דלף רצוף טיפה אחר טיפה מעכב חימוץ בקמח אפילו כל היום, אך כשפסק אופים מיד. בהפסקות או בספק רציפות אוסר כל הקמח, אף שאינו נראה שרוי, מפני שהקמח סופג. בפועל קשה להעיד על רציפות.**
+- **EN** — **Water dripping continuously onto flour prevents fermentation even all day, but when it stops bake immediately. Interrupted or doubtfully continuous dripping prohibits all the flour, even where it does not look soaked, because flour absorbs water. In practice continuity is hard to establish.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם קרא לזה ״דגן״. לדעת המחבר כוונתו לקמח דגן, שאין מעשי לטחון גרעינים רטובים וללוש מיד בלי שיחמיצו, ועוד שאין לשים בקמח חם מיד אחר הטחינה.
+- **EN** — Rambam calls the material “grain.” The author understands this as flour from grain, because wet kernels cannot readily be ground and kneaded immediately without fermenting, and freshly milled warm flour may not be kneaded immediately.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרוקח קמח שנרטב או שק שנתלחלח, מנפה ומותר השאר. הרא״ש מחמיר בפסח שמא עבר משהו בנפה, ומביא מנהג לאחוז את חלק השק הרטוב עד שיריק את הקמח היבש. קודם פסח התירו לנפות משום ביטול, ולרא״ש ולטור אינו חוזר וניעור.**
+- **EN** — **Rokeach permits sifting flour after it or its sack got wet and keeping the remainder. Rosh is stringent during Pesach lest a trace pass through the sieve, and cites gripping the damp part of the sack while emptying its dry flour. Before Pesach, sifting is permitted on grounds of nullification, which for Rosh and Tur remains in effect on Pesach.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — הדעה העיקרית בשולחן ערוך ובמחבר היא שאין מה שנתבטל קודם פסח חוזר וניעור, אף ביבש. הרמ״א מחמיר במנהג ביבש ולא בלח, כמבואר בסימן תמ״ז.
+- **EN** — The main ruling of the Shulchan Aruch and the author is that what was nullified before Pesach does not reassert itself, even in a dry mixture. Rema’s customary stringency distinguishes dry from liquid mixtures, as explained in Siman 447.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך אוחז בכל חלק השק הלח ומריק את שאר הקמח. כשאי אפשר, מנפה בעוד הקמח לח. יבש ונתפרר, ניפוי אינו מועיל לאכילה בפסח. מנפה ושומר לאחר הפסח, ואם נתייבש בפסח אין להשהותו.**
+- **EN** — **The Shulchan Aruch has him hold all the damp part of the sack while emptying the remaining flour. If impracticable, sift while the flour is damp. Once it dries and crumbles, sifting does not permit eating it on Pesach. Sift and keep it until afterward, but if it dried on Pesach it may not be kept.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר כוונת האיסור שלא לאפות בפסח, שהפירור היבש עומד בפני עצמו עד הלישה ואז אוסר במשהו. אם לש ואפה קודם החג כבר נבלל ונתבטל ואינו חוזר וניעור.
+- **EN** — The author understands the restriction as preventing baking it on Pesach. The dry crumb remains distinct until kneading and then prohibits in any amount. If it was mixed and baked before Pesach, it was already nullified and does not reassert itself.
+
+## סעיף 12 / Se’if 12
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי ההבנה הראשונה ברמ״א המחבר מתיר אם ניפה ואפה קודם פסח בהפסד מרובה. הגר״ז מתיר בשעת הדחק, וטוב לאכול מעט מהמצות קודם החג כדי לתלות שהפירורים נאכלו. מסקנת המחבר בסעיף ט״ו רחבה יותר.
+- **EN** — Under his initial understanding of Rema, the author allows flour sifted and baked before Pesach in substantial loss. The Alter Rebbe allows reliance in pressing circumstances and prefers eating a little of the matzah beforehand so the crumbs can be attributed to what was eaten. The author reaches a broader conclusion in se’if 15.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נרטב במקום אחד, אוחז במקום ומריק את השאר, אף כשהרטיבות כבר יבשה. טוב לנפות אחר כך. בכמה מקומות שעודם לחים, מנענע את הנפה כדי שהגושים יישארו למעלה, ולא יפוררם ביד. אם הכול נופה, סימן שהלחות לא חדרה לקמח.**
+- **EN** — **When damp in one spot, hold that spot and empty the rest, even if the dampness has now dried. Sifting afterward is preferable. If several spots are still damp, shake the sieve so clumps stay above it, rather than breaking them up by hand. If all the flour passes through, the dampness did not penetrate it.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הניפוי בעודו לח מועיל אף בפסח. ביום טוב אם אין צריך לכל הקמח, מנפה על ידי אינו יהודי כדי להסיר חמץ ולא בעצמו, שהניפוי כאן אינו אב מלאכה כשאין פסולת. אם עוד לא החמיץ אפשר לתתו לו במתנה.**
+- **EN** — **Sifting while damp can work even on Pesach. On Yom Tov, if not all the flour is needed, have a non-Jew sift to remove chametz rather than doing so personally. This sifting without waste is not a primary labor. If the flour has not fermented yet, it may be given to him.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כמה מקומות שנתלחלחו ואחד יבש, אין הניפוי מוציא הפירורים היבשים. מסקנת המחבר שאף לרמ״א יכול ללוש ולאפות לפני פסח, שבלילתו נעשית כלח בלח והביטול מתקיים. בפסח אין לאפות כך אף למי שאומר שאינו חוזר וניעור, שהפירור בעין בתחילת הלישה.**
+- **EN** — **If several spots were wetted and one dried, sifting will not remove the dry crumbs. The author concludes that even under Rema he may knead and bake before Pesach. Mixing makes it like a liquid mixture, whose nullification remains effective. Do not bake it on Pesach even under the lenient view on reemergence, because the crumb remains distinct at the start of kneading.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לט״ז ולמחבר מסירים מקום שאכלו עכברים בקמח וסביבותיו ומנפים את השאר, אף בפסח. המגן אברהם חושש שעברו בכל השק וכל שכן בחבית. המחבר אינו חושש אלא למקום שנראה שנאכל, שאף אם הלכו בשאר לא ברור שהטילו רוק, וספק אם רוק עכבר מחמיץ.**
+- **EN** — **Taz and the author remove the spot where mice ate and nearby flour and sift the remainder, even on Pesach. Magen Avraham fears they crossed the whole sack, and certainly a barrel. The author is concerned only where they visibly ate. Passage elsewhere does not establish that saliva was deposited, and it is doubtful whether mouse saliva ferments dough.**
+
+## סעיף 17 / Se’if 17
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח מחמיר שנשיכה בקמח שנתייבשה לפני פסח מצריכה ניפוי והשהייה לאחר החג, ובנמצאה בפסח אוסר בהנאה. אם השק נשאר בלי ניעור, קושר את הנשוך עם מעט קמח ומנפה ומותר להשהות בלבד. בנשיכת השק בלבד וספק אם אכלו מן הקמח, רשאי להשהותו. המחבר רואה זאת כחומרא לעצמו ולא להורות.
+- **EN** — Bach requires sifting and storing until after Pesach when a bitten spot dried before the festival, and forbids benefit if discovered on Pesach. If the sack was unmoved, tie off the bitten spot with a little flour, sift the rest, and keep it until afterward. If only the sack was bitten and contact with flour is doubtful, it may be kept. The author treats these as personal stringencies rather than rulings for others.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למהר״ם לובלין וכן עיקר, קמח משק שנשכו עכברים ואחר ניפוי ספק נתערבו בו פירורים יבשים, אופה קודם פסח ואוכלו כל החג. לכזית מצוה בשני הלילות יקח קמח שמור אחר.**
+- **EN** — **The ruling follows Maharam of Lublin. If a flour sack bitten by mice was sifted but dry crumbs may have mixed in, bake it before Pesach and eat it during the festival. Use other guarded flour for the mitzvah kezayis of the two Seder nights.**
