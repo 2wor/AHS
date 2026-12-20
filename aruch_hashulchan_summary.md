@@ -2668,13 +2668,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ארבע הציציות מצווה אחת ומעכבות זו את זו. חסרה אחת או נפסלה, כולן בטלות, והלובש עובר בלבישת בגד ארבע כנפות בלא ציצית. היוצא כך בשבת לרשות הרבים חייב חטאת, שהציציות הנותרות הן משא. נפסלו כולן לגמרי ובדעתו לעשות את כולן מחדש, הן בטלות לבגד. איסור לבישת הבגד בלי ציצית עומד, ואיסור הוצאה מצד החוטים אינו חל.**
-- **EN** — **The four tzitzit form one mitzvah and are all required. If one is missing or invalid, none fulfills the mitzvah, and the wearer violates the rule against wearing a four-cornered garment without tzitzit. Going out this way into a public domain on Shabbat incurs a sin offering for inadvertent carrying, because the remaining fringes are a load. If all are entirely invalid and the wearer intends to replace them all, they count as part of the garment. The tzitzit violation remains, but the threads no longer present a carrying violation.**
+- **HE** — **ארבע הציציות מצווה אחת ומעכבות זו את זו. חסרה אחת או נפסלה, כולן בטלות, והלובש בחול בגד ארבע כנפות כך עובר על חיוב ציצית. דין חיוב ציצית בשבת מתבאר בסעיף ז. היוצא כך בשבת לרשות הרבים חייב חטאת, שהציציות הנותרות הן משא. נפסלו כולן לגמרי ובדעתו לעשות את כולן מחדש, הן בטלות לבגד. איסור הלבישה בחול עומד, ואיסור הוצאה מצד החוטים אינו חל.**
+- **EN** — **The four tzitzit form one mitzvah and are all required. If one is missing or invalid, none fulfills the mitzvah, and someone wearing the four-cornered garment that way on a weekday violates the obligation of tzitzit. Se’if 7 discusses the obligation on Shabbat. Going out this way into a public domain on Shabbat incurs a sin offering for inadvertent carrying, because the remaining fringes are a load. If all are entirely invalid and the wearer intends to replace them all, they count as part of the garment. The weekday tzitzit prohibition remains, but the threads no longer present a carrying violation.**
 
 ### טעם הדין / Rationale
 
-- **HE** — תפילין של יד ושל ראש הן שתי מצוות נפרדות, ולכן אחת כשרה מקיימת מצווה לעצמה. לתוספות ולרמב״ם הציציות הנותרות חשובות כי בדעתו להשלים ולתקן, ואינן בטלות כשאר קשרים התלויים בבגד (שבת קל״ט ע״ב, ועיין סימן ש״א). רש״י תולה את חשיבותן בתכלת, ולפיו בזמן הזה שאין תכלת הן בטלות לבגד.
-- **EN** — The arm and head tefillin are separate mitzvot, so either fulfills a mitzvah on its own. For Tosafot and Rambam, the remaining tzitzit retain significance because the wearer intends to complete and repair the set. They thus differ from ordinary ties that count as part of the garment (Shabbat 139b and Siman 301). Rashi attributes their significance to tekhelet. On his view, the fringes are treated as part of the garment today, when there is no tekhelet.
+- **HE** — תפילין של יד ושל ראש הן שתי מצוות נפרדות, ולכן אחת כשרה מקיימת מצווה לעצמה. לתוספות ולרמב״ם הציציות הנותרות חשובות כי בדעתו להשלים ולתקן, ואינן בטלות כשאר קשרים התלויים בבגד (שבת קל״ט ע״ב, ועיין סימן ש״א). רש״י תולה את חשיבותן בתכלת, ולפיו בהיעדר תכלת הן בטלות לבגד.
+- **EN** — The arm and head tefillin are separate mitzvot, so either fulfills a mitzvah on its own. For Tosafot and Rambam, the remaining tzitzit retain significance because the wearer intends to complete and repair the set. They thus differ from ordinary ties that count as part of the garment (Shabbat 139b and Siman 301). Rashi attributes their significance to tekhelet. On his view, the fringes are treated as part of the garment when tekhelet is unavailable.
 
 ## סעיף 2 / Se’if 2
 
@@ -2690,8 +2690,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מצד הדין האמור, טלית קטן שוודאי אין בו השיעור בכלל האיסור (שיעורו בסימן ט״ז). העולם נוהגים היתר. המחבר מציע שאולי בבגד הפטור לגמרי החוטים חסרי חשיבות ובטלים לו. באר היטב מפנה לשו״ת רמ״א ק״י, שלא היה לפני המחבר לעיון.
-- **EN** — On the reasoning above, the prohibition includes wearing a tallit katan definitely below the required size (see Siman 16 for the measure). Common practice is lenient. The author suggests that the fringes may lack independent significance on a completely exempt garment and therefore count as part of it. Be’er Heitev cites Rema’s responsum 110, which the author did not have available to consult.
+- **HE** — מצד הדין האמור, טלית קטן שוודאי אין בו השיעור בכלל האיסור (שיעורו בסימן ט״ז). במקומו של בעל ערוך השולחן נהגו להקל. הוא מציע שאולי בבגד הפטור לגמרי החוטים חסרי חשיבות ובטלים לו. באר היטב מפנה לשו״ת רמ״א ק״י, שלא היה לפני המחבר לעיון.
+- **EN** — On the reasoning above, the prohibition includes wearing a tallit katan definitely below the required size (see Siman 16 for the measure). People in the Aruch HaShulchan’s community were lenient. He suggests that the fringes may lack independent significance on a completely exempt garment and therefore count as part of it. Be’er Heitev cites Rema’s responsum 110, which the author did not have available to consult.
 
 ## סעיף 3 / Se’if 3
 
@@ -2702,8 +2702,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — מעיקר הדין אפשר לסמוך על חזקת הכשרות גם לברכה. הצריכו בדיקה פעם ביום כדי שלא יישארו הציציות בלי בדיקה לעולם. המחבר מפנה לסימן ח׳, שם פקפק בעיקר חיוב הבדיקה.
-- **EN** — In principle, one could rely on the presumption of validity even for the blessing. A daily check was required to ensure the tzitzit are actually checked. The author refers to Siman 8, where he questions the checking requirement itself.
+- **HE** — מעיקר הדין אפשר לסמוך על חזקת הכשרות גם לברכה. לפי טעם ההוראה לבדוק, הבדיקה פעם ביום כדי שלא יישארו הציציות בלי בדיקה לעולם. המחבר מפנה לסימן ח׳, שם פקפק בעיקר חיוב הבדיקה.
+- **EN** — In principle, one could rely on the presumption of validity even for the blessing. The reason for calling for one daily check was to ensure that the tzitzit are checked at some point. The author refers to Siman 8, where he questions the checking requirement itself.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2726,8 +2726,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לפי דרך השולחן ערוך, המגלה בשבת ברשות הרבים שטליתו פסולה פושט אותה אף בשוק. בכרמלית אינו פושט עד ביתו. לפי מה שנוקטים שאין לנו רשות הרבים בזמן הזה, אינו פושט בשום מקום משום הוצאה. בשבת, אם מתבייש לישב בבית הכנסת בשעת התפילה בלי טלית, מותר אף ללבוש טלית שנמצאה פסולה בלא ברכה. בחול יכול לתקנה ואסור ללובשה.**
-- **EN** — **On the approach of Shulchan Aruch, one who discovers in a public domain on Shabbat that the tallit is invalid removes it even in the marketplace. In a karmelit one may keep it on until reaching home. On the view the author follows that there is no public domain in his time, carrying does not require removal anywhere. On Shabbat, someone embarrassed to sit in synagogue during prayer without a tallit may even put on a tallit found to be invalid without reciting a blessing. On a weekday, one can fix it and may not put it on as it is.**
+- **HE** — **לפי דרך השולחן ערוך, המגלה בשבת ברשות הרבים שטליתו פסולה פושט אותה אף בשוק. בכרמלית אינו פושט עד ביתו. לפי הדעה שבעל ערוך השולחן נוקט, שלא הייתה בזמנו רשות הרבים מן התורה, אינו פושט בשום מקום משום הוצאה. בשבת, אם מתבייש לישב בבית הכנסת בשעת התפילה בלי טלית, מותר אף ללבוש טלית שנמצאה פסולה בלא ברכה. בחול יכול לתקנה ואסור ללובשה.**
+- **EN** — **On the approach of Shulchan Aruch, one who discovers in a public domain on Shabbat that the tallit is invalid removes it even in the marketplace. In a karmelit one may keep it on until reaching home. On the view the author follows that there was no biblical public domain in his time, carrying does not require removal anywhere. On Shabbat, someone embarrassed to sit in synagogue during prayer without a tallit may even put on a tallit found to be invalid without reciting a blessing. On a weekday, one can fix it and may not put it on as it is.**
 
 ### טעם הדין / Rationale
 
@@ -2753,8 +2753,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, מצד חיוב ציצית אין איסור תורה ללבוש בגד ארבע כנפות בלי ציצית בשבת, וכן ביום טוב. משום כבוד הבריות הקלו בשבת גם ללבוש טלית פסולה לכתחילה, ואין צריך לפשוט אף טלית גדול. דיני הוצאה עומדים בפני עצמם. בחול אסור מן התורה, וחייב להסיר גם טלית קטן, אף אם עליו לפשוט את בגדיו לשם כך. מגן אברהם מביא היתר בטלית קטן גם בחול, והמחבר חולק.**
-- **EN** — **According to the author, the Torah’s tzitzit requirement does not prohibit wearing a four-cornered garment without tzitzit on Shabbat or Yom Tov. For human dignity, the Sages allowed putting on even an invalid tallit on Shabbat in the first place, and even a tallit gadol already worn may stay on. Carrying is governed by its own rules. On a weekday there is a Torah prohibition, and one must remove even a tallit katan, even if this requires undressing. Magen Avraham cites a leniency for a tallit katan even on a weekday, which the author rejects.**
+- **HE** — **לדעת בעל ערוך השולחן, מצד חיוב ציצית אין איסור תורה ללבוש בגד ארבע כנפות בלי ציצית בשבת, וכן ביום טוב. משום כבוד הבריות הקלו בשבת גם ללבוש טלית פסולה לכתחילה, ואין צריך לפשוט אף טלית גדול. דיני הוצאה עומדים בפני עצמם. בחול אסור מן התורה, וחייב להסיר גם טלית קטן, אף אם עליו לפשוט את בגדיו לשם כך. מגן אברהם מקל בטלית קטן אף בחול, ובעל ערוך השולחן חולק.**
+- **EN** — **According to the Aruch HaShulchan, the Torah’s tzitzit requirement does not prohibit wearing a four-cornered garment without tzitzit on Shabbat or Yom Tov. For human dignity, the Sages allowed putting on even an invalid tallit on Shabbat in the first place, and even a tallit gadol already worn may stay on. Carrying is governed by its own rules. On a weekday there is a Torah prohibition, and one must remove even a tallit katan, even if this requires undressing. Magen Avraham is lenient with a tallit katan even on a weekday, and the Aruch HaShulchan disagrees.**
 
 ### טעם הדין / Rationale
 

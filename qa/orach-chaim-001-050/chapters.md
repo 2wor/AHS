@@ -14,6 +14,7 @@
 | 10 | 22 | 20 | 3409 | 1755 → 1795 | 2710 → 2759 | 51.5% → 52.7% |
 | 11 | 26 | 22 | 3973 | 2388 → 2377 | 3804 → 3826 | 60.1% → 59.8% |
 | 12 | 12 | 10 | 1500 | 989 → 974 | 1527 → 1533 | 65.9% → 64.9% |
+| 13 | 7 | 5 | 1208 | 762 → 781 | 1196 → 1217 | 63.1% → 64.7% |
 
 ## Siman 1
 
@@ -77,3 +78,7 @@ Reconciled plying and intent in 1–8, the three measures in 11 with the customa
 ## Siman 12
 
 Reconciled the draft’s presentation of the apparent contradiction in Rambam at 5–7, the practical status of the first view and Rabbeinu Tam in 8–12, and the distinction between repairs prior to attachment and after invalidation. Preserved the Aruch HaShulchan’s open question in 10. Structural QA passed.
+
+## Siman 13
+
+Checked the distinction between wearing an invalid set and carrying its threads, the force of human dignity in a karmelit, and the Aruch HaShulchan’s Shabbat and weekday distinction. Reconciled the inspection discussion with 8:14–15. Structural QA passed.
