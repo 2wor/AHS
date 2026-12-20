@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 567
+- **Target:** Orach Chaim, Siman 568
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–566 passed editorial and structural review, totaling 6921 se’ifim.
+- **Review status:** Simanim 1–567 passed editorial and structural review, totaling 6925 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 567 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 568 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1261,3 +1261,5 @@ Siman 564 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 565 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Aneinu wording and placement, authority of the repetition, supplication and cantillation distinctions, and fast disclosure. Next is Orach Chaim 566:1.
 
 Siman 566 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Checked separate Aneinu and aliyah requirements across regular and occasional fasts, and reconciled reading schedules with the applicable exceptions. Next is Orach Chaim 567:1.
+
+Siman 567 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked tasting quantities and purpose, public-fast exceptions, oral rinsing conditions, chewing and saliva. Next is Orach Chaim 568:1.

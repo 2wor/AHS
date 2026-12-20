@@ -63875,3 +63875,48 @@
 
 - **HE** — בתענית ציבור נושאים כפיים במנחה, חוץ מיום הכיפורים משום נעילה. מנהגנו לשאת כפיים רק ביום טוב.
 - **EN** — The kohanim bless the congregation at Minchah of a communal fast except on Yom Kippur, when there is Ne’ilah. The local custom limits the priestly blessing to Yom Tov.
+
+# Orach Chaim — סימן 567
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית יחיד הטבח רשאי לטעום עד רביעית לבדיקת מלח ותבלין ובלבד שיפלוט. יש מתיר אף בכוונת הנאת החיך, והמחבר תמה. הנודר ממאכל אסור לטעמו.**
+- **EN** — **On an individual fast a cook may taste up to a revi’is to check salt or seasoning, provided it is spit out. Some permit tasting even for pleasure, which the author questions. A person who vowed to abstain from a particular food may not taste it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום הכיפורים ובתשעה באב אסור. שאר צומות כדין יחיד מעיקר הדין, ולרמ״א המנהג להחמיר בכל תענית ציבור.
+- **EN** — Tasting is forbidden on Yom Kippur and Tishah B’Av. The basic rule for other fixed fasts is like an individual fast, while Rema records the custom to be strict on all public fasts.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שטועם מעט מעט ופולט, ובסך הכל עד רביעית כל היום. ויש מתירים רביעית בבת אחת אם בטוח שלא יבלע. ליחוך מועט בלשון לבדוק מלח מותר כמנהג.**
+- **EN** — **Some allow tasting only a little at a time and spitting it out, up to a total of one revi’is all day. Others allow a revi’is at once if certain of avoiding swallowing. The customary practice of touching a tiny amount to the tongue to check the salt is permitted.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית ציבור אין נכון לשטוף לעומק הפה או לגרגר, שמא יבלע. מותר לדעת המחבר לנקות שיניים במים כשהוא שחוח ואין חשש בליעה, חוץ מתשעה באב ויום הכיפורים.**
+- **EN** — **On a public fast one should avoid rinsing deep in the mouth or gargling, for fear of swallowing. The author allows cleaning the teeth with water while bent forward when there is no concern of swallowing, except on Tishah B’Av and Yom Kippur.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתענית יחיד מותר לשטוף כדרכו ולפלוט אף ביותר מרביעית מים, שאין כוונת טעימה והנאה. בשאר משקים אסור משום הנאה, והמחבר מסתייג אף מהיתר חומץ למי שערב לו.
+- **EN** — On an individual fast one may rinse normally and spit out even more than a revi’is of water, since the purpose is not to taste or enjoy it. Other drinks are forbidden because they provide enjoyment. The author questions even allowing vinegar when the person enjoys it.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר ללעוס קינמון, שאר בשמים ועץ מתוק ללחלח הגרון ולפלוט, חוץ מיום הכיפורים. רוק מותר לבלוע אף ביום הכיפורים.**
+- **EN** — **Rema allows chewing cinnamon, other spices or sweet wood to moisten the throat and then spitting them out, except on Yom Kippur. One may swallow saliva even on Yom Kippur.**
+
+### טעם הדין / Rationale
+
+- **HE** — לעיסה זו כריח בעלמא, שאין בה לחלוחית מים.
+- **EN** — Such chewing resembles smelling a spice, as it does not supply liquid.
