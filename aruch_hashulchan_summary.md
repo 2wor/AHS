@@ -60687,3 +60687,33 @@
 
 - **HE** — **אין מיילדים בהמה ביום טוב אבל מסייעים לה: אוחזים בוולד שלא ייפול, נופחים באפו ונותנים דד בפיו. אם הרחיקה האם את ולדה, מזלפים מי שליה עליו ונותנים אגרוף מלח ברחמה כדי שתקרבנו. בבהמה טמאה אין עושים כך, שהתרופה אינה מועילה. מוקצה הותר מפני הצער או בטלטול מן הצד.**
 - **EN** — **Do not deliver an animal on Yom Tov, but assist by holding the newborn to prevent a fall, blowing into its nose and bringing a teat to its mouth. If the mother rejects it, sprinkle placental fluid on the newborn and place a fistful of salt in the mother’s womb to draw her to it. This treatment is not used for nonkosher animals, for which it does not help. Muktzeh is permitted because of the suffering or handled indirectly.**
+
+# Orach Chaim — סימן 524
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עולים באילן שמא יתלוש, ואין רוכבים על בהמה שמא יחתוך זמורה, ולירושלמי משום שביתת בהמתו כמבואר בסימן רמ״ו. אין שטים שמא יעשה כלי ציפה ללימוד שחייה.**
+- **EN** — **Do not climb a tree lest one detach something, or ride an animal lest one cut a branch. The Yerushalmi invokes the animal’s rest, discussed in Siman 246. Do not swim lest one make a flotation aid used to learn swimming.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מספקים כף על הירך או מטפחים כף אל כף, בכעס או בשמחה, ואין מרקדים, שמא יתקן כלי שיר. הרמב״ם מפרש הכאה בצלצול. נהגו להקל בריקוד, והמחבר משער שגם במחיאת כף, אולי מפני שאין בקיאים בתיקון כלי שיר.**
+- **EN** — **Do not slap a hand against the thigh, clap, or dance, lest one repair a musical instrument. Clapping applies whether in anger or joy. Rambam describes playing by striking a cymbal. The practice is to allow dancing, and the author thinks clapping too, perhaps because people lack the skill to repair instruments.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין דנים, מחרימים, מקדישים, מעריכים, מפרישים תרומות ומעשרות, מקדשים, כונסים לחופה, מייבמים או חולצים. לרבינו תם בלי אשה ובנים מותר לקדש, ורש״י, רמב״ם ורא״ש אוסרים. אין מגרשים אף בגט מוכן ובידי שליח. חולה מסוכן שמא אשתו תיזקק ליבם יכול לתת גט אף בשבת.**
+- **EN** — **Do not adjudicate, declare priestly dedications, consecrate, make valuation pledges, separate terumah and tithes, perform kiddushin or chuppah, or do yibbum or chalitzah. Rabbeinu Tam allows kiddushin for someone without a wife and children, while Rashi, Rambam and Rosh prohibit. A get may not be delivered even if prepared in advance and given by a messenger. If a dangerously ill man’s wife may become bound to a yavam, he may give a get even on Shabbos.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר ועשה אחד מאלה בשוגג או במזיד, המעשה חל. עיין חושן משפט סימן ר״ח לעניין מכירה בשבת.**
+- **EN** — **If one performed any of these acts inadvertently or deliberately, it takes effect. See Choshen Mishpat 208 on a Shabbos sale.**

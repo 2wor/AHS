@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 524
+- **Target:** Orach Chaim, Siman 525
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–523 passed editorial and structural review, totaling 6525 se’ifim.
+- **Review status:** Simanim 1–524 passed editorial and structural review, totaling 6529 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 524 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 525 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1171,3 +1171,5 @@ Siman 521 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 522 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked scope, conditions, exceptions and cited Shabbos comparisons against the whole siman. Next is Orach Chaim 523:1.
 
 Siman 523 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked scope, conditions, exceptions and cited Shabbos comparisons against the whole siman. Next is Orach Chaim 524:1.
+
+Siman 524 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the grounds and exceptions for each restriction and the operative result of each dispute. Next is Orach Chaim 525:1.
