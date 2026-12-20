@@ -11057,6 +11057,38 @@
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
       }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 629,
+      "expected_source_seif_count": 35,
+      "completed_verified_seif_count": 35,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:629",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0629.md",
+      "output_sha256": "46824023f7f5f1bdd46df58e57635a546ec50439b8c999fa4e1f6b2838f93afe",
+      "source_he_words": 4358,
+      "kitzur_he_words": 2893,
+      "he_compression_pct": 66.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se’if 19, 32, and 35: source refers to Rav Yosef Karo in the Shulchan Aruch (Se’if 8, 18, and 19) using the epithet רבינו הבית יוסף; rendered explicitly as Rav Yosef Karo in the Shulchan Aruch (with bracketed source notes in Se’ifim 32 and 35).",
+        "Se’if 24: source omits space after closing parenthesis in קל.)ועוד יתבאר.",
+        "Se’if 25: source prints הכשר זרעים ועכו״ם (likely censored print substitution for עבודה זרה, idolatry) in citing Chullin 16a; rendered as idolatry.",
+        "Se’if 26: source omits space between adjacent parentheticals in קל.)(וכן ראיה.",
+        "Se’if 35: source prints מגן אברהם סעיף קטן קכה (apparent typo for ס״ק כ״ה, §25); rendered as §25 with bracketed source note."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
+        "state": "pending_commit_and_push",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
     }
   ]
 }
