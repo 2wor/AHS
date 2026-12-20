@@ -12298,6 +12298,35 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 674,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:674",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0674.md",
+      "output_sha256": "2f68bd1e5cc62edbbfca83649c36223c3ac9d230f2da1582cafebd0f6092aafd",
+      "source_he_words": 579,
+      "kitzur_he_words": 367,
+      "he_compression_pct": 63.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "674:2 — Author notes Rema’s stringency against lighting directly lamp-to-lamp (and Magen Avraham’s regarding relighting an extinguished lamp) rests on weak reasons (טעמים חלושים), yet retains it as binding established custom.",
+        "674:3 — Author leaves וצריך עיון on Gra s.k. 5’s link between synagogue mutual lighting and mitzvot canceling each other out / splinter intermediary, and leaves Magen Avraham’s reading of the Mordechai as צריכים עיון (citing Pri Megadim and Hagahat HaRM Tiktin)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
