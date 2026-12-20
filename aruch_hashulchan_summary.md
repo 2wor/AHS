@@ -64253,3 +64253,24 @@
 
 - **HE** — **המקבל שלא לאכול בשר לכמה ימים אסור אף בשבת ויום טוב, שאין חיוב בבשר דווקא, אלא אם אומר שלא התכוון להם. בקבלת ציבור הולכים אחר כוונת בית דין, וכן ביין, שכר, דגים ושאר מאכלים.**
 - **EN** — **One who undertakes to abstain from meat for several days must do so even on Shabbos and Yom Tov, since there is no specific requirement to eat meat, unless one says those days were excluded. For a communal undertaking, follow the court’s intent. The same applies to wine, beer, fish and other foods.**
+
+# Orach Chaim — סימן 573
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטלה מגילת תענית אחר החורבן, ומותר להתענות בימיה ובסמוכים להם חוץ מחנוכה ופורים עצמם. אף לפני חנוכה ופורים ולאחריהם מותר. לפני שבתות, ימים טובים וראשי חודשים ולאחריהם היו מתענים אף בזמן המקדש.**
+- **EN** — **Megillas Ta’anis ceased to govern after the destruction. Fasting is permitted on and around its dates except on Chanukah and Purim themselves. Fasting is permitted before and after those two holidays. Before and after Shabbos, Yom Tov and Rosh Chodesh, fasting was permitted even in Temple times.**
+
+### טעם הדין / Rationale
+
+- **HE** — איסור הימים הסמוכים בזמן המקדש היה לחיזוק מועדים דרבנן, וחיוב תורה אינו צריך חיזוק. בגמרא משמע כן גם בראש חודש, ועיין סימן תקע.
+- **EN** — Temple-era restrictions on surrounding days strengthened rabbinic festivals. Torah obligations need no such reinforcement. The Gemara likewise implies Torah status for Rosh Chodesh. See Siman 570.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חתן אינו מתענה בחנוכה. בניסן מתענה ביום חופתו אף בראש חודש ניסן, וכן בל״ג בעומר, בימי הגבלה ובין יום הכיפורים לסוכות. באסרו חג, בט״ו באב ובט״ו בשבט אינו מתענה, שהם נזכרים בגמרא.**
+- **EN** — **A groom does not fast on Chanukah. He observes the wedding-day fast in Nisan even on Rosh Chodesh Nisan, and likewise on Lag Ba’Omer, the three preparatory days before Shavuos and between Yom Kippur and Sukkos. He does not fast on Isru Chag, 15 Av or 15 Shevat because those days are mentioned in the Gemara.**
