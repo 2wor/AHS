@@ -54847,3 +54847,223 @@
 
 - **HE** — **מנהג הרמב״ם והגאונים לשטוף בצונן מיד אחר הגעלה ואין לשנות. אם לא שטף אין הדבר מעכב. המחבר סומך את המנהג על מריקה בחמין ושטיפה בצונן בקדשים, ולא על חשש בליעה בזמן הקצר שאחרי ההוצאה.**
 - **EN** — **The practice stated by Rambam and the Geonim is to rinse in cold water immediately after boiling, and should be retained. Omitting the rinse does not invalidate kashering. The author connects the custom to hot scouring and cold rinsing of sacrificial vessels, rather than to reabsorption in the short interval after removal.**
+
+# Orach Chaim — סימן 453
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאים ידי מצת הלילה הראשון בחיטים, שעורים, כוסמין, שיפון ושיבולת שועל. כזית מצטרף מכולם אף שאינם נילושים יחד, שכולם לחם. אין זה כדין חלה, שאין מפרישים ממין על שאינו מינו.**
+- **EN** — **The first-night matzah obligation can be fulfilled with wheat, barley, spelt, rye or oats. Portions from these kinds combine into a kezayis even if kneaded separately, since all count as bread. Challah differs, because one kind cannot be separated for another.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רק חמשת מיני דגן באים לידי חימוץ. אורז, דוחן, פולים ועדשים אינם חמץ, אפילו נילושו ברותחים ונתפחו כשהם מכוסים, שהרי הם מסריחים ולא מחמיצים. לכן מן הדין מותרים בתבשיל ואינם כשרים למצת מצוה, שהתורה הצמידה מצה לחמץ.**
+- **EN** — **Only the five grains can turn into chametz. Rice, millet, beans and lentils do not, even if kneaded in hot water and allowed to swell under a cover, because they spoil rather than become chametz. They may therefore be cooked by strict law but cannot serve for mitzvah matzah, which the Torah links to chametz.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוסמת הקרויה רעצק״א, תירס ופולים לבנים הם קטניות. גריסי שעורים ושיבולת שועל שנשרו במים, וכן גאגעלא״ך משעורים שנדוכו עם מים, הם חמץ. גריסי פנינה אינם צריכים מים מעיקר העשייה, אבל כשמרטיבים אותם, וכן חיטים ושעורים שהרטיבו, הם חמץ ואסורים בהשהייה. סאג״ע שבמקומו נעשה מקמח חיטים והוא חמץ.**
+- **EN** — **Buckwheat known as rechka, maize and white beans are kitniyos. Barley and oat groats that were soaked, and crushed barley groats made with water, are chametz. Pearl barley does not intrinsically require water, but when wetted it is chametz and may not be kept, as with wetted wheat and barley. The product known locally as sago was made from wheat flour and is chametz.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שאורז וקטניות מותרים מעיקר הדין, קיבלו אבותינו שלא לאוכלם בפסח, ואין לבטל מנהג שנקבע לסייג.**
+- **EN** — **Although rice and kitniyos are permitted by strict law, the ancestors accepted a custom not to eat them on Pesach. A custom adopted as a safeguard may not be rescinded.**
+
+### טעם הדין / Rationale
+
+- **HE** — גרעיני דגן מתערבים בקטניות, ועוד שדייסות דגן וקטניות דומות, וכן עיסות מקטניות דומות לעיסת דגן, כגון לחם תירס.
+- **EN** — Grain kernels become mixed into kitniyos. Grain and kitniyos porridges also look alike, as do grain and kitniyos doughs such as maize dough used for bread.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי נחלקו רבי יוחנן בן נורי וחכמים אם עיסת אורז מחמיצה או מסרחת, אף לאחר בדיקה. מזה המחבר למד כמה בקל אפשר לטעות בדמיון לדגן.
+- **EN** — In the Yerushalmi, Rabbi Yochanan ben Nuri and the Sages disagree whether rice dough becomes chametz or spoils even after examining it. The author infers how easily something can be mistaken for a leavening grain.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במדינות אשכנז, צרפת, רוסיה ופולין קיבלו מנהג קטניות עליהם ועל זרעם, ויש מדינות שלא נהגו. בשנת בצורת כשהעניים רעבים חכמי המקום ובראשם מרא דאתרא רשאים להתיר לאותו פסח. משנתרבו תפוחי אדמה כתב המחבר שאין לכך הכרח כבעבר.**
+- **EN** — **The communities of Germany, France, Russia and Poland accepted the kitniyos custom for themselves and their descendants. Other places did not. In a famine when the poor lack bread, the local sages and their leading rabbi may permit kitniyos for that Pesach. With widespread potatoes, the author says such permission is less necessary.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעט קטניות שנפלו לתבשיל אינן אוסרות, ומסלקן. מותר להדליק בשמנן, ואם נפל ממנו לתבשיל אינו אוסר. מהרי״ל חשש לשמן שנכתש בכלי ששורים בו שעורים, והמגן אברהם הקל מפני שנתבטל קודם החג ואינו חריף.**
+- **EN** — **A small amount of kitniyos that fell into a dish does not prohibit it. Remove what fell in. Their oil may be burned for light and does not prohibit a dish if it falls in. Maharil was concerned for oil pressed in a mortar used for soaking barley. Magen Avraham was lenient because any trace was nullified before Pesach and the oil is not sharp.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטניות וכוסמת מותר להשהות, ליהנות, לקנות ולמכור בחול המועד. גריסים שעיבודם במים הם חמץ ואסורים בבל ייראה. גרעיני דגן יבשים מותר לקנות ולמכור. בקמח צריך לברר אם הדגן נרטב, שקמח חיטה פעמים שנרטב וקמח שיפון במקומו בדרך כלל לא.**
+- **EN** — **Kitniyos and buckwheat may be kept, used for benefit, bought and sold on Chol Hamoed. Groats processed with water are chametz subject to bal yera’eh. Dry grain may be bought and sold. For flour ascertain whether the grain was wetted. Wheat flour often came from wetted grain, whereas rye flour in the author’s community generally did not.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אקליז״א, אניס וכוסברה אינם קטניות. יש נמנעים מאניס וקימל עד יום טוב אחרון מפני קושי הברירה, ויש מחלקים בין קימל מתורבת לקימל שדה. אין להחמיר בהם הרבה. במינים שאינם אוסרים בתבשיל די שאינם רוב, ואין צריך שישים. אם נמצאו במצה אפויה אוסרים אותה, כמבואר בסימן ת״ס.**
+- **EN** — **Rema excludes the seeds called akliza, anise and coriander from kitniyos. Some avoid anise and caraway until the final Yom Tov because checking them is difficult. Some distinguish cultivated caraway from field caraway. Do not be overly stringent with these. Where the seeds do not prohibit a dish, they need only be the minority, without sixty to one. If found in baked matzah they prohibit that matzah, as discussed in Siman 460.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיסת חיטים ואורז שיש בה טעם דגן כשרה למצת מצוה. לראב״ד ולרשב״א צריך כזית דגן בכדי אכילת פרס. לרמב״ן ולרא״ש בדעת הירושלמי אף בפחות, שהאורז נגרר אחר החיטה ונעשה כמותה. דין זה אינו במינים אחרים. בירושלמי נחלקו אם צריך רוב דגן, ולמעשה יש להחמיר.**
+- **EN** — **Wheat-and-rice dough that tastes of wheat is valid for mitzvah matzah. Raavad and Rashba require a kezayis of grain per pras. Ramban and Rosh, based on the Yerushalmi, allow less because the rice takes on the wheat’s status. This does not extend to other kinds. The Yerushalmi disputes whether grain must be the majority, and in practice the author calls for stringency.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — רבנו פרץ הביא מנהג לבדוק חיטה חיטה מנשיכת עכבר. יש מדמים את רוקו למי פירות ויש חוששים כרוק אדם. הטור מקל משום שאין חשש סביר שתתחמץ חיטה קשה ממעט רוק, ועוד שהנשוכות בטלות בטחינה שאינה מכוונת לבטל. המחבר מוכיח שרוק בעלי חיים כמי פירות, שלא כרוק אדם.
+- **EN** — Rabbeinu Peretz cites the custom of checking grain by grain for mouse bites. Some compare mouse saliva to fruit juice, while others treat it like human saliva. Tur is lenient because a little saliva is unlikely to ferment a hard kernel and the bitten kernels are nullified in milling that was not done to nullify them. The author adduces proof that animal saliva, unlike human saliva, is like fruit juice.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א נשיכת עכברים אינה מחמיצה ולכן אין צריך שישים; לטעם הביטול שבטור צריך שישים. קמח בקמח שאינו ניכר נחשב לח בלח, ובטל בטחינה קודם הפסח ואינו חוזר וניעור לרמ״א, שלא כקמח לח שנתייבש בגושים. אין צורך לחפש תבואה צמוחה כשאין ידוע ריבוי ויש שישים כנגדה, ועדיף לאפות קודם פסח.**
+- **EN** — **Rashba holds that mouse bites do not cause fermentation and thus no sixty to one is needed. It is needed under Tur’s alternative rationale of nullification. Indistinguishably mixed flour counts like liquid in liquid, so milling before Pesach can effect nullification without reemergence under Rema. This differs from damp flour that dried into distinct clumps. Sprouted kernels need not be sought when none are known to be numerous and there is sixty to one against them. Baking before Pesach is preferable.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרי״ף מצריך שימור לשם מצת מצוה משעת קצירה שלא יגיעו מים. הרא״ש והשאילתות מצריכים משעת טחינה, שאז התבואה מתקרבת למים בריחיים של מים. שימור לשמה נעשה בידי ישראל גדול, ולא במסירת הדבר לאינו יהודי, חרש, שוטה או קטן.**
+- **EN** — **Rif requires guarding the grain against water for the sake of mitzvah matzah from harvest. Rosh and the She’iltos require this from milling, when grain approaches water at a water mill. Intentional guarding is done by a competent adult Jew rather than leaving it to a non-Jew, a halachically deaf person, someone lacking legal capacity, or a minor.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שהש״ס הזכיר שימור משעת לישה לדעה החולקת על רבא משום שטחנו בעיקר ביד, בבהמה או ברוח, והקרבה למים התחילה בלישה. בריחיים של מים מתחילה בטחינה, ולכן אז נצרך שימור לשמה ולא זהירות בלבד.
+- **EN** — The author explains that the Talmud mentions kneading as the start of guarding according to the view opposing Rava because mills generally used human, animal or wind power, so exposure to water began at kneading. At water mills it begins at milling, requiring guarding with intent at that stage rather than mere caution.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש בשם השאילתות אם לש אינו יהודי, חרש, שוטה או קטן, אינו יוצא אף שישראל גדול שמר ואפה. השימור לשמה נמשך משעת תחילתו בטחינה עד גמר האפייה.**
+- **EN** — **Rosh cites the She’iltos that matzah kneaded by a non-Jew, a halachically deaf person, someone lacking legal capacity, or a minor does not fulfill the obligation even if a competent adult Jew later guarded and baked it. Intentional guarding runs from milling through completion of baking.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע עוד שלפי הרא״ש שימור הלישה הובא בגמרא רק בדחייה, ולמסקנה צריך שימור לפניה, דהיינו בטחינה. הר״ן מציע שאף לשיטת הרי״ף בדיעבד לוקח חיטים מן השוק ושומרן לשמה קודם לישה.
+- **EN** — The author also suggests that for Rosh the Gemara mentioned guarding at kneading only to deflect an argument, while in conclusion guarding must begin beforehand, at milling. Ran suggests that even under Rif the obligation can be fulfilled after the fact with grain from the market guarded with intent before kneading.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גאון שהובא בר״ן ובטור מתיר בשעת הדחק לצאת בקמח מן השוק, שאין מחזיקים בו איסור. לר״ן אפשר ששימור בשעת לישה מועיל בדיעבד. למחבר הוא מועיל לדעה החולקת על רבא, ולכתחילה חוששים לשימור משעת קצירה.**
+- **EN** — **A Gaon quoted by Ran and Tur allows using market flour for mitzvah matzah in pressing circumstances, because it is not presumed prohibited. Ran suggests that guarding from kneading may work after the fact. The author assigns this to the opinion opposing Rava and adopts guarding from harvest as the preferred practice.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוב לשמור חיטי מצת מצוה משעת קצירה, ולפחות משעת טחינה, ובשעת הדחק מותר קמח מן השוק. לב״ח עושה כל שימור שביכולתו, ואם אי אפשר בטחינה מתחיל בלישה. במקום שרוחצים את החיטים קודם הטחינה, אין לקנות קמח מן השוק אף בשעת הדחק.**
+- **EN** — **Prefer to guard grain for mitzvah matzah from harvest, or at least from milling. Market flour may be used in pressing circumstances. Bach reads the duty as beginning at the earliest available stage, and at kneading if guarding at milling was unavailable. Where grain is washed before milling, do not use market flour even in pressing circumstances.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ולר״ן שימור לשמה מעכב בכזית מצת מצוה בלילה הראשון. בשאר מצות די בידיעה שלא החמיצו, בלי שימור לשם מצוה. חרש, שוטה, קטן ואינו יהודי אינם בני לשמה. לאור זרוע סתם מעשה ישראל לשמה.**
+- **EN** — **Rashi and Ran require intentional guarding for the first night’s kezayis of mitzvah matzah. Other matzah need only be known not to have fermented, without mitzvah intent. A non-Jew, a halachically deaf person, a person without legal capacity and a minor cannot supply the required intent. Or Zarua presumes a Jew’s unqualified act has that intent.**
+
+## סעיף 19 / Se’if 19
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשיטת המצריכים לשמה רק בלילה הראשון, הפרי חדש אינו מצריך התרה להפסיק לאכול שמורה משעת קצירה בשאר הימים, כי היא מעלה יתירה. יש מצריכים התרה.
+- **EN** — Under the view that intentional guarding concerns the first night alone, Pri Chadash treats harvest-guarded matzah on the other days as an extra practice and does not require annulment to stop it. Some require annulment.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר הרי״ף והרמב״ם מצריכים מצה שמורה לכל ימי הפסח. שימורם אינו כוונת מצוה אלא זהירות מחימוץ. ברי״ף רָבָא אומר להפוך ״לשום מצה״, והרי״ף מפרש להיזהר שלא יבואו עליה מים אחר הקצירה.**
+- **EN** — **The author understands Rif and Rambam to require guarded matzah throughout Pesach. The guarding consists of protecting it from chametz rather than mitzvah intent. In Rif’s text Rava directs handling the sheaves “for matzah,” and Rif explains this as keeping water away after harvest.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ברמב״ם תקנת השימור מחימוץ נאמרה בדגן שאוכלים ממנו כל הפסח אחר שנקצר. לדעת המחבר לכן אין הרי״ף והרמב״ם מתירים בצק שנילוש לפנינו בלי שימור מקצירה. אם אין שמורה די לכל החג, ישיג לפחות לכזית הראשון, אבל כשמצויה חייב לשיטתם לשאר הימים.**
+- **EN** — **Rambam applies guarding from fermentation to the entire supply of grain eaten on Pesach after harvest. The author thus explains why Rif and Rambam omit permission for dough kneaded before us without prior guarding. If there is not enough guarded matzah for the festival, secure it at least for the first kezayis. When available, their view requires it on the other days.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רב האי מתיר מצה שאפה אינו יהודי בפני ישראל בשימור כראוי. לדעת המחבר כוונתו כשיטת הרי״ף והרמב״ם שהעיקר שמירה מחמץ ולא לשמה. הרא״ש כתב שבעלי מעשה מחמירים ללוש ולאפות בעצמם כדברי הגאונים המחמירים.**
+- **EN** — **Rav Hai permits matzah baked by a non-Jew before a Jew with proper guarding. The author explains this in line with Rif and Rambam, requiring guarding from chametz rather than intent. Rosh reports that meticulous people knead and bake themselves, following the stringent Geonim.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כדי לצאת לכל השיטות ראוי לשמור חיטים מחימוץ משעת הקצירה לכל הפסח, כדעת הרי״ף והרמב״ם. לכזית בלילה הראשון לוקח מקצת שנקצרו לשם מצת מצוה, וטוחן, לש ואופה לשמה בידי ישראל גדול. יש מצריכים לשמה משעת קצירה, יש די להם בטחינה, ויש די להם בלישה.**
+- **EN** — **To satisfy all views, use grain guarded against fermentation from harvest throughout Pesach, as Rif and Rambam require. For the first night’s kezayis, use grain harvested for mitzvah matzah and have a competent adult Jew mill, knead and bake it with that intent. Some require intent beginning at harvest, while others start at milling or kneading.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן הגמרא היו בקיאים בלתיתת חיטים, אבל כבר בימי רבנן סבוראי אסרו מפני שאין אנו בקיאים, אף בחיטה וכל שכן בשעורה הרכה. נהגו לאפות מצה מחיטים הקשות, שבצקן נדבק פחות. חיטים ושאר תבואה שנרטבו מחזיקים כחמץ גמור.**
+- **EN** — **In Talmudic times people knew how to wash wheat without fermentation. Since the Savoraim this has been forbidden due to loss of expertise, even with wheat and all the more with softer barley. The custom is to bake matzah from hard wheat, whose dough is less sticky. Wheat and other grains that were wetted are treated as actual chametz.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שק שהיה בו קמח אף פעם אחת, מתיר כל התפרים והקצוות ומסיר טלאים קודם הכיבוס, מכבס ומשפשף היטב ואחר כך תופר. טוב להשתמש בחדשים כשאפשר. בלי התרת תפרים הכיבוס אינו מועיל אף בדיעבד. כן בשק של קמח פסח משנה קודמת כשמכבסו לשנה אחרת.**
+- **EN** — **A sack used for flour even once must have every seam and edge opened and patches removed before thorough laundering and scrubbing. Sew it afterward. New sacks are preferable when possible. Laundering without opening the seams is ineffective even after the fact. The same applies when laundering a prior year’s Pesach flour sack for reuse.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוליך שקי הקמח על בהמה, מפריד באוכף, עור עב או בגד עב מחמת זיעה, שמא תצטרף למי הלישה ותזרז חימוץ. בעגלה או במסילה יש להגן על השקים היטב מלמטה ומלמעלה מפני שלג וגשם, ובפרט בזמן הטעינה והפריקה.**
+- **EN** — **When carrying flour sacks on an animal, separate them with a saddle, thick leather or heavy cloth to avoid sweat that could combine with kneading water and hasten fermentation. In a wagon or by rail, protect the sacks well above and below from snow and rain, especially when loading and unloading.**
+
+## סעיף 27 / Se’if 27
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א אין מניחים הרבה שקי קמח זה על זה לכתחילה כשאפשר, מחשש חימום אם ילושו מיד. המחבר מקל בשקים שבמקומו שאינם מתחממים כך, ויש מרווח של שעות או ימים עד הלישה.
+- **EN** — Rema prefers not stacking many flour sacks when avoidable, lest flour heat up and be kneaded immediately. The author is lenient for the local sacks, which do not heat up in that way, and because hours or days elapse before kneading.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנקים את הריחיים מתבואה לתותה, ואת הטחינה הראשונה שומרים לאחר הפסח. טוב לשמור את הטחינה בעצמו, ואם לאו מעמיד בן תורה ירא ה׳ ולא קטן. כשיש אבק מתבואה לתותה, אין טוחנים לפסח אף בריחיים אחרות באותו חדר. במכונות השונות משגיחים בכל מקום של לחות, בצק מצטבר או חמימות.**
+- **EN** — **Clean the mill of any water-treated grain and put its first grinding aside until after Pesach. Preferably supervise the milling personally. Otherwise appoint a knowledgeable, observant adult rather than a minor. Where dust from water-treated grain circulates, do not mill for Pesach even in a separate mill in the room. On different machines, monitor anywhere moisture, accumulated dough, or heat can occur.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוחנים מבעוד זמן שיתקרר הקמח. יש אומרים שלושה ימים ויש אומרים לינת לילה. העיקר לפחות מעת לעת, ולכתחילה שני מעת לעת. בדיעבד אין זה מעכב. טחן ולש בערב פסח עצמו, יש אוסרים אף בדיעבד מפני חום הקמח, ויש מתירים מפני שמתקרר בניפוי.**
+- **EN** — **Mill far enough in advance for the flour to cool. Some require three days and others an overnight rest. The main ruling is at least twenty-four hours, preferably forty-eight. Omission does not invalidate the flour after the fact. If milling and kneading both occurred on Erev Pesach, some forbid even after the fact because of the flour’s heat, while others permit on the ground that sifting cools it.**
+
+### טעם הדין / Rationale
+
+- **HE** — חום בלי מים אינו מחמיץ. החשש בחום הקמח הוא כשהוא מצטרף למים בלישה.
+- **EN** — Heat without water does not cause fermentation. The concern arises when warm flour is mixed with kneading water.

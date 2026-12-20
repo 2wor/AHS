@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 453
+- **Target:** Orach Chaim, Siman 454
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–452 passed editorial and structural review, totaling 5781 se’ifim.
+- **Review status:** Simanim 1–453 passed editorial and structural review, totaling 5810 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 453 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 454 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1017,3 +1017,5 @@ Siman 450 is complete. All 15 se’ifim passed Hebrew source, bilingual, and str
 Siman 451 is complete. All 52 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled material and heat thresholds, routine and incidental use, fissures, barrels and tools, surface contact, and the glass customs. Next is Orach Chaim 452:1.
 
 Siman 452 is complete. All 20 se’ifim passed Hebrew source, bilingual, and structural QA. Checked absorption classifications, boiling vessel and sequence, time cutoffs, all contact surfaces, water, and final rinse. Next is Orach Chaim 453:1.
+
+Siman 453 is complete. All 29 se’ifim passed Hebrew source, bilingual, and structural QA. Verified species and exceptions, community kitniyos practice, guarding and intent disputes, sacks and transport, and milling safeguards. Next is Orach Chaim 454:1.
