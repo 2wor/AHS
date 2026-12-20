@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 473
+- **Target:** Orach Chaim, Siman 474
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–472 passed editorial and structural review, totaling 6031 se’ifim.
+- **Review status:** Simanim 1–473 passed editorial and structural review, totaling 6057 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 473 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 474 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1061,3 +1061,5 @@ Siman 470 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 471 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled timing, personal appetite and food and drink categories, children and festival preparations. Next is Orach Chaim 472:1.
 
 Siman 472 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Verified nightfall, freedom and teaching practices, reclining categories and repetition, and the sequence, measures and obligations of the cups. Next is Orach Chaim 473:1.
+
+Siman 473 is complete. All 26 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled Kiddush and Havdalah sequence, matzah and maror, charoses and karpas, questions, cup customs and Hallel. Next is Orach Chaim 474:1.

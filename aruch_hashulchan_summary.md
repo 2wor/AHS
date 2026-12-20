@@ -56732,3 +56732,212 @@
 
 - **HE** — נותן כוס לכל אחד, ולילדים בני חמש או שש שהגיעו לחינוך אף לבנות, ודי בכוס קטנה ובשתייה מועטת. אם לא נתן אינו מעכב. אין לקחת כוס צרת פה למבוגר שלא יוכל לשתות רביעית כאחת, ובילדים אין קפידא.
 - **EN** — Give each participant a cup, including boys and girls old enough for training at about five or six. A small cup and drinking a little suffice for children, and omission does not invalidate. Avoid a narrow-mouthed cup for an adult who cannot drink a revi’is from it at once. For children it is immaterial.
+
+# Orach Chaim — סימן 473
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כוס ראשונה מקדש, מברך הגפן, קידוש ו״שהחיינו״ ושותה. שכח ״שהחיינו״ מברך כשנזכר כל החג ואף בלי כוס. בירך בשני ולא בראשון, נפטר גם מן הראשון. בירך בראשון ושכח בשני, משלים כשנזכר משום ספק היום. הגדה, מצה ומרור אין להם תשלומין אחר ליל חיובם.**
+- **EN** — **On the first cup say Hagafen, Kiddush and Shehecheyanu and drink. If Shehecheyanu was omitted, say it whenever remembered during the festival, even without a cup. The second night’s Shehecheyanu covers the first if omitted then. If said on the first and omitted on the second, make it up because of the doubt underlying the second day. Haggadah, matzah and maror have no makeup after their appointed night.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לטור אין ברכת ״שעשה נסים״ בפסח מפני שמספרים את הנסים ומברכים ״אשר גאלנו״. המחבר מקשה שבמגילה מברכים תחילה וסוף.
+- **EN** — Tur explains that no blessing for miracles is said on Pesach because the Haggadah recounts the miracles and concludes with Asher Ge’alanu. The author asks why Pesach should differ from Megillah, which has blessings before and after.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — מהרי״ל מחלק בין מצוה מן התורה למצוה דרבנן. המחבר מבאר שסיפור הנסים עצמו מצות תורה, וברכת ״שעשה נסים״ היתה כסיפור נוסף. ״אשר גאלנו״ מכוונת בעיקר להגעה למצוות מצה ומרור.
+- **EN** — Maharil distinguishes a Torah command from rabbinic mitzvos. The author explains that recounting the miracles is itself the Torah command, so a blessing for miracles would repeat the recounting. Asher Ge’alanu chiefly marks reaching the time to eat matzah and maror.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת אומר ״ויכלו״. במוצאי שבת אומר הבדלה אחר קידוש מיושב, בלי בשמים, שיום טוב מיישב את הדעת. חותם בהבדלה בין קודש לקודש, ומזכיר קדושת שבת, יום טוב וישראל.**
+- **EN** — **On Shabbos say Vayechulu. When the Seder begins after Shabbos, say Havdalah after Kiddush while seated, without spices, as Yom Tov itself restores the spirits. Conclude by distinguishing one sanctity from another, mentioning the sanctities of Shabbos, Yom Tov and Israel.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבנו תם מנה שבע הבדלות בנוסח, ובהן שבת ויום טוב, ישראל ולויים, ולויים וכהנים.
+- **EN** — Rabbeinu Tam counts seven distinctions in the formula, including between Shabbos and Yom Tov, between Israel and the Leviim, and between Leviim and kohanim.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי שבת הסדר יקנה״ז: יין, קידוש, נר, הבדלה וזמן. שכח הבדלה ונזכר באמצע ההגדה, משלים עד ״גאל ישראל״ ומבדיל על כוס שני, שלא יוסיף כוס או יפסיק לפני השתייה. נזכר בסעודה מפסיק מיד ומבדיל, ומברך הגפן רק אם לא התכוון לשתות יין בסעודה.**
+- **EN** — **When the Seder follows Shabbos the order is wine, Kiddush, flame, Havdalah and Shehecheyanu. If Havdalah was omitted and remembered during Haggadah, finish through Ga’al Yisrael and say Havdalah over cup two, avoiding an extra cup or an interruption before drinking. If remembered during the meal, stop and say Havdalah immediately. Say Hagafen only if no wine had been intended during the meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נזכר אחר ברכת המזון או הלל, מבדיל על הכוס השייכת אז ועולה לשניהם. באמצע ברכת המזון והלל אינו מפסיק.
+- **EN** — If remembered after Birkas Hamazon or Hallel, use the cup then due for both purposes. Do not interrupt midway through Birkas Hamazon or Hallel.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נוטלים לפני קידוש, לא לסעודה שההגדה מפסקת ולא לכרפס כדי שלא ייראה שקידוש צריך נטילה. ידיים שאינן נקיות רוחץ מעט בלי ברכה. נטל קודם קידוש, עיקר שאינו חוזר ונוטל לטיבול. מזיגה בידי אחר דרך חירות, ובמקומו נהגו למזוג לעצמם.**
+- **EN** — **Do not wash before Kiddush, whether for the meal, because Haggadah intervenes, or for karpas, lest washing appear required for Kiddush. If hands are dirty rinse a little without a blessing. If he washed before Kiddush, the main ruling does not require washing again for the dipping. Pouring for another signifies freedom, but locally each person poured for himself.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שותה כוס קידוש בהסיבה, וברכה אחרונה לאחר הלל מכסה את הכוסות. דין חזרה בלא הסיבה בסימן הקודם. אין להוסיף יין בין ראשון לשני כשנדרשת ברכה חדשה, ובמנהג המחבר אפשר בדעתו מראש ואף אז ראוי להימנע אלא לצורך גדול מחשש שכרות והפרעת הסדר. בין שלישי לרביעי אינו שותה. לצמא מתיר מים בלי ברכה, שהיין פוטרם.**
+- **EN** — **Drink the Kiddush cup reclining, and the concluding blessing after Hallel covers the cups. See the previous siman for failure to recline. Do not add wine between the first two cups if it requires a new blessing. Under the author’s practice prior intent can permit it, but avoid it unless greatly needed lest intoxication interfere with the Seder. Do not drink between the third and fourth. The author allows plain water when thirsty, covered by the wine blessing.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, רמב״ם ורשב״א שתי מצות מספיקות, אחת שלמה ואחת פרוסה. בה״ג מצריך שלוש בשבת. לרא״ש ותוספות שלוש משום לחם משנה ופרוסה, וכן המנהג, ויש בזה זכר לשלוש חלות תודה מעישרון.**
+- **EN** — **Rif, Rambam and Rashba suffice with two matzos, leaving a whole and a broken one. Behag requires three on Shabbos. Rosh and Tosafos require three to preserve two whole loaves plus the broken one, and this is the custom. It also recalls three thanksgiving loaves from one issaron.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מביאים שלוש מצות, מרור, חרוסת, כרפס או ירק אחר, חומץ או מי מלח ושני תבשילים זכר לפסח ולחגיגה. נוהגים בשר וביצה, וראוי בשר זרוע, ובמקומו בשר על עצם. לשולחן ערוך הבשר צלוי והביצה מבושלת, ולרמ״א גם צלויה. במנהג המחבר שניהם מבושלים כדי שייאכלו, שאין אוכלים בשר צלי בלילה ואין יום טוב מכין לחברו.**
+- **EN** — **Bring three matzos, maror, charoses, karpas or another vegetable, vinegar or salt water, and two dishes recalling the Pesach and festival offerings. Meat and an egg are customary. The foreleg is preferred, with meat on a bone used locally. The Shulchan Aruch has roast meat and a boiled egg. Rema permits a roasted egg. The author’s community boiled both so they could be eaten, since roast meat is avoided at the Seder and one Yom Tov may not prepare for the next.**
+
+## סעיף 10 / Se’if 10
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכרפס לוקחים בצל, צנון, תפוח אדמה או ירק אחר שברכתו האדמה. כרפס רומז לששים ריבוא שעבדו בפרך. מכין מי מלח לפני שבת, ואם שכח עושה מעט הנצרך לסעודה זו.
+- **EN** — Use onion, radish, potato or another vegetable whose blessing is Ha’adamah for karpas. The word alludes to the six hundred thousand subjected to forced labor. Prepare salt water before Shabbos. If omitted, make only a little for this meal.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסדר הקערה בלי לעבור על המצוות: כרפס ומי מלח קודמים, מצה לפני מרור, ומרור וחרוסת לפני התבשילים. במנהג המחבר הזרוע בימין למעלה והביצה בשמאל, מרור באמצע למטה מהם. למטה חרוסת בימין, כרפס נמוך מעט בשמאל ומרור לכורך באמצע.**
+- **EN** — **Arrange the plate so no mitzvah item must be passed over: karpas and salt water first, matzah before maror, and maror and charoses before the cooked dishes. The author’s custom places the shank on the upper right and the egg on the left, with maror below them at center. Farther down are charoses on the right, karpas slightly lower on the left, and korech maror at center.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מיני מרור הם חזרת, תמכא, חרחבינא, עולשין ומרור. חזרת היא חסא, חסה, ותמכא מזוהה במקומו עם חזרת חריפה הקרויה קריי״ן. בחרחבינא פירושים של עשב מר הנכרך בדקל או צמח עבה עם קוצים. לעולשין ומרור מובאים שמות שקשה היה למחבר לזהות.**
+- **EN** — **The five species are chazeres, tamcha, charchavina, ulshin and maror. Chazeres is chasa, lettuce, and local practice identified tamcha with horseradish. Charchavina is variously described as a bitter plant winding around a palm or a thick prickly plant. The author was unable to identify the vernacular names for ulshin and maror with certainty.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקדום במשנה קודם, והמצוה בחזרת אף שאין תחילתה מרה, ש״חסא״ רומזת שחס ה׳ עלינו. במקום המחבר תמכא היתה מצויה יותר. כשאין אחד מהמינים, לרמ״א לוקח לענה או ירק מר. יש מפרשים שמרירתא דווקא לענה, ולכן שאר ירק מר אוכל בלא ברכה.**
+- **EN** — **The species are preferred in Mishnah order, starting with lettuce even though it starts mild, since chasa alludes to Hashem’s mercy. Horseradish was more readily available locally. If no listed species is available, Rema allows wormwood or another bitter vegetable. Some understand the last species as wormwood specifically, so eat a different bitter vegetable without a blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקרקע שיש לחוש שהיא גזולה יעדיף שעוקר אינו יהודי והוא לוקח ממנו, משום יאוש ושינוי רשות.
+- **EN** — Where ownership of the land is uncertain, have the non-Jew uproot the vegetable and acquire it from him, allowing for relinquishment and change of possession.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמשת המינים מצטרפים לכזית. יוצאים בעלים ובקלח, כולל השורש הגדול שממנו גדלים העלים, ולא בשרשים קטנים מסתעפים. טוב לבחור עלים או קלח שמחוץ לקרקע. יוצאים בתמכא מגוררת, ואין לאכלה שלמה כשיש סכנה. מי שמתקשה בה יקח חסה או עלי תמכא. חולה שאינו יכול, אינו אוכל. מצה בזמן הזה דאורייתא ומרור דרבנן.**
+- **EN** — **The five species combine into a kezayis. Leaves and stalks qualify, including the large root that bears the leaves, but not small branching roots. Prefer leaves or the stalk above ground. Grated horseradish qualifies, and do not eat it whole where dangerous. Someone who cannot tolerate it should take lettuce or horseradish leaves. An ill person unable to eat maror abstains. Matzah remains a Torah obligation today, while maror is rabbinic.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עלים כשרים לחים ולא כמושים או יבשים. קלחים כשרים אף יבשים, אבל לא מבושלים או כבושים, שהשתנו וטעמם אבד. כבישה בציר או בחומץ כדי שיתחיל להרתיח על האש, ובמים מעת לעת. גם תמכא שנשרתה במים מעת לעת פסולה.**
+- **EN** — **Leaves must be fresh, neither wilted nor dried. Stalks qualify even dry, but not cooked or pickled, which alters their natural taste. Vinegar or brine pickling takes as long as bringing it to a boil. Water soaking takes twenty-four hours. Even horseradish soaked in water that long is disqualified.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיני כשרות מצה חלים במרור, משום שתקנוהו כעין דאורייתא. יוצאים בדמאי, במעשר ראשון שניטלה תרומתו ובמעשר שני והקדש שנפדו, ולא בדברים הפסולים למצוה. החזרת מועדפת מפני שתחילתה רכה וסופה קשה, כעבודת פרך.**
+- **EN** — **Qualifications for matzah apply to maror because its rabbinic institution follows Torah rules. Demai, first tithe with terumah separated, and redeemed second tithe and sacred produce are eligible. Foods disqualified for matzah are likewise disqualified. Lettuce is preferred because it starts soft and ends hard, like the onset of forced labor.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חרוסת עבה זכר לטיט, ואחר כך מרככים במשקה זכר לדם. עושים מפירות שנמשלו בהם ישראל, ובמקומו מתפוחים, אגוזים ושקדים. נותנים יין או חומץ לחמיצות ותבלין ארוך כקינמון וזנגביל זכר לתבן. בשבת מרכך מבעוד יום. שכח, נותן משקה תחילה ואינו מערב בכף.**
+- **EN** — **Make charoses thick to recall mortar, then thin it with liquid to recall blood. Use fruits associated with Israel, locally apples, nuts and almonds. Add wine or vinegar for tartness and elongated spices like cinnamon or ginger to recall straw. For Shabbos thin it before dark. If forgotten, put the liquid in first and do not mix with a spoon.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי קידוש נוטל ידיים לכרפס בלי ברכה, אף אם בשאר השנה אינו נוטל לדבר שטיבולו במשקה. אוכל פחות מכזית כרפס טבול בחומץ או במי מלח, ומברך האדמה בכוונה לפטור את המרור, שאפשר שאינו נפטר בסעודה כי בא למצוה.**
+- **EN** — **After Kiddush wash for karpas without a blessing, even if one does not wash during the year for food dipped in liquid. Dip less than a kezayis of karpas in vinegar or salt water and say Ha’adamah intending to cover maror, since it may not be covered by the meal because it serves a mitzvah.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה כרפס פחות מכזית, מפני שנחלקו אם ההגדה מפסקת לחייב ברכה אחרונה נפרדת. אכל כזית אינו מברך מספק. הרמב״ם מחייב כזית לכל אחד וטיבול בחרוסת. מנהגנו כטור, שטיבול להיכר אינו מצריך שיעור או חרוסת.**
+- **EN** — **Initially eat less than a kezayis of karpas because authorities dispute whether Haggadah intervenes and requires its own concluding blessing. If he ate a kezayis, omit the doubtful blessing. Rambam requires a kezayis for each participant dipped in charoses. The custom follows Tur, since the dipping is a departure from routine and needs neither that measure nor charoses.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי הטיבול בוצע את האמצעית, ושומר חציה לאפיקומן, במנהגנו תחת כר ההסיבה זכר למשארות הצרורות על שכמם. יש מרימים אותו על הכתף לרגע. מחזיר החצי האחר בין השלמות, מגביה קערה או מצות ואומר ״הא לחמא עניא״. מתרגם או מפרש לנשים וילדים אם אינם מבינים בעצמם.**
+- **EN** — **After the first dipping break the middle matzah and reserve half for afikoman, locally under a reclining cushion to recall the kneading troughs carried wrapped over their shoulders. Some raise it to the shoulder briefly. Return the other half between the whole matzos, lift the plate or matzos and say Ha Lachma Anya. Translate or explain it for women and children if they do not understand it themselves.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי ״הא לחמא״ מסיר המצות, ובמנהגנו מכסה במקום עקירת שולחן. מוזג כוס שני כדי לעורר שאלות. הבן שואל ״מה נשתנה״, ומלמדו אם אינו יודע. אין בן, שואלת בת, אשה או מסוב אחר. אין שואל, שואל ומשיב לעצמו. כשאחר שאל, מתחיל ״עבדים היינו״ בלי לחזור על השאלות.**
+- **EN** — **After Ha Lachma remove the matzos, or cover them in place of removing the table, as is customary. Pour cup two to prompt questions. The son asks Mah Nishtanah and is taught if needed. Otherwise a daughter, wife, or another participant asks. If alone, ask and answer oneself. When someone else asked, begin Avadim Hayinu without repeating the questions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במשנה שאלו על צלי ולא על הסיבה. בזמננו שואלים על הסיבה שאינה רגילה, ואומרים ״הלילה הזה מרור״ בלי ״כולו״.
+- **EN** — The Mishnah asked about roasting rather than reclining. Since reclining is now unusual, it is included. Say “this night maror” without “only.”
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר השאלות מגלה המצה ומתחיל ״עבדים היינו״ בקול ובשמחה. בכל דור חייב לראות עצמו כאילו יצא ממצרים, ואומר ״ואותנו הוציא משם״, ש״לתת לנו את הארץ״ חל גם על דורות שלא יצאו בפועל.**
+- **EN** — **After the questions uncover the matzah and begin Avadim Hayinu aloud and joyfully. In every generation one must see oneself as having left Egypt, and say “He brought us out from there,” since the promise “to give us the land” includes later generations.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שהפדיון מעבדות פרעה החיל על ישראל לדורות חובת עבודת ה׳ וקיום התורה.
+- **EN** — The author explains that redemption from Pharaoh’s slavery placed on Israel for all generations the duty to serve Hashem and observe Torah.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ב״מצה זו״ מגביה הפרוסה כלחם עוני, וב״מרור זה״ מגביה מרור. אין מגביה הזרוע ב״פסח״ שלא ייראה כמקדישה. ב״והיא שעמדה״ וב״לפיכך״ מגביהים כוס. במקומו מניחים להלל ומגביהים שנית בברכה עד ״גאל ישראל״. מכסה המצות בהגבהת הכוס ומגלה בשאר הסיפור.**
+- **EN** — **At “This matzah” lift the broken piece as poor bread, and at “This maror” lift the maror. Do not lift the shank at the mention of the Pesach offering, lest it appear consecrated. Lift the cup at Vehi She’amdah and Lefichach. Locally it is set down for Hallel and raised again for the blessing through Ga’al Yisrael. Cover the matzos while lifting the cup and uncover them for the rest of the account.**
+
+## סעיף 24 / Se’if 24
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מוציאים יין ב״דם ואש ותמרות עשן״, בכל אחת מעשר המכות ובדצ״ך עד״ש באח״ב, שש עשרה פעמים. יש מוציאים באצבע, בקמיצה או בזרת, ויש שופכים מן הכוס.
+- **EN** — Remove wine at “blood, fire and pillars of smoke,” each of the ten plagues, and the three groups Detzach, Adash and Be’achav, sixteen times in all. Some dip a finger, using the ring or little finger by custom, and some pour from the cup.
+
+## סעיף 25 / Se’if 25
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפני ״יכול מראש חודש״ אומר ״והגדת לבנך״. אומר ״כנגד ארבעה בנים״ בלי שי״ן, ו״ונאמר לפניו״ בסגול כלשון עבר. מקדים ״מן הזבחים״ ל״מן הפסחים״ שהפסח נאכל על השובע, ובמוצאי שבת מקדים ״מן הפסחים״ שאין חגיגה דוחה שבת.
+- **EN** — Say Vehigadta Levincha before Yachol MeRosh Chodesh. Begin Keneged Arba’ah Vanim without a prefixed shin. Pronounce Vene’emar Lefanav in the past tense. Say “of the offerings” before “of the Pesach offerings,” because the Pesach offering is eaten when satisfied. Reverse the order after Shabbos because the festival offering does not override Shabbos.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחלקים הלל לפני הסעודה עד ״למעינו מים״ ואחר הסעודה, כדי שברכת ״אשר גאלנו״ תסוב גם על ההלל. יש אומרים הלל בבית הכנסת בברכה, ועל שולחן הסדר אין נוהגים לברך אף כשלא קראו שם. הלל בסדר בישיבה, שלא כבבית הכנסת.**
+- **EN** — **Divide Hallel before and after the meal, ending the first part at Lema’yeno Mayim, so Asher Ge’alanu also relates to Hallel. Some say Hallel in synagogue with a blessing. Custom omits a blessing at the table even where it was not said in synagogue. Hallel at the Seder is said seated, unlike in synagogue.**
