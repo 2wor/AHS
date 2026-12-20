@@ -59723,3 +59723,108 @@
 
 - **HE** — **למחבר אוכל מוקצה אסור גם בטלטול. מותר לסלק מוקצה חיצוני המפריע למאכל מותר, כאפר, טיח או אבנים. אין לבשל בעצי מוקצה או לשחוט כשאין לכיסוי הדם אלא עפר מוקצה, שנצרכים לעיקר הכנת האוכל. עבר ושחט, מכסה לפי ההיתר בסימן תצ״ח כדי שלא לבטל מצות כיסוי.**
 - **EN** — **The author prohibits even handling muktzeh food itself. One may move external muktzeh obstructing permitted food, such as ash, plaster or stones. Do not cook with muktzeh wood or slaughter when only muktzeh earth is available to cover the blood, because these supplies are intrinsically needed for preparation. If he slaughtered anyway, cover under the allowance in Siman 498 to avoid losing the mitzvah.**
+
+# Orach Chaim — סימן 510
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מולל שיבולי חיטים רכות בידיו ומפרכס קטניות להוציאן משרביטיהן ביום טוב, שזו דישה כלאחר יד שהותרה לאוכל נפש. אין צריך שינוי כשבת. יש מחמירים למלול בראשי אצבעות גם ביום טוב, והיא דעת יחיד. בשבת פירכוס אסור כמבואר בסימן שי״ט.**
+- **EN** — **One may rub soft wheat heads by hand and break open pods for legumes on Yom Tov. This is unusual threshing allowed for food, with no further change required as on Shabbos. A minority requires rubbing with the fingertips even on Yom Tov. On Shabbos breaking pods is forbidden as discussed in Siman 319.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנפה המלילות בנפיחה ביד מעט מעט או בכלים קטנים כקנון ותמחוי, ומותר לנפח בכל כוחו. לא בנפה וכברה שמעבירות כמות גדולה, ואף ביד לא יפזר הרבה על טבלה לברור, שנראה כמכין למחר. וכן בקטניות.**
+- **EN** — **Winnow rubbed grain in small amounts by blowing in the hand or using a small tray or dish. One may blow with full force. Do not use a sieve or screen for large amounts, and do not spread a large amount even by hand onto a board for sorting, as it looks like preparing for tomorrow. The same applies to legumes.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בורר קטניות בחיקו ובתמחוי, ולא בנפה, טבלה או כברה. מוציא את מה שברירתו קלה יותר. ברוב אוכל מוציא פסולת אם זו הדרך הקלה. ברוב פסולת או כשהיא דקה וקשה לבררה, מוציא אוכל ומניח פסולת. האוכל אינו בטל אף כשהוא מיעוט.**
+- **EN** — **Rambam permits sorting legumes in the lap or a dish, but not with a sieve, board or screen. Remove whichever is less work. With mostly food, remove refuse if that is easier. With mostly refuse, or with fine refuse harder to remove, take the food. The food is not nullified even if it is the minority.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בפסולת מרובה בכמותה האוכל בטל ואסור אף לטלטל את התערובת. אגוזים ובוטנים שקליפותיהם נשברו ועדיין מעורים בהם מותרים אף כשהקליפות מרובות, שהן שומר לפרי. נפרדו לגמרי, דינם כשאר תערובות. הרמב״ם חולק על עיקר הביטול.**
+- **EN** — **Tur treats food as nullified where refuse predominates, and bars even handling the mixture. Cracked nuts and peanuts still in their shells remain permitted even if the shells predominate because they protect the food. Once completely separated the shells have the normal mixture rules. Rambam rejects the underlying nullification.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר הדין כרמב״ם בברירה בחיק או בתמחוי, שהיא מדרבנן. ביום טוב מוציא פסולת כשהיא קלה יותר, ומותר לברור לצורך אכילה בהמשך אותו יום אף שאינו אוכל מיד, שלא כבשבת. למחר או ללילה אסור.**
+- **EN** — **The ruling follows Rambam for sorting by lap or dish, which is rabbinic. On Yom Tov one may remove refuse when that is easier, and sort for eating later the same day even if not eating immediately, unlike on Shabbos. Do not sort for the following day or night.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרשב״א גם ביום טוב מותר רק לאלתר. המגיד משנה ורמ״א מתירים לאותו יום, וכן רוב הגדולים. ירא ה׳ יחוש לרשב״א ויאכל מיד.
+- **EN** — Rashba requires immediate consumption even on Yom Tov. Maggid Mishneh, Rema and most authorities allow sorting for later that day. A scrupulous person should accommodate Rashba and eat immediately.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א קליפות אגוזים ובוטנים שנשברו ועודן מעורות אינן פסולת. למחבר החידוש שאפשר לטלטלן אף שלא בשעת ברירה, כי עדיין שם אוכל עליהן. בברירה ראוי לבחור מה שטורחו מועט, ויש מתירים באלו בכל אופן.**
+- **EN** — **Rema treats cracked shells still joined to nuts or peanuts as food rather than refuse. The author takes this to permit handling even apart from sorting, since they are still classed as food. When sorting, use the least laborious method, though some allow either method in these cases.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסננים חרדל במסננתו, וכן כל ברירה גמורה בכלי המיוחד כשאפשר להקדים, מן התורה או מדרבנן לפי הדעות. ההיתר בקטניות הוא בחיק ובתמחוי, לא בנפה וכברה. בחרדל אף שהפסולת ראויה לאכילה ואינה ברירה המחייבת חטאת בשבת, אסור לסנן כדרכו.**
+- **EN** — **Do not strain mustard in its dedicated strainer. Full sorting with the designated implement when possible beforehand is forbidden, by Torah or rabbinic law depending on the view. Legumes were permitted in the lap or a dish, not with a screen or sieve. Even though mustard residue is edible and its separation would not incur a Shabbos offering, ordinary straining is forbidden.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ממתקים חרדל בגחלת עץ, שמכבה ואפשר היה לעשותו מערב יום טוב בלי הפסד, שלא כצליית בשר. במתכת מותר שאין בה כיבוי, ומותר לתת שפוד מלובן במשקה כשצריך. יש מסבירים את האיסור משום שאינו שווה לכל נפש או משום דמיון לטחינת חיטים, והמחבר מעדיף פירוש רש״י.**
+- **EN** — **Do not mellow mustard with wood coals, since this extinguishes them and could have been done before Yom Tov without loss, unlike roasting meat. Heated metal is permitted because there is no extinguishing. A glowing spit may be put into liquid when needed. Some attribute the prohibition to the benefit not being common, or to similarity to grinding wheat. The author favors Rashi’s explanation.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם יין או שכר מסוננים היום טובים מאמש, מסננים במשמרת תלויה אבל אין תולים אותה לסינון משום דרך חול. אם אינה תלויה, מותר לתלות לשימוש ממש ברימונים ואחר כך לסנן בה. אם אין יתרון לסינון היום אסור כחרדל, ושאר פרטי הסינון כדיני שבת בסימן שי״ט.**
+- **EN** — **If wine or beer is better strained that day than beforehand, use a strainer already hung, but do not hang it for straining because it resembles weekday practice. One may hang it to use for pomegranates, actually use it for them and then strain through it. Without an advantage to straining that day it is forbidden as with mustard. The other straining rules follow Shabbos in Siman 319.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מגבנים גבינה משום דמיון לבניין, וזו מלאכה לימים רבים וגבינה מאתמול עדיפה. אין עושים חמאה אף בידי אינו יהודי, משום טורח והכנה לימים רבים. אין מעמידים חלב בקיבה לגיבון, אבל מותר למזוג לכלי ויעמוד מאליו.**
+- **EN** — **Do not make cheese, since it resembles construction and is normally made for many days, with yesterday’s cheese superior. Do not make butter even through a non-Jew, because of the effort and production for many days. Do not set milk with rennet, but one may pour milk into vessels and let it set on its own.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לקלוט שמנת הצפה לצורך אותו יום אף בשבת, ומשייר קצת מיד כשמגיע לסוף השומן כדי שלא יברור. לשמור מקלקול בלבד יעשה על ידי אינו יהודי.
+- **EN** — One may skim floating cream for use that day even on Shabbos, leaving a little cream at the bottom to avoid sorting. To prevent spoilage alone, have a non-Jew do it.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין גוזזים ירק תלוש במספריים שדרך לגזוז בהם מן המחובר, מפני מראית העין. מותר לתקן קונדוס ועכביות אף בטורח, שמתקלקלים כשהוכנו מאתמול. מותר למלוח כמה חתיכות צנון לאכילת היום. יש ממעטים בכל פעם ויש טובלים ואוכלים מיד, ולמחבר יכול להשהות במלח אם כך ערב לו יותר.**
+- **EN** — **Do not cut detached vegetables with shears ordinarily used on growing plants, because observers may think they were harvested. Prepare kondos and akaviyos despite the effort, since they deteriorate if prepared earlier. One may salt multiple pieces of radish for that day. Some salt only a few at a time or dip and eat immediately, but the author permits letting them stand in salt if preferred.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שהוצאה הותרה, משנה בנשיאת משא גדול הניכר ממקום למקום. לא יישא ארבעה או חמישה כדי יין בסל כבחול אלא על כתפו או אחד ושניים לפניו. תבן נושא ביד ולא בקופה מאחוריו. עצים מביא במטפחת, בחיק או ביד ולא בחבל, קופה או מחצלת. בתוך חצרו יכול לשאת הרבה יחד כדי למעט בהליכות.**
+- **EN** — **Although carrying is permitted, change how a conspicuous large load is carried from place to place. Instead of four or five wine jars in a basket as on weekdays, carry on the shoulder or one or two in front. Carry straw by hand rather than in a basket slung behind. Carry wood in a cloth, in one’s lap or in one’s hands, rather than with a rope, basket or mat. Within one’s own yard, consolidate loads to reduce trips.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משנה לפי דרכו: ממוט לגב, מגב לכתף, ומכתף ליד לפניו או בכיסוי בגד כשאין חשש סחיטה. אם אין דרך לשנות, כגון ריבוי אורחים וצורך למהר, נושא כדרכו. על בהמה אסור בכל עניין משום דרך חול, שימוש בבעלי חיים וחשש מחמר.**
+- **EN** — **Use a change appropriate to the usual method: from pole to back, from back to shoulder, and from shoulder to carrying in front by hand or draping a cloth where there is no squeezing concern. If no change is feasible, as with many guests and urgency, carry normally. Never carry a load on an animal, because it resembles weekday work, uses the animal and raises concern about driving it.**
