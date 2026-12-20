@@ -57309,3 +57309,33 @@
 
 - **HE** — מיד אחרי הלל מברך הגפן כמנהגנו, שלא כבית יוסף, ושותה את כוס רביעי כולו בהסיבה לברך על הגפן. דין חסרון הסיבה בסימן תע״ב. אחר כך אומר הפיוטים. לרמ״א אפשר לומר הלל שלא במקום סעודה, ועדיף לגמור שם ולשתות כל הכוסות במקום אחד.
 - **EN** — Immediately after Hallel say Hagafen according to our practice, which differs from Beis Yosef, and drink the full fourth cup reclining to say Al Hagefen. See Siman 472 if he did not recline. Recite the poems afterward. Rema permits Hallel away from the meal, though it is preferable to finish there and drink all the cups in one place.
+
+# Orach Chaim — סימן 481
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לגאונים ולרמב״ם כוס חמישי רשות, ואומרים עליה הלל הגדול, אחר שגמר הלל ויהללוך על הרביעי. יש שחותמים בישתבח על החמישי, ויש שאינם חותמים על הרביעי. לרש״י ורשב״ם הגרסה ״רביעי״, והגהות מיימוניות מכירות רק ארבע כוסות.**
+- **EN** — **For the Geonim and Rambam a fifth cup is optional, with the Great Hallel recited over it after Hallel and Yehalelucha over the fourth. Some conclude the fifth with Yishtabach, while others omit the conclusion on the fourth. Rashi and Rashbam read “fourth” in the Gemara, and Hagahos Maimoniyos knows only four cups.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכמה גאונים ולרמ״א אסטניס או מי שתאב מאוד לשתות רשאי לשתות חמישי ולומר עליו הלל הגדול. המחבר לא ראה נוהגים כן.**
+- **EN** — **Some Geonim and Rema allow a delicate person or someone very thirsty to drink a fifth cup with the Great Hallel. The author never observed this practice.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג העולם כרי״ף ורמב״ם שלא לשתות עוד יין אחר הסדר. הרא״ש הקשה שהאיסור במשנה באכילה, ולרבינו יונה היין מביא לידי שינה, וחייב לספר ביציאת מצרים ובנסיה עד שתחטפנו שינה. לטעם שמירת הטעם אסרו גם משקים, ומתירים מים, ליקריץ, מי זנגביל, סודה ולימונדה. משקה תפוחים סחוט שטעמו חזק אסור.**
+- **EN** — **The prevailing custom follows Rif and Rambam and forbids more wine after the Seder. Rosh objects that the Mishnah prohibits eating. Rabbeinu Yonah explains that wine induces sleep, while one must recount the Exodus and its miracles until overcome by sleep. To preserve the taste, the restriction also covers other drinks. Water, licorice water, ginger water, seltzer and lemonade are allowed. Strong-tasting pressed apple drink is forbidden.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיני ליל ראשון נוהגים גם בליל שני, והמהדרים אף אינם טועמים אחר הסדר בליל שני. בשני הלילות נוהגים בקריאת שמע שעל המיטה לומר רק פרשת שמע והמפיל, בלא מזמורי שמירה, שהוא ליל שימורים.**
+- **EN** — **The first night’s laws apply on the second too, and those who are meticulous also refrain from tasting after the second Seder. Both nights the bedtime custom is to say only the first passage of Shema and Hamapil, omitting the protective psalms because it is a night of protection.**
