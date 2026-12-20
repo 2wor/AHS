@@ -55263,3 +55263,45 @@
 
 - **HE** — יש אוסרים אפילו קורט פלפל או סיד שנילוש בעיסה. פלפל שנפל מעליה מסלקו. זנגביל, ציפורן וכרכום חריפים ואוסרים אף במעט שנילוש בה.
 - **EN** — Some prohibit even a pinch of pepper or lime kneaded into the dough. Remove pepper that fell on its surface. Ginger, cloves and saffron are very sharp and prohibit even in small kneaded amounts.
+
+# Orach Chaim — סימן 456
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשים לפסח עיסה גדולה משיעור חלה, עישרון שהוא עשירית האיפה, כנפח ארבעים ושלוש ביצים בינוניות וחומש ביצה. למדידה ממלא כלי מים ומעבירם לכלי שני, מניח ארבעים ושלוש ביצים בראשון ומחזיר אליו מים עד שיתמלא. המים שנשארו בשני עם נפח חומש ביצה הם השיעור. במקומו החזיקו שלוש ליטראות קמח לשיעור חלה, ופרטיו ביו״ד שכ״ד.**
+- **EN** — **Do not knead a Pesach batch larger than the challah measure, an issaron or one tenth of an ephah, equal to the volume of forty-three and one fifth medium eggs. To measure it, fill a vessel with water and transfer the water to a second vessel. Put forty-three eggs in the first vessel and pour back enough water to fill it. The water left in the second vessel plus one fifth of an egg’s volume gives the measure. The author’s community used three local pounds of flour for the challah measure. See Yoreh Deah 324 for details.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אין להשאיר בצק בלא עסק אף רגע. בשיעור חלה אפשר לעסוק בכולו כאחד, וביותר מזה אין הידיים מספיקות. לש יותר משיעור חלה, בדיעבד מותר כל שלא שהה כדי חימוץ, וכן לרמב״ם, לרא״ש, לטור ולשולחן ערוך. חכמי צרפת אוסרים אף בדיעבד.**
+- **EN** — **Ideally dough should not be left idle even for a moment. A challah-sized batch can be worked all at once, whereas hands cannot work a larger batch throughout. If a larger batch was kneaded, it remains permitted after the fact so long as it did not stand idle long enough to ferment. Rambam, Rosh, Tur and the Shulchan Aruch follow this view. The French authorities prohibit it even after the fact.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין ללמוד מלחם הפנים שלשו בו שני עשרונים כאחד, שכהנים זריזים הם.
+- **EN** — Showbread was kneaded in two-issaron batches, but the kohanim’s vigilance makes that case different.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — אחד הקדמונים תלה את השיעור בתנורים קטנים, שמקצת הבצק ממתין עד שיתפנה התנור, ולדעתו בתנור גדול עדיף למלאו כדי שתאפה הפת יפה. לא הודו לו, שהשיעור נקבע מפני שאין הידיים מספיקות ללוש עיסה גדולה, ואינו משתנה לפי נפח התנור.
+- **EN** — An early authority attributed the limit to small ovens, where some dough would wait while the first batch baked. He preferred a full oven where the oven was large because the bread bakes better. The other authorities rejected this reasoning. The limit reflects the amount the hands can knead at once and does not change with oven size.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מודדים במידה מחוקה בלי גודש, ואין דוחקים את הקמח ביד אף אם אינו עובר את השיעור, כדי שיילוש יפה ולא יישאר קמח העלול להחמיץ בתבשיל. הבית יוסף שיער בקירוב חמש מאות ועשרים דרהם מצרי של קמח חיטה מצרית, והמחבר לא הכיר שיעור זה. טוב לומר ״לשם מצת מצוה״ בנתינת הקמח ובנתינת המים.**
+- **EN** — **Use a level measure and do not pack the flour by hand, even if the amount would remain within the limit. This allows thorough kneading and avoids dry flour that might later ferment in a dish. Beis Yosef gives approximately 520 Egyptian dirhams of Egyptian wheat flour, a measure unfamiliar to the author. It is proper to say “for mitzvah matzah” when adding both flour and water.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים למדוד קמח ביום טוב של פסח כדי לא לעבור שיעור חלה, שמדידה של מצוה היא. יש אוסרים שהדיוק אינו מעכב, ומודדים באומד, וכן נוהגים.**
+- **EN** — **Some allow measuring flour on Yom Tov of Pesach to avoid exceeding the challah measure, treating it as measurement for a mitzvah. Others forbid it because exact measurement is not indispensable. The custom is to estimate.**

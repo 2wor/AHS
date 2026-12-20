@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 456
+- **Target:** Orach Chaim, Siman 457
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–455 passed editorial and structural review, totaling 5836 se’ifim.
+- **Review status:** Simanim 1–456 passed editorial and structural review, totaling 5841 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 456 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 457 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1023,3 +1023,9 @@ Siman 453 is complete. All 29 se’ifim passed Hebrew source, bilingual, and str
 Siman 454 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked dough form and composition, preparation, ownership and blessing disputes, and sacred foods. Next is Orach Chaim 455:1.
 
 Siman 455 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the two rationales and their timing, sourcing and storage, mixtures and after-the-fact cases, heat, and seasonings. Next is Orach Chaim 456:1.
+
+Scheduled session checkpoint. Drafted and batch-checked 300 distinct new se’ifim from Orach Chaim 442:3 through 456:2 against the official pinned Sefaria Hebrew export at upstream commit 3f1013631fdfe452e953a93a2c5f921319e394ed and local Git blob c9485f1b75d369b5cca43a0a97918d449de63f54. Verified both main branches at 0d82b3530e56ae0ae47a182b9be9884ecd048ff0 through final-reviewed Siman 455, totaling 5,836 published se’ifim. Siman 456:1–2 is batch-checked and retained in the original checkout, totaling 5,838 entries including the two local entries. Resume at 456:3. Se’ifim 456:3–5 and final review of all five entries are pending. Differences between the author’s formulations in 431 and 443, 433 and 445, and 447 and 451 are preserved with cross-references.
+
+The existing continuation was verified active for December 20, 2026 at 05:53:24 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 456:3 and uses the 300-entry checkpoint.
+
+Siman 456 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Verified the challah measure, handling rationale and oven distinction, measuring technique and Yom Tov custom. Next is Orach Chaim 457:1.
