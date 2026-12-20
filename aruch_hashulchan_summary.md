@@ -56615,3 +56615,120 @@
 
 - **HE** — יש נמנעים מחזרת לפני הסדרים, וממעטים במצה וביין ביום ראשון לתיאבון בליל שני. המחבר אינו מצריך הימנעות מחזרת או מפירות לחרוסת, ואינו חושש לפירור מצה בערב פסח. מצוה להתרחץ, להסתפר וללבוש בגדים נאים לכבוד יום טוב.
 - **EN** — Some avoid lettuce before the Sedarim or eat less matzah and drink less wine on the first day to preserve appetite for the second night. The author does not require avoiding lettuce or charoses fruit, and does not prohibit breaking matzah on Erev Pesach. Bathe, take a haircut and wear proper clothing for Yom Tov.
+
+# Orach Chaim — סימן 472
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליל פסח ממתינים ללילה ממש לפסח, מצה ומרור, וכן לקידוש מכוס ראשונה, כרפס, שינויים והגדה. אף שאפשר להוסיף מחול על הקודש בשבת ויום טוב, כאן הקידוש בכלל ארבע כוסות ובמקום סעודת מצה שזמנה בלילה.**
+- **EN** — **At the Seder wait until actual nightfall for the offering, matzah and maror, and likewise for first-cup Kiddush, karpas, the departures from routine, and Haggadah. Although Shabbos or Yom Tov can begin early, this Kiddush is one of the four cups and accompanies a matzah meal whose time is at night.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עורך שולחנו מבעוד יום כבני חורין ומתחיל מיד בלילה כדי שהילדים לא יישנו. אף הלומד יקום וימהר לסדר. מחלק לילדים קליות ואגוזים ומעורר אותם לשאול, שעיקר הסיפור בשאלתם ובתשובת האב.**
+- **EN** — **Set the table before dark in the manner of free people and start promptly at night so children do not fall asleep. Even someone studying should rise and go to the Seder. Give children roasted grain and nuts and prompt them to ask, because their questions and the parent’s answers are central to the recounting.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״חוטפין מצות״ לרש״י ולרשב״ם ממהרים באכילה או מגביהים קערה, ולרמב״ם חוטפים זה מיד זה, כעין מנהג חטיפת אפיקומן.
+- **EN** — Rashi and Rashbam read “snatching matzos” as eating promptly or lifting the plate. Rambam explains literally taking matzah from one another, as in the custom of children taking the afikoman.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסדר כלים נאים כפי כוחו ואף משכון שבעליו אינו מקפיד, ומכין מקום הסיבה בכרים. לראבי״ה בזמן שאין דרך להסב אינו צריך, והמחבר פוסק כרוב הפוסקים שחייבים. עכשיו ההסיבה שינוי המעורר שאלת הילדים, ולכן נוספה בשאלת מה נשתנה.**
+- **EN** — **Use fine vessels within one’s means, including pledged vessels if their owner does not object, and prepare cushions for reclining. Raavyah exempts where reclining is no longer customary, but the author follows most authorities requiring it. Now reclining is a departure that prompts children to ask, as reflected in Mah Nishtanah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף עני חייב להסב, ולרמ״א מי שאין לו כרים מסב על ספסל בסיוע בגד או חפץ. יש פוטרים אבל, ובמקומו מסב בלי ריבוי כרים. קיטל תלוי במנהג או ברצונו.**
+- **EN** — **Even a poor person must recline. Rema allows someone without cushions to use a bench with a garment or object for support. Some exempt a mourner. In the author’s community a mourner reclines without an array of cushions. A kittel is left to custom or preference.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסב על צד שמאל, לא על הגב, הפנים או ימין. בימין אין זו הסיבה ויש חשש סכנה. אף איטר מסב לשמאל ככל אדם, ויכול להישען על ירך חברו.**
+- **EN** — **Recline on the left, not backward, face down, or to the right. Rightward leaning does not qualify and presents a danger. A left-handed person also reclines to the left, and may lean against another’s thigh.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״ם אשה אצל בעלה פטורה אלא אם חשובה ואינה כפופה לו. כשאין בעלה שם חייבת. לשאילתות ולרי״ף נשים פטורות מפני שאין דרכן להסב, חוץ מחשובה שדרכה בכך. לרמ״א נשים בזמן הזה חשובות אלא שסומכות על ראבי״ה. המחבר מסביר את מנהג הפטור כדעת השאילתות והרי״ף.**
+- **EN** — **Rashbam exempts a woman at her husband’s table unless she is distinguished and not subordinate to him. In his absence she must recline. She’iltos and Rif exempt women generally because reclining was not customary for them, except a distinguished woman accustomed to it. Rema considers contemporary women distinguished but explains their practice through Raavyah. The author instead follows She’iltos and Rif to explain the custom.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בן מסב אצל אביו אף שהוא רבו המובהק, אלא אם יודע שמקפיד. תלמיד אצל רבו, אף שאינו מובהק, וכן אצל חכם מופלג בדור, אינו מסב בלי רשות. אם קיבל רשות יכול להסב ואינו חייב, והרב אינו חייב להתיר. בשולחן נפרד חייב גם באותו חדר, והשמש חייב בעת אכילתו ושתייתו.**
+- **EN** — **A son reclines before his father even if his principal teacher, unless he knows his father objects. A student does not recline at even a secondary teacher’s table, or before a preeminent sage of his generation, without permission. Permission allows reclining without requiring it, and the teacher need not grant it. At a separate table, even in the same room, he must recline. An attendant reclines while eating and drinking.**
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש קוראים הדיוט למי שפטור ומסב. המחבר מבאר שתלמיד לא ינהג דרך שררה בפני רבו גם כשהתיר לו, וכן כיוצא בזה.
+- **EN** — Some call a person exempt from reclining who nonetheless reclines presumptuous. The author explains that a student should avoid assuming prominence before a teacher even if permission was granted, and similarly in analogous cases.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שחייב ואכל או שתה בלי הסיבה חוזר. לרמ״א סומכים בדיעבד על ראבי״ה בכוס שלישית ורביעית מחשש הוספה, ובשתיים ראשונות חוזר בלא ברכה. לכתחילה יסב בסעודה, ולרמב״ם בשאר הסעודה זה הידור בלבד. עיקר ההסיבה בכזית מצה, אפיקומן וארבע כוסות.**
+- **EN** — **One required to recline who ate or drank upright must repeat it. Rema relies on Raavyah after the fact for the third and fourth cups lest another appear to add a cup, and repeats the first two without a blessing. Reclining is preferred throughout the meal, though Rambam treats it as an enhancement for the rest. It is essential for the matzah kezayis, afikoman, and four cups.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שאין מוסיפים גם בין שתי הראשונות, המחבר אינו מצריך לחזור על אף כוס, שבגמרא עצם חיוב ההסיבה בשתי כוסות מסופק באילו, ובדיעבד ספק דרבנן לקולא. יש מתנים מראש שישתו בין הראשונות כדי שיחזור בלא ברכה אם טעה.**
+- **EN** — **Where people do not drink extra even between the first two cups, the author requires no cup to be repeated. The Gemara requires two cups with reclining but leaves open which two, so after the fact each cup presents a rabbinic doubt. Some intend from the start to drink between the first cups so they can repeat one without a blessing if they forgot to recline.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכוסות כסדרן: קידוש, אחר הגדה, ברכת המזון והלל. ששתה ברצף אינו יוצא, ושתי כוסות אחר קידוש עולות לאחת בלבד. לדעת המחבר כוס באמצע ההגדה עשויה להועיל, שאין להגדה שיעור והברכה אינה מעכבת. באמצע ברכת המזון או הלל אינו יוצא. לא שתה כוס בזמנה, ישתה אחר כך באין תקנה אחרת.**
+- **EN** — **The cups follow Kiddush, Haggadah, Birkas Hamazon and Hallel in order. Drinking them consecutively does not fulfill the four cups. Two immediately after Kiddush count only as the first. The author accepts a cup drunk during the Haggadah, because it has no fixed minimum and the blessing is not indispensable. A cup during Birkas Hamazon or Hallel does not count. If a cup was missed, drink it later when no other remedy remains.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכוס מחזקת רביעית לאחר מזיגה כשצריך. שיעור נפח כלי אצבעיים על אצבעיים וגובה שני גודלים וחצי וחומש, או ביצה ומחצה. יש מכפילים משום שנתקטנו הביצים והמחבר חולק. במקום שאין יין, יכול לקחת מי דבש. ביין צימוקים יש פקפוקים כמבואר בסימנים ר״ד ורע״ב.**
+- **EN** — **The cup must hold a revi’is after dilution where needed. The measure is a vessel two fingerbreadths square and two and seven tenths thumbbreadths high, or one and a half egg-volumes. Some double it because eggs are smaller, and the author disagrees. Where wine is unavailable one can use mead. Raisin wine raises questions, as in Simanim 204 and 272.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שותה כולו או רובו. יש מתירים לכמה אנשים בכוס גדולה אם יש רביעית לכל אחד. לרמב״ן ולמרדכי כוס אחת לאדם אחד ושותה רוב הכוס אף שמחזיקה יותר, וכן עיקר. שותה ברצף כדרך רביעית. בדיעבד יוצא בכדי אכילת פרס, ואם שהה יותר חוזר.**
+- **EN** — **Drink all or most of the cup. Some allow sharing a large cup if it holds a revi’is per person. Ramban and Mordechai require a separate cup for each and most of that cup even if it is larger, which the author adopts. Drink continuously in the time customary for a revi’is. After the fact, within the time to eat a pras suffices. Beyond that he repeats it.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהיין קשה לו דוחק עצמו חוץ מחולה. מצוה יין אדום אם הלבן אינו משובח ממנו. יוצאים במבושל ובקונדיטון. אף עני מחזר אחר ארבע כוסות בקנייה, הלוואה, עבודה או צדקה. יש לו ארבע לשני הלילות, נותן כולן לראשון. נר ביתו קודם משום שלום בית.**
+- **EN** — **One who finds wine difficult should make the effort unless ill. Red wine is preferable if the white is no better. Cooked and spiced wine are valid. Even a poor person obtains four cups through selling an item, borrowing, work or charity. If there are only four for both nights, use them all on the first. A household light takes precedence for domestic peace.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים חייבות בארבע כוסות, מצה, מרור והגדה, ואם אינן קוראות שומעות. חיובן במצה מהיקש לאיסור חמץ, ושאר מצוות הלילה עניין גאולה אחד הן, ובזכות נשים צדקניות נגאלו.**
+- **EN** — **Women are obligated in the four cups, matzah, maror and Haggadah, and may listen if they cannot read it. Their matzah obligation follows from the link to the prohibition of chametz. The night’s mitzvos express the same redemption, through the merit of righteous women.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נותן כוס לכל אחד, ולילדים בני חמש או שש שהגיעו לחינוך אף לבנות, ודי בכוס קטנה ובשתייה מועטת. אם לא נתן אינו מעכב. אין לקחת כוס צרת פה למבוגר שלא יוכל לשתות רביעית כאחת, ובילדים אין קפידא.
+- **EN** — Give each participant a cup, including boys and girls old enough for training at about five or six. A small cup and drinking a little suffice for children, and omission does not invalidate. Avoid a narrow-mouthed cup for an adult who cannot drink a revi’is from it at once. For children it is immaterial.
