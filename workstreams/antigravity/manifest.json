@@ -12203,6 +12203,40 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 671,
+      "expected_source_seif_count": 28,
+      "completed_verified_seif_count": 28,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:671",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0671.md",
+      "output_sha256": "ade012eb0787cccd462c607cc6d8cf48a6dd0fbf3ccae95edeaa4d4e1aeec8c1",
+      "source_he_words": 3834,
+      "kitzur_he_words": 2315,
+      "he_compression_pct": 60.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "671:5 — Author wonders why the Rambam cited the Spanish custom opposite to his own ruling without declaring it non-halachic or protesting it (noting Lechem Mishneh raised a similar question).",
+        "671:9 — Source quotes Rambam as כמנהג אנשי הבית (apparent printer variant for כמנין אנשי הבית as quoted in 671:4).",
+        "671:15 — Source contains typographical duplication הבעל הביתה\"ב for הבעל הבית.",
+        "671:19 — Author leaves וצריך עיון on Tosafot’s objection from the two-spouted lamp serving two houses, asking why it could not be two houses one behind the other sharing one courtyard doorway.",
+        "671:20 — Author leaves וצריך עיון asking why Tur and Shulchan Aruch omitted the majority view (Rashi, Ran, Rambam, Ri, Semag, Hagahot Maimoniot) differing from Tosafot.",
+        "671:24 — Source contains misplaced comma: על השלחן וכיוצא, בו.",
+        "671:28 — Author leaves וצריך עיון on Rema’s distinction (citing Kol Bo in Darchei Moshe) limiting the same-side two-door exemption to a single house."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
