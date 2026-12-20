@@ -11817,6 +11817,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 657,
+      "expected_source_seif_count": 3,
+      "completed_verified_seif_count": 3,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:657",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0657.md",
+      "output_sha256": "ab78bf7a98001be770f38305787854c2ead0b238625c65085e744765208623e8",
+      "source_he_words": 209,
+      "kitzur_he_words": 135,
+      "he_compression_pct": 64.6,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se’if 3: source lacks a space after question mark in \"בפני עצמו?או\"."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
