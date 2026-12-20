@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 527
+- **Target:** Orach Chaim, Siman 528
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–526 passed editorial and structural review, totaling 6553 se’ifim.
+- **Review status:** Simanim 1–527 passed editorial and structural review, totaling 6592 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 527 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 528 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1177,3 +1177,5 @@ Siman 524 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 525 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed the grounds and exceptions for each restriction and the operative result of each dispute. Next is Orach Chaim 526:1.
 
 Siman 526 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the two festival days, same-day burial and urgent travel, the roles of workers and escorts, and exceptions for suspected nonviability, ancestral burial and local timing. Next is Orach Chaim 527:1.
+
+Siman 527 is complete. All 39 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled Torah and rabbinic grounds, timing, food qualification and ownership, town-wide eruv, losses and formulas, and options when an eruv was omitted. Next is Orach Chaim 528:1.

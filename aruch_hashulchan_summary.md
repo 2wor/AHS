@@ -60899,3 +60899,283 @@
 
 - **HE** — **אין קורעים אפילו קרובים ביום טוב שני, אלא לאחר החג. נהגו לקבור מת הלילה של יום טוב שני לפני תפילה כדי שהאוננים יתפללו, ומת היום אחר הסעודה. במדינת המחבר קוברים אחר התפילה אף במת בלילה, ולפני הסעודה במת ביום. עושים כמנהג המקום. צידוק הדין ביורה דעה ת״א ואבלות בסימן תקמ״ח.**
 - **EN** — **Even relatives do not tear their clothes on the second day, but wait until after the festival. Some bury a person who died on the second night before prayer so the mourners may pray, and someone who died by day after the meal. In the author’s community burial follows prayer even for a death at night, and precedes the meal for a daytime death. Follow local custom. See Yoreh De’ah 401 on Tzidduk Hadin and Siman 548 on mourning.**
+
+# Orach Chaim — סימן 527
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ורמב״ם צרכי שבת נעשים ביום טוב מן התורה, וחכמים הצריכו עירובי תבשילין להיכר שלא יבשלו אף לחול. הכנה דאורייתא כגון גמר ביצה בידי שמים, ולא בישול מאכל קיים. במוקצה ועירוב יכולים להיחשב שתי קדושות מדרבנן.
+- **EN** — Rashi and Rambam allow preparing Shabbos needs on Yom Tov under Torah law. The Sages required an eruv tavshilin to mark the restriction and prevent cooking for weekdays. Torah preparation refers to natural preparation, such as an egg finishing development, rather than cooking existing food. Muktzeh and eruv rules may still treat the days as two sanctities rabbinically.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — יש מתירים מן התורה משום ״הואיל״, שאם יזדמנו אורחים המאכל ראוי להם. כשאופה לחול אינו לוקה, אבל האיסור קיים, ובעירובי תבשילין התירו לצורך שבת.
+- **EN** — Some base the Torah-level allowance on ho’il, since the food would be fit for guests who might arrive. Baking for weekdays entails no lashes but remains forbidden. An eruv tavshilin removes the restriction for Shabbos.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם בעירוב מותר לבשל אף סמוך לחשכה. לטעם ״הואיל״ צריך שתהא שהות שיהיה המאכל ראוי לאורחים, שאין העירוב מתיר איסור תורה. ראוי להיזהר שלא לבשל סמוך לחשכה, והעולם אינם נזהרים. הירושלמי מסייע לרמב״ם.
+- **EN** — Rambam permits cooking even near nightfall with an eruv. Under ho’il there must be enough time for food to be fit for guests, since the eruv cannot permit a Torah prohibition. One should avoid cooking near nightfall, though the practice is less strict. The Yerushalmi supports Rambam.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לרבא תיקנו לשמור מנה יפה לשבת, ולרב אשי להכיר שאף לשבת אין מבשלים בלי עירוב וכל שכן לחול. הלכה כרב אשי, ולכן מועיל גם קודם ערב יום טוב, כגון עירוב שלם וראוי לאכילה שמניח לפני סוכות גם לשמיני עצרת.
+- **EN** — Rava sees the enactment as preserving a good portion for Shabbos. Rav Ashi sees it as marking that even Shabbos requires an eruv, certainly excluding weekdays. The law follows Rav Ashi, so an eruv may be made earlier than the eve of Yom Tov, such as one made before Sukkos for Shemini Atzeres as well, provided it remains intact and edible.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם השם ״עירוב״ מושאל מעירובי חצרות, ששניהם היכר. לראב״ד מערב את יום טוב ושבת. לרמ״א מצרף בישול ואפיית יום טוב למה שהכין לשבת קודם יום טוב, כדי שרק יגמור מלאכתו ביום טוב.
+- **EN** — Rambam borrows the term eruv from courtyard eruvin because both act as reminders. Raavad understands it as joining Yom Tov and Shabbos. Rema explains that it joins festival cooking and baking to food prepared for Shabbos beforehand, so the work on Yom Tov only finishes preparation already begun.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלי עירוב אין מבשלים לכתחילה קדרה לעצמה לשבת. מותר להרבות בקדרת היום, או לבשל כמה לצורך יום טוב ולאכול מכל אחת ולשייר, כדיני סימן תק״ג. מניח עירוב בספק חשכה כל שלא קיבל יום טוב. לט״ז ברכו אינו קבלה עד התפילה, ויש חולקים. אם יצטרך לבחור בין מנחה לעירוב, יתפלל ויקנה קמחו לאחרים.**
+- **EN** — **Without an eruv do not cook a separate pot specifically for Shabbos. One may add to the day’s pot or cook several for Yom Tov, eat from each and leave the rest under Siman 503. One may make the eruv at doubtful nightfall if Yom Tov was not accepted. Taz says Barchu alone is not acceptance before prayer, and some disagree. If there is time either for Minchah or for the eruv, pray and transfer the flour to others.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ורוב הראשונים תבשיל בלבד מועיל אף לאפייה, כרבי יהושע בירושלמי. לבה״ג ורבינו תם צריך גם פת, כרבי אליעזר. לטור ושולחן ערוך מניח פת ותבשיל לכתחילה, ותבשיל לבדו מועיל בדיעבד.**
+- **EN** — **Rambam and most early authorities accept a cooked dish alone even for baking, following Rabbi Yehoshua in the Yerushalmi. Behag and Rabbeinu Tam require bread too, following Rabbi Eliezer. Tur and Shulchan Aruch require both initially and accept the cooked dish alone after the fact.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תבשיל העירוב כזית בין ליחיד בין לרבים, וצריך שיישאר כזית עד השימוש. פת למצריכים כזית, ולרמ״א המנהג לכתחילה כביצה לפי הגרסה שהביאו הפוסקים, אף שאינה לפנינו בירושלמי. פרוסה מועילה, שאין קפידת שכנים כבעירובי חצרות.**
+- **EN** — **A kezayis of cooked food suffices for one or many, and a kezayis must remain until use. Authorities requiring bread can use a kezayis of it, while Rema records the preferred practice of an egg-sized piece based on the wording cited by earlier authorities, though the extant Yerushalmi lacks it. A slice suffices because there is no concern about neighbors’ expectations as with courtyard eruvin.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עירוב צריך תבשיל שדרך ללפת בו את הפת כבשר, דגים וביצים. אין מערבים בדייסא, צימעס או מאכל שאין רגילים לאכול עם לחם, אף אם יחיד רגיל בכך. למחבר אף דייסת חיטים ושעורים וטיגוני קמח אינם מועילים, שאם הם תבשיל אינם ללפת, ואם כפת אינם תבשיל.**
+- **EN** — **Use a cooked food ordinarily eaten with bread, such as meat, fish or eggs. Porridge, tsimmes and dishes not ordinarily eaten with bread do not qualify even if one person eats them that way. The author rules out wheat or barley porridge and flour fritters too. If considered a dish, they are not eaten with bread. If considered bread, they do not qualify as a dish.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מערבים בצלי, בשלוק, בכבוש, במעושן הראוי לאכילה ואף בהדחה בחמים כשהיא גמר הכנתו, כדגים קטנים מסוימים. פירות וירקות הנאכלים חיים שבושלו מועילים אם דרך לאכלם עם פת, וכן תבשיל שאינו עולה על שולחן מלכים.**
+- **EN** — **Roasted, partly or overcooked, pickled or smoked food qualifies if edible. Hot rinsing suffices when it completes preparation, as with certain small fish. Even produce edible raw qualifies when cooked and ordinarily served with bread, as does food not served at a royal table.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר מליח בלבד, כגון הרינג שלא בושל או טוגן, אינו מועיל. החכם צבי מחשיבו עירוב ומורה במליח ובכבוש בלי ברכה, והמחבר מכריע שבכבוש מברך, שבישולו מוכר להלכה, ובמליח אינו יוצא.**
+- **EN** — **For the author, salting alone, as with unheated herring, does not qualify. Chacham Tzvi treats it as a valid eruv and omits the blessing on both salted and pickled foods. The author rules that pickling counts as cooking and warrants a blessing, while salting alone is ineffective.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו צריך לבשל תבשיל במיוחד לעירוב. אפשר בכזית משיירי מאכל, כגון עדשים שבתחתית הקדרה או שומן ראוי הדבוק בסכין. ראוי לא להשתמש בשיריים כאלו כשיש מאכל אחר.**
+- **EN** — **The dish need not be cooked specially for the eruv. A kezayis of leftovers suffices, such as lentils at the bottom of a pot or edible fat adhering to a knife. Prefer another food when available.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יזהיר עצמו מתבשיל המתקלקל עד שעת הצורך, כגון בשר שהוכן ביום רביעי ליום טוב חמישי ושישי; כשאינו ראוי בטל העירוב. מנהג המחבר להשתמש בביצה מבושלת הנשמרת יותר.**
+- **EN** — **Guard against spoilage before the eruv is needed, as with meat prepared Wednesday for a Thursday and Friday festival. Once unfit to eat it invalidates the eruv. The author’s custom uses a boiled egg because it keeps better.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה שכל אחד יערב בעצמו, וגדול העיר מערב לכל העיר למי ששכח, נאנס, איבד עירובו או אינו יודע לערב. צריך לזכות להם בידי אחר, ונוסח ״לכל הדרים״ לבדו אינו מועיל. נהגו לפרסם תזכורת לעירוב.**
+- **EN** — **Each person should make an eruv. The town’s leading authority makes one for residents who forgot, were prevented, lost theirs or do not know how. He must convey a share through another person. Merely reciting “for all residents” does not work. The author records posting reminders.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ושולחן ערוך המסוגל לערב ובוחר לסמוך על גדול העיר נחשב פושע ואינו יוצא. אף שכחה חוזרת בכלל. הט״ז קורא ברש״י וברשב״א שאם הגדול כלל אותו במפורש מועיל, ורואה בכך מחלוקת עם הרא״ש.**
+- **EN** — **Tur and Shulchan Aruch rule that one who could make an eruv but chooses to rely on the town authority is negligent and does not fulfill. This includes repeatedly forgetting. Taz reads Rashi and Rashba as accepting express inclusion by the authority and treats this as a disagreement with Rosh.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר אף הרא״ש מודה שכוונה מפורשת לפושע מועילה, והאיסור בסתם מפני שאין דעת הגדול עליו. חידש שהבוחר לסמוך בלי לשכוח כפושע ששכח פעמיים. הר״ן אינו מפרש כך את הפשיעה.
+- **EN** — The author reads Rosh as accepting explicit inclusion of a negligent person. The ordinary ruling assumes the authority did not have such a person in mind. Rosh adds that deliberately relying on the authority is like forgetting twice. Ran interprets the case of negligence differently.
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שעירוב הגדול נותן היכר לכבוד יום טוב, אך אינו מבטיח שכל אחד ישמור מנה יפה לשבת. לאנוס או למי שאינו יודע סומכים על העירוב הכללי, ולמי שיכול לערב בעצמו ראוי לחוש גם לכבוד שבת.
+- **EN** — The author explains that the town authority’s eruv marks the distinction for Yom Tov but does not ensure that each person saves a good portion for Shabbos. Someone prevented or unversed may rely on the communal eruv. Someone who can make one should also account for Shabbos honor.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר אינו מחזיק שכחה חוזרת בזמננו כפשיעה בהכרח, מפני ריבוי הטרדות, ומציע שבגמרא החמירו באדם גדול. במקומו דעת הגדול בפירוש לכל מי שלא עירב, אף אם ידע ולא עשה.**
+- **EN** — **The author does not necessarily treat repeated forgetting in his time as negligence, given increased distractions, and suggests the Gemara may have held a learned person to a higher standard. In his community the authority expressly includes anyone who did not make an eruv, even someone who knew and omitted it.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מערב לכל בני העיר בסתם ויוצאים כל שבתוך התחום. מחוץ לתחום צריך לפרשם וגם שיוכלו לבוא בעירוב תחומין שהניחו. עירוב תחומין בלי כוונה מפורשת עליהם אינו מספיק.**
+- **EN** — **A general eruv for the town includes everyone within its boundary. Those outside must be expressly named and able to come by means of a boundary eruv that they made. A boundary eruv alone does not suffice without express inclusion.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המניח צריך להתכוון לבני העיר בשעת העירוב, והם אינם צריכים להתכוון אז. מודיע להם ביום טוב קודם בישול לשבת, ולרמב״ם מכריז למחר. אם יודעים שדרכו לערב עליהם, השוכחים סומכים אף בלי הודעה.**
+- **EN** — **The maker must intend to include the residents at the time. They need not intend to rely on it then. Inform them on Yom Tov before they cook for Shabbos. Rambam has him announce it the next day. If they know his standing practice, those who forgot may rely on it without notice.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזכה להם בידי אחר כדיני סימן שס״ו, כגון בן ובת גדולים שאינם סמוכים על שולחנו או עבד ושפחה עבריים. לא בקטנים, עבדים כנעניים או אשתו. יש מתיר באשתו שאינה אוכלת עמו אף שמפרנסה, מפני שהיא צריכה עירוב לעצמה.**
+- **EN** — **Convey shares through another person under Siman 366, such as independent adult children or Hebrew servants. Do not use minor children, Canaanite servants or one’s wife. Some allow a wife who does not eat with him even if he supports her, because she requires her own eruv.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומר לאחר לזכות לכל בני העיר, והזוכה מגביה טפח. נוטל ומברך ״על מצות עירוב״, ואומר שמכוחו מותר לאפות, לבשל, להטמין ולהדליק מיום טוב לשבת לו ולבני העיר. שומר את העירוב עד שבת ואוכלו. יכול לומר בלשון שמבין. יש מוסיפים ״ולמיעבד לנא כל צרכנא״. שמיעת הנשים הידור ואינה מעכבת.**
+- **EN** — **Ask another to acquire a share for the townspeople, and that person lifts the food a handbreadth. Take it back, say Al Mitzvas Eruv and declare that it permits baking, cooking, insulating food and lighting from Yom Tov for Shabbos for himself and the townspeople. Keep it safe until Shabbos and eat it. Use any language understood. Some add “and to do all our needs.” Women may hear the blessing as an enhancement, but their hearing is not required.**
+
+## סעיף 23 / Se’if 23
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם מזכיר אפייה ובישול בלבד. יש מצריכים להזכיר הדלקה, ואם לא הזכיר ממעט בנרות. יש מצריכים גם הוצאה או שחיטה, ואין מנהג להזכירן. לדעת כמה ראשונים ״כל צרכנא״ לבדו אינו מועיל בלי פירוט, והמחבר מקבל דבריהם.
+- **EN** — Rambam mentions baking and cooking alone. Some require specifying lighting and limit the number of lights if it was omitted. Some require mentioning carrying or slaughter, which the custom does not do. Several early authorities reject a formula mentioning only “all our needs” without specifying activities, and the author accepts their ruling.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב חמישי ושישי אין העירוב מתיר לבשל לשבת בחמישי אלא בשישי. עבר ובישל בחמישי, לט״ז ולמחבר מותר בדיעבד, ולמהרש״ל אסור גם בדיעבד.**
+- **EN** — **When Yom Tov falls on Thursday and Friday the eruv permits cooking for Shabbos only on Friday. If he cooked Thursday, Taz and the author permit after the fact, while Maharshal prohibits even then.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור יכול להניח עירוב לכל זמן שהוא קיים, אף לחג אחר. לבית יוסף אין סומכים כך לכתחילה לחג אחר, לחוש לרבא שצריך לברור מנה מערב יום טוב. בדיעבד סומכים על רב אשי ומתירים.**
+- **EN** — **Tur allows making an eruv for as long as it remains usable, including another festival. Beis Yosef prefers a fresh eruv for the later festival to accommodate Rava’s selecting a portion on its eve. After the fact Rav Ashi’s view allows relying on it.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נאכל או אבד התבשיל קודם הכנות שבת, אין אופים ומבשלים בלי שיישאר כזית ממנו, אף אם הפת קיימת. אבד הלחם והתבשיל קיים, מועיל. לאחר הכנת כל צרכי שבת אפשר לאכול את העירוב, וטוב לשמרו לסעודה. מהר״ם צירף את הפת ללחם משנה ואכלה בסעודה שלישית.**
+- **EN** — **If the dish is eaten or lost before Shabbos preparation, one may neither bake nor cook unless a kezayis remains, even if the bread is intact. Loss of the bread does not invalidate the remaining dish. Once all Shabbos needs are prepared, the eruv may be eaten, though preferably save it for the meal. Maharam included the bread in lechem mishneh and ate it at the third meal.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל בעיסה או בתבשיל ונאכל העירוב, גומר אותו שהתחיל, אף אם רק הכין לחתוך או לתת בקדרה. אם עוד לא אכל מה שהכין ליום טוב ונאבד עירובו, רשאי להשאיר את המוכן לשבת ולבשל עתה ליום טוב. יש מתירים לסמוך על הפת כשאבד התבשיל, והמחבר חולק.**
+- **EN** — **If the eruv was eaten after starting dough or a dish, complete what was already started, even if he only prepared to cut it or put it into the pot. If he has not yet eaten the food prepared for Yom Tov and the eruv was lost, he may save that food for Shabbos and cook now for Yom Tov. Some rely on the bread when the dish is lost, but the author disagrees.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מי שלא עירב מדליק נר שבת, ולרא״ש ור״ן אסור כאפייה ובישול. המחבר מכריע להקל כשהנרות מאירים גם בשעה הצריכה לכך מבעוד יום, אף כשמרבה אור, והנותר יאיר לשבת.**
+- **EN** — **Beis Yosef permits lighting Shabbos candles without an eruv, while Rosh and Ran prohibit it as with baking and cooking. The author permits where the lights are useful while it is still day, even when adding light, and they may remain lit for Shabbos.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא עירב אינו מבשל לשבת לעצמו או לאחרים, לא בביתו ולא בביתם, שמא יבואו הרואים להתיר בישול בלי עירוב או בישול בבית אחר.**
+- **EN** — **Someone who made no eruv may not cook for Shabbos for himself or others, at his home or theirs. Observers might infer that cooking without an eruv is allowed or that cooking in another house removes the restriction.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם אחרים אינם מבשלים לו משלו. יקנה להם את קמחו ותבשילו במשיכה ולא בקניין סודר הנראה כחול, והם אופים ומבשלים אף בביתו. למחבר יכולים גם להרבות משלהם בקדרה אחת ולתת לו, ויחזיר אחרי היום.**
+- **EN** — **Others may not cook his supplies for him. Transfer the flour and food by taking possession, not by a formal exchange that looks like weekday practice. Those who made an eruv may then bake and cook even in his home. The author also allows others to make extra in one pot from their own ingredients and give it to him, for repayment after the festival.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלי עירוב התירו לכדי חייו פת אחת, קדרה אחת והדלקה. רשאי אף לעשות בעצמו, וכן בני ביתו. הרי״ף ורמב״ם השמיטו היתר זה, ויש מגבילים לאין למי להקנות, והמחבר פוסק כדעת המתירים גם כשיש.**
+- **EN** — **Without an eruv the Sages allowed basic needs of one loaf, one pot and lighting. He or his household may do this. Rif and Rambam omit this permission. Some restrict it to someone who cannot transfer supplies to others, but the author follows those permitting it even when that option exists.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ״למעבד כל צרכנא״ בלי פירוט הרי כלא עירב. יתקן הנוסח בלי לחזור על הברכה. לא תיקן עד שעבר הערב, יקנה קמחו לאחרים. כשאין דרך אחרת המחבר מציע לסמוך בשעת הדחק על הט״ז החולק, כי האיסור מדרבנן.**
+- **EN** — **Rema treats “to do all our needs” without specifying acts as if no eruv was made. Correct the formula without repeating the blessing. If it was not corrected before Yom Tov, transfer the flour to others. If no alternative exists, the author suggests relying in pressing circumstances on Taz’s disagreement because the prohibition is rabbinic.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א המתענה ביום טוב אינו מבשל לאחרים אפילו לצורך אותו יום. למגן אברהם אינו מבשל לשבת אף בעירוב, וכן משרתת המתענה. אין מתירים לכתחילה משום שיכול להישאל על נדרו.**
+- **EN** — **Rema prohibits one who fasts on Yom Tov from cooking for others even that day. Magen Avraham also bars cooking for Shabbos even with an eruv, including by a servant who fasts. The possibility of release from a vow does not grant initial permission.**
+
+## סעיף 34 / Se’if 34
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפקפק בהשוואת מתענה למי שלא עירב, שכן בישול לצורך היום הותר בתורה בלי תקנה, ולא מצא דרשה האוסרת לעשות לצורך אחרים כשהוא מתענה. מניח בצריך עיון.
+- **EN** — The author questions comparing a fast to the absence of an eruv, since the Torah permits cooking for that day without an enactment. He finds no derivation prohibiting a fasting person from cooking for others and leaves the point open.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נזכר לפני סעודת שחרית ביום שישי שלא עירב, מרבה בקדרה אחת, או מבשל כמה קדרות לאכול מכל אחת ולשייר לשבת. אם באמת התכוון לאכול ממנה ביום טוב ואחר כך לא אכל, אינה נאסרת. אסור אם מתחילה לא התכוון כלל לאכול ממנה.**
+- **EN** — **If he remembers before the Friday morning meal that he made no eruv, he may make extra in one pot, or cook several dishes to eat some from each and leave leftovers for Shabbos. If he genuinely meant to eat from a dish but later did not, it remains permitted. Do not cook when he never intended to eat from it.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח וביום טוב ראשון של גלויות החל בחמישי נזכר, מערב בתנאי: אם היום קודש ומחר חול, אין בדבריי כלום; אם היום חול ומחר קודש, הרי זה עירובי ואומר ״בהדין עירובא״. למחר אינו חוזר. בראש השנה אינו מועיל שקדושה אחת היא.**
+- **EN** — **If he forgot and remembers on the first Diaspora day of a Thursday-Friday festival, make a conditional eruv. If today is holy and tomorrow a weekday, my words have no effect. If today is a weekday and tomorrow holy, this is my eruv, followed by the usual declaration. No repetition is needed the next day. This is ineffective on Rosh Hashanah, a single extended sanctity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משייר מאכל שכבר נתבשל לצורך היום ואינו מבשל במיוחד לעירוב. יש מצריכים שנתבשל מאתמול, והמחבר דוחה מפני התנאי.
+- **EN** — Reserve food already cooked for that day and do not cook specially for the eruv. Some require food cooked the previous day, which the author rejects because of the condition.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר ולרבי עקיבא איגר בשם האלגזי אינו מברך על עירוב בתנאי, אלא אומר התנאי והנוסח. המגן אברהם מצריך ברכה.**
+- **EN** — **The author and Rabbi Akiva Eiger citing Algazi omit the blessing on a conditional eruv, saying only the condition and declaration. Magen Avraham requires a blessing.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשתי כלכלות טבל מפריש בתנאי ביום ראשון אם היום חול, ולמחר חוזר באותו תנאי ואוכל מן השנייה. לרמב״ם תנאי אינו מועיל בלוח הקבוע, ושאר פוסקים ומנהגנו מקיימים תנאי גם בזמננו.**
+- **EN** — **For two baskets of untithed produce, designate one as terumah conditionally on day one if it is a weekday, then repeat the same condition the next day and eat from the second basket. Rambam rejects conditional designation under the fixed calendar, while other authorities and the prevailing practice retain it.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלי עירוב, בישל לצורך היום ונשאר או זימן אורחים ולא באו, אוכל הנותר בשבת. הערים אסור, שמא יערימו הכול ותשתכח התקנה. עבר ובישל לשבת במזיד התבשיל מותר בדיעבד, שאינו שכיח. לרמ״א אף בשוגג מותר, ויש אוסרים בשוגג שמא יטענו ששגגו.**
+- **EN** — **Without an eruv, leftovers from cooking for Yom Tov or for guests who did not come may be eaten on Shabbos. Food cooked through a deliberate pretense is forbidden lest everyone bypass and forget the enactment. If he deliberately violated the rule by cooking openly for Shabbos, the food is permitted after the fact because this is unusual. Rema also permits after an inadvertent violation. Some prohibit inadvertent preparation lest people claim it was accidental.**
