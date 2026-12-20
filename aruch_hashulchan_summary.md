@@ -60717,3 +60717,26 @@
 
 - **HE** — **עבר ועשה אחד מאלה בשוגג או במזיד, המעשה חל. עיין חושן משפט סימן ר״ח לעניין מכירה בשבת.**
 - **EN** — **If one performed any of these acts inadvertently or deliberately, it takes effect. See Choshen Mishpat 208 on a Shabbos sale.**
+
+# Orach Chaim — סימן 525
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבה הלוואת מאכל ומשקה או צרכי יום טוב נתבעת בבית דין, שלא יימנעו מלהלוות ויבטל שמחת החג. לרב יוסף אין תובעים שמא יבוא לכתוב, אלא לוקח משכון או תופס בעצמו, ואם הלווה נטל ממנו בחזרה בית דין מוציא ממנו. לרבה אין דרכים אלו מספיקות בכל מקרה.**
+- **EN** — **Rabbah allows enforcing a loan of food, drink or other festival needs in court lest people refuse to lend and festival enjoyment suffer. Rav Yosef bars enforcement lest it lead to writing, but allows taking collateral or seizing payment independently. If the borrower takes back payment, the court recovers it. Rabbah considers those options inadequate in some cases.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ורמב״ם הלכה כרבה והלוואת יום טוב ניתנת ליתבע בבית דין. הרי״ף הביא שתי דעות ולא הכריע, והמחבר תמה על הטור שייחס לו פסיקה כרב יוסף.**
+- **EN** — **Tosafos and Rambam follow Rabbah, so a festival loan can be enforced in court. Rif cites both views without deciding. The author questions Tur’s attribution to Rif of a ruling for Rav Yosef.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גבאי צדקה אוספים בחצרות בצינעה בלי הכרזת חול, נותנים לחיקם ומחלקים לכל שכונה לעצמה. כשאין דרך בצינעה מותר להכריז ולאסוף בפרהסיא, כדי שיהיה לעניים לשמחת יום טוב.**
+- **EN** — **Charity collectors gather contributions in courtyards privately without weekday announcements, placing them in their laps and distributing separately in each neighborhood. If private collection is infeasible, they may announce and collect publicly so the poor can enjoy Yom Tov.**
