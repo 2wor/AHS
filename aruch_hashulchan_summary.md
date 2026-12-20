@@ -61360,3 +61360,59 @@
 
 - **HE** — מותר לקחת רפואות בחול המועד אף כשאינו חולה גמור, ורפואתו קודמת אף אם יפסיד עונג אכילה ושתייה.
 - **EN** — Medicine is permitted on Chol Hamoed even for someone who is not seriously ill. Treatment takes precedence even if it interferes with enjoyment of food and drink.
+
+# Orach Chaim — סימן 533
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוחנים, קוצצים עצים ומטילים שכר בחול המועד לצורך המועד. אין עושים לצורך אחר המועד, ואם הותירו ממה שנעשה לצורך המועד מותר, ובלבד שלא יערים.**
+- **EN** — **Grinding, cutting wood and brewing are permitted on Chol Hamoed for festival needs. Do not do them for afterward, but leftover product from festival preparation is permitted, provided there was no pretense.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכל ושתייה מותרים אף כשכיוון מלאכתו למועד והיה יכול להקדימה, שלא כדבר האבד. כן קציצת עצים להכנת אוכל והטלת שכר אף בטרחה רבה ומלאכה שרגילים לעשות לזמן רב.**
+- **EN** — **Food and drink preparation is allowed even if deliberately scheduled for Chol Hamoed despite an earlier opportunity, unlike work to prevent loss. This includes wood for cooking and making beer despite considerable effort and its ordinary preparation for a long period.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עושה ברווח ואינו צריך לצמצם. לא יעשה יותר בכוונה ולא יערים שישן אינו מספיק. פת חמה או שכר חדש משובח מותר אף שיש ישן. הערים, מותר בדיעבד; עשה לצורך חול ממש, אסור אף בדיעבד. טחינה ובישול שכר למסחר עשויים להיות מותרים בהפסד הוצאות שכירות ופועלים.**
+- **EN** — **Make a generous quantity without exact calculation. Do not deliberately make excess or pretend existing supplies are insufficient. Fresher bread or better new beer is permitted even when old supplies remain. If done with a pretense it is permitted after the fact, but work expressly for weekdays is prohibited even then. Commercial milling or brewing may qualify where fixed rent and wages would otherwise be lost.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — רמב״ם מתיר לשתות מן החדש אף שיש ישן כשאין ההערמה ניכרת, והראב״ד חולק. יש מחלקים בין זה לעשייה המפורשת לחול, ויש מביאים ראיה מסוגיית שבת. המחבר מצדד ברמב״ם, לאור הברייתות החולקות וספק דרבנן.
+- **EN** — Rambam allows drinking from a new batch even with old stock if the pretense is not apparent. Raavad disagrees. Some distinguish this from expressly making it for after the festival, and some cite the Shabbos discussion. The author favors Rambam because the baraisos conflict on a rabbinic issue.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לעקור פשתן לכיסוי אוכל לרש״י, ולרמב״ם לזרע לטיפוח פני נשים, אף שצריך לעקור כל הגבעול. מותר לעקור כשות לשכר המועד ושומשום בשביל מקצת הזרעים שכבר יבשו וראויים היום.**
+- **EN** — **One may uproot flax to cover food according to Rashi, or for its seeds used in women’s skin care according to Rambam, even though the whole stalk must come out. One may harvest hops for festival beer and sesame stalks for the few seeds already dry and edible.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פירות שנתבשלו קצת וראויים בדוחק מלקט לאכלם. אכל והותיר וחושש לתולעים, כובשם להוציא ליחה. לא ילקט מתחילה לכבוש לאחר המועד אף אם לא ישיגם אז. לקנות ולכבוש מותר כשלא ישיג לאחר המועד, שאין כאן מלאכה גמורה.**
+- **EN** — **One may gather somewhat ripened fruit that can be eaten with difficulty. If some remains and worms are feared, pickle it to remove moisture. Do not gather primarily for pickling after the festival even if unavailable then. If it will not be available later, one may buy and pickle it, since this is not full labor.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצוד דגים הרבה ולמלחם, שאפשר לרככם ביד ולאכלם במועד, וצריך מבחר דגים ואינה כטחינה. למחבר גם אומן צד דגים בפרהסיא לפי שניכר הצורך, ויש מחמירים. אומן הצָד חיות ועופות, טוחן או בוצר למכור עושה בצינעה, ובעל הבית לצרכו מותר בגלוי.**
+- **EN** — **One may catch and salt many fish, since they can be softened by hand and eaten on the festival, and a selection of fish is needed, unlike with milling. The author allows professional fishing in public because the need is apparent, though some are strict. Professional trapping of animals and birds, milling and harvesting grapes for sale should be done privately. A householder working for his own festival use may work openly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין חופרים בריכה לנקז את המים ולהשאיר הדגים, שאין עושים כן לצורך המועד בלבד. חולבים אף בהמות רבות משום קלקול החלב וצער בעלי חיים.
+- **EN** — Do not dig a pond open to drain it and leave the fish, which is not normally done for the festival alone. One may milk even many animals to prevent spoilage and animal suffering.
