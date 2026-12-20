@@ -3687,8 +3687,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מותר להיכנס לבית הקברות בבגד רגיל שהטילו בו ציצית, אף כשהציציות גלויות, כל עוד אינן נגררות על הקברים. אם הן נגררות על הקברים, אסור משום ״לועג לרש״ (ברכות י״ח ע״א).**
-- **EN** — **One may enter a cemetery wearing an ordinary garment fitted with tzitzit, even with the tzitzit exposed, provided they do not drag over the graves. Dragging them over the graves is forbidden under lo’eg larash, mocking those who can no longer perform the mitzvah (Berachot 18a).**
+- **HE** — **מותר להיכנס לבית הקברות בבגד רגיל שהטילו בו ציצית, אף כשהציציות גלויות, כל עוד אינן נגררות על הקברים. בטלית המיועדת למצווה בלבד ראו סעיף ב׳. אם הן נגררות על הקברים, אסור משום ״לועג לרש״ (ברכות י״ח ע״א).**
+- **EN** — **One may enter a cemetery wearing an ordinary garment fitted with tzitzit, even with the tzitzit exposed, provided they do not drag over the graves. For a tallit worn solely for the mitzvah, see se’if 2. Dragging them over the graves is forbidden under lo’eg larash, mocking those who can no longer perform the mitzvah (Berachot 18a).**
 
 ### טעם הדין / Rationale
 
@@ -3699,7 +3699,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בטליתות שלנו אסור להיכנס לבית הקברות כשהציציות מגולות, אף אם אינן נגררות. כשהן מכוסות מותר. אין צורך להסיר טלית קטן המכוסה בבגדים, וכן מותר ללבוש טלית תחת בגד עליון. כך הדין גם בתוך ארבע אמות של מת או של קבר (יו״ד שס״ז).**
+- **HE** — **בטלית המיועדת למצווה בלבד אסור להיכנס לבית הקברות כשהציציות מגולות, אף אם אינן נגררות. כשהן מכוסות מותר. אין צורך להסיר טלית קטן המכוסה בבגדים, וכן מותר ללבוש טלית תחת בגד עליון. כך הדין גם בתוך ארבע אמות של מת או של קבר (יו״ד שס״ז).**
 - **EN** — **One may not enter a cemetery with the fringes of a tallit used solely for the mitzvah exposed, even if they do not drag. One may wear them concealed. A tallit katan covered by one’s clothes need not be removed, and a tallit may likewise be worn beneath an outer garment. The same rule applies within four cubits of a corpse or grave (Yoreh De’ah 367).**
 
 ### טעם הדין / Rationale
@@ -3716,20 +3716,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יש נוהגים לקשור זו לזו ציציות משתי כנפות בכניסה לבית הקברות. לדעת המחבר אין הקשירה מועילה.**
-- **EN** — **Some tie together the tzitzit of two corners when entering a cemetery. The author finds this practice ineffective.**
+- **HE** — **בעל ערוך השולחן דוחה את מנהג קשירת שתי ציציות זו לזו בכניסה לבית הקברות.**
+- **EN** — **The Aruch HaShulchan rejects the custom of tying together two tzitzit when entering a cemetery.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הקשר אינו מבטל את הציצית, שהרי הוא זמני ומתירים אותו מיד. גם לשיטת הנוהגים כן, אילו בטלו הציציות היו הולכים בבגד בלי ציצית. ועוד, לפי סברתם, התרת הקשר מעוררת חשש ״תעשה ולא מן העשוי״ (מגן אברהם ס״ק א׳).
-- **EN** — The knot does not nullify the tzitzit because it is temporary and is untied right away. On the reasoning of those who follow the practice, if the tzitzit were nullified they would be walking in the garment without tzitzit. Their reasoning also raises a concern of ta’aseh velo min ha’asuy when the knot is untied (Magen Avraham, subpar. 1).
+- **HE** — קשר זמני אינו מבטלן. אילו ביטלן, היו לובשים בגד בלי ציצית, ובהתרתו היה חשש ״תעשה ולא מן העשוי״ (מגן אברהם סק״א).
+- **EN** — A temporary knot does not nullify them. If it did, the person would be wearing a garment without tzitzit, and untying it would raise a ta’aseh velo min ha’asuy concern (Magen Avraham, subpar. 1).
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף חושש ל״לועג לרש״ כשהכתפיים לובשים ציצית במקום שנהגו להסיר בבית את הציציות מטלית המת. המחבר מדייק שבמקום שאין מסירים אין חשש זה. למעשה הסכימו הגדולים שהכתפיים לא ילכו בציצית מגולה אף במקום שאין מסירים.**
-- **EN** — **Beit Yosef raises a concern of lo’eg larash when the pallbearers wear tzitzit in a place where the custom is to remove the fringes from the deceased’s tallit while the deceased is still at home. The author infers that this concern would not apply where the fringes are left on. In practice, the later authorities agree that pallbearers must keep their tzitzit concealed even where the deceased’s fringes are left on.**
+- **HE** — **רבי יוסף קארו חושש בשולחן ערוך ל״לועג לרש״ כשהכתפיים לובשים ציצית במקום שנהגו להסיר בבית את הציציות מטלית המת. המחבר מדייק שבמקום שאין מסירים אין חשש זה. למעשה הסכימו הגדולים שהכתפיים לא ילכו בציצית מגולה אף במקום שאין מסירים.**
+- **EN** — **Rabbi Yosef Karo raises a concern in the Shulchan Aruch of lo’eg larash when the pallbearers wear tzitzit in a place where the custom is to remove the fringes from the deceased’s tallit while the deceased is still at home. The author infers that this concern would not apply where the fringes are left on. In practice, the later authorities agree that pallbearers must keep their tzitzit concealed even where the deceased’s fringes are left on.**
 
 ### טעם הדין / Rationale
 

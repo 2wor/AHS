@@ -24,6 +24,7 @@
 | 20 | 4 | 4 | 547 | 427 → 435 | 713 → 729 | 78.1% → 79.5% |
 | 21 | 7 | 7 | 929 | 616 → 640 | 1002 → 1035 | 66.3% → 68.9% |
 | 22 | 3 | 3 | 360 | 311 → 236 | 470 → 434 | 86.4% → 65.6% |
+| 23 | 4 | 4 | 345 | 281 → 274 | 444 → 432 | 81.4% → 79.4% |
 
 ## Siman 1
 
@@ -127,3 +128,7 @@ Read the ordinary-disposal permission together with the prohibition on degrading
 ## Siman 22
 
 Verified the prior audit example in 22:1 and condensed it while retaining the reason for the inferred new-garment blessing. Checked the distinction between purchase, completion, and first wrapping, including the alternative interpretations of Rambam and Tur. Structural checks passed.
+
+## Siman 23
+
+Checked 23:3 independently and reduced repetition without dropping the three objections. Distinguished ordinary fringed clothes from a tallit dedicated to the mitzvah, and the pallbearers’ custom from the rule in a cemetery. Structural QA passed.
