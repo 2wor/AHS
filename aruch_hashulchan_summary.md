@@ -62410,3 +62410,38 @@
 
 - **HE** — **בזמן המקדש הצומות לשמחה, ובזמן חורבן וצער חובה מדברי קבלה. בזמן שאין צער הדבר תלוי ברצון רוב הציבור, וכבר קיבלו כולם. ט׳ באב בלבד תענית חמורה מן הערב ובהגבלות רחיצה, סיכה, נעליים ותשמיש. שאר הצומות מבוקר עד ערב. בריא אינו פורש, והאוכל מחולשה יאכל רק לקיום גופו.**
 - **EN** — **In Temple times these dates are festive, and in destruction and distress the fasts are a prophetic obligation. Without distress the majority’s choice determines observance, and the public has already accepted them. Only 9 Av begins at night and adds restrictions on washing, anointing, shoes and marital relations. The others run from morning to evening. A healthy person may not opt out, and someone who eats due to weakness should eat only what sustains the body.**
+
+# Orach Chaim — סימן 550
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכול חייבים בארבעת הצומות, אף בעלי מיחוש אם הצום אינו מזיק להם. עוברות ומניקות פטורות בשלושת הקלים, ויש בריאות שנוהגות להחמיר, אבל לא בצער רב אף בלי סכנה. גם חלוש אינו מחמיר בשלושת הצומות.**
+- **EN** — **The four fasts are obligatory even for those with a complaint if fasting will not worsen it. Pregnant and nursing women are exempt from the three lesser fasts. Some in good health fast by custom, but not with considerable distress even without danger. A physically weak person should not be strict on the three lesser fasts.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשלושת הצומות מותרים רחיצה, סיכה, נעליים ותשמיש, ואין מתחילים מבעוד יום. כל הצומות שחלו בשבת נדחים ליום ראשון, שאין מקדימים פורענות. בלוח הקבוע רק י׳ בטבת יכול לחול ביום שישי, ומתענים ומשלימים. קוראים ויחל שחרית ומנחה ואומרים עננו, בלי וידוי ואבינו מלכנו במנחה.**
+- **EN** — **On the three lesser fasts washing, anointing, shoes and marital relations are allowed, and fasting does not begin the evening before. A fast on Shabbos moves to Sunday, since calamity is not moved earlier. In the fixed calendar only 10 Teves can fall on Friday, and the fast is kept in full. Read Vayechal at Shacharis and Minchah and say Aneinu, omitting confession and Avinu Malkeinu at Minchah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחופה בערב שבת של צום מתפללים מנחה וקוראים ויחל קודם החופה, וקטנים שותים מן הכוס במקום החתן והכלה. גם בתוך שבעת ימי המשתה מתענים צום ציבור, אבל לא תענית יום השנה.
+- **EN** — For a wedding on Friday’s fast, pray Minchah and read Vayechal before the wedding. Children drink from the cup instead of the bride and groom. Public fasts apply even during the seven wedding days, but an anniversary fast does not.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין רוחצים בחמין בשלושת הצומות, ונהגו לאסור חוץ מערב שבת לכבוד שבת. צונן מותר, וכן להזיע במרחץ להסרת צער הזיעה.**
+- **EN** — **Hot bathing is permitted by law on the three fasts, but custom prohibits it except on Friday for Shabbos. Cold washing is permitted, as is sweating in a bathhouse to relieve discomfort.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף מכריזים בשבת שלפני הצום, חוץ מתשעה באב, יום כיפור ותענית אסתר. באחרים ההכרזה מורה שהציבור רוצה לצום. לרמ״א אין מכריזים כמנהג אשכנז, שכבר קיבלו הציבור ואין הדבר תלוי ברצונם.**
+- **EN** — **Beis Yosef announces the fast on the preceding Shabbos except for 9 Av, Yom Kippur and the Fast of Esther. The announcement signals acceptance of the other fasts. Rema records Ashkenazic practice of omitting announcements because the public has already accepted the fasts.**
