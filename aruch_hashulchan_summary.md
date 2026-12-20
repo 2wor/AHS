@@ -55720,3 +55720,115 @@
 
 - **HE** — **שתי מצות שוכבות זו על זו לפני שנאפו אסורות ככפולה. לכתחילה אין מניחים שייגעו בעודן לחות. בדיעבד אם נדבקו זו לזו ושתיהן נוגעות בתחתית התנור, מותר, שחום התנור אופה אותן מלמטה.**
 - **EN** — **Two matzos lying on top of one another before baking are prohibited like a folded matzah. Initially do not let damp matzos touch. If they adhered after the fact and both touched the oven floor, they are permitted because the heat reaches them from underneath.**
+
+# Orach Chaim — סימן 462
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ״מי פירות אין מחמיצין״ פירושו שאין נעשה חמץ גמור בכרת, אבל נעשה חמץ נוקשה. לכן נחלקו רבן גמליאל וחכמים אם אפשר לשמור מחימוץ עיסה שנילושה ביין, שמן ודבש.
+- **EN** — Rashi reads “fruit liquids do not ferment” to mean they do not produce full chametz carrying kares, but can produce inferior chametz. Rabban Gamliel and the Sages therefore dispute whether dough kneaded with wine, oil, or honey can be kept from fermenting.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, הרא״ש, הרי״ף והרמב״ם, וכן פסקו הטור והשולחן ערוך, מי פירות בלי מים אינם מחמיצים כלל. עם מים ממהרים להחמיץ לחמץ נוקשה. אין לשים בהם, אף שהרי״ף מתיר בשמירה, ודין בדיעבד בסעיף ט׳.**
+- **EN** — **Tosafos, Rosh, Rif, and Rambam hold that fruit liquids without water cause no fermentation, as Tur and the Shulchan Aruch rule. With water, they hasten fermentation into inferior chametz. Do not knead with that mixture even though Rif permits with guarding. See se’if 9 after the fact.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי רבי אמי חייב לבער שעורים שביין, ונאמר שם גם שסולת בדבש חייבת ביעור, אף שנראה שמי פירות לבדם הם. הרא״ש דוחה הלכות אלו, והמחבר מסתפק אם היו בהם מים או אם רבי אמי דיבר במקום אחר רק לעניין כרת, ואף זה קשה.
+- **EN** — In the Yerushalmi, Rabbi Ami required removing barley from wine, and fine flour in honey likewise required removal, though both appear to involve fruit liquids alone. Rosh does not follow these rulings. The author considers whether water was present or whether Rabbi Ami’s other statement concerns only kares, and finds the latter difficult too.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א במדינות אלו אין לשים מצה עשירה במי פירות, ואף אין מחליקים בהם מצה אלא אחר האפייה בעודה חמה. אין לשנות אלא בשעת הדחק לצורך חולה, זקן או מי ששיניו אינן מאפשרות אכילה קשה. חוששים שיתערבו מים ותמהר להחמיץ.**
+- **EN** — **Rema records that these communities do not knead enriched matzah with fruit liquids or brush matzah with them except after baking while hot. Depart from this only in pressing circumstances for someone ill, elderly, or unable to eat hard food because of their teeth. Water might be mixed in and hasten fermentation.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מזהיר שלא להתיר מצה הנילושה במי ביצים לאדם בריא נגד המנהג שקיבלוהו כנדר. גם דעת רש״י והוראות בירושלמי מחזקות חשש חמץ נוקשה. ההיתר לחולה, לזקן או למקולקלי שיניים.**
+- **EN** — **The author warns against egg matzah for a healthy person, given the binding custom accepted like a vow. Rashi and rulings in the Yerushalmi reinforce the concern for inferior chametz. The exception is for illness, old age, or impaired teeth.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין יוצאים במצה עשירה שנילושה במי פירות, אף אם הוסיפו מים, שאינה לחם עוני. לרמב״ם יוצאים בשאר מי פירות, אבל לא ביין, שמן, דבש או חלב.**
+- **EN** — **Enriched matzah kneaded in fruit liquids does not fulfill the mitzvah even if water was added, because it is not poor bread. Rambam accepts other fruit liquids but not wine, oil, honey, or milk.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר שלרמב״ם ההיקש לחמץ ממעט מינים שאינם מחמיצים, כגון אורז, ולא עיסה מדגן הנילושה במי פירות. ארבעת המשקים חשובים, שיין ושמן לביכורים וחלב ודבש משבחי הארץ. רוב הפוסקים ממעטים כל מי פירות, וכן הלכה.
+- **EN** — The author explains that Rambam uses the link to chametz to exclude species that cannot ferment, such as rice, rather than grain dough kneaded with fruit liquids. The four liquids have special standing: wine and oil are brought as bikkurim, and milk and honey are praises of the land. Most authorities exclude all fruit liquids, and the ruling follows them.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי ביצים כשאר מי פירות. ללש בהם טוב לעשות פחות מעישרון כדי להימנע מחלה. המחבר מסביר שבמשקה שאינו משבעה משקים אין לשרוף חלה שלא הוכשרה לקבל טומאה, ואם יוסיף מים מכניס חשש חימוץ. משום כך נמנעים מהשיעור אף כשמשתמשים ביין ושמן.**
+- **EN** — **Egg liquid has the law of other fruit liquids. Prefer a batch below one issaron to avoid challah. The author explains that a liquid outside the seven qualifying liquids does not render the challah susceptible to impurity and it may not be burned. Adding water would introduce concern for fermentation. The smaller measure is preferred even with wine or oil.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף מיץ פירות חמוצים בכלל מי פירות. לש במי פירות ומים, בבת אחת או בזה אחר זה, לשולחן ערוך אופה מיד בלי שהייה, ולבה״ג שורף. מעט מי פירות במים הרבה כמים, ויש מצריכים ששים מים לצאת במצה. כאן מציע המחבר לדמות מעט מים בהרבה מי פירות, ועיין סעיף י״ג.**
+- **EN** — **Even juice from sour fruit counts as fruit liquid. If kneaded with fruit liquid and water, added together or successively, the Shulchan Aruch says to bake immediately without delay. Behag requires burning. A little fruit liquid in abundant water is treated as water, and some require sixty parts water to fulfill the mitzvah. Here the author proposes the converse for a little water in abundant fruit liquid. See se’if 13.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמצא גרעין בחרעמז״ל או כופתאות שנילושו בכמות ממשית של שומן ומי ביצים, ובהפסד מרובה ומניעת שמחת יום טוב, המחבר מתיר בששים את השאר ואוסר את החתיכה שבה הגרעין. מעט שומן אינו מועיל. כל שכן כשיש דבש או צד היתר נוסף. כן מנה לפת בשומן ודבש ומעט מים, כשלחלוחית הלפת מי פירות.**
+- **EN** — **If a kernel is found in a fritter or dumplings made with substantial fat and egg liquid, in substantial loss that detracts from Yom Tov enjoyment the author allows the rest at sixty to one and forbids the piece with the kernel. A little fat is insufficient. Honey or another basis for leniency strengthens the ruling. Similar leniency applies to a turnip dish with fat, honey and little added water, because the vegetable’s own juices are fruit liquids.**
+
+### טעם הדין / Rationale
+
+- **HE** — ההיתר לדעת הסוברים שמי פירות עם מים עושים נוקשה הבטל בששים. יש שחלקו על צירוף זה, והמחבר נוקט שאף נוקשה דאורייתא אין בו כרת.
+- **EN** — The leniency follows the view that fruit liquid with water produces inferior chametz nullified at sixty to one. Some dispute that combination of rulings. The author notes that even Torah-prohibited inferior chametz carries no kares.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמצאו גרעינים גם בדבש שהורתח או בשומן שטוגן לפני החג, אפשר לתלות שהגרעין בא מהם וכבר נתבטל במי פירות קודם פסח. עוגה שנילושה בדבש או בסוכר בלא מים על דף חמץ ולא נמכרה, מותר להשהותה ולאוכלה אחר הפסח.**
+- **EN** — **If kernels were also found in honey boiled or fat rendered before Pesach, the kernel can be attributed to them and was already nullified in fruit liquid before Pesach. Cake kneaded with honey or sugar without water on a chametz board, and not sold, may be kept and eaten after Pesach.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה בדבש, יין או חומץ מותרת כשלא נתערבו מים. מותר ללוש ביין שמעט מים נתערבו בו בבציר ובטלו. המחבר מחלק בין מים שנתערבו קודם הפסח למים בפסח. יש מחלקים לפי תסיסה, זמן כניסת החיטה או צורך שמירה.**
+- **EN** — **A wheat kernel in honey, wine, or vinegar does not prohibit if water was not mixed in. One may knead in wine containing traces of water introduced at harvest and nullified then. The author distinguishes water added before Pesach from water added during it. Others distinguish by fermentation of the wine, when the wheat entered, or whether the mixture was guarded.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגן אברהם והחק יעקב מחשיבים אף מעט מים בהרבה מי פירות כתערובת הממהרת להחמיץ, ואופה מיד. לפיכך בלישה במי ביצים מייבשים את הכלי היטב לאחר כל שטיפה, בלי לחלוחית מים.**
+- **EN** — **Magen Avraham and Chok Yaakov treat even a little water in abundant fruit liquid as a mixture that hastens fermentation and must be baked immediately. Therefore dry the bowl thoroughly after each washing before kneading with eggs.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתשב״ץ יין או דבש צימוקים שמימיהם שינו טעמם לגמרי הם מי פירות. לחכם צבי יין צימוקים כיין מזוג, ויש מסתפקים במי דבש מבושלים. גרעין בשומן אווז רותח מותר כשהמים משטיפת האווז יבשו. בשומן שנקרש קודם פסח מותר אף אם יש בו מים, שאין כבישה בפסח, ובשומן רך חוששים.**
+- **EN** — **Tashbetz treats raisin wine or honey made with water that entirely changed taste as fruit liquid. Chacham Tzvi treats raisin wine as diluted wine, and some leave cooked mead doubtful. A grain in hot goose fat is permitted if water from washing dried. Fat solidified before Pesach may be permitted even with water, as no soaking occurs on Pesach. Soft fat raises concern.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בוררים חיטים מן המלח לפני פסח, שהמלח הלח עלול להחמיצן. נמצא גרעין במלח בפסח, משליך כדי נטילה ומשהה את השאר לאחר הפסח. אם נתן ממנו לתבשיל אינו אוסר. בטור יש צד להתיר מלח מחצוב כמי פירות, ומלח ים נראה כמים.**
+- **EN** — **Check salt for wheat before Pesach because damp salt might ferment the grain. If found on Pesach, discard a local thickness and keep the rest until after Pesach. Salt already put into a dish does not prohibit it. Tur gives grounds to treat mined salt like fruit liquid. Sea salt appears to be like water.**
