@@ -22,6 +22,7 @@
 | 18 | 9 | 8 | 1443 | 988 → 984 | 1567 → 1566 | 68.5% → 68.2% |
 | 19 | 3 | 3 | 395 | 279 → 286 | 440 → 442 | 70.6% → 72.4% |
 | 20 | 4 | 4 | 547 | 427 → 435 | 713 → 729 | 78.1% → 79.5% |
+| 21 | 7 | 7 | 929 | 616 → 640 | 1002 → 1035 | 66.3% → 68.9% |
 
 ## Siman 1
 
@@ -117,3 +118,7 @@ Reconciled the time of the blessing with the person-versus-garment dispute and w
 ## Siman 20
 
 Checked the distinction between sales of a fringed garment and loose strands against 9:8–11, and distinguished obtaining an item from a merchant, selling one, and temporary or ongoing custody. Structural QA passed.
+
+## Siman 21
+
+Read the ordinary-disposal permission together with the prohibition on degrading use, distinguished the small tallit from one worn for prayer, and checked that the warning about dragging retains both its contextual uncertainty and the exception for accidental trailing. Structural QA passed.
