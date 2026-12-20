@@ -56055,3 +56055,363 @@
 
 - **HE** — **למהר״ם לובלין וכן עיקר, קמח משק שנשכו עכברים ואחר ניפוי ספק נתערבו בו פירורים יבשים, אופה קודם פסח ואוכלו כל החג. לכזית מצוה בשני הלילות יקח קמח שמור אחר.**
 - **EN** — **The ruling follows Maharam of Lublin. If a flour sack bitten by mice was sifted but dry crumbs may have mixed in, bake it before Pesach and eat it during the festival. Use other guarded flour for the mitzvah kezayis of the two Seder nights.**
+
+# Orach Chaim — סימן 467
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטים שנרטבו וחימוצן אינו ניכר, מוכר לישראל ומודיע שיאכל קודם הפסח, או לאינו יהודי מעט לכל אחד כדי שיכלה קודם החג. יש מחמירים בכמות גם לישראל. במנהג מכירת חמץ מוכרן במכירתו וקונה בחזרה אחר פסח. אם אירע אצל מוכר אינו יהודי ויש חשש שימכור לישראל לפסח, מכריזים שלא יקנו מחיטים אלו.**
+- **EN** — **If wheat got wet and the fermentation is not visible, sell it to a Jew who is told to eat it before Pesach, or sell only a small quantity to each non-Jew so it will be used before the festival. Some apply the quantity limit even to a Jew. Under the customary chametz sale, include it and reacquire it afterward. If it happened to a non-Jewish seller and Jews might buy the wheat for Pesach, announce that they should avoid it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטים שעמדו אחרי טביעה או רטיבות מחמיצות אף בלא ביקוע, שלא כלתיתה שמתעסקים בה. יש מחלקים בין חיטה לשעורה או בין דלף מרובה למועט, והטור והשולחן ערוך סומכים על החילוק בין עסק למנוחה.**
+- **EN** — **Wheat that sat after flooding or wetting can ferment even without splitting, unlike grain being worked while wetted. Some distinguish wheat from barley or heavy from light dripping. Tur and the Shulchan Aruch take the primary distinction to be whether the grain was worked or left idle.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לקחת לפסח חיטים שידוע שנרטבו בגשם בשעת קצירה אפילו לא נתבקעו. בשנה גשומה סתם אין מחזיקים ריעותא בחיטים מן השוק, שרגילים לקצור בשמש ולהפסיק בגשם. בערימות השוהות בשדה יש שיקולים אחרים.**
+- **EN** — **Do not use wheat known to have been rained on during reaping even if the kernels did not split. In an ordinarily rainy year, market wheat is not presumed affected, since harvesters usually reap in good weather and stop in the rain. Stacks left out in the field present separate considerations.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דגן בעלייה שנרטב ממקומות דלף אסור בחלק הרטוב. בשאר מותר להשהות קודם פסח בצירוף ביטול וספק אם נרטב ואם החמיץ, אך לדעת המחבר אינו מותר באכילה, שספק החימוץ אינו שקול. יש מתירים באכילה כשיש הפסד. מעט שלג או מים על כרי, גורף את העליונים והשאר מותר.**
+- **EN** — **When grain in an attic was wetted by leaks, the wet part is forbidden. Before Pesach the rest may be kept with renunciation because it may not have been wetted and may not have fermented. The author does not allow eating it, because fermentation after wetting is too likely for that doubt. Some permit eating in case of loss. If a little snow or water fell on a pile, remove the top layer and the rest is permitted.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי שאמר אחר מכירת חיטים לישראל שרחצן, יש סומכים שאינו נאמן כשכבר יצאו מידו, אלא אם סומך עליו. המחבר מחמיר מפני שדיבר לפי תומו, אף שאפשר שהתפאר כדי להראות חיבתו לקונה.**
+- **EN** — **If a non-Jew says after selling wheat to a Jew that he washed it, some hold that he is not believed after it left his hands unless the buyer trusts him. The author is stringent because the remark was unsolicited, although it might have been intended as a boast about his friendship with the buyer.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטים חמוצות שאינן ניכרות בתערובת יבשה בטלות ברוב להשהייה אחר הפסח. ניכרות אינן בטלות. קודם פסח מותר לטחון ולהוסיף עד שישים, וקמח בקמח כלח בלח שאינו חוזר וניעור אף אם אופה בפסח. אם לא טחן קודם, אין לטחון בפסח למנהג הרמ״א ביבש, אף אם אכל מקצת קודם החג.**
+- **EN** — **Indistinguishable chametz kernels in a dry mixture are nullified by majority for keeping until after Pesach. Identifiable kernels are not nullified. Before Pesach one may grind and add to reach sixty to one. Flour mixed with flour counts as a liquid mixture whose nullification persists even if baked on Pesach. If not ground beforehand, do not grind it on Pesach under Rema’s dry-mixture custom, even if some was eaten before Pesach.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטים מספינה שהן יבשות וקשות ולא נשתנה מראן מותרות. רכות או שנשתנו אסורות באכילה. לבה״ג בלחות או בשינוי מראה אסורות אף להשהייה. המחבר מסתפק להקל בהשהייה בריכוך בלבד או שינוי מועט, וכן כשהמים ידועים אך החיטים קשות ולא נשתנו, שאסורות באכילה.**
+- **EN** — **Wheat shipped by boat is permitted if dry, hard and unchanged in appearance. If softened or discolored, it may not be eaten on Pesach. Behag forbids keeping damp or discolored wheat. The author considers allowing retention if only slightly softened or altered, or if wetting was known but the grain stayed hard and unchanged, though it may not be eaten.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גשם על ערימות בשדה והצמחת מקצת השיבולים אינן אוסרות את תבואת השנה, שרוב אינה מחמיצה. אף בערימה שידוע שנרטבה אפשר לתלות שהמים לא חדרו פנימה או שלא הספיקו להחמיץ, ובפרט כשניכר שלא צמחו בפנים.**
+- **EN** — **Rain on field stacks and sprouting of a few ears do not prohibit the year’s crop, since most grain does not ferment. Even in a stack known to have been rained on, water may not have penetrated or had time to ferment it, especially where no sprouts are visible inside.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מבוקעות אינן אוסרות את החיטים שלא נתבקעו, שהרטיבות מצויה בראש הגדיש ובתחתיתו ולא באמצע. אם קשה לבררן טוחן קודם פסח כשיש שישים, ויכול להוסיף עד שישים. בשנה גשומה בקציר צריך לבדוק, ומנהג המקום שהרב בודק דגימות ונותן הכשר לחיטים ולטחינה. בהובלה מרחוק משגיחים גם על כיסוי השקים.**
+- **EN** — **Split kernels do not prohibit the uncracked wheat, since water generally reaches the top and bottom of stacks but not the center. If sorting is difficult, grind before Pesach with sixty to one or add to that ratio. In a rainy harvest year inspection is required. Local practice has the rabbi inspect samples and certify the wheat and milling. For long-distance shipment, also supervise the covering of sacks.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה שנתייבשה לגמרי מחמיצה מגשם אף בעודה מחוברת. הצמחה, ריכוך וביקוע טעונים הכרה. לשמורה קוצר כשהחיטים הלבינו ולא נתייבשו לגמרי, ולא כשהן ירוקות ולחות וקשות לטחינה וללישה. אחר הקצירה אוסף מיד.**
+- **EN** — **Fully dried wheat can ferment in rain even while attached to the ground. Sprouting, softening, and splitting require skilled identification. For guarded wheat, reap after it has grown pale and before it fully dries, rather than while still green and moist and difficult to mill and knead. Gather promptly after reaping.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבורות חיטה שחושש שנתבקעו גרעינים מלחות בקרקעית ובדפנות, ביטול מספיק, שהביקוע יכול להיות מעיפוש. מנהג המחבר למכור את כל התבואות במכירת חמץ.**
+- **EN** — **For wheat pits where kernels at the floor or walls may have split due to dampness, renunciation suffices because the splitting can be from spoilage. The author’s custom is to include all grain in the chametz sale.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך אין מחזיקים דבש של אינו יהודי כמזויף. אף אם עירבו קמח, דבש כמי פירות, ואין חוששים גם לתערובת מים בלי ידיעה.**
+- **EN** — **Tur and the Shulchan Aruch do not presume a non-Jew’s honey is adulterated. Even flour mixed into honey is in fruit liquid. Do not also presume added water without evidence.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבנו יונה אמר שדבש מהפך את המעורב בו לדבש, והרא״ש הצריך ראיה. בירושלמי הצריכו לבער דבש המזויף בסולת. המחבר מציע שאפשר שהסולת נלתתה והיתה חמץ גמור.
+- **EN** — Rabbeinu Yonah holds that honey transforms what is mixed into it into honey. Rosh asks for proof. The Yerushalmi required removal of honey adulterated with fine flour. The author suggests that the wheat for that flour may already have been wetted and fully fermented.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נהגו להימנע מדבש שאינו בא מחבית מן הכוורת. דבש מן הכוורת מותר גם בעין לט״ז ולמחבר. המגן אברהם פירש שרק עשיית מי דבש הותרה, והמחבר אינו מקבל את החומרא.**
+- **EN** — **Rema records a custom to avoid honey unless drawn from the hive. Taz and the author permit eating hive honey directly. Magen Avraham reads the permission as limited to making mead, a stringency the author rejects.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג המחבר שלא לקנות דבש סתם אלא עם חלת השעווה או דבש נקי הנוטף מעצמו. אם נתערב דבש סתם או פירות יבשים שנמנעים מהם בתבשיל אין אוסרים אף בלי שישים. מי דבש עושים לפני החג מדבש סתם, ובחול המועד רק מדבש הכוורת.**
+- **EN** — **The author’s community purchases only honey still in its comb or pure honey that drained on its own. Ordinary honey or dried fruit customarily avoided does not prohibit a dish even without sixty to one. Before Pesach they made mead from ordinary honey, but during Chol Hamoed only from hive honey.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכר הנעשה בקיטור במפעל אין בו חשש חימוץ ידוע, ומכל מקום מייחדים לפסח סוכר מפוקח. סוכר רגיל ופירות יבשים מותרים במכירה בפסח. ממתקים שיש בהם קמח וקרוב שיש בהם מים נמכרים במכירת חמץ מראש.**
+- **EN** — **Steam-processed factory sugar presents no known chametz concern, although supervised sugar is selected for Pesach. Ordinary sugar and dried fruit may be sold during Pesach. Sweets containing flour and likely water are included in the chametz sale beforehand.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג המקומות להחמיר בפירות מיובשים אם אין ידוע שהתייבשו בלי חשש חמץ, כגון תאנים עם קמח או פירות שיובשו בתנור אחר לחם. שזיפים המיובשים בשדה הותרו, אף שנהגו לייחד לפסח. שקדים אינם בכלל פירות מיובשים. קליפות הדרים שיש בהן סוגים שיובשו בתנור ואין מכירים ביניהם, אין אוכלים.**
+- **EN** — **The local custom avoids dried fruit unless it was dried free of chametz concern, as with flour-dusted figs or fruit dried in an oven after bread. Field-dried plums are permitted, though people set aside a Pesach supply. Almonds are not treated as dried fruit. Citrus peels are avoided when oven-dried varieties cannot be distinguished.**
+
+## סעיף 17 / Se’if 17
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהגו להימנע מכרכום אף מסוג נקי כשאין בקיאים להבחין, וכן מציפורן. פלפל רגיל ופלפל אנגלי מותרים, שדרך ייבושם אינה מחשידה. אף שנודע זיוף פלפל בקמח בוורשה, אין מחזיקים חשש בסתם פלפל מפני רוב נקי ועונש הזיוף.
+- **EN** — The custom avoids saffron, even a pure variety that cannot readily be distinguished, and cloves. Ordinary pepper and allspice are permitted because their drying method raises no concern. Pepper adulterated with flour was reported in Warsaw, but ordinary pepper is not suspected because most is unadulterated and fraud is punished.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זנגביל, קינמון וחרובים מותרים. זן שזיף מיובש בכלל פירות יבשים, ופירות שייבש ישראל בכשרות מותרים. מלח לימון, סודה ומי סודה מותרים כשהם מיוצרים בכלים מיוחדים. לימונדה שנעשתה במיוחד לפסח לפני החג מותרת עם חומר טעם שנבדק, שטיפה אחת מספיקה להרבה בקבוקים והיא אינה מעמיד. אין לכפות חומרא זו על אחרים.**
+- **EN** — **Ginger, cinnamon and carobs are permitted. A dried plum variety follows the rules for dried fruit, and fruit dried by a Jew under proper conditions is permitted. Sour salt, soda and soda water are allowed when made in dedicated equipment. Lemonade prepared for Pesach before the festival may use a checked flavoring, a drop for many bottles, which is not a setting agent. Personal stringency should not be imposed on others.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לותתים שעורים בפסח. לא נתבקעו מותרות לפי הברייתא. רבי יוסי מתיר גם אחר ביקוע בשרייה בחומץ שעוצר את החימוץ, ושמואל דחה. למר עוקבא נתבקעו כולל שעורים המתבקעות מאליהן על פי חבית, ולשמואל רק ביקוע בפועל.**
+- **EN** — **Do not wet-process barley on Pesach. The baraisa permits kernels that did not split. Rabbi Yosi allows soaking even split kernels in vinegar to arrest fermentation, and Shmuel rejects this. For Mar Ukva, splitting includes grain that would split by itself on a barrel’s mouth. Shmuel requires actual splitting.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף מחמירים כמר עוקבא באכילת השעורים עצמן מספק תורה, אבל בגרעינים בתבשיל אין אוסרים במשהו כל שלא התבקעו ממש כשמואל, שספק דרבנן לקולא. יש פוסקים כשמואל גם בשעורים עצמן.**
+- **EN** — **Rif is stringent like Mar Ukva for eating the kernels themselves, a Torah doubt. If kernels are found in a cooked dish, they do not prohibit it in a trace unless actually split, as Shmuel requires, because the doubt is rabbinic. Some rule like Shmuel even for the kernels themselves.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם חיטה או שעורה שהתבקעה בתבשיל אוסרת את כולו. לא התבקעה, מוציא ושורף ואוכל את השאר, שאיסור גרעין שלא נבקע מדברי סופרים. יש מחלקים שחיטה שלא התבקעה כבר חמץ גמור, והר״ן והרמב״ם אינם מחלקים.**
+- **EN** — **Rambam prohibits a whole dish upon finding a split wheat or barley kernel. If unsplit, remove and burn it and eat the rest, because the kernel is forbidden rabbinically. Some distinguish unsplit wheat as full chametz. Ran and Rambam do not distinguish between the grains.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך תבשיל עם גרעין שלא נתבקע מותר אחר הסרתו. לרמ״א המנהג לאסור את כולו אף במשהו. המרדכי הביא חשש שאין בקיאים בראוי להתבקע, ואמר שהמיקל לשמחת יום טוב לא הפסיד. טעם דבר שיש לו מתירין נדחה במאכל המתקלקל וכיוצא בו.**
+- **EN** — **The Shulchan Aruch permits a dish with an unsplit kernel after removal. Rema records the custom of prohibiting the whole dish even for a trace. Mordechai cites difficulty determining when a kernel is ready to split and allows leniency for Yom Tov enjoyment. The rationale that the dish will later be permitted is rejected for food that will spoil.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חומרת המנהג כוללת כיסוי, כף ותערובת מן התבשיל, אבל רק בגרעין שנתרכך. בשמחת יום טוב יש יסוד להתיר אף אכילה. אפילו שלושה גרעינים אינם מחזיקים את כולו כשאפשר לבדוק. רתיחת הקדירה אינה מניחה את הגרעין בלא תנועה.**
+- **EN** — **The customary stringency includes the lid, spoon and food mixed from the dish, but applies only if the kernel softened. Yom Tov enjoyment provides grounds to permit even eating. Even three kernels do not establish a presumed infestation if checking is possible. The boiling pot keeps the grain in motion.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרעין שנתבקע אוסר מדינא את התבשיל, כלי ראשון, קערת עירוי, כף וכיסוי. יש מחמירים גם בכלי שני. בשביעי של פסח מכסה עד צאת החג ואז אוכל את התבשיל ושורף את הגרעין, וכל שכן באחרון. אם אינו יהודי בא ליטול בשביעי אינו מוחה, ובאחרון יכול למחות.**
+- **EN** — **A split kernel prohibits the dish and its primary vessel, the bowl into which it was poured, the spoon and lid. Some are stringent with a secondary vessel as well. On the seventh day cover until the festival ends, then eat the dish and burn the kernel, and certainly on the last day. If a non-Jew comes to take it on the seventh, do not object. On the last day one may object.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין אפשר למכור לאינו יהודי תבשיל או תרנגולת שנמצאה בהם חיטה בקועה, כשאינו נוטל דמים בעד החיטה. מנהגנו לשרוף או להשליך את הכול. ביום טוב אחרון מותר להשהות עד אחר החג, וכל שכן בנותן טעם לפגם. אף בשביעי יש מקילים לכסות עד הלילה.**
+- **EN** — **By strict law a dish or chicken containing a split kernel may be sold to a non-Jew if no payment is received for the kernel. Local custom burns or discards the whole thing. On the final Yom Tov it may be kept until after Pesach, all the more with detrimental flavor. Some allow covering it until night even on the seventh day.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמצאה חיטה בקועה בעיסה או במצה שנאפתה בפסח, לרא״ש מסיר כדי נטילת מקום והשאר מותר, שאין פעפוע בשומן. לרשב״א אוסר הכול מפני התגלגלות החיטה או הולכת טעמה במים. לשולחן ערוך חוששים לרשב״א חוץ מהפסד מרובה או שעת הדחק, שאפשר לפסוק כרא״ש.**
+- **EN** — **For a split kernel found in dough or matzah made on Pesach, Rosh removes a local thickness and permits the rest because no fat carries the taste. Rashba prohibits the whole, since the kernel can roll through the dough or its taste can be carried by water. The Shulchan Aruch takes Rashba into account except in substantial loss or pressing circumstances, when Rosh may be followed.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בפסח חיטה שנמצאה במצה אחת אוסרת אותה בלבד, חיה או אפויה, שנמצאה במקומה. נמצאה בעיסה אוסרת כולה. קודם פסח אוסרת כדי נטילה. חיטה המלאה מים עשויה להעיד שהיתה במי הלישה, אבל אפשר שנרטבה במקום אחר.**
+- **EN** — **Rema rules that a kernel found on Pesach in a single raw or baked matzah prohibits only that matzah, where it was found. If found in the batch of dough, it prohibits the whole batch. Before Pesach it prohibits a local thickness. A waterlogged kernel may suggest it was in the kneading water, though it could have become wet elsewhere.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במצה שנאפתה קודם פסח, אף שנמצאה החיטה בפסח נוטל אותה וסביבה בעובי אצבע ואוכל את השאר. הטעם לא יצא בפסח ואינו חוזר וניעור. כן נוטל כדי נטילה כשנמצא בעיסה קודם פסח. הלבוש מקשה על חשש שהחיטה הטעימה מי לישה, שצונן אינו אוסר.**
+- **EN** — **For matzah baked before Pesach, even if the kernel is found on Pesach remove it and a fingerbreadth around it and eat the rest. No taste was released on Pesach or reasserts itself then. Likewise remove a local thickness if the kernel was found in dough before Pesach. Levush questions attributing flavor to cold kneading water, since cold liquids do not ordinarily extract flavor.**
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש והטור מתירים תבשיל ממים צוננים שנמצאה בהם חיטה בקועה, ואף חמץ בבור אינו נותן בהם טעם. הבית יוסף חילק בין קודם פסח לפסח. האחרונים פירשו שההיתר אף בפסח, ולישה שונה שדוחקת ומועכת גרעין רך ומוציאה ממנו טעם.
+- **EN** — Rosh and Tur permit a dish made with cold water in which a split kernel was found. Even actual chametz in a well does not impart flavor. Beis Yosef distinguishes before Pesach from on Pesach, but later authorities apply the leniency even on Pesach. Kneading is different, since pressure crushes a softened kernel and extracts taste.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מים צוננים שנמצאה בהם חיטה בקועה או פת חמץ, ואין בהם כדי נתינת טעם, מותר להשתמש במה שכבר בישלו או לשו בהם. יש אוסרים בתוך הפסח, ולדעת המחבר אין לחלק כל שלא נמעכה החיטה בעיסה.**
+- **EN** — **Cold water in which a split wheat kernel or chametz bread was found does not prohibit food already cooked or dough already kneaded with it if no flavor was imparted. Some are stringent on Pesach, but the author does not distinguish where the kernel was not crushed during kneading.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר שצונן אינו אוסר אף בפסח, ואין להפסיד ממון באיסור משהו דרבנן. המחבר מתיר גם בשר בעל בקעים שנשרה עם גרעין בצונן, בניגוד למגן אברהם. בעיסה יש לאסור מחמת דוחק הלישה.**
+- **EN** — **The main ruling is that cold contact does not prohibit even on Pesach, and one should not impose loss for a trace prohibited rabbinically. Contrary to Magen Avraham, the author permits even meat with crevices soaked cold with a kernel. Dough is different because kneading presses the kernel.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרעין ששהה במים מעת לעת אוסר מדין כבוש, ובספק מותר משום שמשהו דרבנן. לכן בגרעין בבאר אין לאסור מספק שהייה אפילו נשאבו מים כשהיה שם, וכל שכן בספק אם כבר היה שם או אם התבקע.**
+- **EN** — **A kernel that stayed in water for twenty-four hours prohibits as soaked food. In doubt, the rabbinic trace prohibition is treated leniently. Thus doubt about the length of soaking in a well does not prohibit even if the kernel was present when the water was drawn, and all the more if its presence or splitting is uncertain.**
+
+## סעיף 33 / Se’if 33
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר חשש איסור במים שחמץ נפל לתוכם שייך בבור מכונס. באר נובעת מחוברת במעיינות תת קרקעיים כנהר, אף שמימיה נראים עומדים, ואינה בכלל אותו חשש.
+- **EN** — The author limits the concern about chametz falling into water to a cistern of collected water. A spring-fed well remains connected to flowing groundwater like a river, even if its water appears still, and does not raise the same concern.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מחזיקים איסור ממקום למקום, ומחזיקים מזמן לזמן. נמצא חמץ בקערה שמילאו מחבית, אין החבית נאסרת. נמצא בחבית, אוסר גם מה שכבר נטלו לקערה. כן אם חילקו תבשיל לקערות, גרעין שנמצא בקערה אוסר אותה בלבד, ובקדירה אוסר את כולן.**
+- **EN** — **Do not presume a prohibition moved from one place to another, but do presume it was present earlier in the same place. Chametz found in a bowl filled from a barrel does not prohibit the barrel. If found in the barrel, it also prohibits what was previously drawn. Similarly, a kernel found in one serving bowl prohibits that bowl alone, while a kernel found in the original pot prohibits all portions.**
+
+## סעיף 35 / Se’if 35
+
+### טעם הדין / Rationale
+
+- **HE** — במשנת טהרות, זיתים שהעלו מן המעטן לגג, שרץ בגג אינו מטמא את המעטן, ושרץ במעטן מטמא את הזיתים שבגג. כך מחזיקים מזמן לזמן, ולא ממקום למקום.
+- **EN** — In Taharos, olives were moved from a vat to a roof. A creeping creature found on the roof does not defile the vat, but one found in the vat defiles the olives now on the roof. Presence is presumed earlier in the same place, rather than in a different place.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמצאה חיטה בקועה במי מליגת תרנגולת, לשולחן ערוך התרנגולת אסורה, שמחזיקים שהיתה שם בשעת המליגה. באינה בקועה מותר משום ספק ספיקא, שמא לא החמיצה ושמא נפלה אחר כך, אף למנהג הרמ״א להחמיר בגרעין שלם בלי ספק נוסף.**
+- **EN** — **For a split kernel found in chicken scalding water, the Shulchan Aruch forbids the chicken, presuming the kernel was present during scalding. An unsplit one is permitted through double doubt: it may not have fermented and may have fallen in later. This applies even under Rema’s customary stringency with an unsplit kernel when there is no additional doubt.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים במליגה שמא נפלה החיטה אחר כך. יש מחמירים בבשר ומקילים בתרנגולת מצד ספק עיכול. לרמ״א המנהג להחמיר במליגת בשר או בחיטה שלמה אף בתרנגולת, אבל בשרייה בצונן אין אוסרים מספק. חיטה שבורה שאפשר שנתעכלה מתירים אף במליגה. בהפסד מרובה ומניעת שמחת יום טוב מקילים לתבשילים שנתערב בהם מעט מן התבשיל המסופק.**
+- **EN** — **Some permit even after scalding, since the kernel may have fallen in later. Others forbid meat but allow chicken on the further possibility the kernel was digested. Rema records stringency with scalded meat or a whole kernel in chicken, but cold soaking is not prohibited in doubt. A broken kernel that may have been digested allows leniency even with scalding. For substantial loss affecting Yom Tov enjoyment, permit dishes with a trace from the doubtful dish.**
+
+## סעיף 38 / Se’if 38
+
+### טעם הדין / Rationale
+
+- **HE** — המתירים במליגה אינם מחזיקים איסור מזמן לזמן. המחבר מביא סמך מהרמב״ם בטהרות, שפסק כחכמים בתוספתא שרק המקום שבו נמצא השרץ טמא, שלא כסתם המשנה.
+- **EN** — Those permitting the scalded chicken do not presume that a prohibition was present earlier. The author finds support in Rambam’s ruling like the Sages in the Tosefta: only the place where the creeping creature was found is impure, unlike the anonymous Mishnah.
+
+## סעיף 39 / Se’if 39
+
+### טעם הדין / Rationale
+
+- **HE** — המחלקים בין תרנגולת לשאר בשר מחזיקים מזמן לזמן ומצרפים בתרנגולת ספק עיכול. יש שאינם למדים ספק זה מטומאה או רואים חסרון ידיעה, ויש מקבלים כשאי אפשר לברר. חומרת הרמ״א ממנהג, בחמין ובלא סימן עיכול כחיטה שבורה. בצונן תולים שנפלה עכשיו.
+- **EN** — The authorities distinguishing chicken from meat presume earlier presence but add the possibility of digestion in chicken. Some reject learning that inference from impurity or regard it merely as missing information. Others accept the doubt if clarification is impossible. Rema’s custom is stringent for hot water without evidence such as a broken kernel. In cold water, assume it fell in only now.
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתערובת מן התבשיל מקילים בצונן אף אם ידוע שהחיטה היתה עם הבשר. בחמין מסופקים אם היתה שם אז, ומקילים בתערובת בהפסד מרובה ומניעת שמחת יום טוב. אם נטלו צונן מכלי ונמצא אחר כך חמץ בכלי, התבשיל מן המים מותר, שתולים שנפל אחר כך. חיטה שלא נתרככה אינה אוסרת.**
+- **EN** — **For a mixture containing some of the dish, be lenient in cold water even if the kernel was known to be with the meat. With hot water and doubtful earlier presence, be lenient for the mixture in substantial loss and diminished Yom Tov enjoyment. If cold water was drawn and chametz later found in its original vessel, the food cooked in the drawn water is permitted because the chametz may have fallen in later. An unsoftened kernel does not prohibit.**
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצא בפיו חיטה כשאכל יחד מצה ותרנגולת, מסיר כדי נטילה מן המצה מספק, ושאר התרנגולת והתבשיל מותרים: שמא מן המצה, ואם מן התרנגולת שמא נתעכלה או נפלה בצונן לאחר הבישול. אין מחזיקים מן החתיכה לקדירה. חיטה שנמצאה על השולחן תולים שנפלה שם.**
+- **EN** — **If a kernel was found in the mouth while eating matzah and chicken together, remove a local thickness of the matzah out of doubt. The chicken and dish are permitted because the kernel may have come from the matzah, or it may have been digested or fallen into the chicken cold after cooking. Do not extend the concern from the serving to the pot. A kernel on the table is attributed to the table.**
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה בכלי מי דבש צוננים אינה אוסרת לדעת הט״ז אף שנתחמצה. אם היתה בבישול קודם הפסח כבר בטלה. אף למחמירים בצונן ובחוזר וניעור אין אוסרים את החבית, שתולים שנפלה לכלי.**
+- **EN** — **According to Taz a kernel found in a vessel of cold mead does not prohibit it even if fermented. If it was present at cooking before Pesach, its taste was already nullified. Even those stringent with cold contact and reemergence do not prohibit the barrel, because the kernel may have fallen only into that vessel.**
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי הגעלה מיורת חמץ בת יומה שנכנסו לבור בפסח אוסרים את המים, שאף בצונן מים במים מתערבים. נפלו לפני פסח בטלים, אך לכתחילה משתמש בבור אחר. אם ממשות החמץ ניכרת, אינה בטלה אף לפני פסח.**
+- **EN** — **Kashering water from a chametz vat used within twenty-four hours that entered a cistern on Pesach prohibits the water. Liquids mingle even when cold. If it entered before Pesach it is nullified, though initially use another cistern. Visible chametz is not nullified even before Pesach.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה בתרנגולת שנמלחה עם אחרות, לרוקח אוסרת אותה בלבד, ולרבנו אליעזר ממיץ די בנטילת מקום אף בה, ויש מסתפקים בקליפה. יש אוסרים את כולן משום פעפוע שומן, ויש מצריכים קליפה באחרות כשנמצאה החיטה מבחוץ וייתכן שנגעה בהן, ולא כשנמצאה בתוכה.**
+- **EN** — **For a kernel in a chicken salted with others, Rokeach prohibits only that chicken, Rabbeinu Eliezer of Metz requires removal of a local thickness even there, and some suffice with peeling. Some prohibit all the pieces because fat carries flavor. Others require peeling the other pieces if the kernel was outside and may have touched them, but not if it was inside.**
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה בקועה קודם מליחה מסלק ומדיח. אחר מליחה לשולחן ערוך קליפה, ויש מצריכים נטילה. לרמ״א אוסר כל החתיכה שבה נמצאה, ובאחרות שנמלחו עמה נוהג קליפה קלה, ויש אוסרים כולן. אפשר למכור הכול לאינו יהודי. בישל אחרות בלי קליפה מותר ויקלוף אחר כך. המחבר מצדד שלא לאסור יותר מאותה חתיכה.**
+- **EN** — **Remove a split kernel before salting and rinse. After salting, the Shulchan Aruch requires peeling, and some require a thicker layer. Rema prohibits the whole piece on which it was found and calls for lightly peeling other pieces salted with it, while some prohibit all. The whole lot can be sold to a non-Jew. If the others were cooked unpeeled, they remain permitted and may be peeled afterward. The author does not prohibit more than the affected piece.**
+
+## סעיף 46 / Se’if 46
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נמצאה חיטה על החתיכה לאחר מליחה והדחה תולים שנפלה לאחר מכן, אבל בתוך העוף חוששים שהיתה קודם, אלא אם בדקוהו היטב לפני כן. נמצאה בזפק, משליך את הזפק והעוף כשר. נמצאה בכלי שלא מלחו בו, מסלקה. במליחה מועטת באותו כלי אוסר רק חתיכה שנמצאה עליה, ובמשהו מלח כדי נטילה בלבד.**
+- **EN** — **A kernel on the surface after salting and rinsing is presumed to have fallen there later. Inside the bird it may have been there earlier, unless previously checked thoroughly. If in the crop, discard the crop and the bird is permitted. If found in a vessel not used for salting, remove the kernel. After light salting in that vessel only the piece with the kernel is prohibited, and with a mere trace of salt only a local thickness.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגרעין במי השרייה כחצי שעה לפני מליחה מתירים את הבשר, שצונן אינו אוסר. כלי שלישי אינו אוסר, ובכלי שני יש מחמירים כשהיד סולדת בו.
+- **EN** — A kernel in the roughly half-hour presalting soak does not prohibit the meat, because cold contact does not prohibit. A third vessel does not prohibit, and some are stringent with a scalding secondary vessel.
+
+## סעיף 47 / Se’if 47
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גרעין בכרוב מלוח מכוסה בציר אוסר הכול מדין כבוש. אם הציר אינו עולה עליו, חותך סביבו בעומק וברוחב כדין מליחה והשאר מותר. בגרעין במי לפת, ודאי מעת לעת אוסר, ובספק המחבר מתיר, בפרט בהפסד מרובה ומניעת שמחת יום טוב.**
+- **EN** — **A kernel in salted cabbage covered by brine prohibits the whole by soaking. If not submerged, remove several fingerbreadths around and below it as for salting, and the rest is permitted. A kernel in beet water certainly soaked for twenty-four hours prohibits. The author permits in doubt, especially in substantial loss affecting Yom Tov enjoyment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גרעין בחבית דגים מלוחים, זורק את הדג שעליו נמצא, משהה את אותה השורה לאחר החג ואוכל את השאר.
+- **EN** — If found in a barrel of salted fish, discard the fish with the kernel, store that row until after Pesach, and eat the rest.
+
+## סעיף 48 / Se’if 48
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה בקועה שברור שהיתה בתרנגולת בשעת צלייה, יש מתירים בכחושה לאחר נטילה לפי אומד, והמחבר אוסר כולה מפני היפוך השיפוד. יש אוסרים גם תרנגולות שנגעו בה. כשאינן נוגעות, אינן נאסרות מן השיפוד אלא כשהתרנגולת האסורה שמינה. כשספק אם החיטה היתה בשעת צלייה, אף שהתרנגולת עצמה אסורה, השאר מותרות.**
+- **EN** — **If a split wheat kernel was certainly in a chicken during roasting, some permit a lean chicken after estimated local removal. The author prohibits all of it because the spit turns. Some prohibit other chickens that touched it. If they did not touch, the spit does not transfer the prohibition unless the affected chicken was fatty. If the kernel’s presence during roasting is doubtful, the affected chicken is still prohibited but the others are permitted.**
+
+## סעיף 49 / Se’if 49
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיטה או שעורה שנמצאה בזפק אחרי הבהוב, העוף מותר והגרעין נשרף, שהזפק הוא כשיעור קליפה והבהוב קל מצלייה. המחבר מתיר את העוף בזפק אף במליחה גמורה, שאפשר שהגרעינים התעכלו.**
+- **EN** — **If a wheat or barley kernel is found in a bird’s crop after singeing, the bird is permitted and the kernel is burned. The crop supplies the local barrier, and singeing is less severe than roasting. The author permits the bird even after full salting when the grain is in its crop, because it may have been digested.**

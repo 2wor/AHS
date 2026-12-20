@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 467
+- **Target:** Orach Chaim, Siman 468
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–466 passed editorial and structural review, totaling 5941 se’ifim.
+- **Review status:** Simanim 1–467 passed editorial and structural review, totaling 5990 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 467 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 468 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1049,3 +1049,5 @@ Siman 464 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 465 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked feed and eating restrictions, water contact, bran and poultry customs. Next is Orach Chaim 466:1.
 
 Siman 466 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled liquid categories and regional condensation, known and possible contamination, sifting, and pre-Pesach baking. Next is Orach Chaim 467:1.
+
+Siman 467 is complete. All 49 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled grain handling and inspection, regional food customs, uncertain attribution and time, heat and soaking, and salting and roasting. Next is Orach Chaim 468:1.
