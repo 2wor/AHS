@@ -3552,15 +3552,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — בתשמישי קדושה מדובר בכלי ששימש את הקדושה עצמה. המחבר דוחה פירוש מקביל בתשמישי מצווה, שהרי אין במצווה קדושה שממנה יתקדש הכלי ששימש אותה, ואז לא היה בדין חידוש. גם מדברי הפוסקים עולה שלא פירשו כך.
-- **EN** — An accessory to a sacred object is a vessel that serves the sacred object itself. The author rejects an analogous reading of “articles used for a mitzvah.” The mitzvah object carries no inherent sanctity to confer on its container, so permission to discard the container would teach nothing new. The decisors’ rulings also indicate that they took the term differently.
+- **HE** — בתשמישי קדושה מדובר בכלי ששימש את הקדושה עצמה. בעל ערוך השולחן דוחה פירוש מקביל בתשמישי מצווה, שהרי אין במצווה קדושה שממנה יתקדש הכלי ששימש אותה, ואז לא היה בדין חידוש. גם מדברי הפוסקים עולה שלא פירשו כך.
+- **EN** — An accessory to a sacred object is a vessel that serves the sacred object itself. The Aruch HaShulchan rejects an analogous reading of “articles used for a mitzvah.” The mitzvah object carries no inherent sanctity to confer on its container, so permission to discard the container would teach nothing new. The decisors’ rulings also indicate that they took the term differently.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשאילתות (שלח), אסור להשתמש לצרכיו בחפץ המשמש לקיום מצווה, כגון חוטים הקבועים בטלית. ההיתר לזרוק תשמישי מצווה הוא לאחר ששימשו למצווה ואינם ראויים לה עוד. הטור משיג על ראיית השאילתות מכיסוי הדם, והמחבר מיישב את דברי השאילתות.**
-- **EN** — **According to She’iltot (Shelach), one may not use an object serving a mitzvah for personal purposes, such as the strands attached to a tallit. Permission to discard a mitzvah article applies after it has served the mitzvah and is no longer fit for it. Tur challenges She’iltot’s proof from covering the blood, and the author defends She’iltot’s ruling.**
+- **HE** — **לשאילתות (שלח), אסור להשתמש לצרכיו בחפץ המשמש לקיום מצווה, כגון חוטים הקבועים בטלית. ההיתר לזרוק תשמישי מצווה הוא לאחר ששימשו למצווה ואינם ראויים לה עוד. הטור משיג על ראיית השאילתות מכיסוי הדם, ובעל ערוך השולחן מיישב את דברי השאילתות.**
+- **EN** — **According to She’iltot (Shelach), one may not use an object serving a mitzvah for personal purposes, such as the strands attached to a tallit. Permission to discard a mitzvah article applies after it has served the mitzvah and is no longer fit for it. Tur challenges She’iltot’s proof from covering the blood, and the Aruch HaShulchan defends She’iltot’s ruling.**
 
 ### טעם הדין / Rationale
 
@@ -3571,8 +3571,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם (הלכות ציצית ג׳:ט׳), מותר להיכנס בציצית לבית הכיסא ולבית המרחץ. נפסקו חוטי לבן או תכלת, מותר לזורקם לאשפה. כל עוד הציציות משמשות למצווה, אסור להשתמש בחוטים לצורך אחר, כדברי השאילתות.**
-- **EN** — **According to Rambam (Hilchot Tzitzit 3:9), one may enter a privy or bathhouse while wearing tzitzit. If white or tekhelet strands break, one may throw them in the trash. While the strands serve the mitzvah, the She’iltot forbids using them for another purpose.**
+- **HE** — **לרמב״ם (הלכות ציצית ג׳:ט׳), מותר להיכנס בציצית לבית הכיסא ולבית המרחץ. ראו סעיף ו׳ לעניין טלית גדול של תפילה. נפסקו חוטי לבן או תכלת, מותר לזורקם לאשפה. כל עוד הציציות משמשות למצווה, אסור להשתמש בחוטים לצורך אחר, כדברי השאילתות.**
+- **EN** — **According to Rambam (Hilchot Tzitzit 3:9), one may enter a privy or bathhouse while wearing tzitzit. For a tallit designated for prayer, see se’if 6. If white or tekhelet strands break, one may throw them in the trash. While the strands serve the mitzvah, the She’iltot forbids using them for another purpose.**
 
 ### טעם הדין / Rationale
 
@@ -3583,8 +3583,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, כל עוד החוטים קבועים בטלית אסור להשתמש בהם, כגון לקשור בהם דבר, משום ביזוי מצווה. כשנפסקו אפשר לזורקם לאשפה. הרמ״א מביא שאין לזורקם במקום מגונה אף לאחר שנפסקו, ושאינם טעונים גניזה. יש מדקדקים לגונזם, והמחמיר תבוא עליו ברכה. לדעת המחבר, הכול מודים שמותר להשליכם בלי גניזה, ושאסור לבזותם ממש.**
-- **EN** — **According to Beit Yosef, out of respect for the mitzvah, one may not use the strands while they are still attached to the tallit, for example to tie an object. Once they break, they may be put out with the refuse. Rema cites the view that even broken strands should not be thrown into a degrading place, though they require no genizah. Some carefully send them to genizah, and Rema commends those who do. In the author’s view, all agree that ordinary disposal is permitted and actual degradation is forbidden.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, כל עוד החוטים קבועים בטלית אסור להשתמש בהם, כגון לקשור בהם דבר, משום ביזוי מצווה. כשנפסקו אפשר לזורקם לאשפה, ללא ביזוי ממש לפי ביאור בעל ערוך השולחן. הרמ״א מביא שאין לזורקם במקום מגונה אף לאחר שנפסקו, ושאינם טעונים גניזה. יש מדקדקים לגונזם, והמחמיר תבוא עליו ברכה. לדעת המחבר, הכול מודים שמותר להשליכם בלי גניזה, ושאסור לבזותם ממש.**
+- **EN** — **According to Rabbi Yosef Karo in the Shulchan Aruch, out of respect for the mitzvah, one may not use the strands while they are still attached to the tallit, for example to tie an object. Once they break, they may be put out with the refuse, provided this is done without degrading them, as the Aruch HaShulchan explains. Rema cites the view that even broken strands should not be thrown into a degrading place, though they require no genizah. Some carefully send them to genizah, and Rema commends those who do. In the author’s view, all agree that ordinary disposal is permitted and actual degradation is forbidden.**
 
 ### טעם הדין / Rationale
 
@@ -3595,8 +3595,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשולחן ערוך (סעיף ב׳), יש להיבדל משימוש בטליתות של מצווה שבלו. אסור לקנח בהן את עצמו או לייחדן לתשמיש מגונה. זורקן והן כלות.**
-- **EN** — **Shulchan Aruch (se’if 2) rules that worn-out tallitot used for the mitzvah must be set aside from use. One may not wipe oneself with them or designate them for a degrading purpose. They may be discarded and left to deteriorate.**
+- **HE** — **לשולחן ערוך (סעיף ב׳), אין לקנח בטליתות של מצווה שבלו או לייחדן לתשמיש מגונה. זורקן והן כלות.**
+- **EN** — **Shulchan Aruch (se’if 2) rules that one may not wipe oneself with worn-out tallitot used for the mitzvah or designate them for a degrading purpose. They may be discarded and left to deteriorate.**
 
 ### טעם הדין / Rationale
 
@@ -3612,15 +3612,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הכניסה לבית הכסא ולמרחץ בטלית קטן היא דרך רגילה, ופשיטתה כרוכה בטורח רב. לדעת המחמירים, בשכיבה שפושטים בה את הבגדים אין אותו טעם, והלבישה נחשבת ביזיון. הרמ״א סובר שאין בשכיבה ביזיון, והאר״י אף ישן בטלית קטן (מגן אברהם ס״ק ב׳). טלית גדול של תפילה אפשר להסיר בקלות, ולכן הכניסה בה למקומות אלו נחשבת ביזיון.
-- **EN** — Entering a privy or bathhouse in a tallit katan follows ordinary practice, and removing it would take considerable trouble. The stringent view sees a difference in lying down, when people ordinarily undress, so wearing it then would be degrading. Rema’s lenient practice treats lying down as compatible with respect for the tzitzit. The Ari even slept in a tallit katan (Magen Avraham, subpar. 2). A tallit gadol used for prayer is easy to remove, so wearing it into such places is degrading.
+- **HE** — הכניסה לבית הכסא ולמרחץ בטלית קטן היא דרך רגילה, ופשיטתה כרוכה בטורח רב. לדעת המחמירים, בשכיבה שפושטים בה את הבגדים אין אותו טעם, והלבישה נחשבת ביזיון. בעל ערוך השולחן מבאר שהרמ״א אינו רואה בשכיבה ביזיון, והאר״י אף ישן בטלית קטן (מגן אברהם ס״ק ב׳). טלית גדול של תפילה אפשר להסיר בקלות, ולכן הכניסה בה למקומות אלו נחשבת ביזיון.
+- **EN** — Entering a privy or bathhouse in a tallit katan follows ordinary practice, and removing it would take considerable trouble. The stringent view sees a difference in lying down, when people ordinarily undress, so wearing it then would be degrading. The Aruch HaShulchan explains the Rema’s leniency on the ground that lying down in tzitzit is compatible with respecting them. The Ari even slept in a tallit katan (Magen Avraham, subpar. 2). A tallit gadol used for prayer is easy to remove, so wearing it into such places is degrading.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף מזהיר שלא לגרור ציציות ״כשאדם לובש טלית״ ומביא ״וטאטאתיה במטאטא השמד״. המחבר מציע שהקפידה היא בשעת הלבישה והברכה בלבד. לגרור דרך ביזיון אסור (ארצות החיים), ודריכה אסורה לדעת הרוקח. בגרירה מקרית על הארץ אין המחבר רואה חשש.**
-- **EN** — **Beit Yosef warns against dragging the fringes “when one wears a tallit,” invoking the words “I will sweep it with the broom of destruction.” The author suggests that this warning may apply only while putting on the tallit and reciting the blessing. Artzot HaChaim prohibits dragging the fringes in a degrading manner, and Rokeach prohibits stepping on them. The author sees no concern if they trail on the ground by accident.**
+- **HE** — **רבי יוסף קארו מזהיר בשולחן ערוך שלא לגרור ציציות ״כשאדם לובש טלית״ ומביא ״וטאטאתיה במטאטא השמד״. המחבר מציע שהקפידה היא בשעת הלבישה והברכה בלבד. לגרור דרך ביזיון אסור (ארצות החיים), ודריכה אסורה לדעת הרוקח. בגרירה מקרית על הארץ אין המחבר רואה חשש.**
+- **EN** — **Rabbi Yosef Karo warns in the Shulchan Aruch against dragging the fringes “when one wears a tallit,” invoking the words “I will sweep it with the broom of destruction.” The author suggests that this warning may apply only while putting on the tallit and reciting the blessing. Artzot HaChaim prohibits dragging the fringes in a degrading manner, and Rokeach prohibits stepping on them. The author sees no concern if they trail on the ground by accident.**
 
 ### טעם הדין / Rationale
 
