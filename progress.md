@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 537
+- **Target:** Orach Chaim, Siman 538
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–536 passed editorial and structural review, totaling 6638 se’ifim.
+- **Review status:** Simanim 1–537 passed editorial and structural review, totaling 6651 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 537 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 538 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1197,3 +1197,5 @@ Siman 534 is complete. All 9 se’ifim passed Hebrew source, bilingual, and stru
 Siman 535 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the limits of festival need and loss, differences among authorities, and the timing of preparatory work. Next is Orach Chaim 536:1.
 
 Siman 536 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the limits of festival need and loss, differences among authorities, and the timing of preparatory work. Next is Orach Chaim 537:1.
+
+Siman 537 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled agricultural loss, irrigation and effort, visible intent, pest control, and when labor can be delayed, changed or done publicly. Next is Orach Chaim 538:1.

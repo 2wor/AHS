@@ -61539,3 +61539,101 @@
 
 - **HE** — **מותר לסרוק סוס לייפותו אף שסירקו קודם. אין מרביעים בהמה, אבל מותר לטפל בה ולתת לה כל רפואה גם במלאכה כדי למנוע הפסד. אין מושיבים תרנגולת על ביצים במועד. אם הושיב קודם וברחה, מחזירה תוך שלושה ימים לבריחה כדי למנוע הפסד, אפילו לא ישבה שלושה ימים. לרמ״א אין מושיבים אחרת אף אם הראשונה מתה.**
 - **EN** — **One may groom a horse even if groomed earlier. Do not breed animals, but necessary treatment is allowed even if it entails labor, to prevent loss. Do not set a hen on eggs on Chol Hamoed. If set before the festival and it abandoned them, return it within three days of departure to prevent loss, even if it had not yet sat three days. Rema prohibits setting another hen even if the first died.**
+
+# Orach Chaim — סימן 537
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דבר האבד ואף ספק הפסד מותר בחול המועד אף במלאכה גמורה וכבדה, וימעט בטרחה ככל האפשר. שדה המסתפקת בגשם אין משקים להשבחה. שדה התלויה בהשקיה: לא התחיל לפני המועד לא יתחיל בו, ואם התחיל ובלי המשך יתקלקל היבול, משקה.**
+- **EN** — **Work to prevent loss, even possible loss, is permitted on Chol Hamoed even if substantial, while minimizing effort where possible. Do not irrigate a rain-fed field just to improve it. In an irrigated field do not begin watering during the festival if it was not started earlier. If begun and the crop would deteriorate without further watering, continue.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשדה התלויה בהשקיה מותר למשוך מים ממעיין ישן או חדש, אף שיש חשש שייפול עפרו, אבל לא לדלות בדלי מבאר, בריכה, מי גשם או מחלק נמוך של אותה ערוגה. מי גשם לא ימשיך אף בלי דלי, שמא יצטרך לדלות. ירק שיאכל במועד ויהיה ראוי בזכות ההשקיה, משקה אף בדלי ובטרחה רבה גם בלי הפסד.**
+- **EN** — **For a field needing irrigation, water may flow from an old or new spring despite the risk of a collapse at the spring. Do not draw by bucket from a well, pool, rainwater or even a lower part of the same plot. Do not even direct rainwater by gravity, because one may need to draw it later. Vegetables intended and made fit for festival use may be watered even by bucket with substantial effort, without a concern for loss.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקים מתעלות טבעיות מאגמים שמימיהן זורמים בקביעות, ולא מנחלים פוסקים או מתעלות נהר מעשה אדם, אפילו נתמלאו קודם, שמא יפסיקו וידלה. אמת מים טבעית העוברת ביניהן מתירה להשקות מן החריצים, אף אם אין האמה עצמה מספקת לרוב השדה.**
+- **EN** — **Irrigate from natural lake channels with steady flow, but not from intermittent channels or man-made river channels even if filled earlier, lest they stop and one draw by bucket. A natural stream running between them allows using the ditches even if the stream by itself cannot irrigate most of the field.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בריכה שנקוו בה מים ממעיין של שדה אחרת, אפשר להשקות ממנה כל זמן שהמעיין קיים ומטפטף לתוכה. פסק המעיין או הטפטוף, אסור שמא ידלה ממעיין אחר.**
+- **EN** — **A pool formed by spring runoff from another field may be used while the spring is active and continues filling it. If the spring or the flow to the pool stops, do not use it lest one draw from another spring.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים חריצים חדשים סביב הגפנים. מתקנים חריץ ניכר שנפגם עד עומקו הראשון, אבל לא חריץ שנסתם. באמת מים צריך שיישאר עומק טפח. מטפח מעמיק לשישה, ומשני טפחים לשבעה. לא יעמיק יותר מחמישה טפחים ולא יעבור עומק שבעה.**
+- **EN** — **Do not dig new irrigation grooves around vines. Repair a visibly existing groove to its former depth, but not one that closed entirely. A watercourse must retain a depth of one handbreadth. Deepen from one to six, or from two to seven. Do not add more than five handbreadths or exceed a total depth of seven.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממשיכים מים מאילן לאילן מפני הפסד, ולא משקים את כל השדה אם היא מסתפקת בגשם. שדה לחה שנתייבשה ועלולה להיפסד, מותר להשקותה כולה. למחבר נראה שהיתר זה כשיש בה אילנות.**
+- **EN** — **Direct water from tree to tree to prevent loss, but do not irrigate the entire rain-fed field. A formerly moist field that dried out and risks loss may be watered throughout. The author limits this to a field with trees.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין פותחים כניסת מים לשדה המסתפקת בגשם. לצידת דגים לסעודת המועד מותר לפתוח כניסה למעלה ויציאה למטה, אף שהשדה נהנית, כשמעשיו מוכיחים שהדגים עיקר כוונתו. משום עיקר העבודה בשדה צריך שיאכל כולם או רובם במועד.**
+- **EN** — **Do not open a water inlet to a rain-fed field. To catch fish for the festival, one may open an inlet above and an outlet below even if the field benefits, as long as the action clearly demonstrates the fishing purpose. Because the main work itself is in the field, eat all or most of the catch during the festival.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין משווים שדה לחרישה. לדישת המועד מותר כשהמעשה מוכיח, ונחלקו הגרסאות אם היכר בהשוואה או בהנחת גומות וגבנונים, ולב״ח מחמירים בשניהם. אין מלקטים עצים לתיקון שדה, אבל נוטל גדולים ומניח קטנים להיכר שצריך לעצים. אין גוזמים לתיקון האילן, אבל קוצץ בצד אחד למאכל בהמה. בקרקע ובאילנות צריך היכר במעשה ולא די בכוונה.**
+- **EN** — **Do not level a field for plowing. Preparing a place for festival threshing is permitted where the action makes its purpose evident. The texts differ whether this is shown by leveling or leaving pits and mounds, and Bach is strict either way. Do not gather branches to improve a field, but taking large pieces and leaving small ones shows they are needed as wood. Do not prune for the tree’s benefit, but cutting on one side shows a need for fodder. For land and trees, a visible indication is required beyond private intent.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסירים תולעים מאילנות או מדביקים זבל בנטיעה שנשרה קליפתה, ומותר לסוך בשמן בטרחה קלה. צדים מזיקים בשדה אילן ובשדה תבואה סמוך לו אף בחפירת גומא. ברחוקה נועץ ומנענע שיפוד לעשות גומא בשינוי. יש מצריכים שינוי אף בסמוכה ואוסרים ברחוקה לגמרי. מה שאסור לעצמו אסור גם בידי אינו יהודי.**
+- **EN** — **Do not remove worms from trees or plaster manure onto a sapling after its bark has peeled. Light oiling is permitted. Trap burrowing pests and mice in an orchard or adjacent grain field even by digging a hole. In an isolated grain field, make a hole unusually by moving an inserted spit. Some require a change even beside an orchard and prohibit entirely farther away. Whatever one may not do may not be done through a non-Jew.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מכניסים צאן לדיר לזבל את השדה. הביא רועה אינו יהודי מאליו, בשבת מותר להחזיק לו טובה בלי שכר, ביום טוב אף לתת מזונות, ובמועד אף שכר גמור. לא ישכרנו לכך מראש, לא יסייע ולא ימסור שומר להסעת הצאן.**
+- **EN** — **Do not bring sheep into a pen to fertilize a field. If a non-Jewish shepherd brought them on his own, thank him without payment on Shabbos, provide meals on Yom Tov and even pay on Chol Hamoed. Do not hire him for this in advance, assist him or assign someone to drive the sheep around.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רועה שכיר שבוע או יותר, מותר לסייעו במועד ולמסור שומר מן הבית או שכיר שבוע, אבל לא לשכור שומר לאותו יום. בשבת ויום טוב אף מסירת שומר אסורה.
+- **EN** — If the shepherd is hired by the week or longer, one may assist during Chol Hamoed and assign a household member or weekly employee to watch, but not hire a watcher for that day. Even assigning a watcher is prohibited on Shabbos and Yom Tov.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין קוצרים שדה אם אין הפסד בהמתנה. כשעלול להפסיד מותר, כגון חפירת תפוחי אדמה בסוכות מפני גשם מרובה, כפור או קרח.**
+- **EN** — **Do not reap a field if the crop can wait without loss. Harvest if it risks loss, such as digging up potatoes on Sukkos to protect them from heavy rain, frost or ice.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עני שאין לו מה יאכל מותר לקצור לצורכו אף אם יכול לקנות בשוק ולהשיג מעות. קוצר, מעמר, דש, זורה ובורר לפי הצורך. אינו דש בבהמה בפרסום, ולרמב״ם מותר בשינוי, כגון סוסים במקום פרות. לצורך רבים שאינו מספיק בלעדיה מותר אף בבהמה, ועדיף בשינוי.**
+- **EN** — **Someone who lacks food may harvest for himself even if he might obtain money and buy food. Reap, bundle, thresh, winnow and sort what is needed. Do not thresh conspicuously with animals. Rambam allows a change, such as horses instead of cattle. When feeding many and otherwise unable to meet demand, animal threshing is allowed, preferably with a change.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כרם שעלול להיפסד כששכנו האינו יהודי בוצר, מותר לבצור, לדרוך ולעשות חביות מיד בלי שינוי ולשכור פועלים ישראלים, שהענבים יתקלקלו אם ימתין. בתנאי שלא היה יכול להקדים או שטרם הבשיל, ולא כשדחה בכוונה. כך בשאר גידולים.**
+- **EN** — **If one’s vineyard risks loss when the neighboring non-Jew harvests, harvest, press and make barrels immediately without a change and hire Jewish workers if needed. The grapes would spoil if left waiting. This applies when earlier work was impossible or the grapes unripe, not when the work was deliberately deferred. Other crops follow the same principle.**
