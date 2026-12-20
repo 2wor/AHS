@@ -7,6 +7,7 @@
 | 3 | 13 | 10 | 1774 | 964 → 1010 | 1515 → 1558 | 54.3% → 56.9% |
 | 4 | 21 | 20 | 2841 | 1539 → 1599 | 2312 → 2377 | 54.2% → 56.3% |
 | 5 | 4 | 4 | 400 | 222 → 237 | 370 → 392 | 55.5% → 59.2% |
+| 6 | 13 | 9 | 2011 | 968 → 1023 | 1503 → 1540 | 48.1% → 50.9% |
 
 ## Siman 1
 
@@ -33,3 +34,7 @@ Reconciled the purpose of washing, water quality, the use of a vessel and the ch
 ## Siman 5
 
 Checked the distinction between divine action and essence, and reconciled the intentions for the written and pronounced forms of the Name. Retained the vowel dispute and the local practice. Structural validation reported zero errors and warnings.
+
+## Siman 6
+
+Read 4:14 and 6:1 together to preserve the distinction between the ruling about when to say Asher Yatzar and the suggested rationale for Rema. Reconciled the two approaches to adjoining the blessing over the soul in 8–9 and the separate rules for first and second rising in 11. Structural validation reported zero errors and warnings.

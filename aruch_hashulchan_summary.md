@@ -1023,20 +1023,20 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ״אשר יצר״ ארוכה ואינה מזכירה בפירוש את עשיית הצרכים מפני הכבוד. ברכת הנהנין קודמת להנאה שבבחירה, ואילו הפינוי הכרחי והברכה לאחריו. ברכת השחר על מנהגו של עולם די בה פעם ביום. לכן תיקנו ברכה על יצירת האדם, שממנה משתמע עניין הנקיות. משום כך ביארו הטור והשולחן ערוך את כוונתה.
-- **EN** — Asher Yatzar is lengthy and leaves relieving oneself implicit out of respect. A blessing over enjoyment precedes a voluntary act, while relief is necessary and this blessing follows it. A morning blessing over the ordinary course of the world would suffice once a day. The Sages therefore instituted a blessing on human creation that implicitly acknowledges bodily cleansing. This is why Tur and Shulchan Aruch explain its meaning.
+- **HE** — בעל ערוך השולחן מבאר מדוע ״אשר יצר״ ארוכה ואינה מזכירה בפירוש את עשיית הצרכים מפני הכבוד. ברכת הנהנין קודמת להנאה שבבחירה, ואילו הפינוי הכרחי והברכה לאחריו. ברכת השחר על מנהגו של עולם די בה פעם ביום. לכן תיקנו ברכה על יצירת האדם, שממנה משתמע עניין הנקיות. משום כך ביארו הטור והשולחן ערוך את כוונתה.
+- **EN** — The Aruch HaShulchan explains why Asher Yatzar is lengthy and refers to relieving oneself only indirectly, out of respect. A blessing over enjoyment precedes a voluntary act, while relief is necessary and this blessing follows it. A morning blessing over the ordinary course of the world would suffice once a day. The Sages therefore instituted a blessing on human creation that implicitly acknowledges bodily cleansing. This is why Tur and Shulchan Aruch explain its meaning.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — המחבר מציע שזהו יסוד דעת הרמ״א לברך בבוקר גם בלי שעשה צרכיו, שהברכה על יצירת האדם.
-- **EN** — The author suggests that this explains Rema’s view that the blessing may be said in the morning even without relieving oneself, since it concerns human creation.
+- **HE** — בעל ערוך השולחן מציע שזהו יסוד דעת הרמ״א לברך בבוקר גם בלי שעשה צרכיו, שהברכה על יצירת האדם.
+- **EN** — The Aruch HaShulchan suggests that this explains Rema’s view that the blessing may be said in the morning even without relieving oneself, since it concerns human creation.
 
 ## סעיף 2 / Se’if 2
 
 ### טעם הדין / Rationale
 
-- **HE** — בביאור ״אשר יצר את האדם בחכמה״, לרש״י החכמה היא שהרוח נשארת בגוף כל חייו אף שיש בו נקבים רבים. לתוספות, על פי המדרש, הוכנו מזונות האדם קודם בריאתו. למהרש״א החכמה היא באדם עצמו, ובענייננו ניכרת בבושתו לעשות צרכיו בפרהסיה, שאין כן בבהמה. ללבוש כוח ההזנה כולל משיכת המזון, החזקתו, עיכולו ודחיית הפסולת, ובלעדיהם אין חיים.
-- **EN** — On “Who formed the human being with wisdom,” Rashi explains that the spirit remains in the body throughout life despite its many openings. Tosafot, following the Midrash, say that human sustenance was prepared before human creation. Maharsha locates the wisdom in the person, here evident in the shame a person feels at relieving oneself publicly, unlike an animal. Levush explains that nutrition requires four capacities, drawing in food, retaining it, digesting it, and expelling waste. Life depends on them.
+- **HE** — בביאור ״אשר יצר את האדם בחכמה״, לרש״י, ״בחכמה״ מתפרש על ההמשך: אף שברא באדם נקבים רבים, הרוח נשארת בגוף כל חייו. לתוספות, על פי המדרש, הוכנו מזונות האדם קודם בריאתו. למהרש״א החכמה היא באדם עצמו, ובענייננו ניכרת בבושתו לעשות צרכיו בפרהסיה, שאין כן בבהמה. ללבוש כוח ההזנה כולל משיכת המזון, החזקתו, עיכולו ודחיית הפסולת, ובלעדיהם אין חיים.
+- **EN** — On “Who formed the human being with wisdom,” Rashi reads “with wisdom” in light of the words that follow: despite the body’s many openings, the spirit remains in it throughout life. Tosafot, following the Midrash, say that human sustenance was prepared before human creation. Maharsha locates the wisdom in the person, here evident in the shame a person feels at relieving oneself publicly, unlike an animal. Levush explains that nutrition requires four capacities, drawing in food, retaining it, digesting it, and expelling waste. Life depends on them.
 
 ## סעיף 3 / Se’if 3
 
@@ -1059,25 +1059,25 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — לרמ״א, ״ומפליא לעשות״ על שה׳ קושר את הנפש הרוחנית בגוף הגשמי. ״רופא כל בשר״ מתאר את בריאות הגוף, שעל ידה נשמרת הנשמה בקרבו. המחבר מוסיף שהגוף ניזון מן הגשמי שבמאכל ובמשקה, והנשמה מן הרוחני שבהם, דבר ה׳ הבורא ומקיים אותם. כך הוא מבאר את דברי מגן אברהם.
-- **EN** — Rema explains “acts wondrously” as Hashem joining the spiritual soul to the physical body. “Heals all flesh” describes the bodily health through which the soul remains within it. The author adds that the body draws nourishment from the physical substance of food and drink, and the soul from their spiritual element, the word of Hashem that creates and sustains them. This is how he understands Magen Avraham.
+- **HE** — לרמ״א, ״ומפליא לעשות״ על שה׳ קושר את הנפש הרוחנית בגוף הגשמי. ״רופא כל בשר״ מתאר את בריאות הגוף, שעל ידה נשמרת הנשמה בקרבו. בעל ערוך השולחן מוסיף שהגוף ניזון מן הגשמי שבמאכל ובמשקה, והנשמה מן הרוחני שבהם, דבר ה׳ הבורא ומקיים אותם. לדעתו לכך התכוון מגן אברהם.
+- **EN** — Rema explains “acts wondrously” as Hashem joining the spiritual soul to the physical body. “Heals all flesh” describes the bodily health through which the soul remains within it. The Aruch HaShulchan adds that the body draws nourishment from the physical substance of food and drink, and the soul from their spiritual element, the word of Hashem that creates and sustains them. He suggests that Magen Avraham intended this explanation.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מנהגנו כמנהג בני ספרד לומר בבית מיד בקימה או לאחר עשיית צרכים ״על נטילת ידיים״, ״אשר יצר״ וברכת הנשמה, אף בימי הסליחות. הלומד בבית מברך גם ברכות התורה קודם הלימוד. את שאר ברכות השחר אומרים בבית, ויש הדוחים אותן לבית הכנסת.**
-- **EN** — **Our custom follows the Sephardic practice of saying Al Netilat Yadayim, Asher Yatzar, and the blessing over the soul at home immediately upon rising or after relieving oneself, including during the Selichot period. One who studies at home also recites the Torah blessings before studying. The other morning blessings are said at home, though some defer those to the synagogue.**
+- **HE** — **בקהילת בעל ערוך השולחן נהגו כבני ספרד לומר בבית מיד בקימה או לאחר עשיית צרכים ״על נטילת ידיים״, ״אשר יצר״ וברכת הנשמה, אף בימי הסליחות. הלומד בבית מברך גם ברכות התורה קודם הלימוד. את שאר ברכות השחר אומרים בבית, ויש הדוחים אותן לבית הכנסת.**
+- **EN** — **In the Aruch HaShulchan’s community, people followed the Sephardic practice of saying Al Netilat Yadayim, Asher Yatzar, and the blessing over the soul at home immediately upon rising or after relieving oneself, including during the Selichot period. One who studies at home also recites the Torah blessings before studying. The other morning blessings are said at home, though some defer those to the synagogue.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — שולחן ערוך מביא מנהג להמתין עד בית הכנסת ולסדר שם את ברכת הנטילה עם שאר הברכות. גם למנהג זה אין לברך פעמיים. הלומד או אומר תפילות כגון תהלים וסליחות קודם בואו יברך בבית, ויש שנהגו לדחות אף אז, והמחבר דוחה מנהגם. מי שדר בחדר אחד שאינו נקי מברך בבית הכנסת מחמת ההכרח.
-- **EN** — Shulchan Aruch records a custom of deferring the handwashing blessing to the synagogue and reciting it there with the other blessings. Even on that practice, each is said only once. Someone who studies or says prayers such as Tehillim or Selichot before coming should say the blessings at home. Some deferred the three blessings even then, a practice the author rejects. A person whose only room is unclean says them in the synagogue out of necessity.
+- **HE** — בשולחן ערוך (סעיף ב) מובא מנהג להמתין עד בית הכנסת ולסדר שם את ברכת הנטילה עם שאר הברכות. גם למנהג זה אין לברך פעמיים. הלומד או אומר תפילות כגון תהלים וסליחות קודם בואו יברך בבית, ויש שנהגו לדחות אף אז, ובעל ערוך השולחן דוחה מנהגם. מי שדר בחדר אחד שאינו נקי מברך בבית הכנסת מחמת ההכרח.
+- **EN** — Shulchan Aruch (se’if 2) records a custom of deferring the handwashing blessing to the synagogue and reciting it there with the other blessings. Even on that practice, each is said only once. Someone who studies or says prayers such as Tehillim or Selichot before coming should say the blessings at home. Some deferred the three blessings even then, a practice the Aruch HaShulchan rejects. A person whose only room is unclean says them in the synagogue out of necessity.
 
 ### טעם הדין / Rationale
 
-- **HE** — החיוב בשלוש הברכות כבר חל בבית, ולכן אין לדחותן. המחבר מורה ללמד את הדוחה אותן לברך בביתו.
-- **EN** — The obligation for the three blessings has already arisen at home, so they should be said there without delay. The author directs that people who defer them be taught to say them at home.
+- **HE** — החיוב בשלוש הברכות כבר חל בבית, ולכן אין לדחותן. בעל ערוך השולחן מורה ללמד את הדוחה אותן לברך בביתו.
+- **EN** — The obligation for the three blessings has already arisen at home, so they should be said there without delay. The Aruch HaShulchan directs that people who defer them be taught to say them at home.
 
 ## סעיף 7 / Se’if 7
 
@@ -1088,8 +1088,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — יש שהתירו לחזור כדי להוציא את שאינו בקי כבתפילה. המחבר דוחה זאת: לתפילה יש תקנה בבית הכנסת ועניין קדושה, ואילו ברכות השחר נתקנו להיאמר בבית. חזרתן היא ברכות לבטלה.
-- **EN** — Some allow repetition to fulfill the obligation for people unfamiliar with the blessings, as in prayer. The author rejects the analogy. Prayer was instituted for the synagogue and involves Kedushah, whereas these blessings were instituted for recitation at home. Repeating them would be blessings in vain.
+- **HE** — יש שהתירו לחזור כדי להוציא את שאינו בקי כבתפילה. בעל ערוך השולחן דוחה זאת: לתפילה יש תקנה בבית הכנסת ועניין קדושה, ואילו ברכות השחר נתקנו להיאמר בבית. חזרתן היא ברכות לבטלה (מגן אברהם).
+- **EN** — Some allow repetition to fulfill the obligation for people unfamiliar with the blessings, as in prayer. The Aruch HaShulchan rejects the analogy. Prayer was instituted for the synagogue and involves Kedushah, whereas these blessings were instituted for recitation at home. Repeating them would be blessings in vain (Magen Avraham).
 
 ## סעיף 8 / Se’if 8
 
@@ -1107,42 +1107,42 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, מדינא יסמוך את ברכת הנשמה ל״אשר יצר״, כרא״ש בתשובה. כך מנהגנו, וראוי להדפיסן בסדר זה בסידורים.**
-- **EN** — **The author holds that the blessing over the soul must immediately follow Asher Yatzar, in accordance with the Rosh’s responsum. This is our practice, and siddurim should print them in that order.**
+- **HE** — **לדעת בעל ערוך השולחן, מדינא יסמוך את ברכת הנשמה ל״אשר יצר״, כרא״ש בתשובה (כלל ד). כך נהגו במקומו, ולדעתו ראוי להדפיסן כך בסידורים.**
+- **EN** — **The Aruch HaShulchan holds that the blessing over the soul must immediately follow Asher Yatzar, in accordance with the Rosh’s responsum (klal 4). That was his community’s practice, and he recommends printing the blessings in that order.**
 
 ### טעם הדין / Rationale
 
-- **HE** — סדר הגמרא, שאחריו הלכו הרמב״ם והרא״ש בפסקיהם, מתאים למי שקם בידיים נקיות, כגון שלא פשט בגדיו. תקנת חכמים היא לפי רוב האנשים, שמקדימים ״על נטילת ידיים״ ו״אשר יצר״, ולכן ברכת הנשמה סמוכה לה. כן משמע מלשון התוספות שבתחילה לא הייתה סמוכה.
-- **EN** — The order in the Gemara, followed by Rambam and Rosh in their rulings, suits someone who wakes with clean hands, for example without having undressed. The Sages’ enactment follows the case of most people, who first recite Al Netilat Yadayim and Asher Yatzar, so the blessing over the soul immediately follows the latter. Tosafot’s statement that initially it was not adjacent implies the same distinction.
+- **HE** — סדר הגמרא, שאחריו הלכו הרמב״ם והרא״ש בפסקיהם, מתאים למי שקם בידיים נקיות, כגון שלא פשט בגדיו. תקנת חכמים היא לפי רוב האנשים, שמקדימים ״על נטילת ידיים״ ו״אשר יצר״, ולכן ברכת הנשמה סמוכה לה. כן משמע מתוספות בפסחים קד ע״ב, שרק בתחילה לא הייתה סמוכה.
+- **EN** — The order in the Gemara, followed by Rambam and Rosh in their rulings, suits someone who wakes with clean hands, for example without having undressed. The Sages’ enactment follows the case of most people, who first recite Al Netilat Yadayim and Asher Yatzar, so the blessing over the soul immediately follows the latter. Tosafot (Pesachim 104b) imply that only in the earlier order was it separate.
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יש שמצריך לסדר מיד אחר ״על נטילת ידיים״ ו״אשר יצר״ את כל ברכות השחר עד ״גומל חסדים טובים לעמו ישראל״, משום שהנטילה נתקנה לתפילה וב״המעביר שנה״ יש בקשה, ״שתרגילנו בתורתך״. המחבר אינו רואה בכך חיוב, אך נוהג כמקצת הגדולים וממליץ לברך את כולן סמוך לקימה, כשגופו נקי לגמרי.**
-- **EN** — **One view requires all the morning blessings through “Who bestows good kindnesses on His people Israel” immediately after Al Netilat Yadayim and Asher Yatzar, because washing was instituted for prayer and HaMa’avir Sheinah contains the supplication “May You accustom us to Your Torah.” The author sees no obligation to say them together, yet follows the example of authorities who say them immediately and recommends the practice of saying all the blessings close to rising when the body is fully clean.**
+- **HE** — **מגן אברהם מביא דעה המצריכה לסדר מיד אחר ״על נטילת ידיים״ ו״אשר יצר״ את כל ברכות השחר עד ״גומל חסדים טובים לעמו ישראל״, משום שהנטילה נתקנה לתפילה וב״המעביר שנה״ יש בקשה, ״שתרגילנו בתורתך״. בעל ערוך השולחן אינו רואה בכך חיוב, אך נוהג כמקצת הגדולים וממליץ לברך את כולן סמוך לקימה, כשגופו נקי לגמרי.**
+- **EN** — **Magen Avraham cites a view requiring all the morning blessings through “Who bestows good kindnesses on His people Israel” immediately after Al Netilat Yadayim and Asher Yatzar, because washing was instituted for prayer and HaMa’avir Sheinah contains the supplication “May You accustom us to Your Torah.” The Aruch HaShulchan recommends saying all the blessings close to rising when the body is fully clean.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הגמרא מונה את ברכת הנטילה בסוף, ולרא״ש ולטור מברכים אותה בקימה אף אם התפילה מאוחרת, כמבואר בסימן ד, סעיף ה. מעלת ההקדמה היא קירוב ברכות השחר לשעת הקימה לפי סדר הגמרא. עוד בסימן מ״ו, סעיף י״א.
-- **EN** — The Gemara lists the handwashing blessing last, and Rosh and Tur prescribe saying it on rising even if prayer comes later, as explained in Siman 4, se’if 5. The reason to say the morning blessings early is to keep them close to rising, in keeping with the Gemara’s order. See also Siman 46, se’if 11.
+- **HE** — הגמרא מונה את ברכת הנטילה בסוף, ולרא״ש ולטור מברכים אותה בקימה אף אם התפילה מאוחרת, כמבואר בסימן ד, סעיף ה. אין חיוב להסמיכן. מעלת ההקדמה היא קירוב ברכות השחר לשעת הקימה לפי סדר הגמרא. עוד בסימן מ״ו, סעיף י״א.
+- **EN** — The Gemara lists the handwashing blessing last, and Rosh and Tur prescribe saying it on rising even if prayer comes later, as explained in Siman 4, se’if 5. They need not be said together. The reason to say the morning blessings early is to keep them close to rising, in keeping with the Gemara’s order. See also Siman 46, se’if 11.
 
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **המשכים ללמוד או לומר תיקון חצות ויודע שיחזור לישון, עדיף לדעת המחבר שיאמר את ברכת הנשמה במלואה בקימה השנייה, וכמדומה לו שכן המנהג. אם כבר אמרה בראשונה, לא יחזור עליה. אחר חצות מברך ״על נטילת ידיים״ וברכות התורה בקימה הראשונה בלבד.**
-- **EN** — **Someone who rises early to study or say Tikkun Chatzot and knows they will return to sleep should, in the author’s view, say the full blessing over the soul on rising the second time. He believes this is the custom. If it was said on the first rising, do not repeat it. When the first rising is after midnight, say Al Netilat Yadayim and the Torah blessings on that rising alone.**
+- **HE** — **המשכים ללמוד או לומר תיקון חצות ויודע שיחזור לישון, עדיף לדעת בעל ערוך השולחן שיאמר את ברכת הנשמה במלואה בקימה השנייה, וכמדומה לו שכן המנהג. אם כבר אמרה בראשונה, לא יחזור עליה. אחר חצות מברך ״על נטילת ידיים״ וברכות התורה בקימה הראשונה בלבד.**
+- **EN** — **Someone who rises early to study or say Tikkun Chatzot and knows they will return to sleep should, in the Aruch HaShulchan’s view, say the full blessing over the soul on rising the second time. He believes this is the custom. If it was said on the first rising, do not repeat it. When the first rising is after midnight, say Al Netilat Yadayim and the Torah blessings on that rising alone.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מגן אברהם בשם סדר היום מציע בקימה ראשונה לומר ברכת הנשמה בלי חתימת שם, לפני השינה השנייה לומר ״המפיל״ בלי שם ומלכות, ובקימה השנייה לברך ברכת הנשמה במלואה. המחבר מפרש שהאמירה הראשונה היא אחרי חצות, ולפני חצות אינו צריך לאומרה כלל.
-- **EN** — Magen Avraham, citing Seder HaYom, advises saying the blessing over the soul on first rising without the divine name in the closing formula, saying HaMapil before the second sleep without the divine name and kingship, and saying the full blessing over the soul on second rising. The author understands the first recitation to apply after midnight. Before midnight, it need not be said at all.
+- **HE** — מגן אברהם בשם סדר היום מציע בקימה ראשונה לומר ברכת הנשמה בלי חתימת שם, לפני השינה השנייה לומר ״המפיל״ בלי שם ומלכות, ובקימה השנייה לברך ברכת הנשמה במלואה. בעל ערוך השולחן מפרש שהאמירה הראשונה היא אחרי חצות, ולפני חצות אינו צריך לאומרה כלל.
+- **EN** — Magen Avraham, citing Seder HaYom, advises saying the blessing over the soul on first rising without the divine name in the closing formula, saying HaMapil before the second sleep without the divine name and kingship, and saying the full blessing over the soul on second rising. The Aruch HaShulchan understands the first recitation to apply after midnight. Before midnight, it need not be said at all.
 
 ### טעם הדין / Rationale
 
-- **HE** — פרי חדש דוחה את כל הברכה לקימה השנייה, ומביא ראיה מן הרמב״ם שתיקנה לסוף השינה. שערי תשובה משיב שדבריו עוסקים ביקיצה גרידא, וקימה גמורה שונה. המחבר מעדיף להמתין מפני שנתקנה פעם ביום. לשיטה שמברכים גם אחר שנת יום יש מקום לברך בקימה הראשונה, ואין מנהגנו כשיטה זו. עוד בסימן מ״ו, סעיף י״ג.
-- **EN** — Pri Chadash defers the entire blessing to the second rising, citing Rambam’s statement that it was instituted for the end of sleep. Sha’arei Teshuvah replies that Rambam is distinguishing merely waking from getting up fully. The author prefers to wait because the blessing was instituted once a day. The view that prescribes it after daytime sleep could also justify saying it on the first rising. Our practice follows a different view. See also Siman 46, se’if 13.
+- **HE** — פרי חדש דוחה את כל הברכה לקימה השנייה, ומביא ראיה מן הרמב״ם שתיקנה לסוף השינה. שערי תשובה משיב שדבריו עוסקים ביקיצה גרידא, וקימה גמורה שונה. בעל ערוך השולחן מעדיף להמתין מפני שנתקנה פעם ביום. לשיטה שמברכים גם אחר שנת יום יש מקום לברך בקימה הראשונה, ובעל ערוך השולחן אינו נוקט כשיטה זו. עוד בסימן מ״ו, סעיף י״ג.
+- **EN** — Pri Chadash defers the entire blessing to the second rising, citing Rambam’s statement that it was instituted for the end of sleep. Sha’arei Teshuvah replies that Rambam is distinguishing merely waking from getting up fully. The Aruch HaShulchan prefers to wait because the blessing was instituted once a day. The view that prescribes it after daytime sleep could also justify saying it on the first rising. The Aruch HaShulchan does not adopt that view. See also Siman 46, se’if 13.
 
 ## סעיף 12 / Se’if 12
 
@@ -1160,13 +1160,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יש נוהגים שכל אחד מברך ברכות השחר בתורו ועונה אמן לאחרים. בית יוסף מקיים מנהגם כשאין המברך מכוון להוציאם או כשהשומעים מכוונים שלא לצאת. המחבר מורה שעדיף לברך בעצמו קודם שמיעתן משליח הציבור, וכן מנהגנו. אם עדיין לא בירך ושומע מהשליח, טוב שיאמר ״ברוך הוא וברוך שמו״.**
-- **EN** — **Some recite the morning blessings in turn and answer amen to the others. Beit Yosef upholds this custom if the speaker does not intend to fulfill the listeners’ obligation or if the listeners intend not to fulfill their obligation through that recitation. The author prefers saying the blessings oneself before hearing them from the prayer leader, and that is his custom. If one has yet to say them and hears them from the leader, it is preferable to say Baruch Hu uVaruch Shemo.**
+- **HE** — **יש נוהגים שכל אחד מברך ברכות השחר בתורו ועונה אמן לאחרים. רבי יוסף קארו מקיים מנהגם בשולחן ערוך כשאין המברך מכוון להוציאם או כשהשומעים מכוונים שלא לצאת. בעל ערוך השולחן מורה שעדיף לברך בעצמו קודם שמיעתן משליח הציבור, וכן נהגו במקומו. אם עדיין לא בירך ושומע מהשליח, טוב שיאמר ״ברוך הוא וברוך שמו״.**
+- **EN** — **Some recite the morning blessings in turn and answer amen to the others. Rabbi Yosef Karo upholds this custom in the Shulchan Aruch if the speaker does not intend to fulfill the listeners’ obligation or if the listeners intend not to fulfill their obligation through that recitation. The Aruch HaShulchan prefers saying the blessings oneself before hearing them from the prayer leader, and that is his custom. If one has yet to say them and hears them from the leader, it is preferable to say Baruch Hu uVaruch Shemo.**
 
 ### טעם הדין / Rationale
 
-- **HE** — המנהג נועד להרבות בעניית אמן. יש שחששו שכבר יצאו באמן, ואפשר שלדעתם בכגון אלו, שהן על מנהגו של עולם, אין כוונת השומע משנה. הלבוש תלה יציאה בשליח הציבור בעשרה, והמחבר דוחה זאת מפני שאין אלו תפילה. באמירת ״ברוך הוא וברוך שמו״ מפסיק בברכה ולכן אינו יוצא בה.
-- **EN** — The custom increases opportunities to answer amen. Some are concerned that answering amen already fulfilled the obligation. The author suggests that, in their view, answering amen suffices for blessings over the ordinary course of the world regardless of the listener’s intent. Levush links fulfillment through the leader to the presence of ten, a distinction the author rejects because these blessings are separate from communal prayer. Saying Baruch Hu uVaruch Shemo interrupts the blessing and therefore prevents fulfilling the obligation through it.
+- **HE** — המנהג נועד להרבות בעניית אמן. יש שחששו שכבר יצאו באמן, ואפשר שלדעתם בכגון אלו, שהן על מנהגו של עולם, אין כוונת השומע משנה. הלבוש תלה יציאה בשליח הציבור בעשרה, ובעל ערוך השולחן דוחה זאת מפני שאין אלו תפילה. באמירת ״ברוך הוא וברוך שמו״ מפסיק בברכה ולכן אינו יוצא בה.
+- **EN** — The custom increases opportunities to answer amen. Some are concerned that answering amen already fulfilled the obligation. The Aruch HaShulchan suggests that, in their view, answering amen suffices for blessings over the ordinary course of the world regardless of the listener’s intent. Levush links fulfillment through the leader to the presence of ten, a distinction the Aruch HaShulchan rejects because these blessings are separate from communal prayer. Saying Baruch Hu uVaruch Shemo interrupts the blessing and therefore prevents fulfilling the obligation through it.
 
 # Orach Chaim — סימן 7
 
