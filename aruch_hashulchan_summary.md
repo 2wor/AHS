@@ -63051,3 +63051,26 @@
 
 - **HE** — **אף במקום שעושים מלאכה אין סימן ברכה, ולכן יימנע מעסקים ככל האפשר. המתאבל על ירושלים זוכה לשמחתה. אין כותבים חידושי תורה בט׳ באב.**
 - **EN** — **Even where work is allowed it is said to bring no blessing, so abstain from business as far as possible. Mourning Jerusalem allows one to share in its rejoicing. Do not write Torah insights on 9 Av.**
+
+# Orach Chaim — סימן 555
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בט׳ באב נוהגים איסורי אבלות, לא כפיית מיטה ועטיפת הראש. אין בגמרא איסור תפילין מפורש, והרא״ש תמה על המנהג. יש גדולים שהניחו בבית בבוקר וקראו שמע והסירום קודם בית הכנסת.**
+- **EN** — **On 9 Av the restrictions of mourning apply, but not overturning the bed or wrapping the head. The Gemara does not expressly forbid tefillin, and Rosh questions the custom. Some authorities put them on privately in the morning, said Shema and removed them before synagogue.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג בלי טלית ותפילין בשחרית, משום פאר התפילין וקריעת האצטלה שבאיכה. טלית קטן תחת בגדיו בלי ברכה. במנחה מניח שניהם בברכה ומקבל תנחומים ב״נחם״. תפילין דרבינו תם אין מניחים אף במנחה, ויש מניחים.**
+- **EN** — **The custom omits tallis and tefillin at Shacharis because tefillin are an adornment and Eichah depicts the garment being torn. Wear a tallis katan under clothing without a blessing. At Minchah put on tallis and tefillin with blessings, as Nechem introduces consolation. Rabbeinu Tam tefillin are generally omitted even then, though some wear them.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יושבים על הקרקע או סמוך לה עד חצות. ממעט בנוחות השינה, כגון כר אחד במקום שניים. יש ישנים נמוך ומניחים אבן תחת הראש זכר למה שראה יעקב. חלשים ועוברות פטורים מצער זה.**
+- **EN** — **Sit on or close to the ground until midday. Reduce sleeping comfort, for example by using one pillow instead of two. Some sleep low with a stone near the head to recall Yaakov’s vision. Weak people and pregnant women need not undertake these discomforts.**
