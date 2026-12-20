@@ -1256,13 +1256,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקורא שמע כשהוא לבוש בגד בן ארבע כנפות שלא הטיל בו ציצית עובר בעשה, ולדעת המחבר בכך דיבר הזוהר על עדות שקר. בלי בגד כזה אינו חייב בציצית מעיקר הדין, כמבואר בסימן י״ט.**
-- **EN** — **One who recites Shema while wearing a four-cornered garment without tzitzit transgresses a positive commandment. The author understands this to be the case the Zohar describes as bearing false witness. Without such a garment there is no underlying obligation to wear tzitzit, as explained in Siman 19.**
+- **HE** — **אין חיוב ציצית בלי בגד בן ארבע כנפות (סימן י״ט). הקורא שמע ובגד כזה עליו בלי ציצית עובר בעשה. בעל ערוך השולחן סבור שעל מקרה זה דיבר הזוהר כשאמר שהקורא בלא ציצית מעיד עדות שקר.**
+- **EN** — **Without a four-cornered garment, there is no obligation to wear tzitzit (Siman 19). Someone who recites Shema wearing such a garment without tzitzit transgresses a positive commandment. The Aruch HaShulchan understands this as the case the Zohar calls bearing false witness.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בברכות יד ע״ב נאמר דין עדות שקר בתפילין, שהקורא אומר ״וקשרתם״ בלי הקשר. הזוהר מדבר בלבוש החסר ציצית, וקורא לו ״בגד בוגדים״.
-- **EN** — Berakhot 14b applies the description to tefillin, since the person says “you shall bind them” without wearing the binding. The Zohar speaks of clothing that lacks its tzitzit, calling it a “garment of traitors.”
+- **HE** — בברכות יד ע״ב נאמר דין עדות שקר בתפילין, שהקורא אומר ״וקשרתם״ בלי הקשר. הגרש״ז ומגן אברהם הביאו את דברי הזוהר על הקורא שמע בלא ציצית. בעל ערוך השולחן תולה את פירושו בלשון הזוהר בפרשת שלח, המכנה את הלבוש החסר ציצית ״בגד בוגדים״.
+- **EN** — Berakhot 14b applies the description to tefillin, since the person says “you shall bind them” without wearing the binding. Shulchan Aruch HaRav and Magen Avraham cite the Zohar on reciting Shema without tzitzit. The Aruch HaShulchan bases his reading on the wording of the Zohar in Shelach, which calls the garment lacking tzitzit a “garment of traitors.”
 
 ## סעיף 2 / Se’if 2
 
@@ -1273,8 +1273,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ציצית שקולה כנגד כל המצוות, שהיא מזכירה אותן. בעידן ריתחא נענשים עליה מן השמים. הזריז בה זוכה לקבל פני שכינה, ולעתיד ישמשוהו אלפיים ושמונה מאות עבדים.
-- **EN** — Tzitzit is equivalent to all the mitzvot because it recalls them. In a time of divine anger, neglecting it brings punishment. One who is diligent in it merits to greet the Divine Presence, and in the future will be served by 2,800 servants.
+- **HE** — ציצית שקולה כנגד כל המצוות, שהיא מזכירה אותן. בעידן ריתחא נענשים עליה מן השמים. הזריז בה זוכה לקבל פני שכינה (מנחות), ולעתיד ישמשוהו אלפיים ושמונה מאות עבדים (שבת לב ע״ב).
+- **EN** — Tzitzit is equivalent to all the mitzvot because it recalls them. In a time of divine anger, neglecting it brings punishment. One who is diligent in it merits to greet the Divine Presence (Menachot), and in the future will be served by 2,800 servants (Shabbat 32b).
 
 ## סעיף 3 / Se’if 3
 
@@ -1285,8 +1285,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הקדמונים סמכו את העמידה בברכת המצוות לספירת העומר. העטיפה מעומד כדי להמשיך מן הברכה לעטיפה מיד.
-- **EN** — Earlier authorities drew support for standing during mitzvah blessings from the counting of the Omer. The wrapping is done standing so it can follow the blessing immediately.
+- **HE** — הקדמונים סמכו את העמידה בברכת המצוות לספירת העומר. העטיפה מעומד כדי שתבוא מיד אחר הברכה. בעל ערוך השולחן לא מצא בירושלמי את המקור שהביאו לעמידה בכל הברכות.
+- **EN** — Earlier authorities drew support for standing during mitzvah blessings from the counting of the Omer. Standing for wrapping lets it follow the blessing immediately. The Aruch HaShulchan could not locate the cited Yerushalmi passage about standing for all blessings.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -1297,32 +1297,32 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לריטב״א, כל מלבוש בן ארבע כנפות חייב בציצית, ויוצאים בו גם בלי כיסוי הראש ובלי עיטוף. עיטוף הוא מצווה מן המובחר. על טלית קטן מברכים ״על מצות ציצית״. כן המנהג וכן דעת רוב הגדולים.**
-- **EN** — **According to Ritva, any four-cornered garment requires tzitzit, and it fulfills the mitzvah even without head covering or wrapping. Wrapping is the preferred manner of performance. On a tallit katan say Al Mitzvat Tzitzit. This is the prevailing practice and the view of most leading authorities.**
+- **HE** — **לריטב״א המובא בנימוקי יוסף, כל מלבוש בן ארבע כנפות חייב בציצית, ויוצאים בו גם בלי כיסוי הראש ובלי עיטוף. עיטוף הוא מצווה מן המובחר. על טלית קטן מברכים ״על מצות ציצית״. כן המנהג וכן דעת רוב הגדולים, ובהם מהרי״ק ומהרי״ל.**
+- **EN** — **According to Ritva, as cited in Nimukei Yosef, any four-cornered garment requires tzitzit, and it fulfills the mitzvah even without head covering or wrapping. Wrapping is the preferred manner of performance. On a tallit katan say Al Mitzvat Tzitzit. This is the prevailing practice and the view of most leading authorities, including Maharik and Maharil.**
 
 ### טעם הדין / Rationale
 
-- **HE** — יש ראשונים המצריכים עטיפת הראש עם הגוף או רובו, ולדעתם אין יוצאים בטליתות הקטנים הרגילים. לריטב״א, ״בגדיהם״ ו״כסותך״ כוללים כל מלבוש מתאים. ״אשר תכסה בה״ מרבה כסות סומא, ונדרש גם לעניין בעלת חמש. נוסח ״להתעטף״ משקף את אופן הקיום המובחר, ואפשר שמשקף גם את מנהג התלמוד בטלית גדול. המחבר מפנה לסימן י, סעיף כ.
-- **EN** — Some early authorities require wrapping the head and all or most of the body, on which view ordinary small tallit garments do not fulfill the mitzvah. For Ritva, “their garments” and “your covering” include every qualifying garment. “With which you cover yourself” includes a blind person’s garment and is also expounded regarding a five-cornered garment. Lehit’atef reflects the preferred manner of performance and may also reflect the Talmudic practice of wearing a tallit gadol. The author refers to Siman 10, se’if 20.
+- **HE** — יש ראשונים המצריכים עטיפת הראש עם הגוף או רובו, ולדעתם אין יוצאים בטליתות הקטנים הרגילים. לריטב״א, ״בגדיהם״ ו״כסותך״ כוללים כל מלבוש מתאים. ״אשר תכסה בה״ מרבה כסות סומא, ונדרש גם לעניין בעלת חמש. נוסח ״להתעטף״ משקף את אופן הקיום המובחר, ואפשר שמשקף גם את מנהג התלמוד בטלית גדול. בעל ערוך השולחן משאיר בצריך עיון, שכן בסימן י, סעיף כ הוא מביא ראיה מן הספרי להצריך כיסוי הראש ורובו.
+- **EN** — Some early authorities require wrapping the head and all or most of the body, on which view ordinary small tallit garments do not fulfill the mitzvah. For Ritva, “their garments” and “your covering” include every qualifying garment. “With which you cover yourself” includes a blind person’s garment and is also expounded regarding a five-cornered garment. Lehit’atef reflects the preferred manner of performance and may also reflect the Talmudic practice of wearing a tallit gadol. The Aruch HaShulchan leaves the point open. In Siman 10, se’if 20 he cites the Sifrei in support of requiring the garment to cover the head and most of the body.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור בשם הגאונים, בטלית גדול שמברכים עליה ״להתעטף״ יעשה עטיפה גמורה כעטיפת ישמעאלים: יכסה רוב הגוף, כל הראש והפה. לבעל העיטור די בכיסוי הגוף כדרך שאדם לובש כסותו בשעת מלאכה, וכיסוי הראש בטלית אינו מעכב.**
-- **EN** — **Tur cites the Geonim as requiring full wrapping for a tallit gadol on which one says Lehit’atef. In the Ishmaelite manner of wrapping, cover most of the body, the whole head, and the mouth. Ba’al Ha’Itur holds that ordinary bodily coverage, like wearing a garment while working, suffices. Head coverage with the tallit is not essential on his view.**
+- **HE** — **לפירוש בעל ערוך השולחן בדברי הטור בשם הגאונים, בטלית גדול שמברכים עליה ״להתעטף״ יעשה עטיפה גמורה כעטיפת ישמעאלים: יכסה רוב הגוף, כל הראש והפה. לבעל העיטור די בכיסוי הגוף כדרך שאדם לובש כסותו בשעת מלאכה, וכיסוי הראש בטלית אינו מעכב.**
+- **EN** — **The Aruch HaShulchan reads the Geonim cited by Tur as requiring full wrapping for a tallit gadol on which one says Lehit’atef. In the Ishmaelite manner of wrapping, cover most of the body, the whole head, and the mouth. Ba’al Ha’Itur holds that ordinary bodily coverage, like wearing a garment while working, suffices. Head coverage with the tallit is not essential on his view.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — המחבר מפרש שמחלוקתם בסדר עטיפת טלית גדול, ואף לגאונים שייך חיוב ציצית בטלית קטן.
+- **HE** — בעל ערוך השולחן מפרש שמחלוקתם בסדר עטיפת טלית גדול, ואף לגאונים שייך חיוב ציצית בטלית קטן.
 - **EN** — The author reads their disagreement as concerning how to wrap in a tallit gadol. The obligation of tzitzit applies to a tallit katan even according to the Geonim.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **העיקר כדעת בעל העיטור, שכיסוי הגוף בטלית מספיק. נכון לכסות גם את הראש בטלית לצאת ידי דעת הגאונים, וכן המנהג.**
-- **EN** — **The main ruling follows Ba’al Ha’Itur, for whom covering the body with the tallit suffices. It is proper to cover the head with it as well to satisfy the Geonim’s view, and this is the custom.**
+- **HE** — **השולחן ערוך פוסק כדעת בעל העיטור, שכיסוי הגוף בטלית מספיק. נכון לכסות גם את הראש בטלית לצאת ידי דעת הגאונים, וכן המנהג.**
+- **EN** — **Shulchan Aruch follows Ba’al Ha’Itur, for whom covering the body with the tallit suffices. It is proper to cover the head with it as well to satisfy the Geonim’s view, and this is the custom.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -1333,47 +1333,47 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יוצאים ידי ציצית בטלית קטן אף בלבישה בלי עיטוף, ומברכים ״על מצות ציצית״. בית יוסף ממליץ להניח את הטלית על הראש כשרוחבה לאורך קומתו, להתעטף בה לפחות כדי הילוך ארבע אמות, ואז להורידה מראשו וללובשה.**
-- **EN** — **Wearing a tallit katan without wrapping fulfills the mitzvah of tzitzit, with the blessing Al Mitzvat Tzitzit. Beit Yosef recommends placing it over one’s head with its width running along one’s height, remaining wrapped for at least as long as it takes to walk four amot, then drawing it down from the head and putting it on.**
+- **HE** — **יוצאים ידי ציצית בטלית קטן אף בלבישה בלי עיטוף, ומברכים ״על מצות ציצית״. רבי יוסף קארו ממליץ בשולחן ערוך להניח את הטלית על הראש כשרוחבה לאורך קומתו, להתעטף בה לפחות כדי הילוך ארבע אמות, ואז להורידה מראשו וללובשה.**
+- **EN** — **Wearing a tallit katan without wrapping fulfills the mitzvah of tzitzit, with the blessing Al Mitzvat Tzitzit. Rabbi Yosef Karo recommends in the Shulchan Aruch placing it over one’s head with its width running along one’s height, remaining wrapped for at least as long as it takes to walk four amot, then drawing it down from the head and putting it on.**
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מנהגנו בטלית גדול להשליך את קצות הצד האחד לצד האחר, לכסות את הפה והשפתיים ולעמוד כך כדי הילוך ארבע אמות. ייזהר לכסות את הגוף ולא לכרוך את כל הטלית על הכתף. אחר כך מכסה את אורך הגוף וגם מקצת הראש.**
-- **EN** — **Our custom with a tallit gadol is to draw the ends of one side to the other, cover the mouth and lips, and stand that way for the time it takes to walk four amot. Keep the body covered and avoid winding the whole tallit around the shoulder. Then cover the length of the body and part of the head.**
+- **HE** — **בטלית גדול נהגו במקומו להעביר את קצותיו מצד לצד לכיסוי הפה והשפתיים, ולעמוד כך כדי הילוך ארבע אמות. ייזהר לכסות את הגוף ולא לכרוך את כל הטלית על הכתף. אחר כך מכסה את אורך הגוף וגם מקצת הראש.**
+- **EN** — **In the custom the Aruch HaShulchan describes, one draws the ends of the tallit gadol from one side to the other to cover the mouth and lips, and stands that way for the time it takes to walk four amot. Keep the body covered and avoid winding the whole tallit around the shoulder. Then cover the length of the body and part of the head.**
 
 - **HE** — **גם בטלית קטן אפשר לצאת לדעת הגאונים בשעת הלבישה. יניחנו על ראשו כשרוחבו לאורך קומתו, יכסה את הפנים והפה ויעמוד כך כדי הילוך ארבע אמות. אחר כך יורידו מראשו וילבשנו.**
 - **EN** — **With a tallit katan, one can also satisfy the Geonim’s view at the time of putting it on. Place it on the head with its width running along one’s height, cover the face and mouth, and stand that way for the time it takes to walk four amot. Then draw it down from the head and put it on.**
 
 ### טעם הדין / Rationale
 
-- **HE** — עטיפת ישמעאלים כוללת כיסוי הפה, אך עיקר העיטוף הוא כיסוי הגוף. ההקפדה על צורת העיטוף היא בשעת הלבישה.
-- **EN** — Ishmaelite wrapping includes covering the mouth, and bodily coverage is the main feature of the wrapping. The prescribed manner of wrapping applies when putting on the garment.
+- **HE** — עיקר העיטוף הוא כיסוי הגוף, וצורת העיטוף שביארו הגאונים נצרכת לשיטתם בשעת הלבישה.
+- **EN** — Bodily coverage is the main feature of the wrapping. In the Geonim’s view, the prescribed manner of wrapping applies when putting on the garment.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — יש אומרים שהמתעטף כך בטלית קטן מברך ״להתעטף״. המחבר מכריע לברך גם אז ״על מצות ציצית״ כדעת הרמ״א וכמשתמע ממגן אברהם, וכן המנהג.
-- **EN** — Some prescribe Lehit’atef when a tallit katan is wrapped this way. The author rules to say Al Mitzvat Tzitzit even then, following Rema and the implication of Magen Avraham. This is the prevailing custom.
+- **HE** — לגר״ז ולשערי תשובה, המתעטף כך בטלית קטן מברך ״להתעטף״. המחבר מכריע לברך גם אז ״על מצות ציצית״ כדעת הרמ״א וכמשתמע ממגן אברהם, וכן המנהג.
+- **EN** — Shulchan Aruch HaRav and Sha’arei Teshuvah prescribe Lehit’atef when a tallit katan is wrapped this way. The author rules to say Al Mitzvat Tzitzit even then, following Rema and the implication of Magen Avraham. This is the prevailing custom.
 
 ## סעיף 9 / Se’if 9
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **עטיפת טלית קטן אפשרית כשהוא חתיכה ארוכה הפתוחה בצדדיה ובית הצוואר באמצע, כמנהגנו בטליתות צמר. כשהצדדים תפורים אף במקצתם אין לעשות עטיפה זו, שתביא את כל ארבע הציציות לצד אחד, וצריך שתיים לפניו ושתיים לאחריו. העטיפה אינה מעכבת, ורובם אינם נוהגים בה. מברכים ״על מצות ציצית״.**
-- **EN** — **A tallit katan can be wrapped this way when it is a long piece open at the sides with the neck opening in the middle, like the customary wool garments. If the sides are sewn even partway, omit this wrapping. It would bring all four tzitzit to one side, whereas two belong in front and two behind. Wrapping is not essential, and most do not practice it. Say Al Mitzvat Tzitzit.**
+- **HE** — **עטיפת טלית קטן אפשרית כשהוא חתיכה ארוכה הפתוחה בצדדיה ובית הצוואר באמצע, כדרך טליתות הצמר במקומו של בעל ערוך השולחן. כשהצדדים תפורים אף במקצתם אין לעשות עטיפה זו, שתביא את כל ארבע הציציות לצד אחד, וצריך שתיים לפניו ושתיים לאחריו (מגן אברהם). העטיפה אינה מעכבת, ורובם אינם נוהגים בה. מברכים ״על מצות ציצית״.**
+- **EN** — **A tallit katan can be wrapped this way when it is a long piece open at the sides with the neck opening in the middle, like the wool garments in the Aruch HaShulchan’s community. If the sides are sewn even partway, omit this wrapping. It would bring all four tzitzit to one side, whereas two belong in front and two behind (Magen Avraham). Wrapping is not essential, and most do not practice it. Say Al Mitzvat Tzitzit.**
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יהיו שתי ציציות לפניו ושתי ציציות לאחריו כדי שיהא מסובב במצוות. לדעת המחבר נראה שסדר זה מעכב. יש מקפידים שהציציות הקדמיות יישארו תמיד מלפנים, משום ששם חשיבותן גדולה, כדין מעלין בקודש, ומסמנים את הראש בחתיכת משי או בד אחר. במקומו של המחבר תופרים בד מתחת לראש הטלית להגנה מזיעה, וממילא ניכר צד מעלה.**
-- **EN** — **Keep two tzitzit in front and two behind so as to be surrounded by mitzvot. The author inclines to regard this arrangement as essential. Some keep the same tzitzit in front permanently because that position has greater importance, following the principle of rising in holiness, and mark the top with a piece of silk or other fabric. In the author’s community, a lining beneath the top protects against perspiration and also identifies the upper edge.**
+- **HE** — **יהיו שתי ציציות לפניו ושתי ציציות לאחריו כדי שיהא מסובב במצוות. בעל ערוך השולחן נוטה לראות בסדר זה תנאי לקיום המצווה, שכן כך מונחות ארבע כנפות הכסות. יש מקפידים שהציציות הקדמיות יישארו תמיד מלפנים, משום ששם חשיבותן גדולה, כדין מעלין בקודש, ומסמנים את הראש בחתיכת משי או בד אחר. במקומו של המחבר תופרים בד מתחת לראש הטלית להגנה מזיעה, וממילא ניכר צד מעלה.**
+- **EN** — **Keep two tzitzit in front and two behind so as to be surrounded by mitzvot. The Aruch HaShulchan inclines to regard this arrangement as essential because that is how the four corners of the garment lie. Some keep the same tzitzit in front permanently because that position has greater importance, following the principle of rising in holiness, and mark the top with a piece of silk or other fabric. In the author’s community, a lining beneath the top protects against perspiration and also identifies the upper edge.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — האר״י לא הקפיד על צד הפנים, ויש שכתבו שאף לא על מעלה ומטה. יש המעבירים את צד ימין לכתף שמאל לשם עיטוף נאה, ואין זה מנהגנו. המחבר אינו ממליץ על עטרת כסף בראש, המבליטה את כיסוי הראש אף שעיקר הכיסוי בגוף, וגם לא על עטרה נוספת באמצע. נכון שטלית הצמר תישאר בלי כסף וזהב.
-- **EN** — The Ari did not insist on using the same face of the fabric inward, and some report that he did not preserve the top and bottom orientation either. Some draw the tallit’s right side onto the left shoulder to wrap themselves more fully. This is not the author’s custom. He discourages a silver crown at the top because it emphasizes the head covering when the main coverage is of the body. He also discourages adding a second crown in the middle and prefers leaving the wool tallit free of silver and gold.
+- **HE** — האר״י לא הקפיד על צד הפנים, ויש שכתבו שאף לא על מעלה ומטה. יש המעבירים את צד ימין לכתף שמאל לשם עיטוף נאה, ואין זה מנהגנו. המחבר אינו ממליץ על עטרת כסף בראש, המבליטה את כיסוי הראש אף שעיקר הכיסוי בגוף, וגם לא על עטרה באמצע, שהיו מוסיפים כדי להבליט את כיסוי הגוף. נכון שטלית הצמר תישאר בלי כסף וזהב.
+- **EN** — The Ari did not insist on using the same face of the fabric inward, and some report that he did not preserve the top and bottom orientation either. Some draw the tallit’s right side onto the left shoulder to wrap themselves more fully. This is not the author’s custom. He discourages a silver crown at the top because it emphasizes the head covering when the main coverage is of the body. He also discourages adding a crown in the middle to emphasize the body covering and prefers leaving the wool tallit free of silver and gold.
 
 ## סעיף 11 / Se’if 11
 
@@ -1384,8 +1384,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — לברכה משותפת מעלה של ״ברוב עם הדרת מלך״, כמבואר בסימן רצ״ח. למעשה עדיף שיברך כל אחד לעצמו, וכן המנהג, שקשה לכוון שכולם יתעטפו ברגע אחד.
-- **EN** — A shared blessing has the merit of “in a multitude of people is the King’s glory,” as discussed in Siman 298. In practice, it is preferable and customary for each to bless individually because synchronizing the wrapping is difficult.
+- **HE** — אף שיש בברכה משותפת מעלה של ״ברוב עם הדרת מלך״ (סימן רצ״ח), נהגו שכל אחד מברך לעצמו, שקשה להתעטף בבת אחת.
+- **EN** — A shared blessing has the merit of “in a multitude of people is the King’s glory” (Siman 298). In practice each preferably says the blessing individually, as is customary, because it is difficult to wrap at the same moment.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -1396,13 +1396,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף מתיר לברך ״להתעטף״ על טלית קטן אף בלבישה בלי עיטוף, שהוא הנוסח הקבוע. לרמ״א מברך ״על מצות ציצית״. כן המנהג ואין לשנות.**
-- **EN** — **Beit Yosef permits Lehit’atef even when a tallit katan is simply put on without wrapping, because this is the established formula. Rema prescribes Al Mitzvat Tzitzit, the custom to be followed.**
+- **HE** — **רבי יוסף קארו מתיר בשולחן ערוך לברך ״להתעטף״ על טלית קטן אף בלבישה בלי עיטוף, שהוא הנוסח הקבוע. לרמ״א מברך ״על מצות ציצית״. כן המנהג ואין לשנות.**
+- **EN** — **Rabbi Yosef Karo permits in the Shulchan Aruch Lehit’atef even when a tallit katan is simply put on without wrapping, because this is the established formula. Rema prescribes Al Mitzvat Tzitzit, the custom to be followed.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בית יוסף משווה ל״על נטילת ידיים״ אף בטבילת ידיים בנהר. הרמ״א אומר שם ״על טבילת ידיים״, ואף כאן מתאים את הנוסח למעשה. ״על״ משמש הן לשעבר הן להבא. לדעת המחבר הוא עדיף גם מפני שלעתים קרובות הלבישה קודמת לברכה, כגון לפני אור היום בחורף או כשגופו אינו נקי, ואז ימשמש בטלית ויברך לאחר מכן.
-- **EN** — Beit Yosef compares saying Al Netilat Yadayim even when immersing the hands in a river. Rema says Al Tevilat Yadayim there and likewise uses wording suited to the act here. The wording Al can refer both to an act already done and to one still to be done. The author prefers it because putting on the garment often precedes the blessing, as before daylight in winter or when the body is unclean. In those cases, handle the tallit and say the blessing later.
+- **HE** — בעל ערוך השולחן משווה את שיטתו ל״על נטילת ידיים״ אף בטבילת ידיים בנהר. הרמ״א אומר שם ״על טבילת ידיים״, ואף כאן מתאים את הנוסח למעשה. ״על״ משמש הן לשעבר הן להבא. לדעת המחבר הוא עדיף גם מפני שלעתים קרובות הלבישה קודמת לברכה, כגון לפני אור היום בחורף או כשגופו אינו נקי, ואז ימשמש בטלית ויברך לאחר מכן.
+- **EN** — The Aruch HaShulchan compares this ruling to saying Al Netilat Yadayim even when immersing the hands in a river. Rema says Al Tevilat Yadayim there and likewise uses wording suited to the act here. The wording Al can refer both to an act already done and to one still to be done. The author prefers it because putting on the garment often precedes the blessing, as before daylight in winter or when the body is unclean. In those cases, handle the tallit and say the blessing later.
 
 ## סעיף 13 / Se’if 13
 
@@ -1430,15 +1430,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הט״ז מדגיש את חומרת ״לא תשא״. מגן אברהם מצריך בדיקה מדינא כשאפשר לברר, ומוסיף שהחוטים עלולים להיפסק. המחבר חולק: חובת בירור זו אמורה כשיש חזקת איסור, בין ברוב ובין בחזקה. חזקת חיוב אינה כחזקת איסור, והאפשרות שהחוטים ייפסקו במשך הזמן אינה מבטלת חזקת כשרות בלי סיבה להוציאה ממנה.
-- **EN** — Taz emphasizes the severity of taking Hashem’s name in vain. Magen Avraham considers inspection legally required when verification is possible and adds that the strands can break. The author disagrees. That duty to verify applies where a prior presumption of prohibition exists, whether one would otherwise rely on a majority or a presumption. An established obligation does not have the same effect as a presumption of prohibition. Eventual wear alone does not displace presumed validity.
+- **HE** — הט״ז מדגיש את חומרת ״לא תשא״. מגן אברהם מצריך בדיקה מדינא כשאפשר לברר, ומוסיף שהחוטים עלולים להיפסק. בעל ערוך השולחן משיב שחובת בירור זו אמורה כשיש חזקת איסור, בין ברוב ובין בחזקה. הוא דוחה את הבחנת מחצית השקל בין רוב לחזקה, ואת טענת ארצות החיים שחזקת חיוב דינה כחזקת איסור. גם האפשרות שהחוטים ייפסקו בעתיד אינה מבטלת את חזקתם, כשם שחזקת חיים נשמרת אף שסוף אדם למות.
+- **EN** — Taz emphasizes the severity of taking Hashem’s name in vain. Magen Avraham considers inspection legally required when verification is possible and adds that the strands can break. The Aruch HaShulchan holds that this duty applies where a prior presumption of prohibition exists, whether one would otherwise rely on a majority or a presumption. He rejects Machatzit HaShekel’s distinction between majority and presumption and Artzot HaChaim’s equation of a presumed obligation with a presumed prohibition. Future breakage alone does not undo the presumption, just as mortality does not undo the presumption that a person is alive.
 
 ## סעיף 15 / Se’if 15
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, בעקבות הרא״ש, הבדיקה כשיש פנאי היא מידת חסידות. אם הציבור כבר מתפלל, לא יבדוק כלל. קל וחומר שטלית שהצניע במקום שמור כשהציציות כשרות אינה צריכה בדיקה.**
-- **EN** — **The author reads Rosh as recommending inspection as a practice of piety when time permits. If the congregation is already praying, skip the inspection entirely. All the more so, a tallit put away in a protected place with valid tzitzit requires no inspection.**
+- **HE** — **לדעת המחבר, בעקבות הרא״ש בהלכות ציצית ובתשובותיו (כלל ב), הבדיקה כשיש פנאי היא מידת חסידות. אם הציבור כבר מתפלל, לא יבדוק כלל. קל וחומר שטלית שהצניע במקום שמור כשהציציות כשרות אינה צריכה בדיקה.**
+- **EN** — **The author reads the Rosh’s laws of tzitzit and responsa (klal 2) as recommending inspection as a practice of piety when time permits. If the congregation is already praying, skip the inspection entirely. All the more so, a tallit put away in a protected place with valid tzitzit requires no inspection.**
 
 ### טעם הדין / Rationale
 
@@ -1454,15 +1454,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הברכה נדחית מפני שאי אפשר לברך בשעת הלבישה, ועדיין קודמת להמשך קיום המצווה בלבישה. כמה גדולים פוטרים בברכת הטלית הגדול מפני שקשה לברך בשעת לבישת הקטן, ובכך חוששים גם לדעות שהובאו בסעיף ד.
-- **EN** — The blessing is deferred because it cannot be said when putting on the garment. It still precedes the continuing fulfillment of the mitzvah through wearing it. Several leading authorities cover the small garment with the tallit gadol blessing because it is often difficult to bless when first putting it on. This also accounts for the views cited in se’if 4.
+- **HE** — הברכה נדחית מפני שאי אפשר לברך בשעת הלבישה, ואף נחשבת קודמת לעשייה, שהמצווה נמשכת כל זמן שהוא לובש. כמה גדולים פוטרים בברכת הטלית הגדול מפני שקשה לברך בשעת לבישת הקטן, ובכך חוששים גם לדעות שהובאו בסעיף ד.
+- **EN** — The blessing is deferred because it cannot be said when putting on the garment. It can still count as preceding the act because the mitzvah continues while one wears the garment. Several leading authorities cover the small garment with the tallit gadol blessing because it is often difficult to bless when first putting it on. This also accounts for the views cited in se’if 4.
 
 ## סעיף 17 / Se’if 17
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **יש אומרים שעיקר לבישת טלית קטן מעל הבגדים, כדי שיראנה ויזכור את המצוות. אין זה המנהג, ובשם האר״י כתבו ללובשה תחת הבגדים. הכנסת הציציות לכנפות אינה מעכבת מדינא, אך ראוי שלא להתבייש במצווה. אין דעת חכמים נוחה מהכנסת הטלית הקטן למכנסיים.**
-- **EN** — **Some prefer wearing the tallit katan over the clothes so that seeing it recalls the mitzvot. The prevailing custom differs, and the Ari is cited as requiring it beneath the clothes. Tucking the strands into the corners does not invalidate the mitzvah, yet one should feel comfortable displaying it. The Sages disapprove of tucking the tallit katan into the trousers.**
+- **EN** — **Some authorities hold that the main way to fulfill the mitzvah is by wearing the tallit katan over the clothes so that seeing it recalls the mitzvot. The prevailing custom differs, and the Ari is cited as requiring it beneath the clothes. Tucking the strands into the corners does not invalidate the mitzvah, yet one should feel comfortable displaying it. The Aruch HaShulchan disapproves of tucking the tallit katan into the trousers.**
 
 ### טעם הדין / Rationale
 
@@ -1488,8 +1488,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — אין להרבות בברכות כשאפשר לפטור את שתיהן באחת. בניגוד לט״ז, המחבר מקבל את דברי בית יוסף שההליכה לבית הכנסת מפסיקה בין שתי הלבישות, שהן שני עניינים.
-- **EN** — Avoid multiplying blessings when one can cover both garments. In response to Taz, the author upholds Beit Yosef’s view that going to the synagogue interrupts between these two separate acts of putting on a tallit.
+- **HE** — אין להרבות בברכות כשאפשר לפטור את שתיהן באחת. בניגוד לט״ז, המחבר מקבל את דברי בית יוסף שההליכה לבית הכנסת מפסיקה בין שתי הלבישות, שהן שני עניינים. הראיה מסוטה עוסקת במקדש, ונטילת ידיים היא מעשה אחד מתחילתו ועד סופו.
+- **EN** — Avoid multiplying blessings when one can cover both garments. In response to Taz, the author upholds Beit Yosef’s view that going to the synagogue interrupts between these two separate acts of putting on a tallit. He distinguishes the precedent from Sotah as a Temple case and treats the steps of handwashing as one act.
 
 ## סעיף 19 / Se’if 19
 
@@ -1500,27 +1500,27 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — החולקים סומכים על הכוונה הראשונה, בדומה לברכה על שחיטת שני עופות. המחבר מבאר שלרמ״א, כשנמלך לפשוט את הראשונה בניגוד לתוכניתו ללבוש את שתיהן, השינוי מצריך ברכה, ובשחיטה אין שינוי דעת.
-- **EN** — The dissenting authorities rely on the original intent, as with one blessing over slaughtering two birds. The author explains Rema’s position as treating the decision to remove the first garment as a change from the original plan to wear both, requiring a new blessing. Slaughtering the two birds involves no such change of plan.
+- **HE** — הלבוש, מגן אברהם, הגר״א ואליה רבה סומכים על הכוונה הראשונה, בדומה לברכה על שחיטת שני עופות. המחבר מבאר שלרמ״א, כשנמלך לפשוט את הראשונה בניגוד לתוכניתו ללבוש את שתיהן, השינוי מצריך ברכה, ובשחיטה אין שינוי דעת.
+- **EN** — Levush, Magen Avraham, the Gra, and Eliyah Rabbah rely on the original intent, as with one blessing over slaughtering two birds. The author explains Rema’s position as treating the decision to remove the first garment as a change from the original plan to wear both, requiring a new blessing. Slaughtering the two birds involves no such change of plan.
 
 ## סעיף 20 / Se’if 20
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, הפושט טליתו חוזר ומברך כשמתעטף בה, אף אם מתחילה דעתו לחזור מיד. המחבר מצדד בטעמו.**
-- **EN** — **Beit Yosef requires a new blessing upon wrapping again after removing the tallit, even if one intended from the outset to put it back on immediately. The author defends this reasoning.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, הפושט טליתו חוזר ומברך כשמתעטף בה, אף אם מתחילה דעתו לחזור מיד. המחבר מצדד בטעמו.**
+- **EN** — **Rabbi Yosef Karo requires a new blessing in the Shulchan Aruch upon wrapping again after removing the tallit, even if one intended from the outset to put it back on immediately. The author defends this reasoning.**
 
 ### טעם הדין / Rationale
 
-- **HE** — יש שהשוו ליוצא מן הסוכה על דעת לחזור, או חלקו על ההשוואה לתפילין שחייב להסירן לפני בית הכסא. המחבר מבאר שפשיטת הטלית מרצון, כגון כשאינו רוצה ללבשה בעשיית צרכיו אף שמותר, היא דחייה בידיים המפסיקה גם כשדעתו לחזור מיד. יציאה מן הסוכה לצורך אינה מפסיקה כשדעתו לחזור מיד. חליצת תפילין מחויבת, ולדעת המחבר דחיית הטלית מרצון היא הפסק אף יותר ממנה.
-- **EN** — Some compare the case to leaving a sukkah intending to return or challenge the comparison to tefillin that must be removed before entering a privy. The author explains that voluntarily taking off the tallit, for example to relieve oneself even though wearing it is permitted, actively sets it aside and creates an interruption despite the intent to put it back on immediately. Leaving the sukkah out of necessity does not interrupt if one intends to return immediately. Removing tefillin is compulsory, and the author views voluntarily setting aside the tallit as an even greater interruption.
+- **HE** — מגן אברהם השווה ליוצא מן הסוכה על דעת לחזור. הט״ז, הב״ח והדרישה חלקו על ההשוואה שבבית יוסף לתפילין שחייב להסירן לפני בית הכסא. המחבר מבאר שפשיטת הטלית מרצון, כגון כשאינו רוצה ללבשה בעשיית צרכיו אף שמותר, היא דחייה בידיים המפסיקה גם כשדעתו לחזור מיד. יציאה מן הסוכה לצורך אינה מפסיקה כשדעתו לחזור מיד. חליצת תפילין מחויבת, ולדעת המחבר דחיית הטלית מרצון היא הפסק אף יותר ממנה.
+- **EN** — Magen Avraham compares the case to leaving a sukkah intending to return. Taz, Bach, and Derishah challenge the Beit Yosef’s comparison to tefillin that must be removed before entering a privy. The author explains that voluntarily taking off the tallit, for example to relieve oneself even though wearing it is permitted, actively sets it aside and creates an interruption despite the intent to put it back on immediately. Leaving the sukkah out of necessity does not interrupt if one intends to return immediately. Removing tefillin is compulsory, and the author views voluntarily setting aside the tallit as an even greater interruption.
 
 ## סעיף 21 / Se’if 21
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמ״א מביא שאין לברך אם דעתו לשוב ולהתעטף, ויש אומרים דווקא כשנשאר עליו טלית קטן. למעשה, משום ספק ברכות, הלובש מיד אותה טלית אינו מברך, אף בפשיטה סתם ואף אם לא נשאר עליו טלית קטן. כן המנהג. שינוי מקום אינו מפסיק בלבישת אותה טלית.**
-- **EN** — **Rema cites the view that one who intended to put the tallit back on omits a new blessing, and another view that limits this to someone still wearing a tallit katan. In practice, because of the doubt about blessings, one who immediately puts on the same tallit omits the blessing even after removing it without a stated intent and even without a tallit katan remaining on. This is the custom. Changing location does not interrupt when the same tallit is put back on.**
+- **HE** — **הרמ״א מביא שאין לברך אם דעתו לשוב ולהתעטף, ויש אומרים דווקא כשנשאר עליו טלית קטן. בעל ערוך השולחן פוסק כט״ז: משום ספק ברכות, הלובש מיד אותה טלית אינו מברך, אף בפשיטה סתם ואף אם לא נשאר עליו טלית קטן. כן המנהג. שינוי מקום אינו מפסיק בלבישת אותה טלית.**
+- **EN** — **Rema cites the view that one who intended to put the tallit back on omits a new blessing, and another view that limits this to someone still wearing a tallit katan. The Aruch HaShulchan follows Taz in practice. Because of the doubt about blessings, one who immediately puts on the same tallit omits the blessing even after removing it without a stated intent and even without a tallit katan remaining on. This is the custom. Changing location does not interrupt when the same tallit is put back on.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -1541,23 +1541,23 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — כשנפלה כולה באמצע התפילה ואחרים החזירוה, יש אומרים שימשמש ויברך לאחר התפילה. לדעת המחבר, אם החזירה בעצמו במקום שאסור להפסיק, יברך לאחר מכן. אם אחרים החזירוה עליו בשמונה עשרה, אינו צריך לברך.
-- **EN** — If it fell entirely during prayer and others put it back on him, one view says to handle it and bless after prayer. The author holds that if he put it back on himself at a point where speaking is forbidden, he should recite the blessing afterward. If others put it back on him during the Amidah, no new blessing is required.
+- **HE** — כשנפלה כולה באמצע התפילה ואחרים החזירוה, לשיירי כנסת הגדולה ימשמש ויברך לאחר התפילה. לדעת המחבר, אם החזירה בעצמו במקום שאסור להפסיק, יברך לאחר מכן. אם אחרים החזירוה עליו בשמונה עשרה, אינו צריך לברך.
+- **EN** — If it fell entirely during prayer and others put it back on him, Shiyarei Knesset HaGedolah says to handle it and bless after prayer. The author holds that if he put it back on himself at a point where speaking is forbidden, he should recite the blessing afterward. If others put it back on him during the Amidah, no new blessing is required.
 
 ## סעיף 23 / Se’if 23
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הישן בטליתו אינו חוזר ומברך בבוקר לדעת הטור. לבית יוסף חוזר ומברך אף שלא פשטה, וטוב למשמש בה בשעת הברכה. למעשה ספק ברכות להקל, וטוב לפוטרה בברכת הטלית הגדול.**
-- **EN** — **According to Tur, one who slept in the tallit omits a new blessing in the morning. Beit Yosef requires a blessing even if the garment stayed on, and advises touching it while blessing. In practice, omit a doubtful blessing and preferably cover the garment with the blessing on the tallit gadol.**
+- **HE** — **הישן בטליתו אינו חוזר ומברך בבוקר לדעת הטור. לרבי יוסף קארו בשולחן ערוך חוזר ומברך אף שלא פשטה, וטוב למשמש בה בשעת הברכה. למעשה ספק ברכות להקל, וטוב לפוטרה בברכת הטלית הגדול.**
+- **EN** — **According to Tur, one who slept in the tallit omits a new blessing in the morning. Rabbi Yosef Karo requires a blessing in the Shulchan Aruch even if the garment stayed on, and advises touching it while blessing. In practice, omit a doubtful blessing and preferably cover the garment with the blessing on the tallit gadol.**
 
 - **HE** — **הלובש או מתכסה בבגד החייב בציצית בלי ציצית מבטל את מצוות העשה בכל רגע, אף כשיש עליו בגד אחר עם ציצית.**
 - **EN** — **One who wears or covers himself with a garment that requires tzitzit and lacks them neglects the positive commandment at every moment, even when wearing another garment with tzitzit.**
 
 ### טעם הדין / Rationale
 
-- **HE** — לרא״ש, כסות יום חייבת גם בלילה, ולכן הלילה עצמו אינו מפסיק. לרמב״ם, בלילה כל בגד פטור, ומברך בבוקר. המחבר מבאר שתשובת הרא״ש המחייבת ברכה בבוקר עוסקת בשינה, שהיא היסח דעת גדול גם כשהכסות חייבת.
-- **EN** — For Rosh, a daytime garment requires tzitzit at night too, so night itself is no interruption. For Rambam, all garments are exempt at night, so one blesses again in the morning. The author explains Rosh’s responsum requiring a morning blessing as addressing sleep, a substantial lapse of attention even when the garment remains subject to the mitzvah.
+- **HE** — לרא״ש, כסות יום חייבת גם בלילה, ולכן הלילה עצמו אינו מפסיק. לרמב״ם, בלילה כל בגד פטור, ומברך בבוקר. בעל ערוך השולחן מציע שתשובת הרא״ש המחייבת ברכה בבוקר עוסקת בשינה, שהיא היסח דעת גדול גם כשהכסות חייבת.
+- **EN** — For Rosh, a daytime garment requires tzitzit at night too, so night itself is no interruption. For Rambam, all garments are exempt at night, so one blesses again in the morning. The Aruch HaShulchan suggests that Rosh’s responsum requiring a morning blessing as addressing sleep, a substantial lapse of attention even when the garment remains subject to the mitzvah.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 

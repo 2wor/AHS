@@ -9,6 +9,7 @@
 | 5 | 4 | 4 | 400 | 222 → 237 | 370 → 392 | 55.5% → 59.2% |
 | 6 | 13 | 9 | 2011 | 968 → 1023 | 1503 → 1540 | 48.1% → 50.9% |
 | 7 | 5 | 4 | 825 | 398 → 434 | 560 → 615 | 48.2% → 52.6% |
+| 8 | 23 | 22 | 3400 | 1634 → 1785 | 2613 → 2817 | 48.1% → 52.5% |
 
 ## Siman 1
 
@@ -43,3 +44,11 @@ Read 4:14 and 6:1 together to preserve the distinction between the ruling about 
 ## Siman 7
 
 Checked the distinct washing and blessing requirements against Simanim 4 and 6. Preserved the competing rulings about two visits, the one-blessing custom, and the distinction between ordinary doubt and the two-visit doubt. Structural validation reported zero errors and warnings.
+
+## Consistency checks
+
+Across the first 50 entries, the siman reports cover compact explanations (1:19), procedural lists (2:5–6), local custom (1:23 and 3:2), and an unresolved objection (3:3). In the second 50, the timing and source distinctions in 4:11–14, the treatment of the divine names in 5:3–4, and legal force in 6:8–9 were checked against their adjacent passages. Longer technical lists retain distinct conditions. The shorter entries retain the relevant authority or source anchor where it helps the reader follow the reasoning.
+
+## Siman 8
+
+Reconciled fitting and wrapping in 4–10, the difference between a pious inspection and separation during manufacture in 13–15, and the blessing cases in 16–23. The unresolved Sifrei question in 8:4 remains linked to 10:20. Paired source and bilingual review and structural validation passed.
