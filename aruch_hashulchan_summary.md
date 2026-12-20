@@ -4,8 +4,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — בפתיחת ביאורו לפסוק ״אורח חיים למעלה למשכיל״ (משלי טו, כד), המחבר מבחין בין המלאכים לבהמות. המלאכים, שנבראו ביום השני, עובדים את בוראם בלא יצר הרע, ולכן אין שכר על עבודתם. לבהמות, שנבראו ביום החמישי, יש יצר הרע ואין דעת, ולכן אין להענישן.
-- **EN** — In opening his explanation of “A path of life leads upward for the discerning” (Proverbs 15:24), the author distinguishes angels from animals. Angels, created on the second day, serve their Creator without an evil inclination, so their service earns no reward. Animals, created on the fifth day, have an evil inclination and lack understanding, so they are not subject to punishment.
+- **HE** — בפתיחת ביאורו לפסוק ״אורח חיים למעלה למשכיל״ (משלי טו, כד), בעל ערוך השולחן מבחין בין המלאכים לבהמות. המלאכים, שנבראו ביום השני, עובדים את בוראם בלא יצר הרע, ולכן אין שכר על עבודתם. לבהמות, שנבראו ביום החמישי, יש יצר הרע ואין דעת, ולכן אין להענישן.
+- **EN** — In opening his explanation of “A path of life leads upward for the discerning” (Proverbs 15:24), the Aruch HaShulchan distinguishes angels from animals. Angels, created on the second day, serve their Creator without an evil inclination, so their service earns no reward. Animals, created on the fifth day, have an evil inclination and lack understanding, so they are not subject to punishment.
 
 ## סעיף 2 / Se’if 2
 
@@ -28,8 +28,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — כך מבאר המחבר את דברי שלמה במשלי טו, כד. הפונה מטה לתאוות הבהמיות נופל לשאול, המדרגה הראשונה של גיהנם, ומשם יורד עוד.
-- **EN** — This is the author’s reading of Solomon’s words in Proverbs 15:24. One who turns downward toward animal desires falls into Sheol, the first level of Gehinnom, and from there descends further.
+- **HE** — כך מבאר בעל ערוך השולחן את דברי שלמה במשלי טו, כד. הפונה מטה לתאוות הבהמיות נופל לשאול, המדרגה הראשונה של גיהנם, ומשם יורד עוד.
+- **EN** — This is the Aruch HaShulchan’s reading of Solomon’s words in Proverbs 15:24. One who turns downward toward animal desires falls into Sheol, the first level of Gehinnom, and from there descends further.
 
 ## סעיף 4 / Se’if 4
 
@@ -40,8 +40,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הנשמה הטהורה באה מלמעלה ושבה למקורה לאחר המוות. הגוף בא מטיפה סרוחה והולך לעפר, רימה ותולעה. כשם שהטיט מחזק בניין שעיקרו אבנים יקרות, כך הגוף משמש את הנשמה, שהיא תכלית בריאת האדם.
-- **EN** — The pure soul comes from above and returns to its source after death. The body comes from a putrid drop and goes to dust, maggots, and worms. Just as clay strengthens a building whose intended feature is its precious stones, the body serves the soul, which is the purpose of human creation.
+- **HE** — הנשמה הטהורה חלק ממעל היא ושבה למקורה לאחר המוות. הגוף בא מטיפה סרוחה והולך לעפר, רימה ותולעה. כשם שהטיט מחזק בניין שעיקרו אבנים יקרות, כך הגוף משמש את הנשמה, שהיא תכלית בריאת האדם.
+- **EN** — The pure soul is a portion from above and returns to its source after death. The body comes from a putrid drop and goes to dust, maggots, and worms. Just as clay strengthens a building built for the sake of its precious stones, the body serves the soul, which is the purpose of human creation.
 
 ## סעיף 5 / Se’if 5
 
@@ -52,8 +52,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ה׳ מהווה, מחיה ומקיים את כל העולמות, ואילו נסתלקה השגחתו לרגע היו חוזרים לתוהו ובוהו. דבר זה נודע בחוש במתן תורה. שם ה׳ שבפסוקים שהמחבר מבאר מורה על השגחה והנהגה.
-- **EN** — Hashem brings all worlds into being, gives them life, and sustains them. If His oversight were withdrawn for even a moment, they would return to chaos. This was perceived directly at the giving of the Torah. The divine name the author explains in the cited verses denotes oversight and governance.
+- **HE** — ה׳ מהווה, מחיה ומקיים את כל העולמות, ואילו נסתלקה השגחתו לרגע היו חוזרים לתוהו ובוהו. דבר זה נודע בחוש במתן תורה. בעל ערוך השולחן מפרש את השם המורה על השגחה והנהגה בפסוק ״וידעת היום״ (דברים ד, לט).
+- **EN** — Hashem brings all worlds into being, gives them life, and sustains them. If His oversight were withdrawn for even a moment, they would return to chaos. This was perceived directly at the giving of the Torah. The Aruch HaShulchan explains that the divine name denotes providence and governance in “Know this day” (Deuteronomy 4:39).
 
 ## סעיף 6 / Se’if 6
 
@@ -64,20 +64,20 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ה׳ גזר על היצר הרע להסית, ותכלית ההסתה שיעמוד האדם כנגדה ויעבוד את ה׳ מבחירתו. זו תכלית בריאתו, ובכוח הבחירה מעלתו גדולה משל מלאך.
-- **EN** — Hashem decreed that the evil inclination should tempt a person, so that the person can resist it and serve Hashem by choice. This is the purpose of human creation, and through that power of choice a person surpasses an angel.
+- **HE** — ה׳ גזר על היצר הרע להסית, ואף היצר נועד לכך שהאדם לא ישמע לו ויעבוד את ה׳ מבחירתו. זו תכלית בריאתו, ובכוח הבחירה מעלתו גדולה משל מלאך.
+- **EN** — Hashem decreed that the evil inclination should tempt a person. The very purpose of the inclination is for people to resist it and serve Hashem by choice. This is the purpose of human creation, and through that power of choice a person surpasses an angel.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **דרשו בספרי שיאהב את ה׳ בכל לבו כאברהם, בכל נפשו כיצחק שעקד עצמו על המזבח, ובכל מאודו שיודה לו כיעקב. כאברהם, יקרא לבריות להאמין בה׳ ויקרבן לעבודתו.**
-- **EN** — **The Sifrei teaches that one should love Hashem with all one’s heart, like Avraham, and with all one’s life, like Yitzchak who offered himself to be bound on the altar. With all one’s might, one should give thanks like Yaakov. Like Avraham, one should call people to believe in Hashem and draw them to His service.**
+- **HE** — **רבי מאיר דרש בספרי שיאהב את ה׳ בכל לבו כאברהם, בכל נפשו כיצחק שעקד עצמו על המזבח, ובכל מאודו שיודה לו כיעקב. ועוד דרשו בספרי שיקרא כאברהם לבריות להאמין בה׳ ויקרבן לעבודתו.**
+- **EN** — **Rabbi Meir teaches in the Sifrei that one should love Hashem with all one’s heart, like Avraham, and with all one’s life, like Yitzchak who offered himself to be bound on the altar. With all one’s might, one should give thanks like Yaakov. The Sifrei also teaches one to follow Avraham’s example by calling people to believe in Hashem and drawing them to His service.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בהתבוננות בדברי התורה מכיר האדם את מי שאמר והיה העולם ומתיישבת אהבתו בלבו.
-- **EN** — By reflecting on the Torah, one comes to know the One who spoke and the world came into being, and love of Him takes root in the heart.
+- **HE** — לפי הספרי, בהתבוננות בדברי התורה מכיר האדם את מי שאמר והיה העולם ומתיישבת אהבתו בלבו.
+- **EN** — The Sifrei explains that by reflecting on the Torah one comes to know the One who spoke and the world came into being, and love of Him takes root in the heart.
 
 ## סעיף 8 / Se’if 8
 
@@ -88,8 +88,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ראיית חכמתו הבלתי מוגבלת בברואיו מעוררת אהבה, שבח ותשוקה להכירו, ובאותה התבוננות מכיר האדם בקטנותו ובמיעוט דעתו לפניו ונרתע ביראה. כך מפרש המחבר את דברי הספרי שאהבה ויראה מתקיימות יחד במידת ה׳.
-- **EN** — Seeing His boundless wisdom in creation awakens love, praise, and a desire to know Him. Through that same reflection, a person recognizes how small they are and how limited their understanding is before Him, and recoils in awe. This is how the author explains the Sifrei’s teaching that love and fear coexist in one’s relationship with Hashem.
+- **HE** — ראיית חכמתו הבלתי מוגבלת בברואיו מעוררת אהבה, שבח ותשוקה להכירו, ובאותה התבוננות מכיר האדם בקטנותו ובמיעוט דעתו לפניו ונרתע ביראה. כך מפרש בעל ערוך השולחן את דברי הספרי שאהבה ויראה מתקיימות יחד במידת ה׳.
+- **EN** — Seeing His boundless wisdom in creation awakens love, praise, and a desire to know Him. Through that same reflection, a person recognizes how small they are and how limited their understanding is before Him, and recoils in awe. This is how the Aruch HaShulchan explains the Sifrei’s teaching that love and fear coexist in one’s relationship with Hashem.
 
 ## סעיף 9 / Se’if 9
 
@@ -112,8 +112,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ה׳ מייסר את ישראל כאב את בנו לטובתו. קיומם לאורך הגלות מעיד על השגחתו התמידית. המחבר מבאר את דברי זכריה על צירוף הכסף ובחינת הזהב בכך שה׳ עונה לתפילתם בכל עת צרה. בהליכתם בדרך התורה והמצוות קורא להם ה׳ ״עמי״, והם מכירים בו כה׳ של ישראל.
-- **EN** — Hashem disciplines Israel for their good, as a father disciplines his son. Their survival throughout exile attests to His constant oversight. In explaining Zechariah’s image of refining silver and testing gold, the author points to Hashem answering their prayers in distress. They continue to observe Torah and mitzvot, Hashem calls them “My people,” and they acknowledge Him as Hashem of Israel.
+- **HE** — ה׳ מייסר את ישראל כאב את בנו לטובתו. קיומם לאורך הגלות מעיד על השגחתו התמידית. בעל ערוך השולחן מבאר את דברי זכריה על צירוף הכסף ובחינת הזהב בכך שה׳ עונה לתפילתם בכל עת צרה. בהליכתם בדרך התורה והמצוות קורא להם ה׳ ״עמי״, והם מכירים בו כה׳ של ישראל.
+- **EN** — Hashem disciplines Israel for their good, as a father disciplines his son. Their survival throughout exile attests to His constant oversight. In explaining Zechariah’s image of refining silver and testing gold, the Aruch HaShulchan points to Hashem answering their prayers in distress. They continue to observe Torah and mitzvot, Hashem calls them “My people,” and they acknowledge Him as Hashem of Israel.
 
 ## סעיף 11 / Se’if 11
 
@@ -131,8 +131,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מיסודי הדת להאמין בתורה שבעל פה, המבארת את פרטי המצוות במשנה ובגמרא. מי שאינו מודה בה אין לו חלק בה׳, שכרת ברית עם ישראל רק בשביל התורה שבעל פה.**
-- **EN** — **It is a foundation of the faith to believe in the Oral Torah, which explains the details of the mitzvot in the Mishnah and Gemara. One who rejects it has no share in Hashem, whose covenant with Israel was made specifically for the sake of the Oral Torah.**
+- **HE** — **מיסודי הדת להאמין בתורה שבעל פה, המבארת את פרטי המצוות במשנה ובגמרא. מי שאינו מודה בה אין לו חלק בה׳, שכרת את בריתו עם ישראל בשביל התורה שבעל פה בלבד (גיטין ס ע״א).**
+- **EN** — **It is a foundation of the faith to believe in the Oral Torah, which explains the details of the mitzvot in the Mishnah and Gemara. One who denies it has no share in Hashem, who made His covenant with Israel specifically for the sake of the Oral Torah (Gittin 60a).**
 
 ### טעם הדין / Rationale
 
@@ -143,8 +143,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מיסודי הדת להאמין בשכר העולם הבא, בעונש גיהנם, בביאת המשיח ובתחיית המתים. יקיים את כל המצוות מפני שה׳ ציווה, אף במצוות שבין אדם לחברו שהשכל מחייבן. הרמב״ם כלל את יסודי הדת בי״ג עיקרים, והמחבר מוסיף שכל מצווה מתרי״ג וכל אות בתורה הן עיקר. כשם שאות חסרה פוסלת את התורה שבכתב, כך בתורה שבעל פה הממאן לקבל אף דבר אחד הוא בכלל המינים, על פי הרמב״ם בהלכות ממרים ג.**
-- **EN** — **Foundations of the faith include belief in reward in the World to Come, punishment in Gehinnom, the coming of Mashiach, and resurrection of the dead. Fulfill every mitzvah because Hashem commanded it, including duties toward others that reason itself requires. Rambam grouped the foundations into thirteen principles, and the author adds that every one of the 613 mitzvot and every letter of Torah is fundamental. Just as a missing letter invalidates the Written Torah, rejection of even one teaching of the Oral Torah puts a person among the heretics, based on Rambam, Hilchot Mamrim 3.**
+- **HE** — **מיסודי הדת להאמין בשכר העולם הבא, בעונש גיהנם, בביאת המשיח ובתחיית המתים. יקיים את כל המצוות מפני שה׳ ציווה, אף במצוות שבין אדם לחברו שהשכל מחייבן. הרמב״ם כלל את יסודי הדת בי״ג עיקרים, ובעל ערוך השולחן מוסיף שכל מצווה מתרי״ג וכל אות בתורה הן עיקר. כשם שאות חסרה פוסלת את התורה שבכתב, כך בתורה שבעל פה הממאן לקבל אף דבר אחד הוא בכלל המינים, על פי הרמב״ם בהלכות ממרים ג.**
+- **EN** — **Foundations of the faith include belief in reward in the World to Come, punishment in Gehinnom, the coming of Mashiach, and resurrection of the dead. Fulfill every mitzvah because Hashem commanded it, including duties toward others that reason itself requires. Rambam grouped the foundations into thirteen principles, and the Aruch HaShulchan adds that every one of the 613 mitzvot and every letter of Torah is fundamental. Just as a missing letter invalidates the Written Torah, rejection of even one teaching of the Oral Torah puts a person among the heretics, based on Rambam, Hilchot Mamrim 3.**
 
 ### טעם הדין / Rationale
 
@@ -184,8 +184,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מציע שארבע המידות מכוונות כנגד אש, רוח, מים ועפר שבגוף, ללמד שישתמש בכל יסודות הגוף לעבודת בוראו.
-- **EN** — The author suggests that the four traits correspond to fire, air, water, and earth in the body, teaching that all the body’s elements should serve the Creator.
+- **HE** — בעל ערוך השולחן מציע שארבע המידות מכוונות כנגד אש, רוח, מים ועפר שבגוף, ללמד שישתמש בכל יסודות הגוף לעבודת בוראו.
+- **EN** — The Aruch HaShulchan suggests that the four traits correspond to fire, air, water, and earth in the body, teaching that all the body’s elements should serve the Creator.
 
 ## סעיף 17 / Se’if 17
 
@@ -196,13 +196,13 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ה׳ רואה כל מעשיו, אף בסתר. כשישים זאת אל לבו ינהג לפניו כעומד לפני המלך, והבושה מפני ה׳ תגבר על הבושה מפני הבריות.
-- **EN** — Hashem sees everything one does, even in private. Keeping this in mind leads one to act as in the presence of the King, and shame before Hashem takes precedence over embarrassment before people.
+- **HE** — ה׳ רואה כל מעשיו, אף בסתר. כשישים זאת אל לבו ינהג לפניו כעומד לפני המלך, ומקור המשל במורה נבוכים ג, נב. הבושה מפני ה׳ תגבר על הבושה מפני הבריות.
+- **EN** — Hashem sees everything one does, even in private. Keeping this in mind leads one to act as in the presence of the King, an analogy drawn from the Guide of the Perplexed (3:52). Shame before Hashem takes precedence over embarrassment before people.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — למגן אברהם, לא יתקוטט עם המלעיגים. קטטה מגונה ומביאה לעזות, ויתרחק ממנה אף לדבר מצווה. המחבר מבאר שדברי דוד על התקוטטות שייכים בוויכוח בענייני הדת או כשמונעים קיום מצווה ואין דרך אחרת, ואילו ללעג בלבד אין צורך להשיב בקטטה.
-- **EN** — Magen Avraham says to avoid quarreling with mockers. Quarreling is objectionable and leads to insolence, so avoid it even for a mitzvah. The author explains that David’s words about contention refer to a dispute over matters of faith or to being prevented from performing a mitzvah when there is no other recourse. Mere mockery calls for no quarrel.
+- **HE** — למגן אברהם, לא יתקוטט עם המלעיגים. קטטה מגונה ומביאה לעזות, ויתרחק ממנה אף לדבר מצווה. בעל ערוך השולחן מבאר שדברי דוד על התקוטטות שייכים בוויכוח בענייני הדת או כשמונעים קיום מצווה ואין דרך אחרת, ואילו ללעג בלבד אין צורך להשיב בקטטה.
+- **EN** — Magen Avraham says to avoid quarreling with mockers. Quarreling is objectionable and leads to insolence, so avoid it even for a mitzvah. The Aruch HaShulchan explains that David’s words about contention refer to a dispute over matters of faith or to being prevented from performing a mitzvah when there is no other recourse. Mere mockery calls for no quarrel.
 
 ## סעיף 18 / Se’if 18
 
@@ -220,32 +220,32 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — תפילת הציבור וחצות הלילה הן עתים קבועות של רצון. יש גם עת רצון שאינה תלויה בשעה קבועה או בציבור, כפי גזרת ה׳.
-- **EN** — The time of communal prayer and midnight are established times of divine favor. A time of favor can also arise apart from a fixed hour or a congregation, as Hashem decrees.
+- **HE** — שעת תפילת הציבור (ברכות ח ע״א) וחצות הלילה (יבמות עב ע״א) הן עתים קבועות של רצון. יש גם עת רצון שאינה תלויה בשעה או בציבור, כפי גזרת ה׳.
+- **EN** — Communal prayer (Berakhot 8a) and midnight (Yevamot 72a) are fixed times of divine favor. Other times of favor can arise apart from a fixed hour or communal prayer, as Hashem decrees.
 
 ## סעיף 20 / Se’if 20
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור ולשולחן ערוך, המשכים להתחנן על החורבן והגלות יכוון לסופי המשמרות: בסוף שליש הלילה, בסוף שני שלישיו ובסוף הלילה. חצות הוא גם עת רצון לכל בקשה, ובכלל זה בקשת רחמים על החורבן ועל כנסת ישראל, כמנהג חכמי הקבלה.**
+- **HE** — **לטור ולשולחן ערוך, המשכים להתחנן על החורבן והגלות יכוון לסופי המשמרות: בסוף שליש הלילה, בסוף שני שלישיו ובסוף הלילה. חצות הוא גם עת רצון לכל בקשה, ובכלל זה בקשת רחמים על החורבן ועל כנסת ישראל, כדברי חכמי הקבלה.**
 - **EN** — **Tur and Shulchan Aruch teach that one who rises early to plead over the destruction and exile should aim for the ends of the watches: after the first third of the night, after the second third, and at the end of the night. Midnight is also a time of favor for any request, including pleas for mercy over the destruction and for the people of Israel, as taught by the kabbalists.**
 
 ### טעם הדין / Rationale
 
-- **HE** — בכל משמר ה׳ כביכול שואג על חורבן נווהו. לתירוץ הראשון בברכות ג ע״א חצות נכלל כאמצע המשמר האמצעי. לתירוץ השני, לדעת המחבר וחלוק על מגן אברהם, הגמרא מונה סופי משמרות המיוחדים לחורבן, וחצות נותר עת רצון לכל דבר.
-- **EN** — At each watch, Hashem, as it were, roars over the destruction of His dwelling. The first answer in Berakhot 3a includes midnight as the midpoint of the middle watch. On the second answer, the author disagrees with Magen Avraham and explains that the Gemara lists the ends of the watches specifically for the destruction, while midnight remains a time of favor for every matter.
+- **HE** — בכל משמר ה׳ כביכול שואג על חורבן נווהו. לתירוץ הראשון בברכות ג ע״א חצות נכלל כאמצע המשמר האמצעי. לתירוץ השני, לדעת בעל ערוך השולחן החולק על מגן אברהם, הגמרא מונה סופי משמרות המיוחדים לחורבן, וחצות נותר עת רצון לכל דבר.
+- **EN** — At each watch, Hashem, as it were, roars over the destruction of His dwelling. The first answer in Berakhot 3a includes midnight as the midpoint of the middle watch. On the second answer, the Aruch HaShulchan disagrees with Magen Avraham and explains that the Gemara lists the ends of the watches specifically for the destruction, while midnight remains a time of favor for every matter.
 
 ## סעיף 21 / Se’if 21
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **ראוי לירא שמים להצטער על החורבן ולשפוך תחנונים בזמן המשמרות. טוב מעט תחנונים בכוונה מהרבה בלי כוונה, כגון כשזמנו מוגבל. כן בלימוד תורה, בתהלים וכיוצא בהם. עיקר התיקון בחצות הלילה, שהוא שתים עשרה שעות אחר חצות היום, בקיץ ובחורף. כך הסכימו רוב גדולי ישראל וכן עיקר.**
-- **EN** — **A person who fears Heaven should grieve over the destruction and pour out supplications at the watches. A few supplications with intent are preferable to many without it, for example when time is limited. The same applies to Torah study, reciting Tehillim, and similar practices. The principal time for Tikkun is midnight, twelve hours after midday in summer and winter alike. Most leading authorities agreed with this reckoning, which the author adopts.**
+- **EN** — **A person who fears Heaven should grieve over the destruction and pour out supplications at the watches. A few supplications with intent are preferable to many without it, for example when time is limited. The same applies to Torah study, reciting Tehillim, and similar practices. The principal time for Tikkun is midnight, twelve hours after midday in summer and winter alike. Most leading authorities agreed with this reckoning, which the Aruch HaShulchan adopts.**
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מפרש שדברי בית יוסף על הצער והכוונה מוסבים על המשמרות, כדברי הרא״ש והטור. זכר החורבן כבר קבוע בברכות ״ולירושלים״, ״את צמח״ ו״רצה״ שבתפילה, בברכת המזון ובשאר מנהגי הזיכרון, ובייחוד בימי המצרים.
-- **EN** — The author reads Beit Yosef’s instruction about grief and intent as referring to the watches, following the Rosh and Tur. The destruction is already commemorated in the Velirushalayim, Et Tzemach, and Retzeh blessings of the Amidah, in Birkat HaMazon, and through other commemorations, especially during the Three Weeks.
+- **HE** — בעל ערוך השולחן מפרש שדברי רבי יוסף קארו בשולחן ערוך על הצער והכוונה מוסבים על המשמרות, כדברי הרא״ש והטור. זכר החורבן כבר קבוע בברכות ״ולירושלים״, ״את צמח״ ו״רצה״ שבתפילה, בברכת המזון ובשאר מנהגי הזיכרון, ובייחוד בימי המצרים.
+- **EN** — The Aruch HaShulchan reads Rabbi Yosef Karo’s instruction in the Shulchan Aruch about grief and intent as referring to the watches, following the Rosh and Tur. The destruction is already commemorated in the Velirushalayim, Et Tzemach, and Retzeh blessings of the Amidah, in Birkat HaMazon, and through other commemorations, especially during the Three Weeks.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -256,8 +256,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור ולשולחן ערוך טוב לומר פרשיות העקדה, המן, עשרת הדברות, עולה, מנחה, שלמים, חטאת ואשם. בית יוסף מביא מנהג לומר הכיור ותרומת הדשן, אחריהם התמיד, ואחריו פרשיות מזבח הקטורת, סממניה ועשייתה. עם הקרבנות יאמר ״ושחט אותו על ירך המזבח צפונה לפני ה׳״, ומנהגנו לאומרו אחר התמיד.**
-- **EN** — **Tur and Shulchan Aruch recommend reciting the passages on the Binding, manna, the Ten Commandments, and the burnt, meal, peace, sin, and guilt offerings. Beit Yosef cites the practice of reciting the laver and removal of ashes, then the daily offering, then the incense altar, ingredients, and preparation. With the offerings, recite “He shall slaughter it on the north side of the altar before Hashem.” Our custom places this verse after the daily offering.**
+- **HE** — **לטור ולשולחן ערוך טוב לומר פרשיות העקדה, המן, עשרת הדברות, עולה, מנחה, שלמים, חטאת ואשם. רבי יוסף קארו מביא בשולחן ערוך מנהג לומר הכיור ותרומת הדשן, אחריהם התמיד, ואחריו פרשיות מזבח הקטורת, סממניה ועשייתה. עם הקרבנות יאמר ״ושחט אותו על ירך המזבח צפונה לפני ה׳״, ומנהג בעל ערוך השולחן לאומרו אחר התמיד.**
+- **EN** — **Tur and Shulchan Aruch recommend reciting the passages on the Binding, manna, the Ten Commandments, and the burnt, meal, peace, sin, and guilt offerings. Rabbi Yosef Karo records in the Shulchan Aruch the practice of reciting the laver and removal of ashes, then the daily offering, then the incense altar, ingredients, and preparation. With the offerings, recite “He shall slaughter it on the north side of the altar before Hashem.” In the Aruch HaShulchan’s practice this verse follows the daily-offering passage.**
 
 ### טעם הדין / Rationale
 
@@ -268,35 +268,35 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מנהגנו כסדר הסידורים: עקדה, כיור, תרומת הדשן, תמיד וקטורת, הן פסוקי הקטורת הן דרשת כריתות על אחד עשר סממניה וכל דיניהם, ואחר כך ״אביי הוה מסדר סדר המערכה״ מיומא. אין אומרים מן, עשרת הדברות או פרשיות עולה, מנחה, שלמים, חטאת ואשם, ואומרים את כל פרק ״איזהו מקומן״ מזבחים.**
-- **EN** — **Our custom follows the siddur order: the Binding, laver, removal of ashes, daily offering, and incense. Recite both the incense verses and the teaching in Keritot on the eleven ingredients and all their laws, followed by Abaye’s order of the altar arrangements from Yoma. The custom omits manna, the Ten Commandments, and the individual passages on the burnt, meal, peace, sin, and guilt offerings. Recite the entire Eizehu Mekoman chapter of Zevachim.**
+- **HE** — **מנהג בעל ערוך השולחן כסדר הסידורים: עקדה, כיור, תרומת הדשן, תמיד וקטורת, הן פסוקי הקטורת הן דרשת כריתות על אחד עשר סממניה וכל דיניהם, ואחר כך ״אביי הוה מסדר סדר המערכה״ מיומא. אין אומרים מן, עשרת הדברות או פרשיות עולה, מנחה, שלמים, חטאת ואשם, ואומרים את כל פרק ״איזהו מקומן״ מזבחים.**
+- **EN** — **The practice in the Aruch HaShulchan’s community follows the order printed in the siddurim: the Binding, laver, removal of ashes, daily offering, and incense. Recite both the incense verses and the teaching in Keritot on the eleven ingredients and all their laws, followed by Abaye’s order of the altar arrangements from Yoma. The custom omits manna, the Ten Commandments, and the individual passages on the burnt, meal, peace, sin, and guilt offerings. Recite the entire Eizehu Mekoman chapter of Zevachim.**
 
 ### טעם הדין / Rationale
 
-- **HE** — לדעת המחבר, ״יש נוהגין״ שבבית יוסף מתאר מנהג חלופי לסדר שבסעיף ה.
-- **EN** — The author reads Beit Yosef’s “some have the custom” as introducing an alternative to the order in subsection 5.
+- **HE** — בעל ערוך השולחן מציע ש״יש נוהגין״ שבשולחן ערוך א, ט מתאר מנהג חלופי לסדר שבסעיף ה.
+- **EN** — The Aruch HaShulchan suggests that “some have the custom” in Shulchan Aruch 1:9 introduces an alternative to the order in se’if 5.
 
 ## סעיף 24 / Se’if 24
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין קובעים בציבור פרשיות קרבנות היחיד. אומרים ״איזהו מקומן״ ללימוד משנה, ואת התמיד והעקדה לזכות כלל ישראל, ואחר העקדה הוקבע ״רבונו של עולם״. לרמ״א מותר ליחיד לומר עשרת הדברות בכל יום, ואסור לאומרן בציבור.**
-- **EN** — **The individual-offering passages are omitted from the fixed communal liturgy. Recite Eizehu Mekoman for Mishnah study and the daily-offering and Binding passages for the merit of Israel as a whole. Ribono Shel Olam was instituted after the Binding passage. Rema permits an individual to recite the Ten Commandments daily and forbids communal recitation.**
+- **HE** — **אין קובעים בציבור פרשיות קרבנות היחיד. אומרים ״איזהו מקומן״ ללימוד משנה, ואת פרשת התמיד של ציבור ואת העקדה לזכות כלל ישראל, ואחר העקדה הוקבע ״רבונו של עולם״. לרמ״א מותר ליחיד לומר עשרת הדברות בכל יום, ואסור לאומרן בציבור.**
+- **EN** — **The individual-offering passages are omitted from the fixed communal liturgy. Recite Eizehu Mekoman for Mishnah study the daily-offering passage for the communal offering, and the Binding passage for the merit of Israel as a whole. Ribono Shel Olam was instituted after the Binding passage. Rema permits an individual to recite the Ten Commandments daily and forbids communal recitation.**
 
 ### טעם הדין / Rationale
 
 - **HE** — נוסח הציבור נקבע לענייני ציבור, ואילו קרבנות אלו אינם קרבנות ציבור ואף אינם חובה קבועה ליחיד. ״איזהו מקומן״ הוא פרק קרבנות בלא מחלוקת, ולתורה שבכתב כבר יש קריאת שמע, שירת הים והתמיד. העקדה מזכירה זכות אבות. עשרת הדברות בוטלו בציבור מפני המינים, שלא יאמרו שאין תורה אלא זו.
 - **EN** — The fixed communal liturgy addresses communal matters. These offerings are individual, and there is no standing obligation for an individual to bring them. Eizehu Mekoman is a chapter on offerings without recorded disagreement. The Shema, Song at the Sea, and daily-offering passage already provide Written Torah study. The Binding recalls ancestral merit. Communal recitation of the Ten Commandments was abolished lest sectarians claim that these alone were Torah.
 
-- **HE** — המחבר לא מצא בירושלמי את המקור שהביאו לאמירת המן, ומציע שלא קבעוה בציבור משום התרעומות על ה׳ והדיבה על המן הנזכרות בפרשה ובמדרש.
-- **EN** — The author could not find the cited source in the Yerushalmi for reciting the manna passage. He suggests it was omitted from the fixed communal order because the passage and Midrash recount complaints against Hashem and disparagement of the manna.
+- **HE** — בעל ערוך השולחן לא מצא בירושלמי את המקור שהביאו לאמירת המן, ומציע שלא קבעוה בציבור משום התרעומות על ה׳ והדיבה על המן הנזכרות בפרשה ובמדרש.
+- **EN** — The Aruch HaShulchan could not find the cited source in the Yerushalmi for reciting the manna passage. He suggests it was omitted from the fixed communal order because the passage and Midrash recount complaints against Hashem and disparagement of the manna.
 
 ## סעיף 25 / Se’if 25
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין אומרים פרשיות התמיד והקטורת בלילה, שזמן עבודתן ביום בלבד. את הכיור ואחריו תרומת הדשן מותר לומר קודם אור היום. המחבר מצדד שמותר אף קודם חצות, ומציין שלא נהגו כן.**
-- **EN** — **Recite the daily-offering and incense passages only during the day, since their service was performed only by day. The laver followed by the removal of ashes may be recited before daybreak. The author inclines to permit these passages even before midnight and notes that this was not the custom.**
+- **HE** — **אין אומרים פרשיות התמיד והקטורת בלילה, שזמן עבודתן ביום בלבד. את הכיור ואחריו תרומת הדשן מותר לומר קודם אור היום. בעל ערוך השולחן מצדד שמותר אף קודם חצות, ומציין שלא נהגו כן.**
+- **EN** — **Recite the daily-offering and incense passages only during the day, since their service was performed only by day. The laver followed by the removal of ashes may be recited before daybreak. The Aruch HaShulchan inclines to permit these passages even before midnight and notes that this was not the custom.**
 
 ### טעם הדין / Rationale
 
@@ -310,52 +310,50 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מגן אברהם מצריך עמידה בפרשיות הקרבנות, משום שעבודה בישיבה פסולה, ורבים חולקים. לדעת המחבר כהן צריך לעמוד, ולוי וישראל אינם צריכים.**
-- **EN** — **Magen Avraham requires standing for the sacrificial passages because service performed seated is invalid. Many authorities disagree. The author holds that a kohen should stand, while a Levi or Yisrael need not.**
+- **HE** — **מגן אברהם מצריך עמידה בפרשיות הקרבנות, משום שעבודה בישיבה פסולה. רבים חולקים, ובהם התבואות שור והחכם צבי. בעל ערוך השולחן נוטה לחייב כהן בעמידה ולפטור לוי וישראל.**
+- **EN** — **Magen Avraham requires standing for the sacrificial passages because service performed seated is invalid. Several authorities disagree, including the Tevu’ot Shor and Chacham Tzvi. The Aruch HaShulchan inclines to require a kohen to stand and to exempt a Levi or Yisrael.**
 
 ### טעם הדין / Rationale
 
 - **HE** — כהן ידמה שהיה בעצמו מקריב ומקטיר במקדש. קרבן הציבור בא מתרומת הלשכה והכהנים מקריבים כשלוחי ישראל וכשלוחי שמים. אף מחיוב המעמדות אין ראיה לעמידה.
 - **EN** — A kohen should picture himself offering the sacrifice and burning the incense in the Temple. The communal offering was funded from the treasury contribution, and the kohanim offered it as agents of Israel and of Heaven. The duty to participate in the ma’amadot supplies no proof of a requirement to stand.
 
-- **HE** — המחבר תמה על קביעת שיר של יום אחר התפילה אף שבמקדש נאמר בשעת ניסוך היין. אפשר שלא חששו לסמכו, שהמנחות והנסכים כשרים גם בלילה. ועוד, הכהנים קראו שמע והתפללו מעט אחר שחיטת התמיד, והשיר נאמר זמן רב לאחר מכן.
-- **EN** — The author asks why the daily psalm follows prayer given that it accompanied the wine libation in the Temple. One possibility is that there was no need to place them together because the meal offerings and libations may be brought even at night. Also, the kohanim recited Shema and prayed briefly after slaughtering the daily offering, and the psalm came much later.
+- **HE** — בעל ערוך השולחן תמה על קביעת שיר של יום אחר התפילה אף שבמקדש נאמר בשעת ניסוך היין. אפשר שלא חששו לסמכו, שהמנחות והנסכים כשרים גם בלילה. ועוד, הכהנים קראו שמע והתפללו מעט אחר שחיטת התמיד, והשיר נאמר זמן רב לאחר מכן.
+- **EN** — The Aruch HaShulchan asks why the daily psalm follows prayer given that it accompanied the wine libation in the Temple. One possibility is that there was no need to place them together because the meal offerings and libations may be brought even at night. Also, the kohanim recited Shema and prayed briefly after slaughtering the daily offering, and the psalm came much later.
 
 ## סעיף 27 / Se’if 27
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור, אחר פרשת עולה, מנחה, שלמים ואשם יבקש שיהא חשוב ומקובל כאילו הקריב את הקרבן בזמנו. אחר חטאת לא יאמר כן, שאינה באה בנדבה. בית יוסף משמיט גם אשם, שלדעתו אינו בא בנדבה.**
-- **EN** — **According to the Tur, after the passage on the burnt, meal, peace, or guilt offering, ask that it be accounted and accepted as though the offering had been brought at its proper time. Omit this request after the sin offering, which cannot be volunteered. Beit Yosef also omits it for the guilt offering, which in his view cannot be volunteered.**
+- **HE** — **לטור, אחר פרשת עולה, מנחה, שלמים ואשם יבקש שיהא חשוב ומקובל כאילו הקריב את הקרבן בזמנו. אחר חטאת לא יאמר כן, שאינה באה בנדבה. רבי יוסף קארו משמיט גם אשם בשולחן ערוך, שכן ביאר בבית יוסף שאינו בא בנדבה.**
+- **EN** — **According to the Tur, after the passage on the burnt, meal, peace, or guilt offering, ask that it be accounted and accepted as though the offering had been brought at its proper time. Omit this request after the sin offering, which cannot be volunteered. Rabbi Yosef Karo also omits the request for the guilt offering in the Shulchan Aruch, explaining in the Beit Yosef that this offering cannot be volunteered.**
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מפרש שכוונת הטור לאשם תלוי, שלטור כרבי אליעזר ניתן לנדבו בכל יום, והרמב״ם חולק. המחבר דוחה את ההסבר שהכוונה לאשם שניתן להתחייב בו על ידי נזירות וטומאה, ומציע גם זיקה לשיטת רבנו תם בפסחים עג ע״א.
-- **EN** — The author takes the Tur to mean the provisional guilt offering (asham talui), which the Tur, following Rabbi Eliezer, allows one to volunteer daily. Rambam disagrees. The author rejects the explanation that the reference is to a guilt offering one could incur by becoming a nazir and contracting impurity. He also suggests a possible connection to Rabbeinu Tam’s view in Pesachim 73a.
+- **HE** — בעל ערוך השולחן מפרש שכוונת הטור לאשם תלוי, שלטור כרבי אליעזר ניתן לנדבו בכל יום, והרמב״ם חולק. הוא דוחה את ההסבר המובא במגן אברהם שהכוונה לאשם שניתן להתחייב בו על ידי נזירות וטומאה, ומציע גם זיקה לשיטת רבנו תם בפסחים עג ע״א.
+- **EN** — The Aruch HaShulchan takes the Tur to mean the provisional guilt offering (asham talui), which the Tur, following Rabbi Eliezer, allows one to volunteer daily. Rambam disagrees. The Aruch HaShulchan rejects the explanation cited by Magen Avraham that the reference is to a guilt offering one could incur by becoming a nazir and contracting impurity. He also suggests a possible connection to Rabbeinu Tam’s view in Pesachim 73a.
 
 ## סעיף 28 / Se’if 28
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מנהגנו לומר ״יהי רצון״ במשניות ״איזהו מקומן״ על עולה, תודה ושלמים. למהרש״ל אפשר לומר כן גם על חטאת ואשם בתנאי שאם נתחייב יהא כאילו הקריב, ואם לא נתחייב יהא כקורא בתורה.**
-- **EN** — **Our custom is to say Yehi Ratzon in Eizehu Mekoman for the burnt, thanksgiving, and peace offerings. Maharshal also permits a conditional request for a sin or guilt offering. If one incurred the obligation, may the recitation count as though one had brought the offering. Otherwise, may it count as reading Torah.**
+- **HE** — **במנהג שמביא בעל ערוך השולחן אומרים ״יהי רצון״ במשניות ״איזהו מקומן״ על עולה, תודה ושלמים. למהרש״ל אפשר לומר כן גם על חטאת ואשם בתנאי שאם נתחייב יהא כאילו הקריב, ואם לא נתחייב יהא כקורא בתורה.**
+- **EN** — **In the custom the Aruch HaShulchan records, one says Yehi Ratzon in Eizehu Mekoman for the burnt, thanksgiving, and peace offerings. Maharshal also permits a conditional request for a sin or guilt offering. If one incurred the obligation, may the recitation count as though one had brought the offering. Otherwise, may it count as reading Torah.**
 
 ### טעם הדין / Rationale
 
-- **HE** — על קושיית מגן אברהם שחטאת צריכה ידיעה בתחילה, משיב המחבר ש״כאילו הקרבתי״ פירושו כאילו הקריב בידיעה. אף אשם, לדעת הרמב״ם, צריך ידיעה בתחילה.
-- **EN** — Magen Avraham objects that a sin offering requires prior awareness. The author answers that “as though I had brought it” means as though it had been brought with awareness. In Rambam’s view a guilt offering also requires prior awareness.
+- **HE** — התנאי מתרץ את קושיית הט״ז. על קושיית מגן אברהם שחטאת צריכה ידיעה בתחילה, משיב בעל ערוך השולחן ש״כאילו הקרבתי״ פירושו כאילו הקריב בידיעה. אף אשם, לדעת הרמב״ם, צריך ידיעה בתחילה.
+- **EN** — The condition answers the Taz’s objection. Magen Avraham objects that a sin offering requires prior awareness. The Aruch HaShulchan answers that “as though I had brought it” means as though it had been brought with awareness. In Rambam’s view a guilt offering also requires prior awareness.
 
 ## סעיף 29 / Se’if 29
 
-### הלכה למעשה / Halacha L’Ma’aseh
-
-- **HE** — **בירושלמי, לרבי שמואל בר נחמני צריך לומר בשחרית תודה לה׳ שהוציאו מאפלה לאורה, במנחה תודה שזכה לראות את החמה במזרח ובמערב, ובערב בקשה שיוציאו שוב מאפלה לאורה. המחבר מציין שהפוסקים לא הביאו נוסחאות אלו.**
-- **EN** — **In the Yerushalmi, Rabbi Shmuel bar Nachmani says one should thank Hashem in the morning for being brought from darkness to light, thank Him at Minchah for seeing the sun in the east and west, and ask Him in the evening to bring one from darkness to light again. The author notes that the halachic authorities did not record these formulations.**
-
 ### טעם הדין / Rationale
 
-- **HE** — לשיטתו, שלוש תפילות כנגד שלושה שינויים ביום. המחבר משער שהפוסקים השמיטוהו מפני שהבבלי מביא רק את הדעות שתפילות כנגד אבות או תמידים.
-- **EN** — On his view, the three prayers correspond to three changes in the day. The author suggests that the authorities omitted his view because the Bavli records only the views that the prayers correspond to the patriarchs or to the daily offerings.
+- **HE** — בירושלמי, לרבי שמואל בר נחמני צריך לומר בשחרית תודה לה׳ שהוציאו מאפלה לאורה, במנחה תודה שזכה לראות את החמה במזרח ובמערב, ובערב בקשה שיוציאו שוב מאפלה לאורה. בעל ערוך השולחן מציין שהפוסקים לא הביאו נוסחאות אלו.
+- **EN** — In the Yerushalmi, Rabbi Shmuel bar Nachmani says one should thank Hashem in the morning for being brought from darkness to light, thank Him at Minchah for seeing the sun in the east and west, and ask Him in the evening to bring one from darkness to light again. The Aruch HaShulchan notes that the halachic authorities did not record these formulations.
+
+- **HE** — לשיטתו, שלוש תפילות כנגד שלושה שינויים ביום. בעל ערוך השולחן משער שהפוסקים השמיטוהו מפני שהבבלי מביא רק את הדעות שתפילות כנגד אבות או תמידים.
+- **EN** — On his view, the three prayers correspond to three changes in the day. The Aruch HaShulchan suggests that the authorities omitted his view because the Bavli records only the views that the prayers correspond to the patriarchs or to the daily offerings.
 
 # Orach Chaim — סימן 2
 
