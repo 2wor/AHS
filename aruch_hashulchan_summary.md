@@ -64101,3 +64101,43 @@
 
 - **HE** — **המתענה על צרה, חלום או עם הציבור, ימנע מעידונים, קלות ראש, שמחה יתירה, כעס ומריבה, ויהא דואג ומתאונן.**
 - **EN** — **One fasting over distress, a dream or with the community should avoid indulgence, frivolity, merriment, anger and quarrels, and remain somber and contrite.**
+
+# Orach Chaim — סימן 569
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד שנדר תענית על צרה משלים אף אם עברה באמצע היום, ואף אם החולה שעליו התענה מת. קיבל כמה תעניות בסתם, מתענה כולן. התנה בפירוש שיתענה על מנת שיתרפא החולה ומת, פטור.**
+- **EN** — **An individual who vowed a fast over a crisis completes it even if the crisis passed during the day or the patient for whom one fasted died. If one accepted several fasts without qualification, all are required. If the fasts were expressly conditional on the patient’s recovery and the patient died, one is exempt.**
+
+### טעם הדין / Rationale
+
+- **HE** — כוונה שלא הוציא בפיו אינה משנה קבלה סתם.
+- **EN** — An unspoken intention does not qualify an unqualified acceptance.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התנה בפירוש שיתן צדקה אם יתרפא החולה ומת, פטור ממה שלא נתן, ומה שנתן נתן. נדר צדקה בעדו בסתם ומת, חייב לשלם הכל.**
+- **EN** — **If one expressly conditioned a charitable gift on the patient’s recovery and the patient died, nothing more is owed and any amount already given remains given. An unqualified pledge on the patient’s behalf is payable in full.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ציבור שנענה קודם חצות אינו משלים, ואף כשהתענה על חולה שמת. אם תלמידי החכמים ורוב הציבור רוצים להשלים, לא יפרוש היחיד מהם.**
+- **EN** — **A congregation whose prayer was answered before midday need not complete the fast. This also applies when it fasted for a patient who died. If the Torah scholars and most of the congregation wish to complete the fast, an individual may not separate from them.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין מטריחין ציבור יותר מדי, ולב בית דין מתנה שלא ישלימו אם תעבור הצרה קודם חצות.
+- **EN** — A community should not be excessively burdened, and the court is presumed to condition the acceptance on not completing the fast if the crisis passes before midday.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נודע שהצרה עברה או שהחולה מת קודם קבלת התענית, זו קבלה בטעות. אף יחיד אינו משלים ואינו חייב בצדקה שנדר בטעות, וכל שכן ציבור, אף שנודע להם אחרי חצות.**
+- **EN** — **If it turns out the crisis passed or the patient died before acceptance, the commitment was made in error. An individual need not complete the fast or pay an erroneous charitable pledge. This certainly applies to a congregation even if it learns the facts after midday.**
