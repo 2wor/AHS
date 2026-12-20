@@ -448,7 +448,7 @@
 - `workstreams/antigravity/completed/orach-chaim/siman-0652.md` — Orach Chaim Siman 652 (5/5 se’ifim verified; SHA-256 `5152d750cf44011eddfb4f2dea42cfdb613a59302e29e5c685e2c5fff39e6495`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0653.md` — Orach Chaim Siman 653 (4/4 se’ifim verified; SHA-256 `0c2446be19b5f35826704ee914461a3bb0046b125c6e47ffdc37a3283a2c0405`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0654.md` — Orach Chaim Siman 654 (2/2 se’ifim verified; SHA-256 `79f0185a49d880c58e1024d378a30d6fd1c0b6fb2f4eaa7ac5f8c7bd680df836`).
-- `workstreams/antigravity/completed/orach-chaim/siman-0655.md` — Orach Chaim Siman 655 (3/3 se’ifim verified; SHA-256 `781f74111dd3ae54d09cac5dbc7cf1a344162988419ce31a2746e986cc3465c6`).
+- `workstreams/antigravity/completed/orach-chaim/siman-0655.md` — Orach Chaim Siman 655 (3/3 se’ifim verified; SHA-256 `ce630866c31b951fc0326a206938e4f7cb0ca2dd5a10d12e2dbba14c0691dd40`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0656.md` — Orach Chaim Siman 656 (5/5 se’ifim verified; SHA-256 `1df5b3b9ebb411e1864a6391b7a4f6c4cceb3dab7e46bded6733867ff1c3ae33`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0657.md` — Orach Chaim Siman 657 (3/3 se’ifim verified; SHA-256 `ab78bf7a98001be770f38305787854c2ead0b238625c65085e744765208623e8`).
 - `workstreams/antigravity/completed/orach-chaim/siman-0658.md` — Orach Chaim Siman 658 (21/21 se’ifim verified; SHA-256 `17b7a03886982b82cdfe4a7b06193b2febc246da274ce32a36252cc20ed00900`).

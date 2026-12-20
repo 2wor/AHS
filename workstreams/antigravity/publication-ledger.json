@@ -5324,15 +5324,15 @@
     {
       "section": "Orach Chaim",
       "siman": 651,
-      "commit_sha": "5d5a3f765da4a20916be59010a28f09003f01256",
-      "commit_message": "feat(orah-chaim): complete siman 651 [antigravity]",
+      "commit_sha": "ee5042c3b8bc8d76f7f863848e0610bffafdc9d0",
+      "commit_message": "fix(orah-chaim): remove triple-asterisk emphasis collisions in siman 651 [antigravity]",
       "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0651.md",
-      "output_sha256": "76a809731571b3bc96b9961782b982bc67e90e3ee7bba04b2453f9c1b3a6f2dd",
+      "output_sha256": "49e91e3d87a03ef823cf8c5574221357f164bc020892bdea9e098c20533b5ff1",
       "primary_verified": true,
       "backup_verified": true,
       "backup_private_verified": true,
       "canonical_integrated": false,
-      "verified_at_utc": "2026-12-20T13:25:53Z"
+      "verified_at_utc": "2026-12-20T13:46:12Z"
     },
     {
       "section": "Orach Chaim",
