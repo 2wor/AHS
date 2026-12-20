@@ -63621,3 +63621,24 @@
 
 - **HE** — לסוברים שעצם התענית בדין מצוה כצדקה, גם תנאי בדבר רשות מחייב. החולק אינו רואה כל תענית כמצוה, שהרי יש שקראו למתענה חוטא.
 - **EN** — Those who treat fasting itself like the mitzvah of charity hold that even an optional condition binds. The other view does not treat every fast as a mitzvah, since some authorities call one who fasts a sinner.
+
+# Orach Chaim — סימן 563
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרהור להתענות למחר שלא בשעת תפילת מנחה אינו קבלת תענית, כדברי המחבר שכבר הצריך קבלה במנחה. המחבר כאן תמה על כפילות הדין.**
+- **EN** — **Thinking about fasting the next day outside the Minchah prayer does not accept a fast, in keeping with Shulchan Aruch’s earlier requirement to accept at Minchah. The author questions why the rule appears twice.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהרהור שלא בשעת מנחה מותר לאכול לכל הדעות. הספק שבסימן הקודם נאמר בקבלה בפה שלא בזמנה.**
+- **EN** — **One may eat according to all views if one only resolved mentally outside Minchah. The preceding siman’s dispute concerns a verbal acceptance at the wrong time.**
+
+### טעם הדין / Rationale
+
+- **HE** — חשש האיסור לרמב״ם הוא משום נדר, ונדר טעון ביטוי שפתיים.
+- **EN** — Rambam’s possible prohibition stems from a vow, which must be spoken.
