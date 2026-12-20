@@ -61179,3 +61179,19 @@
 
 - **HE** — **בלי עירוב, בישל לצורך היום ונשאר או זימן אורחים ולא באו, אוכל הנותר בשבת. הערים אסור, שמא יערימו הכול ותשתכח התקנה. עבר ובישל לשבת במזיד התבשיל מותר בדיעבד, שאינו שכיח. לרמ״א אף בשוגג מותר, ויש אוסרים בשוגג שמא יטענו ששגגו.**
 - **EN** — **Without an eruv, leftovers from cooking for Yom Tov or for guests who did not come may be eaten on Shabbos. Food cooked through a deliberate pretense is forbidden lest everyone bypass and forget the enactment. If he deliberately violated the rule by cooking openly for Shabbos, the food is permitted after the fact because this is unusual. Rema also permits after an inadvertent violation. Some prohibit inadvertent preparation lest people claim it was accidental.**
+
+# Orach Chaim — סימן 528
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צריך עירוב חצרות ושיתוף מבואות ביום טוב משום היתר הוצאה. יש מציעים לעירב כדי לטלטל מה שאינו לצורך, ואין המנהג כן. טוב להזכיר ימים טובים בעירוב השנתי, ועירוב שנעשה ליום טוב מועיל גם לשבת. עירוב תחומין צריך כבשל שבת, ויום טוב הסמוך לשבת בסימן תט״ז.**
+- **EN** — **Courtyard and alley eruvin are unnecessary on Yom Tov because carrying is allowed. Some propose one for items with no festival use, though this is not customary. Prefer to include Yom Tov in the annual eruv. An eruv made for Yom Tov works for Shabbos as well. A boundary eruv is needed as on Shabbos. See Siman 416 for consecutive days.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב שבת שחל ביום טוב אין מניחים עירוב חצרות או תחומין משום דמיון לתיקון. יש מתירים בעירוב תבשילין, ולרמ״א אין זה מועיל. בחמישי ושישי של גלויות יכול בראשון לערב חצרות בתנאי כעירוב תבשילין, ולא תחומין, שהוא כקניית מקום ישיבה.**
+- **EN** — **On Friday Yom Tov do not make a courtyard or boundary eruv because that resembles effecting a legal repair. Some allow with an eruv tavshilin, but Rema does not. When the Diaspora festival falls Thursday and Friday, one may make a conditional courtyard eruv Thursday as with eruv tavshilin, but not a boundary eruv, which resembles acquiring a place of residence.**
