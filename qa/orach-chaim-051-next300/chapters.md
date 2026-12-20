@@ -34,3 +34,9 @@ Sampled heavily condensed argument (51:3 and 53:15), dense practice and dispute 
 
 Reconciled the number and place of Kaddishes with the different rule for the study quorum. Checked the initiation and completion rules across 55:6–9, including the six-person minimum. Cross-checked age, competency and participation across 55:10–16. Reconciled spatial combination, responding from outside, and location exceptions in 55:17–24 without extending personal response into counting for a quorum. Checked the relationship between paying for High Holy Day quorum substitutes and the distinct rules for compelling attendance and hiring a leader. Structural QA passed.
 
+## Siman 56
+
+9 reviewed. 8 revised. Hebrew 440 → 540 words against 1292 source words. English 689 → 833.
+
+Checked all Kaddish wording and endpoints against the distinction between Kaddish proper and later additions. In 56:2–4 and 56:6, verified grammatical continuity separately from pauses and alternative congregational responses. Retained the different authorities and loci for standing and bending, and matched the custom reported in 56:9 to the broader rules in 51:8. Structural QA passed.
+
