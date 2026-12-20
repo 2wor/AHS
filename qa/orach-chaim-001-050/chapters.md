@@ -5,6 +5,7 @@
 | 1 | 29 | 23 | 4388 | 1843 → 1953 | 2958 → 3073 | 42.0% → 44.5% |
 | 2 | 11 | 10 | 1479 | 803 → 863 | 1249 → 1307 | 54.3% → 58.4% |
 | 3 | 13 | 10 | 1774 | 964 → 1010 | 1515 → 1558 | 54.3% → 56.9% |
+| 4 | 21 | 20 | 2841 | 1539 → 1599 | 2312 → 2377 | 54.2% → 56.3% |
 
 ## Siman 1
 
@@ -23,3 +24,7 @@ Checked the dress rules against Rambam, restored named authorities for the order
 ## Siman 3
 
 Read the formula in 1 against the custom in 2, and read the daytime and nighttime privacy rules alongside the geographic and partition exceptions in 9–13. Restored the Aruch HaShulchan’s uncertainty about Rambam in 3. Retention remains higher in technical passages with multiple cases. Structural validation reported zero errors and warnings.
+
+## Siman 4
+
+Reconciled the purpose of washing, water quality, the use of a vessel and the choice and timing of the blessing across 1–14 and 19–20. Checked the separate requirements for removing the harmful spirit and preparing for prayer. Retained the open questions about the Ra’ah and the three changes of water. Structural validation reported zero errors and warnings.

@@ -710,8 +710,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מציע שני יסודות לברכה: הסרת רוח רעה, המבוארת בשבת קט ע״ב, או הכנת ידיים נקיות לתפילת שחרית, המבוארת בברכות יד ע״א.
-- **EN** — The author proposes two possible grounds for the blessing: removing the harmful spirit, discussed in Shabbat 109b, or preparing clean hands for morning prayer, discussed in Berakhot 14a.
+- **HE** — בעל ערוך השולחן מציע שני יסודות לברכה: הסרת רוח רעה, המבוארת בשבת קט ע״ב, או הכנת ידיים נקיות לתפילת שחרית, המבוארת בברכות יד ע״א.
+- **EN** — The Aruch HaShulchan proposes two possible grounds for the blessing: removing the harmful spirit, discussed in Shabbat 109b, or preparing clean hands for morning prayer, discussed in Berakhot 14a.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -722,13 +722,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם, טהרת הידיים מעכבת את התפילה. בשאר תפילות רוחץ עד הפרק, ואם אין מים מנקה בצרור או בעפר. לשחרית רוחץ פניו, ידיו ורגליו קודם התפילה. הנוטל לאכילה, לקריאת שמע או לתפילה מברך ״על נטילת ידיים״.**
+- **HE** — **לרמב״ם, טהרת הידיים מעכבת את התפילה. לשאר התפילות רוחץ את ידיו עד הפרק, ואם אין מים מנקה בצרור או בעפר. לשחרית רוחץ פניו, ידיו ורגליו קודם התפילה. הנוטל לאכילה, לקריאת שמע או לתפילה מברך ״על נטילת ידיים״.**
 - **EN** — **For Rambam, clean hands are a prerequisite for prayer. For prayers other than Shacharit, wash the hands up to the joint, or clean them with a pebble or earth if water is unavailable. Before Shacharit, wash the face, hands, and feet. One who washes for eating, Shema, or prayer recites Al Netilat Yadayim.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הרמב״ם השווה נטילת ידיים לתפילה לנטילה לאכילה כדין שקבעו חכמים, שהתורה ציוותה לשמוע להם. מניית הברכה בברכות השחר אינה מכריעה לבדה מה טעמה. המחבר נוטה לפרשה משום תפילה, שכן הרמב״ם מזכיר רחיצת פנים ואינו מזכיר רוח רעה או שלוש פעמים.
-- **EN** — Rambam applies the rules of washing for meals to washing for prayer, as an enactment of the Sages, whom the Torah commands us to obey. Counting the blessing among the morning blessings alone does not settle its rationale. The author inclines to understand it as preparation for prayer because Rambam mentions washing the face and does not mention a harmful spirit or pouring three times.
+- **HE** — הרמב״ם השווה נטילת ידיים לתפילה לנטילה לאכילה כדין שקבעו חכמים, שהתורה ציוותה לשמוע להם. מניית הברכה בברכות השחר אינה מכריעה לבדה מה טעמה. בעל ערוך השולחן נוטה לפרשה משום תפילה, שכן הרמב״ם מזכיר רחיצת פנים ואינו מזכיר רוח רעה או שלוש פעמים.
+- **EN** — Rambam applies the rules of washing for meals to washing for prayer, as an enactment of the Sages, whom the Torah commands us to obey. Counting the blessing among the morning blessings alone does not settle its rationale. The Aruch HaShulchan inclines to understand it as preparation for prayer because Rambam mentions washing the face and does not mention a harmful spirit or pouring three times.
 
 ## סעיף 3 / Se’if 3
 
@@ -739,8 +739,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מבאר שלטור הברכה שייכת גם להסרת רוח רעה וגם להכנת הידיים לתפילה. שלוש עירויות מסירות רוח רעה. קינוח מועיל לנקיות לתפילה בלבד, ולכן נוסח ברכתו ״על נקיות ידיים״.
-- **EN** — The author reads the Tur as relating the blessing both to removing the harmful spirit and to preparing the hands for prayer. Pouring three times removes the harmful spirit. Wiping achieves cleanliness for prayer alone, so its blessing refers to cleaning the hands.
+- **HE** — בעל ערוך השולחן מבאר שלטור הברכה שייכת גם להסרת רוח רעה וגם להכנת הידיים לתפילה. שלוש עירויות מסירות רוח רעה. קינוח מועיל לנקיות לתפילה בלבד, ולכן נוסח ברכתו ״על נקיות ידיים״.
+- **EN** — The Aruch HaShulchan reads the Tur as relating the blessing both to removing the harmful spirit and to preparing the hands for prayer. Pouring three times removes the harmful spirit. Wiping achieves cleanliness for prayer alone, so its blessing refers to cleaning the hands.
 
 ## סעיף 4 / Se’if 4
 
@@ -751,15 +751,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הידיים עסקניות ונוגעות בלילה. ראוי היה לברך על נקיות, אך בנטילה במים קבעו אותו נוסח שקבעו לסעודה. המחבר מבאר שלרא״ש אין מתקנים ברכה על הסרת סכנה, כמו במים אחרונים.
-- **EN** — The hands are active and touch things during the night. A blessing referring to cleanliness would fit, but for washing with water the Sages adopted the wording used for meals. The author explains that on the Rosh’s view a blessing was not instituted for removing a danger, as with Mayim Acharonim.
+- **HE** — הידיים עסקניות ונוגעות בלילה. ראוי היה לברך על נקיות, אך בנטילה במים קבעו אותו נוסח שקבעו לסעודה. בעל ערוך השולחן מבאר שלרא״ש אין מתקנים ברכה על הסרת סכנה, כמו במים אחרונים.
+- **EN** — The hands are active and touch things during the night. A blessing referring to cleanliness would fit, but for washing with water the Sages adopted the wording used for meals. The Aruch HaShulchan explains that on the Rosh’s view a blessing was not instituted for removing a danger, as with Mayim Acharonim.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **המחבר פוסק שיברך ״על נטילת ידיים״ מיד בקומו ממיטתו, אף אם השכים ללמוד קודם עלות השחר. יש מן הגדולים שסברו שלרא״ש יש להסמיך את הברכה לתפילה דווקא.**
-- **EN** — **The author rules that one recites Al Netilat Yadayim immediately upon rising from bed, even when rising before dawn to study. Some authorities understood the Rosh to require reciting the blessing immediately before prayer.**
+- **HE** — **בעל ערוך השולחן פוסק שיברך ״על נטילת ידיים״ מיד בקומו ממיטתו, אף אם השכים ללמוד קודם עלות השחר. יש מן הגדולים שסברו שלרא״ש יש להסמיך את הברכה לתפילה דווקא.**
+- **EN** — **The Aruch HaShulchan rules that one recites Al Netilat Yadayim immediately upon rising from bed, even when rising before dawn to study. Some authorities understood the Rosh to require reciting the blessing immediately before prayer.**
 
 ### טעם הדין / Rationale
 
@@ -770,20 +770,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **גם לרשב״א נטילת הבוקר היא לתפילה. המחבר סובר שלמעשה דינה כנטילה לאכילה הן לרא״ש הן לרשב״א. יש מן הפוסקים שתלו חילוקי דין בטעמיהם.**
-- **EN** — **For Rashba too, morning handwashing is preparation for prayer. The author holds that both Rosh and Rashba apply the rules of washing for meals, though some authorities derive practical differences from their respective reasons.**
+- **HE** — **גם לרשב״א נטילת הבוקר היא לתפילה. בעל ערוך השולחן סובר שלמעשה דינה כנטילה לאכילה הן לרא״ש הן לרשב״א. יש מן הפוסקים שתלו חילוקי דין בטעמיהם.**
+- **EN** — **For Rashba too, morning handwashing is preparation for prayer. The Aruch HaShulchan holds that both Rosh and Rashba apply the rules of washing for meals, though some authorities derive practical differences from their respective reasons.**
 
 ### טעם הדין / Rationale
 
-- **HE** — לרא״ש התקנה משום נקיות הידיים. לרשב״א, רחיצה מספקת מצד רוח רעה, ונקיות במים או בעפר מספקת מצד עצם התפילה. שחרית מיוחדת מפני שבבוקר נעשים כבריה חדשה, ומתקדשים בנטילה מכלי ככהן מן הכיור. הרשב״א מצא רמז לצורך בכלי בלשון הגמרא על הנטילה לפני שמע.
-- **EN** — The Rosh bases the enactment on clean hands. Rashba says ordinary washing suffices for the harmful spirit, and cleaning with water or earth suffices for prayer in itself. Morning is different because one becomes like a new creation and sanctifies the hands from a vessel, like a kohen at the laver. Rashba finds some support for using a vessel in the Gemara’s wording about washing before Shema.
+- **HE** — לרא״ש התקנה משום נקיות הידיים. לרשב״א (שו״ת קצ״א), אפשר שדי ברחיצה מצד רוח רעה, ונקיות במים או בעפר מספקת מצד עצם התפילה. שחרית מיוחדת מפני שבבוקר נעשים כבריה חדשה, ומתקדשים בנטילה מכלי ככהן מן הכיור. הרשב״א מצא רמז לצורך בכלי בלשון הגמרא על הנטילה לפני שמע.
+- **EN** — The Rosh bases the enactment on clean hands. Rashba (Responsa 191) suggests that ordinary washing suffices for the harmful spirit, and cleaning with water or earth suffices for prayer in itself. Morning is different because one becomes like a new creation and sanctifies the hands from a vessel, like a kohen at the laver. Rashba finds some support for using a vessel in the Gemara’s wording about washing before Shema.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לזוהר, להסרת רוח רעה נוטל כדין נטילת ידיים, בכלי ששופך ממנו ובכלי שמקבל את המים. המחבר מסיק שלכל הטעמים נטילת שחרית טעונה כלי. הרשב״א מסתפק בהטבלת הידיים בכלי, ובית יוסף דוחה זאת על פי הזוהר.**
-- **EN** — **The Zohar requires the ordinary procedure of handwashing to remove the harmful spirit, with one vessel to pour from and another to receive the water. The author concludes that morning handwashing requires a vessel on all the explanations. Rashba considers dipping the hands in a vessel sufficient. Beit Yosef rejects this based on the Zohar.**
+- **HE** — **לזוהר, להסרת רוח רעה נוטל כדין נטילת ידיים, בכלי ששופך ממנו ובכלי שמקבל את המים. בעל ערוך השולחן מסיק שלכל הטעמים נטילת שחרית טעונה כלי. לדעת הרשב״א די בהטבלת הידיים בכלי, ורבי יוסף קארו דוחה זאת בבית יוסף על פי הזוהר.**
+- **EN** — **The Zohar requires the ordinary procedure of handwashing to remove the harmful spirit, with one vessel to pour from and another to receive the water. The Aruch HaShulchan concludes that morning handwashing requires a vessel on all the explanations. Rashba considers dipping the hands in a vessel sufficient. Rabbi Yosef Karo rejects this in Beit Yosef based on the Zohar.**
 
 ### טעם הדין / Rationale
 
@@ -794,8 +794,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מים הפסולים לנטילה לסעודה בסימן ק״ס כשרים לנטילה לתפילה. בכלל זה מים שנשתנה מראם, שנעשתה בהם מלאכה, או שהם מלוחים או סרוחים עד שאין הכלב יכול לשתותם. יש אומרים שאין מברכים עליהם.**
-- **EN** — **Water disqualified for handwashing before a meal under Siman 160 is valid for washing before prayer. This includes water whose appearance changed, water used for work, and water so salty or foul that a dog cannot drink it. Some authorities say to omit the blessing over such water.**
+- **HE** — **לשולחן ערוך (סעיף א), מים הפסולים לנטילת סעודה (סימן ק״ס) כשרים לתפילה. בכלל זה מים ששינו מראה, שימשו למלאכה, או שמליחותם או סירחונם מונעים מכלב לשתותם. לרא״ה אין מברכים עליהם.**
+- **EN** — **Shulchan Aruch (se’if 1) permits water for prayer that is invalid for handwashing before a meal under Siman 160. This includes water whose appearance changed, water used for work, and water too salty or foul for a dog to drink. According to the Ra’ah, one omits the blessing over such water.**
 
 ### טעם הדין / Rationale
 
@@ -806,20 +806,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, אם יכול להשיג מים הכשרים לנטילת סעודה, חייב להשיגם לנטילת שחרית. אם אי אפשר, יוצא במים שיש לו, ואף קינוח בצרור מועיל לתפילה. באופן זה, לרא״ש מברך ״על נקיות ידיים״ ולחולקים מברך ״על נטילת ידיים״.**
-- **EN** — **The author rules that one must obtain water valid for washing before a meal for the morning washing if one can. If that is impossible, the available water suffices, and even wiping with a pebble suffices for prayer. In this case, the Rosh prescribes Al Nekiyut Yadayim, while those who disagree prescribe Al Netilat Yadayim.**
+- **HE** — **לדעת בעל ערוך השולחן, אם יכול להשיג מים הכשרים לנטילת סעודה, חייב להשיגם לנטילת שחרית. אם אי אפשר, יוצא במים שיש לו, ואף קינוח בצרור מועיל לתפילה. באופן זה, לרא״ש מברך ״על נקיות ידיים״ ולחולקים מברך ״על נטילת ידיים״.**
+- **EN** — **The Aruch HaShulchan rules that one must obtain water valid for washing before a meal for the morning washing if one can. If that is impossible, the available water suffices, and even wiping with a pebble suffices for prayer. In this case, the Rosh prescribes Al Nekiyut Yadayim, while those who disagree prescribe Al Netilat Yadayim.**
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר משווה את התקנה לנטילת סעודה על פי הרמב״ם, הרא״ש והרשב״א. הגמרא מתירה קינוח כשאין מים כדי שלא לבטל תפילה. הוא תמה על הכשר מים פסולים לכתחילה ועל השמטת הברכה, שהרי מים אלו אינם גרועים מצרור.
-- **EN** — The author understands the enactment as following the rules of meal washing, based on Rambam, Rosh, and Rashba. The Gemara allows wiping when water is unavailable so that prayer can proceed. He questions approving disqualified water from the outset and omitting the blessing, since such water should serve at least as well as a pebble.
+- **HE** — בעל ערוך השולחן משווה את התקנה לנטילת סעודה על פי הרמב״ם, הרא״ש והרשב״א. הגמרא מתירה קינוח כשאין מים כדי שלא לבטל תפילה. הוא תמה על הכשר מים פסולים לכתחילה ועל השמטת הברכה, שהרי המים אינם גרועים מצרור. הוא משאיר בצריך עיון כיצד הרא״ה מתיר לכתחילה ומשמיט את הברכה שתיקנו חכמים.
+- **EN** — The Aruch HaShulchan understands the enactment as following the rules of meal washing, based on Rambam, Rosh, and Rashba. The Gemara allows wiping when water is unavailable so that prayer can proceed. He questions approving disqualified water from the outset and omitting the blessing, since such water should serve at least as well as a pebble. He leaves open how the Ra’ah can allow the water from the outset yet omit the blessing instituted by the Sages.
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשולחן ערוך, אין צריך רביעית לנטילה לתפילה. טוב להקפיד בשחרית על כל דיני נטילת סעודה, אך כלי, כוח גברא ושאר תנאי הסעודה אינם מעכבים. המחבר משיג: כשאפשר, תנאי נטילת סעודה, ובכללם רביעית, נדרשים גם כאן. בשעת הדחק מועיל אפילו קינוח בצרור לתפילה.**
-- **EN** — **Shulchan Aruch says washing for prayer needs no revi’it. It is preferable to observe all the meal-washing requirements in the morning, but lack of a vessel, human pouring, or another meal-washing condition does not invalidate it. The author objects that when feasible the meal-washing requirements, including a revi’it, apply here as well. If the proper means are unavailable, even wiping with a pebble suffices for prayer.**
+- **HE** — **לשולחן ערוך, אין צריך רביעית לנטילה לתפילה. טוב להקפיד בשחרית על כל דיני נטילת סעודה, אך כלי, כוח גברא ושאר תנאי הסעודה אינם מעכבים. בעל ערוך השולחן תמה מניין להקל בתנאי נטילת סעודה, ובכללם רביעית, כשאפשר לקיימם. בשעת הדחק מועיל אפילו קינוח בצרור לתפילה.**
+- **EN** — **Shulchan Aruch says washing for prayer needs no revi’it. It is preferable to observe all the meal-washing requirements in the morning, but lack of a vessel, human pouring, or another meal-washing condition does not invalidate it. The Aruch HaShulchan questions the basis for dispensing with the meal-washing requirements, including a revi’it, when they can be met. If the proper means are unavailable, even wiping with a pebble suffices for prayer.**
 
 ### טעם הדין / Rationale
 
@@ -830,25 +830,25 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, שכשוך הידיים בכלי מים מועיל לקריאת שמע ולתפילה, ולא להסרת רוח רעה. בשלושה מימות מחולפים יש ספק אם הוסרה הרוח הרעה. למגן אברהם, נהר נחשב כשלושה מימות.**
-- **EN** — **For Beit Yosef, rinsing the hands in a vessel of water suffices for Shema and prayer but leaves the harmful spirit. Rinsing in three separate changes of water leaves a doubt about whether the spirit has been removed. Magen Avraham treats a river as equivalent to three changes of water.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך (סעיף י״ב), שכשוך הידיים בכלי מים מועיל לקריאת שמע ולתפילה, ולא להסרת רוח רעה. בשלושה מימות מחולפים יש ספק אם הוסרה הרוח הרעה. למגן אברהם, נהר נחשב כשלושה מימות.**
+- **EN** — **For Rabbi Yosef Karo in the Shulchan Aruch (se’if 12), rinsing the hands in a vessel of water suffices for Shema and prayer but leaves the harmful spirit. Rinsing in three separate changes of water leaves a doubt about whether the spirit has been removed. Magen Avraham treats a river as equivalent to three changes of water.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הרשב״א מכשיר שכשוך בכלי גם לסעודה. המחבר משיג שלדידן הוא פסול לסעודה בסימן קנ״ט, ולכן גם לשחרית אין לסמוך עליו אלא כשאין כלי לנטילה כדינה. עוד תמה על הספק בשלושה מימות, שהזוהר שולל דרך זו להסרת רוח רעה.
-- **EN** — Rashba accepts rinsing in a vessel for meals as well. The author objects that the accepted ruling in Siman 159 disqualifies it for meals, so one should rely on it in the morning only when a vessel for proper pouring is unavailable. He also questions leaving the three-water case in doubt, since the Zohar rejects that method for removing the harmful spirit.
+- **HE** — הרשב״א מכשיר שכשוך בכלי גם לסעודה. בעל ערוך השולחן משיג שלדידן הוא פסול לסעודה בסימן קנ״ט, ולכן גם לשחרית אין לסמוך עליו אלא כשאין כלי לנטילה כדינה. עוד תמה על הספק בשלושה מימות, שהזוהר שולל דרך זו להסרת רוח רעה, כפי שכתב רבי יוסף קארו עצמו בבית יוסף. הוא מניח את הדבר בצריך עיון גדול.
+- **EN** — Rashba accepts rinsing in a vessel for meals as well. The Aruch HaShulchan objects that the accepted ruling in Siman 159 disqualifies it for meals, so one should rely on it in the morning only when a vessel for proper pouring is unavailable. He also questions leaving the three-water case in doubt, since the Zohar rejects this method, as Rabbi Yosef Karo himself notes in Beit Yosef. The Aruch HaShulchan leaves the discrepancy open.
 
 ## סעיף 12 / Se’if 12
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הניעור כל הלילה ייטול בשחרית בלי ברכה לפסק הרמ״א, מחמת הספק על נטילה לתפילה ולהסרת רוח רעה, וכן כתבו כמה גדולים. המחבר מצדד שעיקר לברך, כדעת הב״ח שהתקנה קבועה ולא חילקו בה.**
-- **EN** — **According to Rema and several authorities, one who stayed awake all night washes in the morning without a blessing because of the doubt about washing for prayer and removing the harmful spirit. The author favors reciting the blessing, following Bach’s view that the enactment is fixed and applies uniformly.**
+- **HE** — **השולחן ערוך מסתפק אם הניעור כל הלילה צריך ליטול לתפילה ולהסרת רוח רעה. לרמ״א נוטל בלי ברכה, כדעת כמה גדולים. בעל ערוך השולחן מצדד שעיקר לברך, כדעת הב״ח שהתקנה קבועה ולא חילקו בה.**
+- **EN** — **Shulchan Aruch leaves open whether someone who stayed awake all night must wash for prayer and to remove the harmful spirit. Rema and several authorities require washing without a blessing. The Aruch HaShulchan favors reciting the blessing, following Bach’s view that the enactment is fixed and applies uniformly.**
 
 ### טעם הדין / Rationale
 
-- **HE** — לבית יוסף, לניעור אין חזקת ידיים שאינן נקיות מטעם הרא״ש, ולא חידוש כבריה חדשה אחר שינה מטעם הרשב״א. מגן אברהם מחיל ״לא פלוג״ רק לרא״ש, משום שלשיטתו נוטל גם למנחה. המחבר דוחה תלות זו ומביא שבית יוסף והט״ז מצאו יותר מקום ל״לא פלוג״ דווקא לרשב״א. הוא מציין גם שהרמ״א בסימן מ״ו מברך ברכות השחר אף כשלא נתחייב בהן אישית.
-- **EN** — Beit Yosef explains that staying awake removes the presumption of unclean hands on the Rosh’s rationale and the renewal after sleep on Rashba’s. Magen Avraham applies the uniform enactment only on the Rosh’s view, since the Rosh also requires washing for Minchah. The author rejects this distinction and notes that Beit Yosef and Taz find a stronger case for uniformity on Rashba’s view. He also notes that in Siman 46, Rema prescribes the morning blessings even for one who did not personally incur them.
+- **HE** — לבית יוסף, לניעור אין חזקת ידיים שאינן נקיות מטעם הרא״ש, ולא חידוש כבריה חדשה אחר שינה מטעם הרשב״א. מגן אברהם מחיל ״לא פלוג״ רק לרא״ש, משום שלשיטתו נוטל גם למנחה. בעל ערוך השולחן דוחה תלות זו ומביא שבית יוסף והט״ז מצאו יותר מקום ל״לא פלוג״ דווקא לרשב״א. הוא מציין גם שהרמ״א בסימן מ״ו מברך ברכות השחר אף כשלא נתחייב בהן אישית.
+- **EN** — Beit Yosef explains that staying awake removes the presumption of unclean hands on the Rosh’s rationale and the renewal after sleep on Rashba’s. Magen Avraham applies the uniform enactment only on the Rosh’s view, since the Rosh also requires washing for Minchah. The Aruch HaShulchan rejects this distinction and notes that Beit Yosef and Taz find a stronger case for uniformity on Rashba’s view. He also notes that in Siman 46, Rema prescribes the morning blessings even for one who did not personally incur them.
 
 ## סעיף 13 / Se’if 13
 
@@ -866,8 +866,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקם ממיטתו, לפני אור היום או אחריו, נוטל ומברך ״על נטילת ידיים״. מנהגנו שלא לברך ״אשר יצר״ עד שיעשה צרכיו. לכן ייטול תחילה בלי ברכה, ייפנה, ייטול שוב ויברך ״על נטילת ידיים״ ו״אשר יצר״.**
-- **EN** — **Morning handwashing carries the blessing Al Netilat Yadayim whether one rises before or after daybreak. Our practice is to wait until after relieving oneself to recite Asher Yatzar. Accordingly, wash first without a blessing, relieve oneself, then wash again and recite Al Netilat Yadayim and Asher Yatzar.**
+- **HE** — **הקם ממיטתו, לפני אור היום או אחריו, נוטל ומברך ״על נטילת ידיים״. בעל ערוך השולחן מורה לנהוג כמנהג מקומו, שלא לברך ״אשר יצר״ עד שיעשה צרכיו. לכן ייטול תחילה בלי ברכה, ייפנה, ייטול שוב ויברך ״על נטילת ידיים״ ו״אשר יצר״.**
+- **EN** — **Morning handwashing carries the blessing Al Netilat Yadayim whether one rises before or after daybreak. The Aruch HaShulchan directs readers to follow his community’s practice of waiting to recite Asher Yatzar until after relieving oneself. Accordingly, wash first without a blessing, relieve oneself, then wash again and recite Al Netilat Yadayim and Asher Yatzar.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -876,8 +876,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — יש אומרים לברך ״אשר יצר״ אף בלי שעשה צרכיו, מפני איסור הנגיעה בעין, בפה ובאוזן קודם נטילה, ומפני שנעשה כבריה חדשה. המחבר אומר שאין די בטעמים הללו, שרוב בני אדם צריכים להיפנות בקומם, ושסדר ברכות השחר בגמרא תומך בנטילה סמוך למיטה. המחבר מפנה עוד לריש סימן ו.
-- **EN** — Some say to recite Asher Yatzar even without relieving oneself, because one may not touch the eye, mouth, or ear before washing and because one is like a new creation. The author finds these reasons insufficient, notes that most people need to relieve themselves on rising, and sees support in the Gemara’s order of morning blessings for washing near the bed. He also refers to the beginning of Siman 6.
+- **HE** — יש אומרים לברך ״אשר יצר״ אף בלי שעשה צרכיו (מגן אברהם), מפני איסור הנגיעה בעין, בפה ובאוזן קודם נטילה, ומפני שנעשה כבריה חדשה. בעל ערוך השולחן אומר שאין די בטעמים הללו, שרוב בני אדם צריכים להיפנות בקומם, ושסדר ברכות השחר בגמרא תומך בנטילה סמוך למיטה. בעל ערוך השולחן מפנה עוד לריש סימן ו.
+- **EN** — Magen Avraham cites a view that one recites Asher Yatzar even without relieving oneself, because one may not touch the eye, mouth, or ear before washing and because one is like a new creation. The Aruch HaShulchan finds these reasons insufficient, notes that most people need to relieve themselves on rising, and sees support in the Gemara’s order of morning blessings for washing near the bed. He also refers to the beginning of Siman 6.
 
 ## סעיף 15 / Se’if 15
 
@@ -891,8 +891,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — רחיצת הפנים בלי ניגוב יפה מביאה לבקיעים או לשחין. הגמרא מזכירה לרפואה רחיצה מרובה במי סילקא, שרש״י מפרשם כמרק תרדין, והמחבר מציין שלא נתפרש לו מהו.
-- **EN** — Washing the face without drying it well can cause cracking or boils. The Gemara mentions washing repeatedly with mei silka as a remedy. Rashi explains this as a broth of teradin, whose identity the author says is unclear to him.
+- **HE** — רחיצת הפנים בלי ניגוב יפה מביאה לבקיעים או לשחין. הגמרא מזכירה לרפואה רחיצה מרובה במי סילקא, שרש״י מפרשם כמרק תרדין, ובעל ערוך השולחן מציין שלא נתפרש לו מהו.
+- **EN** — Washing the face without drying it well can cause cracking or boils. The Gemara mentions washing repeatedly with mei silka as a remedy. Rashi explains this as a broth of teradin, whose identity the Aruch HaShulchan says is unclear to him.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -903,22 +903,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יכין כלי מים ליד מיטתו. ייטול לתוך כלי, ולא על קרקע, עצים או קיסמים. אסור ליהנות ממי הנטילה, ואף לא לתתם לבהמה מפני שרוח רעה שעליהם תזיק לה. ישפכם מחוץ לבית במקום שאין בני אדם עוברים.**
-- **EN** — **Prepare a vessel of water near the bed. Wash into a receptacle, avoiding the ground, wood, and splinters. One may not benefit from the used water or give it to an animal, since the harmful spirit on it would injure the animal. Pour it out outside the house where people do not pass.**
+- **HE** — **יכין מים ליד מיטתו וייטול לתוך כלי, ולא על קרקע או עץ. אסור ליהנות ממי הנטילה או לתת מהם לבהמה, שרוח רעה שעליהם תזיק לה. ישפכם מחוץ לבית במקום שאין עוברים בו.**
+- **EN** — **Set water beside the bed and wash into a receptacle. Avoid the ground or wood. One may not benefit from the used water or give it to an animal, since the harmful spirit on it would harm the animal. Discard it outdoors away from foot traffic.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מי שלא נטל ידיו שחרית לא ישפוך על ידי אחר, אבל רשאי להביא לו מים. יש שהקפידו שלא להניחם מגולים. מנהגנו להקל בגילוי מפני שאין נחשים מצויים בינינו, כמבואר ביורה דעה קט״ז.
-- **EN** — Someone who has not washed in the morning should not pour over another person’s hands but may bring them water. Some take care to keep the water covered against the concern of giluy. Our practice is lenient about uncovered water because snakes are uncommon among us, as discussed in Yoreh De’ah 116.
+- **HE** — מי שלא נטל ידיו שחרית לא ישפוך על ידי אחר, אבל רשאי להביא לו מים. יש שהקפידו שלא להניחם מגולים. בעל ערוך השולחן מקל בגילוי במקומו מפני שלא היו נחשים מצויים בו, כמבואר ביורה דעה קט״ז.
+- **EN** — Someone who has not washed in the morning should not pour over another person’s hands but may bring them water. Some take care to keep the water covered against the concern of giluy. The Aruch HaShulchan reports a lenient practice locally because snakes were uncommon there, as discussed in Yoreh De’ah 116.
 
 ## סעיף 17 / Se’if 17
 
-### הלכה למעשה / Halacha L’Ma’aseh
+### טעם הדין / Rationale
 
-- **HE** — **דוד המלך היה מתעורר בכל שיתין נשמי ולא ישן יותר מכך ברצף. יש שנהגו כך ביום בלבד. אין אנו נזהרים בכך, שזו דרך הקודש לפי המדרגה.**
-- **EN** — **King David woke every sixty breaths and did not sleep longer at a stretch. Some observed this practice during the day alone. Our practice does not require it, since it is a holy discipline suited to one’s spiritual level.**
-
-### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — דוד המלך היה מתעורר בכל שיתין נשמי ולא ישן יותר מכך ברצף. יש שנהגו כך ביום בלבד. בעל ערוך השולחן מעיד שלא נהגו בכך, שאין זה איסור אלא דרך הקודש לפי המדרגה.
+- **EN** — King David woke every sixty breaths and did not sleep longer at a stretch. Some observed this practice during the day alone. The Aruch HaShulchan reports that his community did not observe this discipline. He treats it as a holy practice suited to one’s spiritual level and permits longer sleep.
 
 - **HE** — שיעור שיתין נשמי לא נתבאר. יש אומרים כחצי שעה, ויש אומרים כשעתיים.
 - **EN** — The duration of sixty breaths is unclear. Some say about half an hour, and others about two hours.
@@ -927,8 +925,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בתפילה ובאכילה ייזהר מלגעת בשוק, בירך ובמקומות המכוסים, שיש בהם מלמולי זיעה, ומלחכך במקום המכוסה שבראש. לדעת המחבר, אין קפידא במקומות המגולים בראש ובגוף, ואף חיכוך קל או נגיעה בראש המגולה מותרים. בזרוע מותר לגעת באזור המגולה עד המרפק, ובצוואר עד החזה.**
-- **EN** — **During prayer and eating, avoid touching the lower leg, thigh, and other covered areas because sweat residue collects there. Avoid scratching covered parts of the head. The author sees no concern about exposed areas, including incidental touching or rubbing of the exposed head. One may touch the exposed arm up to the elbow and the neck down to the chest.**
+- **HE** — **בתפילה ובאכילה ייזהר מלגעת בשוק, בירך ובמקומות המכוסים, שיש בהם מלמולי זיעה, ומלחכך במקום המכוסה שבראש. לדעת בעל ערוך השולחן, אין קפידא במקומות המגולים בראש ובגוף, ואף חיכוך קל או נגיעה בראש המגולה מותרים. בזרוע מותר לגעת באזור המגולה עד המרפק, ובצוואר עד החזה.**
+- **EN** — **During prayer and eating, avoid touching the lower leg, thigh, and other covered areas because sweat residue collects there. Avoid scratching covered parts of the head. The Aruch HaShulchan sees no concern about exposed areas, including incidental touching or rubbing of the exposed head. One may touch the exposed arm up to the elbow and the neck down to the chest.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -939,25 +937,25 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כשאין מים לנטילת שחרית, ינקה ידיו בצרור, בעפר, בקורה או בכל דבר המנקה ויברך ״על נקיות ידיים״, כרא״ש וכטור. כך מכשיר ידיו לתפילה, ורוח רעה נשארת. כשיזדמנו מים ייטול שלוש פעמים בלא ברכה.**
+- **HE** — **באין מים ינקה בצרור, בעפר, בקורה או בכיוצא בהם ויברך ״על נקיות ידיים״ כרא״ש וכטור. הקינוח מועיל לתפילה בלבד. כשימצא מים ייטול שלוש פעמים בלי ברכה להסרת רוח רעה.**
 - **EN** — **When water is unavailable for morning washing, clean the hands with a pebble, earth, a beam, or anything that cleans, and recite Al Nekiyut Yadayim, following Rosh and Tur. This prepares the hands for prayer while the harmful spirit remains. When water becomes available, wash three times without a blessing.**
 
 ### טעם הדין / Rationale
 
-- **HE** — אפשר היה לומר ״על נטילת ידיים״ מפני שלא חילקו חכמים, וכן משמע מרשב״א. המחבר מכריע כנוסח המפורש ברא״ש ובטור.
-- **EN** — There is a case for saying Al Netilat Yadayim because the Sages’ enactment applies uniformly, as Rashba appears to hold. The author adopts the wording expressly prescribed by Rosh and Tur.
+- **HE** — אפשר היה לומר ״על נטילת ידיים״ מפני שלא חילקו חכמים, וכן משמע מרשב״א. בעל ערוך השולחן מכריע כנוסח המפורש ברא״ש ובטור.
+- **EN** — There is a case for saying Al Netilat Yadayim because the Sages’ enactment applies uniformly, as Rashba appears to hold. The Aruch HaShulchan adopts the wording expressly prescribed by Rosh and Tur.
 
 ## סעיף 20 / Se’if 20
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקינוח במקום נטילה אמור כשרוצה להתפלל עתה או שזמן קריאת שמע עומד לעבור. אם עדיין אינו מתפלל, ישתדל להשיג מים עד זמן תפילה. אפשר לברך את ברכות השחר לפני הנטילה, שסתם ידיים כשרות לברכה והנטילה נתקנה לקריאת שמע ולתפילה.**
-- **EN** — **Cleaning in place of washing applies when one is about to pray or the time for Shema is about to pass. If one is not yet praying, try to obtain water by prayer time. The morning blessings may be recited before washing, since hands of unspecified cleanliness are valid for blessings and washing was instituted for Shema and prayer.**
+- **HE** — **יתפלל בקינוח הידיים כשמתפלל עתה או שזמן קריאת שמע עומד לעבור. כשיכול להמתין, ישיג מים עד התפילה. סתם ידיים כשרות לברכות השחר בלי נטילה, שנתקנה לשמע ולתפילה.**
+- **EN** — **Clean the hands without water if praying now or if the time for Shema is about to pass. When there is time to wait, obtain water before prayer. The morning blessings require no prior washing unless the hands are known to be unclean. The washing was instituted for Shema and prayer.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — כשיודע שידיו אינן נקיות, כגון שקם לאחר ששכב בלא בגדים, לא יזכיר את השם עד שינקה אותן. כשאין מים, ינקה בצרור או בכיוצא בו ויברך בלי להמתין למים. ״מודה אני״ נוהגים לומר מיד בקימה אף בידיים שאינן נקיות, שאין בו שם וכינוי.
-- **EN** — If one knows the hands are unclean, for example after lying down unclothed, clean them before uttering a divine name. If water is unavailable, clean them with a pebble or the like and recite the blessings without waiting for water. The custom is to say Modeh Ani immediately on rising even with unclean hands, since it contains neither a divine name nor a substitute for one.
+- **HE** — ביודע שידיו אינן נקיות, כגון ששכב בלי בגדים, ינקה קודם הברכות במים, ובאין מים בצרור. ״מודה אני״ אומרים מיד בקימה אף בידיים שאינן נקיות, שאין בו שם או כינוי.
+- **EN** — If the hands are known to be unclean, as after lying down unclothed, clean them with water, or with a pebble if water is unavailable, before saying the blessings. The custom is to say Modeh Ani upon rising even with unclean hands, since it contains neither a divine name nor a substitute for one.
 
 ## סעיף 21 / Se’if 21
 
@@ -968,8 +966,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הפושט גרביים אינו צריך נטילה, שהם כשאר בגדים. יש מוסיפים שההולך בין המתים בבית הקברות ירחץ קודם שיתפלל שם ובצאתו. מנהגנו שגם מלווי המת העומדים בתוך ארבע אמות למיטה נוטלים ידיהם.
-- **EN** — Removing stockings does not require washing, since they are like other garments. Some add that one who walks among the dead in a cemetery washes before praying there and on leaving. Our custom is that those accompanying the deceased who stand within four amot of the bier also wash.
+- **HE** — הפושט גרביים אינו צריך נטילה, שהם כשאר בגדים. יש מוסיפים שההולך בין המתים בבית הקברות ירחץ קודם שיתפלל שם ובצאתו. במנהג המתואר גם מלווי המת העומדים בתוך ארבע אמות למיטה נוטלים ידיהם.
+- **EN** — Removing stockings does not require washing, since they are like other garments. Some add that one who walks among the dead in a cemetery washes before praying there and on leaving. In the custom the Aruch HaShulchan records, those accompanying the deceased who stand within four amot of the bier also wash.
 
 ### טעם הדין / Rationale
 
