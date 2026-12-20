@@ -61833,3 +61833,54 @@
 
 - **HE** — מלוה בריבית לאינו יהודי הרגיל אצלו שלא יפסידו לאחר. לחדש, רק אם מוותר על ריבית השבוע או מוסיפה לשמחת יום טוב. מותר ליטול ערבות להלוואה שלאחר החג. שולחני העוסק בקביעות בהלוואה וחילוף אינו עושה אלא בהפסד.
 - **EN** — Lending on interest to a regular non-Jewish borrower is allowed lest the borrower go elsewhere. For a new borrower, waive that week’s interest or spend it on added festival enjoyment. One may take a guarantor for a post-festival loan. Professional moneylending and exchange are prohibited except to prevent loss.
+
+# Orach Chaim — סימן 540
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בניין גמור אסור בחול המועד אף מעט ולצורך דירה. המחבר מסתפק בנשרף ביתו במועד ויכול לבנות ולדור בו מיד, ונוטה לאסור מפני הפרסום וריבוי הטרחה. במקום סכנה מותר כדרכו.**
+- **EN** — **Full-scale construction is prohibited on Chol Hamoed even in a small amount or where housing is needed. The author considers a house that burned during the festival and could be rebuilt for immediate use, and inclines to prohibit due to conspicuousness and great effort. Work to address danger may be done normally.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גדר גינה או כותל בין חצרות שנפרץ מתקנים מעשה הדיוט כגון אבנים בלי טיט או מחיצת קנים. למחבר בתנאי שלא היה יכול להקדים. מעקה לגג או למרפסת עושים מעשה הדיוט אף אם היה יכול להקדים, משום מצוה וקצת סכנה.**
+- **EN** — **A breached garden fence or dividing courtyard wall may be repaired unprofessionally, with unmortared stones or a reed fence. The author limits the repair to work that could not be done earlier. A roof or balcony railing may be made unprofessionally even if it could have been installed earlier, because of the mitzvah and some danger.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותל הסמוך לרשות הרבים נפל וחוששים לגנבים, בונה כדרכו אם אין די במעשה הדיוט. כותל נוטה שאפשר לתמוך בלי סכנה אינו סותר. בחשש סכנה חייב לסתור ומותר לבנות כדרכו שלא יימנע מלסתור, אף בחצר ומבוי. בגינה שאפשר להימנע מלהיכנס אין המחבר מחשיב סכנה.**
+- **EN** — **A fallen wall facing the public domain may be rebuilt normally when theft is feared and a simple repair is insufficient. Do not demolish a leaning wall if it can be supported without danger. If dangerous, it must be demolished, and rebuilding normally is allowed so as not to deter demolition, even facing a yard or alley. The author finds no danger in a garden one can avoid.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להסיר גבשושית בגג בלי טרחה ולסתום סדקים ביד וברגל, לא בכלי אומנות. יש מתירים להעמיד סולם ולטוח את כל הגג לצורך המועד, והמחבר אוסר משום טרחה רבה.**
+- **EN** — **One may remove a bump on a roof if it entails little effort and fill cracks by hand or foot, without professional implements. Some allow using a ladder and plastering the whole roof for the festival. The author prohibits due to the effort.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתקנים ציר, חור ציר, קורה, מנעול ומפתח מעץ או ברזל כדרכם כשהבית נותר חשוף, אף שנשברו מקודם אם לא דחה תיקונם בכוונה. בחשש גנבים גם תוקע משקוף במסמרים.**
+- **EN** — **Repair wood or iron door pivots, sockets, beams, locks and keys in the usual way when the home would remain exposed, even if they broke earlier, provided the repair was not deliberately deferred. A doorframe may also be nailed in place if theft is feared.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצורך המועד מותר לעשות אבוס או ספסל מעשה הדיוט, ולא מעשה אומן אלא בדבר האבד או צורך אוכל נפש. מתקנים ומעמידים ריחיים ואמת מימיהם וכל צרכי גלגלם, שקלקולם תדיר. מחדדים סכין. נשבר וצריך אחר, עושה אף כשיכול לשאול, אם לא דחה בכוונה. יש לו אחר, לא יעשה.**
+- **EN** — **For festival use one may make a feeding trough or bench by unskilled work. Skilled work is reserved for preventing loss or preparing food. Repair and set up millstones, their watercourse and wheel parts, since these need regular repair. Sharpening a knife is allowed. If it breaks and a replacement is needed, make one even if another can be borrowed, provided the work was not deliberately deferred. If he has another knife already, do not make one.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עושים תנור, כיריים וכלי בישול אם יהיו ראויים לשימוש במועד, וכן תנור חימום בקור. מותר לבנות או לטוח טפילה סביב תנור כדי לשמור חומו. המחבר מפרש שמותר בין שהיא הכרחית ובין שרק משביחה, כל שהתנור ישמש במועד.**
+- **EN** — **Make ovens, stoves and cookware if they can be used during the festival, and a heater in cold weather if it can be used then. One may plaster around an oven to retain heat. The author permits this whether essential or merely improving the baking, provided the oven will be used on the festival.**
