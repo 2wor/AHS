@@ -61486,3 +61486,40 @@
 
 - **HE** — אם אינו מאמינו מניח בבית הסמוך, ואם חושש לגניבה יעביר לחצר אחרת. אין לו מקום אחר, יביא לביתו בצינעה בלבד.
 - **EN** — If he does not trust the artisan, leave them in a nearby house. If theft there is feared, move them to another yard. If there is nowhere else, bring them home privately.
+
+# Orach Chaim — סימן 535
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מעבירים דירה בחול המועד לחצר אחרת מפני טרחה וביטול שמחת החג. בתוך אותה חצר מותר. בירושלמי לפי הטור מעבר משלו לשלו או מאינו שלו לאינו שלו הותר מכעורה לנאה, ומאינו שלו לשלו אף מנאה לכעורה, שנוח לו בשלו.**
+- **EN** — **Do not move house into another courtyard on Chol Hamoed, since the effort detracts from festival enjoyment. Moving within a yard is allowed. Under Tur’s reading of the Yerushalmi, one may move from a poorer to a better dwelling where both are his or both rented, and from another’s dwelling into his own even if it is poorer, since he is more at ease in his own place.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם ולגרסה שלפנינו בירושלמי אסור בין חצרות אף מכעורה לנאה. הרמב״ם השמיט מעבר לתוך שלו, ובית יוסף התיר.
+- **EN** — Under Rambam and the extant Yerushalmi, moving between courtyards is prohibited even from a poorer to a better apartment. Rambam omits the allowance for moving into one’s own home, which Beis Yosef accepts.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפנים סחורה וכלים שאינם לצורך המועד דרך רשות הרבים. דרך פתחים בין החצרות מותר אף בכמה חצרות, ויש מתירים מבית לבית סמוך במבוי. מחשש גניבה מותר להעביר למקום שמור אף דרך רשות הרבים ומעיר לעיר, כדבר האבד. בלי הפסד אין טורחים אפילו להעביר ממון מעיר לעיר.**
+- **EN** — **Do not move merchandise or goods unneeded for the festival through a public domain. Moving through openings linking courtyards is allowed, even across several, and some allow moving between adjacent houses on an alley. Where theft is feared, move things to safety even through the public domain or to another town, as prevention of loss. Without loss one may not even move money to another town.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למחבר היתר מעבר דרך פתחים בין חצרות מתאים לכלים וסחורה, ובפינוי הדירה הטרחה קיימת גם בלי רשות הרבים, אף שלשון הפוסקים אינה מורה כן. בהכרח מתירים לפי ראות המורה.
+- **EN** — The author applies the allowance for openings between courtyards to merchandise and goods. Moving a residence is onerous even without a public route, though the wording of the authorities does not suggest his distinction. Where moving is necessary, the deciding authority assesses the case.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זבל שבחצר מסלק לצדדים, ולא מוציא. נתרבה עד שהחצר כרפת, מותר להוציא לאשפה.**
+- **EN** — **Move dung in the yard aside without removing it. If it builds up until the courtyard resembles a stable, it may be taken to the refuse heap.**
