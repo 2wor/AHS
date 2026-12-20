@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 461
+- **Target:** Orach Chaim, Siman 462
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–460 passed editorial and structural review, totaling 5883 se’ifim.
+- **Review status:** Simanim 1–461 passed editorial and structural review, totaling 5896 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 461 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 462 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1037,3 +1037,5 @@ Siman 458 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 459 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked temperatures and workflow, competing mil measures, idle intervals and fermentation signs, equipment, and Yom Tov cleanup. Next is Orach Chaim 460:1.
 
 Siman 460 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked intent, eligible workers and supervision, dough scraps, designs, thickness and fillings. Next is Orach Chaim 461:1.
+
+Siman 461 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Checked oven preparation, baking surfaces and endpoint, soaking and cooking, and joined, folded or swollen matzos. Next is Orach Chaim 462:1.

@@ -55627,3 +55627,96 @@
 
 - **HE** — **אין ממלאים בצק בבשר וביצים אף בדיעבד, שמעכבים אפייה וליחתם עם המים מזרזת חימוץ. זרעונים אף שלמים מותרים בדיעבד שאין מעכבים אפייה, והט״ז אוסר גם בדיעבד.**
 - **EN** — **Dough filled with meat or eggs is forbidden after the fact because the filling delays baking and its moisture hastens fermentation when mixed with water. Seeds, even whole, are permitted after the fact because they do not delay baking. Taz is stringent even after the fact.**
+
+# Orach Chaim — סימן 461
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תנור חמץ טעון ליבון בכל שטחו ושפתו בגחלים עד ניצוצות. שלהבת בלבד אינה מספיקה. צריך לכוון להכשיר, שאם לא כן אין משגיחים על כל השטח. בדיעבד אחר כמה היסקים בלי כוונה יש להתיר, ולא בהיסק אחד.**
+- **EN** — **A chametz oven requires firing with coals over the entire surface and lip until sparks fly. Flames alone do not suffice. Fire it specifically for kashering so all areas receive attention. If matzah was already baked after repeated firing without that intent, it can be permitted, but one such firing is insufficient.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מעיקר הדין אופים בהיסק הכשר עצמו. נהגו לצנן ולהסיק שנית, שמא יהנה משריפת חמץ בעין לאחר האיסור, או ימעט בהיסק כדי שלא תיחרך המצה.
+- **EN** — By strict law the kashering fire can bake the matzah. The custom lets the oven cool and fires it anew, lest actual chametz burned after the cutoff contribute heat, or the baker use insufficient heat to avoid charring the matzah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לעשות רצפה חדשה לתנור בעובי אצבע, ואין צריך להכשיר את הרצפה הישנה בהיסק. היסק האפייה מכשיר את פנים הדפנות והתקרה בשלהבת, אבל אינו מכשיר לשימוש את גבי התנור וצדו החיצון.**
+- **EN** — **One may install a new oven floor a fingerbreadth thick without firing the old floor. The baking fire’s flames suffice for the inner walls and ceiling, but do not kasher the outside or top for use.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אופה על כלי חרס חדש המוסק מלמטה או במחבת יבשה, מחמם היטב לפני נתינת הבצק. אם הניח קודם החימום מחמירים אף בדיעבד אלא כשאין פת אחרת. אין מניחים מצה על נייר בתנור, ובדיעבד מותר בנייר דק.**
+- **EN** — **When baking on a new earthenware plate heated below or in a dry pan, heat it well before placing the dough. If he placed the dough before heating, be stringent even after the fact unless no other bread is available. Do not place matzah on paper in an oven, but thin paper does not invalidate after the fact.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראוי למחות באפייה ברמץ או בחמה, שמא תחמיץ קודם שתיאפה. אפה ברמץ מותר ויוצא ידי מצוה. אפה בחמה מותר באכילה בדיעבד, אך אינו יוצא, שאפיית שמש אינה עושה לחם עוני.**
+- **EN** — **It is proper to prevent baking in hot ashes or sunlight lest the dough ferment before it bakes. If baked in ashes, it may be eaten and fulfills the mitzvah. If baked in sunlight, it may be eaten after the fact but does not fulfill the mitzvah, since sun-baked dough does not count as poor bread.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טרוקנין מבלילה רכה שנאפית בגומה בקרקע הכירה כשרים למצה לכתחילה, שזה לחם עוני. אף שבדרך כלל אין המוציא בלא קביעות, בפסח אכילתם קביעות ומברך המוציא וברכת המזון.**
+- **EN** — **A thin batter baked in a hollow in the hearth qualifies initially as mitzvah matzah because it is poor bread. Usually Hamotzi requires making a meal of it, but its Pesach use constitutes such a meal, with Hamotzi and Birkas Hamazon.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצה שאין חוטי בצק נמשכים כשפורסה כשרה, אפילו נפרכת בטלטול. כשחוטים נמשכים היא בצק. קרימת הפנים או אצבע שאינה נדבקת הן סימנים. אין להוציא ולהחזיר לפני גמר האפייה בשיעור זה, ויש אוסרים מיד אם הוציאה מוקדם. בספק יש מחמירים ויש מקילים. בודקים חוטים בחם, וקרימת פנים ניכרת גם בצונן.**
+- **EN** — **Matzah with no dough strands when broken is valid even if it crumbles when moved. Pulling strands show the dough is unbaked. A formed surface or a finger that does not stick gives an indication. Do not remove and return it before it reaches this stage. Some hold that premature removal prohibits immediately. In doubt some are stringent and others permit. Test for strands while hot. A formed surface can be seen cold.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זקן, חולה או מי ששיניו מקולקלות יוצא במצה שרויה שלא נימוחה. המבושלת פסולה אף שלא נימוחה, ולכן לא ישרה בכלי ראשון ובכלי שני יחמיר אם אין צורך. יש מגבילים למים ולא ליין אלא בהכרח, ויש מתירים גם יין ורוטב שאינם חמי כלי ראשון. היכול לאכול יבש לא ישרה.**
+- **EN** — **An elderly or ill person, or someone with impaired teeth, can fulfill the mitzvah with soaked but undissolved matzah. Cooked matzah is invalid even intact, so do not soak in a primary vessel and avoid a secondary vessel unless needed. Some require water and allow wine only if necessary. Others accept wine or gravy so long as it is not hot from a primary vessel. Someone who can eat matzah dry should not soak it.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצה וחמץ שנאפו בתנור אחד אינם אוסרים משום ריח פת. אם נגעו, מסיר במקום המגע כדי נטילה בעובי אצבע. באפו במחבת אחת או על רובד אחד, לרבות תנור שכולו אבן אחת, המחבר אוסר את כל המצה משום בליעת המשטח.**
+- **EN** — **Matzah and chametz baked in one oven are not prohibited by bread aroma. If they touched, remove a fingerbreadth at the contact point. When baked in the same pan or on the same surface, including a single-stone oven, the author prohibits the whole matzah because of the surface’s absorption.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצה כפולה ודבוקה ממש בתנור אסורה כולה בפסח, ושאר המצות מותרות. לפני פסח מסיר את מקום הדיבוק, והעיקר שאין צריך שישים נגדו. בסמוכות שאינן דבוקות אין חשש, ויש מחמירים בכפולה שלא קרמו פניה. נגעה בחברתה במקום הכפל אוסרת כדי נטילה, ובמקום אחר אינה אוסרת.**
+- **EN** — **A matzah folded and firmly stuck in the oven is wholly prohibited during Pesach. Others in the oven remain permitted. Before Pesach remove the attached portion, without needing sixty to one under the principal ruling. Layers that lie close without sticking raise no concern, though some forbid a folded matzah if its surface did not set. Contact at the fold prohibits a local layer of the other matzah, and contact elsewhere does not.**
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה מדוע דיבוק אוסר כשעובי המצה פחות מטפח, ומציע שמסורת הקדמונים היא שהאש אינה שולטת היטב בין גושי בצק דבוקים. להלכה אינו משנה מדבריהם.
+- **EN** — The author asks why a stuck fold prohibits when the total thickness is less than a tefach. He suggests that earlier authorities had a tradition that heat does not properly reach between adhered pieces of dough. He retains their ruling in practice.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מצה נפוחה באמצע אסורה, וקרום רגיל מותר. הט״ז אוסר כשהמצה התרוממה כהר ולא כשנפרדה לשכבות מחמת חוסר ניקוב. המגן אברהם אוסר גם חלל גדול באמצע. אין לאסור מצות אחרות. במצות דקות שבמקומו לא אסרו נפיחות, ובדיבוק מסירים מעט סביבו ומשליכים בלי שריפה.**
+- **EN** — **Rema forbids a matzah swollen at the center but allows its ordinary surface crust. Taz prohibits when it rose like a mound, but not when layers separated from insufficient perforation. Magen Avraham also prohibits a large hollow swelling. Other matzos remain permitted. The author’s community did not forbid swelling in thin matzos, and for adhesion removed a little around the stuck part and discarded it without burning.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שתי מצות שוכבות זו על זו לפני שנאפו אסורות ככפולה. לכתחילה אין מניחים שייגעו בעודן לחות. בדיעבד אם נדבקו זו לזו ושתיהן נוגעות בתחתית התנור, מותר, שחום התנור אופה אותן מלמטה.**
+- **EN** — **Two matzos lying on top of one another before baking are prohibited like a folded matzah. Initially do not let damp matzos touch. If they adhered after the fact and both touched the oven floor, they are permitted because the heat reaches them from underneath.**
