@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 514
+- **Target:** Orach Chaim, Siman 515
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–513 passed editorial and structural review, totaling 6446 se’ifim.
+- **Review status:** Simanim 1–514 passed editorial and structural review, totaling 6465 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 514 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 515 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1151,3 +1151,5 @@ This session drafted and checked 300 distinct new se’ifim, Orach Chaim 489:12�
 The existing continuation was verified active for December 20, 2026 at 16:44:54 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 513:5 and uses the 300-entry checkpoint.
 
 Siman 513 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled preparation and laying across consecutive holy days, mixtures and their exceptions, evidence of laying time, and the distinctions between unlaid eggs and hatched chicks. Next is Orach Chaim 514:1.
+
+Siman 514 is complete. All 19 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled extinguishing for food versus indirect extinguishing, shortening candles and trimming wicks, and same-day synagogue lighting and preparation. Next is Orach Chaim 515:1.

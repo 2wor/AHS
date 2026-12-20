@@ -60089,3 +60089,143 @@
 
 - **HE** — **שחט תרנגולת ביום טוב ומצא ביצים גמורות בתוכה, מותרות אף אחר שבת, שהן כאיבריה ולא נגמרו בשלמות כביצה שיצאה. אפרוח שבקע ביום טוב אסור, וכן ביום טוב שאחר שבת אם בקע בשבת. אינו כעגל המוכן אגב אמו, שהאפרוח בקליפתו אינו ראוי אפילו לכלב. למחבר איסור הכנה ליום הבא מדרבנן כמו בביצה, ולט״ז יש צד דאורייתא.**
 - **EN** — **Fully formed eggs found inside a hen slaughtered on Yom Tov are permitted even after Shabbos. They count as part of the hen and are not fully mature like laid eggs. A chick hatched on Yom Tov is forbidden, as is one hatched on Shabbos for the following Yom Tov. Unlike a calf prepared through its mother, a chick inside its shell is unfit even for a dog. The author treats preparation for the next day as rabbinic as with an egg. Taz considers a Torah prohibition.**
+
+# Orach Chaim — סימן 514
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כיבוי הותר לצורך אוכל נפש ממש, כצלייה על גחלים, ושלא לצורך אוכל נפש אסור מן התורה. במכשיר שאי אפשר היה להקדימו הלכה כרבי יהודה, ואין מורין כן בגדרים שבסימן תק״ט. בית יוסף נמשך אחר הרמב״ם המחמיר למעשה והרמ״א אחר הטור.**
+- **EN** — **Extinguishing is permitted for direct food preparation, such as roasting on coals. Without a food need it is forbidden by Torah law. For a preparatory aid that could not be made in advance, the law follows Rabbi Yehudah, subject to the limits on instruction in Siman 509. Beis Yosef follows Rambam’s practical stringency and Rema follows Tur.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף אין מכבים דליקה להצלת ממון בלי סכנת נפשות, אף שרואה ביתו נשרף. אין מכבים בקעת שלא יעושן בית או תבשיל ואף לתשמיש. כשיאבדו מאכלי הסעודה יש דין מכשירין, ואף למחמירים המחבר אינו מוחה ביחיד העושה לעצמו לפי ההיתר שבסימן תצ״ה.**
+- **EN** — **Beis Yosef forbids putting out a fire to protect property without danger to life even while one’s house burns. Do not extinguish a firebrand to prevent smoke in the house or dish, or for marital relations. Where the meal’s food would be lost, the case involves preparatory aids. Even on the strict approach, the author does not require intervening if an individual acts privately under the allowance in Siman 495.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מכבים כשאי אפשר לבשל או להציל קדרה בדרך אחרת, וכן כשהבית יישרף ולא יוכל לאכול במקום אחר ויפסיד סעודתו. יש מקום אחר, אסור משום הפסד ממון בלבד. כשהותר ישליך הבקעת לחוץ ותכבה מאליה, ולא יכבנה במים. כיבוי לתשמיש אסור לשיטתו, והרוקח מתיר כמכשירין.**
+- **EN** — **Rema allows extinguishing when the pot cannot be cooked or saved otherwise, or when the house would burn and there is nowhere else to eat, causing loss of the meal. If there is another place, do not extinguish merely to prevent financial loss. When permitted, throw the firebrand outside to go out on its own instead of dousing it. Extinguishing for marital relations remains prohibited on his view, while Rokeach allows it as preparatory.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מטים נר להרחיק שמן מן הפתילה. לט״ז מותר להמעיט את האור לרגע כדי להוציא יותר פתילה ולהגדיל את האור בהמשך, בלי לכבות לגמרי. כך מתיר המחבר את המנהג להוריד ולהעלות את בית הפתילה בפמוטות.**
+- **EN** — **Do not tilt a lamp to move oil away from the wick. Taz permits briefly reducing the light to draw out more wick and increase it afterward, provided it does not go out. The author applies this to the customary lowering and raising of the wick holder in lamps.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מעבירים פתילה מנר דולק לנר אחר, שלרוב היא נכבית מיד, אבל אם רק נתמעט אורה מותר. מותר להוסיף פתילות לנר או להטות אליו שמן להרבות בעירה אף על פי שיכבה מהר יותר, שפעולתו הבערה ואינו מכבה בידיים.**
+- **EN** — **Do not transfer a wick from a lit lamp to another because it usually goes out immediately. If its light merely diminishes, it is allowed. Add wicks or tilt oil toward the wick to increase burning even if it will go out sooner, since the act is kindling and extinguishing is indirect.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מחממים נר שעווה או חלב כדי להדביקו לשולחן או למעמד, משום חשש מירוח, ובשפשוף יש מירוח עצמו. מותר לכפול את הנר כדי שידלק במהרה.**
+- **EN** — **Do not heat a wax or tallow candle to attach it to a table or stand, because it may involve smoothing. Rubbing to attach it is itself smoothing. One may fold the candle so it burns faster.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף יכול להניח סביב נר שעווה מונע בעירה לפני הדלקתו, כדי שיכבה כשיגיע אליו. יש מתירים אף אחר ההדלקה משום כיבוי עקיף כל עוד אינו מחשיך את האור.**
+- **EN** — **Beis Yosef allows placing a barrier around a wax candle before lighting so it goes out upon reaching it. Some also allow doing so after lighting as indirect extinguishing, provided the light does not dim.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות גרם כיבוי שאינו ממעט את האור עתה מותר, ולכן מתירים לחתוך חלק מן הנר מלמטה. הרא״ש אוסר גם כשאינו מחשיך מיד אלא מקצר את משך הבעירה. הוספת פתילות מותרת מפני שפעולתו הבערה.
+- **EN** — Tosafos allow indirectly extinguishing where it does not dim the light now, and therefore allow cutting the bottom off the candle. Rosh prohibits this even when it only shortens the burn. Adding wicks is different because the act constitutes kindling.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שבית יוסף מחמיר כרא״ש גם במניעה חיצונית סמוך לנר דולק. המגן אברהם והט״ז מחלקים בין פגיעה בגוף הנר לבין דבר הניתן סביבו. למחבר עיקר החילוק בין גרימה אצל הנר לגרימה מרחוק.
+- **EN** — The author reads Beis Yosef as following Rosh even for an external barrier close to a lit candle. Magen Avraham and Taz distinguish altering the candle itself from placing something around it. The author instead distinguishes causing extinction near the candle from doing so at a distance.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א נוהגים לקצר נר שעווה באש ולא בסכין שמתקנת כלי, ולהניח סביבו מונע בעירה גם לאחר שהודלק. יש מצריכים ששני החצאים יידלקו, ויש מתירים כשהכוונה רק לקצר בעירה אף אם לא יידלקו שניהם. מותר להעמיד נר דולק בחול או בטיט עמוק שיכבה בהגיעו לשם, שאינו ממעט אורו עתה.**
+- **EN** — **Rema records the custom of shortening a wax candle with fire, since a knife would make an implement, and permits placing a barrier around it even after lighting. Some require both halves to light. Others allow it when the purpose is only to shorten the burn even if both do not light. A lit candle may be set in sand or deep mud so it goes out when it reaches them, since its light is not diminished now.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר להעמיד נר במקום שהרוח עשויה לבוא ולכבותו כשאין רוח עתה, ואסור כשהיא כבר נושבת. יש אוסרים גם עתה מחשש שיניח בשעת רוח, והמחבר מכריע כרמ״א.**
+- **EN** — **Rema allows putting a candle where a wind may later extinguish it when there is no wind at present, but not when it is already blowing. Some prohibit even in still air lest one do it when windy. The author follows Rema.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שכבה ורוצה להדליקו היום, מותר להסיר ראש פתילתו, וטוב ביד ולא בסכין, שגם בלא זה נדלק ואין תיקון גמור. בנר דולק מותר להסיר פחם. לט״ז אין להסירו בכלי שמסיר גם מן הפתילה. יש מפרשים שמותר להסיר פחם בכלי אבל לא ראש פתילה אף ביד, והמחבר דוחה פירוש זה.**
+- **EN** — **If a lamp went out and will be relit that day, one may trim its wick, preferably by hand. It could be lit without trimming, so this is not full repair. One may remove char from a burning oil wick. Taz bars a tool because it takes some wick too. Some allow a tool for the char but prohibit removing the tip even by hand. The author rejects that reading.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנרות שעווה וחלב נהגו שלא למחוט פתילה ביד וכל שכן בכלי, שנוטל מגוף הפתילה ועלול לכבות. מותר להטותה מעט שייפול האפר. יש מתירים ביד כשאין מתכוון ואין הכיבוי ודאי, והרשב״א מתיר אף בכלי.**
+- **EN** — **The custom avoids snuffing the tip of a wax or tallow candle, whether by hand or with a tool, since this takes part of the wick and can extinguish it. One may tilt it slightly to let ash fall. Some allow using fingers because any trimming or extinguishing is unintended and not inevitable, and Rashba permits even a tool.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נותנים נר על אילן אפילו מערב יום טוב שמא ייטול מן האילן או יעלה עליו. אין יוצרים בית קיבול בנר חרס רך, מוציאים קש שהושם לתמיכה בעשייתו, או מפרידים כלים שחוברו בשעת עשייה, שאלה גמר כלי. נתחברו לאחר מכן במקרה, מותר להפריד.**
+- **EN** — **Do not place a candle on a tree even before Yom Tov lest one use or climb the tree to retrieve it. Do not form the cavity of a soft clay lamp, remove straw placed to support it during manufacture, or separate vessels joined in manufacture, since these actions finish a vessel. If joined afterward by chance, they may be separated.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חותכים פתילה לשניים אלא כשצריך שני נרות, מניח שני קצותיה בנרות ומדליק באמצע. אין קולעים או מתירים קליעת פתילה ונר ואין מהבהבים פתילה, משום בניין, סתירה ותיקון. אפשר למעכה ביד להקשותה, ולשרות בשמן בלי נר דולק. בנר דולק ממעט שמנו, ולרא״ש אסור אף בלי למעט את האור, ובשבת אסור לכל הדעות.**
+- **EN** — **Do not divide a wick unless two lamps are needed, the ends are placed in the two lamps and the wick is lit in the middle. Do not braid or unbraid a wick or braided candle, or singe a new wick, due to construction, dismantling or finishing. One may compress it by hand to stiffen it or soak it in oil without a burning wick. In a lit lamp this uses up oil. Rosh prohibits even if the light does not dim, and on Shabbos all views prohibit it.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שאריות שמן ופתילה מותרות אף משבת ליום טוב או מיום ראשון של ראש השנה לשני, שגופן היה בעולם, והקלות בהדלקתן אינה הכנה גמורה.**
+- **EN** — **Rema allows leftover oil and wick even from Shabbos to Yom Tov or from the first day of Rosh Hashanah to the second. The items already existed, and easier lighting is not substantial preparation.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך ״להדליק נר של יום טוב״ משום עונג ושמחה, והנשים מברכות שהחיינו בהדלקה. טוב לברך קודם ההדלקה ביום טוב, שהדלקה מותרת גם אחרי קבלת היום, ואין צורך בכיסוי עיניים כבשל שבת.**
+- **EN** — **Say Lehadlik Ner Shel Yom Tov for enjoyment and rejoicing. Women customarily say Shehecheyanu at lighting. Prefer to bless before lighting on Yom Tov because kindling is still permitted after accepting the day, so there is no need to cover the eyes as on Shabbos.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים לכסות גחלים באפר מחשש כיבוי. נהגו להקל בלילה כדי למצוא אש בבוקר, שהכיבוי אינו מכוון או ודאי ומלאכה שאינה צריכה לגופה. מן הבוקר לערב אסור.**
+- **EN** — **Some prohibit covering coals with ash because it may put them out. The custom allows it at night to have fire in the morning, because extinguishing is unintended, uncertain and not needed for itself. Do not do so in the morning for the evening.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שאין בו צורך כלל אסור, אבל תוספת אור לכבוד היום מותרת, ויש מפקפקים כשהכוונה להראות עושר. נרות בית הכנסת נהגו להתיר לכבוד הציבור, אף אחר מנחה של יום טוב שני כשנהנים מבעוד יום, והרשב״א אוסר. לא ירבה בלא שיעור, בפרט בהזכרת נשמות.**
+- **EN** — **A light with no purpose is forbidden, but additional light to honor the day is allowed. Some question lighting to display wealth. The synagogue custom allows lights for communal honor, even after Minchah on the second day if their benefit is that day, though Rashba prohibits. Do not light an excessive number, especially for memorial prayers.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מכינים פתילות ועששיות רק להדלקה בו ביום, ולא מעמידים נרות לצורך הלילה בלבד. בבית הכנסת מדליקים קודם שיבוא הציבור אם יבוא מבעוד יום.
+- **EN** — Prepare wicks and lamps only when they will be lit that day. Do not set up lights solely for the following night. In the synagogue one may light before the congregation arrives if they will come before nightfall.
