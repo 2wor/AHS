@@ -64682,3 +64682,29 @@
 
 - **HE** — לרמב״ם קוראים בחוקותי ומפטירים בתוכחות מעין הצרה אחר חצות, ומשמע שאין קוראים בשחרית כשעוסקים בבדיקה. לטור בשם הגאונים בשחרית בחוקותי והפטרת בצורת, ובמנחה ויחל ודרשו. מנהגנו בחוץ לארץ ויחל בשתיהן ודרשו במנחה, ואין בידינו לעשות הבדיקה כתקנה.
 - **EN** — Rambam assigns Bechukosai and prophetic admonition connected to the calamity to the afternoon, apparently omitting a morning reading because of the investigation. Tur cites the Geonim for Bechukosai and a drought haftarah at Shacharis, and Vayechal and Dirshu at Minchah. Outside Eretz Yisrael our custom is Vayechal at both services and Dirshu at Minchah, and the investigation can no longer be conducted with the same authority.
+
+# Orach Chaim — סימן 577
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שריבוי גשמים מקלקל הקרקע, החרישה או התבואה, מתריעים ומבקשים רחמים. בצרה דחופה שאין שהות לסדר בה״ב ואי אפשר לציבור לצום בכל יום בלי שיחלו, אין גוזרים סדר תעניות, אלא מתריעים בפה בכל יום ובכל תפילה בלי שופר.**
+- **EN** — **Where excessive rain damages the soil, prevents plowing or destroys crops, sound the alarm and seek mercy. In an urgent crisis with no time for an alternating fast schedule, and where daily fasting would sicken many, omit the fast series and cry out in every prayer each day without a shofar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תלמידי חכמים יחידים רשאים לצום ברציפות אם אין חשש שיחלו או ייחלשו עד שלא יוכלו להתפרנס ויצטרכו לבריות.
+- **EN** — Individual Torah scholars may fast on successive days if there is no concern that illness or weakness will leave them unable to earn a living and dependent on others.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התרעת הפה בסליחות אחר ״עננו ה׳ עננו״ שעל סדר האל״ף בי״ת, בתפילת ״יהי רצון״ שיכבשו רחמיך את כעסך, שתרחם על עמך שאינו יכול לקבל רוב טובה או רעה, ושיהא ריוח בעולם. מנהגנו בריבוי גשמים לומר נוסח זה בשומע תפילה בלבד בלי תענית.**
+- **EN** — **To cry out verbally, say the “Yehi Ratzon” after the alphabetical “Aneinu Hashem Aneinu,” asking that mercy overcome anger, that Hashem have compassion on His people who cannot bear an excess of good or harm, and that relief come to the world. For excessive rain our custom is this prayer in Shomea Tefillah alone, without fasting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין הציבור יכול בתעניות רצופות בשאר צרות דחופות, אך המחבר מצדד שאפשר לגזור בהן תענית אחת ומניח הדבר לעיון.
+- **EN** — Communities cannot sustain consecutive fasts in other urgent crises. The author suggests that one fast might still be decreed in those cases and leaves the point for consideration.
