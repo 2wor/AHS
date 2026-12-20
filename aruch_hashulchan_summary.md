@@ -61251,3 +61251,33 @@
 
 - **HE** — **בית דין בזמן הבית מעמיד שומרים במקומות טיול כדי שלא יתקבצו אנשים ונשים לאכול ולשתות ויבואו לעבירה. מזהירים גם בבית שלא יתערבו בשמחה זו, שלא יימשכו ביין, וכל שכן שלא ירקדו יחד.**
 - **EN** — **In Temple times the court stationed guards in recreational places to prevent mixed gatherings for food and drink that could lead to transgression. It also warned households against such mixed festivities, excessive wine and, all the more, mixed dancing.**
+
+# Orach Chaim — סימן 530
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — דרשות חז״ל אוסרות מלאכה בחול המועד. ״כל מלאכת עבודה״ נאמר ביום טוב עצמו, שאף דבר האבד ועשיית בגד או בית לצורך היום אסורים. בחול המועד חלק מהמלאכות מותרות, והכתוב מסר לחכמים לפרש מה מותר ומה אסור.
+- **EN** — The Sages derive a restriction on labor during Chol Hamoed. The ban on all work of labor applies to Yom Tov itself, including work to avert loss or to make a garment or house for that day. Some labor is permitted on Chol Hamoed, and Scripture left the distinction to the Sages.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות, רא״ש, נימוקי יוסף ורמב״ם איסור מלאכת חול המועד מדרבנן והדרשות אסמכתא. בירושלמי הטעם כדי שיעסקו בתורה. לרמב״ם המועד מקרא קודש וזמן חגיגה, ולא יעשוהו כחול גמור. העובר לוקה מכת מרדות.
+- **EN** — Tosafos, Rosh, Nimukei Yosef and Rambam treat Chol Hamoed labor restrictions as rabbinic and the scriptural derivations as support. The Yerushalmi explains that the time is for Torah study. Rambam points to its sacred convocation and festival offerings, so it cannot be treated like an ordinary weekday. A violator incurs disciplinary lashes.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ן, רשב״א, רשב״ם ורי״ף, מלאכה שאינה לצורך המועד או למניעת הפסד אסורה מן התורה. הלשון ״כל מלאכת עבודה״ רק בימים הראשונים והאחרונים מלמדת שבחול המועד האיסור אינו כולל הכול. הירושלמי יכול להתייחס למה שאסרו חכמים משום טרחה מרובה אף בדבר האבד.
+- **EN** — Ramban, Rashba, Rashbam and Rif treat labor unrelated to festival needs or preventing loss as forbidden by Torah law. “All work of labor” only on the full festival days implies that Chol Hamoed restrictions are narrower. The Yerushalmi’s rationale may concern rabbinic bans on excessive effort even to prevent loss.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכבדים חול המועד במאכל ומשתה ובגד נאה משל חול, ונוהגים במפת שולחן כל הימים. מצות שמחה ואסור להתענות. פת אינה חובה אך ראויה לכבוד היום. חכם שיש בידו מחזק איסור מלאכה, ואם אסר אף דבר האבד מפני פריצות במלאכות אין חכם אחר מתיר.**
+- **EN** — **Honor Chol Hamoed with food, drink and finer clothes than on weekdays. The custom keeps a tablecloth on throughout. Rejoicing applies and fasting is forbidden. Bread is optional but suits the honor of the day. An authority should uphold labor restrictions when able. If one prohibited even work to prevent loss because people disregarded the rules, another authority may not permit it for them.**
