@@ -55569,3 +55569,61 @@
 
 - **HE** — כשמצות של שני בעלים עלולות להתחלף בתנור אחד, או קמח בריחיים או בחנות, טוב שיאמרו ״כל מי שיגיע שלי לידו הרי הוא לו במתנה״, לצאת מחשש גזל. בלא אמירה מסתמא מוחלים בדיעבד.
 - **EN** — If matzos belonging to different owners may be exchanged in one oven, or flour at a mill or shop, preferably say that whoever receives his portion acquires it as a gift, avoiding concern about theft. Without a declaration, permission may be presumed after the fact.
+
+# Orach Chaim — סימן 460
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מוסרים לישת מצת מצוה ואפייתה לאינו יהודי, חרש, שוטה או קטן, שאינם עושים לשמה אף אם אמר להם. גם הטחינה צריכה לשמה, ונחלקו אם צריך גם משעת קצירה, כמבואר בסימן תנ״ג.**
+- **EN** — **Do not entrust kneading or baking mitzvah matzah to a non-Jew, a halachically deaf person, someone lacking legal capacity or a minor, as their actions do not supply the required intent even if instructed. Milling also requires intent, and authorities dispute whether it begins at harvest, as in Siman 453.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לאלו לסייע במלאכת מצת מצוה. כשאי אפשר בלי אינו יהודי, ישראל עומד עליו ואומר שיעשה לשם מצות מצה, וטוב שיסייע מעט. קטן עדיף, שעתיד להתחייב. לשיטת המצריכים לשמה דין זה במצת מצוה בלבד. שיטת הרי״ף והרמב״ם בדבר השימור שווה כל הפסח.**
+- **EN** — **These people should not assist with mitzvah matzah. If a non-Jew’s help is indispensable, a Jew stands over him, tells him to work for the mitzvah, and preferably does some of the work. A minor is preferable because he will become obligated. For those requiring mitzvah intent this applies only to mitzvah matzah. Rif and Rambam apply their guarding requirement throughout Pesach.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חרש כאן שאינו שומע ואינו מדבר. גדר שוטה ביו״ד א׳, וקטן עד שלוש עשרה שנה ויום אחד. הט״ז מתיר קטן המבין לשמה, והמחבר מצריך גדול. למחבר סומא ושיכור לא ילושו או יערכו אף לשאר הפסח, מחשש שלא יאספו או יעבדו היטב את הבצק.**
+- **EN** — **The deaf category here concerns one who neither hears nor speaks. See Yoreh Deah 1 for legal incapacity. A boy is a minor until thirteen years and one day. Taz permits a minor who understands the required intent, while the author requires an adult. The author also precludes a blind or intoxicated person from kneading or shaping even ordinary Pesach matzah, because the dough may not be collected or worked thoroughly.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצת מצוה אפשר על ידי שליח, אבל מצוה בעצמו יותר. הרא״ש השגיח, זירז וסייע בעריכה, וכן ראוי לעשות.
+- **EN** — An agent may prepare mitzvah matzah, but personal involvement is preferable. Rosh supervised, urged the workers on and helped shape the matzos. Such involvement is commendable.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלש אחר זמן האיסור מבטל בשעת הלישה את הפירורים שיפלו ואת הבצק שיידבק בכלים, קודם שיחמיצו. אחר העבודה מכבד את המקום, שפירורי בצק יכולים להתקבץ לשיעור חשוב. יש מצריכים ״יהיו הפקר״, והמחבר מקיים מנהג ״פירורים הפקר״, שגילוי דעת מספיק.**
+- **EN** — **When kneading after the cutoff, renounce at kneading the crumbs that will fall and dough that will stick to tools, before they ferment. Sweep after working, because dough crumbs can form a significant amount. Some require the phrasing “shall be ownerless.” The author accepts the customary “crumbs are ownerless,” as the intent suffices.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מציירים על מצה אפילו בדפוס ואף לנחתום, מפני השהייה והחימוץ. בדיעבד אם לא שהה, מותר. אין נוהגים עוד לסמן את מצות כהן, לוי וישראל. נקבים מהירים בגלגל רצויים, שהם עבודה בבצק ומונעים תפיחה.**
+- **EN** — **Do not make decorative designs on matzah even with a stamp or as an experienced baker, because the delay may cause fermentation. If done without delay the matzah is permitted. The practice of marking the three Seder matzos kohen, levi and Yisrael lapsed. Quick perforation with a wheel is preferred because it works the dough and keeps it from swelling.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים מצה בעובי טפח, שמא האש אינה שולטת במרכזה במהרה, ובדיעבד מותרת. פחות מטפח מותר מן הדין, ומנהגנו רקיקים דקים.**
+- **EN** — **Do not make matzah a tefach thick, lest heat fail to reach the center quickly. It is permitted after the fact. Less than a tefach is technically permitted, and the custom is to make thin wafers.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ממלאים בצק בבשר וביצים אף בדיעבד, שמעכבים אפייה וליחתם עם המים מזרזת חימוץ. זרעונים אף שלמים מותרים בדיעבד שאין מעכבים אפייה, והט״ז אוסר גם בדיעבד.**
+- **EN** — **Dough filled with meat or eggs is forbidden after the fact because the filling delays baking and its moisture hastens fermentation when mixed with water. Seeds, even whole, are permitted after the fact because they do not delay baking. Taz is stringent even after the fact.**
