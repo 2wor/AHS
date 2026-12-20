@@ -57107,3 +57107,38 @@
 
 - **HE** — לרמ״א נהגו לעשות שלוש מצות מעשרון זכר ללחמי תודה, לסמנן ולאפותן ולהניחן בסדרן. שינוי אינו מעכב, ונשברה אחת לוקחים אותה לאמצע. אין נוהגים כן עתה מחשש שהיית העיסה.
 - **EN** — Rema records making the three matzos from an issaron in remembrance of the todah loaves, marking, baking and placing them in order. A change does not invalidate, and a broken one is used in the middle. This practice is no longer followed because it may delay the dough.
+
+# Orach Chaim — סימן 476
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקום שנהגו לאכול צלי בליל פסח אוכלין, ומקום שנהגו לאסור אין אוכלין אף ממין שאינו ראוי לפסח, מחשש שייראה כאוכל קדשים בחוץ. איסור המנהג חל גם על זרעם, וכן מנהג מדינותינו בצלי על האש.**
+- **EN** — **Where custom permits roasted meat on Seder night, it may be eaten. Where it forbids it, even meat unfit for the Pesach offering is included because it may look like eating sacred meat outside its place. Descendants inherit the custom, and our communities observe it for meat roasted over a fire.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר יש להתיר צלי קדר בלי מים, וכן צלה ואחר כך בישל או בישל ואחר כך צלה, שכולם פסולים בפסח. האחרונים אוסרים צלי קדר ובישל ואחר כך צלה, אף בקדר, מפני שנקרא צלי. המחבר מפקפק בראייתם מאיסור עגל ועוף, שנתקבלו כל מיני בשר בצורת צליית הפסח, ומניח בצריך עיון.**
+- **EN** — **The author permits pot roasting without water and meat roasted then boiled or boiled then roasted, since none is fit for the Pesach offering. Later authorities prohibit pot roasts and meat boiled then roasted, including in a pot, because they are called roasts. The author questions their proof from veal and fowl, since all meats were included when roasted in the manner of the offering, and leaves the matter open.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף במקום שאוכלים צלי, אסור גדי או שה הצלוי כולו כאחד, שנראה כפסח ממש. אם נחתך, חסר אבר או שלק אבר אף במחובר, מותר באותו מקום. למחבר נראה שגם חסרון המעיים מתיר.**
+- **EN** — **Even where roast is eaten, a kid or lamb roasted whole is forbidden because it resembles the offering itself. Where roast is permitted it may be eaten if cut up, if a limb is missing, or if a limb was boiled even while attached. The author would also permit it if the entrails were removed.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דג וביצה צלויים מותרים, ולמחבר אין טעם להחמיר בביצה. כבד, טחול ומעיים בכלל בשר. כבד שנצלה להכשרה מותר אם אחר כך בישלו או טיגנו בשומן.**
+- **EN** — **Roasted fish and eggs are permitted. The author sees no basis to be strict about eggs. Liver, spleen and entrails count as meat. Liver roasted to prepare it may be eaten after cooking it in liquid or frying it in fat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא ירבה באכילה עד שאפיקומן יהיה אכילה גסה, ויזהר משתייה מרובה שמא יירדם קודם גמר הסדר. אוכלים ביצים זכר לאבלות ולחורבן, שיום ראשון של פסח חל ביום תשעה באב. יש נוהגים שלא לטבל אלא בשני טיבולי הסדר.
+- **EN** — Avoid eating so much that afikoman becomes forced eating, and avoid drinking so much that sleep interrupts the Seder. Eggs are eaten in remembrance of mourning and the destruction, as the first day of Pesach falls on the weekday of Tisha B’Av. Some observe only the two dippings of the Seder.
