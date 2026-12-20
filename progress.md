@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 489
+- **Target:** Orach Chaim, Siman 490
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–488 passed editorial and structural review, totaling 6127 se’ifim.
+- **Review status:** Simanim 1–489 passed editorial and structural review, totaling 6143 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 489 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 490 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1093,3 +1093,9 @@ Siman 486 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 487 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed festival prayer wording, Shabbos additions, errors and disputes, and the two practices for synagogue Hallel. Next is Orach Chaim 488:1.
 
 Siman 488 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed morning Hallel, interruptions, the Torah readings, the Musaf rain transition and omission of offering verses. Next is Orach Chaim 489:1.
+
+This session drafted and checked 300 distinct new se’ifim, Orach Chaim 456:3–489:11, against the pinned official Sefaria Hebrew Git blob `c9485f1b75d369b5cca43a0a97918d449de63f54`. Of these, 289 passed final siman QA and were published. Both GitHub main refs were verified at `3f336b0fdcd02c7f5def5cdff14f5788b0a36bb1`, with 6,127 published se’ifim. The local edition contains 6,138 including 489:1–11, which passed batch QA. Resume at 489:12 and review all 16 se’ifim before publishing Siman 489.
+
+The existing continuation was verified active for December 20, 2026 at 11:16:05 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 489:12 and uses the 300-entry checkpoint.
+
+Siman 489 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled which counts require days and weeks, twilight and intent, timing relative to prayer, meals and Kiddush, mistaken and missed counts, and the dates for new grain. Next is Orach Chaim 490:1.

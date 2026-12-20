@@ -57551,3 +57551,162 @@
 
 - **HE** — במוסף הציבור מזכיר גשם עד שהש״ץ מפסיק בתפילת טל, שאין מכריזים על הפסקת ברכת גשם. הציבור מפסיק במנחה, ובחול המועד מפסיק טל ומטר. אומרים פסוקי מוסף אחר ״מפי כבודך כאמור״, והשוכח אינו חוזר.
 - **EN** — At Musaf the congregation still mentions rain until the leader stops in the dew prayer, because one does not announce withdrawal of the blessing of rain. At Minchah the congregation stops mentioning it, and on Chol Hamoed stops requesting Tal Umatar. Say the Musaf verses after Mipi Chevodecha Ka’amur. Omission does not require repetition.
+
+# Orach Chaim — סימן 489
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליל שני של פסח מתפלל ערבית כליל ראשון ואחריה מתחיל ספירת העומר. ״וספרתם לכם״ מחייב כל אחד לספור בפיו ״היום יום אחד״ וכן הלאה, שלא כיובל המוטל על בית דין, ושלא כספירת זב וזבה שעיקרה ידיעת החשבון.**
+- **EN** — **On the second night of Pesach say Maariv as on the first and afterward begin counting the Omer. “You shall count for yourselves” requires each individual to count verbally, “Today is one day,” and so on. The Jubilee count is entrusted to the court, while the counts of a zav and zavah require keeping track of the days.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרוב הפוסקים הספירה בזמן הזה דרבנן זכר למקדש, שמן התורה מונים מקרבן העומר עד שתי הלחם. לפיכך אמימר מנה ימים ולא שבועות. ההגדה על ישראל שמנו חמישים יום עד מתן תורה נותנת טעם בדרך דרש, ועיקר התקנה זכר למקדש.
+- **EN** — Most authorities hold that counting today is rabbinic in remembrance of the Temple, since the Torah count ran from the Omer offering to the two loaves. Accordingly Ameimar counted days without weeks. The account that Israel counted fifty days until receiving the Torah offers a homiletic reason. The principal reason for the enactment is remembrance of the Temple.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ספירת שבעה שבועות תמימים מצות עשה בכל מקום ובכל זמן, ונשים ועבדים פטורים. לכסף משנה פסק כאביי ורבנן דבי רב אשי שמונים ימים ושבועות וחולקים על אמימר.**
+- **EN** — **Rambam rules that counting seven complete weeks is a positive Torah commandment in every place and era, with women and slaves exempt. Kesef Mishneh explains that Rambam follows Abaye and the scholars of Rav Ashi, who differ with Ameimar and count both days and weeks.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שעיקר הספירה למתן תורה, והקרבנות מורים על המעבר משעורים מאכל בהמה לחיטים מאכל אדם על ידי קבלת התורה. לכן העדר הקרבן אינו מבטל את המצוה לשיטה זו.
+- **EN** — The author suggests that the count leads to receiving the Torah. The offerings mark the change brought by receiving it, from barley, animal food, to wheat, human food. On this view the absence of the offerings leaves the mitzvah in force.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח בתחילת הלילה סופר כל הלילה. כל אחד סופר בעצמו בלשון המובנת לו, ויכול לשמוע הברכה מהש״ץ ולענות אמן. יש מתירים לצאת בשמיעת הספירה משום שומע כעונה בשם הרשב״א, והמחבר מפרש בדבריו שההיתר לברכה בלבד ופוסק כן.**
+- **EN** — **One who forgot at nightfall may count all night. Each person counts individually in a language he understands, and may hear the blessing from the prayer leader and answer Amen. Some cite Rashba as accepting listening to the count itself under the rule that hearing is like reciting. The author reads Rashba as permitting this only for the blessing and rules accordingly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סופר מעומד, שהספירה חשובה כתפילת העמידה, ואם ישב יצא. נשים פטורות ממצות עשה זו שהזמן גרמה, ומנהגן למנות בברכה כשאר מצוות כאלה שנוהגות בהן.
+- **EN** — Count standing because the count has the importance of the Amidah. Sitting suffices after the fact. Women are exempt from this time-bound positive commandment, and customarily count with a blessing as with other such mitzvos they observe.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מברך ״על ספירת העומר״ בלי שהחיינו, שמזכירים צער ביטול הקרבנות. מונה ימים בכל לילה ושבועות משבעה ואילך בכל לילה, כגון ״שמונה ימים שהם שבוע אחד ויום אחד״. למעלה מעשרים מקדים את המספר הקטן, ושינה יצא.**
+- **EN** — **Say Al Sefiras Ha’omer without Shehecheyanu, because the count recalls the loss of the offerings. Count days nightly and weeks every night from seven onward, for example, “eight days, which are one week and one day.” In Hebrew units precede the tens above twenty, but reversing them does not invalidate.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנה ימים בלבד יצא. מנה שבועות בלבד, למגן אברהם ולטור יצא, ויש חולקים ובפרט בסוף שבוע שלא הזכיר ימים כלל. יחזור לספור בלי ברכה, וכן בכל ספק בספירה.
+- **EN** — Counting days alone suffices. Counting weeks alone suffices for Magen Avraham and Tur, while others disagree, particularly at a full week when no days were mentioned. Count again without a blessing, likewise in any doubt about the count.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מונה עד ארבעים ותשעה, ואומר ״ימים״ עד עשרה ואחריו ״יום״, ואם שינה יצא. אחר כך מבקש שייבנה המקדש או שתוחזר העבודה. יש אומרים ״ה׳ יחננו״ מפני מ״ט תיבותיו, ויש מוסיפים תחינה בענייני סוד, שרבים מגדולי ישראל התנגדו לפרסומם, וכבר נתפשט המנהג.**
+- **EN** — **Count through forty-nine, saying yamim up to ten and yom thereafter. A change does not invalidate. Then pray for the Temple’s rebuilding or restoration of its service. Some say the psalm Yechanenu for its forty-nine words. Some add a prayer on mystical matters, whose public recitation many leading authorities opposed, though the custom has spread.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום מעונן שספרו מבעוד יום, אפילו בברכה, חוזרים בלילה בברכה. לכתחילה ממתין לצאת הכוכבים, ובדיעבד יצא בבין השמשות אחר השקיעה.**
+- **EN** — **If under heavy clouds they mistakenly counted before sunset, even with a blessing, count again with a blessing at night. Prefer to wait until stars emerge. Counting after sunset during twilight suffices after the fact.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבינו יצחק התיר בספק חשיכה משום ספק דרבנן ותמימות. תוספות דחו זאת, והפוסקים מצריכים לילה לכתחילה. מנהג המחבר לסמוך על בין השמשות רק בקבלת שבת, שיש מצוה להוסיף מחול.
+- **EN** — Rabbeinu Yitzchak allowed doubtful nightfall because the obligation is rabbinic in doubt and because the count should mark complete days. Tosafos reject this, and authorities require night initially. The author relies on twilight only when welcoming Shabbos, when it is a mitzvah to add to the holy day.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתפלל עם ציבור הסופר בבין השמשות והוא רגיל בלילה, יספור עמהם בלי ברכה ויתנה שאם ישכח בלילה יצא, ואם יזכור לא יצא ויברך ויספור. אפילו ענה אמן, אם כיוון שלא לצאת חוזר ומברך בלילה. בלי כוונה נגדית המונה עם הציבור מוחזק כמתכוון לצאת.**
+- **EN** — **Someone with a congregation that counts at twilight who normally counts at night should count with them without a blessing, stipulating that the count applies if he forgets later. If he remembers, count again with a blessing. Even if he answered Amen, repeat with a blessing at night if he intended not to fulfill earlier. One who counts with them without contrary intent is presumed to intend fulfillment.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״בעומר״ ו״לעומר״ כשרים, והמחבר מעדיף ״לעומר״ כמנהגו. מנה באותיות כגון ז׳, נחלקו אם יצא, ולמחבר נראה שיצא כלשון לעז, ולכל היותר חוזר בלי ברכה. כתיבת המניין במכתב אינה ספירה לדעתו אף בכוונה, שבמצוה שעיקרה דיבור אין כתיבה כדיבור.**
+- **EN** — **Ba’omer and la’omer are both valid, and the author prefers la’omer in keeping with his custom. Authorities disagree about counting with letter numerals such as zayin. The author treats it like a foreign-language count and would at most repeat without a blessing. Writing the number in a letter does not count in his view even with intent, since writing cannot replace speech where speech is the mitzvah itself.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לספור אחר ערבית, ויכול בלילה לספור לפני קריאת שמע ותפילה, ואף במוצאי שבת קודם הבדלה. משהגיע הזמן, אף שהתפלל ערבית, לא יאכל וישתה עד שיספור. בחצי שעה שלפני הזמן, אם כבר התפלל, המחבר אינו מחמיר, והמגן אברהם מפקפק.**
+- **EN** — **The custom is to count after Maariv. Once it is night one may count before Shema and the Amidah, even on Saturday night before Havdalah. Once the time arrives, avoid eating or drinking before counting even if Maariv was already said. In the half hour beforehand, the author permits someone who already prayed, while Magen Avraham questions this.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל לאכול משהגיע הזמן, מפסיק וסופר, לחוש לרמב״ם שהספירה דאורייתא ואף בדרבנן היא מצוה קצרה. התחיל לפני הזמן גומר סעודתו ואחר כך סופר.**
+- **EN** — **If he started eating after the time arrived, interrupt and count in deference to Rambam’s Torah obligation and because counting takes little time even if rabbinic. If he started before the time, finish the meal and count afterward.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש סופרים פעם ראשונה אחר הסדר, והמחבר תמה על האכילה קודם ספירה ומניח בצריך עיון. אפשר שמאחרים להראות שאין הספירה מעכבת ביום טוב שני, שלא ייראה המניין כזלזול בקדושתו.
+- **EN** — Some count the first night after the Seder. The author questions eating before counting and leaves this unresolved. Perhaps they delay to show that counting does not take precedence on the second day, lest the count seem to slight its holiness.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בבית הכנסת בליל שבת ויום טוב סופר אחר קידוש, להקדים קדושת היום, ובמוצאיהם אחר קדיש תתקבל ולפני הבדלה, לאחר את יציאת היום. כשאחרון של פסח במוצאי שבת, סופר קודם כוס קידוש והבדלה שם, שקדושת שבת גדולה ומאחרים יציאתה.**
+- **EN** — **In synagogue on Shabbos and Yom Tov nights count after Kiddush to usher in the holy day early. At their close count after Kaddish Tiskabel and before Havdalah to delay seeing the day out. When the last day of Pesach begins Saturday night, count before the combined Kiddush and Havdalah cup, since Shabbos has greater sanctity and its departure is delayed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בביתו סופר קודם קידוש, שאין אוכל ושותה קודם ספירה, ואחר הקידוש צריך לסעוד מיד משום קידוש במקום סעודה.
+- **EN** — At home count before Kiddush, since eating and drinking must wait until after counting and Kiddush must be followed immediately by the meal.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שאלוהו בבין השמשות מניין היום קודם שספר, יאמר ״אתמול היה כך״. אמר ״היום כך וכך״, אף בלי ״לעומר״, חוזר וסופר בכוונה בלי ברכה, שהאמירה הראשונה מועילה לדעה שאין מצוות צריכות כוונה. לט״ז חוזר בברכה.**
+- **EN** — **If asked the count at twilight before counting, answer “Yesterday was such and such.” If he said “Today is such and such,” even without “of the Omer,” count again with intent but without a blessing, because the first statement counts according to the view that mitzvos require no intent. Taz allows repeating with a blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיוון בפירוש שלא לצאת, השיב את המספר בלי ״היום״, או השיב לפני בין השמשות, יכול לספור בזמנו בברכה.
+- **EN** — If he expressly intended not to fulfill, gave the number without “today,” or answered before twilight, he may count at the proper time with a blessing.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה יודע את המניין קודם שמברך. בירך על דעת לשמוע מחבירו, המתין וספר כמותו, יצא. התחיל בברכה על דעת מניין מוטעה ונזכר וספר כראוי, יצא.**
+- **EN** — **Know the count before blessing. If he blessed intending to hear the number from another, waited and counted the same number, it suffices after the fact. If he began the blessing with the wrong number in mind, remembered and counted correctly, he fulfilled.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בירך על דעת המניין הנכון וספר בטעות מניין אחר, מתקן תוך כדי דיבור ויוצא. לאחר מכן חוזר וסופר, וללבוש וב״ח בברכה, ולמגן אברהם בלי ברכה אלא אם הפסיק הרבה. המחבר מפנה לדיני סימן ר״ט.
+- **EN** — If he blessed with the correct number in mind but said the wrong count, correcting it within the time for a brief utterance suffices. After that count again. Levush and Bach require a new blessing, and Magen Avraham dispenses with it unless there was a long interruption. The author refers to Siman 209.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח בלילה סופר ביום בלי ברכה משום ״תמימות״, וממשיך בשאר הלילות בברכה. דילג לגמרי יום אחד, אפילו הראשון, ממשיך בלי ברכה כבה״ג, שהספירה שוב אינה תמימה. בספק אם דילג ממשיך בברכה.**
+- **EN** — **If he forgot at night, count by day without a blessing because of the requirement of completeness, then continue with a blessing on subsequent nights. If he entirely skipped any day, including the first, continue without a blessing, following Behag, because the count is no longer complete. If unsure whether he skipped a day, continue with a blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קטן שספר בברכה לחינוך ונעשה בר מצוה ממשיך לברך, ואם לא בירך קודם אינו מברך. חולה שלא ספר והבריא וגר שנתגייר באמצע הספירה סופרים בלי ברכה.
+- **EN** — A minor who counted with a blessing for training and reaches bar mitzvah continues with a blessing. If he did not bless before, he now counts without a blessing. A recovered patient who did not count and a convert who converted during the Omer count without a blessing.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חדש אסור אף בזמן הזה, בין לחם בין קלי בין כרמל, עד תחילת ליל י״ח בניסן, ובארץ ישראל עד תחילת ליל י״ז. פרטי הדין ביורה דעה סימן רצ״ג.**
+- **EN** — **New grain is forbidden even today, as bread, parched grain or fresh kernels, until the start of the night of 18 Nisan, and in Eretz Yisrael until the start of the night of 17 Nisan. See Yoreh De’ah 293 for details.**
