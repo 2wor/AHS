@@ -57142,3 +57142,81 @@
 
 - **HE** — לא ירבה באכילה עד שאפיקומן יהיה אכילה גסה, ויזהר משתייה מרובה שמא יירדם קודם גמר הסדר. אוכלים ביצים זכר לאבלות ולחורבן, שיום ראשון של פסח חל ביום תשעה באב. יש נוהגים שלא לטבל אלא בשני טיבולי הסדר.
 - **EN** — Avoid eating so much that afikoman becomes forced eating, and avoid drinking so much that sleep interrupts the Seder. Eggs are eaten in remembrance of mourning and the destruction, as the first day of Pesach falls on the weekday of Tisha B’Av. Some observe only the two dippings of the Seder.
+
+# Orach Chaim — סימן 477
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוף הסעודה אוכל כל אחד כזית מן המצה השמורה תחת המפה, בהסיבה, בלי ברכה ולפני חצות. לטור ולשולחן ערוך זו זכר לפסח הנאכל על השובע, וחובת מצה כבר התקיימה בתחילה. מקדימים לחצות לחוש לרבי אלעזר בן עזריה בזמן הפסח.**
+- **EN** — **At the meal’s end each person eats a kezayis of the matzah kept under the cloth, reclining, without a blessing and before midnight. For Tur and Shulchan Aruch this recalls the offering eaten when satisfied, while obligatory matzah was fulfilled earlier. Eat before midnight to accommodate Rabbi Elazar ben Azaryah’s deadline for the offering.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י ולרשב״ם עיקר חובת מצה באפיקומן זכר למצה שנאכלה עם הפסח, ומברכים בתחילה שאי אפשר לברך אחר שכבר אכל. כן משמע לרמב״ם, ואפשר שכוונתו לזמן הבית, ותוספות נראים כמסתפקים. הרא״ש חולק ורואה בו זכר לפסח בלבד. לפיכך יזהר בכזית שלם.
+- **EN** — For Rashi and Rashbam the afikoman fulfills the principal matzah obligation and recalls the matzah eaten with the offering. The blessing is made at first since one cannot bless after already eating matzah. Rambam seems to agree, though he may mean Temple times, and Tosafos appear unsure. Rosh maintains that afikoman merely recalls the offering. Take care to eat a full kezayis.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה שני כזיתים באפיקומן, זכר לפסח ולמצה שעמו, ולפחות כזית. כשאין כזית יאכל מה שיש. למחבר אף במצת החובה יאכל פחות מכזית כשאין יותר, שיש בו קצת מצוה, בלי ״על אכילת מצה״.**
+- **EN** — **Preferably eat two kezaysim of afikoman, one for the offering and one for its matzah, and at least one kezayis. If less is available, eat what there is. The author likewise requires eating what is available for obligatory matzah even below a kezayis, as partial fulfillment, without Al Achilas Matzah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשניים שיש להם כזית אחד יפילו גורל שיאכלנו אחד. בשניים יאכל כל אחד כזית למצוה בלי אפיקומן. בשלושה יחלקו את השלישי לאפיקומן, שבשעת הדחק די בחצי כזית לזכר.
+- **EN** — If two people have one kezayis, draw lots to determine who eats it. With two, each eats one for the initial mitzvah and omits afikoman. With three, divide the third as afikoman, since half a kezayis suffices for the remembrance in pressing circumstances.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יקדים גם את ההלל לחצות, והמחבר אינו רואה טעם לכך. יאכל אפיקומן בהסיבה, ולמחבר יצא בדיעבד בלא הסיבה.**
+- **EN** — **Rema seeks to finish Hallel before midnight too, a deadline the author questions. Eat afikoman reclining. The author accepts it after the fact without reclining.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש הנושאים אותו כרוך על הכתף כמשארות אבותינו, ובמדינותינו מוציאים ואוכלים בלא זה. תליית חתיכה בצוואר אינה אסורה ואינה מנהגנו.
+- **EN** — Some carry it wrapped over the shoulder to recall the ancestors’ dough. Our communities simply take it out and eat it. Hanging a piece around the neck is permissible and is not our custom.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נתאחר עד אחר חצות חייב באפיקומן, שלרמב״ם וכמה ראשונים הלילה כולו זמנו. נאנס ולא התחיל עד אחר חצות, יאכל מצת חובה בלי ״על אכילת מצה״, שלתוספות הלכה כרבי אלעזר בן עזריה וכבר עבר הזמן.**
+- **EN** — **Even after midnight one must eat afikoman, since Rambam and several early authorities allow the entire night. If prevented from starting the Seder until after midnight, eat obligatory matzah without Al Achilas Matzah, because Tosafos follow Rabbi Elazar ben Azaryah and the deadline may have passed.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נזכר באפיקומן לאחר מים אחרונים או ״הב לן ונברך״, יטול ידיו בלי ברכה ויאכל בלי המוציא. אין זה היסח הדעת, שאכילתו מוטלת עליו. יש חולקים וסומכים על כזית ראשון, והמחבר פוסק כשולחן ערוך שיאכל.**
+- **EN** — **If he remembers afikoman after the final washing or saying “let us bless,” wash again without a blessing and eat without Hamotzi. Obligatory eating means his attention is still presumed. Some rely on the initial kezayis, but the author follows Shulchan Aruch and eats.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נזכר אחר ברכת המזון וקודם הגפן, יטול ויברך המוציא, יאכל אפיקומן, יברך שוב ברכת המזון וישתה את הכוס בברכת הגפן. בירך הגפן חייב לשתות, ואחריו הרגיל בכוס בכל ברכת המזון סומך על מצה שאכל, שלא להוסיף כוס. מי שאינו רגיל נוטל, מברך המוציא, אוכל ומברך ברכת המזון בלי כוס.**
+- **EN** — **If he remembers after Birkat Hamazon but before Hagafen, wash and say Hamotzi, eat afikoman, repeat Birkat Hamazon and drink the cup with Hagafen. Once Hagafen is said he must drink. A person who always benches over a cup then relies on the matzah already eaten, to avoid an extra cup. One who does not always use a cup washes, says Hamotzi, eats and benches without a cup.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נזכר משהתחיל הלל, יגמור וישתה את הכוס ואחר כך יאכל בנטילה ויברך בלי כוס, בכפוף לדין השימור שבסעיף הבא.
+- **EN** — If he remembers during Hallel, finish and drink its cup first, then wash, eat and bench without a cup, subject to the guarding distinction in the next se’if.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לסמוך רק על מצה מן הסעודה שנשמרה כדין, ולא על כזית חובת מצה לבדו. במקום ששומרים מצת מצוה מקצירה ואין מצת הסעודה כמותה, יאכל אפיקומן אף אחר הלל בנטילה והמוציא ויברך ברכת המזון. לשולחן ערוך חוזר על הכוס ואין זו הוספה, ולמחבר רק הרגיל בכוס כל השנה צריך כוס.**
+- **EN** — **Reliance is on properly guarded matzah eaten during the meal, beyond the initial obligatory kezayis. Where mitzvah matzah is guarded from harvest and meal matzah was not, wash, say Hamotzi, eat afikoman and bench even after Hallel. The Shulchan Aruch calls for a cup without treating it as an extra cup. The author requires a cup only of someone who uses one all year.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבד האפיקומן יאכל כזית ממצה אחרת השמורה לפחות משעת לישה, ועדיף מן השמורה מקצירה כשיש לו.
+- **EN** — If the afikoman was lost, eat a kezayis of another matzah guarded at least from kneading, using matzah guarded from harvest when available.
