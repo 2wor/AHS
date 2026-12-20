@@ -57788,3 +57788,19 @@
 
 - **HE** — **כשיום טוב במוצאי שבת אומר ״ותודיענו״ באתה בחרתנו, שמבדיל בין קדושת שבת החמורה לקדושת יום טוב. הוא מזכיר תחילה קדושת המועדים ואחר כך את קדושת השבת וכבוד המועד, מעין חתימת ״המבדיל בין קודש לקודש״ שעל הכוס.**
 - **EN** — **When Yom Tov begins Saturday night, say Vatodi’einu in Atah Vechartanu to distinguish the greater sanctity of Shabbos from that of Yom Tov. It first acknowledges the festivals’ sanctity, then Shabbos sanctity and festival honor, corresponding to the cup’s conclusion separating one sanctity from another.**
+
+# Orach Chaim — סימן 492
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באשכנז ובצרפת נהגו להתענות שני חמישי ושני לאחר פסח וסוכות, כשעבר ניסן או תשרי. קוראים ויחל כתענית ציבור. חוששים לחטא מתוך משתה ושמחת הרגל כדרך איוב, ובשבועות לא חששו מפני קוצרו.**
+- **EN** — **The German and French custom was to fast Monday, Thursday and Monday after Pesach and Sukkos once Nisan or Tishrei ended, reading Vayechal as on a public fast. Like Iyov, they accounted for possible sin amid festival feasting and rejoicing. Shavuos is too brief to prompt this custom.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ראשונה אחר ראש חודש אייר או מרחשון מכריזים במי שבירך, ובמילה או חתונה מכריזים במנחה. העונה אמן אינו צריך קבלה נוספת במנחה שלפני התענית, אבל רשאי שלא להתענות, שאין הברכה אלא למתנדבים. נחלשו הדורות ונתמעטו המתענים.**
+- **EN** — **On the first Shabbos after Rosh Chodesh Iyar or Marcheshvan announce with a Mi Shebeirach. With a bris or wedding, announce at Minchah. Answering Amen suffices in place of personally accepting at Minchah before the fast, but one may opt out because the blessing applies to volunteers. As later generations grew weaker, fewer people fasted.**

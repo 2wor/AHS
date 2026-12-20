@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 492
+- **Target:** Orach Chaim, Siman 493
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–491 passed editorial and structural review, totaling 6150 se’ifim.
+- **Review status:** Simanim 1–492 passed editorial and structural review, totaling 6152 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 492 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 493 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1103,3 +1103,5 @@ Siman 489 is complete. All 16 se’ifim passed Hebrew source, bilingual, and str
 Siman 490 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked liturgical order, distinctions among days, customs, and the application of each stated exception. Next is Orach Chaim 491:1.
 
 Siman 491 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked liturgical order, distinctions among days, customs, and the application of each stated exception. Next is Orach Chaim 492:1.
+
+Siman 492 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked liturgical order, distinctions among days, customs, and the application of each stated exception. Next is Orach Chaim 493:1.
