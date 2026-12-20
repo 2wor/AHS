@@ -62158,3 +62158,59 @@
 
 - **HE** — **דנים במועד ממונות, נפשות ומכות, ומענישים את שאינו מציית. מותר לקבול על חוב, אבל אין מזמינים בעל דין בעל כרחו במועד, כחושן משפט סימן ה׳.**
 - **EN** — **Courts may judge monetary, capital and corporal cases during the festival and sanction those who defy judgment. One may bring a complaint over a debt, but do not compel a party to appear on Chol Hamoed, as in Choshen Mishpat 5.**
+
+# Orach Chaim — סימן 546
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין נושאים אשה במועד, בתולה או אלמנה, ואין מייבמים. מותר להחזיר גרושתו בתנאים להלן. אחד הטעמים שאין מערבים שמחת נישואין בשמחת הרגל, שיהא לבו פנוי לכל שמחה, כבחנוכת המקדש של שלמה. בירושלמי למדו גם מיעקב ״מלא שבוע זאת״.**
+- **EN** — **Do not marry a maiden or widow or perform yibbum during the festival. Remarrying one’s divorcee is permitted subject to the conditions below. One reason is that wedding joy must not be combined with festival joy, so the heart can attend to each, as with Solomon’s Temple dedication. The Yerushalmi also cites Yaakov’s “complete this week.”**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר שמחת נישואין ביום החופה, ולכן מותר לישא בערב הרגל או קודם אף ששבעת ימי המשתה יימשכו לתוכו. בחנוכת המקדש היתה שמחת הציבור גדולה בכל שבעת הימים, ולכן שלמה הפרידם מן החג.
+- **EN** — The principal wedding joy is on the wedding day, so one may marry on the eve or earlier even if the seven days of celebration extend into the festival. At the Temple dedication public rejoicing was great throughout the seven days, so Solomon separated the two occasions.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — עוד טעמים: ״ושמחת בחגך״ ולא באשתך, שלא תדחה שמחתה את החג, ולתוספות דרשה גמורה; טורח משתה גדול; וביטול פריה ורביה אם ידחו נישואין כדי לצרף שתי סעודות.
+- **EN** — Other reasons are the verse specifying joy in the festival, lest wedding joy displace it, a full derivation according to Tosafos; the effort of a large feast; and delay in having children if people postpone marriage to combine meals.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נישואין אסורים אף בלי סעודה, שיש שמחה בעצם הנישואין. היתר תוספות בלי סעודה שייך רק למסירת הכלה לבעל או לשלוחיו, שמחילה מקצת דיני נישואין בלי חופה.**
+- **EN** — **Marriage is forbidden even without a meal because the marriage itself brings joy. Tosafos’ allowance without a feast applies to transferring the bride to the husband or his agents, which gives some legal effects of marriage without the wedding.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אירוסין מותרים שמא יקדמנו אחר, אבל לא יעשה סעודה בבית ארוסתו בשעת אירוסין או מיד אחריהם. ריקודים ומחולות מותרים, וכן סעודה עם חברים במקום אחר או בבית הארוסה בזמן אחר. תנאים וראשי פרקים מותרים. הט״ז אוסר סעודה סמוך לתנאים, והמחבר מתיר כסעודת חברים, שאין התנאים קידושין.**
+- **EN** — **Betrothal is permitted lest someone else precede him, but do not hold a feast at the bride’s home at or immediately after betrothal. Dancing is permitted, as is a meal with friends elsewhere or at her home at another time. Tena’im and preliminary agreements are permitted. Taz prohibits a meal next to the tena’im, while the author treats it as an ordinary gathering since the agreement is not kiddushin.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחזיר גרושתו מן הנישואין בלי לדחות לכך בכוונה, שאין שמחה חדשה, אבל לא גרושה מן האירוסין. נושא בערב הרגל עד השקיעה ועושה סעודה בימי הרגל, אך לא בליל יום טוב הראשון, שהלילה משלים את שמחת היום הקודם.**
+- **EN** — **One may remarry a wife divorced after marriage without deliberately waiting for the festival, since this brings no new wedding joy. A woman divorced after betrothal alone may not be married then. Marry before sunset on the eve and hold a meal later during the festival, but not on the first festival night, which completes the preceding day’s celebration.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סעודת מילה מותרת אף ביום טוב. פדיון הבן וסעודתו מותרים בחול המועד, וביום טוב אינו פודה אלא דוחה לאחריו.
+- **EN** — A circumcision meal is permitted even on Yom Tov. Redemption of a firstborn and its meal are permitted on Chol Hamoed. If the date falls on Yom Tov, postpone the redemption until afterward.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשה צעירה או זקנה עושה קישוטיה במועד, כגון איפור, סידור השיער והסרת שיער ביד או בכלי. סיד להסרת שיער מותר כשאפשר להסירו וליהנות ממנו במועד, ולא כשהתענוג רק לאחריו. אלו מעונג היום וקשה להקדים. קישוטי איש הכרוכים במלאכה אסורים.**
+- **EN** — **A woman, young or old, may adorn herself on the festival, including applying makeup, arranging her hair and removing hair by hand or with an implement. A lime treatment is allowed when it can be removed and enjoyed during the festival, but not when the benefit is only afterward. These contribute to festival enjoyment and are hard to do in advance. Men’s adornments involving labor are prohibited.**
