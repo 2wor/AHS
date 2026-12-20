@@ -63074,3 +63074,19 @@
 
 - **HE** — **יושבים על הקרקע או סמוך לה עד חצות. ממעט בנוחות השינה, כגון כר אחד במקום שניים. יש ישנים נמוך ומניחים אבן תחת הראש זכר למה שראה יעקב. חלשים ועוברות פטורים מצער זה.**
 - **EN** — **Sit on or close to the ground until midday. Reduce sleeping comfort, for example by using one pillow instead of two. Some sleep low with a stone near the head to recall Yaakov’s vision. Weak people and pregnant women need not undertake these discomforts.**
+
+# Orach Chaim — סימן 556
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ט׳ באב במוצאי שבת, אין מבדילים על הכוס מבעוד יום, שקבלתו תאסור שתייה. בלילה מברך ״בורא מאורי האש״ כשרואה נר, ולא על בשמים שנועדו להשיב את הנפש.**
+- **EN** — **When the fast starts Saturday night, do not say Havdalah over a cup before nightfall, since accepting the fast would prohibit drinking. At night say Borei Me’orei Ha’esh on seeing the flame. Omit spices, which are intended to restore the spirit.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי הצום מבדיל על הכוס בלי נר ובשמים. למחבר על משקה אחר ולא יין אף בנדחה. גם למי שמגביל תשלומי הבדלה לראשון, כאן מבדיל בתחילת שני. המתענה יומיים ישמע הבדלה מאחרים. ברכת האש רק בליל מוצאי שבת.**
+- **EN** — **After the fast say Havdalah over a cup without flame or spices. The author uses another appropriate beverage instead of wine even when the fast was postponed. Even the view that usually limits delayed Havdalah to Sunday accepts Sunday night here. Someone fasting two days should hear another person’s Havdalah. The flame blessing is only on Saturday night.**

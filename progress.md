@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 556
+- **Target:** Orach Chaim, Siman 557
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–555 passed editorial and structural review, totaling 6839 se’ifim.
+- **Review status:** Simanim 1–556 passed editorial and structural review, totaling 6841 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 556 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 557 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1239,3 +1239,5 @@ Siman 553 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 554 is complete. All 22 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled study and prayer exceptions, health and washing distinctions, shoes and private mourning, greetings and work customs. Next is Orach Chaim 555:1.
 
 Siman 555 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked prayer or mourning practices, the exact timing, and their customary exceptions. Next is Orach Chaim 556:1.
+
+Siman 556 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked prayer or mourning practices, the exact timing, and their customary exceptions. Next is Orach Chaim 557:1.
