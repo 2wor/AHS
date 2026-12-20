@@ -57425,3 +57425,19 @@
 
 - **HE** — **יכול ללמד כך בכמה בתים ולגמור הלל בביתו, והם רשאים לבוא אליו להלל. אפשר גם לסדר להם תחילה בלי לטעום ולערוך סדרו אחר כך. קודם אפיקומן יש מתירים אכילה במקום אחר ואחרים אוסרים אף בשאר הסעודה.**
 - **EN** — **He may teach in several homes and finish Hallel at home, and they may join him there for Hallel. He may instead lead theirs first without tasting and then hold his own. Before afikoman some permit eating elsewhere, while others prohibit this even during the rest of the meal.**
+
+# Orach Chaim — סימן 485
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשבע שלא לאכול מצה בליל פסח, שבועת שוא היא, לוקה ואוכל מצה, שכבר מושבע מסיני. נשבע על כל החודש או השנה, חלה גם בליל פסח בכולל, לבטל מצוה בשב ואל תעשה. למחבר אף אם נשבע על שבעת ימי הפסח חלה, ששאר הימים אינם חובה.**
+- **EN** — **An oath against eating matzah on Pesach night is vain. He is liable to lashes and eats matzah because he is already bound by the oath at Sinai. An oath covering the entire month or year also extends to Pesach night by inclusion and requires passive nonperformance. The author applies this even to an oath covering all seven days, since the other days are not obligatory.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שבועה שלא לשתות ארבע כוסות או לאכול מרור בזמן הזה או מצה בליל שני חלה, שהן מדברי סופרים וביטולן בשב ואל תעשה. כופים להתיר שבועה זו וכן שבועה בכולל בשאלה וחרטה. נדר ״אכילת מצה עלי קונם״ חל אף על מצוה, וכופים להתירו בשאלה וחרטה.**
+- **EN** — **An oath against the four cups, maror today or second-night matzah takes effect because these are rabbinic and the breach is passive. Compel him to seek release through inquiry and regret for these oaths and for an inclusive oath. A vow declaring matzah eating forbidden to oneself applies even to a mitzvah, and he is compelled to seek its release through inquiry and regret.**
