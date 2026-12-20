@@ -62445,3 +62445,303 @@
 
 - **HE** — **לבית יוסף מכריזים בשבת שלפני הצום, חוץ מתשעה באב, יום כיפור ותענית אסתר. באחרים ההכרזה מורה שהציבור רוצה לצום. לרמ״א אין מכריזים כמנהג אשכנז, שכבר קיבלו הציבור ואין הדבר תלוי ברצונם.**
 - **EN** — **Beis Yosef announces the fast on the preceding Shabbos except for 9 Av, Yom Kippur and the Fast of Esther. The announcement signals acceptance of the other fasts. Rema records Ashkenazic practice of omitting announcements because the public has already accepted the fasts.**
+
+# Orach Chaim — סימן 551
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משנכנס אב ממעטים בשמחה, כלומר נמנעים משמחה שביד האדם לקיימה. נישואין אסורים אף בלי סעודה, ואירוסין מותרים בלי סעודה. המחבר מפרש שהרמב״ם סומך על ההבחנה המבוארת בדיני חול המועד.**
+- **EN** — **When Av begins, reduce joy by abstaining from discretionary celebrations. Weddings are prohibited even without a feast, while betrothal without a meal is permitted. The author reads Rambam as relying on the distinction set out for Chol Hamoed.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הרי״ף, הרמב״ם והרא״ש לא הזכירו מיעוט משא ומתן, בניין ונטיעה ששנינו מיום ראש חודש עד הצום. המחבר מציע שהוא מנהג התלוי במקום, ומתוך כך מבאר מנהג מקומו.
+- **EN** — Rif, Rambam and Rosh omit the instructions to reduce trade, building and planting from Rosh Chodesh to the fast. The author suggests it could be a local custom, which would explain the practice in his community.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מעדיף לפרש שאבלות ישנה של אב שונה מתעניות גשם על צרה עכשווית. מסחר רגיל מותר, ומשא ומתן של שמחה אסור, כגון בגדי חתן וכלה או בגד יקר לעצמו, וכן בנייה ונטיעה של שמחה. הטור ושולחן ערוך מחמירים גם במסחר רגיל.**
+- **EN** — **The author prefers to distinguish the longstanding mourning of Av from rain fasts for immediate distress. Ordinary trade is permitted, but purchases for rejoicing are prohibited, such as wedding clothes or costly clothing for oneself. Festive building and planting are likewise restricted. Tur and Shulchan Aruch are stricter about ordinary trade.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ושולחן ערוך מראש חודש ממעטים במשא ומתן, בבניין של שמחה כבית חתנות או קישוט, ובנטיעה של שמחה כאילן לצל, הדס וכיוצא בו. כותל נוטה מותר לתקן אף בבניין של שמחה, גם משום הפסד ממון בלי סכנה.**
+- **EN** — **Tur and Shulchan Aruch restrict trade from Rosh Chodesh, festive building such as a wedding house or decorative work, and festive planting such as shade trees or myrtle. A leaning wall may be repaired even in a festive building and even to prevent financial loss without danger.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם מחלק לעניין התרה בין מקומות שנמנעו מכל מסחר למקומות שרק מיעטו. המחבר סובר שאף המנהג להימנע לגמרי אינו ניתן להתרה, שיש לו יסוד בדין. גם לשיטה זו הכרחי אוכל נפש מותרים, ושמחה שאינה תלויה במעשהו אינה בכלל.
+- **EN** — Magen Avraham distinguishes for release from custom between communities that avoided all trade and communities that only reduced it. The author treats even complete abstention from trade as binding because it follows a legal opinion. This still permits necessities of food and drink, and joy arising without any discretionary action is outside the restriction.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סרסורים אינם נושאים כלי כסף בעיר מראש חודש. בניין להרווחה אסור כבניין שמחה, אף בידי אינו יהודי. קצץ עמו לפני ראש חודש, יכול להניחו לבנות או לצייר, וטוב לפייסו בהוצאה מועטת לדחות לאחר תשעה באב.**
+- **EN** — **Brokers should not carry silverware around town from Rosh Chodesh. Construction for extra comfort is forbidden like festive construction, even through a non-Jew. A fixed-price contract made before Rosh Chodesh may proceed, including decorative work. If a small payment can persuade the worker to postpone until after 9 Av, that is preferable.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א לצורך מצוה מותר, כגון בית כנסת ובית מדרש, ולמחבר גם צרכי רבים. יש מתירים להכין בית ובגדי חתנות למי שלא קיים פריה ורביה, ואף לשאת מעיקר הדין. המחבר מקיים מנהג שלא לשאת מפני חומרת הימים, ובמקרה הכרח מצדד בהיתר לפני השבוע שחל בו תשעה באב.**
+- **EN** — **Rema permits work for a mitzvah such as a synagogue or study hall. The author includes public needs. Some permit preparing a wedding house and garments for someone who has not fulfilled the command to have children, and even marrying under the underlying law. The author retains the wedding custom because of the character of these days, but favors an exception when necessary before the week of 9 Av.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נישואין אסורים מראש חודש אף בלי סעודה ובכל זוג, ולמחבר מסתבר שמחזיר גרושתו כמועד. אירוסין בלי סעודה מותרים אף בט׳ באב שמא יקדמנו אחר. סעודת אירוסין אסורה גם במצוה ובזמן או מקום אחרים. שידוכים מותרים בלי סעודה אפילו בשבת. ריקודים ומחולות אסורים מי״ז בתמוז, וכן מנהגנו בנישואין. מילה ופדיון הבן מותרים בזמנם.**
+- **EN** — **Weddings are forbidden from Rosh Chodesh for all couples even without a meal. The author allows remarrying a former wife on the same terms as Chol Hamoed. Betrothal without a meal is permitted even on 9 Av lest another person precede him. A betrothal feast is forbidden even for a mitzvah or at a different time or place. Engagements are allowed without a meal, even on Shabbos. Dancing is prohibited from 17 Tammuz, as are weddings by custom. Circumcision and firstborn redemption meals are allowed at their appointed time.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ישראל שיש לו דין עם אינו יהודי ישתמט כל אב מפני ריעות המזל, ולזוהר עד תשעה באב. במילה מראש חודש עד הצום, המוהל, הסנדק ואבי הבן לובשים בגדי שבת, ולא שאר בעלי הכיבוד אף המביא את התינוק. נשים נוהגות ללבוש לכבוד המילה.**
+- **EN** — **A Jew in litigation with a non-Jew should defer it throughout Av because it is an unfavorable time. The Zohar limits this to 9 Av. At a bris from Rosh Chodesh until the fast, the mohel, sandek and father wear Shabbos clothes, while the others honored, including the person bringing the child, do not. Women customarily dress up in honor of the bris.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בשבת חזון מחליף רק כתונת, אף בט׳ באב שחל בשבת, מפני הזיעה. פורסים פרוכת ומפות של שבת, חוץ משבת ט׳ באב הנדחה. חתן של שבת נחמו לובש בגדי שבת בשבת חזון אבל לא חדשים, וגם אביו יכול ללבוש בגד עליון של שבת לכבודו.**
+- **EN** — **Rema changes only the shirt on Shabbos Chazon, even on 9 Av itself when it is Shabbos, because of perspiration. Use the Shabbos curtain and coverings except when 9 Av itself falls on Shabbos. A groom marrying on Shabbos Nachamu may wear Shabbos clothes on Shabbos Chazon, but not new garments, and his father may wear a Shabbos outer garment in his honor.**
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במדינת המחבר הנהיגו בגדי שבת בשבת חזון, אף בט׳ באב הנדחה, משום אבלות בפרהסיא. המחבר מסביר שכשהגזרות שונות בעליל אין ללבוש בגדי חול, ובזמנו ששוב רק איכות הבגד משתנה נכון לחזור למנהג הקדום.
+- **EN** — The author’s community adopted Shabbos clothing on Shabbos Chazon even when 9 Av is postponed, to avoid public mourning. The author explains that weekday clothes should be avoided when their style is conspicuously different. In his later setting, when only quality differed, he favored restoring the earlier custom.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבוע שחל בו ט׳ באב אין מסתפרים או מכבסים, אף להניח לאחריו ואף לבעל חלוק אחד, חוץ מכבוד שבת לפי התנאים להלן. אין לובשים או מציעים מכובסים מקודם, אף מגבות ומפות. למנהג המחבר שהאיסור מראש חודש, מתירים בגדים ומפות לכבוד שבת.**
+- **EN** — **In the week of 9 Av do not take a haircut or launder, even for later use or if one has only one shirt, apart from the conditions for Shabbos below. Do not wear or lay out previously laundered items, including towels and tablecloths. The author permits clean clothing and covers for Shabbos under the custom starting at Rosh Chodesh.**
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — בדין הגמרא כיבוס יפה אסור, וכיבוס פחות מעולה רק עם גיהוץ. פשתן אינו טעון גיהוץ יפה מפני הזיעה, והקלו לגהצו כדי להניח אחר הצום, לא ללובשו בשבוע זה.
+- **EN** — The Talmud prohibits fine laundering and prohibits ordinary washing when combined with pressing. Linen worn next to the body is not normally finished finely because of perspiration. It could be pressed for use after the fast but not worn during its week.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו לאסור גם כביסת פשתן בלי גיהוץ, בין ללבוש ובין להניח. המחבר מבאר שבמים נקיים ובכביסה בסבון נוהג איסור מעיקר הדין בשבוע זה, וגם הפשתן שלנו מתכבס ומתייפה היטב.**
+- **EN** — **Our custom prohibits washing even linen without pressing, whether for immediate or later use. The author treats washing in clean water and with soap as prohibited by law that week, and notes that local linen is cleaned and finished well.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לא לכבס מראש חודש עד אחר הצום אף בידי כובסת אינה יהודית. מסר לה קודם ראש חודש אין צריך למחות בכיבוס, אבל לא תחזיר עד אחר הצום. חיתולי קטנים שאי אפשר בלעדיהם מותרים. אשה לצורך מצוה מכבסת ולובשת לבנים עד הצום, ובט׳ באב לובשת חלוק נקי ובדוק בלבד.**
+- **EN** — **The custom forbids laundering from Rosh Chodesh through the fast even through a non-Jewish laundress. If given beforehand no protest is required, but have her return them afterward. Essential infant diapers are allowed. For the mitzvah a woman may launder and wear whites until the fast, wearing only a clean checked shirt on 9 Av.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכבוד שבת לובשים ומציעים פשתן. אין נוהגים לכבס לשבת אלא אם אין כתונת להחליף. תספורת אסורה מראש חודש, וקציצת ציפורניים וסירוק מותרים.
+- **EN** — Wear and lay out clean linen for Shabbos. The custom prohibits laundering for Shabbos unless no shirt is available to change into. Haircuts are forbidden from Rosh Chodesh. Trimming nails and combing are permitted.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג תספורת מי״ז בתמוז אף שכיבוס רק מראש חודש, שתספורת אינה תדירה. לאחר הצום אין איסור בשאר השבוע, והמחבר מציע להמתין בכיבוס ותספורת עד חצות בעשירי, כדין בשר.**
+- **EN** — **The haircut custom begins on 17 Tammuz even though laundering starts at Rosh Chodesh, since haircuts are less frequent. The restriction does not last for the rest of the week after the fast. The author suggests waiting until midday on the tenth for laundering and haircuts, as with meat.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשט׳ באב ביום ראשון או נדחה לראשון, מעיקר הדין אין שבוע שחל בו לפני הצום ואחריו מותר. הטור מחמיר בשבוע הקודם חוץ מחמישי ושישי לכבוד שבת. מנהגנו בכיבוס מראש חודש ובתספורת מי״ז בתמוז. כובסת בשכר בגדי אינו יהודי בצינעה, או כשידוע או ניכר שהבגדים שלו, מפני שהאיסור רק משום חשד.**
+- **EN** — **When 9 Av falls on Sunday or is postponed to Sunday, strictly there is no week of the fast beforehand and the following week is permitted. Tur restricts the preceding week except Thursday and Friday for Shabbos. Our custom prohibits laundering from Rosh Chodesh and haircuts from 17 Tammuz. One may do paid laundering of non-Jewish garments privately or if their ownership is apparent, since the restriction is only about appearances.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לובשים בגדים או נעליים חדשים בשבוע הצום, ולמנהגנו מראש חודש, גם פשוטים ומכל חומר. גם בגדי שבת ישנים מגוהצים אסורים. מי״ז בתמוז עד ראש חודש בגד פשוט מותר, ובגד חשוב הטעון שהחיינו אסור לפי המנהג, ויש מתירים בשבת. מנהג המחבר להימנע מבגד חשוב אף בשבת.**
+- **EN** — **Do not wear new clothing or shoes during the week of the fast, or from Rosh Chodesh by custom, even if plain and regardless of material. Even old pressed Shabbos clothes are forbidden. From 17 Tammuz until Rosh Chodesh ordinary new garments are permitted, but an important one requiring Shehecheyanu is avoided, though some allow it on Shabbos. The author’s custom avoids that garment even on Shabbos.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מראש חודש אין מכינים, מתקנים או קונים בגדים ונעליים חדשים עד אחר הצום. במחויב בפריה ורביה המחבר מצדד להתיר הכנת צורכי חתן וכלה מפני המצוה.**
+- **EN** — **From Rosh Chodesh until after the fast, do not make, prepare or buy new clothes or shoes. The author favors allowing wedding preparations for one who has not fulfilled the obligation to have children.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייט ישראל לא יתפור חדש מראש חודש אף לאינו יהודי משום חשד. נהגו להקל במה שקיבל קודם, ולמחבר בשכר לפרנסתו בלבד, וכל שכן כשניכר שהוא לאינו יהודי. יש נותנים לאומן אינו יהודי להכין לאחר הצום, ולצורך חתן וכלה אף בצום. מנהג המחבר לא למסור מראש חודש אלא למצוה, וגם לא לקנות או להזמין כלי כסף יקרים.**
+- **EN** — **A Jewish tailor should not make new garments from Rosh Chodesh even for a non-Jew because of appearances. The custom allows finishing orders accepted earlier, which the author limits to paid work for a livelihood. Known non-Jewish ownership is a stronger ground for permission. Some commission a non-Jew to have goods ready after the fast, or even on the fast for a wedding. The author’s custom commissions only for a mitzvah from Rosh Chodesh, and also avoids buying or commissioning expensive silverware.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג נשים לא להכין שתי מצמר מראש חודש עד אחר הצום, לעצמן או לאחרים בחינם ובשכר, זכר ליסודות המקדש ואבן השתייה. ערב ושאר טווייה מותרים. המחבר מציין שבירושלמי שלפנינו אין הגבלה לצמר, והיא בטור ושולחן ערוך.**
+- **EN** — **Women customarily avoid preparing woolen warp from Rosh Chodesh until after the fast, for themselves or others, paid or unpaid, recalling the Temple’s foundations and foundation stone. Weft and other spinning are permitted. The author notes that the extant Yerushalmi does not specify wool, which Tur and Shulchan Aruch do.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א ממתינים בקידוש לבנה עד אחר ט׳ באב. לט״ז אין מקדשים מיד במוצאי הצום, ולאריז״ל אדרבה אז, מפני לידת בן דוד. יש מקדימים מחשש הפסד המצוה. במדינת המחבר מקדשים קודם מפני ריבוי העננים.**
+- **EN** — **Rema delays Kiddush Levanah until after 9 Av. Taz avoids doing so immediately after the fast, while Arizal favors that time because of the birth of the Davidic redeemer. Some do it earlier lest they miss the mitzvah. The author’s community does it earlier because of persistent clouds.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין איסור בשר בסעודה המפסקת בלבד. מנהג מחייב להימנע מבשר ויין מראש חודש עד אחר הצום חוץ משבת, זכר לקרבנות ונסכים. יש שנהגו מי״ז בתמוז ויש רק בשבוע הצום, והמנהג הנפוץ מראש חודש.**
+- **EN** — **By Talmudic law meat is forbidden only at the final meal before the fast. The binding custom avoids meat and wine from Rosh Chodesh until after the fast except on Shabbos, recalling the sacrifices and libations. Some begin on 17 Tammuz and some only in the week of the fast. The widespread custom begins at Rosh Chodesh.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוף בכלל האיסור, ולחלוש הצריך לו מותר. יש מתירים רוטב ואין המנהג כן. גם בשר שנקנה קודם או נשאר משבת אסור. למחבר טעם בלבד בתערובת אינו בכלל. משקים אחרים וחומץ יין מותרים אף שנהפך לחומץ עכשיו.**
+- **EN** — **Poultry is included, but a weak person who needs it may eat it. Some allow meat broth, but the custom prohibits it. Meat purchased earlier or left from Shabbos is forbidden. The author excludes absorbed taste alone in a mixture. Other drinks and wine vinegar are permitted even if the wine became vinegar during these days.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנודר מבשר מי״ז בתמוז, יש מתירים בשבת לפי המנהג ויש מצריכים התרה. קיבל בלי לשון נדר, מותר בשבת.
+- **EN** — One who vowed to abstain from meat from 17 Tammuz may eat it on Shabbos according to some, since that follows the custom. Others require release from the vow. An undertaking without vow language permits eating on Shabbos.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצניעים סכין שחיטה מראש חודש, חוץ מחולה, שבת וסעודת מצוה. בעיר גדולה עם חולים וחלשים תדירים אין מצניעים. לצורך השר שוחט בלי ברכה ובדיקה כשאין ישראל אוכל, וטוב לשייר לשבת או לחולה כדי לבדוק ולברך. בנחירה יש חולקים ועדיף בידי אינו יהודי.**
+- **EN** — **Some put away slaughtering knives from Rosh Chodesh except for the ill, Shabbos or a mitzvah meal. In a large town with ongoing needs of the ill and weak, this restriction is impractical. When slaughtering for a ruler with no Jewish consumption, omit the blessing and inspection. Prefer to reserve a portion for Shabbos or a patient so the blessing and inspection apply. Authorities differ on nonritual killing, which is better done by a non-Jew.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשחל הצום בחמישי מותר לשחוט אחר חצות לכבוד שבת, ובמקום שלא יוכלו למכור אחוריים או טריפות בשישי ובשבת אפשר ביום רביעי, לפי ראות המורה.
+- **EN** — When the fast is Thursday, one may slaughter after midday for Shabbos. If hindquarters or nonkosher cuts cannot be sold Friday or Shabbos, Wednesday is possible according to local judgment.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשר מלוח, עוף ויין תוסס בכלל המנהג. יש מתירים תבשיל שבושל בו בשר, ומנהגנו לאסור. כוס ברכת המזון משכר או מי דבש. יש שותים יין הבדלה, ויש נותנים לקטן, ובהעדרו שותה בעצמו. מנהג המחבר להבדיל על שכר.**
+- **EN** — **Salted meat, poultry and fermenting wine are included. Some permit a dish cooked with meat, but our custom forbids it. Use beer or mead for a cup of Birkat Hamazon. Some drink Havdalah wine, some give it to a child, and if none is present drink it themselves. The author’s custom uses beer for Havdalah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מאכילים קטנים בשר כרגיל, חוץ מצורך חולשה. חלוש הזקוק לו אוכל עוף. מעוברות ומניקות שמאכלי חלב קשים להן אוכלות עוף, ואם אין עוף בשר, שאין גוזרים במקום חשש לבריאות.
+- **EN** — Children are ordinarily not fed meat, except when weakness warrants it. A weak adult who needs it may eat poultry. Pregnant and nursing women who struggle with dairy may eat poultry or, if unavailable, meat, because the custom does not override health concerns.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודת מצוה של מילה, פדיון הבן או סיום, בשר ויין לשייכים לסעודה בלבד. בשבוע הצום מצמצמים למניין, ואף בערב הצום מותר שלא בסעודה המפסקת. לא מוסיף קרואים שבאו רק לבשר. שכר ומי דבש מותרים.**
+- **EN** — **At a mitzvah meal for circumcision, redemption or a tractate completion, meat and wine are for genuine participants only. In the week of the fast limit it to a minyan. This is permitted even on the eve outside the final pre-fast meal. Do not add guests only for meat. Beer and mead are permitted.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לדחות סיום בכוונה כדי לאכול בשר. לימוד מסכת מראש כדי לסיימה בימים אלו אפשר שיש בו מעלה, ויזמין השייכים ללימוד. המחבר נהג לדחות אף סיום שהגיע בזמנו לאחר הצום כדי לשמוח כראוי.**
+- **EN** — **Do not defer a completion merely to eat meat. Studying a tractate with a view to completing it during these days may have merit, and invite those connected with the study. The author customarily deferred even an incidental completion until after the fast so it could be celebrated properly.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שנזכרה סעודת אירוסין בין סעודות המצוה, המחבר מכריע שאין מתירים אותה מראש חודש, כשאר סעיף ח׳. יש מעמידים ההיתר קודם ראש חודש למי שמחמיר בבשר מי״ז בתמוז. מילה בערב הצום יעשו קודם חצות.**
+- **EN** — **Although a betrothal feast is listed among mitzvah meals, the author prohibits it from Rosh Chodesh, as in se’if 8. Some apply the allowance before Rosh Chodesh for those abstaining from meat from 17 Tammuz. A circumcision on the eve of the fast should be held before midday.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שהיה קרוא ואוכל באותה סעודת מצוה בשאר השנה רשאי בבשר, איש או אשה. הבא רק לאכול בשר ולא היה קרוא בדרך כלל, יאכל מאכלי חלב.**
+- **EN** — **Anyone who would normally be invited and eat at that mitzvah meal may eat meat, man or woman. Someone attending only for meat who would not otherwise be invited should eat dairy.**
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תספורת כוללת שיער הראש וכל שיער הגוף, ולמנהגנו מי״ז בתמוז. בשפם מותר להסיר מה שמפריע לאכילה. אין גדולים מספרים קטנים, משום חינוך לזכר החורבן אף שאין אבלות רגילה לקטן.**
+- **EN** — **The haircut restriction includes head and body hair and by custom starts on 17 Tammuz. Trim mustache hair that interferes with eating. Adults may not cut children’s hair because this public mourning teaches them to recall the destruction, though ordinary mourning does not apply to a child.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מכבסים בגדי קטנים בשבוע הצום, ולמנהגנו מראש חודש, חוץ מחיתולים המתלכלכים. נהגו להקל אף בשאר בגדי קטנים ולכבס בצינעה. בנטילת ציפורניים בשבוע הצום יש מחמירים והמנהג להקל.**
+- **EN** — **Do not launder children’s clothing in the week of 9 Av, or from Rosh Chodesh by custom, apart from soiled diapers. The practice also allows ordinary children’s clothes, washed privately. Some prohibit cutting nails in the week of the fast, but the custom permits.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתכפו אבלות ושבוע הצום והכביד שערו, מגלח בתער ולא במספריים, ומכבס במים בלי נתר וחול. כשפגע סוף האבלות קודם השבוע, אפילו בתקופת המנהג מראש חודש לכיבוס ומי״ז בתמוז לתספורת, מקילים גם בכלי ובחומרי כביסה. יש מתירים לנוסע בשבוע זה לכבס פשתן הנצרך לדרך.**
+- **EN** — **When personal mourning is followed by the fast week and hair is burdensome, shave with a razor but not scissors, and wash clothing in water without stronger cleansers. If mourning ends before that week, even during the customary restrictions, scissors and cleansers are allowed. Some allow a traveler to wash necessary linen during that week.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מתיר לכל מי שהותר לו גילוח וכיבוס בחול המועד לעשותם גם בשבוע הצום, וכל שכן קודם, כשהמניעה עד עכשיו ידועה.**
+- **EN** — **The author allows those permitted to shave and launder on Chol Hamoed to do so in the week of 9 Av and certainly earlier, where their prior inability is evident.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו לא לרחוץ מראש חודש לתענוג אף בצונן, ויש הנמנעים מחמין רק בשבוע הצום. כשחל ראש חודש ביום שישי רוחצים לכבוד שבת, אבל בערב שבת חזון לרמ״א רק ראש, פנים, ידיים ורגליים בצונן בלי בורית. יש מתירים חפיפת הראש בחמין למי שרגיל. אין רוחצים כל הגוף.**
+- **EN** — **Our custom bars bathing for pleasure from Rosh Chodesh even in cold water, while some avoid hot bathing only during the fast week. When Rosh Chodesh is Friday one bathes for Shabbos. On the eve of Shabbos Chazon, Rema allows only head, face, hands and feet in cold water without soap. Some allow washing the head in warm water if customary. Whole-body bathing is forbidden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טבילת בוקר לתפילה מותרת אפילו בערב ט׳ באב, שאינה רחיצה. הטובל בכל ערב שבת רשאי גם בערב שבת חזון, והמחסר לפעמים אינו טובל בו.
+- **EN** — Morning immersion before prayer is permitted even on the eve of 9 Av because it is not bathing. Someone who immerses every Friday may do so on the eve of Shabbos Chazon. Someone who sometimes skips does not do so then.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רגילות ברחיצה בכל ערב שבת אינה מתירה רחיצת כל הגוף בחמין בערב שבת חזון, ורק חפיפת ראש הותרה לדעה המקילה. לרפואה מותר לרחוץ בחמין אפילו בערב ט׳ באב.**
+- **EN** — **A regular Friday bath does not permit full hot bathing before Shabbos Chazon. The leniency covers only washing the head. Hot bathing for treatment is permitted even on the eve of 9 Av.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רחיצה וטבילה לצורך מצוה מותרות. הטובלת במוצאי הצום רוחצת בערבו כשאי אפשר אחריו. לובשת לבנים רוחצת מעט כמנהגה. הנצרך לנקות לכלוך מותר אף בחמין.**
+- **EN** — **Washing and immersion for a mitzvah are permitted. One immersing after the fast may wash before it if that cannot be done afterward. A woman changing into whites may wash slightly as usual. Someone cleaning dirt may use even warm water.**
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טוב להימנע משהחיינו על פרי או בגד בין המצרים משום זמן פורענות, לא מדין אבלות. בפדיון הבן ובפרי שלא יימצא לאחר הצום מברך. נחלקו בשבת ובכל התקופה. מנהג המחבר לברך קודם ראש חודש ולהימנע מראש חודש אפילו בשבת.**
+- **EN** — **Prefer to avoid Shehecheyanu on fruit or clothes during the Three Weeks because it is a time of calamity, as distinct from the rules of mourning. Say it for redemption of the firstborn and for fruit unavailable after the fast. Authorities differ regarding Shabbos and more generally. The author’s custom says it before Rosh Chodesh and omits it afterward even on Shabbos.**
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי״ז בתמוז עד ט׳ באב לא ילך יחידי בדרך מן השעה הרביעית עד התשיעית מפני קטב מרירי, ולמחבר החשש בדרך ולא בעיר. אין מכים תלמידים אף ברצועה. יש נוהגים תיקון חצות אחר חצות היום, חוץ מערב שבת, ערב ראש חודש, ראש חודש וערב ט׳ באב.**
+- **EN** — **From 17 Tammuz to 9 Av do not travel alone from the fourth to the ninth hour because of Ketev Meriri. The author applies this on the road, not in town. Do not strike students even with a strap. Some say Tikkun Chatzos after midday except on Friday, the eve of Rosh Chodesh, Rosh Chodesh and the eve of 9 Av.**
