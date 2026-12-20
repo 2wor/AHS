@@ -54685,3 +54685,165 @@
 
 - **HE** — ברזי יין, פקקי כלי שתייה וכיסויים שלא נשתמשו בהם ממש די בהדחה. ברזים וכיסויים של שכר או יין שרוף טעונים הכשר או החלפה מפני הריח החזק.
 - **EN** — Rinse wine spigots, stoppers and covers without direct food use. Beer and spirits spigots and covers require kashering or replacement because of the strong absorbed odor.
+
+# Orach Chaim — סימן 452
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שפודים ואסכלאות של איסור טעונים ליבון. בקדשים שנעשו נותר די בהגעלה, מפני שבשעת הבליעה היתר היה. לראב״ד גם חמץ כן, ולרי״ף ולרמב״ם טעון ליבון. הר״ן מסביר שאף קודם פסח כבר היה עליו שם חמץ, ולכן נידון כאיסורא בלע, שלא כקדשים שקיבלו שם נותר אחר כך.
+- **EN** — Spits and grills that absorbed prohibited food require firing. For sacrificial meat that later became nosar, boiling suffices because it was permitted when absorbed. Raavad applies this to chametz, while Rif and Rambam require firing. Ran explains that it was already called chametz before Pesach, so it counts as prohibited absorption, while sacrificial meat receives the name nosar only later.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לר״ן אין בחמץ היתר נותן טעם בר נותן טעם, כי דינו כאיסור. ההיתר שייך כשכל אחד היתר בשעת החלשת טעמו, כבשר בחלב, כמבואר ביו״ד צ״ה. לכן הקשו על הרא״ש שהתיר טעם שני בחמץ, ובכל זאת מצריך ליבון.
+- **EN** — Ran does not allow chametz on the basis of secondary flavor because he treats it as prohibited absorption. The leniency applies when both components are permitted as the flavor weakens, as with meat and milk, under Yoreh Deah 95. This raises a difficulty for Rosh, who allows secondary chametz flavor yet requires firing.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שהרא״ש מצריך ליבון אף בבליעת היתר בחמץ האוסר במשהו, שלא כקדשים שתלויים בנתינת טעם. בנותן טעם בר נותן טעם של היתר נקלש הטעם לגמרי ואין צורך בביטול בשישים אף בשאר איסורים, ולכן לא החמיר בחמץ, כמבואר בסי׳ תמ״ז סעיף ז׳.
+- **EN** — The author explains that Rosh requires firing even after permitted absorption for chametz, since a trace prohibits, while sacrificial mixtures depend on imparted flavor. In successive transfers of permitted flavor, the flavor is sufficiently attenuated that ordinary prohibitions do not require sixty to one. The chametz stringency therefore does not extend to this, as in Siman 447:7.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגעילים כלים ביורה רותחת. כלי גדול ממלא ומרתיח, ועושה שפת טיט או משליך אבן מלובנת או לפיד לרותחים כדי שיגיעו לשפה. הדבר מועיל במקום שהשפה בלעה מנתזים בלבד. כשהשתמש ממש בשפה, כגון בכיסוי מחבת או בשאיבה מקדירה, צריך להטביל ביורה גדולה, ובשאיבה אף הצד החיצון טעון הגעלה.**
+- **EN** — **Boil utensils in a large boiling vat. A vessel too large can be filled and brought to a boil, with a clay rim or a heated stone or torch put into the water so it reaches the lip. This suffices where the lip absorbed only splashes. Where the lip was directly used, such as to cover a pan or scoop from a pot, immerse the vessel in a larger vat. For scooping, the outer wall must also be immersed.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי חמץ צר או בעל צינורות שאינם מתנקים אינו ניתן להגעלה. בכלי מים חמים בלבד אין חיוב, ומנהג המחבר להגעיל ביורה או להרתיח מים עד שיגלשו. סמובר רחב שאפשר לנקותו מועילה לו הגעלה אף אם השתמש בו לפעמים בחמץ, ומרתיח עד גלישה בלי שפת טיט.**
+- **EN** — **A narrow chametz vessel or one with tubes that cannot be cleaned cannot be kashered through boiling. A vessel used only for hot water does not require it. The author’s custom was to immerse it or boil water in it until it overflowed. A wide samovar that can be cleaned may be boiled even after occasional chametz use, bringing it to a full overflow without a clay rim.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף משהים את הכלי מעט ביורה עד שיפלוט, ואין שיעור קבוע. לאבי העזרי חוששים שיחזור ויבלע, ולכן מגעיל כלים שעברו מעת לעת קודם שעה חמישית. לרא״ש קודם חמישית מותר אף בן יומו בלי שישים במים. אחר הזמן, או באיסור כל השנה, צריך שלא יהא בן יומו או שיהיו שישים כנגדו. המנהג להכניס ולהוציא מיד.**
+- **EN** — **Rif leaves the utensil briefly immersed until it releases its absorption, without a fixed duration. Avi HaEzri fears reabsorption and boils utensils unused for twenty-four hours before the fifth hour. Rosh allows even a recently used vessel before the fifth hour without sixty to one. Later, or for prohibited absorption during the year, the vessel must be stale or the water at least sixty to one. The custom is to dip and remove promptly.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — אבי העזרי רואה חמץ כאיסורא בלע. לרא״ש קודם זמן האיסור הוא היתר הנותן טעם לכלי, ממנו למים ומהמים בחזרה לכלי, וטעם שני של היתר אינו אוסר. אחר האיסור אין היתר זה, ומצריכים אינו בן יומו כשאין שישים. גם המחמירים בטעם פגום בפסח לא החמירו כך לעניין הבליעה.
+- **EN** — Avi HaEzri treats chametz as prohibited absorption. For Rosh, before the prohibition begins the chametz is permitted as flavor passes to the utensil, to water and back, and the secondary permitted flavor does not prohibit. Afterward that leniency is absent and a stale utensil is required without sixty to one. Even those stringent about detrimental flavor on Pesach did not extend that concern here to absorbed traces.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״ם, לרש״י, לריב״א ולגאונים מכשירים תחילה את יורת ההגעלה, שוטפים בצונן, מגעילים את הכלים כשהמים אינם פוסקים מרתיחה, שוטפים אותם, וחוזרים ומגעילים את היורה. לרא״ש אינה טעונה הגעלה מראש כשאינה בת יומה או קודם שעה חמישית. משעה חמישית בבת יומה צריך להגעילה תחילה, שאין במים שישים כנגד כולה.**
+- **EN** — **Rashbam, Rashi, Riva and the Geonim kasher the boiling vat first, rinse it cold, boil the utensils without the water ceasing to boil, rinse the utensils, then kasher the vat again. Rosh does not require initial kashering if the vat is stale or before the fifth hour. From the fifth hour a recently used vat must be kashered first, because it cannot hold sixty times its own volume.**
+
+### טעם הדין / Rationale
+
+- **HE** — מי הגעלה שנאסרו חוזרים ונבלעים אם הושהו הכלים עד גמר הפליטה, שהרי בעודם פולטים אינם בולעים.
+- **EN** — Prohibited kashering water can be absorbed if the utensils remain immersed beyond the time they release their flavor, since while releasing it they do not absorb.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — השולחן ערוך סומך בהגעלה לפני הפסח על נותן טעם בר נותן טעם כדעת הרא״ש, אף שהמחבר אינו סומך על כך להתיר אכילת תבשיל בפסח שנתבשל קודם החג בכלי חמץ, כבסי׳ תמ״ז. בהגעלה נחלשו הטעמים בהעברות נוספות קודם הגעתם למאכל.
+- **EN** — For pre-Pesach kashering the Shulchan Aruch follows Rosh on successive transfers of permitted flavor. Nevertheless, the author does not rely on that reasoning to eat food on Pesach that was cooked beforehand in a chametz vessel, as in Siman 447. In kashering the flavor passes through more stages before it could reach food.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקדימים הגעלה לפני שעה חמישית, שאז אין צריך לברר בני יומם או שישים, לשמור על סדר כלי שבלע מעט וכלי שבלע הרבה, לצמצם זמן שהייה מחשש בליעה אחר פליטה, או להגעיל את היורה תחילה וסוף. לאחר הזמן מקפידים גם שיכניס לרותחים ושלא תיפסק הרתיחה, כדי שלא יבלעו מן המים.**
+- **EN** — **Kasher before the fifth hour, when one need not ascertain recent use or sixty to one, sequence utensils by absorption, strictly limit immersion to avoid reabsorption, or kasher the vat both before and after. Later, insert the utensil once the water boils and maintain the boil, so utensils do not absorb from the water.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א דורש שלא תיפסק הרתיחה גם קודם זמן האיסור. המחבר דוחה את פירוש הלבוש שלדעה הראשונה ההגעלה מועילה אף במים שנחו, שמים שאינם רותחים אינם מגעילים. לפני האיסור הפסקת רתיחה אינה אוסרת את הכלים.**
+- **EN** — **Rema requires an uninterrupted boil even before the prohibition. The author rejects Levush’s reading that the first view accepts kashering in water that has stopped boiling. Nonboiling water does not kasher. Before the prohibition, a pause does not itself prohibit the utensils.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמ״א מחמיר מפני שקשה לצמצם את זמן הפליטה. ברתיחה נמשכת הכלי פולט ואינו בולע. כשהמים נחים חוזר ובולע, וההגעלה אינה מועילה כראוי אף בעוד הטעם היתר. כך ראוי לנהוג.
+- **EN** — The author reads Rema as concerned that one cannot time release precisely. At a continuing boil the vessel releases flavor without absorbing. Once the boil stops it can reabsorb flavor, undermining the kashering even while that flavor remains permitted. The ongoing boil is preferred practice.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר זמן האיסור ועד הפסח אפשר בהגעלה בכלי שאינו בן יומו, או בבן יומו כשיש שישים במים. אין זה ביטול איסור לכתחילה, שמכוון להכשיר. בפסח אין מגעילים מפני חשש בליעת משהו. ליבון מותר בחול המועד, שהאש שורפת ואינה מחזירה בליעה, ולא ביום טוב משום מלאכה.**
+- **EN** — **After the prohibition starts and before Pesach, boiling is possible for a stale vessel, or for a recently used one with sixty to one in the water. The intent is kashering rather than nullifying a prohibition. During Pesach do not boil because a trace may be reabsorbed. Firing is allowed on Chol Hamoed, since fire burns without reintroducing absorption, but not on Yom Tov because of the labor involved.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לאחר זמן האיסור מגעיל כלי בבת אחת ולא לחצאים, שלא ייכנס מקצת שהוכשר שוב למים ויחזור ויבלע. בשעת הדחק ובדיעבד המחבר אינו אוסר מחמת חששות אלו, שיש אומרים שאף במאכל אינו חוזר וניעור, וכל שכן בבלוע.**
+- **EN** — **After the cutoff boil a vessel all at once, not in halves, lest the portion already kashered reenter the water and reabsorb flavor. In pressing circumstances and after the fact the author does not prohibit over these concerns, because some hold that the prohibition does not reassert itself even in food, much less in a utensil.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגעילים תחילה כלי שבלע מעט, אחריו שבלע הרבה, בלי להשהות יתר על המידה ובלי הפסקת רתיחה. מגעילים יורה בת יומה תחילה וסוף. נהגו להחמיר בפרטים אלו אף קודם חמישית. אין חוששים שבליעת טעם מועט ממי הגעלה תחזור ותיעור בפסח.**
+- **EN** — **Boil utensils with less absorption first, then those with more. Do not prolong immersion or let the boil cease. Kasher a recently used vat before and after. The custom observes these precautions even before the fifth hour. A trace of flavor reabsorbed from the boiling water does not reassert itself in the vessel on Pesach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כלי איסור קטן אפשר להגעיל בכלי כשר עם שישים כנגדו, וכל שכן כשאינו בן יומו. מעיקר הדין המים כשרים, ועיין סעיף י״ט למנהג בבן יומו. ראוי שיעמוד בן תורה להשגיח על הגעלת הציבור.
+- **EN** — A small prohibited utensil may be boiled in a kosher pot with sixty to one, and all the more so if it is stale. The water is technically permitted. See se’if 19 for the practice with recently used utensils. A knowledgeable person should supervise communal kashering.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מגעילים כלי בשר וחלב יחד כששניהם בני יומם, שמא יבלעו זה מזה. בדיעבד נותן טעם בר נותן טעם מועיל, כיו״ד צ״ה. בכלי איסור אין היתר זה, והמנהג שלא להגעיל שום כלי בן יומו אפילו לבדו.**
+- **EN** — **Do not boil meat and dairy utensils together when both were used within twenty-four hours, lest each absorb from the other. After the fact, secondary permitted flavor works as in Yoreh Deah 95. Utensils that absorbed forbidden food do not have this leniency. Custom avoids boiling any utensil within twenty-four hours of use, even on its own.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משפשפים שולחנות וספסלים, שוהים מעת לעת ומערים עליהם בזריזות מן הקדירה שבישלו בה. כשמעבירים לכלי אחר נותנים בו אבנים מלובנות. אם שהה הכלי האחר בתוך הקדירה הרותחת ואחר כך הוציאו עם המים, נחשב כלי ראשון. אין נוהגים להקפיד על הגעלה שלושה ימים קודם פסח.**
+- **EN** — **Scrub tables and benches, wait twenty-four hours and pour promptly directly from the pot in which the water was boiled. If transferring it to another vessel, use heated stones in it. If that vessel sat inside the boiling pot and was then removed full of hot water, it is considered a primary vessel. The custom does not require kashering three days before Pesach.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להגעיל כלים זה בתוך זה בלא רווח למים מכל צד. אפשר להכניס כלים קטנים בנפה בעלת נקבים גדולים כשכל כלי מונח ברפיון בנפרד והמים מקיפים אותו. בצבת מסובב את הכלי שהמים יגיעו גם למקום האחיזה.**
+- **EN** — **Do not boil nesting utensils without space for water on every side. Small utensils may be dipped in a wide-mesh basket with each resting loosely and separately so the water surrounds it. When using tongs turn the utensil so water reaches the point of contact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין המחבר מחייב את מנהג ייחוד הקדירה שעירו ממנה על השולחנות, או קדירה מיוחדת לביצים ולתפוחי אדמה.
+- **EN** — The author does not require setting aside the pot used to pour over tables, or using dedicated pots for eggs and potatoes.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מגעילים בחמי מעיין כגון חמי טבריה אפילו לכלי שני, ונראה שאינו מועיל אף בדיעבד. מגעילים במים שהוחמו באש, לא במשקים אחרים או במי אפר. בשאר משקים כשר בדיעבד. מים שנעשו כציר מרוב פליטות אין להמשיך להגעיל בהם, אך כשר בדיעבד.**
+- **EN** — **Do not kasher in hot spring water, such as the springs of Tiberias, even for secondary vessels. The author finds it apparently ineffective even after the fact. Initially use fire-heated water instead of other liquids or water mixed with ash. Other liquids suffice after the fact. Do not continue with water that has become brine-like from accumulated absorption, but previous kashering remains valid after the fact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים להשתמש במי הגעלה אף כשיש שישים. המחבר מתיר בצירוף אינו בן יומו ושישים, ולעיל הביא צד היתר אף בבן יומו בשישים.
+- **EN** — Some prohibit use of the kashering water even at sixty to one. The author permits it when the utensil is stale and there is sixty to one, and above also cited a basis to permit at sixty to one for a recently used utensil.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג הרמב״ם והגאונים לשטוף בצונן מיד אחר הגעלה ואין לשנות. אם לא שטף אין הדבר מעכב. המחבר סומך את המנהג על מריקה בחמין ושטיפה בצונן בקדשים, ולא על חשש בליעה בזמן הקצר שאחרי ההוצאה.**
+- **EN** — **The practice stated by Rambam and the Geonim is to rinse in cold water immediately after boiling, and should be retained. Omitting the rinse does not invalidate kashering. The author connects the custom to hot scouring and cold rinsing of sacrificial vessels, rather than to reabsorption in the short interval after removal.**
