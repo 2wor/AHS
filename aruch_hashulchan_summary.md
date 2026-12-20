@@ -58960,3 +58960,122 @@
 
 - **HE** — יש נוהגים לנקר בשר אף שנשחט בערב יום טוב וטוב לשנות כשאפשר, ויש מצריכים שינוי משום בורר. מנהג המחבר שלא לנקר ולא לשחוט בהמות ביום טוב, ובעופות אין ניקור. הדחה לאחר שלושה ימים בסימן שכ״א.
 - **EN** — Some remove forbidden portions from meat even if it was slaughtered before Yom Tov, preferably with an unusual method where possible. Some require that change because of sorting. The author’s custom avoids this process and animal slaughter on Yom Tov. Poultry does not require this removal. See Siman 321 for rinsing meat after three days.
+
+# Orach Chaim — סימן 501
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורות לבניין מוקצות מחמת חסרון כיס, ואין מבקעים אותן או מסיקים בהן. נשברה ביום טוב אסורה לרבי יהודה ולרי״ף ורמב״ם הפוסקים כמותו. לרבי שמעון ולפוסקים כמותו, לטור מותרת אם היתה רעועה וקרובה להישבר, ואם היתה חזקה גם הוא אוסר.**
+- **EN** — **Building beams are muktzeh as valuable items and may not be split or burned. A beam that broke on Yom Tov is forbidden by Rabbi Yehudah, followed by Rif and Rambam. For Rabbi Shimon and authorities following him, Tur permits a beam that was unstable and likely to break. Even Rabbi Shimon forbids it if it was sound.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רבי שמעון מקל כשכבר ציפה בין השמשות שתסתלק ההקצאה, כגון נר שעתיד לכבות או קורה רעועה. בנר בכלי גדול שאינו מצפה שיכבה ובקורה חזקה שאין דעתו על שבירתה גם הוא אוסר.
+- **EN** — Rabbi Shimon is lenient where at twilight one already expected the bar to use to end, as with a lamp expected to go out or an unstable beam. Even he forbids a lamp in a large vessel expected to keep burning and a sound beam not expected to break.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורה שנשברה קודם יום טוב מותרת להסקה אם אבד ממנה תואר קורה, ולירושלמי אם צורתה עליה אסורה. בכלי שנשבר קודם היום מותר להסיק אף בלי תואר כלי, ואם נשבר ביום טוב מותר רק כשעדיין תואר כלי עליו.**
+- **EN** — **A beam broken before Yom Tov may be burned if it lost the form of a beam. The Yerushalmi forbids it if it retains that form. A vessel broken before Yom Tov may be burned even without the form of a vessel. If broken on Yom Tov, it is permitted only if it still has that form.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — תואר קורה מורה שעדיין עומדת לבניין ומוקצה, ותואר כלי משאירו ככלי שלם שמותר להסיק בו, ולא נולד. כך מיישב המחבר את שני דיני הירושלמי.
+- **EN** — The form of a beam shows it remains reserved for construction, hence muktzeh. The form of a vessel preserves its status as a usable vessel, which may be burned and is not newly formed. This reconciles the two Yerushalmi rulings.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בקורה שנשברה מערב יום טוב, אם אפשר להבעירה בלי ביקוע לא יבקע. כשאי אפשר, מבקע לחתיכות גדולות בלבד, שהן טורח ולא מלאכה. דקות משום טוחן, ושיעורן לא נתברר. הקפדה על המידה משום מחתך. מנהגנו שלא לבקע כלל, ובהכרח בידי אינו יהודי.**
+- **EN** — **If a beam broken before Yom Tov can burn without splitting, do not split it. If needed, split it only into large pieces, which entails effort but no labor prohibition. Fine pieces involve grinding, and their threshold is uncertain. Cutting to an exact measure is a separate prohibition. The author’s practice omits splitting, resorting to a non-Jew when unavoidable.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחשיבים עצים כאוכל נפש מפני חימום הגוף. למחבר זה שייך רק בקור כשאין דרך להתחמם בלי עצים קטנים, ואף אז בשינוי.
+- **EN** — Some treat wood as a direct personal need because it provides warmth. The author limits this to cold weather when warmth requires small pieces, and even then an unusual method is required.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקום שמותר לבקע לא יעשה בקרדום, מגל או מגירה אלא בצד הצר של קופיץ. לטור אין אנו בקיאים בקופיץ וישתמש בסכין לשינוי. מדקדקים מכינים עצים גם לחול המועד, ובהכרח מותר אז. ביום טוב כשאין דרך אחרת, בידי אינו יהודי בשינוי קצת, בצינעה ומעט.**
+- **EN** — **When splitting is allowed, do not use an axe, sickle or saw. Use the narrow side of a butcher’s cleaver. Tur says we cannot identify the traditional cleaver and should use a knife as an unusual method. The meticulous prepare wood even for Chol Hamoed in advance. Splitting is permitted then if needed. On Yom Tov, where unavoidable, have a non-Jew do a little discreetly, with a slight change.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצים הראויים להסקה אין מבקעים. הטור אוסר אף לשברם ביד. יש מתירים ביד או בהכנסה לחור ושבירה, כדברי התוספתא, אבל לא באבן.**
+- **EN** — **Do not split wood already suitable for burning. Tur forbids even breaking it by hand. Some allow breaking by hand or by putting it into a hole and snapping it, as in the Tosefta, but prohibit using a stone.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מסביר שהכנה מראש מחייבת שינוי ביום טוב, אבל לא אסרו לגמרי שמא ימצא עץ עבה שאינו נדלק ויימנע מלבשל. אף מי שהכין עצים אינו יכול תמיד לשער מה יצטרך עד שיבשל. כן חילקו חכמים במכשירים לפי מה שדרך להכין מאתמול.
+- **EN** — Rambam explains that the possibility of advance preparation requires an unusual method on Yom Tov. Splitting was not barred entirely, lest one encounter wood too thick to light and forgo cooking. Even someone who prepared wood cannot always judge what is needed until cooking. The Sages similarly distinguished among preparatory aids according to what is ordinarily done beforehand.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצי הסקה צריכים הכנה. אין מביאים מן השדה אף כשהיו מכונסים, משום מוקצה או גזירת מפוזרים הנראים כעימור, ויש מגבילים עימור למקום גידולם. בחצר מגבב לפניו סמוך לקדרה. יש מתירים כן בשדה כשהקדרה מוכיחה שמלקט לבישול, ומהרש״ל אוסר בשדה. לרמב״ם מה שלפניו בשדה מוכן בסתם, אבל לא כשידוע שלא חשב עליו.**
+- **EN** — **Firewood requires designation. Do not bring it from a field even if it was gathered, because of muktzeh or lest one gather scattered wood, which resembles bundling. Some confine bundling to the place of growth. Gather nearby pieces in the yard by the pot. Some allow that in a field when the pot makes the cooking purpose evident, while Maharshal prohibits it there. Rambam presumes nearby pieces in a field are prepared unless they were known to be out of mind.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עצים מכונסים במקום מוקף מחיצות בתוך התחום ובעל מסגרת שמורה מותרים, אף שלא הוקף לדירה. חסר תנאי, מוקצים. לטור בתוך עיבור העיר, שבעים אמה וארבעה טפחים, אין צריך מסגרת, שהמקום כחצרו. הכינוס בתוך מחיצות גם מסלק מראית עימור.**
+- **EN** — **Wood gathered in an enclosed, secured place within the boundary is permitted even if the enclosure was not made for residence. Without one condition it is muktzeh. Tur dispenses with a closure within the town extension of seventy cubits and four handbreadths, treating it as the yard. Gathering already within partitions also removes the appearance of bundling.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עלים קלים הניתנים לפיזור ברוח כמפוזרים אף בקרפף מוקף. עלים בענפים כבדים מותרים במכונסים, וכן כשהניח עליהם מבעוד יום כלי כבד שמותר לטלטלו. עצים שנשרו ביום טוב אסורים משום נולד ושמא יתלוש. נפלו לתנור, עיין סימן תק״ז.**
+- **EN** — **Leaves light enough for the wind to scatter count as scattered even in an enclosed yard. Leaves on heavy branches are permitted if gathered, as are leaves held down before Yom Tov by a heavy object that may be moved. Wood that fell on Yom Tov is forbidden as newly formed and lest one pluck more. For wood that fell into an oven, see Siman 507.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המגבב בחצר לא יעשה ערימות אלא יביא מעט וישרוף, וחוזר ומביא מעט. הרי״ף והרמב״ם לא פירשו איסור ערימות, ואפשר שנכלל במה שמגבב רק לפניו. לר״ן בעצים גדולים אינו מוגבל למה שלפניו אבל לא יעשה ערימות. למחבר חילוק זה לדין עימור, ולא לשיטת מוקצה.**
+- **EN** — **When gathering in the yard, do not make piles. Bring and burn a little, then bring more. Rif and Rambam did not state the rule against piles, perhaps because they allow gathering only what lies directly ahead. Ran allows taking larger pieces from farther away but forbids piles. The author applies that distinction to bundling, not to muktzeh.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסיקים בכלים שלמים כשאין בל תשחית, כגון ששווים כדמי עצים. אין כאן סתירה בידיים, שהכלי כלה ממילא בהבערה לצורך אוכל נפש. משנדלק מקצתו לא יהפך בו, שנעשה שבר כלי מוקצה, אלא אם ריבה עצים מוכנים כסימן תק״ז.**
+- **EN** — **Whole vessels may be burned absent wastefulness, for example if worth only their value as wood. This is not direct demolition, since the vessel is consumed as a consequence of kindling for food. Once partially burned do not turn it, because it is now a muktzeh fragment, unless prepared wood was added in a majority, as in Siman 507.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שברי כלים שנשברו מערב יום טוב מותרים להסקה. נשברו היום אסורים משום נולד, אלא אם משמשים עדיין מעין מלאכתם. מוקצה אסור להדליק אף במקומו, אבל כלי שלם שהודלק ונשבר באש הנאתו באה מאליה. אפשר לרבות עצים מוכנים במקומו כדין סימן תק״ז. כלי שעשה אינו יהודי ביום טוב אסור בטלטול ובהסקה משום נולד.**
+- **EN** — **Fragments broken before Yom Tov may be burned. If broken that day they are newly formed unless still usable for a similar task. Muktzeh may not be lit even in place, but benefit from a whole vessel already lit and then broken in the fire comes by itself. Adding prepared wood in place can permit it as in Siman 507. A vessel made by a non-Jew that day may not be handled or burned because it is newly formed.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קליפות שקדים ואגוזים שנאכלו קודם יום טוב מותרות להסקה. נאכלו היום, הקליפות נולד אף שראויות לבהמה ונתכוון להסקה, שקודם האכילה היו חלק מהאוכל לשמרו. לרמ״א אין מסיקים בפירות עצמם אלא בקליפתם, שפירות בפני עצמם אינם עומדים להסקה.**
+- **EN** — **Shells of almonds and nuts eaten before Yom Tov may be burned. If eaten that day the shells are newly formed even if fit for animals and intended as fuel, since beforehand they were part of the food and protected it. Rema permits the nuts themselves as fuel only with the shells on, since fruit by itself is not ordinarily fuel.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר להדליק שוב לפידים ופתילות שכבו ביום הראשון, גם בשני של ראש השנה ומיום שבת ליום טוב, שגוף הפתילה כבר בעולם. הטור ומהרש״ל אוסרים משום הכנה. לפתילות שלנו אין יתרון מכיבוין, ולמחבר מותר לכל הדעות.**
+- **EN** — **Rema allows relighting torches and wicks that went out on the first day, even on the second day of Rosh Hashanah or on Yom Tov after Shabbos, since the wick already existed. Tur and Maharshal prohibit because the first lighting improved it for the next day. The author permits modern wicks on either view since prior use does not improve them.**

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 501
+- **Target:** Orach Chaim, Siman 502
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–500 passed editorial and structural review, totaling 6297 se’ifim.
+- **Review status:** Simanim 1–501 passed editorial and structural review, totaling 6313 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 501 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 502 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1121,3 +1121,5 @@ Siman 498 is complete. All 38 se’ifim passed Hebrew source, bilingual, and str
 Siman 499 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked processing limits for hide, fats and feathers, the first- and second-day distinction, and when later handling is permitted to support preparation. Next is Orach Chaim 500:1.
 
 Siman 500 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled pricing, weighing and distribution limits, distinctions in preparing heads and feet, and the competing readings of salting in one act or session. Next is Orach Chaim 501:1.
+
+Siman 501 is complete. All 16 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the source distinctions for preparing and collecting wood, splitting methods, vessel fragments and shells, and relighting wicks on consecutive holy days. Next is Orach Chaim 502:1.
