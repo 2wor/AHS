@@ -63118,3 +63118,24 @@
 
 - **HE** — היחיד אומר עננו במנחה בשומע תפילה, והש״ץ בשחרית ובמנחה בין גואל לרופא. המתענה גם בעשירי אומר עננו בכל תפילותיו.
 - **EN** — An individual says Aneinu at Minchah in Shomea Tefillah. The leader says it at Shacharis and Minchah between redemption and healing. One fasting on the tenth too says Aneinu in all prayers.
+
+# Orach Chaim — סימן 558
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — נכנסו להיכל בז׳ באב, הציתוהו בערב ט׳ ונשרף רובו בי׳. רבי יוחנן היה קובע בי׳, ובירושלמי היו שהתענו גם בעשירי כולו או בלילו. בזמננו אין כוח לכך.
+- **EN** — The invaders entered the Sanctuary on 7 Av, set it alight late on the ninth and most burned on the tenth. Rabbi Yochanan would have set the fast on the tenth. The Yerushalmi records some fasting the whole tenth or its night as well. This is no longer undertaken.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראוי להימנע מבשר ויין בליל י׳ וביומו, והמנהג עד חצות. גם רחיצה, תספורת וכיבוס עד חצות. אם י׳ ביום שישי מותרים אלה מפני שבת, אבל בשר ויין לא קודם חצות. בצום שנדחה לראשון בשר ויין אסורים בלילה ומותרים ביום שני.**
+- **EN** — **Preferably avoid meat and wine on the night and day of 10 Av, with the prevailing custom until midday. Bathing, haircuts and laundry also wait until midday. If the tenth is Friday those activities are allowed for Shabbos, but not meat and wine before midday. After a fast postponed to Sunday, meat and wine are forbidden that night but permitted on Monday.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסעודת מצוה במוצאי הצום כל הקרואים מותרים בבשר ויין. סעודה שלפני החתונה אינה בכלל, וכל שכן שאין משמיעים בה כלי שיר.
+- **EN** — At a mitzvah meal after the fast, all regular guests may have meat and wine. A pre-wedding gathering does not qualify, and certainly should not have instrumental music.
