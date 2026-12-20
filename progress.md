@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 548
+- **Target:** Orach Chaim, Siman 549
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–547 passed editorial and structural review, totaling 6736 se’ifim.
+- **Review status:** Simanim 1–548 passed editorial and structural review, totaling 6748 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 548 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 549 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1219,3 +1219,9 @@ Siman 545 is complete. All 21 se’ifim passed Hebrew source, bilingual, and str
 Siman 546 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled nuptials, betrothal and their meals, eve and first-night timing, and other mitzvah celebrations and personal adornment. Next is Orach Chaim 547:1.
 
 Siman 547 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked distinctions among eulogy, mourning reports and tearing, burial work and publicity, and the accepted local practices. Next is Orach Chaim 548:1.
+
+This session drafted and checked 300 distinct new se’ifim, Orach Chaim 513:5–548:2, against the pinned official Sefaria Hebrew Git blob `c9485f1b75d369b5cca43a0a97918d449de63f54`. Of these, 298 passed final siman QA and were published. Both GitHub main refs were verified at `3338022d80bc163af801323329d874dd054776d0`, with 6,736 published se’ifim. The local edition contains 6,738 including 548:1–2, which passed batch QA. Resume at 548:3 and review all 12 se’ifim before publishing Siman 548.
+
+The existing continuation was verified active for December 20, 2026 at 22:07:05 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 548:3 and uses the 300-entry checkpoint.
+
+Siman 548 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled private mourning and pre-burial duties, seven- and thirty-day counts and their disputes, and close and distant reports. Retained the distinction between the custom in se’if 1 and the Taz’s position in se’if 10. Next is Orach Chaim 549:1.

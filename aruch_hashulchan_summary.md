@@ -62272,3 +62272,104 @@
 
 - **HE** — **אין חופרים כוכים ובונים קברים להכנה למת עתידי, אבל מתקנים קבר קיים לקצרו, להאריכו או להרחיבו. אין תולשים עשב ועפר בבית הקברות במועד. אין אומרים צידוק הדין, ונכון לומר מזמור מ״ט וקדיש.**
 - **EN** — **Do not dig niches or build graves in anticipation of a future death, but one may shorten, lengthen or widen an existing grave. Do not pull grass or earth at the cemetery during the festival. Omit Tzidduk Hadin. Prefer to recite Psalm 49 and Kaddish.**
+
+# Orach Chaim — סימן 548
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקובר מתו ברגל או בחול המועד אינו נוהג אבלות עד אחר הרגל, ואז מתחיל שבעה. אבלות דרבנן אינה דוחה רגל מן התורה, ואף לדעה שיום ראשון דאורייתא אין מצות היחיד דוחה רגל דרבים. שלושים מונים מיום הקבורה ונוהגים בגזרותיהם. שמיני עצרת עולה כשבעה לשלושים, ויש חולקים והמנהג כדעה ראשונה.**
+- **EN** — **When burial takes place on Yom Tov or Chol Hamoed, mourning does not begin until after the festival, when the seven days begin. Rabbinic mourning does not override the Torah festival, and even on the view that first-day mourning is Torah law, an individual duty does not override the public festival. Count thirty days from burial and observe their restrictions. Shemini Atzeres counts as seven days toward the thirty. Some disagree, but the custom follows the first view.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחוץ לארץ יום טוב האחרון נמנה לשבעה אף שאין נוהגים בו אבלות, ומשלים שישה לאחריו, מפני שיום שני דרבנן. אף יום שני של ראש השנה עולה. לט״ז רק כשמת או לפחות נקבר בשני ולא כשנקבר בראשון. למגן אברהם עולה בכל מקרה, וכן המנהג.**
+- **EN** — **In the Diaspora the last festival day counts toward the seven even though mourning is not observed that day. Complete six more days afterward, since the second festival day is rabbinic. Even the second day of Rosh Hashanah counts. Taz limits this to a death or at least burial on the second day, excluding burial on the first. Magen Avraham counts the second day in either case, and that is the custom.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מת ונקבר ביום האחרון של פסח, בשני של שבועות או בשמחת תורה, לדעה שאבלות יום ראשון דאורייתא היא דוחה יום טוב שני דרבנן. לא כן בשני של ראש השנה ששני ימיו כיום ארוך. לרבים רק אנינות דאורייתא, ואבלות היחיד דרבנן אינה דוחה יום טוב של רבים. כך המנהג, ואין נוהגים בו אבלות.**
+- **EN** — **If death and burial both occurred on the last day of Pesach, the second day of Shavuos or Simchas Torah, the view that first-day mourning is Torah law lets it override the rabbinic festival day. This does not apply to the second day of Rosh Hashanah, whose two days are one extended day. Many hold that only the pre-burial status is Torah law. Individual rabbinic mourning cannot override the public festival, and the custom follows this view.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקובר ברגל אינו נוהג אבלות בפרהסיא, אבל אסור בתשמיש ובתלמוד תורה. מותר לישן בחדר אחד עם אשתו בלא שמירה, ואינו משנה כסותו כי טרם התחיל אבלות. מניח תפילין אפילו ביום הראשון.**
+- **EN** — **One who buries during the festival does not mourn publicly, but marital relations and Torah study are forbidden. He may sleep in the same room as his wife without a guard, and does not change clothes because he has not begun formal mourning. He puts on tefillin even on the first day.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אנינות נוהגת בחול המועד, ואונן אסור בבשר ויין ופטור מן המצוות. ביום טוב אם קובר בו ביום, בראשון בידי אינו יהודי או בשני, האנינות עד הקבורה. אם אינו מתכוון לקבור היום, אין אנינות. מחשיך על התחום להכין קבורה, חלה מאז, ואם לאו למחר בבוקר.**
+- **EN** — **Pre-burial mourning applies on Chol Hamoed. The mourner abstains from meat and wine and is exempt from mitzvos. On Yom Tov it applies until burial if burial is planned that day, through non-Jews on the first day or on the second day. If burial is deferred, the status does not apply. If he waits at the boundary to prepare for burial after dark, it starts from then, otherwise the next morning.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר בליל יום טוב, אף בשני, אין אנינות לצורך קבורה למחר, וחייב בתפילה ובקידוש. אם קובר בלילה עצמו נוהג אנינות עד הקבורה.
+- **EN** — The author does not apply this status on a Yom Tov night, even the second, ahead of next-day burial, so prayer and Kiddush remain obligatory. If burial will occur that night, the status applies until burial.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנחמים ברגל את מי שקבר בו מת. לעניין תנחומים ומלאכתו בידי אחרים מונים שבעה ממיתה וקבורה, אף שיושב שבעה לאחר הרגל. אחרי שבעה אלו אחרים עושים מלאכתו בבתיהם ועבדיו בצינעה בביתו. אין חוזרים לנחמו עבור הימים שכבר ניחמוהו.**
+- **EN** — **Comfort someone bereaved during the festival. For condolence and work by others, count seven days from the death and burial, although formal shivah follows the festival. After those seven, others may work for him in their own homes and his servants privately in his. Do not repeat condolence visits for days already covered.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקבר לפני הרגל ונהג אבלות אפילו זמן קצר, הרגל מבטל שבעה. זמן זה נחשב כשבעה, וימי הרגל לשלושים, כגון שבעה ושבעה ומשלים שישה עשר. אם לא נהג בשוגג, במזיד או מחוסר זמן סמוך לחשכה, נוהג שבעה לאחר הרגל.**
+- **EN** — **If burial was before the festival and he observed mourning even briefly, the festival ends shivah. That interval counts as seven days and the festival counts toward the thirty, for example a seven-day festival leaving sixteen. If he did not observe any mourning through oversight, deliberate omission or lack of time before nightfall, observe shivah afterward.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהג שבעה קודם הרגל, אף כשהשביעי בערבו, הרגל מבטל שלושים. מסתפר, מכבס ורוחץ בחמין כשעתיים סמוך לערב, וכן ביום שישי שהוא שביעי כששמיני בשבת ערב הרגל. לא הסתפר אף שהיה יכול, ימתין עד אחר הרגל. אם השביעי עצמו בשבת ערב הרגל, מסתפר בחול המועד.**
+- **EN** — **If he observed seven days before the festival, even with the seventh on its eve, the festival ends the thirty-day restrictions. He may take a haircut, launder and bathe in hot water about two hours before evening. This also applies on Friday, day seven, when day eight is Shabbos on the festival eve. If he could have taken a haircut then and did not, wait until after the festival. If day seven itself was Shabbos on the eve, he may take a haircut on Chol Hamoed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באביו ואמו אין הרגל מבטל גידול שער עד שיגערו בו חבריו, אף כשנהג שלושים לפני הרגל.
+- **EN** — For a parent the festival does not cancel the haircut restriction until friends admonish him, even after thirty days before the festival.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חל ערב הרגל קודם היום השביעי, מבטל רק שבעה. לכבוד הרגל מכבס, טוב אחר חצות, ולובש בלילה. רוחץ בצונן בלילה, ויש מתירים אחרי תפילת מנחה סמוך לחשכה. הרמ״א כאן מחמיר במנהגי רחיצה וכיבוס של שלושים, והמחבר נוקט היתר כביו״ד שצ״ט.**
+- **EN** — **If the eve falls before day seven, the festival cancels only shivah. One may launder for festival honor, preferably after midday, and put the clothes on at night. Bathe in cold water at night, though some allow it after Minchah near nightfall. Rema here retains local thirty-day restrictions on bathing and laundering, while the author follows the lenient ruling of Yoreh De’ah 399.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש השנה ויום הכיפורים כרגלים לעניין ביטול אבלות. נהג מעט לפני פסח, מונה שבעה ועוד שמונת ימי פסח ומשלים חמישה עשר. לפני שבועות מונה שבעה ועוד שבעה לתשלומי עצרת ומשלים שישה עשר, ובהם יום שני של שבועות.**
+- **EN** — **Rosh Hashanah and Yom Kippur also terminate mourning restrictions. Brief mourning before Pesach counts as seven, followed by the eight days of Pesach, leaving fifteen. Before Shavuos count seven and another seven for its offering period, leaving sixteen, including the second festival day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נהג מעט לפני ראש השנה, בטלה שבעה ויום הכיפורים מבטל שלושים, ומגלח בערבו. כן בקבורה בג׳ תשרי כשמסתיימת שבעה בערב יום הכיפורים. נהג מעט לפני יום הכיפורים, בטלה שבעה וסוכות מבטל שלושים, ומגלח סמוך לערב סוכות. במניין שלושים שלפני סוכות, השבעה וסוכות י״ד, שמיני עצרת שבעה ושמחת תורה אחד, ומשלים שמונה. במת ברגל לט״ז אין שמיני עצרת עולה שבעה, ויש חולקים כדלעיל.
+- **EN** — Brief mourning before Rosh Hashanah ends shivah, and Yom Kippur ends the thirty-day restrictions. One may take a haircut on its eve, also after burial on 3 Tishrei when shivah concludes on Yom Kippur eve. Brief mourning before Yom Kippur ends shivah, and Sukkos ends the thirty-day restrictions, permitting a haircut near evening on its eve. For the Sukkos count, seven plus Sukkos make fourteen, Shemini Atzeres adds seven and Simchas Torah one, leaving eight. When death occurred during the festival, Taz does not count Shemini Atzeres as seven, and others disagree as above.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמועה קרובה בשבת או ברגל שתיעשה רחוקה במוצאיהם, נוהג בהם דברים שבצינעה ואסור בתשמיש, ואחר כך כשמועה רחוקה. היתה רחוקה כבר כששמע, אינו נוהג אף בצינעה וממתין למוצאי היום, ונוהג שעה אחת. נשארת קרובה אחר שבת, שבת עולה ליום אחד וקורע למחר, ויום שישי הוא שביעי לאבלות.**
+- **EN** — **If a recent report arrives on Shabbos or the festival and becomes distant by its end, observe private restrictions then, including abstaining from marital relations, and afterward follow the rule for a distant report. If it was already distant, do not observe even private restrictions until afterward, when a brief period of mourning suffices. If still recent after Shabbos, count Shabbos as day one and tear the next day. Friday is the seventh day.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוספות מניין הרגלים חלות רק על מי שכבר שמע ונהג אבלות. השומע עשרה ימים אחר החג על מת מערבו מונה ימים ממש בלי החשבת ערבו או שמיני עצרת כשבעה, ולכן זו שמועה קרובה.**
+- **EN** — **The festival’s added days apply only when the mourner already heard and observed mourning. Someone hearing ten days after the festival of a death on its eve counts actual days without counting the eve or Shemini Atzeres as seven, so the report is still recent.**
