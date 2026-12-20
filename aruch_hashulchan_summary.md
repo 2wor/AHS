@@ -55435,3 +55435,137 @@
 
 - **HE** — לשולחן ערוך נוהגים ללוש מצת מצוה אחר חצות ערב פסח, ואם י״ד בשבת, אחר חצות יום שישי. היו עושים שלוש מצות הסדר מעישרון ומסמנים סדרן, ומכינים מצות חלופיות. כשאפו ביום טוב אין אופים מראשון לשני. מנהגים אלו לא נהגו במקומו.
 - **EN** — The Shulchan Aruch records kneading mitzvah matzah after noon on Erev Pesach, or after noon Friday if the fourteenth is Shabbos. Earlier practice made the three Seder matzos from one issaron, marked their order, and prepared spares. When baking on Yom Tov one may not bake on the first day for the second. These practices were no longer common locally.
+
+# Orach Chaim — סימן 459
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשים מצה בשמש. ביום בהיר מותר בצל אף בחוץ, וביום מעונן אין לשים בחוץ, שהשמש בוקעת בין העננים. לש בשמש והבצק התחמם מעט, אסור בדיעבד. המחבר מקל בדיעבד ביום מעונן במדינות הצפוניות כשאין חמימות, בפרט קודם הפסח.**
+- **EN** — **Do not knead matzah in the sun. On a clear day outdoor shade is permitted, but on a cloudy day do not knead outdoors because sunlight penetrates gaps in the clouds. Dough that warmed perceptibly after being kneaded in the sun is forbidden after the fact. The author is lenient after the fact on cloudy northern days without warmth, especially before Pesach.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשים כנגד חלון פתוח אף כשאין השמש נכנסת, שמא יתענן ולא ירגיש. בחוץ מרגיש בשינוי. לחק יעקב חלון סגור בזכוכית מותר, שהעיסה אינה מתחממת במהירות כמים.**
+- **EN** — **Avoid kneading opposite an open window even without direct sun, lest clouds form unnoticed. Outdoors the change is apparent. Chok Yaakov permits a closed glass window because dough does not warm as quickly as water.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר דין החלון לפי המציאות. כשהשמש מחממת את העיסה דרך הזכוכית מכסים את החלון או מגיפים תריסים. בחדר שהוסק ונעשה חם מדי פותחים חלון כדי לצנן את העוסקים ואת הבצק, כשאין השמש כנגדם.**
+- **EN** — **The author applies the window rule according to actual conditions. If sunlight heats dough through glass, cover the window or close its shutters. In an overheated room, open a window to cool the workers and dough, provided direct sunlight does not face them.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהעברת מצות, מים וקמח בחוץ מכסים אותם. כשהבצק עלול להידבק לכיסוי אין משתמשים בו שוב ושוב. אין לשים או עורכים ומנקבים סמוך לפי התנור או לדופן הפולטת חום. בדופן עבה שאינה חמה מותר, לפי המציאות.**
+- **EN** — **Cover matzos, water and flour when carrying them outdoors. If dough may have stuck to a cover, do not reuse it repeatedly. Do not knead, shape or perforate near an oven mouth or a wall radiating heat. A thick wall that stays cool is permitted according to conditions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין משהים מצות על קנים שמכניסים בהם לתנור. מכינים כמה קנים ומחליפים כל שמתחיל להתחמם, ומצננים אותו. טוב לעבוד בחדר גדול ומאוורר.
+- **EN** — Do not leave matzos on the rods used to place them in the oven. Prepare several rods, replacing and cooling each as soon as it starts warming. A large ventilated room is preferable.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אין מניחים בצק בלא עסק אפילו רגע. לישה ועריכה ומעשה ניקוב בחוזק הם עסק, וניקוב רפוי אינו עסק. לא ישהה ידו על הבצק מחמת חמימותה. לשולחן ערוך שיעור חימוץ בלא עסק הוא כדי הילוך מיל, שמונה עשרה דקות.**
+- **EN** — **Initially do not leave dough idle even for an instant. Kneading, shaping and vigorous perforation count as working the dough. Light perforation does not. Do not rest a warm hand on the dough. The Shulchan Aruch gives the idle fermentation interval as the time to walk a mil, eighteen minutes.**
+
+### טעם הדין / Rationale
+
+- **HE** — חשבון מיל של אלפיים אמה הוא לפי מהלך ארבעים מיל בשתים עשרה שעות שוות, שהשעה חלק מכ״ד במעת לעת.
+- **EN** — The calculation for a mil of 2,000 amos uses forty mil in twelve equal hours, each hour one twenty-fourth of a full day and night.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, לרע״ב ולמהרי״ל שיעור מיל עשרים וארבע דקות, לפי שלושים מיל מהנץ לשקיעה. המחבר מקבל חשבון זה, ולכתחילה מחמיר במצה כשמונה עשרה. במליחת בשר עשרים וארבע דקות הן החומרא, כמבואר ביו״ד ס״ט.**
+- **EN** — **Rambam, Bartenura and Maharil calculate a mil as twenty-four minutes, based on thirty mil from sunrise to sunset. The author accepts that calculation and prefers the stricter eighteen minutes for matzah. In meat salting, twenty-four minutes is the stricter measure, as in Yoreh Deah 69.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מהדרים שלא ישתהה מיל מתחילת הלישה עד ההכנסה לתנור אפילו בזמן שעובדים בבצק. מעיקר הדין הפסקות בלא עסק מצטרפות למיל. במקום חם או בבצק שנתחמם בידיים עשוי להחמיץ קודם לכן. לא יתחיל לערוך עד שיגרפו את התנור.**
+- **EN** — **Some are stringent that less than a mil elapse from kneading to placement in the oven, counting working time too. Under the basic law separate idle intervals combine to a mil. In a warm location or after warming in the hands, dough can ferment sooner. Do not start shaping before the oven is cleared.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעריבת חרס שאין מנקים היטב מחליפים בכל רבע שעה. במקומו לשו בנחושת חלקה או פליז וניקו לאחר שתיים או שלוש עיסות, בלי טלאי שעלול לתפוס בצק. נותן הקמח מן השק לא יתן המים, ומרחיקים מים מן השק. הלשה מנקה ידיה תדיר, מתרכזת בלישה ולשה היטב שלא יישאר קמח.**
+- **EN** — **Replace an earthenware kneading trough that cannot be cleaned well every quarter hour. Locally they used smooth copper or brass, switching after two or three batches and cleaning the first. Avoid patches that trap dough. The person who measures flour from the sack should not pour the water, and water should be kept away from the sack. The kneader cleans her hands frequently, concentrates on kneading, and works the dough until no dry flour remains.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין להוסיף קמח לאחר שהתערובת נעשתה עיסה. אם רכה, אחר ילוש עיסה קשה ויערב בה, שהקמח שבשתיהן נילוש. אדם אחד אינו לש שתי עיסות כאחת, אבל יכול לערוך שתי חתיכות קטנות בשתי ידיו.**
+- **EN** — **Do not add flour after the mixture has become dough. If too soft, have someone else knead stiff dough and combine them, so the flour in both is already worked. One person cannot knead two batches at once, but can shape two small pieces, one with each hand.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין שמים בצק או מערוך תחת בית השחי מחמת החום. מנקים תמיד שולחן, מערוך וידיים, ואין אוכלים לחם חמץ בעת העבודה.
+- **EN** — Do not hold dough or a rolling pin under the arm because of the heat. Keep the table, pin and hands free of residue, and do not eat chametz bread while working.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוסיף קמח, אין לאסור בדיעבד אם ילוש היטב. ראה אבק קמח על מצה, יאכלנה יבשה. מוכרח להמתין כשאין מקום בתנור, טוב לשברה וללוש ולערוך מחדש שלא תעמוד בלא עסק, אבל אין לעשות כן לכתחילה.**
+- **EN** — **If flour was added, do not prohibit after the fact if he kneads thoroughly. Eat a matzah visibly dusted with flour dry. If limited oven space forces a wait, it is preferable to break up the shaped dough, knead and shape it again so it does not stand idle. Do not plan to do so initially.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מגרדים כלי מצה והסכין תמיד בשעת עשייה. בין שימושים שוטפים ומייבשים היטב, ועדיף משגרידה בלבד, ויש מהדרים לעשות שניהם. במקומו גירדו בזכוכית המנקה יפה ולא נהגו להדיח.**
+- **EN** — **Rema calls for scraping utensils and knives throughout the work. Between uses rinse and dry them well, which is more effective than scraping alone, and some do both. The author’s community scraped thoroughly with glass and did not rinse.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב מותר לגרד בידי אינו יהודי משום שבות דשבות למצוה. אם אין, מטיל לצונן או אופה בתנור את הבצק שעל הכלים. עריבת לישה יכול להדיח בעצמו כשיש לה שימוש אוכל נפש. עריבה עם סדק שאינו מתנקה פסולה ללישה, ולא יניחנה על כר צמר מחמם אלא על עור.**
+- **EN** — **On Yom Tov one may have a non-Jew scrape the utensils under the double rabbinic restriction for a mitzvah. If unavailable, put them in cold water or bake the stuck dough by putting the utensils in the oven. The kneading trough may be rinsed personally if useful for food preparation. Do not knead in a trough with an uncleanable crack or set it on a warming wool cushion. Leather is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום טוב או בערב פסח אחר חצות מבטלים ומפקירים את הפירורים קודם שיחמיצו.
+- **EN** — On Yom Tov or Erev Pesach after noon, renounce and abandon the crumbs before they ferment.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעדיפים מערוך חלק ושולחן חלק מדף אחד, או משטח אבן או מתכת. אין מעדיפים נייר שמתנדנד, ואם השתמש בנייר יחליפו לכל מצה או יהפכוהו, שהבצק נדבק בו. יש להרחיק עריבה או מרדה שיש בה סדק.**
+- **EN** — **Use a smooth rolling pin and a smooth single-board table or a stone or metal surface. Paper shifts and is less suitable. If used, replace it for each matzah or turn it over, since dough sticks to it. Avoid a cracked trough or baking peel.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדקים בעיסה הם סימן חימוץ גמור שיש בו כרת אף קודם שיעור מיל, גם כשאינם משתלבים. הכסיפו פניה בלי סדק, אסורה בלי כרת. התחילו שתי עיסות יחד ואחת החמיצה, גם השנייה אסורה אף בלי סימנים או שהיית מיל. אין מניחים מצה על מצה, שממהרת להחמיץ.**
+- **EN** — **Cracks are a sign of full chametz carrying kares even before a mil has elapsed, whether or not the cracks intersect. A pale surface without cracks is forbidden without kares. If two doughs began together and one fermented, the other is forbidden even without visible marks or a mil’s delay. Do not stack unbaked matzos, because that hastens fermentation.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחליקה את המצה במים תייחד מים לכך ולא תשתמש במים שקיררה בהם ידיה והתחממו. בדיעבד אם לא ציננה ידיה מותר. אחר זמן איסור חמץ שופכת את המים ואת מי שטיפת העריבה במדרון שלא יתקבצו ויחמיצו. במצות הדקות שבמקומו לא נהגו להחליק במים.**
+- **EN** — **When smoothing matzah with water, use water set aside for that purpose, not warmed water used to cool the hands. Omission of cooling the hands does not invalidate after the fact. After the chametz cutoff, pour this and trough-washing water down a slope so it does not collect and ferment. The author’s community did not smooth their thin matzos with water.**
+
+## סעיף 16 / Se’if 16
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשמצות של שני בעלים עלולות להתחלף בתנור אחד, או קמח בריחיים או בחנות, טוב שיאמרו ״כל מי שיגיע שלי לידו הרי הוא לו במתנה״, לצאת מחשש גזל. בלא אמירה מסתמא מוחלים בדיעבד.
+- **EN** — If matzos belonging to different owners may be exchanged in one oven, or flour at a mill or shop, preferably say that whoever receives his portion acquires it as a gift, avoiding concern about theft. Without a declaration, permission may be presumed after the fact.
