@@ -64188,3 +64188,31 @@
 
 - **HE** — שבועה על חנוכה ופורים חלה מפני שאיסורם מדרבנן, ויתירה ולא יתענה. בראש חודש ובערב יום הכיפורים יש מחלוקת אם איסורם מן התורה, ולכן יתיר שניהם לצאת ידי כל הדעות.
 - **EN** — An oath expressly naming Chanukah or Purim binds because the prohibition is rabbinic, so obtain annulment and do not fast. The prohibitions for Rosh Chodesh and Erev Yom Kippur have disputed Torah status, so obtain annulment for either date to satisfy all views.
+
+# Orach Chaim — סימן 571
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית של פרישות, מי שיכול לסבול בלי ביטול תורה נקרא קדוש, והחלש שאינו יכול נקרא חוטא. לתשובה על חטא יתענה, יבכה ויתוודה לפני ה׳, חוץ מחשש סכנה. תלמיד חכם גדול טוב שימעט בתעניות וירבה בתורה.**
+- **EN** — **In voluntary ascetic fasting, someone who can bear it without loss of Torah study is called holy, while a weak person who cannot is called a sinner. In repentance for sin, one should fast, weep and confess before Hashem unless fasting poses danger. A great Torah scholar should prefer fewer fasts and more Torah study.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תלמיד חכם לא יתענה דרך פרישות כשממעט במלאכת שמים, ואף בזמננו. מלמדי תינוקות, פועלים ועוסקים בצרכי ציבור לא ירבו בצום שפוגע בעבודתם. בצום ציבור כולם חייבים ואינם פורשים. קבלת קטן וקטנה כדיני נדרים ביורה דעה רלד.
+- **EN** — Torah scholars, including today, may not undertake ascetic fasts that diminish their sacred work. Children’s teachers, workers and those serving public needs should avoid frequent fasts that impair their work. All must observe communal fasts and may not separate themselves. A minor’s acceptance follows the laws of vows in Yoreh De’ah 234.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאי אפשר להתענות עכשיו, כגון מחמת גזירה, סכנת צום בשעת דבר, מצור שהכרזתו תבהיל את העיר, או יחיד הנרדף או שרוח רעה שורה עליו, יקבלו כך וכך תעניות לכשינצלו או תעבור הגזירה.**
+- **EN** — **Where immediate fasting is impracticable, such as because of a decree, danger from fasting during a plague, a siege in which an announcement would alarm residents, or an individual experiencing persecution or an evil spirit, accept a definite number of fasts for after deliverance or when the decree passes.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המושך ידו באמצע אכילתו אף שעוד מתאווה לאכול, כתבו ספרי המוסר שהוא סיגוף ותשובה גדולה.
+- **EN** — Ethical works consider stopping partway through a meal while one still wants to eat a significant act of self-restraint and repentance.

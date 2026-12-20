@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 571
+- **Target:** Orach Chaim, Siman 572
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–570 passed editorial and structural review, totaling 6951 se’ifim.
+- **Review status:** Simanim 1–571 passed editorial and structural review, totaling 6954 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 571 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 572 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1269,3 +1269,5 @@ Siman 568 is complete. All 17 se’ifim passed Hebrew source, bilingual, and str
 Siman 569 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked express conditions, tacit communal conditions, mistaken acceptance and accrued charitable liability. Next is Orach Chaim 570:1.
 
 Siman 570 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked feast-day boundaries and separate rules for complete vows, ordinary acceptance, and inclusive or explicit oaths. Next is Orach Chaim 571:1.
+
+Siman 571 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked fast purpose, Torah and work duties, communal obligation, postponement and repentance. Next is Orach Chaim 572:1.
