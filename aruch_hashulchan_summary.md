@@ -61339,3 +61339,24 @@
 
 - **HE** — **מותר לקצץ שפה אף מה שאינו מעכב אכילה, בתער או במספריים ובפרהסיא. מותר לגלח לצורך מכה, ולחוף ולסרוק אף אם נושר שיער.**
 - **EN** — **One may trim the mustache even where it does not interfere with eating, using a razor or scissors, even publicly. One may shave where needed for a wound and wash or comb hair even if some falls out.**
+
+# Orach Chaim — סימן 532
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, סמ״ג, רי״ף ורא״ש מותר לגזוז ציפורניים בחול המועד אף בכלי כדרכו, ואיסור הגמרא בכלי נאמר באבלות. יש מתירים בסכין ולא במספריים, ויש מתירים רק ביד.**
+- **EN** — **Rambam, Semag, Rif and Rosh permit ordinary nail trimming on Chol Hamoed even with an implement, reading the Talmud’s tool restriction as a mourning rule. Some allow a knife but not scissors, and some allow only by hand.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו שלא ליטול בסכין או במספריים, חוץ מצורך מצוה כגון טבילה, וכן למי שהותר לו לגלח. נטל קודם הרגל ולא היה מה ליטול בערבו וחזרו וגדלו, מותר בכל אופן. למחבר גם מי שהיה טרוד מאוד רשאי בשעת הדחק.**
+- **EN** — **Our custom prohibits trimming by knife or scissors except for a mitzvah such as immersion, or for someone allowed to shave. If trimmed before the festival with nothing left on its eve and the nails grew back, any method is permitted. The author permits in pressing circumstances for someone who was very busy beforehand.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר לקחת רפואות בחול המועד אף כשאינו חולה גמור, ורפואתו קודמת אף אם יפסיד עונג אכילה ושתייה.
+- **EN** — Medicine is permitted on Chol Hamoed even for someone who is not seriously ill. Treatment takes precedence even if it interferes with enjoyment of food and drink.
