@@ -57441,3 +57441,19 @@
 
 - **HE** — **שבועה שלא לשתות ארבע כוסות או לאכול מרור בזמן הזה או מצה בליל שני חלה, שהן מדברי סופרים וביטולן בשב ואל תעשה. כופים להתיר שבועה זו וכן שבועה בכולל בשאלה וחרטה. נדר ״אכילת מצה עלי קונם״ חל אף על מצוה, וכופים להתירו בשאלה וחרטה.**
 - **EN** — **An oath against the four cups, maror today or second-night matzah takes effect because these are rabbinic and the breach is passive. Compel him to seek release through inquiry and regret for these oaths and for an inclusive oath. A vow declaring matzah eating forbidden to oneself applies even to a mitzvah, and he is compelled to seek its release through inquiry and regret.**
+
+# Orach Chaim — סימן 486
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כזית הוא זית בינוני. לרש״י ותוספות כחצי ביצה ולרמב״ם כשליש. למצה דאורייתא נוטל כחצי ביצה, ולמרור דרבנן יכול להקל וראוי להדר. לברכה אחרונה ולברכת המזון לא יברך בספק עד שיאכל כחצי ביצה. המחבר אינו מקבל הכפלת השיעורים, והמחמיר בה יחמיר לעצמו.**
+- **EN** — **A kezayis is a medium olive. Rashi and Tosafos measure about half an egg, Rambam about a third. Use half for Torah-required matzah. One may be lenient for rabbinic maror, though care to satisfy both views is praiseworthy. In a doubtful case do not say an after-blessing or Birkat Hamazon until eating half an egg. The author rejects doubling the measures. Those who are strict may apply it to themselves.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממעך חלל שבין עלי מרור, ואין חלל במצה מצטרף. מרקם ספוגי בלי חלל אינו צריך מעיכה. מצוה לאכול הכזית יחד או ברצף, והמתקשה אוכל מעט מעט בתוך כדי אכילת פרס. חריין מפיגים ממרירותו מעט, ואם ניטלה כולה אינו יוצא.**
+- **EN** — **Compress the gaps between maror leaves, and exclude cavities in matzah from the measure. Spongy texture without a cavity needs no compression. Prefer to eat the kezayis together or continuously. Someone who finds this hard may eat small amounts within the time to eat a pras. Reduce horseradish’s bitterness slightly. If none remains, it does not fulfill maror.**

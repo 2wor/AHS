@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 486
+- **Target:** Orach Chaim, Siman 487
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–485 passed editorial and structural review, totaling 6115 se’ifim.
+- **Review status:** Simanim 1–486 passed editorial and structural review, totaling 6117 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 486 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 487 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1087,3 +1087,5 @@ Siman 483 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 484 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Seder timing in multiple homes, mutual responsibility for blessings, and word-by-word prompting for Birkat Hamazon. Next is Orach Chaim 485:1.
 
 Siman 485 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Distinguished a direct oath, an inclusive oath, an oath on rabbinic duties and a vow, including release procedures. Next is Orach Chaim 486:1.
+
+Siman 486 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Cross-checked conflicting size measures, air gaps, speed of eating and preserving maror bitterness. Next is Orach Chaim 487:1.
