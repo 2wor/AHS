@@ -64471,3 +64471,214 @@
 
 - **HE** — פסקי תוספות מקדימים ״שיר המעלות הנה ברכו״ ומזכירים ״מעלה נשיאים״. המחבר מקשר זאת לברכת ירידת הגשמים בלילה, ומסתבר לו שהירושלמי מכוון למזמור ״הללויה הללו עבדי ה׳״ שבו נאמר ״מעלה נשיאים״.
 - **EN** — Piskei Tosafos prefaces it with “Shir Hama’alos Hinei Barchu” and mentions “Ma’aleh Nesi’im.” The author links this to the blessing of rainfall at night and thinks the Yerushalmi points to “Hallelu-yah, Hallelu Avdei Hashem,” which contains “Ma’aleh Nesi’im.”
+
+# Orach Chaim — סימן 576
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מצות עשה לזעוק ולהריע בחצוצרות על צרת הציבור, והתענית מדברי סופרים. לגאונים תוקעים בשופר, ולרשב״א בשופר או בחצוצרות.**
+- **EN** — **Rambam holds that crying out and sounding trumpets in communal distress is a Torah mitzvah and fasting is rabbinic. The Geonim prescribe a shofar, and Rashba permits either a shofar or trumpets.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי חצוצרות במקדש ושופר בגבולין. חצוצרות הנזכרות לגבולין מתפרשות בשעת מלחמה.
+- **EN** — The Yerushalmi places trumpets in the Temple and the shofar outside it. The reference to trumpets outside the Temple can be understood as wartime use.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מוסיפים שש ברכות בשבע האחרונות של גשמים ובשאר תעניות שמתריעים בהן, ובסוף כל ברכה תקיעה תרועה תקיעה. לרמב״ם תקיעה על כל ברכה רק במקדש, ובגבולין לאחר התפילה מריעים בחצוצרות בלי תקיעה.**
+- **EN** — **Tur adds six blessings on the final seven rain fasts and other fasts with an alarm, ending each with tekiah, teruah and tekiah. Rambam limits blasts with each blessing to the Temple. Outside it, sound the trumpet teruah without a tekiah after the prayer.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — על השאלה למה גוזרים תענית ואין תוקעים בשעת הצרה, המחבר מיישב שלרש״י ולטור תקנו התקיעות בסוף שש הברכות. בחוץ לארץ אין תענית ציבור גמורה ואין שש ברכות, וביד חכמים לעקור בשב ואל תעשה.
+- **EN** — To explain why communities decree fasts without sounding an alarm in distress, the author appeals to Rashi and Tur, who tie the blasts to the six added blessings. Outside Eretz Yisrael the full public fast with those blessings is absent, and the Sages can suspend a duty through passive omission.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — עוד מציע המחבר שתרועת חצוצרות מן התורה רק בזמן הבית, כדין מלחמה בארצכם ותרועה על הקרבנות. תפילה וזעקה מן התורה גם בחוץ לארץ. בזמן החורבן התרעה מדברי חכמים, ולכך תקנו שופר כדוגמת ראש השנה.
+- **EN** — The author also proposes that Torah-mandated trumpet blasts applied only in Temple times, as indicated by the verses about war in the land and trumpet blasts over offerings. Prayer and crying out are Torah duties even outside Eretz Yisrael. The alarm after the destruction is rabbinic, so the Sages chose the shofar as on Rosh Hashanah.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן שישראל מושלים בארצם, על גויים הבאים למלחמה, למס, ליטול ארץ או לגזור אף על מצוה קלה, מתענים ומתריעים עד שירוחמו. ערים סביבותיהם מתענות בלי התרעה, אלא אם תוקעים להתקבץ לעזרתם.**
+- **EN** — **When Israel governs its land, if foreign forces come for war, tribute, seizure of land or a decree even against a minor mitzvah, the affected population fasts and sounds the alarm until mercy is granted. Surrounding towns fast without sounding the alarm unless calling people to gather and help.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפילו צבא העובר בלבד להילחם באחרים מחייב תענית והתרעה, שנאמר ״וחרב לא תעבור בארצכם״.
+- **EN** — Even troops merely passing through to fight others warrant fasting and an alarm under “No sword shall pass through your land.”
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר של חמש מאות רגלי, אנשים חזקים וגדולים ולא נשים, קטנים וזקנים ששבתו ממלאכה, דבר הוא שלושה מתים על מיטתם בשלושה ימים רצופים, אחד בכל יום. הנהרג, הטובע או החולה מכבר אינו בחשבון.**
+- **EN** — **In a town of five hundred able-bodied adult men, excluding women, children and elderly men who no longer work, a plague is three deaths in bed on three consecutive days, one per day. Someone killed, drowned or already ill is excluded.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שלושה ביום אחד, בשני ימים או במשך ארבעה ימים אינם בשיעור דבר.
+- **EN** — Three deaths on one day, across two days or spread over four days do not meet the plague threshold.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באלף רגלי צריך ששה מתים בשלושה ימים רצופים, שניים בכל יום. לדעת המחבר עד פחות מאלף די בשלושה בשלושה ימים, ואף ביישוב מועט אין שיעור פחות מזה. וכן מחשבים במדרגות של חמש מאות.**
+- **EN** — **For a thousand able-bodied men the threshold is six deaths across three consecutive days, two each day. The author holds that three over three days suffice below a thousand, and that even a small settlement requires at least three. Higher thresholds rise in units of five hundred.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדבר בכל ארץ ישראל מתענים עליה אף בגלויות. בדבר במקצת הארץ אין שאר גלויות צריכות להתענות. כששיירות הולכות בין מדינה נגועה לאחרת, שתיהן מתענות אף כשהן רחוקות, שההולכים עלולים להביא את הדבר.**
+- **EN** — **If plague affects all of Eretz Yisrael, communities abroad fast on its behalf. If it is limited to part of the land, they need not fast. Where caravans travel between an affected region and another, both fast even at a distance because travelers may carry the plague.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתענים גם על דבר באומות, אף שיש חולק. בדבר בבהמות אין מתענים חוץ מחזירים, שמעיהם דומים לשל אדם. עתה אין גוזרים צום בשעת דבר מפני סכנת העדר אכילה ושתייה, אלא מרבים תפילה וקטורת ופודים התענית בצדקה לעניים.**
+- **EN** — **Fast also over plague among non-Jews, though one authority disagrees. Plague among animals does not occasion a fast except among pigs, whose intestines resemble humans’. The author reports that a fast is no longer imposed during plague because abstaining from food and drink was considered dangerous. Instead increase prayer, recite the incense passage and redeem the fast with charity for the poor.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הזוהר מתאר ארבעים יראי ה׳, עשרה בכל רוח של העיר, שאומרים קטורת שלוש פעמים, ואחר כך הציבור אומרה בבית הכנסת.
+- **EN** — The Zohar describes forty reverent people, ten at each side of town, reciting the incense passage three times, followed by its recitation by the community in the synagogue.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בריבוי מפולת כותלים בריאים שאין לתלות בנהר, וכן ברעש וברוחות המפילים בתים והורגים בני אדם, מתענים ומתריעים.**
+- **EN** — **Fast and sound the alarm over repeated collapses of sound walls that cannot be attributed to a nearby river, and over earthquakes or winds that topple buildings and kill people.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשמחלה אחת כגון אסכרה פוגעת ברבים בעיר ומתו ממנה, צמים ומתריעים מיד בלא סדר שלושת ימי הדבר. וכן בשחין פורח או חיכוך לח ברוב הציבור אפילו בלי מיתה. הסביבות צמות בלי התרעה. בחיכוך יבש זועקים בלבד.**
+- **EN** — **If a disease such as askarah affects many residents and causes deaths, fast and sound the alarm immediately, without the three-day plague pattern. The same applies to a spreading rash or moist irritating eruption afflicting most residents even without deaths. Surrounding towns fast without sounding the alarm. For a dry irritation only cry out in prayer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגמרא מבואר שעל חיכוך לח מתריעים אף בשבת.
+- **EN** — The Gemara indicates that an alarm is sounded over a moist eruption even on Shabbos.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשהאבעבועות מתפשטות בתינוקות ומתים, כתבו לגזור תענית ולהרחיק ילדים מן העיר מפני ההידבקות. המחבר מציין שבזמנו חדלה להיות מצויה לאחר הנהגת חיסון הילדים. בדיפתריה המתרבה בעיר, לדעתו גוזרים תענית.**
+- **EN** — **When smallpox spreads among children and proves fatal, earlier authorities called for a fast and for moving children out of town because it is contagious. The author notes that smallpox had become uncommon in his time after inoculation of children became established. He would decree a fast for a growing outbreak of diphtheria.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על חיה משולחת מתענים ומתריעים אף במקומות רחוקים, גם אם רק נראתה. נראתה בעיר ביום, או בשדה ביום ולא ברחה כשראתה שני בני אדם, הרי זו משולחת.**
+- **EN** — **An unusually aggressive wild animal warrants fasting and sounding the alarm even in distant places and even if it was only sighted. It qualifies if seen in town by day or if, in an open field by day, it faced two people and did not flee.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשדה סמוך לאגם צריך שתרדוף אחריהם. בתוך האגם צריך שתרדוף לחוץ ותטרוף שניהם ותאכל אחד. אם אכלה שניהם באגם, תולים ברעבון. כל שאינה יוצאת מטבעה אינה משולחת, ואף כלב משתגע הנושך בני אדם אינו בכלל, אלא מסלקים את הסכנה מיד.
+- **EN** — In a field beside its thicket it must pursue them. Within the thicket it qualifies if it pursues them out, kills both and eats one. If it eats both inside the thicket, attribute it to hunger. Ordinary animal behavior does not qualify. Even a rabid dog biting people is outside this category, and the danger is to be removed promptly.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביישוב שבמדבר, חיה משולחת אם עלתה לגג ונטלה תינוק מעריסתו. בשאר אופן תולים שבאו למקום החיות. בנחשים ועקרבים המזיקים ואינם ממיתים, ובצרעות ויתושים, אין צמים ומתריעים במקום שהם מצויים. במקום שאינם מצויים, לדעת המחבר צמים ומתריעים.**
+- **EN** — **In a wilderness settlement a wild animal qualifies if it climbs to a roof and takes an infant from its cradle. Otherwise the danger is attributed to settling in its habitat. In places where nonlethal snakes or scorpions, wasps or mosquitoes are ordinarily found, their harm does not warrant fasting or an alarm. The author requires both when they appear where they are not ordinarily found.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בירקון המלבין פני התבואה ובשדפון רוח המריק זרעיה, משניזוק שיעור כמלא פי התנור, צמים ומתריעים אף הרחוקים שבאותו מחוז מפני שהמכה מהלכת. מכה שאינה מהלכת, הסביבות צמות בלי התרעה.**
+- **EN** — **Paling grain or wind-blight that empties the grain warrants fasting and an alarm once enough crop to provide a full oven mouth of bread is affected. This extends even to distant communities in the same district because it spreads. For a calamity that does not spread, nearby communities fast without sounding the alarm.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגמרא הסתפקו אם השיעור ככיסוי התנור או כשורת לחם.
+- **EN** — The Gemara leaves open whether the threshold is the size of the oven lid or a row of bread.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **על ארבה וחסיל, אפילו כנף אחד בכל ארץ ישראל ואף שעדיין אינו משחית יבול, צמים ומתריעים. בגובאי די בכל שהוא. בחגב זועקים בלבד, ועתה שאין מכירים המינים מתריעים על כולם.**
+- **EN** — **A single sighting of arbeh or chasil in Eretz Yisrael warrants fasting and an alarm, even before crop damage. Any appearance of govai suffices. For chagav one only cries out. Since the species are no longer distinguished, the alarm is sounded for all.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשעיקר פרנסת העיר במסחר מסוים ומחירו ירד עד שמוכרים שוה עשרה בששה, זו צרת ציבור. זועקים ומתפללים אף בשבת, ובחול גם תוקעים. המחבר מצדד כאן שאין צום על הפסד מסחר, ועיין בסעיף הבא.**
+- **EN** — **If the town principally depends on a trade and prices fall until goods worth ten sell for six, this is a communal crisis. Cry out in prayer even on Shabbos, and sound the alarm on weekdays. Here the author inclines against fasting over commercial losses. See the following se’if.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתפללים על ריבוי גשמים כשגורמים סכנת מפולת, כגון בבתים מטיט ועפר. בארץ ישראל ההררית שבתי האבן עומדים, הגשם טובה ואין מתפללים על רובו. בצפת שמפולת מצויה מתפללים.**
+- **EN** — **Pray over excess rain when it endangers people through collapse, such as where houses are made of mud and earth. In the mountainous parts of Eretz Yisrael with stone houses, abundant rain is beneficial and one does not pray against it. In Tzfas, where houses commonly collapse, one does pray.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשון הרמב״ם והשולחן ערוך מזכירה כאן תפילה בלבד, ובגמרא נזכרת התרעה. אפשר שכללו ריבוי גשמים וגם הפסד פרנסה בכלל תענית והתרעה שבכל הצרות. שינוי הלשון נשאר בצריך עיון.
+- **EN** — Rambam and Shulchan Aruch mention only prayer here, while the Gemara mentions sounding the alarm. Their general rule of fasting and sounding the alarm for communal crises may include both excess rain and commercial losses. The difference in wording remains unresolved.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לעיר הנגועה באחת הצרות קובע המחבר תענית, זעקה ותחנונים והתרעה בשופר עד שתעבור. שאר המקומות באותו מחוז מתענים ומבקשים רחמים בלי התרעה.**
+- **EN** — **Shulchan Aruch prescribes fasting, prayer, supplication and a shofar alarm in a town affected by these calamities until the danger passes. Surrounding communities in the same district fast and pray without sounding the alarm.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשבת ויום טוב אין מתענים, זועקים או מתריעים על הצרות, חוץ מזעקה על המזונות וממקרי סכנה שבסעיף הבא.
+- **EN** — On Shabbos and Yom Tov do not fast, cry out or sound the alarm over such calamities, apart from prayers over livelihood and the immediate dangers in the following se’if.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעיר מוקפת אנסים או נהר, ספינה מטורפת בים, יחיד נרדף באנסים או לסטים או שרוח רעה שורה עליו, וחולה בסכנת היום, זועקים בשבת. אין תוקעים אלא לאסוף מצילים, מפני פיקוח נפש.**
+- **EN** — **Cry out in prayer on Shabbos for a town beset by attackers or a river, a ship in distress, an individual pursued by attackers or robbers or afflicted by an evil spirit, or a critically ill person in danger that day. Sound the alarm only to gather rescuers, as saving life overrides Shabbos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתעניות צרות פטורים עוברות, מניקות וצעירים אף לאחר שנות גדלות, עד שמונה עשרה לזכר וחמש עשרה לנקבה. אוכלים בלילה, חוץ מעשר האחרונות של גשמים כדלעיל.
+- **EN** — On these crisis fasts pregnant and nursing women and young people are exempt, even beyond halachic majority, up to eighteen for males and fifteen for females. One may eat at night except on the final ten rain fasts described earlier.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בצרות מרובות עיקר הבקשה על צרה אחת שלשמה גזרו תענית. ברעב ובדבר מבקשים על הרעב, שמתן שובע כולל חיים. הזכרת צרות נוספות בסליחות ובפיוטים דרך אגב מותרת.**
+- **EN** — **When there are several crises, center the prayer on the one for which the fast was called. In famine and plague together, pray for relief from famine because granting food includes granting life. Additional troubles may be mentioned incidentally in Selichos and liturgical poems.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום תענית צרה בית דין והזקנים בודקים ממעשי העיר משחרית עד חצות, מסירים מכשולים ומרסנים בעלי חמס. ברבע השלישי קוראים בתורה ומפטירים, וברבע האחרון מנחה, התרעה, וידוי וזעקה.**
+- **EN** — **On a crisis fast the court and elders examine local conduct from after Shacharis until midday, remove impediments to observance and restrain wrongdoers. In the third quarter read Torah and haftarah. In the last quarter pray Minchah, sound the alarm, confess and cry out.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם קוראים בחוקותי ומפטירים בתוכחות מעין הצרה אחר חצות, ומשמע שאין קוראים בשחרית כשעוסקים בבדיקה. לטור בשם הגאונים בשחרית בחוקותי והפטרת בצורת, ובמנחה ויחל ודרשו. מנהגנו בחוץ לארץ ויחל בשתיהן ודרשו במנחה, ואין בידינו לעשות הבדיקה כתקנה.
+- **EN** — Rambam assigns Bechukosai and prophetic admonition connected to the calamity to the afternoon, apparently omitting a morning reading because of the investigation. Tur cites the Geonim for Bechukosai and a drought haftarah at Shacharis, and Vayechal and Dirshu at Minchah. Outside Eretz Yisrael our custom is Vayechal at both services and Dirshu at Minchah, and the investigation can no longer be conducted with the same authority.
