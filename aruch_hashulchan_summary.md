@@ -60439,3 +60439,136 @@
 
 - **HE** — **אומר ״מלא לי כלי זה״ שלא לשם מדידה. גורל וחבורה המקפידה כדיני שבת בסימן שכ״ג. שעורים לבהמתו נותן באומד, ולא במידה.**
 - **EN** — **One may say “Fill this vessel for me” without using it to measure. Lots and groups particular about their shares follow the Shabbos rules in Siman 323. Give an animal barley by estimate, without measuring.**
+
+# Orach Chaim — סימן 518
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הוצאה שהותרה לאוכל נפש הותרה גם שלא לאוכל נפש מדין ״מתוך״. אף כשאפשר היה להוציא מבעוד יום לא אסרו, כדי שיוכל להביא את צרכיו להרבות בשמחת יום טוב.**
+- **EN** — **Carrying permitted for food is also allowed for nonfood purposes by mitoch. Even what could have been carried beforehand was permitted so people could bring what they need for festival enjoyment.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י וכן משמע ברמב״ם, מן התורה אפילו בלי צורך כלל, ומקרים שנאסרו הם דרך חול כגון משא גדול וסולם. לתוספות, רא״ש ורוב פוסקים צריך קצת צורך יום טוב. בלא צורך כלל אסור במקום שאין מטלטלים בשבת.**
+- **EN** — **For Rashi, as appears also in Rambam, Torah law permits carrying even with no need, while cases such as a large load or ladder are forbidden as weekday activity. Tosafos, Rosh and most authorities require some festival need. With no need at all, do not carry where carrying is forbidden on Shabbos.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור צורך קצת כולל מצוה, כגון קטן למילה, ספר תורה ולולב, ומותר גם להחזירם. מוציא קטן לבית הכנסת או לטיול כשאינו יכול להשאירו לבד, וכן תכשיט ומפתח אוכל שחושש להשאירו. מפתח כלים בלי צורך היום אסור לטור.**
+- **EN** — **Tur includes a mitzvah as sufficient need, such as carrying a child for circumcision, a Torah scroll or lulav, and permits bringing them back. One may also take a child to synagogue or on a walk if unable to leave the child alone, and carry jewelry and a key to food that is unsafe to leave behind. Tur prohibits a key to utensils with no need that day.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הגאונים והירושלמי אוסרים נשיאת מפתח כלים, והאחרונים מקשים על הרמ״א שהתיר בחשש גניבה או הפסד. המחבר מקשה להיפך שהפסד צורך קצת, ומביא היתר בית הלל בתוספתא לשאת כלים ריקים אף שלא למלאם.
+- **EN** — The Geonim and the Yerushalmi prohibit carrying a key to utensils. Later authorities question Rema’s allowance for fear of theft or loss. The author sees preventing loss as a genuine need and cites Beis Hillel in the Tosefta permitting empty vessels even when not carried for filling.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למחבר הרמ״א מתיר לשאת מפתח כלים בחשש גניבה וכיוצא בו בצינעה. הירושלמי והגאונים אסרו מפתח שאינו לאוכל כשנישא בגלוי ביד או בחגורה ונראה כדרך חול. כלים ריקים מותרים בגלוי, שהרואה עשוי לתלות שנושאם למלאם לצורך היום.**
+- **EN** — **The author reads Rema as allowing a key to utensils to be carried discreetly to avoid theft or similar loss. The Yerushalmi and Geonim prohibit openly carrying a nonfood key in the hand or on a belt, which looks like weekday activity. Empty vessels may be carried openly because observers may assume they will be filled for festival use.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחושש לגניבה או הפסד מותר לשאת מפתח מעות וכלים לרמ״א כמנהג בשינוי הניכר לעיל, והאחרונים אוסרים. טלית וספרי תפילה לבית הכנסת וחזרה מותרים, שהתירו הסוף כדי שיביאם. יכול להצניעם שם בבטחה, טוב להניחם. תינוק לטיול, נוי ומטפחת לניקוי החוטם מותרים.**
+- **EN** — **Rema allows carrying money or utensil keys for fear of theft or loss in the discreet manner above, as is the practice, while later authorities prohibit it. Tallis and prayer books may be taken to and from synagogue, so the return does not deter bringing them. Prefer to leave them if they can be stored there safely. Carrying a child for a walk, an ornament or a handkerchief for use is permitted.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מסירים סכין אחר הסעודה ביציאה מחוץ לעיר בכרמלית, ומקילים בחצר או מבוי שאינם מעורבים. הט״ז מתיר סכין כל היום שמא יזדמן פרי, ואינו מחלק בין כרמלית למקום שאינו מעורב.
+- **EN** — Some put away their knives after the meal when going beyond town into a karmelis, while allowing them in a courtyard or alley without an eruv. Taz allows a knife all day since fruit may need cutting, and treats a karmelis and an unenclosed-by-eruv area alike for this purpose.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר לשחק בכדור אף ברשות הרבים, והמחבר מצדיק אף לגדול שנהנה, ויש אוסרים לגדולים. בעירוב שבת מבעוד יום מותר גם ביום טוב לטלטל כלי שאינו לצורך היום. בלי עירוב אסור שלא לצורך אף מחצר לחצר. טוב לכלול ימים טובים בעירוב של כל השנה.**
+- **EN** — **Rema allows ball play even in a true public domain. The author includes adults who enjoy it, while some prohibit adults. A Shabbos eruv made in advance also permits carrying utensils that are unnecessary on Yom Tov. Without an eruv, unnecessary carrying is prohibited even from courtyard to courtyard. It is preferable to include festivals in a year-round eruv.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבנים וצרורות מוקצים והוצאתם אסורה. אין מוציאים לצורך אינו יהודי, בהמה או חול, וברשות הרבים לוקה, שאין בהוצאה ״הואיל״ כאפייה. כאן המחבר אוסר גם לכרמלית וחצר שאינה מעורבת. אין מוציאים מראשון לשני אף בראש השנה, ולשבת מותר בעירוב תבשילין.**
+- **EN** — **Stones and pebbles are muktzeh and may not be carried. Do not carry for a non-Jew, an animal or a weekday. Carrying for them in public incurs lashes because ho’il does not apply to it as in baking. Here the author prohibits even carrying through a karmelis or courtyard without an eruv. Do not carry from the first festival day for the second even on Rosh Hashanah, but one may carry for Shabbos with an eruv tavshilin.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר לשלוח לצורך אינו יהודי ביד אינו יהודי, כגון החזרת משכון לאלם. ללבוש ולמחבר ישלח ביד אחר ולא ימסור לבעל המשכון בעצמו, שאז נראה כמסחר, ולאליה רבה מותר אף לו.**
+- **EN** — **Rema permits sending something for a non-Jew with a non-Jew, such as returning collateral to someone forceful. Levush and the author require another person to deliver it, since giving it directly looks like commerce. Eliyah Rabbah allows returning it directly.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין במאכל מוקצה, מותר להשתמש בעץ שלא יוחד לשיפוד ואינו ראוי להסקה לצליית בשר. לאחר שצלה אינו מטלטלו כדרכו בלי בשר, אבל שומטו לקרן זווית שלא יזיק, כטלטול מן הצד להיכר אף שמצד היזק רבים אפשר להקל.**
+- **EN** — **If the meat itself is not muktzeh, a stick unfit for fuel and not dedicated as a spit may be used for roasting it. Afterward, when no meat remains, do not handle it normally. Slide it to a corner to prevent injury. This indirect movement marks its status even where public safety would allow a leniency.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם סולם שובך מוליכים משובך לשובך רק ברשות היחיד, מפני מראית תיקון הגג, וכאן הקלו בצינעה לשמחת יום טוב. לראב״ד, טור ושולחן ערוך מותר גם ברשות הרבים. סולם עלייה גדול אסור בטלטול אפילו בבית, ויש מקילים בסולם בית קטן בתוך הבית.**
+- **EN** — **Rambam allows carrying a dovecote ladder between dovecotes only in private because it could look like roof repair. The private exception promotes festival enjoyment. Raavad, Tur and Shulchan Aruch allow it even in public. A large attic ladder may not be moved even indoors. Some permit a small household ladder indoors.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בהמה מסוכנת מבעוד יום שמתה ביום טוב, מוכנת לכלבים. אפשר לחתכה להם אם אינם יכולים לאכול בלא חיתוך. לא היתה מסוכנת, מוקצה לדעת הרי״ף ורמב״ם, ולמתירי מוקצה ביום טוב מותרת. גרף של רעי מוציא ומחזיר כדין שבת בסימן ש״ח.**
+- **EN** — **An animal already endangered before Yom Tov that died that day is prepared for dogs. Cut it up if they otherwise cannot eat it. If not endangered earlier, Rif and Rambam treat it as muktzeh, while the lenient view of Yom Tov muktzeh permits it. Take out and return a receptacle of refuse under the Shabbos rules in Siman 308.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבי שמעון מסיקים מתבן שבאוצר לבהמה, אבל לא מעצי בניין היקרים שהם מוקצה מחמת חסרון כיס. לרבי יהודה תבן שבאוצר מותר כשהרקיב ואינו ראוי אלא להסקה, ולא עצים שהקצה לחורף. תבן יבש שאינו באוצר מותר אף לרבי יהודה. לח אסור אף שראוי להיסק גדול, שאינו שכיח. למחבר מעט לח בטל ברוב יבש.**
+- **EN** — **Rabbi Shimon allows burning stored fodder straw but not valuable building wood, which is muktzeh on account of its value. Rabbi Yehudah permits stored straw only if decayed and suitable exclusively for fuel, and forbids wood reserved for winter. Dry straw outside storage is permitted even for Rabbi Yehudah. Damp straw is forbidden even if it could burn in an unusually large fire. The author allows a little damp straw mixed into a majority of dry straw.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור אין נוטלים עץ מסוכת צל אף אם היתה רעועה ונפלה, ורבי שמעון מתיר ברעועה שנפלה. חבילות שלא חוברו ונוספו אחר גמרה, או נזרקו על הסכך, מותרות לכל הדעות. תנאי מערב יום טוב עשוי להתיר מעיקר הסכך לאחר נפילה, אך אינו מועיל בסוכת החג.**
+- **EN** — **Tur forbids taking wood from a shade shelter even if it was unstable and fell. Rabbi Shimon permits an unstable shelter after it falls. Detached bundles added after completion or thrown onto the covering are permitted on all views. A condition made in advance may permit taking actual roofing after collapse, but does not work for the festival sukkah.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור ליטול מעיקר דופן או גג הסוכה גם בלי מסמרים משום סתירת אוהל. כשנפלה, מוקצה תלוי בדעות ובמצבה מלפני היום. בחבילות שהונחו אחרי גמרה ולא חוברו אין סתירה. אם כיוון לעבות, יש אוסרים והמחבר נוטה כן. לבית יוסף מותר עצים הסמוכים לדופן אחר גמרה גם בלא אגידה, ויש מצריכים חבילה אגודה.**
+- **EN** — **Do not remove part of the walls or roof even if it was not nailed, because it dismantles a shelter. After collapse, muktzeh depends on the governing view and its earlier condition. Detached bundles placed after completion are not part of the structure. If added to thicken it, some prohibit and the author favors them. Beis Yosef allows wood leaned against a finished wall even if not bundled, while some require a tied bundle.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א חבילות על הגג אינן בטלות לסכך אף לפני גמרו, שמדרך להניחן לייבוש. בסתם מותר ליטלן להסקה, אלא אם חשב שלא להסיקן. קנים לא אגודים בטלים לסכך.
+- **EN** — For Rema, bundles on the roof remain separate even before completion, since they are normally laid there to dry. They may be taken for fuel by default unless designated otherwise. Unbound reeds become part of the roof.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכת צל שהתנה ליטול כשתיפול, לבית יוסף מועיל רק לרבי שמעון אפילו בבריאה, ולא לרבי יהודה אף ברעועה. לבעל המאור ולמחבר בדעת הטור מועיל ברעועה אף לרבי יהודה, ולא בבריאה אף לרבי שמעון. סוכת החג מוקצה למצוה עד אחר החג אף אם נפלה בחול המועד ואין תנאי מועיל.**
+- **EN** — **For a shade shelter with an advance condition to take wood if it collapses, Beis Yosef validates it only under Rabbi Shimon, even for a sound shelter, while Rabbi Yehudah rejects it even for an unstable one. Baal Hamaor and the author’s reading of Tur allow it for an unstable shelter even under Rabbi Yehudah, but not for a sound one even under Rabbi Shimon. A festival sukkah is set aside for the mitzvah until after the festival even if it fell during Chol Hamoed, and the condition does not help.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית מלא פירות שנפחת, לטור ורשב״א נוטל אם לבניו מסודרות בלי טיט, שאינה אלא סתירה דרבנן. לרמב״ם ושולחן ערוך נוטל פירות מוכנים אף מבית בנוי גמור שנפחת, שאין מוקצה בגוף הפירות. לפת שנפתחה בידי אינו יהודי שלא בשביל ישראל מותרת, וכן פרי שהביא מחוץ לתחום שלא בשבילו לפי סימן תקט״ו.**
+- **EN** — **If a storehouse full of fruit is breached, Tur and Rashba allow taking the fruit if its bricks were laid without mortar, so breaking it open is only rabbinically forbidden. Rambam and Shulchan Aruch permit prepared fruit even from a fully built storehouse after it is breached, since the fruit itself is not muktzeh. A turnip uncovered by a non-Jew is permitted if he did not act for a Jew, as is fruit brought across the boundary without acting for him under Siman 515.**
