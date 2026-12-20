@@ -60648,3 +60648,19 @@
 
 - **HE** — **מכסים פירות, כדי יין ולבנים מפני הדלף משום הפסד. נתינת כלי תחת הדלף כדין שבת בסימן של״ח.**
 - **EN** — **Cover produce, wine jars or bricks to protect them from a leak and prevent loss. Placing a vessel beneath the leak follows the Shabbos rules in Siman 338.**
+
+# Orach Chaim — סימן 522
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סומא וחיגר היכולים לילך בלי מקל אינם יוצאים בו ברשות הרבים או כרמלית, וכן רועה בתרמילו משום דרך חול. בחצר ובעיר מעורבת מותר. כשאינו יכול ללכת בלעדיו מותר לצאת במקל.**
+- **EN** — **A blind person or someone with impaired mobility who can walk without a stick does not carry it in a public domain or karmelis. A shepherd likewise does not carry his satchel there, because this resembles weekday practice. In a yard or town with an eruv these are permitted. A stick needed for walking is allowed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איש ואשה אינם יוצאים בכיסא נישא אם יכולים ללכת אחרת. מי שרבים צריכים לו וההליכה קשה לו מחמת הדוחק או הזקנה, מוציאים אף על הכתף ובאפריון. מי שנתכווצו גידי רגליו יוצא במקל. אין מנהיגים בהמה במקל אף שהוכן, שנראה כמוליכה לשוק למכירה.**
+- **EN** — **A man or woman may not be carried out in a chair if able to go otherwise. If needed by the public and walking is difficult because of crowds or age, the person may be carried even on shoulders or in a covered litter. Someone with contracted leg tendons may use a stick. Do not drive an animal with a stick even if prepared, since it looks as though the animal is being taken to market.**
