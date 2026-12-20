@@ -3445,8 +3445,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חיוב ציצית מותנה בבגד בן ארבע כנפות, ובכך המחבר מבדיל בינו לבין חיובי תפילין ומזוזה. להלכה ציצית היא חובת גברא, והחיוב חל כשלובש את הבגד. בשעת הלבישה והעיטוף מברך ״על מצות ציצית״ או ״להתעטף בציצית״ (מנחות מ״ב ע״ב).**
-- **EN** — **Tzitzit is conditional on a four-cornered garment, a feature the author uses to distinguish its obligation from those of tefillin and mezuzah. The accepted ruling is that tzitzit is a personal obligation that takes effect when one wears the garment. When putting it on or wrapping in it, one recites Al Mitzvat Tzitzit or Lehit’atef BaTzitzit (Menachot 42b).**
+- **HE** — **חיוב ציצית מותנה בבגד בן ארבע כנפות, ובכך בעל ערוך השולחן מבדיל בינו לבין חיובי תפילין ומזוזה. להלכה ציצית היא חובת גברא, והחיוב חל כשלובש את הבגד. בשעת הלבישה והעיטוף מברך ״על מצות ציצית״ או ״להתעטף בציצית״ (מנחות מ״ב ע״ב).**
+- **EN** — **Tzitzit is conditional on a four-cornered garment, a feature the Aruch HaShulchan uses to distinguish the obligation from those of tefillin and mezuzah. The accepted ruling is that tzitzit is a personal obligation that takes effect when one wears the garment. When putting it on or wrapping in it, one recites Al Mitzvat Tzitzit or Lehit’atef BaTzitzit (Menachot 42b).**
 
 ### טעם הדין / Rationale
 
@@ -3462,8 +3462,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — מגן אברהם (ס״ק א׳) מסביר שבמזוזה סתם אדם נכנס לדור מיד, או מכניס כלי בית, שגם בהם מתחייב המקום (יו״ד רפ״ו). לפי זה היה מקום להשוות טלית שמתקנה וחוזר ולובשה מיד למזוזה. אולם טלית שציציותיה נפסלו חייב לפשוט מיד, ובמזוזה שנפסלה לא הטריחוהו לעקור את דירתו.
-- **EN** — Magen Avraham (subpar. 1) explains that one ordinarily moves in immediately after affixing a mezuzah, or brings in household goods, which also make the place subject to mezuzah (Yoreh De’ah 286). This suggests a comparison to repairing a tallit and putting it back on immediately. But a tallit with invalid tzitzit must be removed at once, while someone whose mezuzah became invalid is not required to move out.
+- **HE** — מגן אברהם (ס״ק א׳) מסביר שבמזוזה סתם אדם נכנס לדור מיד, או מכניס כלי בית, שגם בהם מתחייב המקום (יו״ד רפ״ו). לפי זה היה מקום להשוות טלית שמתקנה וחוזר ולובשה מיד למזוזה. אולם בחול חייב לפשוט מיד טלית שציציותיה נפסלו, כבסימן י״ג סעיף ז׳, ובמזוזה שנפסלה לא הטריחוהו לעקור את דירתו.
+- **EN** — Magen Avraham (subpar. 1) explains that one ordinarily moves in immediately after affixing a mezuzah, or brings in household goods, which also make the place subject to mezuzah (Yoreh De’ah 286). This suggests a comparison to repairing a tallit and putting it back on immediately. But on a weekday a tallit with invalid tzitzit must be removed at once (13:7), while someone whose mezuzah became invalid is not required to move out.
 
 - **HE** — ועוד, אילו הייתה ברכת ציצית פעם אחת בתחילת המצווה כמזוזה, היה אפשר לברך בגמר העשייה בלי להקפיד על לבישה תיכף. מאחר שציצית חובת גברא ומברך בכל לבישה, אין לשנות את הברכה הראשונה משאר הברכות. הברכה בגמר עשיית הציצית שבמנחות מ״ב ע״ב היא לדעה שציצית חובת הטלית.
 - **EN** — Further, if tzitzit called for a single blessing at the start of the mitzvah, as mezuzah does, one could bless on finishing the fringes without insisting that the garment be worn immediately. Since tzitzit is the wearer’s obligation and the blessing is recited on each occasion of wearing it, the first blessing cannot differ in form from the later ones. The blessing on completing the tzitzit mentioned in Menachot 42b follows the view that the obligation attaches to the garment itself.
@@ -3472,8 +3472,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **העושה טלית לצורך תכריכיו פטור מציצית אף אם לובשה לפעמים בחייו. יש המפקפקים ולדעתם לרמב״ם חייב בציצית כשלובשה בחייו (מגן אברהם ס״ק ב׳).**
-- **EN** — **A tallit made for one’s own shrouds is exempt from tzitzit even if worn occasionally during one’s lifetime. Some question this and hold that on Rambam’s view it requires tzitzit when actually worn during life (Magen Avraham, subpar. 2).**
+- **HE** — **העושה טלית לצורך תכריכיו פטור מציצית אף אם לובשה לפעמים בחייו. יש המפקפקים שמא לרמב״ם חייב בציצית כשלובשה בחייו (מגן אברהם ס״ק ב׳).**
+- **EN** — **A tallit made for one’s own shrouds is exempt from tzitzit even if worn occasionally during one’s lifetime. Some question whether Rambam would require tzitzit when it is actually worn during life (Magen Avraham, subpar. 2).**
 
 ### טעם הדין / Rationale
 

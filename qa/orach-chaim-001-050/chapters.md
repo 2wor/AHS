@@ -20,6 +20,7 @@
 | 16 | 5 | 5 | 917 | 601 → 555 | 899 → 836 | 65.5% → 60.5% |
 | 17 | 5 | 4 | 536 | 411 → 429 | 670 → 696 | 76.7% → 80.0% |
 | 18 | 9 | 8 | 1443 | 988 → 984 | 1567 → 1566 | 68.5% → 68.2% |
+| 19 | 3 | 3 | 395 | 279 → 286 | 440 → 442 | 70.6% → 72.4% |
 
 ## Siman 1
 
@@ -107,3 +108,7 @@ Read the theoretical blessing argument in 2 with the author’s ruling in 3, and
 ## Siman 18
 
 Reconciled wearing time and garment designation in 1–4, nighttime re-donning and continued wear in 5–6, the blessing windows in 7 and 9, and the sheet exemption with 10:20. Structural QA passed.
+
+## Siman 19
+
+Reconciled the time of the blessing with the person-versus-garment dispute and with the limits on removal in 13:7. Checked the designation of shrouds against the day-and-night distinction of Siman 18. Structural QA passed.
