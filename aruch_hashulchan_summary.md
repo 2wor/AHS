@@ -58317,3 +58317,195 @@
 
 - **HE** — העוקר עם אשתו נחשב קבוע אף שיחזור בעתיד. למחבר אף הבא לבדו ואינו חוזר עד אחר שנה, וכן מי שהחליט עתה לא לחזור אף שמניעה עשויה לשנות דעתו. בן חוץ לארץ בארץ ישראל שאינו חוזר נוהג מיד כאנשי הארץ, ואם דעתו לחזור נוהג יום טוב שני לכל דבר.
 - **EN** — One who moves with his wife is considered settled even if he expects to return someday. The author similarly treats someone alone who does not plan to return until after a year, and someone currently resolved to remain even though an obstacle may change his plans. A Diaspora resident who moves permanently to Eretz Yisrael immediately follows its observance. If he intends to return, he observes the second day in full.
+
+# Orach Chaim — סימן 497
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צדים דגים ביום טוב אף מבריכה סגורה שאינם בורחים ממנה, כל שנשמטים בתוכה ומחוסרים צידה. לרש״י ותוספות האיסור משום צידה, וחיוב צידה מן התורה בשבת תלוי בהיותם מחוסרי צידה.**
+- **EN** — **Do not catch fish on Yom Tov even from a closed pool they cannot escape, so long as they evade capture within it and still need trapping. Rashi and Tosafos treat this as trapping, for which Torah liability on Shabbos depends on whether capture is still needed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר ברמב״ם, דגים שבבריכה אינם חייבים על צידתם מן התורה בשבת. ביום טוב איסור דגים, חיה ועוף שבביבר גדול הוא משום מוקצה כשצריך להביא מצודה. אם צד לא יאכל. כשאין צורך במצודה, מוכן ומותר לתופסו ולאכלו.**
+- **EN** — **The author reads Rambam as finding no Torah liability for trapping fish from a pool on Shabbos. On Yom Tov, fish, wild animals or birds in a large enclosure that need a trap are prohibited as muktzeh. If caught, they may not be eaten. If a trap is unnecessary, they are prepared and may be caught and eaten.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דגים בביבר גדול אינם ניתנים להזמנה מפורשת, שמא לא יתפוס אותם שבחר, שלא כיונים שבידו לקחת את שבחר. בביבר קטן שאינו מחוסר צידה, הכנסתם מבעוד יום היא הכנה אף בלי אמירה. ביונים שהקצה מדעתו עדיין צריך הזמנה.
+- **EN** — Expressly designating fish in a large pool is ineffective since he may not catch the particular fish selected, unlike pigeons he can select and take. Placing fish before the festival in a small pool where trapping is unnecessary serves as preparation without a declaration. Pigeons deliberately set aside still require designation.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מפרש שהלכה כרשב״ג, המשווה דגים לחיה ולעוף ותולה במחוסר צידה. הראב״ד ושאר פוסקים מפרשים שרשב״ג חילק רק בחיה ובעוף, ודגים מן הביבר אסורים בכל עניין. כן דעת הטור.
+- **EN** — Rambam reads the ruling for Rabban Shimon ben Gamliel as treating fish like animals and birds, by whether capture is still needed. Raavad and other authorities read that distinction as applying only to animals and birds, with fish from a pool always forbidden. Tur follows this reading.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור חילוק מחוסרי צידה נאמר בשאר חיה ועוף, ודגים בבריכה אסורים. יש אומרים שמפני היותם במים נשמטים ותמיד מחוסרי צידה. לט״ז הטעם שמכוסים מן העין ולא הוכנו, והם מוקצה.**
+- **EN** — **For Tur the distinction about needing capture applies to other animals and birds, while fish in a pool are forbidden. Some say the water lets them evade capture so trapping is always needed. Taz explains that being hidden from sight, they are presumed undesignated and are muktzeh.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתיבה גדולה שעל המים ומנוקבת להם, לב״ח אסור ליטול דגים שנשמטים בתוכה. לט״ז ומהרש״ל מותר, שנתינתם בתיבה מבעוד יום הכינתם.
+- **EN** — With a large floating box open to the water through holes, Bach forbids taking fish since they can evade capture inside. Taz and Maharshal allow it because placing them in the box before Yom Tov designates them.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סתם אמת מים מבעוד יום שלא ייכנסו דגים ומצא בה בבוקר, מותרים. הסתימה הכנה ומסלקת מוקצה. אף לטעם צידה מותר באמת מים קטנה, שאינם נשמטים בה אף שמכוסים, שלא כבבריכה רחבה.**
+- **EN** — **If he blocked a channel before Yom Tov to keep fish from entering and found fish there in the morning, they are permitted. Closing it designates them and removes muktzeh. Even under the trapping rationale a narrow channel is permitted since the fish cannot evade capture there though hidden, unlike a broad pool.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א דגים בבריכה רחבה אסורים אף שכבר סגורים לענין עיקר דיני צידה, כי ליום טוב דינם כמחוסרי צידה כשהם נשמטים לכאן ולכאן. באמת מים צרה שסכר כניסה ויציאה מבעוד יום, נחשבים ניצודים ועומדים.**
+- **EN** — **Rema forbids fish in a wide pool even if their confinement suffices under the general trapping rules. Since they can still evade capture, they are treated for Yom Tov as requiring capture. In a narrow channel blocked at both ends before the day, they are considered already caught.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תיבה רחבה אסורה לשיטת צידה, וצרה כאמת מים שרוחבה כאמה מותרת. המנהג במקומות גדולים להקל אף ברחבה כשהוכנה מבעוד יום, כסברת מוקצה. יש מתירים כשהמים צלולים והדגים נראים, והמחבר מצדד לסמוך על כך לשמחת יום טוב אף לשיטת צידה.**
+- **EN** — **Under the trapping rationale a wide box is forbidden, but a narrow one about a cubit wide like a channel is permitted. The practice in large communities permits even a wide box prepared in advance, relying on the muktzeh rationale. Some permit when the water is clear and the fish visible. For festival joy the author is inclined to rely on this even under the trapping rationale.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אווזים, תרנגולים ויונים בייתיים העומדים לאכילה ניצודים ומוכנים, ונוטל ושוחט מהם כרצונו בלי הזמנה. העומדים לביצים מוקצה, ואין ליטול עופות שלא לשחיטה. ירא ה׳ יבחר מבעוד יום ״זה וזה״ שלא יטרח לברור ולהניח ביום טוב.**
+- **EN** — **Domestic geese, chickens and pigeons kept for food are considered caught and prepared. Take and slaughter any of them without designation. Those kept for eggs are muktzeh, and one does not handle birds except for slaughter. A scrupulous person chooses particular birds before Yom Tov to avoid repeatedly selecting and putting them back on the day.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עופות בייתיים הרגילים להיכנס לכלובם בערב מותרים אף ברחוב. נקנו לאחרונה ועדיין אינם רגילים לכך, אסור ליטלם מן הרחוב מפני חשש צידה.**
+- **EN** — **Domestic birds accustomed to returning to their coop at night may be taken even from the street. Newly purchased birds not yet accustomed to returning may not be taken there because of trapping.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חיה ועוף שבפרדס או ביבר, מקורה או פתוח, אסורים כשהם מחוסרי צידה וצריכים מצודה, ואין הזמנה מועילה. כשאינם מחוסרי צידה מותר לתופסם, ולמחבר צריך להזמינם אם אין דעתו עליהם.**
+- **EN** — **Wild animals and birds in an orchard or enclosure, roofed or open, are forbidden if they need further trapping, and designation does not help. If capture is unnecessary they may be taken, though the author requires designation where they were not in mind.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יוני שובך ועלייה וציפורים המקננות בכותל אסורות גם אם חוזרות לכלוב בערב, שאין מזונותן עליו ודרכן לברוח. זימון אינו מועיל כשהן מחוסרות צידה.
+- **EN** — Dovecote or loft pigeons and birds nesting in a wall are forbidden even if they return to the coop at night, because their feeding is not the owner’s responsibility and they evade capture. Designation does not help while they need trapping.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גוזלים שאינם פורחים אלא מדדים סביב הקן מותרים בזימון שבסעיף י״ז. עפרים שאינם צריכים צידה בפרדס שבתוך עיבור העיר, שבעים אמה ושיריים, מותרים בסתם, שבדעתו עליהם. אם רחוקים או ידוע שלא חשב עליהם, צריך זימון. לאם המחוסרת צידה אין זימון מועיל.**
+- **EN** — **Nestlings that cannot fly and only move slowly around the nest are permitted with designation as in se’if 17. Fawns that need no capture in an orchard within the town extension of just over seventy cubits are presumed in mind and permitted. Farther away, or if known to be out of mind, they need designation. Designation cannot help the mother if she still needs trapping.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק ניצוד ביום טוב אסור. מצודה שנפרשה מבעוד יום אינה מתירה מה שנמצא למחר אלא כשידוע שניצוד קודם, וזו גם הכנתו. מצודה שנראתה מקולקלת מבעוד יום באופן המוכיח שכבר נכנסו בה, מתירה אף שלא ראה אותם אז, כגון שהיו בקצה אחר.**
+- **EN** — **An uncertain Yom Tov capture is forbidden. A trap set before the festival permits the catch found the next day only when it is known to have been caught in advance, which also serves as designation. A trap already seen disturbed before Yom Tov in a way showing entry permits the catch even if he did not see it then, as when it lay at the far end.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק צידה אסור בראשון אף לשיטה שצידה מדרבנן, משום דבר שיש לו מתירין או שהחמירו בספק זה. לערב אין צריך להמתין בכדי שיעשו. בשני יש מתירים משום ספק ספיקא, ומהרש״ל אוסר, וכן משמע בסימן תקט״ו.**
+- **EN** — **An uncertain capture is prohibited on the first day even if trapping is rabbinic, since it will become permitted later or because the Sages were strict regarding this doubt. At night no additional time for trapping need elapse. Some permit on the second day because of the double doubt, while Maharshal prohibits, as Siman 515 implies.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם דגים, חיה ועוף מוקצים אין מאכילים ומשקים ביום טוב שמא יבוא ליקחם, ואין מטלטלים מוקצה שאסור באכילה או שימוש. בהמה טמאה מותר להאכיל, ויש מתירים אף טהורה מוקצית כשאין חשש צידה, ויש חולקים.**
+- **EN** — **Rambam forbids feeding or watering muktzeh fish, wild animals and birds on Yom Tov lest one take them, and forbids handling muktzeh that may not be eaten or used. One may feed a nonkosher animal. Some also permit feeding a kosher muktzeh animal where no trapping is involved, while others disagree.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י דגים יכולים בלא מזונות, ולר״ן יושבי ביבר אינם נחשבים נתונים למזונותיו. שאר מינים שבבית ובחצר שמזונותיהם עליו זנים בשבת ויום טוב, טמאים וטהורים. לענין השקאה משמע שמותרת גם מחוץ לבית ולחצר.
+- **EN** — Rashi says the fish can survive without feeding. Ran regards animals in enclosures as outside the owner’s feeding responsibility. Other creatures in the house or yard dependent on him may be fed on Shabbos and Yom Tov, kosher or otherwise. The Gemara implies that watering is allowed even outside the house and yard.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מזמין גוזלים בדיבור ״זה וזה אני נוטל למחר״, בלי לנענעם. ״מכאן אני נוטל״ אינו מועיל, אף שבדרבנן יש ברירה, שמא יטול ויחזיר ויבחר אחרים ונמצא מטלטל את שאינו ראוי לו. בפירוט מסתמא בדקם.**
+- **EN** — **Designate nestlings verbally by saying “this one and that one I will take tomorrow,” without moving them. “I will take from here” is insufficient despite retroactive selection being valid in rabbinic law. He might pick some up, reject them and take others, handling what he does not need. Specifying particular birds implies he inspected them.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זימון כל השובך אינו מועיל כשצריך רק מקצתם, אבל מועיל אם אפשר שיצטרך את כולם, אף שלבסוף נטל מקצתם. סכר אמת מים לא צריך לפרט, שאין דרך להחזיר דגים שכבר נטלם. בהמות וחיות הצריכות זימון יכול להזמין כולן, שמכיר מה שנוטל, וכן בעופות בייתיים המוכרים לו.**
+- **EN** — **Designating the entire dovecote does not work when only some are needed, but does when he might need all, even if he ultimately takes only some. Blocking a channel needs no specific designation, since fish already taken are not usually returned. One may designate all the animals that require it because he recognizes what he takes, as with familiar domestic fowl.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זימן שניים ומצא שלושה שאינו מכיר, כולם אסורים: שמא כולם אחרים, ואף אם שניים מזומנים, השלישי אינו בטל מפני חשיבות בעלי חיים ומשום דבר שיש לו מתירין. נאכל או אבד אחד, היה מקום לתלות שהאסור נאכל או אבד, אך לדעת המחבר עדיין חוששים שכולם אחרים, שלא כמשמעות המגן אברהם.**
+- **EN** — **If he designated two and found three he cannot recognize, all are forbidden. They may all be replacements, and even if two are designated, the third is not nullified because live animals are significant and the prohibition will eventually end. If one was eaten or lost, one might presume it was the forbidden bird. The author remains concerned that all are replacements, differing from the implication of Magen Avraham.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זימן שלושה ומצא שניים, תולים שאחד דידה והנותרים מזומנים. היו קשורים, יש אוסר ויש תולה שניתק הקשר, ואם מצא את השניים קשורים ודאי מותר. מצא שלושה שהיו קשורים ונתפרדו, הב״ח מחמיר והמחבר מתיר.**
+- **EN** — **If he designated three and found two, presume one wandered and the remaining two are designated. If they were tied together, some forbid and others presume the binding came loose. If the two are found still tied the case is permitted. If he found three that had been tied and were now loose, Bach rules strictly and the author permits.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זימן שחורים ולבנים בקינים מובדלים ומצא שהתחלפו המקומות, כשאינו מכירם כולם אסורים, שתולים ברוב דעלמא אף כנגד קרוב מוכח. בלי מחיצה תולים שהחליפו ביניהם. אף במחיצה, אם כולם נמצאים בצד אחד תולים שמקצתם עברו אליו, שנשתנה מקומם של אלו בלבד.**
+- **EN** — **If he designated black and white birds in separate nests and finds the colors switched without recognizing the birds, all are forbidden. Presume replacements from the larger outside population despite the evident proximity of the designated birds. Without a partition presume the original birds switched. Even with a partition, if all are found on one side, presume some moved there, since only those birds’ positions changed.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זימן בתוך הקן ומצא את כולם לפניו, אסורים משום רוב דעלמא. למחבר אם מקצתם נשארו בפנים, או שמצאם על פתח הקן, מותרים. וכן אם זימן לפני הקן ומצא בפנים, שדרכם להיכנס.**
+- **EN** — **If he designated birds inside the nest and found them all in front of it, they are forbidden because replacements from the larger outside population are presumed. The author permits when some remained inside or they are found at the entrance. He also permits when designated in front and found inside, since they normally enter.**
+
+## סעיף 23 / Se’if 23
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפורחים חוששים שבאו ממקום אחר אף כשאין קן תוך חמישים אמה, וממילא יש בהם חשש צידה. בגוזלים מדדים אין חוששים לאחרים אלא כשיש קן תוך חמישים אמה ונראה מן הקן הזה. אם אין קן כזה, או שהוא מוסתר בקרן זווית, מותרים.
+- **EN** — Birds capable of flight may have come from elsewhere even without another nest within fifty cubits, and they also involve trapping. Nestlings that only walk are presumed replacements only when another nest within fifty cubits is visible from this nest. They are permitted if no such nest exists or it is hidden around a corner.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אינו יהודי שהביא דורון של גוזלים קטנים משובכו שבתוך התחום, מותרים ביום טוב כשאינם מחוסרי צידה. שלו אינו צריך הכנה, שאין לו איסור מוקצה. גדולים שניצודו או באו מחוץ לתחום אסורים, וגם קטנים מחוץ לתחום אסורים כמבואר בסימן תקט״ו.**
+- **EN** — **Small pigeons a non-Jew brings as a gift from his dovecote within the boundary are permitted on Yom Tov if they required no trapping. His birds need no designation since muktzeh does not apply to him. Larger birds that were trapped are forbidden, and birds brought from outside the boundary are forbidden whether large or small, as in Siman 515.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השוחט ביום טוב יפשיט קודם הבדיקה, שההפשט נצרך לבשר. נמצאה טריפה, אסור להפשיטה ולטלטלה כמוקצה. לא התירו הפשט דאורייתא משום סופן מפני תחילתן, אף שהתירו נתינת העור לפני הדורסים באיסור דרבנן.**
+- **EN** — **One who slaughters on Yom Tov should skin the animal before inspection, since skinning is required to reach the meat. If found tereifah, it may not be skinned or handled because it is muktzeh. The principle allowing the final step to encourage the first does not permit Torah-prohibited skinning, though it permits the rabbinically restricted placement of a hide where it will be trodden.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משום הפסד מותר למכור טריפה לאינו יהודי בלי משקל וסכום דמים, ויכול לקחת משכון. יש אוסרים והמחבר דוחה. כן מוכר אחוריים במקום שאין מנקר ויחשוש לקלקול. בנשחט מערב יום טוב אסור, אלא אם לא היה שהות למכור קודם או שמוכרח לספק היום לשר או לפקיד, בלי משקל וסכום דמים.
+- **EN** — To avoid a loss, the tereifah may be sold to a non-Jew without weighing or stating the price, and collateral may be taken. Some prohibit and the author rejects that view. Hindquarters may likewise be sold where no one is available to remove the forbidden parts and spoilage is feared. If slaughtered before Yom Tov, sale is forbidden unless there was no time earlier or meat must be furnished that day to a ruler or official, without weight or stated price.
