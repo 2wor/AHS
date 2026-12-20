@@ -61884,3 +61884,33 @@
 
 - **HE** — **עושים תנור, כיריים וכלי בישול אם יהיו ראויים לשימוש במועד, וכן תנור חימום בקור. מותר לבנות או לטוח טפילה סביב תנור כדי לשמור חומו. המחבר מפרש שמותר בין שהיא הכרחית ובין שרק משביחה, כל שהתנור ישמש במועד.**
 - **EN** — **Make ovens, stoves and cookware if they can be used during the festival, and a heater in cold weather if it can be used then. One may plaster around an oven to retain heat. The author permits this whether essential or merely improving the baking, provided the oven will be used on the festival.**
+
+# Orach Chaim — סימן 541
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצורך המועד עושה מצודת דגים מערבה מעשה הדיוט ולא מצודה ארוגה בחוטים מעשה אומן, שאינה כמכשיר בישול. לרש״י מצודת דגים מעשה הדיוט, ומצודת עופות מעשה אומן.**
+- **EN** — **For festival use one may make a willow fish trap by unskilled work, but not a woven thread trap by skilled work, since it is unlike a cooking implement. Rashi classifies fish traps as unskilled and bird traps as skilled work.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסרגים מיטה בחבלים מוכנים ואין גודלים חבלים חדשים. מעכים פשתן מכובס ביד להלבין ולרכך. אין מקמטים שרוולים או צווארונים בכלים כמעשה אומן וטרחה רבה. החלקה לצורך המועד בזכוכית או בברזל חם מותרת כמעשה הדיוט.**
+- **EN** — **Web a bed with existing ropes without twisting new ones. One may knead washed linen by hand to whiten and soften it. Do not make professional pleats in sleeves or collars, which involve extra effort. Smoothing for the festival with glass or a hot iron is permitted as unskilled work.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתקנים בגד ומנעל קרוע כדרכם אף בידי אינו יהודי, שתוספת קרע קלה אינה הפסד. לצורך המועד אומן מתקן מעט בשינוי והדיוט כדרכו. בקרע מרובה שיאבד לגמרי יש מתירים תיקון גמור, ועדיף בידי אינו יהודי.**
+- **EN** — **Do not mend torn clothing or footwear normally even through a non-Jew, since a slightly worse tear is not sufficient loss. For festival need an expert may make a small repair using a change, and an unskilled person may work normally. If a major tear threatens to ruin the item, some allow complete repair, preferably through a non-Jew.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך בגד במועד ואין לו מה ללבוש בחוץ, הדיוט תופר כדרכו ואומן עושה תפירות רחבות ולא שוות כשיני כלב. שינוי באחיזת המחט בלבד אינו מספיק. היודע למלא מחט או לכוון אימרה נחשב אומן. אין תופרים בגדי ברית חדשים לתינוק שנולד במועד, ויכול לכורכו בבגד נאה שבידו.**
+- **EN** — **With no garment to wear out during the festival, an unskilled person may sew normally, and an expert must make wide uneven stitches like a dog’s teeth. Merely changing the grip on the needle does not suffice. Someone who can fill a needle with stitches or align a hem counts as skilled. Do not sew new bris clothes for a child born during the festival. One may wrap him in fine cloth already available.**
