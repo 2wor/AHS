@@ -60664,3 +60664,26 @@
 
 - **HE** — **איש ואשה אינם יוצאים בכיסא נישא אם יכולים ללכת אחרת. מי שרבים צריכים לו וההליכה קשה לו מחמת הדוחק או הזקנה, מוציאים אף על הכתף ובאפריון. מי שנתכווצו גידי רגליו יוצא במקל. אין מנהיגים בהמה במקל אף שהוכן, שנראה כמוליכה לשוק למכירה.**
 - **EN** — **A man or woman may not be carried out in a chair if able to go otherwise. If needed by the public and walking is difficult because of crowds or age, the person may be carried even on shoulders or in a covered litter. Someone with contracted leg tendons may use a stick. Do not drive an animal with a stick even if prepared, since it looks as though the animal is being taken to market.**
+
+# Orach Chaim — סימן 523
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י מותר לקרד בהמה במגררת ברזל כשחבורה אינה מכוונת ואינה ודאית, וכן לקרצף בעץ שאין בו חבורה. במסרק שתולש שיער בוודאי אסור כבסירוק ראש.**
+- **EN** — **Rashi permits scraping an animal with a metal scraper when a wound is unintended and not inevitable, and with a wooden scraper that does not wound. A comb that inevitably pulls out hair is prohibited, as with combing one's head.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם בפירוש המשנה ולערוך מדובר בהסרת זבובים הדבוקים בבהמה, שאף הקטנים העלולים לעשות חבורה מותרים בלי כוונה. המחבר מציע שהותר מוקצה משום צער בעלי חיים, ועיקר בעיניו שמסירים בכלי אחר בטלטול מן הצד לצורך הבהמה.
+- **EN** — Rambam’s Mishnah commentary and Aruch understand this as removing flies stuck to the animal. Even small ones that might cause a wound may be removed without intent to wound. The author considers an exception to muktzeh for animal suffering, but favors indirect removal with another object for the animal’s needs.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מיילדים בהמה ביום טוב אבל מסייעים לה: אוחזים בוולד שלא ייפול, נופחים באפו ונותנים דד בפיו. אם הרחיקה האם את ולדה, מזלפים מי שליה עליו ונותנים אגרוף מלח ברחמה כדי שתקרבנו. בבהמה טמאה אין עושים כך, שהתרופה אינה מועילה. מוקצה הותר מפני הצער או בטלטול מן הצד.**
+- **EN** — **Do not deliver an animal on Yom Tov, but assist by holding the newborn to prevent a fall, blowing into its nose and bringing a teat to its mouth. If the mother rejects it, sprinkle placental fluid on the newborn and place a fistful of salt in the mother’s womb to draw her to it. This treatment is not used for nonkosher animals, for which it does not help. Muktzeh is permitted because of the suffering or handled indirectly.**
