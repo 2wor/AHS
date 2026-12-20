@@ -8650,20 +8650,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אחר קדיש החזן אומר ״ברכו את ה׳ המבורך״, והקהל עונה ״ברוך ה׳ המבורך לעולם ועד״. החזן חוזר על תשובתם לכלול עצמו, שלא כרמב״ם ומהר״ם. אין עונים אמן אחר חזרתו. לרמ״א אומרים ״יתברך וישתבח״ בזמן ניגונו בלבד, ולא בשעת התיבות. במקום שאין מאריכים בניגון אין נוהגים לאומרו.**
-- **EN** — **After Kaddish, the leader says Barechu Et Hashem HaMevorach, and the congregation responds Baruch Hashem HaMevorach LeOlam VaEd. The leader repeats their answer to include himself. Rambam and Maharam omit this repetition. Do not answer amen after it. Rema’s custom of Yitbarach VeYishtabach applies only during the leader’s prolonged melody, not while he says the words. Where the chant is not prolonged, omit this text.**
+- **HE** — **אחר קדיש החזן אומר ״ברכו את ה׳ המבורך״, והקהל עונה ״ברוך ה׳ המבורך לעולם ועד״. החזן חוזר על תשובתם לכלול עצמו, שלא כדעת הרמב״ם ומהר״ם מרוטנבורג. אין עונים אמן אחר חזרתו. הרמ״א מביא מנהג לומר ״יתברך וישתבח״ בזמן שהחזן מאריך בברכו. בעל ערוך השולחן מבאר שזה בשעת הניגון, ושאין אומרים דבר בשעת התיבות. בקהילתו לא אמרוהו, שלא האריכו בניגון.**
+- **EN** — **After Kaddish, the leader says Barechu Et Hashem HaMevorach, and the congregation responds Baruch Hashem HaMevorach LeOlam VaEd. The leader repeats their answer to include himself. Rambam and Maharam of Rothenburg omit this repetition. Do not answer amen after it. Rema reports a custom of reciting Yitbarach VeYishtabach while the leader prolongs Barechu. The Aruch HaShulchan confines this to the melody and forbids speech during the words themselves. His community did not say this text because the chant was brief.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — בתפילה נוהגים לשחות מעט בברכו, ולא ככריעות שבעמידה. אף לדעה שאין לכרוע בברכו שבקריאת התורה (סימן קל״ט), בתפילה כורע. יש מצריכים להישאר פניו למזרח עד ״ברוך״, ולמחבר אינו מעכב.
-- **EN** — At Barechu in prayer, the custom is a slight bend rather than an Amidah bow. Even the view that omits the bend before Torah reading (Siman 139) allows it here. Some require continuing to face east through the response. The author considers this nonessential.
+- **HE** — בתפילה נוהגים לשחות מעט בברכו, ולא ככריעות שבעמידה. אף לדעה שאין לכרוע בברכו שבקריאת התורה (סימן קל״ט), בתפילה כורע. שערי תשובה מביא דעה שיישאר פניו למזרח עד ״ברוך״. בעל ערוך השולחן שואל מדוע ישתנה ברכו שבתפילה משל קריאת התורה, ומציע שמצד הדין אין הכיוון מעכב.
+- **EN** — At Barechu in prayer, the custom is a slight bend rather than an Amidah bow. Even the view that omits the bend before Torah reading (Siman 139) allows it here. Sha’arei Teshuvah cites a view that one should face east until saying Baruch. The Aruch HaShulchan asks why Barechu in prayer should differ from Barechu at Torah reading and suggests that direction is not a binding condition.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין מפסיקים בין קדיש לברכו או בין ברכו ליוצר, אף לצורך מצוה, וכן בערבית. במקום שנהגו לעכב התפילה לצורך, יעשו קודם קדיש. אצל המחבר אין נוהגים לעכב אף שם (סימן נ״ד).**
-- **EN** — **Do not interrupt between Kaddish and Barechu or between Barechu and Yotzer even for a mitzvah, and likewise at Maariv. Where the service is customarily paused for a pressing matter, do so before Kaddish. The author’s community does not stop even there (Siman 54).**
+- **HE** — **אין מפסיקים בין קדיש לברכו או בין ברכו ליוצר, אף לצורך מצוה, וכן בערבית. במקום שנהגו לעכב התפילה לצורך, יעשו קודם קדיש. בקהילת בעל ערוך השולחן לא נהגו לעכב אף שם (סימן נ״ד).**
+- **EN** — **Do not interrupt between Kaddish and Barechu or between Barechu and Yotzer even for a mitzvah, and likewise at Maariv. Where the service is customarily paused for a particular matter, do so before Kaddish. The author’s community does not stop even there (Siman 54).**
 
 # Orach Chaim — סימן 58
 

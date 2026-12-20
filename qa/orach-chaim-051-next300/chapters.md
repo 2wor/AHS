@@ -40,3 +40,9 @@ Reconciled the number and place of Kaddishes with the different rule for the stu
 
 Checked all Kaddish wording and endpoints against the distinction between Kaddish proper and later additions. In 56:2–4 and 56:6, verified grammatical continuity separately from pauses and alternative congregational responses. Retained the different authorities and loci for standing and bending, and matched the custom reported in 56:9 to the broader rules in 51:8. Structural QA passed.
 
+## Siman 57
+
+2 reviewed. 2 revised. Hebrew 106 → 137 words against 251 source words. English 153 → 191.
+
+Reconciled the timing in 57:2 with 54:2–4 and 56:9. Checked the different kinds of vocal and bodily response, distinguishing the leader’s words from his melody and the prayer custom from Torah reading. Structural QA passed.
+
