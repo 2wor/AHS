@@ -57518,3 +57518,36 @@
 
 - **HE** — **לבית יוסף גומרים הלל בנעימה בציבור בברכה תחילה וסוף בלילה ראשון, וכן בלילה שני בחוץ לארץ, ויש קריאת הלל בבית הכנסת בירושלמי. מנהג המחבר שלא לומר הלל בבית הכנסת בליל פסח, שלא נזכר בבבלי.**
 - **EN** — **Beis Yosef prescribes full Hallel sung in congregation with blessings before and after on the first night, and on the second night outside Eretz Yisrael. The Yerushalmi mentions Hallel in synagogue. The author’s custom omits synagogue Hallel on Pesach night, since it is absent from the Bavli.**
+
+# Orach Chaim — סימן 488
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשחרית זמירות כשבת. יש מתחילים ״טוב להודות״, ומנהגנו מתחילת ״מזמור שיר ליום השבת״ שיום טוב נקרא שבתון. אחר העמידה גומרים הלל בברכת ״לקרות״ שמא ידלג תיבה. ספק קרא אינו חוזר, שהלל דרבנן.**
+- **EN** — **At Shacharis say the Shabbos psalms. Some begin at Tov Lehodos, and our custom begins with Mizmor Shir Leyom Hashabbos because Yom Tov is called Shabbason. After the Amidah say full Hallel with the blessing Likro, in case a word is omitted. One unsure whether he said Hallel does not repeat, since Hallel is rabbinic.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשני ימים הראשונים הפסק בהלל כקריאת שמע. באמצע פרק שואל בשלום אביו או רבו שמחויב ביראתו ומשיב לנכבד, ובין הפרקים שואל לנכבד ומשיב לכל אדם. בשאר הימים דינו כראש חודש. הפסיק אפילו כדי לגמור כולו חוזר למקום שפסק.**
+- **EN** — **On the first two days interruptions in Hallel follow Shema. Mid-section, initiate a greeting to a parent or teacher owed reverence and respond to a distinguished person. Between sections, greet a distinguished person and respond to anyone. Other days follow Rosh Chodesh. After a pause even long enough to finish all of Hallel, resume at the interruption.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השומע מן הבקי יוצא, אפילו מכמה קוראים יחד, שחביבות הלל מביאה לכוון ולשמוע.
+- **EN** — A listener can fulfill by hearing an adept reader, even with multiple readers at once, because affection for Hallel focuses attention on the words.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוציאים שני ספרים, וקוראים חמישה ב״משכו״ עד ״על צבאתם״, ואין מנהגנו להוסיף. מניחים השני אצל הראשון ואומרים קדיש על שניהם, ומפטיר במוספי פינחס ומפטיר בפסח גלגל ביהושע.**
+- **EN** — **Take out two scrolls. Read five aliyos from Mishchu through Al Tziv’osam, with no additional readers by our custom. Place the second beside the first and recite Kaddish over both. Read the maftir from the festival offerings in Pinchas and the haftarah of Pesach at Gilgal in Yehoshua.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במוסף הציבור מזכיר גשם עד שהש״ץ מפסיק בתפילת טל, שאין מכריזים על הפסקת ברכת גשם. הציבור מפסיק במנחה, ובחול המועד מפסיק טל ומטר. אומרים פסוקי מוסף אחר ״מפי כבודך כאמור״, והשוכח אינו חוזר.
+- **EN** — At Musaf the congregation still mentions rain until the leader stops in the dew prayer, because one does not announce withdrawal of the blessing of rain. At Minchah the congregation stops mentioning it, and on Chol Hamoed stops requesting Tal Umatar. Say the Musaf verses after Mipi Chevodecha Ka’amur. Omission does not require repetition.

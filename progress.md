@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 488
+- **Target:** Orach Chaim, Siman 489
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–487 passed editorial and structural review, totaling 6124 se’ifim.
+- **Review status:** Simanim 1–488 passed editorial and structural review, totaling 6127 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 488 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 489 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1091,3 +1091,5 @@ Siman 485 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 486 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Cross-checked conflicting size measures, air gaps, speed of eating and preserving maror bitterness. Next is Orach Chaim 487:1.
 
 Siman 487 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed festival prayer wording, Shabbos additions, errors and disputes, and the two practices for synagogue Hallel. Next is Orach Chaim 488:1.
+
+Siman 488 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed morning Hallel, interruptions, the Torah readings, the Musaf rain transition and omission of offering verses. Next is Orach Chaim 489:1.
