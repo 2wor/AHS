@@ -61195,3 +61195,59 @@
 
 - **HE** — **בערב שבת שחל ביום טוב אין מניחים עירוב חצרות או תחומין משום דמיון לתיקון. יש מתירים בעירוב תבשילין, ולרמ״א אין זה מועיל. בחמישי ושישי של גלויות יכול בראשון לערב חצרות בתנאי כעירוב תבשילין, ולא תחומין, שהוא כקניית מקום ישיבה.**
 - **EN** — **On Friday Yom Tov do not make a courtyard or boundary eruv because that resembles effecting a legal repair. Some allow with an eruv tavshilin, but Rema does not. When the Diaspora festival falls Thursday and Friday, one may make a conditional courtyard eruv Thursday as with eruv tavshilin, but not a boundary eruv, which resembles acquiring a place of residence.**
+
+# Orach Chaim — סימן 529
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לכבד ולענג יום טוב כשבת משום ״מקרא קודש״, וראוי שלא יסעד בערבו מן המנחה ולמעלה. ביזוי המועדות חמור, ולרע״ב גם חול המועד בכלל, שזכר יציאת מצרים והשגחת ה׳ יסוד המועדים.**
+- **EN** — **Honor and enjoy Yom Tov as one does Shabbos, because it is a sacred convocation. Preferably do not sit to a meal on its eve from Minchah onward. Disgracing festivals is a grave offense, and Bartenura includes Chol Hamoed, because the Exodus and Hashem’s providence underlie their observance.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יום טוב חציו לה׳ וחציו לכם. מאחרים מעט לבוא לבית הכנסת לצרכי היום וממהרים לצאת לעונג. מתפללים וקוראים בתורה מעניינו של יום, אוכלים, לומדים עד חצות, ולאחר חצות מתפללים מנחה ואוכלים ושותים. הגדולים הסתייגו מאריכות הניגונים, ואפשר שהיא עונג למי שנהנה מהם.**
+- **EN** — **Divide Yom Tov between Hashem and personal enjoyment. Arrive a little later at synagogue to prepare for the day and leave promptly for enjoyment. Pray and read the day’s Torah portion, eat, study until midday, then pray Minchah and eat and drink. Leading authorities objected to drawn-out melodies, though those who enjoy them may count that enjoyment.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב ראשון לא יסעד מן המנחה כדי שיאכל בליל שני לתיאבון. בשבת ערב יום טוב מקדים סעודה שלישית למנחה קטנה. שכח, יאכל אחר כך שיעור קטן, כזית או מעט יותר מכביצה לפי הדעות. ביום טוב אין סעודה שלישית חובה.**
+- **EN** — **Avoid a meal from Minchah on day one to eat with appetite the second night. On Shabbos before Yom Tov schedule the third meal before Minchah Ketanah. If forgotten, eat a small portion afterward, a kezayis or a little more than an egg’s volume according to the different opinions. There is no required third meal on Yom Tov.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נחלקו אם צריך פת ביום טוב. חזרת יעלה ויבוא בברכת המזון משמעה חיוב פת, ולמחבר נראה שלמתקשה בשתי סעודות פת יכול לצאת במיני מזונות. הוא מפקפק בחיוב להשלים ביום שתי סעודות אם לא אכל בלילה.
+- **EN** — Authorities differ over requiring bread on Yom Tov. Repeating Birkat Hamazon for omitting Yaaleh Veyavo points to an obligation. The author allows pastries with Mezonos for someone who finds two bread meals difficult. He questions requiring two daytime meals if the night meal was missed.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה ללוש פת בערב יום טוב ולבצוע על שתי כיכרות. קובע סעודה על דגים ובשר ויין במקום שמצוי, ולובש בגדים נאים משל שבת משום שמחה. מרבים במאכלים, ובייחוד בראשון של פסח, שבועות, ראש השנה ושמיני עצרת. יש אוכלים פירות או מוסיפים תבשיל במקום סעודה שלישית, ומחלקים אגוזים לקטנים.**
+- **EN** — **Preferably knead bread before Yom Tov and use two loaves. Set the meal with fish, meat and wine where available, and dress more finely than on Shabbos because of rejoicing. Larger meals are customary, especially on the first day of Pesach, Shavuos, Rosh Hashanah and Shemini Atzeres. Some substitute fruit or an extra dish for a third meal. Give nuts to children.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ימים טובים אסורים בהספד ותענית. מצות שמחה לאדם ולבני ביתו ולנלווים, כל אחד כראוי לו: לקטנים מגדנות, לנשים בגדים ותכשיטים כפי ממונו, ולאנשים בשר ויין. חייב להאכיל גם גר, יתום, אלמנה ושאר עניים. שמחת הבית בלי לשתף נזקקים אינה שמחת מצוה.**
+- **EN** — **Eulogies and fasting are prohibited on festivals. Include the household and dependents in rejoicing in ways suited to them: treats for children, clothing and jewelry for women according to means, and meat and wine for men. Provide food to converts, orphans, widows and others in need. A household celebration that excludes the needy does not fulfill festival rejoicing.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשמחת הרגל לא יימשך בשתייה, שחוק וקלות ראש. המצוה לעבוד את ה׳ מתוך שמחה ויישוב הדעת.**
+- **EN** — **While rejoicing on the festival, avoid excessive drinking, frivolity and levity. The mitzvah is to serve Hashem with joy and composure.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית דין בזמן הבית מעמיד שומרים במקומות טיול כדי שלא יתקבצו אנשים ונשים לאכול ולשתות ויבואו לעבירה. מזהירים גם בבית שלא יתערבו בשמחה זו, שלא יימשכו ביין, וכל שכן שלא ירקדו יחד.**
+- **EN** — **In Temple times the court stationed guards in recreational places to prevent mixed gatherings for food and drink that could lead to transgression. It also warned households against such mixed festivities, excessive wine and, all the more, mixed dancing.**
