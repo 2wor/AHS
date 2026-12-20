@@ -2777,8 +2777,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ״גדילים תעשה לך״ נדרש לשם חובתך (סוכה ט׳ ע״א), ולרמב״ם זה נאמר בטווייה. ״דבר אל בני ישראל ... ועשו להם ציצית על כנפי בגדיהם״ ממעט כותי בהטלה, שהכתוב מדבר בעשייה על הכנפות. אילו הטלה הצריכה לשמה, כותי היה פסול ממילא לרמב״ם, שעושה על דעת עצמו גם כשישראל עומד על גביו (סימן י״א). מכאן שהטלה אינה טעונה לשמה לשיטתו.
-- **EN** — “Make fringes for yourself” requires acting for the sake of the obligation (Sukkah 9a), which Rambam applies to spinning. The verse addressing the children of Israel and telling them to make fringes on their garment corners excludes a Kuti at attachment, since it describes work on the corners. If attachment required lishmah, a Kuti would already be disqualified on Rambam’s view because he acts on his own intent even with a Jew supervising him (Siman 11). The need for a separate exclusion therefore implies that attachment requires no lishmah.
+- **HE** — ״גדילים תעשה לך״ נדרש לשם חובתך (סוכה ט׳ ע״א), ולרמב״ם זה נאמר בטווייה. ״דבר אל בני ישראל ... ועשו להם ציצית על כנפי בגדיהם״ ממעט כותי בהטלה, שהכתוב מדבר בעשייה על הכנפות. אילו הטלה הצריכה לשמה, כותי היה פסול ממילא לרמב״ם, שעושה על דעת עצמו גם כשישראל עומד על גביו (סימן י״א). בעל ערוך השולחן מסיק מכך שלהרמב״ם אין ההטלה טעונה לשמה.
+- **EN** — “Make fringes for yourself” requires acting for the sake of the obligation (Sukkah 9a), which Rambam applies to spinning. The verse addressing the children of Israel and telling them to make fringes on their garment corners excludes a Kuti at attachment, since it describes work on the corners. If attachment required lishmah, a Kuti would already be disqualified on Rambam’s view because he acts on his own intent even with a Jew supervising him (Siman 11). The Aruch HaShulchan infers from the separate exclusion that Rambam does not require lishmah for attachment.
 
 ## סעיף 2 / Se’if 2
 
@@ -2789,20 +2789,20 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר מפרש שלרא״ש ״גדילים תעשה לך״ מצריך לשמה בכל העשיות, בטווייה ובתלייה. הפסוק הממעט כותי, ״על כנפי בגדיהם״, נאמר בתלייה בלבד. הטור השמיט לשמה בתלייה, והמחבר משאיר את טעמו בצריך עיון. אולי נטה לרמב״ם ונמנע מלפסוק במפורש נגד דעת אביו.
-- **EN** — The author explains that Rosh reads “make fringes for yourself” as requiring lishmah throughout, at spinning and attachment. The verse excluding a Kuti refers to the garment corners and applies only at attachment. Tur omits any lishmah requirement at attachment. The author leaves the omission unresolved and suggests that Tur may have favored Rambam while avoiding an explicit ruling against his father’s view.
+- **HE** — בעל ערוך השולחן מפרש שלרא״ש ״גדילים תעשה לך״ מצריך לשמה בכל העשיות, בטווייה ובתלייה. הפסוק הממעט כותי, ״על כנפי בגדיהם״, נאמר בתלייה בלבד. הטור השמיט לשמה בתלייה, והמחבר משאיר את טעמו בצריך עיון. אולי נטה לרמב״ם ונמנע מלפסוק במפורש נגד דעת אביו.
+- **EN** — The Aruch HaShulchan explains that Rosh reads “make fringes for yourself” as requiring lishmah throughout, at spinning and attachment. The verse excluding a Kuti refers to the garment corners and applies only at attachment. Tur omits any lishmah requirement at attachment. The author leaves the omission unresolved and suggests that Tur may have favored Rambam while avoiding an explicit ruling against his father’s view.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף, אם ישראל הטיל ציצית בלא כוונה ואין ציציות אחרות מצויות להכשיר את הטלית, סומכים על הרמב״ם בלא ברכה. לדעת המחבר, מותר לצאת בטלית זו בשבת אף לרשות הרבים.**
-- **EN** — **According to Beit Yosef, if a Jew attached tzitzit without specific intent and no other tzitzit are available to make the tallit valid, one may rely on Rambam without reciting a blessing. The author permits going out in this tallit on Shabbat, even into a public domain.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, אם ישראל הטיל ציצית בלא כוונה ואין ציציות אחרות מצויות להכשיר את הטלית, סומכים על הרמב״ם בלא ברכה. בעל ערוך השולחן מצדד שמותר לצאת בטלית זו בשבת אף לרשות הרבים.**
+- **EN** — **According to Rabbi Yosef Karo in the Shulchan Aruch, if a Jew attached tzitzit without specific intent and no other tzitzit are available to make the tallit valid, one may rely on Rambam without reciting a blessing. The Aruch HaShulchan inclines to permit going out in this tallit on Shabbat, even into a public domain.**
 
 ### טעם הדין / Rationale
 
-- **HE** — נראה שבית יוסף הכריע בעיקר הדין כרמב״ם, וחשש לרא״ש בברכה שאינה מעכבת. לעניין הוצאה, לרמב״ם הציצית כשרה, ולרא״ש פסולה וחסרת חשיבות, ולכן בטלה לבגד. המחבר דוחה את דברי לבושי שרד.
-- **EN** — The author understands Beit Yosef to follow Rambam for the underlying ruling while accounting for Rosh regarding the blessing, which is not required for validity. For carrying, the tzitzit are valid on Rambam’s view. On Rosh’s view they are invalid and lose their independent significance, so they count as part of the garment. The author disagrees with Levushei Serad.
+- **HE** — נראה שרבי יוסף קארו הכריע בעיקר הדין כרמב״ם, וחשש לרא״ש בברכה שאינה מעכבת. לעניין הוצאה, לרמב״ם הציצית כשרה, ולרא״ש פסולה וחסרת חשיבות, ולכן בטלה לבגד. המחבר דוחה את דברי לבושי שרד.
+- **EN** — The author understands Rabbi Yosef Karo to follow Rambam for the underlying ruling while accounting for Rosh regarding the blessing, which is not required for validity. For carrying, the tzitzit are valid on Rambam’s view. On Rosh’s view they are invalid and lose their independent significance, so they count as part of the garment. The author disagrees with Levushei Serad.
 
 ## סעיף 4 / Se’if 4
 
@@ -2813,15 +2813,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הקשו שלכאורה אפשר לתקן באותם חוטים. למגן אברהם, כגון סמוך לשבת כשיש פנאי להטיל חדשים ולא להתיר ולהטיל שוב, או כשנפסק קצה ולא יוכלו לחזור ולהטיל לאחר ההתרה. לשערי תשובה, כגון חוטים דקים ובלויים שיתקלקלו בהתרה. לדעת המחבר, וכמבואר בלבוש, כוונת בית יוסף להתיר את הלבישה בשעת חוסר אפשרות לתקן, על סמך הרמב״ם, בשונה משאר פסולים.
-- **EN** — Commentators ask why the existing strands could not be reused. Magen Avraham’s examples are shortly before Shabbat, with time to attach a replacement but too little time to untie and reattach the old strands, or when a broken end would make the strands unusable after untying. Sha’arei Teshuvah gives the example of thin, worn strands that would be ruined by untying. The author, reading Beit Yosef as Levush does, understands him to permit wearing this tallit on Rambam’s authority while correction is unavailable. Other defects do not have this dispensation.
+- **HE** — הקשו שלכאורה אפשר לתקן באותם חוטים. למגן אברהם, כגון סמוך לשבת כשיש פנאי להטיל חדשים ולא להתיר ולהטיל שוב, או כשנפסק קצה ולא יוכלו לחזור ולהטיל לאחר ההתרה. לשערי תשובה, כגון חוטים דקים ובלויים שיתקלקלו בהתרה. לדעת המחבר, וכמבואר בלבוש, כוונת רבי יוסף קארו בשולחן ערוך להתיר את הלבישה בשעת חוסר אפשרות לתקן, על סמך הרמב״ם, בשונה משאר פסולים.
+- **EN** — Commentators ask why the existing strands could not be reused. Magen Avraham’s examples are shortly before Shabbat, with time to attach a replacement but too little time to untie and reattach the old strands, or when a broken end would make the strands unusable after untying. Sha’arei Teshuvah gives the example of thin, worn strands that would be ruined by untying. The author, reading Beit Yosef as Levush does, understands the Shulchan Aruch to permit wearing this tallit on Rambam’s authority while correction is unavailable. Other defects do not have this dispensation.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמב״ם מכשיר תלייה סתם בלא כוונה לשם ציצית, והרא״ש פוסל. תלה בפירוש שלא לשם ציצית, פסול גם לרמב״ם, שעקרם מציצית (משכנות יעקב סימן כ׳). בתלייה די במחשבת לשמה, שהמעשה מוכיח על הכוונה.**
-- **EN** — **Rambam accepts attachment with no specific intent for tzitzit, and Rosh disqualifies it. If the strands were attached with an express intent that they not serve as tzitzit, even Rambam invalidates them because they have been removed from service as tzitzit (Mishkenot Yaakov, Siman 20). For attachment, intent in thought suffices because the act itself indicates that intent.**
+- **HE** — **הרמב״ם מכשיר תלייה סתם בלא כוונה לשם ציצית, והרא״ש פוסל. תלה בפירוש שלא לשם ציצית, פסול גם לרמב״ם, שייחדם בפירוש שלא למצווה (משכנות יעקב סימן כ׳). בתלייה די במחשבת לשמה, שהמעשה מוכיח על הכוונה.**
+- **EN** — **Rambam accepts attachment with no specific intent for tzitzit, and Rosh disqualifies it. If the strands were attached with an express intent that they not serve as tzitzit, even Rambam invalidates them because that intention expressly excludes their use for the mitzvah (Mishkenot Yaakov, Siman 20). For attachment, intent in thought suffices because the act itself indicates that intent.**
 
 ### טעם הדין / Rationale
 
@@ -2850,7 +2850,7 @@
 ### טעם הדין / Rationale
 
 - **HE** — בתפילין דרשו מ״וקשרתם … וכתבתם״ שרק החייב בקשירה כשר לכתיבה. בציצית המצווה היא הלבישה, והעשייה אינה מוציאה את הלובש ידי חובה כדרך שקידוש והבדלה מוציאים את השומע. כמה מגדולי הראשונים חששו לטעמים אלו ופסלו הטלת ציצית בידי אשה. הלילה כשר לעשייה אף שאינו זמן המצווה, וגם המחמירים באשה חששו משום שהיא פטורה ממנה לגמרי.
-- **EN** — For tefillin, “you shall bind them … and you shall write them” limits writing to those obligated to bind them. The mitzvah of tzitzit is wearing the garment. The maker does not fulfill the wearer’s obligation on their behalf as one can for a listener with Kiddush or Havdalah. Some leading early authorities took these grounds into account and invalidated tzitzit attached by a woman. Attachment is valid at night even though it is outside the time for the mitzvah. Those stringent about women were concerned because women are exempt from the mitzvah altogether.
+- **EN** — For tefillin, “you shall bind them … and you shall write them” limits writing to those obligated to bind them. The mitzvah of tzitzit is wearing the garment. The maker does not fulfill the wearer’s obligation on their behalf as one can for a listener with Kiddush or Havdalah. Some leading early authorities were nevertheless concerned with those arguments and invalidated tzitzit attached by a woman. Attachment is valid at night even though it is outside the time for the mitzvah. Those stringent about women were concerned because women are exempt from the mitzvah altogether.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2873,8 +2873,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, השואל אצלנו לזמן טלית של מצווה שאינה מצוייצת חייב להטיל בה ציצית מיד ולברך, וכן בטלית קטן. אף שהדבר נעשה בלשון שאלה, מניחים שנתנה לו במתנה על מנת להחזיר כדי שיקיים את המצווה.**
-- **EN** — **According to the author, someone who borrows an unfringed tallit used for the mitzvah for a period of time must attach tzitzit and recite a blessing immediately. This applies to a tallit katan as well. Although described as borrowing, the arrangement is presumed to be a gift on condition of return, intended to enable the borrower to fulfill the mitzvah.**
+- **HE** — **לדעת המחבר, השואל לזמן במקומו של בעל ערוך השולחן טלית של מצווה שאינה מצוייצת חייב להטיל בה ציצית מיד ולברך, וכן בטלית קטן. אף שהדבר נעשה בלשון שאלה, מניחים שנתנה לו במתנה על מנת להחזיר כדי שיקיים את המצווה.**
+- **EN** — **According to the author, in the circumstances of his community, someone who borrows for a period an unfringed tallit used only for the mitzvah must attach tzitzit and recite a blessing immediately. This applies to a tallit katan as well. Although described as borrowing, the arrangement is presumed to be a gift on condition of return, intended to enable the borrower to fulfill the mitzvah.**
 
 ### טעם הדין / Rationale
 
@@ -2902,8 +2902,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור ולשולחן ערוך (סעיף ד׳), מותר ליטול טלית חברו שלא מדעתו ולברך עליה, בתנאי שיקפלנה אם מצאה מקופלת. אם ידוע שהבעלים מקפיד, אסור ליטול בלא רשותו. המחבר סובר שמאוד יש להתיישב בהיתר כשדעת הבעלים אינה ידועה.**
-- **EN** — **Tur and Shulchan Aruch (se’if 4) permit taking another person’s tallit without their knowledge and reciting a blessing over it, provided one folds it if it was found folded. If the owner is known to object, taking it without permission is forbidden. The author urges careful consideration before relying on the permission when the owner’s wishes are unknown.**
+- **HE** — **לטור ולשולחן ערוך (סעיף ד׳), מותר ליטול טלית חברו שלא מדעתו ולברך עליה, בתנאי שיקפלנה אם מצאה מקופלת. לגדרי ההיתר לדעת בעל ערוך השולחן ראו סעיף י״ב. אם ידוע שהבעלים מקפיד, אסור ליטול בלא רשותו. המחבר סובר שמאוד יש להתיישב בהיתר כשדעת הבעלים אינה ידועה.**
+- **EN** — **Tur and Shulchan Aruch (se’if 4) permit taking another person’s tallit without their knowledge and reciting a blessing over it, provided one refolds it if it was found folded. See se’if 12 for the Aruch HaShulchan’s limits on this permission. If the owner is known to object, taking it without permission is forbidden. The author urges careful consideration before relying on the permission when the owner’s wishes are unknown.**
 
 ### טעם הדין / Rationale
 
@@ -2914,13 +2914,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, היתר הטור והשולחן ערוך ליטול טלית בלי ידיעת בעליה הוא במקום שנהגו להניח טליתות בבית הכנסת לשימוש לפי שעה והחזרה למקומן. טלית שמקפלים ומצניעים בתיבה, בעצמם או על ידי השמש, אסור ליטול בלי ידיעת הבעלים אלא אם יודעים בבירור שאינם מקפידים. אסור לשמש למסור לאורח טלית פרטית המוצנעת אצלו בלי ידיעת בעליה.**
+- **HE** — **לדעת המחבר, היתר הטור והשולחן ערוך ליטול טלית בלי ידיעת בעליה הוא במקום שנהגו להניח טליתות בבית הכנסת, כשמתעטף לפי שעה ומחזירה למקומה. טלית שמקפלים ומצניעים בתיבה, בעצמם או על ידי השמש, אסור ליטול בלי ידיעת הבעלים אלא אם יודעים בבירור שאינם מקפידים. אסור לשמש למסור לאורח טלית פרטית המוצנעת אצלו בלי ידיעת בעליה.**
 - **EN** — **On the author’s reading, Tur and Shulchan Aruch permit taking a tallit without the owner’s knowledge where it is customary to leave tallitot in the synagogue and the borrower uses it briefly and returns it to its place. A tallit folded and put away in a chest, whether by its owner or by the attendant, may be taken without the owner’s knowledge only when it is clear the owner does not mind. The attendant may not give a guest a privately stored tallit without its owner’s knowledge.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הסמ״ק, המובא בבית יוסף, התיר בטלית שאינה מקופלת ומונחת במקום מוצנע, ובמקופלת הצריך רשות. המרדכי מסתפק אם קיפולה מחדש כבתחילה מועיל, או שקיפול הבעלים מראה שהוא מקפיד שלא להשאילה. כל שכן שיש ספק כשהצניעה. הנימוקי יוסף ור״י מדברים בטליתות המונחות בבית הכנסת, והמחבר אינו מוצא היתר בטלית המוצנעת בפרטיות.
-- **EN** — Semak, cited by Beit Yosef, permits using a tallit that is unfolded and kept in a secluded place, and requires permission if it is folded. Mordechai is unsure whether refolding it as before suffices or whether the owner’s folding shows an objection to lending it. Privately putting it away gives all the more reason for doubt. Nimukei Yosef and Ri speak of tallitot left in the synagogue, and the author finds no general permission for a privately stored tallit.
+- **HE** — הסמ״ק, המובא בבית יוסף, התיר בטלית שאינה מקופלת, ובמקופלת הצריך רשות. המרדכי מסתפק אם קיפולה מחדש כבתחילה מועיל, או שקיפול הבעלים מראה שהוא מקפיד שלא להשאילה. כל שכן שיש ספק כשהצניעה. הנימוקי יוסף ור״י מדברים בטליתות המונחות בבית הכנסת, והמחבר אינו מוצא היתר בטלית המוצנעת בפרטיות.
+- **EN** — Semak, cited by Beit Yosef, distinguishes an unfolded tallit from a folded one, for which he requires permission. Mordechai is unsure whether refolding it as before suffices or whether the owner’s folding shows an objection to lending it. Privately putting it away gives all the more reason for doubt. Nimukei Yosef and Ri speak of tallitot left in the synagogue, and the author finds no general permission for a privately stored tallit.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2943,13 +2943,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **טלית של שותפים חייבת בציצית, מ״על כנפי בגדיהם״ (חולין קל״ו ע״ב). השותפים משתמשים לפי תנאם, ואם לא התנו, כל אחד משתמש במשך זמן קבוע. כל שותף יכול לטעון ״גוד או איגוד״. בגד ארבע כנפות שיש בו שותפות לאשה או לכותי פטור מציצית.**
-- **EN** — **A jointly owned tallit requires tzitzit, as derived from “on the corners of their garments” (Chullin 136b). The partners use it as agreed, or for a fixed period each if they made no agreement. Either can demand gud o agod, offering to buy out the other partner or be bought out. A four-cornered garment partly owned by a woman or a Kuti is exempt from tzitzit.**
+- **HE** — **טלית של שותפים חייבת בציצית, מ״על כנפי בגדיהם״ (חולין קל״ו ע״ב). השותפים משתמשים לפי תנאם, ואם לא התנו, כל אחד משתמש במשך זמן קבוע. כל שותף יכול לטעון ״גוד או איגוד״. בגד ארבע כנפות שיש בו שותפות לאשה או לכותי פטור מציצית, ובעל ערוך השולחן מסיים בצריך עיון.**
+- **EN** — **A jointly owned tallit requires tzitzit, as derived from “on the corners of their garments” (Chullin 136b). The partners use it as agreed, or for a fixed period each if they made no agreement. Either can demand gud o agod, offering to buy out the other partner or be bought out. The Aruch HaShulchan states that a four-cornered garment partly owned by a woman or a Kuti is exempt from tzitzit, ending the discussion with a reservation that it requires further study.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — המחבר מסיים ״וצריך עיון״, והיקף ההסתייגות נשאר פתוח.
-- **EN** — The author closes with “this requires further study,” and the scope of the reservation remains open.
+- **HE** — לשון ההסתייגות ״וצריך עיון״ אינה מפרשת את היקפה.
+- **EN** — The source does not specify the scope of that reservation.
 
 # Orach Chaim — סימן 15
 

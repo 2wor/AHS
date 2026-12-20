@@ -15,6 +15,7 @@
 | 11 | 26 | 22 | 3973 | 2388 → 2377 | 3804 → 3826 | 60.1% → 59.8% |
 | 12 | 12 | 10 | 1500 | 989 → 974 | 1527 → 1533 | 65.9% → 64.9% |
 | 13 | 7 | 5 | 1208 | 762 → 781 | 1196 → 1217 | 63.1% → 64.7% |
+| 14 | 14 | 10 | 1843 | 1128 → 1161 | 1820 → 1856 | 61.2% → 63.0% |
 
 ## Siman 1
 
@@ -82,3 +83,7 @@ Reconciled the draft’s presentation of the apparent contradiction in Rambam at
 ## Siman 13
 
 Checked the distinction between wearing an invalid set and carrying its threads, the force of human dignity in a karmelit, and the Aruch HaShulchan’s Shabbat and weekday distinction. Reconciled the inspection discussion with 8:14–15. Structural QA passed.
+
+## Siman 14
+
+Reconciled spinning and attachment in 1–7, contrasted the loan and presumed gift in 8–10, and read the consent and storage rules in 11–13 together. Retained the source reservation on mixed ownership. Structural checks passed.
