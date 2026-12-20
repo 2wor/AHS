@@ -63224,3 +63224,66 @@
 
 - **HE** — אין שוחטים ומכינים סעודה לפני חצות אלא לצורך סעודת מצוה שלא תספיק ההכנה. אין מציעים מיטות ומכבדים לפני חצות, וראוי שלא לכבד כל היום.
 - **EN** — Do not slaughter or prepare a meal before midday unless a mitzvah meal cannot otherwise be readied. Do not make beds or sweep before midday, and preferably avoid sweeping all day.
+
+# Orach Chaim — סימן 560
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — אחר החורבן אסרו סיד לבן ועיטורי סיד וצבע בבתים. לקח חצר שכבר היתה מסוידת ומצוירת, עומדת בחזקתה. נפלה, אין חוזר ובונה באופן זה. סיד שעירב בו תבן או חול מותר.
+- **EN** — After the destruction, white plaster and ornamental plaster and colored designs were restricted in homes. A courtyard bought already plastered and decorated retains its status. If it collapses, do not rebuild it in that style. Plaster mixed with straw or sand is allowed.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רבי יהושע דחה פרישות גמורה מבשר ויין אחרי החורבן, וקבעו חכמים דרך אמצע: מסייד ביתו ומשייר אמה על אמה כנגד הפתח לזכר החורבן.
+- **EN** — Rabbi Yehoshua rejected total abstention from meat and wine after the destruction. The Sages took a middle course, allowing plaster while leaving one square cubit opposite the entrance to remember the destruction.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״ן ונימוקי יוסף, ובזה מיישב המחבר את הברייתות, בסיד גמור מספיק שיור אמה, ובמעורב בחול או תבן אין צריך שיור.**
+- **EN** — **Ran and Nimukei Yosef allow ordinary plaster with a square cubit omitted, and waive the omission when sand or straw is mixed in. This reconciles the baraisos.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מצדיק מנהג שלא לשייר כשמערבים הרבה חול בסיד. הוא מציע שאף הרי״ף, רמב״ם, טור ושולחן ערוך סוברים כך, אף שלא פירשו, והב״ח חולק.
+- **EN** — The author justifies omitting the bare patch where much sand is mixed into plaster. He suggests Rif, Rambam, Tur and Shulchan Aruch accept this even though they do not specify it, while Bach disagrees.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולשולחן ערוך אין בונים בית מעוטר כארמון. טח ומסייד ומשייר אמה על אמה בכותל שמול הפתח ממש, ולא מעליו. בקונה חצר מסוידת אין מחייבים לקלוף. בבית כנסת ובית מדרש אין שיור.**
+- **EN** — **Rambam and Shulchan Aruch forbid palace-like decoration. One may plaster and leave a square cubit on the wall directly opposite the entrance, not above it. A buyer need not strip an already plastered courtyard. Synagogues and study halls need no patch.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים מקום בלי סיד ולא השחרה, והמחבר מקיים מנהג השחרה כשהוא היכר ידוע. גם ברקמה וטפט יפה משייר או משחיר. בסיד מעורב מנהג המחבר להקל כדלעיל.
+- **EN** — Some require a bare area rather than blackening it. The author upholds blackening when it is a recognized remembrance. Leave or darken an area even when walls are covered with embroidery or decorative paper. Mixed plaster follows the leniency above.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודת אורחים מחסר תבשיל ומניח מקום קערה פנוי. אשה אינה מתקשטת בכל תכשיטיה יחד ומשיירת מין אחד. לחתן נותנים אפר במקום תפילין, ויש שוברים כוס בחופה או שמים מפה שחורה כסימן אבל. ההיכר בשמחה, ולא בכל הנאה.**
+- **EN** — **At a feast for guests, omit a dish and leave its place empty. A woman leaves off one kind of ornament rather than wearing all together. Place ashes at the groom’s tefillin spot. Some break a glass at the wedding or use a black cloth as a sign of mourning. The reminder applies to rejoicing rather than all enjoyment.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גזרו על כלי שיר וקולות זמר לשמחה מפני החורבן. יש מצמצמים למורגלים בזמר או לבית המשתה, שגם שם אסור למי שאינו מורגל. בסעודת מצוה כנישואין וסיום מותר לשמוח בלי הפרזה. שירי תודה ושבח לה׳ על היין נהגו אף בסעודת רשות.**
+- **EN** — **The destruction occasioned a restriction on instruments and music for rejoicing. Some limit it to people who habitually listen or a drinking feast, where it applies even to others. At a mitzvah meal such as a wedding or completion, rejoice without excess. Songs of thanks and praise to Hashem over wine are customary even at an optional meal.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חתן מניח כליל בראשו, ואין כלה מניחה עטרת כסף, אבל עטרת גדיל מותרת. בשאר אנשים ונשים לא גזרו. אין למלא פיו שחוק אף בזמן המקדש, במשתה שחוק ממושך, ולא בשחוק קל בלבד. לשמוע זמר אשה אסור.**
+- **EN** — **A groom may not wear a crown, and a bride may not wear a silver crown, though a braided ornament is allowed. This restriction is specific to the couple. Even in Temple times, prolonged group frivolity was forbidden, while ordinary laughter is allowed. The author prohibits listening to a woman sing.**
