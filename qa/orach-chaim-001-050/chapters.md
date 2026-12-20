@@ -11,6 +11,7 @@
 | 7 | 5 | 4 | 825 | 398 → 434 | 560 → 615 | 48.2% → 52.6% |
 | 8 | 23 | 22 | 3400 | 1634 → 1785 | 2613 → 2817 | 48.1% → 52.5% |
 | 9 | 28 | 21 | 3377 | 1628 → 1690 | 2498 → 2589 | 48.2% → 50.0% |
+| 10 | 22 | 20 | 3409 | 1755 → 1795 | 2710 → 2759 | 51.5% → 52.7% |
 
 ## Siman 1
 
@@ -57,3 +58,7 @@ Reconciled fitting and wrapping in 4–10, the difference between a pious inspec
 ## Siman 9
 
 Checked the Rambam’s disagreement on tekhelet alone against 2–3, and reconciled the Torah permission for mixed fibers with the restrictions and fallback cases in 13–27. Distinguished the author’s historical account from his legal analysis. Formal verification passed.
+
+## Siman 10
+
+Reconciled the definition of a corner in 1–4 with the curve measure in 22, and distinguished garment folds, stitched corners, and closing a majority of the sides. Kept Rambam’s replacement case separate from intentional addition in 12–14. The wrapping question in 20 was checked against 8:4 and remains open in the source. Structural checks passed.

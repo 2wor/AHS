@@ -1882,7 +1882,7 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **טלית בת שלוש כנפות פטורה. בת ארבע כנפות או יותר חייבת, וכן פסקו הטור והשולחן ערוך. הר״א ממיץ והר״ש פוטרים גם בת חמש, ונכון לצאת ידי דעתם.**
-- **EN** — **A three-cornered tallit is exempt. A tallit with four or more corners is obligated, as Tur and Shulchan Aruch rule. R. Eliezer of Metz and Rash also exempt a five-cornered garment, and it is proper to satisfy their view as well.**
+- **EN** — **A three-cornered tallit is exempt. A tallit with four or more corners is obligated, as Tur and Shulchan Aruch rule. R. Eliezer of Metz and Rash exempt a five-cornered garment as well, and it is proper to satisfy their view as well.**
 
 ### טעם הדין / Rationale
 
@@ -1898,14 +1898,14 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — ארבע הציציות מצווה אחת, והתורה קבעה לה ארבע בלבד. כך ההלכה כחכמים במנחות לז ע״ב, שלפי רש״י חולקים על רבי ישמעאל, הרואה בהן ארבע מצוות ומחייב ציצית גם בכנף החמישית. הרא״ש למד מהספרי שאין להוסיף ציצית חמישית. המחבר מעדיף את הטעם שבגמרא על טעמו של הט״ז.
-- **EN** — The four sets of tzitzit form one mitzvah for which the Torah prescribes exactly four. The ruling follows the Sages in Menachot 37b. Rashi explains that they disagree with Rabbi Yishmael, who treats the four as separate mitzvot and requires tzitzit on the fifth corner too. The Rosh derives the four-set limit from the Sifrei. The author prefers the Talmud’s reasoning to the Taz’s explanation.
+- **HE** — ארבע הציציות מצווה אחת, והתורה קבעה לה ארבע בלבד. כך ההלכה כחכמים במנחות לז ע״ב, שלפי רש״י חולקים על רבי ישמעאל, הרואה בהן ארבע מצוות ומחייב ציצית גם בכנף החמישית. הרא״ש למד מהספרי שאין להוסיף ציצית חמישית. בעל ערוך השולחן דוחה את טעמו של הט״ז ומקשה מדוע לא הביא את הרא״ש.
+- **EN** — The four sets of tzitzit form one mitzvah for which the Torah prescribes exactly four. The ruling follows the Sages in Menachot 37b. Rashi explains that they disagree with Rabbi Yishmael, who treats the four as separate mitzvot and requires tzitzit on the fifth corner too. The Rosh derives the four-set limit from the Sifrei. The Aruch HaShulchan rejects Taz’s explanation and asks why he did not cite Rosh.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חתך כנף אחת מארבע באלכסון ועשאה שתי כנפות, הטלית חייבת כבת חמש. חתך כך שתיים, חייבת כבת שש. אפילו התכוון לפוטרה מן החיוב, מספר הכנפות בפועל קובע, וכן משמע ברש״י.**
+- **HE** — **חתך כנף אחת מארבע באלכסון ועשאה שתי כנפות, הטלית חייבת כבת חמש. חתך כך שתיים, חייבת כבת שש. אפילו התכוון לפוטרה מן החיוב, מספר הכנפות בפועל קובע, כפי שמסיק בעל ערוך השולחן מפירוש רש״י.**
 - **EN** — **If one cuts diagonally across one of four corners so that it becomes two, the tallit is obligated as a five-cornered garment. If one cuts two corners this way, it is obligated as a six-cornered garment. The actual number of corners governs even if the alteration was intended to exempt it, as the author infers from Rashi.**
 
 ## סעיף 4 / Se’if 4
@@ -1917,7 +1917,7 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — צריך ריחוק ממשי בין הכנפות החדשות, כדברי המרדכי שצריך הפסק. המחבר משער שצריך לחתוך לפחות טפח, או שמא די בשלוש אצבעות, שהרי שלוש על שלוש אצבעות חשובות בטומאה, ומשאיר בצריך עיון. בעיגול הוא מציע שהיקף העיגול יימשך שלושה טפחים, ואין די בחיתוך זעיר.
+- **HE** — צריך ריחוק ממשי בין הכנפות החדשות, כדברי המרדכי שצריך הפסק. המחבר משער שצריך לחתוך לפחות טפח, ואפשר שדי בשלוש אצבעות, שהוא שיעור הצלע בבגד של שלוש על שלוש החשוב לעניין טומאה. הוא משאיר את השיעור בצריך עיון. בעיגול הוא מציע שהיקף העיגול יימשך שלושה טפחים, ואין די בחיתוך זעיר.
 - **EN** — The new corners must have a meaningful separation, consistent with the Mordechai’s requirement of a gap. The author suggests cutting at least one tefach, or possibly three fingerbreadths since a patch three fingerbreadths square is significant for impurity. He leaves the measure unresolved. For rounding, he proposes a curve measuring three tefachim along its arc. A tiny cut is insufficient.
 
 - **HE** — קרע בלבד אינו כחיתוך (פרי מגדים). חיתוך בריבוע נידון כחיתוך באלכסון (משנה ברורה).
@@ -1927,8 +1927,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם (ציצית א׳ י״ז), אין להטיל ציצית בכנפות טלית כפולה לשניים, אלא אם תפר את הכפל אפילו מרוח אחת. המחבר מפרש שהטור מחייב בשם הרא״ש בארבע הכנפות הפשוטות אף בלא תפירה. הרמ״א מסכים לדין זה בדרכי משה.**
-- **EN** — **Rambam (Hilchot Tzitzit 1:17) rules that tzitzit may be attached at the corners of a tallit folded in half only if it is sewn in that shape, even along one side. The author reads Tur as requiring tzitzit in Rosh’s name at the four unfolded corners even without sewing. Rema agrees with that ruling in Darkei Moshe.**
+- **HE** — **לרמב״ם (ציצית א׳ י״ז), אין להטיל ציצית בכנפות טלית כפולה לשניים, אלא אם תפר את הכפל אפילו מרוח אחת. בעל ערוך השולחן קורא את דעת הרא״ש שבטור כמחייבת בארבע הכנפות הפשוטות אף בלא תפירה. הרמ״א מסכים לדין זה בדרכי משה.**
+- **EN** — **Rambam (Hilchot Tzitzit 1:17) rules that tzitzit may be attached at the corners of a tallit folded in half only if it is sewn in that shape, even along one side. The Aruch HaShulchan reads Tur’s presentation of Rosh as requiring tzitzit at the four unfolded corners even without sewing. Rema agrees with that ruling in Darkei Moshe.**
 
 ### טעם הדין / Rationale
 
@@ -1937,12 +1937,10 @@
 
 ## סעיף 6 / Se’if 6
 
-### הלכה למעשה / Halacha L’Ma’aseh
-
-- **HE** — **בשו״ע העתיק בית יוסף את הרמב״ם. הרמ״א מורה להטיל בכנפות הפשוטות, מביא דעה המחייבת אף בלא תפירה, וממליץ להטיל בלא ברכה. לפי הקריאה הראשונה, הדעה האחרונה מחייבת בכפולות, שכך מפרשת את החכמים ואת דעת הרא״ש בטור. המחבר מציע שהדעה המחייבת עוסקת בפשוטות ושההגהה הראשונה נדפסה בטעות.**
-- **EN** — **Beit Yosef reproduces Rambam’s ruling in Shulchan Aruch. Rema directs attaching tzitzit at the unfolded corners, cites a view that requires them even without sewing, and recommends attaching them without a blessing. On the initial reading, the latter view requires tzitzit at the folded corners, interpreting the Sages and Tur’s statement in Rosh’s name accordingly. The author suggests that the latter view concerns the unfolded corners and that the first gloss was printed in error.**
-
 ### טעם הדין / Rationale
+
+- **HE** — בשולחן ערוך העתיק רבי יוסף קארו את הרמב״ם. הרמ״א מורה להטיל בכנפות הפשוטות, מביא דעה המחייבת אף בלא תפירה, וממליץ להטיל בלא ברכה. לפי הקריאה הראשונה, הדעה האחרונה מחייבת בכפולות, שכך מפרשת את החכמים ואת דעת הרא״ש בטור. המחבר מציע שהדעה המחייבת עוסקת בפשוטות ושההגהה הראשונה נדפסה בטעות. את הקריאה הראשונה הוא משאיר בצריך עיון גדול.
+- **EN** — Rabbi Yosef Karo reproduces Rambam’s ruling in Shulchan Aruch. Rema directs attaching tzitzit at the unfolded corners, cites a view that requires them even without sewing, and recommends attaching them without a blessing. On the initial reading, the latter view requires tzitzit at the folded corners, interpreting the Sages and Tur’s statement in Rosh’s name accordingly. The author suggests that the latter view concerns the unfolded corners and that the first gloss was printed in error. He leaves the initial reading with a serious unresolved difficulty.
 
 - **HE** — מלשון החכמים בברייתא משמע שמחייבים בכפולות, אבל האמוראים דחו כן. הרי״ף והרא״ש הביאו את שניהם בלא הכרעה מפורשת, והרמב״ם והנימוקי יוסף פסקו כאמוראים. עדיף לפרש בדוחק שלפי הטור הרא״ש מחייב בפשוטות והרמב״ם פוטר גם בהן. הרמ״א לא פירש שהדעה המחייבת עוסקת בכפולות, ומגן אברהם (ס״ק ז׳) מקשה כיצד יוצאים ידי חיוב בפשוטות ובכפולות גם יחד. הלבוש השמיט את ההגהה הראשונה, ומט״ז ס״ק ח׳ משמע כחיוב בפשוטות. חילוק מגן אברהם בין פירושי הנימוקי יוסף ורש״י אינו מוכרח לדעת המחבר.
 - **EN** — The Sages’ wording in the baraita appears to require tzitzit at the folded corners, but the Amoraim reject that placement. Rif and Rosh quote both passages without an explicit ruling, and Rambam and Nimukei Yosef follow the Amoraim. The author prefers the less literal reading of Tur in which Rosh requires the unfolded corners and Rambam exempts even those. Rema leaves the corners unspecified in citing the dissenting view, and Magen Avraham (subpar. 7) asks how one could satisfy both the requirement of unfolded corners and that of folded corners. Levush omits the first gloss, and Taz (subpar. 8) implies that the obligation is at the unfolded corners. The author finds Magen Avraham’s distinction between the readings of Nimukei Yosef and Rashi inconclusive.
@@ -1951,8 +1949,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, להטיל ציצית בכנפות הטלית הכפולה די לתפור אותה מראש הבגד עד סופו בצד אחד, מול צד הכפל, כדי שלא תיפתח.**
-- **EN** — **According to the author, tzitzit may be attached at the corners of the doubled tallit once it is sewn from end to end along the side opposite the fold, which keeps it from unfolding.**
+- **HE** — **לדעת בעל ערוך השולחן, להטיל ציצית בכנפות הטלית הכפולה די לתפור אותה מראש הבגד עד סופו בצד אחד, מול צד הכפל, כדי שלא תיפתח.**
+- **EN** — **The Aruch HaShulchan permits attaching tzitzit at the corners of the doubled tallit once it is sewn from end to end along the side opposite the fold, which keeps it from unfolding.**
 
 ### טעם הדין / Rationale
 
@@ -1963,8 +1961,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשולחן ערוך, קיפל את קצות הטלית בעיגול וקשרם או תפרם כדי לבטל את הכנפות, הטלית נשארת חייבת ומטיל ציצית במקומות הראשונים. אילו חתך את הכנפות בעיגול היה פטור. בקיפול כל הטלית לשניים מועילה תפירה, וקשירה אינה מועילה.**
-- **EN** — **According to Shulchan Aruch, if one folds the tips into rounded shapes and ties or sews them to eliminate the corners, the tallit remains obligated and the tzitzit go at the original corners. Cutting the corners into rounded shapes would exempt it. When folding the entire tallit in half, sewing is effective and tying is ineffective.**
+- **HE** — **לשולחן ערוך, קיפל את קצות הטלית בעיגול וקשרם או תפרם כדי לבטל את הכנפות, הטלית נשארת חייבת ומטיל ציצית במקומות הראשונים. אילו חתך את הכנפות בעיגול בשיעור המבואר בסעיף ד היה פטור. בקיפול כל הטלית לשניים מועילה תפירה, וקשירה אינה מועילה.**
+- **EN** — **According to Shulchan Aruch, if one folds the tips into rounded shapes and ties or sews them to eliminate the corners, the tallit remains obligated and the tzitzit go at the original corners. Cutting the corners into rounded shapes of the size discussed in se’if 4 would exempt it. When folding the entire tallit in half, sewing is effective and tying is ineffective.**
 
 ### טעם הדין / Rationale
 
@@ -1997,7 +1995,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כל ארבע הכנפות צריכות להיות מוכנות בשלמות קודם שמתחיל להטיל ציצית. הטיל שלוש ציציות בבגד בן שלוש כנפות ואחר כך הוסיף כנף רביעית וציצית בה, הציציות פסולות. יתיר ויסלק את הציציות שנעשו בפסול ויחזור ויטילן לאחר הכשרת הבגד.**
+- **HE** — **כל ארבע הכנפות צריכות להיות מוכנות בשלמות קודם שמתחיל להטיל ציצית. הטיל שלוש ציציות בבגד בן שלוש כנפות ואחר כך הוסיף כנף רביעית וציצית בה, הטלית פסולה. יתיר ויסלק את הציציות שנעשו בפסול ויחזור ויטילן לאחר הכשרת הבגד.**
 - **EN** — **All four corners must be fully formed before one starts attaching tzitzit. If one attached three sets to a three-cornered garment and then added a fourth corner and its tzitzit, the arrangement is invalid. Untie and remove the invalidly attached tzitzit and attach them again after the garment qualifies.**
 
 ### טעם הדין / Rationale
@@ -2009,8 +2007,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אף אם קשר רק את הקשר העליון של ציצית אחת בפסול, ואחר כך השלים את הכנפות או סילק פסול אחר וגמר את ארבע הציציות, הטלית פסולה עד שיסלק את אותה ציצית ויעשנה בכשרות. לדעת המחבר, שלוש הציציות שנעשו בכשרות נשארות כשרות אף אם תיקן את הראשונה אחריהן. המחבר דוחה את הדעה הפוסלת גם לאחר התיקון (מגן אברהם סק״ו).**
-- **EN** — **Even if only the upper knot of one set was tied while a defect was present, then the corners were completed or another defect was corrected and all four sets were finished, the tallit is invalid until that set is removed and remade validly. The author holds that the three sets made validly remain valid even if the first is corrected after them. He rejects the view that invalidates the tallit even after this correction (Magen Avraham, subsection 6).**
+- **HE** — **קשר בפסול אפילו רק קשר עליון של ציצית אחת, אין גמר ארבע הציציות לאחר הכשרת הבגד מתקן אותה. יסלקנה ויטילנה מחדש. לדעת בעל ערוך השולחן, שלוש הציציות שנעשו בכשרות אינן נפסלות, אף אם תיקן את הראשונה אחריהן. הוא דוחה את הדעה החולקת שבמגן אברהם (סק״ו).**
+- **EN** — **Even if only the upper knot of one set was tied while a defect was present, then the corners were completed or another defect was corrected and all four sets were finished, the tallit is invalid until that set is removed and remade validly. The author holds that the three sets made validly remain valid even if the first is corrected after them. He rejects the view cited in Magen Avraham (subsection 6) that invalidates the tallit even after this correction.**
 
 ## סעיף 12 / Se’if 12
 
@@ -2021,27 +2019,27 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — עשיית הציציות לשם תוספת פוסלת את כולן. סילוק אחת המערכות אינו מכשיר את הנשארת, שעשייתה היתה בפסול, משום ״תעשה ולא מן העשוי״. מקור הפסק בפירוש הרמב״ם למנחות מ׳ ע״ב, כמבואר בבית יוסף ובט״ז ס״ק ט׳.
+- **HE** — תוספת מכוונת פוסלת את שתיהן. סילוק אחת אינו מכשיר את האחרת משום ״תעשה ולא מן העשוי״. מקור הפסק בפירוש הרמב״ם למנחות מ׳ ע״ב, כמבואר בבית יוסף ובט״ז ס״ק ט׳.
 - **EN** — Attaching the tzitzit with intent to add invalidates both sets. The remaining set cannot become valid merely by removal of the other under ta’aseh velo min ha’asuy. The ruling follows Rambam’s reading of Menachot 40b, as Beit Yosef and Taz (subpar. 9) explain.
 
 ## סעיף 13 / Se’if 13
 
 ### טעם הדין / Rationale
 
-- **HE** — הראב״ד משיג בציצית ובלולב שלמרות ״בל תוסיף״, המצווה והתוספת עומדות כל אחת לעצמה (סנהדרין פ״ח ע״ב). המחבר מיישב שתחילה הגביל הרמב״ם עיקרון זה לתוספת מין אחר, כסברת הר״ן והמרדכי בשם הר״ש. לפי כסף משנה, בסוף ימיו ציווה הרמב״ם להגיה שאף תוספת לולב או אתרוג אינה פוסלת. לדעת המחבר, ״זה לעצמו עומד״ שייך בלולב שאינו טעון אגד או בציצית אילו לא נדרש קשר עליון מדאורייתא. להלכה הקשר נדרש, ושתי מערכות באותו בגד פוסלות משום ״בל תוסיף״ ואסור ללובשו. לכן נראה שהרמב״ם לא חזר בו בציצית.
-- **EN** — Raavad objects in the laws of both tzitzit and lulav that the original mitzvah objects and the added ones stand independently despite bal tosif (Sanhedrin 88b). The author reads Rambam’s initial position as applying that principle only to additions of a different species, a distinction found in Ran and in Mordechai’s citation of Rash. According to Kesef Mishneh, late in life Rambam ordered his ruling corrected so that adding even another lulav or etrog leaves the mitzvah valid. The author applies the principle of independence to a lulav that needs no binding and to tzitzit only on the premise that Torah law requires no upper knot. In practice, the knot is required, so two sets of tzitzit on one garment invalidate it under bal tosif, and it may not be worn. The author therefore concludes that Rambam probably kept his ruling on tzitzit.
+- **HE** — הראב״ד משיג בציצית ובלולב שלמרות ״בל תוסיף״, המצווה והתוספת עומדות כל אחת לעצמה (סנהדרין פ״ח ע״ב). המחבר מיישב שתחילה הגביל הרמב״ם עיקרון זה לתוספת מין אחר, כסברת הר״ן והמרדכי בשם הר״ש. לפי כסף משנה, בסוף ימיו ציווה הרמב״ם להגיה שאף תוספת לולב או אתרוג אינה פוסלת. לדעת המחבר, ״זה לעצמו עומד״ שייך בלולב שאינו טעון אגד או בציצית אילו לא נדרש קשר עליון מדאורייתא. כיוון שהקשר העליון נדרש מן התורה, בעל ערוך השולחן סבור שלרמב״ם שתי מערכות שהוטלו לשם תוספת מצטרפות ופוסלות את הבגד. לפיכך נראה לו שלא חזר בו בציצית.
+- **EN** — Raavad objects in the laws of both tzitzit and lulav that the original mitzvah objects and the added ones stand independently despite bal tosif (Sanhedrin 88b). The author reads Rambam’s initial position as applying that principle only to additions of a different species, a distinction found in Ran and in Mordechai’s citation of Rash. According to Kesef Mishneh, late in life Rambam ordered his ruling corrected so that adding even another lulav or etrog leaves the mitzvah valid. The author applies the principle of independence to a lulav that needs no binding and to tzitzit only on the premise that Torah law requires no upper knot. Because Torah law requires the upper knot, the Aruch HaShulchan explains that for Rambam the two sets, when attached with intent to add, count together and invalidate the garment. He therefore suggests that Rambam kept his ruling on tzitzit.
 
 ## סעיף 14 / Se’if 14
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף פוסק כרמב״ם. לטור ולרמ״א, לאחר שחתך מערכת אחת כשרה הנשארת, בין שהסיר את הראשונות ובין שהסיר את האחרונות, ובין שהתכוון להחליף ובין שהתכוון להוסיף. לרמ״א כן עיקר, וכל עוד שתיהן קיימות הבגד פסול.**
-- **EN** — **Beit Yosef follows Rambam. According to Tur and Rema, once either series is cut off, the remaining series is valid. This applies whether the first or later series was removed, and whether the intent was replacement or addition. Rema adopts this ruling, with the garment invalid as long as both series remain.**
+- **HE** — **רבי יוסף קארו פוסק בשולחן ערוך כרמב״ם. לטור ולרמ״א, לאחר שחתך מערכת אחת כשרה הנשארת, בין שהסיר את הראשונות ובין שהסיר את האחרונות, ובין שהתכוון להחליף ובין שהתכוון להוסיף. לרמ״א כן עיקר, וכל עוד שתיהן קיימות הבגד פסול.**
+- **EN** — **Rabbi Yosef Karo follows Rambam in the Shulchan Aruch. According to Tur and Rema, once either series is cut off, the remaining series is valid. This applies whether the first or later series was removed, and whether the intent was replacement or addition. Rema adopts this ruling, with the garment invalid as long as both series remain.**
 
 ### טעם הדין / Rationale
 
-- **HE** — מרש״י משמע שהראשונות כשרות אף בעוד האחרונות תלויות, אבל לא פסקו כן. הרמ״א הזכיר חיתוך הראשונות לפי המקרה שבטור, ולשיטתם חיתוך כל אחת מועיל. לרמב״ם, עשיית האחרונות פוסלת את הראשונות, וסילוק האחרונות אינו מכשירן (מגן אברהם ס״ק ח׳–ט׳). דברי הט״ז ס״ק ט׳ צריכים עיון.
-- **EN** — Rashi appears to consider the first set valid even while the second remains attached, but that view was not adopted. Rema mentions cutting off the first set because that is Tur’s example. On their view, cutting off either set suffices. For Rambam, attaching the second set invalidates the first, which remains invalid even if the second is removed (Magen Avraham, subpars. 8–9). The author leaves Taz’s discussion (subpar. 9) for further study.
+- **HE** — מרש״י משמע שהראשונות כשרות אף בעוד האחרונות תלויות, אבל לא פסקו כן. הרמ״א הזכיר חיתוך הראשונות לפי המקרה שבטור, ולשיטתם חיתוך כל אחת מועיל. לרמב״ם, עשיית האחרונות לשם תוספת פוסלת גם את הראשונות, וסילוק האחרונות אינו מכשירן (מגן אברהם ס״ק ח׳–ט׳). דברי הט״ז ס״ק ט׳ צריכים עיון.
+- **EN** — Rashi appears to consider the first set valid even while the second remains attached, but that view was not adopted. Rema mentions cutting off the first set because that is Tur’s example. On their view, cutting off either set suffices. For Rambam, attaching the second set with intent to add invalidates the first too, and removing the second does not restore the first (Magen Avraham, subpars. 8–9). The author leaves Taz’s discussion (subpar. 9) for further study.
 
 ## סעיף 15 / Se’if 15
 
@@ -2053,21 +2051,21 @@
 ### טעם הדין / Rationale
 
 - **HE** — הכתוב אינו מפרש את סידור הכנפות, אך הבגדים שבזמן התורה היו כטלית שמתעטפים בה, הנקראת סודר בגמרא. במדרש גבריאל מזכיר שתי ציציות מאחור בקריעת ים סוף (ט״ז סק״י). המחבר מבאר שהאבות קיימו את התורה קודם נתינתה והורישוה לבניהם.
-- **EN** — The verse leaves the arrangement of the corners unspecified. Garments at the time of the Torah were wraps like a tallit, called a sudar in the Talmud. In the Midrash, Gabriel mentions two tzitzit behind the wearer at the splitting of the Sea (Taz, subsection 10). The author explains that the patriarchs observed the Torah before it was given and passed it down to their descendants.
+- **EN** — The verse leaves the arrangement of the corners unspecified. The Aruch HaShulchan explains that the relevant garments in the Torah’s setting were wraps like a tallit, called a sudar in the Talmud. In the Midrash, Gabriel mentions two tzitzit behind the wearer at the splitting of the Sea (Taz, subsection 10). The author explains that the patriarchs observed the Torah before it was given and passed it down to their descendants.
 
 ## סעיף 16 / Se’if 16
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **במעיל כגון סורדו״ט או פרא״ק, הפתוח מלפנים ומאחור וכנפותיו מכוונות, מלשון הרשב״א (תל״ד) נראה שכאשר הוא תפור ומחובר למעלה פטור, שהחיוב הוא בטלית הפתוחה כולה. כך הבינו כמה מגדולי דורו של מהרי״ק. מהרי״ק (שורש קמ״ט) מפרש שהפטור רק כשרוב הבגד מחובר. רובו פתוח ומיעוטו סתום חייב לדעתו, וכן כתב בשם מהר״ם מרוטנבורג ור״ש.**
+- **HE** — **במעיל כגון סורדו״ט או פרא״ק, הפתוח מלפנים ומאחור וכנפותיו מכוונות, לפי פשוטו של הרשב״א (שו״ת תל״ד), אם הוא תפור ומחובר למעלה הרי הוא פטור, שהחיוב הוא בטלית הפתוחה כולה. כך הבינו כמה מגדולי דורו של מהרי״ק. מהרי״ק (שורש קמ״ט) מפרש שהפטור רק כשרוב הבגד מחובר. רובו פתוח ומיעוטו סתום חייב לדעתו, וכן כתב בשם מהר״ם מרוטנבורג ור״ש.**
 - **EN** — **For a coat such as a surtout or frock, open in front and back with opposing corners, Rashba (responsum 434) appears to exempt it if it is sewn together above, limiting the obligation to a tallit open all the way. Several authorities in Maharik’s generation read Rashba this way. Maharik (shoresh 149) reads the exemption as applying only when most of the garment is joined. If most is open and a minority closed, it is obligated on his reading, which he also attributes to Maharam of Rothenburg and Rash.**
 
 ## סעיף 17 / Se’if 17
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשולחן ערוך (סעיף ז), בגד הפתוח בצדדיו למטה ויש לו שם ארבע כנפות, וסגור למעלה, רובו סגור פטור, ורובו פתוח חייב. חציו פתוח וחציו סגור, מטילים ציצית לחומרא בלי ברכה, ואין יוצאים בו בשבת אף לכרמלית, שכן לכתחילה אסור אף בספק איסור דרבנן (מגן אברהם סקי״א).**
-- **EN** — **According to Shulchan Aruch (se’if 7), a garment open at the lower sides with four corners there and closed above is exempt if mostly closed and obligated if mostly open. If it is half open and half closed, attach tzitzit out of doubt without a blessing. Do not go out wearing it on Shabbat even into a karmelit, because one may not deliberately risk even a doubtful rabbinic prohibition (Magen Avraham, subsection 11).**
+- **HE** — **לשולחן ערוך (סעיף ז), בגד הפתוח בצדדיו למטה ויש לו שם ארבע כנפות, וסגור למעלה, רובו סגור פטור, ורובו פתוח חייב. חציו פתוח וחציו סגור, מטילים ציצית לחומרא בלי ברכה, ואין יוצאים בו בשבת למקום שאסור לטלטל בו, ואף לכרמלית, שכן לכתחילה אסור אף בספק איסור דרבנן (מגן אברהם סקי״א).**
+- **EN** — **According to Shulchan Aruch (se’if 7), a garment open at the lower sides with four corners there and closed above is exempt if mostly closed and obligated if mostly open. If it is half open and half closed, attach tzitzit out of doubt without a blessing. Do not go out wearing it on Shabbat into an area where carrying is prohibited, including a karmelit, because one may not deliberately risk even a doubtful rabbinic prohibition (Magen Avraham, subsection 11).**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -2090,7 +2088,7 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מהר״ם מרוטנבורג (סי׳ רפ״ז) נמנע מללבוש קפרונ״ש בני ארבע כנפות מספק. שמע שהם טליתות של חסידי אשכנז, ואפשר לפושטם, לפרוש אותם ולהתכסות בהם. בקוטו״ש בעלי שרוולים פטר בבירור, שאין כנפותיהם נחשבות כנפות. המחבר מביא מכאן היתר נוסף למעילים בעלי שרוולים שבזמנו.**
+- **HE** — **מהר״ם מרוטנבורג (סי׳ רפ״ז) נמנע מללבוש קפרונ״ש בני ארבע כנפות מספק. שמע שחסידי אשכנז לובשים אותם כטליתות שניתן לפרוש ולהתכסות בהן. בקוטו״ש בעלי שרוולים פטר בבירור, שאין כנפותיהם נחשבות כנפות. המחבר מביא מכאן היתר נוסף למעילים בעלי שרוולים שבזמנו.**
 - **EN** — **Maharam of Rothenburg (responsum 287) avoided wearing four-cornered caperons out of doubt. He had heard that the Hasidei Ashkenaz used them as tallitot, and they could be taken off, spread out, and used as a covering. He clearly exempted the sleeved coats called kotosh, whose corners do not qualify. The author offers this as another basis for exempting the sleeved coats of his time.**
 
 ### טעם הדין / Rationale
@@ -2108,13 +2106,13 @@
 ### טעם הדין / Rationale
 
 - **HE** — יש מעפורת לעיטוף הראש (רע״ב בכלים פרק כ״ט), ומרש״י שבת ט׳ ע״ב, שפירש שזה הבגד הראשון שמסירים, משמע שהיא בגד עליון. מן הספרי משמע שכיסוי הראש מעכב, ועל כן לבושי זמנו שאינם מכסים את הראש פטורים מטעם נוסף לשיטה זו. הנימוקי יוסף חולק על דרישה זו (סימן ח׳ סעיף ד׳), והמחבר משאיר את משמעות הספרי בצריך עיון.
-- **EN** — Some ma’aparot wrap the head (Bartenura on Kelim, ch. 29). Rashi identifies the ma’aporet as the first garment removed, implying it is an outer garment (Shabbat 9b). The Sifrei appears to make head coverage a condition, giving another reason to exempt the garments of the author’s time, which left the head bare. Nimukei Yosef disagrees about requiring head coverage (Siman 8, se’if 4). The author leaves the implication of the Sifrei for further study.
+- **EN** — Some ma’aparot wrap the head (Bartenura on Kelim, ch. 29). Rashi identifies the ma’aporet as the first garment removed, implying it is an outer garment (Shabbat 9b). The Sifrei appears to make head coverage a condition, giving another reason to exempt the garments of the author’s time, which did not cover the head. Nimukei Yosef disagrees about requiring head coverage (Siman 8, se’if 4). The author leaves the implication of the Sifrei for further study.
 
 ## סעיף 21 / Se’if 21
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לפטור גלימה פתוחה בת ארבע כנפות, יקבע חיבור תמידי מצד לצד (אשטרינגה). המחבר מפרש את דברי השולחן ערוך שיחבר מלמעלה עד מעט למטה ממחצית האורך, כדי שרובה ייסתם. אם החגור למטה מכך, ימשך החיבור עד למטה מן החגור, כדי שייראה שרוב הבגד סתום משום מראית העין. לדעת המחבר, אף בתפירה גמורה יש להמשיך עד למטה מן החגור.**
+- **HE** — **לפטור גלימה פתוחה בת ארבע כנפות, יקבע חיבור תמידי מצד לצד (אשטרינגה). המחבר מפרש את דברי השולחן ערוך שיחבר מלמעלה עד מעט למטה ממחצית האורך, כדי שרובה ייסתם. אם החגור למטה מכך, ימשך החיבור עד למטה מן החגור, כדי שייראה שרוב הבגד סתום משום מראית העין. לדעת בעל ערוך השולחן, אף בתפירה גמורה יש להמשיך עד למטה מן החגור.**
 - **EN** — **To exempt an open four-cornered cloak, join the two sides permanently with an ashtringah. The author reads Shulchan Aruch as requiring the join to run from the top to slightly past the halfway point so that most of the length is closed. If the belt is lower, extend the join below it so the cloak visibly appears mostly closed, avoiding mar’it ayin. The author holds that even a fully sewn join should extend below the belt.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
@@ -2126,13 +2124,13 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מצנפת פטורה, ואף זו שבארצות המערב שקצותיה נופלים על הכתפיים ומכסים את הראש ורוב הגוף, שעיקרה לכיסוי הראש ו״כסותך״ עניינה כיסוי הגוף. סודר צוואר בארץ ישראל הנקרא שי״ד וכיסוי כתפיים שבספרד הנקרא בוק״א פטורים, שעיקרם לתשמיש כגון לצרור מעות (בית יוסף). אף מטפחת משי מקופלת לצוואר פטורה בארבע כנפות, שאינה משמשת לכיסוי הגוף.**
+- **HE** — **מצנפת פטורה, ואף זו שבארצות המערב שקצותיה נופלים על הכתפיים ומכסים את הראש ורובו של הגוף, שעיקרה לכיסוי הראש ו״כסותך״ עניינה כיסוי הגוף. סודר צוואר בארץ ישראל הנקרא שי״ד וכיסוי כתפיים שבספרד הנקרא בוק״א פטורים, שעיקרם לתשמיש כגון לצרור מעות (בית יוסף). אף מטפחת משי מקופלת לצוואר פטורה בארבע כנפות, שאינה משמשת לכיסוי הגוף.**
 - **EN** — **A turban is exempt, including the kind worn in western lands whose ends fall over the shoulders and cover the head and most of the body. Its main purpose is to cover the head, while “your covering” refers to the body. The shid neck cloth of the Land of Israel and the boka shoulder cloth of Spain are exempt because their primary use is practical, such as holding money (Beit Yosef). A folded silk neck scarf is exempt even with four corners, because it serves the neck alone.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — העוטף את גופו במטפחת גדולה ויוצא בה לשוק חייב בציצית. כדי לפוטרה יעגל כנף אחת בהיקף של שלושה טפחים לפחות, כבסעיף ד. עיגול זעיר אינו מבטל שם כנף.
-- **EN** — A large scarf used to wrap the body when going out to the marketplace requires tzitzit. To exempt it, round one corner along a curve of at least three tefachim, as discussed in se’if 4. A slight rounding is insufficient to remove the corner from the count.
+- **HE** — העוטף את גופו במטפחת גדולה ויוצא בה לשוק חייב בציצית. כדי לפוטרה יעגל כנף אחת בהיקף של שלושה טפחים לפחות, לפי השיעור שהציע בסעיף ד. עיגול זעיר אינו מבטל שם כנף.
+- **EN** — A large scarf used to wrap the body when going out to the marketplace requires tzitzit. To exempt it, round one corner along a curve of at least three tefachim, the measure proposed in se’if 4. A slight rounding is insufficient to remove the corner from the count.
 
 # Orach Chaim — סימן 11
 
