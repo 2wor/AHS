@@ -64216,3 +64216,40 @@
 
 - **HE** — המושך ידו באמצע אכילתו אף שעוד מתאווה לאכול, כתבו ספרי המוסר שהוא סיגוף ותשובה גדולה.
 - **EN** — Ethical works consider stopping partway through a meal while one still wants to eat a significant act of self-restraint and repentance.
+
+# Orach Chaim — סימן 572
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדין הגמרא אין מתחילים לגזור תענית ציבור ביום חמישי אף במקום שאין חשש מקומי, שמא קניית סעודה ללילה ולשבת תיראה כאות רעב ויתייקרו השערים. בזמננו שאין מפקיעי שערים מצויים, נוהגים שמותר להתחיל בחמישי.**
+- **EN** — **Under the Talmudic rule the first communal fast was not set for Thursday, even where the concern seemed absent. Buying food both for the evening and for Shabbos might signal famine and raise prices. The current custom allows beginning on Thursday because such price inflation is uncommon.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין גוזרים תענית ציבור בראש חודש, חנוכה, פורים וחול המועד. אם התענו על הצרה אפילו יום אחד ואחד מהם חל בתוך הסדרה, ציבור מתענה ומשלים ויחיד מפסיק. ציבור בזמננו דינו כיחיד, ומפסיקים בראש חודש ומשלימים יום אחר.**
+- **EN** — **Do not impose a communal fast on Rosh Chodesh, Chanukah, Purim or Chol Hamoed. If a crisis fast was already observed on even one day before such an intervening day, a congregation fasts to completion, while an individual breaks the series. A congregation today has the individual rule, so the custom is to skip Rosh Chodesh and make up the day.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אף שאר ימים שאין בהם תחנון מדלגים בקבלת כמה ימי תענית בסתם, ביחיד ובציבור שבזמננו, אלא אם פירש שיצום בהם.**
+- **EN** — **In the author’s view both an individual and a congregation today skip other days on which Tachanun is omitted when accepting a number of fast days, unless they explicitly included those days.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גזרו בה״ב ויום ראשון חל בט״ו בשבט, אין מתחילים בו אלא דוחים לשני או חמישי הבא. אם כבר התחילו בסדרה, בדין ציבור גמור אין מפסיקים. בזמננו מפסיקים כדין יחיד.**
+- **EN** — **If a community orders a Monday-Thursday-Monday series and the first fast falls on 15 Shevat, defer it to the next Monday or Thursday. Under the full communal fast rules one does not interrupt a series already begun. Today it is interrupted under the individual rule.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המקבל שלא לאכול בשר לכמה ימים אסור אף בשבת ויום טוב, שאין חיוב בבשר דווקא, אלא אם אומר שלא התכוון להם. בקבלת ציבור הולכים אחר כוונת בית דין, וכן ביין, שכר, דגים ושאר מאכלים.**
+- **EN** — **One who undertakes to abstain from meat for several days must do so even on Shabbos and Yom Tov, since there is no specific requirement to eat meat, unless one says those days were excluded. For a communal undertaking, follow the court’s intent. The same applies to wine, beer, fish and other foods.**
