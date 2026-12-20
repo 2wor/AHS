@@ -59319,3 +59319,69 @@
 
 - **HE** — **מותר למדוד תבלין, מלח ופלפל לקדרה כדי שלא יקלקל את התבשיל, במקום שדרך למדוד בחול. במקום שנותנים באומד גם ביום טוב אין מודדים.**
 - **EN** — **One may measure spices, salt or pepper for a pot to prevent ruining the dish if they are normally measured on weekdays. Where they are usually estimated, do not measure on Yom Tov either.**
+
+# Orach Chaim — סימן 505
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום טוב חולב עז לתוך קדרה שיש בה אוכל, שהמשקה הבא לאוכל כאוכל והרי כמפריד אוכל מאוכל. לכלי ריק אסור משום מפרק תולדת דש. לרי״ף ותוספות אין היתר זה בשבת כי אין הבהמה ראויה לשחיטה. המחבר תמה שהרמב״ם לא הביא את ההיתר.**
+- **EN** — **On Yom Tov one may milk a goat into a pot that contains food. Liquid going into food counts as food, so this separates food from food. Milking into an empty vessel is forbidden as extracting, a derivative of threshing. Rif and Tosafos restrict this permission to Yom Tov because the animal cannot be slaughtered on Shabbos. The author questions Rambam’s omission.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בשם הרי״ף מותר לחלוב לתוך אוכל אף שיניקה מן הבהמה אסורה ביום טוב אלא למצטער, מפני שיניקה כמפרק לכלי ריק. למחבר בדעת הרי״ף והרמב״ם ההיתר בבהמה לשחיטה, ובהמה לחלב מוקצה. הטור סתם כשיטת הרא״ש שמיקל במוקצה ביום טוב.**
+- **EN** — **Tur cites Rif permitting milking into food even though sucking directly from the animal is forbidden on Yom Tov except for someone in distress, because sucking resembles extraction into an empty vessel. The author reads Rif and Rambam as allowing it only for an animal kept for slaughter, since a dairy animal is muktzeh. Tur leaves it unrestricted in line with Rosh’s leniency on Yom Tov muktzeh.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לבית יוסף חולב בהמה העומדת לאכילה לתוך אוכל בלבד. אין בזה נולד, שהחלב הבא לאוכל נחשב אוכל. בכלי ריק אסור גם משום נולד, אף אם נחלב מאליו או בידי אינו יהודי.**
+- **EN** — **Beis Yosef allows milking an animal kept for food only into food. The milk is treated as food the moment it enters, avoiding newly formed status. Into an empty vessel it also becomes newly formed, even if it came out by itself or a non-Jew milked it.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המנהג לחלוב לתוך אוכל אף בהמה העומדת לחליבה, ובפרט בשבועות. אפשר שסומכים על מתירי מוקצה, או על הרמב״ן שכשחלב המיועד לשתייה נפרד מעצמו ממקור מוקצה שלא הוקצה בידיים, מסתלק האיסור. חלב שהוקצה לגיבון וייבוש אינו בכלל היתר זה.
+- **EN** — The custom is to milk into food even from a dairy animal, especially on Shavuos. It may rely on authorities permitting such muktzeh, or on Ramban, who treats milk intended for drinking as freed from muktzeh on separation where the restriction was not deliberately imposed. Milk reserved for making and drying cheese does not qualify.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רבי עקיבא איגר מקשה משום נולד. המחבר מציע שביצה אסורה למסקנה משום הכנה, ואין ממנה ראיה לחלב, ומניח את העניין בצריך עיון.
+- **EN** — Rabbi Akiva Eiger questions the practice on newly formed status. The author suggests that the Gemara ultimately forbids eggs because of preparation, which would not prove a rule about milk, and leaves the point open.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חולבים לתוך אוכל אלא כפי הנצרך לתיקונו, וכל שכן כשנבלע בפירוריו. לחלוב הרבה על מעט אוכל כדי להעביר אחר כך לכלי אחר איסור גמור. מעט לחם לצורך זה אינו מועיל וחייב מלקות, ויש למחות בנוהגים כך.**
+- **EN** — **Milk into food only to the extent that it improves that food, certainly when it is absorbed into crumbs. Milking a large quantity onto a little food for later transfer is forbidden. Adding a little bread for this purpose does not help and incurs lashes. The practice must be stopped.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש צד להקל בחלב שחלב אינו יהודי וישראל רואהו, אבל נהגו לאסור ואין לשנות, ובשני של גלויות מותר. הלבוש מעמיד בבהמת אינו יהודי שאינה צריכה הכנה.**
+- **EN** — **Rema sees grounds to allow milk drawn by a non-Jew under Jewish observation. The custom prohibits it and should be followed, though it is permitted on the Diaspora’s second day. Levush refers to a non-Jew’s animal, which needs no advance designation.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם מקשה שנולד שייך גם בשלו. המחבר מציע לחלק בין ביצה שנולדה מעצמה לבין חלב שהפריש בעצמו, שהותר בידו ואינו חוזר ונאסר לישראל.
+- **EN** — Magen Avraham objects that newly formed status applies to a non-Jew’s property as well. The author distinguishes an egg laid on its own from milk the non-Jew extracted himself, which was permitted in his hands and does not then become forbidden to a Jew.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הט״ז מפרש שהרמ״א מתיר מעיקר הדין אף בבהמת ישראל מטעם הרמב״ן. המחבר מציע שמעשה אינו יהודי עשוי להסיר מוקצה ונולד לכל הדעות, אך למעשה אין לשנות מהאיסור. חלב שנחלב בראשון מותר בשני של גלויות, ולא בשני של ראש השנה או בשבת ויום טוב סמוכים.**
+- **EN** — **Taz reads Rema as seeing grounds to permit even a Jewish-owned animal under Ramban’s reasoning. The author suggests that a non-Jew’s intervention may remove muktzeh and newly formed status on all views, but retains the prohibitive practice. Milk drawn on the first day is permitted on the second day in the Diaspora, apart from Rosh Hashanah or directly consecutive Shabbos and Yom Tov.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחמישי ושישי של גלויות, חלב של חמישי מותר בשישי וכל שכן בשבת. כששני ימי יום טוב חלים בראשון ובשני, חלב של שבת שלפניהם מותר ביום שני. אין זה נוהג בראש השנה.
+- **EN** — When the Diaspora festival is Thursday and Friday, Thursday’s milk is allowed Friday and certainly Shabbos. When the two days are Sunday and Monday, milk from the preceding Shabbos is allowed Monday. This does not apply to Rosh Hashanah.
