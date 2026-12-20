@@ -11845,6 +11845,38 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 658,
+      "expected_source_seif_count": 21,
+      "completed_verified_seif_count": 21,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:658",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0658.md",
+      "output_sha256": "17b7a03886982b82cdfe4a7b06193b2febc246da274ce32a36252cc20ed00900",
+      "source_he_words": 3026,
+      "kitzur_he_words": 1717,
+      "he_compression_pct": 56.7,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se’if 10: source omits vav in \"מפרשי הטור שולחן ערוך\" (for \"הטור ושולחן ערוך\").",
+        "Se’if 12: source lacks space after question mark in \"כמו שנתבאר?וצריך לומר\".",
+        "Se’if 13: source prints \"דוודאי כשאמר לו, עיין שם, שתחזיריהו לי\" (likely OCR expansion of \"ע״מ\", al menat, into \"עיין שם\").",
+        "Se’if 17: source prints \"לששה שנים\" (for \"לשש שנים\").",
+        "Se’if 19: source prints \"מגיד משנה וכסף משנה בר״ן פרק שלישי דסוכה\" (possibly \"והר״ן\" or \"ובר״ן\" alongside Kesef Mishneh)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
