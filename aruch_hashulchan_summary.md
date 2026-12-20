@@ -60632,3 +60632,19 @@
 
 - **HE** — **כיבוד הבית ביום טוב כדינו בשבת בסימן של״ז, וברצפה מרוצפת מותר.**
 - **EN** — **Sweeping the house on Yom Tov follows the Shabbos rules in Siman 337. A paved floor may be swept.**
+
+# Orach Chaim — סימן 521
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפני מטר והפסד משלשלים פירות דרך ארובה בגג בחבל או בזריקה. אין מעלים לחלון ואז מורידים, אבל כשהם בגובה החלון מותר. אין מורידים בסולם או מדרגות, ואין מעבירים מגג לגג גם במפלס אחד. יש מתירים כך אף לפנות אוצר שלם, ויש מפקפקים.**
+- **EN** — **To avoid loss from rain, lower or drop produce through a roof hatch. Do not first raise it to a window, but one may lower it if already at the window’s height. Do not use a ladder or stairs, or transfer between roofs even at the same level. Some allow emptying even a whole store in this manner, while others question it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכסים פירות, כדי יין ולבנים מפני הדלף משום הפסד. נתינת כלי תחת הדלף כדין שבת בסימן של״ח.**
+- **EN** — **Cover produce, wine jars or bricks to protect them from a leak and prevent loss. Placing a vessel beneath the leak follows the Shabbos rules in Siman 338.**
