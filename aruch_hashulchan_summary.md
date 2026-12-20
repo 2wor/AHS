@@ -3236,8 +3236,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **נשים פטורות מציצית, שהיא מצוות עשה שהזמן גרמה, שחיובה ביום ולא בלילה. הפטור נלמד בהיקש מתפילין (קידושין ל״ה ע״א).**
-- **EN** — **Women are exempt from tzitzit, a time-bound positive mitzvah that applies by day and not at night. The exemption is derived through the scriptural linkage to tefillin, from which women are exempt (Kiddushin 35a).**
+- **HE** — **נשים פטורות מציצית, שהיא מצוות עשה שהזמן גרמה, שחיובה תלוי ביום ובלילה (ראו מחלוקת הרמב״ם והרא״ש בסימן י״ח). הפטור נלמד בהיקש מתפילין (קידושין ל״ה ע״א).**
+- **EN** — **Women are exempt from tzitzit, a time-bound positive mitzvah whose obligation depends on the day–night distinction (see Siman 18 for Rambam and Rosh’s different readings). The exemption is derived through the scriptural linkage to tefillin, from which women are exempt (Kiddushin 35a).**
 
 ### טעם הדין / Rationale
 
@@ -3253,15 +3253,15 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — נשים במקומו של המחבר מברכות על סוכה ולולב, כשיטת רבנו תם שנשים רשאיות לברך גם כשהן פטורות (תוספות ראש השנה ל״ג ע״א, ד״ה ״הא״). לפי זה לכאורה אף בציצית היו יכולות להתעטף ולברך.
-- **EN** — In the author’s community, women recite blessings over sukkah and lulav, following Rabbeinu Tam’s view that women may bless even when exempt (Tosafot, Rosh Hashanah 33a, s.v. “Ha”). On that reasoning, it would appear that women could likewise wrap themselves in a tallit and recite a blessing.
+- **HE** — נשים במקומו של המחבר מברכות על סוכה ולולב, כשיטת רבנו תם שנשים רשאיות לברך גם כשהן פטורות (תוספות ראש השנה ל״ג ע״א, ד״ה ״הא״). לפי זה לכאורה אף בציצית היו יכולות להתעטף ולברך, ולמנהג בפועל ראו סעיף ג׳.
+- **EN** — In the author’s community, women recite blessings over sukkah and lulav, following Rabbeinu Tam’s view that women may bless even when exempt (Tosafot, Rosh Hashanah 33a, s.v. “Ha”). On that reasoning, it would appear that women could likewise wrap themselves in a tallit and recite a blessing. Se’if 3 explains the actual practice.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, למעשה אין מניחין לנשים ללבוש טלית, וכל שכן לברך עליה. הרמ״א מזכיר את האפשרות לעשות את המצווה מרצונן, אבל סובר שבציצית הדבר נראה כיוהרא. כך המנהג ואין לשנותו.**
-- **EN** — **In the author’s community, the practice was to disallow women from wearing a tallit and, all the more so, from reciting a blessing over one. Rema mentions the possibility of performing the mitzvah voluntarily but considers doing so in the case of tzitzit an appearance of ostentation. The custom is to refrain, and the author says to retain it.**
+- **HE** — **לדעת בעל ערוך השולחן, למעשה אין מניחין לנשים ללבוש טלית, וכל שכן לברך עליה. הרמ״א מזכיר את האפשרות לעשות את המצווה מרצונן, אבל סובר שבציצית הדבר נראה כיוהרא. כך המנהג ואין לשנותו.**
+- **EN** — **The Aruch HaShulchan rules in keeping with the practice in his community, which did not allow women from wearing a tallit and, all the more so, from reciting a blessing over one. Rema mentions the possibility of performing the mitzvah voluntarily but considers doing so in the case of tzitzit an appearance of ostentation. The custom is to refrain, and the author says to retain it.**
 
 ### טעם הדין / Rationale
 
@@ -3284,8 +3284,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם, קטן היודע להתעטף חייב בציצית מדברי סופרים לשם חינוך. לרמ״א, צריך לדעת לעטוף בשתי ציציות לפניו ושתיים לאחריו ולהחזיק את הציצית בידו בקריאת שמע. המנהג להלביש את הילד בציצית בגיל שלוש ולהרגילו באותיות התורה.**
-- **EN** — **According to Rambam, a child who knows how to wrap himself is rabbinically obligated in tzitzit for chinuch. Rema requires that he know how to wrap with two fringes in front and two behind, and how to hold the tzitzit in his hand during Shema. The custom is to dress a boy in tzitzit at age three and acquaint him with the letters of the Torah.**
+- **HE** — **לרמב״ם, קטן היודע להתעטף חייב בציצית מדברי סופרים לשם חינוך. לרמ״א, צריך לדעת לעטוף בשתי ציציות לפניו ושתיים לאחריו ולהחזיק את הציצית בידו בקריאת שמע. במקומו של בעל ערוך השולחן נהגו להלביש את הילד בציצית בגיל שלוש ולהרגילו באותיות התורה.**
+- **EN** — **According to Rambam, a child who knows how to wrap himself is rabbinically obligated in tzitzit for chinuch. Rema requires that he know how to wrap with two fringes in front and two behind, and how to hold the tzitzit in his hand during Shema. In the Aruch HaShulchan’s community it was customary to dress a boy in tzitzit at age three and acquaint him with the letters of the Torah.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
