@@ -57339,3 +57339,31 @@
 
 - **HE** — **דיני ליל ראשון נוהגים גם בליל שני, והמהדרים אף אינם טועמים אחר הסדר בליל שני. בשני הלילות נוהגים בקריאת שמע שעל המיטה לומר רק פרשת שמע והמפיל, בלא מזמורי שמירה, שהוא ליל שימורים.**
 - **EN** — **The first night’s laws apply on the second too, and those who are meticulous also refrain from tasting after the second Seder. Both nights the bedtime custom is to say only the first passage of Shema and Hamapil, omitting the protective psalms because it is a night of protection.**
+
+# Orach Chaim — סימן 482
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, יש לו רק כזית מצה שמורה, גומר סעודתו במצה שאינה משומרת, מברך על אכילת מצה ואוכל את הכזית בלי לטעום אחריו. שיטתו בשימור מקצירה לכל הפסח מדברי סופרים, ואם אין לו אינו נמנע ממצה אחרת. לרש״י ותוספות שימור לשמה נדרש למצת הלילה הראשון בלבד.**
+- **EN** — **Rambam rules that someone with only a kezayis of guarded matzah finishes the meal with other matzah, says Al Achilas Matzah and eats the reserved kezayis, then tastes nothing further. His requirement of guarding from harvest for all Pesach is rabbinic, and other matzah is used when it is unavailable. For Rashi and Tosafos, guarding for the mitzvah is required only for first-night matzah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף אוכל מרור וכורך אחר כזית השמורה. לרבינו יונה ולבית יוסף אינו טועם אחריו, ומברך ואוכל מרור קודם המצה, שאין הסדר מעכב. כשיש שני זיתים שמורים, אחד להמוציא ואחד לאפיקומן, וכורך משאינה משומרת.**
+- **EN** — **Rif puts maror and korech after the guarded kezayis. Rabbeinu Yonah and Beis Yosef allow no food after it, so one blesses and eats maror before matzah, since the order does not invalidate. With two guarded kezaysim use one at Hamotzi and one for afikoman, and use other matzah for korech.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חולה שאינו יכול לאכול בלא תבשיל, יאכל כזית מצה עמו. אם אינו יכול לאכול אלא כזית אחד, יסעד תחילה בלי מצה או במצה עשירה, וישאיר את הכזית לברכת על אכילת מצה בסוף.
+- **EN** — An ill person who cannot eat matzah without a cooked dish eats his kezayis with it. If he can manage only one kezayis of matzah, eat the meal first without matzah or with enriched matzah, reserving the kezayis for Al Achilas Matzah at the end.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש לו שלוש מצות לשני הלילות, יברך בליל ראשון המוציא ועל אכילת מצה על אחת, וישאיר שתיים ללחם משנה בליל שני. אם אחת אינה מספיקה לכל הכזיתים, ליל ראשון קודם.**
+- **EN** — **With three matzos for both nights, use one for Hamotzi and Al Achilas Matzah on the first night and reserve two for lechem mishneh on the second. If one does not cover all the required kezaysim, the first night takes precedence.**
