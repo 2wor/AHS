@@ -62845,3 +62845,38 @@
 
 - **HE** — **אין תחנון במנחה בערב ט׳ באב, ואין ״צדקתך״ בשבת שלפניו במנחה. כן בט׳ באב עצמו שנקרא מועד, לאות שיהפך לשמחה.**
 - **EN** — **Omit Tachanun at Minchah on the eve of 9 Av and Tzidkascha at Minchah on the preceding Shabbos when it is the eve. The fast itself is called a festival, a sign it will become a day of joy.**
+
+# Orach Chaim — סימן 553
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחרי סעודה מפסקת מותר לחזור ולאכול אף שלא נתכוון, אלא אם קיבל בפירוש את התענית. גם ״הריני בתענית למחר״ נחשב קבלה מעכשיו. לאחר קבלה אין אוכלים ושותים או רוחצים.**
+- **EN** — **After the final meal one may eat again even if it was unplanned, unless he explicitly accepted the fast. Saying “I am fasting tomorrow” also counts as accepting it now. After acceptance do not eat, drink or wash.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א צריך להוציא את הקבלה בשפתיו, ולב״ח אף בלב מועיל. טוב להתנות בסעודה שלא יקבל עדיין. מחשבה מפורשת או מנהגו שלא לקבל מספיקים, ומנהגנו שמותר לאכול ולשתות אחר הסעודה.**
+- **EN** — **For Rema acceptance must be spoken, while Bach also accepts an inward resolution. Prefer to stipulate at the meal that the fast has not begun. A contrary intention or established practice suffices, and our custom allows eating and drinking after the meal.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליל ט׳ באב כיומו, ובין השמשות אסור, אבל אין צריך להוסיף מבעוד יום. עד אז מותרים רחיצה, סיכה ונעליים. בקבלה מוקדמת נאסרים רחיצה וסיכה, ואם לא חלץ נעליו נראה שלא קיבל איסור נעליים.**
+- **EN** — **The night has the same rules as the day, including twilight, but one need not add daylight time to the fast. Washing, anointing and shoes remain allowed until then. Early acceptance includes washing and anointing. If shoes are still on, the ban on shoes was apparently not accepted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחול חולצים קודם ״ברכו״. במוצאי שבת הש״ץ קודם ברכו שלא יתבלבל, והציבור אחריו. לא ייגע בנעליים בידיו שלא יצטרך נטילה.
+- **EN** — On a weekday remove shoes before Barchu. After Shabbos the prayer leader does so before Barchu to avoid disruption, and the congregation afterward. Avoid touching shoes with the hands to avoid needing to wash.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אחר חצות בערב הצום לומדים רק מה שמותר בט׳ באב, ובשבת אין פרקי אבות. אין מטיילים בערב הצום. יש אוסרים לימוד כל השבת כשהצום נדחה, ולט״ז מותר כל השבת. למהרש״ל מותר ללמוד אף בערב הצום בחול אחרי חצות, והמחבר סומך עליו מפני ביטול תורה.**
+- **EN** — **Rema limits study after midday on the eve to material permitted on 9 Av, omitting Pirkei Avos on Shabbos. Avoid outings on the eve. Some restrict study all Shabbos when the fast is postponed, while Taz permits it throughout Shabbos. Maharshal allows weekday study even after midday on the eve, and the author relies on him to avoid neglecting Torah study.**
