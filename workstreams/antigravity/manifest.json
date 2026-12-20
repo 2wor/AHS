@@ -12611,6 +12611,37 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 685,
+      "expected_source_seif_count": 9,
+      "completed_verified_seif_count": 9,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:685",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0685.md",
+      "output_sha256": "f53713a831b543e37071e2236a8c0d3c1596c0576b63c9f8a7373422617599d8",
+      "source_he_words": 1505,
+      "kitzur_he_words": 861,
+      "he_compression_pct": 57.2,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "685:5 — Source calls Zachor שבת שנייה שקודם פורים (meaning the second of the four special Shabbatot, immediately before Purim), and rejects Magen Avraham’s suggestion at the end of the siman that Purim’s Vayavo Amalek suffices biblically.",
+        "685:7 — Source prints typo ביחידית (for ביחידות) and bracketed editorial insertion בסוף [ה]פרשה.",
+        "685:8 — Source uses masculine plural שני שבתים and Adar Rosh Chodesh code זבד\"ו.",
+        "685:9 — Sefaria source ends Siman 685 (Arba Parashiyot) with the colophon בסייעתא דשמיא סליק הלכות חנוכה (Chanukah laws colophon placed after Siman 685 rather than 684)."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
