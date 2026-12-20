@@ -62214,3 +62214,61 @@
 
 - **HE** — **אשה צעירה או זקנה עושה קישוטיה במועד, כגון איפור, סידור השיער והסרת שיער ביד או בכלי. סיד להסרת שיער מותר כשאפשר להסירו וליהנות ממנו במועד, ולא כשהתענוג רק לאחריו. אלו מעונג היום וקשה להקדים. קישוטי איש הכרוכים במלאכה אסורים.**
 - **EN** — **A woman, young or old, may adorn herself on the festival, including applying makeup, arranging her hair and removing hair by hand or with an implement. A lime treatment is allowed when it can be removed and enjoyed during the festival, but not when the benefit is only afterward. These contribute to festival enjoyment and are hard to do in advance. Men’s adornments involving labor are prohibited.**
+
+# Orach Chaim — סימן 547
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מספידים ומתענים בחול המועד. אין מניחים מיטה ברחוב או בחצר בית הכנסת ואין מוליכים לקבורה קודם שהקבר מוכן, כדי שלא ירבו בהספד. לכבוד תלמיד חכם גדול בפני מיטתו מותר להספיד. נשים מענות יחד לפני קבורה, ולא מקוננות במענה חוזר ולא מטפחות. לאחר קבורה אף עינוי אסור, חוץ מחכם בפניו.**
+- **EN** — **Eulogies and fasting are prohibited on Chol Hamoed. Do not place the bier in the street or synagogue courtyard or take it to burial before the grave is ready, to avoid extended lamentation. A distinguished Torah scholar may be eulogized in the presence of his bier. Women may lament in unison before burial, but without call-and-response or clapping. After burial even unison lament is prohibited except in the scholar’s presence.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשלושים שלפני הרגל אין מספידים מי שמת קודם להם, אבל מספידים מי שמת בתוכם, שהצער עדיין קבוע. גם כשמספיד מת חדש, אפילו מת בערב החג, לא יזכיר עמו מת שקדם לשלושים.**
+- **EN** — **During the thirty days before the festival do not eulogize someone who died earlier. Someone who died within those days may be eulogized because grief is still present. Even when eulogizing a recent death, including on the eve, do not add a person who died before the thirty days.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמועה שהגיעה תוך שלושים שלפני הרגל מתירה הספד אף על מיתה קודמת. הספד יום השנה כנהוג בספרד המסיים אבלות מותר. הזכרות בשעת קריאת התורה אינן הספד, ומראש חודש ניסן פוסקים כמבואר בסימן תכ״ט.**
+- **EN** — **News received within thirty days before the festival allows a eulogy even for an earlier death. The Sephardic anniversary eulogy marking the end of mourning is permitted. Memorial prayers during Torah reading are not eulogies, but are suspended from Rosh Chodesh Nisan as in Siman 429.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין קורעים בחול המועד על קרובים שחייבים להתאבל עליהם, על חכם, או על אדם כשר כשעמד ביציאת נשמתו. קרוב או חכם קורע גם בשמועה בתוך שלושים, ובאדם כשר רק כשידע בין מיתה לקבורה. שאר קריעות אינן במועד. מת ביום טוב עצמו אין צריך לקרוע בחול המועד אחרי שעבר שעת החימום. בשמועה רחוקה דוחה אף להורים.**
+- **EN** — **In principle one tears clothing on Chol Hamoed for a close relative one must mourn, a Torah scholar, or an upright person when present at death. For a relative or scholar, a report within thirty days also requires tearing, while for an upright person the knowledge must be between death and burial. Other occasions for tearing do not apply then. If the death was on Yom Tov itself, one need not tear on Chol Hamoed after the immediate grief has passed. A distant report is deferred even for a parent.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג אשכנז ופולין לקרוע במועד רק על אב ואם, לחוש לדעה שאין קריעה במועד כלל משום שאין אבלות. במקום שאין מנהג קורע לכל הקרובים, שעיקר הדין ששעת חימום מחייבת.**
+- **EN** — **The Ashkenazi and Polish practice is to tear on Chol Hamoed only for a parent, taking into account the view that tearing follows mourning and is suspended. Where no custom exists, tear for all obligated relatives, in keeping with the main ruling on immediate grief.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חליצת כתף לקרובים החייבים להתאבל ולחכם הראוי להורות בכל מקום, ואין נוהגים בה היום. עושים סעודת הבראה בצינעה לקרובים ובמיטות זקופות, שאין כפיית מיטה ברגל. על חכם מברין הכול ברחבה. בזמננו מברין על השולחן ולא יושבים על הקרקע במועד.**
+- **EN** — **Baring the shoulder applies to relatives obligated to mourn and an accomplished scholar, but is no longer customary. Serve the first mourner’s meal privately for relatives, with beds upright because overturning beds is suspended. For a scholar everyone may receive the meal in public. Our practice serves it at a table, without mourners sitting on the ground during the festival.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עושים כל צרכי המת, לרבות גילוח כמנהג, כיבוס כסותו וארון. עושים בחצר שהמת שם להיכר. כשאין נסרים מנסרים קורות בצינעה, ואם אי אפשר בגלוי. למת מפורסם או בקהילה קטנה שיודעים כולם מותר בגלוי לכתחילה, אבל ייזהרו מן הפרסום בפני אינם יהודים. אין כורתים עצים ביער לארון או חוצבים אבנים לקבר מחשש שייראה כבניין.**
+- **EN** — **Provide all burial needs, including trimming hair if customary, washing clothing and making a coffin. Work in the deceased’s courtyard so the purpose is evident. If boards are unavailable, saw beams privately, or openly if unavoidable. For a prominent deceased or a small community where everyone knows, public work is permitted initially, while avoiding conspicuous work before non-Jews. Do not fell trees for coffin boards or quarry stones for a grave because it looks like construction.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין חופרים כוכים ובונים קברים להכנה למת עתידי, אבל מתקנים קבר קיים לקצרו, להאריכו או להרחיבו. אין תולשים עשב ועפר בבית הקברות במועד. אין אומרים צידוק הדין, ונכון לומר מזמור מ״ט וקדיש.**
+- **EN** — **Do not dig niches or build graves in anticipation of a future death, but one may shorten, lengthen or widen an existing grave. Do not pull grass or earth at the cemetery during the festival. Omit Tzidduk Hadin. Prefer to recite Psalm 49 and Kaddish.**

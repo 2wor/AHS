@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 547
+- **Target:** Orach Chaim, Siman 548
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–546 passed editorial and structural review, totaling 6728 se’ifim.
+- **Review status:** Simanim 1–547 passed editorial and structural review, totaling 6736 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 547 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 548 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1217,3 +1217,5 @@ Siman 544 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 545 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled skilled and ordinary writing, public Torah reading and study, tefillin and paid work, the scope of changed writing, and urgent legal documentation. Next is Orach Chaim 546:1.
 
 Siman 546 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled nuptials, betrothal and their meals, eve and first-night timing, and other mitzvah celebrations and personal adornment. Next is Orach Chaim 547:1.
+
+Siman 547 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked distinctions among eulogy, mourning reports and tearing, burial work and publicity, and the accepted local practices. Next is Orach Chaim 548:1.
