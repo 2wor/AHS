@@ -18,3 +18,13 @@ Reconciled the priority of communal prayer in 52:3–7 with the exemption where 
 
 Checked the individual and cantor’s different stopping rules in 53:1–4 and the general categories in Simanim 51–52. Reconciled age and beard requirements in 53:6 and 53:10–12 with occasional service and the no-candidate exception. In 53:7 and 53:26, distinguished ordinary allegations from persistent rumor warranting a higher evidentiary inquiry, and appointment standards from removal of an incumbent. Reviewed 53:19–25 together for historical function, majority choice, duties of a dissenting member, devotional restraint and essential public hires. Se’ifim 27–31 distinguish a paid appointment, assistance during life, succession, and local terms of office. Both languages and chapter structure passed.
 
+## Siman 54
+
+4 reviewed. 4 revised. Hebrew 184 → 249 words against 535 source words. English 270 → 366.
+
+Reconciled the prohibition on ordinary speech with communal mitzvah interruptions and public liturgy. Checked that the exception for tallit or tefillin is located at a different point for a leader in 53:2. Distinguished the prior placement of communal business from the author’s observation of local practice. Resolved the internal Rambam citation using 52:1 in the pinned export. Structural QA passed.
+
+## Cross-type review at 54:4
+
+Sampled heavily condensed argument (51:3 and 53:15), dense practice and dispute (53:6, 53:8 and 53:14), a suitable unchanged instruction (53:10), historical custom (53:19–21), devotional rationale (51:1), and the transition from earlier to local practice (54:4). These 53 entries retain 47.01% of source Hebrew against 39.31% at baseline. The principal expansions restore omitted reasoning and conditions. Scope, historical setting, and legal force were compared in both languages. See the editorial style guide for decisions carried into the next batch.
+

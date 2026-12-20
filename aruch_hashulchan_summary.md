@@ -8318,32 +8318,32 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ישתבח סמוכה לברוך שאמר דרך הזמירות ולכן אינה פותחת בברוך. אין אומרה בלי ברוך שאמר ומקצת מזמורים. עונים אמן רק אחר ״חֵי העולמים״, חי בציר״י, ולא אחר ״גדול ומהולל בתשבחות״ אף שבזה מסתיים הלל. אין המנהג לענות על ברכת עצמו, אבל המסיים עם החזן עונה (נ״א:ד׳).**
-- **EN** — **Yishtabach is joined to Baruch She’amar through the psalms and therefore does not open with Baruch. It requires Baruch She’amar and some psalms. Answer amen only after Chei HaOlamim, with a tzeirei in Chei, rather than after Gadol UMehulal BaTishbachot, even though Hallel ends with similar words. The custom is to answer amen to the leader when finishing together, but not to one’s own blessing (51:4).**
+- **HE** — **ישתבח סמוכה לברוך שאמר דרך הזמירות ולכן אינה פותחת בברוך. אין אומרה בלי ברוך שאמר ומקצת מזמורים. עונים אמן רק אחר ״חֵי העולמים״, חי בציר״י, ולא אחר ״גדול ומהולל בתשבחות״ שבנוסח ספרד, אף ששם מסתיים הלל. רבי יוסף קארו מתיר לענות על ברכת עצמו כבסיום ״בונה ירושלים״, אך בעל ערוך השולחן דוחה זאת ומעיד שאין המנהג כן. המסיים עם החזן רשאי לענות (נ״א:ד׳).**
+- **EN** — **Yishtabach is joined to Baruch She’amar through the psalms and therefore does not open with Baruch. It requires Baruch She’amar and some psalms. Answer amen only after Chei HaOlamim, with a tzeirei in Chei, rather than after Gadol UMehulal BaTishbachot, as worded in the Sephardic text, even though Hallel ends with similar words. Rabbi Yosef Karo permits answering amen to one’s own blessing as at Boneh Yerushalayim. The Aruch HaShulchan rejects this and reports that it is not the custom. One who finishes with the leader may answer (51:4).**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין מפסיקים בדברי חול בין ישתבח ליוצר. אף שנפרדים בקדיש, הם מסדר תפילה אחד. בירושלמי אמרו שעבירה היא וחוזר עליה ממערכי המלחמה. ״ממעמקים״ בעשרת ימי תשובה בכלל סדר התפילה, כדרך שהרמב״ם קבע אז ישיר אחר ישתבח.**
-- **EN** — **Ordinary speech between Yishtabach and Yotzer is forbidden. Although Kaddish separates the sections, they belong to one service. The Yerushalmi treats such speech as an offense for which one withdraws from the ranks of battle. MiMa’amakim during the Ten Days of Repentance belongs to the service, much as Rambam places Az Yashir after Yishtabach.**
+- **HE** — **אין מפסיקים בדברי חול בין ישתבח ליוצר. אף שנפרדים בקדיש, הם מסדר תפילה אחד. בירושלמי אמרו שעבירה היא וחוזר עליה ממערכי המלחמה. יש הנוהגים לומר ״ממעמקים״ בעשרת ימי תשובה. בעל ערוך השולחן רואה בו חלק מהתפילה, כדרך שהרמב״ם קבע ״אז ישיר״ לאחר ישתבח (נ״ב:א׳). המגן אברהם נשאר בצריך עיון, ובעל ערוך השולחן אינו מבין למה.**
+- **EN** — **Ordinary speech between Yishtabach and Yotzer is forbidden. Although Kaddish separates the sections, they belong to one service. The Yerushalmi treats such speech as an offense for which one withdraws from the ranks of battle. Some recite MiMa’amakim during the Ten Days of Repentance. The Aruch HaShulchan includes it in the service, much as Rambam places Az Yashir after Yishtabach (52:1). Magen Avraham leaves the issue open, and the Aruch HaShulchan questions why.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **יש מתירים להפסיק לצורך ציבור, צדקה, ברכת חולה או קובלנה לדין. כשחוזרים יאמר החזן מקצת זמירות לפני קדיש, שאין קדיש בלא שבח קודם, ולכן אין מתחילים ערבית בקדיש. יחיד שהובאו לו טלית ותפילין לפני קדיש מניח ומברך. בין קדיש לברכו וכל שכן אחר ברכו קודם יוצר אין מפסיקים כלל.**
-- **EN** — **Some permit an interruption for a communal need, charity, a blessing for the ill, or requesting justice. On resuming, the leader says some psalms before Kaddish, which requires preceding praise. For this reason Maariv does not start with Kaddish. An individual who receives tallit or tefillin before Kaddish puts them on with the blessings. Do not interrupt at all from Kaddish to Barechu, and certainly not after Barechu before Yotzer.**
+- **HE** — **בשולחן ערוך מובאת דעה המתירה להפסיק לצורכי הציבור או לפסיקת צדקה. על כך סמכו מקומות שנהגו לברך חולה או לקבול כדי שיעשו דין. כשחוזרים יאמר החזן מקצת זמירות לפני קדיש, שאין קדיש בלא שבח קודם, ולכן אין מתחילים ערבית בקדיש. יחיד שהובאו לו טלית או תפילין אחר ישתבח ולפני קדיש מניח ומברך. בין קדיש לברכו וכל שכן אחר ברכו קודם יוצר אין מפסיקים כלל.**
+- **EN** — **Shulchan Aruch cites a view allowing interruption for communal needs or setting a charity allocation. This is the basis of the customs in some places to bless the ill or appeal for adjudication. On resuming, the leader says some psalms before Kaddish, which requires preceding praise. For this reason Maariv does not start with Kaddish. An individual who receives tallit or tefillin after Yishtabach and before Kaddish puts them on with the blessings. Do not interrupt at all from Kaddish to Barechu, and certainly not after Barechu before Yotzer.**
 
 ## סעיף 4 / Se’if 4
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הפסק מצוה נקבע לפני קדיש, שאין להפסיק אחריו על פי הקבלה. חוזרים למקצת הזמירות כדי להסמיך קדיש. בזמן המחבר לא הפסיקו שם, ועיכובים וצדקה קבעו קודם קריאת התורה. חזן מניח טלית ותפילין קודם ישתבח (נ״ג:ב׳).
-- **EN** — A mitzvah interruption was placed before Kaddish because Kabbalah precludes interruptions after it. Reciting some psalms again gives Kaddish an immediate antecedent. In the author’s time this interval was not used for such interruptions, and claims or charity were handled before Torah reading. The leader puts on tallit and tefillin before Yishtabach (53:2).
+- **HE** — לכאורה ראוי להפסיק למצוה אחר הקדיש, השייך לזמירות. מכל מקום מפסיקים לפניו, שעל פי הקבלה אין מפסיקים בין קדיש לברכו ובין ברכו ליוצר. חוזרים למקצת הזמירות כדי להסמיכן לקדיש. בקהילת בעל ערוך השולחן לא הפסיקו שם, ועיכובים וצדקה קבעו קודם קריאת התורה. חזן מניח טלית ותפילין קודם ישתבח (נ״ג:ב׳).
+- **EN** — The natural place for a mitzvah interruption would seem to be after Kaddish, which follows from the psalms. In practice it is placed before Kaddish, since the kabbalistic practice forbids interruptions between Kaddish and Barechu or between Barechu and Yotzer. The psalms are resumed briefly so that Kaddish follows them directly. In the Aruch HaShulchan’s community this interval was not used for such interruptions, and claims or charity were handled before Torah reading. The leader puts on tallit and tefillin before Yishtabach (53:2).
 
 - **HE** — במקום שנוהגים פריסת שמע אחר העמידה והקדיש, אין אומרים שני קדישים רצופים בלי מזמורים ביניהם, ויש לקצר בקדישים.
-- **EN** — Where the introductory public recitation of Shema is held after the Amidah and Kaddish, two Kaddishes must have psalms between them. Keep the number of Kaddishes down.
+- **EN** — Where the introductory public recitation of Shema is held after the Amidah and Kaddish, two Kaddishes must have psalms between them. The Aruch HaShulchan also calls for limiting the number of Kaddishes.
 
 # Orach Chaim — סימן 55
 
