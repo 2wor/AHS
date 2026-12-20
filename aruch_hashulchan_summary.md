@@ -57710,3 +57710,60 @@
 
 - **HE** — **חדש אסור אף בזמן הזה, בין לחם בין קלי בין כרמל, עד תחילת ליל י״ח בניסן, ובארץ ישראל עד תחילת ליל י״ז. פרטי הדין ביורה דעה סימן רצ״ג.**
 - **EN** — **New grain is forbidden even today, as bread, parched grain or fresh kernels, until the start of the night of 18 Nisan, and in Eretz Yisrael until the start of the night of 17 Nisan. See Yoreh De’ah 293 for details.**
+
+# Orach Chaim — סימן 490
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום שני מתפללים כביום ראשון בלי משיב הרוח, וקוראים ״שור או כבש״ עד אחר ״וידבר משה״. מפטירים בפסח יאשיהו במלכים ב׳ כ״ג מ״וישלח המלך״ עד ״ואחריו לא קם כמוהו״. יש מוסיפים מאכל לסעודת אסתר, שבו ערכה סעודה ונתלה המן.**
+- **EN** — **On the second day pray as on the first, omitting Mashiv Haruach. Read Shor O Chesev through Vayedaber Moshe and the haftarah about Yoshiyahu’s Pesach, from Vayishlach Hamelech through Ve’acharav Lo Kam Kamohu in II Melachim 23. Some add a dish for Esther’s feast, since she hosted the feast and Haman was hanged that day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פיוטים כמנהג המקום. אין אומרים מערבית בשבת, ואם יום ראשון שבת דוחים אותה ללילה השני. יש אומרים שבלילה השני של פסח אין דוחים את מערבית הספירה כגון ״אור יום הנף״.
+- **EN** — Follow local custom for piyyutim. Maaravis is omitted on Shabbos. If the first day is Shabbos, move its Maaravis to the second night, though some retain the second Pesach night’s count-themed piyyut such as Or Yom Hanef in place.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול המועד ערבית שחרית ומנחה כתיקונן עם יעלה ויבוא בעבודה, ואם שכח חוזר. מזכירו בברכת המזון, ואם שכח אינו חוזר, שאין חובת פת. תפילין בסימן ל״א.**
+- **EN** — **On Chol Hamoed say the usual Maariv, Shacharis and Minchah with Yaaleh Veyavo in the service blessing and repeat if it was omitted. Say it in Birkat Hamazon too, but omission does not require repeating, since bread is optional. See Siman 31 for tefillin.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מוסף כמוסף יום טוב, והספרדים אומרים ״יום מקרא קודש הזה״ בלי ״יום טוב״. מתחילים פסוקי הקרבן ״והקרבתם״ גם בימים האחרונים, ואין מוסיפים ״וביום השביעי״ שבא בתורה לאחריהם. בחול המועד ובאחרונים הלל בדילוג, שעיקר הטעם שאין קרבנותיהם חלוקים, ולא כסוכות. ובדרש, בשביעי טבעו המצרים, ואין חול המועד עדיף מיום טוב.
+- **EN** — Musaf follows Yom Tov, with Sephardim omitting the words Yom Tov before Mikra Kodesh. Begin the offering verses with Vehikravtem on the later festival days too, omitting Uvayom Hashevi’i, which follows them in the Torah. Use partial Hallel on Chol Hamoed and the final days, principally because their offerings are alike, unlike Sukkos. A homiletic explanation cites the Egyptians’ drowning on the seventh day, with Chol Hamoed no higher than Yom Tov.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבית יוסף אומר ״את יום טוב מקרא קודש הזה״ ובחול המועד משמיט ״טוב״. לרמ״א אין מוסיף ״מקרא קודש״ סמוך לשם החג, שכבר אומרו בסוף, ״מקרא קודש זכר ליציאת מצרים״.
+- **EN** — Beis Yosef says “this festival day, a sacred convocation,” leaving out “festival” on Chol Hamoed. Rema omits “sacred convocation” next to the festival name because it already appears in the concluding phrase remembering the Exodus.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קריאות שמונת הימים כסדר ״משוך תורא קדש בכספא פסל במדברא שלח בוכרא״: משכו, שור או כבש, קדש לי, אם כסף, פסל לך, פסח שני, בשלח עד אחר השירה, וכל הבכור. חל ראשון בחמישי, בשבת חול המועד קורא ״ראה אתה אומר אלי״ בפרשת פסל, ובשלושת ימי החול אחריה קדש, אם כסף ופסח שני.**
+- **EN** — **The eight readings in order are Mishchu, Shor O Chesev, Kadesh Li, Im Kesef, Pesol Lecha, Pesach Sheni, Beshalach through the Song, and Kol Habechor. If Pesach begins Thursday, read from Re’eh Atah in the Pesol passage on Shabbos Chol Hamoed, followed on the next three days by Kadesh, Im Kesef and Pesach Sheni.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחול המועד קורא לרביעי בספר שני ״והקרבתם״ עד ״כל מלאכת עבודה לא תעשו״, ובאחרונים כן למפטיר. בשביעי מפטיר ״וידבר דוד״ כשירת הים, ובאחרון ״עוד היום בנוב״ על מגפת סנחריב בליל פסח. אין שהחיינו בקידוש האחרונים שאינם רגל בפני עצמם, ואומר ״זמן חרותנו״ גם בתפילה, שהחירות נשלמה בקריעת הים.
+- **EN** — The fourth reading on Chol Hamoed uses the second scroll from Vehikravtem through Kol Meleches Avodah Lo Sa’asu, as does maftir on the last days. On the seventh read Vayedaber David to correspond to the Song at the Sea, and on the last read Od Hayom Benov, recalling Sancheriv’s defeat on Pesach night. Omit Shehecheyanu in Kiddush on the last days because they are part of the same festival. Retain “season of our freedom” in the prayers too, since freedom was completed at the sea.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת חול המועד ערבית שחרית ומנחה של שבת עם יעלה ויבוא בעבודה, ואם שכח חוזר. כן בברכת המזון שחייב לאכול פת. מוסף של חול המועד עם הזכרת שבת, ״מוספי״ וחתימת ״מקדש השבת וישראל והזמנים״.**
+- **EN** — **On Shabbos Chol Hamoed use the Shabbos Maariv, Shacharis and Minchah with Yaaleh Veyavo in the service blessing, repeating if omitted. The same applies to Birkat Hamazon because bread is obligatory. In Chol Hamoed Musaf add Shabbos, use the plural Musafei and conclude Mekadesh Hashabbos Veyisrael Vehazmanim.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למפטיר חותם בשבת בלבד, שאין הפטרה בחול המועד בלי שבת. בסוכות המנהג להזכיר גם את החג, שמוספיו חלוקים וגומרים הלל. בפסח מפטיר ביחזקאל ״היתה עלי יד ה׳״ על תחיית המתים, ובסוכות ״ביום בא גוג״. קוראים שיר השירים על האהבה שנתגלתה ביציאת מצרים, רות בשבועות וקהלת בסוכות. כשאין שבת בחול המועד קוראים באחרון שחל בשבת. נהגו בלי ברכה אף מתוך מגילה, ויש גדולים שכתבו לברך.
+- **EN** — The haftarah blessing concludes with Shabbos alone, since Chol Hamoed without Shabbos has no haftarah. On Sukkos the custom includes the festival because the offerings vary and full Hallel is said. On Pesach read Hayesah Alai Yad Hashem in Yechezkel about resurrection, and on Sukkos Beyom Bo Gog. Read Shir Hashirim for the love revealed at the Exodus, Rus on Shavuos and Koheles on Sukkos. With no Shabbos during Chol Hamoed, read on a concluding day that falls on Shabbos. The custom omits a blessing even with a scroll, though some leading authorities prescribe one.
