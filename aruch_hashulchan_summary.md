@@ -57767,3 +57767,24 @@
 
 - **HE** — למפטיר חותם בשבת בלבד, שאין הפטרה בחול המועד בלי שבת. בסוכות המנהג להזכיר גם את החג, שמוספיו חלוקים וגומרים הלל. בפסח מפטיר ביחזקאל ״היתה עלי יד ה׳״ על תחיית המתים, ובסוכות ״ביום בא גוג״. קוראים שיר השירים על האהבה שנתגלתה ביציאת מצרים, רות בשבועות וקהלת בסוכות. כשאין שבת בחול המועד קוראים באחרון שחל בשבת. נהגו בלי ברכה אף מתוך מגילה, ויש גדולים שכתבו לברך.
 - **EN** — The haftarah blessing concludes with Shabbos alone, since Chol Hamoed without Shabbos has no haftarah. On Sukkos the custom includes the festival because the offerings vary and full Hallel is said. On Pesach read Hayesah Alai Yad Hashem in Yechezkel about resurrection, and on Sukkos Beyom Bo Gog. Read Shir Hashirim for the love revealed at the Exodus, Rus on Shavuos and Koheles on Sukkos. With no Shabbos during Chol Hamoed, read on a concluding day that falls on Shabbos. The custom omits a blessing even with a scroll, though some leading authorities prescribe one.
+
+# Orach Chaim — סימן 491
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי יום טוב לחול או לחול המועד אומר אתה חוננתנו ומבדיל בסדר הרגיל, לרבות ״בין יום השביעי לששת ימי המעשה״. אינו מברך על הנר, שלא נאסר ביום טוב, ולא על הבשמים, שאין נשמה יתירה. משבת ליום טוב אין בשמים מפני מאכלי יום טוב.**
+- **EN** — **When Yom Tov ends into a weekday or Chol Hamoed, say Atah Chonantanu and the usual Havdalah, including the distinction between the seventh day and the six working days. Omit the flame blessing since fire was permitted, and spices since Yom Tov has no additional soul. From Shabbos into Yom Tov, the festival food serves in place of spices.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נמשכה סעודת אחרון של פסח ללילה והבדיל, רשאי לאכול חמץ אף קודם ערבית. בלי הבדלה עדיין קדושת היום עליו.
+- **EN** — If the last Pesach meal extended into night and he made Havdalah, he may eat chametz even before Maariv. Until Havdalah he still observes the day’s sanctity.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיום טוב במוצאי שבת אומר ״ותודיענו״ באתה בחרתנו, שמבדיל בין קדושת שבת החמורה לקדושת יום טוב. הוא מזכיר תחילה קדושת המועדים ואחר כך את קדושת השבת וכבוד המועד, מעין חתימת ״המבדיל בין קודש לקודש״ שעל הכוס.**
+- **EN** — **When Yom Tov begins Saturday night, say Vatodi’einu in Atah Vechartanu to distinguish the greater sanctity of Shabbos from that of Yom Tov. It first acknowledges the festivals’ sanctity, then Shabbos sanctity and festival honor, corresponding to the cup’s conclusion separating one sanctity from another.**
