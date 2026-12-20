@@ -56415,3 +56415,87 @@
 
 - **HE** — **חיטה או שעורה שנמצאה בזפק אחרי הבהוב, העוף מותר והגרעין נשרף, שהזפק הוא כשיעור קליפה והבהוב קל מצלייה. המחבר מתיר את העוף בזפק אף במליחה גמורה, שאפשר שהגרעינים התעכלו.**
 - **EN** — **If a wheat or barley kernel is found in a bird’s crop after singeing, the bird is permitted and the kernel is burned. The crop supplies the local barrier, and singeing is less severe than roasting. The author permits the bird even after full salting when the grain is in its crop, because it may have been digested.**
+
+# Orach Chaim — סימן 468
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב פסח קודם חצות מלאכה תלויה במנהג, כדי שלא ישכח ביעור, קרבן ומצה. מחצות אסורה לכל ישראל אף בחוץ לארץ, שהוא זמן הקרבן ונחשב יום טוב. האיסור קיים אחר החורבן, שדבר שנאסר במניין צריך מניין להתירו. העושה אינו רואה ברכה במלאכתו ומקללים אותו.**
+- **EN** — **Before noon on Erev Pesach, work depends on custom so people do not forget chametz removal, the offering and matzah. After noon all Jews are prohibited, even outside Eretz Yisrael, because the time of the offering has festival status. The prohibition remains after the destruction, as a formal enactment requires formal repeal. One who works sees no blessing from it and is cursed.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלאכה אסורה בשכר ובחינם. הרוקח מתיר על ידי אינו יהודי אף בבית ישראל, והמרדכי אוסר. המחבר מציע שתלוי אם האיסור מן התורה או מדרבנן, והרוקח עצמו מגביל את השבות לשבת, יום טוב וחול המועד.**
+- **EN** — **Work is prohibited whether paid or unpaid. Rokeach allows it through a non-Jew even in a Jew’s house, while Mordechai forbids it. The author suggests the dispute depends on whether the restriction is biblical or rabbinic. Rokeach himself limits the rule against instructing a non-Jew to Shabbos, Yom Tov and Chol Hamoed.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו להתיר תספורת אחר חצות בידי אינו יהודי ולא בידי ישראל. יש אוסרים מפני סיוע המסתפר בהטיית הראש, והמחבר מקל. יש אוסרים נטילת ציפורניים אחר חצות ויש מתירים אם שכח.**
+- **EN** — **The custom allows a haircut after noon by a non-Jew but not by a Jew. Some prohibit because the customer tilts his head to assist, which the author allows. Some prohibit nail trimming after noon and others permit if he forgot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקזת דם נאסרה במנהג בכל היום של ערב יום טוב. בכוסות רוח נחלקו, ונראה להחמיר בערב שבועות ולהקל בשאר ערבי ימים טובים. בלילה שלפני ערב יום טוב מותר.
+- **EN** — Custom forbids bloodletting all day on the eve of a festival. Cupping is disputed. The author is stringent on Erev Shavuos and lenient on other festival eves. On the preceding night it is permitted.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האיסור במלאכה גמורה כתפירת בגדים או עבודה להשתכר. מתקן כליו ליום טוב, וכל מה שמותר בחול המועד כגון דבר האבד מותר בערב פסח. מותר לכתוב ספרים לעצמו בדרך לימוד, וכל שכן חידושי תורה, ונהגו להתיר גם אגרות רשות.**
+- **EN** — **The prohibition concerns skilled work such as sewing clothing or working for pay. One may repair personal items for the festival. Work permitted on Chol Hamoed, such as preventing loss, is also allowed. One may write texts for personal study and certainly Torah insights. Custom also allows ordinary letters.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א כתב שנהגו שלא לעשות מלאכות גמורות קודם חצות במדינות אלו. הלבוש העיד שבמקומות רבים עושים, וכן היה מנהג המחבר לעשות עד חצות.
+- **EN** — Rema records that these regions avoided full-fledged work before noon. Levush observed many places where people worked, and in the author’s time the custom was to work until noon.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבא ממקום שעושים למקום שאין עושים, אם דעתו לחזור רשאי מחוץ לעיר אבל לא בעיר, שקשה לעשות בצינעה. אם אין דעתו לחזור, אסור בתחום העיר. הבא ממקום שאוסרים למקום שמתירים, אם דעתו לחזור מחמיר בלי להבליט, ואם לאו נוהג אף כקולות המקום החדש.**
+- **EN** — **One arriving from a place that works to one that does not may work outside town if planning to return, but not within town, because work is difficult to conceal. If staying permanently, do not work within the town’s boundary. One moving in the opposite direction with intent to return keeps the home stringency discreetly. A permanent mover adopts even the destination’s leniencies.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם אף במקום שעושים מלאכה אין מתחילים ביום י״ד אלא חייטים, ספרים וכובסים, כשיסיימו עד חצות. שאר אומנויות שהתחילו קודם היום, אפילו בליל י״ד, משלימים עד חצות. בשלוש אלה מצינו קולות בחול המועד.**
+- **EN** — **Rambam allows starting work on the day of the fourteenth even where work is customary only for tailors, barbers and launderers who will finish by noon. Other trades may finish by noon if they began before daytime, even on the preceding night. These three trades have corresponding leniencies on Chol Hamoed.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בשם הרא״ש, בשלוש אומנויות מתחילים ומסיימים עד חצות אף במקום שאין עושים. שאר מלאכות שהתחילו קודם גומרים עד חצות. במקום שעושים מתחילים כל מלאכה שיכולה להיגמר עד חצות, וכן המנהג. כל זה לצורך המועד. יש מתירים לעני שאין לו מה לאכול אף אחר חצות.**
+- **EN** — **Tur cites Rosh that the three trades may start and finish before noon even where work is not customary. Previously started work in other trades may be finished before noon. In places that work, any job that can finish by noon may be started. This is the custom for festival needs. Some allow work even after noon for a poor person with nothing to eat.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מכינים מקום לתרנגולים ביום י״ד. אין מושיבים על ביצים, אלא כשכבר ישבה התרנגולת שלושה ימים ומתה, שמעמידים אחרת משום הפסד. יש מתירים הושבה על ביצים אף לכתחילה.**
+- **EN** — **One may prepare a place for chickens on the fourteenth. Do not set a hen on eggs, unless a hen that sat for at least three days died, in which case a replacement prevents loss. Some permit setting a bird on eggs initially.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל ערב פסח מוציא זבל שמתחת לבהמה לאשפה משום בריאותה, ובחול המועד מסלקו לצדדים. זבל החצר מסלק לצדדים גם בערב פסח, ואם נתרבה מוציא אף בחול המועד.**
+- **EN** — **Throughout Erev Pesach one may carry manure from beneath an animal to the refuse heap for its health. On Chol Hamoed move it aside. Manure in the courtyard is moved aside even on Erev Pesach. If it accumulated substantially, it may be removed even on Chol Hamoed.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מוליכים ומביאים כלים מבית האומן כל היום גם שלא לצורך המועד. למסור לתיקון לצורך יום טוב מותר עד חצות. אין אומרים ״מזמור לתודה״ או ״יענך״, ומקדימים להתפלל לסיים אכילת חמץ עד שליש היום. יש אופים שמורה אחר חצות. נוהגים להתרחץ ולטבול לכבוד יום טוב, ואומרים אחר מנחה סדר קרבן פסח.**
+- **EN** — **Carry utensils to or from an artisan all day even for needs unrelated to the festival. Sending work for Yom Tov repair is permitted until midday. Omit Mizmor Lesodah and Yaancha and pray early to finish eating chametz by a third of the day. Some bake guarded matzah after noon. The custom is to bathe and immerse in honor of Yom Tov and recite the order of the Pesach offering after Minchah.**
