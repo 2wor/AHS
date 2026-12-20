@@ -56499,3 +56499,40 @@
 
 - **HE** — **מוליכים ומביאים כלים מבית האומן כל היום גם שלא לצורך המועד. למסור לתיקון לצורך יום טוב מותר עד חצות. אין אומרים ״מזמור לתודה״ או ״יענך״, ומקדימים להתפלל לסיים אכילת חמץ עד שליש היום. יש אופים שמורה אחר חצות. נוהגים להתרחץ ולטבול לכבוד יום טוב, ואומרים אחר מנחה סדר קרבן פסח.**
 - **EN** — **Carry utensils to or from an artisan all day even for needs unrelated to the festival. Sending work for Yom Tov repair is permitted until midday. Omit Mizmor Lesodah and Yaancha and pray early to finish eating chametz by a third of the day. Some bake guarded matzah after noon. The custom is to bathe and immerse in honor of Yom Tov and recite the order of the Pesach offering after Minchah.**
+
+# Orach Chaim — סימן 469
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אומרים ״בשר זה לפסח״ שייראה כמקדיש לקרבן ואוכל קדשים בחוץ. חיטים, שעורים ושאר דברים שאין שייכים לקרבן מותר לייעד בלשון זו. בדיעבד אין הבשר נאסר, שכן דרך הלשון לומר פסח על החג.**
+- **EN** — **Do not say “This meat is for Pesach,” because it sounds like consecrating an offering and eating it outside its proper place. Wheat, barley and other things unrelated to the offering can be designated that way. The words do not prohibit the meat after the fact because Pesach normally names the festival.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש האיסור בטלה וגדי בלבד. לרש״י החשש שייראה כמקדיש לדמי הפסח. השולחן ערוך אוסר לומר כן בכל בהמה, חיה או שחוטה. יאמר ״בשר זה ליום טוב״. בחיטים מותר, שכוונתו לשומרן לפסח.**
+- **EN** — **Rosh limits the restriction to lamb or kid. Rashi explains that it sounds like consecration toward purchasing the offering. The Shulchan Aruch prohibits this formulation for any qualifying species of livestock, alive or slaughtered. Say “This meat is for Yom Tov.” With wheat the purpose is plainly to guard it for Pesach.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שהחשש בדמי פסח בבהמה הראויה למזבח, שאין לומר שפדה מה שראוי לקדושת הגוף. בשאר דברים אפשר לומר שנפדו. בחיטה ושעורה אף שראויות למנחות הכוונה לשימור. אין להרחיב את האיסור לכל עוף הטעון שחיטה.
+- **EN** — The author reads the concern about consecration of value as applying to an animal fit for the altar, for which redemption would not explain its use. Other property could have been redeemed. Wheat and barley, though suitable for meal offerings, plainly refer to guarding. The restriction should not be extended to all birds that require slaughter.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמב״ם השמיט דין האמירה משום שפסק כרבי שמעון שהקדשה שלא כדרך המתנדבים אינה חלה. גדי מקולס אסר מפני שהחכמים גערו בתודוס, והוא דין נוסף.
+- **EN** — The author explains that Rambam omits the speech restriction because he follows Rabbi Shimon, who invalidates consecration made in an abnormal form. He prohibits a whole roasted kid separately, as the Sages rebuked Todos for it.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צלי על שפוד בליל הסדר לפי מנהג המקום. שה צלוי כולו אסור בכל מקום משום מראית קדשים בחוץ. כשהוא חתוך, חסר אבר או אבר נלקה בעודו מחובר, מותר במקום שנוהגים צלי. ״על פסח״ מובן על החג ומותר.**
+- **EN** — **Spit-roasted meat at the Seder follows local custom. A lamb roasted whole is forbidden everywhere because it looks like an offering eaten outside its place. A cut-up animal, one missing a limb, or one with a damaged limb still attached is allowed where roast meat is customary. Saying “for the festival of Pesach” is permitted.**
