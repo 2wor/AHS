@@ -58797,3 +58797,68 @@
 
 - **HE** — **לרמב״ם בדם מעורב ממתין לערב, ואם יש עפר מוכן או אפר ודי בדקירה אחת מכסה ביום טוב. למחבר אין כאן ביטול כיסוי, שמסתמא הדם המרובה יישאר עד הערב. שחט ציפור מערב יום טוב ולא כיסה, אינו מכסה ביום טוב אף אם ודאי יכלה הדם, משום טרחה מיותרת בפשיעתו. אין הכיסוי מעכב את האכילה.**
 - **EN** — **Rambam waits until night for mixed blood, but covers on Yom Tov with prepared earth or ash if one thrust suffices. The author explains that the larger quantity will presumably last until night, so the mitzvah is not lost. If a bird was slaughtered before Yom Tov and its blood negligently left uncovered, do not cover it on Yom Tov even if it will surely disappear. The avoidable effort is forbidden and the omission does not interfere with eating.**
+
+# Orach Chaim — סימן 499
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מפשיטים עור שלם ביום טוב לצורך נאד או מפוח. רש״י מתאר הפשט דרך הרגלים, והרמב״ם הוצאת הבשר דרך רגל אחת. אסרו מפני טורח שאינו לצורך המועד, ולא התירו סופו משום תחילתו, שגם בלי היתר זה לא יימנע מלשחוט.**
+- **EN** — **Do not remove a hide intact on Yom Tov to make a leather flask or bellows. Rashi describes skinning through the legs and Rambam removing all the flesh through one leg. The effort is unnecessary for the festival. There is no need to permit this later step to encourage slaughter, since people will still slaughter without it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מפרשים שלרמב״ם נאסרה רק הוצאה דרך רגל אחת וראוי להחמיר כטור. לדעת המחבר אין מחלוקת, אלא כל הפשטה בשלמות אסורה משום טורח, דרך הרגל או הראש, בבהמה גסה או דקה.**
+- **EN** — **Some read Rambam as forbidding removal only through one leg and adopt Tur’s stricter rule. The author finds no disagreement. Intact removal is forbidden for its effort regardless of whether it starts at the leg or head and applies to large and small animals.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מולגים עוף להסיר נוצותיו, שבזה פחות טורח ממריטה ואין בו הפשטה. בבהמה מליגה קשה מהפשטה, ויש אוסרים כל הגוף אף בגדי קטן שרוצה לאכול עורו, ומתירים ראש ורגלים בלבד. לבית יוסף מותר כשמולג גדי כדי לאכול את עורו, והמחבר מקיים היתר זה כמחלוקת הגאונים בדין דרבנן.**
+- **EN** — **A bird may be scalded to remove its feathers, since that is easier than plucking and skinning is impractical. For an animal, scalding takes more effort than skinning, and some forbid scalding the entire body even of a small kid whose skin will be eaten, permitting only the head and feet. Beis Yosef permits it when done to eat the skin. The author upholds that leniency as a Geonic dispute about a rabbinic restriction.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עור בהמה שנשחטה ביום טוב מותר להגביה ולשים לפני הדורסים אף בלי בשר עליו, שלא יימנע מלשחוט לשמחת היום, שאין העיבוד ניכר ואינו עיבוד גמור. מותר למלוח עליו בשיפוע בשר לצלי מעט בכמה מקומות, שיישאר קצת מלח עליו. לא ימלח לקדרה בריבוי מלח ולא ימתח על יתדות שהעיבוד ניכר, ויש מתיר במתיחה והמחבר דוחה.**
+- **EN** — **One may lift the hide of an animal slaughtered that day and put it where people walk, even with no meat attached, so that concern over the hide does not deter festival slaughter. The tanning is inconspicuous and incomplete. One may salt meat for roasting lightly over the angled hide in several places, leaving some salt on it. Do not apply the larger quantity used for cooking or stretch the hide on pegs, which visibly treats it. The author rejects a view allowing stretching.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ההקלות בעור לח הן לנשחטה ביום טוב. נשחטה מערב יום טוב, אף אם הופשטה היום, יש אוסרים בכל עניין ויש מתירים כשלא היתה שהות להפשיט מבעוד יום. היתה שהות ושכח או נאנס, אסור. נשחטה בראשון אסור העור בשני. עור יבש הראוי לישיבה מותר בטלטול גם בשבת.**
+- **EN** — **The allowances for a wet hide apply to slaughter on Yom Tov. After slaughter before the day, some prohibit the concessions even if the hide was removed that day. Others allow them when there was no time to skin beforehand. If time was available but he forgot or was prevented, the hide is prohibited. A hide from first-day slaughter is prohibited on the second day. A dry hide fit for sitting may be handled even on Shabbos.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לטלטל ולהצניע נוצות שנמרטו מתרנגולת שנשחטה ביום טוב, אף שאינן ראויות עתה, שלא יימנע מלשחוט. המרדכי מגביל הערמה לתלמיד חכם, ואחרים אינם מגבילים.**
+- **EN** — **One may handle and put away feathers plucked from a chicken slaughtered on Yom Tov despite their lack of current use, so as not to deter slaughter. Mordechai restricts allowances involving a device to Torah scholars, while other authorities do not.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מולחים חלבים לשמרם ואין הופכים או שוטחים על יתדות, שהטיפול ניכר ועלול למלחם. אין מולחים בשר אף באוויר שמעליהם, שניכר שעושה עבורם ומעט מלח מעבדם. בזמן שאין דרך למלוח בשר על עור, המחבר אוסר גם על העור שהכוונה ניכרת.**
+- **EN** — **Do not salt the prohibited fats to preserve them or turn them or spread them on pegs, since the treatment is evident and may lead to salting. Do not salt meat even suspended above them, since the purpose is evident and even a little salt treats them. Where salting meat on hides is no longer customary, the author prohibits that too because the intent is evident.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטלטל חלבים מותר למקילים, שעיקרם להדלקה ואינם נולד גמור, וכן דעתו להצניעם שלא יאבדו. אינם כגרעיני מאכל שאינם עומדים להדלקה. יש מחמירים והמחבר מכריע להקל.**
+- **EN** — **Lenient authorities permit handling the fats because they are primarily for lighting and not genuinely newly formed, and because the owner expects to put them away. They differ from pits of food, which were not designated for fuel. Some rule strictly. The author rules leniently.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לטלטל כלי מוקצה מחמת חסרון כיס כגון עלי לכתישת תבואה כדי לקצב עליו בשר לשמחת יום טוב. אחר הקיצוב מותר לטלטלו לצורך גופו או מקומו משום סופו מפני תחילתו, אבל לא מחמה לצל, שיכול להיזהר שלא יצטרך לכך.**
+- **EN** — **One may move a valuable tool ordinarily set aside, such as a heavy board for pounding grain, to cut meat on it for festival enjoyment. Afterward, one may move it for another permitted use or for its space, so the initial permission remains usable. One may not move it from sun to shade because that need can be avoided.**
