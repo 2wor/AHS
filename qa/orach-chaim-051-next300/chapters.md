@@ -6,3 +6,9 @@
 
 Cross-checked the suggested boundary of the blessing in 51:3 against the explicit amen permissions in 51:5. The rules about ordinary speech, permitted interruptions and stanza boundaries are distinguished in 51:5–7. The general bar on interruption between Yishtabach and Yotzer points to the exceptions in Siman 54. Checked both Ashrei references against the specific concentration requirement in 51:8. Structural checks passed.
 
+## Siman 52
+
+8 reviewed. 8 revised. Hebrew 391 → 512 words against 1081 source words. English 583 → 742.
+
+Reconciled the priority of communal prayer in 52:3–7 with the exemption where the late arrival cannot catch up even from Yotzer. Checked the reported priorities, emergency minimum and short additions against the opinions in 52:2. Karo’s permission and the Aruch HaShulchan’s practical preference on later recitation are distinct. Morning blessings in 52:8 are a separate question from the omitted Psalms and their blessings. Structural checks passed.
+
