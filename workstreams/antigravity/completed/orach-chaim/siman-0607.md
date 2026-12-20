@@ -1,0 +1,64 @@
+# Orach Chaim — סימן 607
+
+## סעיף 1 / Se’if 1
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **חובה על כל אחד להתוודות ביום הכיפורים בכל תפילה מתפילותיו, וכן במנחה של ערב יום הכיפורים קודם שיאכל וישתה סעודה המפסקת.**
+- **EN** — **Every person must confess (*viduy*) in each prayer on Yom Kippur, as well as during *Minchah* on Erev Yom Kippur before eating and drinking the final pre-fast meal (*se’udah hamafsekes*).**
+### טעם הדין / Rationale
+- **HE** — כמבואר בסימן תר״ג, הווידוי מצוות עשה מן התורה (״והתודו את חטאתם״, במדבר ה׳:ז׳), ועיקרו ביוה״כ — שבמקדש היה הכהן הגדול מתוודה בעד כל ישראל על השעיר המשתלח (״והתודה עליו את כל עונות בני ישראל״, ויקרא ט״ז:כ״א). חכמים (סוף יומא) תקנו להקדימו בערב יוה״כ שמא תארע קלקלה בסעודה ותיטרף דעתו מחמת שכרות ולא יוכל להתוודות אחר כך; והרמב״ם (תשובה פ״ב) מפרש שמא ייחנק בסעודה.
+- **EN** — As explained in Siman 603, confession is a biblical positive commandment (*“and they shall confess their sin,”* Bamidbar 5:7) centered on Yom Kippur, when the High Priest confessed for all Israel over the scapegoat (*“and confess over it all the iniquities of the children of Israel,”* Vayikra 16:21). Sages (end of *Yoma*) required confessing before the meal lest mishap and intoxication impair one’s mind and prevent later confession; *Rambam* (*Hilchos Teshuvah* ch. 2) explains lest one choke during the meal.
+
+## סעיף 2 / Se’if 2
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **אף שהתוודה קודם שיאכל וישתה — חוזר ומתוודה לאחריהם; ואף שהתוודה ערבית — מתוודה בשחרית, במוסף, במנחה ובנעילה. ועל פי הרמב״ן נהגו רבים ושלמים להתוודות בכניסתם לבית הכנסת סמוך לשקיעה.**
+- **EN** — **Even after confessing before eating and drinking, one confesses again afterward; and even after confessing in *Arvis*, one confesses in *Shacharis*, *Musaf*, *Minchah*, and *Ne’ilah*. Following *Ramban*, many devout Jews also confess upon entering the synagogue near sunset.**
+### טעם הדין / Rationale
+- **HE** — בברייתא (יומא) שנינו שמצוות וידוי בערב יוה״כ עם חשיכה, אלא שאמרו חכמים להקדים קודם אכילה, וחוזרים לאחריה שמא אירע חטא בסעודה. להרבה מפרשים דברים אלה על ערבית הם אמורים; אך הרמב״ן מפרש שזהו וידוי בפני עצמו קודם חשיכה וערבית, כדי להיכנס לתחילת יום הכיפורים כשכבר התוודה.
+- **EN** — The *baraisa* (*Yoma*) teaches that the mitzvah of confession falls at dusk on Erev Yom Kippur, though the sages required confessing before eating and repeating afterward lest a sin occur during the meal. Many commentators understand this as referring to *Arvis*; *Ramban*, however, explains it as a separate confession before dusk and before *Arvis*, so that one enters Yom Kippur already having confessed.
+
+## סעיף 3 / Se’if 3
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **יחיד מתוודה אחר התפילה קודם עקירת רגליו, ושליח הציבור אומרו בתוך התפילה קודם ״מחול לעונותינו״. לדעת בעל ערוך השולחן, היחיד אומר ״יהיו לרצון״ אחר ברכת השלום, אחר כך הווידוי, ואחריו ״אלקי נצור״ ו״יהיו לרצון אמרי פי״. במנחת ערב יוה״כ אין הש״ץ חוזר הווידוי אלא מתפלל שמונה עשרה רגילה, ואין נופלים על פניהם ואין אומרים ״אבינו מלכנו״.**
+- **EN** — **An individual confesses after the *Amidah* before stepping back, while the *shaliach tzibbur* recites it within the repetition before *“mechal la’avoneinu.”* The Aruch HaShulchan holds that the individual says *“Yihyu leratzon”* after the peace blessing, then *viduy*, then *“Elokai netzor”* and *“Yihyu leratzon imrei fi.”* At Erev Yom Kippur *Minchah*, the *shatz* does not repeat *viduy*, but prays a regular weekday *Amidah*; neither *tachanun* nor *“Avinu Malkeinu”* is recited.**
+### טעם הדין / Rationale
+- **HE** — ״יהיו לרצון״ הכרחי בגמר התפילה וגם אחר הווידוי כדי שיתקבל. במנחת ערב יוה״כ אין הש״ץ חוזר הווידוי משום שאינו אלא מחשש בעלמא. רבי יוסף קארו בשולחן ערוך (ס״ה) כותב שבמנחה זו ״אינו חותם בווידוי שאחריה״; בעל ערוך השולחן תמה איזו חתימה שייכת ביחיד, דוחה את הלבוש והגר״ז שהחילוהו גם על יוה״כ עצמו, ומבאר שביוה״כ כבר אמר ״מלך מוחל וסולח״ ואילו במנחת חול היינו סבורים שיחתום — ועדיף לו לפרש שלרש״י (בטור) המתיר חתימה בווידוי יוה״כ, במנחת ערב יוה״כ אפילו רש״י מודה שאינו חותם.
+- **EN** — *“Yihyu leratzon”* is required both at the close of the *Amidah* and after *viduy* so that the confession may be accepted. At Erev Yom Kippur *Minchah*, the *shatz* omits *viduy* because it is merely precautionary. Rav Yosef Karo in the *Shulchan Aruch* (§5) writes that one does not close *viduy* with a blessing after this prayer; the Aruch HaShulchan wonders what closing applies to an individual, finds *Levush* and *Gra”z* (who extend this to Yom Kippur itself) unconvincing, and explains that on Yom Kippur one already said *“King Who pardons and forgives”* whereas after a weekday *Minchah* one might think to add a closing—and better still, even according to *Rashi* (in *Tur*), who allows closing Yom Kippur’s *viduy*, on Erev Yom Kippur even *Rashi* agrees one does not close it.
+
+## סעיף 4 / Se’if 4
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **עיקר הווידוי הוא אמירת ״חטאתי״, וצריך להתוודות בעמידה ובכפיפת ראש. מדינא אין צריך לפרט חטאיו ודי ב״חטאתי, עוויתי, פשעתי״; אך לכתחילה נכון לפרטם בלחש (״עשיתי כך וכך״) כדי שיתבייש יותר לפני ה׳ ויתחרט מעומק לבו. אסור לפרט חטאים בקול רם ברבים (״אשרי נשוי פשע כסוי חטאה״, תהילים ל״ב:א׳, כבסימן תר״ג).**
+- **EN** — **The essence of confession is saying *“chatasi”* (*“I have sinned”*), recited standing with bowed head. Strictly, one need not specify sins—*“I have sinned, transgressed, and rebelled”* suffices—yet *lechatchilah* one should whisper specifics (*“I did such-and-such”*) to feel greater shame before Hashem and regret from the depths of the heart. Specifying sins aloud in public is forbidden (*“praiseworthy is the one whose transgression is forgiven, whose sin is covered,”* Tehillim 32:1, as written in Siman 603).**
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — איסור הפירוט בקול הוא בחטא שאינו מפורסם לרבים; אבל חטא המפורסם לרבים מותר לפרטו בקול רם, ואין בכך חובה (ויכול לפרטו בלחש). נוסח ״על חטא״ באל״ף־בי״ת אינו נחשב פירוט חטאים אלא נוסח תפילה שווה לכל, ומותר לאומרו בקול רם.
+- **EN** — The prohibition against speaking aloud applies solely to sins not publicly known; a publicly known sin may be specified aloud, though there is no obligation to do so (one may whisper it). The alphabetical *“Al Chet”* formula does not count as specifying personal sins, because it is a uniform prayer text for all and is permitted aloud.
+
+## סעיף 5 / Se’if 5
+### טעם הדין / Rationale
+- **HE** — סדר הווידוי ב״על חטאים״ פותח בקל ועולה לחמור (כמבואר בסימן תקפ״ב): תחילה הקרבנות כסדר פרשת ויקרא (עולה, חטאת, עולה ויורד, אשם ודאי ואשם תלוי), ואחר כך מכת מרדות, מלקות ארבעים (חסר אחת), מיתה בידי שמים, כרת וערירי, וארבע מיתות בית דין.
+- **EN** — The *“Al Chata’im”* sequence opens with lighter penalties and ascends to severer ones (as explained in Siman 582): first the sacrifices in the order of *Parashas Vayikra* (*olah*, *chatas*, sliding-scale offering, definite guilt offering, and doubtful guilt offering), followed by rabbinic lashes, forty lashes (less one), death at the hand of Heaven, *kares* and childlessness, and the four court-administered executions.
+
+## סעיף 6 / Se’if 6
+### טעם הדין / Rationale
+- **HE** — העידו על הרמ״א (מג״א סוף סק״ג בשם של״ה, ובמג״א נפלה טעות דפוס) שאמר ״כפרה״ לחטאים (שוגג, הקל מעון; קינוח והדחה כ״כפורי זהב״ — הגדולה שבהן, ומכאן ״יום כיפור״), ״מחילה״ לעוונות (מזיד, הקל מפשע; לא נמצאה בתנ״ך אלא במשנה בוויתור תביעת ממון), ו״סליחה״ לפשעים (מורד — הקטנה שבהן, שאינו מוחל לגמרי). תומכים בכך ״מרבה מחילה לחטאים וסליחה לפושעים״ ב״אל מלך״ וסדר ״סלח, מחל, כפר״ ב״ועל כולם״; מנגד מצאנו ״סלח נא לעון״ (במדבר י״ד:י״ט), ״יכפר עון״ (תהילים ע״ח:ל״ח), ״יכופר עון יעקב״ (ישעיה כ״ז:ט׳), ״וכפר… ונסלח״ (ויקרא ד׳:כ״ו), ובתפילה ״סלח לנו… כי חטאנו, מחל לנו… כי פשענו״.
+- **EN** — Testimony reports that *Rema* (*Magen Avraham* end of 607:3 citing *Shelah*, with a printing error in *Magen Avraham*) assigned *kapparah* to *chata’im* (unintentional sins, lighter than *avon*; wiping and cleansing like *“kefurei zahav”*—the strongest term, hence “Yom Kippur”), *mechilah* to *avonos* (intentional sins, lighter than *pesha*; absent from Scripture, Mishnaic for waiving a monetary claim), and *selichah* to *pesha’im* (rebellious sins—the weakest term, forgiving without full waiver). *“El Melech”* (*“abundant mechilah for sinners, and selichah for rebels”*) and *“forgive, pardon, atone”* in *“Ve’al Kulam”* support this; yet Scripture and liturgy also interchange them (*“forgive, please, the iniquity,”* Bamidbar 14:19; *“He atones iniquity,”* Tehillim 78:38; *“the iniquity of Yaakov shall be atoned,”* Yeshayahu 27:9; *“and he shall atone... and it shall be forgiven,”* Vayikra 4:26; and *“forgive us, our Father, for we have sinned; pardon us, our King, for we have rebelled”*).
+
+## סעיף 7 / Se’if 7
+### טעם הדין / Rationale
+- **HE** — הירושלמי (שלהי יומא, ר׳ ברכיה) הופך לגמרי: ״שתכפר לי על כל פשעי, ותמחול לי על עוונותי, ותסלח לי על כל חטאתי״. לעניות דעת בעל ערוך השולחן, ״כפרה״ אינה שייכת לתפילה אלא למזבח, לעגלה ערופה (שכקרבן) או לעיצומו של יום — ופסוקי נביאים ותהילים אינם תפילה; בתפילה שייכת ״סליחה״ (משה במרגלים: ״סלח נא״ ותשובת ה׳ ״סלחתי כדבריך״), ובמשנה נתווספה ״מחילה״ (רק סליחות ופיוטים שאלו ״כפרה״). כיון שמצינו הכל — אין קפידא בלשון.
+- **EN** — The *Yerushalmi* (end of *Yoma*, *R’ Berechiah*) reverses this completely: *kapparah* for rebellious sins, *mechilah* for iniquities, and *selichah* for unintentional sins. In the Aruch HaShulchan’s view, *kapparah* belongs solely to the altar, *eglah arufah* (which resembles a sacrifice), or the essence of the day itself—not prayer (the prophetic and Psalm verses are not prayers); prayer properly uses *selichah* (Moshe at the Spies prayed *“forgive, please,”* and Hashem replied *“I have forgiven as you said”*), later joined by Mishnaic *mechilah* (only *selichos* and *piyutim* borrowed *kapparah*). Since every usage appears, one need not be strict about the wording.
+
+## סעיף 8 / Se’if 8
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **מתוודים בעמידה ובשחייה כ״מודים״ בלא להישען על הכותל. עומדים גם בווידויים עם הש״ץ (וכשמגיע ל״אבל אנחנו חטאנו״), ונוהגים להכות על הלב או החזה (״אתה גרמת לי על ידי הרהורי עבירה״). אין לדבר בשעת הווידוי (מג״א). עיקר הווידוי ״אבל אנחנו חטאנו״ (ויש אומרים ״אבל חטאנו״ או ״ואבותינו״, כדוד ״חטאנו עם אבותינו״ ודניאל ״בחטאינו ובעונות אבותינו״).**
+- **EN** — **Confess standing and bowed like *Modim*, without leaning on a wall. Stand during confessions recited with the *shatz* (including when he reaches *“aval anachnu chatanu”*), customarily striking the heart or chest (*“you caused me sinful thoughts”*). Do not speak during *viduy* (*Magen Avraham*). The core formula is *“but we have sinned”* (variants: *“but we sinned”* or *“and our ancestors,”* as David said *“we have sinned with our fathers”* and Daniel *“in our sins and our fathers’ iniquities”*).**
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — בכל הפיוטים מותר לשבת עד שמגיע הש״ץ ל״אבל אנחנו חטאנו״ (סוף יומא). עבירות שהתוודה עליהן ביוה״כ שעבר ולא שנה בהן — יכול לשוב ולהתוודות עליהן, ואדרבא הרי זה משובח (״וחטאתי נגדי תמיד״); זהו כשפורט כל עוון, אך בנוסח ״על חטא״ האחיד אין לחלק בין עבר ללא עבר.
+- **EN** — One may sit throughout all the *piyutim* until the *shatz* reaches *“aval anachnu chatanu”* (end of *Yoma*). Sins confessed on last year’s Yom Kippur and not repeated may—and praiseworthily should—be confessed again (*“and my sin is ever before me”*); this applies when specifying personally, whereas in the uniform *“Al Chet”* formula no distinction exists between committed and uncommitted sins.
+
+## סעיף 9 / Se’if 9
+### הלכה למעשה / Halacha L’Ma’aseh
+- **HE** — **נוהגים ללקות ל״ט מכות אחר מנחה כדי לשוב מעבירות (ובסימן תר״ו ס״ו נתבאר שעדיף קודם מנחה). הנלקה מוטה (לא עומד ולא יושב), פניו לצפון ואחוריו לדרום, ואומר וידויים; המלקה אומר ״והוא רחום יכפר עון…״ ג׳ פעמים (ל״ט תיבות). כל רצועה כשרה (זכר למלקות בלבד), ולוקחים של עגל (״ידע שור קונהו… ישראל לא ידע״).**
+- **EN** — **Customarily one receives thirty-nine lashes after *Minchah* to awaken repentance from sin (Siman 606:6 noted it is better before *Minchah*). The recipient leans (neither standing nor sitting), facing north with his back to the south, reciting *viduy*; the administrator says *“Vehu rachum yechaper avon...”* three times (thirty-nine words corresponding to the lashes). Any strap suffices (merely a remembrance of lashes), using calfskin (*“the ox knows its owner... Israel does not know”*).**
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+- **HE** — יום הכיפורים אינו מכפר אלא על המאמינים בכפרתו והעושים תשובה — לא על המבעט בו והמחשב בלבו ״מה מועיל לי יום כיפור״, ואפילו מאמין ואינו שב אינו מכפר לו.
+- **EN** — Yom Kippur atones only for those who believe in its atonement and repent—not for one who scorns it and thinks in his heart, *“What good is Yom Kippur to me?”* nor even for a believer who fails to repent.
