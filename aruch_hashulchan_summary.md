@@ -62373,3 +62373,40 @@
 
 - **HE** — **תוספות מניין הרגלים חלות רק על מי שכבר שמע ונהג אבלות. השומע עשרה ימים אחר החג על מת מערבו מונה ימים ממש בלי החשבת ערבו או שמיני עצרת כשבעה, ולכן זו שמועה קרובה.**
 - **EN** — **The festival’s added days apply only when the mourner already heard and observed mourning. Someone hearing ten days after the festival of a death on its eve counts actual days without counting the eve or Shemini Atzeres as seven, so the report is still recent.**
+
+# Orach Chaim — סימן 549
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה לזעוק ולהתחנן על צרה ולנהוג כדיני תענית. ימי הצום הקבועים מזכירים את הצרות ואת מעשינו ומעשי אבותינו שגרמו להן, כדי לעורר וידוי ותשובה.**
+- **EN** — **There is a positive Torah command to cry out and pray in distress and observe the applicable fast laws. The fixed fasts recall the calamities and the deeds of our ancestors and ourselves that brought them about, to awaken confession and repentance.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בג׳ תשרי נהרג גדליה בן אחיקם וכבתה שארית ישראל. בי׳ טבת החל נבוכדנצר לצור על ירושלים. ה׳ הודיע ליחזקאל בבבל באותו יום ובשעת המעשה, לאמת את אזהרת ירמיהו נגד נביאי השקר. מפני שזו תחילת הצרות נקבע צום. לאבודרהם אילו חל בשבת היה דוחה אותה משום ״בעצם היום הזה״, ואין הלכה כן.
+- **EN** — On 3 Tishrei Gedaliah ben Achikam was killed and the remaining Jewish community collapsed. On 10 Teves Nevuchadnetzar began the siege of Jerusalem. Hashem revealed it to Yechezkel in Babylonia precisely when it occurred, confirming Yirmeyahu’s warning against the false prophets. The start of the calamities became a fast. Abudraham says it would override Shabbos because of “on this very day,” a view not followed.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בי״ז בתמוז נשברו הלוחות, בטל התמיד בבית ראשון, נבקעה ירושלים בבית שני, שרף אפוסטמוס את התורה והועמד צלם בהיכל. בט׳ באב נגזר על דור המדבר שלא ייכנס לארץ, חרבו שני הבתים, נלכדה ביתר, וחרש טורנוסרופוס את ההיכל. בבית ראשון נכנסו להיכל בז׳ באב, הציתוהו בט׳ סמוך לחשיכה ונשרף בי׳.
+- **EN** — On 17 Tammuz the Tablets broke, the daily offering ceased in the First Temple, Jerusalem was breached in the Second Temple’s time, Apostomos burned the Torah, and an idol was placed in the Sanctuary. On 9 Av the wilderness generation was barred from the Land, both Temples fell, Beitar was captured, and Turnus Rufus plowed the Sanctuary. In the First Temple, the invaders entered on 7 Av, set it alight late on the ninth and it burned on the tenth.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **זכריה מונה צום רביעי י״ז בתמוז, חמישי ט׳ באב, שביעי צום גדליה ועשירי י׳ בטבת. בחורבן ראשון נבקעה העיר בט׳ בתמוז, אבל קבעו בי״ז מפני עיקר חומרת חורבן שני, ולא גזרו שני צומות. אף לדעה שגדליה נהרג בראש השנה, הצום הקבוע אינו נדחה לעניין בעל ברית.**
+- **EN** — **Zechariah lists the fast of the fourth month, 17 Tammuz, the fifth, 9 Av, the seventh, Gedaliah’s fast, and the tenth, 10 Teves. The First Temple breach was on 9 Tammuz, but the Seventeenth marks the more consequential Second Temple destruction. The public was not made to fast both dates. Even if Gedaliah was killed on Rosh Hashanah, the fixed fast does not count as postponed for a person celebrating a bris.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בזמן המקדש הצומות לשמחה, ובזמן חורבן וצער חובה מדברי קבלה. בזמן שאין צער הדבר תלוי ברצון רוב הציבור, וכבר קיבלו כולם. ט׳ באב בלבד תענית חמורה מן הערב ובהגבלות רחיצה, סיכה, נעליים ותשמיש. שאר הצומות מבוקר עד ערב. בריא אינו פורש, והאוכל מחולשה יאכל רק לקיום גופו.**
+- **EN** — **In Temple times these dates are festive, and in destruction and distress the fasts are a prophetic obligation. Without distress the majority’s choice determines observance, and the public has already accepted them. Only 9 Av begins at night and adds restrictions on washing, anointing, shoes and marital relations. The others run from morning to evening. A healthy person may not opt out, and someone who eats due to weakness should eat only what sustains the body.**

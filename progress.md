@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 549
+- **Target:** Orach Chaim, Siman 550
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–548 passed editorial and structural review, totaling 6748 se’ifim.
+- **Review status:** Simanim 1–549 passed editorial and structural review, totaling 6753 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 549 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 550 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1225,3 +1225,5 @@ This session drafted and checked 300 distinct new se’ifim, Orach Chaim 513:5�
 The existing continuation was verified active for December 20, 2026 at 22:07:05 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 548:3 and uses the 300-entry checkpoint.
 
 Siman 548 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled private mourning and pre-burial duties, seven- and thirty-day counts and their disputes, and close and distant reports. Retained the distinction between the custom in se’if 1 and the Taz’s position in se’if 10. Next is Orach Chaim 549:1.
+
+Siman 549 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the four fasts, distinct grounds for obligation, postponement, Friday practice and exceptions. Next is Orach Chaim 550:1.
