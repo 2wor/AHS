@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 494
+- **Target:** Orach Chaim, Siman 495
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–493 passed editorial and structural review, totaling 6161 se’ifim.
+- **Review status:** Simanim 1–494 passed editorial and structural review, totaling 6168 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 494 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 495 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1107,3 +1107,5 @@ Siman 491 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 492 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked liturgical order, distinctions among days, customs, and the application of each stated exception. Next is Orach Chaim 493:1.
 
 Siman 493 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled wedding and haircut customs under both calendars, the Lag Ba’omer exceptions, local uniformity, and the evening restriction on work. Next is Orach Chaim 494:1.
+
+Siman 494 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Shavuos and the calendar, the completion of the Omer, readings and customs, and the distinct status of Isru Chag. Next is Orach Chaim 495:1.

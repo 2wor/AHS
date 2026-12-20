@@ -57884,3 +57884,74 @@
 
 - **HE** — זכר לנשים שטיפלו בתלמידי רבי עקיבא שמתו אחר השקיעה. הטור מרמז מ״שבע שבתות״ לשביתה בשעת הספירה.
 - **EN** — This recalls the women who attended to Rabbi Akiva’s students, who died after sunset. Tur sees a hint in “seven Sabbaths” to resting while the count is due.
+
+# Orach Chaim — סימן 494
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ביום חמישים לספירה חג השבועות, אחר השלמת שבעת השבועות. חכמים קראוהו עצרת, וכן אונקלוס תרגם ״בשבועותיכם״ בפינחס. המחבר מציע שהוא רמז לפרישה מאשה לפני מתן תורה, שניתנה בקדושה ובטהרה.
+- **EN** — Shavuos falls on the fiftieth day of the count after seven complete weeks. The Sages call it Atzeres, as Onkelos renders “your weeks” in Pinchas. The author suggests that the name alludes to abstaining from marital relations before the Torah was given in holiness and purity.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — התורה קבעה שבועות על שתי הלחם הקרבות בו, ומתן תורה לא ייחדה ליום מפני שהתורה ניתנה לעולם. בתפילה אומרים ״זמן מתן תורתנו״, ששבועות חל אצלנו בו׳ סיון והלכה כחכמים שהתורה ניתנה בו, כנגד רבי יוסי האומר בז׳.
+- **EN** — The Torah ties Shavuos to the two loaves brought that day. It does not assign a special day to receiving the Torah, since it was given forever. In prayer say “the season our Torah was given,” since Shavuos now falls on 6 Sivan and the Sages date the giving to that day, while Rabbi Yosi dates it to the seventh.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יצאו ממצרים ביום חמישי והתורה ניתנה בשבת. אף שלפי חשבוננו יוצא ז׳ סיון, על פי הראייה היה אייר יכול להיות מלא וראש חודש סיון ביום שני, ומתן תורה בו׳.
+- **EN** — The Exodus was on Thursday and the Torah was given on Shabbos. Our fixed calendar would place that Shabbos on 7 Sivan, but with months determined by sighting, Iyar could be full, making Monday Rosh Chodesh and Shabbos 6 Sivan.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליל שבועות מקדש משחשיכה ממש משום תמימות הספירה. נוהגים רבים להישאר ערים בלילה ולטבול בבוקר זכר למתן תורה. ברכת התורה בסימן מ״ז, ובליל טבילה אינה נדחית מצות עונה.**
+- **EN** — **On Shavuos night wait for full nightfall before Kiddush to complete the count in its entirety. Many stay awake all night and immerse in the morning in remembrance of receiving the Torah. See Siman 47 for the Torah blessing. When it is the wife’s immersion night, the marital obligation is observed.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתפללים כפסח ואומרים ״זמן מתן תורתנו״ וגומרים הלל. בראשון קוראים מ״בחודש השלישי״ עד סוף יתרו, עשרת הדברות בטעם העליון, ואקדמות לפני ברכת הכהן. למפטיר בשני ״וביום הבכורים״, וביחזקאל המרכבה ומוסיפים ״ותשאני רוח״.**
+- **EN** — **Pray as on Pesach, say “the season our Torah was given” and read full Hallel. On the first day read from Bachodesh Hashlishi through the end of Yisro, using the upper cantillation for the Ten Commandments. Say Akdamus before the kohen’s blessing. Read maftir from the second scroll, Uveyom Habikkurim, and the haftarah of Yechezkel’s chariot vision, adding Vatisa’eini Ruach.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום שני קוראים ״כל הבכור״, ובשבת מתחילים ״עשר תעשר״. מפטירים בחבקוק ״וה׳ בהיכל קדשו״, ומנהגנו מ״תפילה לחבקוק״, עד ״למנצח בנגינותי״. פיוטים כמנהג המקום, ומונים תרי״ג מצוות בנוסחים שונים, שתר״ך אותיות הדברות רומזות לתרי״ג ושבע דרבנן.
+- **EN** — On the second day read Kol Habechor, beginning Aser Te’aser on Shabbos. Read the haftarah from VeHashem Beheichal Kadsho in Chavakuk, or in our custom from Tefillah Lachavakuk, through Lamenatze’ach Binginosai. Piyyutim follow local custom. The 613 mitzvos are recited in different versions, since the 620 letters of the Commandments allude to 613 Torah and seven rabbinic mitzvos.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכלים חלב ודבש זכר ל״דבש וחלב תחת לשונך״. לרמ״א אוכלים ביום ראשון חלב ובשר ומביאים לכל אחד לחם בפני עצמו, זכר לשתי הלחם על המזבח. המחבר רומז בחלב הנעשה מדם למעבר מטומאת מצרים לקדושה ומדין לרחמים. נהגו בכרכום לריח טוב ולשמחה.**
+- **EN** — **Eat dairy and honey, recalling “honey and milk under your tongue.” Rema describes eating dairy and meat on the first day and using separate bread for each in remembrance of the two loaves on the altar. The author takes milk formed from blood as an allusion to the change from Egyptian impurity to sanctity and from judgment to mercy. Some used saffron for fragrance and rejoicing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מקילים בבשר אחר חלב או להפך יותר מכל השנה, וחלב שנחלב ביום טוב בידי אינו יהודי אסור כבשאר יום טוב.
+- **EN** — Apply the usual rules for meat after dairy and dairy after meat. Milk drawn by a non-Jew on Yom Tov is forbidden as on other festivals.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לשטוח עשבים בבתי כנסת ובבתים לשמחת מתן תורה. כשחל ביום ראשון שוטחים מערב שבת, שעשב שאינו ראוי לבהמה מוקצה. בחישב עליו מבעוד יום מערב שבת או יום טוב יש להתיר. יש שהעמידו אילנות, ובדורות שלפני המחבר ביטלו את שני המנהגים.**
+- **EN** — **The custom was to spread greenery in synagogues and homes for the joy of receiving the Torah. When Shavuos starts Sunday, spread it before Shabbos, since grass unfit for animals is muktzeh. Designating it in advance before Shabbos or Yom Tov permits handling it. Some set up trees. In the generations before the author these customs were discontinued.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתענים ואין אומרים תחנון באסרו חג, ואסרו חג שבועות חמור יותר משום יום טבוח הקרבנות לאחר השבת כששבועות חל בשבת, דבר שלא ייתכן בלוח הקבוע. נשים ואנשים מותרים במלאכה.**
+- **EN** — **Do not fast or say Tachanun on Isru Chag. The Shavuos Isru Chag has added weight because when Shavuos fell on Shabbos the festival sacrifices were offered the following day, a sequence that cannot occur under the fixed calendar. Women and men may work.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין תחנון מראש חודש סיון עד אחר אסרו חג, משום ראש חודש וימי הגבלה. היום שביניהם בכלל השמחה ונקרא יום המיוחס, שבו אמר משה להתקדש, וגם חל בו יום הכיפורים באותו יום בשבוע.
+- **EN** — Omit Tachanun from Rosh Chodesh Sivan through Isru Chag because of Rosh Chodesh and the preparatory days. The day between them shares the rejoicing and is called Yom Hameyuchas because Moshe told the people to sanctify themselves then. It also falls on the weekday of Yom Kippur.
