@@ -54137,3 +54137,38 @@
 
 - **HE** — מסביר לקונה ועושה כמה דרכי קניין לחיזוק, כסף וסודר ושטר ותקיעת כף, ושוכר לו מקומות כדי להקנות את החמץ והבהמות אגבם, ומשכיר העסקים בפרטיות. לאחר ההבדלה של יום טוב אחרון ראוי לקנות בחזרה מיד, שלא יפתחו הבעלים קודם הקנייה.
 - **EN** — Explain the transaction to the buyer and reinforce it through money, a symbolic exchange, a contract and a handshake. Lease the sites and transfer the chametz and animals together with them, and lease each business explicitly. Repurchase promptly after Havdalah on the final day of Yom Tov so owners do not open their businesses before reacquisition.
+
+# Orach Chaim — סימן 449
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בשם רבנו חננאל, חמץ שנמצא בחנות לאחר הפסח תולים בפועלים. אם הם אינם יהודים מותר באכילה אפילו החנות והסחורה של ישראל, ואם הם ישראל אסור אף כשהחנות והסחורה של אינו יהודי. לרב האי ולרש״י הולכים אחר בעל החנות.**
+- **EN** — **Tur cites Rabbeinu Chananel that chametz found in a shop after Pesach is attributed to the workers. If they are non-Jews it may be eaten even though a Jew owns the shop and merchandise. If they are Jews it is prohibited even though a non-Jew owns both. Rav Hai and Rashi follow the owner of the shop.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר מדובר כשבעל החנות ופועליו אוכלים שם, שאם אחד בלבד אוכל תולים בו. אפשר שהנוסחאות אינן חלוקות לדינא: לרבנו חננאל הפועלים הרוב כשאין הסחורה חמץ, ולרש״י הסחורה חמץ ומרובה ממאכל הפועלים.
+- **EN** — The author assumes the owner and workers all eat there. If only one did, attribution would follow that person. Both versions may agree in practice. Rabbeinu Chananel follows the worker majority when the merchandise is not chametz. Rashi concerns chametz merchandise, which exceeds what the workers eat.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הרי״ף, הרמב״ם והרא״ש לא הביאו דין החנות. הראב״ד תלה זאת בנוסחאות השונות שיש להחמיר בהן, ויש שהציעו להקל משום ספק דרבנן. המחבר דוחה את שני הביאורים, שאילו כן היה להם לפרש את הפסק או מקור דחיית הברייתא.
+- **EN** — Rif, Rambam and Rosh omit the shop case. Raavad explains this as stringency due to variant readings, and some suggest leniency as a rabbinic doubt. The author rejects both accounts because the ruling or basis for rejecting the baraisa would need to be stated.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר תולים באינו יהודי, בעל החנות או הפועל, שהוא האחרון שיוכל לאכול שם חמץ, כבסי׳ תמ״ו. מצא חמץ בדרך אחר פסח, אם אפשר שנעשה אחר פסח מותר באכילה, ואם לאו לב״ח ולמגן אברהם מותר בהנאה בלבד. החק יעקב הולך אחר רוב העוברים.**
+- **EN** — **The author attributes it to the non-Jew, whether owner or worker, who could have eaten chametz there most recently, as in Siman 446. Chametz found on the road after Pesach may be eaten if it could have been made afterward. Otherwise Bach and Magen Avraham allow benefit only. Chok Yaakov follows the majority of passersby.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפקפק בצורך ברוב, שהרי ספק אם הוא של אינו יהודי, ואם של ישראל שמא נעשה הפקר קודם הפסח.
+- **EN** — The author questions requiring a majority because it may belong to a non-Jew, and even if it belonged to a Jew it may have become ownerless before Pesach.

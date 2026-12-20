@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 449
+- **Target:** Orach Chaim, Siman 450
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–448 passed editorial and structural review, totaling 5690 se’ifim.
+- **Review status:** Simanim 1–449 passed editorial and structural review, totaling 5694 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 449 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 450 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1009,3 +1009,5 @@ Siman 446 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 447 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled mixture strength and transfer, permitted prior nullification, heating and aroma, household practices, and the scope of the post-Pesach penalty. Next is Orach Chaim 448:1.
 
 Siman 448 is complete. All 28 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled when the penalty applies, gifts and ownership, animal feeding disputes, and historical sale instruments and agency. Next is Orach Chaim 449:1.
+
+Siman 449 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked variants, attribution by quantity or recency, and post-Pesach roadside doubt. Next is Orach Chaim 450:1.
