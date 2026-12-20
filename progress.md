@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 545
+- **Target:** Orach Chaim, Siman 546
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–544 passed editorial and structural review, totaling 6700 se’ifim.
+- **Review status:** Simanim 1–545 passed editorial and structural review, totaling 6721 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 545 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 546 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1213,3 +1213,5 @@ Siman 542 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 543 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked limits on skilled work, payment, timing and appearance, retaining the stated general rules, exceptions and disagreements. Next is Orach Chaim 544:1.
 
 Siman 544 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled public and private works, skilled work and timing, and bodily needs versus other public mitzvos. Next is Orach Chaim 545:1.
+
+Siman 545 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled skilled and ordinary writing, public Torah reading and study, tefillin and paid work, the scope of changed writing, and urgent legal documentation. Next is Orach Chaim 546:1.

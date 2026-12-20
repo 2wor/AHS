@@ -62009,3 +62009,152 @@
 
 - **HE** — **לרמ״א היתר הרבים במלאכת אומן הוא לצרכי הגוף, לא לבניין בית כנסת או לשאר מצוה. יש מתירים לבנות כשיש חשש שימנעו אחר כך, לתקן ספסלים למנוע מחלוקת או לבנות מרחץ מעשה הדיוט. המחבר אינו מכיר מנהג תיקונים כאלה ומורה לשקול לפי צורך המקום ולהתרחק מהיתרים הגורמים זלזול.**
 - **EN** — **Rema permits skilled public work for bodily needs, but not for building a synagogue or other mitzvah work. Some permit construction if permission is likely to be withdrawn, repairing benches to avoid discord, or unskilled construction of a bathhouse. The author did not observe such repairs and leaves exceptional needs to local judgment, urging restraint where the festival would be slighted.**
+
+# Orach Chaim — סימן 545
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כתיבה אסורה כשאינה לצורך המועד או למניעת הפסד. אין מגיהים אפילו אות אחת בספר תורה שאין צריכים לו במועד, שהוא מעשה אומן. יש מתירים למחוק יתרון או לתקן תיקון קטן כמעשה הדיוט לצורך רבים. אם צריך למשוך אות לסגור רווח והדבר מעשה אומן, אסור.**
+- **EN** — **Writing is forbidden unless needed for the festival or to prevent loss. Do not correct even one letter in a Torah scroll not needed on the festival, since it is skilled work. Some permit erasing an extra letter or making a small unskilled public repair. Extending a letter to close the gap is forbidden if it requires a skilled hand.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך ספר זה לקריאה בציבור, חייב להגיה אפילו אם היה יכול מקודם, כצורך רבים. יש ספר כשר, מוטב לגוללו לקריאה נוספת או למפטיר ולא לתקן ספר שני רק לפי המנהג לקרוא בשניים.**
+- **EN** — **If this scroll is needed for the public reading, correct it even if it could have been done before, as a public need. If a valid scroll exists, roll it to the additional reading or maftir rather than repair a second scroll solely to follow the custom of using two.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לסופר לבדוק במועד את הפרשה שיקראו למחר כמנהג, ולתקן כשמצא פגם אף שיש ספר אחר, שגם האחר צריך בדיקה ואפשר שיימצא בו פגם.**
+- **EN** — **A scribe may follow the custom of checking the next day’s reading on Chol Hamoed and repair defects found, even if another scroll exists, since the other scroll also needs checking and may have a defect.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגיהים מקרא, משנה, גמרא ופוסקים לשם הלימוד במועד כששיבוש מעכבו. גם שיבוש שאינו מעכב מותר לתקן מחשש שישכח ויישאר, וכל שכן בכתב הרגיל שאינו מעשה אומן ככתב אשורי.**
+- **EN** — **Correct Tanach, Mishnah, Gemara and halachic works when an error obstructs festival study. One may also correct other errors lest they be forgotten and remain in the book, especially in ordinary handwriting, which is unskilled compared with the square script.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם אין לציבור ספר תורה ואפשר לסופרים רבים להשלימו לקריאת המועד, יכתבו אף שהיה אפשר קודם. כן ספרי לימוד הנצרכים לרבים במועד. אין לערוך סיום ספר פרטי הכרוך בכתיבת האותיות בחול המועד כשיש ספרים אחרים לקריאה, ויש למחות.**
+- **EN** — **If the congregation has no Torah scroll and several scribes can complete one for the festival reading, they should write it even if this could have been done beforehand. The same applies to study books needed by the public then. A privately commissioned scroll may not have a completion ceremony involving writing its final letters on Chol Hamoed where other scrolls are available, and the practice should be stopped.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צרכי ציבור הנצרכים במועד ככרוז ותקנה כותבים אף בכתב אומן. מכתבים למינוי או צורך שלאחר החג, יש אוסרים בכתב אומן ויש מתירים מפני שאחרי המועד לא ייאספו כולם. נהגו להקל בכתב הרגיל לכל צורך רבים, אף שהמחבר מפקפק אם כולו מעשה הדיוט.**
+- **EN** — **Public notices or enactments needed during the festival may be written even in professional script. For appointments or needs arising afterward, some prohibit professional lettering and others allow it because people cannot gather afterward. The custom permits ordinary writing for any public need, though the author questions whether all ordinary writing is unskilled.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור כותב תפילין ומזוזות לצורך המועד לעצמו או לאחרים בחינם. כשאין לאחר מי שיכתוב בחינם יכול לשלם, והסופר עובר אלא אם צריך שכר לשמחת יום טוב ברווח או שאין לו מה יאכל. בשאר ספרים אסור אף בחינם כשאינם לצורך, ולרמב״ם שכר כתיבה מותר רק למי שאין לו מה יאכל. טווה תכלת לציציותיו ביד או בפלך ולא לאחרים.**
+- **EN** — **Tur permits writing tefillin and mezuzos needed during the festival for oneself or for others without payment. If no scribe will work for free, the recipient may pay. The scribe may take pay only if needed for fuller festival enjoyment or if he lacks food. Other books not needed may not be written even without pay. Rambam permits paid writing only if the scribe lacks food. One may spin tekheiles for one’s own tzitzis by hand or spindle, not for others.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לטור ההיתר לעצמו במצוות שצריכן במועד, לשיטתו שמניחים בו תפילין. לשיטה שאין מניחים, התירו כתיבת תפילין ומזוזות לעצמו אף לאחר המועד מפני שהן חובות הגוף. כתיבת ספרים אינה כמותן, וציצית רק כשלובש בגד ארבע כנפות.
+- **EN** — Tur limits the personal allowance to festival use because he requires wearing tefillin on Chol Hamoed. Those who do not wear them explain that one may write tefillin and mezuzos for oneself even for after the holiday because they are personal obligations. Books do not have that status, and tzitzis apply only when one wears a four-cornered garment.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים שינוי בטווייה על הירך. לרמב״ם וטור העיקר שלא לטוות בגלגל מפני הפרסום, ואינו צריך שינוי אחר. מרמ״א משמע שכותב להנחת תפילין במועד אף בשכר. עשייה קלה לצורך המועד מותרת, כגון קשירת ציצית, הכנסת פרשיות ותפירתן וחיבור רצועות. למחבר אין עושים בתים עצמם מפני הטורח.**
+- **EN** — **Some require spinning on the thigh as an unusual method. Rambam and Tur require avoiding a wheel because of publicity, without another change. Rema implies that one may write tefillin for festival use even for pay. Simpler assembly for the festival is permitted, such as attaching tzitzis, inserting the passages and sewing the tefillin closed, and fitting straps. The author prohibits making the housings because of the effort.**
+
+## סעיף 10 / Se’if 10
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במצוות הנצרכות במועד נחלקו אם מותר אף כשכיוון מלאכתו במועד. כשאינו לצורך המועד ודחה בכוונה, אין היתר משום תוספת הוצאות יום טוב, אלא אם אין לו מה יאכל.
+- **EN** — For mitzvah articles needed during the festival, authorities disagree whether deliberate postponement is permitted. If unneeded during the festival and deliberately deferred, fuller festival spending does not justify the work. A person who lacks food is the exception.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לרשום חשבונות והוצאות לצורך המועד או מחשש שיישכחו ויפסיד. בחשבון שכבר כתוב, אין לסדרו מחדש בלי צורך, ובכתיבה יפה עסקית יש גם חשש מעשה אומן. מותר לרשום חובות ומשכונות כדי לזכור סכום ולווה, ולא צריך שינוי כשההלוואה לצורך המועד.**
+- **EN** — **One may record accounts and expenses for a festival need or where forgetting them risks loss. Do not organize already recorded accounts without need, especially in fine business script that may count as skilled. Record loans and collateral to remember amounts and borrowers, without a change where the loan serves a festival need.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבים אגרת שלום ואף ידיעה על מסחר שאינו אבד, בכתב שאינו קפדני. המחבר שוקל את עונג המקבל או הכותב, ומציע שבכתיבה קלה ובצינעה לא הצריכו צורך המועד כשאר מלאכות. לראב״ד החשש שלא ימצא שליח לאחר המועד, וטעם זה אינו שייך בדואר קבוע.**
+- **EN** — **One may write a greeting or even news of business not at risk, using informal writing. The author considers enjoyment for the recipient or writer, and suggests light, private writing did not require the same festival purpose as other work. Raavad cites the risk of finding no messenger afterward, which does not apply with regular mail.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא אוסרים אגרת שלום ומסחר שאינו אבד, ונהגו לשנות אף בכתב הרגיל. אלכסון מועיל רק כתוספת חומרה כשהכתיבה מותרת מעיקר הדין, ואינו מתיר כתיבה אסורה. יש סומכים לכתוב כרגיל כי כתב שלנו אינו נחשב כתב למועד. עיקום שורה ראשונה בלבד אינו שינוי.**
+- **EN** — **Rema cites views forbidding greetings and correspondence about business not at risk. The custom changes even ordinary script. Slanting suffices as a precaution on otherwise permitted writing but does not permit otherwise forbidden writing. Some write normally because ordinary handwriting does not count as writing here. Slanting only the first line is ineffective.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבים שטרי קידושין וראיות, ופסיקתא ותנאים, שמותר לארס שמא יקדמנו אחר. כותבים גט למנוע עיגון אחר שהחליטו לגרש, ושוברי חוב או כתובה, שאלמלא השובר עלול להתעכב התשלום.**
+- **EN** — **One may write betrothal documents and evidence of betrothal, financial undertakings and tena’im, since betrothal is allowed lest another precede him. One may write a get after the parties have decided to divorce to prevent the wife from being left unable to remarry, and receipts for debts or a kesubah because payment may depend on them.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבים מתנת שכיב מרע ובריא מחשש מיתה או חזרה, פרוזבול כדי שלא יימנעו מהלוואה, ושטרי שומה, מזונות, חליצה ומיאון, בחירת דיינים ופסקי בית דין. אף בדבר שאפשר לדחות, חוששים למיתה או הליכת עדים ודיינים, או שנחשב צרכי רבים. לרמב״ם בדרך כלל הכתיבה מעשה הדיוט, חוץ מגט שהותר לעגונה. גירושין וחליצה מותרים במועד.**
+- **EN** — **One may write a deathbed or ordinary gift lest the donor die or change his mind, a pruzbul to encourage lending, appraisals and support documents, chalitzah and mi’un records, arbitration appointments and judgments. Even where delay seems possible, witnesses or judges may die or leave, or the matter serves a public need. Rambam generally treats these as unskilled writing, except the carefully drafted get, permitted to prevent agunah. Divorce and chalitzah are allowed during the festival.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין כותבים שטר חוב אם יכול להמתין. כותב אם המלוה מסרב בלי שטר והלווה צריך מעות, אם הסופר חסר מזון, או אף לצורך מסחר כשחושש שלא ישיג הלוואה אחרי המועד. כתובה שלא בשעת חופה נחלקו, והמחבר אוסר כמנהג זמנו. תוספת כתובה מותרת שמא יחזור בו.**
+- **EN** — **Do not write a loan note if it can wait. Write one when a lender insists and the borrower needs money, when the scribe lacks food, or for business where the loan may not be available afterward. Authorities differ on writing a kesubah apart from the wedding. The author prohibits under the current practice. An addition to a kesubah may be recorded lest the husband retract.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כותבים שטר מכירה המותרת במועד כשבלעדיו אחד הצדדים לא יגמור. אין כותבים שטר אריסות או קבלנות על עסקה שקיבל מקודם, כשאין בו צורך המועד.**
+- **EN** — **One may document a sale permitted during the festival when one party will not complete without the document. Do not write a sharecropping or contracting agreement already arranged if the document is not needed then.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כתיבה מותרת אינה צריכה שינוי. כתיבה אסורה אין מתירים בשינוי אחיזת קולמוס או בעיקום שורות, ולט״ז שינוי צורת האותיות מועיל. כתיבה זמנית בלוח שעווה מותרת, ויש מקילים בכתב דל בלוח או ברשימות זיכרון לא מסודרות, וכן נהגו.**
+- **EN** — **Permitted writing needs no change. A different pen grip or slanted lines do not permit forbidden writing. Taz allows an actual change in letter shape. Temporary writing on wax is permitted. Some allow rough writing on boards or informal reminders, as people customarily do.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שאלות ותשובות בתורה מותר ומצוה לכתוב. כותבים חידושים שלו או משל אחרים שלא יישכחו, וגם כדי לפנות לבו לחידושים חדשים. מעתיק כתב יד או תשובה כשלא יוכל להעתיק אחר המועד.**
+- **EN** — **Writing Torah questions and responsa is permitted and a mitzvah. Record one’s own or another’s insights lest they be forgotten and to free the mind for new insights. Copy a manuscript or responsum when it will not be available afterward.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתיבה המותרת מתקן קולמוס, עושה דיו וחותך נייר. אין מכין קונטרס לכתיבה אחר המועד, ואם יכתוב בו מעט במועד מותר לתקן את כולו כשבלעדיו אי אפשר לכתוב גם מעט.**
+- **EN** — **For permitted writing one may prepare a pen, ink and paper. Do not prepare a booklet for later use. If some will be written during the festival, the entire booklet may be prepared if that is needed to write even a little.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דנים במועד ממונות, נפשות ומכות, ומענישים את שאינו מציית. מותר לקבול על חוב, אבל אין מזמינים בעל דין בעל כרחו במועד, כחושן משפט סימן ה׳.**
+- **EN** — **Courts may judge monetary, capital and corporal cases during the festival and sanction those who defy judgment. One may bring a complaint over a debt, but do not compel a party to appear on Chol Hamoed, as in Choshen Mishpat 5.**
