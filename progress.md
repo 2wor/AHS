@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 511
+- **Target:** Orach Chaim, Siman 512
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–510 passed editorial and structural review, totaling 6411 se’ifim.
+- **Review status:** Simanim 1–511 passed editorial and structural review, totaling 6423 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 511 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 512 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1141,3 +1141,5 @@ Siman 508 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 509 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled preparatory-aid rulings and limits on instruction, repair and sharpening, food stitching, kashering and immersion, and muktzeh that is intrinsic or merely obstructive. Next is Orach Chaim 510:1.
 
 Siman 510 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reviewed sorting methods, choice and eating time; straining, dairy and vegetables; and the distinction between conspicuous and private carrying. Next is Orach Chaim 511:1.
+
+Siman 511 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled common benefit and the bathhouse decree, bodily warmth and immersion, incense and food, and scent introduced into articles or liquids. Next is Orach Chaim 512:1.

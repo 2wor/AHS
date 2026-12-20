@@ -59828,3 +59828,94 @@
 
 - **HE** — **משנה לפי דרכו: ממוט לגב, מגב לכתף, ומכתף ליד לפניו או בכיסוי בגד כשאין חשש סחיטה. אם אין דרך לשנות, כגון ריבוי אורחים וצורך למהר, נושא כדרכו. על בהמה אסור בכל עניין משום דרך חול, שימוש בבעלי חיים וחשש מחמר.**
 - **EN** — **Use a change appropriate to the usual method: from pole to back, from back to shoulder, and from shoulder to carrying in front by hand or draping a cloth where there is no squeezing concern. If no change is feasible, as with many guests and urgency, carry normally. Never carry a load on an animal, because it resembles weekday work, uses the animal and raises concern about driving it.**
+
+# Orach Chaim — סימן 511
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר להבעיר מדורה להתחמם. לר״ן משום ״מתוך״, ולמחבר חימום הגוף בכלל אוכל נפש גופו, וכן משמע מרש״י ומפירוש המשנה לרמב״ם.**
+- **EN** — **One may kindle a fire for warmth. Ran explains this by mitoch. The author instead treats bodily warmth itself as included in food and personal needs, as implied by Rashi and Rambam’s Mishnah commentary.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחממים מים לרחיצת ידיים ורגליים, ולא לרחיצת כל הגוף. לתוספות ושאר ראשונים דרך רחיצת כל הגוף בחמין אינה שווה לכל נפש, וכן אסרו מטעם זה מוגמר.**
+- **EN** — **One may heat water for washing hands and feet but not for washing the whole body. Tosafos and other early authorities hold that a full warm bath does not meet the requirement of a benefit common to everyone, which also explains their prohibition of incense.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — למחבר הרי״ף והרמב״ם לא פסקו תנאי שווה לכל נפש. איסור כל הגוף לרמב״ם משום גזירת מרחץ, ומוגמר משום כיבוי, כמבואר בסימן תצ״ה.
+- **EN** — The author reads Rif and Rambam as not adopting the requirement of universal benefit. Rambam attributes full bathing to the bathhouse decree and incense to extinguishing, as explained in Siman 495.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם רחיצה וסיכה בכלל צורך הגוף. בחמין שהוחמו היום רוחץ פניו ידיו ורגליו, ולא כל גופו אף אבר אבר. בחמין מבעוד יום מותר כל גופו אף בבת אחת מחוץ למרחץ. לר״י ורא״ש אפילו בחמין מאתמול אסור לרחוץ כל גופו, וכן המנהג. חמי טבריה כדינם בשבת בסימן שכ״ו.**
+- **EN** — **For Rambam, washing and anointing count as bodily needs. With water heated that day one may wash the face, hands and feet, but not the whole body even part by part. With water heated in advance one may wash the whole body in one go outside a bathhouse. Ri and Rosh forbid full bathing even with water heated beforehand, and that is the custom. Hot springs follow the Shabbos rules in Siman 326.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א רוחצים תינוק במים שכבר הוחמו בהיתר, אך אין מחממים בשבילו בלבד אף בידי אינו יהודי. אם מחמם לבישול או להדחה מרבה בשבילו בפעם אחת. למחבר כשיש הכרח לתינוק מותר אף לישראל לחמם בשבילו. ויש אוסרים רחיצת כל גופו בזמננו כשהרגילות להמתין יומיים או שלושה אף בחול.**
+- **EN** — **Rema allows washing an infant in water already heated permissibly, but prohibits heating exclusively for the child even through a non-Jew. When heating for cooking or washing dishes, add the infant’s water in one act. The author allows even a Jew to heat separately when necessary for the infant. Some forbid whole-body washing when the weekday practice is also to wait two or three days.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לחמם מי מקווה בליל יום טוב במקום שאין הנשים יכולות לטבול בצונן, שאין זו גזירת מרחץ וצורך זה שווה לכל נפש. לא יחמם ביום ראשון לטבילת ליל שני. אם בלעדיו תיבטל טבילת רבות, המחבר סומך על בעל העיטור לעשות בידי אינו יהודי, וטוב שהבלן ישתמש מן המים לכליו בו ביום.**
+- **EN** — **One may heat mikveh water on Yom Tov night where women cannot immerse in cold water. The author treats this as a common need outside the bathhouse decree. Do not heat it on the first day for immersion on the second night. Where otherwise many would miss immersion, the author relies on Baal Ha’itur to have a non-Jew heat it. Preferably the attendant also uses some of the water for utensils that day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לחמם לרחיצה בתחילת הספירה ולבישת לבנים כשאפשר בצונן או במים שחוממו לשתייה.
+- **EN** — Do not heat water for washing at the start of the count and changing into white garments where cold water or water heated for drinking is available.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא אוסרים להסיק בית חורף כשהקור קל, משום שאינו שווה לכל נפש, והמנהג להקל. למחבר חימום מפני הקור שייך לכל אדם, גם אם סף הרגישות משתנה. כן מסיקים בפסח ובסוכות כשקר.**
+- **EN** — **Rema cites a view that forbids heating the house in mild cold because the benefit is not universal, but the custom permits it. For the author, warmth in cold weather is a common need even if people’s thresholds differ. Homes are heated on Pesach or Sukkos when it is cold.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אדם טובל לטהרתו ביום טוב ואף בשבת, שנראה כמיקר גופו, שלא כדין כלים. רחיצה בצונן מותרת. ביוצא מנהר ביום טוב אין צריך להטיף שערו משום טלטול כבשבת, ונזהר מסחיטת שער או בגד.**
+- **EN** — **A person may immerse for purity on Yom Tov and even on Shabbos, since this appears to be cooling the body, unlike utensil immersion. Cold bathing is allowed. On Yom Tov one leaving a river need not let the hair drip to avoid carrying as on Shabbos, but must avoid squeezing the hair or clothing.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים מוגמר, פיזור בשמים על גחלים לריח או לבישום בית וכלים, מפני שאינו שווה לכל נפש. מותר לעשן פירות לשבח טעמם אפילו על גחלי עץ, שכיבוי הותר לאוכל נפש וסוף הגחלת לבעור, ואין מוליד ריח כשהכוונה להכשיר האוכל. גם כשהפרי טוב בלעדיו מותר להשביחו.**
+- **EN** — **Do not make incense by spreading spices over coals for fragrance or to scent a house or utensils because the benefit is not common. One may smoke fruit to improve it even over wood coals, since food preparation permits extinguishing and the coal will ultimately burn. This is not creating a scent for its own sake since the aim is to improve the food. Improvement is permitted even if the fruit was already good.**
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם אוסר קטורת אף להריח וכל שכן לבשם בית וכלים משום כיבוי. מפני אוכל נפש כפירות ובשר התיר כיבוי, ולא לריח בלבד.
+- **EN** — Rambam prohibits incense even for smelling and certainly to scent the house or utensils, because it extinguishes the coals. He permits extinguishing for direct food needs such as fruit or meat, but not for fragrance alone.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים עישון טבק משום שאינו שווה לכל נפש. רבים מתירים, והמחבר מצדד בהיתר מפני שהיה שימוש מקובל ואינו פינוק כמוגמר. הנמנע בראשון ומעשן בשני מזלזל בשני. לא ידחק הגחלת משום כיבוי, וטוב להדליק משלהבת מצויה אף מנר, ולא בחיכוך גפרור. מכינים סיגריות מערב יום טוב, שעשייתן ביום טוב כעשיית כלי.**
+- **EN** — **Some prohibit smoking tobacco because its benefit is not universal. Many permit it, and the author favors the leniency because it was a common practice rather than a luxury like incense. One who abstains on the first day but smokes on the second slights the second day. Do not press the coal because of extinguishing. Prefer an existing flame, even a lamp, to striking a match. Prepare cigarettes before Yom Tov, as rolling them that day is like making an implement.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מבשמים בגד אף שכבר יש בו ריח, שמוליד ריח שאינו מעצמותו. אתרוג שהיה מונח על בגד מותר להחזירו, שאינו מחדש דבר. מותר למלול עשב ריחני שמוסיף בריחו הטבעי. ריח במי שתייה להשביחם מותר, ולריח בלבד או למי נטילת כהנים אסור.**
+- **EN** — **Do not perfume fabric even if already scented, since this introduces fragrance from outside. An esrog previously resting on a garment may be returned, since it adds nothing new. One may rub fragrant herbs to intensify their natural scent. Flavoring drinking water to improve it is allowed. Adding scent solely for fragrance or to the kohanim’s handwashing water is forbidden.**
