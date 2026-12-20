@@ -63308,3 +63308,316 @@
 
 - **HE** — אין קורע שוב על ראייה בתוך שלושים, אבל לאחר שלושים קורע. יליד ירושלים אינו קורע בהגדילו, ואם יצא ושהה שלושים קורע בחזרתו כסדר. ביציאתו מירושלים אינו קורע לשאר הערים.
 - **EN** — Do not tear again for another sight within thirty days, but tear after thirty. A person born in Jerusalem does not tear on coming of age. After leaving for thirty days, tear on return in the usual order. Going out from Jerusalem does not require tearing for the other cities.
+
+# Orach Chaim — סימן 562
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — תענית תורה קבועה היא יום כיפור, ושאינה קבועה היא נדר גמור החל אף בשבת ויום טוב. מדברי סופרים קבועים ארבעת הצומות ותענית אסתר, ושאינם קבועים תעניות על צרה.
+- **EN** — Yom Kippur is the fixed Torah fast. An actual vow creates an unscheduled Torah fast and takes effect even on Shabbos and Yom Tov. The four fasts and Esther are fixed by the Sages, while fasts for distress arise as needed.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מצות עשה מן התורה לזעוק ולהריע בחצוצרות על כל צרת ציבור, כגון בצורת, דבר וארבה. זו מדרכי התשובה, להכיר במעשים שהביאו לצרה ולא לראותה כמקרה בלבד.**
+- **EN** — **For Rambam it is a positive Torah command to cry out and sound trumpets over communal distress, such as drought, pestilence or locusts. This is part of repentance, recognizing the deeds that contributed to suffering rather than treating it as mere chance.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדברי סופרים מתענים על צרת ציבור עד שירוחמו, וזועקים בתפילות ובחצוצרות. במקדש בלבד מוסיפים שופר שמקצר וחצוצרות מאריכות. לרמב״ם אף יחיד על צרתו מתענה, ופרטיו בסימן תקע״ח.**
+- **EN** — **Rabbinic law calls for fasting over communal distress until relief is granted, with prayer and trumpet blasts. Only in the Temple add a shofar, sounding it briefly while the trumpets continue. Rambam also requires an individual to fast for personal distress, discussed in Siman 578.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — תענית יחיד צריכה קבלה מבעוד יום במנחה, שלא כצום קבוע, מנהג קבוע או תענית ציבור על צרה. המחבר מקשה שנדר תורה אמור לחול בלי קבלה נוספת, ומציע שאולי חיוב נדר ושם תענית שונים.
+- **EN** — A personal fast needs acceptance at the previous Minchah, unlike a fixed fast, a standing practice or a communal fast for distress. The author asks why a Torah vow would need another acceptance, and suggests that the obligation of a vow may differ from the formal status of a fast.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן, ריטב״א, נימוקי יוסף וראב״ד קבלת ״הריני בתענית״ היא התחייבות לתשובה מדרבנן, לא נדר חפצא, וצריכה קבלה במנחה. נדר ממש כגון ״קונם עלי מאכל״ חל מן התורה ואינו צריך קבלה נוספת. לרמב״ם אין החילוק כן, ויש לבאר כשאלה שבסעיף הקודם.**
+- **EN** — **Ramban, Ritva, Nimukei Yosef and Raavad understand “I will fast” as a rabbinic undertaking for repentance, not a vow forbidding an object, and require advance acceptance at Minchah. An actual vow such as declaring food forbidden to oneself applies under Torah law without further acceptance. Rambam does not make this distinction and requires the explanation raised above.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תעניות מנהג כגון יום השנה, עשרת ימי תשובה וערב ראש חודש הן מדרבנן, ולכן מקילים בחולה יותר מבצומות קבועים. בנדר ממש בלשון קונם או הרי עלי שלא לאכול, לדעת המחבר פטור רק בסכנה. מנהג אינו נדר ממש, והתרתו חומרה.**
+- **EN** — **Customary fasts, such as an anniversary, the Ten Days of Repentance or the eve of Rosh Chodesh, are rabbinic and allow broader leniencies for illness than the fixed fasts. In an actual vow forbidding oneself food, the author exempts only danger. A custom is not a full vow, and release is a precaution.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיני השלמה, קבלת שעות והלוואת תענית נאמרו בקבלת תענית רגילה. בקונם אכילה ושתייה לשעות מקיים בדיוק את הנדר ואינו מעבירו לזמן אחר. אפילו ״נודר להתענות״ או ״הרי עלי להתענות״ הם לשון קבלת תענית ולא איסור חפץ.**
+- **EN** — **Rules of completing a fast, accepting hours and deferring a fast apply to a regular undertaking. A vow forbidding food and drink for specified hours is kept literally and cannot be transferred. Even “I vow to fast” or “fasting is incumbent on me” is fast acceptance rather than a vow forbidding an object.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית שאינה נמשכת עד צאת שלושה כוכבים בינונים או אור לבנה מובהק אינה תענית. המתכוון לאכול קודם אינו אומר עננו. בין השמשות בסוף אסור בכל תענית, והקולא בשאר צומות היא בתחילת הלילה שלפניהם.**
+- **EN** — **A fast that does not last until three medium stars appear or moonlight shines clearly does not count. Someone intending to eat earlier omits Aneinu. Twilight at the end is forbidden for every fast. Lesser fasts are lenient only at twilight on the preceding evening.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר משלימין עד צאת הכוכבים. לדעת המחבר כאן אין מזניחין את הסומך על המתירים מתחילת בין השמשות.**
+- **EN** — **Shulchan Aruch requires fasting until the stars appear. The author also accepts reliance on the authorities who end the fast at sunset, when twilight begins.**
+
+### טעם הדין / Rationale
+
+- **HE** — רבינו יונה ברא״ש בשבת, וכן לדעתו הרמב״ם, רש״י, הר״ן והתוספות, והגר״א כתב כן. דין שקיעת החמה עוסק בגמר היום כנגד תענית שעות.
+- **EN** — Rabbeinu Yonah, quoted by the Rosh in Shabbos, and in the author’s reading Rambam, Rashi, Ran and Tosafos take this view, as does the Gra. The rule about sunset addresses the end of the day in contrast with a partial-day fast.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א כתב שהמנהג ליחיד לומר עננו בשומע תפילה אף בלא השלמה עד צאת הכוכבים, אבל שליח ציבור אינו אומרו בפני עצמו אלא כשמשלימין.**
+- **EN** — **Rema records the custom for an individual to say Aneinu in Shomea Tefillah without fasting until the stars appear. The prayer leader says it as a separate blessing only when the fast is completed.**
+
+### טעם הדין / Rationale
+
+- **HE** — הט״ז הבין שהתיר אף כשמסיים שעות קודם הלילה כדין תענית שעות לרמב״ם, ודחה הן מצד ההלכה הן מצד ״יום צום תעניתנו״. המגן אברהם העמידו במתנה בשעת קבלה שלא להשלים, אפילו במנחה גדולה.
+- **EN** — Taz understood Rema to permit it even when the fast ends hours before nightfall, as with Rambam’s partial-day fast, and objected both on halachic grounds and because of the words “the day of our fast.” Magen Avraham understood it as a fast accepted on condition that it end early, allowing Aneinu even at early Minchah.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר הרמ״א התיר ליחיד עננו כשהתענה עד השקיעה, והחמיר בשליח ציבור מפני שזו ברכה בפני עצמה ורוב הפוסקים מצריכים צאת הכוכבים. לדעת המחבר אף ציבור יכול לסמוך על הסוברים שמספיקה שקיעה.**
+- **EN** — **The author understands Rema to allow an individual to say Aneinu after fasting until sunset, and to be stricter for the leader because it is a separate blessing and most authorities require nightfall. The author allows even a congregation to rely on the authorities who consider sunset sufficient.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליש אומרים במחבר, הרגיל בתעניות עשרת ימי תשובה ואינו מקבלן בתפילה דיו עד צאתו מבית הכנסת. לרמ״א היחיד אומר עננו, וכן חתן קודם חופתו, ואחר כך שותה מכוס הברכה.**
+- **EN** — **Shulchan Aruch cites the view that one who regularly observes the Ten Days of Repentance fasts without accepting them in prayer may end the fast upon leaving the synagogue. Rema has an individual say Aneinu. A groom says it before the chuppah and may then drink from the cup of blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המתענה מי״ז בתמוז עד תשעה באב משלים אף בלי קבלה. המתענה יום או יומיים מעשרת ימי תשובה שלא בקביעות צריך קבלה והשלמה בסתם, ויכול להתנות שלא ישלים.
+- **EN** — One who fasts from the Seventeenth of Tammuz to Tishah B’Av completes the fasts even without accepting them. One who fasts one or two irregular days during the Ten Days of Repentance must accept and ordinarily complete each fast, and may stipulate that it end early.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י צער בעלמא כאנשי משמר אינו תענית המחייבת, ואוכל אימתי שירצה ואינו אומר עננו. לפיכך מי שרק מצער עצמו בעשרת ימי תשובה בלא קבלה, כגון עד מנחה גדולה אחר חצות, לפי טעם זה אינו אומר עננו.**
+- **EN** — **According to Rashi, a voluntary hardship like that of the priestly watch creates no binding fast. One may eat whenever one wishes and omits Aneinu. By this reasoning, someone observing only a voluntary hardship during the Ten Days of Repentance without accepting a fast, such as until early Minchah after midday, omits Aneinu.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור בשם ראבי״ה מצריך את הרגיל להתענות בעשרת ימי תשובה להמתין עד יציאתו מבית הכנסת, וזו דעת היש אומרים במחבר. כיון שנחשב תענית אומר עננו לרמ״א, וכן במרדכי ובהגהות אשרי.**
+- **EN** — **Tur, citing Raavyah, requires regular observers of the Ten Days of Repentance fasts to wait until they leave the synagogue. This is the view cited by Shulchan Aruch. Because it qualifies as a fast, Rema has the individual say Aneinu, as do Mordechai and Hagahos Ashri.**
+
+### טעם הדין / Rationale
+
+- **HE** — תענית מפורשת בסתם ליום שלם, והרגילות בעשרת ימי תשובה היא לצער בלי קבלה בתפילה.
+- **EN** — A fast expressly accepted without qualification lasts a full day. The custom during the Ten Days of Repentance involves voluntary hardship without acceptance in prayer.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י גמר תענית בשקיעה, ולפיכך כשאין משלימין אין שיעור אף קודם השקיעה ואין עננו. לטור וראבי״ה גמרה בצאת הכוכבים, והמקילים צריכים גבול כגון שקיעה או ערבית שאפשר להתפלל מפלג המנחה, שעה ורביע קודם הלילה. הגבול נותן לה שם תענית לעניין עננו.
+- **EN** — For Rashi a full fast ends at sunset, so an incomplete fast of this kind has no set boundary before sunset and no Aneinu. For Tur and Raavyah a full fast ends at nightfall, and a shorter fast still requires a boundary such as sunset or Maariv, which can be prayed from plag haminchah, an hour and a quarter before night. That boundary qualifies it as a fast for Aneinu.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה המקבל תענית סתם משלים עד צאת הכוכבים כדעת רוב הפוסקים, ויכול להתנות בשעת קבלה שלא להשלים. תענית מנהג קבועה בלי קבלה, כגון יום ראשון של סליחות, ערב ראש השנה או מראש חודש אלול, מספיק לה עד השקיעה או אחר ערבית ואומר עננו. חתן אומר עננו לפני החופה ומתענה עד אחריה, ושותה מכוס הברכה.**
+- **EN** — **In practice, one who accepts a fast without qualification completes it until nightfall according to most authorities, and may condition the fast at acceptance to end early. A fixed customary fast without acceptance, such as the first day of Selichos, Erev Rosh Hashanah or a practice starting on Rosh Chodesh Elul, may end at sunset or after Maariv and qualifies for Aneinu. A groom says Aneinu before the chuppah and fasts until afterward, when he may drink from the cup of blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המתענה יום או יומיים בעשרת ימי תשובה בימים משתנים צריך קבלה והשלמה. תעניות מי״ז בתמוז עד תשעה באב משלימין גם בלי קבלה, שהן על החורבן כשני ימי הקצה.
+- **EN** — One who fasts one or two varying days during the Ten Days of Repentance must accept and complete them. Fasts from the Seventeenth of Tammuz through Tishah B’Av last until nightfall even without acceptance because they commemorate the destruction just as the two days bounding the period do.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המקבל תענית ערב שבת סתם משלים עד צאת הכוכבים, אלא אם פירש בשעת קבלה עד השלמת תפילת הציבור. תענית חלום משלימין גם בערב שבת, שהתענית השלמה היא סגולתה.**
+- **EN** — **One who accepts an Erev Shabbos fast without qualification completes it until nightfall, unless at acceptance one specified the end of the congregational prayers. A bad-dream fast is completed even on Erev Shabbos, since a full fast is the remedy.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית יחיד שקיבל בפיו שלא מבעוד יום אינה עולה לחובת תענית, ולדעה זו אין בה עננו. לפי חומרת המגן אברהם חייב להשלים אם התחיל על דעת להשלים, וזוכה בשכר ובכפרה כשמצער עצמו. עיין להלן בדין הסומך על המקילים ובדעת הרמ״א בעננו.**
+- **EN** — **An individual fast verbally accepted after daylight does not fulfill an existing fast obligation and according to this view has no Aneinu. Under Magen Avraham’s stringent view one who started intending to finish must do so, and the voluntary hardship brings reward and atonement. See below for reliance on the lenient view and Rema’s ruling on Aneinu.**
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — משמואל שאין תענית בלי קבלה מבעוד יום משמע לרש״י ולמרדכי שמותר לאכול גם אם קיבל אחר חשיכה. הרמ״א כתב שאין עננו ואינו יוצא חובת נדרו, ושתק מהיתר אכילה, והמגן אברהם חייב לקיים נדרו.
+- **EN** — Rashi and Mordechai infer from Shmuel’s requirement of acceptance during daylight that one may eat even after explicitly accepting a fast after dark. Rema says the fast has no Aneinu and does not fulfill a preexisting vow, leaving eating unaddressed. Magen Avraham requires keeping the vow.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרוצה לסמוך על רוב הפוסקים ולא להתענות כשקיבל שלא בזמנו, הרשות בידו. לדעת הרמב״ם נדרו מחייבו, אף שתעניתו אינה עולה לחובתו.**
+- **EN** — **One may rely on most authorities and forego a fast that was accepted outside the required time. For Rambam the vow binds, though the fast does not discharge a preexisting obligation.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרוב הפוסקים קבלת תענית ונדר גמור חלוקים. בזה מבאר המחבר למה הרמ״א לא הכריע במפורש באכילה.
+- **EN** — Most authorities distinguish a fast acceptance from an actual vow. The author uses this disagreement to explain why Rema left eating unaddressed.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א נוהג שיחיד שקיבל תענית אף שלא מבעוד יום אומר עננו. בתענית חלום אומר עננו לכל הדעות, ובלא קבלה כלל אינו אומרו.**
+- **EN** — **Rema follows the practice that an individual who accepted a fast even after daylight says Aneinu. All agree that a bad-dream fast has Aneinu. Without any acceptance, simply going without food does not qualify.**
+
+### טעם הדין / Rationale
+
+- **HE** — תענית חלום מתחייבת מדברי חכמים. ביחיד שסוף סוף קיבל מקילים בעננו שבשומע תפילה, שאין זו ברכה בפני עצמה.
+- **EN** — The Sages prescribed a bad-dream fast. An individual who did accept the fast may add Aneinu in Shomea Tefillah because it is not a separate blessing.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מקבל תענית למחר במנחה, בשומע תפילה או קודם עקירת רגליו. עדיף להרהר בשומע תפילה ולקבל בפיו בסוף התפילה, ולבקש שתתקבל תפילתו ביום תעניתו. בדיעבד מועילה קבלה כל עוד יום, גם אחר מנחה.**
+- **EN** — **Accept the next day’s fast at Minchah, in Shomea Tefillah or before stepping back. Preferably resolve to fast during Shomea Tefillah and say the acceptance after the prayer, asking that the fast-day prayer be accepted. After the fact acceptance works as long as it is still daylight, even after Minchah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גמר בלבו בהחלטה גמורה מועיל, אבל מחשבה גרידא אינה קבלה.
+- **EN** — A firm mental commitment suffices. Mere contemplation does not count as acceptance.
+
+### טעם הדין / Rationale
+
+- **HE** — התענית דומה לקרבן בחסרון חלבו ודמו, ולכן מועילה החלטה בלב כבקודשים.
+- **EN** — The fast resembles an offering in that it diminishes one’s fat and blood, so mental resolution suffices as it does for consecrated offerings.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קבלה במנחה מועילה לכמה ימי תענית רצופים, אף שאוכל ושותה בלילות, ואין צריך לקבל כל יום מחדש. אף לשון ״רצופין״ מתפרשת על הימים בלבד עד שיפרש שלא יפסיק בלילות. עננו במנחה נאמר בשני האופנים.**
+- **EN** — **Acceptance at Minchah can cover several successive fast days even when one eats and drinks at night, without renewed acceptance each day. Even “consecutive” means consecutive days unless one expressly includes the nights without a break. Aneinu is said at Minchah in either case.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בימים מפוזרים, כגון שני וחמישי בכמה שבועות, יש מסתפק אם מספיקה קבלה אחת. המנהג להסתפק בקבלה אחת, כדעת מקצת הפוסקים.**
+- **EN** — **For scattered fast days, such as Mondays and Thursdays over several weeks, some question whether one acceptance suffices. The custom is to rely on one acceptance, following some authorities.**
+
+### טעם הדין / Rationale
+
+- **HE** — קבלת בה״ב בשבת אינה ראיה גמורה, שדינה כקבלת הציבור ואינה צריכה מנחה שלפניה.
+- **EN** — Accepting the three post-festival fasts together on Shabbos does not establish the rule, since this resembles communal acceptance and needs no acceptance at the preceding Minchah.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קיבל שני ימים בלא הפסק לילה ואכל בלילה מחולשה, איבד תעניתו, אינו אומר עננו ומשלים ימים אחרים. בקבלת ימים נפרדים באכילת הלילות, יום שהחסיר אינו מבטל עננו בימים שאחריו.**
+- **EN** — **If one accepted two days without a break at night and ate that night from weakness, the fast is lost, Aneinu is omitted and other days must be made up. Where the commitment was to separate days with eating at night, missing one day does not prevent saying Aneinu on subsequent days.**
+
+### טעם הדין / Rationale
+
+- **HE** — בקבלה נפרדת כל יום תענית לעצמה.
+- **EN** — With separate fast days each day stands on its own.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המקבל יום אחד ונמלך בלילה שאחריו לצום גם למחר, היום השני אינו עולה כתענית יום אף אם המשיך בלא אכילה וקיבל בלילה. לעננו מועילה קבלתו כדין תענית שעות לדעה שבסעיף כא.**
+- **EN** — **If one accepted one day and decided the following night to fast again the next day, the second day does not count as a full-day fast even if one continued without eating and accepted it at night. The acceptance suffices for Aneinu on the reasoning about partial-day fasting in se’if 21.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא טעם כל היום, כגון שהיה טרוד עד חצות או תשע שעות וקיבל קודם השעות האחרונות להתענות בהן, זו תענית שעות ואומר עננו.**
+- **EN** — **If one ate nothing that day, for example from being occupied until midday or the ninth hour, and accepted the remaining hours as a fast before they began, that is a partial-day fast and one says Aneinu.**
+
+### טעם הדין / Rationale
+
+- **HE** — קבלה צריכה להקדים את הזמן שיחול עליו הצום. תענית יום מתחילה לענין קבלה מתחילת הלילה אף שאוכל בו, ותענית שעות מתחילת השעות שקיבל.
+- **EN** — Acceptance must precede the period to which the fast applies. For a full-day fast the day starts at the preceding night even though one eats then, and for an hourly fast the period starts with the hours accepted.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לירושלמי ולרמב״ם אף האוכל ואחר כך מקבל שאר היום חייב להתענות בשעות שקיבל ומקבל שכר. לדעת המחבר גם הבבלי מודה בזה, אבל אין אומר עננו כי אכל ביום זה.**
+- **EN** — **According to the Yerushalmi and Rambam, one who eats and then accepts the rest of the day as a fast must observe those hours and receives reward. The author finds agreement in the Bavli, with Aneinu omitted because the person ate that day.**
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם הזכיר עננו בטרוד שלא אכל, והשמיטו כשאכל תחילה, ומשמע שתנאי הבבלי שלא טעם כל היום נאמר לענין עננו.
+- **EN** — Rambam mentions Aneinu when someone was occupied and did not eat, and leaves it out when the person ate first. This indicates that the Bavli’s requirement of tasting nothing all day applies to Aneinu.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, אם קיבל מבעוד יום עד חצות ואחר כך נמלך להמשיך עד הלילה, זו תענית גמורה.**
+- **EN** — **For Rashi, if one accepted a fast until midday during the previous daylight and then decided to continue until night, it is a full fast.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולשולחן ערוך, קיבל עד חצות ואכל אחר כך, או אכל עד חצות וקיבל מכאן ולהבא, חייב להשלים את מה שקיבל ואינו אומר עננו.**
+- **EN** — **Tur and Shulchan Aruch require keeping the accepted hours and omitting Aneinu whether one accepted a fast until midday and then ate, or ate until midday and accepted the remaining hours.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה על הדוחים את הרמב״ם, שלפי דקדוק לשונו אף הוא מחלק כן.
+- **EN** — The author questions those who reject Rambam because his wording reflects the same distinction.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ולטור גם תענית שעות לענין עננו צריכה קבלה מבעוד יום. כגון שקיבל עד חצות והמשיך עד הלילה, או שקיבל מחצות ואילך ולא אכל גם קודם חצות. לרש״י זו תענית גמורה, ולרא״ש ולטור אין עננו בקבלת לילה או בקבלת השעות באותו יום.**
+- **EN** — **For Rosh and Tur even a partial-day fast requires acceptance in the previous daylight for Aneinu. Examples are accepting until midday and continuing until night, or accepting from midday onward and also abstaining before midday. Rashi treats this as a full fast. Rosh and Tur omit Aneinu for an acceptance at night or for hours accepted on the fast day itself.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית ציבור מתקבלת בהכרזת שליח הציבור בלי קבלת יחידים במנחה. יש אומרים שבחוץ לארץ כל אחד מקבל, כי דין הכרזת הציבור בלבד נאמר במקום גזירת נשיא בארץ ישראל. לדעת המחבר אף לשיטה זו די כשמקבלים כולם יחד בכל שעה.**
+- **EN** — **The prayer leader’s announcement establishes a communal fast without individual acceptance at Minchah. Some require each person to accept it outside Eretz Yisrael because announcement alone applies where a nasi can issue a decree. The author holds that even on that view, acceptance by the whole community together suffices at any time.**
+
+### טעם הדין / Rationale
+
+- **HE** — ציבור המקבל יחד כמוהו כבית דין הגדול, וכמו בבה״ב שעונים אמן להכרזת שחרית בלי קבלה אחרת.
+- **EN** — A community accepting together has the authority of a high court, as with the three post-festival fasts, when answering amen to the morning announcement replaces further acceptance.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ליש מי שאומר, ״אם לא אלך למקום פלוני אשב בתענית״ בדבר רשות הוא אסמכתא ואינו מחייב. תנאי על עשיית מצוה, או ״אם יצילני ה׳ מצרה או יצליח דרכי״, מחייב מפני גמירות דעת.**
+- **EN** — **According to one view, “If I do not go to a certain place, I will fast,” when the trip is optional, is a contingent commitment without full intent and does not bind. Conditioning the fast on doing a mitzvah, or saying “If Hashem rescues me from trouble or makes my way successful,” binds because the commitment is earnest.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לסוברים שעצם התענית בדין מצוה כצדקה, גם תנאי בדבר רשות מחייב. החולק אינו רואה כל תענית כמצוה, שהרי יש שקראו למתענה חוטא.
+- **EN** — Those who treat fasting itself like the mitzvah of charity hold that even an optional condition binds. The other view does not treat every fast as a mitzvah, since some authorities call one who fasts a sinner.
