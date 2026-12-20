@@ -10446,6 +10446,34 @@
       "outstanding_editorial_issues": [],
       "integration_ready": true,
       "publication_status": {
+        "state": "published_primary_and_backup",
+        "canonical_integrated": false,
+        "ledger": "workstreams/antigravity/publication-ledger.json"
+      }
+    },
+    {
+      "section": "Orach Chaim",
+      "siman": 606,
+      "expected_source_seif_count": 7,
+      "completed_verified_seif_count": 7,
+      "source_export_ref": "Sefaria/Sefaria-Export@3f1013631fdfe452e953a93a2c5f921319e394ed:Orach Chaim:606",
+      "output_file_path": "workstreams/antigravity/completed/orach-chaim/siman-0606.md",
+      "output_sha256": "bf3c4564ac3f44087e703b1669dc34b879532fa06438441023c3292815003f20",
+      "source_he_words": 853,
+      "kitzur_he_words": 524,
+      "he_compression_pct": 61.4,
+      "qa_status": {
+        "source_fidelity": "passed",
+        "bilingual_equivalence": "passed",
+        "structural": "passed",
+        "cross_entry": "passed"
+      },
+      "documented_source_ambiguities": [
+        "Se’if 1: Sefaria export reads או שאינה בסחורתו (likely variant/typo for שהונה בסחורתו, defrauding in merchandise); preserved verbatim and noted."
+      ],
+      "outstanding_editorial_issues": [],
+      "integration_ready": true,
+      "publication_status": {
         "state": "pending_commit_and_push",
         "canonical_integrated": false,
         "ledger": "workstreams/antigravity/publication-ledger.json"
