@@ -4,9 +4,9 @@
 - Review branch: `qa/orach-chaim-001-050`.
 - Source: `sources/ahs-sefaria-hebrew.json` from Sefaria-Export `3f1013631fdfe452e953a93a2c5f921319e394ed`. Verified SHA-256 `61ab70a5bf2c67cf04b3eb48d637d2d00324a3babfde911c9c77be2f259e11ce`.
 - Source alignment: 50 simanim and 622 nonempty entries in order.
-- Completed chapters: 1–17. Last checked se’if: 17:5. Next entry: 18:1.
-- Pending chapters: 18–50.
+- Completed chapters: 1–18. Last checked se’if: 18:9. Next entry: 19:1.
+- Pending chapters: 19–50.
 - Open source and chapter checks: 8:3 preserves the unlocated Yerushalmi citation. The unresolved Sifrei question in 8:4 was reconciled with 10:20 by preserving the dispute. The Aruch HaShulchan’s reading in 12:7 addresses the apparent contradiction at 12:5. His question about relying on Rashi and Rambam in pressing circumstances at 12:10 remains open.
-- Publication: Siman 16 verified on GitHub at 2fe31e9f984458453e8c3012537adead3ba6a220. Siman 17 has passed chapter QA.
+- Publication: Siman 17 verified on GitHub at 4604ecd0eabb54d0d266e547868145ab31b04398. Siman 18 has passed chapter QA.
 - Read the per-entry ledger and chapter log in `qa/orach-chaim-001-050/` for counts, changes and evidence.
-- Reviewed: 254. Revised: 209. Unchanged: 45. Remaining individual reviews: 368.
+- Reviewed: 263. Revised: 217. Unchanged: 46. Remaining individual reviews: 359.

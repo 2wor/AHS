@@ -3303,8 +3303,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמב״ם, החיוב תלוי בזמן הלבישה: כסות יום פטורה בלילה, וכסות לילה חייבת ביום. לרא״ש, החיוב תלוי בייעוד הכסות: כסות יום חייבת אף בלילה, וכסות לילה פטורה אף ביום. כסות המיועדת ליום וללילה חייבת בציצית (ספרי בפרשת ציצית, וירושלמי קידושין פרק א׳ הלכה ז׳).**
-- **EN** — **According to Rambam, the obligation depends on when the garment is worn. A daytime garment is exempt at night, and a nighttime garment is obligated by day. According to Rosh, the obligation depends on the garment’s designation. A daytime garment is obligated even at night, and a nighttime garment is exempt even by day. A garment designated for both day and night is subject to tzitzit (Sifrei on the passage of tzitzit and Yerushalmi Kiddushin 1:7).**
+- **HE** — **לרמב״ם, החיוב תלוי בזמן הלבישה: כסות יום פטורה בלילה, וכסות לילה חייבת ביום. לרא״ש, החיוב תלוי בייעוד הכסות: כסות יום חייבת אף בלילה, וכסות לילה פטורה אף ביום. לשיטת הרא״ש, כסות המיועדת ליום וללילה חייבת בציצית גם בלילה (ספרי בפרשת ציצית, וירושלמי קידושין פרק א׳ הלכה ז׳).**
+- **EN** — **According to Rambam, the obligation depends on when the garment is worn. A daytime garment is exempt at night, and a nighttime garment is obligated by day. According to Rosh, the obligation depends on the garment’s designation. A daytime garment is obligated even at night, and a nighttime garment is exempt even by day. On Rosh’s view a garment designated for both day and night is subject to tzitzit even at night (Sifrei on the passage of tzitzit and Yerushalmi Kiddushin 1:7).**
 
 ### טעם הדין / Rationale
 
@@ -3315,8 +3315,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הרא״ש מביא ראיה שהפטור תלוי בייעוד הכסות מכך שהש״ס אומר ״למעט כסות לילה״. הספרי נראה קשה לרמב״ם, אך לדעת המחבר הספרי כשיטת הירושלמי, ואילו הרמב״ם מוכרח לפי הבבלי.
-- **EN** — Rosh argues that the exemption depends on the garment’s intended use because the Gemara speaks of excluding a “night garment.” Sifrei seems to pose a difficulty for Rambam. The author takes Sifrei to follow the Yerushalmi and Rambam’s position to follow necessarily from the Bavli.
+- **HE** — הרא״ש מביא ראיה שהפטור תלוי בייעוד הכסות מכך שהש״ס אומר ״למעט כסות לילה״. הספרי נראה קשה לרמב״ם, אך לדעת בעל ערוך השולחן הספרי כשיטת הירושלמי, ואילו הרמב״ם מוכרח לפי הבבלי.
+- **EN** — Rosh argues that the exemption depends on the garment’s intended use because the Gemara speaks of excluding a “night garment.” Sifrei seems to pose a difficulty for Rambam. The Aruch HaShulchan takes Sifrei to follow the Yerushalmi and Rambam’s position to follow necessarily from the Bavli.
 
 - **HE** — במנחות מ״ג ע״א ר׳ שמעון ממעט כסות לילה מ״וראיתם אותו״, מרבה כסות סומא מ״אשר תכסה בה״ ופוטר נשים. כן הלכה לרי״ף, לתוספות ולשאר הראשונים (עיין בית יוסף). לרבנן, לפי רש״י, כסות סומא חייבת מקל וחומר מכסות לילה, שאחרים רואים את כסות הסומא. לכן ״אשר תכסה בה״ מרבה לרבנן בגד בעל חמש כנפות, ור׳ שמעון מרבה אותו מ״אשר״.
 - **EN** — In Menachot 43a, R. Shimon reads “you shall see it” as excluding a night garment and “with which you cover yourself” as including the garment of a blind person. He exempts women, and Rif, Tosafot, and the other early authorities follow his ruling (see Beit Yosef). According to Rashi, the Sages include the garment of a blind person all the more readily because they obligate even a night garment, and other people can see the blind person’s garment. The Sages therefore use “with which you cover yourself” to include a five-cornered garment, which R. Shimon derives from the word asher.
@@ -3335,8 +3335,8 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף מביא שלרמב״ם הלובש ביום חייב אף בכסות לילה, והלובש בלילה פטור אף בכסות יום. לרא״ש כסות לילה פטורה אף ביום, וכסות יום או יום ולילה חייבת אף בלילה. הרא״ש מכריע שמברכים בלילה על כסות יום ומתקנים את ציציותיה אם נתקלקלו, והיתר כלאים בציצית חל בה גם בלילה.**
-- **EN** — **Beit Yosef records that for Rambam, daytime wear obligates even a night garment and nighttime wear exempts even a day garment. For Rosh, a night garment is exempt even by day, and a garment for day or for both day and night is obligated even at night. Rosh rules that one blesses on a day garment at night and must repair its tzitzit if they become invalid. The allowance for kilayim in tzitzit also applies to it at night.**
+- **HE** — **רבי יוסף קארו מביא בשולחן ערוך את מחלוקת הרמב״ם והרא״ש בסעיף א׳. לרא״ש מברכים בלילה על כסות יום, מתקנים את ציציותיה אם נפסלו, והיתר כלאים בציצית נוהג בה אף בלילה.**
+- **EN** — **Rabbi Yosef Karo records the dispute between Rambam and Rosh set out in se’if 1. Rosh rules that one blesses on a daytime garment at night and must repair its tzitzit if they become invalid. The allowance for kilayim in its tzitzit also applies at night.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -3362,15 +3362,15 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — בית יוסף אוסר לרמב״ם כסות שיש בציציותיה כלאים בלילה, בחול וכל שכן בשבת. הב״ח מנסה ליישב את הרמב״ם עם רבנו תם ולהתיר אף בכלאים בכסות צמר, ולהעמיד את האיסור בכסות פשתן בלבד. המחבר דוחה את דבריו ומכריע כבית יוסף וכדרישה, ומבאר את היקף האיסור בסעיף הבא.
-- **EN** — Beit Yosef reads Rambam as prohibiting wearing a garment with kilayim in its tzitzit at night, on a weekday and all the more so on Shabbat. Bach tries to reconcile Rambam with Rabbeinu Tam by permitting even kilayim in a wool garment and restricting the prohibition to a linen garment. The author finds that reading strained and follows Beit Yosef and Derishah, with the scope of the prohibition clarified in the next se’if.
+- **HE** — בית יוסף אוסר לרמב״ם כסות שיש בציציותיה כלאים בלילה, בחול וכל שכן בשבת. הב״ח מנסה ליישב את הרמב״ם עם רבנו תם ולהתיר אף בכלאים בכסות צמר, ולהעמיד את האיסור בכסות פשתן בלבד. בעל ערוך השולחן דוחה את קריאת הב״ח, ונוקט כבית יוסף וכדרישה שעצם ההגבלה נוהגת גם בכסות צמר, ומבאר את היקף האיסור בסעיף הבא.
+- **EN** — Beit Yosef reads Rambam as prohibiting wearing a garment with kilayim in its tzitzit at night, on a weekday and all the more so on Shabbat. Bach tries to reconcile Rambam with Rabbeinu Tam by permitting even kilayim in a wool garment and restricting the prohibition to a linen garment. The Aruch HaShulchan rejects that reading of Rambam and agrees with Beit Yosef and Derishah that the restriction also applies to wool garments, with the scope of the prohibition clarified in the next se’if.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר, אף לרמב״ם, הלובש ביום בגד שציציותיו כלאים רשאי להמשיך ללובשו גם בלילה. אם פשטו, אסור לחזור וללובשו בלילה.**
-- **EN** — **According to the author, even on Rambam’s view, one who is wearing a garment with kilayim in its tzitzit during the day may keep wearing it after nightfall. Once it has been removed, one may not put it back on at night.**
+- **HE** — **לפי הצעת בעל ערוך השולחן, אף לרמב״ם, הלובש ביום בגד שציציותיו כלאים רשאי להמשיך ללובשו גם בלילה. אם פשטו, אסור לחזור וללובשו בלילה.**
+- **EN** — **On the Aruch HaShulchan’s proposed reading of Rambam, one who is wearing a garment with kilayim in its tzitzit during the day may keep wearing it after nightfall. Once it has been removed, one may not put it back on at night.**
 
 ### טעם הדין / Rationale
 
@@ -3387,12 +3387,12 @@
 ### הלכה למעשה / Halacha L’Ma’aseh
 
 - **HE** — **למעשה חוששים לשתי השיטות. הרמ״א (סעיף א׳) פוסק שספק ברכות להקל, ולכן מברכים על טלית רק כשלובשה ביום והיא מיוחדת ליום. לאחר תפילת ערבית אין מברכים עליה, אף שעדיין יום. בליל יום הכיפורים יתעטף מבעוד יום ויברך.**
-- **EN** — **In practice, both views are taken into account. Rema (se’if 1) rules that when a blessing is in doubt, one is lenient and omits it. A blessing requires wearing a daytime-only tallit by day. After praying Ma’ariv, one omits the blessing even if it is still daylight. For the night of Yom Kippur, put on the tallit while it is still day and recite the blessing.**
+- **EN** — **In practice, both views are taken into account. Rema (se’if 1) rules that when a blessing is in doubt, one is lenient and omits it. Recite the blessing when putting the tallit on by day if it is designated for daytime wear. After praying Ma’ariv, one omits the blessing even if it is still daylight. For the night of Yom Kippur, put on the tallit while it is still day and recite the blessing.**
 
 ### טעם הדין / Rationale
 
 - **HE** — ביום הכיפורים אנו דומים למלאכים (ב״ח). אין אומרים שלוש עשרה מידות בלי עטיפה (מגן אברהם), שכביכול ה׳ נתעטף כשליח ציבור כשאמר אותן למשה (ראש השנה י״ז ע״ב). מכאן שכל שליח ציבור העובר לפני התיבה צריך להתעטף בציצית.
-- **EN** — On Yom Kippur we resemble angels (Bach). One must wear a tallit to recite the Thirteen Attributes (Magen Avraham), since Hashem is described as wrapping Himself like a prayer leader when reciting them to Moshe (Rosh Hashanah 17b). The author derives from this that every prayer leader must wear a tallit when leading the service.
+- **EN** — On Yom Kippur the people of Israel resemble angels (Bach). One must wear a tallit to recite the Thirteen Attributes (Magen Avraham), since Hashem is described as wrapping Himself like a prayer leader when reciting them to Moshe (Rosh Hashanah 17b). The author derives from this that every prayer leader must wear a tallit when leading the service.
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -3406,21 +3406,21 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בית יוסף (סעיף ב׳) פוסק שאין מטילים ציצית בסדינים אף כשישנים בהם בבוקר. להלכה, סדין העשוי למצעים בלבד פטור, גם כשמכסה בו את גופו ביום. סדין שלובשים או מתעטפים בו נידון ככסות.**
-- **EN** — **Beit Yosef (se’if 2) rules that one does not attach tzitzit to bedsheets even when one sleeps in them in the morning. In practice, a sheet made only for bedding is exempt even if it covers the body during the day. A sheet worn or wrapped around the body as clothing is treated as a garment.**
+- **HE** — **רבי יוסף קארו פוסק בשולחן ערוך (סעיף ב׳) שאין מטילים ציצית בסדינים אף כשישנים בהם בבוקר. להלכה, סדין העשוי למצעים בלבד פטור, גם כשמכסה בו את גופו ביום. סדין שלובשים או מתעטפים בו נידון ככסות.**
+- **EN** — **Rabbi Yosef Karo rules in the Shulchan Aruch (se’if 2) that one does not attach tzitzit to bedsheets even when one sleeps in them in the morning. In practice, a sheet made only for bedding is exempt even if it covers the body during the day. A sheet worn or wrapped around the body as clothing is treated as a garment.**
 
 ### טעם הדין / Rationale
 
-- **HE** — מדברי בית יוסף משמע שהסדינים פטורים מפני שעיקרם ללילה, ולולא כן אף כיסוי בשינה היה מחויב. מכאן תמהו על המנהג לפי הרמב״ם, שכסות לילה חייבת ביום, והרי יש שמתכסים בסדינים בשינת יום.
-- **EN** — Beit Yosef’s wording suggests that the sheets are exempt because their primary use is at night and would otherwise be subject to tzitzit even as sleep coverings. This raised a question about the custom on Rambam’s view, since a night garment is obligated when used by day and people sometimes sleep under sheets in the daytime.
+- **HE** — מדברי רבי יוסף קארו משמע שהסדינים פטורים מפני שעיקרם ללילה, ולולא כן אף כיסוי בשינה היה מחויב. מכאן תמהו על המנהג לפי הרמב״ם, שכסות לילה חייבת ביום, והרי יש שמתכסים בסדינים בשינת יום.
+- **EN** — Rabbi Yosef Karo’s wording suggests that the sheets are exempt because their primary use is at night and would otherwise be subject to tzitzit even as sleep coverings. This raised a question about the custom on Rambam’s view, since a night garment is obligated when used by day and people sometimes sleep under sheets in the daytime.
 
-- **HE** — יש מפרשים ״כסות״ בספרי כממעט סדין של מיטה (מגן אברהם ס״ק ג׳). ״אשר תכסה בה״ הוא כיסוי דרך מלבוש, כשלובשים את הבגד או מתעטפים בו, ובזמן הגמרא היו מתעטפים בסדינים (שבת כ״ה ע״ב). כך עיקר לדעת המחבר.
-- **EN** — Some understand the Sifrei’s use of “garment” as excluding a bedsheet (Magen Avraham, subpar. 3). “With which you cover yourself” means covering the body with something worn or wrapped as clothing. In the Talmudic period people did wrap themselves in sheets (Shabbat 25b). The author accepts this distinction as the ruling.
+- **HE** — עיקר כדורשים ״כסות״ למעט סדין של מיטה (מגן אברהם סק״ג), ו״אשר תכסה בה״ לכיסוי דרך לבישה או עיטוף, כדרך שנתעטפו בסדין בזמן הגמרא (שבת כ״ה ע״ב).
+- **EN** — The Aruch HaShulchan adopts the reading that “garment” in Sifrei excludes a bedsheet (Magen Avraham, subpar. 3). “With which you cover yourself” concerns wearing the fabric or wrapping in it, as people did with sheets in Talmudic times (Shabbat 25b).
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
 - **HE** — המגן אברהם מדייק מתוספות במנחות מ״א ע״א שאין לחלק בין הצעה ללבישה, ולכן אף הצעה מחייבת. המחבר דוחה דיוק זה ומפרש שתוספות והספרי שהביאו עוסקים בבגד שלובשים, שחייב בציצית אף בשעת הצעה ואז הותר בו כלאיים. סדין המיועד להצעה בלבד פטור.
-- **EN** — Magen Avraham infers from Tosafot (Menachot 41a) that spreading a cloth as bedding and wearing it are treated alike, so bedding use can also require tzitzit. The author reads Tosafot and the Sifrei they cite as discussing a wearable garment, which remains subject to tzitzit and is permitted in mixed wool and linen even when spread as bedding. A sheet meant only for bedding is exempt.
+- **EN** — Magen Avraham infers from Tosafot (Menachot 41a) that spreading a cloth as bedding and wearing it are treated alike, so bedding use can also require tzitzit. The author reads Tosafot and the Sifrei they cite as discussing a wearable garment, which remains subject to tzitzit and for which the Torah’s allowance for kilayim in tzitzit therefore also applies when spread as bedding. A sheet meant only for bedding is exempt.
 
 ## סעיף 9 / Se’if 9
 
@@ -3436,8 +3436,8 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הלובש קודם עלות השחר, כגון בימי הסליחות או בקימה מוקדמת בחורף, לובש בלי ברכה. כשיאיר היום ימשמש בציצית ויברך, או שיכוון לפטור את הטלית הקטן בברכת הטלית הגדול, כמנהגנו (סימן ח׳ סעיף ט״ז).
-- **EN** — If putting it on before dawn, as during Selichot or when rising early in winter, omit the blessing at first. Once it is light, handle the tzitzit and bless, or intend for the blessing on the tallit gadol to cover the tallit katan, as in the author’s community (Siman 8, se’if 16).
+- **HE** — הלובש קודם עלות השחר, כגון בימי הסליחות או בקימה מוקדמת בחורף, לובש בלי ברכה. כשיאיר היום ימשמש בציצית ויברך, ובלבד שהגיע זמן הברכה, או שיכוון לפטור את הטלית הקטן בברכת הטלית הגדול, כמנהגנו (סימן ח׳ סעיף ט״ז).
+- **EN** — If putting it on before dawn, as during Selichot or when rising early in winter, omit the blessing at first. Once there is enough light for the blessing, touch the tzitzit and bless, or intend for the blessing on the tallit gadol to cover the tallit katan, as in the author’s community (Siman 8, se’if 16).
 
 # Orach Chaim — סימן 19
 
