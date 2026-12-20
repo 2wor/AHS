@@ -63920,3 +63920,184 @@
 
 - **HE** — לעיסה זו כריח בעלמא, שאין בה לחלוחית מים.
 - **EN** — Such chewing resembles smelling a spice, as it does not supply liquid.
+
+# Orach Chaim — סימן 568
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום המיוחד לתענית, כגון תענית ציבור, תענית חלום, יארצייט שנוהג בו, ערב ראש חודש, בה״ב ועשרת ימי תשובה, אכל אפילו הרבה בשוגג או במזיד, מתענה ומשלים ואינו מחליפו ביום אחר.**
+- **EN** — **On a day already designated for fasting, such as a communal or bad-dream fast, a yahrzeit one regularly observes, Erev Rosh Chodesh, the post-festival fasts or the Ten Days of Repentance, one who ate even a substantial amount, inadvertently or deliberately, continues fasting through the end and cannot substitute another day.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נדר יום או יומיים סתם, וביום שהתחיל שכח ואכל כזית בכדי אכילת פרס או שתה רביעית או מלא לוגמיו, איבד תעניתו ורשאי לאכול, וחייב לצום יום אחר. וכן בשני ימים שקיבל רצופים עם הלילה ואכל בלילה, מתענה אחרים תחתיהם.**
+- **EN** — **If one vowed one or two unspecified days and inadvertently ate a kezayis within the time for eating a peras, or drank a revi’is or a cheekful, the fast is lost. One may eat and must fast on another day. Likewise, if one accepted two consecutive days including the intervening night and ate that night, one must fast other days instead.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ייחד יום, כגון שאמר במנחה ״למחר״ או ״יום פלוני״, ואכל בשוגג או במזיד, משלים ואין תשלומין לרוב הפוסקים. לראב״ד ב״יום זה״ יכול להשלים בו או להחליפו, וביום סתם חייב לצום אחר.**
+- **EN** — **If one designated a day, such as by saying at Minchah “tomorrow” or naming a date, and ate inadvertently or deliberately, most authorities require completing the day without a make-up fast. Raavad allows completing or replacing a designated day, but requires a replacement for an unspecified day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מביא מחמירים להשלים וגם לצום יום אחר. המחבר רואה מקום לצום נוסף לכפרה אף בצום קבוע כשאכל במזיד, ולא בשוגג.
+- **EN** — Rema cites the stringent practice of completing the present fast and also fasting another day. The author considers an additional fast appropriate as atonement even after breaking a fixed fast deliberately, but not inadvertently.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנדר על מספר ימים בלי לייחדם, רשאי ללוות תענית שכבר התחיל ולאכול מחמת סעודת מצוה, כבוד אדם חשוב או צער, ופורע ביום אחר. אף קבלה במנחה אינה קובעת יום כשאמר ״יום אחד״. לרוב הפוסקים אין מחליפים ״למחר״ או יום פלוני, יארצייט, צום ציבור קבוע, תענית חלום או שני וחמישי לכל השנה.**
+- **EN** — **With a vow to fast an unspecified number of days, one may interrupt a fast already underway for a mitzvah meal, to honor a distinguished person, or because of distress, and fast another day instead. Accepting “one day” at Minchah does not designate a date. Most authorities do not permit substitution for “tomorrow” or a specified date, a yahrzeit, a fixed communal fast, a bad-dream fast or a year of Monday and Thursday fasts.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לראב״ד אפשר ללוות גם יום שייחד, ואין הלכה כן. קיבל שני וחמישי לחצי שנה בלי ״שנה זו״, יכול ללוות. נדר מספר תעניות סתם, רשאי לדחות לימי החורף או לפרוע יום ארוך בקצר. יש מגבילים דחייה לזמן קצר מחשש מיתה, והמחבר אינו מוצא כן בפוסקים.
+- **EN** — Raavad permits replacing even a designated day, but his view does not govern. One who accepts Mondays and Thursdays for half a year without saying “this year” may substitute days. If one vowed a number of unspecified fasts, one may defer them to winter or substitute a short day for a long one. Some allow only a brief postponement for fear of death, a limit the author does not find in the authorities.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א במנהג בה״ב או עשרת ימי תשובה מותר לאכול בברית מילה בלי התרה, כשאוכל שם ולא כששלחו לביתו. אם קיבל במנחה צריך להתענות, ועיין בביאור סעיף ז.**
+- **EN** — **Rema allows one observing the post-festival or Ten Days of Repentance fasts by custom to eat at a bris without annulment, when attending in person rather than receiving food at home. If the fast was accepted at Minchah one must fast, subject to the explanation in se’if 7.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שבצער רב או באונס פודה בממון תענית שקיבל כתענית בעלמא. קיבל בלשון נדר, מקיים.
+- **EN** — Some allow redeeming an ordinary fast with money in great distress or other compulsion. If it was accepted using vow language, one must observe it.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתענית ציבור קבועה או גזירת ציבור אין אוכלים בסעודת מצוה. בצום מנהג של חלק מן העם, כגון בה״ב, עשרת ימי תשובה, ערב ראש חודש ויארצייט, אוכלים בברית, פדיון הבן בזמנו או סיום בלי התרה, שעל דעת כן לא נהגו. בפדיון שלא בזמנו יערכו הסעודה בלילה.**
+- **EN** — **Eating at a mitzvah meal is forbidden on a fixed public fast or one imposed by the community. On a customary fast kept by some people, such as the post-festival fasts, Ten Days of Repentance, Erev Rosh Chodesh or a yahrzeit, one may eat at a bris, timely pidyon haben or siyum without annulment because the custom was accepted with that limitation. When a pidyon haben is late, hold the meal at night.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו רואה צורך לצום מקצת היום או להחליף יום כשידע מראש על הברית. נהגו להתיר אף למוזמן שאינו שייך למצוה, ותמה על היתר סעודת מריעות או סעודה שתלמיד חכם שרוי בה.
+- **EN** — The author sees no need to fast part of the day or substitute another day if the bris was known in advance. The custom permits even an invited guest with no personal connection to the mitzvah. He questions extending this to a social meal or a meal merely attended by a Torah scholar.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר סעודת מצוה כשמזמינים לאכול שם, ולא במנות ששולחים לביתו. עניית אמן על ברכת בה״ב אינה קבלה מחייבת, ואף קבלת בה״ב במנחה היא על דעת המנהג. תענית אחרת שקיבל בפירוש במנחה אין מפסיקים לסעודת מצוה.**
+- **EN** — **The mitzvah-meal permission applies to someone invited to eat there, and does not extend to portions sent home. Answering amen to the post-festival fast blessing is not binding acceptance, and even acceptance of those fasts at Minchah follows the custom’s terms. A different fast expressly accepted at Minchah is not interrupted for a mitzvah meal.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתירים פדיון בממון בצער רב או אונס בקבלת תענית רגילה, אבל לא כשאמר לשון נדר אף בלא איסור חפצא. שיעור הפדיון בסוף סימן שלד.
+- **EN** — Some allow monetary redemption for great distress or compulsion after ordinary fast acceptance, with no such permission where vow language was used even without forbidding the object itself. For the amount see the end of Siman 334.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מתירים נדר קודם שיחול אפילו בדיעבד. בנדר להתענות ממתינים ליום הראשון, כגון יום שני, ערב ראש חודש, יום ראשון של סליחות הנחשב בכלל עשרת ימי תשובה, או שני ראשון של בה״ב.**
+- **EN** — **A vow cannot be annulled before it takes effect, even after an attempted annulment. For a vow to fast, wait until the first applicable day, such as Monday, Erev Rosh Chodesh, the first day of Selichos counted with the Ten Days of Repentance, or the first Monday of the post-festival fasts.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שכח ובירך על פרי בתענית, יסיים ״למדני חוקיך״. אכל או שתה בחושבו שעוד לילה ונודע לו שעלה השחר, יפלוט מה שבפיו.
+- **EN** — If one forgot the fast and began a blessing on fruit, finish with “lamdeini chukecha.” If one was eating or drinking believing it was still night and learned dawn had passed, spit out what is in the mouth.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — הקדמונים השוו שני ימים ושני לילות רצופים לארבעים ימים מפוזרים לענין תשובת המשקל בלבד, ולא לקיום נדר. יש מצריכים שלושה בבריא ושניים בחלש.
+- **EN** — Earlier authorities compared two consecutive days and nights to forty separate days for penitential fasting only. Some require three consecutive days for a healthy person and two for a weak person.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עדיפים ימים מפוזרים כדי שתהא הכנעה תמידית. בזמננו לא שמענו על שני ימים רצופים בלי אכילה בלילה מפני החולשה.
+- **EN** — Separate days are preferable to sustain contrition. Because of physical weakness, the author had not heard of two consecutive days being observed without eating during the intervening night.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נדר ארבעים ימי צום מקיים כולם, אף לראב״ד, ואין מחליפם בשני ימים או שלושה רצופים. כל שכן אם קיבל ארבעים שלפני יום הכיפורים, אחר ט״ו באב חוץ משבת וראש חודש, שאינו לוה אף בלשון תענית.**
+- **EN** — **One who vowed forty fast days must keep all forty even according to Raavad and may not replace them with two or three consecutive days. All the more, a person who accepted the forty fast days preceding Yom Kippur, beginning after 15 Av and excluding Shabbos and Rosh Chodesh, cannot substitute for them even if the wording was only that of fast acceptance.**
+
+### טעם הדין / Rationale
+
+- **HE** — החלפת יום משום צער נאמרה כשאפשר למנוע את הצער. ארבעים שלפני יום הכיפורים לזכר עליית משה לסיני הם ימים מסוימים.
+- **EN** — Substitution on grounds of distress applies when it can avert the distress. The forty days before Yom Kippur commemorate Moshe’s ascent of Sinai and are specific days.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתענה תענית חלום בשבת, יום טוב, חול המועד, ראש חודש, חנוכה, פורים או ערב יום הכיפורים, מתענה שוב לכפר על הצום ביום זה. בט״ו באב, ט״ו בשבט, אסרו חג, ל״ג בעומר ושלושת ימי הגבלה אין מתענה שנית.**
+- **EN** — **One who observes a bad-dream fast on Shabbos, Yom Tov, Chol Hamoed, Rosh Chodesh, Chanukah, Purim or Erev Yom Kippur fasts again to atone for fasting that day. No second fast is needed for 15 Av, 15 Shevat, Isru Chag, Lag Ba’Omer or the three preparatory days before Shavuos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש פוטרים גם בראש חודש ניסן ובראש חודש אב, שיש אומרים שמצוה להתענות בהם.
+- **EN** — Some also exempt Rosh Chodesh Nisan and Rosh Chodesh Av because some authorities deem fasting on those dates a mitzvah.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחוץ לארץ רק תשעה באב כתענית ציבור לחומריה, כגון הפסק מבעוד יום ואיסור מלאכה. קבלת תענית סתם אינה מחייבת חומרות אלו, וטוב לומר ״הריני בתענית יחיד למחר״. אמר ״תענית ציבור״, מפסיק מבעוד יום עד שיתיר נדרו.**
+- **EN** — **Outside Eretz Yisrael, only Tishah B’Av is treated as a public fast for its stringencies, such as beginning before nightfall and restricting work. Ordinary acceptance carries none of those stringencies, and one should preferably say “I accept an individual fast for tomorrow.” If one says “public fast,” it begins before nightfall unless the vow is annulled.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במיתת אב או אם באדר סתם, המחבר בשולחן ערוך פסק להתענות בשנה מעוברת באדר שני. להלכה נוהגים כרמ״א באדר ראשון, כדעת רוב הפוסקים, ואם מת באדר שני בשנה מעוברת מתענים בשני.**
+- **EN** — **For a parent who died in Adar of an ordinary year, Shulchan Aruch places the anniversary fast in Adar II in a leap year. In practice the custom follows Rema and most authorities to fast in Adar I, or in Adar II if the death occurred then in a leap year.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים בשניהם. לדעת המחבר מנהג זה אינו נדרש, אבל מי שכבר התחיל בו צריך התרה.
+- **EN** — Some observe both months as a stringency. The author sees no need for this custom, but one who has already adopted it needs annulment to stop.
+
+## סעיף 14 / Se’if 14
+
+### טעם הדין / Rationale
+
+- **HE** — הגר״א סובר להתענות בשני האדרים מכוח מצוות הנוהגות בשניהם. המחבר מחלק שיארצייט מנהג, וכיון שי״ב חודש למת באדר פשוט כלים באדר ראשון והקדיש נפסק בשבט, העיקר כרמ״א באדר ראשון בלבד.
+- **EN** — The Gra favors fasting in both Adars on the basis of mitzvos that apply in both. The author treats yahrzeit as a custom. For someone who died in Adar of an ordinary year, twelve months end in Adar I and Kaddish stops in Shevat, so the author follows Rema in observing Adar I alone.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יארצייט ביום המיתה, לא ביום הקבורה אף בשנה הראשונה. בשבת, ראש חודש ושאר ימים שאין בהם תחנון אין מתענים כלל כמנהג, ויש אומרים שדוחים משבת או ראש חודש למחר.**
+- **EN** — **Yahrzeit follows the day of death rather than burial, even in the first year. The custom is to omit the fast on Shabbos, Rosh Chodesh and other days without Tachanun. Some postpone a Shabbos or Rosh Chodesh occurrence to the next day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחודש משתנה הולכים אחר שם היום: מת בראש חודש של יום אחד, ולשנה הבאה שני ימים, יארצייט בשני. מת בראשון ולשנה הבאה רק יום אחד, קובע בראש חודש, לא בערבו. מת ביום ראשון של ראש חודש אדר שני, ובשנה פשוטה קובע בראשון של ראש חודש אדר.
+- **EN** — When the calendar changes, follow the name of the date. A death on a one-day Rosh Chodesh corresponds to the second day of a two-day Rosh Chodesh. A death on the first of two days corresponds to Rosh Chodesh itself when there is only one day, rather than its eve. A death on the first day of Rosh Chodesh Adar II corresponds to the first day of Rosh Chodesh Adar in an ordinary year.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נדר ללכת לקברי צדיקים ואחר זמן נשכר לאותו מקום, יוצא בהליכה זו. אם נדר להוציא סכום על הנסיעה, יתנו לצדקה.**
+- **EN** — **One who vowed to visit graves of tzaddikim and was later hired to travel to that place fulfills the visit through the trip. A sum pledged toward the trip must be given to charity if it was not spent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תענית חובה עולה למנין ימים רצופים שנדר לצום, וכן לתענית חלום או לתענית כפרתה. בשני נדרים אין אחד עולה לחבירו.
+- **EN** — An obligatory fast counts toward a vow to fast consecutive days, and can coincide with a bad-dream fast or its atonement fast. One vow does not discharge another.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתענה על צרה, חלום או עם הציבור, ימנע מעידונים, קלות ראש, שמחה יתירה, כעס ומריבה, ויהא דואג ומתאונן.**
+- **EN** — **One fasting over distress, a dream or with the community should avoid indulgence, frivolity, merriment, anger and quarrels, and remain somber and contrite.**
