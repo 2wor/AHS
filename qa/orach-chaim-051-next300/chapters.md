@@ -157,3 +157,9 @@ Distinguished the Mishnah’s two procedures and Rashi’s interpretation from t
 8 reviewed. 8 revised. Hebrew 287 → 383 words against 1120 source words. English 453 → 579.
 
 Checked obligation and voluntary practice across women, children, and grooms, including the historical reversal for the groom. Distinguished each duty’s scope, active mitzvot, public needs and already-started occupations. Checked the author’s Rambam–Ra’avad reconciliation against the time limit and linked the relevant Tur citation.
+
+## Siman 71
+
+4 reviewed. 3 revised. Hebrew 184 → 216 words against 511 source words. English 263 → 305.
+
+Reconciled weekday, Shabbat, and festival exemptions and the transition at burial. Distinguished the onen’s obligations from those of a guard or digger, and the separate limits on recitation near a body or grave.

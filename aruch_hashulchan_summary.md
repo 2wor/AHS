@@ -9722,22 +9722,22 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אונן על מת שחייב להתאבל עליו פטור משמע ותפילה אף שאין הקבורה מוטלת עליו, ואינו רשאי להחמיר. לבית יוסף כשיש מטפל אחר אין מוחים אם קורא, ולרמ״א וגדולי האחרונים מוחים גם אז, וכן הלכה (יורה דעה שמ״א:י׳).**
-- **EN** — **An onen for someone he must mourn is exempt from Shema and prayer even when not personally responsible for burial, and may not choose to recite. Beit Yosef would not stop him if someone else handles burial. Rema and leading later authorities prohibit it even then, and that is the practical ruling (Yoreh De’ah 341:10).**
+- **HE** — **אונן על מת שחייב להתאבל עליו פטור משמע ותפילה אף שאין הקבורה מוטלת עליו, ואינו רשאי להחמיר. לרבי יוסף קארו אין מוחים אם מישהו אחר מטפל בקבורה. בעל ערוך השולחן מבאר שהרמ״א מפנה לדין שמוחים גם אז, וכן הכריעו האחרונים, וכן הלכה (יורה דעה שמ״א:י׳).**
+- **EN** — **An onen for someone he must mourn is exempt from Shema and prayer even when not personally responsible for burial, and may not choose to recite. Rabbi Yosef Karo would not stop him if someone else attends to burial. The Aruch HaShulchan understands Rema’s cross-reference to prohibit recitation even then, as leading later authorities rule, and that is the practical ruling (Yoreh De’ah 341:10).**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **משמתחילים לתת עפר על המת קורא שמע ומתפלל, ותפילת שחרית רק עד חצות. ברכות השחר פטור כי היה אונן בזמנן, אבל מברך ברכות התורה ושלוש ברכות שלא עשני במשך היום. ביום ראשון אינו מניח תפילין (סימן ל״ח). קדיש אחר קבורה, ויש מתיר לבן על אביו אף לפני קבורה, ויש חולקים.**
-- **EN** — **Once earth is placed on the deceased, recite Shema and pray, with Shacharit only until midday. The morning blessings were missed while exempt, but recite the Torah blessings and the three SheLo Asani blessings during the day. No tefillin on the first day of mourning (Siman 38). Kaddish begins after burial. Some permit a son to say it for his father before burial; others disagree.**
+- **HE** — **משמתחילים לתת עפר על המת, כמנהג מהרי״ל, קורא שמע ומתפלל, ותפילת שחרית רק עד חצות. ברכות השחר פטור כי היה אונן בזמנן, אבל מברך ברכות התורה ושלוש ברכות שלא עשני במשך היום. ביום ראשון אינו מניח תפילין (סימן ל״ח). קדיש אחר קבורה, והט״ז מתיר לבן על אביו אף לפני הקבורה. נקודות הכסף חולק.**
+- **EN** — **As soon as they begin placing earth on the deceased, as Maharil did, recite Shema and pray, with Shacharit only until midday. The morning blessings were missed while exempt, but recite the Torah blessings and the three SheLo Asani blessings during the day. No tefillin on the first day of mourning (Siman 38). Kaddish begins after burial. Taz permits a son to say it for his father before burial, and Nekudot HaKesef disagrees.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בשבת האונן חייב במצוות. אם מחשיך על התחום לצורכי קבורה, אנינות חלה אז אף מבעוד יום. בלא כן חייב עד הלילה, ולמחבר פטור תמיד מערבית של מוצאי שבת, שלא כמפרשים אחרים. יום טוב שני כחול. בראשון נוהגת אנינות אם ירצה לקבור בידי נכרי, ואם לאו אינה נוהגת.**
-- **EN** — **On Shabbat an onen remains obligated. If he waits at the boundary for nightfall to arrange burial, aninut applies then even while it is day. Otherwise he remains obligated until night. The author exempts him from Saturday night Maariv in either case, against other readings. The second festival day is like a weekday. On the first, aninut applies if he intends to have burial done by non-Jews.**
+- **HE** — **בשבת האונן חייב במצוות. אם מחשיך על התחום לצורכי קבורה, אנינות חלה אז אף מבעוד יום. בלא כן חייב עד הלילה, בעל ערוך השולחן מבאר שלשון השולחן ערוך עוסקת בסוף יום השבת, ובמערבית של מוצאי שבת הוא פטור בכל מקרה. יש מפרשים המחייבים מערבית אם לא החשיך על התחום, והוא תמה עליהם. יום טוב שני כחול. בראשון נוהגת אנינות אם ירצה לקבור בידי נכרי, ואם לאו אינה נוהגת.**
+- **EN** — **On Shabbat an onen remains obligated. If he waits at the boundary for nightfall to arrange burial, aninut applies then even while it is day. Otherwise he remains obligated until night. The Aruch HaShulchan reads Shulchan Aruch as addressing the end of Shabbat day. In either case, the onen is exempt from Saturday-night Maariv. He challenges the commentators who require Maariv when the onen did not wait at the boundary. The second festival day is like a weekday. On the first, aninut applies if he intends to have burial done by non-Jews.**
 
 ## סעיף 4 / Se’if 4
 
