@@ -9664,57 +9664,57 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **נשים ועבדים פטורים משמע וברכותיה שהזמן גרמן. תפילה חובה לפי שהיא רחמים, וברכת הלבנה פטורה. הרוצות קוראות ומברכות כמנהג, ותבוא עליהן ברכה. ברכות השחר חובה, וברוך שאמר וישתבח אינן חובה ורשאיות לאומרן.**
-- **EN** — **Women and slaves are exempt from Shema and its blessings as time-bound. Prayer is obligatory as a plea for mercy, and the moon blessing is exempt. Women may choose to read Shema with blessings, as is customary and praiseworthy. The morning blessings are obligatory. Baruch She’amar and Yishtabach are optional.**
+- **HE** — **נשים ועבדים פטורים משמע וברכותיה שהזמן גרמן. נשים חייבות בתפילה שהיא בקשת רחמים, ופטורות מברכת הלבנה. הרוצות קוראות שמע ומברכות מרצונן, כסוכה ולולב. בעל ערוך השולחן משבח את הנשים בקהילתו שנהגו כך. ברכות השחר חובה, וברוך שאמר וישתבח אינן חובה ורשאיות לאומרן.**
+- **EN** — **Women and slaves are exempt from Shema and its blessings as time-bound. Women are obligated in prayer as a plea for mercy and exempt from the moon blessing. They may choose to read Shema with blessings, as with sukkah and lulav. The Aruch HaShulchan commends women in his community who did so. The morning blessings are obligatory. Baruch She’amar and Yishtabach are optional.**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **נשים חייבות בייחוד ה׳, באהבתו ובקידוש שמו כאנשים, אלא שאין חיוב דווקא בפסוקי שמע או בזמנה. אוהל מועד מצריך פסוק ראשון, ולמחבר כדברי השולחן ערוך נכון ללמדן לאומרו לקבלת מלכות שמים.**
-- **EN** — **Women are equally obligated to affirm Hashem’s oneness, love Him, and sanctify His Name. These duties do not require the particular Shema verses at their fixed time. Ohel Mo’ed requires the first verse, while the author follows Shulchan Aruch in recommending that they learn to recite it to accept divine sovereignty.**
+- **HE** — **נשים חייבות בייחוד ה׳, באהבתו ובקידוש שמו כאנשים, אלא שאין חיוב דווקא בפסוקי שמע או בזמנה. רבי יוסף קארו מביא בבית יוסף את אוהל מועד, המחייב בפסוק הראשון. בעל ערוך השולחן מסביר שהחובה היא לייחד את ה׳ ולאהבו, ואין חובה לקרוא את הפסוק. לכן נכון ללמדן לאומרו לקבלת מלכות שמים, כדברי השולחן ערוך.**
+- **EN** — **Women are equally obligated to affirm Hashem’s oneness, love Him, and sanctify His Name. These duties do not require the particular Shema verses at their fixed time. Rabbi Yosef Karo cites Ohel Mo’ed in the Beit Yosef as requiring the first verse. The Aruch HaShulchan distinguishes the obligation to affirm Hashem’s oneness and love Him from any obligation to say the verse. He therefore follows Shulchan Aruch in recommending that they learn the verse to accept divine sovereignty.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרבנו תם קטן פטור רק קודם חינוך. לרש״י אף לאחר חינוך, שאינו אצל אביו בערב וישן בבוקר. נכון לנהוג כרבנו תם ולחנכם לתפילה בכל יום.**
-- **EN** — **Rabbeinu Tam exempts a minor only before the age of training. Rashi exempts even later because the child is away from his father at night and asleep in the morning. Follow Rabbeinu Tam and train children in daily prayer.**
+- **HE** — **לרבנו תם קטן פטור רק קודם חינוך. לרש״י אף לאחר חינוך, שאינו אצל אביו בערב וישן בבוקר. ראוי לנהוג כרבנו תם, ובקהילת בעל ערוך השולחן הדריכו את הקטנים גם להתפלל בכל יום.**
+- **EN** — **Rabbeinu Tam exempts a minor only before the age of training. Rashi exempts even later because the child is away from his father at night and asleep in the morning. It is preferable to follow Rabbeinu Tam. The Aruch HaShulchan’s community also taught children to pray daily.**
 
 ## סעיף 4 / Se’if 4
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — מגן אברהם מחייב נשים בזכירת יציאת מצרים מפני שנוהגת יום ולילה, ומחייב אמת ויציב וסמיכת גאולה לתפילה. שאגת אריה פוטר, שיום ולילה שני חיובים זה אחר זה. המחבר מסכים, שלחולקים על בן זומא אין חיוב לילה כלל, והזכירה כלולה בפרשת ציצית ושמע שמהן פטורות.
-- **EN** — Magen Avraham obligates women in remembrance of the Exodus since it applies day and night, hence Emet VeYatziv and joining redemption to prayer. Sha’agat Aryeh exempts because there are separate daytime and nighttime obligations. The author agrees, noting that Ben Zoma’s opponents require no nighttime remembrance and that it is included in tzitzit and Shema, from which women are exempt.
+- **HE** — מגן אברהם מחייב נשים בזכירת יציאת מצרים מפני שנוהגת יום ולילה, ומחייב אמת ויציב וסמיכת גאולה לתפילה. שאגת אריה פוטר, שזכירת יום אינה עולה לזכירת לילה ולהפך. בעל ערוך השולחן מסכים: אילו לבן זומא נשים היו חייבות ולחולקים עליו פטורות, היה התלמוד מציין זאת. גם הפטור משמע נאמר בסתם, אף שזכירת יציאת מצרים כלולה בפרשת ציצית שבשמע.
+- **EN** — Magen Avraham obligates women in remembrance of the Exodus since it applies day and night, hence Emet VeYatziv and joining redemption to prayer. Sha’agat Aryeh exempts because the daytime remembrance cannot fulfill the nighttime duty, or the reverse. The Aruch HaShulchan argues that the Talmud would have identified a difference if Ben Zoma obligated women while his opponents exempted them. The exemption from Shema is also stated without qualification even though its tzitzit passage includes the Exodus.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בזמן חז״ל חתן בתולה פטור מטרדת מצוה, ובכונס אלמנה או בטרדת רשות כגון טביעת ספינתו חייב. טרם בעל, הפטור שלושה לילות, ויש אומרים ארבעה עם יום החופה או מחמת הכנות. נחלקו בשחרית ובאם רשאי לקרוא מרצונו. בזמננו שאין מכוונים כבעבר, חתן חייב, ואסור להימנע משום יוהרא.**
-- **EN** — **In Talmudic times a groom marrying a virgin was exempt due to the mitzvah-related preoccupation. One marrying a widow, or distracted by a personal loss such as a shipwreck, remained obligated. If the marriage was not consummated, the exemption lasted three nights, or four on some readings including the wedding day or preparations. Authorities differ on morning Shema and voluntary recitation. In the author’s time ordinary concentration was lower, so a groom must recite, and abstention would be presumptuous.**
+- **HE** — **בזמן חז״ל חתן בתולה פטור מטרדת מצוה, ובכונס אלמנה או בטרדת רשות כגון טביעת ספינתו חייב. טרם בעל, הפטור שלושה לילות. הטור מביא דעה של ארבעה, וביארו שהפטור שלושה ימים מלבד יום החופה, או שגם הכנה לנישואין בכלל העסק במצוה. נחלקו אם הפטור גם בשחרית. הרא״ש אוסר לקרוא מרצונו משום יוהרא, והרי״ף והרמב״ם מתירים. בזמן בעל ערוך השולחן, כשהכוונה פחותה מבעבר, חתן חייב, ואסור להימנע משום יוהרא.**
+- **EN** — **In Talmudic times a groom marrying a virgin was exempt due to the mitzvah-related preoccupation. One marrying a widow, or distracted by a personal loss such as a shipwreck, remained obligated. If the marriage was not consummated, the exemption lasted three nights, Tur cites a view of four nights. Explanations include counting three days apart from the wedding day or including wedding preparations in the mitzvah-related exemption. Authorities dispute whether the exemption applies in the morning. Rosh prohibits voluntary recitation as a display of piety, while Rif and Rambam permit it. In the author’s time ordinary concentration was lower, so a groom must recite, and abstention would be presumptuous.**
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לומד תורה מפסיק לשמע וברכותיה, שהתורה ללמוד ולעשות ואף שמע לימוד. עוסק במצוה או בצורכי רבים אינו מפסיק אף אם יוכל לגמור המצוה אחר כך וזמן שמע יעבור, וקורא אם נותר זמן. מלמד תלמידים אינו מפסיק ללימוד הרבים, כרבי שקרא רק פסוק ראשון.**
-- **EN** — **A person studying Torah interrupts for Shema and its blessings, since learning goes with practice and Shema itself is study. Someone occupied with a mitzvah or public affairs does not interrupt even if that task could be completed later and Shema’s time will pass. He reads if time remains. One teaching students does not interrupt public study, as Rabbi recited only the first verse.**
+- **HE** — **לרמב״ם, לומד תורה מפסיק לשמע וברכותיה, שהתורה ללמוד ולעשות ואף שמע לימוד. עוסק במצוה או בצורכי רבים אינו מפסיק אף אם יוכל לגמור המצוה אחר כך וזמן שמע יעבור, וקורא אם נותר זמן. מלמד תלמידים אינו מפסיק ללימוד הרבים, כרבי שקרא רק פסוק ראשון.**
+- **EN** — **According to Rambam, a person studying Torah interrupts for Shema and its blessings, since learning goes with practice and Shema itself is study. Someone occupied with a mitzvah or public affairs does not interrupt even if that task could be completed later and Shema’s time will pass. He reads if time remains. One teaching students does not interrupt public study, as Rabbi recited only the first verse.**
 
 ## סעיף 7 / Se’if 7
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — יש מגבילים פטור צורכי רבים לעוסקים לשם שמים בדורות הראשונים. למחבר גם עתה פטור כשאין אחר שישתדל, אף להצלת ממונם ואף שיעבור הזמן. הכל לפי העניין.
-- **EN** — Some limit the exemption for public affairs to the earlier generations who served entirely for the sake of Heaven. The author allows it today too where no one else can act, even to save property and even if the time passes. It depends on the circumstances.
+- **HE** — יש מגבילים פטור צורכי רבים לעוסקים לשם שמים בדורות הראשונים. בעל ערוך השולחן מבאר שגם בזמנו פטור כשאין אחר שישתדל, אף להצלת ממונם ואף שיעבור הזמן. הכל לפי העניין.
+- **EN** — Some limit the exemption for public affairs to the earlier generations who served entirely for the sake of Heaven. The Aruch HaShulchan applies the exemption in his own time too where no one else can act, even to save property and even if the time passes. It depends on the circumstances.
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **האוכל, רוחץ, מסתפר, מעבד עורות או דן, לרמב״ם גומר כשיש שהות לשמע, והמקדים מחשש איחור משובח. לראב״ד מפסיק לשמע מן התורה אף כשיש שהות, ובאין שהות אף לתפילה. המחבר מיישב שהרמב״ם בהתחיל בהיתר קודם הזמן, והראב״ד בהתחיל באיסור, וכן הלכה.**
-- **EN** — **Rambam lets one finish eating, bathing, having a haircut, processing hides, or judging if time remains, and praises interrupting when there is a risk of delay. Ra’avad requires interrupting for biblical Shema even with time remaining, and for prayer too if time is short. The author rules that Rambam addresses an activity started permissibly before the time, and Ra’avad an activity begun when prohibited.**
+- **HE** — **האוכל, רוחץ, מסתפר, מעבד עורות או דן, לרמב״ם גומר כשיש שהות לשמע, והמקדים מחשש איחור משובח. לראב״ד מפסיק לשמע מן התורה אף כשיש שהות, ובאין שהות אף לתפילה. בעל ערוך השולחן מיישב שהרמב״ם בהתחיל בהיתר קודם הזמן, והראב״ד בהתחיל באיסור, וכן הלכה. בכך הוא גם מציע לבאר את ייחוס הדין לרמב״ם בטור, סימן פ״ט, בלי להניח שטעות נוסח היא.**
+- **EN** — **Rambam lets one finish eating, bathing, having a haircut, processing hides, or judging if time remains, and praises interrupting when there is a risk of delay. Ra’avad requires interrupting for biblical Shema even with time remaining, and for prayer too if time is short. The Aruch HaShulchan follows the distinction that Rambam addresses an activity started permissibly before the time, and Ra’avad an activity begun when prohibited. He suggests this also explains Tur’s attribution of the ruling in Siman 89 to Rambam without assuming a textual error.**
 
 # Orach Chaim — סימן 71
 

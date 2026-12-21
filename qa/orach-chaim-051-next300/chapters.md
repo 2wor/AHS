@@ -151,3 +151,9 @@ Reconciled the scope of piyyut permission in the Shema blessings with additions 
 15 reviewed. 14 revised. Hebrew 526 → 656 words against 1780 source words. English 764 → 941.
 
 Distinguished the Mishnah’s two procedures and Rashi’s interpretation from that of the Geonim and Rambam. Checked where ten are needed, when a majority must still owe the prayers, and why a new Torah reading requires ten who did not hear. Reconciled the local procedures with personal obligations, public responses and separate Torah-reading units.
+
+## Siman 70
+
+8 reviewed. 8 revised. Hebrew 287 → 383 words against 1120 source words. English 453 → 579.
+
+Checked obligation and voluntary practice across women, children, and grooms, including the historical reversal for the groom. Distinguished each duty’s scope, active mitzvot, public needs and already-started occupations. Checked the author’s Rambam–Ra’avad reconciliation against the time limit and linked the relevant Tur citation.
