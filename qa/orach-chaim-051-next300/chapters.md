@@ -209,3 +209,9 @@ Checked the biblical/rabbinic distinction against Siman 76. Distinguished the or
 5 reviewed. 5 revised. Hebrew 176 → 218 words against 558 source words. English 255 → 315.
 
 Reconciled mandatory interruption during a flow with the distinct rules for resuming afterward. Checked the forced-pause dispute against Siman 65. Distinguished urine on the ground from wet clothing and reciting Shema from repeating blessings. Confirmed the chronic-condition accommodation and the limit of the complete siman at 78:5.
+
+### Final cross-type review at 78:5
+
+Compared a short practical rule at 77:1, a condensed threshold and procedure at 78:5, a longer textual issue at 74:11, the disputed custom at 75:7, an unchanged placement rule at 74:14, the household-presumption argument at 76:12–17, and the technical interruption cases at 78:1–4. Verified representation of numbers, reasons, temporary permission, and the separate result upon later discovery. The complete endpoint is 78:5.
+
+The revised-text keyword scan produced six changes for the final 100 entries. At 69:3 and 69:10, the relevant views remain located and distinguish the codified procedure, the author’s suggested practice and the report of a local custom. At 70:5 the alternate count remains attributed to the Tur. At 70:8 the Tur reference and operative Rambam–Ra’avad distinction carry the argument without the parallel Magen Avraham citation. At 73:5 the requirements for a divider and separate limitations on contact remain explicit. At 75:7 the author’s qualified view and the reasons from Ra’avyah are retained. The Hebrew and English were checked against the source for every case.
