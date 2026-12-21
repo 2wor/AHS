@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 607
+- **Target:** Orach Chaim, Siman 608
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–606 passed editorial and structural review, totaling 7247 se’ifim.
+- **Review status:** Simanim 1–607 passed editorial and structural review, totaling 7256 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 607 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 608 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1347,3 +1347,5 @@ Siman 604 is complete. All 12 se’ifim passed Hebrew source, bilingual, and str
 Siman 605 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked competing rulings, venue and ritual details, the author’s objections, and the practical limits on hurried shechitah. Next is Orach Chaim 606:1.
 
 Siman 606 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked monetary and verbal redress, repeated apologies and slander, probate and graveside procedures, and immersion quantities and timing. Next is Orach Chaim 607:1.
+
+Siman 607 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked successive confessions, individual versus repetition, private disclosure, ritual wording and posture, and the timing and meaning of customary lashes. Next is Orach Chaim 608:1.

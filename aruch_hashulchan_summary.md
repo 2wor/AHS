@@ -67147,3 +67147,83 @@
 
 - **HE** — מים שאובים מועילים לטבילת קרי ולטבילת ערב יום הכיפורים אם נאספו בקרקע ולא בכלי.
 - **EN** — Drawn water suffices for this immersion and immersion after a seminal emission if collected in the ground rather than in a vessel.
+
+# Orach Chaim — סימן 607
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **וידוי בתשובה מצות עשה, ועיקרו ביום הכיפורים בכל תפילה. מתוודים גם במנחה בערב יום הכיפורים לפני סעודה מפסקת, שמא ייטרף דעתו בשכרות, ולרמב״ם שמא ייחנק.**
+- **EN** — **Confession in repentance is a positive Torah commandment, especially at every Yom Kippur service. Confess also at Minchah on its eve before the final meal, lest intoxication prevent confession, or lest one choke, as Rambam explains.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חוזר ומתוודה אחר הסעודה שמא חטא בה, ואחר ערבית מתוודה גם בשחרית, מוסף, מנחה ונעילה. לרבים הווידוי שאחר הסעודה הוא בערבית. לרמב״ן מתוודה בנפרד סמוך לחשיכה קודם ערבית, וכן נוהגים רבים.**
+- **EN** — **Confess again after the meal in case of sin at the meal. After Maariv, confess at Shacharis, Musaf, Minchah and Ne’ilah. Many identify the after-meal confession with Maariv. Ramban requires a separate confession near nightfall before Maariv, which many observe.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד מתוודה אחר העמידה קודם עקירת רגליים. לדעת המחבר אומר ״יהיו לרצון״ אחר ברכת שלום, וידוי, אלוקי נצור ו״יהיו לרצון״. שליח ציבור מתוודה בחזרה קודם ״מחול לעוונותינו״.**
+- **EN** — **An individual confesses after the Amidah before stepping back. The author has one say “Yihyu Leratzon” after the blessing of peace, then confession, Elokai Netzor and “Yihyu Leratzon” again. The leader confesses in the repetition before “Mechol La’avonoseinu.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בערב יום הכיפורים שליח הציבור אינו חוזר על הווידוי במנחה. היחיד אינו חותם בברכה על הווידוי, ואין תחנון ואבינו מלכנו במנחה.
+- **EN** — At Erev Yom Kippur Minchah the leader does not repeat the confession. The individual does not conclude it with a blessing. Omit Tachanun and Avinu Malkeinu at Minchah.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר וידוי ״חטאתי״. עומד וכופף ראשו. די ״חטאתי עויתי פשעתי״, ונכון לפרט בלחש מתוך בושה וחרטה. בפרהסיא אסור לפרט חטא נסתר, וחטא מפורסם מותר לפרט ואין חובה. על חטא בנוסח הקבוע מותר בקול.**
+- **EN** — **The essence is saying “I sinned.” Stand with head inclined. “I have sinned, acted perversely and rebelled” suffices, but preferably specify the offense quietly with shame and regret. Do not disclose a private sin aloud in public. An already public sin may be stated aloud, but need not be. The fixed Al Cheit text may be said aloud.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל חטאים הסדר עולה, חטאת, עולה ויורד, אשם ודאי ואשם תלוי, ואחר כך מכת מרדות, ל״ט מלקות, מיתה בידי שמים, כרת וערירי, וארבע מיתות בית דין. מבקשים תחילה על הקל ואחר כך על החמור.**
+- **EN** — **In Al Chata’im the order is burnt offering, sin offering, variable offering, definite guilt offering and doubtful guilt offering, then rabbinic lashes, thirty-nine Torah lashes, death by Heaven, kares and childlessness, and the four judicial death penalties. Ask first for the lesser offenses and then for the graver ones.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — בנוסח שהעידו על הרמ״א, כפרה לחטא שבשוגג, מחילה לעוון שבמזיד, וסליחה לפשע של מרד, לפי שכפרה גדולה ממחילה ומחילה מסליחה. מקראות ונוסחי תפילה אחרים מצרפים לשונות אלו בדרכים שונות.
+- **EN** — The text attributed to Rema assigns kapparah to inadvertent sin, mechilah to deliberate wrongdoing and selichah to rebellion, treating atonement as stronger than pardon and pardon stronger than forgiveness. Biblical verses and other prayer texts combine the terms differently.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי כפרה לפשעים, מחילה לעוונות וסליחה לחטאים. המחבר מצדד שכפרה במקורה במזבח או ביום הכיפורים עצמו, ובתפילה לשון סליחה ומחילה, אף שבסליחות ופיוטים נוהגת גם כפרה. למעשה אין מקפידים באיזה נוסח יאמר.
+- **EN** — The Yerushalmi assigns atonement to rebellion, pardon to deliberate wrongdoing, and forgiveness to inadvertent sin. The author suggests that atonement originally refers to an offering or Yom Kippur itself, with pardon and forgiveness in prayer, although Selichos and piyyutim also use atonement. In practice the wording is flexible.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתוודה בעמידה ובשחייה כמודים בלי להישען, אף עם שליח הציבור. אפשר לשבת בפיוטים, אבל עומדים ב״אבל אנחנו חטאנו״ שהוא עיקר הווידוי. אין לדבר בשעתו. נוהגים להכות על הלב או החזה.**
+- **EN** — **Confess standing and bent as in Modim, without leaning, including during the leader’s confession. One may sit during piyyutim but stands for “Aval anachnu chatanu,” the core confession. Do not speak during it. The custom is to strike the heart or chest.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש גורסים ״אבל חטאנו״ או ״אבל אנחנו ואבותינו חטאנו״. משובח לשוב ולהתוודות בפרט על עוון משנה שעברה אף שלא חזר עליו, והוא הדין שאומרים נוסח על חטא הקבוע בכל שנה.
+- **EN** — Variants include “Aval chatanu” and “Aval anachnu va’avoseinu chatanu.” It is praiseworthy to confess specifically again for a prior year’s offense even if never repeated. The fixed Al Cheit formula is said annually regardless.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג מלקות אחר מנחה, וטוב יותר קודם לה כדלעיל. הנלקה מוטה ופניו לצפון, אומר וידוי, והמלקה ״והוא רחום יכפר עוון״ שלוש פעמים, ל״ט תיבות לל״ט מכות, ברצועה כלשהי של עגל זכר למלקות.**
+- **EN** — **The customary lashes are after Minchah, though before is preferable as discussed above. The recipient bends facing north and says confession. The giver recites “Vehu Rachum Yechaper Avon” three times, thirty-nine words for thirty-nine lashes, using a calfskin strap of any size as a reminder of lashes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יום הכיפורים מכפר לשבים המאמינים בכפרתו. המבעט בכפרתו או המאמין ואינו שב, אינו מתכפר.
+- **EN** — Yom Kippur atones for those who believe in its atonement and repent. Rejecting its atonement, or believing without repentance, leaves the person without atonement.
