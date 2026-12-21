@@ -66663,3 +66663,38 @@
 
 - **HE** — לדעת כמה גאונים ראש השנה אף נקרא חג, כ״בכסה ליום חגנו״, ונקרא מועד. טעם נוסח ההבדלה שבסעיף א מספיק לעצמו.
 - **EN** — Several Geonim also call Rosh Hashanah a chag, as in “at the concealed time for our festival,” and a mo’ed. The standard Havdalah formula in se’if 1 already explains the practice independently.
+
+# Orach Chaim — סימן 600
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש השנה שני ימים אף בארץ ישראל, ושאר ימים טובים שם יום אחד בלבד. בגולה נהגו שניים בשאר מועדים מחמת הספק במקום שלא הגיעו שלוחי בית דין, והתקנה נשארה אחר קביעת הלוח בחשבון, אף שאחד מהם חול מן הדין.**
+- **EN** — **Rosh Hashanah lasts two days even in Eretz Yisrael, where the other festivals are observed for one day. Outside Eretz Yisrael other festivals received a second day where the court’s messengers did not arrive. That enactment remained after adoption of the calculated calendar, though one of the days is a weekday by Torah law.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — ראש השנה חל בראש חודש. כשבאו עדים ביום הראשון בזמן קיבלו יום אחד. כשהגיעו לאחר היום, או אחר המנחה, נהגו גם את הראשון קודש וגם את השני, כתקנה שנהגה אפילו בירושלים. לכן שני הימים נחשבים כיום ארוך ששניהם קודש.
+- **EN** — Rosh Hashanah falls on Rosh Chodesh itself. Timely testimony on the first day established one day. If witnesses arrived after the day ended or after Minchah, both the first and second days were kept holy, by enactment even in Jerusalem. The two are therefore treated as one long holy day.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביצה שנולדה, חלב שנחלב, דבר שניצוד או שנתלש ביום ראשון של ראש השנה אסורים בשני, ששני הימים כיומא אריכתא. בשאר ימים טובים ביצה וחלב מותרים בשני. במת הקילו ביום שני של ראש השנה מפני כבודו.**
+- **EN** — **An egg laid, milk drawn, or anything caught or detached on the first day of Rosh Hashanah is forbidden on the second because they are one long day. On other festivals an egg or milk from the first day is permitted on the second. The second day of Rosh Hashanah has a leniency for burial out of respect for the deceased.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו כרש״י ורוב הפוסקים לברך שהחיינו בקידוש ובשופר ביום השני, שעיקר חיוב התורה יום אחד. יש חולקים משום יומא אריכתא, ולכן נוהגים ליטול פרי חדש בקידוש או בגד חדש, ובשופר אפשר בגד חדש. אין זה מעכב, ומברכים אף בלעדיהם.**
+- **EN** — **Our custom follows Rashi and most authorities to say Shehecheyanu at Kiddush and shofar on the second day, because the principal Torah obligation is one day. Some disagree because the two are one long day. The custom is therefore to have a new fruit or garment at Kiddush, or a new garment for shofar. Neither is essential to saying the blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השולחן ערוך פסק לברך בקידוש אך לא בשופר, אלא כשיום ראשון חל בשבת. המחבר תמה על ההבדל.
+- **EN** — Shulchan Aruch requires Shehecheyanu at Kiddush but omits it at shofar unless the first day fell on Shabbos. The author questions the distinction.
