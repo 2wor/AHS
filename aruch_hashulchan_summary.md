@@ -69828,3 +69828,55 @@
 
 - **HE** — **יוצר כלי חרס שיש לו סוכה פנימית לעשייה ומגורים וחיצונה למכירה, אינו יוצא בפנימית שהיא דירתו כל השנה. בחיצונה יוצא, שאינו דר שם כל השנה.**
 - **EN** — **A potter with an inner shelter for work and living and an outer one for sales cannot fulfill the mitzvah in the inner one, his year-round home. The outer one qualifies because he does not live in it throughout the year.**
+
+# Orach Chaim — סימן 637
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא עשה סוכה לפני החג, בשוגג או במזיד, עושה בחול המועד אף בסופו. מותר לעבור בין סוכות, שכל יום מצוה בפני עצמה. קטן שנתגדל וגר שנתגייר בחג חייבים בימים הנותרים.**
+- **EN** — **One who did not build before the festival, inadvertently or deliberately, may build on Chol Hamoed even near its end. One may move between sukkos because each day has its own mitzvah. A minor reaching majority or a convert joining during the festival is obligated on the remaining days.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצאים בסוכה שאולה או של שותפים, ואין יוצאים בגזולה.**
+- **EN** — **A borrowed or jointly owned sukkah fulfills the mitzvah. A stolen sukkah does not.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״כל האזרח בישראל ישבו בסכת״ משמע סוכה לכל ישראל אף בלי פרוטה לכל אחד, ולפיכך ״לך״ ממעט גזולה בלבד.
+- **EN** — The verse implies a single sukkah for all Israel even with less than a perutah per person, so “for yourself” excludes only theft.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכה מטלטלת גזולה, כגון על עגלה או ספינה, חייב להחזירה ואינו יוצא. תקף אדם בסוכתו המחוברת לקרקע, קרקע אינה נגזלת ויצא בדיעבד.**
+- **EN** — **A stolen movable sukkah, such as one on a wagon or ship, must be returned and does not fulfill the mitzvah. If one forcibly occupied another’s sukkah attached to the ground, land cannot be stolen in the halachic sense, and the mitzvah is fulfilled after the fact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גזל עצים וסיכך, מתקנת השבים משלם דמיהם ויוצא בדיעבד. לרש״י אף קודם תשלום. לבעל העיטור אם מסרב לשלם גזולה היא, וכן הכריע המגן אברהם.
+- **EN** — If one stole wood and used it as sechach, the rule facilitating restitution lets one pay its value, and the mitzvah is fulfilled after the fact. Rashi allows even before payment. Ba’al Ha’itur regards it as stolen if the person refuses to pay, as Magen Avraham rules.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנה ראובן בחצר שמעון בלי רשות ושמעון השתלט על הסוכה, אינה כשרה לשמעון כי גזל מיטלטלי ראובן בלי שטרח בבנייה. בנה ברשות לשבעה ושמעון תקפו, כשרה בדיעבד כי מחוברת לקרקע שאינה נגזלת. יש חולקים, והמחבר פוסק כדעה זו.**
+- **EN** — **If Reuven built on Shimon’s land without permission and Shimon seized the sukkah, it is invalid for Shimon because he took Reuven’s movable property without investing labor in construction. If Reuven had permission for the seven days and Shimon seized it, it is valid after the fact because it is attached to land, which cannot be stolen. Some disagree, and the author follows this distinction.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אין לשבת בסוכת אחר כשמקפיד או כשהוא יושב שם, אלא אם מתיר. בהעדר קפידא מותר, שנוח לו במצוה. אין בונים על קרקע הזולת בלי רשות או ברשות הרבים. בחצר בית הכנסת נהגו לבנות מדעת הציבור. בנה ברשות הרבים יצא ומברך.**
+- **EN** — **Initially do not use another’s sukkah if the owner objects or is using it, unless permission is given. Without an objection one may use it because the owner is presumed to welcome the mitzvah. Do not build on another’s land without permission or in a public domain. Synagogue courtyards are used with presumed communal consent. If built in a public domain, the mitzvah is fulfilled and one blesses.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רשות האשה מועילה לסוכת בעלה או לחצרו. רשות בני הבית לא, ואפשר בשעת הדחק. אין לקצוץ סכך בלי היתר, ויקנה ממי שכבר קצץ כשבאה לידו בהיתר כדין.
+- **EN** — The wife’s permission suffices for her husband’s sukkah or courtyard. Other household members’ permission normally does not, though it may in pressing circumstances. Do not cut sechach without permission. Buy it already cut where the purchase lawfully changes ownership.
