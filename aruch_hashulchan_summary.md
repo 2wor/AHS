@@ -74030,3 +74030,98 @@
 
 - **HE** — התחיל בשל חנוכה, לרמ״א מפסיק לראש חודש, אבל אם קרא שלושה פסוקים עולה למניין וקוראים אחריו שלושה בראש חודש. עיקר למעשה כדעה שגומר בחנוכה ואחריו ראש חודש משום פגם הספר, וכן בשבת.
 - **EN** — If he began with Chanukah, Rema has him switch to Rosh Chodesh. If he already read three verses, the reader counts and three follow for Rosh Chodesh. In practice follow the view that he finishes Chanukah and then reads Rosh Chodesh to avoid casting doubt on the scroll. The same principle applies on Shabbat.
+
+# Orach Chaim — סימן 685
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קוראים ארבע פרשיות באדר הסמוך לניסן, ובמעוברת באדר שני**. שקלים לזכר מחצית השקל לקרבנות ציבור, זכור סמוך קודם פורים להסמיך עמלק למפלת המן, פרה לטהרת הפסח, והחודש למצוות הפסח.**
+- **EN** — ****Read the four special portions in the Adar next to Nisan, the second Adar in a leap year**. Shekalim recalls the half-shekel for public offerings, Zachor connects Amalek with Haman's fall before Purim, Parah recalls purification for Pesach, and Hachodesh teaches its mitzvot.**
+
+### טעם הדין / Rationale
+
+- **HE** — פרה קודמת לחודש משום טהרת ישראל, אף שבמדבר הקמת המשכן קדמה לשריפת הפרה ביום אחד.
+- **EN** — Parah precedes Hachodesh for Israel's purification, although historically the Mishkan was erected one day before the heifer was burned.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שקלים בשבת שלפני ראש חודש אדר או בו כשחל בשבת**, לזכר ההכרזה באדר שלושים יום לקראת תרומה חדשה של ניסן, שממנה תמידים ושאר קרבנות הציבור.**
+- **EN** — ****Read Shekalim on the Shabbat before Rosh Chodesh Adar, or on Rosh Chodesh if it is Shabbat**, commemorating the announcement thirty days ahead of the new Nisan fund paying for daily and other communal offerings.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מפטיר שקלים מראש כי תשא עד ״לכפר על נפשותיכם״**. ההפטרה במלכים עד ״לכהנים יהיו״, לאשכנז מ״בן שבע שנים יהואש״ ולספרד מ״ויכרות יהוידע״.**
+- **EN** — ****Shekalim maftir runs from the start of Ki Tisa through “lechaper al nafshoteichem.”** The haftarah in Kings ends with “lakohanim yihyu.” Ashkenazim start at “Ben sheva shanim Yehoash” and Sephardim at “Vayichrot Yehoyada.”**
+
+### טעם הדין / Rationale
+
+- **HE** — ספרדים מוסיפים ארבעה פסוקים להשלים כ״א, ובאשכנז רואים י״ז פסוקים כענין שלם, שהקודמים אינם בענין שקלים.
+- **EN** — Sephardim add four verses for a total of twenty-one. Ashkenazim treat the seventeen verses as a complete topic since the earlier ones do not discuss the shekalim.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ראש חודש אדר בשבת, שישה קוראים בראשון, שביעי של ראש חודש בשני מ״וביום השבת״, ומפטיר שקלים בשלישי**. ראש חודש קודם משום תדיר, וההפטרה כשקלים, כענין המפטיר.**
+- **EN** — ****On Rosh Chodesh Adar on Shabbat, call six for the first scroll, the seventh for Rosh Chodesh from “Uveyom haShabbat” in the second, and Shekalim maftir in the third**. Rosh Chodesh is more frequent, and the haftarah follows maftir's theme.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****זכור בשבת שלפני פורים**. לרבים קריאת זכירת עמלק אחת לשנה מן התורה, ומרדכי ואסתר קבעוה קודם מצוות פורים. קריאה בתצא מוציאה מן התורה ולא מתקנת הזמן. למגן אברהם אפשר לצאת מן התורה גם ב״ויבא עמלק״, והמחבר חולק שאין בה ציווי זכירה בפה ומחייה לישראל.**
+- **EN** — ****Read Zachor on the Shabbat before Purim**. Many require recalling Amalek annually by Torah law, and Mordechai and Esther placed it before Purim observance. Reading it in Ki Tetze fulfills the Torah duty but not the instituted timing. Magen Avraham allows the Torah duty through “Vayavo Amalek.” The author disagrees because that passage lacks the command to Israel to remember aloud and blot out Amalek.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ההפטרה בשמואל א טו ״פקדתי״ עד ״גבעת שאול״, ויש מתחילים ״ויאמר שמואל אל שאול״.
+- **EN** — The haftarah is I Samuel 15 from “Pakadti” to “Giv’at Shaul.” Some begin at “Vayomer Shemuel el Shaul.”
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****פרה מראש חקת עד ״תטמא עד הערב״ והפטרתה ביחזקאל לו עד ״דברתי ועשיתי״**, ויש מוסיפים עד ״וידעו כי אני ה׳״. החודש עד ״תאכלו מצות״. הפטרתו ביחזקאל מה–מו, לספרד מ״בראשון באחד לחדש״ עד ״עולת תמיד״, ולאשכנז מ״כל העם הארץ״ עד ״איש מאחוזתו״ לענין הנשיא.**
+- **EN** — ****Parah runs from the start of Chukat to “titma ad ha’erev,” with Ezekiel 36 through “dibarti ve’asiti,”** and some extend to “veyade’u ki ani Hashem.” Hachodesh ends at “tochelu matzot.” Its haftarah in Ezekiel 45–46 runs for Sephardim from “barishon be’echad lachodesh” through “olat tamid.” Ashkenazim include more about the prince, from “kol ha’am ha’aretz” to “ish me’achuzato.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל אלו למפטיר בלבד ושאר הקרואים בפרשת השבוע. ראש חודש ניסן בשבת מוציאים שלושה כשבראש חודש אדר, והשלישי להחודש.
+- **EN** — These are maftir readings, with the other aliyot in the weekly portion. When Rosh Chodesh Nisan is Shabbat, use three scrolls as on Rosh Chodesh Adar, with Hachodesh in the third.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לסוברים שזכור ופרה מן התורה, בני ישובים בלי מניין צריכים ללכת לשומען בעשרה**, ואם אי אפשר יקראום בנגינה וטעמים. הן קודמות לענין זה למגילה שאפשר ביחיד.**
+- **EN** — ****Under the view that Zachor and Parah are Torah obligations, residents without a minyan must travel to hear them with ten**. If unable, they should read them with cantillation. This travel obligation takes precedence over Megillah, which can be read alone.**
+
+### טעם הדין / Rationale
+
+- **HE** — אחרונים חולקים על חיוב פרה מן התורה. המחבר מוצא רמז ב״חוקת עולם״ החוזר, לקרוא גם כשאין אפר, שמצות אפר עצמה אינה תלויה במקדש.
+- **EN** — Later authorities dispute a Torah obligation for Parah. The author sees an allusion in the repeated “perpetual statute,” requiring its reading even when ashes are unavailable, since the rite itself does not depend on the Temple.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשחל ראש חודש אדר בחול, מקדימים שקלים לשבת שלפניו, ומפסיקים לפני זכור כדי להסמיכו לפורים**. כשחל בשבת קוראים שקלים בו וזכור בשבת הבאה, ומפסיקים בט״ו לפני פרה. חל בשני או ברביעי, ההפסק בו׳ או בד׳ בלבד. חל בשישי מפסיקים בב׳ ובט״ז, לפני זכור ולפני פרה.**
+- **EN** — ****If Rosh Chodesh Adar is a weekday, move Shekalim to the preceding Shabbat and leave a gap before Zachor, so Zachor adjoins Purim**. If it is Shabbat, read Shekalim then and Zachor the next week, skip the fifteenth before Parah. If Rosh Chodesh is Monday or Wednesday the only gap is the sixth or fourth. If Friday, skip the second and sixteenth, before Zachor and Parah.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****סימן ההפסקות זט״ו ב״ו ד״ד ובי״ו, ואין מפסיקים בין פרה לחודש**, ששתיהן הכנה לפסח. ייתכן הפסק בין ראשונה לשנייה, בין שנייה לשלישית או בשניהם.**
+- **EN** — ****The gap mnemonic is זט״ו ב״ו ד״ד ובי״ו, and there is no gap between Parah and Hachodesh**, since both prepare for Pesach. The gap can fall between the first two readings, between the second and third, or in both places.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בארבע פרשיות אין מזכירים נשמות ואומרים צדקתך צדק. יש אומרים אב הרחמים והמחבר מעדיף להשמיטו כשבת שמברכים החודש.
+- **EN** — On the four Shabbatot omit memorial prayers and say Tzidkatecha Tzedek. Some say Av Harachamim. The author prefers omitting it as on a Shabbat when the new month is blessed.
