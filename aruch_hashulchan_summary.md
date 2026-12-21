@@ -68250,3 +68250,81 @@
 
 - **HE** — אין נושאים כפיים במנחה, אבל כהן שכבר עלה לא ירד ונושא כפיו, שבה״ג מתיר לכתחילה. שליח הציבור אומר ברכנו ושים שלום.
 - **EN** — The kohanim do not bless at Minchah, but one already on the platform remains and blesses, since Behag permits it from the outset. The leader says Barcheinu and Sim Shalom.
+
+# Orach Chaim — סימן 623
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפני נעילה אשרי, ובא לציון וקדיש. אם אמרום לפני מנחה חוזר רק על אשרי לצורך קדיש.**
+- **EN** — **Before Ne’ilah say Ashrei, Uva Letzion and Kaddish. If both were said before Minchah, repeat only Ashrei to precede Kaddish.**
+
+### טעם הדין / Rationale
+
+- **HE** — נעילה נתקנה לתענית ציבור גמורה להוסיף תחינה בסוף היום, ולמעשה נשארה ביום הכיפורים בלבד. הרמב״ם קושר שמה לנעילת שערי שמים בשקיעה.
+- **EN** — Ne’ilah was instituted on full communal fasts to add supplication near day’s end. In practice it survives only on Yom Kippur. Rambam connects the name to the closing of the heavenly gates as the sun sets.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי רב אומר בנעילת שערי שמים בתחילת הלילה, ורבי יוחנן בנעילת ההיכל מבעוד יום, והביאו ראיה לרבי יוחנן. מכאן דיון המחבר בלשון הרמב״ם, ״שערי שמים״ סמוך לשקיעה.
+- **EN** — In the Yerushalmi Rav says at the closing of Heaven’s gates at the beginning of night, and Rabbi Yochanan at the closing of the Temple gates by day, with evidence cited for Rabbi Yochanan. The author therefore examines Rambam’s reference to Heaven’s gates near sunset.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי רב התחיל כשהחמה בראש אילנות מפני שהאריך וסיים בתחילת הלילה. לרי״ף עיקר הדין כרב שנעילה יכולה לפטור מערבית, אך המנהג להתפלל ערבית בנפרד. הרא״ש וירושלמי הובאו כחולקים, והמחבר מעיין בדעת הרמב״ם.
+- **EN** — Rav began while the sun was at the treetops because he prayed at length and finished at night. Rif accepts in principle Rav’s ruling that Ne’ilah can replace Maariv, though the custom is a separate Maariv. Rosh and the Yerushalmi are cited as disagreeing, and the author examines Rambam’s position.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם משלימים סמוך לשקיעה. לשולחן ערוך מתחילים כשהחמה בראש האילנות, ויקצר החזן בסליחות, פסוקים והארכת תיבות כדי לסיים קודם שקיעה. המגן אברהם פירש עד צאת הכוכבים והמחבר תמה.**
+- **EN** — **Rambam has Ne’ilah completed near sunset. Shulchan Aruch starts while the sun is at the treetops and has the leader shorten Selichos, verses and chanting to finish before sunset. Magen Avraham interprets this as nightfall, and the author questions that reading.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שאף סמוך לשקיעה נקרא נעילת שערי שמים, ושערי ההיכל ננעלו קודם לכן.
+- **EN** — The author proposes that near sunset already counts as closing the heavenly gates, and the Temple gates closed earlier.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור כתב להתחיל סמוך לשקיעה ולגמור בצאת הכוכבים. המחבר מפרש שלכתחילה מתחילים בראש האילנות ומסיימים סמוך לשקיעה, ולכל היותר מתחילים סמוך לשקיעה וגומרים בצאת הכוכבים, ואין מתחילים בלילה.**
+- **EN** — **Tur says to begin near sunset and finish at nightfall. The author interprets the preferred schedule as beginning at the treetops and finishing near sunset, with starting near sunset and finishing at nightfall as the latest option. Do not begin at night.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו שהלחש כשהשמש עדיין על הארץ. כשהחזרה נמשכת ללילה אין חשש, וטוב שלא ימהרו בערבית מחמת תוספת יום הכיפורים. ״השמש יבא ויפנה״ אפשר לומר קודם צאת הכוכבים.**
+- **EN** — **In our custom the silent Amidah starts while the sun is still above the ground. The repetition may extend into night, which helps prevent hastening to Maariv during the added time of Yom Kippur. “Hashemesh Yavo Veyifneh” may be said before nightfall.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנעילה ובאבינו מלכנו אומרים חתמנו במקום כתבנו. אבינו מלכנו אף בשבת. מזכירים שבת בעמידה, ואם שכח חוזר. בווידוי שלאחר הלחש מעיקר הדין אין מזכירים שבת, והמנהג להזכירה ב״אתה הבדלת״. שליח הציבור מזכיר בתוך הווידוי, ואם השמיט אין מחזירין.**
+- **EN** — **In Ne’ilah and Avinu Malkeinu say “seal us” in place of “write us.” Say Avinu Malkeinu even on Shabbos. Mention Shabbos in the Amidah and repeat if omitted. Shabbos need not be mentioned in the confession after the silent Amidah, but our custom includes it in “Atah Hivdalta.” The leader mentions it in the confession within the Amidah, without repeating for omission.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקדושה כתר או נעריצך ואדיר אדירנו. מעיקר הדין נושאים כפיים בנעילה, ומנהגנו שלא, כי על הרוב מסיימים בלילה.
+- **EN** — In Kedushah say Keser or Na’aritzcha and Adir Adireinu. The basic rule allows the priestly blessing at Ne’ilah, while our custom omits it because the service usually ends at night.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסיום אומרים שמע בקול, ברוך שם שלוש פעמים וה׳ הוא האלוקים שבע פעמים, להורות על השגחתו גם בטבע. תוקעים תשר״ת, ומנהגנו תקיעה אחת קודם קדיש שלם, ויש אחריו. בבין השמשות מותר, שאין תקיעה מלאכה. אומרים לשנה הבאה בירושלים.**
+- **EN** — **At the end proclaim Shema aloud, Baruch Shem three times and “Hashem Hu HaElokim” seven times, to affirm Hashem’s providence over nature. Some blow Tashrat, while our custom is one tekiah before Full Kaddish, and some blow after it. Twilight is permitted because blowing is not labor. Say Leshanah Haba’ah Birushalayim.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חדלו מלשטוח עשבים על הרצפה מפני אבק המזיק, ובמקומנו אין רצפת אבן.
+- **EN** — The custom of spreading grass on the floor was discontinued because of harmful dust. In the author’s community the floors were not stone.
