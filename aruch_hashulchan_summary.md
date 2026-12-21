@@ -72747,3 +72747,29 @@
 
 - **HE** — הרא״ש דחה דיוק ברש״י המצריך היכר בשביעי בחוץ לארץ לקראת ישיבת שמיני. המחבר מציע שהנר שכתב רש״י שייך לשמיני, ושעיקר ההכרעה תלויה באופן הישיבה בשמיני כדלהלן.
 - **EN** — Rosh rejects an inference from Rashi that the diaspora needs a distinguishing change on day seven for sitting there on the eighth. The author suggests Rashi's lamp applies on day eight, and that the issue depends on how one uses the sukkah on Shemini Atzeret, as explained below.
+
+# Orach Chaim — סימן 667
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****עצי סוכה שנפלה ונויה אסורים בשמיני בארץ ישראל ואף בתשיעי בחוץ לארץ**, שהוקצו בבין השמשות מחמת חיוב ישיבת סוכה אילו הזדמנה אז סעודה. אתרוג מוקצה אז רק מספק היום שעבר. בסוכה עומדת יש גם איסור סתירה.**
+- **EN** — ****The wood of a fallen sukkah and its decorations remain forbidden on the eighth day in Eretz Yisrael and even on the ninth abroad**. They were set aside at twilight because a meal arising then would have required the sukkah. The etrog's twilight restriction derives only from doubt about the previous day. A standing sukkah is also subject to the prohibition against demolition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם שמחת תורה בערב שבת יש מחמירים גם בשבת משום הכנה. לעיקר שיטת המחבר אין הכנה בדבר הקיים בלי מעשה, כמו באתרוג בסימן תרסה.
+- **EN** — If Simchat Torah is on Friday, some continue the restriction through Shabbat because of preparation. The author's operative view finds no preparation of an existing item in the absence of an act, as with the etrog in siman 665.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין עורכים שולחנות וספסלים בשמיני עצרת בשביל הלילה**, שהורדה לבדה הותרה ואילו עריכה הכנה ליום טוב שני. אם מעמידם במקום תוך כדי ההורדה בלי מלאכה נפרדת או טרחה נוספת, מותר.**
+- **EN** — ****Do not set up tables and benches on Shemini Atzeret for that evening**, since only bringing them down was permitted, while setting up is preparation for the second Yom Tov. If he positions them as he brings them down, without a separate step or extra effort, it is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים ביציאה ״כשם שזכינו לישב בסוכה זו כן נזכה לישב בסוכת עורו של לויתן״. למהרי״ל אין לחפש מקום הקריאה בספר תורה משבת ליום טוב משום הכנה. נראה למחבר שאמירת פסוקים שם עושה זאת לימוד לשעתו.
+- **EN** — Some say on leaving, “As we merited to sit in this sukkah, may we merit to sit in the sukkah of Leviathan's skin.” Maharil prohibits finding the Torah reading on Shabbat for Yom Tov as preparation. The author suggests saying verses there, making it study for the present.
