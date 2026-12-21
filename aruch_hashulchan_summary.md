@@ -68217,3 +68217,36 @@
 
 - **HE** — **נודרים לצדקה ומזכירים נשמות המתים שגם הם בכלל כפרת היום. נושאים כפיים במוסף. סדר וידוי ״חטאתי עויתי פשעתי״. בעבודה תחילה ״אנא השם״ ואחר כך ״אנא בשם״. ב״לפני ה׳ תטהרו״ קורא בכינוי הרגיל.**
 - **EN** — **Pledge charity for the dead and remember their souls because they too receive the day’s atonement. The kohanim bless at Musaf. The order of confession is “chatasi, avisi, pashati.” In the Avodah say “Ana Hashem” and then “Ana Vashem.” In “Before Hashem you shall be purified,” read the divine name in the usual way.**
+
+# Orach Chaim — סימן 622
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אומרים אין כאלוקינו אחרי מוסף, שכבר אמרו שבחים בפיוטים. נכון לומר פיטום הקטורת, ומי שרגיל לאומרו עם פרשת התמיד קודם מנחה יוצא בזה.**
+- **EN** — **Ein K’Elokeinu is omitted after Musaf because the piyyutim supplied praises. It is proper to say Pitum Haketores, and the recital with the daily offering before Minchah suffices for those accustomed to it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למחבר אשרי ובא לציון לפני מנחה, בלי ״ואני תפילתי״ אף בשבת. מנהגנו כרמ״א להעבירם לנעילה כדי למהר במנחה ושייאמרו בתפילה האחרונה.
+- **EN** — Shulchan Aruch places Ashrei and Uva Letzion before Minchah, without “Va’ani Sefilasi” even on Shabbos. Our custom follows Rema to move them to Ne’ilah both to expedite Minchah and to recite them at the final service.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים לשלושה בעריות שבאחרי מות כדי לעורר תשובה. השלישי מפטיר ביונה, על תשובת נינוה ושאין לברוח מה׳, ומסיימים ״מי אל כמוך״. מברך לפניה ולאחריה וחותם מגן דוד, ואין אומרים ״על התורה ועל העבודה״ כמנהגנו.**
+- **EN** — **Call three to the laws of forbidden relations in Acharei Mos to awaken repentance. The third reads Yonah, recalling Nineveh’s repentance and that one cannot escape Hashem, and concludes with “Mi El Kamocha.” Bless before and after, conclude Magen David, and omit “Al HaTorah Ve’al Ha’avodah” in our custom.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת מזכירים וחותמים בשבת בתפילה. לטור ולמחבר מזכירים שבת גם בברכת ההפטרה, ומנהגנו להשמיט ״על התורה״ לגמרי. למחבר אומרים צדקתך ואבינו מלכנו בשבת, ולרמ״א משמיטים שניהם. אף בחול קרוב לשקיעה משמיטים אבינו מלכנו כדי למהר לנעילה.**
+- **EN** — **On Shabbos, mention it in the Amidah and its conclusion. Tur and Shulchan Aruch also mention Shabbos in the haftarah blessing, while our custom omits “Al HaTorah” altogether. Shulchan Aruch says Tzidkascha and Avinu Malkeinu on Shabbos, and Rema omits both. Even on weekdays omit Avinu Malkeinu when sunset is near so Ne’ilah can begin promptly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין נושאים כפיים במנחה, אבל כהן שכבר עלה לא ירד ונושא כפיו, שבה״ג מתיר לכתחילה. שליח הציבור אומר ברכנו ושים שלום.
+- **EN** — The kohanim do not bless at Minchah, but one already on the platform remains and blesses, since Behag permits it from the outset. The leader says Barcheinu and Sim Shalom.
