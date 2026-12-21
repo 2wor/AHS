@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 661
+- **Target:** Orach Chaim, Siman 662
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–660 passed editorial and structural review, totaling 7823 se’ifim.
+- **Review status:** Simanim 1–661 passed editorial and structural review, totaling 7825 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 661 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 662 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1467,3 +1467,5 @@ Siman 658 is complete. All 21 se’ifim passed Hebrew source, bilingual, and str
 Siman 659 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked first-day liturgy, readings and competing positions of Hoshanot. Next is Orach Chaim 660:1.
 
 Siman 660 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked circuit counts, wording, direction, Shabbat practice and mourner exceptions. Next is Orach Chaim 661:1.
+
+Siman 661 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the second-night Kiddush sequences and the first-night omission case. Next is Orach Chaim 662:1.

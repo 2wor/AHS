@@ -72447,3 +72447,24 @@
 
 - **HE** — אבל שאירע לו אבל בחג, ואבל על אביו ואמו תוך י״ב חודש, אינו מקיף למנהגנו, שבקשת רחמים היא ועליו מידת הדין, אלא אם גדול העיר ומוכרח להקיף.
 - **EN** — Our custom excludes someone bereaved during the festival or within twelve months of losing a parent, because the circuit petitions for mercy while judgment rests upon the mourner. An exception is the town's leading sage who must join.
+
+# Orach Chaim — סימן 661
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנחה כשחרית, וערבית כבלילה הראשון. **לרא״ש ליל שני קידוש, שהחיינו ואחר כך לישב בסוכה**. הזמן על הקידוש בלבד, שאף אם אתמול היה חול כבר יצא בזמן דסוכה, ואין להפסיק ביניהם.**
+- **EN** — **Minchah follows the morning service and Maariv follows the first night. **According to Rosh, on the second night say Kiddush, Shehecheyanu, then leishev basukkah**. Shehecheyanu applies only to Kiddush because the sukkah blessing of the previous night covered the sukkah even if that night was a weekday. The two should therefore be adjacent.**
+
+### טעם הדין / Rationale
+
+- **HE** — האבי העזרי סובר זמן באחרונה כיקנה״ז, אף שאינו חל על הבדלה. לרא״ש הבדלה טעונה כוס ולכן אין להפרידה מברכת הגפן, אבל סוכה אינה על הכוס.
+- **EN** — Avi HaEzri puts Shehecheyanu last as in Yaknehaz, even though it does not apply to Havdalah. Rosh distinguishes Havdalah, which requires a cup and therefore stays adjacent to borei peri hagefen, from the sukkah blessing, which is independent of the cup.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהגנו כפסק השולחן ערוך לומר שהחיינו לפני סוכה בליל שני**. מהרש״ל וב״ח ואחרים הקדימו סוכה כבלילה הראשון. אם לא אכל בסוכה בראשון, מברך בשני סוכה ואחר כך שהחיינו.**
+- **EN** — ****Our custom follows Shulchan Aruch and says Shehecheyanu before the sukkah blessing on the second night**. Maharshal, Bach and other authorities put sukkah first, as on the first night. One who did not eat in the sukkah on the first night blesses over the sukkah first on the second night, and then says Shehecheyanu.**
