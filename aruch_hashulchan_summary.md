@@ -70869,3 +70869,450 @@
 
 - **HE** — נקטם ראש העץ פסול, ולרמב״ם כשר וסומכים עליו באין אחר. עלתה תמרה כשר. בהכנסה לאגד ייזהר שלא יתלוש עלים ברוב אורך השיעור.
 - **EN** — A clipped stem tip disqualifies, though Rambam validates and may be relied on without an alternative. New tip growth restores validity. Take care not to strip leaves from most of the required length when inserting the branch into the bundle.
+
+# Orach Chaim — סימן 648
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — ״פרי עץ הדר״ הוא אתרוג בקבלה מסיני. דרשו שטעם עצו ופריו שווה ושהפרי דר באילנו משנה לשנה. המחבר רואה בסתימת הכתוב דוגמה לתורה שבעל פה המבארת תורה שבכתב.
+- **EN** — Sinaitic tradition identifies “fruit of a beautiful tree” as the esrog. The Sages read the phrase as fruit whose tree has its taste and whose fruit remains on the tree from year to year. The author sees the wording as an example of Oral Torah explaining the written text.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אתרוג יבש פסול. לראב״ד יבש כשאין בו לחלוחית, ובודקים במחט וחוט אם נראית ליחה. יש להיזהר שלא להגיע לחדרי הזרע וכל שכן שלא לנקוב מעבר לעבר, שיש בזה פסול אף בלי חיסרון.**
+- **EN** — **A dry esrog is invalid. For Raavad dryness means it has no moisture. Test with a needle and thread and look for moisture on the thread. Avoid reaching the seed chambers or passing all the way through, which can invalidate even without loss of material.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אתרוג משנה שעברה פסול אף אם הוציא ליחה בבדיקה. יש מכשירים כששמר את נויו והבדיקה הראתה ליחה, והמחבר דוחה.**
+- **EN** — **Rema disqualifies last year’s esrog even if a test shows moisture. Some permit it if it retained its appearance and tests moist. The author disagrees.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דבש משמר לחות, ולב״ח טעון בדיקה ואם יש ליחה כשר. הט״ז פוסל משום כבוש. למעשה קשה לסמוך על שימור בדבש או בשעווה.
+- **EN** — Honey preserves moisture. Bach requires testing and validates if moisture is present. Taz disqualifies it as preserved by soaking. In practice the author finds it difficult to rely on preservation in honey or wax.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף שכמושים כשרים בדרך כלל, לפי גירסת בה״ג באתרוג כמוש פסול. המחבר מכריע כך ומיישב בדרך זו את הרוקח ומהרי״ל.**
+- **EN** — **Although wilted specimens are ordinarily valid, Behag’s reading disqualifies a wilted esrog. The author rules accordingly and uses that reading to explain Rokeach and Maharil.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כל נקב מפולש פוסל, אף בלי חיסרון. באינו מפולש בלי חיסרון צריך כאיסר. חסר מבשר האתרוג כלשהו פסול אף בלי פילוש.**
+- **EN** — **For Rambam any through hole invalidates even without missing material. A blind hole without missing material invalidates at an issar. Any loss of the fruit’s flesh invalidates even without penetration.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים מפולש רק מעבר לעבר, ויש מחשיבים הגעה לחדרי זרע, חוץ מן התחתית שאין בה חדרים. דיני הנקב בבשר העבה שבין הגלד לחדרים. גלד חיצוני דק אינו פוסל אלא בנקלף כולו, והקרום בין הזרעים אינו קובע.
+- **EN** — Some require an opening all the way through. Others count reaching the seed chambers, except at the lower end where they are absent. The puncture rules govern the thick flesh between the thin skin and the chambers. The outer skin disqualifies only when entirely peeled, and the membrane between seeds has no effect.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד מפולש פוסל כשיש חיסרון כלשהו, ושאינו מפולש רק בחיסרון כאיסר. המחבר מחמיר כדעה הסתמית של השולחן ערוך כרמב״ם, וכן דעת רש״י ורבים.**
+- **EN** — **Raavad disqualifies a through hole with any missing material, and a blind hole only with a loss the size of an issar. The author follows Shulchan Aruch’s primary ruling like Rambam, also supported by Rashi and many others.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — איסר נמדד בשטח הכולל של הנקב אף כשהוא ארוך ודק. המידה אינה ידועה לנו, ובה״ג כתב כדינר קטן.
+- **EN** — Measure the entire area of the puncture for an issar even if long and narrow. The author does not know its size, and Behag compares it to a small dinar.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקב מקוץ בעת הגידול כשר כשעור שלם בתחתיתו, אף אם נתמעט בשר בפנים. אין היתר מיוחד מחמת הקוץ. אם העור אינו קיים, לרמב״ם פסול, ובשעת הדחק סומכים על הראב״ד בחיסרון פחות מאיסר שאינו מפולש.**
+- **EN** — **A thorn puncture during growth is valid when the skin at the bottom remains intact even if flesh underneath is reduced. The thorn itself does not create an exception. If the skin is gone, Rambam disqualifies it. In pressing circumstances rely on Raavad for a blind hole with loss smaller than an issar.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשעת הדחק מקילים בספק אם העור קיים או אם הנקב כאיסר, כשהפסול מדרבנן. אי ידיעת האיסר כיום היא ספק לכל ולא חסרון ידיעה של אדם אחד. הדין ביום ראשון, שבשאר הימים חסר כשר כדלהלן.**
+- **EN** — **In pressing circumstances be lenient where it is uncertain whether the skin is intact or the puncture is an issar, because the defect is rabbinic. Uncertainty about the issar applies to everyone today, rather than to one person’s ignorance. This applies on the first day, since missing material is allowed on later days as explained below.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נימוח כל הבשר הפנימי ונשארו הקליפה החיצונה וחדרי הזרע, כשר כשניכר במישוש או בראייה. הטור מחמיר בספק, ולדעת המחבר ייתכן שהוא רואה בכך אבדן שם אתרוג מן התורה.**
+- **EN** — **If all the inner flesh liquefied but the outer layer and seed chambers remain, it is valid when discernible by touch or sight. Tur is stringent in this doubt, which the author explains as possibly losing the status of an esrog under Torah law.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדק לכל האורך אפילו בצד אחד, בעומק רוב הקליפה העבה, פוסל אף בלי חיסרון. נשאר משהו שלם למעלה ולמטה בכל צד שנפגע, כשר אף כשיש שני סדקים.**
+- **EN** — **An end-to-end crack on even one side invalidates if it penetrates most of the thick flesh, even without missing material. If a small amount remains intact at both ends of each affected side, it is valid even with two cracks.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש פוסלים סדק כלשהו בחוטם ויש מכשירים, שאין לחלק בנקב וסדק משום לקיחה תמה. המחבר מחמיר שלא בשעת הדחק.
+- **EN** — Some disqualify any crack in the upper slope, while others see no basis to single it out for punctures or cracks because these concern wholeness. The author is stringent except in pressing circumstances.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יש מחמירים בסדק ברוב אורכו. פחות מרוב עובי הקליפה העבה אינו סדק הפוסל, והמחבר מכשיר בספק עומק מדרבנן. יש חולקים על פסול רוב אורך.**
+- **EN** — **Rema cites a stricter view of a crack extending most of the length. Less than most of the thick layer does not disqualify, and the author permits doubt about depth as rabbinic. Some disagree with disqualifying most of the length.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר כשאין כלום שלם בקצה אחד והסדק מגיע לרוב אורכו, פסול אף שנשאר הרבה בקצה האחר. שייר קטן בשני קצוות עדיף משיור גדול בקצה אחד.**
+- **EN** — **The author disqualifies a crack reaching most of the length from one end with nothing intact at that end, even if much remains at the other. A small intact portion at both ends is preferable to a large one at only one end.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסדק לרוחב, אפילו משני הצדדים זה מול זה ובעומק רוב הקליפה העבה, כשר כשיש משהו שלם בין הסדקים למעלה ולמטה.**
+- **EN** — **A transverse crack is valid even on opposing sides and through most of the thick layer when a little intact material separates the cracks at both ends.**
+
+### טעם הדין / Rationale
+
+- **HE** — נקב, חיסרון וסדק עניינם לקיחה תמה, ולפי הבנת המחבר ברא״ש הפסולים מדרבנן.
+- **EN** — Puncture, loss and cracking concern taking a whole specimen. The author reads Rosh as treating these disqualifications as rabbinic.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקלף כל הגלד הדק פסול משום הדר. אם נשאר משהו כשר, ויש מצריכים כסלע וראוי לחוש. כשמקום הקילוף שונה בצבעו, כשר רק במיעוט, במקום אחד ושלא בחוטם.**
+- **EN** — **Peeling the entire thin skin invalidates for lack of beauty. A small remnant suffices under the first view, though some require the size of a sela and should be heeded. If the exposed area differs in color, it is valid only when confined to one spot across a minority and away from the upper slope.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — עוקץ הוא הגבעול התחתון המחבר לאילן ושקוע בפרי. פיטמא בלשון המשנה היא השושנתא העליונה שאינה שקועה כך. בלשון העם השמות מתחלפים. יש זנים הגדלים בלא שושנתא.
+- **EN** — The oketz is the lower stem that attaches to the tree and sits in a recess in the fruit. The Mishnah’s pitma is the upper blossom, which is not embedded in the same way. Popular usage varies. Some varieties grow without that blossom.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם **ניטל הדד שבראשו פסול, וכן עוקצו אם נעקר ונשארה גומה**. ניטל בעוקץ רק מה שחוץ לגומה, או בדד רק הקצה העליון הרחב כשושנה, כשר (מגיד משנה).**
+- **EN** — **According to Rambam, **the etrog is invalid if the tip bearing the crown is removed, or if the stalk is pulled out leaving a cavity**. It is valid if only the stalk outside the cavity or only the broad, flowerlike top of the tip is removed (Maggid Mishneh).**
+
+### טעם הדין / Rationale
+
+- **HE** — בשר האתרוג מתפשט לתחתית הדד, ועל כן עקירתו חסרון בפרי. השושנתא גם מוסיפה הדר. בעוקץ אין התפשטות בשר ואין הדר.
+- **EN** — The flesh extends into the base of the tip, so removing it takes away part of the fruit. The crown also contributes to its beauty. The stalk has neither fruit flesh extending into it nor an ornamental role.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטור, לר׳ יעקב בן יקר **ניטלה הפיטמתא שלמעלה פסול, ובעוקץ כשר אפילו נעקר כולו**. לר״י הלוי פיטמתא שניטלה אינה פוסלת, והעוקץ פוסל רק אם נעקר מעיקרו והחסר ניכר, ולא בניטל רק מה שחוץ לגומה. לרבנו חננאל, לרי״ף ולרמב״ם שני המקומות פוסלים, וכן המנהג לרא״ש.**
+- **EN** — **The Tur cites R. Yaakov ben Yakar as ruling that **loss of the upper tip invalidates, while even complete removal of the stalk leaves it valid**. R. Yitzchak Halevi validates a lost upper tip and invalidates a lost stalk only if pulled out at the root so the loss is visible. Removing only the part outside the cavity is valid. Rabbeinu Chananel, Rif, and Rambam invalidate loss at either end, and Rosh records this as the custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **אתרוג שלא היתה לו פיטמתא מעולם כשר**, וכן בעוקץ שנשאר ממנו כל שהוא באתרוג.
+- **EN** — **An etrog that never had an upper tip is valid**, as is one with any part of its stalk still in the fruit.
+
+## סעיף 20 / Se’if 20
+
+### טעם הדין / Rationale
+
+- **HE** — לר׳ יעקב בן יקר העוקץ, אפילו התחוב בפרי, עץ בעלמא, כעוקצי פירות בעוקצין ובתרומות. רק עוקצי תאנים וגרוגרות נחשבים כאוכל עצמו, ויש אחרים המטמאים משום יד בלבד. בתוספתא וברמב״ם גם קליפת אתרוג שאין בה אוכל אסורה לזרים, ומשמע שעוקצו אינו ממנו. השושנתא היא הדר עיקרי ויש בה גם מבשר הפרי. בירושלמי וברמב״ם בתרומות, נטילתה כנטילת קליפתו החיצונה ונחשב כמחותך.
+- **EN** — According to R. Yaakov ben Yakar the stalk, even inside the fruit, is wood, as in Oktzin and Terumot. Fig and dried fig stalks count as food itself, and some other stalks transmit impurity only as handles. Tosefta and Rambam forbid an etrog's terumah rind to non-kohanim even with no edible flesh on it, implying that the stalk is outside the fruit proper. The crown is especially ornamental and has some fruit flesh. Yerushalmi and Rambam in Terumot reckon removal of the crown, like removal of the outer rind, as cutting the fruit.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רש״י מסכים, ולפירוש זה פיטמתו של המשנה היא החלק העליון, והברייתא דימה אותו לבוכנה מפני צורתו המחודדת.
+- **EN** — Rashi agrees. On this reading the mishnah's pitom is the top part, and the baraita likens it to a pestle because it tapers.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״י הלוי, וכן לרבנו גרשום שבערוך, **השושנתא שניטלה כשרה, ורק העוקץ שנעקר אף מבפנים פוסל**.**
+- **EN** — **According to R. Yitzchak Halevi, and to Rabbeinu Gershom as quoted by Arukh, **loss of the crown is valid, and only a stalk pulled out from inside the fruit invalidates it**.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש אתרוגים שלא היתה להם שושנתא, ובמה שמציאותו מעכבת שייך לומר שאם אבד אינו מעכב, כאימורי קדשים שאבדו. גם הבשר שעליה כקרום עליון שמקצתו ניטל. בעוקץ חסרון החלל הניכר פוסל משום לקיחה תמה. פיטמתו במשנה היא חלק העוקץ שבגומה כבוכנה במכתש, ועוקצו החלק שמחוצה לה.
+- **EN** — Some etrogim never have a crown. A part whose presence matters can cease to be required when lost, as with sacrificial portions meant for the altar. The film of flesh on the crown is like a part of the outer membrane that comes away. Losing the stalk invalidates because the visible cavity leaves the taking incomplete. The mishnah's pitom is the stalk inside the recess, like a pestle in a mortar, whereas its stalk means the part outside.
+
+## סעיף 22 / Se’if 22
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי ״תמן אמרין שושנתא״ כשיטת ר׳ יעקב בן יקר, ו״ר׳ יצחק אמר פיקא״ כר״י הלוי, שכן פיקה עגולה ותחובה, וקצה העוקץ בפנים עגול במיוחד. הר״ן מזהה ר׳ יצחק בירושלמי עם בעל ״בוכנתו״ בבבלי, ולפיכך יש ראיה שהבבלי מכשיר ניטלה שושנתו. ועדיין צ״ע ש״תמן אמרין״ בירושלמי היינו בבבל, ושם פירשו שושנתא.
+- **EN** — Yerushalmi's reported reading of “crown” fits R. Yaakov ben Yakar. R. Yitzchak's reading of “pikah,” a round insert, fits R. Yitzchak Halevi, since the inside end of the stalk is especially rounded. Ran identifies Yerushalmi's R. Yitzchak with the authority who reads “pestle” in the Bavli, evidence that the Bavli validates loss of the crown. The author leaves a difficulty: Yerushalmi's reported reading usually means the reading in Babylonia, and it gives “crown.”
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, רמב״ם, רבנו חננאל, תוספות ורא״ש **ניטלה פיטמתו היינו שושנתו, ניטלה בוכנתו היינו קצה העוקץ שבפרי, ושניהם פוסלים**. בשולחן ערוך נפסק שניטל הדד שבראשו השושנתא פסול. יש מחמירים בניטלה השושנתא בלבד, וטוב להחמיר כשאפשר, אבל לדינא אין פוסלים עד שייטל הדד, העץ שהשושנתא בראשו.**
+- **EN** — **According to Rif, Rambam, Rabbeinu Chananel, Tosafot, and Rosh, **loss of the pitom refers to the crown and loss of the pestle to the stalk end inside the fruit, and either loss invalidates**. Shulchan Aruch rules that an etrog is invalid when the projection bearing the crown is removed. Some are stringent even if only the crown is lost, and it is preferable to be stringent when possible. The operative ruling requires loss of the projection itself, the woody part bearing the crown.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל זה כשניטל. **אם לא היה לו דד מעולם כשר**, כמו רוב האתרוגים שהובאו למדינות אלו. לשון הפסק טעונה ביאור.
+- **EN** — This applies after removal. **If there was never a projection, the etrog is valid**, as was the case with most etrogim brought to these regions. The wording of the ruling calls for clarification.
+
+## סעיף 24 / Se’if 24
+
+### טעם הדין / Rationale
+
+- **HE** — הפיטמא העליונה היא דד של עץ הבולט מהפרי והמתרחב בקצהו, ועיקר שם ״שושנתא״ על השפה העליונה. המחמירים קוראים ״ניטלה שושנתו״ על אבדן השפה לבדה. להכרעת המחבר הלשון רק מזהה את הקצה העליון בעל השושנתא, להוציא את העוקץ שלמטה.
+- **EN** — The upper pitom is a woody projection that widens at its end. The term “crown” refers mainly to the upper rim. The stringent view reads “its crown was removed” as referring to loss of the rim alone. The author understands the term as identifying the upper end, which bears a crown, as distinct from the lower stalk.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****טוב להחמיר באבדן הקצה העליון בלבד, ולדינא אינו נפסל עד שיינטל כל הדד בשווה לגוף האתרוג**. המחבר תמה על המגן אברהם שהצריך בוכנה גם כאן, שהדד נגמר בשווה לפרי, ואף השקע הזעיר שיש במקצת חסרי שושנתא אינו עמוק.**
+- **EN** — ****Preferably be stringent even if only the upper end is lost. The operative ruling invalidates the etrog once the whole projection is removed flush with the fruit**. The author questions Magen Avraham's requirement of an inset part here. The projection ends flush with the fruit, and some fruits without a crown have only the slightest indentation.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נעקר העוקץ ונשארה גומה פסול. נשאר ממנו עובי כל שהוא המכסה כל רוחב הגומה כשר**, ומשמע שכיסוי מקצתה אינו מספיק. המחבר דוחה חיבור במחט, כשם שאין לחבר כך שני חצאי אתרוגים.**
+- **EN** — ****If removal of the stalk leaves a cavity, the etrog is invalid. If any thickness remains covering the full width of the cavity, it is valid**. Partial coverage is apparently insufficient. The author rejects reattachment with a needle, just as two etrog halves cannot be joined that way.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חכם צבי התיר בשעת הדחק כשאין אתרוג אחר בעיר אף ביום ראשון ובעקירת כל העוקץ. המחבר מתקשה להורות כן נגד הראשונים ומשאיר בצ״ע.
+- **EN** — Chacham Tzvi permits complete stalk loss even on day one in pressing circumstances when no other etrog is in town. The author finds it difficult to rule against the early authorities and leaves the issue open.
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מהדרים אחר אתרוג עם שושנתא, אך **אתרוג מהודר יותר בלא שושנתא, או שניטל רק קצהו העליון, עדיף על פחות מהודר ששושנתו שלמה** (ט״ז).**
+- **EN** — **One seeks an etrog with a crown as an enhancement, but **a finer fruit lacking a crown, or missing only the upper tip, is preferable to a less fine one with a complete crown** (Taz).**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אתרוג מורכב פסול לגמרי אפילו אין אחר**, וכך הכריעו חכמי צפת נגד מי שביקש להקל. האתרוג בטל ללימון או למין שהורכב בו, כנטיעה צעירה שהורכבה בזקנה ובטלה אליה לענין ערלה.**
+- **EN** — ****A grafted etrog is completely invalid even when no other is available**. The sages of Tzfat ruled this way against a proposed leniency. The etrog is subsumed into the lemon or other stock, like a young branch grafted onto a mature tree for purposes of orlah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאלשיך מורכב חמוץ וקליפתו דקה, ושאינו מורכב פחות חמוץ וקליפתו עבה. למהר״ם פדובה מורכב חלק ועוקצו בולט, מוהלו מרובה וקליפתו דקה, וכשר להיפך. הוסיפו שגרעיני מורכב לרוחב ושל כשר לאורכו (מגן אברהם בשם ע״ש).
+- **EN** — Alshich describes the grafted fruit as sour and thin-rinded, and the ungrafted as less sour and thick-rinded. Maharam of Padua describes grafted fruit as smooth, protruding at the stalk, juicy and thin-rinded, and the valid fruit as the reverse. Another reported sign is that grafted fruit has transverse seeds, while valid fruit has lengthwise seeds (Magen Avraham citing Olat Shabbat).
+
+## סעיף 28 / Se’if 28
+
+### טעם הדין / Rationale
+
+- **HE** — **אין לסמוך למעשה על הסימנים לבדם**. הם תצפיות מקומיות, לא מסורת. מהר״ם פדובה עצמו הסתפק בפירות ממקום אחר. בקורפו הפירות חלקים ועוקציהם לעיתים בולטים ורבים אסרום, אבל גם בארץ ישראל ובמרוקו יש חלקים. פירות גינואה וקורסיקה המוכרים להם בעלי בליטות ועוקץ שקוע, ואין ראיה לשאר מקומות. בדיקת סימני הפנים לא הכריעה.
+- **EN** — **In practice one should not rely on the physical signs alone**. They are local observations rather than a received tradition. Maharam of Padua himself was unsure about fruit from another place. Corfu fruit is smooth and often has protruding stalks, and many authorities prohibited it, but fruit from Eretz Yisrael and Morocco can also be smooth. The familiar Genoese and Corsican fruit is bumpy with recessed stalks, which proves nothing about other regions. Examination of the interior signs was inconclusive.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****סומכים על עדות יהודים המכירים את הנטיעות מראשיתן שאין בהן הרכבה**, כגון גינות ארץ ישראל בהשגחת חכמים ויראי ה׳. לדעת המחבר אין לסמוך על הכשר אתרוגי קורפו, שמיעוט היהודים שם אינו יכול לפקח על הנעשה בשדות, ולמגדלים יש רווח בהרכבה המשביחה את מראה הפרי. גם הלבוש, מגן אברהם וט״ז פוסלים.**
+- **EN** — ****Rely on testimony by Jews who know from the outset that the trees were never grafted**, as with orchards in Eretz Yisrael under the supervision of learned, observant Jews. The author rejects the certifications for Corfu fruit because the small Jewish community cannot monitor what happens in the fields, while growers profit from grafting, which improves the appearance. Levush, Magen Avraham, and Taz also invalidate it.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר קורא לדקדק דווקא בפירות ארץ ישראל כשאפשר לקיים בהם את המצוה, משום חיבת הארץ.
+- **EN** — The author urges choosing fruit from Eretz Yisrael when the mitzvah can be fulfilled with it, out of love for the Land.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזזית היא אבעבועה קטנה כמין שחין, הבולטת וניכרת במישוש. **במקום אחד פוסלת רק ברוב האתרוג. בשניים או שלושה מקומות ניכרים פוסלת אף במיעוטו**. הפסק זעיר מחשיבם כמקום אחד (ט״ז).**
+- **EN** — **A chazazit is a small raised, boil-like spot that can be felt. **In one place it invalidates only over most of the etrog. In two or three visibly distinct places it invalidates even over a minority**. A tiny gap leaves the spots as one patch (Taz).**
+
+### טעם הדין / Rationale
+
+- **HE** — כשיש פיזור ניכר העין שולטת בכמה מקומות ונפגם ההדר.
+- **EN** — Visibly scattered spots draw the eye to several places and impair the etrog's beauty.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בפירוש אחד בירושלמי **רוב צד אחד חשוב רוב**, ובאחר ״מצד אחד״ פירושו ״במקום אחד״. לבית יוסף לפי הפירוש השני, יש מצריכים שנימור בכמה מקומות יתפשט ברובו אף אם שטח החברבורות קטן, ואם כולן בצד אחד כשר, ויש פוסלים גם במיעוט צד אחד.**
+- **EN** — **On one reading of Yerushalmi **most of one side counts as a majority**. On another, “on one side” means “in one place.” Beit Yosef follows the latter reading. One view requires the scattered pattern to span most of the etrog even if the spots themselves occupy little area, so spots all on one side are valid. Another invalidates even spots on a minority of one side.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפי הפירוש הראשון יש מקום לדון באותן דעות ברוב צד אחד ובמיעוטו, ויש לחוש לו כדעת מקצת הקדמונים. אפילו לבית יוסף, אם הנימור מגיע קצת לצד השני כבר נחשב רוב היקפו, אף שאינו רוב שטח האתרוג.
+- **EN** — On the first reading the same views differ about the spread over most or a minority of one side. The author takes that reading seriously because some early authorities adopt it. Even according to Beit Yosef, spots extending a little onto the other side already span most of the circumference, even if they do not span most of the etrog's surface.
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חזזית במקום אחד על חצי האתרוג בדיוק, יש מכשירים שרק רוב פוסל ואפשר לצמצם. **עיקר הוראה לפסול במחצה**, שאין לצמצם וצריך רוב נקי הנראה לעין.**
+- **EN** — **Some validate a single chazazit occupying exactly half the etrog because only a majority invalidates and exact measurement is possible. **The operative ruling invalidates at half**, because exact measurement is impossible and a visible clear majority is required.**
+
+### טעם הדין / Rationale
+
+- **HE** — ברישא של המשנה משמע שמחצה כשר, ובסיפא שרק מיעוט כשר, ולכן מכריעים לחומרא (ט״ז).
+- **EN** — The first clause of the mishnah implies that half is valid, and the latter that only a minority is valid, so the ruling follows the stringent reading (Taz).
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****על חוטמו פוסלת חזזית בכל שהוא**, שהעין שולטת שם ביותר. לטור ולבית יוסף החוטם משמתחיל הפרי להשתפע ולהתחדד עד הפיטמא, בלא רוחבו שממנו מתחיל השיפוע. אפשר שזו גם כוונת רש״י, אף שמלשונו משמע לכלול את מקום העובי עצמו.**
+- **EN** — ****Any amount of chazazit on the nose invalidates**, because this area draws the eye most. Tur and Beit Yosef define the nose as the area where the fruit tapers toward the pitom, excluding the widest part from which it begins to taper. Rashi may mean the same, though his wording suggests he includes the widest part itself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם ולרי״ץ גיאת משמע שרק החוד הסמוך לשושנתא בכלל. המחבר תמה שלא הובאה שיטה זו בטור ובשולחן ערוך. הר״ן הביא שני פירושים, והרא״ש כתב שלרש״י לא כל השיפוע חוטם, וצ״ע.
+- **EN** — Rambam and R. Yitzchak Ghayyat appear to include only the point adjacent to the crown. The author wonders why Tur and Shulchan Aruch omit this view. Ran cites both readings, and Rosh says that Rashi does not call the entire slope the nose. The question remains open.
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שינוי מראה פסול בחוטמו בכל שהוא**, בשחור או לבן הניכרים לרוב בני אדם. נקודה בעלמא אינה פוסלת אפילו במראה פסול. אדמימות, מיני ירקות ומראה זהב כשרים.**
+- **EN** — ****Any amount of invalid discoloration on the nose invalidates**, meaning black or white that most people can clearly see. A mere speck is valid even in a disqualifying color. Reddish, green, and gold shades are valid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שינוי הבא מן הפרי עצמו נדון כשינוי מראה. סימני קוצים או עלים כשרים, אף אם המקום נתעקם והאדים או השתנה לצבע אחר.
+- **EN** — Discoloration is judged as such when it develops in the fruit itself. Thorn or leaf marks are valid, even if the spot has deformed, turned red, or changed to another color.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד **יבש בחוטמו פוסל בכל שהוא**. בסדק אין דין חוטם חמור מדין שאר הפרי, וכן בניקב וחסר.**
+- **EN** — **According to Raavad, **any dryness on the nose invalidates**. The nose and the rest of the fruit are judged alike for a crack or for a hole with missing substance.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש חוששים בסדק שבחוטם בכל שהוא כדין פסול הדר, אבל עיקר פסול סדק משום לקיחה תמה, ולפיכך מקומו אינו משנה.
+- **EN** — Some regard any crack on the nose as a defect of beauty. The author attributes invalidity from a crack to incomplete taking, so its location makes no difference.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כתמי ״מו״ל״ שטוחים כשרים**, שחזזית בולטת במישוש. יש מכשירים משום שהם מראה רגיל באתרוג, ולדעה זו אף כשהם גבוהים כשרים. אין חילוק בין החוטם לשאר הפרי.**
+- **EN** — ****Flat marks called “mol” are valid**, since chazazit is raised to the touch. Some validate these because they are common etrog markings, which would validate them even when raised. This applies on the nose as on the rest of the fruit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר אינו יודע זיהוי ״מו״ל״ בוודאות, ויש מפרשים כתם כמראה לכלוך. באתרוגים שבמקומו לא נמצאו אבעבועות החזזית כעין שחין שנמצאו בגינואה ובקורסיקה.
+- **EN** — The author is unsure exactly what “mol” identifies. Some describe a stain resembling dirt. The local etrogim had none of the boil-like blemishes found in Genoese and Corsican etrogim.
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חזזית או נימור הפוסלים, אם בהסרתם חוזר מראה האתרוג בלא חסרון מבשרו, האתרוג כשר**. אם נחסר מגופו פסול ביום הראשון משום חסר.**
+- **EN** — ****A disqualifying chazazit or mottling may be removed if the normal appearance returns without loss of the fruit's substance**. If fruit substance is lost, it is invalid on the first day because it is incomplete.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לפעמים הכתם יורד בהדבקת שעוה והסרתה או בקינוח בדבר רך.
+- **EN** — Sometimes dabbing with wax and removing it, or wiping with something soft, removes the mark.
+
+## סעיף 38 / Se’if 38
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מים שנפלו בתלוש והביאו לתולעים, ונפח או הסריח, פוסלים. וכן כבוש בחומץ כשיעור שיתחיל להרתיח אילו ניתן על האש, במים מעת לעת, או מבושל, או מנומר**. כמוש נתבאר בסעיף ה.**
+- **EN** — ****An etrog that became worm-infested after water fell on it when detached, and swelled or began to rot and smell, is invalid. So is one steeped in vinegar for the time it would take to come to a boil over a fire, soaked in water for twenty-four hours, cooked, or mottled**. For wilting see se’if 5.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנומר היינו חברבורות ברובו בלא אבעבועות של חזזית. בשחור או לבן, במקום אחד פוסל ברובו ובכמה מקומות דינו כחזזית שאף במיעוטו פוסלת לפי התנאים שנתבארו.
+- **EN** — Mottling means spots over most of the fruit, without chazazit's raised blisters. A black or white spot in one place invalidates over most of the fruit. Scattered spots follow the rules for chazazit and can invalidate even over a minority subject to the conditions already given.
+
+## סעיף 39 / Se’if 39
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שחור פוסל באתרוגים שבמקומם גדלים ירוקים**. בבאים מכוש נטייה קלה לשחור כשרה, שהיא דרך גידולם בחום המקום. שחור ביותר חסר הדר ופסול כל שבעה.**
+- **EN** — ****Black invalidates fruit that normally grows green in its region**. A slight black cast is valid in etrogim from Kush, where it is normal in the hot climate. Very dark fruit lacks beauty and is invalid all seven days.**
+
+## סעיף 40 / Se’if 40
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****עגול ככדור פסול**, שאין לו צורת אתרוג. ארוך ועגול לכל אורכו כקדירה, בלי השיפוע מכאן ומכאן, כשר, ויש חוששים אף בזה ונכון להחמיר לכתחילה.**
+- **EN** — ****A round, ball-shaped etrog is invalid** because it lacks the shape of an etrog. An elongated fruit that is uniformly rounded like a pot without tapering at either end is valid, though some are stringent and one should follow that view initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גדל במחובר בתוך דפוס ושינה צורתו לבריה אחרת, פסול. אם הדפוס שמר צורת אתרוג, כשר אף כשעשה בו כעין דפים בולטים.
+- **EN** — If it grew while attached inside a mold that changed it into another shape, it is invalid. A mold that keeps the etrog shape leaves it valid even if it gives it board-like ridges.
+
+## סעיף 41 / Se’if 41
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אתרוג תאומים שגדלו דבוקים כשר; נוטלם יחד ומברך**, שכאחד הם ואין כאן בל תוסיף. הסמ״ג פוסל, ובשולחן ערוך נפסק כרמב״ם שמכשיר.**
+- **EN** — ****Twin etrogim that grew joined are valid; take them together with the blessing**. They count as one and do not violate the prohibition on adding to the mitzvah. Semag invalidates them. Shulchan Aruch rules like Rambam who validates them.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הפרידם הרי זה כחסר. נפרדו בלי שנחסר מגוף אחד מהם, ספק אם כל אחד כשר או דינו כחצי אתרוג.
+- **EN** — Pulling them apart is like making the fruit deficient. If they separate without loss of substance from either fruit, it is uncertain whether each is valid or counts as half an etrog.
+
+## סעיף 42 / Se’if 42
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ירוק כעשבי השדה פסול אם אינו חוזר למראה אתרוג בהשהיה**. אם עתיד לחזור, כשר גם בעודו ירוק לט״ז ולמגן אברהם, שאין הפסול משום הדר אלא מפני שלא נגמר פריו. רבו הפירות הבאים ירוקים מקורפו וחוזרים למראיהם, לענין צבע בלבד.**
+- **EN** — ****An etrog as green as grass is invalid if it will not develop normal etrog color when left to ripen**. If it will, Taz and Magen Avraham validate it while still green. The defect concerns maturity rather than beauty. Etrogim brought green from Corfu typically develop normal color, so the color itself poses no problem.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש פוסלים עד שיתהפך כולו, והמחבר דוחה זאת. לכתחילה יש לחוש למהרי״ל ולהמתין עד שיתחיל מקצתו להשתנות, כסימן גמר פרי. באין אחר, נראה שמברך אף ביום ראשון כשידוע שרובם ככולם עתידים להשתנות.
+- **EN** — Some invalidate it until all its color changes, a view the author rejects. Initially one should heed Maharil and await an initial color change as a sign of maturity. If no other etrog is available, the author would allow a blessing even on day one when virtually all fruit of this kind is known to change color.
+
+## סעיף 43 / Se’if 43
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אתרוג של ערלה פסול**, שאין בו היתר אכילה ונאמר ״לכם״, הראוי לכם להנאה גם באכילה. בספק ערלה נראה שאסור בארץ ישראל ומותר בחוץ לארץ כדין ספק ערלה (יו״ד רצד).**
+- **EN** — ****An orlah etrog is invalid**, since it is forbidden to eat and “for you” requires that it be available for enjoyment including eating. In a case of doubtful orlah, the author would prohibit it in Eretz Yisrael and permit it outside the Land, as in Yoreh De’ah 294.**
+
+## סעיף 44 / Se’if 44
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****תרומה טמאה וטבל פסולים**, שאינם ראויים לאכילה. בתרומה טהורה לא יטול לכתחילה, שמא מי הלולב יכשירוה לטומאה ואסור לגרום לכך. נטל, יצא אף לוי וישראל, שיכול לתתה לקרובו כהן.**
+- **EN** — ****An etrog of impure terumah or tevel is invalid** because it cannot be eaten. Avoid pure terumah initially because water on the lulav could make it susceptible to impurity, which one may not cause. One who took it fulfilled the mitzvah, even a Levi or Yisrael, since he can give it to a kohen relative.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דמאי כשר, שיכול להפקיר נכסיו ולהיות עני שמותר לו בדמאי. מעשר שני בירושלים כתרומה טהורה, ובחוץ לירושלים לא יצא שאינו ראוי שם לאכילה. דין נדר הנאה מאתרוג ביו״ד רטו.
+- **EN** — Demai is valid since a person could renounce his property, become poor, and be permitted to eat it. Ma’aser sheni in Jerusalem follows the rule of pure terumah. Outside Jerusalem it does not fulfill the mitzvah because it cannot be eaten there. For a vow forbidding benefit from an etrog see Yoreh De’ah 215.
+
+## סעיף 45 / Se’if 45
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין שיעור למעלה, אף נישא על הכתף כשר. פחות מכביצה פסול, וכביצה כשר אף בבוסר**, ובלבד שאינו ירוק ככרתי.**
+- **EN** — ****There is no maximum size, and even one carried on the shoulder is valid. Less than an egg's volume is invalid, and an egg's volume is valid even if immature**, provided it is not leek-green.**
+
+### טעם הדין / Rationale
+
+- **HE** — פחות מכביצה אינו פרי גמור כדרך רוב האתרוגים, ואף אם לא היה גדל יותר אינו פרי חשוב. יש אתרוגים ששיעור כביצה הוא גמר גידולם.
+- **EN** — An etrog below an egg's volume has not reached the normal size of a finished fruit and is insignificant even if it would not grow further. Some etrogim reach their full size at an egg's volume.
