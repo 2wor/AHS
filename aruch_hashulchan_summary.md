@@ -71606,3 +71606,318 @@
 
 - **HE** — ****כשאפשר טוב להדר בשיעור הרי״ף והרמב״ם**, והעיקר לדינא כשיעור רוב הפוסקים. אפילו הדס וערבה ארוכים ביותר, שדרת הלולב צריכה לבלוט עליהם טפח. אין שיעור מרבי לאורכם.**
 - **EN** — ****When possible it is preferable to meet Rif and Rambam's measurements**, though the majority's measurements govern in practice. Even with unusually long myrtles and willows, the lulav spine must extend a handbreadth above them. There is no maximum length.**
+
+# Orach Chaim — סימן 651
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כל אחד נוטל לולב אחד ואתרוג אחד, שלושה הדסים ושתי ערבות**. כן הלכה כר׳ ישמעאל לגאונים, לרמב״ם, לטור ולשולחן ערוך. לר׳ עקיבא די בהדס אחד וערבה אחת, וכן פסקו רמב״ן, ראב״ן וראבי״ה. כשאין אלא אחד מכל אחד מהם, נראה למחבר ליטלם בשעת הדחק בלי ברכה.**
+- **EN** — ****Each person takes one lulav, one etrog, three myrtles and two willows**. The Geonim, Rambam, Tur, and Shulchan Aruch follow R. Yishmael on this. One myrtle and one willow suffice for R. Akiva, followed by Ramban, Raavan, and Raavyah. If only one of each is available, the author would take them without a blessing in pressing circumstances.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״פרי״ ו״כפת״ חסר וי״ו מורים על אחד. ״ענף עץ עבות״ נדרש בשלושה, ואף בפשט ״ענף״ מורה על יותר מאחד ולא נאמר בלשון זוג כמו ״ערבי נחל״.
+- **EN** — “Fruit” and the defective spelling of “palm branch” indicate one of each. The three words describing the leafy branch are read as three, and “branch” in context suggests more than one without using the plural form that indicates two willows.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוסיף על הדסים וערבות כמה שירצה לנוי, ועל לולב ואתרוג אינו מוסיף**. הקדמונים הוסיפו לנוי, ולהדס וערבה יש לשון ריבוי ולא מנין מפורש. בל תוסיף לתוספות בהוספת מין אחר.**
+- **EN** — ****One may add myrtles and willows for beauty without limit. One may not add a lulav or etrog**. Early authorities added branches for beauty, as the language implies plurality without spelling out their number. Tosafot applies the prohibition on adding to the mitzvah to a different species.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנוסח הרמב״ם שבר״ן הותרה תוספת גם בערבות. הרמב״ם תיקן בתשובה ״ואם הוסיף לא פסל״, במקום לשון פסול שבספריו.
+- **EN** — Ran's text of Rambam allows extra willows as well. Rambam corrected his text in a responsum to read that addition does not invalidate, in place of the wording that it invalidates.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור **שלושה הדסים כשרים אף כשכולם קטומים**, ובערבה קטומה חולק על היתר הרמב״ם. **בשעת הדחק שאין הדס כשר, לרמ״א די באחד שאינו קטום**, ולרמב״ן אף באחד קטום. המחבר מצדד לסמוך עליו בלי ברכה.**
+- **EN** — **According to Tur, **three myrtles are valid even if all have severed tips**. He disputes Rambam's allowance of a willow with a severed tip. **In pressing circumstances when a valid set of myrtles is unavailable, Rema accepts one with an intact tip**, and Ramban accepts even one with a severed tip. The author inclines to rely on him without a blessing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקניית המינים מנכרי לא יזלזל במחירם, ויוסיף מעט על שוויים שלא ייראו מצוות בזויות בעיניו, ולא משום קדושה בחפץ שטרם שימש למצוה.
+- **EN** — When buying the species from a non-Jew, do not bargain down their price, and pay slightly more than their value so the mitzvot do not appear to be held cheap. The concern is how the mitzvah is regarded, since the item has not yet been used and has no sanctity.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אגד של לולב, הדס וערבה אינו מעכב, ואף הנוטל ארבעתם בזה אחר זה יוצא**, בכל יד, ובלבד שיגביהם דרך גדילתם. שלא כדרך גדילתם לא יצא.**
+- **EN** — ****Binding lulav, myrtle, and willow is not essential, and taking the four species one after another fulfills the mitzvah**, with either hand, provided they are lifted as they grow. Lifting them upside down does not fulfill it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצוה כהלכתה להגביה אגודת השלושה בימין ואתרוג בשמאל, ולהוליך ולהביא ולהעלות ולהוריד.
+- **EN** — The proper form of the mitzvah is to lift the three bound species in the right hand and the etrog in the left, and move them outward, inward, up and down.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מצוה לאגוד משום ״זה אלי ואנוהו״**. לטור הידור, ולרש״י חובה לכתחילה שאינה מעכבת. אוגד אף במין אחר, והקשר של נוי אינו חוצץ לידו. עלי לולב או הדס שנשרו ונשארו בפנים אינם חוצצים, שמין במינו אינו חוצץ.**
+- **EN** — ****Binding is a mitzvah to beautify the mitzvah before Hashem.** For Tur it is an enhancement, and for Rashi it is required initially but does not prevent fulfillment. Another kind of material can be used and the ornamental binding does not separate his hand from the lulav. Fallen lulav or myrtle leaves in the bundle do not interpose, since material of the same type does not interpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם לא אגד מערב יום טוב או הותר האגד, **ביום טוב יכרוך ויתחוב את הקצה בלא קשר גמור**, או יעשה עניבה.
+- **EN** — If he did not bind the species before the festival or the binding came loose, **on the festival he may wrap and tuck the end without a full knot**, or make a bow.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לכתחילה אוגד בשני קשרים זה על זה**. אפשר לקשור במין אחר לנוי, אבל יזהר מחציצת דבר זר בתוך האגד, כגון חוט הכורך הדסים ישנים, ויסירנו. כריכה חיצונה לנוי אינה חוצצת, שאין האגד מעכב.**
+- **EN** — ****Initially tie with two knots one over the other**. Another material may be used ornamentally, but remove foreign material that interposes inside the bundle, such as string wound around old myrtle branches. An ornamental outer binding does not interpose, since binding is not essential.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוגדים גם בחול בכריכה ותחיבת הקצה לתוכה בלי שני קשרים (רמ״א), מפני שכך נאה. **נוהגים בטבעות קלועות מעלי הלולב**, ואף קולעים שלושה חללים, כל מין בחללו, לנוי מצוה.**
+- **EN** — **Some wrap and tuck the end even on a weekday without two knots (Rema), apparently because this is prettier. **The custom is to use rings braided from lulav leaves**. They are sometimes braided with three compartments, one for each species, for beauty.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מהדרים להגביה הדס מן הערבה ולהכניס שניהם עד תחתית האגד**, כדי שיאחז בשלושתם בשעת ברכה. נוהגים שלושה קשרים לשמור העלים יחד, וכיום שניים סביב כולם ואחד על הלולב לבדו. אין זה מעכב.**
+- **EN** — ****For enhancement place the myrtle higher than the willow and insert both to the bottom of the bundle**, so all three are held during the blessing. The custom of three ties keeps the leaves together. In the author's custom two surround all three species and one surrounds the lulav alone. These details do not prevent fulfillment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המנהג הדס מימין מפני חשיבות ריחו, ערבה משמאל ולולב באמצע. על פי האריז״ל הדס אחד בכל צד ובאמצע, וערבה אחת בכל צד.
+- **EN** — The customary placement is fragrant myrtle on the right, willow on the left, and lulav in the center. Arizal places a myrtle on each side and in the center, and a willow on each side.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אוחז האגד בימין ואת האתרוג בשמאל, ראשיהם למעלה דרך גדילתם**, ואם הפכם שלא כדרך גדילתם לא יצא. שלושת המינים חשובים יותר מאחד ועל הלולב מברך, ולכן הם בימין. ״כפת״ בלא וי״ו מחייב אתרוג לעצמו, אבל מקרב ידיו להצמידו לאגד, גם בהלל ובהושענות.**
+- **EN** — ****Hold the bundle in the right hand and the etrog in the left, tops upward as they grow**. Turning them upside down does not fulfill the mitzvah. Three species take precedence over one and the blessing names the lulav, hence the right hand. The Torah's wording places the etrog on its own, but bring the hands together so it meets the bundle, including during Hallel and Hoshanot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מניח תחילה האתרוג ואחריו האגד, שהראשון לנטילה אחרון לסילוק כתפילין של יד. על פי השל״ה אינו מוסר אתרוג מיד ליד אלא מניחו והשני נוטל, וטעמו אינו ידוע למחבר. בלולב אין קפידה, ומנהגנו השדרה כלפי פניו אף שיש אומרים כלפי חוץ.
+- **EN** — Put down the etrog before the bundle. What is taken first is put down last, as with the arm tefillin. Following Shelah, put an etrog down for another person to pick up rather than handing it directly to him. The author does not know the reason, and the practice does not apply to the lulav. Our custom is to hold the spine toward one's face, although some say it faces outward.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****איטר נוטל לולב בימין שלו, שהיא שמאל כל אדם, ואתרוג ביד השנייה**, וכן המנהג ועיקר כרא״ש, אף שיש אומרים ככל אדם. נוסח הטור ההפוך טעות לפי הט״ז ומהרש״ל. שולט בשתי ידיו נוטל ככל אדם.**
+- **EN** — ****A left-handed person takes the lulav in his own dominant hand, the usual left, and the etrog in the other**, the custom and the operative view following Rosh. Some hold that he follows everyone else. Taz and Maharshal consider the contrary wording in Tur an error. An ambidextrous person takes the species in the usual manner.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השינוי אינו מעכב בדיעבד, גם בשאר אדם. לחוש לרבנו חננאל הפוסל בהחלפת הידיים, נכון לשוב וליטול כראוי בלי ברכה (מגן אברהם).
+- **EN** — Swapping hands does not invalidate after the fact, even for others. To account for Rabbeinu Chananel's stringent view, preferably take them again in the proper hands without a blessing (Magen Avraham).
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין לו ידיים, נוטל לולב בזרוע ימין ואתרוג בזרוע שמאל**, וכן אם ידיו כואבות או קשורות. יש לו יד שמאל בלבד, נוטל בה לולב ואתרוג בזרוע. בשיניים אין זו לקיחה, ואין ליטול כולם ביד אחת.**
+- **EN** — ****A person without usable hands takes the lulav in the right arm and the etrog in the left arm**, including when the hands hurt or are restrained. With only a left hand, take the lulav in that hand and the etrog in an arm. Holding them in the teeth does not count, and all the species should not be taken in one hand.**
+
+### טעם הדין / Rationale
+
+- **HE** — לא נאמר ״ביד״, והמחבר דוחה את הראיה מדין בוהן. הפרדת האתרוג נלמדת מלשון הכתוב, ומכיוון שאין אגד חובה אין לפרשה כאיסור לאגוד אותו בלבד.
+- **EN** — Scripture does not require a hand, and the author rejects the attempted proof from the law of the thumb. The wording requires a distinct taking of the etrog. Since binding is optional, the distinction means more than simply leaving the etrog out of the bundle.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נוטל לולב תחילה, מברך ״על נטילת לולב״, וביום ראשון ״שהחיינו״, ומיד נוטל אתרוג**.**
+- **EN** — ****First take the lulav, bless “al netilat lulav” and on day one “Shehecheyanu,” then immediately take the etrog**.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך הברכה סמוכה למצוה וקודמת להשלמתה. לאחר שנטל כולם כבר יצא, ולפני שנטל מאומה יש הפסק עד השלמת הנטילה.
+- **EN** — This places the blessing immediately before completion of the mitzvah. Having taken all four, he already fulfilled it, while before picking up anything there would be a delay until the taking is complete.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אפשר לברך כשהאתרוג הפוך ועוקצו למעלה, ולהפכו אחרי הברכה**, וכן המנהג הרווח. אפשר לכוון במפורש שלא לצאת עד אחר הברכה, אך אין לסמוך לכתחילה על מחשבה שאינה ניכרת ועלולה להשתכח. גם אין ראוי ליטול בתחילה את כולם בשמאל, שספק אם כבר יצא מן התורה. הדרך המועדפת להמתין בנטילת האתרוג.**
+- **EN** — ****One may bless with the etrog held upside down, stalk upward, and turn it over after the blessing**, a widespread practice. One could expressly intend to defer fulfillment until after the blessing, but should not rely initially on an unobservable intention that can be forgotten. Nor should one start by taking everything in the left hand, since he may already have fulfilled the Torah obligation. The preferred way is to delay taking the etrog.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שכח לברך ונטל, **יכול לברך כל עוד בידו**, שהמצוה נמשכת, וקודם הנענוע יש בו גם משום עובר לעשייתו. מברך, נוטל ומנענע מעומד לכבוד המצוה, ובישיבה יצא.
+- **EN** — If he forgot to bless before taking them, **he can bless while still holding them** because the mitzvah continues. Before waving, the blessing can also count as preceding part of the mitzvah. Bless, take and wave while standing in honor of the mitzvah. Sitting does not invalidate.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מברך פעם אחת ביום בלבד**, אף אם חוזר ונוטל, ואף לנענועי הלל אינו מברך מחדש אחרי שבירך בבוקר. **שהחיינו מברך בנטילה**, כמנהגנו גם בסוכה ובשאר מצוות, אף שמן הדין היה מקום לברך בהכנה קודם לחג.**
+- **EN** — ****Bless only once each day**, even if taking the species again. There is no new blessing over the Hallel waving after a morning blessing. **Say Shehecheyanu at the taking**, as is customary also for sukkah and other mitzvot, though in principle it could be said when preparing the species before the festival.**
+
+### טעם הדין / Rationale
+
+- **HE** — חיוב לולב פעם ביום, ושאר נטילות מחיבוב מצוה. בסוכה החיוב כל היום והלילה, ואף תפילין מצוותן כל היום אלא שהטרדה ונקיות הגוף מגבילות. לא תיקנו ברכה לנענועי הלל, וכבר נענע בשעת הנטילה.
+- **EN** — A daily taking fulfills lulav, and repeated takings express affection for the mitzvah. Sukkah applies all day and night, and tefillin all day, though distraction and bodily cleanliness restrict the practice. No blessing was instituted for the Hallel waving, and he already waved when first taking the species.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חיסר מין או נטלו שלא כדרך גדילתו, ונזכר לאחר הפסק, חוזר ונוטלו כראוי ומברך על נטילת אותו המין**. נטל אתרוג הפוך, הניחו בחושבו שיצא ואחר כך נזכר, יברך ״על נטילת אתרוג״. להידור נוטל כולם יחד, אף שמעיקר הדין די בנטילת המין החסר.**
+- **EN** — ****If he omitted a species or took it upside down, and remembered after an interruption, he takes it correctly and blesses over taking that species**. If he set down an upside-down etrog thinking he had fulfilled the mitzvah and later remembered, he blesses “al netilat etrog.” For enhancement he takes all together, though taking the omitted species suffices in law.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רבנו משולם השלים ערבות לאחר זמן וביום ראשון בירך ״על נטילת ערבה״ ו״שהחיינו״. המחבר מפרש שכבר שהה, כגון שעשה נענועים או היה באמצעם, שאם נטל תיכף היתה הברכה הראשונה חלה גם על הערבה.
+- **EN** — On day one Rabbeinu Meshullam added the willows after some time and blessed “al netilat aravah” and “Shehecheyanu.” The author assumes a delay, such as completing or starting the waving. Had he taken them immediately, the first blessing would have covered them.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לקיחה על ידי בית יד כשרה כשהיא דרך כבוד**. בכלי שאינו דרך כבוד לא יצא. בשולחן ערוך הובאה דעה שכורך סודר על הלולב או על ידו ונוטל אינו יוצא.**
+- **EN** — ****Taking with a handle is valid if done respectfully**. Taking in a vessel in an unbecoming manner does not fulfill the mitzvah. Shulchan Aruch cites a view invalidating a cloth wrapped around the lulav or around the hand during taking.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — **בית יד מועיל כלקיחה על ידי דבר אחר**, כצבת, ואינו חציצה. למגן אברהם היתר זה כשכל הלולב מחוץ ליד ואוחז בידית היוצאת מהסודר. כשהלולב בתוך ידו והסודר ביניהם, הרי זו לדעתו חציצה.
+- **EN** — **A handle is effective as an instrument of taking**, like tongs, and does not interpose. Magen Avraham limits this to when the whole lulav is outside the hand and the person grips the handle projecting from the cloth. If the lulav is held within the hand with cloth between, he deems it an interposition.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר בית יד מועיל בין שהלולב כולו חוץ לידו ובין שהוא בתוך ידו**. הטור כתב שאפילו כולו בחוץ כשר, וכל שכן כשהוא בפנים. הדעה המחלקת מתאימה לשיטת רבה, והלכה כרבא.**
+- **EN** — ****The author validates a handle whether the lulav is entirely outside the hand or within it**. Tur validates it even when entirely outside, and all the more when within the hand. The distinction accords with Rabbah's view, while the law follows Rava.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נטילה בכלי אינה דרך כבוד ואינה מועילה, אף באוחזו מלמעלה**, שהכלי לשמירה ואינו עומד לאחיזה כבית יד. בית יד הוא דבר בפני עצמו שנועד לנטילה.**
+- **EN** — ****Taking with a vessel is not respectful and is ineffective even if he grips the vessel from above**, since a vessel is for storage, unlike a handle which is for gripping. A handle is a separate object designed for taking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **סודר כרוך על הלולב או על היד חוצץ**, שאינו ידית אלא דבר המפסיק בין היד ללולב. המחבר דוחה את הדעה שמטפחת הכרוכה על היד בטלה לה.
+- **EN** — **A cloth wrapped around the lulav or the hand interposes**. It is a separator between the hand and the lulav, rather than a handle. The author rejects the view that a cloth wrapped on the hand is incidental to it.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נהגו להסיר טבעות ותפילין של יד לנטילה**, במקום שעדיין לובשים תפילין בהלל. לדינא אינן חוצצות כשהיד אינה מכוסה כולה, ומנהגנו לחלוץ תפילין קודם הלל.**
+- **EN** — ****The custom is to remove rings and arm tefillin before taking**, where tefillin are still worn at Hallel. In operative law they do not interpose because they cover only part of the hand. Our custom is to remove tefillin before Hallel.**
+
+### טעם הדין / Rationale
+
+- **HE** — בטבילה כל הגוף טעון טבילה, אבל לולב אין צריך לאחוז לכל אורכו, ודי במגע בחלק היד. ואף באחיזת אתרוג בפיטמתו יש לקיחה.
+- **EN** — Immersion requires the whole body. A lulav need not be gripped along its whole length and contact with part of the hand suffices. Even holding the etrog by its pitom counts as taking.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חכמים תיקנו נענועים בשעת הברכה ובשעת הלל**.**
+- **EN** — ****The Sages instituted waving at the blessing and during Hallel**.**
+
+### טעם הדין / Rationale
+
+- **HE** — במדרש, הלולבים הם שמחה על היציאה זכאים מדין ראש השנה, כ״ירננו עצי היער״ הבא לפני ״הודו״ וקריאת ישועה. בחג נידונים על המים, וארבעת המינים תלויים במים, ומצותם נועדה לברכת המים.
+- **EN** — The Midrash describes the lulavim as an expression of joy at emerging vindicated from the Rosh Hashanah judgment. The verse about the trees singing precedes thanks and a plea for salvation. On Sukkot the world is judged concerning water. The four species depend on water, and the mitzvah brings blessing to the water.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנענעים בהודו הראשון והאחרון ובשני ״אנא ה׳ הושיעה נא״**, ארבע פעמים כמנהג ספרדים. לתוספות, לרא״ש ולטור הציבור מנענע בכל הודו שעונה ובשני הודו שבסוף, שמונה בסך הכול. יש אומרים ששליח ציבור מנענע גם ב״יאמר נא ישראל״ כי פונה אל הציבור. כך מנהג אשכנז.**
+- **EN** — ****Wave at the first and last Hodu and both recitations of “Ana Hashem hoshiah na”**, four times in the Sephardic custom. Tosafot, Rosh, and Tur have the congregation wave at each responsive Hodu and both final repetitions of Hodu, eight times in all. Some also have the prayer leader wave at “Yomar na Yisrael,” as he addresses the congregation. This is the Ashkenazic custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר ליחיד לנענע באופן שונה, בלי לא תתגודדו, שאין זו חובה גמורה וכמעשה רבן גמליאל ור׳ יהושע שנענעו רק באנא. כשמברך בסוכה עושה בה את כל נענועי הנטילה.
+- **EN** — An individual may vary the waving without violating the prohibition on forming factions, since it is not strictly obligatory. Rabban Gamliel and R. Yehoshua waved only at Ana. If blessing in the sukkah, perform all the initial waving there.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנענעים לארבע רוחות ולמעלה ולמטה**.**
+- **EN** — ****Wave toward the four compass directions, up and down**.**
+
+### טעם הדין / Rationale
+
+- **HE** — הולכה והבאה למי שכל הרוחות שלו, העלאה והורדה למי שהשמים והארץ שלו, להורות על ממשלת ה׳ ככוונת ״אחד״ בשמע. הנענועים, כשיירי מצוה הנעשית בשמחה, מגינים גם מרוחות וטללים רעים, כבקשת ״אנא ה׳ הושיעה נא״.
+- **EN** — Move outward and inward for the One to whom all directions belong, and up and down for the One to whom heaven and earth belong, expressing Hashem's sovereignty as in the word “one” in Shema. As an ancillary part of a mitzvah performed joyfully, the waves also protect against harmful winds and dews, as sought in “Ana Hashem hoshiah na.”
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ם מוליך ומנענע ומביא ומנענע שלוש פעמים לכל כיוון**, וכן במעלה ומטה, שישה נענועים לכיוון ושלושים ושישה בסך הכול. יש אומרים נענוע אחד להולכה והבאה, ויש אומרים שההלוך והשוב עצמם נענוע.**
+- **EN** — ****According to Rambam move out with a shake and back with a shake, three times for each direction**, including up and down. That makes six shakes per direction and thirty-six in all. Some say to shake only once for the outward and inward motions together. Others count the outward and inward motions themselves as the waving.**
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי פשוט שצריך נענוע, וספק אם צריך נפרד בהולכה ובהבאה. הרמב״ם החמיר שאין בכך טורח.
+- **EN** — Yerushalmi assumes that shaking is required and asks whether it is separate for outward and inward motions. Rambam takes the stringent view because it entails little effort.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג הרמ״א לכסכס בעלים תוך כדי ההולכה ותוך כדי ההבאה**, שלוש הולכות ושלוש הבאות לכל רוח. ״ההולכה וההבאה היא עצמה הנענוע״ פירושו שאין משהים את הכסכוס עד אחרי כל תנועה.**
+- **EN** — ****Rema's custom is to rustle the leaves while moving outward and while moving inward**, three times out and three times in per direction. In calling the motions themselves the waving, he means that the shaking is done during each movement.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א **מטה ראש הלולב אל כל צד, ואף הופכו למטה**, שאחיזתו דרך גדילתו וההטיה אינה פוסלת. יש מדקדקים שלא יהפכנו למטה, וכן מנהג המחבר כט״ז ועל פי האריז״ל, שמחזיקו זקוף אף כשמנמיך.**
+- **EN** — **According to Rema **incline the top of the lulav toward each direction, even tipping it downward**. It is held in its growth orientation, and temporary tilting does not invalidate it. Some avoid tipping the top down. This is the author's custom, following Taz and Arizal, keeping it upright even as it is lowered.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****סדר נענוע דרך ימין, מזרח, דרום, מערב, צפון, מעלה ומטה**. ויש נוהגים מזרח, דרום, צפון, מעלה, מטה, מערב על פי הכתבים. איטר כמנהג הכל, שאין הרוחות משתנות לו.**
+- **EN** — ****The order of waving turns to the right: east, south, west, north, up and down**. Following the kabbalistic writings, some wave east, south, north, up, down and west. A left-handed person follows the same order because the directions are fixed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **יצמיד האתרוג אל הלולב וינענע שניהם יחד**. סדר ואופן הנענועים אינם מעכבים, ואף הנענועים עצמם אינם מעכבים.
+- **EN** — **Bring the etrog against the lulav and wave them together**. The order, manner, and performance of the waving do not prevent fulfillment.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ארבעת המינים מעכבים זה את זה בכל הימים**, שהם מצוה אחת. אם חסר אחד, נוטל השאר לזכר בלי ברכה ובלי נענוע, שלא יסבור שיצא. יש שהורו שרק שליח הציבור יטול וינענע כדי שהרבים לא יקבעו כן.**
+- **EN** — ****All four species are essential throughout the festival** because they form one mitzvah. If one is missing, take the rest as a remembrance without blessing or waving, so no one mistakes it for fulfillment. Some have only the prayer leader take and wave so the congregation does not establish this as a practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם כולם לפניו ודעתו עליהם, יוצא בזה אחר זה בלי הפסק רב. מתחיל בלולב ומברך עליו בכוונה לכולם. אם סח ביניהם, לדעת המחבר מברך מחדש על כל מין בפני עצמו, שלא כשופר שמוכרח לתקוע בזה אחר זה. גם אין להשוות השלמת ערבה לנרות הידור חנוכה, ששם כבר יצא בעיקר המצוה.
+- **EN** — If all four are before him and he has them in mind, he can take them in sequence without a long interruption. Start with the lulav and bless over it with all in mind. If he speaks between takings, the author requires a separate blessing for each species. Shofar blasts differ because they must follow in sequence. Adding a missing willow also differs from adding a Chanukah light for enhancement, since the basic Chanukah mitzvah has already been fulfilled.
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין להחליף מין חסר במין אחר**, שלא יקבע כן לשנים הבאות. אין להוסיף מין אחר, ובכוונה להוסיפו לשם מצוה עובר בבל תוסיף. עיקר שאין עובר בלי כוונת הוספה, שהאגד אינו מעכב וכל מין עומד לעצמו, אבל גם בלי כוונה נראה כמוסיף.**
+- **EN** — ****Do not substitute another species for a missing one**, lest it become a practice in later years. Do not add another species. Intending it as an addition to the mitzvah violates the prohibition on adding. The operative view requires intent to add because binding is optional and each species stands separately. Even without intent it looks like an addition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין ליטול יותר מלולב ואתרוג אחד, ויש אומרים שיש בזה בל תוסיף. בהדס וערבה מותר להוסיף. בהדס שוטה נוסף על שלושה עבותים יש פוסלים כמין אחר, ועיקר להכשיר שהוא מין הדס. **המדקדקים ומנהגנו הפשוט שלא להוסיף על שלושה הדסים ושתי ערבות**. בשבת אצלנו המינים מוקצים.
+- **EN** — Do not take more than one lulav or one etrog. Some say doing so also violates the prohibition on adding. Extra myrtles and willows are permitted. Some invalidate adding a non-threefold myrtle to three qualifying ones as a foreign species, but the operative view permits it because it is myrtle. **Scrupulous practice and our prevailing custom are to use only three myrtles and two willows**. In our practice the species are muktzeh on Shabbat.
