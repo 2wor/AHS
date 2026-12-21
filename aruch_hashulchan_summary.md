@@ -72539,3 +72539,136 @@
 
 - **HE** — קהלת לאחר שחרית, ואם שמיני עצרת בשבת קוראים בו, בלי ברכה. מוציאים שני ספרים, קוראים ״ראה אתה אומר״, ומפטירים בתורה בספיקא דיומא. בנביא קוראים גוג ומגוג ביחזקאל, שתהיה בסוכות, וחותמים ״מקדש השבת וישראל והזמנים״.
 - **EN** — Read Kohelet after Shacharit. When Shemini Atzeret is on Shabbat, read it then, without a blessing. Take out two Torah scrolls, read “Re’eh atah omer,” and use the offerings for the days in doubt for maftir. The haftarah is Gog and Magog in Ezekiel, which is to take place on Sukkot. Its blessing concludes “mekadesh haShabbat veYisrael vehazemanim.”
+
+# Orach Chaim — סימן 664
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ערבה שבמקדש הלכה למשה מסיני, בפני עצמה מחוץ לערבת הלולב**, ושיעורה אף עלה אחד בבד אחד. בכל יום הביאו סמוך לירושלים ענפים בני י״א אמה, זקפום לצד מזבח בגובה י׳ אמות וכפפו אמה מעליו, ותקעו תקיעה, תרועה, תקיעה.**
+- **EN** — ****The Temple willow is a law given to Moshe at Sinai, separate from the willow in the lulav bundle**, with a minimum of one leaf on one twig. Each day they brought eleven-cubit branches from near Jerusalem, set them beside the ten-cubit altar with one cubit bent over it, and sounded tekiah, teruah, and tekiah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשבת לא זקפו אלא אם חל שביעי בשבת, כשהחודש נקבע בראייה, כדי לפרסם מצוה שאינה כתובה. הביאום מערב שבת ושמרום בגיגית זהב עם מים שלא יכמושו, ובשבת זקפום והעם נטלו כדרכם.
+- **EN** — They did not set the branches up on Shabbat unless the seventh day fell on it, which was possible when the calendar depended on observation. That exception publicized an unwritten mitzvah. They brought the branches beforehand and kept them fresh in water in a gold tub. On Shabbat they set them up and the people took them as usual.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נביאים אחרונים ואנשי כנסת הגדולה הנהיגו ערבה ביום השביעי בלבד זכר למקדש**, שאינה מפורשת בתורה. לוקח בד או בדים מחוץ לערבת הלולב וחובט בקרקע או בכלי פעמיים או שלוש בלי ברכה, שאין זה מעשה גמור. נכון לחבוט חמש חבטות, ויש טעם לזה.**
+- **EN** — ****The last prophets and the Men of the Great Assembly instituted the willow on the seventh day alone in memory of the Temple**, since it is not explicit in the Torah. Take one or more stems apart from the lulav bundle and strike the ground or a vessel twice or three times without a blessing, for this is not a full-fledged act. It is proper to strike five times, a number chosen for a reason.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נוטלים ערבה יפה, ונוהגים בחמישה בדים אגודים**, אף שמספיק מעיקר הדין בעלה אחד על בד אחד. שיעור האורך ופסולי ערבת הלולב נוהגים בה, כגון קטומה וכמושה. נשירת עלים אינה פוסלת אם נשאר עלה אחד.**
+- **EN** — ****Take a fine willow, customarily five stems bound together**, though one leaf on one twig suffices in principle. The same minimum length and disqualifications as for the lulav willow apply, such as an amputated tip or wilting. Leaf loss does not invalidate if one leaf remains.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעיקר הדין חבטה בלי נענוע. יש מצריכים גם נענוע, ולרמ״א נוהגים לנענע ואחר כך לחבוט. המחבר לא הכיר מנהג זה במקומו.
+- **EN** — The basic practice is striking without waving. Some require waving too, and Rema records waving before striking. The author knew of no such local custom.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הערבה ניטלת בפני עצמה בלי לאגוד עמה דבר אחר**, ומחזיקה ביד דרך כבוד. מותר לאחוז ביד גם דבר נוסף, ואגד נאה מעלי לולב אינו חוצץ.**
+- **EN** — ****Take the willow separately without binding another item with it**, and hold it respectfully. Holding something else in the same hand is permitted, and an ornamental tie of lulav leaves does not interpose.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בית יוסף מביא שנהגו להקיף גם בערבה. אנו מקיפים בלולב לבדו, כהוראת האריז״ל שלא לחברם. נהגו ששמש מוכר הערבות כזכר למקדש, ואצלנו גם עניים מביאים לבתים ומתפרנסים מזה, ואין קפידה והכוונה לשמים.
+- **EN** — Beit Yosef records the custom of circling with the willow too. Our custom circles only with the lulav, following Arizal's instruction to keep them apart. The synagogue attendant customarily sells willows, recalling the Temple practice. Locally poor people also bring them to homes and earn income this way. Either arrangement is allowed if done for the mitzvah.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין יוצאים בערבה שבלולב אפילו נטל את האגד פעמיים, פעם לשם לולב ופעם לשם ערבה**, אף שיש מכשירים.**
+- **EN** — ****The willow bound with the lulav does not fulfill the separate willow custom even if lifted twice, once for lulav and once for willow**, although some validate this.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים **שלא יאחז ערבת הושענא עם הלולב עד אחר הברכה, הנטילה והנענוע הראשון**, מחשש בל תוסיף. בית יוסף והמחבר דוחים חשש זה, שאין האגד מעכב וגם ערבה היא מאותו מין, אך ראוי לחוש לכתחילה.**
+- **EN** — **Some say **not to hold the Hoshana willow with the lulav until after the blessing, taking and first waving**, fearing the prohibition against adding. Beit Yosef and the author reject that concern, since binding is optional and willow is of the same species, but advise following the practice initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאחר הנענוע הראשון יש מתירים לצרף את הערבה, ובפרט בהקפה. אחר כך יאחזנה לבדה להכיר שהיא חובה, ובשעת החבטה בוודאי נוטלה בנפרד.
+- **EN** — After the initial waving some allow combining the willow with the lulav, especially for the circuit. Then hold it separately to recognize its distinct obligation, and certainly take it alone when striking.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא שנוטלים ערבה עם הלולב בנענוע ובהקפה, וטוב שלא לצרפם כלל. **מנהגנו להחזיק לולב לבדו עד ״תענה אמונים״, ואז להניחו וליטול ערבה לבדה עד החבטה**.**
+- **EN** — **Rema records taking the willow with the lulav for waving and the circuit, and prefers keeping them entirely separate. **Our custom is to hold the lulav alone until “Ta’aneh emunim,” then put it down and hold the willow alone until striking**.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מצדד שלאחר ההקפה יחזיק ערבה לבדה בתחנונים על המים וינענע ואחר כך יחבוט. אין אנו נוהגים לנענע, אך ראוי לנענע קצת כדבריו. חמשת הבדים אגודים למנהגנו אף שיש נוהגים שני בדים נפרדים, או י״ז בדים בלי אגד.
+- **EN** — Rema favors holding the willow by itself after the circuit during the prayers for water, waving and then striking. Our custom omits waving, but the author advises waving a little to follow his view. We bind the five branches, while some take two separate branches, or seventeen unbound branches.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין לפסוע דרך בזיון על ערבת הלולב שנזרקה או על ערבת הושענא**, אף שהן תשמישי מצוה בלבד. יש אוסרים ליהנות מערבת החבטה אחר נטילתה עד סוף היום שהוקצתה לכל היום. נחלקו אם תנאי שלא תוקצה לאחר החבטה מועיל.**
+- **EN** — ****Do not step disrespectfully over a discarded lulav willow or Hoshana willow**, though these have been used for a mitzvah and have no intrinsic sanctity. Some prohibit benefit from the willow after using it for striking through the end of the day, since it was set aside for the entire day. Authorities differ on a stipulation releasing it after striking.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****רמ״א מביא שנוהגים לשמור את הערבות לאפיית מצות**, לעשות מצוה נוספת במה ששימש למצוה. המחבר מעדיף לשרפן כסכך, מפני קושי השמירה לאורך זמן והחשש שיתבזו, וכן מנהגו.**
+- **EN** — ****Rema records saving the willows to bake matzah**, using something that served a mitzvah for another mitzvah. The author prefers burning them like sukkah roofing, since keeping them for so long is difficult and can lead to disrespect. This is his custom.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לכתחילה לא יקצוץ ישראל ערבה מקרקע נכרי אף ברשותו**, מחשש גזל כדלעיל בסימן תרמט, ובדיעבד כשרה. חל הושענא רבה בראשון, ונכרי קצץ בשבת מעצמו והביא, כשרה, שלדעת עצמו עשה.**
+- **EN** — ****Initially, a Jew should not cut willow from a non-Jew's land even with permission**, because of possible seizure as in siman 649. If already cut, it is valid. When Hoshana Rabbah is on Sunday, willow cut and brought by a non-Jew who acted on his own on Shabbat is valid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ציווה ישראל לפני שבת לקצוץ בלי שיאמר בשבת, ובפרהסיא, הרמ״א מחמיר כשיש אחרת. ציווה לקצוץ בשבת במפורש, המחבר נוטה לאסור מעיקר הדין, ודוחה הראיה מהרשב״א שדן בתלישה ביום טוב שני ושילובה באגד באותו יום. כשאין ערבה אחרת נשאר בצ״ע.
+- **EN** — If before Shabbat a Jew requested cutting without specifying Shabbat, and it was publicly known, Rema is stringent if there is another willow. If he explicitly requested cutting on Shabbat, the author inclines to prohibit its use in law. He rejects the citation of Rashba, who discussed cutting on the second day of Yom Tov and placing the willow in the bundle that day. If there is no other willow, the ruling is unresolved.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בהושענא רבה נוהגים מנהגי דין**, שהוא גמר הדין על המים הכולל פרנסה, וסוף החג שנתחדשה בו ערבה. רבים נעורים רוב הלילה, קוראים משנה תורה על אהבת ה׳ ויראתו ותהילים עם יהי רצון, וטובלים ומשכימים. שליח ציבור לובש קיטל, אומרים שיר היחוד ואנעים זמירות ומנגינת ימים נוראים, בוכים בהקפות ובהושענות ומוסיפים קצת נרות. מתירים אגד הלולב.**
+- **EN** — ****Hoshana Rabbah is observed with customs of judgment**, since it concludes the festival and its judgment over water and livelihood, and adds the willow rite. Many stay awake most of the night, read Devarim for its teachings of love and awe of Hashem and recite psalms with the special supplication, immerse and rise early. The prayer leader wears a kittel. Shir Hayichud and Anim Zemirot and High Holy Day melodies are used. Worshippers weep during the circuits and Hoshanot and add some candles. The lulav binding is loosened.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רמ״א הזכיר סימן בצל הלבנה, והורה שלא לחקור עתידות ולהיות תמים. המחבר דוחה התעסקות בזה, ומורה לפנות לה׳ בתשובה.
+- **EN** — Rema mentioned an omen in the moon's shadow but advised against investigating the future. The author rejects attending to such matters and directs people to return to Hashem in repentance.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נוהגים גם קצת מנהגי יום טוב**: מזמורי שבת ויום טוב בפסוקי דזמרה בלי נשמת, מזמור לתודה, שמע בהוצאת הספר, קדושת ״נעריצך״ ו״אדיר אדירנו״, וקדישי מוסף בניגון יום טוב. אין רגילים במלאכת חול עד שיוצאים מבית הכנסת.**
+- **EN** — ****Some festival practices are also observed**: Shabbat and festival psalms in Pesukei Dezimrah without Nishmat, Mizmor Letodah, Shema when taking out the scroll, “Na’aritzcha” and “Adir adireinu” in Kedushah, and the festival melody for the Musaf Kaddish. Ordinary work generally waits until after leaving synagogue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רמ״א כתב שבמילה אומרים ״זכור ברית״ לפני ״אנא אזון חין״, ואין מנהגנו בפזמון זה אף בשאר השנה.
+- **EN** — Rema directs that when there is a circumcision, say “Zechor berit” before “Ana azon chin.” Our custom does not include this piyyut even during the rest of the year.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג סעודה נאה ביום כשיכול לאכול בלילה לתיאבון**. המחבר נוהג שלא לקבוע סעודה ביום אם ישבע ממנה, שחובה לאכול סעודת שמיני עצרת בלילה לתיאבון. נוהגים לברך זה את זה ״יום טוב טוב״.**
+- **EN** — ****A fine meal during the day is customary if he can still eat the evening meal with appetite**. The author avoids a regular daytime meal that would leave him full, since one must eat the Shemini Atzeret meal that night with appetite. The customary greeting is “Good Yom Tov.”**
