@@ -69763,3 +69763,45 @@
 
 - **HE** — מקצת השולחן בסוכה ומקצתו בחוץ, מותר.
 - **EN** — If part of the table is inside and part outside, the arrangement is permitted.
+
+# Orach Chaim — סימן 635
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין צריך לעשות סוכה לשם מצוה. ״לה׳״ מלמד איסור שימוש כשימוש חול כל שבעה, ״תעשה… שבעת ימים״ שמתאפשרת עשייה בחול המועד, ו״לך״ למעט גזולה.**
+- **EN** — **A sukkah need not be built expressly for the mitzvah. “For Hashem” teaches its protected use for all seven days. “You shall make for seven days” permits building on Chol Hamoed, and “for yourself” excludes a stolen sukkah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך שתיעשה לדירת עראי לשם צל והגנה לאדם. מבנה שנעשה מאליו או לאחסון, או שנעשה לדור בו כל השנה, פסול אף כשסככו ודפנותיו כשרים.**
+- **EN** — **It must be constructed as a temporary dwelling for human shade and shelter. A shelter formed by itself, a storage structure or a year-round residence is invalid even if its roof and walls otherwise qualify.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכת נכרי, אשה, בהמה או כותים, וסוכות רועים, מייבשי פירות, שומרי העיר ושומרי פירות כשרות כשנעשו לצל, אף שוודאי לא נעשו לשם מצוה.**
+- **EN** — **Shelters made by a non-Jew, by a woman, for an animal or by Kuthites, and shelters of shepherds, fruit-driers, town watchmen and fruit guards qualify when made for shade even though not made for the mitzvah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חטט בגדיש שלא היה בו חלל, פסול, שלא נעשה הסכך לצל ולא נעשה בו מעשה. הניח בתחילה חלל טפח בגובה ובמשך שבעה על שבעה לצל, יכול לחטט עד עשרה, אף אם חטט למעלה והותיר את החלל הראשון.**
+- **EN** — **Hollowing a stack in which there was no initial opening is invalid because its roofing was not placed for shade and the excavation did not constitute making the roof. If a cavity one tefach high and seven by seven was initially left for shade, enlarge it to ten, even by hollowing upward while leaving the original cavity intact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בגדיש גדול כשר רק כנגד החלל המקורי. אם חטט מסביב ויש ארבע אמות או יותר של סכך פסול עד הדפנות, אפילו המקום המקורי אינו כשר.
+- **EN** — In a large stack only the area corresponding to the original cavity qualifies. If the larger excavation leaves four amos or more of invalid roof before the walls, even the original area is invalid.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א לא יסכך קודם דפנות, אלא אם עשה תחילה טפח דופן סמוך לסכך. המחבר רואה בזה זהירות לכתחילה, ולבוש וט״ז פוסלים אף בדיעבד. הב״ח ומגן אברהם מכשירים.**
+- **EN** — **Rema directs against placing sechach before the walls unless a tefach of wall is already in place near the roof. The author treats this as a precaution, while Levush and Taz disqualify even after the fact. Bach and Magen Avraham validate.**
