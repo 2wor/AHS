@@ -74125,3 +74125,64 @@
 
 - **HE** — בארבע פרשיות אין מזכירים נשמות ואומרים צדקתך צדק. יש אומרים אב הרחמים והמחבר מעדיף להשמיטו כשבת שמברכים החודש.
 - **EN** — On the four Shabbatot omit memorial prayers and say Tzidkatecha Tzedek. Some say Av Harachamim. The author prefers omitting it as on a Shabbat when the new month is blessed.
+
+# Orach Chaim — סימן 686
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מותר להתענות לפני חנוכה ופורים ואחריהם**, שבזה בטלה מגילת תענית אף להם. תענית אסתר נתקבלה בישראל אף שיש חולקים על תענית ערב חנוכה.**
+- **EN** — ****Fasting before or after Chanukah and Purim is permitted**, since Megillat Ta’anit no longer applies to their adjacent days. The Fast of Esther was accepted throughout Israel, although some dispute fasting on Chanukah eve.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרבנו תם ושאילתות ״זמן קהילה״ בי״ג הוא כינוס לתענית ובקשת רחמים כנגד יום ההתכנסות לעמוד על נפשם, ולרש״י הכינוס להינקם. לרמב״ם התענית זכר לצומות שבימי המן.
+- **EN** — Rabbeinu Tam and She’iltot read the gathering of the thirteenth as assembly to fast and pray, recalling the gathering to defend themselves. Rashi reads it as gathering to fight their enemies. Rambam describes the fast as a remembrance of fasting in Haman's time.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — **לדעת המחבר תענית אסתר מנהג זכר ולא חיוב מדברי קבלה**. ״דברי הצומות וזעקתם״ משווה קבלת שמחת פורים לקבלת ארבע תעניות החורבן (ר״ן). צום אסתר המקורי היה בניסן, ובמסכת סופרים זכרו בשלושה ימי בה״ב אחר פורים מפני שלא צמו בניסן. הב״ח מחמיר בדעת הרמב״ם, והמחבר מבין גם את ראיית הראב״ד כסמך.
+- **EN** — **The author treats the fast as a commemorative custom, rather than a prophetic obligation**. “The fasts and their cries” compares accepting Purim rejoicing to accepting the four fasts over the destruction (Ran). Esther's original fast was in Nisan. Masechet Soferim records commemorating it on Monday, Thursday and Monday after Purim because Nisan was unsuitable for fasting. Bach reads Rambam more stringently, and the author reads Raavad's verse as support for the custom.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בריאים מתענים בי״ג באדר**, אומרים סליחות, וידוי ואבינו מלכנו וקוראים ״ויחל״. קבעו יום אחד מפני שקשה לציבור בשלושה. חל פורים ביום ראשון, מקדימים לחמישי, כדי שלא להכביד על הכנות ערב שבת ולהיכנס לשבת מעונים.**
+- **EN** — ****Healthy people fast on 13 Adar**, with Selichot, confession, Avinu Malkeinu and the Vayechal reading. One day was chosen because three are difficult for the community. When Purim is Sunday, fast on Thursday to prevent delay to Friday preparations and avoid entering Shabbat in distress.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מעוברות ומניקות פטורות אף בסתם, וכן חולה שאין בו סכנה**. המצטער הרבה מכאב עיניים רשאי לאכול ומשלים אחר כך. הבריא לא יפרוש גם בדרך כשקשה לו, כל שאין התענית מזיקה לו.**
+- **EN** — ****Pregnant or nursing women are exempt even without marked distress, as is a sick person without danger**. Someone greatly distressed by eye pain may eat and make up the fast later. A healthy person should join the community even on a difficult journey, as long as fasting does no harm.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה על הצורך להזכיר חולה, שאף בתשעה באב פטור, ועל כן אין ללמוד מכאן חומר תענית של דברי קבלה.
+- **EN** — The author wonders why illness needed mention, since it exempts even from Tishah Be’Av. This provides no reason to treat the fast with prophetic-level stringency.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בעלי הברית והסנדק אוכלים בברית בתענית אסתר אף בזמנה בלי השלמה**, וכן בשלוש תעניות חוץ מתשעה באב. בתענית שהוקדמה לחמישי רמ״א מתיר לאחרים לאכול בסעודת הברית ולצום בשישי, והמחבר מכריע כט״ז שלא לקבוע להם תענית בערב שבת.**
+- **EN** — ****The principals at a circumcision and the sandak may eat without making up the fast even on its normal date**, and likewise on the three communal fasts apart from Tishah Be’Av. When the fast was advanced to Thursday, Rema permits other guests to eat and fast Friday. The author follows Taz against assigning them a Friday fast.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג שלושה צומות בה״ב אחר פורים לא נשמע בזמננו מחמת החולשה. **משנכנס אדר מרבים בשמחה, ומי שיש לו דין עם נכרי יעדיף לדון באדר**, שמזלו טוב.**
+- **EN** — **The practice of three fasts after Purim on Monday, Thursday and Monday is no longer known because people have grown weaker. **Increase joy when Adar begins. Someone litigating with a non-Jew should prefer Adar**, a favorable month.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בני עיר יכולים לקבוע יום כעין פורים לזכר נס שאירע להם**, ויש מפקפקים מחמת ביטול מגילת תענית. בנדר לזכר נס באדר, עיקר שיקיימנו במעוברת באדר ראשון, אלא אם אירע באדר שני. יש אומרים לקיימו בשני.**
+- **EN** — ****A town may set a Purim-like day to mark its own deliverance**, although some question adding observances after Megillat Ta’anit lapsed. Where commemorating an Adar miracle is vowed, the operative view uses first Adar in a leap year unless the miracle was in second Adar. Some use second Adar.**
