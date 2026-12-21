@@ -72008,3 +72008,24 @@
 
 - **HE** — ****הזמנה לבדה אינה אוסרת הנאה עד שיגביה המינים למצוה**. ייחדם מערב יום טוב, לדעת המחבר חלה הקצאה לענין טלטול בשבת, ואילו ביום טוב מותרים בטלטול שהרי לכך ייחדם.**
 - **EN** — ****Designation alone does not prohibit benefit until the species are lifted for the mitzvah**. If he designates them before the festival, the author deems them muktzeh for handling on Shabbat. They may be handled on Yom Tov, since they were designated for that use.**
+
+# Orach Chaim — סימן 654
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשנטלו לולב בשבת, **הותר להחזירו למים שעמד בהם**, אף לאשה הפטורה שהרי ראוי לאיש, ואין חזרה למימיו נראית כתיקון כלי. כיום שאין נוטלים בשבת, הלולב מוקצה ואסור בטלטול.**
+- **EN** — **When lulav was taken on Shabbat, **it could be returned to the water in which it had stood**, even by a woman exempt from the mitzvah, since a man could use it. Returning it to that water does not look like repairing an object. Today, when it is not taken on Shabbat, it is muktzeh and may not be handled.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשבת הותרה רק החזרה למים הקיימים, בלי הוספה והחלפה. ביום טוב מוסיפים מים אבל אין מחליפים**, שנראה כמתקן. למחבר תוספת פחות ממחצית. בחול המועד מצוה להחליף את המים כדי שיישאר לח ומהודר.**
+- **EN** — ****On Shabbat only return to existing water was allowed, with no addition or replacement. On Yom Tov water may be added but not replaced**, which resembles repairing. The author limits addition to less than half. On Chol HaMoed it is a mitzvah to replace the water to keep the species fresh and beautiful.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נכון להדר בערבה חדשה בכל יום חול המועד. כשמכניסה לאגד לא ימשכנה בחוזק מתחתיו וישיר רוב העלים.
+- **EN** — Preferably use a fresh willow every day of Chol HaMoed. When inserting it in the bundle, avoid pulling it forcefully from below and stripping most of its leaves.
