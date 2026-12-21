@@ -67322,3 +67322,24 @@
 
 - **HE** — ההגבלה למאכלים קלים בסעודה מפסקת ולא בשחרית. יש אוכלים חלב בשחרית ומנהגנו להימנע.
 - **EN** — The restriction to light food applies to the final meal, not breakfast. Some eat dairy in the morning, while the author’s community avoided it.
+
+# Orach Chaim — סימן 609
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגאונים אסרו להטמין חמין מערב יום הכיפורים למוצאיו. הטור ובית יוסף תמהו שהכנה מחול לחול מותרת, ופסק השולחן ערוך להתיר.**
+- **EN** — **The Geonim forbade insulating hot food before Yom Kippur for use afterward. Tur and Beis Yosef questioned why preparation from one weekday for another would be forbidden, and Shulchan Aruch allows it.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מנהג מדינות אלו להימנע מפני הוראת הגאונים.**
+- **EN** — **Rema records the regional custom to refrain because of the Geonic ruling.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש תולים בהימנעות ממלאכת חול אחר חצות או בשמירת צער הצום. המחבר דוחה טעם הכנה בחימום עצמו ומציע שהריח עלול לעורר רעב קשה.
+- **EN** — Some explain this by avoiding weekday work after midday or maintaining the seriousness of the fast. The author rejects treating the food’s continued heating as preparation and suggests its aroma could cause intense hunger.
