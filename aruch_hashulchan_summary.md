@@ -72489,3 +72489,53 @@
 
 - **HE** — ****מוציאים שני ספרים; חמישה ב״שור או כשב״ ומפטיר במוספי פינחס**, כמו בראשון. ההפטרה ״ויקהלו״ במלכים א ח, ב–כא, שבה שבעת ימי החג. מוסף וברכת כהנים כבראשון.**
 - **EN** — ****Take out two scrolls, with five readers for “Shor o kesev” and maftir for the additional offerings in Pinchas**, as on the first day. The haftarah is “Vayikahalu,” I Kings 8:2–21, which mentions the seven days of the festival. Musaf and the priestly blessing are as on day one.**
+
+# Orach Chaim — סימן 663
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחול המועד מתפללים תפילות חול ואומרים יעלה ויבוא בעבודה, והשוכח חוזר**. נוטלים לולב בברכה וגומרים הלל בכל יום, שקרבנות הסוכות שונים מיום ליום שלא כפסח. קוראים מעניינו של יום ומתפללים מוסף של יום טוב.**
+- **EN** — ****On Chol HaMoed say the weekday prayers with Ya’aleh veyavo in Retzeh, repeating the Amidah if omitted**. Take lulav with a blessing and recite full Hallel daily, since on Sukkot, unlike Pesach, the offerings differ each day. Read the day's Torah portion and say festival Musaf.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אומרים הושענות כמנהג הסידור, ויש נוהגים לומר לפי סדר הושענא רבה, ואין הסדר מעכב.
+- **EN** — Say Hoshanot in the local prayer book's order. Some follow the Hoshana Rabbah sequence. Either custom is effective.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחול המועד ארבעה עולים לקרבנות היום**, ומכיוון שיש פרשה לכל יום בלבד חוזרים על הפסוקים. לבית יוסף ביום הראשון של חול המועד הכהן קורא ״וביום השני״, הלוי ״וביום השלישי״, השלישי ״וביום השני״ והרביעי שני הספיקות. וכן בשאר ימים.**
+- **EN** — ****Four readers are called for the daily offerings on Chol HaMoed**. Since each day has only one passage, verses are repeated. According to Beit Yosef, on the first day of Chol HaMoed the kohen reads “on the second day,” the Levi “on the third day,” the third reader repeats the second-day passage, and the fourth reads both days in doubt. Later days follow the pattern.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום טוב שני אין קוראים ״וביום השני״, כדי שלא לזלזל בו בהצגת ספק חול.
+- **EN** — The second day of Yom Tov does not read “on the second day,” lest implying it might be an ordinary day detract from its observance.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****למנהג הרמ״א קוראים ביום הראשון של חול המועד לשלושה הראשונים שני, שלישי ורביעי, ולרביעי שני ושלישי**, וכן ממשיכים בימים הבאים. בהושענא רבה כהן חמישי, לוי ששי, שלישי שביעי, ורביעי ששי ושביעי.**
+- **EN** — ****Following Rema, on the first day of Chol HaMoed the first three readers take the second-, third-, and fourth-day passages, and the fourth reads both the second and third**, continuing the pattern thereafter. On Hoshana Rabbah the kohen reads the fifth, the Levi the sixth, the third reader the seventh, and the fourth reader the sixth and seventh.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **בארץ ישראל כל ארבעת העולים קוראים רק את הקריאה של אותו יום**, שאין ספק יום.
+- **EN** — **In Eretz Yisrael all four readers read only the passage for that day**, since there is no calendar doubt.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשבת חול המועד מתפללים של שבת בערבית, שחרית ומנחה עם יעלה ויבוא**, והשוכח חוזר. מוסף של יום טוב וכולל שבת, וחותם ״מקדש השבת וישראל והזמנים״. אומרים ״אדיר אדירנו״ והושענות.**
+- **EN** — ****On Shabbat Chol HaMoed say the Shabbat Amidah at Maariv, Shacharit and Minchah with Ya’aleh veyavo**, repeating if it was omitted. Say festival Musaf including Shabbat, concluding “mekadesh haShabbat veYisrael vehazemanim.” Say “Adir adireinu” and Hoshanot.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קהלת לאחר שחרית, ואם שמיני עצרת בשבת קוראים בו, בלי ברכה. מוציאים שני ספרים, קוראים ״ראה אתה אומר״, ומפטירים בתורה בספיקא דיומא. בנביא קוראים גוג ומגוג ביחזקאל, שתהיה בסוכות, וחותמים ״מקדש השבת וישראל והזמנים״.
+- **EN** — Read Kohelet after Shacharit. When Shemini Atzeret is on Shabbat, read it then, without a blessing. Take out two Torah scrolls, read “Re’eh atah omer,” and use the offerings for the days in doubt for maftir. The haftarah is Gog and Magog in Ezekiel, which is to take place on Sukkot. Its blessing concludes “mekadesh haShabbat veYisrael vehazemanim.”
