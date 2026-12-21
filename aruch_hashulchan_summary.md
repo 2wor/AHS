@@ -66054,3 +66054,199 @@
 
 - **HE** — בספק אם כיון, בירושלמי העומד חזקה שכיון והעובר חזקה שלא כיון.
 - **EN** — When intent is uncertain, the Yerushalmi presumes intent in someone who stood still, and presumes its absence in a passerby who kept walking.
+
+# Orach Chaim — סימן 590
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — שלוש תרועות בחודש השביעי נזכרו בתורה, בראש השנה באמור ובפינחס, וביובל בבהר. ״בחודש השביעי״ היתרה ביובל וגזירה שווה מלמדות שדיני תקיעות ראש השנה ויובל נלמדים זה מזה.
+- **EN** — The Torah mentions three teruos in the seventh month: two for Rosh Hashanah, in Emor and Pinchas, and one for the Jubilee, in Behar. The seemingly extra phrase “in the seventh month” for the Jubilee and the shared wording teach that the laws of the blasts on the two occasions inform each other.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מן התורה בראש השנה שלוש תרועות בשופר, ותקיעה פשוטה לפני כל אחת ולאחריה, בסך הכל תשעה קולות. ביובל נאמר ״שופר תרועה״ והתרועה בין שתי לשונות העברה.**
+- **EN** — **The Torah requires three teruos on a shofar on Rosh Hashanah, each preceded and followed by a straight tekiah, totaling nine blasts. The Jubilee passage specifies a shofar and places the teruah between two expressions of sounding it.**
+
+### טעם הדין / Rationale
+
+- **HE** — תרועה לשון זעקת שבר, כתרועה במלחמה, לעומת תקיעה ביום שמחה.
+- **EN** — Teruah means a cry of distress, as with an alarm in war, in contrast to a tekiah on a day of celebration.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הספק אם תרועה היא יללות תכופות כתרועה שלנו, אנחות נפרדות כשברים, או אנחות ואחריהן יללות כשברים תרועה. אין עושים תרועה ואחריה שברים, שאין דרך המצטער ליילל תחילה ואחר כך להיאנח.
+- **EN** — The doubt is whether teruah consists of rapid cries as in our teruah, distinct sighs as in shevarim, or sighs followed by cries as in shevarim-teruah. Cries followed by sighs are omitted because a distressed person ordinarily sighs first.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוקעים תשר״ת, תש״ת ותר״ת, כל אחד שלוש פעמים, שלושים קולות, לצאת מכל ספק.**
+- **EN** — **Sound tekiah-shevarim-teruah-tekiah, tekiah-shevarim-tekiah and tekiah-teruah-tekiah three times each, thirty blasts in all, to cover every doubt.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרב האי גאון בשם הרא״ש כל שלוש הצורות כשרות מן התורה. רבי אבהו הנהיג את כולן כדי לאחד את המנהגים.
+- **EN** — For Rav Hai Gaon as quoted by Rosh, all three forms are valid by Torah law. Rabbi Abahu instituted all three to unify practice.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עולים מתקיעה אחרונה של סדר לתקיעה ראשונה של הבא אחריו. לתוספות שלא יטעו לוותר על התקיעה הראשונה. לרא״ש אין זה מן הראוי כשהתכוון לאחרונה. לט״ז התקיעות באורכים שונים, ולמחבר גם מפני שהות המנוחה בין הסדרים, אף שהשהייה אינה מעכבת בדיעבד.**
+- **EN** — **Do not use the last tekiah of one sequence as the first of the next. Tosafos fears people would mistakenly omit the first tekiah. Rosh finds it improper if the blower intended a final tekiah. Taz cites the different durations, and the author adds the customary pause to rest between sequences, though a pause does not invalidate after the fact.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור תקיעה כשיעור התרועה של אותו סדר. לרש״י וראב״ד תרועה שלושה קולות כלשהם, ושברים שלוש גניחות ארוכות מהם. לכן תקיעת תשר״ת ארוכה משל תש״ת, ושל תש״ת משל תר״ת.**
+- **EN** — **The minimum tekiah equals the teruah of its sequence. For Rashi and Raavad, teruah has at least three very short notes, while shevarim has three sighs longer than those notes. A Tashrat tekiah is therefore longer than a Tashat tekiah, and Tashat longer than Tarat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין שיעור למעלה לאורך התקיעה, ומותר להוסיף שברים או יללות על המינימום.
+- **EN** — There is no maximum tekiah length. Additional shevarim or short teruah notes are permitted.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשיטת רש״י יש להיזהר שלא להאריך שבר כשיעור שלוש יללות, שלא ייעשה תקיעה. יש אומרים שבסדר תש״ת שבר פסול רק אם ארכו כשלושה שברים, ובתשר״ת רק אם ארכו כשלושה שברים ושלוש יללות. רבינו חננאל מפרש כרש״י.**
+- **EN** — **Under Rashi’s approach avoid making any shever as long as three short notes, lest it become a tekiah. Some disqualify a shever in Tashat only if it lasts as long as three shevarim, and in Tashrat only if it lasts as long as three shevarim plus three short notes. Rabbeinu Chananel explains like Rashi.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, רמב״ן, רשב״א ומגיד משנה כל יבבה שלושה כוחות קצרים, ותרועה תשעה. שבר יכול להימשך כשלושה אך לא כתשעה. לתשר״ת תקיעה כשמונה עשר, כנגד שברים ותרועה.**
+- **EN** — **For Tosafos, Ramban, Rashba and Maggid Mishneh, each cry has three short pulses, and a teruah has nine. A shever may last three pulses but not nine. A Tashrat tekiah has eighteen, the combined measure of shevarim and teruah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עשה שברים של שלושה כוחות ולא האריך תקיעת תשר״ת לשמונה עשר, לדעה הראשונה בסעיף ז לא יצא לשום שיטה. לדעה השנייה יש מקום להכשיר.
+- **EN** — If the shevarim were each three pulses and the Tashrat tekiah was shorter than eighteen, he has not fulfilled the obligation on either approach under the first view in se’if 7. The second view allows room for validity.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר המחלוקת בין שלוש לתשע פעימות תלויה במחלוקת הירושלמי אם כל יבבה כוח אחד או שלושה. רא״ש ור״ן הבינו ששלוש הן כל התרועה, ולמחבר אפשר שהיה לפניהם נוסח אחר.
+- **EN** — The author reads the Yerushalmi as disputing whether each cry has one pulse or three, giving totals of three or nine. Rosh and Ran read the three as the whole teruah. The author suggests they may have had a different text.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם תרועה כשתי תקיעות ושלושה שברים כתרועה. הראב״ד השיג, והמחבר מבאר שלרמב״ם המשנה משווה את שש התקיעות יחד לשלוש התרועות, ותקיעה אחת כחצי תרועה, שלא כברייתא המשווה תקיעה לתרועה.
+- **EN** — For Rambam a teruah lasts two tekios and three shevarim last as long as a teruah. Raavad objects. The author explains that Rambam reads the Mishnah as comparing all six tekios with the three teruos, giving each tekiah half a teruah, unlike the baraisa equating one tekiah and one teruah.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרוב הפוסקים שיעור תקיעה כתרועה שבסדרה, שמונה עשר כוחות בתשר״ת, תשעה בתש״ת ושלושה או תשעה בתר״ת. לרמב״ם כחצי תרועה ולראב״ד תמיד תשעה. למעשה תקיעה לפחות תשעה ובתשר״ת שמונה עשר, תרועה לפחות תשעה, ושברים שלושה.**
+- **EN** — **For most authorities a tekiah equals the teruah of its sequence: eighteen pulses in Tashrat, nine in Tashat, and three or nine in Tarat. Rambam requires half a teruah, and Raavad always requires nine pulses. In practice a tekiah is at least nine, or eighteen in Tashrat, a teruah at least nine, and shevarim consists of three sounds.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל תקיעה, שלושה שברים וכל תרועה בנשימה אחת, ואם פיצל יחזור. בשברים תרועה של תשר״ת יש מצריכים נשימה אחת כדין קול אחד, ויש מתירים הפרדה עד כדי נשימה כדרך אנחה ויללה. ראוי להחמיר בנשימה אחת כמנהג.**
+- **EN** — **Each tekiah, set of three shevarim and teruah is made in one breath and should be repeated if divided. For the shevarim-teruah of Tashrat, some require one breath as a single blast, while others allow a pause of at most one breath, like sighing then crying. The author favors one breath in keeping with the custom he describes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדיעבד שברים או תרועה בשתי נשימות אינם מעכבים לט״ז. בתקיעה לדעת המחבר מעכב אף בדיעבד, שקול פשוט טעון רציפות.
+- **EN** — After the fact Taz accepts shevarim or teruah divided between breaths. The author disqualifies a divided tekiah even after the fact because the plain tone must be continuous.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים ששברים תרועה צריכים דווקא שתי נשימות. ירא שמים יוצא ידי כולם בנשימה אחת בתקיעות מיושב ובשתיים במעומד. הרמ״א כתב שהמנהג הכל בשתיים ואין לשנות. המחבר תמה על איסור נשימה אחת ומציין שיש הנוהגים בה.**
+- **EN** — **Some require exactly two breaths for shevarim-teruah. To cover both views, Shulchan Aruch advises one breath in the preliminary blasts and two in those during Musaf. Rema reports the established custom of two throughout and urges keeping it. The author questions prohibiting one breath and notes that some practice it.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקיעה תרועה תקיעה בנשימה אחת, לטור ולדעה העיקרית בשולחן ערוך יצא כדברי הירושלמי. לרבינו ירוחם בשם הרא״ש ולתוספתא לא יצא.**
+- **EN** — **Tekiah, teruah and tekiah sounded in one breath fulfill the mitzvah according to Tur and the primary view in Shulchan Aruch, following the Yerushalmi. Rabbeinu Yerucham in Rosh’s name and the Tosefta disqualify them.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **האריך בתקיעה אחת כדי שתעלה לאחרונת תשר״ת ולראשונת תש״ת, העיקר שעולה רק לאחרונה ויתקע שנית. יש פוסלים אף לאחת כי לכל תקיעה צריך ראש וסוף בכוונתה. בתוך סדר אחד הלבוש מכשיר אחת לדברי הכל, ויש חולקים אף בזה.**
+- **EN** — **A single extended tekiah intended as the last of Tashrat and the first of Tashat counts as the last only under the primary ruling, so sound another tekiah. Some count neither because each blast needs its beginning and end intended for it. Within a single sequence Levush holds that everyone counts one, and some disagree even there.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אם התנה בפירוש בין סדרים שונים שהתקיעה תעלה לסדר שהוא הנכון מספק, יצא. אין עושים כך לכתחילה מהטעמים שבסעיף ה. תנאי זה אינו שייך בתוך אותו סדר.**
+- **EN** — **Rema validates a tekiah between different sequences if explicitly conditioned on counting toward whichever sequence is correct. Do not plan to do this, for the reasons in se’if 5. This condition does not apply within one sequence.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתשר״ת עשה שני שברים והתחיל תרועה, אם טרם גמרה משלים שבר שלישי ועושה תרועה. גמרה, חוזר לשלושת השברים ולתרועה. יש מחזירים גם לתקיעה הראשונה. למצריך כל השברים בנשימה אחת, חוזר לשברים בשלמותם גם כשלא גמר התרועה, או לתקיעה לדעת המחמירים.**
+- **EN** — **In Tashrat, after two shevarim and the start of teruah, if the teruah is unfinished add the third shever and then sound teruah. If completed, repeat all three shevarim and teruah. Some require returning to the opening tekiah. Under the view requiring the shevarim in one breath, repeat all shevarim even if the mistaken teruah was unfinished, or start at the opening tekiah under the stricter view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בתש״ת או תר״ת, טעה בשברים או תרועה והתחיל תקיעה אף שלא גמר, חוזר לשברים או תרועה, ולמחמירים לתקיעה שלפניהם. לעולם אינו חוזר לסדר שכבר השלים כהלכה קודם הטעות.
+- **EN** — In Tashat or Tarat, if one erred in shevarim or teruah and started the next tekiah, even unfinished, return to the shevarim or teruah, or under the stricter view to the preceding tekiah. A set already completed properly before the error is never repeated.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים ששתי תרועות או שתי קבוצות שברים רצופות, או תקיעת מתעסק באמצע, אינן מפסיקות. קול זר לסדר, כגון תרועה בתש״ת או שברים בתר״ת, מפסיק. לרמב״ן והשולחן ערוך גם הראשונים מפסיקים, ואף שבר יחיד שלא במקומו מפסיד את התקיעה הראשונה.**
+- **EN** — **Some disregard two consecutive teruos, two consecutive sets of shevarim, or an intervening practice blast. A sound foreign to the sequence, such as teruah in Tashat or shevarim in Tarat, interrupts. Ramban and Shulchan Aruch also treat the former cases as interruptions, and even one misplaced shever forfeits the opening tekiah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תרועה בטעות בתוך שברי תשר״ת שייכת לסדר לדעה הראשונה בסעיף הקודם. תרועה נוספת אחרי גמר תרועת תר״ת אינה שייכת ומפסיקה.
+- **EN** — An erroneous teruah amid the shevarim of Tashrat belongs to the series under the first view in the preceding se’if. An extra teruah after the completed teruah of Tarat interrupts.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הר״ן מחלק שתקיעת מתעסק בינתיים כקול חיצוני ואינה מפסקת, ומגן אברהם מצדד להקל. לפי הטור והשולחן ערוך יש לומר שגם מתעסק מפסיק כשהוא מן התקיעות שבסדר. בתשר״ת תרועה קודם השברים או שברים כפולים פוסלים.**
+- **EN** — **Ran distinguishes a casual practice blast as extraneous sound that does not interrupt, and Magen Avraham inclines to leniency. The author suggests that Tur and Shulchan Aruch can treat even a practice blast within the sequence as an interruption. In Tashrat, teruah before shevarim or repeated shevarim invalidate.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כפל תרועה או שברים מפסיק כשהקול הראשון היה כשר. כשלא עלה כהוגן, חוזר על אותו קול ואינו נחשב נוסף. נזכר בתש״ת שטעה בתשר״ת, גומר תש״ת ואחר כך חוזר תשר״ת פעם אחת.**
+- **EN** — **Repeating teruah or shevarim interrupts only if the first was valid. Repeat a failed blast without counting it as an extra one. If while blowing Tashat one recalls an error in Tashrat, finish Tashat and then blow one Tashrat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דיני חזרה שווים בתקיעות מיושב ועל סדר הברכות, ואין סומכים על מוסף לתקן תקיעות שבירך עליהן. בתקיעות שלאחר התפילה אין מדקדקים.
+- **EN** — The rules of repetition apply equally to the preliminary blasts and those with the blessings. Do not rely on Musaf to correct the preliminary blasts over which one blessed. These precise rules need not be applied to the supplemental blows after prayer.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוקעים בצד הצר, כרמז ״מן המצר קראתי״. אין אומרים תחינות בין תשר״ת, תש״ת ותר״ת. אחר התקיעות התוקע אומר ״אשרי העם יודעי תרועה״ והציבור עונה, ואומרים אשרי ויהללו, מחזירים ספר תורה ומתפללים מוסף.**
+- **EN** — **Blow from the narrow end, as suggested by “From the narrow place I called.” Omit supplications between Tashrat, Tashat and Tarat. After the blasts the blower says “Happy is the people who know the teruah” and the congregation responds. Say Ashrei and Yehalelu, return the Torah scroll and pray Musaf.**
+
+## סעיף 22 / Se’if 22
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם מבאר שלציווי שופר יש רמז: להתעורר מתרדמת הבלי הזמן, לבדוק את המעשים, לזכור את הבורא, לשוב ולתקן דרך ומחשבה.
+- **EN** — Rambam sees a call in the Torah’s command to sound the shofar: awaken from immersion in passing distractions, examine one’s deeds, remember the Creator, repent and improve one’s conduct and thoughts.
