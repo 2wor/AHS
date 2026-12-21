@@ -67487,3 +67487,112 @@
 
 - **HE** — בדליקה מצילים סעודה אחת לצורך הלילה, ושאר דיני הצלה בסימן שלד.
 - **EN** — In a fire one may save one meal for the following night. See Siman 334 for other rescue rules.
+
+# Orach Chaim — סימן 612
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור אכילה לחיוב ביום הכיפורים ככותבת הגסה, מעט פחות מכביצה, הלכה למשה מסיני. השיעור שווה לכל אדם ולכל מאכל ראוי.**
+- **EN** — **The eating threshold for liability on Yom Kippur is a large date, slightly less than an egg, by tradition from Sinai. The measure is uniform for all people and edible foods.**
+
+### טעם הדין / Rationale
+
+- **HE** — השיעור נמדד ביישוב הדעת מרעב, ולא באכילת כזית כבכל התורה. גם אדם גדול ומאכל פשוט מיישבים מעט את הדעת בשיעור זה.
+- **EN** — The measure reflects relief from hunger rather than the usual kezayis. This amount gives some relief even to a very large person or when the food is plain.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל המאכלים מצטרפים, וחצי שיעור אכילה וחצי שיעור שתייה אינם מצטרפים. נוזל המכשיר את האוכל מצטרף אליו כאוכל, כגון ציר לירק, מלח שנמס בבשר ושמן טיגון.**
+- **EN** — **Different foods combine toward the threshold, but half a measure of food and half a measure of drink do not. Liquid that prepares or improves food combines as food, such as brine with vegetables, salt dissolved in meat and frying oil.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נצטמק או תפח, משערים כמותו עכשיו. מה שבין השיניים אינו מצטרף, ומה שבין החניכיים מצטרף.
+- **EN** — If the food shrank or swelled, measure its present size. Food between teeth does not count, while food held against the gums counts.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכילות מצטרפות אם מתחילת הראשונה עד סוף האחרונה אין יותר מכדי אכילת פרס. שהה יותר אינן מצטרפות, אף על פי ששיעור כותבת גדול מכזית.**
+- **EN** — **Separate portions combine when the time from the start of the first to the end of the last does not exceed the time to eat a peras. With a longer interval they do not combine, even though a date-bulk exceeds a kezayis.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כדי אכילת פרס לרש״י ארבע ביצים, ולרמב״ם שלוש שוחקות. בשל תורה מחמירים ובשל סופרים מקילים. השיעור לכרת וקרבן, ואף פחות ממנו אסור מן התורה.**
+- **EN** — **Rashi measures a peras as four egg-bulks and Rambam as three generous egg-bulks. Apply the stringent view to Torah law and the lenient view to rabbinic law. The threshold governs kares and an offering. Even less is forbidden by Torah law.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכילה גסה המזיקה לאחר שובע פוטרת מכרת במאכל גס כגון לחם. מאכל מתובל או פירות שדרך לאכול על השובע מחייבים, אלא אם נפשו קצה בכל אוכל, לפי הרגשתו. בשתייה חייב גם כשהכרס מלאה.**
+- **EN** — **Eating coarse food such as bread after becoming so full that it causes harm does not incur kares. Seasoned food or fruit ordinarily eaten despite fullness incurs liability unless one is personally repelled by all food. Drinking still incurs liability on a full stomach.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור מן התורה לטעום, ללעוס ולפלוט משום הנאת החיך, בלי חיוב כרת. אף עצי בשמים ועץ מתוק אסור לטעום כך.**
+- **EN** — **Tasting, chewing and spitting out are Torah-prohibited because they provide enjoyment to the palate, though they do not incur kares. Even fragrant or sweet wood may not be tasted in this way.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ריח מותר, שאין בו הנאת הגוף, ומצוה להריח להשלמת מאה ברכות.
+- **EN** — Smelling fragrances is permitted because it does not involve bodily enjoyment of food or drink, and it is a mitzvah to use fragrances to help complete one hundred blessings.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל שאינו ראוי לאדם פטור מכרת ומכים מכת מרדות. בכלל זה עלי קנים, לולבי גפן שלבלבו לפני ראש השנה, פלפל וזנגביל יבשים, מלח ותבלין לבדם ומאכל מקולקל אף שראוי לכלב. לולבי גפן רכים שלבלבו אחר ראש השנה ופלפל וזנגביל לחים ראויים ומחייבים.**
+- **EN** — **Food unfit for people does not incur kares but carries disciplinary lashes. Examples include reed leaves, vine shoots that sprouted before Rosh Hashanah, dry pepper or ginger, salt or seasoning alone, and spoiled food still fit for a dog. Tender vine shoots sprouting after Rosh Hashanah and moist pepper and ginger are fit and incur liability.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — איסור יום הכיפורים חל גם על אוכל אסור כחלב ודם, משום איסור כולל. אכל ושתה בשוגג בהעלם אחד חייב חטאת אחת, ובעשיית מלאכה עם אכילה שתיים. חייבי חטאת ואשם ודאי נשארים חייבים אחרי היום, ואשם תלוי נפטר.
+- **EN** — Yom Kippur also takes effect on prohibited food such as forbidden fat and blood because the prohibition encompasses all food. Inadvertent eating and drinking in one lapse incur one offering, while eating and working incur two. Obligations for a sin or definite guilt offering survive Yom Kippur. A doubtful guilt offering is discharged.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור שתייה כמלא לוגמיו של כל אדם, כשיסלק לצד אחד ופיו ייראה מלא באותו צד. באדם בינוני פחות מרביעית. כל המשקים מצטרפים.**
+- **EN** — **The drinking threshold is each person’s own cheekful, the amount that makes one side of the mouth appear full when moved there. It is less than a revi’is for an average person. Different drinks combine.**
+
+### טעם הדין / Rationale
+
+- **HE** — השיעור האישי הלכה למשה מסיני, שהוא כדי שתתיישב דעתו, שלא כשיעור אכילה השווה לכולם.
+- **EN** — The individual measure is from Sinai and corresponds to personal relief, unlike the uniform eating threshold.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ותוספות ולרוב הפוסקים שתיות מצטרפות בכדי אכילת פרס, וכן עיקר. לרמב״ם רק מתחילת הראשונה עד סוף האחרונה בכדי שתיית רביעית.**
+- **EN** — **For Rashi, Tosafos and most authorities, drinks combine within the time to eat a peras, and this is the primary ruling. Rambam measures from the start of the first drink to the end of the last by the time to drink a revi’is.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משקה שאינו ראוי לשתייה פטור מכרת ומכים מכת מרדות, כגון ציר, שומן דגים וחומץ חי כה חזק שמבעבע על הארץ. חומץ מזוג במים מחייב בכמלא לוגמיו. לדעת המחבר שמן לבדו פטור מפני שמזיק.**
+- **EN** — **A liquid unfit to drink does not incur kares but carries disciplinary lashes, such as brine, fish fat or undiluted vinegar so strong it bubbles on the ground. Vinegar mixed with water incurs liability for a cheekful. In the author’s view plain oil is exempt because it is harmful.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גם שתייה במשהו אסורה מן התורה אף שאין בה שיעור חיוב. רוק שבפיו מותר לבלוע. לרמ״א מותר לגעת באוכל ובמשקה ולתת לקטנים.**
+- **EN** — **Even the smallest amount of drinking is Torah-prohibited though below the liability threshold. One may swallow saliva. Rema allows handling food and drink and giving them to children.**
+
+### טעם הדין / Rationale
+
+- **HE** — יום הכיפורים מטיל מורא וכולו אסור באכילה, ואין חשש שמא יאכל מן הנגיעה כבחמץ בפסח.
+- **EN** — The solemnity of Yom Kippur and the complete abstention from eating reduce the concern that touching food will lead to eating, unlike chametz on Pesach.
