@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 694
+- **Target:** Orach Chaim, Siman 695
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–693 passed editorial and structural review, totaling 8080 se’ifim.
+- **Review status:** Simanim 1–694 passed editorial and structural review, totaling 8088 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 694 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 695 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1537,3 +1537,5 @@ Siman 691 is complete. All 14 se’ifim passed Hebrew source, bilingual, and str
 Siman 692 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the blessing, reading and prayer sequence with nighttime and daytime practice. Next is Orach Chaim 693:1.
 
 Siman 693 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the blessing, reading and prayer sequence with nighttime and daytime practice. Next is Orach Chaim 694:1.
+
+Siman 694 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled donors, recipients, collection purpose and the commemorative half-shekel. Next is Orach Chaim 695:1.

@@ -74947,3 +74947,71 @@
 
 - **HE** — נכון להשאיר תפילין עד אחר המגילה משום ״ויקר״ זו תפילין. נהגו למול לפניה משום ״וששון״ זו מילה, ואם יצטרכו לצאת ויפסידו מגילה, מלים אחריה.
 - **EN** — Preferably keep tefillin on through Megillah, since “honor” refers to tefillin. Circumcision customarily precedes it because “joy” refers to circumcision. If leaving for the circumcision would mean missing Megillah, circumcise after it.
+
+# Orach Chaim — סימן 694
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ביום פורים נותן שתי מתנות לשני עניים, אחת לכל אחד**, במעות, מאכל או תבשיל. אין בודקים אם המבקש ישר, וכל הפושט יד נותנים לו.**
+- **EN** — ****On Purim day give two gifts to two poor people, one to each**, in money, food or cooked dishes. Do not investigate whether applicants are honest. Give to anyone who extends a hand.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוטב להרבות במתנות לאביונים מבסעודה ובמשלוח מנות**, שאין שמחה גדולה מלשמח עניים, יתומים ואלמנות. אנשים, נשים וילדים מתקבלים. לדעת המחבר שניים הסמוכים על שולחן אחד, כגון בני זוג או הורה וילד, נחשבים למקבל אחד.**
+- **EN** — ****Increasing gifts to the poor is preferable to enlarging the meal and food gifts**, since bringing joy to the poor, orphans and widows is the greatest joy. Men, women and children are eligible. The author counts two sharing a household table, such as spouses or parent and child, as one recipient.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **נותנים ביום פורים**, ואפשר להעמיד שליח קודם פורים שייתן ביום. נשים חייבות. המחבר מציע שבני זוג יכולים לצאת יחד בשתי מתנות, ובנים ובנות סמוכים נותנים בפני עצמם. אין נותנים ממעשר או מכסף שכבר הוקצה לצדקה. גם עני המחזר על הפתחים נותן לשני עניים אחרים.
+- **EN** — **Give on Purim day**. An agent can be appointed beforehand to give that day. Women are obligated. The author proposes that spouses may fulfill it jointly with two gifts, and dependent sons and daughters give independently. Do not use tithe money or money already designated for charity. Even a beggar gives two gifts to two other poor people.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****יוצאים בעני גם כשאינו אביון גמור**, אף שבדין שכר שכיר הם מדרגות שונות. ״אביונים״ מרבה אף מי שנצרך לבקש, וכל שכן עני שמתבייש, ומצוה להקדים לו.**
+- **EN** — ****A needy person qualifies even if not destitute**, though laws of wages distinguish the two degrees. “Destitute” includes one who has to ask. Certainly someone ashamed to ask qualifies, and giving first to such a person is preferable.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****דמי פורים הקבועים לרבנים, חזנים, שמשים ושאר משרתי הקודש אינם מתנות לאביונים**, גם כשהמקבל עני. ראוי לתת את התשלום שהמקבלים סומכים עליו, אלא שזו התחייבות נפרדת.**
+- **EN** — ****Customary Purim payments to rabbis, cantors, synagogue attendants and others in communal service do not count as gifts to the poor**, even if the recipient is poor. It is proper to pay what they count on as a separate obligation.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מגבת פורים להאכלת עניי פורים ומגבת העיר לעיר זו**. לפי התוספתא קונים בשר בכל הכסף ונותנים לעניים לאכול כרצונם, והנותר לצדקה. לר׳ אליעזר גם העני אינו רשאי לשנות, ולתנא קמא רשאי, וכן עיקר אף שמשמע בטור אחרת. בזמנו של המחבר מגבית זו לא נהגה.**
+- **EN** — ****A Purim collection feeds the poor of Purim, and a town collection is for that town**. Under the Tosefta, all the money buys meat, the poor eat all they want and the remainder goes to charity. R. Eliezer forbids even a recipient to redirect the gift, while the first authority allows it, which governs despite Tur's apparent contrary ruling. The author's community no longer held this particular collection.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****גבאים אינם משנים מעות פורים לצדקה אחרת, והעני משתמש כרצונו**. למרדכי בני העיר רשאים לשנות, ולטור גם הם אסורים. יש אוסרים לשנות מעות שייחד במחשבתו לפורים לפי הדעה שמחשבת צדקה מחייבת.**
+- **EN** — ****Collectors may not redirect Purim funds to other charity, and recipients may use their gifts as they choose**. Mordechai allows the townspeople to redirect funds, while Tur forbids even them. Some also forbid redirecting money mentally set aside for Purim, following the view that charity intent binds.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כל הפושט יד נותנים לו, ובמקום שנהגו לתת גם לנכרי נותנים משום דרכי שלום**. באין עניים בעיר שומר את כספו ונותן במקום אחר כשיכול.**
+- **EN** — ****Give to anyone who extends a hand. Where custom includes non-Jews, give for the sake of peaceful relations**. Where there are no local poor, retain the funds and give elsewhere when possible.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג הרמ״א לתת לפני פורים שלוש מחציות מן המטבע המקומי**, במנחה של ערב פורים, כנגד שלוש תרומות, זכר למחצית השקל. יש מציעים חצי נוסף ואין מנהגנו כן.**
+- **EN** — ****Rema's custom is to give three halves of the local coin before Purim**, around Minchah on its eve, for the three mentions of terumah and in memory of the half-shekel. Some add another half, which is not our custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א מגיל עשרים, ולרמב״ם ורוב הפוסקים חיוב שקלים מגיל י״ג, גם כהנים ולויים, ולא נשים וקטנים. התחיל האב לשקול לקטן אינו פוסק. מעות הזכר נותנים ליעד שירצו, ואף לחזן. מתנה לקורא מגילה רשות.
+- **EN** — Rema starts at twenty, while Rambam and most authorities date the original obligation from thirteen, including kohanim and Levites, but excluding women and minors. A father who began giving for a minor continues. The commemorative money may go to any cause, even to the cantor. Paying the Megillah reader is optional.
