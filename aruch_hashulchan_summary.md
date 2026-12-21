@@ -68662,3 +68662,64 @@
 
 - **HE** — **יש מצריכים להעמיד כנף גג פתוחה מן הצד ולא באמצע, כנסר ארבעה שהפכוהו על צדו. המחבר דוחה והמנהג להקל, שכאן מעמידו כדי לבטל תקרה, ולא לסכך בו.**
 - **EN** — **Some require positioning the opened roof panel at the side rather than over the interior, comparing it with a four-tefach board turned on edge. The author rejects this and reports a lenient custom because raising the panel removes the ceiling rather than using it as sechach.**
+
+# Orach Chaim — סימן 627
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היושב או הישן צריך להיות תחת הסכך בלי אוהל אחר. הישן תחת מיטה שגובהה עשרה טפחים לא יצא, ובפחות מעשרה יצא לפי הבבלי אף שמיטה נחשבת אוהל בדינים אחרים.**
+- **EN** — **A person sitting or sleeping must be beneath the sechach without a separate tent intervening. Sleeping under a bed ten tefachim high does not count. Under a lower bed it does count according to the Bavli, though a bed may be a tent for other laws.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לבעל המאור פסול תחת מיטה מדרבנן. לרי״ף, רא״ש, רמב״ם ורמב״ן פסול מן התורה בדומה לסוכה תחת סוכה, אף שאינו אותו לימוד ממש.
+- **EN** — For Ba’al Hamaor the bed disqualification is rabbinic. Rif, Rosh, Rambam and Ramban treat it as Torah law, akin to a sukkah beneath a sukkah, though not the same statutory case.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כילה שעל המיטה מפסיקה כשגובהה עשרה ויש בגגה רוחב טפח. חסר אחד מהם כשרה, ובשניהם הישן תחתיה לא יצא מן התורה.**
+- **EN** — **A bed canopy intervenes if ten tefachim high with a roof a tefach wide. If either measure is missing it does not invalidate. If both are present, sleeping beneath it fails the Torah requirement.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוחב טפח בפחות משלושה טפחים מתחת לקודקוד מצטרף מדין לבוד, ולא בשלושה או יותר. לדעת המחבר כילה שמחיצותיה גבוהות מן הקרקע שלושה אינה אוהל, ובפחות משלושה כלבוד.**
+- **EN** — **A width of one tefach reached less than three tefachim below the crest counts by lavud. At three or more it does not. The author rules that canopy sides ending three tefachim or more above the floor do not form a tent, while below three they count as joined.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קינוף של ארבעה עמודים הקבועים במיטה אסור לישן תחתיו אף בפחות מעשרה. נקליטין של שני עמודים בראש ובמרגלות, בלי גג טפח, מותרים בפחות מעשרה ואסורים בעשרה.**
+- **EN** — **A fixed four-post canopy may not be slept under even when lower than ten tefachim. A canopy supported at the head and foot without a tefach-wide roof is permitted below ten and forbidden at ten.**
+
+### טעם הדין / Rationale
+
+- **HE** — העמודים עשויים לאוהל שעל הישן, שלא כמיטה העשויה לשכב עליה.
+- **EN** — These posts are built to shelter the sleeper, unlike a bed made for lying on top.
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כילה טעונה גג טפח וגובה עשרה, נקליטין די בגובה, וקינוף קבוע בעל גג אף בלי גובה. הרי״ף והרמב״ם מכשירים נקליטין גם בעשרה בלא גג טפח, וקינוף בפחות מעשרה. המחבר מתקשה ביישוב דבריהם עם הסוגיה.
+- **EN** — A loose canopy requires both a tefach-wide roof and ten tefachim of height. Two-post supports require the height alone, and a fixed four-post canopy with a roof disqualifies even without the height. Rif and Rambam permit the two-post canopy even at ten without a roof a tefach wide and the four-post canopy below ten. The author finds this hard to reconcile with the Gemara.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לפרוס יריעות לנוי בדפנות ותחת סכך ולשבת תחתיהן. יריעה תחת הסכך כשרה לנוי רק בפחות מארבעה טפחים מן הסכך, ובארבעה פסולה. אם אינה לנוי פסולה אף בתוך ארבעה.**
+- **EN** — **Decorative fabrics may be placed on the walls or under the sechach and one may sit beneath them. A decorative sheet below the roof is valid only within four tefachim of the sechach. At four it disqualifies, and if not for decoration it disqualifies even closer.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראוי לתלות כל נוי בפחות מארבעה אף כשאין בו חשש אוהל, כמנהג מהרי״ל, ויש מקילים במה שאין בו חשש.
+- **EN** — Preferably hang every ornament closer than four tefachim, even one that does not form a tent, as Maharil did. Others are lenient for an ornament that does not present that concern.
