@@ -70806,3 +70806,66 @@
 
 - **HE** — ראש עץ קטום או יבש כשר שהעלים מחפים עליו. נכון לקחת אחר אם אפשר, ואם לאו מברך. יש פוסלים יבש אף באין אחר. בהדס הידוע כמורכב עדיף אחר, ובאין אחר המחבר מתיר.
 - **EN** — A clipped or dry tip is valid because leaves conceal it. Prefer another when possible, and otherwise bless over it. Some disqualify a dry tip even without an alternative. Prefer an alternative to a known grafted myrtle, though the author permits it if no other is available.
+
+# Orach Chaim — סימן 647
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ערבי נחל הן מין שעליו משוכים, שפתי העלים חלקות והקנה אדום. כשר אף כשגדל במדבר או בהרים. צפצפה בעלת עלה עגול, שפה כמסור וקנה שאינו אדום פסולה. לערבה יש גם מין בעל חריצים זעירים כמגל והוא כשר.**
+- **EN** — **Arvei nachal identifies a willow species with elongated, smooth-edged leaves and a reddish stem. It qualifies even if grown in a desert or hills. Tzaftzafah, with rounded leaves, sawlike edges and a stem that is not red, is invalid. A willow variety with tiny sickle-like serrations also qualifies.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם מגל ומסור נבדלים בגודל החריצים. לרש״י, רא״ש וטור במסור שני עוקצים ובמגל כולם נוטים לצד אחד. השולחן ערוך הביא לשון הרמב״ם.
+- **EN** — Rambam distinguishes sickle and saw by the size of the serrations. For Rashi, Rosh and Tur, a saw notch has points on both sides, whereas a sickle’s teeth curve in one direction. Shulchan Aruch uses Rambam’s wording.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מין בעל עלים גדולים משוננים כמגל וקנה אדום ומין בעל עלים קטנים חלקים וקנה פחות אדום כשרים. לרמ״א גם קנה ירוק כשר כשסופו להאדים בשמש. יש מעדיפים האדום ויש מעדיפים החלק והעמיד מנשירה וייבוש.**
+- **EN** — **Both the larger sickle-edged, red-stemmed variety and the smaller smooth, less reddish variety are valid. Rema allows a green stem that will redden in sunlight. Some prefer the red variety, while others favor smooth leaves that resist shedding and drying.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דמיון למגל כשר לפי פירושי הרמב״ם ורש״י. כשאין הפגימות גדולות או שאין להן שני עוקצים, לדעת המחבר אינו כמסור וכשר.**
+- **EN** — **A sickle-like edge qualifies under either Rambam’s or Rashi’s interpretation. The author validates teeth lacking either large notches or points on both sides, since they are not sawlike.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י עדיף גדל אצל מים. תוספות צדדו שאף בדיעבד אין יוצאים בשל בעל והרים כשצריך שתי ערבות. לרא״ש ורמב״ם נחל מציין את המין ולא את המקום, ואף הידור אין בגידול אצל מים, וכן המנהג.
+- **EN** — Rashi prefers a willow grown by water. Tosafos suggest rain-fed or mountain specimens do not suffice even after the fact when two willows are required. For Rosh and Rambam the name identifies the species rather than where it grew, and there is no preference for waterside growth. That is the custom.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבקש ליישב את המנהג אף לשיטת רש״י ותוספות, ומדקדק למה הוזכרו בעל והרים ולא שאר מקומות או שדה שלחין.
+- **EN** — The author seeks to account for the custom even under Rashi and Tosafos. He asks why the text names rain-fed ground and hills specifically rather than other locations or irrigated fields.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — נחל פירושו גם נהר וגם עמק. לכן ״ערבי נחל״ כולל מעצמו גדלים במישור או עמק, והדרשה מרבה של בעל ושלחין כשאין מים מוכנים, והרים כנגד עמק. רוב ערבות מקומו מן המישור.
+- **EN** — Nachal can mean a stream or a valley. The author therefore includes willows growing in a valley or level ground in the ordinary meaning and reads the derivation as extending to rain-fed or irrigated ground without a natural supply, and to hills as distinct from valleys. Most local willows grew on level ground.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יבשו או נשרו רוב העלים, נפרצו רובם בעוד אחוזים, או נחלק רוב אורכם של רוב העלים, פסול. כמושה או שנשר מיעוט כשרה בדיעבד. יובש נמדד בלבנונית, לא בפריכה.**
+- **EN** — **Drying or loss of most leaves, rupture of most while partly attached, or splitting most of the length of most leaves disqualifies. Wilting or the loss of a minority is valid after the fact. Dryness is determined by whitening rather than crumbling.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נקטם ראש העץ פסול, ולרמב״ם כשר וסומכים עליו באין אחר. עלתה תמרה כשר. בהכנסה לאגד ייזהר שלא יתלוש עלים ברוב אורך השיעור.
+- **EN** — A clipped stem tip disqualifies, though Rambam validates and may be relied on without an alternative. New tip growth restores validity. Take care not to strip leaves from most of the required length when inserting the branch into the bundle.
