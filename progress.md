@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 617
+- **Target:** Orach Chaim, Siman 618
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–616 passed editorial and structural review, totaling 7324 se’ifim.
+- **Review status:** Simanim 1–617 passed editorial and structural review, totaling 7329 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 617 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 618 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1367,3 +1367,5 @@ Siman 614 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 615 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked timing, scope of separation, the disputed daytime practice, and the cited Talmudic episode. Next is Orach Chaim 616:1.
 
 Siman 616 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked child-care distinctions, the different age schedules, common practice, signs of majority and illness. Next is Orach Chaim 617:1.
+
+Siman 617 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked distinguishing signs, gradual feeding only when sufficient, childbirth stages and calendar-day counting. Next is Orach Chaim 618:1.

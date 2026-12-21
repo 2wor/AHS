@@ -67861,3 +67861,45 @@
 
 - **HE** — גדול ודאי שחוששים שיחלה בתענית, שואלים רופאים ודינו כחולה בסימן תריח.
 - **EN** — For a definite adult feared to fall ill through fasting, consult physicians and apply the rules for illness in Siman 618.
+
+# Orach Chaim — סימן 617
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוברות ומניקות מתענות ומשלימות ככל אדם, וחולה כדיני חולה. בעוברה שהריחה מאכל והתאוותה, השתנו פניה או אמרה ״צריכה אני״, נחשבת בסכנה. בבריא אחר שאומר שצריך בלי שינוי פנים אין סומכים בלי רופא.**
+- **EN** — **Pregnant and nursing women complete the fast under the author’s ordinary rule, and an ill person follows the rules for illness. A pregnant woman who craves food after smelling it is considered in danger if her face changes or if she says she needs to eat. For another ordinarily healthy person who says this without a change in complexion, the author requires a physician’s assessment.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לוחשים למעוברת שהיום יום הכיפורים. נתיישבה דעתה והתיאבון סר, אינה אוכלת. אם לאו מאכילים עד שתתיישב, פחות פחות מכשיעור כשהדבר מספיק. אם צריכה הרבה מיד, נותנים לה.**
+- **EN** — **Remind the pregnant woman quietly that it is Yom Kippur. If the craving subsides, she does not eat. Otherwise feed her until it subsides, using portions below the threshold when sufficient. If a larger amount is immediately necessary, provide it.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף מי שהריח מאכל ונשתנו פניו מפני בולמוס נותנים פחות מכשיעור אם מספיק, ואם לאו כל צרכו. למעוברת מנסים תחילה טעימה כלשהי על דבר טבול ברוטב, אחר כך רוטב, ואם לא די מן המאכל עצמו.**
+- **EN** — **If someone smells food and changes complexion from ravenous illness, give less than the threshold if sufficient, otherwise as much as needed. For the pregnant woman try first a trace on something dipped in sauce, then some sauce, and then the food itself if needed.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יולדת תוך שלושה ימים אסורה לצום אף אם אומרת שאינה צריכה, ומאכילים פחות פחות מכשיעור. משלושה עד שבעה שואלים אותה, ואם צריכה מאכילים ואם לאו מתענה. לדעת המחבר כשדרכן לומר שאינן צריכות, שואלים רופא, ובהעדרו נשים בקיאות.**
+- **EN** — **A woman within three days of giving birth must not fast even if she says she does not need food. Feed her portions below the threshold. From three to seven days ask her and feed her if she needs food, otherwise she fasts. The author says that where women habitually decline, ask a physician or, if unavailable, experienced women.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בספק מאכילים פחות מכשיעור מפני ספק נפשות. משבעה והלאה דינה כשאר חולים לפי מצבה.
+- **EN** — In doubt feed below-threshold portions because possible danger is treated leniently. After seven days apply the general rules of illness according to her condition.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מונים שלושה ושבעה מעת לעת אלא לפי ימים. ילדה בז׳ תשרי בערב, יום הכיפורים יום רביעי ללידה ודינה כתוך שבעה, אף שלא עברו שלוש יממות.**
+- **EN** — **Count three and seven by calendar days, rather than by elapsed twenty-four-hour periods. If she gave birth late on 7 Tishrei, Yom Kippur is the fourth day and the rule for within seven days applies even though three full days have not passed.**
