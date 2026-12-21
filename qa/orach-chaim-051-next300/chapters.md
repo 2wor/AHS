@@ -191,3 +191,9 @@ Compared the unfamiliar institutions in 69:1–9, the short timing rule in 67:6,
 11 reviewed. 9 revised. Hebrew 378 → 452 words against 1152 source words. English 590 → 682.
 
 Reconciled the measure, active looking, usual exposure and the subjects involved. Distinguished reports about hair coverings from rulings about recitation. Checked transparency and closing the eyes against the sight and thought distinctions in Siman 74.
+
+## Siman 76
+
+21 reviewed. 17 revised. Hebrew 735 → 825 words against 2015 source words. English 1087 → 1226.
+
+Reconciled visible exposure with covering, odor and physical location. Checked actual waste, traces, garment covering and a shoe against the separate rabbinic rules. Reconciled 76:12–19 as inquiry, textual evidence and final distinction between prior doubt and doubt after a permitted start. Confirmed that the last two passages distinguish a biblical doubt from a rabbinic one, and checked the separate relevance of a proven discovery.
