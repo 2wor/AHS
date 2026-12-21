@@ -74261,3 +74261,146 @@
 
 - **HE** — ****כשיש זמן למגילה ומילה, מגילה קודמת משום פרסום הנס. כשוודאי אין זמן לשתיהן, מילה בזמנה קודמת מן התורה**. בספק שהות, המחבר מבחין שמגילה ודאית קודמת למילה שספק תידחה למחר, שכן למגילה אין תשלומין.**
 - **EN** — ****If time allows both Megillah and circumcision, read first to publicize the miracle. If there is certainly time for only one, timely circumcision takes Torah-level priority**. If timing is doubtful, the author gives the certain Megillah obligation priority over possibly postponing circumcision to tomorrow, since Megillah cannot be made up.**
+
+# Orach Chaim — סימן 688
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כרך מוקף חומה מימות יהושע קורא בט״ו**, אף בחוץ לארץ ואף שחומתו חרבה. עיר שלא הוקפה אז קוראת בי״ד אף שמוקפת היום. שושן קוראת בט״ו מפני שבו נחה. במשנה נזכרו גם י״א–י״ג כזמנים מיוחדים.**
+- **EN** — ****A town walled in Yehoshua's time reads on the fifteenth**, even outside Eretz Yisrael and if its wall has fallen. Other towns read on the fourteenth even if walled today. Shushan reads on the fifteenth, when it rested. The mishnah also gives the eleventh through thirteenth as special dates.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — **הפרזים נלחמו בי״ג ונחו בי״ד, ובשושן נחו בט״ו**, ולכן קבעו שני ימים, והמוקפים נגררו אחר שושן.
+- **EN** — **The unwalled towns fought on the thirteenth and rested on the fourteenth, and Shushan rested on the fifteenth**. Thus two days were established, with walled towns following Shushan.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — אסתר ביקשה יום לחימה נוסף בשושן, ולכן נחה רק בט״ו. כל המוקפים דומים לשושן המוקפת, אף שהתקנה מונה חומה מימי יהושע מטעם אחר.
+- **EN** — Esther requested another day of fighting in Shushan, so it rested only on the fifteenth. Other walled cities followed walled Shushan, although the enactment dates their walls to Yehoshua's time for a separate reason.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — **תלו ביהושע לכבוד ארץ ישראל**, שאילו תלו במצב שבימי אחשורוש, עת חורבנה, היו כל עריה כפרזים. לרמב״ן המוקפים ראו עצמם מוגנים ולא חגגו עד התקנה; הר״ן דוחה, ולמחבר ייתכן שהיו בסכנה גדולה יותר.
+- **EN** — **They used Yehoshua's time to honor Eretz Yisrael**. Using Achashverosh's time, when it lay desolate, would have classified all its towns as unwalled. Ramban says walled towns initially felt safe and did not celebrate until the enactment. Ran rejects this, and the author suggests they may have faced greater danger.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בזמן התקנה בני כפרים הקדימו ליום הכניסה בי״א, י״ב או י״ג**, כשהיו נכנסים בשני וחמישי לקריאת התורה ולדין והוצרכו לבן עיר שיקרא להם, ולא הטריחום לבוא שוב בי״ד.**
+- **EN** — ****Under the original enactment villagers read early on their assembly day, the eleventh, twelfth or thirteenth**. They came to town on Mondays and Thursdays for Torah reading and court, needed a town reader, and were spared a second visit on the fourteenth.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****י״ד בשני או בחמישי קוראים בו**. י״ד בראשון מקדימים לי״א בחמישי, בשלישי לי״ג בשני, ברביעי לי״ב בשני, ובשישי לי״ג בחמישי. קריאה מוקדמת טעונה עשרה.**
+- **EN** — ****If the fourteenth is Monday or Thursday read that day**. If Sunday, read Thursday the eleventh. If Tuesday, read Monday the thirteenth. If Wednesday, read Monday the twelfth. If Friday, read Thursday the thirteenth. Early reading requires ten.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כפר שאינו נכנס בשני וחמישי קורא בי״ד**. גדר עיר גדולה עשרה בטלנים בקביעות בבית הכנסת, המתפרנסים מהציבור. גם מקום שוק בלא עשרה נידון ככפר. ישב ולבסוף הוקף, לרש״י דין הגמרא בבתי ערי חומה ולתוספות אף במגילה.**
+- **EN** — ****A village without Monday and Thursday gatherings reads on the fourteenth**. A large town has ten men regularly available in synagogue, supported by the community. Even a market town without them counts as a village. For a town first settled and later walled, Rashi assigns the Talmudic distinction to laws of walled-city houses, while Tosafot applies it to Megillah.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ם ולירושלמי כפר שאין בו עשרה קורא בי״ד**, כי יום הכניסה הוא כינוס בבית הכנסת שבכפר, בלי מניין כלל לא נתקנה הקדמה. הראב״ד חולק, ולרש״י ותוספות באים לעיר.**
+- **EN** — ****For Rambam and Yerushalmi a village with fewer than ten Jews reads on the fourteenth**. The assembly is in its own synagogue, and without ten there is no early reading. Raavad objects, while Rashi and Tosafot have villagers go into town.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בזמן הזה אין הקדמת יום כניסה**, ורוב העולם בי״ד ומוקפים בט״ו. בזמן שלוחי בית דין ידעו מפיהם את מועד פורים ופסח, וכיום מניין שלושים יום עד ערב פסח נשען על זמן הקריאה הידוע.**
+- **EN** — ****Today the special early reading is discontinued**, and most places read on the fourteenth, with walled towns on the fifteenth. Court messengers once announced Purim and Pesach. Today the known reading date anchors the thirty days leading to Erev Pesach.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוקף מימות יהושע קורא בט״ו אף בלי עשרה בטלנים**, לטור ושולחן ערוך כתוספות ורא״ש, שאין נעשה ככפר. לרמב״ן ורשב״א גם מוקף בלא עשרה נידון ככפר. אפשר שקביעות עשרה לתפילה בוקר וערב נחשבת כבטלנים.**
+- **EN** — ****A town walled since Yehoshua reads on the fifteenth even without ten regular synagogue men**, according to Tur and Shulchan Aruch following Tosafot and Rosh. Ramban and Rashba classify even such a town without ten as a village. A regular morning and evening minyan may count as the requisite ten.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוקף הוא שהוקף לפני עיקר היישוב, או נתיישב מתחילה על דעת להקיף**. בסתם מניחים שההיקף קדם. מעט בתים שלפני החומה מספיקים לעירובין להיקף לדירה ואינם עיקר היישוב לענין מגילה.**
+- **EN** — ****A walled town was enclosed before its main settlement, or settled initially on the understanding that it would be walled**. Ordinarily presume the wall came first. A few earlier houses suffice for residential enclosure for eiruv, and do not constitute the main settlement for Megillah.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הסמוך לכרך אף שאינו נראה, והנראה עמו אף שאינו סמוך, דינם ככרך**, כגון שבעמק או בהר. לסמוך שאינו נראה עד מיל, ולנראה אף יותר. יש מגבילים שניהם למיל, בלי למדוד שיפוע ההר.**
+- **EN** — ****A place near a walled town even if hidden, or visible with it even if more distant, follows the town**, such as a settlement in a valley or on a hill. The first rule is within one mil, and the visible case can be farther. Some limit both to a mil, excluding the hill's slope from measurement.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בספק חומה מימות יהושע קורא י״ד וט״ו ולילותיהם, ומברך בי״ד בלבד**, כרוב העולם. אין כאן דין קבוע, ואף אילו היה אין לברך מספק. אין זו תקנה כללית כיום טוב שני.**
+- **EN** — ****Where Yehoshua-era walls are doubtful, read both nights and days, blessing on the fourteenth only**, the date observed by most places. The rule for fixed sources does not apply, and would not justify a doubtful blessing anyway. There was no universal enactment as for the second festival day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בטבריה הים בספק אם נחשב חומה. קוראים בשניהם ומברכים בי״ד, והמחבר מציע שבספק דין זה אפשר שאין מברכים בשניהם. במדינות המחבר אין ספק יישוב מימות יהושע.
+- **EN** — In Tiberias it is uncertain whether the sea counts as a wall. Read both dates and bless on the fourteenth, though the author suggests omitting both blessings given this legal doubt. In his countries there was no doubt about settlement in Yehoshua's era.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לטור בן עיר בכרך ובן כרך בעיר שתכננו לחזור לפני אור י״ד קוראים כמקומם**, אף שנתעכבו. התכוונו להיות במקומם החדש במקצת יום י״ד, קוראים כמקום שהלכו אליו. עיקר הקריאה ביום ומקצת היום כיומו, ופרוז בן יומו קרוי פרוז.**
+- **EN** — ****For Tur, when a city resident visits a walled town or the reverse and intended to return before dawn on the fourteenth, read by the home date**, even if delayed. If intending to stay in the new place into the daylight of the fourteenth, follow that place. The daytime reading is primary, part of a day counts as a day, and one can qualify as an unwalled resident for one day.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרש״י בן כרך בעיר נידון לפי תחילת י״ד, ובן עיר בכרך לפי מקצת ט״ו**. לרא״ש וטור גם השני תלוי בי״ד, ואם נעשה מוקף קורא בט״ו אף כשחזר לעירו.**
+- **EN** — ****Rashi assesses the visitor to an unwalled town at the start of the fourteenth, and the visitor to a walled town at the start of the fifteenth**. Rosh and Tur use the fourteenth for both. Once treated as walled, one reads on the fifteenth even back in the unwalled town.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המחבר מפרש רמב״ם ובית יוסף כרש״י**, שזמן הקריאה של המקום קובע. לרמ״א במדבר ובספינה קורא בי״ד כרוב העולם. נראה למחבר שבן כרך שיגיע לביתו בט״ו קורא בו, שבים ובמדבר לא חלה חובת עיר מיוחדת.**
+- **EN** — ****The author reads Rambam and Beit Yosef as following Rashi**, using the local reading time. Rema assigns a person in the desert or aboard a ship to the fourteenth like most places. The author would have a walled-town resident expecting to arrive home on the fifteenth read then, since desert or sea imposes no local duty.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשחל ט״ו בשבת מקדימים מגילה ומתנות לאביונים לי״ד**, מחשש טלטול מגילה ארבע אמות, ומעות מוקצות. בשבת שלפניה זכור, ובט״ו על הנסים, שני ספרים לפרשה ול״ויבא עמלק״ והפטרת ״פקדתי״. סעודה ומשלוח מנות ביום ראשון כירושלמי, אף שיש חולק.**
+- **EN** — ****When the fifteenth is Shabbat, advance Megillah and gifts to the poor to Friday**, lest the scroll be carried four cubits and because money is muktzeh. Read Zachor the preceding Shabbat. On the fifteenth say Al Hanissim, use two scrolls for the weekly portion and “Vayavo Amalek,” and read “Pakadti.” Hold the meal and send portions on Sunday following Yerushalmi, despite disagreement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דורשים בשבת בעניינו של יום. למחבר המגילה מותרת בטלטול ככל כתובים הראויים ללימוד.
+- **EN** — Teach about Purim on Shabbat. The author permits handling the Megillah as a text suitable for study.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****היוצא לים או לשיירה בלי מגילה בזמן יקרא בי״א–י״ג בלי ברכה לזכר**, ויש מצריכים עשרה והמחבר חולק. יש מקדימים מראש חודש אם אינו יכול להמתין. מצא מגילה בי״ד קורא מחדש בברכה.**
+- **EN** — ****A sea traveler or caravan traveler who will lack a scroll on Purim reads on the eleventh through thirteenth without a blessing as a remembrance**. Some require ten and the author disagrees. Some allow reading as early as Rosh Chodesh when he cannot wait. If a scroll becomes available on the fourteenth read again with blessings.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בן עיר שלא מצא בי״ד ומצא בט״ו, קורא בט״ו בלי ברכה לדעת המחבר, וממילא בלי צורך בעשרה. הט״ז מברך.
+- **EN** — An unwalled-town resident who finds a scroll only on the fifteenth reads then without a blessing according to the author, and therefore need not gather ten. Taz requires a blessing.
