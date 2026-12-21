@@ -69502,3 +69502,121 @@
 
 - **HE** — השיפוע משמש סכך וצריך חומר כשר, ואפשר לישן תחתיו. צריך שבעה על שבעה בגובה עשרה, הנמדד ביושר ולא באלכסון. לדעת המחבר גם מעל גובה עשרה צריך שבעה טפחים, ויש חולקים.
 - **EN** — The slope functions as sechach and requires valid material, and one may sleep beneath it. A seven-by-seven space at ten tefachim high is required, measured vertically. The author also requires seven tefachim above that height, while some disagree.
+
+# Orach Chaim — סימן 632
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה של שלוש דפנות, כשפסול או אוויר חוצה ממחיצה אמצעית לצד הפתוח ומשאיר בכל חלק רק שתי דפנות, אוויר פוסל בשלושה טפחים וסכך פסול באמצע בארבעה. באוויר פחות משלושה כלבוד, ובסכך פסול פחות מארבעה אינו מקום חשוב לחלק.**
+- **EN** — **In a three-walled sukkah, when a strip from the center wall to the open side leaves only two walls on each side, open space invalidates at three tefachim and invalid sechach in the middle at four. Less than three of open space is treated as joined, and less than four of invalid roof does not significantly divide the area.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוויר פוסל בשלושה גם בצד. סכך פסול בצד פוסל רק בארבע אמות, שבפחות מכאן הלכה למשה מסיני לראותו כהמשך דופן עקומה. באוויר אין חומר לצרפו לדופן.**
+- **EN** — **A side gap also invalidates at three tefachim. Invalid sechach at the side invalidates only at four amos, because the tradition from Sinai treats a narrower strip as an extension of the bent wall. Open space supplies no material for this.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — רש״י ורמב״ם מחשיבים את הסכך הפסול כחלק מן הדופן שנעקמה. המחבר מוסיף שרואים אותה כמגיעה עד הכשר, כדין דופן עקומה המגיעה לאיצטבא כשמרחקה פחות מארבע אמות.
+- **EN** — Rashi and Rambam treat invalid sechach as part of the wall bending inward. The author adds that it is viewed as reaching the valid sechach, as when a bent wall reaches a platform less than four amos away.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים דופן עקומה רק כשדופן מגיעה לסכך, שהאוויר בגובה מפסיק. לטור דופן עשרה נחשבת עולה עד הסכך ומתקפלת; אין ללמוד מזה לאוויר בגג עצמו. למעשה מחמירים.**
+- **EN** — **Some apply a bent wall only when the wall reaches the roof, because the vertical gap intervenes. Tur projects a ten-tefach wall to the roof and then bends it. This does not allow an open gap within the roof itself. In practice be stringent.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לישן תחת סכך פסול פחות מארבעה טפחים. בצד שרוחבו ארבעה טפחים ומעלה, אין ישנים תחתיו אף שהסוכה כשרה מדופן עקומה.**
+- **EN** — **One may sleep beneath invalid sechach narrower than four tefachim. At the side, do not sleep beneath a strip at least four tefachim wide even though the bent-wall rule validates the sukkah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אוויר פחות משלושה מצטרף להכשר, אבל אין יושבים, אוכלים או ישנים כנגדו אם חוצה את כל הסוכה או נמשך כשיעור ראשו ורובו. נקבים קטנים מותרים.
+- **EN** — A gap under three tefachim counts toward the required area, but do not sit, eat or sleep beneath it if it crosses the entire sukkah or extends the length of one’s head and most of the body. Small holes are permitted.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה קטנה של שבעה טפחים, בין אוויר בין פסול ובין באמצע ובין בצד, פחות משלושה מצטרף בלבוד וכשר. בשלושה פסולה.**
+- **EN** — **In a minimum seven-tefach sukkah, whether open space or invalid sechach, center or side, less than three combines through lavud and is valid. At three it invalidates.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בסוכה קטנה זו ישנים אף תחת המקום המצטרף בלבוד.
+- **EN** — In this minimum sukkah one may even sleep beneath the strip that counts by lavud.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דופן עקומה מועילה בכל הדפנות. בית שנפחת גגו וסיכך באמצע, כשר אם נשאר לכל כותל פחות מארבע אמות תקרה. אין ישנים תחת קטע שרוחבו ארבעה טפחים, ומותר בקטע צר מזה.**
+- **EN** — **A bent wall can be applied on every side. If the middle of a roof opened and valid sechach was placed there, the sukkah qualifies if less than four amos of the old ceiling remain toward each wall. Do not sleep below a section four tefachim wide. A narrower section is permitted.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פסול החוצה מצד לצד, הכשר הפנימי שליד דופן האמצע כשר כשיש בו שבעה ושלוש דפנות. בצד החיצון אוויר שלושה מפסיק. בסכך פסול ארבעה, אם יש גם בחיצון שבעה ומרחקו מדופן האמצע פחות מארבע אמות, החיצון כשר בדופן עקומה בלי לפסול את הפנימי.**
+- **EN** — **If a defective strip crosses from side to side, the area nearest the back wall remains valid with seven tefachim and three walls. A three-tefach open strip separates the outer area. If the strip is four tefachim of invalid sechach, the outer area also qualifies when it has seven tefachim and is less than four amos from the back wall, by the bent-wall rule, without invalidating the inner area.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הדופן השלישית רק שבעה והפסול אחריה בדרך לצד הפתוח, החלק החיצון נותר בשתי דפנות ופסול.
+- **EN** — If the third wall is only seven tefachim and the strip lies beyond it toward the opening, the outer area is left with only two walls and is invalid.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוויר שלושה על שלושה או סכך פסול ארבעה על ארבעה באמצע שאינו חוצה כולו, וסכך כשר מתחבר משני צדיו, אינו מחלק את הסוכה. גם כשאין שבעה בין המגרעת לדופן אמצעית, מצטרפים החלקים דרך הצדדים. תחת המגרעת עצמה אין ישנים.**
+- **EN** — **A three-by-three gap or a four-by-four patch of invalid sechach in the middle does not divide the sukkah when valid roofing joins around its sides. Even without seven tefachim between the patch and the back wall, the sides join the parts. Do not sleep directly under the patch.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה גדולה אוויר פחות משלושה וסכך פסול פחות מארבעה הסמוכים אינם מצטרפים. אפשר למעט אוויר שלושה בסכך פסול. בקטנה מצטרפים מחסרון שיעור.**
+- **EN** — **In a large sukkah a gap under three tefachim next to invalid sechach under four does not combine to invalidate. One may narrow an open three-tefach gap with invalid sechach. In a small sukkah their combined loss of usable area invalidates.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שני טפחי פסול מכל צד ואוויר פחות משלושה ביניהם, הרא״ש מסתפק אם האוויר מפסיק שני הפסולים. מחמירים בספק תורה. אין מצרפים את האוויר עצמו לפסול מדין לבוד.
+- **EN** — Rosh is unsure whether a gap of less than three separates two strips each two tefachim wide. Be stringent because the doubt is in Torah law. The gap itself does not add to the invalid material through lavud.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכך פסול ארבעה, ששלושה בפנים וטפח בולט מן הצד הפתוח, מצטרף מדין פסל היוצא. אין ישנים תחתיו, ובסוכה קטנה נפסלת כולה מחסרון שיעור, אף בצד דופן.**
+- **EN** — **Four tefachim of invalid sechach, three inside and one extending outside the open side, are counted together under the rule of a sukkah roof extension. Do not sleep underneath. A small sukkah becomes entirely invalid for lack of its minimum dimensions, even at a wall.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגג נפתח, אם שפת הבניין פחותה מארבעה בפנים אך יחד עם הבליטה לחוץ יש ארבעה, מחמירים שלא לישן תחתיה. למגן אברהם הכותל מפסיק בין החלקים, ויש חולקים.**
+- **EN** — **With a retractable roof, if the fixed edge is under four tefachim inside but reaches four with its external overhang, be stringent and do not sleep under it. Magen Avraham separates the portions at the wall, and others disagree.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארבע אמות לדופן עקומה מודדים במישור, לא לאורך שיפוע הגג. בסוכה שרוחבה פחות מעשרה, שלושה טפחים פוסלים כשלא נשאר שיעור שבעה.**
+- **EN** — **Measure the four amos for a bent wall horizontally, rather than along the roof slope. In a sukkah narrower than ten tefachim, three tefachim invalidate where seven valid tefachim do not remain.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מצרפים קורה מן השיפוע להחמיר כשנדרשים גם חבוט וגם לבוד, ולדעה שאין לבוד לחומרא גם בלי חבוט אין מצרפים.
+- **EN** — Do not combine a beam with the sloped roof to impose stringency when both projection downward and lavud would be required. The view rejecting stringent lavud also rejects combination without downward projection.
