@@ -74,3 +74,9 @@ Reconciled dawn, the preferred sunrise practice, recognition of an acquaintance 
 
 Checked that the blessings are independent of Shema while the practice still joins them. Reconciled form, opening and closing rules across 59:5–9 and compared both rulings on a mistaken blessing. Confirmed that the individual may recite the Kedushah of Yotzer, while the separate option of relying on the cantor to discharge a blessing requires a minyan. Compared amen and interruption guidance with 59:13 and the discussion to follow in Siman 61.
 
+## Siman 60
+
+9 reviewed. 8 revised. Hebrew 409 → 489 words against 1435 source words. English 601 → 712.
+
+Reconciled the biblical remembrance obligations with the recommended liturgical cues and the customary six readings. Distinguished full mitzvah intent from attention to the meaning of the first verse, including the alternative view cited from Kesef Mishneh and Magen Avraham. Checked that the physical tzitzit customs are not treated as prerequisites to Shema.
+

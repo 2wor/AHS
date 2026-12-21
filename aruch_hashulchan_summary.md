@@ -8952,57 +8952,57 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — תוספות הנהיגו ״אהבה רבה״ בשחרית ו״אהבת עולם״ בערבית כנוסח אשכנז, והגאונים שבטור אומרים אהבה רבה. נוסח ספרד בשחרית כריף ״אהבת עולם״. הברייתא ברי״ף הפוכה מנוסח הגמרא, והמחבר תמה שלא הביאו הפוסקים נוסח הגמרא. אפשר שלרי״ף אהבה רבה מדרגה גבוהה שאין אומרים עתה (פרי עץ חיים).
-- **EN** — Tosafot prescribe Ahavah Rabbah in the morning and Ahavat Olam at night, the Ashkenazic rite. The Geonim in Tur prescribe Ahavah Rabbah. The Sephardic morning rite follows Rif’s Ahavat Olam. Rif’s baraita reverses the received Gemara text, which the author is surprised other authorities omit. Perhaps on Rif’s reading Ahavah Rabbah signifies a higher level that cannot now be invoked, as in Pri Etz Chayim.
+- **HE** — תוספות הנהיגו ״אהבה רבה״ בשחרית ו״אהבת עולם״ בערבית כנוסח אשכנז, והגאונים שבטור אומרים אהבה רבה. נוסח ספרד בשחרית כריף ״אהבת עולם״. הברייתא בגמרא מעדיפה ״אהבה רבה״ על ״אהבת עולם״, והרי״ף גורס להפך. בעל ערוך השולחן תמה שהפוסקים לא הביאו את נוסח הגמרא ומקשה מדוע הרי״ף צריך לשלול ״אהבה רבה״, שאינה לשון הפסוק. הוא מציע על פי פרי עץ חיים ששוללים אותה אף שמדרגתה גבוהה יותר, כי בזמן הזה אין לאומרה.
+- **EN** — Tosafot prescribe Ahavah Rabbah in the morning and Ahavat Olam at night, the Ashkenazic rite. The Geonim in Tur prescribe Ahavah Rabbah. The Sephardic morning rite follows Rif’s Ahavat Olam. The Gemara’s baraita prescribes Ahavah Rabbah rather than Ahavat Olam. Rif has the reverse text. The Aruch HaShulchan is surprised that authorities omit the Gemara’s version. He also asks why Rif needs to rule out Ahavah Rabbah, since it is not the wording of the verse. Drawing on Pri Etz Chayim, he suggests that the baraita rules it out even though it is a higher level, because it cannot be said in the present era.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקדים אהבה רבה ליוצר, מברך יוצר אחריה ואינו חוזר עליה. אינה פותחת בברוך, כי נסדרה סמוכה ליוצר. קרא שמע בלי ברכות, יצא מן התורה וצריך לברכן. טוב לחזור על שמע עמהן כתקנת חכמים. סדר הברכות אינו מעכב, אבל עצמן מעכבות ביחיד ובציבור. אם אהבה רבה פוטרת ברכת התורה עיין סימן מ״ז.**
-- **EN** — **If Ahavah Rabbah was said before Yotzer, say Yotzer afterward without repeating Ahavah Rabbah. The latter does not open with Baruch because it was instituted next to Yotzer. Shema without the blessings fulfills the Torah obligation, and the blessings remain due. Preferably repeat Shema with them as the Sages ordained. The order is not indispensable, but the blessings themselves are required for individuals and congregations. See Siman 47 on whether Ahavah Rabbah covers the Torah blessings.**
+- **HE** — **הקדים אהבה רבה ליוצר, מברך יוצר אחריה ואינו חוזר עליה. אינה פותחת בברוך, כי נסדרה סמוכה ליוצר. קרא שמע בלי ברכות, יצא מן התורה וצריך לברכן. רבי יוסף קארו ממליץ לחזור על שמע עמהן, שכן תקנת חכמים לקרותה על סדר הברכות. סדר הברכות אינו מעכב, אבל עצמן מעכבות ביחיד ובציבור. אם אהבה רבה פוטרת ברכת התורה עיין סימן מ״ז.**
+- **EN** — **If Ahavah Rabbah was said before Yotzer, say Yotzer afterward without repeating Ahavah Rabbah. The latter does not open with Baruch because it was instituted next to Yotzer. Shema without the blessings fulfills the Torah obligation, and the blessings remain due. Rabbi Yosef Karo recommends repeating Shema with them, since the Sages instituted its recitation in the order of the blessings. The order is not indispensable, but the blessings themselves are required for individuals and congregations. See Siman 47 on whether Ahavah Rabbah covers the Torah blessings.**
 
 ## סעיף 3 / Se’if 3
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — ב״ובנו בחרת״ יזכור סיני, ב״לשמך הגדול״ עמלק המעכב שלמות השם, ב״להודות לך״ מעשה מרים, שהפה להודאה ולא ללשון הרע, וב״באהבה״ מה שהקציפו במדבר. ב״וזכרתם את כל מצות ה׳״ יזכור שבת השקולה כנגד כולן, ולכן מונים בשיר של יום לימי השבת. יש מפילים כנפי הטלית מן הכתפיים ב״מארבע כנפות הארץ״, ואין מנהגנו כן.
-- **EN** — At UVanu Vacharta recall Sinai. At LeShimcha HaGadol recall Amalek and the incompleteness of the Name. At LeHodot Lecha recall Miriam, since speech serves thanksgiving and should avoid gossip. At BeAhavah recall the provocation in the wilderness. At UZchartem Et Kol Mitzvot Hashem recall Shabbat, equal to all the mitzvot, hence counting weekdays toward Shabbat in the daily psalm. Some let their tallit corners fall from the shoulders at Me’Arba Kanfot HaAretz. That is not the author’s custom.
+- **HE** — נכון לזכור ב״ובנו בחרת״ את מעמד סיני, ב״לשמך הגדול״ עמלק המעכב שלמות השם, ב״להודות לך״ מעשה מרים, שהפה להודאה ולא ללשון הרע, וב״באהבה״ מה שהקציפו במדבר. ב״וזכרתם את כל מצות ה׳״ יזכור שבת השקולה כנגד כולן, ולכן מונים בשיר של יום לימי השבת. המגן אברהם מורה להפיל כנפי הטלית מן הכתפיים ב״מארבע כנפות הארץ״, ובקהילת בעל ערוך השולחן לא הקפידו בכך.
+- **EN** — It is proper to recall Sinai at UVanu Vacharta. At LeShimcha HaGadol recall Amalek and the incompleteness of the Name. At LeHodot Lecha recall Miriam, since speech serves thanksgiving and should avoid gossip. At BeAhavah recall the provocation in the wilderness. At UZchartem Et Kol Mitzvot Hashem recall Shabbat, equal to all the mitzvot, hence counting weekdays toward Shabbat in the daily psalm. Magen Avraham calls for letting the tallit corners fall from the shoulders at Me’Arba Kanfot HaAretz. The Aruch HaShulchan reports that his community did not insist on this.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אמירת שש זכירות אחרי התפילה הידור. חובה מן התורה לזכור יציאת מצרים בבוקר ובערב, ולקרוא זכור לעמלק פעם בשנה (סימן תרפ״ה). זכירת שבת בכל שבת בתפילה ובקידוש על היין. זכירות סיני, הקצפה ומרים אינן חיוב אמירה לדעת המחבר.**
-- **EN** — **Reciting the six remembrances after prayer is an enhancement. The Torah requires remembering the Exodus morning and evening and reading the remembrance of Amalek annually (Siman 685). Remember Shabbat every Shabbat in prayer and Kiddush over wine. The author finds no obligation to recite the remembrances of Sinai, the wilderness provocation, and Miriam.**
+- **HE** — **אמירת שש זכירות אחרי התפילה הידור. חובה מן התורה לזכור יציאת מצרים בבוקר ובערב, ולקרוא זכור לעמלק פעם בשנה (סימן תרפ״ה). זכירת שבת בכל שבת בתפילה ובקידוש על היין. זכירות סיני, הקצפה ומרים אינן חיוב אמירה לדעת בעל ערוך השולחן.**
+- **EN** — **Reciting the six remembrances after prayer is an enhancement. The Torah requires remembering the Exodus morning and evening and reading the remembrance of Amalek annually (Siman 685). Remember Shabbat every Shabbat in prayer and Kiddush over wine. The Aruch HaShulchan finds no obligation to recite the remembrances of Sinai, the wilderness provocation, and Miriam.**
 
 ## סעיף 5 / Se’if 5
 
 ### טעם הדין / Rationale
 
-- **HE** — ״כל ימי חייך״ מרבה לילות בזכירת יציאת מצרים. זכירת עמלק לתכלית מחייתו, ודי בכל שנה קודם פורים סמוך לניסן שמצפים בו לגאולה. ״לקדשו״ מלמד שזכירת שבת בשבת. בסיני ״השמר… פן תשכח״ שמירה בלב ובקיום התורה, ורק ״זכור״ דורשים לאמירה. ״זכור את אשר הקצפת״ לדור המדבר. זכירת מרים בהקשר דיני צרעת, וספרי מסמיך ללשון הרע כאיסור, בלי חיוב להזכירו בפה.
-- **EN** — “All the days of your life” includes nights in remembering the Exodus. Remembering Amalek serves its eradication, so annual recitation before Purim near Nisan, when redemption is anticipated, suffices. “To sanctify it” puts the remembrance of Shabbat on Shabbat itself. At Sinai, the warning against forgetting requires keeping it in mind and observing Torah. An explicit “remember” is expounded as oral recitation. The wilderness provocation addressed that generation. Remembering Miriam relates to the laws of tzara’at. Sifrei connects it to the prohibition of gossip, without imposing oral recitation.
+- **HE** — בעל ערוך השולחן מציע ש״כל ימי חייך״ מרבה לילות בזכירת יציאת מצרים. זכירת עמלק לתכלית מחייתו, ודי בכל שנה קודם פורים סמוך לניסן שמצפים בו לגאולה. ״לקדשו״ מלמד שזכירת שבת בשבת. בסיני ״השמר… פן תשכח״ שמירה בלב ובקיום התורה, ורק ״זכור״ דורשים לאמירה. ״זכור את אשר הקצפת״ לדור המדבר. זכירת מרים אמורה בהקשר דיני צרעת, שלדבריו אינם נוהגים בזמנו ובחוץ לארץ, וספרי מסמיך ללשון הרע כאיסור, בלי חיוב להזכירו בפה.
+- **EN** — The Aruch HaShulchan suggests that “all the days of your life” includes nights in remembering the Exodus. Remembering Amalek serves its eradication, so annual recitation before Purim near Nisan, when redemption is anticipated, suffices. “To sanctify it” puts the remembrance of Shabbat on Shabbat itself. At Sinai, the warning against forgetting requires keeping it in mind and observing Torah. An explicit “remember” is expounded as oral recitation. The wilderness provocation addressed that generation. Remembering Miriam concerns the laws of tzara’at, which he describes as inapplicable in his day and outside the Land of Israel. Sifrei connects it to the prohibition of gossip, without imposing oral recitation.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הלכה שמצוות צריכות כוונה לצאת בעשייתן (סימן תרפ״ט). בפסוק ראשון של שמע צריך גם לכוון לבו. בשאר, אף קרא בתורה או הגיה בזמנה, יצא אם כיוון בראשון. יש ראשונים שגם לסוברים שאין מצוות צריכות כוונה, בדיבור צריך כוונה, שעשייה ממשית שונה מאמירה בלי כוונה.**
-- **EN** — **The ruling is that mitzvot require intent to fulfill the obligation (Siman 689). The first verse of Shema also requires attention to its meaning. For the remaining text, reading or proofreading within the time fulfills the recitation if the first verse was said with concentration. Some early authorities hold that even the view dispensing with intent in an act requires it when the mitzvah is spoken.**
+- **HE** — **רבי יוסף קארו פוסק שמצוות צריכות כוונה לצאת בעשייתן (סימן תרפ״ט). בפסוק ראשון של שמע צריך גם לכוון לבו. אם כיוון לצאת ושם לב לפסוק הראשון, אין כוונת התוכן מעכבת בשאר, אף אם קרא את הפרשיות או הגיה אותן בעונת שמע. יש ראשונים שגם לסוברים שאין מצוות צריכות כוונה, בדיבור צריך כוונה, שעשייה ממשית שונה מאמירה בלי כוונה.**
+- **EN** — **Rabbi Yosef Karo rules that mitzvot require intent to fulfill the obligation (Siman 689). The first verse of Shema also requires attention to its meaning. If one intended to fulfill Shema and attended to the first verse, attention to meaning is not indispensable for the rest, even if one was reading or proofreading the passages during the proper time. Some early authorities hold that even the view dispensing with intent in an act requires it when the mitzvah is spoken.**
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כוונת קבלת מלכות שמים בפסוק הראשון עניין לעצמו, מלבד כוונת המצוה. לא שם לב למה שאמר, חוזר על הפסוק בכוונה. שאר התיבות אם אמרן יצא בלי כוונת פירוש. כסף משנה ומגן אברהם מסתפקים בכוונה לצאת בפסוק ראשון לפי שיטתם שרק הוא דאורייתא ושמצוה דרבנן אינה צריכה כוונה. המחבר חולק ולשיטתו שלוש הפרשיות מן התורה (נ״ח:ט״ו–ט״ז).**
-- **EN** — **Attention to accepting Hashem’s sovereignty in the first verse is additional to mitzvah intent. If one did not attend to the words, repeat the verse with concentration. Reciting the rest suffices without attention to every meaning. Kesef Mishneh and Magen Avraham suffice with intent to fulfill the mitzvah in the first verse under their approach that only it is biblical and a rabbinic mitzvah needs no intent. The author disagrees and treats all three passages as biblical (58:15–16).**
+- **HE** — **כוונת קבלת מלכות שמים בפסוק הראשון עניין לעצמו, מלבד כוונת המצוה. לא שם לב למה שאמר, חוזר על הפסוק בכוונה. שאר התיבות אם אמרן יצא בלי כוונת פירוש. כסף משנה ומגן אברהם רואים די בכוונה לצאת בפסוק ראשון לפי שיטתם שרק הוא דאורייתא ושמצוה דרבנן אינה צריכה כוונה. בעל ערוך השולחן חולק ולשיטתו שלוש הפרשיות מן התורה (נ״ח:ט״ו–ט״ז).**
+- **EN** — **Attention to accepting Hashem’s sovereignty in the first verse is additional to mitzvah intent. If one did not attend to the words, repeat the verse with concentration. Reciting the rest suffices without attention to every meaning. Kesef Mishneh and Magen Avraham suffice with intent to fulfill the mitzvah in the first verse under their approach that only it is biblical and a rabbinic mitzvah needs no intent. The Aruch HaShulchan disagrees and treats all three passages as biblical (58:15–16).**
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **די לכוון בלב לשם מצוה, ואין צריך לפרש איזו מצוה או לומר בפה. בזבחים יש אמירה לשם איזה קרבן מפני ריבוי המינים. אף שם סתם כשר, שכבר הוקדש ועומד לשמו עד שיעקור, ואילו דבר של מצוה שלא נתקדש צריך כוונה עתה.**
-- **EN** — **Mental intent to perform a mitzvah suffices, without specifying which mitzvah or making a verbal statement. Sacrificial service uses a statement about the type because there are many kinds. Even there an unspecified act is valid because the animal was already consecrated and retains its designation unless displaced. An ordinary object requires present intent to serve a mitzvah.**
+- **HE** — **די לכוון בלב לשם מצוה, ואין צריך לפרש איזו מצוה או לומר בפה. בזבחים יש אמירה לשם איזה קרבן מפני ריבוי המינים. אף שם סתם כשר, שכבר הוקדש ועומד לשמו עד שיעקור את ייעודו בפירוש (רש״י זבחים), ואילו בשאר מצוות שעדיין אין בהן קדושה כזו נדרשת כוונה בעת העשייה.**
+- **EN** — **Mental intent to perform a mitzvah suffices, without specifying which mitzvah or making a verbal statement. Sacrificial service uses a statement about the type because there are many kinds. Even there an unspecified act is valid because the animal was already consecrated and retains its designation unless its designation is explicitly displaced (Rashi, Zevachim). Other mitzvot do not start with that prior consecration, so present intent is needed when performing them.**
 
 ## סעיף 9 / Se’if 9
 
