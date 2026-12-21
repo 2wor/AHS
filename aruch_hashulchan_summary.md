@@ -73255,3 +73255,93 @@
 
 - **HE** — אפשר שאינם בקיאים בבעלות, ובבית אחד ובאותה רוח תולים שהפתח המואר עולה לשניהם, אבל בשני בתים יחשבו שיש שני בעלי בתים.
 - **EN** — Possibly passersby do not know the ownership well. Two entrances to one house on the same side suggest that the lit doorway covers both, but two houses may suggest separate households.
+
+# Orach Chaim — סימן 672
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****זמן ההדלקה משתשקע החמה עד שתכלה רגל מן השוק**, כחצי שעה לפי הרי״ף והרא״ש. לרמב״ם מדליק עם השקיעה בלי להקדים או לאחר, ואם לא הדליק אז בשוגג או במזיד מדליק עד שתכלה רגל, כחצי שעה או יותר. אחר כך אינו מדליק. נותן שמן עד כליית רגל.**
+- **EN** — ****The lighting period runs from sunset until the marketplace empties**, about half an hour according to Rif and Rosh. Rambam requires lighting at sunset, without advancing or delaying it. If missed inadvertently or deliberately, he can light until the market empties, about half an hour or more. After that he does not light. Supply oil until the marketplace empties.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ם ולשולחן ערוך המאחר בתוך זמן השוק נותן שמן רק לזמן שנותר עד כליית רגל**, שהוא הזמן שעוברים ושבים ורואים את הנרות.**
+- **EN** — ****Under Rambam and Shulchan Aruch, one who lights late while the market is still busy need provide oil only for the time remaining before it empties**, the period when passersby see the lights.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לטור אפשר בדיעבד להדליק כל הלילה, ותמיד נותן כדי חצי שעה**, וכן מנהגנו גם בהדלקה בפנים. אפשר שגם הרמב״ם מודה כשפרסום הנס לבני הבית, שנשאר היכר במשך חצי שעה אף לאחר כליית הרגל.**
+- **EN** — ****According to Tur, after the fact one may light all night and always supplies half an hour's worth of oil**, as is customary even when lighting indoors. Rambam may agree where publicity is directed to the household, since it can see the lights for half an hour even after the market empties.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ם הזמן מתחילת שקיעה, ולטור ושולחן ערוך מסוף שקיעה, צאת הכוכבים**, כדעת רבנו תם. המנהג הרווח אחר ערבית, ויש נוהגים כרמב״ם בתחילת בין השמשות אחר מנחה.**
+- **EN** — ****Rambam starts the period at the beginning of sunset. Tur and Shulchan Aruch start it at the end of sunset, at nightfall**, following Rabbeinu Tam. The prevalent custom is after Maariv. Some follow Rambam, lighting after Minchah at the onset of twilight.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף בבית מהדרים בזמן התקנה, ובחלון הרבים רואים גם עתה. במסכת סופרים יש סמך שאחר תחילת השקיעה כבר זמנו, אך אין זו ראיה גמורה.
+- **EN** — Even indoors it is preferable to keep the instituted time, and a window light can still be seen from outside. Masechet Soferim offers some support for the beginning of sunset, but it is not conclusive.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הטרוד רשאי להקדים מפלג המנחה כשיש שמן עד כליית רגל** (שולחן ערוך). בערב שבת יש להאריך את שיעור השמן לפחות בנר אחד עד הזמן הזה.**
+- **EN** — ****One who is pressed may light from plag haminchah when there is enough oil until the marketplace empties** (Shulchan Aruch). On Friday provide the longer required amount at least in one lamp so it lasts until that time.**
+
+### טעם הדין / Rationale
+
+- **HE** — מערב שבת אין ראיה להקדמה בשאר ימים, שאי אפשר אחרת. כך גם במוצאי שבת, שאין ראיה מכך שמדליק לאחר הזמן לרמב״ם בשאר ימים.
+- **EN** — Friday sets no general precedent for lighting early because a weekday option is unavailable. Likewise, Saturday night sets no precedent for lighting after Rambam's deadline on other days.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות בהדלקה בפנים די שבני הבית נעורים. הטור מחמיר כשהפתח פתוח והרבים רואים, ובחדרים הפנימיים אין חשש זה (ב״ח). **רמ״א מיקל לאחר כליית רגל, וטוב להקפיד על זמן התקנה**, וכן רוב ישראל.**
+- **EN** — **Tosafot suffices with household members being awake when the lighting is indoors. Tur is stricter when the open entrance still makes the lights visible outside. Interior rooms lack that circumstance (Bach). **Rema allows lighting after the market empties but prefers keeping the instituted time**, as most do.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אוסרים אפילו ללמוד בהגיע הזמן, ואם לא התפלל ערבית ידליק תחילה (מגן אברהם), אף לנוהגים אחר ערבית. יש הנוהגים מראש להדליק לפני ערבית בתחילת השקיעה.
+- **EN** — Some forbid even studying once the time arrives. If he has not yet prayed Maariv, he should light first (Magen Avraham), even in the custom that usually follows Maariv. Some initially light before Maariv from the beginning of sunset.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המאחר מדליק כל הלילה; כשיש אדם נוסף ער ורואה, מברך**, גם אחר חצות. אם כל בני הבית ישנים מדליק בלי ברכה. די באיש, אשה, ילד או ילדה שיש בהם דעת מספקת, גם אם הדליקו בעצמם.**
+- **EN** — ****A late lighter may light all night. Bless if another person is awake and sees it**, even after midnight. If all household members are asleep, light without a blessing. One man, woman, boy, or girl with enough understanding suffices, even if they already lit.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכתחילה ידליק בתחילת הלילה לפני אכילה, כשבני הבית מכונסים והפרסום מרובה.
+- **EN** — Initially light at the beginning of the night before eating, when the household is together and publicity greater.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****עבר הלילה אין תשלומין ביום, אפילו בחדר אפל. בשאר הלילות מדליק כרגיל**. אין לדמות לספירה שתמימות המספר עיקרה, שבחנוכה די מעיקר הדין בנר אחד בכל לילה.**
+- **EN** — ****A missed night cannot be made up by lighting by day, even in a dark room. Continue lighting normally on later nights**. This differs from the Omer, which depends on continuity in the count. The basic Chanukah duty is one light each night.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נתן שמן יותר מן השיעור, מעיקר הדין רשאי לכבות אחר חצי שעה ולהשתמש באור**, שרק השיעור הוקצה. יש מתירים כיבוי ואוסרים שימוש מחוסר היכר בין הזמנים, ויש מנהג להימנע אף מכיבוי. במקום שנהגו לא לכבות אין לשנות, ומנהג המחבר לכבות.**
+- **EN** — ****If he provided excess oil, in principle he may extinguish it after half an hour or use the light**, since only the required amount was set aside. Some permit extinguishing but forbid use because the passage of time is not visibly marked. Some customarily avoid extinguishing as well. Retain that custom where observed, though the author's custom permits extinguishing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יהדר בפתילות נאות שאינן ארוכות, בנרות שעוה ארוכים ובפמוט נאה.
+- **EN** — Use fine wicks that are not long, long wax candles, and a fine lampstand for enhancement.
