@@ -67343,3 +67343,74 @@
 
 - **HE** — יש תולים בהימנעות ממלאכת חול אחר חצות או בשמירת צער הצום. המחבר דוחה טעם הכנה בחימום עצמו ומציע שהריח עלול לעורר רעב קשה.
 - **EN** — Some explain this by avoiding weekday work after midday or maintaining the seriousness of the fast. The author rejects treating the food’s continued heating as preparation and suggests its aroma could cause intense hunger.
+
+# Orach Chaim — סימן 610
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לובשים כסות נקייה ביום הכיפורים משום כבוד היום, שבאין אכילה ושתייה מכבדים אותו במה שאפשר, כדברי ״ולקדוש ה׳ מכובד״.**
+- **EN** — **Wear clean clothes to honor Yom Kippur. Since the day has no eating or drinking, honor it with what is available, as in “honor the holy day of Hashem.”**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לבנים נקיים כמלאכים, וקיטל שהוא בגד כבוד וגם מזכיר יום המיתה ומכניע לתשובה. אבל אינו לובש קיטל משום נוי, ונשים לובשות לבנים בלי קיטל. שק של תשובה אסור ביום זה.**
+- **EN** — **The custom is clean white clothing like the angels, and a kittel as an honorable garment that also recalls death and encourages repentance. A mourner does not wear a kittel because it is adornment. Women wear white without a kittel. Penitential sackcloth is forbidden that day.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נוהגים להציע שולחנות ומיטות ולנקות הבית כבכל שבת ויום טוב משום כבוד, אף בלי סעודה.
+- **EN** — Some set the tables and make the beds and clean the house as for Shabbos or Yom Tov, honoring the day even without a meal.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים להרבות בנרות בבתי כנסת, בתי מדרש, חדרי הבית, מבואות אפלים וליד חולים, אף במקום שאינו מצוי בהילוך, לכבוד היום, כ״באורים כבדו את ה׳״.**
+- **EN** — **The custom is abundant lights in synagogues, study halls, rooms, dark passageways and near the sick, even where foot traffic is infrequent, in honor of the day, as in “Honor Hashem with lights.”**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחדר שאיש ואשתו ישנים בו הולכים אחר המנהג. יש נמנעים מהדלקה שלא יראנה ויבוא לידי תשמיש, ויש מדליקים מאותו טעם, שתשמיש אסור לאור הנר.**
+- **EN** — **Follow local custom in a married couple’s bedroom. Some leave it unlit to prevent seeing one another and being drawn to relations. Others light for the same purpose because marital relations by candlelight are forbidden.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו לברך להדליק נר של יום הכיפורים משום שלום בית, ויש שאינם מברכים כי אין סעודה. בשבת ודאי מדליקים ומברכים של שבת ושל יום הכיפורים. נשים מברכות שהחיינו.**
+- **EN** — **Our custom blesses over the Yom Kippur light for peace in the home. Some omit the blessing because there is no meal. On Shabbos light and bless for both Shabbos and Yom Kippur. Women say Shehecheyanu.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אור מנר הבית גורם שיראה את אשתו בחדרם, מדליקים שם להיכר אף במקום שנהגו שלא להדליק.
+- **EN** — If a household light lets him see his wife in their bedroom, light in that room as a reminder even where the ordinary practice is to leave it unlit.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו בנר לסימן טוב לכל זכר, ובזמננו רק לנשוי. נכון להדליק נר נשמה להורים שמתו, שהנשמה נקראת נר וגם המתים צריכים כפרה.**
+- **EN** — **The custom was a light as a good sign for each male, in the author’s time limited to married men. It is proper to light a memorial candle for deceased parents, because the soul is called a lamp and the dead also need atonement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כיבוי נר אינו סימן רע. מי שנוטה לחשוש יערב נרו בין שאר הנרות ולא יידע איזהו, ולא ילך אחר ניחוש.
+- **EN** — An extinguished candle is no bad omen. Someone prone to worry may mix his light among the others so he cannot identify it, without following divination.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לומר לנכרי להדליק נר שכבה או ללקט שעווה, אף לצורך מחזור. נהגו להעמידו מערב יום הכיפורים להשגיח מחשש סכנה, ומתקן מעצמו.**
+- **EN** — **Do not ask a non-Jew to relight a candle or gather wax, even to enable reading from a machzor. The custom was to station someone before Yom Kippur for safety, who then tended the lights on his own initiative.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נר החיים שכבה, המנהג להדליק במוצאי היום ולהניחו עד שיכלה, ולקבל כן להבא. נוהגים פתילות עבות לריבוי אור. המחבר לא הכיר מנהג הצעת בגדים נאים בבית הכנסת, ורק תלו פרוכת לבנה.
+- **EN** — If a candle for the living went out, the custom is to relight it after Yom Kippur, let it burn down and undertake to do that in future. Thick wicks increase the light. The author did not know the custom of setting out fine cloths in the synagogue, beyond hanging a white paroches.
