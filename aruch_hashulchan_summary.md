@@ -74470,3 +74470,220 @@
 
 - **HE** — ****יוצא ממודר הנאה**, שמצות לאו ליהנות ניתנו. בלי מניין, לבית יוסף אחד מוציא רק את שאינם בקיאים, והבקיא קורא לעצמו. יש מתירים שאחד יקרא לכולם גם כשבקיאים משום ברוב עם, ויכולים גם לקרוא לעצמם. כן המנהג.**
 - **EN** — ****One may hear from someone from whom he is sworn to derive no benefit**, because mitzvot were not given for personal enjoyment. Without a minyan, Beit Yosef permits one reader for those who cannot read, and an able person reads independently. The custom follows those who allow one reader even for the able to increase attendance together, while still allowing each to read.**
+
+# Orach Chaim — סימן 690
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הקורא מגילה ביחיד רשאי לעמוד או לשבת לכתחילה**. כך מוכיח הירושלמי אף בנוסח המשנה ״עומד ויושב יצא״, שממנו היה מקום להבין שהישיבה רק בדיעבד.**
+- **EN** — ****A private Megillah reader may stand or sit initially**. Yerushalmi establishes this even in its text “standing or sitting he fulfilled it,” which could otherwise suggest sitting is only valid after the fact.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בציבור עומד לכתחילה מפני כבוד הציבור, ובישיבה יצא**. יכול אחד לקרוא ואחר לברך. ימתין שיאמרו ״קרא״, וקורא קבוע אינו צריך להמתין. שניים או יותר יכולים לקרוא יחד משום חביבותה, אף שאין המנהג כן.**
+- **EN** — ****In public the reader stands for congregational dignity, though sitting is valid after the fact**. One person may read and another bless. Wait to be asked to read, unless appointed as the regular reader. Two or more may read together because listeners attend to this beloved reading, though this is not customary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הקהל שותק ואינו מסייע בקול, שמא ישמע אחר ממי שקורא בעל פה או מחומש ולא מהקורא הכשר.
+- **EN** — The congregation stays quiet rather than joining aloud, lest someone hear from memory or a printed text instead of the valid reader.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****צריך לשמוע כל תיבה מן הקורא**. המחזיק מגילה פסולה או חומש לא יקרא עמו, שמא ישים לב לקריאת עצמו ויחסיר מן הקורא. ישתוק ויכוון, או ישתמש במגילה כשרה.**
+- **EN** — ****Hear each word from the reader**. Someone using an invalid scroll or printed text should not read along, lest focusing on his own words cause him to miss the reader's words. Listen attentively in silence or use a valid scroll.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — **הלכה שקורא את כולה**, ואף הדעה שמתחילים מ״איש יהודי״ מצריכה מגילה כתובה כולה. עם זאת, מקצת חסרון, טשטוש או קרע עשוי להועיל כשקורא את החסר בעל פה. הרשב״א מבחין בין תחילה וסוף לאמצע, ולדבריו ההכשר במיעוט החסר באמצע.
+- **EN** — **The ruling requires reading it all**. Even the view that begins at “Ish Yehudi” requires a scroll containing the whole text. Nonetheless minor omissions, blurring or tears can be accommodated if he recites the missing words from memory. Rashba distinguishes the beginning or end from the middle, where limited loss can be tolerated.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חסר ענין שלם פסול גם במיעוט באמצע לדעת המחבר**, שאינו השמטת תיבה או פסוק מפוזר. בתחילה או בסוף אף פסוק אחד חסר פוסל, ובתיבה אחת נשאר בצ״ע.**
+- **EN** — ****The author invalidates loss of a whole passage even in a minority in the middle**, treating it differently from isolated words or verses. At the beginning or end even one missing verse invalidates. He is unsure about one missing word.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לטור ורא״ש לכתחילה קורא כולה מן הכתב, ובדיעבד עד חציה יכול להשלים בעל פה**, אם השמיט הסופר. יותר מחציה פסול גם אם כתוב ומטושטש בלי רושם ניכר.**
+- **EN** — ****For Tur and Rosh read all from the written scroll initially, but after the fact up to half omitted by the scribe can be supplied from memory**. More than half invalidates even if written but illegibly blurred.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לשולחן ערוך לכתחילה כולה כתובה. בדיעבד עד חציה באמצע כשרה כשמשלים בעל פה, כל שלא חסר ענין שלם**. חסרון תחילתה או סופה פוסל אף במיעוט, וטשטוש שאינו ניכר ביותר מחציה פוסל.**
+- **EN** — ****Shulchan Aruch requires a wholly written scroll initially. After the fact omissions in the middle up to half are valid when read from memory, provided no whole passage is missing**. Any loss at the beginning or end invalidates, as does illegible blurring of more than half.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר רואה בפסק **עיקר כשיטת הרשב״א להבחין בין קצוות לאמצע**, ומפרש שגם הוא מודה לתיקון כולה לכתחילה, ולפסול חסרון ענין שלם שאינו בגדר השמטה.
+- **EN** — The author reads the ruling as **primarily adopting Rashba's distinction between edges and middle**. Rashba can also agree that one initially uses a wholly sound scroll, and that loss of an entire passage goes beyond a scribal omission.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המחזיק מגילה פסולה שותק ושומע אף כשהקורא קורא רק לו**, שמא ישמע את עצמו או אחרים ישמעוהו. אין מסייעים בעל פה. פסוקי הקהל כ״איש יהודי״ הקורא חוזר עליהם ממגילה כשרה.**
+- **EN** — ****Someone with an invalid scroll listens silently even at a private reading**, lest his own reading distract him or others hear it instead. Do not assist aloud from memory. The reader repeats congregational verses such as “Ish Yehudi” from a valid scroll.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קרא לסירוגין ושהה אף שעות, יצא אם המשיך ממקום שפסק**, אף אם דיבר, וגוערים על הדיבור. שומע שהחסיר תיבות מחמת דיבור קורא שוב ממקום החסר כסדר עד סופה.**
+- **EN** — ****Reading in intervals is valid even after hours if he resumes where he stopped**, even with intervening speech, though such speech is censured. A listener who misses words by speaking must read in order from the omission to the end.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באונס ששהה כדי כולה, נחלקו בקריאת שמע אם חוזר לראש. המחבר מסתפק אם גם כאן כך או שמקילים באיגרת, ולרי״ף ורמב״ם אף שם אינו חוזר לראש.
+- **EN** — If compelled to stop for time sufficient to finish the whole reading, there is a Shema dispute about restarting. The author is unsure whether it extends here or whether the letter is treated more leniently. Rif and Rambam would not restart even there.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הקורא למפרע אינו יוצא**. דילג פסוק, או השלימו בעל פה במגילה שלמה, חוזר מן הפסוק החסר וקורא ממנו עד הסוף מן הכתב כסדר. ״ככתבם וכזמנם״ ו״נזכרים ונעשים״ מקישים סדר הקריאה לסדר הימים והמעשים.**
+- **EN** — ****An out-of-order reading does not fulfill the mitzvah**. If he skipped a verse or supplied it from memory when the written scroll was complete, go back to that verse and read the rest in order from the scroll. The verses link the order of reading with the sequence of the days and their observances.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אפשר בלשון אחרת כשמבינה וקורא מתוך מגילה הכתובה באותה לשון**, ואין צורת הכתב מעכבת כשלעצמה. תרגום בפה מתוך עברית אינו קריאה מן הכתב. המחבר מכשיר כשקורא שכבר יצא אינו מבין את הלשון הכתובה והשומע מבינה.**
+- **EN** — ****Another language can be used when understood and read from a scroll written in that language**. The script itself is not essential. An oral translation from Hebrew is not reading from the text. The author validates a listener who understands the scroll's language even if the reader has already fulfilled and does not understand it.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בלשון הקודש יוצא בשמיעת כל מילה אף שאינו מבין**, ממגילה כתובה כדין. בתרגום יש להשאיר ״האחשתרנים בני הרמכים״ כלשונם, שאין פירושם ידוע. מגילה בלשון אחרת צריכה דקדוק נכון, קלף ודיו כשרים.**
+- **EN** — ****In Hebrew one fulfills by hearing every word from a valid scroll even without understanding**. A translation would preserve “ha’achashtaranim benei haramachim” as written because its meaning is unknown. A foreign-language scroll requires correct grammar and valid parchment and ink.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רמב״ם מכשיר יוונית כעברית, ורבים חולקים, ואף לרמב״ם היוונית המקורית נשתקעה.
+- **EN** — Rambam validates Greek like Hebrew, and many disagree. Even Rambam says the original Greek is lost.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ן ורשב״א היודע עברית אינו יוצא בלעז ואינו מוציא בו אחרים**, לפי הירושלמי. מרש״י ורמב״ם משמע שיוצא, ויש חילופי נוסח בירושלמי. נכתבה בשתי לשונות לעז, יוצא רק אם מבין שתיהן.**
+- **EN** — ****For Ramban and Rashba, someone who understands Hebrew cannot fulfill the mitzvah or read for others in another language**, following Yerushalmi. Rashi and Rambam imply that he can, and Yerushalmi has differing readings. If written in two foreign languages, the listener must understand both.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****למעשה המחבר דוחה קריאה ממגילה מתורגמת**, מחמת דקדוק הלשון, השארת מילים שאין לתרגמן היוצרת לכתחילה שתי לשונות, וחיסרון הטעמים. לשונות תרגום שבמקור קרובות לעברית ונכללות בה.**
+- **EN** — ****In practice the author rejects using a translated scroll**, due to the need for precise grammar, untranslated words leaving two languages in one scroll, and lack of cantillation. The original's Aramaic expressions are close enough to Hebrew to be included with it.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוחים בקוראים בלעז אף כשהמגילה כתובה כך**, כדברי שולחן ערוך. הזכרת נשים באה ממנהג שהיה במקום מסוים, והוא הדין לאחרים. הר״ן מעדיף דרך אבותינו הבטוחה.**
+- **EN** — ****Object to reading in another language even from a scroll written in that language**, as Shulchan Aruch rules. Women are mentioned because of a local practice, and the same applies to others. Ran prefers the established, reliable ancestral practice.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קורא מתנמנם יצא אם לא נרדם, ושומע מתנמנם אינו יוצא**, שיחסיר תיבות. מתנמנם הוא שעונה כשקוראים לו אך אינו משיב סברה, בין בתחילת שינה ובין בסופה.**
+- **EN** — ****A drowsy reader fulfills the mitzvah if he has not fallen asleep, but a drowsy listener does not**, because he misses words. Drowsy means he responds when called but cannot follow a matter of reasoning, either falling asleep or waking.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קורא ממגילה כשרה תוך העתקת פסוקיה יוצא אם כיוון**, שהפסקי הכתיבה אינם מעכבים. וכן קורא להגיה מגילה ששיבושיה אינם פוסלים, או קורא ודורש פסוקיה, אם כיוון. בדרשה לא יפסיק בעניינים אחרים.**
+- **EN** — ****One reading a valid scroll while copying each verse fulfills the mitzvah if he intends to do so**, since the pauses for writing do not invalidate. Likewise when proofreading a scroll with non-disqualifying defects or expounding verses as he reads, if he has intent. Do not interrupt the expounding with unrelated topics.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הקורא מתכוון להוציא והשומע לצאת ולשמוע כל תיבה**. כוונת המצוה בתחילתה מספיקה ואין צורך להבין פירוש כל מילה. שליח ציבור מכוון בסתם לכל שומע, גם מחוץ לבית הכנסת.**
+- **EN** — ****The reader intends to fulfill the duty for the listener, who intends to fulfill it and hear every word**. Intent at the beginning suffices, without understanding each word. A public reader implicitly includes all listeners, even outside the synagogue.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף למקילים בכוונה במצוות דרבנן יש לומר שדברי קבלה או מצוה שבדיבור צריכים כוונה.
+- **EN** — Even authorities who dispense with intent for rabbinic mitzvot can require it for obligations from Scripture or mitzvot of speech.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין מחזירים על טעות שאינה משנה פירוש**, כגון יהודים ויהודיים, ואף לא על טעמים והטעמה כשמשמעותם שווה. יש מחזירים על שינוי משמעות, כגון יושב וישב, או ״באה״ שהעבר וההווה נבדלים בהטעמה. בדיעבד נראה למחבר שיצא כשאמר עיקרי התיבות.**
+- **EN** — ****Do not make the reader repeat for an error that leaves the meaning intact**, such as variant pronunciation of “Yehudim,” or cantillation and stress errors without semantic effect. Some require correction when the meaning changes, such as sitting versus sat, or “ba’ah” where stress changes tense. The author would validate after the fact when the basic words were read.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומר עשרת בני המן ו״עשרת״ בנשימה אחת**, שיצאה נשמתם כאחד. נוהגים להתחיל מ״חמש מאות איש״, שהיו שרי חמישים עליהם. בדיעבד הפסק אינו מעכב.**
+- **EN** — ****Say the ten sons of Haman and “aseret” in one breath**, since they died together. Custom starts at “five hundred men,” since the sons were their captains of fifty. A pause does not invalidate.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באיגרת בין פסוקים רק כדי נשימה, ובין סימנים מנוחה קצרה. מגביה קולו ב״בלילה ההוא נדדה״ שהוא עיקר הנס, ומנענע ב״האיגרת הזאת״. אין אלו מעכבים.
+- **EN** — As with a letter, pause only to breathe between verses, and briefly between sections. Raise the voice at “Balailah hahu nadedah,” the turning point, and shake the scroll at “ha’igeret hazot.” These do not prevent fulfillment.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הקורא פושט כאיגרת לפני הקריאה, וחוזר וכורכה לפני ״הרב את ריבנו״**, ואין הכריכה הפסק, שהברכה הודאה. שומע אף כשהוא מחזיק מגילה כשרה אינו צריך לפושטה.**
+- **EN** — ****The reader unfolds it like a letter before reading and rolls it before “Harav et riveinu”**. Rolling is no interruption because the blessing is thanksgiving. A listener need not unfold even a valid scroll.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר כך ״שושנת יעקב״, ארור המן וזרש וברוך מרדכי ואסתר, ארורים כל הרשעים וברוכים כל הצדיקים, וגם חרבונה זכור לטוב.
+- **EN** — Then say “Shoshanat Yaakov,” curse Haman and Zeresh, bless Mordechai and Esther, curse the wicked and bless the righteous, and recall Charvonah for good.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הציבור אומר ״איש יהודי״, ״ומרדכי יצא״, ״ליהודים היתה אורה״ ו״כי מרדכי היהודי״, והקורא חוזר מן הכתב**. אומרים גם מ״חמש מאות איש״ עד ״עשרת״ בכלל. הכאת המן מנהג קדום, אך אין להרעיש עד שתיפגע השמיעה.**
+- **EN** — ****The congregation says “Ish Yehudi,” “Umordechai yatza,” “Layehudim hayetah orah,” and “Ki Mordechai Hayehudi,” and the reader repeats them from the scroll**. They also say from “five hundred men” through “aseret.” Making noise at Haman's name is an old custom, provided hearing is not impaired.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאין דרך למנוע הפרעה, מוטב לקרוא במניין בבית, אף שבבית הכנסת רוב עם.
+- **EN** — When disruption cannot be avoided, a home minyan is preferable despite the larger synagogue attendance.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מנהג הכאת המן בא ממחיקת שמו מעצים ואבנים, זכר למחיית עמלק, ואין ללעוג למנהג המיוסד בגדולים. **נוהגים להכות ב״המן בן המדתא האגגי״, והקורא ימתין בשתיקה**.**
+- **EN** — **Rema traces the noise at Haman's name to erasing it from wood and stones in remembrance of blotting out Amalek. Customs established by authorities are to be respected. **Custom is to make noise at “Haman ben Hamedata ha’agagi,” and the reader waits silently**.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בזמנה יוצא ביחיד ומברך לפניה ולאחריה**, אף שיש מצריכים עשרה. לרוב עדיף עשרה וריבוי ציבור לפרסום הנס, וכן המנהג. כשהרעש מונע שמיעה עדיף מניין בבית. המחבר נוטה שנשים אינן מצטרפות לעשרה.**
+- **EN** — ****At the proper time one may read alone with blessings before and after**, despite a view requiring ten. Most prefer ten and a larger congregation to publicize the miracle, as is customary. When noise interferes, prefer ten at home. The author inclines against counting women toward ten.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משקראו בעשרה בעיר, יחיד שהחסיר רשאי לקרוא לעצמו לכתחילה בלי לקבץ שוב עשרה. קורא בפני נשים שלא שמעו בבית הכנסת.
+- **EN** — Once ten read in town, someone who missed it may read alone initially without gathering another ten. Read for women who did not hear in synagogue.
