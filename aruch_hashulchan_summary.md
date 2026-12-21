@@ -72371,3 +72371,29 @@
 
 - **HE** — יהדר לקנות לעצמו. למגן אברהם, אם עיר אחרת חסרת אתרוג מוטב לשלוח לשם את שלו ולצאת בשל הקהל, ולשערי תשובה אפילו בשביל יחיד בכפר. המחבר לא שמע שנוהגים כן במקומו, שהאתרוג ניתן להשגה אף ביוקר.
 - **EN** — Preferably buy one's own set. According to Magen Avraham it is preferable to send one's etrog to a town lacking one and use the communal set. Shaarei Teshuvah extends that to one person in a village. The author has not heard of such a practice locally, where etrogim are obtainable though expensive.
+
+# Orach Chaim — סימן 659
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשחרית יום ראשון מתפללים של יום טוב וגומרים הלל**, נכנסים לבית הכנסת מאוחר קצת מבשבת, ואומרים פיוט כמנהג המקום. חל בשבת, מחליפים פיוט יום שני העוסק בסוכה עם פיוט הראשון העוסק במינים. לאחר הלל קדיש שלם לפי סדר ההושענות שבסעיף הבא.**
+- **EN** — ****On the first morning say the Yom Tov service and full Hallel**. Enter synagogue a little later than on Shabbat, and say the local piyyutim. If the first day is Shabbat, exchange the second day's sukkah piyyut for the first day's piyyut on the species. Say full Kaddish after Hallel, subject to the placement of Hoshanot in the next se’if.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מוציאים שני ספרים, חמישה ב״שור או כשב״ ומפטיר במוספי פינחס. הפטרת ״הנה יום בא״ בזכריה מזכירה סוכות. מתפללים מוסף, ״אדיר אדירנו״ בקדושה, נשיאת כפיים ו״שים שלום״.
+- **EN** — Take out two scrolls. Call five for “Shor o kesev” and read the additional offerings in Pinchas for maftir. The “Hineh yom ba” haftarah in Zechariah mentions Sukkot. Say Musaf with “Adir adireinu” in Kedushah, the priestly blessing, and “Sim shalom.”
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרס״ג ומנהג ספרד אומרים הושענות אחר הלל**, בעוד המינים ביד, וקדיש שלם אחר ההושענות. **לטור ומנהג אשכנז אחר מוסף**, זכר להקפה במקדש אחר קרבנות מוסף (ב״ח).**
+- **EN** — ****According to Rav Saadiah Gaon and Sephardic custom, say Hoshanot after Hallel**, while holding the species, and then say full Kaddish. **Tur and Ashkenazic custom place them after Musaf**, commemorating the Temple circuit after the additional offerings (Bach).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים קדיש שלם אחר מוסף לפני הושענות ועוד קדיש אחריהן. מנהגנו הושענות מיד אחר מוסף ואחריהן קדיש שלם.
+- **EN** — Some say full Kaddish after Musaf before Hoshanot, and another Kaddish afterward. Our custom is Hoshanot immediately after Musaf, followed by full Kaddish.
