@@ -9127,29 +9127,29 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **קרא כל האותיות והתיבות בלי הדקדוקים שבסימן ס״א, כגון שלא הפריד דומות או החליף שווא נח ונע, יצא ואינו חוזר. חצאי תיבות או השמטת אותיות אינם קריאה. מי שלשונו נלעגת ואינו יכול לבטא רי״ש, שי״ן או גימ״ל כראוי יוצא לפי דיבורו, ואף שיבוש ״אהבה״ ל״איבה״ נחשב אהבה במדרש.**
-- **EN** — **One who reads all the letters and words but misses the refinements in Siman 61, such as separating identical sounds or distinguishing vocal and silent sheva, fulfills the obligation without repeating. Half words or omitted sounds do not constitute reading. Someone unable to articulate resh, shin, or gimel properly fulfills the obligation according to his natural speech. The midrash calls even a mispronunciation of ahavah as eivah beloved.**
+- **HE** — **קרא כל האותיות והתיבות בלי הדקדוקים שבסימן ס״א, כגון שלא הפריד דומות או החליף שווא נח ונע, יצא ואינו חוזר. חצאי תיבות או השמטת אותיות אינם קריאה. מי שלשונו נלעגת ואינו יכול לבטא רי״ש או שי״ן ימנית כראוי, או שמבטא גימ״ל כדל״ת יוצא לפי דיבורו, ואף שיבוש ״אהבה״ ל״איבה״ נחשב אהבה במדרש.**
+- **EN** — **One who reads all the letters and words but misses the refinements in Siman 61, such as separating identical sounds or distinguishing vocal and silent sheva, fulfills the obligation without repeating. Half words or omitted sounds do not constitute reading. Someone unable to pronounce resh or right-dotted shin distinctly, or who pronounces gimel like dalet, fulfills the obligation according to his natural speech. The midrash calls even a mispronunciation of ahavah as eivah beloved.**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אף מבטא רגיל שאינו מבחין אל״ף מעי״ן, חי״ת מכ״ף, סמ״ך מתי״ו רפה או טי״ת מתי״ו דגושה כשר. אף אם שינוי העי״ן נשמע כלשון הפוכה ב״לעבדך באמת״ או ״וסרתם ועבדתם״, אין לחוש במבטא הרגיל. המדקדק משתדל להבחין, בשמע ובכל התורה.**
-- **EN** — **An ordinary accent that does not distinguish alef from ayin, chet from kaf, samech from soft tav, or tet from hard tav remains valid. Even if the altered ayin would otherwise suggest the opposite of the intended meaning in LeOvdecha BeEmet or VeSartem VaAvadtem, the regular accent is accepted. A careful reader works to distinguish the sounds in Shema and elsewhere in Torah.**
+- **HE** — **בעל ערוך השולחן מכשיר את מבטא קהילתו שאינו מבחין אל״ף מעי״ן, חי״ת מכ״ף, סמ״ך מתי״ו רפה או טי״ת מתי״ו דגושה כשר. אף אם שינוי העי״ן נשמע כלשון הפוכה ב״לעבדך באמת״ או ״וסרתם ועבדתם״, אין לחוש במבטא הרגיל. המדקדק משתדל להבחין, בשמע ובכל התורה.**
+- **EN** — **The Aruch HaShulchan accepts his community’s pronunciation, which does not distinguish alef from ayin, chet from kaf, samech from soft tav, or tet from hard tav. Even if the altered ayin would otherwise suggest the opposite of the intended meaning in LeOvdecha BeEmet or VeSartem VaAvadtem, the regular accent is accepted. A careful reader works to distinguish the sounds in Shema and elsewhere in Torah.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **״שמע״ בכל לשון שמבין, וידקדק בלשון האחרת כבמקור. כך בתפילה, ברכת המזון, קידוש, ברכות הפירות והמצוות והלל. יש מכשירים באלו אף כשאינו מבין, ורבים חולקים. בלשון הקודש יוצא בשמע אף שאינו מבין את כל הלשון, אם מבין את עניינה העיקרי (סימן קפ״ה).**
-- **EN** — **“Hear” permits a language one understands, articulated as carefully as Hebrew. This also applies to prayer, Birkat Hamazon, Kiddush, blessings over food and mitzvot, and Hallel. Some validate these other recitations even without understanding, and many disagree. In Hebrew, one fulfills Shema even without understanding the language fully, provided one understands its central meaning (Siman 185).**
+- **HE** — **״שמע״ בכל לשון שמבין, וידקדק בלשון האחרת כבמקור. כך בתפילה, ברכת המזון, קידוש, ברכות הפירות והמצוות והלל. המגן אברהם מביא דעה המכשירה באלו אף כשאינו מבין, ורבים חולקים. בלשון הקודש יוצא בשמע אף שאינו מבין את כל הלשון, אם מבין את עניינה העיקרי (סימן קפ״ה).**
+- **EN** — **“Hear” permits a language one understands, articulated as carefully as Hebrew. This also applies to prayer, Birkat Hamazon, Kiddush, blessings over food and mitzvot, and Hallel. Magen Avraham cites a view validating these other recitations even without understanding, and many disagree. In Hebrew, one fulfills Shema even without understanding the language fully, provided one understands its central meaning (Siman 185).**
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **היתר לשון אחרת דורש תרגום מדויק של שלוש פרשיות שמע ושל כל העמידה. בזמננו אין ביטחון בתרגום טוטפות, ציצית, פתיל, פסוק שמע, ״וחרה אף״ ושמות ה׳, השונים במשמעותם. לכן המחבר פוסק שבזמנו אין לומר שמע, תפילה וברכות אלא בלשון הקודש, כהוראת גדולי הדור שלפניו.**
-- **EN** — **Another language requires an exact translation of all three Shema passages or of the entire Amidah. In the author’s time, no reliable equivalent was available for totafot, tzitzit, petil, the first verse of Shema, VeCharah Af, or the distinct meanings of Hashem’s Names. He therefore rules to say Shema, prayer, and blessings only in Hebrew, following leading authorities of the preceding generation.**
+- **HE** — **היתר לשון אחרת דורש תרגום מדויק של שלוש פרשיות שמע ושל כל העמידה. בימי המשנה והגמרא ידעו לתרגם כראוי. בזמנו של בעל ערוך השולחן נחלקו מה פירוש ״טוטפות״, ״ציצית״ ו״פתיל״ ואף מהו פשוטו של פסוק שמע. בתרגום מיטשטשים ההבדלים בין חלקי ״וחרה אף״ ובין שם ה׳ בן ארבע אותיות לשמות אחרים, ואין מקבילה מלאה למשמעות היה, הווה ויהיה. לכן הוא פוסק שאין לומר שמע, תפילה וברכות אלא בלשון הקודש, כהוראת גדולים כשמונים שנה לפני זמנו.**
+- **EN** — **Another language requires an exact translation of all three Shema passages or of the entire Amidah. People in the Mishnaic and Talmudic eras could translate accurately. In the Aruch HaShulchan’s time, interpreters disagreed on totafot, tzitzit, petil, and even the plain meaning of the first verse. Translation blurs the distinction between the words of VeCharah Af and between Hashem’s four-letter Name and other Names. It cannot fully express “was, is, and will be.” He therefore rules to say Shema, prayer, and blessings only in Hebrew, following leading authorities from about eighty years before his time.**
 
 ## סעיף 5 / Se’if 5
 
@@ -9162,22 +9162,22 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הלכה שהרהור אינו כדיבור, כרב חסדא ותוספות, רא״ש והגאונים, שלא כריא״ז. אף שהרמב״ם מכשיר הרהור בברכות, בשמע כתב רק ״לא השמיע לאזנו״ ולא הכשיר בלב, משום ״ודברת בם״. לכן אין יוצאים בשמע בהרהור, ויש לפרש כך את דין האנוס שבשולחן ערוך כדלהלן.
-- **EN** — Thought does not count as speech, following Rav Chisda, Tosafot, Rosh, and the Geonim, against Riaz. Rambam validates mental blessings but mentions only inaudible recitation for Shema, which commands “speak of them.” Accordingly, mental recitation does not discharge Shema. Read the rule for someone prevented from speaking in light of the next se’if.
+- **HE** — הלכה שהרהור אינו כדיבור, כרב חסדא ותוספות, רא״ש והגאונים, שלא כריא״ז. אף שהרמב״ם מכשיר הרהור בברכות, בברכות הזכיר בפירוש ברכה בלב, ובשמע כתב רק ״לא השמיע לאזנו״. בעל ערוך השולחן מסיק שהוא מודה שאין יוצאים בשמע בלב, ומציע שהטעם הוא ״ודברת בם״. לכן אין יוצאים בשמע בהרהור, ויש לפרש כך את דין האנוס שבשולחן ערוך כדלהלן.
+- **EN** — Thought does not count as speech, following Rav Chisda, Tosafot, Rosh, and the Geonim, against Riaz. Rambam explicitly allows a blessing said in the heart, but for Shema he mentions only words the reader did not hear. The Aruch HaShulchan infers that Rambam also requires speech for Shema and suggests this is because the Torah says “speak of them.” Accordingly, mental recitation does not discharge Shema. Read the rule for someone prevented from speaking in light of the next se’if.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חולה או אנוס שאינו יכול לדבר יהרהר, שטוב משיישב בטל, ולא יצא כקריאה ממש. עבר האונס בתוך הזמן חוזר וקורא בפיו. במקום שספק נקיותו ואינו יכול לנקותו, יהרהר אף לכתחילה מתוך האונס. הצמא בלילה שאינו יכול לקום וליטול ידיו מפני השינה מהרהר ברכה. במקום מטונף ממש אף הרהור אסור.**
-- **EN** — **A sick person or someone otherwise unable to speak should think the words rather than do nothing, without thereby fulfilling actual recitation. If the impediment ends within the time, recite orally. In a place of doubtful cleanliness that cannot be cleaned, use mental recitation from the outset in that predicament. Someone thirsty in bed at night and too overcome by sleep to get up and wash may think the blessing. In a genuinely filthy place even thought of Torah is forbidden.**
+- **HE** — **חולה או אנוס שאינו יכול לדבר יהרהר, שטוב משיישב בטל, כך מפרש בעל ערוך השולחן את לשון ״יצא״ בשולחן ערוך. אין זה קיום של קריאה בפיו. עבר האונס בתוך הזמן חוזר וקורא בפיו. במקום שספק נקיותו ואינו יכול לנקותו, יהרהר אף לכתחילה מתוך האונס. הצמא בלילה שאינו יכול לקום וליטול ידיו מפני השינה מהרהר ברכה. במקום מטונף ממש אף הרהור אסור.**
+- **EN** — **A sick person or someone otherwise unable to speak should think the words rather than do nothing, This is how the Aruch HaShulchan interprets Shulchan Aruch’s statement that one fulfills the duty in such circumstances. It does not amount to oral recitation. If the impediment ends within the time, recite orally. In a place of doubtful cleanliness that cannot be cleaned, use mental recitation from the outset in that predicament. Someone thirsty in bed at night and too overcome by sleep to get up and wash may think the blessing. In a genuinely filthy place even thought of Torah is forbidden.**
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **השומע שמע מחברו אינו יוצא, אף שכיוון להוציאו ואף אם השומע אינו בקי, שנאמר ״ודברת בם״ (מהר״ם אלשקר). בעשרה החזן מוציא את שאינו בקי. לאבודרהם הדבר נאמר רק על הברכות, ואליה רבה והמחבר חולקים. ישמיע החזן ״שמע ישראל״ בקול, שימליכו שם שמים יחד.**
-- **EN** — **Listening to another individual recite Shema does not fulfill it, even if he intends to discharge the listener or the listener cannot read it, since the Torah says “speak of them” (Maharam Alashkar). With ten, the prayer leader can discharge a person who is not proficient. Abudraham limits this to the blessings. Eliyah Rabbah and the author disagree. The leader says the first verse aloud so all can accept Hashem’s sovereignty together.**
+- **HE** — **השומע שמע מחברו אינו יוצא, אף שכיוון להוציאו ואף אם השומע אינו בקי, שנאמר ״ודברת בם״ (מהר״ם אלשקר). בעשרה החזן מוציא את שאינו בקי. לאבודרהם הדבר נאמר רק על הברכות, ואליה רבה ובעל ערוך השולחן חולקים. ישמיע החזן ״שמע ישראל״ בקול, שימליכו שם שמים יחד.**
+- **EN** — **Listening to another individual recite Shema does not fulfill it, even if he intends to discharge the listener or the listener cannot read it, since the Torah says “speak of them” (Maharam Alashkar). With ten, the prayer leader can discharge a person who is not proficient. Abudraham limits this to the blessings. Eliyah Rabbah and the Aruch HaShulchan disagree. The leader says the first verse aloud so all can accept Hashem’s sovereignty together.**
 
 # Orach Chaim — סימן 63
 

@@ -89,3 +89,8 @@ Checked intent and reverence in the first verse against Siman 60 and the end-of-
 ### Cross-type review at 61:14
 
 Compared condensed legal reasoning in 58:16–17 with the expanded argument at 58:13, unchanged procedural summaries at 59:8 and 59:15, the long dispute in 59:14, the local customs in 60:3 and 61:10, and the theological explanations in 59:3–4 and 61:4. Compared the opposed positions with their Hebrew sources and checked that clock times, pronunciation and intent were consistent across both languages. The revised material distinguishes attribution, governing law and custom in the same sentence where a reader might otherwise conflate them.
+## Siman 62
+
+8 reviewed. 7 revised. Hebrew 335 → 405 words against 1088 source words. English 497 → 590.
+
+Reconciled preferred pronunciation with after-the-fact validity and the author’s language ruling with the earlier theoretical permission. In 62:5–8, compared audible speech, inaudible articulation, thought in an unavoidable condition, and listening to someone else. Confirmed the cantor’s limited role in Shema itself and its distinction from the earlier rule for the blessings.
