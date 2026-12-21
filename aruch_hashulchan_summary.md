@@ -74687,3 +74687,133 @@
 
 - **HE** — משקראו בעשרה בעיר, יחיד שהחסיר רשאי לקרוא לעצמו לכתחילה בלי לקבץ שוב עשרה. קורא בפני נשים שלא שמעו בבית הכנסת.
 - **EN** — Once ten read in town, someone who missed it may read alone initially without gathering another ten. Read for women who did not hear in synagogue.
+
+# Orach Chaim — סימן 691
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מגילה נכתבת בכתב אשורי, בדיו על גוויל או קלף, ובשרטוט כל שורה**. מי עפצים ומי קנקנתום כשרים, ומי עפצים צריכים גומא לט״ז. נייר, דיפתרא וצבעים אחרים פסולים.**
+- **EN** — ****Write the Megillah in Ashurit script with ink on gevil or parchment, ruling every line**. Gallnut and vitriol inks are valid, with gum needed for gallnut ink according to Taz. Paper, incompletely processed hide, and other pigments are invalid.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדינא העור צריך עיבוד לשמה**, כרבנו תם, רא״ש, טור ורוב הפוסקים. לרמב״ם אינו צריך, כשיטתו במזוזה, שאין קדושת המגילה חמורה ממנה.**
+- **EN** — ****The operative view requires parchment processed for the mitzvah**, following Rabbeinu Tam, Rosh, Tur and most authorities. Rambam dispenses with processing intent, as for mezuzah, whose holiness is at least that of Megillah.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נייר, עור שאינו מעובד, ולרוב הפוסקים עיבוד שלא לשמה, או כתיבה שלא בדיו, פסולים**. וכן כתיבת כותי, מין וקטן פסולות. כתב בשמאל כשר בדיעבד.**
+- **EN** — ****Paper, unprocessed hide, hide processed without the required intent according to most authorities, and writing without ink are invalid**. Writing by a Samaritan, a sectarian or a minor is invalid too. Writing with the left hand is valid after the fact.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ר׳ עקיבא איגר פוסל כתיבת אשה, והמחבר מכשיר כברכי יוסף מפני שחייבת במגילה, ואין בה היקש קשירה וכתיבה של תפילין ומזוזה.
+- **EN** — R. Akiva Eiger invalidates a woman's writing. The author follows Birkei Yosef in validating it, since a woman is obligated in Megillah and the linkage of binding and writing for tefillin and mezuzah is absent.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****צורת האותיות כשבספר תורה**, לרבות חק תוכות, היקף גוויל, חי״ת, ה״א וקו״ף, קרי וכתיב, חסרות ויתרות, ושיטות שוות עם רוחב שלוש ״למשפחתיכם״. מתייגים שעטנ״ז ג״ץ, ואם לא תייג קוראים, כבה״ג שאיגרת אינה צריכה תגים.**
+- **EN** — ****Write letters as in a Torah scroll**, including the prohibition on carving out a letter, blank parchment surrounding it, the forms of chet, heh and qof, the written and read forms, full and defective spellings, and even lines three “lemishpechoteichem” wide. Add crowns to shatnez gatz letters. If omitted, reading is allowed, as Behag dispenses with crowns in a letter.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — פסולים נקודתיים כגון אות שאינה מוקפת גוויל אינם מעכבים כשאין רובה כך, לפי תנאי חסרון שבסימן הקודם.
+- **EN** — Local defects such as letters lacking blank parchment around them do not prevent use if they do not affect most of the scroll, subject to the omissions rules in the preceding siman.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — **ספק אם כתיבה פסולה בצבע או בחק תוכות במיעוט דינה כחסרון המותר**. אפשר ששינוי בכתיבה גרוע מחסרון או מטשטוש בדבר שנכתב בכשרות. נשאר בצ״ע.
+- **EN** — **It is uncertain whether invalid pigment or letters carved out in a minority of the scroll can be treated as permissible omissions**. An invalid form of writing may be worse than absence or blurring of text originally written correctly. The author leaves it open.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כותב מתוך הכתב ומוציא כל תיבה בפיו קודם כתיבתה**, שלא כתפילין שרגילות בפיו. לכתחילה הפרשיות סתומות. רמ״א פוסל פתוחות, והמחבר מכשיר בדיעבד, בין השאר מחמת לשונות אור זרוע ומזוזה שכשרה בפתוחות.**
+- **EN** — ****Copy from a written text and say each word before writing it**, unlike the passages of tefillin which are familiar by heart. Initially use closed paragraph divisions. Rema invalidates open ones, while the author validates them after the fact, citing Or Zarua's differing statements and the allowance of open divisions in mezuzah.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהגנו כרמ״א שאין עושים עמוד למגילה**. לבית יוסף עמוד בסופה וגליון בראשה, ולגירסת הטור להיפך. לתוספות ולרא״ש עיקר עמוד בסוף, כירושלמי, וספר תורה בשני עמודים מפני תדירות הקריאה.**
+- **EN** — ****Our custom follows Rema in omitting a roller**. Beit Yosef calls for one at the end with a blank margin at the beginning, and Tur's reading reverses it. Tosafot and Rosh prefer the end, as in Yerushalmi. A Torah scroll needs two rollers because of frequent use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחלוקת והקריאה פעם בשנה מסבירות את המנהג. נראה למחבר שאינה טעונה יריעה של שלושה דפים, שנקראת איגרת.
+- **EN** — The dispute and once-yearly reading explain the custom. The author also judges that a Megillah, as a letter, does not require a sheet with three columns.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****עשרת בני המן נכתבים באחת עשרה שורות, כתב על כתב וחלק ביניהם**, ואין לשנות צורה זו. ״איש״ בראש וה״ואת״ בסוף השיטה, ושמות זה תחת זה עד ״ויזתא״ ובקצה ״עשרת״. מאריך בוי״ו של ויזתא בכתיבה ובנגינה.**
+- **EN** — ****Write Haman's sons in eleven lines, with text aligned vertically and empty space between the two sides**, a required pattern. Put “ish” at the start and “ve’et” at the end of the line. Align the names through “Vayzata,” with “aseret” opposite it. Lengthen the vav of Vayzata in writing and chant.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרווח שבאמצע מורה שאין תקומה למפלתם, כבניין בלתי נתמך.
+- **EN** — The central gap depicts their irreversible downfall like an unsupported building.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ללבוש **פורסים את השירה על עמוד שלם, ״איש״ בראש ו״עשרת״ בסוף בלי תוספת**. יש פוסלים כשלא עשה כן, והמחבר דוחה, שבירושלמי ובמסכת סופרים פסול נאמר על צורת הרווח, לא על תפיסת כל הדף.**
+- **EN** — **Levush has **the poem occupy a whole column from “ish” to “aseret” with nothing added**. Some invalidate otherwise. The author disagrees because Yerushalmi and Masechet Soferim require the pattern of gaps without making a full column indispensable.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לשיטה אחרת כותב אחת עשרה שורות סמוכות באותיות רגילות חוץ מוי״ו רבתי של ויזתא**, כי ״סוף דפא״ הוא סוף רוחב השורה, ואפשר להמשיך באותו עמוד. יש נוהגים שיהיו בסוף העמוד, אחרי פסוקים אחרים, כדי ש״עשרת״ בסופו כמסורת.**
+- **EN** — ****Another view writes eleven adjacent lines of ordinary letters except for the large vav of Vayzata**. “End of the column” denotes the horizontal end of the line, and ordinary text can continue below. Some put the lines at the bottom after earlier verses, so “aseret” ends the column as in the scribal tradition.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המנהג והעדפת המחבר לכתחילה כלבוש, עמוד מיוחד מ״איש״ עד ״עשרת״**, כמשמעות מסכת סופרים ומסורת אסתר. הגדלת האותיות לצורך הסידור אינה אות רבתי עצמית, ולכן אינה נמנית במסורה.**
+- **EN** — ****Custom and the author's initial preference follow Levush, a dedicated column from “ish” through “aseret,”** as indicated by Masechet Soferim and the Masorah to Esther. Enlarging letters to fill the layout does not make them intrinsically large letters requiring listing in the Masorah.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****תפירה בפשתן בלבד פסולה, ותפירת גידים מועטת כשרה כאיגרת**. לצאת כל הדעות עושה שלוש תפירות בראש, באמצע ובסוף, ועוד אחת בכל אחד משני הרבעים. כשיש גידים תופר הכל בגידים, ואם אין עוד, משלים בפשתן במקום להשאיר פתוח.**
+- **EN** — ****Sewing only with flax invalidates, but a limited sinew stitching suffices for a letter**. To satisfy all views, put three stitches at top, middle and bottom, plus one at each quarter point. Use sinew throughout if available. If no more is available, fill gaps with flax instead of leaving them open.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תופר מבחוץ ומשאיר מעט בראש ובסוף שלא ייקרע. השיור אינו מעכב.
+- **EN** — Sew from the outside and leave a little space at top and bottom to prevent tearing. Omission of that margin does not invalidate.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בציבור אין יוצאים במגילה הכתובה בין הכתובים**, אלא אם ניכרת ביריעה ארוכה או קצרה מהשאר. ביחיד יוצא אף בלי היכר, בתנאי שנכתבה בגליון כשר בכל פרטיו. לדעת המחבר כתובים אחרים באותו עמוד פוסלים.**
+- **EN** — ****A public reading from a Megillah written together with other Writings is invalid**, unless distinguished by longer or shorter sheets. An individual fulfills the mitzvah without that distinction if the scroll is otherwise valid. The author invalidates other Writings on the same column.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נקודות, טעמים, ברכות ופיוט מעניינה בראש המגילה אינם פוסלים בדיעבד**, אך לא יכתבם בתחילה, ולמרדכי אף בדיעבד פסול. עדיף לקרוא בלי טעמים מלכתבם.**
+- **EN** — ****Vowel marks, cantillation, the blessings and a related piyyut at the front do not invalidate after the fact**, though they should not be written initially and Mordechai invalidates even after the fact. Prefer reading without cantillation to marking it in the scroll.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשאין מגילה כשרה קורא מחומש בלי ברכה, ולמחבר גם מדפוס לזכר הנס. **במגילה גזולה יצא שאין גזל בקול, ועיקר שלא לברך**.
+- **EN** — With no valid scroll, read from a Chumash without a blessing. The author includes a printed book for remembering the miracle. **Reading a stolen Megillah fulfills the obligation because sound cannot be stolen, but the operative view omits the blessings**.
