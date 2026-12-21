@@ -67019,3 +67019,50 @@
 
 - **HE** — מנהגנו להשמיט אבינו מלכנו, אלא כשיום הכיפורים בשבת, שאומרים אותו בערבו בשחרית ולא במנחה.
 - **EN** — Our custom omits Avinu Malkeinu unless Yom Kippur is on Shabbos, in which case it is said at Shacharis on its eve but omitted at Minchah.
+
+# Orach Chaim — סימן 605
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במנהג כפרות בתרנגול לזכר ותרנגולת לנקבה, רמב״ן ורשב״א ביטלו משום ניחוש ודרכי האמורי, ולשולחן ערוך יש למנוע המנהג.**
+- **EN** — **Ramban and Rashba suppressed the kapparos custom using a rooster for a male and a hen for a female, considering it divination or an idolatrous practice. Shulchan Aruch directs that it be prevented.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — יש גדולים וגאונים שקיימו המנהג. בתשובת הגאונים שברש״י היו מסבבים זרעים בערב ראש השנה ואומרים ״זה חליפתי״. הטור הביא תרנגולים ואילים בערב יום הכיפורים.
+- **EN** — Some leading authorities and Geonim upheld the custom. A Geonic responsum cited by Rashi describes circling seeds around the head on Erev Rosh Hashanah and saying “This is my exchange.” Tur records chickens and rams on Erev Yom Kippur.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מנהג ותיקין שאין לשנותו. לוקחים תרנגול לזכר ותרנגולת לנקבה, ולמעוברת שניים שמא תלד זכר. נותנים לעניים את הכפרות או פדיונן, ויש מרבים צדקה והולכים לקברים.**
+- **EN** — **Rema treats it as a longstanding custom to retain. Use a rooster for a male, a hen for a female, and two for a pregnant woman in case she bears a boy. Give the birds or their monetary redemption to the poor. Some increase charity and visit graves.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מזכיר לבנים כנגד ״כשלג ילבינו״, והסמכת שחיטה לסיבוב וסמיכה, ונתינת המעיים לעופות. עיין בהסתייגויות המחבר בסעיף הבא.
+- **EN** — Rema records white birds in allusion to becoming white as snow, slaughter immediately following the circling and laying on of hands, and leaving the entrails for birds. See the author’s qualifications in the next se’if.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לחזר אחר לבן משום דרכי האמורי, אבל אם נזדמן מותר. אין לוקחים תורים ובני יונה הראויים לקרבן, ואין סומכים ידיים משום דמיון לקרבן.**
+- **EN** — **Do not seek out a white bird because of idolatrous associations, though one found incidentally may be used. Do not use turtledoves or young pigeons eligible for offerings, and omit laying hands on the bird because it resembles an offering.**
+
+### טעם הדין / Rationale
+
+- **HE** — נתינת המעיים לעופות למידת רחמים. יש אומרים שטוב באשמורת, ואומרים ״זה חליפתי, זה תמורתי, זה כפרתי״. המחבר מעדיף ״זה תחתי״ על ״זה תמורתי״.
+- **EN** — Leaving the entrails for birds expresses compassion. Some favor the predawn watch, and the formula is “This is my exchange, my substitute, my atonement.” The author prefers “This is in my place” to “This is my substitute.”
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחמת ריבוי הכפרות, לחץ ועייפות הגורמים תקלות בשחיטה ובבדיקת הסכין, לדעת המחבר חובה למעט. לכל הפחות יתחילו ימים קודם ויימנעו משחיטה באשמורת כשהשוחטים עייפים.**
+- **EN** — **Because hurried mass slaughter and fatigue cause failures in shechitah and knife inspection, the author requires reducing the number. At minimum begin days earlier and avoid the predawn watch when slaughterers are fatigued.**

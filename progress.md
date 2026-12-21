@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 605
+- **Target:** Orach Chaim, Siman 606
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–604 passed editorial and structural review, totaling 7235 se’ifim.
+- **Review status:** Simanim 1–605 passed editorial and structural review, totaling 7240 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 605 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 606 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1343,3 +1343,5 @@ Siman 602 is complete. All 18 se’ifim passed Hebrew source, bilingual, and str
 Siman 603 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the boundary between enhanced observance and accepting a substantive prohibition, and the treatment of doubtful transgressions. Next is Orach Chaim 604:1.
 
 Siman 604 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the competing scriptural readings and the author’s interpretation of Rambam against custom, vows, timing, and service details. Next is Orach Chaim 605:1.
+
+Siman 605 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked competing rulings, venue and ritual details, the author’s objections, and the practical limits on hurried shechitah. Next is Orach Chaim 606:1.
