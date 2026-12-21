@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 625
+- **Target:** Orach Chaim, Siman 626
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–624 passed editorial and structural review, totaling 7381 se’ifim.
+- **Review status:** Simanim 1–625 passed editorial and structural review, totaling 7386 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 625 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 626 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1389,3 +1389,5 @@ Siman 622 is complete. All 3 se’ifim passed Hebrew source, bilingual, and stru
 Siman 623 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the different Ne’ilah timing formulations, Shabbos confession, priestly blessing and closing declarations. Next is Orach Chaim 624:1.
 
 Siman 624 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked delayed conclusion, separate Maariv, Yom Kippur and Shabbos flame distinctions, and the post-fast customs. Next is Orach Chaim 625:1.
+
+Siman 625 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked dates, both readings of the wilderness shelters, reasons for Tishrei and the mitzvah’s specific intent. Next is Orach Chaim 626:1.

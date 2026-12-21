@@ -68401,3 +68401,45 @@
 
 - **HE** — **אין עושים שני ימי צום, שקביעת אלול ידועה ולא נהגו שניים מחמת סכנה. יש מחסידים קדמונים שנהגו, והנוהג פעם אחת צריך התרה. המחבר לא הכיר מי שנוהג כן.**
 - **EN** — **There is no second fast day because Elul’s calendar is known and a second fast was not adopted due to danger. Some early pietists practiced it, and one who adopted it even once requires annulment. The author did not know anyone who practiced it.**
+
+# Orach Chaim — סימן 625
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה לשבת בסוכה שבעה ימים, מט״ו בתשרי עד סוף כ״א בו, זכר לסוכות ביציאת מצרים.**
+- **EN** — **It is a positive Torah command to dwell in a sukkah for seven days, from 15 through 21 Tishrei, recalling the booths at the Exodus.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרבי אליעזר סוכות המדבר ענני כבוד, שבהם נראתה השגחת ה׳ בענן ובאש ולא סרה אף אחר העגל. לרבי עקיבא סוכות ממש, והמחבר מבאר להלן מה ראוי לזכרון לשיטתו.
+- **EN** — For Rabbi Eliezer, the wilderness sukkos were Clouds of Glory, which showed Hashem’s presence through cloud and fire and remained after the Golden Calf. Rabbi Akiva understands actual booths. The author explains next what is commemorated on his view.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לרבי עקיבא סוכות ממש מזכירות מסע ישראל עם נשים וטף במדבר בלי זרע ובלי בתים קבועים, ובכל זאת לא חסרו דבר בהשגחת ה׳.
+- **EN** — For Rabbi Akiva the actual booths recall Israel traveling with women and children through an uncultivated wilderness without permanent homes, yet lacking nothing through Hashem’s providence.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לטור יציאת מצרים מעידה על הבורא וממשלתו. מצות הסוכה מזכירה ענני כבוד שהגנו משרב, ונקבעה בתשרי, כשבדרך כלל נכנסים לבית מפני הגשמים, כדי שתיראה עשייתה למצוה ולא לצל הקיץ.
+- **EN** — For Tur the Exodus attests to the Creator and His dominion. The sukkah recalls the clouds that shielded Israel from heat. It was prescribed in Tishrei when people usually go indoors because of rain, showing that one dwells there for the mitzvah rather than for summer shade.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעת הישיבה יכוון לקיים מצות ה׳ ולזכור יציאת מצרים, שהרי נאמר ״למען ידעו דורותיכם״. מצוה להתחיל בהכנת הסוכה מיד אחר יום הכיפורים משום זריזות.**
+- **EN** — **When dwelling in the sukkah, intend to fulfill Hashem’s command and remember the Exodus, as the Torah says “so that your generations may know.” Begin preparing the sukkah immediately after Yom Kippur to perform the mitzvah promptly.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מוסיף שתשרי אחר יום הכיפורים מסמל שהשגחת ה׳ נמשכת אחר תשובה, כבלוחות אחרונות, במשכן ובענני הכבוד אחר העגל.
+- **EN** — The author adds that Sukkos in Tishrei after Yom Kippur symbolizes Hashem’s continuing care after repentance, as with the second tablets, the Mishkan and the Clouds of Glory after the Golden Calf.
