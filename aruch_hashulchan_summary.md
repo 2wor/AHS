@@ -67800,3 +67800,64 @@
 
 - **HE** — הרואה קרי ביום הכיפורים ידאג כל השנה. לטור דומה לעבד שנשפך קיתונו בפניו, ואם עלתה לו שנה הרי זכויותיו הגינו עליו ומובטח לו שהוא בן העולם הבא, כרמז ״יראה זרע יאריך ימים״.
 - **EN** — The Talmud says that someone who experiences a seminal emission on Yom Kippur should be concerned throughout the year. Tur compares this to a servant whose pitcher is thrown back at him. If he lives out the year, his merits protected him and he is assured a share in the World to Come, as suggested by “he shall see offspring and live long.”
+
+# Orach Chaim — סימן 616
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קטנים מותרים באכילה ושתייה, וברחיצה וסיכה כשצריכים לפי הרגלם. ראוי לחנכם שלא לנעול סנדל, ובמקום שאינם רגילים ברחיצה וסיכה ראוי לחנכם גם בהן.**
+- **EN** — **Children may eat and drink, and wash or anoint if their usual needs call for it. Train them to forgo shoes, and where washing and anointing are not customary for them, train them in those restrictions as well.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גדול רשאי להאכיל ולהשקות לקטנים, ואין חוששים שמא יאכל, אף שיש מחמירים. כשיכולים לאכול בעצמם יניח לפניהם, כדי למעט בטורח.**
+- **EN** — **An adult may feed children and give them drinks. The ruling does not treat this as likely to lead to the adult eating, though some are stringent. If they can eat on their own, set out the food instead to avoid unnecessary effort.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי הדעה הראשונה יעשה רחיצה וסיכה הנצרכת לקטן על ידי נכרי, שהגדול נהנה קצת. הב״ח מתיר בעצמו, ויש מתירים רק בצונן, ואחרים אף בחמין לפי סוגיית הגמרא. למעשה במקומנו שהתינוקות אינם רגילים אין לעשות כן.**
+- **EN** — **Under the first view an adult should have a non-Jew wash or anoint a child who needs it, because the adult derives some benefit. Bach permits doing it personally. Some permit that only with cold water, while others derive permission even with hot water from the Gemara. In practice the author’s community did not wash or anoint its children because they were not accustomed to it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגיל תשע מחנכים בן ובת לשעות לפי כוחם, כגון דוחים סעודה רגילה משעה שנייה לשלישית, ומוסיפים לפי היכולת בלי חשש לבריאות. קודם תשע אין חינוך צום.**
+- **EN** — **From age nine train boys and girls to fast for part of the day according to their strength. For example, move a usual meal from the second hour to the third, and extend the delay only as they can bear it without risk to health. There is no fasting training before nine.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בן בריא מחנכים לשעות בשנותיו העשירית והאחת עשרה, ומשלים מדרבנן בשתים עשרה ושלוש עשרה. בן חלש לשעות באחת עשרה ושתים עשרה, ומשלים בשלוש עשרה. חיוב תורה בשנת ארבע עשרה.**
+- **EN** — **For Tur, a healthy boy is trained for part of the fast in his tenth and eleventh years, and completes it rabbinically in his twelfth and thirteenth. A weak boy is trained for part in his eleventh and twelfth years, and completes in his thirteenth. Torah obligation begins in the fourteenth year.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בת בריאה לשעות בשנה תשיעית ועשירית, ומשלמת מדרבנן באחת עשרה ושתים עשרה. חלשה לשעות בעשירית ואחת עשרה ומשלמת בשתים עשרה. חיוב תורה בשנת שלוש עשרה. חינוך זה גם לרחיצה וסיכה.
+- **EN** — A healthy girl trains for part in her ninth and tenth years and completes it rabbinically in her eleventh and twelfth. A weak girl trains for part in her tenth and eleventh and completes in her twelfth. Torah obligation begins in the thirteenth year. Training also applies to washing and anointing.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בני תשע ועשר לשעות, ובני אחת עשרה, זכרים ונקבות, משלימים מדרבנן. בת י״ב ויום ובן י״ג ויום שהביאו שתי שערות חייבים מן התורה, ובלעדיהן משלימים מדרבנן. פחות מתשע אין מניחים להחמיר מפני סכנה.**
+- **EN** — **For Rambam, train at ages nine and ten for part of the day, and at eleven boys and girls complete it rabbinically. A girl aged twelve years and a day and a boy aged thirteen years and a day who have developed two hairs are obligated by Torah law. Without those signs they finish rabbinically. Do not let a child under nine adopt a fast because of danger.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש פוסקים שאין השלמה מדרבנן, וכן מנהג העולם, והרמ״א סומך עליהם בקטן כחוש. חינוך לשעות נוהג. בן י״ג ויום ובת י״ב ויום בחזקת שהביאו סימנים, אף כשאין רואים עתה, שמא נשרו, ואף בחלש או כשגדל ביום הכיפורים, אלא אם ידוע שלא הביאם.**
+- **EN** — **Some authorities require no rabbinic completion, which is common practice. Rema relies on them for a frail child. Part-day training still applies. A boy of thirteen years and a day or girl of twelve years and a day is presumed to have reached physical maturity even if the signs are absent now, as they may have fallen out. This holds for a frail person or one attaining the age on Yom Kippur itself unless it is certain the signs never developed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גדול ודאי שחוששים שיחלה בתענית, שואלים רופאים ודינו כחולה בסימן תריח.
+- **EN** — For a definite adult feared to fall ill through fasting, consult physicians and apply the rules for illness in Siman 618.

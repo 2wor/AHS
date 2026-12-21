@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 616
+- **Target:** Orach Chaim, Siman 617
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–615 passed editorial and structural review, totaling 7317 se’ifim.
+- **Review status:** Simanim 1–616 passed editorial and structural review, totaling 7324 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 616 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 617 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1365,3 +1365,5 @@ Siman 613 is complete. All 15 se’ifim passed Hebrew source, bilingual, and str
 Siman 614 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked therapeutic anointing, the leather and ground-feel standards, and individual, weather and hazard exceptions for footwear. Next is Orach Chaim 615:1.
 
 Siman 615 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked timing, scope of separation, the disputed daytime practice, and the cited Talmudic episode. Next is Orach Chaim 616:1.
+
+Siman 616 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked child-care distinctions, the different age schedules, common practice, signs of majority and illness. Next is Orach Chaim 617:1.
