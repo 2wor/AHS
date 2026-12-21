@@ -163,3 +163,9 @@ Checked obligation and voluntary practice across women, children, and grooms, in
 4 reviewed. 3 revised. Hebrew 184 → 216 words against 511 source words. English 263 → 305.
 
 Reconciled weekday, Shabbat, and festival exemptions and the transition at burial. Distinguished the onen’s obligations from those of a guard or digger, and the separate limits on recitation near a body or grave.
+
+## Siman 72
+
+4 reviewed. 4 revised. Hebrew 166 → 223 words against 511 source words. English 269 → 349.
+
+Read the procession and condolence rules with the previous chapter’s rules for guarding and digging. Reconciled beginning a funeral with continuing one, and the morning deadline with the author’s tentative evening practice.

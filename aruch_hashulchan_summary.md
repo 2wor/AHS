@@ -9752,29 +9752,29 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **נושאי המיטה ומחליפיהם ומחליפי מחליפיהם פטורים כשצריכים להם, לפניה או אחריה. שאר המלווים חייבים אף שליווי מצוה. למחבר אם אינם צריכים לשאת יחד, יקראו ויתחלפו כנושאי צורכי החפירה.**
-- **EN** — **Pallbearers, their substitutes, and the substitutes’ replacements are exempt when needed, before or behind the bier. Other escorts remain obligated despite the mitzvah of accompanying the dead. If not all must carry together, the author has them alternate reading and carrying, as with diggers.**
+- **HE** — **נושאי המיטה ומחליפיהם ומחליפי מחליפיהם פטורים כשצריכים להם, לפניה או אחריה. שאר המלווים חייבים אף שליווי מצוה. בעל ערוך השולחן מציע שאם אינם צריכים לשאת יחד, יקראו ויתחלפו כדין החופרים בסימן ע״א.**
+- **EN** — **Pallbearers, their substitutes, and the substitutes’ replacements are exempt when needed, before or behind the bier. Other escorts remain obligated despite the mitzvah of accompanying the dead. If not all must carry together, the Aruch HaShulchan proposes alternating reading and carrying, as with the grave diggers in Siman 71.**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין מוציאים מת סמוך לשמע כשאין שהות לקבור קודם הזמן. התחילו אין מפסיקים, אף אם יעבור הזמן. הרמב״ם מתיר לאדם חשוב, והטור והשולחן ערוך השמיטו שאין כמותו בזמנם לענין קולא. הדין בבוקר ובערב, ויש מקילים בערב (יורה דעה שנ״ח:ב׳). אין נוהגים לקרוא קודם אחר פלג המנחה, שכל הלילה זמנה.**
-- **EN** — **Do not start a funeral near Shema if burial cannot be completed before its time. Once begun, do not interrupt even if it will pass. Rambam permits starting for a distinguished individual. Tur and Shulchan Aruch omit this leniency, since their time had no one of the requisite stature. The rule applies morning and evening, though some are lenient at night (Yoreh De’ah 358:2). The custom does not take early Shema after pelag before burial, since there is all night.**
+- **HE** — **אין מוציאים מת סמוך לשמע כשאין שהות לקבור קודם הזמן. התחילו אין מפסיקים, ולדעת בעל ערוך השולחן גם אם יעבור הזמן, שהעוסק במצוה פטור. הרמב״ם מתיר לאדם חשוב. הטור והשולחן ערוך השמיטו היתר זה, ובית יוסף מסביר שבזמנו לא היה אדם שמעמדו מצדיקו. הדין בבוקר ובערב, ויש מקילים בערב (יורה דעה שנ״ח:ב׳). המגן אברהם מציע לקרוא קודם ההוצאה כשכבר עבר פלג המנחה, אך בקהילת בעל ערוך השולחן קברו תחילה, שכל הלילה זמנה.**
+- **EN** — **Do not start a funeral near Shema if burial cannot be completed before its time. Once begun, do not interrupt. The Aruch HaShulchan extends this to a deadline that will pass, since someone occupied with a mitzvah is exempt. Rambam permits starting for a distinguished individual. Tur and Shulchan Aruch omit the leniency, and Beit Yosef explains that in his time no one held the required stature. The rule applies morning and evening, though some are lenient at night (Yoreh De’ah 358:2). Magen Avraham proposes reading before the funeral once pelag haminchah has passed. The Aruch HaShulchan’s community buried first, since Shema can be read all night.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **המת לפני המספידים, נשמטים אחד אחד לשמע ותפילה, לא כולם יחד משום כבודו. אינו לפניהם, קוראים ומתפללים והאוננים דוממים. אם הקהל כבר התפלל, החזנים המספידים אינם מפסיקים ביום ראשון אף שטרם התפללו, וביום שני ואילך מפסיקים.**
-- **EN** — **When the deceased lies before the eulogizers, people slip out one at a time for Shema and prayer, preserving the deceased’s honor. When the body is absent, they recite and pray while the onenim remain silent. If the congregation has prayed, appointed eulogizers do not interrupt on the first day though they have not prayed, but do interrupt from the second day.**
+- **HE** — **המת לפני המספידים, נשמטים אחד אחד לשמע ותפילה, לא כולם יחד משום כבודו. אינו לפניהם, קוראים ומתפללים והאוננים דוממים. אם הקהל כבר התפלל, החזנים המספידים אינם מפסיקים ביום הראשון אף שטרם התפללו, מפני כבוד המת והציבור, וביום שני ואילך מפסיקים.**
+- **EN** — **When the deceased lies before the eulogizers, people slip out one at a time for Shema and prayer, preserving the deceased’s honor. When the body is absent, they recite and pray while the onenim remain silent. If the congregation has prayed, appointed eulogizers do not interrupt on the first day even if they have not prayed, out of respect for the deceased and the congregation. They do interrupt from the second day.**
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אחר קבורה, אם יספיקו פסוק ראשון קודם שורת התנחומים, יתחילו ויקראו מה שיוכלו, אף בדרך הילוך מפני כבוד האבלים. אם לא יספיקו פסוק והזמן לא יעבור, ימתינו. אם יעבור הזמן, יקראו תחילה. הפנימיים הרואים פני האבל פטורים והחיצונים חייבים, ויש כוללים את השורה הסמוכה. בערב קוראים ומתפללים אחר כך כי כל הלילה זמנה.**
-- **EN** — **After burial, if there is time for the first verse before the condolence line, begin and read as much as possible, even walking for the mourners’ honor. If unable to finish one verse and the deadline will not pass, wait. If it will pass, read before consoling. The inner people who see the mourner’s face are exempt and the outer ones obligated. Some include the row adjoining the first. In the evening they read and pray afterward, since the time lasts all night.**
+- **HE** — **אחר קבורה, אם יספיקו פסוק ראשון קודם שורת התנחומים, יתחילו ויקראו מה שיוכלו, ולדעת בעל ערוך השולחן אף בדרך הילוך מפני כבוד האבלים ומצוות תנחומין. אם לא יספיקו פסוק והזמן לא יעבור, ימתינו. אם יעבור הזמן, יקראו תחילה. הפנימיים הרואים פני האבל פטורים והחיצונים חייבים, ויש כוללים את השורה הסמוכה. דינים אלו בבוקר כשהוציאו את המת סמוך לשמע או בזמנה. אם הוציאוהו סמוך לערב וחזרו בלילה, בעל ערוך השולחן מציע שיקראו ויתפללו לאחר התנחומים כי כל הלילה זמן שמע.**
+- **EN** — **After burial, if there is time for the first verse before the condolence line, begin and read as much as possible, even while walking for the mourners’ honor and the mitzvah of consolation, on the Aruch HaShulchan’s view. If unable to finish one verse and the deadline will not pass, wait. If it will pass, read before consoling. The inner people who see the mourner’s face are exempt and the outer ones obligated. Some include the row adjoining the first. These rules concern a morning funeral that began near or during the Shema period. For a funeral that began toward evening and returned at night, the Aruch HaShulchan proposes reading and praying after consolation, since Shema can be said all night.**
 
 # Orach Chaim — סימן 73
 
