@@ -73929,3 +73929,41 @@
 
 - **HE** — בבית הכנסת הפרסום מרובה. בבית הבדלה תדירה ושייכת ליציאת שבת, וקשה לברך על האור אחרי שכבר השתמש באש ובשמש. הדלקה עצמה מורה שכבר יצאה שבת ואינה מאריכה אותה.
 - **EN** — Synagogue lighting has greater publicity. At home Havdalah is more frequent and marks Shabbat's end. It is also difficult to bless over fire after already using it for lighting and benefiting from the shamash. Lighting already shows Shabbat has ended.
+
+# Orach Chaim — סימן 682
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומרים ״ועל הנסים״ בכל שמונת הימים**, בברכת המזון אחרי ״ובכל שעה״ קודם ״ועל הכל״, ובתפילה אחרי ״קוינו לך״ קודם ״ועל כולם״. למחבר ראוי להתחיל בוי״ו אף שבסידורים נדפס בלעדיה.**
+- **EN** — ****Say “Ve’al hanissim” all eight days**, in Birkat Hamazon after “uvechol sha’ah” before “ve’al hakol,” and in the Amidah after “kivinu lach” before “ve’al kulam.” The author favors the initial conjunction despite its absence in printed prayer books.**
+
+### טעם הדין / Rationale
+
+- **HE** — זו הודאה ולכן מקומה בהודאה, ואילו ״יעלה ויבוא״ בקשה ומקומו ברצה.
+- **EN** — This is thanksgiving and belongs in a thanksgiving blessing, whereas Ya’aleh Veyavo is a petition and belongs in Retzeh.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומרים ״הרשעה״ ברי״ש בשוא ושי״ן ועי״ן בקמץ, ו״להשכיחם תורתך״**. למגן אברהם ״חוקי רצוניך״ בלי מ״ם ומנהגנו כפרי חדש ״מחוקי״. ״כשעמדה על עמך ישראל״ בלי ״עליהם״, ובסוף ״וקבעו שמונת ימי חנוכה אלו״ ומזכיר חנוכה בפירוש.**
+- **EN** — ****Pronounce “harish’ah” with sheva under resh and kamatz under shin and ayin, and say “lehashkicham Toratecha.”** Magen Avraham has “chukei retzonecha” without an initial mem, and our custom follows Pri Chadash with “mechukei.” Say “when it rose against Your people Israel” without “against them,” and name Chanukah explicitly in “they established these eight days of Chanukah.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מעדיף ״ועל המלחמות״ בחנוכה ו״ועל הנפלאות״ בפורים. יש נמנעים מ״כשם שעשית״ מפני שאין מבקשים בשלוש אחרונות, ומנהגנו לומר שבקשת ציבור מותרת שם.
+- **EN** — The author prefers “for the battles” on Chanukah and “for the wonders” on Purim. Some omit “just as You did” because private requests are excluded from the last three blessings. Our custom includes it because communal petitions are allowed.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שכח ״על הנסים״ בתפילה או בברכת המזון אינו חוזר**, שהודאה בלבד היא ואין לחנוכה קרבן מוסף. נזכר לפני אמירת שם ה׳ בחתימה, חוזר אף שאמר ״ברוך אתה״.**
+- **EN** — ****Omitting Al Hanissim from the Amidah or Birkat Hamazon does not require repetition**, since it is thanksgiving and Chanukah has no additional offering. If remembered before saying Hashem's name at the close of the blessing, go back even after “Baruch atah.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יכול להשלים ב״הרחמן״ שייעשו לנו נסים כבימי מתתיהו, ובתפילה אחר ״יהיו לרצון״. אומר ״על הנסים״ גם במוסף שבת וראש חודש טבת, שיום זה נתחייב בארבע תפילות.
+- **EN** — In Birkat Hamazon add a Harachaman requesting miracles as in Mattityahu's days, and in the Amidah he can add it after “Yihyu leratzon.” Recite Al Hanissim also in Musaf of Shabbat and Rosh Chodesh Tevet, since the day requires four services.
