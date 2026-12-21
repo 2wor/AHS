@@ -66520,3 +66520,24 @@
 
 - **HE** — **יש אומרים שיחיד מוציא את מי שאינו יכול להתפלל בעצמו, ויש לסמוך בשעת הדחק.**
 - **EN** — **Some allow an individual to discharge someone unable to pray independently. This may be relied on in pressing circumstances.**
+
+# Orach Chaim — סימן 595
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו יכול לתקוע או לברך מלכיות זכרונות ושופרות, ולפניו מקום שופר בלי ברכות ומקום ברכות בלי שופר, הולך למקום השופר, שהתקיעות מן התורה והברכות מדרבנן.**
+- **EN** — **If someone who cannot blow or recite Malchuyos, Zichronos and Shofaros can choose between a place with the blasts alone and a place with the blessings alone, go to the blasts because they are a Torah duty and the blessings are rabbinic.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף כשמקום התקיעות ספק ומקום הברכות ודאי, הולך לשופר. אם יכול להגיע לשניהם ביום, ילך תחילה לתפילה, שאין יחיד מוציאו בה אחר כך כבשופר.**
+- **EN** — **Choose the shofar even when the availability of blasts is uncertain and the blessings are certain. If both places can be reached by day, go to the prayer first because an individual cannot discharge it later as he can for shofar.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שופר אינו דוחה שבות, אבל שבות דשבות על ידי נכרי מותר במקום מצוה.
+- **EN** — Shofar does not override a rabbinic restriction, but a double rabbinic restriction through a non-Jew is permitted for the mitzvah.

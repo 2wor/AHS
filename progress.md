@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 595
+- **Target:** Orach Chaim, Siman 596
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–594 passed editorial and structural review, totaling 7183 se’ifim.
+- **Review status:** Simanim 1–595 passed editorial and structural review, totaling 7185 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 595 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 596 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1323,3 +1323,5 @@ Siman 592 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 593 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the independence of blessings and blasts, their distinct internal dependencies, and preliminary versus required order. Next is Orach Chaim 594:1.
 
 Siman 594 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked mutual responsibility for shofar, the minyan rule for prayer and the pressing-circumstance exception. Next is Orach Chaim 595:1.
+
+Siman 595 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked prioritization for uncertain shofar, assured prayer, and the option of attending both. Next is Orach Chaim 596:1.
