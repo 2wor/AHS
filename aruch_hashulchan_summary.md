@@ -69805,3 +69805,26 @@
 
 - **HE** — **לרמ״א לא יסכך קודם דפנות, אלא אם עשה תחילה טפח דופן סמוך לסכך. המחבר רואה בזה זהירות לכתחילה, ולבוש וט״ז פוסלים אף בדיעבד. הב״ח ומגן אברהם מכשירים.**
 - **EN** — **Rema directs against placing sechach before the walls unless a tefach of wall is already in place near the roof. The author treats this as a precaution, while Levush and Taz disqualify even after the fact. Bach and Magen Avraham validate.**
+
+# Orach Chaim — סימן 636
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בית הלל מכשירים סוכה ישנה שנעשתה יותר משלושים יום קודם החג אף שלא לשמו. בירושלמי מחדשים בה טפח או משהו על פני כולה לשם מצוה. נעשתה לשם החג, אף מתחילת השנה, אינה צריכה חידוש.**
+- **EN** — **Beis Hillel validate an old sukkah made more than thirty days before the festival even without festival intent. The Yerushalmi calls for renewing a tefach or a small amount over the whole roof for the mitzvah. A sukkah made for the festival, even at the start of the year, needs no renewal.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חידוש הוא הידור ואינו לעיכובא, ונכון גם בסוכות גנב״ך ורקב״ש. מגביה ומניח מחדש לשם סוכה טפח על טפח במקום אחד או משהו על פני כולה.**
+- **EN** — **Renewal is preferable rather than essential, including for the ordinary shade shelters described earlier. Lift and replace for the mitzvah one square tefach of sechach in one place or a small amount across the roof.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצר כלי חרס שיש לו סוכה פנימית לעשייה ומגורים וחיצונה למכירה, אינו יוצא בפנימית שהיא דירתו כל השנה. בחיצונה יוצא, שאינו דר שם כל השנה.**
+- **EN** — **A potter with an inner shelter for work and living and an outer one for sales cannot fulfill the mitzvah in the inner one, his year-round home. The outer one qualifies because he does not live in it throughout the year.**
