@@ -15,3 +15,10 @@
 - Name the role, type of appointment and operative age explicitly when several similar eligibility rules occur together. Compare 53:10–12.
 - Explain which historical reason governs a reported practice and whether the author applies it in his community. Compare the change in the cantor’s role in 53:5 and 53:19–21, and the different times assigned to communal business in 54:4.
 - Calibrate compression by function. The compact appointment passage at 53:10 works because every condition fits. The longer language and eligibility passages at 53:6 and 53:14 need room for distinct criteria, and 53:15 warranted expansion to preserve the objection and resolution.
+
+## Calibration at 149 checked se’ifim
+
+- Preserve the grammatical object of a correction from the source before compressing a long hypothetical. At 59:9, naming the wrong opening and the corrected opening in order prevents a reversal.
+- Keep the start of validity, ideal time, final deadline and deadline for associated blessings distinct. At 58:11–21, fixed proportional times and local clock illustrations serve different purposes.
+- Name each kind of intention where a single word could cover more than one. At 60:6–7 and 61:6, distinguish intending to fulfill the mitzvah from attending to the words and their meaning.
+- When the source resolves an apparent disagreement by distinguishing circumstances, keep the condition alongside the practical statement. Compare the two openings in 59:8–9 and the two situations involving Baruch Shem in 61:6.

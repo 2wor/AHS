@@ -80,3 +80,12 @@ Checked that the blessings are independent of Shema while the practice still joi
 
 Reconciled the biblical remembrance obligations with the recommended liturgical cues and the customary six readings. Distinguished full mitzvah intent from attention to the meaning of the first verse, including the alternative view cited from Kesef Mishneh and Magen Avraham. Checked that the physical tzitzit customs are not treated as prerequisites to Shema.
 
+## Siman 61
+
+14 reviewed. 13 revised. Hebrew 681 → 788 words against 1856 source words. English 1039 → 1174.
+
+Checked intent and reverence in the first verse against Siman 60 and the end-of-verse and inter-passage pauses in 61:2–10. Distinguished omission and lack of concentration in Baruch Shem. Verified the 245/248 word count, variant practices for individual reading, and the distinction between legitimate repeat for attention and banned doubling. Compared the response of amen with Siman 59 and preserved differing practices.
+
+### Cross-type review at 61:14
+
+Compared condensed legal reasoning in 58:16–17 with the expanded argument at 58:13, unchanged procedural summaries at 59:8 and 59:15, the long dispute in 59:14, the local customs in 60:3 and 61:10, and the theological explanations in 59:3–4 and 61:4. Compared the opposed positions with their Hebrew sources and checked that clock times, pronunciation and intent were consistent across both languages. The revised material distinguishes attribution, governing law and custom in the same sentence where a reader might otherwise conflate them.
