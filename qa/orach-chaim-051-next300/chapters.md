@@ -185,3 +185,9 @@ Reconciled Torah-level exposure with the separate rabbinic heart rule, and oral 
 ### Cross-type review at 74:16
 
 Compared the unfamiliar institutions in 69:1–9, the short timing rule in 67:6, the extended textual dispute in 74:11, the changing historical practice in 70:5 and 72:2, the competing explanations in 68:2 and 69:14, and the unchanged practical paragraph at 74:7. Checked the technical ages and conditions in 73:5 and 74:11–12 in both languages. Statements about a particular community, a legal deadline, and a tentative derivation remain identifiable in short summaries.
+
+## Siman 75
+
+11 reviewed. 9 revised. Hebrew 378 → 452 words against 1152 source words. English 590 → 682.
+
+Reconciled the measure, active looking, usual exposure and the subjects involved. Distinguished reports about hair coverings from rulings about recitation. Checked transparency and closing the eyes against the sight and thought distinctions in Siman 74.
