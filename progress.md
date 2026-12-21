@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 665
+- **Target:** Orach Chaim, Siman 666
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–664 passed editorial and structural review, totaling 7844 se’ifim.
+- **Review status:** Simanim 1–665 passed editorial and structural review, totaling 7847 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 665 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 666 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1475,3 +1475,5 @@ Siman 662 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 663 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked diaspora and Eretz Yisrael reading patterns and Shabbat Chol HaMoed prayer. Next is Orach Chaim 664:1.
 
 Siman 664 is complete. All 13 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the separate willow practice with Temple precedent, local waving and circuit custom, cutting restrictions, and observance of Hoshana Rabbah. Next is Orach Chaim 665:1.
+
+Siman 665 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked dedication through twilight, doubtful days, invalidated fruit and separate designations. Next is Orach Chaim 666:1.

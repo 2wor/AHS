@@ -72672,3 +72672,36 @@
 
 - **HE** — ****מנהג סעודה נאה ביום כשיכול לאכול בלילה לתיאבון**. המחבר נוהג שלא לקבוע סעודה ביום אם ישבע ממנה, שחובה לאכול סעודת שמיני עצרת בלילה לתיאבון. נוהגים לברך זה את זה ״יום טוב טוב״.**
 - **EN** — ****A fine meal during the day is customary if he can still eat the evening meal with appetite**. The author avoids a regular daytime meal that would leave him full, since one must eat the Shemini Atzeret meal that night with appetite. The customary greeting is “Good Yom Tov.”**
+
+# Orach Chaim — סימן 665
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אתרוג שהוקצה למצוה אסור כל שבעה**, מתחילת יום ראשון אף קודם הברכה כשהקצהו בערב החג (ט״ז), ואף שנפסל לאחר שעשה בו מצוה. בארץ ישראל מותר בשמיני.**
+- **EN** — ****An etrog set aside for the mitzvah is forbidden all seven days**, from the start of day one even before its blessing if designated on the eve of the festival (Taz), and even if it became invalid after use. In Eretz Yisrael it is permitted on the eighth day.**
+
+### טעם הדין / Rationale
+
+- **HE** — ההקצאה בבין השמשות בין שביעי לשמיני באה מספק היום שעבר בלבד, ואינה אוסרת את כל היום הבא. בסוכה שיש חיוב ישיבה באותו בין השמשות ההקצאה על ידי מעשה ונמשכת (סימן תרסז).
+- **EN** — The etrog's twilight restriction between days seven and eight arises only from possible continuation of the previous day. It does not extend to all of the following day. With a sukkah, the obligation to dwell during that twilight actively sets it aside and continues the restriction (siman 667).
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחוץ לארץ האתרוג אסור גם בשמיני מספק ומותר בתשיעי**, אפילו ביום ראשון בשבוע, שאין הכנה משבת בדבר הקיים בלי מעשה. יש אוסרים בתשיעי שחל בראשון מטעם הכנה. אתרוג שנפסל מותר אף בשמיני בחוץ לארץ (ט״ז).**
+- **EN** — ****Outside Eretz Yisrael the etrog remains forbidden on day eight due to doubt and is permitted on day nine**, even on Sunday. An existing item that has undergone no action is not prepared by Shabbat. Some forbid it when day nine falls on Sunday because of preparation. An etrog that became invalid is permitted abroad even on day eight (Taz).**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ייחד שבעה אתרוגים לשבעה ימים, כל אחד מותר באכילה למחרת יומו**, שאף שאסור בבין השמשות, כמי שהתנה שהקצאתו ליום אחד.**
+- **EN** — ****If seven etrogim were set aside for seven days, each may be eaten the day after its assigned day**. Despite its twilight restriction, designation for only one day is equivalent to making that stipulation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הירושלמי מתיר אתרוג משנפסל, ואין זו שיטת הבבלי.
+- **EN** — Yerushalmi lifts the use restriction when an etrog becomes invalid, while the Bavli's approach differs.
