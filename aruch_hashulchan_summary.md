@@ -70449,3 +70449,36 @@
 
 - **HE** — אין מנהגנו לקחת פרי חדש לקידוש ליל שני, שקדושה אחת נאמרה בראש השנה. יש מקיימים מנהג זה משום שזמן שבליל ראשון עשוי לפטור את השני בדומה לזמן בעשייה.
 - **EN** — Our custom does not use new fruit for second-night Kiddush because the two days of one sanctity apply to Rosh Hashanah. Some uphold the practice on the theory that first-night Shehecheyanu may already cover the second, as when said at construction.
+
+# Orach Chaim — סימן 643
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלילה הראשון סדר יין, קידוש, לישב בסוכה ושהחיינו. חובת הסוכה של היום קודמת לתדירות הזמן, והזמן בקידוש מוסב על היום ועל הסוכה גם יחד.**
+- **EN** — **On the first night the order is wine, Kiddush, Leshev BaSukkah and Shehecheyanu. The obligation of the day takes precedence over the more frequent blessing, and Shehecheyanu at Kiddush covers both the day and the sukkah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שבליל שני זמן קודם לסוכה, ולב״ח ומגן אברהם אף בראשון כשהסוכה כבר עשויה ואינו צריך זמן עליה. עיין סימן תרסא.
+- **EN** — Some put Shehecheyanu before the sukkah blessing on the second night. Bach and Magen Avraham extend this to the first night if the sukkah was already standing and needs no Shehecheyanu. See Siman 661.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול המועד יש מברכים לישב קודם המוציא. המנהג אחר המוציא ולפני הטעימה, ואינו הפסק כי הוא צורך סעודה. בשבת ויום טוב מברכים אחר הקידוש. לקידוש בבית וסעודה בסוכה עיין סימן רעג.**
+- **EN** — **On Chol Hamoed some say Leshev before Hamotzi. The custom is after Hamotzi and before tasting, which is not an interruption because it concerns the meal. On Shabbos and Yom Tov bless after Kiddush. For Kiddush at home followed by eating in the sukkah see Siman 273.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מקדש בעמידה, מברך לישב, יושב ומברך זמן. לרא״ש ״תשבו״ לשון שהייה, ומקדש ומברך מיושב קודם אכילה, וכן מנהגנו.**
+- **EN** — **Rambam makes Kiddush standing, says Leshev, sits and says Shehecheyanu. Rosh understands “sit” as dwelling and says Kiddush and the sukkah blessing while seated before eating. Our custom follows Rosh.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם לרמב״ם ישיבה אינה תנאי לקיום, אלא אות לקביעות, ולכן מקדים ברכה לה.
+- **EN** — For Rambam sitting itself is not a condition of fulfillment but signals settling in the sukkah, so the blessing precedes it.
