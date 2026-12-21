@@ -75168,3 +75168,114 @@
 
 - **HE** — אין אשה נפטרת בשל בעלה מחיובה האישי. המחבר נוטה ששליחה לקטן מועילה, שגם קטן בכלל ״רעהו״.
 - **EN** — A married woman does not discharge her personal obligation through her husband's gifts. The author would count a food gift to a minor, who is included in “another.”
+
+# Orach Chaim — סימן 696
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מעיקר הדין מלאכה מותרת בפורים**, שלא קיבלו יום טוב במגילה. במקום שנהגו שלא לעשות אסור, והעושה אינו רואה סימן ברכה ממנה.**
+- **EN** — ****Work is permitted on Purim in principle**, because a festival work prohibition was not accepted. Where custom prohibits work, it is forbidden, and such labor brings no blessing.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג איסור מלאכה פשט בישראל, חוץ ממלאכת שמחה, מצוה וצורך היום**, אף שאפשר היה להקדימה. מותר בניין לחתונה, כתיבת הלכה ופירוש מקרא, איגרת שלום ורישום חובות שאין בהם עיון גדול.**
+- **EN** — ****The custom to avoid work spread throughout Israel, except for work of rejoicing, a mitzvah or the day's needs**, even if it could have been done earlier. Building for a wedding, writing halachic rulings and scriptural explanations, and writing greetings and simple records of debts are permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — משא ומתן מותר שנהנה ממנו, וטוב למעט בישיבת החנות ויש שאינם פותחים. עשייה על ידי נכרי מותרת.
+- **EN** — Business is permitted for the enjoyment it brings. Preferably limit time in the shop, and some keep it closed. Having a non-Jew do work is permitted.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ראוי לשמוח בבית עם המשפחה ולא לצאת לדרך בלי צורך**. הנוסע יעצור לשמיעת מגילה וגם לסעודה, משלוח מנות ומתנות לאביונים. משלוח בביתו שלא בפניו אינו מועיל לדעת המחבר, ואפשר שמתנות לאביונים מועילות.**
+- **EN** — ****Preferably celebrate at home with one's family and avoid unnecessary travel**. A traveler should stop for Megillah, a meal, food gifts and gifts to the poor. The author rules that food gifts sent from his home in his absence do not suffice, though gifts to the poor may.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג איסור מלאכה ביום קריאתו בלבד**, ולא ביומם של בני מקום אחר. המחבר מסתפק אם למנהג מקומי אחר יש תוקף. מובא מנהג נשים לשבות גם בשושן פורים, והמחבר לא בירר אם נהגו כן במקומו.**
+- **EN** — ****The custom to avoid work applies on one's own reading day alone**, rather than on another community's day. The author leaves open the force of a contrary local practice. A custom for women to refrain on Shushan Purim too is recorded, though the author did not establish local practice.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בי״ד ובט״ו אסורים הספד ותענית בכל מקום**, ממגילת תענית העומדת לענין פורים. לפני קבורה מותרות נשים לענות כולן יחד ולטפח בכף, ואסורות בקינה שאחת אומרת וכולן עונות. לאחר קבורה אין עינוי וקינה.**
+- **EN** — ****Eulogies and fasting are forbidden both days everywhere**, under the part of Megillat Ta’anit still in effect for Purim. Before burial women may wail in unison and clap, but may not let one lead a lament with the others responding. After burial neither is allowed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין צידוק הדין וקדיש על הקברות. תלמיד חכם בפניו יוצא מן הכלל, וכשדורשים עליו אומרים קדיש.
+- **EN** — Omit Tzidduk Hadin and Kaddish at the grave. A Torah scholar in the presence of the deceased is an exception, with Kaddish after the discourse.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לבית יוסף בעקבות הרמב״ם אבלות נוהגת בחנוכה ופורים**. האבל יעדיף קריאה בביתו, ובמניין בביתו אם יוכל. היושב בבית הכנסת במנחת שבת וכבר סעד שלישית יישאר לערבית ומגילה כשחל במוצאי שבת. אם צריך לצאת לסעודה קורא גם בלילה בביתו.**
+- **EN** — ****Beit Yosef follows Rambam in observing mourning on Chanukah and Purim**. A mourner should prefer a home reading, with ten if possible. If Purim starts on Saturday night and he is already at Minchah in synagogue after his third meal, he should stay for Maariv and Megillah. If leaving for that meal, he reads at home at night too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לו מגילה כשרה או אינו יודע לקרות, הולך לבית הכנסת ביום ובלילה גם בחול.
+- **EN** — If he lacks a valid scroll or cannot read, he goes to synagogue for both readings even on a weekday.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמ״א אבלות בפרהסיא נדחית בי״ד ובט״ו אף ביום הראשון**, ודברים שבצינעא נוהגים. היום עולה למניין שבעה כשבת. המחבר מעיר שבית יוסף פסק כך ביו״ד תא, אף שכאן משמע אחרת, ויש מתקנים לשונו ל״נוהגים בצינעא״.**
+- **EN** — ****Rema suspends public mourning on both dates, even on the first day of mourning**, while private mourning continues. The day counts toward shivah like Shabbat. The author notes that Beit Yosef rules the same in Yoreh De’ah 401 despite his wording here. Some emend it to say mourning is private.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אבל שולח מנות אף בתוך שבעה, בלי דבר של שמחה**, ואחרים אינם שולחים לו בתוך שלושים, ועל הורים תוך י״ב חודש. כשאין מקבל אחר, שולח לאבל דבר שאינו של שמחה, ואם מחל יצא.**
+- **EN** — ****A mourner sends food gifts even during shivah, avoiding distinctly festive items**. Others do not send to him during the thirty days, or during twelve months for a parent. If there is no other recipient, send the mourner ordinary food, and waiver by him is valid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבל עני מקבל כל דבר בדרך צדקה.
+- **EN** — A poor mourner may receive anything given as charity.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים לשלוח לאבל בפורים לפי המנהג שאין אבלות בפרהסיא, כדין שבת במקום ששואלים בשלומו. **המחבר אינו מקבל היתר זה**, מפני הדעות שאבלות נוהגת בפורים, וכן נוטה הט״ז.**
+- **EN** — **Some permit sending to a mourner on Purim under the custom suspending public mourning, like Shabbat where greeting mourners is customary. **The author rejects that allowance**, given the views that mourning applies on Purim. Taz also inclines against it.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בית יוסף מתיר לאונן בשר ויין לשמחת פורים** כשאינו יכול לקבור ביום, להבנת המחבר, ששמחת הציבור מדברי קבלה גוברת. רמ״א מחייב גם מגילה, תפילה ושמע בתנאים שבסעיף הבא, וקבורה ביום קודמת כשיכול לקבור.**
+- **EN** — ****Beit Yosef permits a mourner before burial to eat meat and drink wine for Purim**, which the author applies when burial cannot take place that day, since communal rejoicing is a prophetic duty. Rema also requires Megillah, prayer and Shema under the conditions in the next se’if, with burial first when possible by day.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****למחבר כשאין קבורה באותו יום, מקיים סעודת בשר ויין, מגילה, שמע ותפילה**. כשמת בלילה ואין דרך לקבור בלילה, מקיים מגילה, שמע ותפילה, ובשר ויין אינם מותרים מצד פורים בלילה. כשקובר ביום, קבורה תחילה ואחר כך מצוות היום.**
+- **EN** — ****For the author, if burial cannot be that day, the mourner has the meat-and-wine meal, reads Megillah and recites Shema and prayer**. If death occurred at night when burial is not customary, he reads Megillah and recites Shema and prayer, while nighttime Purim does not permit meat and wine. If burying by day, bury first and then fulfill the mitzvot.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****פדיון הבן מותר בפורים**. בנישואין יש מתירים שאין ״ושמחת בחגך״ נאמר בפורים, ויש אוסרים לערב שמחה בשמחה. המחבר מעדיף חופה בי״ג, ומתיר בט״ו למי שפורים שלו בי״ד.**
+- **EN** — ****Redemption of a firstborn son is permitted on Purim**. Some permit weddings since the verse about festival joy does not apply here. Others forbid combining celebrations. The author prefers a wedding on the thirteenth, and permits the fifteenth for those who observe Purim on the fourteenth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהג קדום של תחפושות בשעטנז או בלבוש המין השני אינו נוהג בזמנו, וכן המזיק חייב לשלם.
+- **EN** — Earlier customs of costumes involving shatnez or clothing of the other sex are not followed in his time. Someone who causes damage must pay.
