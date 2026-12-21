@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 695
+- **Target:** Orach Chaim, Siman 696
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–694 passed editorial and structural review, totaling 8088 se’ifim.
+- **Review status:** Simanim 1–695 passed editorial and structural review, totaling 8106 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 695 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 696 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1539,3 +1539,5 @@ Siman 692 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 693 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the blessing, reading and prayer sequence with nighttime and daytime practice. Next is Orach Chaim 694:1.
 
 Siman 694 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled donors, recipients, collection purpose and the commemorative half-shekel. Next is Orach Chaim 695:1.
+
+Siman 695 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled daytime meal and drinking, Birkat Hamazon, and food gift minimums, timing and agency. In 695:8 a contradictory phrase in the export would place the core meal at night, against the adjacent requirement and 695:1; the established daytime ruling is retained. Next is Orach Chaim 696:1.

@@ -75015,3 +75015,156 @@
 
 - **HE** — לרמ״א מגיל עשרים, ולרמב״ם ורוב הפוסקים חיוב שקלים מגיל י״ג, גם כהנים ולויים, ולא נשים וקטנים. התחיל האב לשקול לקטן אינו פוסק. מעות הזכר נותנים ליעד שירצו, ואף לחזן. מתנה לקורא מגילה רשות.
 - **EN** — Rema starts at twenty, while Rambam and most authorities date the original obligation from thirteen, including kohanim and Levites, but excluding women and minors. A father who began giving for a minor continues. The commemorative money may go to any cause, even to the cantor. Paying the Megillah reader is optional.
+
+# Orach Chaim — סימן 695
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מצוה בסעודה נאה עם בשר ביום פורים כפי יכולתו**, וסעודה אחת מספיקה. בליל י״ד או ט״ו לא יצא, שנאמר ״ימי משתה״, אך נכון להוסיף מעט בלילה אחר מגילה, אף כששבע ממוצאי שבת.**
+- **EN** — ****Have a fine Purim meal with meat during the day, according to one's means**. One meal suffices. A meal on the night of the fourteenth or fifteenth does not fulfill “days of feasting,” but some additional food after Megillah is proper, even when full after Shabbat.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הגמרא אומרת ״עד דלא ידע״. **לרמב״ם שותה יין ונרדם, ולרמ״א שותה יותר מהרגלו וישן**, שאז אינו מבחין בין ארור המן לברוך מרדכי. בין מרבה בין ממעט יכוון לשמים.**
+- **EN** — **The Gemara says “until he does not know.” **Rambam describes drinking wine and falling asleep. Rema says to drink a little more than usual and sleep**, when one no longer distinguishes cursed Haman from blessed Mordechai. Whether one does more or less, the intention should be sincere.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שהרמב״ם דחה את המאמר כלשונו מחמת התקלה המסופרת, כרבנו אפרים. הטור ושולחן ערוך העתיקוהו, ויש מפרשים בלבול קל בסיום זמר ארוך, בחשבון השווה של הלשונות, או ברצף ״ארורה זרש״ ושאר ברכות וקללות.
+- **EN** — The author suggests Rambam set aside the literal Talmudic statement because of the mishap reported there, like Rabbeinu Ephraim. Tur and Shulchan Aruch give the original wording. Some explain it as slight confusion in completing a long song, calculating the phrases' equal letter values, or reciting the extended list of blessings and curses.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר ש״לא ידע״ הוא שלא יכריע איזו טובה גדולה יותר, מפלת המן או גדולת מרדכי. לראבי״ה למצוה ואינו מעכב. המחבר מציע ש**החיוב לשתות לפי כוחו**, והרשות עד הגבול שנזכר, שאין הכול שווים.
+- **EN** — “Does not know” may mean unable to decide which deliverance was greater, Haman's fall or Mordechai's rise. Raavyah sees this as a mitzvah without being indispensable. The author suggests **a duty to drink according to one's capacity**, while the stated extent is optional because people differ.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****למעשה מתרחקים משכרות, בפרט מיין שרוף, ושותים מעט יותר מהרגיל וישנים קצת**. אורחות חיים אוסר שכרות המביאה לעבירות חמורות. המחבר משאיר בצ״ע את לשון שולחן ערוך המשתמעת אחרת.**
+- **EN** — ****In practice avoid drunkenness, especially with spirits, and drink slightly more than usual and sleep a little**. Orchot Chaim forbids drunkenness that leads to grave transgressions. The author leaves the apparently different wording of Shulchan Aruch unresolved.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין מתענים בפורים**. בתענית חלום יש מתירים ויש אוסרים, ולכן יתענה עד אחר מנחה ויאכל. הנשבע לצום ישתדל להתיר שבועתו, שנחלקו אם חלה, ובלי התרה קשה להתיר לו לאכול.**
+- **EN** — ****Do not fast on Purim**. Some allow a troubling-dream fast and others forbid it, so fast until after Minchah and then eat. One who swore to fast should obtain release because the oath's validity is disputed. Without release it is difficult to permit eating.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר סעודת היום טעונה פת**, כבשבת ויום טוב וכמשמעות משתה במקרא, אף שיש מסתפקים. ראוי סעודה חשובה ביום עם הלחם המשובח, וכך מנהגו. מהר״י מולין לבש בגדי שבת.**
+- **EN** — ****The author requires bread at the daytime meal**, as on Shabbat and Yom Tov and as implied by biblical feasts, though some are unsure. A fine daytime meal with fine bread is preferable, as was his custom. Maharil wore Shabbat clothes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אפשר ליישב מנהג המאחרים שהיתה להם גם סעודה חשובה בבוקר בבשר, דגים וכדומה, אף שאת הלחם המיוחד השאירו לערב.
+- **EN** — The custom of a later banquet can be explained by the substantial morning meal with meat, fish and similar foods, even though the special loaf was reserved for later.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמ״א מתפללים מנחה בעוד היום גדול וסועדים אחריה כשרוב הסעודה ביום**, ומעריב בלילה. אפשר לסעוד בשחרית, וביום שישי כן יעשה לכבוד שבת. הסיבה להמתנה בשאר ימים היא הטרדה במשלוח מנות וצדקה.**
+- **EN** — ****Rema says to pray Minchah while it is still early, then eat with most of the meal by day**, and pray Maariv at night. One may eat in the morning, and on Friday should do so for Shabbat. On other days people defer it because of food gifts and charity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מצוה להרבות בנרות לפנות ערב משום ״ליהודים היתה אורה״. המחבר דוחה מנהג להימנע מבשר בליל י״ד.
+- **EN** — It is a mitzvah to add lamps toward evening, recalling “the Jews had light.” The author rejects a custom of avoiding meat on the night of the fourteenth.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נוהגים לאכול זרעונים ביום**, זכר לזרעוני אסתר, ורמ״א מזכיר דניאל וחבריו. מגן אברהם מזכיר לילה הראשון. טוב ללמוד מעט לפני הסעודה, ש״אורה״ זו תורה, ונוהגים קצת משתה ושמחה בי״ד ובט״ו.**
+- **EN** — ****The custom is to eat seeds or legumes during the day**, recalling Esther's food, while Rema cites Daniel and his companions. Magen Avraham mentions the first night. Study a little before the meal, since “light” means Torah, and observe some feasting and joy on both dates.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר בזמן הזה חייב בנזקי שמחת פורים**, שלא נהגו עוד בשמחה המביאה להיזק. הרמ״א מביא פטור לנזק שלא בכוונה מתוך שמחה במנהג הקדום, ובנזק הגוף חייב אף אז.**
+- **EN** — ****The author holds people liable today for damage during Purim festivities**, since people no longer customarily rejoice to the point of damage. Rema records an exemption under the old practice for unintended damage resulting from rejoicing. Bodily injury is subject to liability even then.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומר על הנסים בברכת הארץ אחרי נודה לך**, וגם בסעודה שהחלה ביום ונמשכה בלילה, שהולכים אחר תחילתה. אם התפלל ערבית באמצע, לדעת המחבר לא יזכיר, ויש חולקים גם בזה.**
+- **EN** — ****Say Al Hanissim in the thanksgiving blessing of Birkat Hamazon**, even for a meal begun by day that extended into evening, since the beginning governs. If he prayed Maariv during the meal, the author omits it. Some disagree even then.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****השוכח על הנסים בברכת המזון אינו חוזר לדעת המחבר**, אף בסעודת החובה, כשם שאינו חוזר בתפילה. יש אומרים שחוזר, אבל גם להם אינו חוזר אם כבר אכל פעם אחת והזכיר. אפשר להשלים ב״הרחמן״.**
+- **EN** — ****The author does not require repeating Birkat Hamazon after omitting Al Hanissim**, even at the required meal, just as with the Amidah. Some require repetition, but even they exempt a person who already ate once and mentioned it. One may add a Harachaman.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שולח שתי מנות לאדם אחד, ואף לעשיר**, שמטרת המצוה להרבות שמחה, ומתנות לאביונים מצוה בפני עצמה.**
+- **EN** — ****Send two portions to one person, who may be wealthy**, since the mitzvah increases joy, and gifts to the poor are a separate duty.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שתי מנות הן שני מינים, שני מאכלים, שני משקים או מאכל ומשקה**, כגון בשר ויין. שתי חתיכות ממין אחד אינן מספיקות. כך מפרש המחבר גם שתי מנות בשר שברמב״ם.**
+- **EN** — ****Two portions are two kinds, whether two foods, two drinks, or food and drink**, such as meat and wine. Two pieces of the same kind are insufficient. The author understands Rambam's two portions of meat to mean two kinds of meat.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר צריך מנות חשובות, ולא די בכזית או ברביעית, וראויות לאכילה מיד**, כגון בשר צלוי או מבושל, ולא חי. המרבה משובח. כשאין ידו משגת, מחליפים שני חברים סעודות זה עם זה ויוצאים.**
+- **EN** — ****The author requires substantial portions, beyond an olive's bulk or a revi’it, ready for immediate consumption**, such as roasted or cooked meat, rather than raw. Sending more is praiseworthy. Two people of limited means may trade meals and both fulfill the mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מרש״י משמע ששליחה אחת ואכילה משותפת עשויות להועיל לשניהם, ואין כן דעת שאר הפוסקים שהובאו.
+- **EN** — Rashi implies that a single sending shared at a meal may suffice for both. The other authorities cited do not follow this.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שולח ביום פורים, ואפשר למנות שליח קודם שישלח ביום**. סירב המקבל או מחל, יצא. אבד לשליח לפני שהגיע, לא יצא.**
+- **EN** — ****Send on Purim day. An agent may be appointed beforehand to send that day**. Refusal or waiver by the recipient does not invalidate. If the agent loses the gift before delivery, the mitzvah is unfulfilled.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מקבל שאינו בביתו יצא בו אם יחזור בעוד יום וידע. אם אינו בעיר ולא ישוב ביום, קבלת בני ביתו אינה מספיקה.
+- **EN** — An absent recipient suffices if he will come home during the day and learn of it. If out of town and not returning that day, acceptance by his household does not suffice.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר שליחה לפני פורים אינה מועילה גם כשהגיעה בפורים**, ויש מכשירים. כסף, חפץ, בשר טרף ומזון שאינו ראוי כמות שהוא אינם מנות. ציפוי ביצה על דג אינו מנה חשובה בפני עצמה.**
+- **EN** — ****The author rules that sending before Purim does not suffice even if delivery is on Purim**, though some validate it. Money, objects, nonkosher meat and food inedible as sent do not qualify. An egg coating on fish is not a substantial separate portion.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נשים חייבות במשלוח מנות ובמתנות לאביונים**. אשה שולחת לאשה ואיש לאיש, משום קירוב דעת וחשש קידושין בפנויה. במתנות לאביונים אין חשש כי דרך צדקה היא.**
+- **EN** — ****Women are obligated in food gifts and gifts to the poor**. A woman sends food to a woman and a man to a man, to avoid undue familiarity and a possible betrothal concern. Gifts to the poor raise no such issue because they are charity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין אשה נפטרת בשל בעלה מחיובה האישי. המחבר נוטה ששליחה לקטן מועילה, שגם קטן בכלל ״רעהו״.
+- **EN** — A married woman does not discharge her personal obligation through her husband's gifts. The author would count a food gift to a minor, who is included in “another.”
