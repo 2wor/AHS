@@ -74404,3 +74404,69 @@
 
 - **HE** — בן עיר שלא מצא בי״ד ומצא בט״ו, קורא בט״ו בלי ברכה לדעת המחבר, וממילא בלי צורך בעשרה. הט״ז מברך.
 - **EN** — An unwalled-town resident who finds a scroll only on the fifteenth reads then without a blessing according to the author, and therefore need not gather ten. Taz requires a blessing.
+
+# Orach Chaim — סימן 689
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כל ישראל חייבים במגילה, לרבות נשים שהיו באותו הנס**. המחבר מציע שלשון התוספתא צריכה תיקון לענין נשים, או כדלהלן שחייבות בשמיעה. לבה״ג אינן מוציאות אנשים, מפני כבוד הציבור או משום הבדל החיוב.**
+- **EN** — ****All Israel must hear Megillah, including women who shared in the miracle**. The author suggests correcting the Tosefta's exemption for women or reading it as distinguishing listening from reading, as below. Behag does not allow women to fulfill the obligation for men because of congregational dignity or the different obligation.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חללים, נתינים, ממזרים ומי שאינו ראוי להוליד חייבים**, שאין ״על זרעם״ מצריך זרע או כשרות זרע. גרים ועבדים משוחררים בכלל ״הנלוים עליהם״.**
+- **EN** — ****Chalalim, netinim, mamzerim and those unable to have children are obligated**, since “their descendants” does not require offspring or lineage fitness. Converts and freed slaves fall under “those who join them.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בעבד שאינו משוחרר משמע מרמב״ם ושולחן ערוך לפטור, ואפשר שנכלל בנשים. חיובו תלוי גם אם ״אף הן״ מטעם הסכנה או שעיקר הנס נעשה על ידן.
+- **EN** — Rambam and Shulchan Aruch seem to exempt unfreed slaves, though they may be included with women. This also depends on whether sharing in the miracle refers to facing the danger or bringing about the deliverance.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מבת י״ב שנה ויום אחד חייבת לשמוע מגילה**, וקורא להן בבית או שילכו לשמיעה בבית הכנסת. האב מחנך קטן שהגיע לחינוך בשמיעה, ואפשר שנכון גם ללמדו לקרוא.**
+- **EN** — ****From twelve years and one day a girl must hear Megillah**, at a home reading or in synagogue. A father trains a child of training age by having him listen, and possibly by teaching him to read it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהג יפה להביא ילדים היכולים לעמוד, לשתוק ולשמוע, ולא קטנים ביותר המפריעים לשומעים.
+- **EN** — Bringing children who can stay in place, remain quiet and listen is a good custom. Very young children who disturb listeners should stay home.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****יוצא בקריאה או בשמיעת כולה מפי מי שחייב**, גם אם הקורא כבר יצא. חרש גמור, שוטה וקטן אינם מוציאים, ואף בדיעבד המחבר מחמיר בחרש נגד הב״ח. כבד שמיעה השומע בקול גדול או בשפופרת מוציא ויוצא אף שלא השמיע לאזנו.**
+- **EN** — ****One fulfills the mitzvah by reading or hearing it all from an obligated reader**, even one who has already fulfilled it. A completely deaf person, a person lacking halachic capacity and a minor do not fulfill it for others. The author follows the stringent view of complete deafness even after the fact, against Bach. Someone able to hear a loud voice or through a hearing tube can read for others and fulfill it even if he did not hear his own reading.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לבה״ג אשה חייבת בשמיעה, מוציאה נשים ולא אנשים**, אפילו יחיד, ולרמ״א מברכת לעצמה ״לשמוע מגילה״ לפי דעה זו. לרש״י, תוספות ורמב״ם מוציאה גם אנשים. מדרש הנעלם מעדיף שאף לעצמה תשמע מאיש.**
+- **EN** — ****According to Behag a woman is obligated to hear and may read for other women but not for men**, even individually. On that view Rema gives “lishmoa Megillah” as her blessing when reading for herself. Rashi, Tosafot and Rambam allow her to read for men too. Midrash Hane’elam prefers that she hear from a man even for herself.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע שלבה״ג השתתפות בנס אינה מחייבת קריאה כאיש, כמו שצריך לימוד נוסף לחייב נשים במצה. מציע בדומה בחנוכה לשיטה זו חיוב ראייה, או הדלקה גם בעד בעלה.
+- **EN** — The author suggests that for Behag taking part in the miracle imposes hearing without the same reading duty, much as women require an additional derivation for matzah. He raises a parallel possibility under this view for Chanukah, of seeing the lights or lighting for her husband.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לטור ושולחן ערוך אנדרוגינוס מוציא את מינו בלבד, טומטום וחציו עבד אינם מוציאים אף את מינם**. רמ״א מביא דעה שחציו עבד אינו מוציא עצמו. יש מבארים שאף כשהאשה מוציאה איש דרושה הבחנה במעמד הקורא, ולמחבר נראה שדינים אלו שייכים רק לבה״ג, ולשיטה השנייה מוציאים גם זכר ודאי.**
+- **EN** — ****For Tur and Shulchan Aruch an androgynos reads only for others of the same status, while a tumtum or a person who is half enslaved cannot read even for someone of the same status**. Rema cites a view that the half-enslaved person cannot fulfill it for himself. Some say the reader's status must be identifiable even under the view that women can read for men. The author inclines to applying these rules only under Behag, and would otherwise permit them to read even for a man of certain status.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****יוצא ממודר הנאה**, שמצות לאו ליהנות ניתנו. בלי מניין, לבית יוסף אחד מוציא רק את שאינם בקיאים, והבקיא קורא לעצמו. יש מתירים שאחד יקרא לכולם גם כשבקיאים משום ברוב עם, ויכולים גם לקרוא לעצמם. כן המנהג.**
+- **EN** — ****One may hear from someone from whom he is sworn to derive no benefit**, because mitzvot were not given for personal enjoyment. Without a minyan, Beit Yosef permits one reader for those who cannot read, and an able person reads independently. The custom follows those who allow one reader even for the able to increase attendance together, while still allowing each to read.**
