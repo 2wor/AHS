@@ -70214,3 +70214,182 @@
 
 - **HE** — **מנהגנו שאין מברכים אף בישיבה בסוכת חבירו בלי סעודה. יצא באמצע סעודה למקום אחר ושהה, חוזר ומברך כששב. לא בירך בתחילה, מברך באמצע ואף אחר הסעודה כל עוד יושב שם למצוה.**
 - **EN** — **Our custom omits the blessing even while visiting another’s sukkah without eating a meal. If one left mid-meal and spent time elsewhere, bless on returning. If omitted at the start, bless during the meal or even afterward while still dwelling there for the mitzvah.**
+
+# Orach Chaim — סימן 640
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים, עבדים וקטנים פטורים. אשה פטורה במצות עשה שהזמן גרמא, ואף בלילה הראשון ובכל שבעה פוטרת קבלה מסיני, למרות הלימוד ממצה ודין כעין תדורו. עבדים הוקשו לנשים וקטנים פטורים מן המצוות.**
+- **EN** — **Women, slaves and minors are exempt. Women are exempt from this time-bound positive command, with a tradition from Sinai confirming exemption even on the first night and throughout the seven days despite the analogies to matzah and ordinary dwelling. Slaves have the same exemption, and minors are not obligated in mitzvos.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים רשאיות לשבת ולברך, ואין איש מברך בשביל אשה כשהוא אינו צריך. מחנכים קטן שאינו צריך לאמו, כחמש או שש לפי חריפותו, ומברך. האב מחנכו, ויש אומרים גם אמו או בית דין באין אב, ויש מצמצמים לאב.**
+- **EN** — **Women may sit and bless. A man who does not need the blessing himself does not say it on a woman’s behalf. Train a child who no longer needs his mother, around five or six according to development, and the child blesses. The father is responsible. Some also assign this to the mother or court when needed, while others limit it to the father.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין נכון להאכילו בידיים בחוץ. טומטום ואנדרוגינוס חייבים מספק ומברכים אם מברכים כרשות כנשים. חציו עבד וחציו בן חורין חייב ומברך.
+- **EN** — It is improper to feed the child directly outside the sukkah. A tumtum and an androgynos are obligated because of doubt and may bless as a voluntary mitzvah like women. One half slave and half free is obligated and blesses.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה שהסוכה קשה לו פטור אף בלי סכנה, ואפילו במיחוש ראש או עיניים. גם משמשיו פטורים, ויש אומרים רק כשהוא צריך להם.**
+- **EN** — **A sick person for whom the sukkah is difficult is exempt even without danger, including someone with a headache or eye pain. Caregivers are exempt too, with some limiting this to when needed by the patient.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תולה בכעין תדורו, כי החולה ומשמשיו עוזבים גם את הבית לצורך בריאותו, ואף משמש בשכר פטור. לדעה הראשונה המשמש נשאר כדרך מטפלים גם לאחר שסיים, ולשנייה חייב כשאין עוד צורך.
+- **EN** — The author applies ordinary dwelling: the patient and caregivers would also leave their home for the patient’s health, so paid caregivers are included. The first view also exempts the customary period spent with the patient after care. The second requires returning when no longer needed.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א המקיז דם לחיזוק הגוף כמנהגם חייב, שאינו חולה ועושה מרצונו. הקיז לרפואת מחלה או לקח משלשל מחמת קלקול קיבה, והסוכה קשה לו, פטור.**
+- **EN** — **Rema obligates one who underwent the then customary bloodletting for general vigor, because it is voluntary and does not make the person ill. Someone treated for illness by bloodletting or taking a purgative for digestive upset is exempt if dwelling there is difficult.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המצטער מחמת הסוכה, כגון מזבובים, פרעושים, רוח או ריח רע שמונעים אכילה או שינה, פטור גם בלי חולי, כשבחוץ יינצל מן הצער. בלילה הראשון חייב כזית כמבואר לעיל.**
+- **EN** — **Someone distressed by conditions in the sukkah, such as flies, fleas, wind or odor preventing eating or sleep, is exempt even without illness if leaving will relieve the distress. A kezayis remains required on the first night as above.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משמשי המצטער הבריא אינם פטורים, שאין צורך ממשי בטיפולם כמו אצל חולה או שמירה הכרחית מפני הפסד.**
+- **EN** — **Attendants of a healthy person who is uncomfortable do not share the exemption, since their service is not essential like care of a sick person or necessary guarding against loss.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פטור מצטער כשהצער בא לאחר העשייה. לא יבנה מתחילה במקום רוח, ריח או חרקים המצערים. לרמ״א כשאכילה, שתייה או שינה קשות מתחילה, או שאחת מהן בלתי אפשרית מחמת סכנת ליסטים, לא יוצא אף בשימוש שאין בו צער.**
+- **EN** — **The exemption for distress applies when the problem arose after construction. Do not deliberately build where wind, odor or insects cause distress. For Rema, if eating, drinking or sleeping was unsuitable from the outset, or one of them is impossible for fear of attackers, the sukkah does not count even for uses that cause no distress.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר פסול זה כשאפשר לבחור מקום מתאים יותר. כשכל המקומות חמים או קרים וכדומה בונה כפי יכולתו. אין לעשות ברשות הרבים, אך סמטה עשויה להתאים. חשש לפגיעה בגופו פוסל מקום, ולא גניבת חפצים שיכול להכניס לבית.**
+- **EN** — **The author limits this invalidation to where a better site could be chosen. If all available sites are hot, cold or similarly unsuitable, build as possible. Do not build in a public thoroughfare, though an alley may be suitable. Fear of bodily harm makes a site unfit, unlike fear of theft of possessions that can be brought indoors.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כבו נרות הסוכה בשבת ויש לו אור בבית, רשאי לאכול בבית אם סוכת חבירו כרוכה בטורח גדול. בלא טורח רב ילך כשיש רשות ואפשר, וכן כשגשם מטפטף רק בסוכתו.**
+- **EN** — **If the sukkah lights went out on Shabbos and there is light at home, one may eat indoors if using another sukkah entails great effort. With permission and little effort, go to the other sukkah when possible. The same applies when rain drips only into one’s own.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רוח המאיימת לכבות נרות, מותר לפרוס בגד מן הצד. תחת הסכך יש איסור אוהל ביום טוב אף במקצת, בחלל טפח, ובחול המועד יש לחוש לביטול הסכך בפריסה על כולו. להגנה עיין בדעות שבסימן תרכט.**
+- **EN** — **If wind threatens the lights, put up a cloth at the side. Beneath the roof, even part may raise a Yom Tov tent prohibition when there is a tefach of space. On Chol Hamoed covering the whole underside raises invalidation of the sechach. For laying a sheet for protection, see the views in Siman 629.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שינה בכפיפת ידיים ורגליים בסוכה צרה אינה פוטרת לרמ״א ולמחבר, כשיעור שבעה על שבעה. הט״ז מחלק כשסוכה רחבה נתקטנה אחר כך, והמחבר דוחה.**
+- **EN** — **Sleeping with limbs bent in a narrow sukkah does not exempt one according to Rema and the author, as shown by the seven-by-seven minimum. Taz distinguishes when a formerly spacious sukkah later narrowed, and the author disagrees.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשאר עניינים צער יכול להשתנות מאדם לאדם, כגון איסטניס ידוע הסובל מנשירת קיסמים לתבשיל, אבל לא כל אדם רשאי לטעון כן.
+- **EN** — Other discomforts can vary by person, as when someone of known sensitivity cannot tolerate bits of sechach dropping into food. This sensitivity cannot be claimed indiscriminately.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצטער פטור רק כשהישיבה גורמת לצער והיציאה תסלקו. אבל חייב אף שנוח לו להתבודד בבית, שאבלותו אינה מחמת הסוכה. אונן פטור לדעת המחבר ככל מצוות.**
+- **EN** — **Distress exempts only when the sukkah causes it and leaving will relieve it. A mourner remains obligated even if solitude indoors is preferable because mourning does not come from the sukkah. The author exempts an onen as with other mitzvos.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש פוטר אבל שאינו יכול ליישב דעתו מחיבת המת, ולפי פירוש הרשב״א יש לעיין בפטור זה.
+- **EN** — Some exempt a mourner unable to compose himself because of attachment to the deceased. Rashba’s explanation leaves this exemption doubtful.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ושולחן ערוך חתן, שושבינים ובני חופה פטורים כל שבעת ימי המשתה, מפני ששמחת החופה והסעודה אינה מתקיימת שם כדרכה. לרא״ש כולם חייבים, שאפשר לשמוח בסוכה. המחבר פוסק שבמקומו חייבים משום שהשושבינים אינם שוהים אצל החתן תמיד וסעודות כל שבעה אינן נהוגות.**
+- **EN** — **For Rambam and Shulchan Aruch a groom, attendants and wedding party are exempt during the seven-day celebration because the wedding rejoicing and meals cannot take their customary form there. Rosh obligates all because rejoicing is possible in the sukkah. The author obligates them in his community, where attendants did not remain with the groom constantly and meals were not held on all seven days.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סעודת ברית מילה או סעודת יולדת חייבת בסוכה, ואינה כשמחת חתן וכלה. ליל השמירה שלפני הברית אינו סעודת מצוה הפוטרת. אם אין לכל הקרואים מקום, לדעת המחבר הנותרים רשאים לאכול בבית בלי להמתין, והמהדר אוכל בסוכה.**
+- **EN** — **A circumcision meal or a meal for a woman who gave birth requires a sukkah and does not share the wedding exemption. A gathering on the night before circumcision does not exempt participants. If the sukkah cannot seat everyone, the author lets the remaining guests eat indoors without waiting, while meticulous guests eat in the sukkah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הדיון בדברים הקובעים סעודה, ושאר מיני מזון נחשבים עראי.
+- **EN** — This concerns foods that make a meal. Other foods count as casual eating.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שלוחי מצוה כגון ללמוד, להקביל רבו או לפדות שבויים פטורים ביום ובלילה ואף בחנייה כשטרחת הסוכה תבטלם. אם יכול להשיג סוכה בלי טורח ובלי שתיפגע שליחותו חייב, ואם שינה בה תמעט את הליכתו למחר פטור.**
+- **EN** — **Mitzvah travelers, such as those going to study, greet a teacher or redeem captives, are exempt by day and night, including at stops if seeking a sukkah would hinder the mitzvah. If one can get a sukkah easily without hindering the mission, one is obligated. If sleeping there would impair the next day’s travel, one is exempt.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך ביום פטור ביום אף כשפוגע בסוכה, ובלילה חייב ללון בסוכה שמוצא. הולך בלילה פטור אז וחייב ביום כשמוצא, והולך בשניהם פטור בשניהם.**
+- **EN** — **One traveling by day is exempt by day even upon passing a sukkah and must sleep in a sukkah found at night. A night traveler is exempt at night and obligated by day when a sukkah is found. One traveling both day and night is exempt throughout.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר אין בונה סוכה לשהייה של לילה או יום-יומיים בדרך. בשהייה ממושכת המקום כביתו וצריך לעשות סוכה.
+- **EN** — The author does not require building a sukkah for an overnight stop or one or two days en route. A prolonged stay makes the place one’s residence and requires building a sukkah.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אם לא מצא סוכה ממשיך בדרכו אף שלא ישב בה, ואין צריך לבנות שם. ההולכים לכפרים לגבות חובות ראוי שיחזרו בלילה לביתם לאכול בסוכה, ואין זה חיוב.**
+- **EN** — **Rema allows travel to proceed when no sukkah is found, without requiring building at a stop. Those going to villages to collect debts should preferably return home at night to eat in the sukkah, but this is not obligatory.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שומרי העיר הסובבים אותה פטורים בשעות שמירתם וחייבים בשאר היממה. השומר בתוך העיר הולך לאכול בסוכה כשאפשר. בשמירת לילה אין עוזב לשינה, ואם מנמנם מעט עושה זאת במקום המשמר.**
+- **EN** — **Town guards who patrol around it are exempt during their watch and obligated the rest of the day or night. A guard inside town goes to eat in a sukkah where possible. A night guard does not leave the watch to sleep and may nap briefly at the post.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעל חנות בעיר אוכל בסוכה אף שבשאר השנה אוכל בחנות. כשדר מחוץ לעיר, יש מחייבים לבנות בעיר, והמחבר מחייב רק בשהייה מרובה. הנזהר מלשתות בדרך עד שיגיע לסוכה עושה ממידת חסידות.**
+- **EN** — **A shopkeeper living in town eats in a sukkah even if ordinarily eating in the shop. For one living outside town some require building one in town. The author requires this only for a prolonged stay. Avoiding a drink while traveling until reaching a sukkah is pious practice.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שומרי גנות ופרדסים פטורים ביום ובלילה אף לזמן רב, כי מקום קבוע משאיר מקומות אחרים בלא השגחה. שומר ערימת תבואה לזמן רב חייב לבנות במקום שיוכל לשמור מתוכה, אף שאין בידו להביא כל כליו.**
+- **EN** — **Garden and orchard guards are exempt day and night even on a long assignment because a fixed location leaves other places unguarded. One guarding a grain pile for a prolonged period must build a sukkah from which the pile can be watched, even if not all household utensils can be brought.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — עושי יין אצל נכרי פטורים כשחייבים לשמור שלא יגע ביין. באין חובת שמירה, או כשאפשר לשמור מן הסוכה בחצר, חייבים.
+- **EN** — Workers making wine on non-Jewish premises are exempt when they must watch it against contact. They are obligated when guarding is unnecessary or can be done from the sukkah in the courtyard.
