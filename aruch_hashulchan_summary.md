@@ -73967,3 +73967,19 @@
 
 - **HE** — יכול להשלים ב״הרחמן״ שייעשו לנו נסים כבימי מתתיהו, ובתפילה אחר ״יהיו לרצון״. אומר ״על הנסים״ גם במוסף שבת וראש חודש טבת, שיום זה נתחייב בארבע תפילות.
 - **EN** — In Birkat Hamazon add a Harachaman requesting miracles as in Mattityahu's days, and in the Amidah he can add it after “Yihyu leratzon.” Recite Al Hanissim also in Musaf of Shabbat and Rosh Chodesh Tevet, since the day requires four services.
+
+# Orach Chaim — סימן 683
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****גומרים הלל בכל יום חנוכה**. הנס התחדש בפך בכל יום, ומניין הנרות וקרבן הנשיא הנקרא משתנים כסוכות. עוד, שמונת הימים נקבעו כנגד סוכות שלא קיימו אז.**
+- **EN** — ****Recite full Hallel each day of Chanukah**. The oil miracle was renewed daily, and the day's enhanced lamp count and the chieftain's offering read that day vary as the Sukkot offerings do. The eight days also stand in for Sukkot that could not be observed at the time.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחנוכה אין אומרים תחנון, צדקתך צדק, יענך או צידוק הדין**, ובמנחת ערב חנוכה אין תחנון. אין מתענים, ומרבים קצת בסעודה עם שירות ותשבחות כדלעיל.**
+- **EN** — ****On Chanukah omit Tachanun, Tzidkatecha Tzedek, Ya’ancha, and Tzidduk Hadin**. Omit Tachanun also at Minchah on its eve. Do not fast, and add some festivity to meals with songs and praises, as above.**
