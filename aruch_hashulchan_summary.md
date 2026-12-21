@@ -66642,3 +66642,24 @@
 
 - **HE** — **בשבת ראש השנה מנהגנו שלא לומר צדקתך, שיום טוב וראש חודש הוא. לרב עמרם אומרים מפני שהוא יום הדין.**
 - **EN** — **On Shabbos Rosh Hashanah our custom omits Tzidkascha because it is Yom Tov and Rosh Chodesh. Rav Amram says it because this is a day of judgment.**
+
+# Orach Chaim — סימן 599
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ערבית ליל שני כליל ראשון. במוצאי שבת אומרים ותודיענו אף שנזכרת בו ״חגיגת הרגל״.**
+- **EN** — **Maariv on the second night follows the first. When it falls after Shabbos, include Vatodi’einu even though it mentions the pilgrimage festival.**
+
+### טעם הדין / Rationale
+
+- **HE** — זו הזכרת סדר ההבדלות והתיקון הקבוע, כדוגמת ״בין יום השביעי לששת ימי המעשה״ בהבדלת מוצאי יום טוב.
+- **EN** — The text follows the established order of distinctions, as does “between the seventh day and the six weekdays” in Havdalah after Yom Tov.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת כמה גאונים ראש השנה אף נקרא חג, כ״בכסה ליום חגנו״, ונקרא מועד. טעם נוסח ההבדלה שבסעיף א מספיק לעצמו.
+- **EN** — Several Geonim also call Rosh Hashanah a chag, as in “at the concealed time for our festival,” and a mo’ed. The standard Havdalah formula in se’if 1 already explains the practice independently.
