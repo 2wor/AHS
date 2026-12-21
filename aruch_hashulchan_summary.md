@@ -72029,3 +72029,36 @@
 
 - **HE** — נכון להדר בערבה חדשה בכל יום חול המועד. כשמכניסה לאגד לא ימשכנה בחוזק מתחתיו וישיר רוב העלים.
 - **EN** — Preferably use a fresh willow every day of Chol HaMoed. When inserting it in the bundle, avoid pulling it forcefully from below and stripping most of its leaves.
+
+# Orach Chaim — סימן 655
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מין שהביא נכרי מחוץ לתחום מותר ליטלו למצוה**, אף למי שהובא בשבילו (רשב״א וטור). האיסור לו הוא באכילה ובהנאה ולא בטלטול, ומצות לאו ליהנות ניתנו.**
+- **EN** — ****A species brought by a non-Jew from outside the travel boundary may be taken for the mitzvah**, even by its intended recipient (Rashba and Tur). The restriction for him applies to eating and benefit, while handling is permitted and mitzvot were not given for personal enjoyment.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין גוזרים שמא יאמר לו להביא משום מצוה הבאה בעבירה, וגם החשש שיבקש כדי ליהנות אינו שייך כאן.
+- **EN** — The Sages did not impose a precaution lest he request bringing it at the expense of a mitzvah enabled by wrongdoing, and the concern that he might request it for his own enjoyment does not apply.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מין שנתלש ביום טוב מוקצה אף כשנתלש שלא בשבילו**, ואסור לטלטלו וליטלו אפילו ביום הראשון כשאין אחר. חכמים העמידו דבריהם בשב ואל תעשה. נתלש בראשון, מותר ביום טוב שני, שאין חשש שיאמר לנכרי לתלוש לשם הנאה. נתלש בשני עצמו, אסור בטלטול בו.**
+- **EN** — ****A species cut on Yom Tov is muktzeh even if cut for someone else**, and forbidden to handle and take even on day one when none other is available. The Sages upheld their rule by requiring inaction. Something cut on day one is permitted on day two, since there is no concern that he will ask the non-Jew to cut it for personal enjoyment. Something cut on day two itself is forbidden to handle that day.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדיוק הרשב״א אין לשלוח נכרי לכתחילה חוץ לתחום, אבל **המנהג וההוראה להתיר בשעת אונס כשאין אתרוג**, כשבות דשבות לצורך מצוה, כשופר (סימן תקפו). לר״י הלוי אף חוץ לי״ב מיל, ולסוברים שי״ב מיל מן התורה אסור שם.**
+- **EN** — **Rashba implies that one may not send a non-Jew outside the boundary. **The custom and operative ruling permit it when unavoidable and no etrog is available**, as a double rabbinic restriction relaxed for a mitzvah, as with shofar (siman 586). R. Yitzchak Halevi permits even beyond twelve mil, while those who treat that distance as a Torah boundary prohibit it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לשלוח בשבת בשביל יום טוב שאחריה. כשחל ראשון בשבת, יש אוסרים לשלוח מערב שבת בשביל שני מפני שחיובו מדרבנן. ויש מתירים שבות דשבות גם למצוה דרבנן, ונראה שכך המנהג. ישראל שולח לחברו על ידי נכרי כשחברו לא פשע, משום ערבות.
+- **EN** — Do not send on Shabbat for the Yom Tov afterward. When day one falls on Shabbat, some prohibit dispatch before Shabbat for day two because its obligation is rabbinic. Others permit relaxing a double rabbinic restriction even for a rabbinic mitzvah, apparently the custom. A Jew may send via a non-Jew for another Jew who was not at fault, under mutual responsibility.
