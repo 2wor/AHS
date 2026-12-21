@@ -66499,3 +66499,24 @@
 
 - **HE** — סדר בתוך התקיעות ובתוך הברכות מעכב, וצריך לחזור על הסדר הנכון אם הקדים קול או ברכה למקומם.
 - **EN** — The prescribed order within the blasts and within the blessings is essential. Repeat in the correct order if a blast or blessing was placed ahead of its position.
+
+# Orach Chaim — סימן 594
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שלא שמע שופר יכול לשמוע מאחר שכבר יצא וגם לשמוע ממנו הברכה. בתפילה, לרבות מלכיות זכרונות ושופרות, היחיד אינו מוציא יחיד אף כשמתפלל לעצמו. שליח ציבור בעשרה מוציא, בראש השנה ויום הכיפורים ובכל השנה לפי דינם.**
+- **EN** — **A person who has yet to hear shofar can hear it and its blessing from someone who already fulfilled the mitzvah. In prayer, including Malchuyos, Zichronos and Shofaros, an individual does not discharge another even when praying for himself. A prayer leader with ten may discharge others under the applicable rules on the High Holy Days and throughout the year.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — דין ״סופר מברך ובור יוצא״ בברכת המזון וברכת המצוות, ולא בתפילה שנתקנה בלחש, חוץ משליח ציבור.
+- **EN** — The rule that a knowledgeable person may recite a blessing for an unlearned person applies to Birkas Hamazon and mitzvah blessings. The Amidah was instituted as silent prayer with a public leader as the exception.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אומרים שיחיד מוציא את מי שאינו יכול להתפלל בעצמו, ויש לסמוך בשעת הדחק.**
+- **EN** — **Some allow an individual to discharge someone unable to pray independently. This may be relied on in pressing circumstances.**
