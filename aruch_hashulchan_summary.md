@@ -68443,3 +68443,222 @@
 
 - **HE** — המחבר מוסיף שתשרי אחר יום הכיפורים מסמל שהשגחת ה׳ נמשכת אחר תשובה, כבלוחות אחרונות, במשכן ובענני הכבוד אחר העגל.
 - **EN** — The author adds that Sukkos in Tishrei after Yom Kippur symbolizes Hashem’s continuing care after repentance, as with the second tablets, the Mishkan and the Clouds of Glory after the Golden Calf.
+
+# Orach Chaim — סימן 626
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכה צריכה לעמוד תחת אוויר השמים, בסכך תלוש שאינו מקבל טומאה וצילתו מרובה מחמתו. ״בסוכת״ חסר מלמד שלא יהיו שני סככים, כגון סוכה תחת סוכה, אילן או בית.**
+- **EN** — **A sukkah must stand under open sky, with detached sechach that cannot contract impurity and provides more shade than sun. The deficient spelling of basukkos excludes two roofs, such as a sukkah under another sukkah, a tree or a house.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סוכה בתוך בית פסולה בכל עניין. סוכה תחת סוכה בסימן תרכח, ותחת אילן תלויה בפרטים הבאים.
+- **EN** — A sukkah inside a house is invalid in every case. See Siman 628 for a sukkah under another sukkah. The rules for a tree follow here.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ותוספות, אילן שצילתו מרובה פוסל אף סוכה שצילתה מרובה ושקדמה לו. חמת האילן מרובה והסוכה מצד עצמה צילתה מרובה, כשרה. אין די בצל הסוכה לבדה, ישפיל הענפים המחוברים ויערבם בסכך כשר שרבה עליהם.**
+- **EN** — **For Rashi and Tosafos a tree with more shade than sun invalidates even a sukkah with more shade that preceded it. When the tree has more sun than shade and the sukkah itself has more shade, it is valid. If the sukkah alone has insufficient shade, lower the attached branches and combine them with a majority of valid sechach.**
+
+### טעם הדין / Rationale
+
+- **HE** — ענפים העומדים בפני עצמם אינם בטלים לסכך הכשר.
+- **EN** — Branches remaining a separate layer do not become subordinate to valid sechach.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — קודם החג אין כאן איסור לבטל, ואף בחג אין זו תערובת מאכל אסור, וההלכה מתירה סכך שרובו כשר. לר״ן פרוץ כעומד מועיל כשהם נפרדים, אבל תערובת טעונה רוב כי הכשר שאינו ניכר איבד חשיבותו.
+- **EN** — Before the festival there is no prohibition to nullify. Even during it, this is not a food prohibition, and the law permits a roof with a majority of valid sechach. Ran allows equal open and covered space when separate, but requires a majority in a mixture because the valid material loses its independent standing.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — שפודי מתכת לצד סכך כשר באותו מפלס אינם צריכים תערובת ממש. אילן גבוה מעל הסכך הוא שכבה בפני עצמה וצריך להשפילו. הרוב נצרך מכוח העירוב ואינו עיקר סיבת ההיתר.
+- **EN** — Metal spits laid alongside valid sechach at one level do not require literal mixing. A high tree is a separate layer, so the branches must be lowered. A majority is required because they are combined, rather than being the original reason the arrangement is permitted.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ן, ראבי״ה ור״ן, אף כשחמת האילן מרובה וצילת הסוכה מרובה, ענפים כנגד הסכך מבטלים את תועלת צלו. כשרה כשהם כנגד האוויר, או כשנשאר צל מרובה בכשר אף אם מסלקים את הכשר שתחת הענפים. הקדימה אינה משנה.**
+- **EN** — **For Raavan, Raavyah and Ran, even when the tree has more sun and the sukkah more shade, branches directly over valid sechach cancel the benefit of its shade. It is valid if the branches are over gaps, or enough valid shade remains after disregarding the sechach under the branches. Priority in time makes no difference.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א בשתי השיטות מועילה השפלת הענפים ועירובם כך שאינם שכבה נפרדת. גם הנחת פסול על הכשר או להיפך נחשבת עירוב. מגן אברהם מצמצם למקום שיש די צל בלא הענפים, והמחבר חולק.**
+- **EN** — **Rema allows lowering branches and combining them under both views so they no longer stand as a separate layer. Laying invalid material on valid sechach or the reverse also counts as combining. Magen Avraham limits the allowance to sufficient shade without the branches. The author disagrees.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לפי הגאונים ורבינו תם, כשסכך כשר שצילתו מרובה קדם, אין אילן או סדין שנתוסף אחר כך פוסל אף שנותן צל מרובה. אין דעה זו מובאת בטור ושולחן ערוך כאן. בבית, לדעת המחבר, פסול גם אם הסוכה קדמה.**
+- **EN** — **For the Geonim and Rabbeinu Tam, valid sechach with more shade that was placed first is not invalidated by a later tree or sheet even if it provides more shade. Tur and Shulchan Aruch do not cite this view here. The author disqualifies a sukkah inside a house even if the sukkah preceded it.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — הטור אינו מחלק באילן בין קדם ללא קדם, ומחלק בסדין. המחבר מבאר שסדין להגן מהחמה דומה לנוי כשהסכך קדם, או שההיתר בשתי שכבות קרובות, ולא באילן גבוה.
+- **EN** — Tur disregards priority for a tree but considers it for a sheet. The author explains that a later sheet for protection from the sun resembles decoration, or that priority helps only when the layers are close, unlike a high tree.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ולרי״ף לפי המחבר, ״חבטן״ שקצץ הענפים, ואף בלי נענוע בטלים ברוב הכשר. המחוברים אינם בטלים. להכשיר הקצוצים עצמם צריך נענוע משום תעשה ולא מן העשוי. רש״י דוחה פירוש זה.**
+- **EN** — **For Rambam and Rif as read by the author, “chavtan” means cutting the branches, which may be nullified by a majority of valid sechach even without repositioning. Attached branches cannot be nullified. Cut branches require repositioning to become valid sechach in their own right. Rashi rejects this reading.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לבעל המאור ״חבטן״ הסיר העלים וגילה שאינו רוצה לצרפם. אף ששתי דעות אלו לא הובאו בטור ושולחן ערוך, המחבר מצריך לחוש להן.
+- **EN** — For Ba’al Hamaor, “chavtan” means beating the leaves off the branches, showing no intent to count them. Though neither interpretation is cited by Tur or Shulchan Aruch here, the author requires taking both into account.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קצץ ענפים להכשירם לסכך, מגביה כל ענף לבדו ומניחו לשם צל משום תעשה ולא מן העשוי. כשהפסול מחוץ לסכך, כגון בית או אילן מעל סכך כשר, די בהסרתו בלי מעשה בגוף הסכך.**
+- **EN** — **After cutting branches to use as sechach, raise each individually and lay it down for shade, since it must be made valid through an act. Where the disqualification is external, such as a house roof or tree above otherwise valid sechach, removal suffices without altering the sechach itself.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לכן סיכך כשהגג הנפתח סגור, פותח ומכשיר. לכתחילה פותחים קודם הסיכוך, והב״ח מחמיר גם בדיעבד.
+- **EN** — Thus if sechach was laid under a closed retractable roof, opening the roof validates it. Preferably open it before laying the sechach. Bach is stringent even after the fact.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י קני גג שפתוחות ביניהם אפילו פחות משלושה כשרים מעל סכך צל מרובה, כשבקנים חמה מרובה. לדעה השנייה פוסלים אם בלא הסכך שמולם אין די צל.**
+- **EN** — **Rashi allows roof battens over sechach that provides more shade, even when the battens are spaced less than three tefachim apart, provided the battens themselves give more sun than shade. The second view disqualifies if there is insufficient shade after discounting the sechach directly under them.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — המחמירים נמנעים מסוכה מתחת לקני גג אף שהרעפים הוסרו והאוויר שבין הקנים רחב מהם. המחבר מסביר שאפשר ששאר רווחי הסכך יצטרפו, ויחסר צל כשר כשיגרע הסכך שכנגד הקנים.
+- **EN** — The stringent view avoids a sukkah beneath roof battens even after removing tiles, though openings between battens are wider than the battens. The author explains that gaps in the sechach itself may combine, leaving insufficient valid shade when the part under the battens is discounted.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבינו יחיאל זקף מן הסכך קנים עד לקני הגג אחרי הסרת הרעפים, כדי שיהיו שכבה אחת כעירוב. המחבר מדגיש שקני הגג אינם צריכים להישאר ניכרים כשכבה נפרדת.**
+- **EN** — **After the tiles were removed, Rabbeinu Yechiel extended reeds from the sechach up to the roof battens to combine them in one layer. The author understands that the roof battens must no longer appear as an independent layer.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור מתיר בלי עירוב כשהסכך מכסה הכל ועדיין צלו מרובה גם לאחר גריעת מה שמול הקנים. בעל העיטור מתיר מטעם שהסרת הרעפים מכשירה את הקנים עצמם, כדין המפקפק בתקרה או נוטל מבינתיים.**
+- **EN** — **Tur permits without combining if the sechach covers the whole area and provides more shade even after excluding the part under the battens. Ba’al Ha’itur allows because removing tiles validates the battens themselves, comparing it to loosening a roof or removing its alternate boards.**
+
+### טעם הדין / Rationale
+
+- **HE** — החולקים מצריכים פקפוק בכל חלק, או מכשירים רק במקום הקורה שניטלה.
+- **EN** — Those who disagree require loosening each piece or validate only the place of a board actually removed.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מכשיר תחת קני הגג אחר הסרת רעפים. המחבר מפרש כטור, בתנאי שנשאר צל כשר מרובה בלי מה שתחת הקנים, ואינו מכשיר את הקנים עצמם אף לאחר הסרת רעפים. המגן אברהם פירש כהעיטור.**
+- **EN** — **Shulchan Aruch permits building beneath battens after removing the tiles. The author follows Tur’s condition that sufficient valid shade remain after excluding what is below the battens, and does not validate the battens themselves. Magen Avraham reads the ruling like Ba’al Ha’itur.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין אומרים לבוד להחמיר בקנים הקרובים משלושה. המחבר דוחה שהקנים הדקים עצמם נחשבים סכך שני.
+- **EN** — Do not use lavud to disqualify battens closer than three tefachim. The author rejects treating the narrow battens themselves as a second roof.
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — בסוגיה אילן שצילתו מרובה דומה לבית, ואילן שחמתו מרובה אפשר להכשיר ב״חבטן״. לרש״י, תוספות, רא״ש וטור זו השפלה ועירוב, לרמב״ם קציצה, ולמאור ורשב״א חביטת העלים. המחבר דוחה ייחוס שיטת המאור לרמב״ם.
+- **EN** — The Talmud treats a heavily shading tree like a house, but a tree with more sun than shade can be accommodated by “chavtan.” Rashi, Tosafos, Rosh and Tur read it as lowering and mixing, Rambam as cutting, and Ba’al Hamaor and Rashba as beating off the leaves. The author rejects attributing Ba’al Hamaor’s reading to Rambam.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדלה גפן או דלעת וסיכך, פסול במחובר. ברוב סכך כשר מועיל ״חבטן״ לפי הפירושים הקודמים. לרמב״ם הרישא בקציצה בלי נענוע, ו״או שקצצן״ שבסיפא בקציצה ונענוע המכשירים את הענפים עצמם.**
+- **EN** — **A trained vine or gourd remains invalid while attached. If valid sechach is the majority, “chavtan” helps according to the preceding interpretations. For Rambam the first case means cutting without repositioning. The closing “or if he cut them” means cutting and repositioning so the branches themselves qualify.**
+
+## סעיף 18 / Se’if 18
+
+### טעם הדין / Rationale
+
+- **HE** — רבינו תם לומד מסדר ״הדלה… וסיכך״ שהפסול כשגפן קדמה, ואם הסכך קדם אין הענפים פוסלים סכך שכבר צלו מרובה. רשב״א ור״ן דוחים והטור והשולחן ערוך אינם מחלקים בין סדרי הקדימה.
+- **EN** — Rabbeinu Tam infers from “he trained the vine and laid sechach” that the vine invalidates when it came first. If valid sechach producing more shade was laid first, the branches do not invalidate it. Rashba and Ran reject this. Tur and Shulchan Aruch make no distinction by priority.
+
+## סעיף 19 / Se’if 19
+
+### טעם הדין / Rationale
+
+- **HE** — בסוגיה נצרך דין תחת האילן ללמד ש״חבטן״ מועיל לכתחילה, ממשנת הדלה לבדה היה משמע בדיעבד. המחבר סבור שאין בכך לבדו להסביר את כפילות המשניות.
+- **EN** — The Gemara needs the case beneath a tree to teach that “chavtan” may be done from the outset. From the trained-vine case alone one might allow it only after the fact. The author finds that insufficient to explain why both mishnayos were needed.
+
+## סעיף 20 / Se’if 20
+
+### טעם הדין / Rationale
+
+- **HE** — לרשב״א ור״ן ״הדלה… וסיכך״ מתפרש הדלה על סכך קיים או סיכך על גפן קיימת. כך המשנה השנייה מלמדת שאין הבדל בסדר הקדימה כדברי רוב הפוסקים.
+- **EN** — Rashba and Ran read the Mishnah as training the vine above existing sechach or laying sechach above an existing vine. The second Mishnah thus teaches that priority does not matter, as most authorities hold.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם סוכה תחת אילן כבתוך הבית. עלים וענפים שקצצם לאחר הסיכוך כשרים עם רוב סכך שהיה כשר מתחילתו, ובלי רוב מנענע אותם. עירב כשר ופסול ממש וסיכך, פסול אף ברוב כשר. זה לצד זה כשר לפי השיעורים, כשאין רוחב שלושה טפחים פסול במקום אחד בגדר המתואר.**
+- **EN** — **For Rambam a sukkah beneath a tree is like one inside a house. Leaves and branches cut after roofing may remain when originally valid sechach predominates. Otherwise reposition them. Laying a true mixture of valid and invalid materials is invalid even with a valid majority. Separate side-by-side material may qualify under the applicable dimensions, with no three-tefach width of invalid material in one place in the case described.**
+
+## סעיף 22 / Se’if 22
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש שלרמב״ם תחת אילן מחובר פסולה אף כשחמתו מרובה וצילת הסוכה מרובה. קציצה ונענוע מכשירים ענפים עצמם, וקציצה בלי נענוע מועילה כשיש רוב כשר כי חסר רק מעשה. בדין פרוץ כעומד צריך שהכשר והפסול יהיו נפרדים, בדומה למחיצות.
+- **EN** — The author reads Rambam as invalidating below an attached tree even when the tree has more sun and the sukkah more shade. Cutting and repositioning validate the branches themselves. Cutting alone suffices with a valid majority because only a fresh act is missing. The equal open and covered rule requires the materials to remain distinct, as with partitions.
+
+## סעיף 23 / Se’if 23
+
+### טעם הדין / Rationale
+
+- **HE** — תערובת סכך שונה מביטול איסורים: לרמב״ם עירוב ממש פוסל, ולמפרשי חבטה בהשפלה עירוב מצריך רוב כשבלא עירוב די בפרוץ כעומד. כשר מעל פסול או פסול מעל כשר שווים בעיקר הדין, כרמ״א.
+- **EN** — Mixed sechach differs from ordinary nullification. Rambam disqualifies a true mixture, while those who read “chavtan” as lowering require a majority in a mixture where separate materials can qualify with equal open and covered areas. In principle either the valid or invalid material can lie on top, as Rema rules.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א מותר לעשות סוכה בגג נפתח, לסגרו מפני גשם ולפותחו, אפילו ביום טוב בצירים, שאין בניין וסתירה בפתח זה ולא תעשה ולא מן העשוי. כשהוא סגור אין יושבים מתחתיו.**
+- **EN** — **Rema allows a sukkah under a retractable roof and permits closing it for rain and reopening it, even on Yom Tov when hinged. Working this opening is not construction or demolition, and reopening does not invalidate the making of the sukkah. Do not sit beneath it when closed.**
+
+### טעם הדין / Rationale
+
+- **HE** — גג סגור עושה את הסוכה כבתוך בית אף אם הכשר קדם, וגם לשיטת רבינו תם.
+- **EN** — A closed roof puts the sukkah inside a house even if valid sechach came first, including under Rabbeinu Tam’s approach.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים לסכך כשהגג פתוח ואין לשנות. לרמ״א פתיחת גג כשרה גם כשסיכך בסגור, שהפסול חיצוני. יש מחמירים שפתיחה אינה מעשה גמור כהסרת הגג. אם סיכך בסגור, יפתח ויגביה ויניח מחדש את כל הסכך.**
+- **EN** — **The custom is to lay sechach with the roof open. Rema validates opening the roof even when sechach was laid with it closed because the disqualification was external. Some distinguish opening from physically removing the roof. If one laid it while closed, open and then lift and replace all the sechach.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מצריכים להעמיד כנף גג פתוחה מן הצד ולא באמצע, כנסר ארבעה שהפכוהו על צדו. המחבר דוחה והמנהג להקל, שכאן מעמידו כדי לבטל תקרה, ולא לסכך בו.**
+- **EN** — **Some require positioning the opened roof panel at the side rather than over the interior, comparing it with a four-tefach board turned on edge. The author rejects this and reports a lenient custom because raising the panel removes the ceiling rather than using it as sechach.**
