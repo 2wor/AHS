@@ -112,3 +112,9 @@ Compared verse order with passage order and the earlier requirement to reread a 
 7 reviewed. 6 revised. Hebrew 246 → 325 words against 955 source words. English 340 → 430.
 
 Compared interruption length, voluntary delay, legally compelled delay and the special Amidah case. Checked how those rules govern waiting during piyyutim. Reconciled communal Shema with the separate practices for responding during Pesukei DeZimrah, during the blessings, and at Aleinu.
+
+## Siman 66
+
+18 reviewed. 17 revised. Hebrew 736 → 969 words against 2750 source words. English 1062 → 1397.
+
+Reviewed the initial greeting categories against revised historical practice and the permission to answer urgent questions between sections. Checked the difference between joining required sanctifications, ordinary amen and the disputed exceptional amens. Verified interruption points for tallit and tefillin, aliyah and resuming after Emet. Distinguished the several opinions before Ga’al Yisrael from those after it, and preserved outstanding questions about prayers and blessings. The discussion in 59:7 resolves the internal reference in 66:17.
