@@ -68165,3 +68165,55 @@
 
 - **HE** — **נכון לקצר בפיוטים כדי להתפלל מוסף לפני שבע שעות, שלא יצטרכו להקדים מנחה. הרא״ש היה מתפלל מוסף ביחידות כשהציבור האריך. בדיעבד המחבר מקל, בפרט לדעה שהקדמת מנחה משום אכילה שאינה שייכת ביום הכיפורים.**
 - **EN** — **Preferably shorten piyyutim so Musaf is prayed before the end of seven hours, avoiding a requirement to precede it with Minchah. Rosh prayed Musaf alone if the congregation took too long. The author is lenient after the fact, especially according to the view that Minchah’s priority relates to eating, which does not apply here.**
+
+# Orach Chaim — סימן 621
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום הכיפורים שישה קרואים, בין חמישה ביום טוב לשבעה בשבת, כנגד חומר מלאכה בכרת לעומת סקילה בשבת.**
+- **EN** — **Yom Kippur has six aliyos, between five on Yom Tov and seven on Shabbos, reflecting the severity of work punishable by kares, compared with stoning on Shabbos.**
+
+### טעם הדין / Rationale
+
+- **HE** — נרמזו גם בשישה העומדים מכל צד לעזרא בקריאתו בשעת תשובת ישראל.
+- **EN** — The six also recall the six people standing at each side of Ezra when he read to Israel during its repentance.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת שבעה ואפשר להוסיף, ויש חולקים. קוראים אחרי מות על העבודה ומיתת בני אהרן, שמיתת צדיקים מכפרת. ראוי להצטער על מיתתם ולהוריד דמעות.**
+- **EN** — **On Shabbos call seven, and additions are allowed according to the main view. Read Acharei Mos about the service and the death of Aharon’s sons, since the death of the righteous atones. It is proper to grieve and shed tears over their deaths.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מפטיר ובעשור בפינחס, והפטרה ״ואמר סולו״ עד ״כי פי ה׳ דיבר״ בישעיה. מנהגנו לחתום ״מלך מוחל וסולח״ כתפילה, ויש אומרים ״מלך על כל הארץ״.
+- **EN** — The maftir reads Uve’asor in Pinchas, and the haftarah runs from “Ve’amar Solu” to “Ki Pi Hashem Diber” in Yeshayahu. Our conclusion is “Melech Mochel Vesole’ach,” as in the prayer. Some say “Melech Al Kol Ha’aretz.”
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלים אחר קריאת התורה ולפני מוסף. מנהג למול אחר אשרי והחזרת הספר, ואם מלים קודם החזרה אומרים אשרי אחר המילה לקדיש. אם המילה בחוץ מחזירים הספר תחילה.**
+- **EN** — **Perform circumcision after Torah reading and before Musaf. The custom is after Ashrei and after returning the Torah scroll. If circumcision precedes returning it, say Ashrei afterward for Kaddish. When the circumcision is outside, return the scroll first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מברכים בלי כוס. יש מברכים על כוס ונותנים לתינוק, כי זו ברכה מזדמנת. יש מחמירים שיתנו מעט לנימול בלבד, ואצל המחבר נראה שנהגו לתת לתינוק אחר.
+- **EN** — Some bless without a cup. Some bless over a cup and give it to a child because the occasion is infrequent. Others give only a little to the infant being circumcised. The author believes his community gave it to another child.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוסף שליח הציבור אומר סדר העבודה. נופלים ב״והכהנים״ ובעלינו, וכן בעלינו של ראש השנה. אין לשליח הציבור לעקור ממקומו, ולרמ״א מוחים. מנהג שהשליח נופל בעבודה בלי עקירה בעזרת אחרים, ובעלינו אין ראוי לו ליפול.**
+- **EN** — **In Musaf the leader reads the Avodah. The congregation prostrates at “Vehakohanim” and Aleinu, as at Aleinu on Rosh Hashanah. The leader must not leave his place, and Rema requires objecting if he does. Our custom lets the leader prostrate during Avodah without moving from his place, with assistance. He should refrain at Aleinu.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נודרים לצדקה ומזכירים נשמות המתים שגם הם בכלל כפרת היום. נושאים כפיים במוסף. סדר וידוי ״חטאתי עויתי פשעתי״. בעבודה תחילה ״אנא השם״ ואחר כך ״אנא בשם״. ב״לפני ה׳ תטהרו״ קורא בכינוי הרגיל.**
+- **EN** — **Pledge charity for the dead and remember their souls because they too receive the day’s atonement. The kohanim bless at Musaf. The order of confession is “chatasi, avisi, pashati.” In the Avodah say “Ana Hashem” and then “Ana Vashem.” In “Before Hashem you shall be purified,” read the divine name in the usual way.**
