@@ -66562,3 +66562,62 @@
 
 - **HE** — המחבר מניח לעיון את האיסור לטלטל כשאינו צריך לתקוע עוד, ובפרט מיום ראשון לשני.
 - **EN** — The author questions whether the shofar becomes muktzeh when no further blowing is needed, including the treatment of the first day in relation to the second.
+
+# Orach Chaim — סימן 597
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב האי, רב נחשון והטור אסור להתענות בראש השנה. ״מקרא קדש״ מכבדים במאכל, משתה וכסות נקייה. עזרא ונחמיה אמרו ״לכו אכלו משמנים ושתו ממתקים״, ובירושלמי ישראל אוכלים, שותים ושמחים מתוך ביטחון בדין.**
+- **EN** — **Rav Hai, Rav Nachshon and Tur forbid fasting on Rosh Hashanah. Honor its sacred convocation with food, drink and clean clothing. Ezra and Nechemiah said to eat rich foods and drink sweet beverages, and the Yerushalmi depicts Israel eating, drinking and rejoicing with confidence in judgment.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכלים, שותים ושמחים בראש השנה, ואין מתענים בו או בשבת שובה. אין להרבות לשובע ולקלות ראש, אלא ביראת ה׳. יש לובשים לבנים, ומנהגנו כך רק ביום הכיפורים. אוכלים כביום טוב ומאריכים בתפילה עד אחר חצות.**
+- **EN** — **Eat, drink and rejoice on Rosh Hashanah. Do not fast then or on Shabbos Shuvah. Avoid eating to excess and frivolity, and maintain reverence for Hashem. Some wear white, while our custom reserves this for Yom Kippur. We eat as on Yom Tov and extend prayers until after midday.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהרש״ל נמנע ממאכל חביב כדי למעט תאוותו. יש נמנעים משינה ביום ראשון, והאריז״ל לא חשש לאחר חצות והתקיעות.
+- **EN** — Maharshal abstained from a favorite food to curb appetite. Some avoid sleep on the first day, while the Ari was unconcerned after midday and the blasts.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מתירים תענית בראש השנה ויש מחשיבים מצוה. אין הלכה כן, אבל מי שנשבע או נדר להתענות צריך התרה בגלל הדעות המקילות, כדברי הרמ״א.**
+- **EN** — **Some permit fasting on Rosh Hashanah and some consider it a mitzvah. The ruling follows the prohibition, but one who swore or vowed to fast needs annulment because of the permissive opinions, as Rema rules.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תענית חלום מתענים בראש השנה. לשולחן ערוך פעם אחת ביום ראשון מחייבת שני ימים בשנים הבאות, וביום שני רק שני. אין צריך תענית נוספת לכפר על זה, כי יש מתירים צום בראש השנה.**
+- **EN** — **A bad-dream fast is observed on Rosh Hashanah. For Shulchan Aruch, a single such fast on the first day commits one to both days in future years, and on the second day to the second alone. No further atonement fast is needed because some allow fasting on Rosh Hashanah.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש מקומות שחששו לשנות הרגל כזה ממה שהראו מן השמים, והראשון עיקר וחמור מן השני.
+- **EN** — Some communities considered changing that practice inauspicious after such an indication from Heaven. The first day is primary and stricter than the second.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מי שאינו חושש אינו צריך להמשיך כל ימיו. המתענה אינו אומר עננו ואינו מקדש ביום לאחר, שכולו ברכת הגפן. אסור לצום בלילה, ותענית חלום ביום בלבד. בספק אם החלום מחייב, או במי שאינו חושש לחלומות, לא יתענה.**
+- **EN** — **One unconcerned about changing the practice need not continue for life. Someone fasting omits Aneinu and does not make daytime Kiddush for another because it consists solely of the blessing over wine. Fasting at night is forbidden, and a bad-dream fast is by day alone. Do not fast if unsure whether the dream warrants it or if generally unconcerned about dreams.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ללבוש לא יאפה ויבשל אלא יעסוק בתורה ובתפילה לקיים כולו לה׳. יש מחשיבים את הצום עצמו כולו לה׳, ואם ביטול הגזירה עונג לו יש בו גם חציו לכם.
+- **EN** — Levush directs the person to forgo baking and cooking and devote the day to Torah and prayer. Some count the fast itself as devotion to Hashem, and if averting the decree gives the person satisfaction, it also counts toward personal enjoyment.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוסרים למתענה בראש השנה לאכול בברית מילה, שהרי אף יום טוב אינו מפסיקו, והמחבר מקבל הטעם. כל שכן בתענית חלום שאינה נדחית מפני סעודת מצוה גם בשאר השנה.**
+- **EN** — **Some disallow a bris meal for one fasting on Rosh Hashanah because even Yom Tov itself does not interrupt the fast. The author accepts the reasoning. All the more so for a bad-dream fast, which is not overridden by a mitzvah meal even during the year.**
