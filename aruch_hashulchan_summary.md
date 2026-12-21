@@ -73345,3 +73345,179 @@
 
 - **HE** — יהדר בפתילות נאות שאינן ארוכות, בנרות שעוה ארוכים ובפמוט נאה.
 - **EN** — Use fine wicks that are not long, long wax candles, and a fine lampstand for enhancement.
+
+# Orach Chaim — סימן 673
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מצוה מן המובחר בשמן זית**, שנמשך יפה לפתילה ואורו צלול, ובו נעשה הנס. באין שמן זית, בשמנים שאורם נקי. נוהגים בנרות שעוה ויש בנרות חלב מוקשה שאורם זך יותר. בבית יהדר בשמן זית, ובדרך כשקשה לשאת פמוט ושמן ידליק בשעוה או בחלב מוקשה.**
+- **EN** — ****Olive oil is the preferred fuel** because it draws well into the wick, burns clearly, and was used in the miracle. If unavailable, use clear-burning oils. Some use wax candles, and others use hardened tallow candles with a clearer light. At home prefer olive oil, and on a journey when carrying a lamp and oil is impractical, use wax or hardened tallow.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שמנים שאינם נמשכים יפה ופתילות המסכסכות, הפסולים לנר שבת, כשרים לנר חנוכה אף בערב שבת**. אין חשש שיטה, שאסור להשתמש לאורו, או שידליק משכבה, שכבתה אין זקוק לה.**
+- **EN** — ****Oils that draw poorly and wicks that sputter, disqualified for Shabbat lamps, are valid for Chanukah lights even on Friday**. One will not tilt the lamp because its light is forbidden for use, or relight it if it goes out because relighting is not required.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשבת לא יתן מהם יותר משיעור המצוה, שאחריו מותר ליהנות ויבוא להטות. לשמש בשבת אסורים, שהרי משתמש לאורו.
+- **EN** — On Friday do not use more of such fuel than the required duration, because after that one may use the light and might tilt it. These materials are disallowed for the Shabbat shamash, since its light is used.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ההיתר בחנוכה הוא בדבר שאורו גרוע, ולא בדבר שריחו רע**, שיניחנו ויצא ויפסיד ראייה ופרסום הנס. גם בדבר שריחו נודף יש חשש שיסתפק מהשמן שלא כדין, ולכל הפחות אסור בשבת.**
+- **EN** — ****The Chanukah allowance applies to a poor flame, but not to a foul-smelling fuel**, since a person might leave and lose the benefit of seeing the miracle publicized. Strongly scented fuel also raises a concern that one may take some unlawfully, and at least on Shabbat it is forbidden.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מותר להדליק בעששית**, שראייה דרך הזכוכית נקראת ראייה, כראיה מדין ערוה בעששית (סימן עה).**
+- **EN** — ****One may light in a glass lamp**, since seeing through glass counts as seeing, as in the ban on reading Shema facing exposed nakedness visible through glass (siman 75).**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המחבר מתיר שמן של ערלה או חמאה שנתבשלה עם שומן בשר להדלקת חנוכה**, שאסור להשתמש לאורם ומצות לאו ליהנות ניתנו.**
+- **EN** — ****The author permits orlah oil or butter cooked with meat fat for Chanukah lighting**. One may not use the light, and mitzvot were not given for personal enjoyment.**
+
+### טעם הדין / Rationale
+
+- **HE** — יש פוסלים משום כתותי מיכתת שיעוריה בדבר העומד לשריפה או לקבורה. לתוספות נאמר הדין רק בדבר שצריך גוש אחד, ולא בדבר שנעשה מכמה חלקים כלחי, וכל שכן לא בשמן.
+- **EN** — Some invalidate such fuel because something destined to be burned or buried is deemed to lack its required size. Tosafot limits that principle to an object that must be one solid piece. It does not apply to an item that may be joined, such as a lechi, and certainly not to oil.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****התחיל לברך על שעוה ובא שמן זית, גומר על השעוה**, אף שאמר רק ״ברוך אתה״, שלא לבזות נרות שנתייחדו בהתחלת הברכה. לפני הברכה מחליף לשמן, שאף הדבקה לכותל הזמנה בלבד, שלא כדעה המחמירה.**
+- **EN** — ****If he started the blessing over wax candles when olive oil arrived, he continues with wax**, even if he has only said “Baruch atah,” to avoid treating the designated lights disrespectfully. Before the blessing he switches to oil. Even fixing the candles to a wall is mere preparation, despite the stringent view.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא ידליק חצי בשעוה וחצי בשמן באותו לילה, שנראה כשני עניינים. נר שעוה יחיד אינו אבוקה, ורק דבוקים או קלועים יחד נעשים כך.
+- **EN** — Do not light part in wax and part in oil on one night, as they look like two separate sets. A single wax candle is not a torch. That issue arises with multiple candles stuck or twisted together.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אסור להשתמש לאור נר חנוכה, גם נרות ההידור**, משום ביזוי מצוה. אף שימוש קל כמניית מעות אסור. יש מתירים קל מרחוק, והמנהג לאסור אף אכילה מרחוק לאורן. בשמש מותר כפי שיתבאר.**
+- **EN** — ****Do not use the light of Chanukah lamps, including the additional lamps**, because that demeans the mitzvah. Even a light use such as counting money is prohibited. Some allow light use from a distance, but custom forbids even eating at a distance by their light. A shamash allows use as explained below.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ישיבה בבית והליכה כשנהנה בדרך ממילא מן האור מותרות, בלי שימוש מכוון בו.
+- **EN** — Sitting or walking in the room and incidentally benefiting from the light is permitted, without deliberate use.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיטור מתיר תשמיש מצוה כלימוד, שזה כבוד ולא ביזוי. יש מגביל לעת עראי, והמחבר מפקפק בפירוש זה. **רוב הפוסקים והמנהג אוסרים גם תשמיש קדושה**, שכל שימוש ממעט את היכר נר חנוכה.**
+- **EN** — **Ittur allows mitzvah use such as Torah study, which honors it. Some limit that to occasional use, and the author questions this interpretation. **Most authorities and prevailing practice forbid even sacred use**, since using the lights obscures their distinctive role.**
+
+### טעם הדין / Rationale
+
+- **HE** — למתיר אין לחשוש שילמד ביחיד ויטה בשבת, שלימוד לאור הנר כבר אסור ביחיד ומותר בשניים המזכירים זה לזה.
+- **EN** — Under the permissive view there is no added concern that someone will study alone on Shabbat and tilt the lamp, since reading by lamplight is already forbidden alone and allowed with a second person to remind him.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוסיפים נר חול לשימוש ואינו ממניין החנוכה**. לטור השמש הוא המדליק ולא שם הנר הנוסף. לבית יוסף ירחיקו מעט כדי שלא יטעה במניין הימים.**
+- **EN** — ****Add an ordinary light for use, outside the Chanukah count**. In Tur's usage the shamash is the taper used to light the others, distinct from this extra light. Beit Yosef places the extra light apart so it will not obscure the day count.**
+
+### טעם הדין / Rationale
+
+- **HE** — מדברי הטור ורבנו יחיאל משמע שבמקום שנהגו אפשר בשורה אחת, ויברר את האחרון שלא להפסיק באמצע. כשמנהג התוספת ידוע, מונים בלא הנר העודף.
+- **EN** — Tur and Rabbeinu Yechiel imply that where customary it may stand in the same row, and the last one should be designated to keep the Chanukah lights contiguous. If the addition is customary, observers know to exclude the extra light.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמ״א מניחים את השמש המדליק סמוך לנרות ואינו צריך נר נוסף**. עושהו ארוך או גבוה מן האחרים, שיהא ניכר שאינו ממניינם וישתמש לאורו.**
+- **EN** — ****Rema places the lighting taper beside the Chanukah lights, without another extra light**. Make it longer or higher than the others to distinguish it from their count and permit use by its light.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור מכיר שמש ואף על פי כן מצריך נר נוסף, והמחבר מברר טעמו בסעיף הבא.
+- **EN** — Tur acknowledges a lighting taper and still calls for a separate light. The author explains his reason in the next se’if.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — לר״ן חידוש רבא להצריך נר אחר הוא בשעת סכנה כשמדליק על שולחנו ומשתמש שם. לטור **נר רחוק לא יועיל לשימוש אצל נרות חנוכה, וצריך אור חול בסדר הנרות עצמו**. לפוסקים המעמידים נר אחר בפני עצמו זו דעה נפרדת הקרובה למנהג הרמ״א, ולא פירוש בטור.
+- **EN** — Ran applies Rava's requirement of an extra light to dangerous times when the Chanukah light is set on the table where a person works. For Tur **a distant light does not permit use beside the Chanukah lights, and ordinary light must be available in the row itself**. Authorities who place an extra light apart hold a separate view, closer to Rema's custom, rather than interpreting Tur.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****השמש הסמוך לנרות, כשהוא ארוך או גבוה מהם, מקיים שני הצדדים**. נמצא אצל הנרות כדעת הטור, ונבדל מן המניין כדעת המצריכים נר בפני עצמו.**
+- **EN** — ****A shamash placed beside the lights but longer or higher than them accommodates both views**. Its proximity follows Tur, and its distinction from the count follows authorities who require a separate light.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשיש שמש במקום ההדלקה מותר להשתמש לאורו**, אף שנרות חנוכה מוסיפים אור, שניכר שהודלקו למצוה ואין בכך ביזוי. יש אוסרים מחשש שהרואה יאמר שהכל לצורכו, והמחבר מסביר ששייך בעיקר במדליק על שולחנו שלא במקומו.**
+- **EN** — ****When there is a shamash at the lighting place, one may use its light**, even though the Chanukah lamps add brightness. Their mitzvah purpose is evident, so they are not demeaned. Some prohibit use because an observer may infer that all were lit for personal use. The author explains that this concern mainly applies to lighting on one's table rather than at the designated lighting place.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מגן אברהם מצריך שמש לכל מדליק, ואין המנהג כן, ומהרש״ל חולק.
+- **EN** — Magen Avraham requires a shamash for each lighter. Custom does not follow this, and Maharshal disagrees.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמ״א נר חנוכה שנדלק וכבה בעודו אסור, שנתערב בנרות חול, אינו בטל אפילו באלף**, שדרכו במניין משום חשיבות המצוה. נר שרק הזמינוהו ולא הודלק מותר, שהזמנה אינה כלום.**
+- **EN** — ****According to Rema a Chanukah candle that was lit and went out while still forbidden, and became mixed with ordinary candles, is not nullified even among a thousand**, since mitzvah candles are counted individually. One set aside but never lit is permitted since preparation alone does not forbid it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מדליק מן התערובת יותר ממניין נרות האיסור כדי שיהא ודאי בו נר היתר. נתערב אחד מדליק שניים, נתערבו שניים מדליק שלושה, ומותר להשתמש לאורם כמו כשיש שמש.
+- **EN** — Light more candles from the mixture than the number prohibited, so one permitted candle must be present. For one mixed in, light two; for two mixed in, light three. Their light can be used as when a shamash is present.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****יש לסמוך על המקילים לבטל נר אחד בשניים כדין יבש ביבש**, שמשכבה או משנתערב איבד חשיבותו ואינו דבר שבמניין (ט״ז ומהרש״ל). איסור דבר שבמניין מדרבנן בלבד.**
+- **EN** — ****One may follow the lenient view that one forbidden candle is nullified among two permitted ones under the rule for dry mixtures**. Once extinguished or mixed it loses its importance and is no longer counted individually (Taz and Maharshal). The strict rule for counted items is rabbinic.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין כאן קבוע מן התורה שהאיסור אינו ניכר לעצמו, וקבוע מדרבנן תלוי בחשיבות דבר שבמניין שאינה כאן.
+- **EN** — The Torah rule for an identifiable fixed source is inapplicable because the forbidden candle cannot be identified. The rabbinic counterpart depends on special significance as an individually counted object, which is absent here.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כבתה אחר הדלקה כדין, אין זקוק לה**, אף בערב שבת קודם קבלת שבת, ואף כשכיבה בשוגג כשבא לתקנה. יש מחייבים לחזור ולהדליק בערב שבת בלי ברכה. ראוי להדר ולחזור ולהדליק בלי ברכה גם בחול.**
+- **EN** — ****If a properly lit lamp goes out, relighting is not required**, even on Friday before accepting Shabbat or if he inadvertently extinguishes it while fixing it. Some require relighting on Friday without a blessing. Preferably relight without a blessing on a weekday too as an enhancement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **לא נתן שמן כשיעור, או שהניחה במקום שוודאי הרוח תכבה, חוזר ומדליק בברכה**, שההדלקה הראשונה פסולה. כשאין ודאות שהרוח תכבה, יש אומרים שיחזור וידליק בלא ברכה.
+- **EN** — **If the oil was insufficient or he placed the lamp where wind was certain to extinguish it, relight with a blessing**, since the initial lighting was invalid. Where the wind was not certain to extinguish it, some require relighting but omit the blessing.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נר חרס לא מצופה שהשתמש בו נעשה מאוס**, ונוטל חדש בכל לילה, או מסיק את הישן באור כשאין אחר. מתכת, זכוכית וחרס מצופה אינם צריכים חידוש. פתילה ישנה אפשר להשתמש עד שכָּלָה, וחריכתה מסייעת להדלקה.**
+- **EN** — ****An uncoated clay lamp becomes unattractive after use**. Use a new one each night or fire the old one if no replacement is available. Metal, glass, and coated clay lamps need no renewal. Continue to use an old wick until consumed, and its singed tip may make it easier to light.**
