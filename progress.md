@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 638
+- **Target:** Orach Chaim, Siman 639
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–637 passed editorial and structural review, totaling 7555 se’ifim.
+- **Review status:** Simanim 1–638 passed editorial and structural review, totaling 7567 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 638 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 639 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1415,3 +1415,5 @@ Siman 635 is complete. All 5 se’ifim passed Hebrew source, bilingual, and stru
 Siman 636 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked old shelters, renewal, festival intent and the potter’s two structures. Next is Orach Chaim 637:1.
 
 Siman 637 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked festival construction, borrowed and communal use, ownership and restitution cases, and authority to consent. Next is Orach Chaim 638:1.
+
+Siman 638 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Checked sanctity and designation, additional materials and collapse, eighth-day status, and condition wording and ornament use. Next is Orach Chaim 639:1.

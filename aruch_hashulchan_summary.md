@@ -69880,3 +69880,104 @@
 
 - **HE** — רשות האשה מועילה לסוכת בעלה או לחצרו. רשות בני הבית לא, ואפשר בשעת הדחק. אין לקצוץ סכך בלי היתר, ויקנה ממי שכבר קצץ כשבאה לידו בהיתר כדין.
 - **EN** — The wife’s permission suffices for her husband’s sukkah or courtyard. Other household members’ permission normally does not, though it may in pressing circumstances. Do not cut sechach without permission. Buy it already cut where the purchase lawfully changes ownership.
+
+# Orach Chaim — סימן 638
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חל שם שמים על הסוכה כל שבעה, כקרבן חגיגה הנרמז ב״חג הסוכות… לה׳״. אסור ליהנות מחומריה, אפילו ליטול קיסם לחצוץ שיניים.**
+- **EN** — **Hashem’s name rests on the sukkah throughout the seven days, by analogy with the festival offering alluded to by “the Festival of Sukkos for Hashem.” Do not derive benefit from its materials, even taking a splinter as a toothpick.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, תוספות ורוב הפוסקים, וכן פסק השולחן ערוך, איסור קדושה זה חל מן התורה על הסכך והדפנות הצריכות להכשר. לרא״ש איסור זה בסכך בלבד.**
+- **EN** — **For Rambam, Tosafos, most authorities and Shulchan Aruch, this Torah prohibition covers both sechach and the walls required for validity. Rosh limits it to the sechach.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעודה עומדת, החומר הנדרש להכשר אסור מן התורה, והעודף אסור מדרבנן משום מוקצה לדעת רבינו תם. נפלה, האיסור שנשאר מדרבנן.**
+- **EN** — **While the sukkah stands, the material required for validity is Torah-prohibited. Rabbeinu Tam treats the excess as rabbinically prohibited as muktzeh. After collapse the remaining prohibition is rabbinic.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באיסור תורה אין מועיל תנאי ויש למנוע נטילה אף מקטן או נכרי. במוקצה דרבנן אפשר לפעמים להתנות, ואין צריך למנוע מהם נטילה. חולה שאין בו סכנה, כבוד הבריות וטלטול מן הצד יכולים להתיר מוקצה כדיניו, ולא קדושה מן התורה.
+- **EN** — A condition cannot remove the Torah prohibition, and even a child or non-Jew must be prevented from taking the materials. A condition can sometimes address rabbinic muktzeh, and one need not prevent them from taking it. Non-dangerous illness, human dignity and indirect handling can permit muktzeh under their respective rules, but do not permit Torah sanctity.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איסור מוקצה נמשך ביום השמיני, שהיתה מוקצה בבין השמשות. כלל זה במוקצה מצוה או מחמת איסור כגון נר, ולא בסתם מוקצה כביצה שנולדה ביום ראשון של יום טוב.**
+- **EN** — **The material remains muktzeh on the eighth day because it was muktzeh at twilight. This applies to designation for a mitzvah or a prohibition, as with a lamp, rather than ordinary muktzeh such as an egg laid on the first day of Yom Tov.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דופן שהוסיף אחר שכבר הושלם שיעור הדפנות לא נתקדשה, ומותרת בחול המועד או בטלטול כשנפלה, אבל ביום טוב אין לסתור. בנה ארבע דפנות יחד, כולן אסורות אף בנפילה. לדעת המחבר תוספת לסכך מצטרפת לקדושתו אף לאחר שהושלם השיעור.**
+- **EN** — **A wall added after completing the required walls was never sanctified and may be used on Chol Hamoed or moved if it fell. On Yom Tov dismantling is prohibited. If all four walls were made together, all remain prohibited even after falling. For the author, additional sechach joins the roof’s sanctity even after the minimum is complete.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א עצי הסוכה שנפלה עדיין אסורים ואין תנאי מועיל בדפנות שפורשים מהן מתחילה משום סתירת אוהל. עצים ושקים הסמוכים לה לעבותה, כשנפלו מותרים בתנאי קודם בין השמשות, וכל זמן שעומדים מוקצים.**
+- **EN** — **For Rema the materials remain prohibited even after collapse, and no condition helps for walls that must be left alone because of dismantling a tent. Extra wood or sacks set against the walls for thickness may be used after collapse if reserved by a condition before twilight, while still standing they remain set aside.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשאין איסור סתירת אוהל, או כשבנה בחול המועד, תנאי מועיל בדבר שאיסורו רק מדרבנן. במה שנתקדש מן התורה אין תנאי מועיל אפילו לאחר נפילה.**
+- **EN** — **A condition can help with rabbinically restricted materials where dismantling a tent is not prohibited, or when built on Chol Hamoed. No condition releases Torah sanctity even after collapse.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הזמנה לסוכה בלי ישיבה אינה מקדשת, ולכן בנפילה או כשאין איסור סתירה, וכן בחול המועד, מותר אף בלי תנאי. ישיבה בשנה שעברה אינה מקדשת לשנה זו. ישב פעם אחת השנה לשם מצוה, נתקדשה אף בלי עשייה לשמה או חידוש.**
+- **EN** — **Designation alone without dwelling does not sanctify. Thus after collapse, in the absence of a dismantling prohibition or on Chol Hamoed, it is allowed without a condition. Using it last year does not sanctify it this year. A single use this year for the mitzvah sanctifies it even if it was never made or renewed expressly for the mitzvah.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכל ומשקה שתלו לנוי אסורים באכילה כל שמונה אף אם נפלו, ומוקצים בטלטול בשבת ויום טוב. חפצי נוי אסורים בטלטול אז ובשימוש חול גם בחול המועד. כשילדים עלולים לאוכלם טוב שלא לתלות או להתנות.**
+- **EN** — **Food and drink hung as decoration may not be consumed for all eight days even if they fell, and may not be moved on Shabbos or Yom Tov. Objects used as ornaments are likewise set aside then and may not be used for ordinary purposes even on Chol Hamoed. If children are likely to eat the decorations, omit them or make a condition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מותר להריח אתרוגים ופירות של נוי בלי לטלטלם בשבת ויום טוב. יש אוסרים בהדסים שנועדו בעיקר לריח, ועיין סימן תרנג.
+- **EN** — One may smell decorative esrogim and other fruit without moving them on Shabbos or Yom Tov. Some forbid smelling myrtle because scent is its principal use. See Siman 653.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לנוי סוכה יאמר מבעוד יום ״איני בודל מהם כל בין השמשות״, וטוב לפרש של כל ימי החג. גם ״אוכלם אימתי שארצה״ מועיל לטור ולשולחן ערוך, ויש חולקים. ״אוכלם כשיפלו״ אינו מועיל.**
+- **EN** — **For decorations say before Yom Tov, “I do not set them aside throughout twilight,” preferably specifying every day of the festival. “I will eat them whenever I wish” also works for Tur and Shulchan Aruch, though some disagree. “I will eat them when they fall” does not work.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מחמירים שאף תנאי המועיל מתיר רק לאחר נפילה. אין זו עיקר ההלכה, אך נכון לחוש להם.
+- **EN** — Some allow use following a valid condition only after the decorations fall. Although the main ruling allows them, it is proper to heed the stricter view.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין נוהגים להתנות על נוי התלוי בסכך מחוסר בקיאות. נוי הדפנות מסירים מפני גשם אף בלי תנאי כמנהג, והמחבר תולה שתלו מתחילה על דעת כן. טוב להתנות ולקשור בעניבות.**
+- **EN** — **Rema records that people generally do not stipulate on roof decorations because the wording is unfamiliar. Wall decorations are customarily removed for rain even without a condition, which the author explains as an understood condition at installation. Preferably reserve them explicitly and tie them with bows.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לתלות שעטנז אלא מעל קומת אדם, ואין נכון לחקוק פסוק בפירות. אחר החג אין לדרוס על הסכך או להשתמש בו בביזיון, אלא מניחו בצד ושורפו מעט מעט כמנהג המתואר.
+- **EN** — Hang shaatnez only above a person’s height, and avoid carving verses into fruit. After the festival do not tread on the sechach or use it disrespectfully. The author describes setting it aside and burning it gradually.
