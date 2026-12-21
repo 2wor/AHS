@@ -72397,3 +72397,53 @@
 
 - **HE** — יש אומרים קדיש שלם אחר מוסף לפני הושענות ועוד קדיש אחריהן. מנהגנו הושענות מיד אחר מוסף ואחריהן קדיש שלם.
 - **EN** — Some say full Kaddish after Musaf before Hoshanot, and another Kaddish afterward. Our custom is Hoshanot immediately after Musaf, followed by full Kaddish.
+
+# Orach Chaim — סימן 660
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מעמידים ספר תורה על הבימה ומקיפים בלולב ואתרוג בכל יום פעם אחת ובהושענא רבה שבע פעמים**. כך הקיפו את המזבח, ולמדו מהקפות יריחו.**
+- **EN** — ****Place a Torah scroll on the bimah and circle it with lulav and etrog once each day, and seven times on Hoshana Rabbah**. The Temple altar was circled in the same way, following the precedent of Jericho.**
+
+### טעם הדין / Rationale
+
+- **HE** — ב״הושע נא״ מבקשים הצלה לישראל מן הצרות הסובבות אותם בזכות התורה ולמען שמו של ה׳, שכביכול ״עמו אנכי בצרה״.
+- **EN** — In “Hosha na” we plead for Israel's deliverance from the troubles surrounding it in the merit of the Torah and for Hashem's name, in the spirit of “I am with him in distress.”
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומרים ״אני והו הושיעה נא״**, והוּ במלאפו״ם ולא בחולם. אלו שני שמות מן השם של שבעים ושתיים היוצא מ״ויסע״, ״ויבא״ ו״ויט״, וגימטריא ״אנא ה׳״.**
+- **EN** — ****Say “Ani Vahu hoshi’ah na,”** with a shuruk in Vahu, not a cholam. These are two names from the seventy-two-fold name derived from the verses beginning “Vayisa,” “Vayavo,” and “Vayet.” Their letter values equal those of “Ana Hashem.”**
+
+### טעם הדין / Rationale
+
+- **HE** — נבחרו כרמז ל״ואני בתוך הגולה״ ו״והוא אסור באזיקים״, שהשכינה עם ישראל בגלות. לרמב״ם זו גם פנייה למי שאמר ״אני אני הוא״ להגנת ישראל, והמחבר רומז לשתי האותיות האחרונות בשם ה׳.
+- **EN** — They were selected as allusions to “I am among the exiles” and “he was bound in chains,” because the Divine Presence accompanies Israel in exile. Rambam also reads the phrase as an appeal to the One who said “I, I am He” while protecting Israel. The author adds an allusion to the last two letters of Hashem's name.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מעמידים ספר אחד על הבימה, ובהושענא רבה שבעה**, ויש מוציאים את כולם. מניחים נר בארון לכבוד התורה משום ״נר מצוה ותורה אור״, ואין חשש בהנחתו שם.**
+- **EN** — ****Place one scroll on the bimah, and seven on Hoshana Rabbah**. Some take out all the scrolls. A lamp may be placed in the ark to honor the Torah, recalling “a mitzvah is a lamp and Torah is light.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **מקיפים לימין**, שהוא צפונה כשהציבור פונה לבימה. שליח הציבור אינו צריך להפוך פניו, שנגרר אחר הציבור. בשבת אין מקיפים ואין מעמידים ספר בבימה, כעין המקדש שלא הקיפו בשבת. אשכנזים אומרים הושענות בשבת, והספרדים אינם אומרים.
+- **EN** — **Circle to the right**, which is northward when the congregation faces the bimah. The prayer leader need not turn to face the bimah, since he follows the congregation. On Shabbat there is no circuit or scroll placed on the bimah, as there was no circuit in the Temple on Shabbat. Ashkenazim say Hoshanot then, and Sephardim omit them.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש נוהגים שגם חסר לולב מקיף, אבל **מנהגנו שרק בעל לולב מקיף**. יש מקיפים ביום השביעי בערבה יחד עם הלולב, ואין מנהגנו כן, כציווי האריז״ל שלא לחברם.**
+- **EN** — **Some have even people without lulav join the circuit, but **our custom limits it to those with a lulav**. Some circle with the separate willow alongside the lulav on the seventh day. Our custom follows Arizal in keeping them apart.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבל שאירע לו אבל בחג, ואבל על אביו ואמו תוך י״ב חודש, אינו מקיף למנהגנו, שבקשת רחמים היא ועליו מידת הדין, אלא אם גדול העיר ומוכרח להקיף.
+- **EN** — Our custom excludes someone bereaved during the festival or within twelve months of losing a parent, because the circuit petitions for mercy while judgment rests upon the mourner. An exception is the town's leading sage who must join.
