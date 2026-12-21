@@ -72119,3 +72119,26 @@
 
 - **HE** — נמצא האתרוג רקוב, המוציא מחברו עליו הראיה. אם לא שהה אצל הלוקח כדי שיירקב, נרקב אצל המוכר וחוזר המקח. במכר סתום על המזל, לפעמים ההפסד ללוקח.
 - **EN** — If the etrog proves rotten, the claimant bears the burden of proof. If the buyer did not have it long enough for it to rot there, the defect was with the seller and the sale is reversed. In some sales expressly left to chance, the buyer bears the loss.
+
+# Orach Chaim — סימן 657
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קטן היודע לנענע חייב בחינוך ללולב**. בירושלמי נדרש שיודע להוליך ולהביא ולהעלות ולהוריד. נערים נוהגים ליטול ולברך אף שאינם מנענעים לכל הרוחות, אולי מפני שאינם בקיאים.**
+- **EN** — ****A child who knows how to wave is obligated to take the lulav for training in the mitzvah**. Yerushalmi specifies knowing how to move it out and back, up and down. Children customarily take it and bless even without waving in all directions, perhaps because they are unfamiliar with the movements.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****האב יכול לחנך בנתינת לולבו**, ואין חיוב קנייה כשאין ידו משגת. הטור והשולחן ערוך מצריכים קנייה כשאפשר, ונכון כשזול, שיהא לילד גם להלל ומפני שקשה להקנות לקטן ביום הראשון. במקום היוקר אף למשפחה קשה לקנות לעצמה.**
+- **EN** — ****A father can train his child by letting him take his own lulav**, with no obligation to buy when he cannot afford it. The purchase requirement in Tur and Shulchan Aruch applies where practicable. Where prices are low it is preferable, so the child will have one for Hallel and because transferring ownership to a minor on day one is difficult. Where costs are high, even a single set per family can be difficult.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המחבר מסתפק אם בנים גדולים וחתנים הסמוכים על שולחן האב צריכים קנין בלולבו ביום הראשון**. נוטה שכולם יוצאים, שכסמוכים עליו נחשבים עמו וקרינא ״לכם״, ומשאיר הדבר לעיון.**
+- **EN** — ****The author is unsure whether adult sons and sons-in-law maintained by the father must acquire his lulav on day one**. He inclines to validating the taking for all, since their dependence makes them part of his household for “your own,” but leaves the matter open.**

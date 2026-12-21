@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 657
+- **Target:** Orach Chaim, Siman 658
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–656 passed editorial and structural review, totaling 7793 se’ifim.
+- **Review status:** Simanim 1–657 passed editorial and structural review, totaling 7796 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 657 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 658 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1459,3 +1459,5 @@ Siman 654 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 655 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Distinguished transport from cutting and checked dispatch exceptions by day and distance. Next is Orach Chaim 656:1.
 
 Siman 656 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled the measures of enhancement, spending limits, competing duties and compensation. Next is Orach Chaim 657:1.
+
+Siman 657 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Preserved child training, practicable purchase and the author’s open household ownership question. Next is Orach Chaim 658:1.
