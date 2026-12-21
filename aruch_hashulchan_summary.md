@@ -71973,3 +71973,38 @@
 
 - **HE** — בטעימה יש ספק, ושתיית חמין נראה שמותרת אפילו בראשון. אין לו אתרוג, רשאי לאכול. מצפה שיביאו לו, ימתין בסעודת קבע עד חצות, ואכילת עראי מותרת. הרי״ף והרמב״ם השמיטו דינים אלו, והמחבר מצדד שלא להחמיר בהם הרבה.
 - **EN** — Tasting is disputed, and the author permits a hot drink even on day one. Someone with no etrog may eat. If waiting for an etrog to arrive, postpone a regular meal until midday, but a casual snack is permitted. Rif and Rambam omit these laws, and the author inclines against applying extra stringencies.
+
+# Orach Chaim — סימן 653
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המינים מוקצים למצוותם לכל החג**. תנאי שאינו בודל מהם בבין השמשות מועיל מעיקר הדין, אך אין לעשותו כמבואר בסימן תרמט. לכן אין אוכלים אתרוג עד אחר החג. להריח בו מותר בעיקר הדין, ובהדס אסור.**
+- **EN** — ****The species are set aside for the mitzvah for the whole festival**. A stipulation that one does not refrain from using them at twilight is effective in principle, but should not be made, as in siman 649. Thus an etrog may not be eaten until after the festival. Smelling it is permitted in principle, while smelling a myrtle is forbidden.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — **בסתם הקצאת הדס היא מריחו ואתרוג מאכילתו**, לפי תשמישם העיקרי. הקצה את האתרוג בפירוש גם מריחו, אסור להריח בו.
+- **EN** — **Ordinarily, setting aside a myrtle removes its use for fragrance and setting aside an etrog removes its use for eating**, in each case its main use. If the etrog was explicitly set aside even from smelling, smelling it is prohibited.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו שמחה אין מברכים על ריח אתרוג משום שעיקרו לאכילה, ולראבי״ה מברכים ״הנותן ריח טוב בפירות״. **מחמת הספק ראוי להימנע מלהריח אתרוג של מצוה**. בהדס אסור להריח אף בשבת, שהוקצה לכל שבעה.**
+- **EN** — **Rabbeinu Simchah omits a blessing when smelling an etrog because it is primarily food. Raavyah blesses “hanoten reiach tov bapeirot.” **Because of the doubt it is preferable to avoid smelling the mitzvah etrog**. A mitzvah myrtle may not be smelled even on Shabbat, since it is set aside all seven days.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה שהברכה נתקנה דווקא לפרי העומד לאכילה, ומציע שהספק רק באתרוג של מצוה, כמגן אברהם.
+- **EN** — The author asks why the blessing would be omitted when it was instituted for edible fruit, and suggests that the doubt is specific to a mitzvah etrog, as Magen Avraham states.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הזמנה לבדה אינה אוסרת הנאה עד שיגביה המינים למצוה**. ייחדם מערב יום טוב, לדעת המחבר חלה הקצאה לענין טלטול בשבת, ואילו ביום טוב מותרים בטלטול שהרי לכך ייחדם.**
+- **EN** — ****Designation alone does not prohibit benefit until the species are lifted for the mitzvah**. If he designates them before the festival, the author deems them muktzeh for handling on Shabbat. They may be handled on Yom Tov, since they were designated for that use.**
