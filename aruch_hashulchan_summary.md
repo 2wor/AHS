@@ -9257,8 +9257,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר רואה בדין למפרע חיזוק לחיוב כל הפרשיות מן התורה. בתפילין ומזוזה הסדר מעכב בכתיבה כי כולן מצוה אחת ואינן מועילות לחוד. בקריאה כל פרשה עניין לעצמו. בפרשת ציצית אין ״והיו״, ושמא חכמים השוו אותה לשתי הראשונות, וצריך עיון.
-- **EN** — The author sees the order requirement as evidence that all passages are biblical. In tefillin and mezuzah the writing order is indispensable because the passages form one mitzvah and do not stand alone. In recitation each has its own subject. The tzitzit passage has no VeHayu. Perhaps the Sages applied the other two passages’ rule to it, a question he leaves open.
+- **HE** — בעל ערוך השולחן שואל למה סדר הפסוקים מעכב גם בפרשיות האחרונות אם רק תחילת שמע מן התורה, ולמה באותו דין סדר הפרשיות אינו מעכב. הוא רואה בכך חיזוק לדעה שכל הפרשיות מן התורה (נ״ח:ט״ז). בתפילין ומזוזה הסדר מעכב בכתיבה כי כולן מצוה אחת ואינן מועילות לחוד. בקריאה כל פרשה עניין לעצמו, כגון עול מלכות שמים בראשונה ועול מצוות בשנייה. בפרשת ציצית אין ״והיו״, ושמא חכמים השוו אותה לשתי הראשונות, וצריך עיון.
+- **EN** — The Aruch HaShulchan asks why verse order matters even in the later passages if only the beginning of Shema is biblical, and why passage order would then be treated differently. He sees this as evidence for the biblical status of all three passages (58:16). In tefillin and mezuzah the writing order is indispensable because the passages form one mitzvah and do not stand alone. In recitation each has its own subject, such as divine sovereignty in the first and the obligation of mitzvot in the second. The tzitzit passage has no VeHayu. Perhaps the Sages applied the other two passages’ rule to it, a question he leaves open.
 
 ## סעיף 3 / Se’if 3
 
@@ -9271,15 +9271,15 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **סיים פרשה ואינו יודע אם ראשונה או שנייה, מתחיל והיה אם שמע. בספק בתיבה משותפת כגון ״וכתבתם״ חוזר למקומה בראשונה, אלא אם הגיע ל״למען ירבו״ או התחיל ציצית, שחזקה המשיך כהרגלו מהשנייה. יודע בוודאות תיבה מסוימת שאמר, חוזר רק לראש פסוקה.**
-- **EN** — **If unsure which of the first two passages he has completed, start VeHayah Im Shamoa. If unsure which occurrence of a shared phrase such as UCh’tavtam he reached, return to the first, unless he reached LeMa’an Yirbu or began the tzitzit passage, when normal habit establishes the second. If certain of a particular word already recited, return only to that verse’s beginning.**
+- **HE** — **סיים פרשה ואינו יודע אם ראשונה או שנייה, מתחיל והיה אם שמע. בספק בתיבה משותפת כגון ״וכתבתם״ חוזר למקומה בראשונה, אלא אם הגיע ל״למען ירבו״ או התחיל ציצית, שחזקה שהגיע כהרגלו לפרשה השנייה. יודע בוודאות תיבה מסוימת שאמר, חוזר רק לראש פסוקה.**
+- **EN** — **If unsure which of the first two passages he has completed, start VeHayah Im Shamoa. If unsure which occurrence of a shared phrase such as UCh’tavtam he reached, return to the first, unless he reached LeMa’an Yirbu or began the tzitzit passage, when the usual sequence establishes that the second passage was reached. If certain of a particular word already recited, return only to that verse’s beginning.**
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בברכות שמע שינוי בפתיחה או בחתימה מחייב לחזור לראש הברכה. הוסיף או החסיר תיבות באמצע ופתיחה וחתימה כראוי, יצא (סימן נ״ט).**
-- **EN** — **An altered opening or closing of a Shema blessing requires restarting that blessing. Added or omitted words in the middle do not invalidate it if its opening and closing were proper (Siman 59).**
+- **HE** — **לפי הרמב״ם, בברכות שמע שינוי בפתיחה או בחתימה מחייב לחזור לראש הברכה. הוסיף או החסיר תיבות באמצע ופתיחה וחתימה כראוי, יצא (סימן נ״ט).**
+- **EN** — **According to Rambam, an altered opening or closing of a Shema blessing requires restarting that blessing. Added or omitted words in the middle do not invalidate it if its opening and closing were proper (Siman 59).**
 
 # Orach Chaim — סימן 65
 

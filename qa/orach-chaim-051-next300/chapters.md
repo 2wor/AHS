@@ -100,3 +100,9 @@ Reconciled preferred pronunciation with after-the-fact validity and the author�
 9 reviewed. 6 revised. Hebrew 342 → 407 words against 1225 source words. English 513 → 594.
 
 Compared the posture rules with the separate need to stop for concentration. Confirmed which statements apply during the first verse, Baruch Shem, the whole first passage and later passages. Checked cases of drowsiness and working against Siman 60’s distinction between kinds of intent and Siman 61’s rule on repeating the first verse.
+
+## Siman 64
+
+5 reviewed. 3 revised. Hebrew 170 → 205 words against 545 source words. English 259 → 313.
+
+Compared verse order with passage order and the earlier requirement to reread a misplaced or inattentive first verse. Checked restart points against the scope of each doubt and the independent status of Baruch Shem. Reconciled prescribed starts and endings of the blessings with Siman 59.
