@@ -139,3 +139,9 @@ Se’ifim 1–4 passed individual review. The author’s initial analogy to the 
 7 reviewed. 7 revised. Hebrew 238 → 334 words against 785 source words. English 350 → 476.
 
 Reconciled doubt concerning Shema with certainty about either set of blessings and retained the author’s qualification after the deadline. Distinguished Rashba’s special enactment from the rejected general comparison, and biblical scope from the minimum that may discharge the duty. Linked the daily Exodus remembrance to the separate obligation on Pesach night.
+
+## Siman 68
+
+4 reviewed. 4 revised. Hebrew 171 → 213 words against 612 source words. English 233 → 299.
+
+Reconciled the scope of piyyut permission in the Shema blessings with additions on behalf of the community in the Amidah. Checked the separate force of ancestral custom, local variation, restrictions on speech, and the placement before Yotzer suggested by Rabbeinu Moshe Peretz.

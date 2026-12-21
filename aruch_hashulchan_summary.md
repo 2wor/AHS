@@ -9522,29 +9522,29 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — יש שהתנגדו לפיוטים בברכות שמע, אבל רבנו יוסף טוב עלם ורבנו אליהו והכרעת גדולים התירו. לרבנו תם איסור הארכה וקיצור במשנה ובתוספתא עוסק בשינוי בין ברכה שחותמת לשאינה חותמת, ומותר להאריך או לקצר באמצע בלי לשנות את המסגרת.
-- **EN** — Some opposed piyyutim in the Shema blessings, but R. Yosef Tov Elem, R. Eliyahu, and other authorities permit them. Rabbeinu Tam reads restrictions on lengthening or shortening as changes between blessings with and without a formal closing. One may lengthen or shorten the middle while retaining the structure.
+- **HE** — יש שהתנגדו לפיוטים בברכות שמע, ונחלקו בהם רבנו יוסף טוב עלם ורבנו אליהו. גדולים הכריעו להתיר. לרבנו תם איסור הארכה וקיצור במשנה ובתוספתא עוסק בשינוי בין ברכה שחותמת לשאינה חותמת, ומותר להאריך או לקצר באמצע בלי לשנות את המסגרת.
+- **EN** — Some opposed piyyutim in the Shema blessings. The early dispute involved R. Yosef Tov Elem and R. Eliyahu. Leading authorities ultimately permitted them. Rabbeinu Tam reads the Mishnah’s restrictions on lengthening or shortening as changes between blessings with and without a formal closing. One may lengthen or shorten the middle while retaining the structure.
 
 ## סעיף 2 / Se’if 2
 
 ### טעם הדין / Rationale
 
-- **HE** — אין שואלים צרכים בשלוש ראשונות ואחרונות כיחיד, אבל צורכי ציבור מותרים לרב האי ורבנו חננאל, ומכאן זכרנו לחיים, מי כמוך, כתוב ובספר חיים. המחבר משבח את קדושת פיוטי הקליר ורבנו שמעון, ומסביר שלשון סתומה מסתירה סודות בכוונה.
-- **EN** — Personal petitions are excluded from the first and last three Amidah blessings. Rav Hai and Rabbeinu Chananel permit communal needs, including the four additions for the Ten Days of Repentance. The author commends the sanctity of the poems of Kalir and R. Shimon and reads their obscurity as intentional concealment of mysteries.
+- **HE** — אין שואלים צרכים בשלוש ראשונות ואחרונות כיחיד, אבל צורכי ציבור מותרים לרב האי ורבנו חננאל, ומכאן זכרנו לחיים, מי כמוך, כתוב ובספר חיים בעשרת ימי תשובה. בעל ערוך השולחן משבח את קדושת פיוטי הקליר ורבנו שמעון הגדול, ומציין שקל להבין רבים מפיוטי הקליר לימים הנוראים, לטל ולגשם. במקום שלשונו סתומה, הוא מציע שהסתיר בה בכוונה ענייני סוד.
+- **EN** — Personal petitions are excluded from the first and last three Amidah blessings. Rav Hai and Rabbeinu Chananel permit communal needs, which accounts for Zochrenu LeChayim, Mi Chamocha, UCh’tov, and UVeSefer Chayim during the Ten Days of Repentance. The Aruch HaShulchan praises the sacred poems of Kalir and Rabbeinu Shimon HaGadol and notes that many of Kalir’s poems for the High Holy Days, dew, and rain are easy to understand. Where the language is obscure, he suggests that it deliberately conceals esoteric teachings.
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **האר״י אמר פיוטים רק משל הראשונים כגון הקליר. אין לשנות ממנהג אבותיו ומקומו, שי״ב שערים כנגד השבטים, והאמור בגמרא שווה לכולם. נוסחי אשכנז וספרד שווים במניין, בפתיחות ובחתימות, וחילופי לשון כגון באתה חונן אינם פירוד.**
-- **EN** — **Arizal used piyyutim only from early composers such as Kalir. Keep ancestral and local custom, corresponding to twelve heavenly gates for the tribes. What the Gemara prescribes is common to all. Ashkenazic and Sephardic rites agree in number, openings, and closings. Variants such as those in Atah Chonen do not divide the community.**
+- **HE** — **האר״י אמר פיוטים רק משל הראשונים כגון הקליר. אין לשנות ממנהג אבותיו ומקומו (ירושלמי עירובין ג׳), שי״ב שערים כנגד השבטים, והאמור בגמרא שווה לכולם. נוסחי אשכנז וספרד שווים במניין, בפתיחות ובחתימות, וחילופי לשון כגון ״דעה בינה והשכל״ לעומת ״חכמה בינה ודעת״ ב״אתה חונן״ אינם פירוד.**
+- **EN** — **Arizal used piyyutim only from early composers such as Kalir. Keep ancestral and local custom, corresponding to twelve heavenly gates for the tribes (Yerushalmi Eruvin 3 on ancestral practice). What the Gemara prescribes is common to all. Ashkenazic and Sephardic rites agree in number, openings, and closings. Variants such as De’ah Binah VeHaskel and Chochmah Binah VaDa’at in Atah Chonen do not divide Israel.**
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף נכון למנוע פיוט בברכות שמע, ולרמ״א מותר וכן המנהג, ומי שאינו אומר לא הפסיד. בשעת הפיוט אינו עוסק בשיחה ואפילו לא בלימוד בפה. עיון בהרהור מותר מעיקר הדין, אך עלול להביא לדיבור, ולכן לא יפרוש מן הציבור. יש משמיטים לפני העמידה ואומרים בחזרה, וכן נכון, בלי לבטל פיוט של הציבור. המחבר מקבל גם לומר קודם יוצר ואחר כך לברך.**
-- **EN** — **Beit Yosef prefers omitting piyyutim in the Shema blessings, while Rema permits them and records the custom. One who omits them loses nothing. While the congregation recites them, do not converse or study aloud. Silent study is technically permitted but may lead to speech, so do not separate from the congregation. Some omit them before the Amidah and recite those in the repetition, an appropriate practice if the congregation’s piyyutim are retained. The author also approves placing them before Yotzer.**
+- **HE** — **רבי יוסף קארו ממליץ להימנע מפיוט בברכות שמע, ולרמ״א מותר וכן המנהג, ומי שאינו אומר לא הפסיד. בשעת הפיוט אינו עוסק בשיחה ואפילו לא בלימוד בפה. עיון בהרהור מותר מעיקר הדין, אך עלול להביא לדיבור, ולכן לא יפרוש מן הציבור. יש משמיטים לפני העמידה ואומרים בחזרה, וכן נכון, בלי לבטל פיוט של הציבור. בעל ערוך השולחן מצדד בהצעת רבנו משה פרץ לומר את הפיוטים לפני ברכת יוצר, ותמה מה הפסק יש בכך.**
+- **EN** — **Rabbi Yosef Karo recommends omitting piyyutim in the Shema blessings, while Rema permits them and records the custom. One who omits them loses nothing. While the congregation recites them, do not converse or study aloud. Silent study is technically permitted but may lead to speech, so do not separate from the congregation. Some omit them before the Amidah and recite those in the repetition, an appropriate practice if the congregation’s piyyutim are retained. The Aruch HaShulchan favors Rabbeinu Moshe Peretz’s suggestion to say the piyyutim before the blessing of Yotzer, and questions why this would count as an interruption.**
 
 # Orach Chaim — סימן 69
 
