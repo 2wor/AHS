@@ -73521,3 +73521,36 @@
 
 - **HE** — ****נר חרס לא מצופה שהשתמש בו נעשה מאוס**, ונוטל חדש בכל לילה, או מסיק את הישן באור כשאין אחר. מתכת, זכוכית וחרס מצופה אינם צריכים חידוש. פתילה ישנה אפשר להשתמש עד שכָּלָה, וחריכתה מסייעת להדלקה.**
 - **EN** — ****An uncoated clay lamp becomes unattractive after use**. Use a new one each night or fire the old one if no replacement is available. Metal, glass, and coated clay lamps need no renewal. Continue to use an old wick until consumed, and its singed tip may make it easier to light.**
+
+# Orach Chaim — סימן 674
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מעיקר הדין מדליקים נר חנוכה ישירות מנר חנוכה**, שקודש מקודש ואינו מחסר מן הראשון. **אין מדליקים נר חול ממנו לתשמיש חול**, משום ביזוי מצוה. להדליק באמצעות נר חול כדי להעביר לנר חנוכה אחר, יש אוסרים משום ביזוי לשעה ויש מתירים לפי הכוונה למצוה.**
+- **EN** — ****In principle, one may light one Chanukah lamp directly from another**, lighting one mitzvah lamp from another without diminishing it. **Do not light an ordinary lamp from it for ordinary use**, as that demeans the mitzvah. Some forbid using an ordinary taper in between because it temporarily serves another purpose, while others permit it due to the intention to light a Chanukah lamp.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג הרמ״א להחמיר שלא להדליק אפילו ישירות מנר לנר**, שעיקר החיוב נר אחד והיתר הידור, וכל שכן להדליק מחדש נר שכבה, שאין זקוק לו. המחבר אינו רואה בזה ביזוי גמור אך אין לשנות את המנהג. **שמש אסור להדליק מנר חנוכה מעיקר הדין**, שאין בו מצוה.**
+- **EN** — ****Rema's custom is stringent even with direct transfer from one Chanukah light to another**. The obligation is one light and the others are enhancements, all the more so when relighting an extinguished light, which is optional. The author sees little force in the concern but retains the custom. **Lighting the shamash from a Chanukah light is forbidden in law**, since it is not a mitzvah light.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף למתירי אמצעי, יש אוסרים כשעלול לכבות קודם שידליק את נר המצוה, והט״ז מתיר כפי כוונתו. אחר שיעור ההדלקה מותר להדליק אפילו נר חול, שכבר מותר לכבות וליהנות כבסימן תרעב.
+- **EN** — Even among those allowing an intermediary, some forbid it if it risks going out before it lights the mitzvah lamp. Taz permits it based on intent. After the required duration, one may light even an ordinary lamp from it, since extinguishing and benefit are then permitted as in siman 672.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מעיקר הדין אפשר להדליק מנר חנוכה נר מצוה אחר**, כגון נר ללימוד או תפילה. בבית הכנסת אפשר להדליק זה מזה נרות בית הכנסת, שבת וחנוכה, שכולם של מצוה. אין מדליקים מהם נר הדיוט (סימן קנד).**
+- **EN** — ****In principle one may light another mitzvah lamp from a Chanukah light**, such as a lamp for study or prayer. In synagogue, synagogue lights, Shabbat lights and Chanukah lights may be lit from one another, as all serve a mitzvah. Do not light an ordinary lamp from them (siman 154).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הגר״א תולה היתר נרות בית הכנסת במתירים העברה על ידי קיסם. המחבר מתקשה לראות ביזוי במעבר ישיר, ומפרש דעת המרדכי האוסר על העברה על ידי קיסם, לא מנר לנר ממש.
+- **EN** — Gra ties the synagogue allowance to the view that permits a taper in between. The author finds it difficult to see disrespect in direct transfer and reads Mordechai's prohibition as applying to an intermediary taper, not direct lighting.

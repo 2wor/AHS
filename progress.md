@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 674
+- **Target:** Orach Chaim, Siman 675
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–673 passed editorial and structural review, totaling 7927 se’ifim.
+- **Review status:** Simanim 1–674 passed editorial and structural review, totaling 7930 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 674 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 675 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1493,3 +1493,5 @@ Siman 671 is complete. All 28 se’ifim passed Hebrew source, bilingual, and str
 Siman 672 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled start times, amount of oil, indoor and late lighting, no makeup, and post-mitzvah use. Next is Orach Chaim 673:1.
 
 Siman 673 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled fuel quality and Shabbat limitations, the shamash and incidental light, the mixture dispute and valid versus invalid extinguishing. Next is Orach Chaim 674:1.
+
+Siman 674 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled direct and indirect transfer of flame, treatment of enhancements, and transfer to other mitzvah lights. Next is Orach Chaim 675:1.
