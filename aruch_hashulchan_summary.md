@@ -69981,3 +69981,236 @@
 
 - **HE** — אין לתלות שעטנז אלא מעל קומת אדם, ואין נכון לחקוק פסוק בפירות. אחר החג אין לדרוס על הסכך או להשתמש בו בביזיון, אלא מניחו בצד ושורפו מעט מעט כמנהג המתואר.
 - **EN** — Hang shaatnez only above a person’s height, and avoid carving verses into fruit. After the festival do not tread on the sechach or use it disrespectfully. The author describes setting it aside and burning it gradually.
+
+# Orach Chaim — סימן 639
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות סוכה לאכול, לשתות, לישון, לטייל ולשוחח בה כביתו במשך שבעה ימים ולילות, כשבעת ימי המילואים.**
+- **EN** — **Dwelling in the sukkah means eating, drinking, sleeping, spending leisure time and speaking with others there as at home, throughout seven days and nights. The inclusion of nights is learned from the days of inauguration.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״תשבו״ כעין תדורו: עושה סוכתו קבע וביתו עראי, ומעלה מיטות, מצעות וכלים נאים וכלי שתייה. לרש״י וטור מוציא קערות לאחר אכילה. לתוספות ובה״ג משאירים בחוץ כלי מטבח כגון קדרות, שפודים ועריבות, וכן מנהג העולם בקדרות.**
+- **EN** — **“Dwell” means live there as at home. Make the sukkah the primary dwelling and bring in beds, fine linens and utensils, including drinking vessels. Rashi and Tur remove plates after the meal. Tosafos and Behag exclude cooking vessels such as pots, spits and kneading bowls, and the custom excludes pots.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מוציא כלי אכילה אחרי סעודה. המנהג אינו מוציא קערות תמיד, אך נכון להוציאן מיד לאחר האכילה. הכניס כלי מטבח אינה נפסלת. אין מכניסים כד לשאיבה, כלי קמח, לישה, תבלינים ומלח בכמות לאחסון.**
+- **EN** — **Shulchan Aruch removes eating utensils after the meal. In common practice plates are not always removed, but it is proper to clear them immediately. Kitchen utensils do not invalidate the sukkah if brought in. Keep water-drawing vessels, flour containers, kneading bowls and bulk spice and salt containers out.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנורה בסוכה, ובקטנה בחוץ לפי חשש שריפה, ואין לזה שיעור קבוע. לא יכניס נר של חרס.
+- **EN** — Keep the lamp in the sukkah, but outside a small one where there is fire risk, without a fixed size threshold. Avoid a clay lamp inside.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים תשמיש בזוי בסוכה, כגון להשתין בכלי. טוב ליטול ידיים בחוץ, ונטילת שחרית הסמוכה למיטה בסוכה ולהוציא מיד את הכלי. נעליים שלבש מניח ליד המיטה בלילה לפי הצורך, ואין מאחסן שאר נעליים.**
+- **EN** — **Do not use the sukkah for a degrading purpose, such as urinating in a vessel. Wash hands outside when possible. Morning washing by the bed may be inside, with the vessel removed immediately. Shoes just taken off may remain by the bed overnight as necessary, but do not store other shoes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אתרוג ולולב ראוי להעמיד בסוכה אף בכלי מים. אין משאירים בגדים, מקל או דבר שלא היה משהה בחדר הנאה בביתו.
+- **EN** — Keep the esrog and lulav in the sukkah, even with the lulav in water. Do not leave clothes, a walking stick or anything else there that one would not keep in the good room of the house.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכלים, שותים וישנים בסוכה ביום ובלילה כל שבעה. אין ישנים אפילו שינת עראי בחוץ, כי אפילו נמנום עשוי להספיק כשינה. אכילת עראי ושתייה מותרות בחוץ, והנזהר אף ממים משובח ואין בזה יוהרא.**
+- **EN** — **Eat, drink and sleep in the sukkah by day and night all seven days. Even a nap may not be taken outside because a short sleep may suffice for the person. Casual eating and drinking are permitted outside. Avoiding even water outside is praiseworthy and does not constitute pretension.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אכילת עראי היא פת עד כביצה בכלל. לרמב״ם גם מעט יותר מכביצה נחשב עראי, כשיעור טעימה רגילה. מים ופירות מותר בחוץ, והרמב״ם לא הזכיר יין.**
+- **EN** — **Casual eating includes bread up to an egg-bulk. Rambam also allows a little more, consistent with an ordinary snack. Water and fruit are allowed outside. Rambam does not mention wine here.**
+
+## סעיף 7 / Se’if 7
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהר״ם החמיר בפירות, ורבינו פרץ התיר פירות וחייב בבשר וגבינה. לרא״ש באקראי ודאי מותר, ויין עראי. בפירות וכדומה אף קביעתו אינה כקבע רגיל, אבל תבשיל מחמשת מיני דגן שקובע עליו צריך סוכה.
+- **EN** — Maharam was stringent even for fruit. Rabbeinu Peretz permits fruit but requires a sukkah for meat and cheese. Rosh permits casual eating and treats wine as casual. A meal based on fruit and similar foods does not have ordinary meal status, whereas a meal based on cooked food from the five grains requires a sukkah.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **להלכה כרבא, פירות אינם טעונים סוכה אף באכילת קבע, וכן לרבינו פרץ ולרמב״ם. מהר״ם חשש לדעה המחייבת בפירות בקבע.**
+- **EN** — **The ruling follows Rava, Rabbeinu Peretz and Rambam that even a meal of fruit need not be eaten in the sukkah. Maharam took into account the view requiring a sukkah for a fruit meal.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבינו פרץ בבשר, גבינה ושאר מלפתים יש חיוב בקבע בלבד. לרא״ש בזמננו אין דרך לקבוע עליהם בלא פת, וכן יין נחשב עראי. פת ביותר מכביצה חייבת, ותבשיל מחמשת מיני דגן תלוי בקביעות בפועל ולא בשיעור ביצה.**
+- **EN** — **Rabbeinu Peretz requires a sukkah for meat, cheese and comparable accompaniments only when made into a meal. Rosh treats these alone as snacks because a meal is not ordinarily based on them without bread, and treats wine similarly. More than an egg-bulk of bread requires a sukkah, while cooked food of the five grains depends on actual meal status rather than on that amount.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך כרא״ש שאין קבע חוץ מפת ותבשיל דגן. יש מחייבים בשתייה בחבורה אף משקאות אחרים, והמחבר מחמיר למעשה בקביעות בחבורה. אין מברכים במנהגנו על שתייה או בשר וגבינה. ללבוש ראוי להחמיר אף ביחיד בקובע בדברים אחרים חוץ מפירות ומים.**
+- **EN** — **Shulchan Aruch follows Rosh that a meal is ordinarily limited to bread or cooked grain. Some require a sukkah for group drinking even with beverages other than wine. The author follows that stringency for groups gathering for a set meal or drinks. Our custom does not bless over drink or meat and cheese. Levush is stringent even for an individual making a meal of other items besides fruit and water.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף ששינת עראי חייבת, הרמ״א מביא שנהגו להקל משום צינה או מפני שאין סוכה מיוחדת לישון עם אשתו כדרכו. טוב לישון עמה שם כשאפשר. סוכה הראויה לשינה מצד עצמה אינה נפסלת כשיש מניעה חיצונית.**
+- **EN** — **Although even a nap requires a sukkah, Rema records a lenient practice because of cold or because a private sukkah is unavailable for sleeping as a couple. Preferably sleep there together where possible. A sukkah intrinsically fit for sleep is not invalidated by an external obstacle.**
+
+## סעיף 12 / Se’if 12
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה על טעם איש ואשתו, שלרבא אין ״תשבו כעין תדורו״ מחייב כן, והכהנים חייבים כפי האפשר אף בלי נשותיהם. ועוד שסוכה מינימלית אינה ראויה לשניים.
+- **EN** — The author challenges the explanation based on sleeping as a couple. For Rava “dwell as you live” does not impose that condition. Kohanim must observe the mitzvah as far as possible without their wives, and a minimum sukkah does not accommodate two people.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר סמך המנהג לדעת המחבר צינה וצער, שיש פטור מצטער ואף חשש נזק בקור המקומות הצפוניים. אין זה פוסל את הסוכה כשאפשר לישון בה בדוחק. מי שאינו מצטער יהדר לישון בה.**
+- **EN** — **The author bases the custom primarily on cold and discomfort, which can exempt a person and can be harmful in northern climates. The sukkah itself is valid if sleep is possible even with difficulty. One who is not distressed should be meticulous to sleep there.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלילה הראשון אכילת כזית פת בסוכה חובה. לרמב״ם אחר כך רק כשרוצה לאכול סעודה ישב בסוכה, ואין חובת פת ביום טוב חוץ מלילה הראשון כאן. המחבר נוטה לר״ן שיש חיוב מזונות ביום טוב ואין צריך פת המוציא.**
+- **EN** — **On the first night eating a kezayis of bread in the sukkah is obligatory. For Rambam a sukkah is required afterward if one chooses to eat a meal, and there is no separate obligation of Yom Tov bread beyond this first night. The author favors Ran’s view that Yom Tov requires grain food but does not require Hamotzi bread.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שכח יעלה ויבוא בברכת המזון ביום טוב חוזר, שגם במעין שלוש מזכירים יום טוב.
+- **EN** — If Ya’aleh Veyavo was omitted from Birkas Hamazon on Yom Tov, repeat the blessing, since Yom Tov is required even in the abridged blessing over grain.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א יאכל כזית בלילה ראשון רק בוודאי לילה וקודם חצות לילה, ויימנע מאכילה בערב החג מחצות כדי שיאכל לתיאבון. דינים אלו מדמיון מצה, וזמן חצות לחומרא. כזית בלילה זה חובה בסוכה אף שבשאר החג הוא עראי.**
+- **EN** — **Rema requires the kezayis on the first night after definite nightfall and before midnight. Avoid eating from midday on Erev Sukkos to preserve appetite. These rules follow the analogy to matzah, with midnight as a stringency. The first-night kezayis must be eaten in the sukkah although such a portion ordinarily counts as casual.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א, טור וסמ״ג, אף שיורד גשם בלילה הראשון, מקדש בסוכה ואוכל כזית, ואומר שהחיינו גם על הסוכה. לרשב״א וסמ״ק גשם פוטר אף בלילה הראשון. יש מי שחייב גם שינת עראי, והרשב״א דוחה.**
+- **EN** — **Rema, Tur and Semag require Kiddush and a kezayis in the sukkah even in first-night rain, with Shehecheyanu also referring to the sukkah. Rashba and Semak exempt in rain even on that night. One view requires even a short sleep there, which Rashba rejects.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המנהג לאכול כזית בלילה הראשון גם בגשם, ואף מצטער או חולה שיכול לבוא לקידוש ולאכילה עושה כן. אין המנהג לישון בגשם, אף עראי.**
+- **EN** — **The custom is to eat a kezayis on the first night even in rain. Someone distressed or ill who is able to come for Kiddush and eat also does so. The custom does not require even a short sleep in rain.**
+
+### טעם הדין / Rationale
+
+- **HE** — הפוטרים מחילים ״כעין תדורו״ גם בראשון. המחייבים לומדים חובת הלילה הראשון מגזירה שווה למצה בלי תנאי מגורים. אפשר שהלימוד לאכילה בלבד.
+- **EN** — Those exempt apply the usual dwelling requirement to the first night. Those requiring it derive a first-night duty from matzah independently of dwelling conditions. The analogy may be limited to eating.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגשם בלילה ראשון נראה מלשון רמ״א שמברכים לישב בסוכה, אך למעשה המחבר מציין שנהגו שלא לברך מפני הספק. בליל שני מנהגנו שלא לשבת בגשם, והמחמיר אוכל כזית באמצע הסעודה או לאחריה בלי קידוש שם.**
+- **EN** — **Rema’s wording suggests blessing Leshev BaSukkah in first-night rain, but the author reports a custom to omit it because of doubt. On the second night our custom omits sitting in the rain. One who is stringent eats a kezayis midway through or after the meal and does not make Kiddush there.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קורא ולומד בסוכה כל שבעה ומביא הספרים אף בטורח. כשעיון עמוק קשה לו בסוכה, רשאי ללמוד בבית. תפילה אינה חייבת בסוכה, ונכון להתפלל בה אם דעתו נוחה שם.**
+- **EN** — **Read and study in the sukkah all seven days and bring books even at some effort. If deep study is difficult there, study at home. Prayer is not required in the sukkah, although it is proper there when one can pray with composure.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בגשמים, שרב, יתושים, קור או רוח המצערים יוצא לביתו, וכן כשהרוח מכבה נרו ומוכרחים לפנות. הפטור משום צער אינו מקבל שכר על ישיבתו ונקרא הדיוט, וכל שכן שלא ייכנס אז.**
+- **EN** — **Go indoors because of distressing rain, heat, insects, cold or wind, including when wind extinguishes the lamp and makes remaining impracticable. One exempt because of discomfort gains no reward for remaining and is called a simpleton. All the more, one should not enter then.**
+
+### טעם הדין / Rationale
+
+- **HE** — מצות סוכה כדרך דירה, ויציאתו מפני גשמים תהא בהכנעה, כעבד שרבו שפך את הקיתון על פניו.
+- **EN** — The mitzvah follows ordinary dwelling. Leave because of rain with humility, like a servant whose master emptied the pitcher back at him.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יוצא כשהטיפות מגיעות לשולחן בכמות שתקלקל אפילו תבשיל פול, אף שאין תבשיל לפניו. מי שאינו יודע לשער, יוצא בכמות שהיה עוזב בה חדר בביתו. בלילה הראשון נוהגים בחובת כזית כנזכר.**
+- **EN** — **Leave when enough drops reach the table to spoil even a bean dish, whether or not one is present. If unable to estimate, leave when the same rain would lead one to leave a room at home. On the first night observe the customary kezayis as above.**
+
+## סעיף 22 / Se’if 22
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — התחיל גשם כשהסועד עדיין יכול לגמור בסוכה, המחבר מצדד שלא לסגור את הגג לבטל מצוה זו מחשש שיצטבר גשם לסעודות הבאות. העולם לא נהגו כן, ואפשר שטעמם להציל סעודות הרבה. בהושענא רבה אין לסגור בעוד אפשר לאכול כדי לשמור סעודת שמיני עצרת.
+- **EN** — If rain begins while one can still finish the meal in the sukkah, the author inclines against shutting the roof and losing the present mitzvah to prevent water collecting for later meals. Common practice differed, perhaps to preserve more meals. On Hoshana Rabbah do not close it while eating is still possible merely to preserve the Shemini Atzeres meal.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשינה יוצא לביתו כבר במעט טיפות על המיטה כשהן מצערות, ואין צריך שיעור קלקול המאכל. אין להחמיר אלא אם אינו חושש כלל לטיפות מעטות.**
+- **EN** — **For sleep one may go indoors when even a few drops reach the bed and cause discomfort, without waiting for enough to spoil food. Do not remain as a stringency unless a few drops are of no concern personally.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יצא באמצע סעודה בגלל גשם ופסק, רשאי לסיימה בבית. יצא לישון וטרם שכב בבית כשפסק, חוזר. כבר שכב, אינו חוזר בלילה אף שהקיץ, עד שעלה השחר וניעור מעצמו, ואם רוצה להמשיך לישון חוזר לסוכה.**
+- **EN** — **If one leaves mid-meal because of rain and it stops, one may finish indoors. If one left to sleep but has not lain down when it stops, return. Once lying down, no return is required during the night even if awake, until dawn and natural waking. Return then to continue sleeping.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך רגיל בדירתו, שאינו משנה מקום באמצע סעודה או באמצע הלילה.
+- **EN** — This accords with ordinary dwelling, where a person does not change places mid-meal or in the middle of the night.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה שנסגר גגה בגשם, לדעת המחבר פותח כשפסק אף באמצע סעודה או שינה, שאין שינוי מקום. בשינה אם העמידה והלבישה והרחיצה קשות לו, פטור, והפותח כשיכול מקיים מצוה.**
+- **EN** — **When a retractable roof was closed for rain, the author requires reopening once rain stops even during eating or sleeping because no change of location is involved. If getting up, dressing and the associated effort are difficult, one is exempt during sleep. Reopening when able fulfills the mitzvah.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מדין הגמרא, הרי״ף והרמב״ם מברכים לישב בסוכה בכל כניסה לישיבה, אף בלי אכילה ושינה. יציאה גמורה לענייניו מצריכה ברכה חדשה, אבל יציאה לרגע לשיחה או להביא דבר לסוכה אינה מפסיקה.**
+- **EN** — **Under the Talmudic rule followed by Rif and Rambam, bless Leshev BaSukkah at each entry to dwell, even without eating or sleeping. Leaving fully on other business requires a new blessing, but stepping out briefly to talk or fetch something for the sukkah does not interrupt.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו כרבינו תם לברך בשעת סעודה בלבד, שהאכילה פוטרת שינה ושאר ישיבה. אכל שתי סעודות באותה ישיבה בלי לצאת, יש מחייבים פעמיים והמחבר מקל, שספק ברכות להקל. בספק אם בירך אינו חוזר.**
+- **EN** — **Our custom follows Rabbeinu Tam to bless only at a meal, with eating covering sleep and all other dwelling. If one eats twice during a continuous stay, some require a second blessing and the author is lenient because of doubtful blessings. If unsure whether one blessed, do not repeat.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נוהגים כהגר״א לברך בכל כניסה. למנהגנו מברך כשאוכל יותר מכביצה פת או אכילת מזונות הטעונה סוכה.
+- **EN** — Some follow the Gra in blessing at each entry. In our custom bless when eating more than an egg-bulk of bread or grain food whose eating requires a sukkah.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו שאין מברכים אף בישיבה בסוכת חבירו בלי סעודה. יצא באמצע סעודה למקום אחר ושהה, חוזר ומברך כששב. לא בירך בתחילה, מברך באמצע ואף אחר הסעודה כל עוד יושב שם למצוה.**
+- **EN** — **Our custom omits the blessing even while visiting another’s sukkah without eating a meal. If one left mid-meal and spent time elsewhere, bless on returning. If omitted at the start, bless during the meal or even afterward while still dwelling there for the mitzvah.**
