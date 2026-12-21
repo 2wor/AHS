@@ -67723,3 +67723,64 @@
 
 - **HE** — אשה שהגיע זמנה אינה טובלת עד מוצאי יום הכיפורים. הלובשת לבנים רשאית לרחוץ מעט בין ירכותיה. מוהל אינו מדיח פיו במים לאחר מציצה.
 - **EN** — A woman whose immersion is due waits until after Yom Kippur. One changing into white garments may wash a little between the thighs. A mohel may not rinse his mouth with water after metzitzah.
+
+# Orach Chaim — סימן 614
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סיכה אסורה אף במקצת אבר, גם להסרת זוהמה, שחמורה מרחיצה. חולה אף בלי סכנה רשאי לסוך לצורך רפואתו, וכן בעל חטטין בראשו סך כדרכו.**
+- **EN** — **Anointing is forbidden even on part of a limb and even to remove grime, being more restrictive than washing. A sick person even without danger may anoint for treatment, and one with sores on the head may anoint them normally.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ושולחן ערוך כל מנעל עור או מחופה עור, אף קב או נעל עץ, אסור. של גמי, קש, בגד ושאר חומרים בלי עור מותר אף ברשות הרבים. כן דעת הרי״ף והרא״ש.**
+- **EN** — **For Tur and Shulchan Aruch any leather or leather-covered shoe is forbidden, including a prosthetic foot or wooden shoe. Reed, straw, cloth and other non-leather footwear are permitted even in the public domain. Rif and Rosh agree.**
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרש״י ותוספות גם עץ אסור, אבל רכים כגון גמי, שעם, קש ובגד מותרים. לבעל המאור כל העשוי כמנעל אסור והרמב״ן חולק. הסוגיות בשבת ויבמות מסייעות להיתר עץ, ולירושלמי מפורש היתר אנפיליא של בגד ולא של עור.
+- **EN** — Rashi and Tosafos also forbid wood but permit soft materials such as reed, cork, straw and cloth. Ba’al Hamaor forbids anything shaped as a shoe, and Ramban disagrees. The passages in Shabbos and Yevamos support allowing wood, while the Yerushalmi expressly allows a cloth slipper and forbids a leather one.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר הרמב״ם מצריך שירגיש קושי הארץ ברגליו, ולכן אוסר עץ אף שאינו מנעל לחליצה, ומתיר שעם, גמי ובגד רך. מנעל אסור אף ברגל אחת, והמחבר פוסק שלא לצאת בשל עץ.**
+- **EN** — **The author reads Rambam as requiring the foot to feel the hard ground. Wood is therefore forbidden even though it is not a shoe for chalitzah, while cork, reeds and soft cloth are allowed. The prohibition applies even on one foot. The author rules against wearing wooden shoes.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר ללכת בכיסוי גומי רך או צמר רך שמרגישים בהם את הארץ. בעבה וקשה שאין מרגישים אינו נכון לפי המחבר, וכל שכן בחיפוי עור.**
+- **EN** — **Soft rubber or wool coverings that let one feel the ground are permitted. The author considers thick, hard footwear that conceals the hardness of the ground inappropriate, and all the more so if leather-covered.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמ״א עומדים על כרי עור, והמחמיר תבוא עליו ברכה. לרדב״ז מותר לכתחילה שאינו מנעל. יש הולכים יחפים מבעוד יום ויש חולצים קודם השקיעה בבית הכנסת.
+- **EN** — Rema allows standing on leather cushions and commends stringency. Radbaz permits this from the outset because it is not footwear. Some go barefoot before the day begins, and others remove their shoes in the synagogue before sunset.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יולדת תוך שלושים יום, חולה אף בלי סכנה ובעל מכה ברגל רשאים לנעול. מכה ברגל אחת מתירה באותה רגל בלבד. במקום עקרבים או מזיקים נושכים מותר לכולם להגנה. קושי אבנים בלי סכנה אינו היתר.**
+- **EN** — **A woman within thirty days of giving birth, a sick person even without danger, and someone with an injured foot may wear shoes. An injury to one foot permits a shoe on that foot only. Where scorpions or other biting creatures are found, anyone may wear shoes for protection. Discomfort from paving stones alone does not permit it.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א איסטניס רשאי לנעול בגשם בהליכתו לבית הכנסת ובחזרה עד שיגיע ויצניעם. מי שאינו איסטניס אסור, ואין כל אדם יכול לטעון איסטניס. לדעת המחבר בקור שיש בו סכנה מותר, וכן בטיט ורפש.**
+- **EN** — **Rema allows a sensitive person to wear shoes in the rain on the way to or from synagogue, removing them discreetly on arrival. Others are forbidden, and sensitivity cannot be claimed indiscriminately. The author permits shoes in dangerously cold conditions and in wet mud.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מצריכים להחליף ימין ושמאל או מנעל בלי עקב, ולא נהגו כן במנעלים שלנו.
+- **EN** — Some require swapping right and left shoes or wearing a heelless shoe. The author’s community did not follow this with its footwear.

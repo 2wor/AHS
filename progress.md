@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 614
+- **Target:** Orach Chaim, Siman 615
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–613 passed editorial and structural review, totaling 7308 se’ifim.
+- **Review status:** Simanim 1–614 passed editorial and structural review, totaling 7315 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 614 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 615 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1361,3 +1361,5 @@ Siman 611 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 612 is complete. All 11 se’ifim passed Hebrew source, bilingual, and structural QA. Checked food versus drink thresholds and combinations, personal and uniform measures, edibility, distinct durations, and liability and permission boundaries. Next is Orach Chaim 613:1.
 
 Siman 613 is complete. All 15 se’ifim passed Hebrew source, bilingual, and structural QA. Checked washing versus cleanliness, specific ritual, therapeutic and travel allowances, and their limits on affected area, return, squeezing and transport. Next is Orach Chaim 614:1.
+
+Siman 614 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked therapeutic anointing, the leather and ground-feel standards, and individual, weather and hazard exceptions for footwear. Next is Orach Chaim 615:1.
