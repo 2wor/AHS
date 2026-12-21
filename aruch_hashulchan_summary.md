@@ -68723,3 +68723,45 @@
 
 - **HE** — ראוי לתלות כל נוי בפחות מארבעה אף כשאין בו חשש אוהל, כמנהג מהרי״ל, ויש מקילים במה שאין בו חשש.
 - **EN** — Preferably hang every ornament closer than four tefachim, even one that does not form a tent, as Maharil did. Others are lenient for an ornament that does not present that concern.
+
+# Orach Chaim — סימן 628
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה שתחת סוכה, העליונה כשרה והתחתונה פסולה, ש״בסוכת״ חסר מלמד לשבת תחת סכך אחד. סכך התחתונה לעליונה כקרקע, ואין איסור בשתי קרקעות.**
+- **EN** — **When one sukkah stands atop another, the upper is valid and the lower invalid. The deficient spelling of basukkos requires sitting beneath a single roof. The lower roof acts as a floor for the upper one, and two floors are permitted.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העליונה פוסלת כשצילתה מרובה, יש לה דפנות ושיעור סוכה, וגבוהה עשרה טפחים מהתחתונה. עוד צריך שסכך התחתונה יקבל כרים וכסתות של העליונה, ואף בדוחק די לדירת עראי.**
+- **EN** — **The upper sukkah disqualifies the lower if it has more shade than sun, valid walls and dimensions, and ten tefachim of height above the lower roof. The lower roof must bear the upper one’s cushions and bedding. Supporting them with difficulty suffices for a temporary dwelling.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין ביניהן עשרה או שאין התחתונה נושאת כרים וכסתות, תחתונה כשרה אם צילתה מרובה בעצמה. אף סכך עליון מעל עשרים אמה אינו פוסל כאן, שכשר בחומרו ופסול רק במקומו. אם נצרך לצרפו לצל התחתונה, גם הוא צריך להיות תוך עשרים.**
+- **EN** — **If there are fewer than ten tefachim between them or the lower cannot support cushions and bedding, the lower is valid if it provides enough shade on its own. Even upper sechach more than twenty amos high does not invalidate here, since its material is valid and only its position is unsuitable. If its shade is needed to complete the lower sukkah, it too must be within twenty amos.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכה על עגלה או ספינה כשרה אם עומדת ברוח מצויה שביבשה, אף כשאינה עומדת ברוח מצויה שבים ואפילו כשהספינה בים. אם אינה עומדת ברוח מצויה שביבשה פסולה.**
+- **EN** — **A sukkah on a wagon or ship is valid if it can withstand an ordinary wind on land, even if it cannot withstand an ordinary sea wind and the ship is at sea. If it cannot withstand an ordinary land wind, it is invalid.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכה על גמל או אילן כשרה, ואין עולים לה ביום טוב משום שימוש בבעל חיים או במחובר. אף סכך הנשען על אילן מעל סוכה שעל הארץ אסור כשהדרך להניח חפצים על הסכך, ויש להתיר כשאין דרך זו.**
+- **EN** — **A sukkah on a camel or tree is valid but may not be entered on Yom Tov because of using an animal or a tree. Even where a sukkah stands on the ground, sechach resting on a tree presents a prohibition if people ordinarily put objects on the roof. One may allow it where there is no such practice.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נשענת מקצתה על אילן ומקצתה על דבר אחר, מותר לעלות אם תעמוד גם בלי האילן.
+- **EN** — If partly supported by a tree and partly by something else, entry is permitted if the sukkah could stand without the tree.
