@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 618
+- **Target:** Orach Chaim, Siman 619
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–617 passed editorial and structural review, totaling 7329 se’ifim.
+- **Review status:** Simanim 1–618 passed editorial and structural review, totaling 7346 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 618 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 619 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1369,3 +1369,11 @@ Siman 615 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 616 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked child-care distinctions, the different age schedules, common practice, signs of majority and illness. Next is Orach Chaim 617:1.
 
 Siman 617 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked distinguishing signs, gradual feeding only when sufficient, childbirth stages and calendar-day counting. Next is Orach Chaim 618:1.
+
+## Scheduled continuation checkpoint through Orach Chaim 618:9
+
+This session completed 300 new se’ifim from 582:4 through 618:9 using the official pinned Sefaria Hebrew export, commit 3f1013631fdfe452e953a93a2c5f921319e394ed, Git blob c9485f1b75d369b5cca43a0a97918d449de63f54. Simanim 582–617 passed final editorial, bilingual, and structural QA. Of the 300 new se’ifim, 291 are published. The published total is 7,329, and both GitHub main heads were verified at 8463bd9582600e641194fc2417380da6c210c409. Siman 618:1–9 passed batch QA and is saved locally. Resume at 618:10, with 618:10–17 and final review of all 17 still pending.
+
+The existing continuation was verified active for December 21, 2026 at 09:08:51 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 618:10 and uses the 300-entry checkpoint.
+
+Siman 618 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled conflicting assessments, greater expertise and uncertainty, thresholds only when sufficient, emergency feeding, and disputed meal liturgy. Next is Orach Chaim 619:1.

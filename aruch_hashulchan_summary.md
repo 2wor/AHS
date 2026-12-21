@@ -67903,3 +67903,154 @@
 
 - **HE** — **אין מונים שלושה ושבעה מעת לעת אלא לפי ימים. ילדה בז׳ תשרי בערב, יום הכיפורים יום רביעי ללידה ודינה כתוך שבעה, אף שלא עברו שלוש יממות.**
 - **EN** — **Count three and seven by calendar days, rather than by elapsed twenty-four-hour periods. If she gave birth late on 7 Tishrei, Yom Kippur is the fourth day and the rule for within seven days applies even though three full days have not passed.**
+
+# Orach Chaim — סימן 618
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במשנה מאכילים חולה על פי בקיאים, ובהעדרם על פי עצמו. לדעת המחבר כשחוליו מסוכן ואין רופא, אין ממתינים לאמירתו ואין מניחים לו לצום. הוא מונה כדוגמאות מי שמרותק למיטה ואינו יכול לרדת ממנה וחולה שחפת, ומחיל את הכלל אף בספק סכנה.**
+- **EN** — **The Mishnah has a sick person eat on expert advice or, in its absence, on the patient’s own assessment. The author rules that where illness is dangerous and no physician is available, one does not wait for the patient to ask or allow the patient to fast. He cites inability to get out of bed and consumption as examples and applies the principle even in possible danger.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מאכילים חולה מסוכן המבקש אף נגד רופאים האומרים שאין צורך. המחבר מבאר שבלי רופא מאכילים חולה מסוכן בסתם, פחות פחות מכשיעור אם מספיק. אם אין מספיק, או שצריכים אכילה מרובה לרפואתם, נותנים כל צורכם.**
+- **EN** — **Rambam feeds a dangerously ill patient who asks even when physicians say it is unnecessary. The author explains that where no physician is available, give a dangerously ill patient food and drink without waiting for a request, in portions below the threshold if sufficient. If that is insufficient or recovery requires more food, give as much as needed.**
+
+### טעם הדין / Rationale
+
+- **HE** — רופא בקי יכול לדעת שהעדר אכילה ושתייה אינו מזיק במחלה מסוימת, אף שהיא מסוכנת.
+- **EN** — A knowledgeable physician may determine that abstaining from food and drink will not harm a patient with a particular illness, even if the illness itself is dangerous.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור די שרופא בקי אומר שאם לא יאכל אפשר שיחמיר חוליו ויסתכן. באין רופא סומכים על חולה המבקש לאחר שהודיעוהו שהוא יום הכיפורים, אף שלא היה ידוע כחולה מסוכן. חולה מסוכן בלי רופא מאכילים אף בסתם.**
+- **EN** — **For Tur it suffices that a knowledgeable physician sees a possibility that not eating will worsen the illness and place the patient in danger. Without a physician, rely on a sick patient who asks after being told it is Yom Kippur even if the illness was not previously known to be dangerous. Without a physician, a dangerously ill person is fed even without a request.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספק שהחולי יכבד ועלול לבוא לסכנה מספיק להאכיל, ואין להחמיר. מי שצריך ומתעקש שלא לאכול, מסבירים לו שחייב ומאכילים אף בעל כרחו. אין הבדל בין רופא יהודי לנכרי או בין איש לאשה.**
+- **EN** — **Possible worsening of the illness that could bring danger is sufficient to feed the patient, and stringency is forbidden. If someone who needs food refuses, explain that eating is obligatory and feed the person even against their will. The physician’s religion or sex makes no difference.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אמר החולה שצריך לאכול, שומעים לו אף נגד מאה רופאים בקיאים האומרים שאינו צריך, שלב יודע מרת נפשו. הרדב״ז הובא כמקל אף כשאומרים שיזיק, והמחבר תמה כיצד יאכילוהו בניגוד לקביעה שהאכילה מזיקה, ועיין בחילוקו להלן.**
+- **EN** — **If the patient says food is needed, heed the patient even against a hundred experts who say it is unnecessary, as the heart knows its own distress. Radbaz is cited as permitting even when physicians say eating is harmful. The author questions overriding a medical conclusion of harm and qualifies the earlier ruling below.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בחולה מרותק למיטה שומעים לרופא האומר שהאכילה תזיק, אבל אם אומר רק שאין בה צורך והחולה אומר שיינזק בלי אוכל, שומעים לחולה. מי שמהלך ויש לו מיחוש חזק ומכיר היטב את טבעו, בזה נאמר לדעתו ששומעים לו אף כשרופא מזדמן חושש נזק.**
+- **EN** — **The author heeds a physician who says eating would harm a bedridden patient. If the physician only says there is no need and the patient says not eating will cause harm, heed the patient. The author applies the earlier leniency even against an occasional physician’s concern of harm to an ambulatory patient with a serious complaint who knows the condition well.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה האומר שאינו צריך, ורופא אומר שצריך, מאכילים על פי הרופא. הרמב״ם מדגיש שיהיה בקי.**
+- **EN** — **When a sick person says food is unnecessary and a physician says it is needed, feed the patient on the physician’s assessment. Rambam specifies that the physician must be knowledgeable.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי חולה בטוח שיכול לצום ורופא מסופק, מאכילים משום ספק נפשות. לדעת המחבר הרמב״ם פסק כבבלי, שאמירת החולה עומדת עד שרופא בקי קובע שצריך, ולא די בספק רופא לדעה זו.
+- **EN** — In the Yerushalmi a patient certain of being able to fast is fed if the physician is unsure because life may be at risk. The author reads Rambam as following the Bavli, under which the patient’s assessment stands unless a knowledgeable physician says eating is necessary. A physician’s doubt alone is insufficient on that view.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן, ר״ן, מגיד משנה ושולחן ערוך, אם החולה אומר שאינו צריך והרופא מסופק מאכילים. אם הרופא אומר שאינו צריך והחולה מסופק, אין מאכילים.**
+- **EN** — **For Ramban, Ran, Maggid Mishneh and Shulchan Aruch, feed the patient when the patient says food is unnecessary and the physician is unsure. Do not feed under this rule if the physician says it is unnecessary and only the patient is unsure.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — להלכה המחבר מכריע כירושלמי משום ספק נפשות, ואף רופא שאינו בקי כל כך האומר שצריך נחשב לפחות כספק של בקי.
+- **EN** — The author rules like the Yerushalmi because of possible danger. Even a physician with less expertise who says food is needed is treated at least like a knowledgeable physician who is unsure.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נחלקו הרופאים במספר שווה, מאכילים משום ספק נפשות אף אם האוסרים בקיאים יותר. יש שהולכים אחר הבקיאים אף לחומרא, והמחבר הולך אחר מומחיות להקל בלבד להלכה זו.**
+- **EN** — **If equal numbers of physicians disagree, feed the patient because of possible danger even if those who oppose eating have greater expertise. Some defer to the more expert even when they oppose eating. The author follows greater expertise when it favors feeding under this rule.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה ורופא אומרים שאינו צריך ורופא אחד אומר שצריך, או שהחולה שותק ורופא אחד מצריך נגד שניים, אין מאכילים לפי הכלל. יש סומכים להקל על יחיד המופלג בחכמה אף נגד רבים, והמחבר מצדד להקל משום ספק נפשות.**
+- **EN** — **Under the usual rule, do not feed when the patient and one physician say food is unnecessary against one physician, or when the patient says nothing and one physician favors eating against two. Some rely on a physician of outstanding expertise even against a majority when this favors eating. The author inclines to leniency because of possible danger.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שני רופאים המצריכים אכילה, או החולה ורופא אחד עמו, גוברים אף על מאה האומרים שאינו צריך. בשני רופאים מאכילים אף אם החולה מצטרף לאוסרים. אין תולים שהחולה רק נגרר אחר הרופא.**
+- **EN** — **Two physicians who require food, or the patient and one physician, prevail even against a hundred who say food is unnecessary. When two physicians require it, feed even if the patient joins those who say it is unnecessary. Do not dismiss the patient’s request as merely echoing the physician.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רופא שאינו מכיר כלל את המחלה אינו נמנה, בשונה מרופא המכיר ומסתפק. נחלש עד שנראה לרוב הסובבים שמסוכן בלי אכילה, מאכילים, וכל שכן המוטל במיטה כדלעיל.
+- **EN** — A physician unfamiliar with the illness does not count, unlike one who knows the illness but is unsure. If the patient is so weak that most people present see danger without food, feed the patient. This applies all the more to a bedridden patient as described above.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בשווים בחכמה הולכים אחר הרוב, ובמספר שווה אחר הבקיאים, אף לחומרא. בשווה משני הצדדים מאכילים. המחבר מציע שרוב מול מיעוט בקיאים נחשב כשקול, ומאכילים.**
+- **EN** — **For Rambam, equal expertise leaves the decision to numbers, and equal numbers leave it to greater expertise, even when that weighs against eating. Feed when both sides are equal. The author proposes treating a majority opposed by a more expert minority as evenly balanced and feeding.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור ולשולחן ערוך כדינים הקודמים. בספק דין או מחלוקת הולכים להקל בפיקוח נפש. המחבר מעדיף רופא מוסמך על חסר הסמכה, אך מצדד לחשוש להקל לדעת מי שמומחה בעירו.
+- **EN** — Tur and Shulchan Aruch follow the preceding rules. In legal doubt or disagreement, err on the side of preserving life. The author gives preference to a licensed physician but considers taking the opinion of a locally recognized practitioner into account if it favors feeding.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשדי במנות פחותות, נותנים באכילה כשני שלישי ביצה בינונית ומעט יותר, וממתינים כדי אכילת ארבע ביצים, ולא פחות משלוש. בשתייה מודדים מלא לוגמיו של החולה, נותנים פחות מזה וממתינים כדי אכילת ארבע או שלוש ביצים, ולא פחות מכדי שתיית רביעית.**
+- **EN** — **When smaller amounts suffice, give about two thirds of an average egg and a little more at a time, leaving the time to eat four egg-bulks and no less than three. For liquids measure the patient’s own cheekful, give slightly less, and allow the time to eat four or three egg-bulks, with a minimum of the time required to drink a revi’is.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהג המחבר לתת מידה לשואל, ושיעור כדי אכילת פרס אצלו כשש או שבע דקות.
+- **EN** — The author’s practice is to give the inquirer a measure for portions. In his community the time to eat a peras was about six or seven minutes.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם העריכו שצריך הרבה בבת אחת, החולה אומר כן או אפילו ספק אם המנות מספיקות, נותנים כל צורכו באוכל ובמשקה בלי דקדוק השיעורים.**
+- **EN** — **If assessed to need more at once, if the patient says so, or if there is doubt that the small portions suffice, give as much food and drink as needed without restricting the amounts.**
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש, הטור והשולחן ערוך למדו מנות פחותות בחולה מדין מעוברת שהריחה מאכל אסור, וכן המנהג. הרי״ף והרמב״ם לא הזכירו כן בחולה, ואפשר שמצמצמים לדין המעוברת שהריחה.
+- **EN** — Rosh, Tur and Shulchan Aruch extend the rule of smaller portions from pregnancy cravings for forbidden food to illness, and that is the custom. Rif and Rambam do not mention it for illness and may confine it to that pregnancy case.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בולמוס מרעב שסימנו כהות העיניים, מאכילים עד שיאורו עיניו. באין היתר, מאכילים איסור, ובשני איסורים מקדימים את הקל. לנבילה מול שחוטה עיין סימן שכח.**
+- **EN** — **If severe hunger dims a person’s vision, feed until sight returns. If permitted food is unavailable, give prohibited food. When choosing between two prohibitions, give the less serious first. For unslaughtered meat versus valid slaughter see Siman 328.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה שאכל ויכול לברך, לדעה הראשונה אומר יעלה ויבוא בבונה ירושלים, ובשבת גם רצה והחליצנו. ט״ז ומגן אברהם מפקפקים כי המחלה גרמה לסעודה ולא קדושת היום. אין צריך קידוש.**
+- **EN** — **A patient who ate and can say Birkas Hamazon, on the first view, includes Ya’aleh Veyavo in Boneh Yerushalayim and Retzei Vehachalitzeinu on Shabbos. Taz and Magen Avraham question including Yom Kippur because illness, rather than the holy day, occasioned the meal. Kiddush is unnecessary.**
