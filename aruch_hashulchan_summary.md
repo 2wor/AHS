@@ -68054,3 +68054,93 @@
 
 - **HE** — **חולה שאכל ויכול לברך, לדעה הראשונה אומר יעלה ויבוא בבונה ירושלים, ובשבת גם רצה והחליצנו. ט״ז ומגן אברהם מפקפקים כי המחלה גרמה לסעודה ולא קדושת היום. אין צריך קידוש.**
 - **EN** — **A patient who ate and can say Birkas Hamazon, on the first view, includes Ya’aleh Veyavo in Boneh Yerushalayim and Retzei Vehachalitzeinu on Shabbos. Taz and Magen Avraham question including Yom Kippur because illness, rather than the holy day, occasioned the meal. Kiddush is unnecessary.**
+
+# Orach Chaim — סימן 619
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליל יום הכיפורים מתירים להתפלל עם העבריינים כדי שיהיו כולם באגודה אחת. תענית בלי פושעי ישראל אינה תענית, כשם שחלבנה שריחה רע בכלל הקטורת.**
+- **EN** — **On Yom Kippur night the congregation grants permission to pray with transgressors so everyone can pray together. A fast excluding Israel’s transgressors is no fast, just as the foul-smelling galbanum was included in the incense.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גדול הציבור מצרף שניים כשלוחי הציבור ואומר ״בישיבה של מעלה ובישיבה של מטה, על דעת המקום ועל דעת הקהל, אנו מתירים להתפלל עם העבריינים״. יש מקומות ששליח הציבור אומר לבדו מכוח שליחותו.**
+- **EN** — **The congregation’s senior member joins two others as its representatives and says that by the authority of the heavenly and earthly assemblies, with the consent of Hashem and of the congregation, they authorize praying with transgressors. Some have the prayer leader say it alone as the congregation’s representative.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שליח הציבור מנגן כל נדרי שלוש פעמים. אין זה מתיר נדרים ושבועות כלפי אחרים או כלפי המלכות. אף בנדרי עצמו תנאי להבא מועיל רק כששכח התנאי בשעת הנדר.**
+- **EN** — **The prayer leader chants Kol Nidrei three times. It does not annul vows or oaths owed to other people or to the government. Even for personal vows, a prospective condition works only if it was forgotten when making the vow.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר נוסח קבוע זה הוא תפילה ורמז לקבלת התפילות, ומכאן שמה של תפילת כל נדרי.
+- **EN** — The author treats this fixed formula as a prayer for the acceptance of our prayers. The whole service is called Kol Nidrei.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הקדמונים פירשו על נדרי השנה שעברה, כ״דאינדרנא״ ו״ונסלח״. רבינו תם התקשה בהתרת מה שכבר עבר ותיקן נוסח עד יום הכיפורים הבא, בלשון תנאי לעתיד. נוסחנו מערב לשון עבר עם זמן עתיד, ולכן יש אומרים בלחש את שני הזמנים.
+- **EN** — Earlier authorities referred it to the past year’s vows, as suggested by the past tense and “it shall be forgiven.” Rabbeinu Tam questioned undoing past violations and set the period through the coming Yom Kippur, with wording conditional on future vows. Our text combines past tense with a future period, so some quietly include both periods.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים כל נדרי, ״ונסלח״ ו״ויאמר ה׳ סלחתי כדברך״ שלוש פעמים, לסימן סליחה. שליח הציבור מברך שהחיינו, ויוצאים בכוונה הדדית ובעניית אמן. נהגו שכל אחד מברך בלחש ומסיים לפניו כדי לענות אמן, מחשש שלא ישמע או יכוון.**
+- **EN** — **Say Kol Nidrei, “Venislach” and “Hashem said, I have forgiven as you asked” three times as a good sign for forgiveness. The leader says Shehecheyanu. Those who listen and intend to fulfill the obligation answer amen when the leader intends to discharge them. The custom is to bless quietly and finish first to answer amen, lest one miss the blessing or lack intent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין עושים על כוס, כי אי אפשר לשתות ואין להרגיל תינוק בכוס קבועה מדי שנה, שלא כברכת מילה המזדמנת.
+- **EN** — No cup is used because it cannot be drunk. A child should not become accustomed to drinking from a recurring annual cup, unlike an occasional circumcision cup.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מתעטפים בטלית בברכה מבעוד יום ואומרים כל נדרי לפני הלילה, שאין מתירים נדרים ביום טוב. בשבת מקדימים גם למזמור שיר ליום השבת, וממתינים לערבית עד חשיכה.**
+- **EN** — **Put on a tallis with a blessing before nightfall and recite Kol Nidrei while it is still day, since vows are not annulled on Yom Tov. When Yom Kippur is on Shabbos start early enough for Mizmor Shir Leyom HaShabbos in daylight, and wait until dark for Maariv.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מוציאים שניים או שלושה ספרי תורה סביב שליח הציבור. יש פותחים ״אור זרוע לצדיק״. שליח הציבור מגביה קולו בכל פעם והציבור אומר בלחש עמו. ב״ונסלח״ שלוש פעמים הוא קודם, וב״סלחתי כדברך״ הציבור קודם. אין לשנות מנהג תפילה, פיוט וניגון.
+- **EN** — Bring out two or three Torah scrolls around the leader. Some begin “Or Zarua LaTzaddik.” The leader increases his volume each time and the congregation recites quietly with him. In the three repetitions of Venislach he goes first, but for Salachti Kidvarecha the congregation goes first. Retain local prayers, piyyutim and melodies.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בליל יום הכיפורים ובשחרית אומרים ״ברוך שם כבוד מלכותו לעולם ועד״ בקול, כי ביום זה אנו כמלאכים האומרים שבח זה. בשאר השנה אומרים בלחש.**
+- **EN** — **On Yom Kippur night and at Shacharis, say “Baruch shem kevod malchuso le’olam va’ed” aloud because on this day we resemble the angels who proclaim it. During the year it is whispered.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת אומרים ויכלו ומגן אבות וחותמים מקדש השבת בלי הזכרת יום הכיפורים. אין אומרים אבינו מלכנו בערבית ובשחרית, ובנעילה אומרים. פיוטים, וידוי וי״ג מידות נאמרים כבחול.**
+- **EN** — **On Shabbos say Vayechulu and Magen Avos and conclude Mekadesh HaShabbos without mentioning Yom Kippur. Omit Avinu Malkeinu at Maariv and Shacharis, and say it at Ne’ilah. Piyyutim, confession and the Thirteen Attributes are said as on weekdays.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש עומדים בתפילות כל היום והלילה, והחלשים יכולים לישב אף בפתיחת הארון. אין לעמוד כל הלילה ממש באופן שיפגע בתפילת היום. חזנים צריכים לישון לשמור קולם.**
+- **EN** — **Some stand throughout the prayers by day and night. Those lacking strength may sit even when the ark is open. Avoid staying on one’s feet the entire night if it will impair daytime prayer. Prayer leaders need sleep to preserve their voices.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש לנים בבית הכנסת לשירות ותשבחות, וישנים רחוק מן הארון או כשהוא גבוה מהם. מי שאינו אומרן לא יישן שם. יש אומרים שיר היחוד ואנעים זמירות אחר ערבית.
+- **EN** — Some stay in the synagogue for songs of praise and sleep away from the ark or below its level. Those who do not say the praises should not sleep there. Some say Shir Hayichud and An’im Zemiros after Maariv.
+
+### טעם הדין / Rationale
+
+- **HE** — לשולחן ערוך אחד עומד מכל צד של שליח הציבור כדוגמת אהרן וחור, ומנהגנו רק עד ברכו.
+- **EN** — Shulchan Aruch stations someone on each side of the prayer leader like Aharon and Chur. In our custom they remain only through Barchu.
