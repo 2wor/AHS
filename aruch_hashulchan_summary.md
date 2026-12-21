@@ -74895,3 +74895,55 @@
 
 - **HE** — אין אוכלים מחצי שעה לפני הזמן עד הקריאה אף לאחר ערבית, ובצורך טעימה מותרת. לימוד מותר מפני שחביבותה מונעת שכחה.
 - **EN** — Do not eat from half an hour before the reading time until hearing it, even after Maariv. A taste is permitted when necessary. Study is permitted because a beloved mitzvah will not be forgotten.
+
+# Orach Chaim — סימן 693
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אחר מגילה בערבית אומרים ״ואתה קדוש״**. רב עמרם מתחיל ב״ובא לציון״ משום גאולה, והטור ומנהגנו לא, שאין עיקר הגאולה בלילה.**
+- **EN** — ****After the evening Megillah say “Ve’atah kadosh.”** Rav Amram begins with “Uva Letzion” for redemption, while Tur and our custom omit it because redemption principally came by day.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****במוצאי שבת מוסיפים ״ויהי נועם״, ואין אומרים תתקבל פעמיים**. יש חצי קדיש לפני המגילה, ויש שלם בלי תתקבל ואחר ״ואתה קדוש״ שלם עם תתקבל. המחבר מעדיף תתקבל אחר העמידה בלבד, שעליה הבקשה.**
+- **EN** — ****On Saturday night add “Vihi no’am,” and do not say Titkabel twice**. Some say half Kaddish before Megillah. Others say full Kaddish then without Titkabel, and with Titkabel after “Ve’atah kadosh.” The author prefers Titkabel only after the Amidah, to which the prayer refers.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהגנו לקרוא לפני הבדלה במוצאי שבת**, שמאחרים הבדלה ומברכים בבית בשביל בני הבית. מותר ליהנות מהאור קודם ברכת המאורות של הבדלה, שנתקנה על יצירת האש. ״ויתן לך״ אחר ״ואתה קדוש״ או אחר הבדלה כמנהגו.**
+- **EN** — ****Our Saturday night custom reads before Havdalah**, which is delayed and recited again at home for the household. One may use light before Havdalah's blessing on fire, which commemorates its creation. Say “Veyiten lecha” after “Ve’atah kadosh” or Havdalah according to custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא יביא מגילה בשבת לצורך הלילה אף על ידי קטן. מכין מערב שבת או מביא אחרי ערבית. אפשר שמותר כשיעיין בה לצורך לימוד בשבת, ומכל מקום נזהרים.
+- **EN** — Do not bring the scroll on Shabbat for the night reading, even by a child. Prepare it before Shabbat or bring it after Maariv. Bringing it for study on Shabbat itself may be permissible, but custom is to avoid this.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בני י״ד אומרים ״על הנסים״ בלילה וביום בתפילה ובברכת המזון**, גם לפני קריאת הלילה. השוכח אינו חוזר, ובט״ו אין אומרים, אך האומר אינו חוזר שהיום עיקר למוקפים.**
+- **EN** — ****Those observing the fourteenth say Al Hanissim that night and day in the Amidah and Birkat Hamazon**, even before the night reading. Omission does not require repetition. Omit it on the fifteenth, but saying it then does not require repetition since that is Purim for walled towns.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין הלל, שמגילה במקומו ועוד שעדיין עבדי אחשורוש. אין תחנון, ״למנצח״ ו״אל ארך אפים״. אומרים מזמור לתודה, וראוי לומר ״אילת השחר״ על אסתר.
+- **EN** — There is no Hallel because Megillah serves that purpose and Israel remained subject to Achashverosh. Omit Tachanun, “Lamnatze’ach,” and “El erech apayim.” Say Mizmor Letodah and preferably Ayelet Hashachar, which is applied to Esther.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קוראים ״ויבא עמלק״ לשלושה**, ותשעה פסוקיו מספיקים כי הענין שלם. יש כופלים אחרון ואין מנהגנו כן. אחר כך מגילה, אשרי ובא לציון.**
+- **EN** — ****Call three for “Vayavo Amalek”**. Its nine verses suffice because the passage is complete. Some repeat the last verse, which is not our practice. Then read Megillah, Ashrei and Uva Letzion.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נכון להשאיר תפילין עד אחר המגילה משום ״ויקר״ זו תפילין. נהגו למול לפניה משום ״וששון״ זו מילה, ואם יצטרכו לצאת ויפסידו מגילה, מלים אחריה.
+- **EN** — Preferably keep tefillin on through Megillah, since “honor” refers to tefillin. Circumcision customarily precedes it because “joy” refers to circumcision. If leaving for the circumcision would mean missing Megillah, circumcise after it.
