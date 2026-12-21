@@ -72849,3 +72849,41 @@
 
 - **HE** — בחוץ לארץ ״כל הבכור״, ובשבת מתחילים ״עשר תעשר״, ויש נוהגים כן גם בחול משום עונת המעשרות. מפטיר כנ״ל והפטרה ״ויהי ככלות שלמה״ במלכים. מחזירים ספרים ואומרים קדיש ומכריזים ״משיב הרוח ומוריד הגשם״ (סימן קיד). מנהג ספרד להקיף גם אחר ערבית בשמיני.
 - **EN** — Abroad read “Kol habechor,” beginning instead at “Aser te’aser” on Shabbat. Some start there on a weekday too, because it is tithing season. Maftir is the same, with “Vayehi kechalot Shelomo” in Kings for haftarah. Return the scrolls, say Kaddish and announce “Mashiv haruach umorid hageshem” (siman 114). Sephardic custom includes circuits after Maariv on Shemini Atzeret.
+
+# Orach Chaim — סימן 669
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחוץ לארץ בליל תשיעי מקדשים ומברכים שהחיינו**. ביום קוראים בשלושה ספרים סוף ״וזאת הברכה״, בראשית עד ״לעשות״, ומפטיר כאתמול. ההפטרה ״ויהי אחרי מות משה״.**
+- **EN** — ****Abroad on the ninth night say Kiddush and Shehecheyanu**. By day use three Torah scrolls for the end of “Vezot haberachah,” Bereishit through “la’asot,” and maftir as on the previous day. The haftarah is “Vayehi acharei mot Moshe.”**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם יש שני ספרים, קוראים ראשון ושני בשניהם וחוזרים לראשון למפטיר. כך בכל מקום הצריך שלושה כשיש שניים, שלא יקראו שתי פרשיות רצופות בספר אחד.
+- **EN** — With two scrolls, use one for each of the first two readings and return to the first for maftir. This applies whenever three readings require scrolls and only two are available, to avoid two consecutive readings from the same scroll.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שמחת תורה היא שמחה וסעודה לגמר התורה**. באשכנז המסיים והמתחיל נודרים נדבות ומזמינים למשתה. מרבים עליות וחוזרים על הפרשה כדי שיעלו כולם, ואף נערים עולים וקוראים עמם ״המלאך הגואל״.**
+- **EN** — ****Simchat Torah celebrates completion of the Torah with rejoicing and a meal**. In Ashkenaz the persons completing and beginning the readings pledge donations and invite others to a feast. Repeat the portion for extra aliyot so all may be called, including children, with whom “Hamalach hago’el” is read.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רמ״א התיר סיום בקטן כשהחזן קורא, אף שיש מצריכים תלמיד חכם. כיום אין קטן מסיים ומוכרים את הכיבוד. יש ששניים עולים ומברכים יחד משום השמחה, אף שאינו נכון. קוראים בלילה לנדבות, ולמחבר אין לזה יסוד ולכן מנהגנו שלושה קרואים בלבד.
+- **EN** — Rema allows a child to complete the reading when the reader chants it, despite the view requiring a Torah scholar. Current practice reserves completion for an adult and auctions the honor. Some call two people to bless together for the celebration, though the author finds it improper. Night readings are customarily used to raise pledges. The author finds no basis for additions and follows the practice of calling only three.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומרים ״אתה הראת״ בערבית ובשחרית**, מוציאים כל הספרים ומקיפים שבע פעמים בשירות ותשבחות. **מרקדים לכבוד התורה**, היתר מיוחד ביום טוב. אין נושאים כפיים מפני שרגילים לשתות יין ויין שרוף אחר הקריאה.**
+- **EN** — ****Recite “Atah horeita” at Maariv and Shacharit**, take out all the Torah scrolls, and circle seven times with songs and praises. **Dancing in honor of the Torah is permitted**, an exception on Yom Tov. The priestly blessing is omitted because of the usual drinking of wine and spirits after the reading.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יזהרו מעשיית מוגמר ומהבערה להשמיע קול לשמחה. יש שאין אומרים תחנון עד אחר ראש חודש מרחשון.
+- **EN** — Avoid burning incense and kindling to create a celebratory noise. Some omit Tachanun through Rosh Chodesh Marcheshvan.
