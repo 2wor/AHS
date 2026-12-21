@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 697
-- **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–696 passed editorial and structural review, totaling 8118 se’ifim.
+- **Target:** Orach Chaim complete, Simanim 1–697
+- **Se’if:** 697:2, final entry
+- **Review status:** Complete. All 697 simanim and 8,120 logical se’ifim passed editorial and structural review.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 697 from se’if 1 in the local Hebrew export.
+- **Next action:** None for Orach Chaim. There are no undrafted or pending entries.
 
 ## GitHub source acquired
 
@@ -1543,3 +1543,12 @@ Siman 694 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 695 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled daytime meal and drinking, Birkat Hamazon, and food gift minimums, timing and agency. In 695:8 a contradictory phrase in the export would place the core meal at night, against the adjacent requirement and 695:1; the established daytime ruling is retained. Next is Orach Chaim 696:1.
 
 Siman 696 is complete. All 12 se’ifim passed Hebrew source, bilingual, and structural QA. Checked local work custom, mourning in public and private, gifts to mourners, burial timing and celebrations. Next is Orach Chaim 697:1.
+
+
+Siman 697 is complete. Both se’ifim passed Hebrew source, bilingual, and structural QA. Checked the distinctions between Adar I and II, the two days of Purim Katan, and the status of the additional meal.
+
+## Orach Chaim completed
+
+The final continuation drafted and reviewed 182 distinct new se’ifim, from 676:4 through 697:2, and finalized the three previously batch-checked se’ifim at 676:1–3. The complete Hebrew–English edition contains 697 simanim and 8,120 se’ifim. The official Sefaria Hebrew source is Sefaria/Sefaria-Export commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, Git blob `c9485f1b75d369b5cca43a0a97918d449de63f54`. Its 8,119 outer se’if slots plus the documented embedded 110:8 account for all 8,120 logical entries.
+
+Whole-edition QA checked all siman and se’if numbers in order against the pinned source, 11,463 labeled blocks, 11,581 alternating Hebrew–English pairs, ruling emphasis, and the review log for all 697 simanim. The six name-pattern matches were checked in context and are ordinary Hebrew (five instances of ״שדי״ meaning “that suffices” and one instance of ״אהיה״ meaning “I will be”). Earlier documented source exceptions remain in the log, including the malformed or incomplete clauses in Simanim 32 and 36. The contradictory wording at 695:8 is documented above. Authorial doubts and recorded textual uncertainties remain attributed in the edition. No source coverage, pairing or editorial checkpoint remains pending.

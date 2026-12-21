@@ -75279,3 +75279,24 @@
 
 - **HE** — מנהג קדום של תחפושות בשעטנז או בלבוש המין השני אינו נוהג בזמנו, וכן המזיק חייב לשלם.
 - **EN** — Earlier customs of costumes involving shatnez or clothing of the other sex are not followed in his time. Someone who causes damage must pay.
+
+# Orach Chaim — סימן 697
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אדר ראשון כשבט לענין ארבע פרשיות, ואם קראו בראשון חוזרים בשני**. גם מי שהכשיר בדיעבד בראשון דן כשלא ידעו שתתעבר השנה, ולא בלוח שעיבורו ידוע מראש. **בי״ד וט״ו באדר ראשון אסורים בהספד ותענית**, אף שיש מתירים כשידעו על העיבור.**
+- **EN** — ****First Adar is like Shevat for the four special readings. If read then, repeat them in second Adar**. Even the view that validates them after the fact addresses a year whose intercalation was unknown, unlike the computed calendar. **Eulogies and fasting are prohibited on the fourteenth and fifteenth of first Adar**, although some permit them when the leap year was known.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בפורים קטן בי״ד ובט״ו אין הספד ותענית, אין תחנון ואין אומרים ״יענך״**, ומלאכה מותרת ושאר מצוות פורים אינן נוהגות. יש מצריכים משתה ושמחה בי״ד, ואין כן המנהג, אך לרמ״א נכון להרבות קצת בסעודה לצאת דעת המחמירים.**
+- **EN** — ****On Purim Katan, the fourteenth and fifteenth of first Adar, omit eulogies, fasting, Tachanun and “Ya’ancha.”** Work is permitted and the other Purim mitzvot do not apply. Some require a festive meal and rejoicing on the fourteenth. Custom does not require it, though Rema suggests adding a little to the meal to satisfy that view.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״וטוב לב משתה תמיד״. עבודת ה׳ בשמחה, ובכוונה לשם מצוה אף זו שמחה של מצוה.
+- **EN** — “A glad heart has a constant feast.” Serving Hashem is done joyfully. With the intent to fulfill a mitzvah, this too is mitzvah rejoicing.
