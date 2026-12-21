@@ -74186,3 +74186,78 @@
 
 - **HE** — ****בני עיר יכולים לקבוע יום כעין פורים לזכר נס שאירע להם**, ויש מפקפקים מחמת ביטול מגילת תענית. בנדר לזכר נס באדר, עיקר שיקיימנו במעוברת באדר ראשון, אלא אם אירע באדר שני. יש אומרים לקיימו בשני.**
 - **EN** — ****A town may set a Purim-like day to mark its own deliverance**, although some question adding observances after Megillat Ta’anit lapsed. Where commemorating an Adar miracle is vowed, the operative view uses first Adar in a leap year unless the miracle was in second Adar. Some use second Adar.**
+
+# Orach Chaim — סימן 687
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קוראים מגילה בלילה וחוזרים וקוראים ביום**, זכר לצעקת ישראל בשניהם וכהודאה לה׳ שאינה פוסקת, כקריאת שמע ותפילה.**
+- **EN** — ****Read Megillah at night and repeat it by day**, recalling Israel's cries at both times, and as thanksgiving to Hashem that continues day and night, like Shema and prayer.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לתוספות, רא״ש ור״ן עיקר הקריאה ופרסום הנס ביום**, שזכירה הוקשה לעשיית סעודת פורים ומשלוח מנות ביום. לכן חוזר ומברך שהחיינו ביום. לרמב״ם אינו חוזר ומברך.**
+- **EN** — ****For Tosafot, Rosh and Ran the main reading and publicity are by day**, because remembrance is linked to the daytime meal and gifts of food. Thus Shehecheyanu is repeated by day. Rambam omits this repetition.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשיכול להשיג קריאה אחת בלבד, דעת המחבר לקרוא בלילה שקודם**, שאין מעבירין על המצוות, אף שעיקרה ביום. ייתכן שגם הרמב״ם מודה שעיקרה ביום, ורק אינו מברך פעמיים שהחיינו על מצוה אחת.**
+- **EN** — ****When only one reading is possible, the author favors the earlier night reading**, since one should not pass over a mitzvah even if its principal time is daytime. Rambam too may consider daytime primary while avoiding two Shehecheyanu blessings for one mitzvah.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הקריאה בלילה מצאת הכוכבים עד עמוד השחר, ויזדרז בתחילת הלילה**. המחבר מכשיר בדיעבד בין השמשות מספק דרבנן. אחר עמוד השחר אינו יוצא בלילה אף שעדיין זמן שכיבה לקריאת שמע. ביום לכתחילה מהנץ עד השקיעה, ובדיעבד מעלות השחר.**
+- **EN** — ****The night reading runs from nightfall until dawn, and should be prompt**. The author validates twilight after the fact under the rule for rabbinic doubt. After dawn it is too late for the night reading, although dawn can still count as lying-down time for Shema. By day read from sunrise to sunset initially, and from dawn after the fact.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אף שיוצאים ביחיד, המצוה בציבור וברוב עם לפרסום הנס**. כהנים, לויים וישראל שבמעמדם מבטלים עבודתם לשמיעה, וכן מבטלים תלמוד תורה ואף בית הוועד לפי הירושלמי.**
+- **EN** — ****Although private reading fulfills the mitzvah, a large congregation is preferable to publicize the miracle**. Kohanim, Levites and Israelites serving at their stations interrupt their duties to hear it, as do Torah students, including a public academy according to Yerushalmi.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם ציבור שכבר יש בו עשרה מבטל לימודו כדי להצטרף לקהל גדול יותר.
+- **EN** — The author questions whether a study group that already has ten interrupts its learning to join a larger congregation.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מגילה קודמת לשאר מצוות, חוץ ממת מצוה בלי קוברים, שקובר קודם**, ופיקוח נפש דוחה מגילה לגמרי. המטפל בחולה מסוכן שאין לו מחליף לא יעזבנו.**
+- **EN** — ****Megillah precedes other mitzvot except burying an unattended dead person**, and saving life overrides Megillah entirely. A caregiver of someone dangerously ill who has no substitute may not leave.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מזכיר מי שאין לו קוברים כדי צרכו. המחבר מפרש שהתחילו בקבורה לפני הזמן ואין מפסיקים מפני כבודו. כשטרם התחילו ויש קוברים ואין ביזיון, מגילה קודמת.
+- **EN** — Rema includes a deceased person without enough buriers. The author interprets this as burial begun before reading time and continued out of respect. If burial has not begun and there are buriers with no indignity, read first.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמ״א הקדמת מגילה רק כשאפשר לקיים אחר כך את המצוה דאורייתא**, והקדמת קבורה כשיש שהות לקרוא. סמוך לחשיכה יקרא כשאפשר לקבור בלילה, אבל כשיש סכנת לסטים בלילה יקבור תחילה.**
+- **EN** — ****According to Rema, Megillah takes precedence only if the Torah mitzvah can be fulfilled afterward**, and burial precedes only if reading can still follow. Near nightfall read first if burial can occur at night. If bandits make nighttime burial unsafe, bury first.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — יש חולקים ש**מת מצוה דוחה מגילה אף אם תתבטל לגמרי**, והמחבר מסכים במוטל בביזיון ומפרש את הרמ״א כשאינו מתבזה. תלמוד תורה אינו ראיה שמגילה עוקרת מצות תורה, שהלימוד נוהג ביום ובלילה ופוסק בשעת קיום מצוה.
+- **EN** — Some dispute Rema and hold that **an unattended deceased person overrides Megillah even if it must be missed entirely**. The author agrees when leaving the body would be degrading, and reads Rema as addressing another case. Torah study gives no proof that Megillah cancels a Torah mitzvah, since study applies day and night and pauses for another mitzvah.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשיש זמן למגילה ומילה, מגילה קודמת משום פרסום הנס. כשוודאי אין זמן לשתיהן, מילה בזמנה קודמת מן התורה**. בספק שהות, המחבר מבחין שמגילה ודאית קודמת למילה שספק תידחה למחר, שכן למגילה אין תשלומין.**
+- **EN** — ****If time allows both Megillah and circumcision, read first to publicize the miracle. If there is certainly time for only one, timely circumcision takes Torah-level priority**. If timing is doubtful, the author gives the certain Megillah obligation priority over possibly postponing circumcision to tomorrow, since Megillah cannot be made up.**
