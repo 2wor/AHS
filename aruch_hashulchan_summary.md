@@ -72977,3 +72977,281 @@
 
 - **HE** — המחבר מזהיר ממשחק קלפים ומהעבירות הכרוכות בו, ומשבח את המסוגל לבטלו.
 - **EN** — The author warns against card games and the transgressions connected with them, and praises those able to put an end to the practice.
+
+# Orach Chaim — סימן 671
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מדליקים נרות בכל לילה לפרסום נס הנרות**, וחייב להיזהר אפילו עני מן הצדקה, ששואל או מוכר כסותו לקנות שמן, כארבע כוסות. הזהיר בנרות שבת וחנוכה זוכה לבנים תלמידי חכמים, ״כי נר מצוה ותורה אור״.**
+- **EN** — ****Light each night to publicize the miracle of the lamps**. Even a person supported by charity must be careful to do so, asking for help or selling clothing to buy oil, as for the four cups. Care with Shabbat and Chanukah lights earns the merit of children learned in Torah, as in “a mitzvah is a lamp and Torah is light.”**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר אין שיעור להוצאה על נר חנוכה וארבע כוסות**, שהצריכו אפילו עני למכור כסותו לפרסום הנס. פרי מגדים מגביל לחומש כשאר מצוות, והמחבר נוטה כדעה המחייבת אף יותר, אף שאין הדבר שכיח וההוצאה מועטת.**
+- **EN** — ****The author sets no spending ceiling for Chanukah lighting or the four cups**, since even the poor must sell clothing to publicize the miracle. Pri Megadim limits spending to one fifth as with other mitzvot. The author inclines to require more if necessary, though the cost is usually small and such a case rare.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****עיקר הדין נר אחד לאיש וביתו. מהדרין נר לכל אחד מבני הבית. מהדרין מן המהדרין מתחילים באחד ומוסיפים אחד בכל לילה**. לתוספות ההוספה היא נרות הבית כולו, ולא לכל אחד, כדי להכיר את היום מהמספר.**
+- **EN** — ****The basic obligation is one light for a person and household. The enhanced practice is one per household member. The highest enhancement begins with one light and adds one each night**. Tosafot applies the nightly addition to the household together, so the number identifies the day.**
+
+### טעם הדין / Rationale
+
+- **HE** — אם כפל מספר בני הבית במספר הימים, ארבעה נרות יכולים לציין יום רביעי לאחד, שני לשניים או ראשון לארבעה.
+- **EN** — If the number of household members is multiplied by the day, four lights might signify the fourth day for one person, the second day for two people, or the first day for four.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ם מהדרין מן המהדרין מוסיף למנין נרות כל אחד בכל לילה**, כגון עשרה בני בית, עשרה בראשון ועשרים בשני. עם זאת הביא מנהג ספרד **נר לבית כולו בראשון ומוסיפים עד שמונה בשמיני**, בין רבים בין יחיד, כתוספות.**
+- **EN** — ****According to Rambam the highest enhancement adds one per person each night**, so ten members yield ten lights the first night and twenty the second. He nevertheless records the Sephardic custom of **one light for the entire household on night one, increasing to eight on night eight**, whether the household has one person or many, as in Tosafot.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — טעם אחד להוספה הוא היכר מנין ימים היוצאים עם היום הזה, הנוטה לתוספות. טעם שני, שמסתבר כמסקנה מזקני צידון, **מעלין בקודש**, ואינו מצריך היכר ימים ונוטה לרמב״ם, שמקיים גם הידור לכל אחד (גר״א). לפי זה תמה המחבר שהרמב״ם לא התנגד למנהג ספרד.
+- **EN** — One explanation makes the addition identify the days elapsed including today, favoring Tosafot. Another, seemingly supported by the elders of Sidon, is that **one increases in holiness**. This does not require showing the day number and favors Rambam, who also preserves the extra light for each person (Gra). On this reading the author asks why Rambam did not oppose the Sephardic custom.
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מציע ששני הטעמים יכולים לעמוד יחד. המחלוקת בגמרא היא כיצד להסביר בית שמאי ובית הלל. **לבית שמאי פוחת משמונה לאחד**, כנגד ימים הנכנסים או פרי החג. **לבית הלל מוסיף מאחד לשמונה**, כנגד הימים היוצאים או משום מעלין בקודש, ואפשר שסוברים את שניהם.
+- **EN** — The author proposes that both reasons can hold. The Gemara offers different explanations of the dispute between Beit Shammai and Beit Hillel. **Beit Shammai decreases from eight to one**, corresponding to days remaining or the diminishing Sukkot bulls. **Beit Hillel increases from one to eight**, marking elapsed days or increasing in holiness, and may accept both reasons.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — **בהדלקה בבית יכול כל אחד להדליק במקום נפרד ולשמור היכר הימים**. לתוספות עיקר הדין היה משמאל הפתח הסמוך לרשות הרבים ובטפח סמוך לפתח, וכל הנרות מתקבצים במקום אחד. במקום שמדליקים בפנים כמו אצלנו, אף לתוספות אפשר כמנהג הרמב״ם.
+- **EN** — **With indoor lighting each person can light in a distinct location and preserve the visible day count**. Tosafot considered the standard lighting on the left near the public entrance, within a handbreadth, so all lights would cluster together. Where lighting is indoors as in the author's community, even Tosafot can accept Rambam's practice.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בית יוסף פסק כמנהג ספרד, שמוסיפים נר אחד בכל לילה לבית כולו. הרמ״א פסק כמנהג שכל אחד מדליק ומוסיף במקום מיוחד**, כדי להכיר את המניין.**
+- **EN** — ****Beit Yosef follows the Sephardic custom of adding one light each night for the whole household. Rema follows the custom that each person lights and adds nightly in a distinct place**, so the number can be recognized.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שאין הכרח למחלוקת למעשה. בספרד הדליקו בפתח רשות הרבים, וייתכן שהרמב״ם דיבר במדליק בביתו, או שנתן מקום גם בפתח לשני ההידורים שכל אחד מעלתו עמו.
+- **EN** — The author explains that the rulings can be reconciled in practice. Spanish Jews lit at the public entrance. Rambam may discuss indoor lighting or allow either enhancement even at the entrance, because each has an advantage.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נשים חייבות בנר חנוכה כאנשים**, והרמב״ם מונה גם אותן בנרות בני הבית. בזמנו של המחבר רוב בני הבית, אף בנים גדולים ואנשים נוספים, יוצאים בהדלקת בעל הבית, ולפעמים יחיד מדליק ומברך לעצמו.**
+- **EN** — ****Women are obligated in Chanukah lights like men**, and Rambam includes them in the household count. In the author's time most household members, even adult sons and other men, fulfill the mitzvah through the head of the household, though some light and bless independently.**
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שהטעם שמדליקים בפתח החדר הגדול, והכל מתקבץ כפתח בזמן הגמרא. ויותר נראה שאין מקפידים אם יקיימו גם את הידור מנין בני הבית, שהמצוה והידור מנין הימים מתקיימים גם כאחד.
+- **EN** — One possible reason is that lights gather at the main room's entrance, like lights at a public entrance in Talmudic times. More likely families are flexible about the per-person enhancement, since the basic mitzvah and the visible day count are achieved either way.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשמן מועט יש להבטיח שיעור לנר אחד**, ולא לחלק בשווה באופן שאף נר אינו כשיעור, שאז לא יצא וברכתו לבטלה. כשאין די שמן לכל מניין היום, ידליק אחד ולא מניין שגוי, כגון שלושה ברביעי.**
+- **EN** — ****When oil is scarce, ensure that one light has the required amount**. If a uniform split leaves every light short, the mitzvah is unfulfilled and the blessing in vain. With too little oil for the full count, light one instead of a misleading count, such as three on night four.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם לחברו אין כלל, **מוטב לתת לו שיעור לנר אחד ולהדליק לעצמו אחד**, כדי ששניהם יקיימו עיקר מצוה. לשון נתינת מעט בשאר הנרות שייכת רק כשהנר העיקרי קיבל את שיעורו ברווח.
+- **EN** — If another has no oil, **preferably give him enough for one light and light one oneself**, so both fulfill the basic mitzvah. The author mentions small amounts in the other lamps only after the principal light has its full measure.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נר בעל שתי פיות עולה לשני אנשים כשכל אחד מדליק נר אחד**. במוסיפים לפי הימים לא ישתמשו שנים באותו נר, שנעלם ההיכר. בכלי גדול עם פיות מרובות והפסק רב בין הקצוות, אפשר שכל אחד ידליק בקצה אחר.**
+- **EN** — ****One lamp with two spouts can count for two people when each lights one light**. In the practice of adding nightly, two people should not share one lamp because the day count becomes unclear. If a large lamp has many spouts and a wide separation between the ends, they may light at opposite ends.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קערת שמן מוקפת פתילות כשרה כשהניח מעליה כלי המבדיל בין האורות קודם ההדלקה**. אם האורות מתערבים, היא מדורה ואינה עולה אף לנר אחד. כפייה לאחר ההדלקה אינה מתקנת הדלקה פסולה.**
+- **EN** — ****A bowl of oil ringed with wicks is valid if a cover separating the flames was placed before lighting**. If the flames mingle, the result is a bonfire and does not count even as one light. Covering afterward does not cure an invalid lighting.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מעמידים נרות בשורה שווה, לא בעיגול הנראה כמדורה, ולא אחד יוצא ואחד נכנס, שנראים כיחידות נפרדות בלי היכר מניין.
+- **EN** — Arrange the lights in an even row, avoiding a circle that resembles a bonfire or a staggered arrangement that makes them look like unrelated lights.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****פמוט עגול כשר כשהנרות מרוחקים ונבדלים היטב** (רמ״א), ומכל מקום המדקדקים מעדיפים פמוט ארוך כתיקונו. יש אומרים רווח אצבע ויש אומרים שתיים. העיקר היכר ברור של כל נר, לפי מבנה הפמוט.**
+- **EN** — ****A circular lamp is valid if the lights are well spaced and individually distinct** (Rema). The scrupulous prefer a properly aligned straight lamp. Some require a fingerbreadth of spacing and some two. Clear distinction of each light governs according to the lamp's construction.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין מדביקים נרות שעוה זה לזה**, שנעשים כאבוקה הכשרה כהידור להבדלה, ולא לנרות חנוכה, שבת או יום טוב. מרחיק לפחות כאצבע שלא יידבקו השלהבות, והפרדתן נצרכת לעיכוב.**
+- **EN** — ****Do not stick wax candles together**, which turns them into a torch, preferred for Havdalah but unsuitable for Chanukah, Shabbat, or festival lights. Space them at least about a fingerbreadth so that the flames do not merge. Their separation is essential.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למהרש״ל במדליק בפמוט עגול תולה בטפח סמוך לפתח ומתחיל בנר האמצעי הסמוך לפתח, ומסובב לימין. להידור עדיפה שורה שווה.
+- **EN** — According to Maharshal, if using a circular lamp, hang it within a handbreadth of the doorway, start with the center light nearest the doorway, and continue round to the right. An even row is preferable.
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — גליא מסכתא טען כי **רק בעל הבית מרבה נר לכל בן בית**, כדקדוק ״נר לכל אחד״ וכדוגמת עשרה ועשרים ברמב״ם, ולכן ברכה נפרדת בבית אחד לבטלה. לפי הבנתו מתיישב חשש תוספות, שאין בעל הבית מפזר נרותיו למקומות שונים.
+- **EN** — Galya Masechta argues that **only the householder adds a light for each member**, from the wording “a light for each” and Rambam's example of ten and twenty. A separate blessing in the same home would then be in vain. His reading explains Tosafot's concern, since the householder lights together rather than spreading the lights out.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המחבר מקיים את שיטת הרמ״א שכל אחד יכול להדליק לעצמו**, אף שהלשון מלמדת שבעל הבית יכול להדליק לכולם. עיקר המצוה שכל אחד ידליק, וחכמים הקלו בהדלקה עבור כל הבית.**
+- **EN** — ****The author upholds Rema that each person may light independently**, though the wording also allows the head of the household to light for all. Individual lighting is the underlying duty, and the Sages allowed a single lighting on behalf of the household.**
+
+### טעם הדין / Rationale
+
+- **HE** — כמו בעירובי חצרות גרוגרת לכל אחד, ובעירובי תחומין מזון שתי סעודות לכל אחד, שאפשר לזכות לרבים וגם כל אחד נותן חלקו בעצמו.
+- **EN** — Similarly, with the dried fig's volume per person for eiruv chatzerot and the food for two meals per person for eiruv techumin, one may provide everyone's shares, and each individual may also contribute his own.
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — הפני יהושע שאל למה נר חנוכה מוטל על הבית, בעוד שאר מצוות על היחיד. **ההדלקה עיקר המצוה, וגם הראייה מצוה לפרסום הנס**. בעל הבית מדליק ובני הבית רואים, ואף לרואה תיקנו ברכת ״שעשה נסים״ כדלהלן.
+- **EN** — Penei Yehoshua asks why the Chanukah lights are a household duty while other mitzvot apply individually. **Lighting is the main mitzvah, and seeing also fulfills its purpose of publicizing the miracle**. The head of the household lights and those who live there see. A viewer's blessing, “She’asah nissim,” was also instituted, as explained later.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באתרוג כל אחד נוטל מפני שזו המצוה. בשופר השמיעה עיקר, ובמגילה שומע כעונה. בנר חנוכה הברכה על ההדלקה מורה שהיא עיקר אף שגם בראייה יש מצוה.
+- **EN** — Each person must actually take the etrog because that is the mitzvah. With shofar hearing is the essence, and with Megillah hearing counts as reciting. The Chanukah blessing specifies lighting because it is primary, while seeing also has mitzvah value.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****״נר איש וביתו״ מתקיים בהדלקת בעל הבית וראיית בני הבית**. למהדרין הם משתתפים גם בהדלקה, בין שכל אחד מדליק לעצמו, שזה הידור גדול, ובין שבעל הבית מדליק לכל אחד נר.**
+- **EN** — ****“A light for a person and his household” is fulfilled by the householder lighting and household members seeing**. For enhancement all share in the lighting, whether they light individually, which is an especially fine practice, or the householder lights one on behalf of each.**
+
+### טעם הדין / Rationale
+
+- **HE** — בהידור מנין הימים, שכל יום מראה את נס הפך לעצמו, נחלקו תוספות ורמב״ם אם נשאר הידור מנין בני הבית. מכל מקום דברי הרמ״א בהדלקה נפרדת נכונים.
+- **EN** — The day count emphasizes the separate miracle of the oil lasting each day. Tosafot and Rambam dispute whether this enhancement also retains the per-person count. Rema's practice of separate lighting is nevertheless sound.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מצוה להדליק בחוץ בפתח הבית לפרסום הנס, ובעלייה בחלון הסמוך לרשות הרבים. בשעת הסכנה מניח על שולחנו ומספיק**. לרש״י פתח הבית הוא בצד החצר, שכן הבתים נפתחים אליה, ולא פתח החצר לרחוב. כן משמע מרמב״ם.**
+- **EN** — ****Preferably light outside at the house entrance to publicize the miracle, or for an upper floor at a window facing the public domain. In danger lighting on the table suffices**. Rashi understands the house entrance as the side opening into the courtyard, since houses opened onto it. Rambam's language also suggests that reading.**
+
+### טעם הדין / Rationale
+
+- **HE** — הדין שחצר בעלת שני פתחים מצריכה שני נרות מתפרש לסמ״ג והגהות מיימוניות בשם ר״י בבית שבחצר. המחבר מציע שנר בעל שתי פיות שייך גם לבתים זה לפנים מזה היוצאים בפתח אחד לחצר.
+- **EN** — According to Semag and Hagahot Maimoniyot citing Ri, the two-entrance courtyard rule refers to a house within the courtyard. The author suggests that the two-spout lamp could also serve two homes one inside the other that share a doorway to the courtyard.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לתוספות, לטור ולשולחן ערוך מניח בפתח הפונה לרשות הרבים מבחוץ**. בית הנפתח לרחוב בפתחו, ואם לפניו חצר בפתחה. גר בעלייה בלי פתח לרשות הרבים, מדליק בחלון שלרשות הרבים, ובשעת סכנה על שולחנו.**
+- **EN** — ****Tosafot, Tur, and Shulchan Aruch place the lights outside at the entrance facing the public domain**. If the house opens directly onto the street, light at its entrance. If a courtyard is in front, light at its entrance. For an upper floor without a street entrance, light in the window toward the public domain, and in danger on the table.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר תמה שלא הביאו דעת רש״י, ר״ן, רמב״ם ושאר ראשונים רבים שמניח בבית הפתוח לחצר. במסכת סופרים נזכר הפתח הסמוך לרשות הרבים.
+- **EN** — The author wonders why they omit Rashi, Ran, Rambam and other early authorities who choose the house doorway opening onto the courtyard. Masechet Soferim refers to the doorway adjacent to the public domain.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****במדליק על שולחנו צריך נר אחר לשימוש**, שאסור להשתמש לאור נרות חנוכה. הנר האחר גם עושה היכר. מדורה מספקת, אלא אם הוא אדם חשוב שאינו משתמש לאורה. מכאן שמניחים את השמש דולק בסמוך לנרות.**
+- **EN** — ****When lighting on one's table, provide an additional light for use**, since the Chanukah lights may not be used. The extra light also makes the distinction clear. A fire suffices unless he is a prominent person who would not ordinarily use its light. This is the basis for leaving the shamash burning near the lights.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לכתחילה מניח מעל שלושה ומתחת לעשרה טפחים**, להיכר שאינו נר שימוש. מעל עשרה יוצא עד עשרים אמה. למעלה מעשרים פסול שאין העין שולטת, והורדה אחר הדלקה אינה מכשירה. יכבה, יוריד וידליק במקום כשר.**
+- **EN** — ****Initially place the light above three and below ten handbreadths**, visibly distinct from a lamp for use. Above ten handbreadths it remains valid up to twenty cubits. Beyond twenty it is invalid because it escapes notice, and lowering it after lighting does not validate it. Extinguish it, lower it, and light again in a valid place.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מכשירים מעל עשרים בתוך בית שמחיצותיו מגיעות לגג, והטור ורוב הפוסקים אינם מחלקים. בחלון אין קפידה על שלושה ועשרה ביחס לתחתית החלון, שההיכר קיים. בפתח מודד מהאסקופה ועד מקום הנרות ולא עד ראש הפמוט. הרמב״ם השמיט שיעור עשרה, וההכרעה כרוב הפוסקים.
+- **EN** — Some validate above twenty indoors where walls reach the roof. Tur and most authorities make no exception. The three- and ten-handbreadth limits relative to the window ledge do not apply because the window is noticeable. At a doorway measure from its threshold to the lights, not to the top of the lampstand. Rambam omits the ten-handbreadth limit, but the majority view governs.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מניח בטפח הסמוך לפתח מצד שמאל**, להיכר שהניחו בעל הבית וכדי שיהא מוקף במצוות, מזוזה מימין ונר משמאל. במקום שאינו ראוי למזוזה, מניח בימין. בפתח עמוק כשמניח בתוך החלל על הצד, יניח בחצי הפנימי משמאל לנכנס.**
+- **EN** — ****Place it within a handbreadth of the doorway on the left**, to make its connection to the householder clear and surround the entrant with mitzvot, mezuzah on the right and light on the left. Where no mezuzah is required, put it on the right. If lighting on a side within a deep doorway, use the inner half on the left as one enters.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהגנו להדליק בבית**, שגם באין סכנה הגשם, השלג והרוח מצריכים זכוכית, ואין מטריחים בכך, ויש מקומות שאין מניחים להדליק בחוץ. אף כשההיכר לבני הבית בלבד משאירים מנהג טפח הסמוך לפתח או צד שמאל בחללו.**
+- **EN** — ****Our custom is to light indoors**. Even without danger, rain, snow, and wind would require a glass case, which the Sages did not demand, and some places do not allow outdoor lighting. Even when only the household sees the lights, the practice remains to light within a handbreadth of the doorway or on its left side.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם מדליקים רבים, יעדיף מקום מיוחד לכל אחד כדי להכיר המניין. אין להדליק במקום נרות כל השנה, כגון על השולחן, כשיכול לעשות היכר. **טוב ביותר בחלון הפונה לרשות הרבים**, שיראו העוברים, וכן נהג המחבר.
+- **EN** — If several people light, prefer a different place for each so each count is visible. Avoid the customary location of ordinary lamps, such as the table, when the lights can be distinguished. **Best is a window facing the street**, so passersby can see, as the author practiced.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בבית הכנסת מניחים את המנורה בדרום**, זכר למקדש. מנהגנו לסדרה ממזרח למערב כרמ״א וכדעת רבי. הנוהגים מצפון לדרום ימשיכו במנהגם, שיש להם סמך ברמב״ם ובסמ״ג.**
+- **EN** — ****In the synagogue place the lamp on the south side**, recalling the Temple. Our custom follows Rema and Rabbi Yehudah HaNasi in arranging it east to west. Communities that arrange it north to south retain their custom, supported by Rambam and Semag.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מברכים על ההדלקה בבית הכנסת לפרסום הנס**, ואף המברך חייב לחזור ולהדליק בביתו. המחבר מציע טעם לברכת בית יוסף אף שאינו מברך על הלל ראש חודש, שיש לרוב אורחים או רווקים בלי בית היוצאים שם, וגם שעיקר הפרסום ברבים כיום בבית הכנסת כשהבית מדליק בפנים.**
+- **EN** — ****Bless over the synagogue lighting to publicize the miracle**, and even the person who blesses must light again at home. The author explains why Beit Yosef could allow this blessing while omitting the Hallel blessing on Rosh Chodesh: typically guests or unmarried people without a home fulfill their duty there, and synagogue lighting now provides the main public notice when households light indoors.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מדליקים בין מנחה למעריב לרוב פרסום. בערב שבת מנהגנו קודם מנחה. שליח ציבור שממהר להתפלל יכול לברך ולהדליק אחד והאחר ישלים. אף בבית מותר כך, וטוב שבעל הבית ישלים בעצמו.
+- **EN** — Light between Minchah and Maariv for greater publicity. On Friday our custom is before Minchah. A prayer leader who must start services can bless and light one lamp, leaving someone else to finish. This is permitted at home too, though the head of the household should preferably finish himself.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בית או חצר שיש להם שני פתחים בשתי רוחות צריכים שני נרות בזמן שמדליקים בחוץ**, לרש״י בבית ולתוספות בחצר, שלא יחשדו בני העיר שלא הדליק אף בפתח האחר. באותה רוח די באחד, שמבחינים בפתח השני. מברך רק על הדלקה הראשונה, שהשנייה משום חשד.**
+- **EN** — ****A house or courtyard with two entrances facing different directions requires lighting at both when lighting outdoors**, at the house according to Rashi and the courtyard according to Tosafot. Townspeople who see none on one side might suspect that neither was lit. On the same side one suffices because the other entrance is visible. Bless only on the first lighting, since the second addresses suspicion.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **במנהג הדלקה פנימית מדליק במקום אחד אף בריבוי פתחים בכמה רוחות**, שבני הבית יודעים שהכל שייך לאותו בעל בית.
+- **EN** — **With the practice of lighting indoors, light in one place even with several entrances facing different directions**, since the household knows they belong to the same owner.
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמ״א פתחי שני בתים צריכים הדלקה בשניהם גם באותה רוח**, ורק בבית אחד די באחד. המחבר תמה, שכאשר בני העיר יודעים ששניהם לבעלים אחד לכאורה אין חילוק, ומשאיר בצ״ע.**
+- **EN** — ****Rema requires lighting at both entrances of two houses even on the same side**, while two same-side entrances to one house require only one. The author questions the distinction when townspeople know both houses have the same owner, and leaves it open.**
+
+### טעם הדין / Rationale
+
+- **HE** — אפשר שאינם בקיאים בבעלות, ובבית אחד ובאותה רוח תולים שהפתח המואר עולה לשניהם, אבל בשני בתים יחשבו שיש שני בעלי בתים.
+- **EN** — Possibly passersby do not know the ownership well. Two entrances to one house on the same side suggest that the lit doorway covers both, but two houses may suggest separate households.

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 671
+- **Target:** Orach Chaim, Siman 672
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–670 passed editorial and structural review, totaling 7873 se’ifim.
+- **Review status:** Simanim 1–671 passed editorial and structural review, totaling 7901 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 671 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 672 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1487,3 +1487,5 @@ Siman 668 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 669 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked scroll order, public honors, night reading and celebration customs. Next is Orach Chaim 670:1.
 
 Siman 670 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked historical and legal explanations, scope of fasting and mourning, work customs and the status of Chanukah meals. Next is Orach Chaim 671:1.
+
+Siman 671 is complete. All 28 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled household obligation and individual enhancement, oil insufficiency, distinct flames, placement and synagogue lighting, and suspicion at multiple entrances. Next is Orach Chaim 672:1.
