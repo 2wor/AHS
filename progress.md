@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 589
+- **Target:** Orach Chaim, Siman 590
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–588 passed editorial and structural review, totaling 7121 se’ifim.
+- **Review status:** Simanim 1–589 passed editorial and structural review, totaling 7135 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 589 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 590 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1311,3 +1311,5 @@ Siman 586 is complete. All 37 se’ifim passed Hebrew source, bilingual, and str
 Siman 587 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked clarity versus echo across positions and enclosures, the blower’s transition, and valid duration versus whole-blast requirements. Next is Orach Chaim 588:1.
 
 Siman 588 is complete. All 10 se’ifim passed Hebrew source, bilingual, and structural QA. Checked daylight limits, uninterrupted order versus spaced blasts, parallel sound, and the Shabbos, muktzeh, and court distinctions. Next is Orach Chaim 589:1.
+
+Siman 589 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled obligation versus agency, the author’s qualified hearing ruling, children’s practice across days, and reciprocal and public intent. Next is Orach Chaim 590:1.

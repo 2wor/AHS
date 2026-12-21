@@ -65904,3 +65904,153 @@
 
 - **HE** — **במקדש תקעו בראש השנה בשבת. אחר החורבן התקין רבן יוחנן בן זכאי שיתקעו במקום בית דין סמוכים, שהם זריזים ואין חשש חילול שבת. בזמננו אין תוקעים בשום מקום אף בארץ ישראל. הרי״ף ביקש להכשיר בבית דין הגדול שבדור, ולא נתקבל.**
 - **EN** — **In the Temple the shofar was sounded on Shabbos Rosh Hashanah. After the destruction Rabban Yochanan ben Zakkai instituted sounding it where there was an ordained court, whose vigilance removed the carrying concern. Today it is not sounded anywhere, including Eretz Yisrael. Rif allowed it before the foremost court of the generation, a view that was not adopted.**
+
+# Orach Chaim — סימן 589
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכל חייבים בשופר חוץ מנשים במצות עשה שהזמן גרמא, עבדים שהוקשו להן, קטנים, חרש ושוטה. האב מחנך קטן שהגיע לחינוך. שומע ואינו מדבר חייב. טומטום ואנדרוגינוס חייבים מספק.**
+- **EN** — **Everyone is obligated in shofar except women, since it is time-bound, slaves, whose obligations parallel women’s, minors, and people in the halachic categories of deaf-mute or shoteh. A father trains a child who has reached the age of chinuch. Someone who hears but cannot speak is obligated. A tumtum and an androgynos are obligated out of doubt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חרש סתם אינו שומע ואינו מדבר. למדבר ואינו שומע פסק השולחן ערוך פטור, ועיין בסעיף ו.
+- **EN** — The ordinary category of cheresh refers to someone who neither hears nor speaks. Shulchan Aruch exempts someone who speaks but cannot hear. See se’if 6.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחויב במצוה מוציא אחרים בתקיעתו אף לאחר שיצא בעצמו. מי שאינו מחויב אינו מוציא.**
+- **EN** — **A person obligated in the mitzvah may sound the shofar for others even after fulfilling it personally. Someone exempt cannot discharge their obligation.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחויב בכלל ערבות, והפטור לא נכנס לערבות במצוה זו.
+- **EN** — An obligated person is bound by mutual responsibility for the mitzvah, while an exempt person is not.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אשה, עבד, קטן, חרש שאינו שומע ומדבר, ושוטה אינם מוציאים את החייבים. השומע ואינו מדבר מוציא והאחרים מברכים. הברכה אינה מעכבת.**
+- **EN** — **Women, slaves, minors, people who neither hear nor speak, and people in the halachic category of shoteh cannot discharge the obligation for those who are obligated. Someone who hears but cannot speak may do so, and the listeners bless. The blessing is not essential.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לשולחן ערוך מדבר ואינו שומע אינו מוציא, שהוא פטור מפני שעיקר המצוה שמיעה. המחבר מקשה על פטורו.
+- **EN** — For Shulchan Aruch someone who speaks but cannot hear cannot discharge others, since hearing is central and he is exempt. The author questions the exemption.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — במשנת ראש השנה נזכר חרש אצל שוטה וקטן כבמשנת חגיגה, שמשמעה מי שאינו שומע ואינו מדבר. לדעת המחבר לשון שמיעה באה ללמד שיוצאים בשמיעה בלא תקיעה עצמית, ואין בה ראיה לפטור המדבר שאינו שומע.
+- **EN** — The Mishnah in Rosh Hashanah groups a cheresh with a shoteh and a minor, as in Chagigah, where it means someone who neither hears nor speaks. The author understands the references to hearing as teaching that listening suffices without blowing personally, and finds no basis there to exempt someone who speaks but cannot hear.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — במשנת מגילה הכוונה למדבר שאינו שומע, כמו שפירשו התוספות, שהרי הוא קורא. בשופר אין הוראה כזו, וגם התוספות לא פירשו כן.
+- **EN** — The Mishnah of Megillah refers to someone who speaks but cannot hear, as Tosafos explains, because he reads aloud. There is no parallel indication for shofar and Tosafos gives no such qualification there.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר מדבר ואינו שומע יתקע לעצמו בלא ברכה, מפני שלדעת השולחן ערוך פטור.**
+- **EN** — **The author directs someone who speaks but cannot hear to blow for himself without a blessing, since Shulchan Aruch exempts him.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף לרבי יוסי המצריך השמעה לאוזן בקריאת שמע וברכת המזון, מי שאינו יכול לשמוע אינו פטור מאמירה. המחבר מדמה לזה את התקיעה ומניח את הדין בעיון.
+- **EN** — Even for Rabbi Yose, who requires audibility in Shema and Birkas Hamazon, inability to hear does not exempt one from reciting them. The author applies this analogy to shofar and leaves the issue under consideration.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **טומטום ואנדרוגינוס אינם מוציאים אנשים. טומטום אינו מוציא טומטום אחר שמא אחד זכר ואחד נקבה, ואנדרוגינוס מוציא את מינו. לא יברכו לעצמם בתורת חובה, אבל יכולים לכוון לברכת רשות אם הם נשים.**
+- **EN** — **A tumtum or androgynos cannot discharge other men. A tumtum cannot discharge another tumtum because one may be male and the other female. An androgynos may discharge another androgynos. They do not say the blessing as a definite obligation, but may intend a voluntary blessing if they are women.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סומא מברך ומוציא אחרים, ואם הוחזק לתקוע אין מסלקים אותו כשנסתמא.
+- **EN** — A blind person may bless and discharge others. A regular blower who becomes blind retains his position.
+
+## סעיף 8 / Se’if 8
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לראב״ד אם אנדרוגינוס חציו זכר וחציו נקבה אינו מוציא אף עצמו. לרמב״ם הוא בריה בפני עצמה ומוציא מינו. למגיד משנה אף לדעה הראשונה אפשר שמוציא, שאינו משתנה ואינו כשני גופים. המחבר תמה על הדעה שפעם זכר ופעם נקבה.
+- **EN** — For Raavad, if an androgynos is half male and half female, the person cannot even discharge their own obligation. Rambam treats an androgynos as a distinct category that may discharge others of the same status. Maggid Mishneh allows that even on the former view the status is fixed and does not divide the person into two entities. The author questions the view that the status alternates between male and female.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חציו עבד וחציו בן חורין אינו מוציא אף עצמו עד שחרורו, אף שכופים רבו לשחררו. ישמע מאחר.**
+- **EN** — **One who is half slave and half free cannot discharge even his own obligation until emancipated, although his master is compelled to free him. He must hear the blasts from someone else.**
+
+### טעם הדין / Rationale
+
+- **HE** — חלק העבדות שותף בכל תקיעה עצמית, ואין יוצאים בחצי תקיעה.
+- **EN** — The enslaved half participates in each blast he blows, and half a blast does not suffice.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נשים רשאיות לתקוע ולברך כרשות. מי שיצא רשאי לתקוע להן והן מברכות. יברך התוקע אם יוצא בעצמו או מוציא גם איש גדול.**
+- **EN** — **Women may sound the shofar and bless as a voluntary mitzvah. A person who already fulfilled the mitzvah may blow for them, and they bless. The blower may bless if he is fulfilling his own obligation or that of an adult man.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין כדאי לתקוע ביחיד בשלוש שעות ראשונות. אם רוצה לצאת עמהן, יתקע בעת תקיעות הציבור בשופר אחר, או יכוון שלא לצאת בציבור ויתקע אחר התפילה.
+- **EN** — It is preferable to avoid individual blowing in the first three hours. To fulfill his obligation with them, he may use another shofar while the congregation blows, or intend not to fulfill it with the congregation and blow after prayer.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מביאים קטן לחינוך, מלמדים שיקשיב ויענה אמן ולא יבלבל. אין מביאים ילדים רבים המפריעים לציבור.**
+- **EN** — **Bring a child who has reached chinuch, teaching the child to listen, answer amen and avoid disturbing others. Do not bring a large number of children who would interfere.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לטור מותר לומר לקטן שלא הגיע לחינוך לתקוע בשבת להתלמד. בהגיע לחינוך אין אומרים, אך אם תקע מאליו אין מוחים, וביום טוב אין אומרים לו כשכבר שמע. לרמב״ם בשבת רגילה אין מעכבים קטן שלא הגיע לחינוך, אבל בשבת ראש השנה מעכבים, ובהגיע לחינוך מעכבים אף בשבת רגילה. בראש השנה בחול מלמדים את שניהם אף אחר שתקעו.
+- **EN** — Tur permits asking a child below chinuch to practice on Shabbos. Once the child reaches chinuch, do not tell the child to blow, but do not stop a child who blows independently. On Yom Tov do not instruct such a child to blow after hearing the blasts. Rambam lets a child below chinuch blow on an ordinary Shabbos, but stops the child on Shabbos Rosh Hashanah. A child at chinuch is stopped even on ordinary Shabbos. On weekday Rosh Hashanah both ages may be taught even after hearing the blasts.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המודר הנאה מחבירו רשאי לשמוע ממנו תקיעת מצוה כשהלה תוקע מאליו, אבל לא יבקש ממנו, שעשיית בקשתו הנאה. קונם על השופר לתקיעתו של פלוני אוסר אף כשלא ביקש. תקיעה בלבד בלי חפץ אין בה ממש.**
+- **EN** — **One who vowed against benefiting from another may hear that person’s mitzvah blast if he blows on his own initiative. One may not request it because having the request obeyed counts as benefit. A konam on a shofar for someone’s sounding prohibits even an unsolicited blast. The sound alone, without reference to an object, is intangible.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התוקע להתלמד או לשיר לא יצא, ואף השומע שמתכוון לצאת לא יצא כשהתוקע לא כיון למצוה.**
+- **EN** — **One who blows for practice or music does not fulfill the mitzvah, and even a listener who intends to fulfill it cannot when the blower does not intend the mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — מצוות צריכות כוונה. יש אומרים שאף לחולקים, שמיעה ודיבור בלא כוונה אינם כלום, שלא כאכילת מצה שנעשה מעשה. כך נראה בדעת הרמב״ם.
+- **EN** — Mitzvos require intent. Some hold that even under the contrary view, listening and reciting without intent do not count, unlike eating matzah, which entails a physical act regardless. So Rambam appears to hold.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השומע צריך להתכוון לצאת, והתוקע להוציאו. בתוקע ליחידים צריך לכלול אותם במפורש, ובתוקע לרבים די שיכוון לכל השומעים המכוונים, אף שאינו מכירם ואף בביתם או בדרך.**
+- **EN** — **The listener must intend to fulfill the obligation, and the blower must intend to discharge it. When blowing for individuals, he must have those listeners in mind. A public blower’s intent may extend to everyone listening with intent, even strangers in their home or passing by.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בספק אם כיון, בירושלמי העומד חזקה שכיון והעובר חזקה שלא כיון.
+- **EN** — When intent is uncertain, the Yerushalmi presumes intent in someone who stood still, and presumes its absence in a passerby who kept walking.
