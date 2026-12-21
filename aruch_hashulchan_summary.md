@@ -67066,3 +67066,84 @@
 
 - **HE** — **מחמת ריבוי הכפרות, לחץ ועייפות הגורמים תקלות בשחיטה ובבדיקת הסכין, לדעת המחבר חובה למעט. לכל הפחות יתחילו ימים קודם ויימנעו משחיטה באשמורת כשהשוחטים עייפים.**
 - **EN** — **Because hurried mass slaughter and fatigue cause failures in shechitah and knife inspection, the author requires reducing the number. At minimum begin days earlier and avoid the predawn watch when slaughterers are fatigued.**
+
+# Orach Chaim — סימן 606
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יום הכיפורים אינו מכפר על חטא לחבירו עד שישלם חיוב ממון ויבקש מחילה על הצער. הגוזל רבים ואינו יודע ממי, יעשה בממון צרכי רבים. בפגיעה בכבוד יפייס ויפרט מה עשה, ואם חבירו מתבייש יבקש מחילה בלי פירוט.**
+- **EN** — **Yom Kippur does not atone for wronging someone until any monetary obligation is paid and forgiveness sought for the distress. Someone who stole from unidentified members of the public should spend the money on public needs. For a personal affront, appease the person and state the offense, but omit the details if they would embarrass the person.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לדחות בקשת מחילה כל השנה, ובערב יום הכיפורים חובה. ראוי למחול מיד כאברהם לאבימלך. אם העיכוב לטובת המבקש מותר, אך אינו מצוי. על הוצאת שם רע אינו חייב למחול, וממידת חסידות למחול.**
+- **EN** — **Do not delay seeking forgiveness at any time, and it is obligatory on Erev Yom Kippur. Forgive promptly, as Avraham forgave Avimelech. One may delay for the requester’s benefit, though such cases are uncommon. Forgiving slander is not required but is pious.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר, פרסם המוציא שם רע ברבים ששיקר ומבקש מחילה, חייב למחול, שסופו להיוודע.
+- **EN** — The author requires forgiveness if the slanderer publicly retracts the lie and asks forgiveness, since the retraction will become known.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא נתרצה, ינסה שלוש פעמים, בכל פעם פיוס אחר ושלושה אנשים עמו. אחר שלוש פעמים אינו זקוק לו, חוץ מרבו, ואף אם רק שמע ממנו דברי תורה, שיבקש עד שימחול.**
+- **EN** — **If the person is not appeased, make up to three attempts, with a different approach and three people accompanying each time. After three attempts no more are required, except for one’s teacher, even someone from whom one merely heard Torah. Continue asking that person until forgiven.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאחר שלוש רשאי להוסיף כשאין ביזיון התורה. תלמיד חכם לא יוסיף אצל אחר שאינו רבו.
+- **EN** — One may keep asking beyond three where doing so does not dishonor Torah. A Torah scholar should not go beyond three for someone other than a teacher.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מת הנפגע, משלם ממון ליורשיו. בפגיעה בדברים מביא עשרה לקבר, חולץ מנעליו ואומר שחטא לה׳ ולפלוני. אם רחוק יותר משלוש פרסאות יכול לשלוח שליח. חירפו אחרי מותו מבקש במקום הביזיון בפני שלושה.**
+- **EN** — **If the injured person died, pay money owed to the heirs. For a verbal offense, assemble ten at the grave, remove shoes and confess having sinned against Hashem and the deceased. If the grave is more than three parsaos away, one may send an agent. For an offense after death, ask forgiveness where the insult occurred in front of three.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המבזה אבותיו של אדם יבקש מחילה. נהגו לבקש מחילה זה מזה בערב יום הכיפורים אף בספק פגיעה. תקנת קדמונים וקללה שלא להוציא שם רע על המתים.
+- **EN** — Someone who insulted another’s ancestors must ask forgiveness. On Erev Yom Kippur people customarily ask forgiveness from one another even when unaware of any offense. An early enactment backed by a curse barred slandering the dead.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לבקש מחילה שיהא שלום, ולטבול במקוה לנקיות. לרב סעדיה גאון מברכים על הטבילה, והמנהג כרא״ש שלא לברך.**
+- **EN** — **The custom is to ask forgiveness to restore peace and to immerse in a mikveh for purity. Rav Saadia Gaon requires a blessing, while the custom follows Rosh to omit it.**
+
+### טעם הדין / Rationale
+
+- **HE** — בפרקי דרבי אליעזר מלמד המקטרג זכות שישראל כמלאכים ביום הכיפורים, יחפים, עומדים, נקיים ושרויים בשלום.
+- **EN** — Pirkei DeRabbi Eliezer says the accuser commends Israel on Yom Kippur as resembling angels, barefoot, standing, pure and at peace.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים ללקות ל״ט ברצועת עגל ולטבול, וטוב קודם מנחה כדי להתוודות בטהרה ואחר כפרה. לקרי מספיקה טבילה אחת והמנהג שלוש.**
+- **EN** — **The custom is to receive thirty-nine lashes with a calfskin strap and to immerse, preferably before Minchah so that confession follows atonement and immersion. One immersion suffices for a seminal emission, and three are customary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — באין מקוה או בקור שופכים תשעה קבין על הגוף, שהם חמישה עשר קווארט במידתו, מכלי אחד עד שלושה. מתחיל כל עירוי לפני שהקודם נפסק, או שופך מכולם יחד.
+- **EN** — Where no mikveh is available or it is cold, pour nine kav over the body, fifteen quarts in the author's measure, from up to three containers. Begin each pouring before the previous one stops, or pour them all together.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אבל שמת לו מת בין ראש השנה ליום הכיפורים מותר ברחיצה וטבילה בערב היום, אף שתיים או שלוש שעות קודם הלילה, כי יום הכיפורים מבטל שבעה. יתר אבלות נוהגת בערב היום וקם ממנה כבערב שבת ויום טוב.**
+- **EN** — **A mourner whose relative died between Rosh Hashanah and Yom Kippur may bathe and immerse on the eve, even two or three hours before nightfall, because Yom Kippur ends shivah. Other mourning rules still apply during the eve, and the mourner rises as on Erev Shabbos or Erev Yom Tov.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מים שאובים מועילים לטבילת קרי ולטבילת ערב יום הכיפורים אם נאספו בקרקע ולא בכלי.
+- **EN** — Drawn water suffices for this immersion and immersion after a seminal emission if collected in the ground rather than in a vessel.
