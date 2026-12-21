@@ -72887,3 +72887,93 @@
 
 - **HE** — יזהרו מעשיית מוגמר ומהבערה להשמיע קול לשמחה. יש שאין אומרים תחנון עד אחר ראש חודש מרחשון.
 - **EN** — Avoid burning incense and kindling to create a celebratory noise. Some omit Tachanun through Rosh Chodesh Marcheshvan.
+
+# Orach Chaim — סימן 670
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — בבית שני גזרו מלכי אנטיוכוס לבטל תורה ומצוות, פגעו בממון ובבנות ישראל, פרצו במקדש וטימאו את הטהרות. ה׳ הושיע בידי מתתיהו ובניו החשמונאים וחסידיהם המעטים נגד צבא גדול, פיליו ורכבו. גיבורים ורבים, ואף המצטרפים מישראל לגזרות, נמסרו ביד מעטים ועוסקי תורה, ונתקדש שם שמים.
+- **EN** — In the Second Temple period the rulers of Antiochus suppressed Torah and mitzvot, violated Jewish property and women, breached the Temple and defiled what was pure. Hashem delivered Israel through Mattityahu, his Hasmonean sons, and their small band against a large force with elephants and chariots. The numerous and powerful, including Jewish adherents of the decrees, fell to a few devoted to Torah, and Hashem's name was sanctified.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מכ״ה בכסלו שמונה ימי חנוכה להלל ולהודאה, ואסורים בהספד ובתענית**. בכ״ה נגמר הניצחון. היוונים טימאו השמנים, ונמצא פך אחד חתום בחותם כהן גדול ובו שמן ליום אחד, ודלק בנס שמונה ימים. לשנה האחרת קבעום.**
+- **EN** — ****Eight days of Chanukah begin on 25 Kislev with Hallel and thanksgiving, and eulogies and fasting are prohibited**. Victory came on the twenty-fifth. The Greeks defiled the oils. Only one jug remained sealed by the Kohen Gadol, with enough for one day, and it miraculously burned eight days. The following year these days were instituted.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — נטמאו הלוחמים במת, והוצרכו הזאת שלישי ושביעי ויום להכנת שמן (בית יוסף), או מסע ארבעה ימים לכל צד להביא שמן טהור (ר״ן). תמידי הציבור והדלקת המנורה דוחים טומאת מת, כדרשת ״תמיד״ אף בשבת ובטומאה, אבל שמנים וזיתים נטמאו בטומאות אחרות במגע ובמשא, וצריך היה להשיג זיתים מן המחובר שאינם מקבלים טומאה.
+- **EN** — The fighters had corpse impurity and needed sprinkling on days three and seven and a day to prepare oil (Beit Yosef), or a four-day trip each way to obtain pure oil (Ran). The daily communal offerings and menorah lighting override corpse impurity, as “continually” includes Shabbat and impurity. But the oil and olives had acquired other kinds of impurity by touch or carrying, so olives had to be obtained while still attached to trees, when they do not contract impurity.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הפך היה חתום ומונח בעומק, שלא הסיטוהו ויטמא בהיסט (תוספות), ואילו מצאוהו היו נוטלים בחושבם שיש בו מרגליות (ר״ן). הנס נמשך עד שהיה להם שמן טהור.
+- **EN** — The sealed jug lay deep out of the way, so it had not been moved and defiled thereby (Tosafot). Had they seen it, they would have taken it for presumed valuables (Ran). The miracle lasted until pure oil was available.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — **הנס ניכר גם ביום ראשון**, שדלק בו רק שמינית מן השמן (בית יוסף). עוד טעמים לשמונה, כנגד מילה לשמונה שביטלו, ולזכר חינוך המקדש וחידוש העבודה (שלטי הגיבורים).
+- **EN** — **The miracle was evident on the first day too** because only one eighth of the oil burned then (Beit Yosef). Other explanations for eight days recall the suppression of circumcision on day eight and the rededication of the Temple and resumption of worship (Shiltei HaGibborim).
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — במדרש נגמר המשכן בכ״ה בכסלו ונחנך בניסן, והושלם זכרו בימי מתתיהו. עשו כשבעת ימי מילואים ועבודה ביום השמיני, וכחנוכת שלמה שבעה ושמיני עצרת. ״חנוכה״ על שם חנוכת הבית והמזבח, ורמז חנו־כ״ה (ר״ן).
+- **EN** — The Midrash says the Mishkan was finished on 25 Kislev but inaugurated in Nisan, and Kislev was compensated in Mattityahu's time. The eight days parallel the seven days of installation and worship on the eighth, and Solomon's seven-day dedication and eighth-day assembly. “Chanukah” recalls dedicating the altar and Temple, and alludes to resting on the twenty-fifth (Ran).
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בספר חשמונאי, תיקנו שמונה כנגד סוכות ושמיני עצרת שלא יכלו להקריב בהם. שמונת ימי הנס הראו הסכמה מן השמים, ולזכר נס השמן קבעו הדלקת נרות.
+- **EN** — The Book of Maccabees links the eight days to Sukkot and Shemini Atzeret when offerings could not be brought. The eight days of oil showed heavenly assent, and lighting commemorates that miracle.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחנוכה אסור להתענות חוץ מתענית חלום, וגם עליה צריך תענית לתעניתו** כשבת ויום טוב. בערב חנוכה הב״ח אוסר מכוח מגילת תענית, ויש אוסרים גם לאחריו. לטור ושולחן ערוך הימים שלפני חנוכה ואחריה מותרים, שמגילת תענית עומדת לענין ימי חנוכה ופורים עצמם.**
+- **EN** — ****Fasting on Chanukah is prohibited except for a fast over a troubling dream, which requires an additional compensatory fast** as on Shabbat or Yom Tov. Bach forbids fasting before Chanukah under Megillat Ta’anit, and some forbid it afterward as well. Tur and Shulchan Aruch permit fasting before and after, holding that Megillat Ta’anit's rule stands for Chanukah and Purim themselves.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מתענים בערב חנוכה במקום ערב ראש חודש טבת. הנוהג לא ישנה, אבל לכתחילה לא יתחיל וכל שכן שלא יגזרו תענית ציבור. אין מוחין בסומך על הטור ושולחן ערוך בכוונה לשמים.
+- **EN** — Some fast before Chanukah in place of the eve of Rosh Chodesh Tevet. Those with the practice retain it, but one should not adopt it initially, and certainly not decree a public fast. Do not object to someone who follows Tur and Shulchan Aruch with sincere intent.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין מספידים בחנוכה אלא חכם בפניו**, שמספידים אותו אף בחול המועד. יש אומרים צידוק הדין עליו ויש אוסרים ומתירים רק לדרוש עליו. אין מתענים ליום השנה לפטירה או ביום החופה, חוץ מתענית חלום.**
+- **EN** — ****Do not eulogize on Chanukah except for a Torah scholar in the presence of the deceased**, as is permitted even on Chol HaMoed. Some permit Tzidduk Hadin then, and others allow only a discourse about the scholar. Neither a death anniversary nor a wedding day permits a fast, apart from a fast over a troubling dream.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מלאכה מותרת בחנוכה, ונשים נוהגות שלא לעשות מלאכה כשהנרות דולקים ואין להקל להן**. ״ימים טובים״ נאמר על הלל, הודאה ושמחה. חלק מהנס בא על ידי אשה בעת גזרת ההגמון, ויש אוכלים גבינה לזכר יהודית והשקאת האויב חלב, אף שהמעשה היה בזמן אחר.**
+- **EN** — ****Work is permitted on Chanukah, and women customarily refrain while the lights burn, a practice to be maintained**. “Festival days” refers to Hallel, thanksgiving, and rejoicing. A woman contributed to the miracle in the time of the governor's decree, and some eat cheese in memory of Yehudit giving milk to the enemy, although that episode occurred at another time.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במנהג שביתה כל היום יש אומרים לבטלו, יש מקיימים ויש מקיימים בראשון ובאחרון בלבד. מנהג המחבר מכיר שביתה לנשים רק בשעת הדלקת הנרות.
+- **EN** — Authorities differ whether to discontinue an all-day custom, keep it, or keep it on the first and last days only. The author knows only the local custom of women refraining while the lamps are lit.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****סעודות חנוכה כשלעצמן רשות**, שעיקר גזרת אנטיוכוס נגד תורה ומצוות, ועל כן שמחת הנפש בהלל והודאה, בשונה מהצלת הגופות בפורים. יש אומרים קצת מצוה להרבות, ששמחת הגוף מסייעת לנפש ולזכר חנוכת המשכן. **בשירות ותשבחות הסעודה סעודת מצוה**.**
+- **EN** — ****Chanukah meals by themselves are optional**. Antiochus's decrees principally targeted Torah and mitzvot, so rejoicing takes spiritual form through Hallel and thanksgiving, unlike the physical rescue on Purim. Some see a measure of mitzvah in extra meals, since bodily joy supports spiritual joy and recalls the inauguration of the Mishkan. **With songs and praises the meal becomes a mitzvah meal**.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מזהיר ממשחק קלפים ומהעבירות הכרוכות בו, ומשבח את המסוגל לבטלו.
+- **EN** — The author warns against card games and the transgressions connected with them, and praises those able to put an end to the practice.
