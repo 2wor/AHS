@@ -70428,3 +70428,24 @@
 
 - **HE** — **לתוספות ורא״ש, בירך שהחיינו בעשייה אינו חוזר בקידוש, שכבר בירך בהכנת הסוכה לחג. קידש בבית ולא אכל בסוכה בלילה הראשון, כשאוכל בה ביום יברך שהחיינו לסוכה אם לא בירך בעשייה, ויש חולק. אם נכנס לראשונה בליל שני, מברך סוכה ואחר כך זמן, ועיין סימן תרסא.**
 - **EN** — **For Tosafos and Rosh, Shehecheyanu at construction removes the need to repeat it at Kiddush because building prepared for the festival. If one made Kiddush indoors and did not eat in the sukkah the first night, say Shehecheyanu for it on eating there by day if none was said at construction. Some disagree. If the first use is on the second night, bless over the sukkah before Shehecheyanu. See Siman 661.**
+
+# Orach Chaim — סימן 642
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערבית שמע בברכותיה, ופרוס, וידבר משה ועמידת יום טוב ״ביום חג הסוכות הזה זמן שמחתנו״. ספרדים אומרים ״את יום טוב מקרא קדש הזה״. בשבת מזכיר שבת ואומר ויכלו ומגן אבות, שאין כאן טעם ליל שימורים שבפסח.**
+- **EN** — **At Maariv recite Shema with its blessings, Uferos, Vayedaber Moshe and the festival Amidah with “this Sukkos festival, the time of our rejoicing.” Sephardim add “this holy festival convocation.” On Shabbos mention Shabbos and say Vayechulu and Magen Avos. The Pesach exception for the night of watching does not apply.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת משמיטים מערבית שמא יטה את הנר בפיוט שאינו שגור. במוצאי שבת אומרים פיוט ליל ראשון ודוחים של שני, ובפוזנא אומרים של שני.**
+- **EN** — **On Shabbos omit the Maariv piyyut lest someone tilt the lamp to read unfamiliar text. On Saturday night recite the first-night piyyut and omit the second-night one, while Poznań uses the second-night piyyut.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מנהגנו לקחת פרי חדש לקידוש ליל שני, שקדושה אחת נאמרה בראש השנה. יש מקיימים מנהג זה משום שזמן שבליל ראשון עשוי לפטור את השני בדומה לזמן בעשייה.
+- **EN** — Our custom does not use new fruit for second-night Kiddush because the two days of one sanctity apply to Rosh Hashanah. Some uphold the practice on the theory that first-night Shehecheyanu may already cover the second, as when said at construction.
