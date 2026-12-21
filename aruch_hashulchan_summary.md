@@ -72705,3 +72705,45 @@
 
 - **HE** — הירושלמי מתיר אתרוג משנפסל, ואין זו שיטת הבבלי.
 - **EN** — Yerushalmi lifts the use restriction when an etrog becomes invalid, while the Bavli's approach differs.
+
+# Orach Chaim — סימן 666
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין סותרים את הסוכה בשביעי**, אף בארץ ישראל ולאחר סעודת שחרית, שמא תזדמן עוד סעודה וחיובה עד הלילה. מוריד לבית כלים שצריך לכבוד יום טוב האחרון מן המנחה ולמעלה, ולמחבר נראה ממנחה קטנה, שאז ניכר כבוד יום טוב ואינו ביזוי.**
+- **EN** — ****Do not dismantle the sukkah on day seven**, even in Eretz Yisrael after the morning meal, because another meal may arise and the obligation lasts until night. Bring needed furnishings into the house from Minchah onward for the final festival. The author understands this as Minchah Ketanah, when the festival preparation is evident and does not demean the sukkah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בארץ ישראל מי שצריך לשבת בסוכה בשמיני יפחות בסכך מקום ארבעה על ארבעה טפחים**. אף שאוויר שלושה פוסל, בארבעה יש היכר. אם צריך לאכול עוד בשביעי, יאכל בסוכה כשרה.**
+- **EN** — ****In Eretz Yisrael someone who must sit in the sukkah on day eight should remove a four-by-four-handbreadth area of roofing**. Although three handbreadths of open space invalidate it, four make the change conspicuous. If he needs another meal on day seven, he must eat it in a valid sukkah.**
+
+### טעם הדין / Rationale
+
+- **HE** — שימוש בלי היכר נראה כבל תוסיף, אף ששלא בזמנו אין עוברים בלי כוונה למצוה. היכר נצרך רק ביום הצמוד לחיוב, בשמיני בארץ ובתשיעי בחוץ לארץ. אחר החג מותר לשבת בלי לפסול.
+- **EN** — Use without a distinguishing change looks like adding to the mitzvah, although actual violation outside its time requires intent. An observable change is needed only on the day adjacent to the obligation, day eight in Eretz Yisrael and day nine abroad. After the festival one may sit without altering the sukkah.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחוץ לארץ אינו מוריד כלים בשביעי, שעדיין יושב בשמיני**. כשגמר לאכול בשמיני מורידם מן המנחה לכבוד יום טוב אחרון. אין כאן הכנה אסורה בהורדה לבד, כשהעמדתם בבית כראוי תיעשה בלילה, שאז אי אפשר להורידם בנקל.**
+- **EN** — ****Abroad he does not bring down the furnishings on day seven, since he still sits in the sukkah on day eight**. After finishing the meal on day eight he may bring them down from Minchah onward for the final Yom Tov. Merely bringing them down is permitted since doing so at night is impracticable. They are set up properly inside at night.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחוץ לארץ כשצריך לאכול בסוכה בתשיעי, יעשה היכר בלי לפחות בסכך ביום טוב**. בסוכה קטנה יניח נר, שאסור היה להניחו בה בסוכות. בגדולה יכניס קדרות וקערות שאינן ראויות בסוכה בשעת מצותה.**
+- **EN** — ****Abroad, if one must eat in the sukkah on day nine, mark the distinction without removing roofing on Yom Tov**. In a small sukkah set a lamp inside, which was prohibited there on Sukkot. In a large sukkah bring in cooking pots and dishes that would be out of place during the mitzvah.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש דחה דיוק ברש״י המצריך היכר בשביעי בחוץ לארץ לקראת ישיבת שמיני. המחבר מציע שהנר שכתב רש״י שייך לשמיני, ושעיקר ההכרעה תלויה באופן הישיבה בשמיני כדלהלן.
+- **EN** — Rosh rejects an inference from Rashi that the diaspora needs a distinguishing change on day seven for sitting there on the eighth. The author suggests Rashi's lamp applies on day eight, and that the issue depends on how one uses the sukkah on Shemini Atzeret, as explained below.
