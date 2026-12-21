@@ -66471,3 +66471,31 @@
 
 - **HE** — שהייה בדיבור בין התקיעות הראשונות עצמן תלויה בטעמים: מצוה אחת היא, אבל עדיין לא יצא ידי תקיעות תורה.
 - **EN** — Whether speech amid the preliminary blasts themselves requires blessing again depends on the reason: they are one mitzvah, but the original Torah obligation may not yet have been fulfilled.
+
+# Orach Chaim — סימן 593
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תקיעות וברכות מעכבות זו את זו. מי שאין לו שופר אומר מלכיות, זכרונות ושופרות, ומי שאינו יודע ברכות תוקע. כן בראש השנה וביום הכיפורים של יובל.**
+- **EN** — **The blasts and blessings are independent requirements. Someone without a shofar says Malchuyos, Zichronos and Shofaros, and someone who does not know the blessings blows the shofar. This applies on Rosh Hashanah and Jubilee Yom Kippur.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלכיות, זכרונות ושופרות מעכבות זו את זו בראש השנה וביום הכיפורים של יובל. אינו יודע כולן, אינו אומר מקצתן. בשאר הברכות אומר מה שיודע.**
+- **EN** — **Malchuyos, Zichronos and Shofaros are jointly required on Rosh Hashanah and Jubilee Yom Kippur. Someone unable to say all three does not say a partial series. For the other blessings, say whichever are known.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יודע לתקוע ואינו יכול להריע לא יתקע לבדה. יכול לעשות תש״ת ולא תר״ת או להיפך, יעשה מה שיכול ויוצא מן התורה לדעת רב האי גאון. אפשר להקדים ברכות לתקיעות, ולכתחילה תקיעות תחילה.**
+- **EN** — **If one can sound a tekiah but cannot sound a teruah, omit the tekiah on its own. If able to do Tashat but not Tarat, or the reverse, do what one can. It fulfills the Torah obligation according to Rav Hai Gaon. One may say the blessings before the blasts, though preferably the blasts come first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — סדר בתוך התקיעות ובתוך הברכות מעכב, וצריך לחזור על הסדר הנכון אם הקדים קול או ברכה למקומם.
+- **EN** — The prescribed order within the blasts and within the blessings is essential. Repeat in the correct order if a blast or blessing was placed ahead of its position.
