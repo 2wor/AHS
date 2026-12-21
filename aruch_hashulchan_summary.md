@@ -66250,3 +66250,151 @@
 
 - **HE** — הרמב״ם מבאר שלציווי שופר יש רמז: להתעורר מתרדמת הבלי הזמן, לבדוק את המעשים, לזכור את הבורא, לשוב ולתקן דרך ומחשבה.
 - **EN** — Rambam sees a call in the Torah’s command to sound the shofar: awaken from immersion in passing distractions, examine one’s deeds, remember the Creator, repent and improve one’s conduct and thoughts.
+
+# Orach Chaim — סימן 591
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוסף ראש השנה תשע ברכות, שמוסיפים זכרונות ושופרות וכוללים קדושת היום במלכיות.**
+- **EN** — **Rosh Hashanah Musaf has nine blessings. Zichronos and Shofaros are added, and the sanctity of the day is combined with Malchuyos.**
+
+### טעם הדין / Rationale
+
+- **HE** — תשע כנגד אזכרות בתפילת חנה שנפקדה בראש השנה עם שרה ורחל. ״זכרון תרועה מקרא קדש״ רומז לזכרונות, שופרות וקדושת היום, ו״אני ה׳ אלקיכם״ מצרף אליהם מלכיות. ממליכים את ה׳ ומבקשים להיזכר לטובה בשופר.
+- **EN** — The nine correspond to the divine names in Channah’s prayer, since she, Sarah and Rachel were remembered on Rosh Hashanah. “A remembrance of teruah, a sacred convocation” alludes to Zichronos, Shofaros and the sanctity of the day, and “I am Hashem” adds Malchuyos. We proclaim Hashem’s kingship and ask to be remembered favorably through the shofar.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכל השנה שליח הציבור מוציא את שאינו בקי. בתפילת ראש השנה ויום הכיפורים הארוכה יכול להוציא גם בקי השומע מתחילה ועד סוף בלי דיבור, ולרש״י ותוספות רק כשהבקי אנוס.**
+- **EN** — **Ordinarily the leader discharges someone unable to pray independently. In the lengthy Rosh Hashanah and Yom Kippur prayers he may discharge even someone proficient who listens from start to finish without speaking. Rashi and Tosafos limit this to someone prevented from praying.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהגנו שכל אחד מתפלל מוסף בלחש כולו וגם שליח הציבור, ואחר כך חוזר שליח הציבור. המחבר מסתפק באיזו תפילת יום הכיפורים נאמר הדין, ומצדד ביום הכיפורים של יובל.
+- **EN** — Our custom is for everyone, including the leader, to pray the whole Musaf silently and for the leader then to repeat it. The author asks which Yom Kippur prayer is meant and inclines to the Jubilee Yom Kippur.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרב שרירא ורב האי בשתי ישיבות בבל הציבור התפלל שבע ושליח הציבור תשע. לרי״ץ גיאות, רא״ש וטור אף הציבור מתפלל תשע, וכן מנהגנו.**
+- **EN** — **Rav Sherira and Rav Hai report that in the two Babylonian academies the congregation said seven blessings and the leader nine. R. Yitzchak ibn Ghayyat, Rosh and Tur require nine also for the congregation, as is our custom.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שלגאונים שבע חובת כל יחיד, ושליח הציבור מוציא אף בקי במלכיות, זכרונות ושופרות בלבד, וכן משמע מר״ן, רמב״ן וירושלמי.
+- **EN** — The author explains that for the Geonim each individual still owes the seven blessings, while the leader discharges even the proficient in Malchuyos, Zichronos and Shofaros alone. He finds support in Ran, Ramban and the Yerushalmi.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד בדרך בלי סידור שאינו יודע מוסף כולו, לדעת המחבר יתפלל שלוש ראשונות ושלוש אחרונות וקדושת היום באמצע עם מלכיות, ויאמר ״ומפני חטאינו״ וקרבנות אם יודע.**
+- **EN** — **A traveler praying alone without a siddur and unable to say all of Musaf from memory should, in the author’s view, say the first and last three blessings and the sanctity of the day with Malchuyos in the middle, adding Umipnei Chata’einu and the offerings if known.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מניח למעשה לעיון שמא התקנה הקדומה היתה רק כשישמע השאר משליח הציבור, ומצדד שיתפלל מה שיודע.
+- **EN** — The author leaves open whether the earlier arrangement applied only when the remaining portions would be heard from the leader, and inclines to saying what one knows.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ספרדים אינם אומרים קרבנות במוסף לחש של ימים טובים, ראש השנה ויום הכיפורים מחשש טעות, ויוצאים ב״ככתוב בתורתך״. בשבת ובראש חודש אומרים מפני שרגילים. מנהג אשכנז לומר כולם מתוך הסידור אם אינו יודע, ולרבינו תם זו חובה.**
+- **EN** — **Sephardim omit the offering verses in the silent Musaf of Yom Tov, Rosh Hashanah and Yom Kippur for fear of error, using “as written in Your Torah.” On Shabbos and Rosh Chodesh the familiar verses are said. Ashkenazim recite all, using a siddur if necessary, and Rabbeinu Tam considers this obligatory.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בראש השנה אין מפרטים קרבנות ראש חודש, אלא רומזים ״מוספי יום הזכרון״, ״ושני שעירים״ ו״מלבד עולת החודש״. וכן ביום השני בלי שינוי, אף שמונים ראש חודש מהראשון, שמא בעתיד יעברו אלול.
+- **EN** — On Rosh Hashanah the Rosh Chodesh offerings are not listed separately but are included allusively in “Musfei Yom Hazikaron,” “Ushnei Se’irim” and “Milvad Olas Hachodesh.” Retain this on the second day despite reckoning Rosh Chodesh from the first, since Elul may be made longer in the future.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג אשכנז שאין תוקעים במוסף לחש. ספרדים ממתינים בסוף מלכיות, זכרונות ושופרות עד שהתוקע מגיע לשם, ותוקע בלא מקריא משום הפסק.**
+- **EN** — **Ashkenazim do not blow during silent Musaf. Sephardim wait at the end of Malchuyos, Zichronos and Shofaros until the blower reaches the same point, then he blows without a caller to avoid interruption.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טעה התוקע לא יפסיקו להעיר, שכבר יצאו והתקיעות על סדר הברכות אינן מעכבות. אפשר לתקן אחרי התפילה את הקול שטעה בו.
+- **EN** — If the blower errs, do not interrupt to correct him because the shofar obligation was already fulfilled and the blasts with the blessings are not essential. The mistaken sound can be repeated after prayer.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה אומרים לפחות עשרה פסוקים בכל אחת ממלכיות, זכרונות ושופרות.**
+- **EN** — **Preferably say at least ten verses in each of Malchuyos, Zichronos and Shofaros.**
+
+### טעם הדין / Rationale
+
+- **HE** — כנגד עשרה מאמרות, עשרת הדברות ועשרה ״הללו״ בתהילים. המחבר מקשר את מלכיות לבריאה, זכרונות לזכות התורה ושופרות ל״הללוהו בתקע שופר״.
+- **EN** — These correspond to the ten utterances of Creation, the Ten Commandments and ten calls of “Hallelu” in Tehillim. The author connects Malchuyos to Creation, Zichronos to the merit of Torah, and Shofaros to “Praise Him with a shofar blast.”
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בכל סדר שלושה פסוקי תורה, שלושה כתובים, שלושה נביאים, ומסיים בתורה. מותר להוסיף על העשרה.**
+- **EN** — **Each series has three verses from Torah, three from Kesuvim, three from Nevi’im and a final Torah verse. More than ten may be said.**
+
+### טעם הדין / Rationale
+
+- **HE** — תהילים קודמים בזמן לנביאים האחרונים, ועוד שמתחילים בתורה ובהמשך מעלים בקודש מכתובים לנביאים.
+- **EN** — Tehillim predates the later prophets cited. Also, after opening with Torah, the order ascends in sanctity from Kesuvim to Nevi’im.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בדיעבד יצא בסיום בנביא, ולדעת המחבר אף בכתובים. די בשלושה פסוקים בכל ברכה, אחד מכל חלק. אם לא התחיל פסוקים, יכול לומר ענין הברכה ו״ככתוב בתורתך״, ולטור זה כולל גם כתובים ונביאים. התחיל בפסוק תורה צריך להוסיף מכל חלק.**
+- **EN** — **After the fact one fulfills the obligation ending with Nevi’im, or in the author’s view with Kesuvim as well. Three verses in each blessing suffice, one from each division. If one did not begin citing verses, the theme of the blessing and “as written in Your Torah” may suffice. Tur takes this phrase to include Kesuvim and Nevi’im. If one began with a Torah verse, add a verse from each division.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אין יוצאים בלי פסוק תורה, והפוסקים חולקים.
+- **EN** — Rambam requires an actual Torah verse. Other authorities disagree.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוהגים לומר פסוקים לפי סדרם במקרא, ואם הקדים המאוחר יצא. אין מביאים פסוקי מלכיות, זכרונות ושופרות של פורענות ישראל, ולא זכרונות של יחיד אף לטובה.**
+- **EN** — **The custom is to follow the verses’ scriptural order. Reversing that order suffices after the fact. Omit verses in all three groups referring to calamity for Israel, and omit remembrance of an individual even for good.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין לשנות את המנהג לסיים שופרות ב״וביום שמחתכם״ אף שמוזכרות שם חצוצרות ולא שופר.**
+- **EN** — **Retain the custom of concluding Shofaros with “Uveyom Simchaschem,” although the verse names trumpets rather than shofar.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרא״ש ולר״ן לשון תקיעה נחשבת לשופרות כמו לשון תרועה, וכן משמע בירושלמי.
+- **EN** — For Rosh and Ran, the mention of tekiah counts like a shofar reference, as does teruah. The Yerushalmi implies the same.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו לומר ״ועקידת יצחק לזרעו״ בלי ״של יעקב״, שכבר נדרש ״ביצחק״ ולא כל יצחק. יש נוהגים לפרש של יעקב כדי לברר הבקשה, והמחבר רואה בזה שינוי מטבע.**
+- **EN** — **Our custom is to say “the binding of Yitzchak for his descendants” without adding “of Yaakov,” since the verse is already read as “through Yitzchak,” excluding some of his children. Some specify Yaakov to clarify the request, which the author views as changing the established text.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד לא יתפלל מוסף ראש השנה בשלוש שעות ראשונות, שהן זמן הדין וצריך זכות הרבים, והציבור מתפלל אחריהן. שחרית מותרת אז. לרש״י עיקר הקפידא במוסף מפני מלכיות, זכרונות ושופרות.**
+- **EN** — **An individual should avoid Rosh Hashanah Musaf in the first three hours, a time of judgment when communal merit is needed and the congregation prays Musaf later. Shacharis is permitted then. Rashi connects the restriction particularly to Musaf because of Malchuyos, Zichronos and Shofaros.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אומרים עלינו ו״מלוך על כל העולם״, ושליח הציבור מוסיף אוחילה ופיוטים לפי המנהג.
+- **EN** — Say Aleinu and “Meloch Al Kol Ha’olam.” The leader adds Ochilah and locally customary piyyutim.
