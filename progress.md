@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 676
+- **Target:** Orach Chaim, Siman 677
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–675 passed editorial and structural review, totaling 7935 se’ifim.
+- **Review status:** Simanim 1–676 passed editorial and structural review, totaling 7949 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 676 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 677 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1497,3 +1497,9 @@ Siman 673 is complete. All 17 se’ifim passed Hebrew source, bilingual, and str
 Siman 674 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled direct and indirect transfer of flame, treatment of enhancements, and transfer to other mitzvah lights. Next is Orach Chaim 675:1.
 
 Siman 675 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked lighting versus placement, oil at the moment of lighting, relocation and who may fulfill the obligation for others. Next is Orach Chaim 676:1.
+
+Scheduled continuation checkpoint. Compared 300 new distinct se’ifim, Orach Chaim 645:10 through 676:3, with the official Sefaria Hebrew export pinned at Sefaria/Sefaria-Export commit `3f1013631fdfe452e953a93a2c5f921319e394ed`, Git blob `c9485f1b75d369b5cca43a0a97918d449de63f54`. Final siman QA and per-siman publication covered 297 new entries through 675:5, together with the previously batch-checked 645:1–9. Primary and backup main were verified through 675:5 at `5d08763c02fe02cfc56e88524af2b56c3aff76a6` (7,935 published se’ifim). The local 676:1–3 passed source, bilingual, and structural batch QA. Resume at 676:4. Se’ifim 4–14 and full Siman 676 QA remain pending.
+
+The existing continuation was verified active for December 21, 2026 at 20:01:58 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 676:4. The pinned source has 182 entries left to draft through Siman 697. The documented embedded se’if at 110:8 is already included in the edition totals.
+
+Siman 676 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the blessing texts, timing, household and viewer distinctions, forgotten blessings, and competing lighting orders. Next is Orach Chaim 677:1.

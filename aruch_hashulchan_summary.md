@@ -73601,3 +73601,163 @@
 
 - **HE** — מי שכבר יצא יכול לברך עבור איש או אשה שאינם יכולים להדליק ולברך, שיעמדו אצלו ויכוון להוציאם. יש מחייבים סומא, וישתתף בפרוטה אם יכול, או אשתו תברך עליו. בלא אשה יש אומרים שיברך ומסייעים לו להדליק אם צריך, ויש מפקפקים משום שאינו רואה. נכון שיימנע ככל האפשר מברכה בעצמו.
 - **EN** — One who already fulfilled the mitzvah can bless for a man or woman unable to light and bless, with them present and with intent to fulfill their duty. Some obligate a blind person. If possible he should buy a share with a small coin, or have his wife bless on his behalf. If he has no wife, some have him bless and receive help lighting if necessary. Others question his blessing because he cannot see. Preferably he avoids blessing personally when possible.
+
+# Orach Chaim — סימן 676
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****המדליק בלילה הראשון מברך שלוש ברכות. הראשונה למנהגנו ״להדליק נר חנוכה״**, כדעת שולחן ערוך והאריז״ל. אין קפידה אם אמר ״נר של חנוכה״ כנוסח הטור והרמב״ם, או ״נר שלחנוכה״ בתיבה אחת כנוסח השל״ה.**
+- **EN** — ****On the first night the person lighting says three blessings. Our custom begins “lehadlik ner Chanukah,”** as in Shulchan Aruch and Arizal. “Ner shel Chanukah” as two words, the text of Tur and Rambam, or “ner shelachanukah” with the last expression as one word, the text of Shelah, is also acceptable.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״של שבת״ שייך בנר שנועד גם לשימוש, ויש שמעדיפים ״נר חנוכה״ מפני שהוא לחנוכה בלבד ואסור להשתמש בו.
+- **EN** — “Shel Shabbat” suits a lamp also intended for use. Some prefer “ner Chanukah” because the lamp is wholly for Chanukah and its light may not be used.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — **אף שאפשר לצאת בהדלקה על ידי אחר, בבבלי מברכים ״להדליק״**, ובירושלמי ״על מצות הדלקת נר חנוכה״, ויש ראשונים שגרסו בבבלי ״על הדלקת נר חנוכה״. בפסחים ברכת מצוה שאפשר בשליח נאמרת בדרך כלל ב״על״.
+- **EN** — **Although one can fulfill the mitzvah through another's lighting, the Bavli uses “lehadlik,”** while Yerushalmi has “al mitzvat hadlakat ner Chanukah,” and some early authorities read “al hadlakat ner Chanukah” in the Bavli. Pesachim generally uses “al” for mitzvot that can be performed through another.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לר״ן ההשתתפות בפרוטה כעשייה בעצמו, ולרא״ש חיבוב ההדלקה בביתו עושה אותה כמוטלת עליו. המחבר מוסיף שהראייה לפרסום הנס מוטלת על כל אחד, ו״להדליק״ מורה על מעשה הדלקה חדש, שאין יוצאים בנר שכבר דולק.
+- **EN** — Ran treats contributing a share as personal performance. Rosh points to the affection that makes a person light at home, as if personally obligated. The author adds that each person has the duty to see the lights for publicity, and that “lehadlik” signals a fresh act of lighting, since an already burning lamp does not suffice.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ברכה שנייה ״שעשה נסים לאבותינו בימים ההם בזמן הזה״**, ״בִזמן״ בחיריק. מגן אברהם כתב בלי וי״ו לפני ״בזמן״, והמחבר מצדד בנוסח שיש בו וי״ו. **שלישית ״שהחיינו״**, ואומר ״לִזמן הזה״ בחיריק.**
+- **EN** — ****The second blessing is “She’asah nissim la’avoteinu bayamim hahem bizman hazeh,”** with a chirik in “bizman.” Magen Avraham omits the conjunction before “bizman,” while the author favors the reading that includes it. **The third is “Shehecheyanu,”** with a chirik in “lizman hazeh.”**
+
+### טעם הדין / Rationale
+
+- **HE** — ״בימים ההם״ על התשועה המתמשכת מיד אנטיוכוס, ו״בזמן הזה״ על מציאת פך השמן בכ״ה בכסלו. בפורים בדומה, היפוך לב אחשורוש התחיל קודם, וניצחון ישראל באויביהם בי״ג באדר היה נס בזמנו.
+- **EN** — “In those days” refers to the deliverance from Antiochus over a period of time, and “at this time” to finding the jug of oil on 25 Kislev. Similarly on Purim, Achashverosh's change of heart began earlier, while victory over Israel's enemies on 13 Adar was a distinct miracle on that date.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מלילה שני מברך ״להדליק״ ו״שעשה נסים״ בלי ״שהחיינו״**, שנתקן לפעם הראשונה בלבד, אבל בכל לילה היה נס בפך. מתחיל להדליק לאחר כל הברכות.**
+- **EN** — ****From the second night say “lehadlik” and “She’asah nissim,” without “Shehecheyanu,”** which is recited on the first occasion only. The oil lasted miraculously each night. Start lighting after all the blessings.**
+
+### טעם הדין / Rationale
+
+- **HE** — עובר לעשייתן נצרך לברכת להדליק, וברכות ההודאה שייכות גם אחר ההדלקה, כשרואה.
+- **EN** — The lighting blessing must precede the act. The thanksgiving blessings can also follow it, as when a person sees lights already burning.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מברך את כל הברכות ברצף קודם ההדלקה** כרמ״א, וכך המנהג. ״הנרות הללו״ אינו הפסק בין הברכות.**
+- **EN** — ****Say all the blessings together before lighting**, following Rema and customary practice. Do not insert “Hanerot halalu” between them.**
+
+### טעם הדין / Rationale
+
+- **HE** — לשון מסכת סופרים משמיעה ״הנרות הללו״ קודם שתי ברכות ההודאה, והמחבר מפרשה שלא כסדרה או כתיקון נוסח, שהטור מביא בשמה אמירת ״הנרות הללו״ אחר הברכות, וכן נהגו מהר״ם והרא״ש.
+- **EN** — Masechet Soferim appears to put “Hanerot halalu” before the two thanksgiving blessings. The author reads it out of sequence or as a textual error, since Tur cites it for reciting “Hanerot halalu” after the blessings, as Maharam and Rosh practiced.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לטור ושולחן ערוך הרואה מברך ״שעשה נסים״ ובלילה ראשון גם ״שהחיינו״, כשלא הדליק, אינו עתיד להדליק הלילה, ואין מדליקים עליו בביתו**. אם בירך שהחיינו בראייה, אינו חוזר עליו כשמדליק בלילה אחר.**
+- **EN** — ****According to Tur and Shulchan Aruch, a viewer says “She’asah nissim,” and on the first night “Shehecheyanu,” if he has not lit, will not light that night, and no one lights for him at home**. If he said Shehecheyanu on seeing the lights, he does not repeat it when lighting on a later night.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מלשון רש״י משמע שמברך בראייה אף אם עתיד להדליק, ואפשר שבהדלקה יברך אז רק ״להדליק״. מתוספות משמע שאף מי שיצא מברך בראייה. עיקר כדעת הטור לענין מי שעדיין ידליק; בדין המדליקים עליו דן בסעיף הבא.
+- **EN** — Rashi seems to allow the viewer's blessings even when he will light later that night, in which case he may need only “lehadlik” when lighting. Tosafot seems to allow a viewer's blessing even after fulfillment. Tur's view governs for someone who will light later. Lighting on one's behalf is discussed next.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לדעת המחבר, מי שמדליקים עליו בביתו ולא שמע את הברכות מברך את ברכות ההודאה בראייה**, כב״ח ומהרש״ל, אף ששולחן ערוך פוטר. המשתתף בפרוטה, שמע וענה אמן אינו מברך שוב.**
+- **EN** — ****In the author's ruling, someone for whom the household lights but who did not hear the blessings says the thanksgiving blessings on seeing the lights**, following Bach and Maharshal, while Shulchan Aruch exempts him. One who bought a share, heard the blessings and answered Amen does not repeat them.**
+
+### טעם הדין / Rationale
+
+- **HE** — הדלקת הבית פוטרת מלהדליק, אבל הודאה חיוב אישי. המחבר מצרף סתימת הרי״ף והרמב״ם ודין הנוסע בספינה, ומעמיד דברי ר׳ זירא על חובת ההדלקה בלבד.
+- **EN** — Household lighting fulfills the lighting duty, while thanksgiving is personal. The author cites Rif and Rambam's unqualified language and the case of a traveler aboard a ship, and understands R. Zeira as addressing only the lighting obligation.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אחר הנר הראשון אומר ״הנרות הללו״ תוך כדי השלמת ההדלקה**, להזכיר התשועות, הנסים והנפלאות על ידי הכהנים ולהודות, ולהבדיל נרות קודש שאין משתמשים בהם אלא רואים. אין האמירה מעכבת.**
+- **EN** — ****After lighting the first lamp, say “Hanerot halalu” while completing the lighting**, recalling the deliverance and wonders through the kohanim, giving thanks and declaring that the sacred lights may be viewed and cannot be used. Omitting the passage does not invalidate the mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ם לא הביאו, והמחבר אינו מוצא בנוסח הטור את החשבון של ל״ו תיבות כמניין הנרות.
+- **EN** — Rambam omits the passage. The author cannot reproduce the stated count of thirty-six words in Tur's text, corresponding to the number of lights.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****החסיר נר אחד או יותר, משלים בלי ברכה כל עוד זמן ההדלקה והנרות דולקים יחד**. הברכה הראשונה כוללת את כולם ועיקר המצוה בנר אחד. כשהראשונים כבר כבו לאחר הזמן, אינו משלים, שאין היכר למניין.**
+- **EN** — ****If he omitted one or more lamps, add them without a blessing while it is still the lighting period and the full set can burn together**. The first blessing covers all, and one light fulfills the basic duty. If the original lights have gone out after the period, do not add the missing lamps, since they would not display the required count.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מי שכבר יצא יכול להדליק ולברך לאחר כשהלה עומד אצלו ועונה אמן**, וכן יכול האחר להדליק והוא יברך. שלא בפניו אין לברך.**
+- **EN** — ****One who already fulfilled the mitzvah may light and bless for another who is present and answers Amen**. The recipient may also light while the other blesses. Do not bless in the recipient's absence.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הב״ח מציע בשליח ״על הדלקת נר חנוכה״, והמנהג כר״ן לומר אף אז ״להדליק״.
+- **EN** — Bach proposes “al hadlakat ner Chanukah” for an agent. Custom follows Ran and uses “lehadlik” in that case too.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לשולחן ערוך מניח ראשון מימין ומוסיף בכל לילה לשמאלו, מתחיל בנר החדש ופונה ימינה**, ומברך לפני הדלקתו, שהנוסף מציין תוספת הנס. הגר״א מעדיף להתחיל בסמוך לפתח.**
+- **EN** — ****According to Shulchan Aruch, put the first lamp on the right, add lamps to its left each night, start with the newest and move right**, blessing before lighting it, since it marks the added miracle. Gra prefers to start nearest the doorway.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הנר שמדליקים ראשון הוא נר עיקרי אף שנוסף במיקומו על אתמול. סמיכות לפתח אינה מעכבת, ומנהגנו כשולחן ערוך.
+- **EN** — For the author, the first lamp lit is the principal lamp even if its position was added since yesterday. Proximity to the doorway is not essential, and our custom follows Shulchan Aruch.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ללבוש **דרך ימין היא להתחיל בימין ולהתקדם לשמאל**. לט״ז אפשר כך להתחיל בנר החדש, כשמסדר את הנרות משמאל לפתח ומתחיל בראשון הקרוב אליו. בני ריינוס נהגו כבית יוסף ובני אוסטרייך כלבוש.**
+- **EN** — **For Levush, **turning right means starting on the right and moving left**. Taz shows how this can also start with the newest lamp: arrange the lamps to the left of the doorway and put the first nearest it. The Rhineland followed Beit Yosef, and Austria followed Levush.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **ראוי להעמיד את הפמוט בחלל הפתח על צדו**, שיהיו כל הנרות בטפח הסמוך לפתח.
+- **EN** — **Preferably place the lampstand at the side inside the doorway opening**, so every lamp is within a handbreadth of the doorway.
+
+## סעיף 13 / Se’if 13
+
+### טעם הדין / Rationale
+
+- **HE** — **המחבר מכריע כבית יוסף שדרך ימין משמאל לימין**, כרש״י ותוספות ביומא וכסדר הפניות בים של שלמה, מצפון למערב לדרום למזרח. הזאות המזבח מתפרשות כך לפי העומד בחוץ ופניו לפנים, ומחול וכתיבה אינם מכריעים.
+- **EN** — **The author follows Beit Yosef that turning right proceeds from left to right**, citing Rashi and Tosafot in Yoma and the order of directions for Solomon's Sea, north, west, south, east. The altar sprinklings fit this from the perspective of someone facing inward. Dancing and writing do not settle the question.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שכח לברך על הנר הראשון, מברך כל עוד מדליק**. ר׳ עקיבא איגר מתיר אז רק ״שעשה נסים״ ו״שהחיינו״, שיתר הנרות הידור. המחבר מקשה מניגוב אחר נטילת ידיים, שגם הוא בכלל עובר לעשייתן אף שאינו מעכב, ומשאיר בצ״ע.**
+- **EN** — ****If he forgot the blessing on the first lamp, bless while still lighting**. R. Akiva Eiger allows only “She’asah nissim” and “Shehecheyanu” then, since the remaining lights enhance the mitzvah. The author questions this from drying after handwashing, which still counts as prior to completion even though optional, and leaves the point open.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לאחר גמר ההדלקה, לרמב״ם אינו מברך, ולחולקים אפשר. המחבר מצדד שגם אחר כך יכול לברך בנר חנוכה מצד מצות הראייה ועיקר פרסום הנס.
+- **EN** — After all lighting has ended, Rambam's rule bars the blessing, while the dissenting authorities allow it. The author inclines to allowing a Chanukah blessing even then because viewing is part of the mitzvah and the principal way to publicize the miracle.
