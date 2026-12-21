@@ -9782,36 +9782,36 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **שניים השוכבים בלי בגדים תחת כיסוי אחד וגופיהם נוגעים, אסורים בשמע ובדברי תורה גם כשהפכו פניהם, עד שיפסיקו בבגד מן המותניים ולמטה. לאחר חציצה זו אף פנים אל פנים מותר. צריך גם חציצה על הלב (סימן ע״ד). בלא מגע אין צריך מסך ביניהם למחבר, ופרי מגדים מחמיר כשקרובים פנים אל פנים. בלבושים מותר.**
-- **EN** — **Two unclothed people under one cover whose bodies touch may not recite Shema or Torah, even facing apart, until a garment separates them from the waist down. With that separation they may even face each other. One must also separate the heart from the nakedness (Siman 74). Without contact the author requires no divider between them, though Pri Megadim is stringent when close and face to face. When clothed, recitation is permitted.**
+- **HE** — **שניים השוכבים בלי בגדים תחת כיסוי אחד וגופיהם נוגעים, אסורים בשמע ובדברי תורה גם כשהפכו פניהם, עד שיפסיקו בבגד מן המותניים ולמטה. לאחר חציצה זו אף פנים אל פנים מותר. צריך גם חציצה על הלב (סימן ע״ד). בלא מגע אין צריך חציצה לדעת בעל ערוך השולחן, התמה על פרי מגדים שמחמיר בקרובים פנים אל פנים. הטעם לחציצה מן המותניים ולמטה הוא החשש שמגע יביא להרהור. בלבושים מותר.**
+- **EN** — **Two unclothed people under one cover whose bodies touch may not recite Shema or Torah, even facing apart, until a garment separates them from the waist down. With that separation they may even face each other. One must also separate the heart from the nakedness (Siman 74). The Aruch HaShulchan requires no divider without contact and questions Pri Megadim’s stringency for people lying close and face to face. The lower divider addresses the concern that contact there may lead to distracting thoughts. When clothed, recitation is permitted.**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **באשתו יש מתירים בהחזרת פנים בלי חציצה ביניהם אף בנגיעת אחוריהם. הפך אחד בלבד, רק הוא מותר. פנים אל פנים צריך חציצה. יש מחמירים גם בהחזרת פנים כשאין חציצה, ונכון לחוש. על לבו צריך חציצה אף כך, ולאשה אין דין זה (סימן ע״ד).**
-- **EN** — **With spouses, one view permits turning away without a divider even when their backs touch. If only one turns, only that person may recite. Facing each other requires a divider. Some require separation even when they turn away, and it is proper to heed them. The man still needs a separation at his heart. This rule does not apply to the woman (Siman 74).**
+- **HE** — **באשתו יש מתירים בהחזרת פנים בלי חציצה ביניהם אף במגע מאחור, מפני הרגלם זה בזה. הפך אחד בלבד, רק הוא מותר. פנים אל פנים צריך חציצה. יש מחמירים גם בהחזרת פנים כשאין חציצה, ונכון לחוש. על לבו צריך חציצה אף כך, ולאשה אין דין זה (סימן ע״ד).**
+- **EN** — **With spouses, one view permits turning away without a divider even when they touch from behind, because they are accustomed to one another. If only one turns, only that person may recite. Facing each other requires a divider. Some require separation even when they turn away, and it is proper to heed them. The man still needs a separation at his heart. This rule does not apply to the woman (Siman 74).**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לפרי חדש בדיעבד יצאו אף בפנים אל פנים, בלי חציצה ועם אחר. פרי מגדים מסתפק והמחבר מכשיר. אף בלבו רואה את הערווה אין חוזר על שמע או תפילה, שמחשבת תורה מותרת כאן, שלא כטינוף או צורך לנקביו.**
-- **EN** — **Pri Chadash validates recitation after the fact even face to face without a divider with another person. Pri Megadim questions it, and the author accepts it. Even if the heart was not separated from nakedness, do not repeat Shema or prayer. Torah thought is allowed here, unlike in filth or while needing to relieve oneself.**
+- **HE** — **לפרי חדש בדיעבד יצאו אף בפנים אל פנים, בלי חציצה ועם אחר. פרי מגדים מסתפק ובעל ערוך השולחן נוקט כדעה המכשירה. הוא מציע שגם בלבו רואה את הערווה אינו חוזר על שמע או תפילה, שמחשבת תורה מותרת כאן, שלא כטינוף או צורך לנקביו.**
+- **EN** — **Pri Chadash validates recitation after the fact even face to face without a divider with another person. Pri Megadim questions it, and the Aruch HaShulchan favors the lenient view. He proposes that even when the heart was not separated from nakedness, one need not repeat Shema or prayer. Torah thought is allowed here, unlike in filth or while needing to relieve oneself.**
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **עם בניו הקטנים קורא כשהפך פניו, בלי חציצה ביניהם. בגדולים צריך חציצה. אור זרוע מקל גם בלי הפיכת פנים, והמחבר נוקט כטור ושולחן ערוך להצריך, וכן משמע מרמב״ם. לדעתו אין חשש זה בפחות מגיל כשלוש או ארבע.**
-- **EN** — **With young children, one can recite after turning away, with no divider between them. Older children require a divider. Or Zarua permits even without turning, while the author follows Tur and Shulchan Aruch, as Rambam implies. The author does not apply this concern below about three or four years old.**
+- **HE** — **עם בניו הקטנים קורא כשהפך פניו, בלי חציצה ביניהם. בגדולים צריך חציצה. אור זרוע מקל גם בלי הפיכת פנים, ובעל ערוך השולחן נוקט כטור ושולחן ערוך להצריך, וכן משמע מרמב״ם. הוא מציע שהחשש אינו שייך בפחות מגיל כשלוש או ארבע.**
+- **EN** — **With young children, one can recite after turning away, with no divider between them. Older children require a divider. Or Zarua permits even without turning, while the Aruch HaShulchan follows Tur and Shulchan Aruch, as Rambam implies. He suggests that this concern does not apply below about three or four years old.**
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **עד מלאת י״ב לבן וי״א לבת, שערות אינן משנות. בשנה הי״ג לבן והי״ב לבת, שתי שערות מחייבות חציצה. מגיל י״ג לבן וי״ב לבת צריך חציצה אף בלי שערות. זהו דין שמע לכל שני אנשים, ולא היתר לקירוב בשר שאסור לפי אבן העזר כ״א, לרבות בת י״ב ואביה לעומת אמה, ובן עם אביו או אמו כדין שם.**
-- **EN** — **Before a boy turns twelve or a girl eleven, hairs do not change the rule. In the boy’s thirteenth year or the girl’s twelfth, two hairs require a divider. Once the boy is thirteen or the girl twelve, it is required even without hairs. This determines only whether Shema may be recited and applies to any two people. Separate restrictions on skin contact still apply (Even HaEzer 21), including the author’s distinction between a twelve-year-old girl with her father and with her mother, and the rules for a son with either parent.**
+- **HE** — **עד מלאת י״ב לבן וי״א לבת, שערות אינן משנות. בשנה הי״ג לבן והי״ב לבת, שתי שערות מחייבות חציצה. מגיל י״ג לבן וי״ב לבת צריך חציצה אף בלי שערות. בעל ערוך השולחן מבאר שההיתר בלי שתי שערות בשנתה הי״ב של בת הוא עם אמה ולא עם אביה. לבן אין היתר לשכב בקירוב בשר עם אביו או אמו. כאן דנים בכשרות לקריאת שמע בלבד, ודיני קירוב בשר מבוארים באבן העזר כ״א.**
+- **EN** — **Before a boy turns twelve or a girl eleven, hairs do not change the rule. In the boy’s thirteenth year or the girl’s twelfth, two hairs require a divider. Once the boy is thirteen or the girl twelve, it is required even without hairs. This determines only whether Shema may be recited and applies to any two people. The Aruch HaShulchan explains that the rule for a girl in her twelfth year without two hairs applies with her mother. Lying in bare contact with her father is prohibited under Even HaEzer 21. A boy likewise may not lie in bare contact with either parent under those separate rules.**
 
 # Orach Chaim — סימן 74
 

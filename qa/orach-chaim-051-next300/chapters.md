@@ -169,3 +169,9 @@ Reconciled weekday, Shabbat, and festival exemptions and the transition at buria
 4 reviewed. 4 revised. Hebrew 166 → 223 words against 511 source words. English 269 → 349.
 
 Read the procession and condolence rules with the previous chapter’s rules for guarding and digging. Reconciled beginning a funeral with continuing one, and the morning deadline with the author’s tentative evening practice.
+
+## Siman 73
+
+5 reviewed. 5 revised. Hebrew 226 → 266 words against 691 source words. English 333 → 381.
+
+Reconciled bodily contact, turning, and the two different types of divider. Checked that after-the-fact validity does not license the initial conduct. Verified the age thresholds and kept the law of recitation distinct from the separate law on bodily contact.
