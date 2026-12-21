@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 585
+- **Target:** Orach Chaim, Siman 586
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–584 passed editorial and structural review, totaling 7057 se’ifim.
+- **Review status:** Simanim 1–585 passed editorial and structural review, totaling 7065 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 585 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 586 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1303,3 +1303,5 @@ Siman 582 is complete. All 14 se’ifim passed Hebrew source, bilingual, and str
 Siman 583 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked local food signs, blessing sequence, food exclusions, daytime sleep and Tashlich customs. Next is Orach Chaim 584:1.
 
 Siman 584 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked service order, textual variants, Shabbos, readings and precedence of a bris. Next is Orach Chaim 585:1.
+
+Siman 585 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked first and Musaf blasts, intent and blessings, posture, sequence, doubtful hearing and replacement blowers. Next is Orach Chaim 586:1.

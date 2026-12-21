@@ -65303,3 +65303,91 @@
 
 - **HE** — **מילה אחר קריאת התורה וקודם תקיעות, שברית קודמת לשופר ומילה תדירה יותר. יש נוהגים שמוהל שהוא תוקע אינו מקנח דם המציצה מפיו קודם התקיעה. אם אי אפשר להביא את התינוק ואין העם ממתינים למילה בביתו, מלין אחר היציאה מבית הכנסת.**
 - **EN** — **Perform a bris after the Torah reading and before the shofar, since the covenant precedes shofar and circumcision is more frequent. Some have a mohel who blows the shofar leave the blood from metzitzah on his lips for the blast. If the infant cannot be brought and the congregation will not wait for a bris at home, perform it after leaving the synagogue.**
+
+# Orach Chaim — סימן 585
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה לשמוע שופר בראש השנה, וכל תרועה בין שתי תקיעות. תוקעים אחר קריאת התורה ושוב על סדר ברכות מוסף.**
+- **EN** — **It is a Torah mitzvah to hear the shofar on Rosh Hashanah, with each teruah bracketed by tekios. Sound the shofar after the Torah reading and again with the Musaf blessings.**
+
+### טעם הדין / Rationale
+
+- **HE** — בל תוסיף שייך בתוספת לגוף המצוה, כגון שני שופרות כאחד, ולא בחזרה על אותה מצוה.
+- **EN** — The prohibition on adding applies to changing the mitzvah itself, such as sounding two shofaros together. Repeating the same mitzvah does not violate it.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר התקיעות על סדר הברכות. תוקעים גם קודם כדי לערבב השטן. לרש״י חיבוב המצוה בחזרתה משתיק את הקטרוג, ולתוספות בשם הערוך השטן חושש שזהו השופר הגדול שלעתיד.
+- **EN** — The principal blasts accompany the blessings. The earlier blasts confound the accuser. For Rashi, repeating the beloved mitzvah silences the accusation. Tosafos, citing the Aruch, explains that the accuser fears this may be the great shofar of the future.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — התקיעות והברכות היו בשחרית ונדחו למוסף בשעת גזירה, שאחר שמע, תפילה וקריאה הכירו הגויים שהן מנהג דתי. גם אחר ביטול הגזירה נשארו במוסף. התקיעות לפני מוסף מקרבותן לזמן הראשון משום זריזין, ומגלות חיבוב המצוה אף אחרי הגזירה.
+- **EN** — The blasts and blessings were originally at Shacharis and moved to Musaf under persecution. When the blasts followed Shema, prayer and Torah reading, outsiders recognized them as a religious practice. The Musaf order remained after the decree ended. Blowing before Musaf brings the mitzvah nearer its former time in keeping with doing mitzvos promptly, and demonstrates devotion even after persecution.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוקעים על הבימה שבה קוראים בתורה. התוקע עומד בברכות ובתקיעות ואינו נשען. תקע מיושב יצא, והציבור רשאי לישב לכתחילה.**
+- **EN** — **Sound the shofar at the Torah reading platform. The blower stands without leaning while blessing and blowing. Blowing while seated suffices after the fact. The congregation may sit from the outset.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים ״כל העמים תקעו כף״ שבע פעמים קודם התקיעות, אבל בשעת התקיעות חייבים לשמוע ואסור לדבר אף להשלימו. יש מקומות שמשמיטים אותו מפני חשש זה.
+- **EN** — Some say “Kol Ha’amim Tik’u Chaf” seven times beforehand. During the blasts everyone must listen and may not speak even to finish the psalm. Some communities omit it because of this concern.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התוקע מברך לשמוע קול שופר ושהחיינו, ועונים אמן ולא ״ברוך הוא וברוך שמו״ משום הפסק. התוקע שלא שמע לא יצא, שעיקר המצוה שמיעה.**
+- **EN** — **The blower says Lishmoa Kol Shofar and Shehecheyanu. Listeners answer amen and omit “Baruch Hu Uvaruch Shemo” to avoid interruption. One who blows without hearing has not fulfilled the mitzvah, whose essence is hearing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — התוקע שכבר יצא מברך להוציא אחרים כמנהג, אף שעדיף שיברכו בעצמם, ובפרט שהחיינו. כשתוקע ליחיד כגון חולה טוב שהשומע יברך. נשים פטורות כמצוה שהזמן גרמא, ואם קיבלו על עצמן נכון שיברכו בעצמן, אלא אם התוקע עוד לא יצא.
+- **EN** — One who already fulfilled the mitzvah customarily recites the blessings for other listeners, though preferably they recite them, especially Shehecheyanu. For one listener, such as a sick person, it is preferable for the listener to bless. Women are exempt from this time-bound mitzvah, and if they undertake it they should say their own blessings unless the blower has yet to fulfill his obligation.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוקע שלוש תשר״ת, שלוש תש״ת ושלוש תר״ת. הציבור אינו מפסיק ביהי רצון בין הסדרים אלא שותק עד גמר תר״ת.**
+- **EN** — **Sound three sets of tekiah-shevarim-teruah-tekiah, three of tekiah-shevarim-tekiah and three of tekiah-teruah-tekiah. The congregation remains silent through the last set, omitting supplications between the sets.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טוב לתקוע מימין ולהגביה פי השופר מעט. יש מעדיפים לאיטר שמאלו, והמחבר מצדד בימין הציבור. ללבוש על פי קבלה עדיף שמאל. כל זה אינו מעכב.
+- **EN** — Preferably blow from the right with the shofar’s opening slightly raised. Some prefer the left for a left-handed blower. The author favors the congregation’s right, while Levush favors the left on kabbalistic grounds. None of this is essential.
+
+### טעם הדין / Rationale
+
+- **HE** — בספק אם שמע תוקע בלי ברכה. ביום שני פטור בספק דרבנן.
+- **EN** — If unsure whether one heard the blasts, hear them without a blessing. On the second day one is exempt in a rabbinic doubt.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נבצר מן התוקע להמשיך, ואף אם לא תקע כלל לאחר הברכה, אחר משלים על סמך ברכתו. אף כמה מחליפים כן, ובלבד שהיו בשעת הברכה. מי שלא היה שם צריך לברך.**
+- **EN** — **If the blower cannot continue, even if unable to sound a single blast after the blessing, another completes the service relying on that blessing. Several may substitute, provided they were present at the blessing. A substitute who was absent must bless.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוסף יתקע אחר משליח הציבור שמא יתבלבל, אלא אם מובטח שיחזור לתפילתו בלי בלבול. לפני מוסף יכול שליח הציבור לתקוע. נכון שהמתחיל יגמור גם במוסף כשאין הדבר קשה עליו. מקריאים כל קול ומעדיפים מקריא גדול בתורה.**
+- **EN** — **At Musaf another person should blow lest the prayer leader lose his place, unless he is confident of resuming without confusion. The leader may blow before Musaf. Preferably the first blower also blows at Musaf if able without difficulty. The caller prompts each blast, and one distinguished in Torah is preferred.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שכר תקיעה, תפילה או תרגום בשבת ויום טוב במקום שנוהגים אינו אסור, אך אין בו סימן ברכה. עיקר הכוונה לתוקע ולשומעים לצאת במצות ה׳, וסתמן כלשמן. אין להפוך השופר ולומר ״ויהי נועם״ בין הברכה לתקיעות הראשונות משום הפסק.
+- **EN** — Payment for blowing, leading prayers or translating the Torah on Shabbos or Yom Tov where customary is permitted but brings no sign of blessing. The essential intent of the blower and listeners is to fulfill Hashem’s mitzvah, and ordinary intent is presumed. Do not turn the shofar and say “Vihi No’am” between the blessing and first blasts, as it interrupts.
