@@ -145,3 +145,9 @@ Reconciled doubt concerning Shema with certainty about either set of blessings a
 4 reviewed. 4 revised. Hebrew 171 → 213 words against 612 source words. English 233 → 299.
 
 Reconciled the scope of piyyut permission in the Shema blessings with additions on behalf of the community in the Amidah. Checked the separate force of ancestral custom, local variation, restrictions on speech, and the placement before Yotzer suggested by Rabbeinu Moshe Peretz.
+
+## Siman 69
+
+15 reviewed. 14 revised. Hebrew 526 → 656 words against 1780 source words. English 764 → 941.
+
+Distinguished the Mishnah’s two procedures and Rashi’s interpretation from that of the Geonim and Rambam. Checked where ten are needed, when a majority must still owe the prayers, and why a new Torah reading requires ten who did not hear. Reconciled the local procedures with personal obligations, public responses and separate Torah-reading units.

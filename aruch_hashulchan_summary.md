@@ -9552,43 +9552,43 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — במגילה כ״ג ע״ב אין פורסים על שמע ואין עוברים לפני התיבה בפחות מעשרה. לרש״י לפי הר״ן, מי שהתפללו ביחיד ולא שמעו, אחד אומר קדיש, ברכו ויוצר, ופריסה היא מקצת הברכות. יש מסבירים משום קדושת יוצר, ויש משום שברכו מזמין לברכה. הרמ״א מקשה שכבר ענו לברכו כדרך הקריאה בתורה.
-- **EN** — Megillah 23b requires ten for pores al Shema and going before the lectern. In Ran’s account of Rashi, for individuals who prayed alone and missed the public forms, one recites Kaddish, Barechu, and Yotzer, a portion of the blessings. Yotzer either supplies its Kedushah or follows the invitation to bless. Rema objects that the answer to Barechu suffices, as at Torah reading.
+- **HE** — במגילה כ״ג ע״ב אין פורסים על שמע ואין עוברים לפני התיבה בפחות מעשרה. לרש״י לפי הר״ן, מי שהתפללו ביחיד ולא שמעו, אחד אומר קדיש, ברכו ויוצר, ופריסה היא מקצת הברכות. יש מסבירים משום קדושת יוצר, ובית יוסף מסביר שלולא ברכו אחר ההזמנה נראה כאילו הם מסרבים לברך. הרמ״א מקשה בדרכי משה שכבר ענו לברכו כדרך הקריאה בתורה.
+- **EN** — Megillah 23b requires ten for pores al Shema and going before the lectern. In Ran’s account of Rashi, for individuals who prayed alone and missed the public forms, one recites Kaddish, Barechu, and Yotzer, a portion of the blessings. Yotzer supplies its Kedushah on the view that an individual omits it. Beit Yosef proposes that leaving the call to bless without a blessing would look like refusal. Rema objects in Darkhei Moshe that the answer to Barechu suffices, as at Torah reading.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף פורסים בקדיש, ברכו ויוצר. לרמ״א אין נוהגים לומר יוצר, אלא קדיש וברכו ותשובתו, וקודם קדיש יאמרו מזמור (סימן נ״ו).**
-- **EN** — **Beit Yosef includes Kaddish, Barechu, and Yotzer. Rema records only Kaddish, Barechu, and its congregational response. Recite a psalm before Kaddish (Siman 56).**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך פורסים בקדיש, ברכו ויוצר. לרמ״א אין נוהגים לומר יוצר, אלא קדיש וברכו ותשובתו, וקודם קדיש יאמרו מזמור (סימן נ״ו).**
+- **EN** — **Rabbi Yosef Karo includes in the Shulchan Aruch Kaddish, Barechu, and Yotzer. Rema records only Kaddish, Barechu, and its congregational response. Recite a psalm before Kaddish (Siman 56).**
 
 ## סעיף 3 / Se’if 3
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לשיטה זו אחר יוצר אומרים אבות וגבורות, קדושה ואתה קדוש. העובר לפני התיבה גומר כל העמידה אף שכבר התפלל, ואחרים רשאים להפסיק. לרמ״א אף מי שעדיין לא התפלל גומר, ואחר כך קורא אהבה ושמע וברכת גאולה. המחבר מעדיף שיתפלל כסדר והציבור ימתין לקדושה.
-- **EN** — On this reading, after Yotzer say Avot, Gevurot, Kedushah, and Atah Kadosh. The leader completes the Amidah even if he had already prayed, and others may stop. Rema would have even someone who had not prayed finish the Amidah first and then recite Ahavah, Shema, and redemption. The author prefers that he pray in order and that the group wait to say Kedushah.
+- **HE** — לשיטה זו אחר יוצר אומרים אבות וגבורות, קדושה ואתה קדוש. העובר לפני התיבה גומר כל העמידה אף שכבר התפלל, ואחרים רשאים להפסיק. לרמ״א אף מי שעדיין לא התפלל גומר, ואחר כך קורא אהבה ושמע וברכת גאולה. בעל ערוך השולחן תמה מדוע יפריד בין גאולה לתפילה, ומעדיף שיתפלל כסדר והציבור ימתין לקדושה.
+- **EN** — On this reading, after Yotzer say Avot, Gevurot, Kedushah, and Atah Kadosh. The leader completes the Amidah even if he had already prayed, and others may stop. Rema would have even someone who had not prayed finish the Amidah first and then recite Ahavah, Shema, and redemption. The Aruch HaShulchan asks why this would justify separating redemption from the Amidah. He prefers that he pray in order and that the group wait to say Kedushah.
 
 ## סעיף 4 / Se’if 4
 
 ### טעם הדין / Rationale
 
-- **HE** — הירושלמי מפריד פריסת שמע מקדושת העמידה: התחילו לפרוס בעשרה ויצאו מקצתם, גומרים אותה, אבל אין מתחילים קדושה שהיא עניין אחר (סימן נ״ה).
-- **EN** — The Yerushalmi distinguishes the public Shema rite from the Amidah’s Kedushah. If the former began with ten and some left, complete it but do not start Kedushah, a separate unit (Siman 55).
+- **HE** — הירושלמי מפריד פריסת שמע מקדושת העמידה: התחילו לפרוס בעשרה ויצאו מקצתם, גומרים אותה אם נשארו שישה לפחות, אבל אין מתחילים קדושה שהיא עניין אחר (סימן נ״ה).
+- **EN** — The Yerushalmi distinguishes the public Shema rite from the Amidah’s Kedushah. If the former began with ten and some left, complete it if at least six remain but do not start Kedushah, a separate unit (Siman 55).
 
 ## סעיף 5 / Se’if 5
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הרדב״ז סובר שכבר פרח חיוב קדיש וקדושה כזימון אחר ברכת המזון. המחבר חולק, שיש קדיש וברכו גם בלי תפילה, ועונים על כל קדושה ששומע. יש מקומות שאומרים קדיש וברכו קודם החזרה למאחרים. בשני וחמישי יש ברכו בקריאה ועוד קדישים. אין נוהגים קדושה מיוחדת כשכולם התפללו, לדעתו מחמת פירוש הגאונים והרמב״ם.
-- **EN** — Radbaz considers the public responses lost once one prays alone, like zimmun after Birkat Hamazon. The author distinguishes Kaddish and Barechu, which also occur outside prayer, and the duty to answer any Kedushah heard. Some recite Kaddish and Barechu before the repetition for late arrivals, unnecessary on Monday and Thursday with Barechu at Torah reading and later Kaddishes. His community did not arrange a separate Kedushah once everyone prayed, which he attributes to the Geonim and Rambam’s reading.
+- **HE** — הרדב״ז סובר שכבר פרח חיוב קדיש וקדושה כזימון אחר ברכת המזון. בעל ערוך השולחן חולק: זימון תלוי בברכת המזון, אבל יש קדיש וברכו גם בלי תפילה, ועונים על כל קדושה ששומע. יש מקומות שאומרים קדיש וברכו קודם החזרה למאחרים. בשני וחמישי יש ברכו בקריאה ועוד קדישים. אין נוהגים קדושה מיוחדת כשכולם התפללו, ולדעתו הטעם הוא שלפי הגאונים והרמב״ם המשנה לא קבעה דין כזה.
+- **EN** — Radbaz considers the duty to arrange the missed recitations to expire once one prays alone, like zimmun after Birkat Hamazon. The Aruch HaShulchan objects that zimmun depends on Birkat Hamazon, whereas Kaddish and Barechu can occur outside prayer, and one must answer any Kedushah heard. Some recite Kaddish and Barechu before the repetition for late arrivals, unnecessary on Monday and Thursday with Barechu at Torah reading and later Kaddishes. His community did not arrange a separate Kedushah once everyone prayed, which he explains by the Geonim and Rambam reading the Mishnah without that procedure.
 
 ## סעיף 6 / Se’if 6
 
 ### טעם הדין / Rationale
 
-- **HE** — לגאונים פורסים מלשון התחלה: אחד מוציא אחרים בשמע וברכותיה או בתפילה רק בעשרה, שלא כקידוש והבדלה. קושיית הר״ן שאין מוציאים בקי מתיישבת לרמ״א, שבעמידה נאמר ולא בברכות שמע (סימן נ״ט).
-- **EN** — The Geonim understand pores as beginning: one recites on behalf of others in Shema and its blessings or in the Amidah only with ten, unlike Kiddush and Havdalah. Ran’s objection that a capable listener cannot be discharged is answered by Rema’s distinction between the Amidah and the Shema blessings (Siman 59).
+- **HE** — לגאונים פורסים מלשון התחלה: אחד מוציא אחרים בשמע וברכותיה או בתפילה רק בעשרה, שלא כקידוש והבדלה, שבהם יחיד מוציא את חברו מדין שומע כעונה. קושיית הר״ן שאין מוציאים בקי מתיישבת לרמ״א, שבעמידה נאמר ולא בברכות שמע (סימן נ״ט).
+- **EN** — The Geonim understand pores as beginning: one recites on behalf of others in Shema and its blessings or in the Amidah only with ten, unlike Kiddush and Havdalah, where one person can discharge another through listening. Ran’s objection that a capable listener cannot be discharged is answered by Rema’s distinction between the Amidah and the Shema blessings (Siman 59).
 
 ## סעיף 7 / Se’if 7
 
@@ -9601,57 +9601,62 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לרבנו תם צריכים שבעה שלא שמעו, ולרש״י אף אחד. לבית יוסף מחזרים אחר שישה, ואם אין, עושים אף בשביל אחד. מי שכבר שמע יכול להוביל, אך מוטב שיפרוס ויעבור לפני התיבה מי שלא שמע אם הוא בקי.
-- **EN** — Rabbeinu Tam requires seven who have not heard, while Rashi allows even one. Beit Yosef seeks six if possible, but allows proceeding for one. Someone who already heard can lead, but a proficient person who missed it should preferably lead himself.
+- **HE** — לרבנו תם צריכים שבעה שלא שמעו, ותלמידי רש״י מביאים בשמו היתר אף בשביל אחד. לרבי יוסף קארו מחזרים אחר שישה, ואם אין, עושים אף בשביל אחד. מי שכבר שמע יכול להוביל, אך מוטב שיפרוס ויעבור לפני התיבה מי שלא שמע אם הוא בקי.
+- **EN** — Rabbeinu Tam requires seven who have not heard, while Rashi’s students report that he allows it even for one. Rabbi Yosef Karo directs seeking six if possible, but allows proceeding for one. Someone who already heard can lead, but a proficient person who missed it should preferably lead himself.
 
 ## סעיף 9 / Se’if 9
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הבא לאחר התפילה, בהגיעו ליוצר יכול לומר קדיש וברכו ותשובת הקהל בלבד. בתחילת העמידה אומר אבות וגבורות בקול וקדושה, והם עונים קדוש, ברוך וימלוך. אחר כך אתה קדוש ואמן, וממשיך בלחש. רוב שלא שמעו אינו נדרש לכך כשהוא עצמו מתפלל כעת. אין אומר ״לדור ודור נגיד גדלך״, שהוא לחזן.**
-- **EN** — **A late arrival may say Kaddish and Barechu when reaching Yotzer, with the congregation’s response only. At the Amidah he says Avot, Gevurot, and Kedushah aloud. They answer Kadosh, Baruch, and Yimloch. He says Atah Kadosh, they answer amen, and he continues quietly. With ten present, a majority who missed the responses is unnecessary when he is now praying. Use Atah Kadosh rather than LeDor VaDor Nagid Godlecha, which is for the leader.**
+- **HE** — **בקהילת בעל ערוך השולחן, הבא לאחר התפילה, בהגיעו ליוצר יכול לומר קדיש וברכו ותשובת הקהל בלבד. בתחילת העמידה אומר אבות וגבורות בקול וקדושה, והם עונים קדוש, ברוך וימלוך. אחר כך אתה קדוש ואמן, וממשיך בלחש. כשיש עשרה, רוב שלא שמעו אינו נדרש לכך כשהוא עצמו מתפלל כעת. בעל ערוך השולחן מורה שיאמר ״אתה קדוש״, ו״לדור ודור נגיד גדלך״ לא נתקן ליחיד.**
+- **EN** — **In the Aruch HaShulchan’s community, a late arrival could say Kaddish and Barechu when reaching Yotzer, with the congregation’s response only. At the Amidah he says Avot, Gevurot, and Kedushah aloud. They answer Kadosh, Baruch, and Yimloch. He says Atah Kadosh, they answer amen, and he continues quietly. With ten present, a majority who missed the responses is unnecessary when he is now praying. The Aruch HaShulchan directs the late arrival to say Atah Kadosh. LeDor VaDor Nagid Godlecha was instituted for the regular prayer leader.**
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מי שהיה בשעת ברכו וקדושה, אף שעדיין לא התפלל או היה בזמירות, אין פורסים בשבילו. המחבר דוחה את המנהג שפורסים עבורו או שהוא אומר בעצמו בהגיעו ליוצר.**
-- **EN** — **Do not arrange the rite for someone who was present for Barechu and Kedushah even if he was still reciting the psalms or had not prayed. The author rejects the practice of giving him a separate recitation or having him lead it on reaching Yotzer.**
+- **HE** — **מי שהיה בשעת ברכו וקדושה, אף שעדיין לא התפלל או היה בזמירות, אין פורסים בשבילו. בעל ערוך השולחן דוחה את המנהג שפורסים עבורו או שהוא אומר בעצמו בהגיעו ליוצר.**
+- **EN** — **Do not arrange the rite for someone who was present for Barechu and Kedushah even if he was still reciting the psalms or had not prayed. The Aruch HaShulchan rejects the practice of giving him a separate recitation or having him lead it on reaching Yotzer.**
 
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמ״א לא נהגו פריסה שלמה בערבית מחמת העדר קדיש. למחבר המאחר לערבית יכול לומר ברכו בעשרה שכבר התפללו, וכן המנהג. בספרד שאומרים פסוקים וקדיש לפני ברכו, הקדיש מותנה בעשרה שאמרו עמו הפסוקים (נ״ה:ט׳).**
-- **EN** — **Rema records no full Maariv rite because it lacks a preceding Kaddish. The author permits a late arrival to say Barechu before ten who have already prayed, and this is practiced. In the Sephardic rite with verses and Kaddish before Barechu, Kaddish requires ten to recite the verses together (55:9).**
+- **HE** — **לרמ״א לא נהגו פריסה שלמה בערבית מחמת העדר קדיש. בעל ערוך השולחן מציע שהמאחר לערבית יכול לומר ברכו בעשרה שכבר התפללו, וכן המנהג. בספרד שאומרים פסוקים וקדיש לפני ברכו, הקדיש מותנה בעשרה שאמרו עמו הפסוקים (נ״ה:ט׳).**
+- **EN** — **Rema records no full Maariv rite because it lacks a preceding Kaddish. The Aruch HaShulchan proposes permitting a late arrival to say Barechu before ten who have already prayed, and this is practiced. In the Sephardic rite with verses and Kaddish before Barechu, Kaddish requires ten to recite the verses together (55:9).**
 
 ## סעיף 12 / Se’if 12
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אין לחזן להפסיק בברכות שמע, בשמע או בין גאולה לתפילה לפרוס למי שאיחרו. לרמ״א בברכת ערבית שהיא רשות יכול להפסיק להוציא אחרים. למנהג המחבר אין צורך בהפסק כזה.**
-- **EN** — **The leader may not interrupt Shema, its blessings, or the interval between redemption and prayer to perform the rite for late arrivals. On Rema’s account he may interrupt the optional evening blessing to discharge others. The author’s local practice makes this unnecessary.**
+- **HE** — **אין לחזן להפסיק בברכות שמע, בשמע או בין גאולה לתפילה לפרוס למי שאיחרו. לרמ״א בברכת ערבית שהיא רשות יכול להפסיק להוציא אחרים. דברים אלו נאמרו בפריסה הכוללת את ברכת יוצר, ולמנהג קהילת בעל ערוך השולחן אין הפסק כזה שייך.**
+- **EN** — **The leader may not interrupt Shema, its blessings, or the interval between redemption and prayer to perform the rite for late arrivals. On Rema’s account he may interrupt the optional evening blessing to discharge others. This distinction is for the rite that includes Yotzer. The Aruch HaShulchan says it does not apply to his community’s procedure.**
 
 ## סעיף 13 / Se’if 13
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **מניין שני רשאי להתפלל הכל באותו בית כנסת. לרמ״א חזן שני יעמוד במקום אחר כשהראשונים עוד שם, שלא ייראה כאילו לא יצאו. כשיצאו רשאי באותו מקום. במקומות שרגילים במניינים רצופים מנהג המחבר שגם כשהם שם משתמשים באותו עמוד, שאין חשש גנאי.**
-- **EN** — **A second minyan may recite the complete service in the same synagogue. Rema places its leader elsewhere while the first group remains, so as not to imply that its prayer was invalid. Once it leaves, he may use the same place. In the author’s region successive minyanim customarily use the same lectern even when the first group remains, since this implies no slight.**
+- **HE** — **מניין שני רשאי להתפלל הכל באותו בית כנסת. לרמ״א חזן שני יעמוד במקום אחר כשהראשונים עוד שם, שלא ייראה כאילו לא יצאו. כשיצאו רשאי באותו מקום. במדינתו של בעל ערוך השולחן השתמשו באותו עמוד במניינים רצופים, כי היה ידוע שחלק מקדימים וחלק מאחרים ולא היה בכך גנאי.**
+- **EN** — **A second minyan may recite the complete service in the same synagogue. Rema places its leader elsewhere while the first group remains, so as not to imply that its prayer was invalid. Once it leaves, he may use the same place. In the Aruch HaShulchan’s region, successive minyanim used the same lectern even when the first group remained. It was understood that different groups prayed at different times, so there was no slight.**
 
 ## סעיף 14 / Se’if 14
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לדעת המחבר אין חוזרים לקריאת התורה אלא לעשרה שלא שמעו. החובה בציבור של עשרה, שלא כברכו וקדושה שהם חובת יחיד. אם השניים שמעו בקריאה הראשונה שלפני תפילתם, אינם מוציאים שוב, שאין הקריאה צריכה להיות דווקא אחר תפילתם.**
-- **EN** — **The author requires ten who did not hear before repeating Torah reading. Its obligation rests on a congregation of ten rather than each individual, unlike Barechu and Kedushah. A later group that heard the first reading before its prayer does not take out a scroll again. The reading need not follow its own service.**
+- **HE** — **לדעת בעל ערוך השולחן אין חוזרים לקריאת התורה אלא לעשרה שלא שמעו. החובה בציבור של עשרה, שלא כברכו וקדושה שהם חובת יחיד. אם השניים שמעו בקריאה הראשונה שלפני תפילתם, אינם מוציאים שוב, שאין הקריאה צריכה להיות דווקא אחר תפילתם.**
+- **EN** — **The Aruch HaShulchan requires ten who did not hear before repeating Torah reading. Its obligation rests on a congregation of ten rather than each individual, unlike Barechu and Kedushah. A later group that heard the first reading before its prayer does not take out a scroll again. The reading need not follow its own service.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגן אברהם מביא ממשפטי שמואל שאין להוציא ספר תורה פעם נוספת. פרי מגדים מסביר משום חשד פגם בראשון. בעל ערוך השולחן מקשה שאין לחדש חשש כזה, ומעדיף לפרש שהשניים כבר שמעו את הקריאה. הוא מעלה גם אפשרות של שיבוש לשון במקור.
+- **EN** — Magen Avraham cites Mishpetei Shmuel against taking out a scroll a second time. Pri Megadim explains this as avoiding suspicion that the first scroll was defective. The Aruch HaShulchan objects to introducing such a concern and prefers to read it as referring to a later group that already heard the reading. He also raises the possibility of a textual error.
 
 ## סעיף 15 / Se’if 15
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **סומא אף שלא ראה מאורות מעולם פורס על שמע ומברך יוצר המאורות, שנהנה כשאחרים רואים ומראים לו את הדרך. קטן אינו פורס.**
-- **EN** — **A blind person who has never seen the luminaries may lead the rite and bless Yotzer HaMe’orot, because other people’s sight guides him. A minor may not lead it.**
+- **HE** — **סומא אף שלא ראה מאורות מעולם פורס על שמע ומברך יוצר המאורות, שנהנה כשאחרים רואים ומראים לו את הדרך. קטן אינו פורס (פרי חדש).**
+- **EN** — **A blind person who has never seen the luminaries may lead the rite and bless Yotzer HaMe’orot, because other people’s sight guides him. A minor may not lead it (Pri Chadash).**
 
 # Orach Chaim — סימן 70
 
