@@ -9287,8 +9287,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — בשופר תשע תקיעות בתשע שעות כשרות, וכן הפסק במגילה. הרי״ף בשם הגאון והרמב״ם מצריכים חזרה לראש בשהה כדי לגמור את כולה רק בתפילה, כגון שהשתין באמצע, מפני חומרתה. בשמע, שופר ומגילה ממשיך.
-- **EN** — Nine shofar sounds spread over nine hours suffice, as does an interrupted Megillah reading. Rif citing a Gaon and Rambam require restarting after a pause long enough for the whole only in the Amidah, such as when one urinated during it, because of its stricter rules. For Shema, shofar, and Megillah one resumes.
+- **HE** — בשופר תשע תקיעות בתשע שעות כשרות, וכן הפסק במגילה. הרי״ף בשם הגאון והרמב״ם מצריכים חזרה לראש בשהה כדי לגמור את כולה רק בתפילה, כגון שהשתין באמצע, מפני חומרתה, שאפילו אין משיבים בה לשלום המלך. בשמע, שופר ומגילה ממשיך.
+- **EN** — Nine shofar sounds spread over nine hours suffice, as does an interrupted Megillah reading. Rif citing a Gaon and Rambam require restarting after a pause long enough for the whole only in the Amidah, such as when one urinated during it, because of the Amidah’s stricter rules, such as not interrupting even to return a king’s greeting. For Shema, shofar, and Megillah one resumes.
 
 ## סעיף 2 / Se’if 2
 
@@ -9301,36 +9301,36 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לבית יוסף, שמע בסירוגין כשרה לאחר שחזר וגמרה, בין הפסיק בדיבור או בשתיקה ואף באונס כשיעור כולה. בתפילה חוזר לראש (סימן ק״ד), כשיטת הרי״ף והרמב״ם.
-- **EN** — For Beit Yosef, Shema read in installments is valid when completed, through spoken or silent interruption, even under compulsion for the length of the whole. In the Amidah he restarts (Siman 104), following Rif and Rambam.
+- **HE** — לרבי יוסף קארו בשולחן ערוך, שמע בסירוגין כשרה לאחר שחזר וגמרה, בין הפסיק בדיבור או בשתיקה ואף באונס כשיעור כולה. בתפילה חוזר לראש (סימן ק״ד), כשיטת הרי״ף והרמב״ם.
+- **EN** — For Rabbi Yosef Karo in the Shulchan Aruch, Shema read in installments is valid when completed, through spoken or silent interruption, even under compulsion for the length of the whole. In the Amidah he restarts (Siman 104), following Rif and Rambam.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **למחבר כעיקר מחלקים באונס. רצון עצמו או מריבה שהיה בידו להימנע ממנה אינם אונס. בתפילה נחשב גם אונס חיצוני כלסטים, שהרי לרי״ף ולרמב״ם ממילא חוזר שם. בשאר מצוות נוקטים כראב״ד ומאור, שרק מניעה הלכתית, כגון השתנה או טינוף, נחשבת אונס לענין זה.**
-- **EN** — **The author generally distinguishes compulsion from choice. One’s own decision or an avoidable quarrel is voluntary. For the Amidah, count external compulsion such as bandits, supported by Rif and Rambam’s independent restart rule. For other mitzvot he follows Ra’avad and Ba’al HaMaor, counting only a halachic impediment such as urination or filth.**
+- **HE** — **בעל ערוך השולחן פוסק שיש לחלק בין אונס לרצון. רצון עצמו או מריבה שהיה בידו להימנע ממנה אינם אונס. בתפילה ניתן לסמוך על הדעה שגם מניעה בידי אחרים, כגון לסטים, נחשבת אונס, שהרי לרי״ף ולרמב״ם ממילא חוזר שם. בשאר מצוות נוקטים כראב״ד ומאור, שרק מניעה הלכתית, כגון השתנה או טינוף, נחשבת אונס לענין זה.**
+- **EN** — **The Aruch HaShulchan rules that compulsion differs from choice. One’s own decision or an avoidable quarrel is voluntary. In the Amidah one can rely on the view that compulsion by others, such as bandits, qualifies, supported by Rif and Rambam’s independent restart rule. For other mitzvot he follows Ra’avad and Ba’al HaMaor, counting only a halachic impediment such as urination or filth.**
 
 ## סעיף 5 / Se’if 5
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — המתנה לפיוטים ולניגון החזן ביוצר או בעזרת אינה מחייבת חזרה אף אם ארוכה מכדי לגמור כולה. יכול להמשיך לעצמו ולכן אינו אנוס. לכתחילה אין להפסיק, אלא שכדי להתפלל בציבור וכשזהו סדרם הקבוע דינו כדיעבד.
-- **EN** — Waiting for liturgical poems or the leader’s chant in Yotzer or Ezrat does not require restarting even if it outlasts the blessing. One could have continued independently, so the wait is voluntary. Lechatchilah avoid a pause, but keeping the established communal service is treated as bedi’eved.
+- **HE** — המתנה לפיוטים ולניגון החזן ביוצר או בעזרת אינה מחייבת חזרה אף אם ארוכה מכדי לגמור כולה. יכול להמשיך לעצמו ולכן אינו אנוס. לכתחילה אין להפסיק, אלא שכדי להתפלל בציבור וכשזהו סדרם הקבוע דינו כדיעבד. בעל ערוך השולחן מפרש שתוספות והמרדכי הקשו על עצם ההפסק, ולא רק על ההנהגה לכתחילה כפי שהציע המגן אברהם.
+- **EN** — Waiting for liturgical poems or the leader’s chant in Yotzer or Ezrat does not require restarting even if it outlasts the blessing. One could have continued independently, so the wait is voluntary. Lechatchilah avoid a pause, but keeping the established communal service is treated as bedi’eved. The Aruch HaShulchan reads Tosafot and Mordechai as challenging the interruption itself, beyond the question of preferred practice suggested by Magen Avraham.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **השומע ציבור אומר פסוק שמע אומרו עמהם אף שכבר יצא, שלא ייראה כמסרב לקבל מלכות שמים. מפסיק לימוד או תחנונים, ולמחבר אף פסוקי דזמרה. בברכות שמע אין מנהגנו להפסיק, אלא מנגן את תיבותיו כניגון הציבור. אין מנהג להצטרף לכל מזמור. כורע עם הציבור בואנחנו כורעים ובמודים, ויש אומרים גם עלינו עמהם.**
-- **EN** — **Join the congregation in the first verse of Shema even after fulfilling it, so as to be seen accepting Hashem’s sovereignty with them. Interrupt study or supplication, and on the author’s view also Pesukei DeZimrah. The custom does not interrupt the Shema blessings. Instead use the congregation’s tune on the words being said. There is no general custom to join each psalm. Bow with them at VaAnachnu Kor’im and Modim. Some join all of Aleinu.**
+- **HE** — **הנמצא בבית הכנסת ושומע את הציבור אומר פסוק שמע אומרו עמהם אף שכבר יצא, שלא ייראה כמסרב לקבל מלכות שמים. מפסיק לימוד או תחנונים, ולדעת בעל ערוך השולחן אף באמצע פסוקי דזמרה, כשם שעונים שם אמן (נ״א:ה׳–ו׳). רבי יוסף קארו אינו מתיר להפסיק ממקומות שאין מפסיקים בהם, ומורה לנגן בתיבותיו כניגון הציבור. הב״ח והמגן אברהם מתירים גם בברכות שמע, אך בקהילת בעל ערוך השולחן לא נהגו להפסיק בהן. אין מנהג להצטרף לכל מזמור. כורע עם הציבור בואנחנו כורעים ובמודים, ויש אומרים גם עלינו עמהם.**
+- **EN** — **In the synagogue, join the congregation in the first verse of Shema even after fulfilling it, so as to be seen accepting Hashem’s sovereignty with them. Interrupt study or supplication, and on the Aruch HaShulchan’s view also during Pesukei DeZimrah, just as one answers amen there (51:5–6). Rabbi Yosef Karo forbids pausing where interruptions are barred. He directs the reader to use the congregation’s tune on the words being said. Bach and Magen Avraham permit pausing even during the blessings of Shema, but the Aruch HaShulchan’s community did not. There is no general custom to join each psalm. Bow with them at VaAnachnu Kor’im and Modim. Some join all of Aleinu.**
 
 ## סעיף 7 / Se’if 7
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הבית יוסף מעדיף לקרוא כל שמע עם הציבור כשכבר יצא, ומקבל שכר כקורא בתורה. לרמ״א החובה רק בפסוק ראשון, וכן מנהג המחבר לומר רק אותו.
-- **EN** — Beit Yosef prefers repeating all of Shema with the congregation after fulfilling it, with the reward of Torah reading. Rema requires only the first verse, and the author’s custom says that alone.
+- **HE** — רבי יוסף קארו בשולחן ערוך ממליץ לקרוא כל שמע עם הציבור כשכבר יצא, ומקבל שכר כקורא בתורה. לרמ״א החובה רק בפסוק ראשון, וכן מנהג קהילת בעל ערוך השולחן לומר רק אותו.
+- **EN** — Rabbi Yosef Karo in the Shulchan Aruch recommends repeating all of Shema with the congregation after fulfilling it, with the reward of Torah reading. Rema requires only the first verse, and the Aruch HaShulchan’s community says that alone.
 
 # Orach Chaim — סימן 66
 

@@ -106,3 +106,9 @@ Compared the posture rules with the separate need to stop for concentration. Con
 5 reviewed. 3 revised. Hebrew 170 → 205 words against 545 source words. English 259 → 313.
 
 Compared verse order with passage order and the earlier requirement to reread a misplaced or inattentive first verse. Checked restart points against the scope of each doubt and the independent status of Baruch Shem. Reconciled prescribed starts and endings of the blessings with Siman 59.
+
+## Siman 65
+
+7 reviewed. 6 revised. Hebrew 246 → 325 words against 955 source words. English 340 → 430.
+
+Compared interruption length, voluntary delay, legally compelled delay and the special Amidah case. Checked how those rules govern waiting during piyyutim. Reconciled communal Shema with the separate practices for responding during Pesukei DeZimrah, during the blessings, and at Aleinu.
