@@ -68,3 +68,9 @@ The revised-text keyword check flagged 51:5 (authority tags), 55:6, 55:13, 55:16
 
 Reconciled dawn, the preferred sunrise practice, recognition of an acquaintance and the fourth-hour limit on blessings across 58:1–21. Separated individual late recitation, congregational practice after an earlier reading and compensation at the next Shema. Confirmed the argument behind the first-quarter standard, the dawn/sunrise calculation dispute and local calendar examples. Preserved the separate uncertainty about blessings after deliberate delay and the evidence concerning summer lateness.
 
+## Siman 59
+
+15 reviewed. 11 revised. Hebrew 636 → 780 words against 1991 source words. English 975 → 1170.
+
+Checked that the blessings are independent of Shema while the practice still joins them. Reconciled form, opening and closing rules across 59:5–9 and compared both rulings on a mistaken blessing. Confirmed that the individual may recite the Kedushah of Yotzer, while the separate option of relying on the cantor to discharge a blessing requires a minyan. Compared amen and interruption guidance with 59:13 and the discussion to follow in Siman 61.
+

@@ -8847,15 +8847,15 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרשב״א ולגאונים ברכות שמע תקנה עצמאית סמוך לשמע, ולא ברכת מצוה בנוסח ״לקרוא את שמע״. קרא שמע בלא ברכות, חייב לברכן בפני עצמן, ומנהג פשוט שחוזר וקורא שמע עמהן (נ״ח:כ׳ וסוף מ״ו).**
-- **EN** — **For Rashba and the Geonim, the Shema blessings were instituted independently alongside Shema. They are not a mitzvah blessing worded “to recite Shema.” One who recited Shema without them still owes the blessings. The established practice is to repeat Shema with them (58:20 and the end of Siman 46).**
+- **HE** — **לרשב״א ולגאונים ברכות שמע תקנה עצמאית סמוך לשמע, ולא ברכת מצוה, שאילו הייתה כן היו מברכים ״לקרוא את שמע״ כדרך שמברכים על התורה והמגילה. קרא שמע בלא ברכות, חייב לברכן בפני עצמן, ומנהג פשוט שחוזר וקורא שמע עמהן (נ״ח:כ׳ וסוף מ״ו).**
+- **EN** — **For Rashba and the Geonim, the Shema blessings were instituted independently alongside Shema. If the blessings were for the mitzvah itself, one would bless “to recite Shema,” as with reading the Torah and Megillah. One who recited Shema without them still owes the blessings. The established practice is to repeat Shema with them (58:20 and the end of Siman 46).**
 
 ## סעיף 3 / Se’if 3
 
 ### טעם הדין / Rationale
 
-- **HE** — בישעיה מ״ה:ז׳ ״ובורא רע״, וביוצר אור אומרים ״ובורא את הכל״ בלשון נקייה (ברכות י״א ע״ב). כנגד המינים האומרים שתי רשויות, מודים שה׳ ברא אור וחושך ועושה שלום ביניהם, שכל אחד שומר זמנו, ואף הרע נברא כדי שתהיה בחירה.
-- **EN** — Isaiah 45:7 says “creates evil,” while Yotzer Or says “creates everything” in refined language (Berachot 11b). Against the sectarian belief in two powers, the blessing affirms that Hashem created light and darkness and makes peace between them, with each keeping its allotted time. He also created evil so there could be free choice.
+- **HE** — בישעיה מ״ה:ז׳ ״ובורא רע״, וביוצר אור אומרים ״ובורא את הכל״ בלשון נקייה (ברכות י״א ע״ב). כנגד המינים המייחסים טוב ורע לשתי רשויות, מודים שה׳ ברא אור וחושך ועושה שלום ביניהם, שכל אחד שומר זמנו, דבר שאינו מתיישב עם שתי רשויות מתחרות. ואף הרע נברא כדי שתהיה בחירה (סימן א׳).
+- **EN** — Isaiah 45:7 says “creates evil,” while Yotzer Or says “creates everything” in refined language (Berachot 11b). Against the sectarian belief in separate powers for good and evil, the blessing affirms that Hashem created light and darkness and makes peace between them, with each keeping its allotted time. Their order is incompatible with two competing powers. He also created evil so there could be free choice (Siman 1).
 
 ## סעיף 4 / Se’if 4
 
@@ -8868,22 +8868,22 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בשחרית אהבה רבה או אהבת עולם, ואחר שמע אמת ויציב עד גאל ישראל. בערבית מעריב ערבים ואהבת עולם, ולאחריה אמת ואמונה עד גאל ישראל והשכיבנו (סימן רל״ו). ברכה ראשונה פותחת וחותמת בברוך. השניות והברכות שאחר שמע חותמות בלי פתיחה, שהן סמוכות, אף שהסדר אינו מעכב. ברכות קצרות פותחות בלי חתימה, כגון ברכות השחר. גם בקידוש, הבדלה וברכות נישואין נשמר המבנה, ויש סמוכות כגון שוש תשיש (אבן העזר ס״ב).**
-- **EN** — **In the morning say Ahavah Rabbah or Ahavat Olam, and after Shema, Emet VeYatziv through Ga’al Yisrael. At night say Maariv Aravim and Ahavat Olam, then Emet VeEmunah through Ga’al Yisrael and Hashkiveinu (Siman 236). The first blessing opens and closes with Baruch. The second and the blessings after Shema close without opening with it, as blessings in a series, even though their order is not indispensable. Short blessings open without a closing, as in the morning blessings. Kiddush, Havdalah, and the wedding blessings follow the framework too, with connected blessings such as Sos Tasis (Even HaEzer 62).**
+- **HE** — **בשחרית אהבה רבה או אהבת עולם, קודם שמע אחרי יוצר אור, ואחר שמע אמת ויציב עד גאל ישראל. בערבית מעריב ערבים ואהבת עולם, ולאחריה אמת ואמונה עד גאל ישראל והשכיבנו (סימן רל״ו). ברכה ראשונה פותחת וחותמת בברוך. השניות והברכות שאחר שמע חותמות בלי פתיחה, שהן סמוכות, אף שהסדר אינו מעכב. ברכות קצרות פותחות בלי חתימה, כגון ברכות השחר. גם בקידוש, הבדלה וברכות נישואין נשמר המבנה, ויש סמוכות בברכות נישואין, כגון שוש תשיש ושמח תשמח (אבן העזר ס״ב).**
+- **EN** — **In the morning say Ahavah Rabbah or Ahavat Olam after Yotzer Or and before Shema, and after Shema say Emet VeYatziv through Ga’al Yisrael. At night say Maariv Aravim and Ahavat Olam, then Emet VeEmunah through Ga’al Yisrael and Hashkiveinu (Siman 236). The first blessing opens and closes with Baruch. The second and the blessings after Shema close without opening with it, as blessings in a series, even though their order is not indispensable. Short blessings open without a closing, as in the morning blessings. Kiddush, Havdalah, and the wedding blessings follow the same framework. Among the wedding blessings, Sos Tasis and Same’ach Tesamach close without an opening as blessings in a series (Even HaEzer 62).**
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לעזרא ובית דינו נוסח הברכות. אין מוסיפים או גורעים ואין משנים פתיחה או חתימה, והשונה בהן חוזר ומברך בנוסח. שינוי תיבות באמצע אסור אך אינו מעכב. נוסחים קבועים שונים אינם שינוי, ופתיחותיהם וחתימותיהם שוות.**
-- **EN** — **Rambam attributes the established blessings to Ezra and his court. Do not add or subtract or change their openings and closings. One who alters those repeats the blessing in its proper form. Altering some words in the middle is prohibited but does not invalidate it. Established variants do not count as alterations and agree in their openings and closings.**
+- **HE** — **הרמב״ם מייחס את תקנת נוסח הברכות לעזרא ובית דינו. אין מוסיפים או גורעים ואין משנים פתיחה או חתימה, והשונה בהן חוזר ומברך בנוסח. שינוי תיבות באמצע אסור אך בדרך כלל אינו מעכב. על אמת ויציב ואמת ואמונה ראו סעיף ז׳. נוסחים קבועים שונים אינם שינוי, ופתיחותיהם וחתימותיהם שוות.**
+- **EN** — **Rambam attributes the established blessings to Ezra and his court. Do not add or subtract or change their openings and closings. One who alters those repeats the blessing in its proper form. Altering some words in the middle is prohibited but generally does not invalidate it. See se’if 7 for Emet VeYatziv and Emet VeEmunah. Established variants do not count as alterations and agree in their openings and closings.**
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **המשמיט אמת ויציב בשחרית או אמת ואמונה בערבית, או מחליפן, לא יצא אף אם אמר שאר הברכה. ״להגיד בבוקר חסדיך״ על יציאת מצרים וקריעת ים סוף, ״ואמונתך בלילות״ על הקיום והגאולה המקווים בגלות הדומה ללילה, ועל הפקדת הנשמה והחזרתה. אף בערבית מזכירים יציאת מצרים סמוך לגאל ישראל.**
-- **EN** — **Omitting Emet VeYatziv in the morning or Emet VeEmunah at night, or interchanging them, invalidates the blessings even if the rest was said. Morning declares Hashem’s kindness in the Exodus and splitting the sea. Night declares trust in His continued protection and future redemption during exile, and in His returning the soul entrusted to Him each night. Even at night mention the Exodus near Ga’al Yisrael.**
+- **HE** — **המשמיט אמת ויציב בשחרית או אמת ואמונה בערבית, או מחליפן, לא יצא אף אם אמר שאר הברכה. ״להגיד בבוקר חסדיך״ על יציאת מצרים וקריעת ים סוף, ״ואמונתך בלילות״ על הקיום והגאולה המקווים בגלות הדומה ללילה (רש״י), וגם על הפקדת הנשמה והחזרתה בכל לילה (תוספות ר״י). אף בערבית מזכירים יציאת מצרים סמוך לגאל ישראל.**
+- **EN** — **Omitting Emet VeYatziv in the morning or Emet VeEmunah at night, or interchanging them, invalidates the blessings even if the rest was said. Morning declares Hashem’s kindness in the Exodus and splitting the sea. Night declares trust in His continued protection and future redemption in exile, which is like night (Rashi). A second explanation relates it to His returning the soul entrusted to Him each night (Tosafot R. Yehudah). Even at night mention the Exodus near Ga’al Yisrael.**
 
 ## סעיף 8 / Se’if 8
 
@@ -8896,48 +8896,48 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור, לרא״ש ולשולחן ערוך, בברכה ארוכה צריך גם הזכרה מעין החתימה בפתיחה. בבוקר אם הזכיר יוצר אור בפתיחה, אף שתיקן מיד מעריב ערבים או הוסיף נוסח ערב אחרי יוצר, יצא כשחתם יוצר המאורות. חסרה הזכרת היום בפתיחה או החתימה שגויה, לא יצא. בערב להפך. ברכות קצרות בסימן ר״ט. נזכר באהבה רבה שיוצר פסול, אינו מפסיק אלא מברכו אחר העמידה, שסדרן אינו מעכב.**
-- **EN** — **Tur, Rosh, and Shulchan Aruch also require the opening of a long blessing to mention the theme of the closing. If the morning opening includes Yotzer Or, either as an immediate correction after Maariv Aravim or before an erroneous evening phrase, it is valid with the closing Yotzer HaMe’orot. If the opening lacks the morning theme or the closing is wrong, it is invalid. Reverse the rule for evening. See Siman 209 for short blessings. If one remembers during Ahavah Rabbah that Yotzer was invalid, complete the service without interrupting and say Yotzer after the Amidah, since the order is not indispensable.**
+- **HE** — **לטור, לרא״ש ולשולחן ערוך, בברכה ארוכה צריך גם הזכרה מעין החתימה בפתיחה. בבוקר אם הזכיר יוצר אור בפתיחה, אף אם פתח בטעות ב״מעריב ערבים״ ותיקן מיד ל״יוצר אור״, או הוסיף נוסח ערב אחרי ״יוצר אור״, יצא כשחתם יוצר המאורות. חסרה הזכרת היום בפתיחה או החתימה שגויה, לא יצא. בערב להפך. לשון הטור מוקשה, אך בעל ערוך השולחן מבאר שהטור והרא״ש מצריכים פתיחה מעין החתימה, אבל ביניהן דיבור שאינו מעין הברכה אינו מעכב. לברכות קצרות ראו סימן ר״ט. נזכר באהבה רבה שיוצר פסול, אינו מפסיק אלא מברכו אחר העמידה, שסדרן אינו מעכב.**
+- **EN** — **Tur, Rosh, and Shulchan Aruch also require the opening of a long blessing to mention the theme of the closing. If the morning opening includes Yotzer Or, either as an immediate correction after Maariv Aravim or before an erroneous evening phrase, it is valid with the closing Yotzer HaMe’orot. If the opening lacks the morning theme or the closing is wrong, it is invalid. Reverse the rule for evening. The Aruch HaShulchan finds Tur’s wording difficult, but reads Tur and Rosh as requiring an opening on the theme of the closing. Unrelated wording in between does not invalidate a blessing with both the proper theme in the opening and the proper closing. See Siman 209 for short blessings. If one remembers during Ahavah Rabbah that Yotzer was invalid, complete the service without interrupting and say Yotzer after the Amidah, since the order is not indispensable.**
 
 ## סעיף 10 / Se’if 10
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — ״יוצר משרתים״ על מלאכים הנבראים בכל יום מנהר דינור, ו״אשר משרתיו״ על הקבועים כמיכאל וגבריאל (חגיגה י״ג ע״ב). יש ״נעימה קדוֹשה״ המתארת את הנעימה, ויש ״קדוּשה״ על המענה שלאחר מכן. יש ״עונים באימה ואומרים ביראה״, ועיקר כן לפרי עץ חיים.
-- **EN** — Yotzer Mesharetim refers to angels created each day from the river of fire, and VaAsher Mesharetav to continuing servants such as Michael and Gavriel (Chagigah 13b). Some pronounce the word after Ne’imah as kedoshah, describing the melody, and others as kedushah, introducing what the angels answer. Pri Etz Chayim prefers Onim Be’Eimah VeOmrim BeYirah.
+- **HE** — ״יוצר משרתים״ על מלאכים הנבראים בכל יום מנהר דינור, ו״אשר משרתיו״ על הקבועים כמיכאל וגבריאל (חגיגה י״ג ע״ב). יש ״נעימה קדוֹשה״ המתארת את הנעימה, ויש ״קדוּשה״ על המענה שלאחר מכן. יש ״עונים ואומרים ביראה״ ויש ״עונים באימה ואומרים ביראה״, ועיקר כן לפרי עץ חיים.
+- **EN** — Yotzer Mesharetim refers to angels created each day from the river of fire, and VaAsher Mesharetav to continuing servants such as Michael and Gavriel (Chagigah 13b). Some pronounce the word after Ne’imah as kedoshah, describing the melody, and others as kedushah, introducing what the angels answer. The wording Onim VeOmrim BeYirah has the variant Onim Be’Eimah VeOmrim BeYirah, which Pri Etz Chayim prefers.
 
 ## סעיף 11 / Se’if 11
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הרמב״ם כתב שהיחיד מדלג קדושת יוצר שאין קדושה אלא בציבור. לרא״ש היא סיפור מה שאומרים המלאכים, ובן הרמב״ם העיד שחזר בו אביו. המנהג שהיחיד אומרה. לזוהר דווקא מיושב, ראיה שאינה כקדושת העמידה. הבית יוסף מעדיף טעמים כקורא בתורה ולא נהגו. לרמ״א עונים בקול רם.**
-- **EN** — **Rambam initially directed an individual to omit the Kedushah of Yotzer, since Kedushah requires a congregation. For Rosh this is a report of what angels say. Rambam’s son attests that his father reversed his ruling. The custom is to say it alone. The Zohar requires sitting, supporting the distinction from Kedushah of the Amidah. Beit Yosef prefers Torah cantillation for an individual, which is not customary. Rema directs saying it aloud.**
+- **HE** — **הרמב״ם כתב שהיחיד מדלג קדושת יוצר שאין קדושה אלא בציבור. לרא״ש היא סיפור מה שאומרים המלאכים, ובן הרמב״ם העיד שחזר בו אביו. המנהג שהיחיד אומרה. לזוהר דווקא מיושב, ראיה שאינה כקדושת העמידה. רבי יוסף קארו ממליץ ליחיד לקרוא בטעמי המקרא, אך בעל ערוך השולחן מעיד שלא נהגו כן. לרמ״א עונים בקול רם.**
+- **EN** — **Rambam initially directed an individual to omit the Kedushah of Yotzer, since Kedushah requires a congregation. For Rosh this is a report of what angels say. Rambam’s son attests that his father reversed his ruling. The custom is to say it alone. The Zohar requires sitting, supporting the distinction from Kedushah of the Amidah. Rabbi Yosef Karo recommends Torah cantillation for an individual, but the Aruch HaShulchan reports a different practice. Rema directs saying it aloud.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — יש מוסיפים ״מרום וקדוש״ לפני ״פועל גבורות״, והמחבר מסכים כנגד עשר ספירות. ״לָאל ברוך״ ו״לָמלך״ בקמץ.
-- **EN** — Some add Marom VeKadosh before Po’el Gevurot, which the author favors as corresponding to the ten sefirot. Say LaEl Baruch and LaMelech with qamatz.
+- **HE** — יש מוסיפים ״מרום וקדוש״ לפני ״פועל גבורות״, ובעל ערוך השולחן מסכים כנגד עשר ספירות. ״לָאל ברוך״ ו״לָמלך״ בקמץ.
+- **EN** — Some add Marom VeKadosh before Po’el Gevurot, which the Aruch HaShulchan favors as corresponding to the ten sefirot. Say LaEl Baruch and LaMelech with qamatz.
 
 ## סעיף 12 / Se’if 12
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — באשכנז מסיימים ״אור חדש על ציון תאיר״, ובספרד לא נהגו. לרש״י אור העתיד אינו מעין אור המתחדש בכל יום. לרא״ש ולרב שרירא גאון האור הוא אור הבריאה שכבר נברא ונגנז לצדיקים לעתיד, ולכן שייך ליוצר אור ויוצר המאורות.
-- **EN** — The Ashkenazic rite adds Or Chadash Al Tziyon Ta’ir at the end. The Sephardic rite omits it. Rashi sees the future light as outside the blessing’s theme of light renewed daily. For Rosh and Rav Sherira Gaon this is the light already made at creation and stored for the righteous in the future, so it fits Yotzer Or and Yotzer HaMe’orot.
+- **HE** — באשכנז מסיימים ״אור חדש על ציון תאיר״, ובספרד לא נהגו. לרש״י אור העתיד אינו מעין אור המתחדש בכל יום. לרא״ש האור הוא אור הבריאה שכבר נברא ונגנז לצדיקים לעתיד, ולכן שייך ליוצר אור ויוצר המאורות. וכן הורה רב שרירא גאון לומר את התוספת.
+- **EN** — The Ashkenazic rite adds Or Chadash Al Tziyon Ta’ir at the end. The Sephardic rite omits it. Rashi sees the future light as outside the blessing’s theme of light renewed daily. For Rosh this is the light already made at creation and stored for the righteous in the future, so it fits Yotzer Or and Yotzer HaMe’orot. Rav Sherira Gaon likewise directs that the phrase be said.
 
 ## סעיף 13 / Se’if 13
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **אומר יוצר בעצמו בנחת עם החזן. אפשר שהחזן אינו מוציא בקי, ואף אם מוציא שמא יחסיר בשמיעה. החזן אומר בקול כדי להוציא שאינם בקיאים והיחיד אינו מגביה, ששני קולות מפריעים לשמוע. יסיים לפני החזן לענות אמן, שאסור באמצע. בחזן חוטף, עדיף לומר במתינות בלי אמן, וכן בשאר ברכות שמע ביום ובלילה.**
-- **EN** — **Say Yotzer quietly with the leader. The leader might not discharge someone proficient, and even if he can, the listener might miss words. The leader chants aloud for those unable to recite, while individuals stay quiet so competing voices do not obscure his. Finish before him to answer amen, since one may not interrupt the blessing. If he rushes, prefer reciting carefully without answering amen. Apply the same rule to the other Shema blessings by day and night.**
+- **HE** — **אומר יוצר בעצמו בנחת עם החזן. אפשר שהחזן אינו מוציא בקי, ואף אם מוציא שמא יחסיר בשמיעה. החזן אומר בקול כדי להוציא שאינם בקיאים והיחיד אינו מגביה, ששני קולות מפריעים לשמוע. יסיים לפני החזן לענות אמן, שאסור באמצע. בעל ערוך השולחן מציע שאם החזן חוטף, עדיף לומר במתינות בלי אמן, שהיחיד אינו יוצא בברכת החזן, וכן בשאר ברכות שמע ביום ובלילה.**
+- **EN** — **Say Yotzer quietly with the leader. The leader might not discharge someone proficient, and even if he can, the listener might miss words. The leader chants aloud for those unable to recite, while individuals stay quiet so competing voices do not obscure his. Finish before him to answer amen, since one may not interrupt the blessing. The Aruch HaShulchan suggests that if the leader rushes, it is better to recite carefully and miss amen, since the individual is reciting the blessing independently. Apply the same rule to the other Shema blessings by day and night.**
 
 ## סעיף 14 / Se’if 14
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרמ״א השומע את הברכות מהחזן וענה אמן יצא אף כשהוא בקי, אבל רק בעשרה. בעמידה שהיא בקשת רחמים הבקי מתפלל בעצמו, ואילו כאן דינן כשאר ברכות, אלא שצריכות מניין משום קדיש, קדושה וסדר התפילה. הבית יוסף נמנע מאמן אחרי הבוחר בעמו ישראל באהבה משום הפסק לשמע. המחבר נוהג לענות, שאין הברכה על קריאת שמע עצמה (סימן ס״א).**
-- **EN** — **Rema says one who hears the blessings from the leader and answers amen fulfills them even if proficient, but only with ten. A proficient person says his own Amidah, a personal plea for mercy. These blessings operate like other blessings, with the added minyan requirement because of Kaddish, Kedushah, and their place in the service. Beit Yosef avoids amen after HaBocher Be’Amo Yisrael BeAhavah as an interruption before Shema. The author answers because the blessing is independent of the act of recitation (Siman 61).**
+- **HE** — **לרמ״א השומע את הברכות מהחזן יוצא אף כשהוא בקי, אבל רק בעשרה. בעמידה שהיא בקשת רחמים הבקי מתפלל בעצמו, ואילו כאן דינן כשאר ברכות, אלא שצריכות מניין משום קדיש, קדושה וסדר התפילה. בעל ערוך השולחן חולק על דברי המגן אברהם בעם שבשדות: מי שמנוע מלבוא יוצא לדעתו אף אם הוא בקי. אף שבכמה ראשונים אין ניכר חילוק בין תפילה לברכות אלו, עיקר הדין כרמ״א. רבי יוסף קארו מורה שלא לענות אמן אחרי הבוחר בעמו ישראל באהבה משום הפסק לשמע. בעל ערוך השולחן חולק, וכך נהגו לענות, שאין הברכה על קריאת שמע עצמה (סימן ס״א).**
+- **EN** — **Rema says one who hears the blessings from the leader fulfills them even if proficient, but only with ten. A proficient person says his own Amidah, a personal plea for mercy. These blessings operate like other blessings, with the added minyan requirement because of Kaddish, Kedushah, and their place in the service. The Aruch HaShulchan disputes Magen Avraham’s limitation concerning people in the fields: in his view, those prevented from attending are covered even when proficient. Although several early works make no clear distinction between prayer and these blessings, he follows Rema in practice. Rabbi Yosef Karo rules against answering amen after HaBocher Be’Amo Yisrael BeAhavah as an interruption before Shema. The Aruch HaShulchan disagrees and reports the custom of answering because the blessing is independent of the act of recitation (Siman 61).**
 
 ## סעיף 15 / Se’if 15
 
