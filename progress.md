@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 646
+- **Target:** Orach Chaim, Siman 647
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–645 passed editorial and structural review, totaling 7650 se’ifim.
+- **Review status:** Simanim 1–646 passed editorial and structural review, totaling 7664 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 646 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 647 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1437,3 +1437,5 @@ This session completed 300 new se’ifim from 618:10 through 645:9 using the off
 The existing continuation was verified active for December 21, 2026 at 14:28:52 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 645:10 and uses the 300-entry checkpoint.
 
 Siman 645 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Checked leaf separation versus splitting, the central leaf dispute, dry or clipped tips and necessity allowances, curvature, and container-grown species. Next is Orach Chaim 646:1.
+
+Siman 646 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled leaf tiers, moisture and surviving tips, berry color and picking, rejection and grafting. Next is Orach Chaim 647:1.

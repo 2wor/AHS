@@ -70686,3 +70686,123 @@
 
 - **HE** — **מנהג להשתמש בלולבים והדסים שגידלו בכלי עפר בתוך הבית כשר לדעת המחבר, אף שחיי אדם מסתפק. אילן בבית נחשב עץ לערלה, ובארבעת המינים לא נדרש שדה.**
 - **EN** — **The author validates the practice of using lulavim and myrtle grown indoors in containers of soil, though Chayei Adam is unsure. An indoor tree counts as a tree for orlah, and the four species do not have to come from a field.**
+
+# Orach Chaim — סימן 646
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **״ענף עץ עבות״ הוא הדס ששלושה עלים יוצאים בכל דור בגובה אחד ומכסים את הענף. שניים בשווה ושלישי גבוה מהם נקראים הדס שוטה, ולדעה הראשונה פסול כל שבעה אף בשעת הדחק.**
+- **EN** — **“Branch of a braided tree” is myrtle with three leaves emerging at each level and covering the stem. Two even and one higher are called hadas shoteh and are invalid under the first view throughout the seven days, even in pressing circumstances.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא דעה המכשירה שניים בשווה ואחד מעליהם, ומנהג מדינותיו לצאת לכתחילה בהדסים שאינם משולשים. יש מכשירים במיוחד כשגדלים זוגות רצופים בלי עלה שלישי.**
+- **EN** — **Rema cites a view accepting two level leaves with one above and records that his communities used myrtles without three to a node from the outset. Some especially accept successive pairs without an intervening third leaf.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מסביר שלדעה המקילה אף שניים בכלל עבות, כגדיל שבמקרא. רב כהנא רואה שניים ואחד כמובחר, והכינוי הדס שוטה חולק על ההידור. יש אומרים זוגות רצופים עדיפים, שהעלה היחיד שביניהם גורע.
+- **EN** — On the lenient view, the author explains, two can count as braided, as with the biblical cord. Rav Kahana treats two plus one as choice, while the label hadas shoteh disputes its preferred status. Some favor successive pairs because the intervening single leaf detracts.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היו יותר משלושה עלים בדור ונשרו, שלושה הנותרים מכשירים אף אם הם מיעוט העלים המקוריים.**
+- **EN** — **If a node had more than three leaves and some fell, the remaining three suffice even if most of the original leaves fell.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לגאונים בעינן עבות בכל השיעור, לבעל העיטור די בדור אחד, ולרא״ש בשם ראב״ד כולו למצוה ורובו לעיכובא, אף שלא בראש.
+- **EN** — The Geonim require the braid throughout the minimum length. Ba’al Ha’itur suffices with one node. Rosh follows Raavad that the entire length is preferred, but a majority suffices even away from the tip.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשנשרו שניים משלושה אין אותו דור עבות, ואחד שנשר אינו פוסל אף לאורך הבד. לרא״ש די שבעיקר השיעור רובו עבות, אף כשהמיעוט שבראשו חסר. קטימת ראשו עוסקת בעץ ולא בעלים.**
+- **EN** — **Where two of three fell, that node loses its braid. The loss of one per node does not disqualify even throughout the branch. Rosh requires the braid across most of the required length, even if the portion at the tip lacks it. Clipping the tip refers to the stem rather than its leaves.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור הבין שלרמב״ם די בשלושה במקום אחד, ולמגיד משנה כוונתו לשלושה בכל קן הנצרך.
+- **EN** — Tur reads Rambam as accepting three in one node. Maggid Mishneh understands this as three in each required node.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך פוסק כרוב המתירים קטימת ראש העץ, כרבי טרפון המכשיר אף שלושה קטומים. לראב״ד רבי טרפון דיבר בעלי הראש והמשנה פוסלת בקטימת העץ.**
+- **EN** — **Shulchan Aruch follows the majority that allow a clipped stem tip, following Rabbi Tarfon who accepts even three clipped myrtles. Raavad interprets Rabbi Tarfon as referring to leaves while the Mishnah disqualifies a clipped stem.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך משולש לכתחילה בכל שיעור ההדס, ולעיכובא ברובו אף שלא בראש. כשיש רוב משולש, המחבר מכשיר במיעוט אף אם נשרו שם כל העלים.**
+- **EN** — **Prefer three leaves per node throughout the required length, with a majority essential even if away from the tip. If the majority has three, the author accepts even total loss of leaves in the minority.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הדס כמוש כשר, ויבש פסול כשהעלים נתלבנו. כל עוד הם ירוקים כשר אף שנפרכים בציפורן. זה שונה ממנהג הרמ״א בלולב, שהלבנונית מקדימה לפריכה.**
+- **EN** — **Wilted myrtle is valid. It is considered dry and invalid when the leaves whiten. While green they remain valid even if they crumble under a fingernail. This differs from Rema’s practice for lulav, where whitening comes before crumbling.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יבשו שניים משלושה ברוב הקנים פסול, ואחד בכל קן כשר. נשארו שלושה לחים בקן העליון, מראה הראש מכשיר אף כשהרוב יבש. בנשירה אינו כן לרוב הפוסקים.**
+- **EN** — **If two of three leaves dried at most nodes it is invalid. One dry leaf per node is allowed. Three moist leaves at the highest node preserve the appearance even when most dried. Most authorities do not apply this exception to leaves that fell off.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש וטור די אפילו בעלה לח אחד בראש הבד כשהוא העלה המרכזי. שלושה שנשארו והם כמושים אינם מספיקים לדעה הראשונה כששאר ההדס יבש, ולרא״ש מכשיר אף בזה.**
+- **EN** — **Rosh and Tur accept even one moist leaf at the tip if it is the central leaf. Under the first view three wilted leaves do not preserve the appearance when the rest is dry. Rosh allows this too.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענבים שחורים או אדומים המרובים מן העלים פוסלים, וירוקים אינם פוסלים. אם מיעט כשר אף כשעבר ועשה ביום טוב. לכתחילה אין ממעט ביום טוב משום תיקון כלי.**
+- **EN** — **Black or red berries that outnumber the leaves disqualify, while green ones do not. Reducing them validates even if done improperly on Yom Tov. Initially do not reduce them on Yom Tov because that repairs the object for use.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשיש לו הדס אחר ואינו צריך לזה, רשאי ללקוט אחת אחת לשם אכילה, ואחר כך כשר למצוה. באין אחר התיקון בלתי נמנע ואסור.
+- **EN** — If another myrtle is available and he does not need this one, he may pick berries singly to eat, and it then qualifies. If he has no other myrtle the repair is inevitable and forbidden.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מגביל פסול ריבוי ענבים ליום ראשון. יש מחמירים כל שבעה משום הדר. המחבר מכשיר ביום טוב שני כרמ״א, שבירושלמי הפסול משום ״ענף עץ״, אבל בחול המועד צריך למעט.**
+- **EN** — **Rema limits the berry disqualification to the first day. Some apply it throughout the seven days because it affects beauty. The author follows Rema for the second festival day, since the Yerushalmi derives it from “branch of a tree,” but requires reducing the berries on Chol Hamoed.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השחירו לפני יום טוב ומיעטן ביום טוב, כשר שאין דיחוי מעיקרא. השחירו בו ביום ואחר כך מיעטן, המחבר מכשיר משום שאין דיחוי אצל מצוות אפילו בנראה ונדחה, ור״ן מסתפק ופוסל.**
+- **EN** — **If the berries darkened before Yom Tov and were reduced on Yom Tov, the branch qualifies because initial unfitness does not bar it. If they darkened that day and were then reduced, the author allows it because even later unfitness does not bar it for a mitzvah. Ran treats it as doubtful and disqualifies.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין אלא הדס שענביו מרובים, נוטלו בלי ברכה. לדעת המחבר אין לבקש מנכרי למעט ביום טוב, שתיקונו אצל ישראל תיקון גמור.**
+- **EN** — **If only a myrtle with more berries than leaves is available, take it without a blessing. The author forbids having a non-Jew reduce the berries on Yom Tov because it constitutes full repair for a Jew.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראש עץ קטום או יבש כשר שהעלים מחפים עליו. נכון לקחת אחר אם אפשר, ואם לאו מברך. יש פוסלים יבש אף באין אחר. בהדס הידוע כמורכב עדיף אחר, ובאין אחר המחבר מתיר.
+- **EN** — A clipped or dry tip is valid because leaves conceal it. Prefer another when possible, and otherwise bless over it. Some disqualify a dry tip even without an alternative. Prefer an alternative to a known grafted myrtle, though the author permits it if no other is available.
