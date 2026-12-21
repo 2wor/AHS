@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 602
+- **Target:** Orach Chaim, Siman 603
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–601 passed editorial and structural review, totaling 7202 se’ifim.
+- **Review status:** Simanim 1–602 passed editorial and structural review, totaling 7220 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 602 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 603 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1337,3 +1337,5 @@ Siman 599 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 600 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the two-day institution, transfer restrictions, burial exception and the second-day blessings. Next is Orach Chaim 601:1.
 
 Siman 601 is complete. All 1 se’ifim passed Hebrew source, bilingual, and structural QA. Checked second-day readings and blasts, including the case of a shofar received before sunset after accepting Shabbos. Next is Orach Chaim 602:1.
+
+Siman 602 is complete. All 18 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled confession and repentance, interpersonal redress, gradations of atonement and the Ten Days liturgy and customs. Next is Orach Chaim 603:1.

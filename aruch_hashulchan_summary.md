@@ -66712,3 +66712,176 @@
 
 - **HE** — חל בחמישי ושישי והשופר הגיע אחר קבלת שבת בעוד יום גדול, לט״ז ואליה רבה תוקעים בלא ברכה.
 - **EN** — If Rosh Hashanah fell on Thursday and Friday and a shofar arrived after accepting Shabbos while ample daylight remained, Taz and Eliyah Rabbah have the shofar sounded without a blessing.
+
+# Orach Chaim — סימן 602
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה לשוב מן החטאים. התורה הבטיחה שישובו ישראל בסוף גלותם ומיד ייגאלו.**
+- **EN** — **It is a positive mitzvah to repent from sin. The Torah promises that Israel will return at the end of exile and be redeemed immediately.**
+
+### טעם הדין / Rationale
+
+- **HE** — תשובה מקרבת גאולה ומגעת עד כסא הכבוד. מיראה זדונות נעשים כשגגות, ומאהבה כזכויות.
+- **EN** — Repentance hastens redemption and reaches the Throne of Glory. Repentance from fear transforms deliberate sins into inadvertent ones, and repentance from love transforms them into merits.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בעל תשובה אהוב כאילו לא חטא, ושכרו גדול מפני שטעם בחטא ופרש לכבוד ה׳. במקום שבעלי תשובה עומדים אין צדיקים גמורים יכולים לעמוד. קודם היה נבדל ולא נענה, ועתה דבק בשכינה ונענה.
+- **EN** — One who repents is beloved as though never having sinned, with great reward for having known sin and abandoned it in honor of Hashem. The wholly righteous cannot stand where those who repent stand. The sinner was distant and unanswered, and is now close to the Divine Presence and answered.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעלי תשובה ינהגו בענווה, ואם חירפום במעשיהם הראשונים ישמעו בלי להשיב וישמחו בזכות קבלת הבושה. אסור להזכיר לבעל תשובה את עברו משום אונאת דברים. המבייש ישוב ויבקש ממנו מחילה.**
+- **EN** — **Those who repent should practice humility. If reviled for their former deeds, they should listen without responding and welcome the merit of bearing the shame. Reminding a penitent of past deeds is prohibited verbal mistreatment. The person who caused the shame must repent and ask forgiveness.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשובה נצרכת גם על מידות והרגלים, כגון כעס, איבה, קנאה, שנאה, היתול ורדיפת ממון, כבוד ומאכלים, כשם שהיא נצרכת בעבירות מעשה.**
+- **EN** — **Repentance is required for character traits and habits, such as anger, enmity, jealousy, hatred, mockery and pursuit of money, honor or food, as it is for wrongful acts.**
+
+### טעם הדין / Rationale
+
+- **HE** — קשה לפרוש ממידות שהרגלו עומד בהן, וזהו ״יעזוב רשע דרכו״.
+- **EN** — Established habits are hard to leave. This is the force of “Let the wicked person abandon his way.”
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל שכן ישוב מהרהורי מינות ואפיקורסות. יכיר בקוצר שכלו כנגד דברי התורה והחכמים ויתחזק בתורה, תפילה וזמירות דוד, כ״צדיק באמונתו יחיה״.**
+- **EN** — **All the more, one should repent of heretical thoughts, recognize the limits of one’s understanding before Torah and the Sages, and strengthen oneself through Torah, prayer and David’s psalms, as in “The righteous shall live by his faith.”**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מפרש ריבוי החוצפה בעקבתא דמשיחא כחוצפה כלפי שמים.
+- **EN** — The author understands the growth of insolence before the messianic era as insolence toward Heaven.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כששב על ביטול עשה או עבירת לא תעשה, בשוגג או במזיד, מצות עשה להתוודות בפיו לפני ה׳. יפרט מה עשה, יאמר שניחם ובוש ומתחייב שלא ישוב לזה. המרבה בווידוי משובח.**
+- **EN** — **For Rambam, repentance for omitting a positive command or violating a prohibition, inadvertently or deliberately, carries a positive duty to confess aloud before Hashem. State what was done, express regret and shame, and resolve never to return to it. Expanding the confession is praiseworthy.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חטאת ואשם, מיתת בית דין ומלקות אינם מכפרים בלי תשובה ווידוי. גם חובל או מזיק ששילם צריך להתוודות ולשוב ממעשהו לעולם.**
+- **EN** — **Sin and guilt offerings, court-imposed death and lashes do not atone without repentance and confession. One who injured another or damaged property must confess and abandon the conduct permanently even after paying.**
+
+### טעם הדין / Rationale
+
+- **HE** — שוגג נחשב חטא, שבא מחוסר זהירות וטעון כפרה. אונס אינו צריך תשובה.
+- **EN** — An inadvertent offense still counts as sin because it arises from insufficient care and requires atonement. An act done under compulsion requires no repentance.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כהן גדול מתוודה על השעיר המשתלח בעד כלל ישראל. לשבים מכפר על כל העוונות, במזיד ובשוגג, בידיעה וגם בלא ידיעה. בלא תשובה מכפר לשיטתו רק על הקלות.**
+- **EN** — **For Rambam the Kohen Gadol confesses over the scapegoat on behalf of all Israel. It atones for penitents for all sins, intentional or inadvertent, known or unknown. In his view it atones without repentance only for lesser transgressions.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — החמורות הן חיובי מיתת בית דין או כרת, ושבועת שוא ושקר אף בלי כרת. שאר עשין ולאווין שאין בהם כרת הם קלות.
+- **EN** — Grave offenses entail judicial death or kares, or involve vain or false oaths even without kares. Other positive commandments and prohibitions without kares are lesser offenses.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה שלרבנן ההלכה שאין יום הכיפורים מכפר בלא תשובה אף על הקלות. הוא מציע שהרמב״ם למד מן הירושלמי על עשה, והרחיב ללא תעשה משום ששניהם בכלל קלות בבבלי בשבועות.
+- **EN** — The author questions Rambam because the ruling follows the Sages that Yom Kippur does not atone without repentance even for lesser offenses. He suggests Rambam drew on the Yerushalmi concerning positive commands and extended it to prohibitions because the Bavli in Shevuos classifies both as lesser offenses.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משחרב המקדש תשובה מכפרת על כל עבירות, אף לרשע כל ימיו ששב בסופו, ויום הכיפורים מכפר לשבים. אין לדחות תשובה שמא ימות, ומובחר לשוב בעוד כוחו עמו כשהעבירה מזומנת ופורש מפני ה׳.**
+- **EN** — **Since the Temple’s destruction repentance atones for every transgression, even for someone wicked all his life who repents at the end. Yom Kippur atones for those who repent. Do not postpone repentance because death may intervene. The finest repentance is to turn away out of reverence for Hashem while still able to repeat the offense and faced with the opportunity.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשובה בזקנה לאחר שכוחו נתמעט אינה תשובה גמורה, אבל הוא בעל תשובה. אף השב ביום מיתתו ומת בתשובתו עוונותיו נמחלין.**
+- **EN** — **Repentance in old age when strength has diminished is incomplete, but it still makes the person a penitent. Even one who repents on the day of death and dies repentant is forgiven.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יעזוב החטא, יסירו ממחשבתו, יתחרט על העבר, יגמור בלבו שלא יחזור עד שיעיד עליו יודע תעלומות, ויתוודה בשפתיו.**
+- **EN** — **Abandon the sin, remove it from thought, regret the past, and resolve never to return to it so firmly that the Knower of secrets can attest to it. Confess aloud.**
+
+### טעם הדין / Rationale
+
+- **HE** — וידוי בלי עזיבת החטא כטובל ושרץ בידו, וצריך שניהם כדכתיב ״ומודה ועוזב ירוחם״.
+- **EN** — Confession without abandoning the sin is like immersing while holding an impure creature. Both are needed, as in “Whoever confesses and abandons will obtain mercy.”
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפרטים בפומבי חטא שבין אדם לחבירו. חטא שבין אדם למקום אין מגלים אלא מתוודים בלחש. מדרכי תשובה בכי ותחנונים, צדקה כפי כוחו, התרחקות ממה שחטא בו, ואם יכול יגלה ממקומו, שהגלות מכניעה ומכפרת.**
+- **EN** — **Disclose the details of a wrong against another person. Confess offenses against Hashem privately in a whisper. The ways of repentance include weeping and supplication, charity according to one’s means, keeping away from the occasion of sin, and leaving one’s home if possible because exile fosters humility and atones.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הכל חייבים בתשובה ביום הכיפורים ולהתוודות בכל תפילה. בין אדם לחבירו, אף חירוף בדברים, אין תשובה ויום הכיפורים מכפרים עד שירצה את חבירו. בגזל צריך להשיב גם את הממון וגם לבקש מחילה.**
+- **EN** — **Everyone must repent on Yom Kippur and confess at each service. Offenses against another person, even verbal insults, are not atoned for by repentance and Yom Kippur until the person is appeased. For theft, return the property and request forgiveness.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עבר על עשה ושב, מוחלים מיד. בלאו שאין בו מיתה או כרת, תשובה תולה ויום הכיפורים מכפר. בכרת או מיתת בית דין, שתיהן תולות ויסורים גומרים הכפרה. בחילול השם גם היסורים תולים, ומיתה גומרת הכפרה.**
+- **EN** — **Repenting for omission of a positive command brings immediate forgiveness. For a prohibition without death or kares, repentance suspends punishment and Yom Kippur atones. For offenses subject to kares or judicial death, both suspend and suffering completes atonement. For desecrating Hashem’s name even suffering only suspends, and death completes atonement.**
+
+## סעיף 16 / Se’if 16
+
+### טעם הדין / Rationale
+
+- **HE** — חילול השם נמדד לפי מעלת האדם, ואף מעשה קטן נעשה חמור אצל גדול. כגון שאינו משלם מיד במקום שאין הקצב תובע, או תלמיד חכם שאינו נושא ונותן באמונה או מדבר בנחת, או שחבריו מתביישים בשמועתו. רבי יוחנן הזכיר הליכה ארבע אמות בלי תורה ותפילין לפי מדרגתו.
+- **EN** — Desecration of Hashem’s name depends on the person’s standing, so even a small act can be serious in a distinguished person. Examples include failing to pay promptly where a butcher would not ask, or a Torah scholar who deals dishonestly, speaks harshly or embarrasses associates through his reputation. Rabbi Yochanan cited walking four amos without Torah or tefillin, given his own standing.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עוולה או אונאה לנכרי, ובכלל זה במידות ובמשקלות, חילול השם חמור. על ישראל לקדש שם שמים ושם ישראל בין העמים.**
+- **EN** — **Wronging or deceiving a non-Jew, including with measures and weights, gravely desecrates Hashem’s name. Israel must sanctify the name of Heaven and the name of Israel among the nations.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר ביחזקאל שעוון שנודע בגולה מביא את האומות לתמוה על מעשי עם ה׳, ומגדיל חילול השם.
+- **EN** — The author reads Yechezkel as teaching that sins exposed in exile invite other peoples to question the conduct of Hashem’s people, intensifying the desecration.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בעשרת ימי תשובה אף יחיד נענה מיד, ונוהגים להרבות בצדקה, מעשים טובים ומצוות ולקום לסליחות עד היום. שלושה וידויים בסליחות, ובערב יום הכיפורים אחד.**
+- **EN** — **During the Ten Days of Repentance even an individual is answered immediately. Increase charity, good deeds and mitzvos and rise for Selichos before daylight. Selichos includes confession three times, and once on Erev Yom Kippur.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבינו מלכנו ערב ובוקר אף בברית, חוץ משבת וערב יום הכיפורים. כשיום הכיפורים בשבת אומרים בערבו בשחרית. בשבת תשובה אומרים צדקתך במנחה, ואחר ראש השנה צום גדליה.
+- **EN** — Say Avinu Malkeinu morning and evening even at a bris, except on Shabbos and Erev Yom Kippur. If Yom Kippur is on Shabbos, say it at Shacharis on its eve. On Shabbos Shuvah say Tzidkascha at Minchah. Tzom Gedaliah follows Rosh Hashanah.
+
+### טעם הדין / Rationale
+
+- **HE** — יש דוחים קידוש לבנה לאחר יום הכיפורים, ומנהגנו קודם כדי להוסיף מצוה. אין בית דין מקללים או משביעים עד אחר יום הכיפורים.
+- **EN** — Some postpone Kiddush Levanah until after Yom Kippur. Our custom is to gain the additional mitzvah beforehand. Courts refrain from curses and administering oaths until after Yom Kippur.
