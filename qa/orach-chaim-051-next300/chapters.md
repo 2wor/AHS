@@ -118,3 +118,24 @@ Compared interruption length, voluntary delay, legally compelled delay and the s
 18 reviewed. 17 revised. Hebrew 736 → 969 words against 2750 source words. English 1062 → 1397.
 
 Reviewed the initial greeting categories against revised historical practice and the permission to answer urgent questions between sections. Checked the difference between joining required sanctifications, ordinary amen and the disputed exceptional amens. Verified interruption points for tallit and tefillin, aliyah and resuming after Emet. Distinguished the several opinions before Ga’al Yisrael from those after it, and preserved outstanding questions about prayers and blessings. The discussion in 59:7 resolves the internal reference in 66:17.
+
+### Cross-type review at 67:4
+
+Checked compact explanations at 63:3 and 65:2, extended objections at 62:4 and 66:8, timing and strict location rules at 63:6 and 64:3–4, local practice at 65:6 and 66:4, an unchanged pronunciation ruling at 62:5, and the evolving argument at 67:1–4. Checked the difference between uncertain fulfillment of an obligation and uncertainty whether it applies. The revised-text diagnostic flagged three wording changes. At 58:17, the ruling remains identified by the title Shulchan Aruch, and the treatment attributed to Rambam remains explicit. Magen Avraham transmits the supporting note. At 60:7, the subject of the ruling is established in 60:6 and both later positions are named. At 66:4, the operative prohibitions and urgent exception survive in equivalent language.
+
+| Coverage | Entries | Source Hebrew | Edition Hebrew | Edition English | Retention | Median | Below / within / above 35–55% |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Session baseline | 100 | 14,210 | 4,233 | 6,256 | 29.79% | 30.81% | 69 / 30 / 1 |
+| Session revised | 100 | 14,210 | 5,264 | 7,619 | 37.04% | 37.25% | 35 / 61 / 4 |
+| First 200 baseline | 200 | 28,187 | 9,513 | 14,283 | 33.75% | 34.90% | 100 / 92 / 8 |
+| First 200 revised | 200 | 28,187 | 11,564 | 17,108 | 41.03% | 41.58% | 44 / 132 / 24 |
+
+### Siman 67 partial review
+
+Se’ifim 1–4 passed individual review. The author’s initial analogy to the second festival day is rejected in 67:3, while 67:4 preserves Rashba’s distinct account of the enactment for Shema and leaves its Talmudic basis open. Siman 67:5–7 and full chapter reconciliation remain pending.
+
+## Siman 67
+
+7 reviewed. 7 revised. Hebrew 238 → 334 words against 785 source words. English 350 → 476.
+
+Reconciled doubt concerning Shema with certainty about either set of blessings and retained the author’s qualification after the deadline. Distinguished Rashba’s special enactment from the rejected general comparison, and biblical scope from the minimum that may discharge the duty. Linked the daily Exodus remembrance to the separate obligation on Pesach night.

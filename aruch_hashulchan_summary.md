@@ -9466,43 +9466,43 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ספק אם קרא שמע, קורא את כולה עם ברכות לפניה ולאחריה. כשחוזר מחמת ספק תורה, כך תיקנו אף לדעה שרק פסוק או פרשה דאורייתא. ודאי קרא וספק רק בברכות, אינו חוזר שספק דרבנן לקולא. יש הבדל בין ספק אם חל חיוב לבין ספק אם קיים חיוב ודאי, ואין ללמוד מכאן לכל המצוות.**
-- **EN** — **If uncertain whether one said Shema, repeat it all with the blessings before and after. That is its institution when repeating for a Torah doubt, even if only a verse or passage is biblical. If Shema was certainly recited and only the blessings are in doubt, do not repeat the rabbinic blessings. A doubt about having fulfilled a definite obligation differs from doubt whether it ever applied, but this rule does not extend to all mitzvot.**
+- **HE** — **לרמב״ם, לטור ולשולחן ערוך, בספק אם קרא שמע ובירך, קורא את כולה עם ברכות לפניה ולאחריה. לדעת הרשב״א כך תיקנו כשהוא חוזר מחמת ספק תורה, אף לדעה שרק פסוק או פרשה דאורייתא. ודאי קרא וספק רק בברכות, אינו חוזר שספק דרבנן לקולא. בעל ערוך השולחן מציע תחילה ראיה מיום טוב שני, ומחלק בין ספק בעצם החיוב לספק אם קיים חיוב ודאי. בסעיפים ג׳–ד׳ הוא דוחה את ההכללה ומשאיר את דין שמע כתקנה מיוחדת.**
+- **EN** — **Rambam, Tur, and Shulchan Aruch rule that if both Shema and its blessings are in doubt, repeat Shema in full with both sets of blessings. Rashba explains that the Sages instituted this when one repeats Shema due to a doubt about a Torah obligation, even if only a verse or passage is biblical. If Shema was certainly recited and only the blessings are in doubt, do not repeat the rabbinic blessings. The Aruch HaShulchan initially draws an analogy to the second festival day and distinguishes doubt about fulfilling a definite obligation from doubt about whether it applied. In se’ifim 3–4 he rejects the generalization and retains the rule as specific to Shema.**
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ספק בשמע בלבד והברכות ודאיות, חוזר על שמע בלבד. כשוודאי אמר אמת ויציב, אפשר להחזיק שקרא שמע כהרגלו. ודאי אמר רק ברכות שלפניה, חוזר על שמע וברכות שאחריה.**
-- **EN** — **If only Shema is uncertain and the blessings certainly recited, repeat Shema alone. If he certainly said Emet VeYatziv, ordinary habit may establish that he also said Shema. If certain only of the preceding blessings, repeat Shema and the ones after it.**
+- **HE** — **ספק בשמע בלבד והברכות ודאיות, חוזר על שמע בלבד, שברכות שמע תקנה בפני עצמה (סימן נ״ט). כשוודאי אמר אמת ויציב, בעל ערוך השולחן מציע לסמוך על הרגלו שכבר קרא שמע, בדומה לדין ״למען ירבו״ (סימן ס״ד). ודאי אמר רק ברכות שלפניה, חוזר על שמע וברכות שאחריה.**
+- **EN** — **If only Shema is uncertain and the blessings certainly recited, repeat Shema alone, since its blessings are independent (Siman 59). If he certainly said Emet VeYatziv, the Aruch HaShulchan suggests relying on ordinary habit to presume that Shema was said, as in the case of LeMa’an Yirbu (Siman 64). If certain only of the preceding blessings, repeat Shema and the ones after it.**
 
 ## סעיף 3 / Se’if 3
 
 ### טעם הדין / Rationale
 
-- **HE** — בשופר, לולב ושאר מצוות תורה חוזר בספק בלא ברכה, כריב״ש. יום טוב שני תקנה קבועה לחוד ואינה ראיה לכל ספק מזדמן (רא״ש, יורה דעה כ״ח:י״א). הגר״א ופרי מגדים תמהו על ההכללה.
-- **EN** — For shofar, lulav, and other Torah mitzvot, repeat when in doubt without a blessing, following Rivash. The second festival day is a standing enactment, unlike an occasional doubt (Rosh, Yoreh De’ah 28:11). The Vilna Gaon and Pri Megadim question the generalization.
+- **HE** — בשופר, לולב ושאר מצוות תורה חוזר בספק בלא ברכה, כריב״ש. יום טוב שני תקנה קבועה לחוד ואינה ראיה לכל ספק מזדמן (כדברי הרא״ש שהביא בעל ערוך השולחן ביורה דעה כ״ח:י״א). הגר״א ופרי מגדים תמהו על ההכללה.
+- **EN** — For shofar, lulav, and other Torah mitzvot, repeat when in doubt without a blessing, following Rivash. The second festival day is a standing enactment, unlike an occasional doubt (Rosh, as cited by the Aruch HaShulchan in Yoreh De’ah 28:11). The Vilna Gaon and Pri Megadim question the generalization.
 
 ## סעיף 4 / Se’if 4
 
 ### טעם הדין / Rationale
 
-- **HE** — הרשב״א (שו״ת ש״כ) אמר שכך נתקנה שמע, ואף אם ודאי אמר פסוק ראשון המספיק לשיטתו מן התורה, חוזר בברכות. המחבר שואל מה מקור התקנה בגמרא, ושמא ״הקורא מכאן ואילך״.
-- **EN** — Rashba (responsum 320) describes a special institution for Shema: even if the first verse was certainly read and suffices biblically on his view, repeat with blessings. The author asks where the Gemara establishes this and suggests the rule on late reading.
+- **HE** — הרשב״א (שו״ת ש״כ) אמר שכך נתקנה שמע, ואף אם ודאי אמר פסוק ראשון המספיק לשיטתו מן התורה, חוזר בברכות. בעל ערוך השולחן משאיר בצריך עיון את מקור התקנה בגמרא, ומציע שמא הוא ״הקורא מכאן ואילך״ (נ״ח:י״ח).
+- **EN** — Rashba (responsum 320) describes a special institution for Shema: even if the first verse was certainly read and suffices biblically on his view, repeat with blessings. The Aruch HaShulchan leaves the Talmudic source for this enactment unresolved, suggesting the possibility that it is the rule on late reading (58:18).
 
 ## סעיף 5 / Se’if 5
 
 ### טעם הדין / Rationale
 
-- **HE** — יש מחייבים מן התורה פסוק, פרשה או שתיים, ולמחבר ברמב״ם שלושתן. קרית ספר מציע שכל שלוש הפרשיות מצוה מן התורה ובכל זאת יוצא בפסוק ראשון, כשם שיכול לקיים לימוד במעט ביום ובלילה וכל תוספת מצוה. המחבר מחזק סברה זו.
-- **EN** — Views require one verse, one passage, or two by Torah law. The author reads Rambam to require all three. Kiryat Sefer suggests all three are biblical, while the first verse alone can fulfill the minimum, as a little Torah study day and night fulfills the minimum and further study adds merit. The author favors this reasoning.
+- **HE** — יש מחייבים מן התורה פסוק, פרשה או שתיים, ולדעת בעל ערוך השולחן ברמב״ם שלושתן. לחם משנה מביא מקרית ספר שכל שלוש הפרשיות מצוה מן התורה ובכל זאת יוצא בפסוק ראשון, כשם שיכול לקיים לימוד במעט ביום ובלילה וכל תוספת מצוה. בעל ערוך השולחן מצדד בסברה זו: על ריבוי לימוד מקבלים שכר נוסף, וכן על קריאת כל הפרשיות. בכך אפשר ליישב את דברי רש״י בראש ברכות.
+- **EN** — Views require one verse, one passage, or two by Torah law. The Aruch HaShulchan reads Rambam as treating all three as biblical. Lechem Mishneh cites Kiryat Sefer’s proposal that all three are biblical, while the first verse alone can fulfill the minimum, as a little Torah study day and night fulfills the minimum and further study adds merit. The Aruch HaShulchan favors this analogy: greater study earns further reward, and so does reading all three passages. This may reconcile Rashi’s wording at the beginning of Berachot.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בספק חוזר עם הברכות רק בעוד זמן שמע. אחר הזמן היתר ברכות נאמר רק כשוודאי לא קרא.**
-- **EN** — **When uncertain, repeat with the blessings only within the Shema time. The allowance for blessings afterward applies only when certain that Shema was omitted.**
+- **HE** — **בספק חוזר עם הברכות רק בעוד זמן שמע. אחר הזמן היתר הברכות שבסימן נ״ח:י״ח נאמר רק כשוודאי לא קרא.**
+- **EN** — **When uncertain, repeat with the blessings only within the Shema time. The allowance for blessings after the Shema deadline discussed at 58:18 applies only when certain that Shema was omitted.**
 
 ## סעיף 7 / Se’if 7
 
@@ -9513,8 +9513,8 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — אין מונים אותה לעצמה, ש״למען תזכור״ תכלית המצוות שבפסוק ולא ציווי נפרד. בליל פסח יש מצוות עשה עצמאית הנמנית.
-- **EN** — The author explains its absence from the mitzvah count because “so that you remember” gives a purpose for the preceding commands rather than an independent command. Pesach night has its own counted positive mitzvah.
+- **HE** — בעל ערוך השולחן משער שאין מונים אותה לעצמה, ש״למען תזכור״ תכלית המצוות שבפסוק ולא ציווי נפרד. בליל פסח, לעומת זאת, החיוב עצמאי ונמנה כמצוות עשה. זו אחת ההבחנות בין סיפור יציאת מצרים בפסח לזכירה בכל לילה.
+- **EN** — The Aruch HaShulchan suggests that it is absent from the mitzvah count because “so that you remember” gives a purpose for the preceding commands rather than an independent command. This is one distinction between the ordinary nightly remembrance and the telling on Pesach night, which is counted as an independent positive command.
 
 # Orach Chaim — סימן 68
 
