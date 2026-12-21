@@ -72062,3 +72062,60 @@
 
 - **HE** — אין לשלוח בשבת בשביל יום טוב שאחריה. כשחל ראשון בשבת, יש אוסרים לשלוח מערב שבת בשביל שני מפני שחיובו מדרבנן. ויש מתירים שבות דשבות גם למצוה דרבנן, ונראה שכך המנהג. ישראל שולח לחברו על ידי נכרי כשחברו לא פשע, משום ערבות.
 - **EN** — Do not send on Shabbat for the Yom Tov afterward. When day one falls on Shabbat, some prohibit dispatch before Shabbat for day two because its obligation is rabbinic. Others permit relaxing a double rabbinic restriction even for a rabbinic mitzvah, apparently the custom. A Jew may send via a non-Jew for another Jew who was not at fault, under mutual responsibility.
+
+# Orach Chaim — סימן 656
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הידור מצוה עד שליש במחירה**. לרש״י לפי בית יוסף, בבחירה בין שני חפצים קודם שקנה. לרא״ש אף אם כבר קנה, מוכרו ומוסיף עד שליש למהודר יותר. למחבר אין חיוב לחזור על כך שוב, שכבר קיים הידור בפעם הראשונה.**
+- **EN** — ****Beautifying a mitzvah calls for adding up to one third to its price**. Rashi as read by Beit Yosef applies this when choosing between two items before purchase. Rosh applies it even after a purchase, by selling the first and adding up to a third for the finer one. The author applies it only once, since that already fulfills the enhancement.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור כרא״ש מחייב החלפת אתרוג כשר בנאה ממנו. **שולחן ערוך נוקט קודם קנייה ועד שליש מלגיו**, שליש ממחיר הפשוט, ולא שליש מלבר שהוא חצי ממחירו, מפני שספק הגמרא לא נפשט והידור בלבד הוא.**
+- **EN** — **Tur follows Rosh in requiring an exchange from a valid etrog to a finer one. **Shulchan Aruch speaks of choosing before buying and adding one third of the lower price**, rather than one third of the resulting total, which would add half of the lower price. The Gemara's doubt was unresolved and the issue is one of enhancement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כשיכול, נכון להחמיר כרא״ש והטור אף לאחר שקנה, פעם אחת בלבד.
+- **EN** — When he can, it is proper to follow Rosh and Tur even after the purchase, once only.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרבנו תם וסמ״ג פירוש אחר: **אתרוג כביצה מצומצמת, מצוה להחליפו בגדול ולהוסיף עד שליש מלגיו**. לשיטה זו אין חיוב זה בשאר הידורים ובשאר מצוות. אם אין המוכר מקבל את הראשון וצריך לקנות גם השני, אינו חייב. בית יוסף הביא שני פירושים.**
+- **EN** — **Rabbeinu Tam and Semag explain it differently: **If an etrog is exactly an egg's volume, it is a mitzvah to exchange it for a larger one and add up to a third of its price**. This view imposes no such expense for other enhancements or other mitzvot. If the seller will not take back the first and he would have to buy the second outright, he is exempt. Beit Yosef cites both explanations.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א **אין להוציא יותר מחומש נכסיו אף למצוות עשה עוברת, ועל לא תעשה נותן כל ממונו כדי שלא יעבור**. המחבר מסתפק אם יש חיוב להוציא חומש, ומצדד שאינו שיעור מחייב, מן הסיפור ברבן גמליאל שנתן אלף זוז להורות חיבוב מצוה, ומשום מצות צדקה. היו לו רק חמישה סלעים לפדיון הבן ואתרוג, יקנה אתרוג ויפדה אחר כך, שאתרוג מצוה עוברת.**
+- **EN** — **According to Rema, **one need not spend more than a fifth of one's assets even on a time-limited positive mitzvah, but must give all one's assets to avoid a prohibition**. The author questions whether a fifth is obligatory and inclines against it. The account of Rabban Gamliel spending a thousand zuz illustrates affection for the mitzvah, and a fixed fifth could leave nothing for charity. With only five sela for redeeming his son and buying an etrog, buy the etrog and redeem his son later, since the etrog mitzvah will pass.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום ראשון בוחר מקום לולב על מקום מניין. אף בשאר ימים, אם יכול להתפלל ביחידות יבחר לולב, ואם אינו יכול יתפלל או ייטול כרצונו. אם אינו יכול אף לקרוא שמע, ילך למקום שמתפללים, חוץ מיום ראשון שחביבה מצוה בשעתה.
+- **EN** — On day one choose a place with lulav over a place with a minyan. On later days also choose lulav if able to pray individually. If unable, choose either. If he cannot even recite Shema, go where they pray, except on day one when the time-bound mitzvah takes priority.
+
+### טעם הדין / Rationale
+
+- **HE** — ״עד שליש משלו״ אין נפרע לו בחייו, ויותר משליש יש לו שכר גם בחייו והקרן לעולם הבא (רש״י ותוספות).
+- **EN** — “Up to one third from his own” means that he receives no repayment during his lifetime, while for more than a third he receives reward even during life and the principal remains in the World to Come (Rashi and Tosafot).
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הגונב או הפוסל אתרוג מהודר משלם לפי שוויו**, ולא די באתרוג כשר. ראיית מהר״י מינץ משור שהופרש לעולה וגנבו, שנפטר בכבש, אינה דומה, שהקרבן אינו בר מכירה והאתרוג שווה דמים (משנה למלך).**
+- **EN** — ****One who steals or ruins a beautiful etrog pays its market value**, and an ordinary valid etrog does not suffice. Mahari Mintz cites the thief of a bull designated as an offering who may discharge the obligation with a lamb. The offering, unlike the etrog, cannot be sold, so the author rejects the comparison (Mishneh LaMelekh).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נמצא האתרוג רקוב, המוציא מחברו עליו הראיה. אם לא שהה אצל הלוקח כדי שיירקב, נרקב אצל המוכר וחוזר המקח. במכר סתום על המזל, לפעמים ההפסד ללוקח.
+- **EN** — If the etrog proves rotten, the claimant bears the burden of proof. If the buyer did not have it long enough for it to rot there, the defect was with the seller and the sale is reversed. In some sales expressly left to chance, the buyer bears the loss.
