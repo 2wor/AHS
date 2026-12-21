@@ -67596,3 +67596,130 @@
 
 - **HE** — יום הכיפורים מטיל מורא וכולו אסור באכילה, ואין חשש שמא יאכל מן הנגיעה כבחמץ בפסח.
 - **EN** — The solemnity of Yom Kippur and the complete abstention from eating reduce the concern that touching food will lead to eating, unlike chametz on Pesach.
+
+# Orach Chaim — סימן 613
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אסור לרחוץ אף אבר אחד בחמין או צונן, ואפילו להושיט אצבע או להסיר זיעה. לכלוך טיט, צואה או דם מבחוץ מותר לרחוץ במקומו בלבד, בלי להרטיב הנקי. דם מבין השיניים יקנח במפה ולא ישטוף פיו.**
+- **EN** — **Washing even one limb in hot or cold water is forbidden, including dipping a finger or washing off perspiration. Wash only the area soiled by mud, excrement or external blood, keeping the clean area dry. Wipe bleeding from between the teeth with a cloth rather than rinsing the mouth.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוטל ידיים שחרית עד סוף קשרי האצבעות, להעביר רוח רעה ולא לכוון להנאה. הנאה ממילא מותרת כשאין ברירה ואינו מתכוון.**
+- **EN** — **Wash in the morning only through the finger joints to remove the harmful spirit, without intending enjoyment. Incidental enjoyment is allowed when unavoidable and unintended.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אחר צרכיו וקינוח, שפשוף או נגיעה בבשר מכוסה, רוחץ עד קשרי האצבעות או יותר במקום שנגע. לצורך תפילה רוחץ אף בלא נגיעה. המחבר מתיר גם לאשר יצר בלבד, וטוב לגעת או לשפשף לצאת מן המחלוקת. ביום נוטל בכל עניין מפני שמתפללים כל היום.**
+- **EN** — **After using the bathroom and wiping, rubbing or touching covered skin, wash up to the finger joints or any further area touched. For prayer wash even without such contact. The author permits this even for Asher Yatzar alone, while preferring touching or rubbing first to satisfy all views. During the day wash in any case because prayers continue throughout.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כהן נוטל לדוכן אף אם ידיו טהורות, וכן המנהג. הרמב״ם אינו מצריך כשנטל שחרית, והמחבר מניח את ההיתר בעיון, אף שאפשר לסמוך כשאינו מכוון לתענוג. רגליים תשושות מן הדרך מותר לרחוץ לרפואה.**
+- **EN** — **Rema has a kohen wash before the priestly blessing even when his hands are clean, as customary. Rambam does not require it after morning washing. The author questions the allowance, though it may be defensible without intent to enjoy. Washing feet exhausted from travel is permitted as treatment.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור בשם גאון, איסטניס שאין דעתו מיושבת בלי קינוח במים רשאי לקנח. לרי״ץ גיאות מותר להסיר לכלוך מן הפנים והעיניים במים, וכל אדם יכול להעביר על עיניו מפה ששראה וסחטה מערב היום.**
+- **EN** — **Tur cites a Gaon allowing a sensitive person who cannot settle without wiping the face with water to wipe it. R. Yitzchak ibn Ghayyat allows removing dirt from the face or eyes with water, and allows anyone to wipe the eyes with a cloth soaked and wrung before the fast.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך מותר לאיסטניס לקנח במים, שנחשב לו כלכלוך. הרמ״א מחמיר אף ברחיצת עיניים שיש בה קצת רפואה, ואוסר שטיפת הפה. המחבר מתקשה בהיתר מים בלא לכלוך.**
+- **EN** — **Shulchan Aruch lets a sensitive person wipe with water, regarding the person’s discomfort as akin to dirt. Rema is stringent even about washing the eyes for mild relief and forbids rinsing the mouth. The author questions allowing water when there is no dirt.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש שהגאון התיר לאיסטניס פנים במפה שנוגבה, ולא רחיצה במים. מים מותרים להסרת לכלוך לכל אדם, ומפה שנוגבה להעברה על העיניים מותרת לכל אדם.**
+- **EN** — **The author understands the Gaon as permitting a sensitive person to wipe the face with a wrung cloth rather than wash with water. Anyone may use water to remove dirt or wipe the eyes with a wrung cloth.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפה ששראה וסחטה יפה מערב יום הכיפורים מותר להעביר על העיניים, ולרמב״ם על הפנים. הרמ״א אוסר להכין מפה להצטנן בה, והמחבר מיישב שחוששים שלא יסחטנה יפה כשצריך לחותה לקירור, מה שאין כן להעברת העיניים.**
+- **EN** — **A cloth soaked and thoroughly wrung before Yom Kippur may be wiped over the eyes, or over the face according to Rambam. Rema forbids preparing one for cooling. The author explains that one might leave enough moisture to wring out later for cooling, while wiping the eyes requires little moisture.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חולה אף שאינו מסוכן רוחץ כדרכו לצורך בריאותו או הסרת טינוף, ולא לתענוג. יולדת רשאית להסיר דם. מי שאחזתו השבץ מותר לרחוץ ולשפוך מים על ראשו לצורך רפואתו.**
+- **EN** — **Even someone ill without danger may wash normally for health or to remove dirt, but not for pleasure. A woman who gave birth may wash off blood. Someone suffering a sudden seizure may be washed and have water poured on the head for treatment.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מלך רוחץ פניו משום כבודו, וכלה בתוך שלושים יום לחופתה כדי שלא תתגנה על בעלה. אחר שלושים ככל הנשים.**
+- **EN** — **A king may wash his face because of his dignity, and a bride for the first thirty days after her wedding so that she does not become unattractive to her husband. After thirty days the ordinary rule applies.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — להצטנן בטיט לח כדי טופח על מנת להטפיח אסור. אסור בכלי עם מים אף חסר, בשל חרס מפני הלחות הנפלטת ובמתכת מפני שמא יישמט. בכלי ריק, פירות או אחיזת תינוק צונן מותר.
+- **EN** — Do not cool off with mud moist enough to transfer wetness onward, or with a vessel containing water even if partly empty. Earthenware gives off moisture and a metal vessel might slip. Empty vessels, fruit and holding a cool infant are permitted.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לצורך מצוה, כגון בית מדרש או קבלת פני אביו, רבו או גדול ממנו בחכמה, עובר עד צווארו במים שאינם מסוכנים, בהליכה ובחזרה כדי שלא ימנע מללכת. לא יגביה שולי חלוקו על זרועו כבחול, שיזכור שלא לסחוט.**
+- **EN** — **For a mitzvah such as going to the study hall or visiting a parent, teacher or greater scholar, one may wade through safe water up to the neck, going and returning so as not to deter the journey. Do not gather the hem over the arm as on weekdays, so as to remember not to wring it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במים שוטפים אסור לעבור מעל המותניים אף בחול משום סכנה. שחייה ומעבורת אסורות משום שבות, והיתר הליכה במים אינו מתירן.
+- **EN** — Do not wade above waist depth in a swift current even on a weekday because of danger. Swimming and ferry travel remain rabbinically prohibited despite the permission to wade.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מביא מי שאוסר בספינה קטנה לצורך מצוה. המחבר סובר שאסור לכל הדעות, שהותר מעבר ברגל שאינו רחיצת תענוג ולא שבות של הפלגה.**
+- **EN** — **Shulchan Aruch cites an authority who forbids using a small boat for a mitzvah. The author understands all authorities to forbid it, since wading was allowed as non-pleasurable washing, whereas boating remains rabbinically restricted.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הולך לשמור פירותיו עובר במים משום הפסד ממון, אבל לא בחזרה. בכל היתר מעבר, גם כשאפשר להקיף ביבשה, מותר לקצר במים.**
+- **EN** — **One going to safeguard produce may wade to prevent loss, but not on the return. Whenever crossing is permitted, one may take the shorter route by water despite a dry route around.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רב אינו עובר במים לבקר תלמיד, וכן חבר לחבר. כשידוע שצריך לשאול הוראה הנוגעת לשעתה, מותר.**
+- **EN** — **A teacher does not wade to visit a student, and the same applies between friends. It is permitted when one clearly needs an immediate halachic ruling.**
+
+### טעם הדין / Rationale
+
+- **HE** — ביקור הרשות אינו מוכיח שאינו מתכוין לתענוג, שלא כהליכה למצוה או לשמירת ממונו.
+- **EN** — An optional visit does not establish a purpose other than pleasure, unlike travel for a mitzvah or to safeguard property.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראה קרי, מקנח לח במפה, ורוחץ רק מקום שנתייבש או נתלכלך. לא ירחץ גופו ולא יטבול אף אם רגיל בטבילת קרי. אם החלוק מלוכלך בלח יקנח, וביבש יחליף.**
+- **EN** — **After a seminal emission wipe moisture with a cloth and wash only a dried or soiled spot. Do not bathe or immerse even if ordinarily careful to immerse. Wipe dampness from a soiled garment or change it if dry.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אשה שהגיע זמנה אינה טובלת עד מוצאי יום הכיפורים. הלובשת לבנים רשאית לרחוץ מעט בין ירכותיה. מוהל אינו מדיח פיו במים לאחר מציצה.
+- **EN** — A woman whose immersion is due waits until after Yom Kippur. One changing into white garments may wash a little between the thighs. A mohel may not rinse his mouth with water after metzitzah.
