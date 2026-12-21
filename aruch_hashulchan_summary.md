@@ -73554,3 +73554,50 @@
 
 - **HE** — הגר״א תולה היתר נרות בית הכנסת במתירים העברה על ידי קיסם. המחבר מתקשה לראות ביזוי במעבר ישיר, ומפרש דעת המרדכי האוסר על העברה על ידי קיסם, לא מנר לנר ממש.
 - **EN** — Gra ties the synagogue allowance to the view that permits a taper in between. The author finds it difficult to see disrespect in direct transfer and reads Mordechai's prohibition as applying to an intermediary taper, not direct lighting.
+
+# Orach Chaim — סימן 675
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****הדלקה עושה מצוה ולא הנחה**. הניח חרש, שוטה או קטן את הנר במקומו והדליק גדול, כשר. עם זאת צריך להדליק במקום הנחתו, והמוליך מפנים לחוץ אחר ההדלקה לא יצא בדין הגמרא. אחזו בידו כל זמן ההדלקה הנדרש לא יצא, ואם אחזו מעט יצא.**
+- **EN** — ****Lighting constitutes the mitzvah, rather than placement**. If a person lacking halachic capacity or a minor set the lamp in place and an adult lit it, it is valid. Nevertheless one must light it where it will stand, and under the Talmudic rule lighting inside then bringing it out fails. Holding it throughout the required lighting period fails, while holding it briefly does not invalidate.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — **אחיזה ממושכת ביד והולכת נר מבפנים לחוץ נראות כתשמיש לעצמו**, בלי היכר לפרסום הנס. גם צריך להדליק במקום הנחתה, וטעם המקום המיוחד בפתח מבחוץ נוהג בצורת ההדלקה שבזמן הגמרא, שלא כבזמננו שמדליקים בפנים במקומות שונים.
+- **EN** — **Holding the light for the whole period and bringing a light from indoors to outside look like personal use**, without displaying the miracle. The lamp must also be lit at its resting place. The specific requirement for a place outside the doorway corresponds to Talmudic practice, unlike current indoor lighting in various places.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין צריך להניח לשם מצוה**, ואם הנר במקומו מדליקו שם בלי להגביהו. היה דולק מקודם, אף לשם חנוכה מאתמול, **מכבה ומדליק מחדש לשם מצוה**, כגון עששית שנותרה דולקת מערב שבת עד מוצאי שבת.**
+- **EN** — ****Placement need not be for the mitzvah**. If the lamp is in position, light it there without lifting it first. If already lit, even for Chanukah on the previous day, **extinguish and relight it for the mitzvah**, as with a lamp that burned continuously from before Shabbat until after Shabbat.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****גם עתה ידליק על דעת שהנר יישאר במקומו חצי שעה**. אם נתכוון להשאירו והוצרך לטלטלו לאחר מכן, יצא בזמננו. בבית הכנסת יש מתירים אפילו לכתחילה להעביר אחר ההדלקה משום שהוא מנהג, ונכון להימנע.**
+- **EN** — ****Even today, light with the intention that the lamp remain in place for half an hour**. If he intended to leave it and later needed to move it, he fulfills the mitzvah under current indoor practice. Some allow lighting with intent to move it in synagogue because that lighting is customary, but better avoid it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **שיעור השמן צריך להיות בנר בשעת ההדלקה**. אם הוסיף רק לאחר שהדליק, לא יצא. אם הוסיף אחר הברכה ולפני ההדלקה, יצא.
+- **EN** — **The required measure of oil must be present when lighting**. Adding oil only after lighting does not suffice. If added after the blessing but before lighting, he fulfills the mitzvah.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אשה חייבת, מדליקה ומוציאה גם אנשים**, שאף הנשים היו בנס והוא נעשה גם על ידן. חרש, שוטה וקטן אינם מוציאים, אף שהגדול הניח. מיעוט ראשונים מכשירים קטן שהגיע לחינוך להוציא גדולים, ואין מנהגנו כן. כשכל אחד מדליק בפני עצמו, גם קטן שהגיע לחינוך מדליק.**
+- **EN** — ****A woman is obligated, lights, and fulfills the obligation for men as well**, since women were part of the miracle and helped bring it about. A person lacking halachic capacity or a minor does not fulfill the obligation for others even if an adult placed the lamp. A minority of early authorities allows a child of training age to light for adults, but the custom does not follow it. If everyone lights individually, a child of training age lights too.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מי שכבר יצא יכול לברך עבור איש או אשה שאינם יכולים להדליק ולברך, שיעמדו אצלו ויכוון להוציאם. יש מחייבים סומא, וישתתף בפרוטה אם יכול, או אשתו תברך עליו. בלא אשה יש אומרים שיברך ומסייעים לו להדליק אם צריך, ויש מפקפקים משום שאינו רואה. נכון שיימנע ככל האפשר מברכה בעצמו.
+- **EN** — One who already fulfilled the mitzvah can bless for a man or woman unable to light and bless, with them present and with intent to fulfill their duty. Some obligate a blind person. If possible he should buy a share with a small coin, or have his wife bless on his behalf. If he has no wife, some have him bless and receive help lighting if necessary. Others question his blessing because he cannot see. Preferably he avoids blessing personally when possible.
