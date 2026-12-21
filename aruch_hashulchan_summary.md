@@ -70517,3 +70517,172 @@
 
 - **HE** — **שומע כעונה בהלל, והבקי מוציא את שאינו בקי כששומע מלה במלה. אף עשרה קוראים יחד יכול לשמוע, מפני חביבות הלל.**
 - **EN** — **Listening counts as reciting in Hallel. A proficient reader discharges someone who is not proficient when the listener hears each word. Even reading by ten at once can be heard because Hallel draws close attention.**
+
+# Orach Chaim — סימן 645
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצות עשה ליטול ביום ראשון של סוכות אתרוג, לולב, הדסים וערבות, המינים שנתפרשו בקבלה ב״ולקחתם לכם ביום הראשון״.**
+- **EN** — **It is a positive Torah command to take an esrog, lulav, myrtle and willows on the first day of Sukkos. Received tradition identifies these as the four species in “You shall take for yourselves on the first day.”**
+
+### טעם הדין / Rationale
+
+- **HE** — לולב הוא ענף דקל בתחילת צמיחתו. תחילה כחץ, אחר כך העלים נפתחים וגדלים בעודם דבוקים, ובהמשך מתפרדים ולבסוף מתקשים כעץ.
+- **EN** — The lulav is a date-palm shoot at the start of its growth. It begins like an arrow, then its leaves extend while still close together, later spreading apart and eventually hardening like wood.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפרדו העלים מן העלים הסמוכים אך עודם מחוברים לשדרה, כשר אף בלא אגידה. נפרצו פסול. לרש״י נעקרו לגמרי, לתוספות הכפולים נחלקו, ולרי״ף ורמב״ם נדלדלו ועודם אחוזים בשדרה במקצת. למעשה חוששים לכל הפירושים.**
+- **EN** — **Leaves that spread apart but remain attached to the spine are valid even without binding. Nifretzu disqualifies: Rashi understands complete detachment, Tosafos splitting of the folded leaves, and Rif and Rambam leaves torn loose that still cling partly to the spine. In practice account for all these definitions.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נפרדו העלים אף כולם כשר כשאפשר לאוגדם ולהצמידם לשדרה. התקבעו כעץ ואינם נאגדים או נצמדים, פסול. מן המובחר עלים שאינם פרודים, ובפרודים נכון לאגוד לנוי.**
+- **EN** — **Even if all the leaves spread apart, the lulav remains valid if they can be bound together and brought against the spine. It is invalid when they harden like wood and cannot be bound or brought against it. Leaves still together are preferable, and binding separated leaves improves appearance.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נפרצו רוב העלים פסול, ולתוספות כשנחלק רוב אורך כל אחד מרוב העלים. לדעת המחבר כל עלי צד אחד שנפרצו פוסלים, אבל רוב צד אחד אינו פוסל אם רוב הכל נשאר.
+- **EN** — Rupture of most of the leaves invalidates. For Tosafos this means splitting a majority of the length of each of most leaves. The author disqualifies rupture of all leaves on one side, but not most of one side where the overall majority remains intact.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שדרה שנשבר רוב רוחבה פסולה. אף במיעוט, אם נכפפת ואינה עומדת, פסולה כל שבעה משום שאינה הדר. רכה שנכפפה מעט בלי שבר, אוגדה וכשרה. המחבר דוחה את השוואת המגן אברהם לשדרת בהמה.**
+- **EN** — **A spine broken through most of its width is invalid. A lesser break that makes it buckle and unable to stand is invalid all seven days for lack of beauty. A soft spine that bends a little without breaking may be bound and used. The author rejects Magen Avraham’s comparison with an animal’s spine.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ורמב״ם כל עלה כפול ודבוק מגבו נקרא תיומת. נחלקו רוב העלים ברוב אורכם פסול. נחלק מיעוט, אפילו העליונים, כשר.**
+- **EN** — **For Rif and Rambam each folded leaf joined along its back is a tiyomes. The lulav is invalid if most leaves split along most of their length. A minority of split leaves is valid even when they are the uppermost ones.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — לרש״י התיומת שני עלים עליונים אמצעיים במקום שכלה השדרה, שנחלקו והשדרה נסדקה עד העלים שמתחתם. המחבר מפרש כך גם את רש״י בבבא קמא, אף שבמקומו יש רק עלה אמצעי אחד, ויש קוראים שם פירוש אחר.
+- **EN** — For Rashi, the tiyomes is the two top central leaves where the spine ends. The disqualifying split separates them and cracks the spine as far as the leaves beneath. The author reads Rashi in Bava Kamma the same way, although local lulavim have only one central leaf. Others read that passage differently.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — לגאונים שני עלים עליונים שהיו דבוקים ונפרדו פוסלים, אבל כשלא נדבקו מתחילה כשרים. המחבר מסיק שסדק אף ברוב עלה אמצעי יחיד אינו מוכח כפסול לשיטתם או לרי״ף, רמב״ם ורש״י, כל עוד אין רוב עלים או סדק בשדרה כדעותיהם.
+- **EN** — For the Geonim, two upper leaves that were joined and then split apart disqualify, while leaves never joined do not. The author finds no established disqualification for a split in even most of one top central leaf under that view or the views of Rif, Rambam and Rashi, absent the relevant majority of leaves or crack into the spine.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך הביא פירוש הרי״ף והרמב״ם. הרמ״א פוסל כשנחלק העלה האמצעי העליון עד השדרה, וכן המנהג. מן המובחר שלא נחלק כלל, שיש מחמירים אף במקצת. אם לא היה כפול מתחילת ברייתו פסול לרמ״א.**
+- **EN** — **Shulchan Aruch gives Rif and Rambam’s reading. Rema disqualifies a single upper central leaf split down to the spine, as is customary. Prefer a completely unsplit one, since some disqualify even a partial split. If the leaf never grew doubled, Rema disqualifies it.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — תרומת הדשן הביא אור זרוע המצריך חלוקת השדרה עצמה, וראה גדולים מכשירים סדק בראש העלה כאצבע ויותר.
+- **EN** — Terumas Hadeshen cites Or Zarua requiring a split into the spine itself, and saw leading authorities validate a split a fingerbreadth or longer at the leaf’s tip.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר ״למטה מן העלין״ כסוף העלה ומעט מתחתיו. לרש״י בסוכה ואור זרוע צריך סדק בשדרה עד העלים התחתונים. לפיכך סדק גדול בראש העלה אפשר להכשיר כל עוד השדרה שלמה. המחבר מניח בצריך עיון למה הרמ״א פוסל בהגיעו עד השדרה.
+- **EN** — The author reads “below the leaves” as the end of the leaf and a little below it. For Rashi in Sukkah and Or Zarua the split extends into the spine as far as the lower leaves. A large split at the leaf tip may therefore be valid so long as the spine is intact. The author questions why Rema disqualifies a split merely reaching the spine.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר תמה על פסול תיומת יחידה שנחלקה. לרי״ף, רמב״ם, ראב״ד ובה״ג מדובר ברוב העלים, לגאונים בשני עלים דבוקים, ולרש״י בשדרה שנחלקה. גם הר״ן דחה את הפירוש המחמיר אלא שכתב שנכון לחוש לו.
+- **EN** — The author questions disqualifying a split in the single upper leaf. Rif, Rambam, Raavad and Behag refer to most leaves, the Geonim to two joined leaves, and Rashi to a split in the spine. Ran rejects the stringent reading but considers it proper to take it into account.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מפני דעת הרמ״א לא ייטול תיומת סדוקה ברובה כשיש אחר. באין אחר מברך אף ביום הראשון, שכן עיקר הדין לדעת המחבר. בפחות ממחצה אין לדקדק.**
+- **EN** — **Out of regard for Rema, avoid a lulav whose central leaf is split along most of its length if another is available. If none is available, the author rules that one may use it with a blessing even on the first day. A split under half its length need not be a concern.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כל העלים יחידים מתחילת ברייתם, או שצד אחד ערום וצד שני כולו כפול, פסול. יש עלים יחידים בצד השני, לדעת המחבר כשר כשרוב כל העלים כפולים.**
+- **EN** — **A lulav is invalid if all the leaves grew single or one side is bare and the other has doubled leaves. If the other side has single leaves, the author validates it when most leaves overall are doubled.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א פוסל כשעלה האמצעי העליון אינו כפול מתחילת ברייתו. המחבר מקשה שאף לשיטתו אין ראיה להשוותו לעלה שנחלק.
+- **EN** — Rema disqualifies an upper central leaf that never grew doubled. The author questions whether even Rema’s approach supports equating it with a leaf that split.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עלים המסודרים זה תחת זה כשרים כשקצה כל עלה מגיע לבסיס שמעליו והשדרה מכוסה. אם אין מגיעים, או שיש עלה אחד בלבד מכל צד, פסול משום שאינו הדר. שני עלים בכל צד מספיקים כשמכסים כנדרש.**
+- **EN** — **Leaves lying one below another qualify if each tip reaches the base of the leaf above, leaving the spine covered. If they fail to reach, or only one leaf grows on either side, it lacks the required beauty. Two on each side suffice when the spine is covered as required.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יבשו רוב העלים או השדרה פסול. עיקר שיעור יבש משכלה הירקות ונתלבן. לרמ״א במדינות שאין לולבים מצויים מקילים עד שמתפורר בציפורן. כשהם מצויים, המחבר מורה שלא לברך על שנתלבן, וכל שכן ביום הראשון. לדעת הרמב״ם עיין סימן תרמט.**
+- **EN** — **Drying of most leaves or of the spine disqualifies. The primary threshold is loss of green color and whitening. Rema records a leniency where lulavim are scarce until the material crumbles under a fingernail. Where they are available, the author rules against blessing over a whitened lulav, especially on the first day. For Rambam see Siman 649.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר אם שרייה במים מחזירה מעט מירקותו, אינו יבש וכשר, שהולכים אחר מצבו עכשיו. לפני יום טוב אין כאן דיחוי, ואף ביום טוב אין דיחוי אצל מצוות להלכה זו.**
+- **EN** — **The author validates a lulav that regains some green color after soaking because its present condition governs. Recovery before Yom Tov involves no disqualification by prior rejection, and even on Yom Tov that principle does not bar its use here.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נקטם ראשו חסר הדר. לטור ושולחן ערוך ברוב העלים העליונים. לתוספות בשני העליונים האמצעיים, ולרמ״א בלולב בעל עלה אמצעי אחד די בקטימת ראשו. כשאין אחר, הרמ״א מתיר לברך, ומגן אברהם פוסל כל שבעה.**
+- **EN** — **A clipped tip lacks the required beauty. Tur and Shulchan Aruch speak of most upper leaves. Tosafos refers to the two upper central leaves. For Rema one clipped upper central leaf suffices where there is only one. When no other lulav is available, Rema allows a blessing and Magen Avraham disqualifies all seven days.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב את הרמ״א שמסקנת הרא״ש כתוספות, ולדעת הגאונים הובאה הכשרת יבש, קטום ושאר פסולים בשעת הדחק אף בראשון. לכן באין אחר מברך כדעת הרמ״א, ועיין תרמט.
+- **EN** — The author supports Rema by reading Rosh’s conclusion like Tosafos and citing the Geonim’s allowance of a dried, clipped or otherwise invalid lulav in pressing circumstances, even on the first day. He therefore accepts a blessing when no other lulav is available. See Siman 649.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סדקים בראשי העלים כשרים. התרחקו שני חלקי הסדק ונראים כשניים ברוב העלים, פסול אף כשהתיומת העליונה שלמה. בחלוקת התיומת לרי״ף ולרמב״ם מדובר ברוב אורך רוב העלים, וסדק כאן בראש בלבד.**
+- **EN** — **Splits at leaf tips are valid. If the two sides spread to look like separate pieces in most leaves, the lulav is invalid even with an intact central leaf. For Rif and Rambam, a divided tiyomes concerns most of the length of most leaves, while this case concerns the tips alone.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוצים בשדרה, צימוק או כיווץ חזק, וכיפוף ניכר לפנים לצד השדרה או לאחד מצדדיו פוסלים. כיפוף טבעי לאחור, לצד השני של השדרה, כשר.**
+- **EN** — **Thornlike growths on the spine, severe shriveling or contraction, and pronounced curvature forward toward the spine or to either side disqualify. A natural backward curve, away from the spine, is valid.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראש השדרה הכפוף מרכות פסול. שדרה ישרה וראשי עלים כפופים כשרים לכל כיוון, והרא״ש חיבב כיפוף מעט המשמר את התיומת. יש פוסלים כשכל העלים או רובם כפופים, ויש מתירים כשהכפיפה בראשם בלבד. כפיפה לכל אורכם פסולה, ויש חוששים גם במעט.**
+- **EN** — **A spine whose tip droops because of softness is invalid. If the spine is straight and only the leaf tips bend, either direction is valid, and Rosh liked a slight bend because it preserves the central leaf. Some disqualify if all or most leaves bend, while others allow a bend at the tips alone. A bend along their length disqualifies, and some question even a slight bend.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג להשתמש בלולבים והדסים שגידלו בכלי עפר בתוך הבית כשר לדעת המחבר, אף שחיי אדם מסתפק. אילן בבית נחשב עץ לערלה, ובארבעת המינים לא נדרש שדה.**
+- **EN** — **The author validates the practice of using lulavim and myrtle grown indoors in containers of soil, though Chayei Adam is unsure. An indoor tree counts as a tree for orlah, and the four species do not have to come from a field.**

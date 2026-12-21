@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 645
+- **Target:** Orach Chaim, Siman 646
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–644 passed editorial and structural review, totaling 7629 se’ifim.
+- **Review status:** Simanim 1–645 passed editorial and structural review, totaling 7650 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 645 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 646 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1429,3 +1429,11 @@ Siman 642 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 643 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked order of Kiddush, dwelling and time blessings, meal placement, and posture. Next is Orach Chaim 644:1.
 
 Siman 644 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Shacharis, lulav before Hallel, Shehecheyanu timing, and full Hallel and its interruptions. Next is Orach Chaim 645:1.
+
+## Scheduled continuation checkpoint through Orach Chaim 645:9
+
+This session completed 300 new se’ifim from 618:10 through 645:9 using the official pinned Sefaria Hebrew export, commit 3f1013631fdfe452e953a93a2c5f921319e394ed, Git blob c9485f1b75d369b5cca43a0a97918d449de63f54. Simanim 618–644 passed final editorial, bilingual, and structural QA. Of the 300 new se’ifim, 291 are published. The published total is 7,629, and both GitHub main heads were verified at ce6e73e95a9b5fa910a6ab10670f96394627e052. Siman 645:1–9 passed batch QA and is saved locally. Resume at 645:10, with 645:10–21 and final review of all 21 still pending.
+
+The existing continuation was verified active for December 21, 2026 at 14:28:52 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 645:10 and uses the 300-entry checkpoint.
+
+Siman 645 is complete. All 21 se’ifim passed Hebrew source, bilingual, and structural QA. Checked leaf separation versus splitting, the central leaf dispute, dry or clipped tips and necessity allowances, curvature, and container-grown species. Next is Orach Chaim 646:1.
