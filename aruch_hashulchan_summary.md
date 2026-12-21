@@ -71921,3 +71921,55 @@
 
 - **HE** — אין ליטול יותר מלולב ואתרוג אחד, ויש אומרים שיש בזה בל תוסיף. בהדס וערבה מותר להוסיף. בהדס שוטה נוסף על שלושה עבותים יש פוסלים כמין אחר, ועיקר להכשיר שהוא מין הדס. **המדקדקים ומנהגנו הפשוט שלא להוסיף על שלושה הדסים ושתי ערבות**. בשבת אצלנו המינים מוקצים.
 - **EN** — Do not take more than one lulav or one etrog. Some say doing so also violates the prohibition on adding. Extra myrtles and willows are permitted. Some invalidate adding a non-threefold myrtle to three qualifying ones as a foreign species, but the operative view permits it because it is myrtle. **Scrupulous practice and our prevailing custom are to use only three myrtles and two willows**. In our practice the species are muktzeh on Shabbat.
+
+# Orach Chaim — סימן 652
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מצות לולב ביום ולא בלילה**, שנאמר ״ביום הראשון״ וכן ״שבעת ימים״. סוכה נוהגת גם בלילה משום ״תשבו״ כעין תדורו וכמלואים, ומצותה נמשכת, ואילו לולב מתקיים ברגע הנטילה.**
+- **EN** — ****The mitzvah of lulav applies by day**, as indicated by “on the first day” and “seven days.” Sukkah also applies by night because “dwell” means to live there, and by analogy to the inauguration rites. It is continuous, while one taking fulfills lulav.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****זמנו מעלות השחר עד צאת הכוכבים. לכתחילה ייטול בהנץ החמה**, משום זריזות. יוצא משעלה השחר, ואף לכתחילה לצורך יציאה לדרך. אם לא נטל בבוקר נוטל כל היום. בין השמשות נוטל בלא ברכה גם ביום הראשון.**
+- **EN** — ****The time extends from dawn until nightfall. Initially take it at sunrise**, promptly for the mitzvah. Taking after dawn fulfills it, and one leaving early on a journey may intentionally do so. If he missed the morning, he can take it throughout the day. At twilight take it without a blessing, even on day one.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשמיניו בידו גם להלל, המהודר לברך ולנענע בסוכה בבוקר וליטלם שוב בהלל**. אם יהיו לו רק פעם אחת ולא יוכל ליטול בהלל אחר נטילת הבוקר, מוטב להמתין להלל כדי לנענע בהודו ובאנא.**
+- **EN** — ****When he will have the species for Hallel too, the preferred practice is to bless and wave in the sukkah in the morning and take them again during Hallel**. If he will have them only once and taking them early will leave him without them for Hallel, better wait for Hallel and wave at Hodu and Ana.**
+
+### טעם הדין / Rationale
+
+- **HE** — כך מיישב המחבר לשון הטור והשולחן ערוך שעיקר מצותו בהלל עם הקדמת הנטילה להנץ, או שכוונתם שגם בהלל נוטל.
+- **EN** — This reconciles Tur and Shulchan Aruch's emphasis on Hallel with taking promptly at sunrise. Alternatively they mean that one takes the lulav at Hallel as well.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אנשי ירושלים נשאו לולבם מביתם ובבית הכנסת ואף בקריאת שמע ובתפילה, שאין מצוה חביבה זו מטרידה כשאר חפצים. **רמ״א כתב שהמדקדק נוהג כן ומחזירו בעצמו לביתו** משום חיבוב מצוה.**
+- **EN** — **Jerusalem residents carried their lulav from home, in synagogue, and even during Shema and prayer. A beloved mitzvah does not distract like other objects. **Rema says that a scrupulous person follows this practice and brings it home himself**, to show affection for the mitzvah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — למי שאינו מדקדק תדיר נראה כיוהרא לאחוז בתפילה (ט״ז). לדעת המחבר הבאתו לבית הכנסת והחזרתו ראויות לכל, כטלית וסידור.
+- **EN** — A person who is not consistently scrupulous may appear pretentious if holding it during prayer (Taz). The author considers carrying it to synagogue and back appropriate for everyone, like a tallit and prayer book.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אסור לאכול קודם הנטילה בכל ימי החג**. התחיל ונזכר בראשון, מפסיק אף שיש שהות אחר הסעודה. בשאר ימים מפסיק רק כשאין שהות, וכן עיקר ביום טוב שני, אף שהט״ז מחמיר בו. התחיל יותר מחצי שעה לפני זמן החיוב, לרמ״א אינו מפסיק אף בראשון אם יש שהות, והט״ז חולק. חולה שהוצרך להתחיל קודם השחר אינו מפסיק.**
+- **EN** — ****Do not eat before taking the lulav throughout the festival**. If he started and remembered on day one, he interrupts even if time remains after the meal. On later days he interrupts only if time will run out. The operative view treats day two likewise, although Taz is stringent. If he began more than half an hour before the obligation, Rema allows him to continue even on day one if time remains, while Taz disagrees. A sick person who had to begin before dawn need not interrupt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בטעימה יש ספק, ושתיית חמין נראה שמותרת אפילו בראשון. אין לו אתרוג, רשאי לאכול. מצפה שיביאו לו, ימתין בסעודת קבע עד חצות, ואכילת עראי מותרת. הרי״ף והרמב״ם השמיטו דינים אלו, והמחבר מצדד שלא להחמיר בהם הרבה.
+- **EN** — Tasting is disputed, and the author permits a hot drink even on day one. Someone with no etrog may eat. If waiting for an etrog to arrive, postpone a regular meal until midday, but a casual snack is permitted. Rif and Rambam omit these laws, and the author inclines against applying extra stringencies.
