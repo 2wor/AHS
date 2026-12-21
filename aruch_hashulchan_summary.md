@@ -66621,3 +66621,24 @@
 
 - **HE** — **יש אוסרים למתענה בראש השנה לאכול בברית מילה, שהרי אף יום טוב אינו מפסיקו, והמחבר מקבל הטעם. כל שכן בתענית חלום שאינה נדחית מפני סעודת מצוה גם בשאר השנה.**
 - **EN** — **Some disallow a bris meal for one fasting on Rosh Hashanah because even Yom Tov itself does not interrupt the fast. The author accepts the reasoning. All the more so for a bad-dream fast, which is not overridden by a mitzvah meal even during the year.**
+
+# Orach Chaim — סימן 598
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במנחה אשרי ובא לציון ושבע ברכות כשחרית, ובשבת קוראים בפרשת השבוע. בחזרה קדושה של חול, וליום הכיפורים יש נוהגים קדושת מוסף גם במנחה.**
+- **EN** — **At Minchah say Ashrei, Uva Letzion and seven blessings as at Shacharis. On Shabbos read the weekly portion. Use ordinary weekday Kedushah in the repetition. Some use the Musaf Kedushah also at Yom Kippur Minchah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אבינו מלכנו בחול ולא בשבת. במקומנו כשמנחה סמוכה למוסף אין אומרים אף בחול, שכבר אמרוהו בשחרית.
+- **EN** — Say Avinu Malkeinu on a weekday, and omit it on Shabbos. Locally it is omitted at Minchah immediately following Musaf even on a weekday, since it was already said at Shacharis.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת ראש השנה מנהגנו שלא לומר צדקתך, שיום טוב וראש חודש הוא. לרב עמרם אומרים מפני שהוא יום הדין.**
+- **EN** — **On Shabbos Rosh Hashanah our custom omits Tzidkascha because it is Yom Tov and Rosh Chodesh. Rav Amram says it because this is a day of judgment.**
