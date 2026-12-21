@@ -73761,3 +73761,81 @@
 
 - **HE** — לאחר גמר ההדלקה, לרמב״ם אינו מברך, ולחולקים אפשר. המחבר מצדד שגם אחר כך יכול לברך בנר חנוכה מצד מצות הראייה ועיקר פרסום הנס.
 - **EN** — After all lighting has ended, Rambam's rule bars the blessing, while the dissenting authorities allow it. The author inclines to allowing a Chanukah blessing even then because viewing is part of the mitzvah and the principal way to publicize the miracle.
+
+# Orach Chaim — סימן 677
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אכסנאי שאין מדליקים עליו חייב להדליק או להשתתף בפרוטה**, ואחד מברך והשני עונה אמן. מדליקים עליו בביתו, נפטר מהדלקה. למחבר ראוי שיברך ברכות הראייה אם לא שמען, כבסימן הקודם.**
+- **EN** — ****A guest who has no one lighting for him must light or buy a share of the host's lights**, with one blessing and the other answering Amen. Lighting for him at home exempts him from lighting. The author would have him say the viewer's thanksgiving blessings if he did not hear them, as in the preceding siman.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרי״ף ורמב״ם אכסנאי בעל פתח משלו מדליק משום חשד**, גם אם השתתף או מדליקים בביתו, ואף כששני הפתחים באותה רוח, שהם לשני אנשים. המחבר מברך בהדלקה זו כשאינו רוצה לצאת באחרת, אף שיש חולק.**
+- **EN** — ****Rif and Rambam require a guest with his own doorway to light to avoid suspicion**, even if he shares the host's lights or has lights at home, and even if both doors face the same way, since they serve different people. The author allows a blessing when he chooses personal lighting, though some disagree.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפנים מגן אברהם מצריך בחדר מיוחד, ולמחבר אין חשד כשידוע שהשתתף או מדליקים עליו. כשאינו משתתף וסבורים שאין לו בית, הדבר בצ״ע. יש מחייבים משום מנהג האורחים להדליק גם בלי חדר, ובמקום שנהגו כך נוהגים.
+- **EN** — Magen Avraham requires indoor lighting in a private room. The author sees no suspicion where his share or home lighting is known. He leaves open the case where he did not buy a share and the household thinks he has no home. Some apply the custom of guests lighting even without a room. Follow that custom where observed.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בזמן הדלקה בפתח, אורח או בן האוכל אצל אביו מדליק גם בפתח המיוחד לשינה משום חשד**. בהדלקה בפנים מקום האכילה עיקר, ולמחבר אורח ובן האוכלים בקביעות יוצאים בכלל הבית ואינם חייבים בחדרם.**
+- **EN** — ****When lighting at the entrance, a guest or son who eats with his father also lights at his separate sleeping entrance to avoid suspicion**. For indoor lighting the place of eating governs. The author includes a guest or son who regularly eats there in the household, with no separate duty in his room.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — האוכל אצל חברו באקראי מדליק במקום מגוריו או אשתו מדליקה עליו שם.
+- **EN** — Someone eating at a friend's occasionally lights where he lives or has his wife light for him there.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קטן שהגיע לחינוך ויש לו בית לעצמו מדליק משום חשד** לפי פירוש המחבר בשולחן ערוך. יש פוטרים קטן מדין חשד, בנפרד מחינוך כשהבית נוהג שכל אחד מדליק.**
+- **EN** — ****A child of training age with separate quarters lights to avoid suspicion**, on the author's reading of Shulchan Aruch. Some exempt a minor from the rule about suspicion, which is distinct from training when all members light separately.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****במקום שאין בו יהודים יש אומרים שמדליק בברכה אף שמדליקים עליו בביתו**, כדי שיראה. גם אצל יהודים רשאי לכוון שלא לצאת בביתו ולברך במקום שהותו, וכן מנהג נוסעים, אורחים ובחורים משום הידור.**
+- **EN** — ****Where there are no Jews, some require lighting with a blessing even if his household lights for him**, so he can see the lamps. Even among Jews he may opt for independent lighting with blessings at his lodging. Travelers, guests, and unmarried men commonly do so for enhancement.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בנסיעה שקשה להדליק יכול לסמוך על ביתו, וטוב להדליק נר אחד בברכה כשאפשר בלי התנגדות הנוסעים. מי שאין לו בית ולא יגיע למקום הלילה חייב להדליק.
+- **EN** — Where lighting in transit is difficult he may rely on home lighting, though one lamp with a blessing is preferable when acceptable to fellow travelers. Someone with no home who will not reach a destination that night must light.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מותר להוסיף על שמן ופתילות שנותרו לצורך לילה הבא, ואת הנותר מן השיעור בסוף החג שורף בפני עצמו**. עודף על השיעור מותר לבית יוסף. יש אוסרים עודף שנתן בסתם, ויש מפרשים ששריפה רק כדי שלא יתבזה, והמחבר דוחה פירוש זה בטור.**
+- **EN** — ****Leftover oil and wicks can be used with additions the next night. At the end burn leftovers from the required amount separately**. Beit Yosef permits excess beyond the required measure. Some forbid excess placed without stipulation, and some explain burning as a way to prevent disrespect, which the author finds inconsistent with Tur.**
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — **לדעת המחבר עודף שנתן מתחילה אינו נאסר**, אבל הנשאר שהועיד במפורש ללילה הבא הוקצה לו. אם הוסיף עליו בלילה האחרון ונותר מן התערובת, שורפו מספק שמא נשאר מן המוקצה.
+- **EN** — **The author permits excess from the initial filling**, but leftovers assigned to another night are set aside for that use. If he added oil to these on the final night and some remained, burn the remains, since they may contain the oil set aside previously.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שמן אסור שנתערב בפחות משישים אין מוסיפים שמן לבטלו**, אף למתירים באיסור דרבנן, שהרי ראוי מעיקר הדין להדלקת שנה הבאה והוי דבר שיש לו מתירין. הטור אוסר לשהותו משום תקלה אף בכלי מאוס, ולמחבר השמטת דין זה בשולחן ערוך טעונה עיון.**
+- **EN** — ****If forbidden lamp oil was mixed into less than sixty times its amount, do not add oil to nullify it**, even under the lenient view for rabbinic prohibitions. It can in principle be used for next Chanukah. Tur forbids keeping it lest it be misused, even in an unattractive vessel. The author leaves open why Shulchan Aruch omits that restriction.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין זה כעצים שנשרו שמרבה עליהם מוכנים ונהנה רק לאחר ביעורם, שכאן נהנה בשעת ההדלקה.
+- **EN** — This differs from fallen wood mixed with prepared fuel, where one benefits only after combustion. Here the benefit occurs during burning.
