@@ -68765,3 +68765,305 @@
 
 - **HE** — נשענת מקצתה על אילן ומקצתה על דבר אחר, מותר לעלות אם תעמוד גם בלי האילן.
 - **EN** — If partly supported by a tree and partly by something else, entry is permitted if the sukkah could stand without the tree.
+
+# Orach Chaim — סימן 629
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מסככים בגידולי קרקע שאינם מקבלים טומאה, כגון עצים, ענפים, עלים, תבן וקש. ״מגרנך ומיקבך״ מלמד פסולת גורן ויקב ולא דגן וענבים המקבלים טומאה.**
+- **EN** — **Use material grown from the ground that cannot contract impurity, such as wood, branches, leaves, straw and stalks. “From your threshing floor and winepress” refers to stalks and vine branches rather than the grain and grapes, which can contract impurity.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שלג רב על הסכך ספק פוסל. אין ראיה להיתר ממה שאינו חוצץ לטומאה, אף שאינו מקבל טומאה ויש שדימוהו לגידול קרקע. לדעת המחבר כשהשלג רבה אין לברך לישב בסוכה.
+- **EN** — A heavy layer of snow over sechach may invalidate it. Its failure to block impurity proves no permission, although it cannot contract impurity and some liken it to produce of the ground. The author omits Leshev BaSukkah when snow predominates.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מסככים בעורות אף שאינם מעובדים ואינם מקבלים טומאה, או בעפר ומתכות. בעלי חיים נקראים גידולי קרקע לעניינים מסוימים, אבל אינם צומחים ממנה, וכן עפר ומתכות נחפרים ממנה.**
+- **EN** — **Hides are invalid even if unprocessed and unable to contract impurity, as are earth and metals. Animals are termed products of the ground in some laws but do not grow from it. Earth and metals are extracted from it.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עץ שאינו כלי כשר. פשוטי כלי עץ שאינם מקבלים טומאה אף מדרבנן, כגון סולם וקולב המשמשים אדם בלבד, כשרים. שולחן ודף נחתומים המשמשים אדם וכלים מקבלים טומאה ופסולים.**
+- **EN** — **Wood that is not a utensil qualifies. Flat wooden articles that cannot contract impurity even rabbinically, such as a ladder or hanger used only for people, qualify. A table or baker’s board used for people and utensils contracts impurity and is invalid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המקבלים טומאה מדרבנן פסולים מדרבנן לדעת המחבר, וספקם להקל.
+- **EN** — The author treats articles susceptible to impurity only rabbinically as rabbinically invalid, with leniency in doubt.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כלי עץ גדול שאינו מקבל טומאה מחמת מידתו כשר, וכן כלי עץ או בגד הטהור לגמרי. שברי כלים ובלאי מטליות שאיבדו שיעור טומאה פסולים, שמקורם בכלי המקבל טומאה.**
+- **EN** — **Large wooden utensils that do not contract impurity because of their capacity are valid, as are wooden or cloth articles entirely free of susceptibility. Broken utensils and worn scraps below the impurity threshold are invalid because they came from susceptible utensils.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרמב״ם גזרו שמא ישתמש בשבר שעדיין מקבל טומאה. המחבר מתיר כשמטהרו במעשה בכוונה לשם סכך.
+- **EN** — Rambam explains that the Sages feared using a fragment still susceptible to impurity. The author permits an article deliberately rendered insusceptible through an act for use as sechach.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שפודי מתכת וארוכות מיטה פסולים, אלו מן התורה ואלו כשברי כלים מדרבנן, ובשניהם המשנה מכשירה כשיש רווח כמותן וממלאו בסכך כשר כדין.**
+- **EN** — **Metal spits and bed rails are invalid, the former by Torah law and the latter rabbinically as utensil fragments. For either the Mishnah validates when equal open spaces are duly filled with valid sechach.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ידית עץ מוצקה של חץ כשרה לפני שחיברוה לבית קיבול שבחץ. לאחר החיבור פסולה אף שפירקוה, כשברי כלים. ידית חלולה שמקבלת את החץ פסולה משום בית קיבול.**
+- **EN** — **A solid wooden arrow fitting is valid before insertion into the arrow’s socket. Once attached it remains invalid even if removed, like a utensil fragment. A hollow fitting that receives the metal arrow is invalid as a receptacle.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מרזב וקנה חלול שלא נעשו או עומדים לקבלה כשרים. פשתן שלא נידק ונופץ כשר כעץ. לאחר עיבוד זה פסול, וכן כותנה וקנבוס כמותו ופסולת פשתן דקה הראויה למילוי כרים.**
+- **EN** — **A gutter and a hollow reed not made or used to receive things are valid. Flax before crushing and combing qualifies as wood. After that processing it is invalid, as are similarly processed cotton and hemp and fine flax waste fit for stuffing pillows.**
+
+### טעם הדין / Rationale
+
+- **HE** — לט״ז גזרו מפני קרבתו לטווייה וקבלת טומאה, לרמב״ם השתנתה צורתו מגידול קרקע, ויש תולים בראויות למילוי מצעים.
+- **EN** — Taz attributes this to approaching spinning and susceptibility to impurity, Rambam to losing the form of a ground-grown product, and some to suitability for stuffing bedding.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבלי פשתן פסולים אף שאינם מקבלים טומאה, שנשתנתה צורתם. חבלי גמי וסיב כשרים. מחצלת הראויה לשכיבה מקבלת טומאת מדרס ופסולה, ושאינה ראויה כשרה.**
+- **EN** — **Flax ropes are invalid despite not contracting impurity, because their form changed. Rush and palm-fiber ropes are valid. A mat fit for lying on contracts tread impurity and is invalid. One unfit for lying on is valid.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מחצלת קנים, גמי או חלף קטנה בסתם לשכיבה, אלא אם עשאה לסכך. גדולה בסתם לסכך, אלא אם עשאה לשכיבה. שפה סביב אף נמוכה עושה בית קיבול ופוסלת, והסרתה משאירה פסול שברי כלים.**
+- **EN** — **For Rambam a small reed, rush or grass mat is presumed for lying on unless made for sechach. A large mat is presumed for sechach unless made for lying on. Even a very low surrounding rim creates a receptacle and disqualifies it. Removing the rim leaves it invalid as a utensil fragment.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד קליעה גסה כשרה אף בקטנה שאינה ראויה לשכיבה. לרמב״ם וטור, גם קלועה ולא חלקה קטנה עומדת לשכיבה כשאפשר בדוחק. כשאינה ראויה כלל, לדעת המחבר הכל מכשירים.**
+- **EN** — **Raavad allows even a small coarse plaited mat that is unsuitable for lying on. For Rambam and Tur a small mat is treated as bedding even if rough and usable only with difficulty. The author says all agree when it is wholly unsuitable.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג רוב בני המקום קובע אם מחצלת עשויה לשכיבה או לסיכוך. באין מנהג ידוע קובעת כוונת העשייה, ובסתם גודל ושפה. כשנעשתה בפירוש לסכך, המחבר מתיר אפילו יש שפה.**
+- **EN** — **The practice of most people locally establishes whether a mat is made for bedding or sechach. In the absence of a known custom, the maker’s intent governs, with size and rim determining the default. The author permits a mat expressly made for sechach even if it has a rim.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחצלות העשויות לכריכת סחורה פסולות ככלי קיבול אף ששטוחות, וגם כשנקרעו כבלאי כלים. במקום שקובעים מחצלות בגגות אין מסככים בהן אף בגדולות, משום גזירת תקרה. כן בעצים דקים וקני גג במקום שהדרך לקרות בהם.**
+- **EN** — **Mats made to wrap merchandise are invalid as receptacles even when flat, and remain invalid when torn as utensil remnants. Where mats are installed as roofing, even large ones are invalid under the ceiling decree. The same applies to narrow boards and battens where used as roofing.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במקום שאין חומר אחר רשאי לסכך בנסרים דקים כדי שלא יבטל המצוה.
+- **EN** — Where no other material is available, narrow boards may be used to avoid losing the mitzvah.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנים ארוגים שנעשו לסיכוך כשרים. אלה שנלקחו מדופני עגלות או תחתיתן פסולים מן התורה, שעשויים לישיבה ומקבלים מדרס. גם העשויים במפורש או בסתם לעגלות אין מסככים בהם.**
+- **EN** — **Woven reeds made for sechach are valid. Those taken from wagon walls or floors are Torah-invalid because they serve for sitting and contract tread impurity. Do not use reeds made expressly or ordinarily for wagons either.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תרומת הדשן מתיר לסכך אף כל הסוכה בסולמות בלא בית קיבול. סולם וקולב אינם מקבלים מדרס, כי העלייה והירידה בהם אינן להנאת דריכה.**
+- **EN** — **Terumas Hadeshen allows roofing even the whole sukkah with ladders lacking receptacles. Ladders and hangers do not contract tread impurity because using them to climb is not for the benefit of treading.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרשב״א סולם מיטלטל ששקעיו מקבלים את השליבות מקבל טומאה, שבית קיבול העשוי למלאות נחשב קיבול. רמב״ם ורש״י חולקים, ותוספות כרשב״א. אם השליבות על דפנותיו או נקביהן עוברים מצד לצד, המחבר מכשיר לכל הדעות.**
+- **EN** — **Rashba treats a portable ladder whose blind sockets receive rungs as susceptible to impurity, because a receptacle meant to remain filled still counts. Rambam and Rashi disagree, and Tosafos agrees with Rashba. With surface-mounted rungs or holes through the uprights, the author validates according to all views.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מסופק בסולם ומחמיר שלא לסכך עליו ולא להניחו על הסכך לחיזוק, וכן בכלי המקבל טומאה. המחבר תמה ביחס לסולם שאין לו בית קיבול, ודוחה גזירה מסולם אחד לאחר.**
+- **EN** — **Shulchan Aruch is doubtful about a ladder and directs avoiding supporting or securing the sechach with one, as with other susceptible utensils. The author questions this concerning a ladder without a receptacle and rejects a decree treating one kind like another.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המחבר מפרש ספק השולחן ערוך בסולם המקבל טומאה המשמש כתמיכה לכל אורך הסכך, שנראה כחלק מן הסכך, ולא כמעמיד מן הצד. סולם שנקביו מפולשים כשר לסיכוך, וכל שכן להניחו מעל הסכך או תחתיו.**
+- **EN** — **The author reads Shulchan Aruch’s doubt as concerning an impurity-susceptible ladder supporting the sechach along its length, where it looks like part of the roofing rather than a side support. A ladder with holes bored through is valid as sechach and all the more so above or below it as support.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שליבות אבוס של בהמות נחשבות כלי קיבול ומקבלות טומאה ופסולות.
+- **EN** — A livestock feeding rack is a receptacle susceptible to impurity and invalid as sechach.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך ורוב הפוסקים מותר להעמיד בסיוע דבר המקבל טומאה, כגון מסמרי ברזל או קשירת כלונסאות בבגדים בלויים. לר״ן אסור מגזירה שמא יסכך בו, והמחבר פוסק שאין להחמיר.**
+- **EN** — **Shulchan Aruch and most authorities allow supporting the sechach with impurity-susceptible articles, such as iron nails or worn fabric tying the poles. Ran forbids it lest one use the material as sechach. The author rules against imposing that stringency.**
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מאכל אדם פסול מן התורה אף טרם הוכשר במים, שכבר ראוי לקבל טומאה אחר הכשר. מאכל בהמה כשר כגון תבן וקש, שאין עליו טומאת אוכלין.**
+- **EN** — **Human food is Torah-invalid even before wetting makes it susceptible to impurity, because it can contract impurity after wetting. Animal feed such as straw and stalks is valid because it does not contract food impurity.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ענפי תאנה עם תאנים וזמורות עם ענבים כשרים כשפסולת מרובה מן האוכל. כשהאוכל שווה או מרובה פסולים.**
+- **EN** — **Fig branches with figs and vine shoots with grapes qualify when non-food material predominates. They are invalid when food equals or exceeds the non-food material.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם לרמב״ם הפוסל עירוב מאוחר של כשר ופסול, כאן היו מחוברים מתחילתם והאוכל בטל ברוב.
+- **EN** — Even Rambam, who disqualifies a later mixture of valid and invalid material, can allow this because food and branch were together from the outset.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הקוצר לאוכל, ידות שהאוכל צריך להן מקבלות טומאה כאוכל, וצריך רוב פסולת כנגד אוכל וידותיו. בנקצרים יד עד שלושה טפחים, בתמרים ארבעה, ובאשכול ענבים אין שיעור.**
+- **EN** — **When harvested for food, handles needed to hold the food contract impurity with it. The non-food material must outnumber both food and handles. The handle is up to three tefachim for harvested crops, four for dates, and has no fixed limit for a cluster of grapes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש גוזרים מין אחד משום אחר, והמחבר דוחה.
+- **EN** — Some apply one plant’s restriction to another by decree. The author rejects this.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קצר לסכך, אין ידות מצטרפות לאוכל אלא לסכך הכשר כנגדו. קצר לאוכל ונמלך לסכך, מחשבה אינה מוציאה מטומאה, וצריך מעשה ניכר כגון דישה המבטלת צורך ביד.**
+- **EN** — **When cut for sechach, the stems count as valid material against the food, rather than as its handles. If cut for food and later designated for sechach, intent alone does not remove susceptibility. A recognizable act such as threshing removes the need for the handle.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מסככים במאכל בהמה אף כשבני אדם משתמשים בו לרפואה בלבד, שאינו מאכל אדם.
+- **EN** — Animal feed remains valid when human consumption is solely medicinal, since that does not classify it as human food.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ירקות פסולים שדרכם להתייבש וליפול בתוך שבעת ימי החג נחשבים מיד כאוויר, ופוסלים בשלושה טפחים באמצע ומן הצד. אם מתקיימים כל החג, דינם כסכך פסול בארבעה.**
+- **EN** — **Invalid vegetables that normally dry and fall off during the seven days immediately count as open space and disqualify at three tefachim, centrally or at the side. If they last all festival, they count as invalid sechach at four.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — גם חומר כשר שאינו מתקיים כל שבעה פסול.
+- **EN** — Even valid material is disqualified if it will not last seven days.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מחובר לארץ פסול, מ״באספך מגרנך ומיקבך״. תלוש שחיברו אחר כך כשר מבחינת חיבור, שהולכים בו כדין תלוש לענין סכך.**
+- **EN** — **Growth attached to the ground is invalid under “when you gather from your threshing floor and winepress.” Material detached and later fixed in place is treated as detached for sechach.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חומר שריחו רע או שעליו נושרים תדיר מעצמם אין מסככים בו לכתחילה, שמא ייצא מן הסוכה, אף כשעדיין צילה מרובה. בדיעבד כשר. נושרים רק כשהרוח נושבת מותר.**
+- **EN** — **Do not choose material that smells offensive or continuously sheds leaves on its own, even if ample shade remains, lest discomfort drive one out. It is valid after the fact. Material that sheds only when the wind blows is permitted.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנים כשרים, אבל חבילה קשורה של עשרים וחמישה אסורה מדרבנן, שמא יניח לייבש או לסחורה ואחר כך ישב תחתיה. סכך שהונח שלא לשם צל פסול מן התורה עד מעשה חדש, אף שאין צריך לשם מצוה בפירוש.**
+- **EN** — **Reeds qualify, but a tied bundle of twenty-five is rabbinically invalid lest it have been placed to dry or for sale and later used. Sechach placed for a purpose other than shade is Torah-invalid until a fresh act, although explicit intent for the mitzvah is unnecessary.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פחות מכ״ה מותר. בכ״ה ויותר חבילה כשקשורה בשני ראשים או באמצע, ולא בראש אחד שאינה נוחה לטלטול. קנים מגזע אחד הקשורים בקצותיהם אינם חבילה, אבל אם אגד עמם קנה נוסף נעשו חבילה. קשירה קצרה למכירה במניין אינה חבילה.**
+- **EN** — **Fewer than twenty-five qualify. At twenty-five or more, a bundle is tied at both ends or in the middle. One end alone does not make it readily portable. Reeds growing from one trunk and tied at their tips are not a bundle unless one additional reed was tied together with them. A brief sales tie used for counting does not make a bundle.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חבילה שהעלה לייבוש צריך להתיר ולנענע כל קנה לשם צל משום תעשה ולא מן העשוי. העלה לשם סכך, די בפתיחת הקשר, שפסולה רק מגזירת רבנן.**
+- **EN** — **A bundle placed to dry must be untied and each reed repositioned for shade to correct the original invalid act. If placed as sechach, untying suffices because only the rabbinic decree applied.**
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נסר ברוחב ארבעה טפחים פסול מגזירת תקרה אף על צדו הצר. פחות מארבעה כשר מעיקר הדין אפילו משויף ודומה לכלי.**
+- **EN** — **A board four tefachim wide is invalid under the ceiling decree even on its narrow side. A narrower board is basically valid even if planed and resembling a utensil.**
+
+### טעם הדין / Rationale
+
+- **HE** — גזירת תקרה שלא ידמה לסוכת החג תקרת בית כל השנה, שתקרות רגילות עשויות נסרים רחבים.
+- **EN** — The decree prevents treating the ordinary house roof, typically made of broad boards, as a sukkah.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נסרים צרים אינם מקבלים טומאה בשימוש קל בסתם. ייחדם לישיבה פסולים מן התורה משום מדרס, ולתשמיש פסולים מדרבנן. המחבר סובר שמחשבה עשויה להספיק לייחוד לישיבה, והט״ז מצריך מעשה.**
+- **EN** — **Narrow boards remain insusceptible to impurity when only casually usable. Designating them as seats makes them Torah-invalid due to tread impurity, while designating them for utensil use makes them rabbinically invalid. The author considers intent possibly sufficient for seating designation, while Taz requires an act.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו שלא לסכך אף בנסרים צרים, קני גג ורעפים מעץ משום גזירת תקרה במקום שעושים גגות מהם. כשאין סכך אחר ישתמש בנסרים פחות מארבעה בלי לקבעם במסמרים, שאם קבעם נעשה בית ופסול מן התורה.**
+- **EN** — **The custom is to avoid even narrow boards, battens and wooden shingles where used for roofs, under the ceiling decree. If there is no other sechach, use boards under four tefachim without nailing them down, since fixing them makes a roof like a house, Torah-invalid.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י ורמב״ם סדין מעל הסכך מפני החמה או מתחתיו מפני נשירת העלים פוסל, ולנוי כשר. לתוספות ורא״ש הגנה על היושב משמש או מעלים אינה פוסלת כשיש די צל בלעדיו. פוסל כשהוא מונע התייבשות או נשירה שבלעדיו יאבד שיעור הסכך.**
+- **EN** — **For Rashi and Rambam, a sheet above the sechach against sun or below it against falling leaves invalidates, while decoration is valid. Tosafos and Rosh permit protecting the occupant from sun or leaves if sufficient shade remains independently. It is invalid when it prevents drying or shedding that would otherwise leave insufficient sechach.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **היתר נוי או הגנה לדעת הרא״ש הוא בתוך ארבעה מן הסכך, אף אם הסדין קדם. לרש״י ורמב״ם רק נוי סמוך בטל. לגאונים סכך כשר שקדם מכשיר אף כשהסדין רחוק ארבעה.**
+- **EN** — **Rosh’s allowance for decoration or protection requires placement within four tefachim of the sechach, even if the sheet was put first. For Rashi and Rambam only nearby decoration is subordinate. The Geonim allow a sheet even four tefachim away when valid sechach was laid first.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך מביא שתי דעות. לכתחילה לא יפרוס אלא כשניכר שמגן על היושב, כגון שחמה הגיעה למקומו, או שרטוב וניכר שמייבשו. בשעת אכילה אף בהיכר אינו נכון כשיכול לסבול.**
+- **EN** — **Shulchan Aruch cites both views. Preferably spread a sheet only when evidently protecting the occupant, such as when sunlight reaches the seat, or when visibly wet and laid out to dry. During a meal it is improper even with a clear indication if the discomfort can be borne.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם הגשם נוטף ואי אפשר לאכול בסוכה, מוטב לפרוס סדין ולאכול שם מלצאת. אינו מברך לישב בסוכה, שהגשם פוטרו, ולרש״י ורמב״ם הסדין מפסיק.
+- **EN** — If dripping rain makes eating in the sukkah impossible, it is preferable to hang a sheet and eat there than to leave. Omit Leshev BaSukkah because rain exempts the occupant and, for Rashi and Rambam, the sheet intervenes.
