@@ -73839,3 +73839,26 @@
 
 - **HE** — אין זה כעצים שנשרו שמרבה עליהם מוכנים ונהנה רק לאחר ביעורם, שכאן נהנה בשעת ההדלקה.
 - **EN** — This differs from fallen wood mixed with prepared fuel, where one benefits only after combustion. Here the benefit occurs during burning.
+
+# Orach Chaim — סימן 678
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נר שבת קודם לנר חנוכה ולקידוש כשאין ידו משגת**, אף אם אין פת לקידוש, מפני שלום הבית והחשש שייכשל בחושך. קונה נר אחד לשבת ובשאר נר חנוכה.**
+- **EN** — ****When he cannot afford both, a Shabbat lamp takes priority over Chanukah lights or Kiddush**, even without bread for Kiddush, because light maintains domestic peace and prevents stumbling. Buy one Shabbat lamp and use the balance for Chanukah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אם יש נר שבת, נר חנוכה קודם ליין קידוש ולהבדלה משום פרסום הנס**. אבל פת קודמת לנר חנוכה לדעת המחבר, משום לחם משנה ושלום בית, והב״ח חולק. לאחר נר חנוכה אחד קונה יין לקידוש ולהבדלה לפני נרות הידור.**
+- **EN** — ****Once there is a Shabbat lamp, one Chanukah lamp takes priority over wine for Kiddush or Havdalah**, to publicize the miracle. The author gives bread priority over Chanukah lights for lechem mishneh and domestic peace, while Bach disagrees. After one Chanukah lamp, buy wine for Kiddush and Havdalah before enhanced lights.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשעת הדחק אפשר לסמוך על מגן אברהם להדליק נר חנוכה בפנים ולהשתמש באורו לסעודת שבת** כשאין דרך אחרת, שהסעודה מצוה ויש מתירים תשמיש מצוה. אליה רבה חולק.**
+- **EN** — ****In pressing circumstances one may rely on Magen Avraham to light a Chanukah lamp indoors and use its light for the Shabbat meal** when there is no alternative. The meal is a mitzvah and some permit mitzvah use. Eliyah Rabbah disagrees.**
