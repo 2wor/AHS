@@ -22,3 +22,9 @@
 - Keep the start of validity, ideal time, final deadline and deadline for associated blessings distinct. At 58:11–21, fixed proportional times and local clock illustrations serve different purposes.
 - Name each kind of intention where a single word could cover more than one. At 60:6–7 and 61:6, distinguish intending to fulfill the mitzvah from attending to the words and their meaning.
 - When the source resolves an apparent disagreement by distinguishing circumstances, keep the condition alongside the practical statement. Compare the two openings in 59:8–9 and the two situations involving Baruch Shem in 61:6.
+
+## Calibration around 250 checked se’ifim
+
+- Carry the legal basis with the ruling when it changes which people, times or situations are covered. Distinguish a communal requirement from an individual’s obligation, as in 69:14.
+- Spell out both endpoints in disputed or unusual age conventions. A child in the twelfth year has yet to turn twelve (73:5).
+- For apparent contradictions, identify a practical rule, a theory that explains it and any genuine uncertainty about the theory. Keep the original dispute visible even when the Aruch HaShulchan has a preferred reading (67:1–4 and 74:8–11).

@@ -175,3 +175,13 @@ Read the procession and condolence rules with the previous chapter’s rules for
 5 reviewed. 5 revised. Hebrew 226 → 266 words against 691 source words. English 333 → 381.
 
 Reconciled bodily contact, turning, and the two different types of divider. Checked that after-the-fact validity does not license the initial conduct. Verified the age thresholds and kept the law of recitation distinct from the separate law on bodily contact.
+
+## Siman 74
+
+16 reviewed. 13 revised. Hebrew 582 → 671 words against 1868 source words. English 921 → 1034.
+
+Reconciled Torah-level exposure with the separate rabbinic heart rule, and oral recitation with Torah thought. Checked the author’s interpretation of Tur and Rema with the discussion in 73 and the dispute to follow in 75. Compared house, bed enclosure, garments and water, including the ten-tefach boundary and why the heart rule still matters.
+
+### Cross-type review at 74:16
+
+Compared the unfamiliar institutions in 69:1–9, the short timing rule in 67:6, the extended textual dispute in 74:11, the changing historical practice in 70:5 and 72:2, the competing explanations in 68:2 and 69:14, and the unchanged practical paragraph at 74:7. Checked the technical ages and conditions in 73:5 and 74:11–12 in both languages. Statements about a particular community, a legal deadline, and a tentative derivation remain identifiable in short summaries.
