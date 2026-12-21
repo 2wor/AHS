@@ -94,3 +94,9 @@ Compared condensed legal reasoning in 58:16–17 with the expanded argument at 5
 8 reviewed. 7 revised. Hebrew 335 → 405 words against 1088 source words. English 497 → 590.
 
 Reconciled preferred pronunciation with after-the-fact validity and the author’s language ruling with the earlier theoretical permission. In 62:5–8, compared audible speech, inaudible articulation, thought in an unavoidable condition, and listening to someone else. Confirmed the cantor’s limited role in Shema itself and its distinction from the earlier rule for the blessings.
+
+## Siman 63
+
+9 reviewed. 6 revised. Hebrew 342 → 407 words against 1225 source words. English 513 → 594.
+
+Compared the posture rules with the separate need to stop for concentration. Confirmed which statements apply during the first verse, Baruch Shem, the whole first passage and later passages. Checked cases of drowsiness and working against Siman 60’s distinction between kinds of intent and Siman 61’s rule on repeating the first verse.
