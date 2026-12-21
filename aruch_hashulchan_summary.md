@@ -66398,3 +66398,76 @@
 
 - **HE** — אומרים עלינו ו״מלוך על כל העולם״, ושליח הציבור מוסיף אוחילה ופיוטים לפי המנהג.
 - **EN** — Say Aleinu and “Meloch Al Kol Ha’olam.” The leader adds Ochilah and locally customary piyyutim.
+
+# Orach Chaim — סימן 592
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוקעים בציבור בחזרת מוסף על סדר הברכות. יחיד תוקע הכל לפני מוסף.**
+- **EN** — **In public the shofar is sounded with the blessings of the Musaf repetition. An individual hears all blasts before Musaf.**
+
+### טעם הדין / Rationale
+
+- **HE** — חכמים צירפו לברכות את התקיעות, שהראשונה רומזת לקבלת מלכות, השנייה לזכרון והשלישית לשופר של מתן תורה ולעתיד. הסדר נתקן לציבור.
+- **EN** — The Sages joined the blasts to the blessings: the first set evokes acceptance of kingship, the second remembrance, and the third the shofar at Sinai and in the future. This arrangement was instituted for the congregation.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ורמב״ם ומנהג הקדמונים תשר״ת למלכיות, תש״ת לזכרונות ותר״ת לשופרות.**
+- **EN** — **For Rif, Rambam and the early custom, blow Tashrat for Malchuyos, Tashat for Zichronos and Tarat for Shofaros.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרי״ף מן הדין היה לתקוע כמו בתקיעות מיושב, אלא שכבר יצאו ואין מטריחים עוד את הציבור.
+- **EN** — Rif says the Musaf sets would normally follow the preliminary blasts, but the congregation has already fulfilled its obligation and need not bear the additional burden.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רבינו תם והרמ״א קבעו תשר״ת בכל ברכה. מנהג רוב המקומות ועיקר להלכה תשר״ת תש״ת תר״ת בכל אחת. נוסח הדפוס בשולחן ערוך המשתמע שלוש מכל סוג בברכה אחרת נראה למחבר טעות.**
+- **EN** — **Rabbeinu Tam and Rema prescribe Tashrat at each blessing. Most communities and the author’s practical ruling use Tashrat, Tashat and Tarat at each. The author suspects a printing error in Shulchan Aruch’s wording that appears to assign three repetitions of a different type to each blessing.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מבאר את מנהג הקדמונים כרב האי גאון שכל צורות התרועה כשרות מן התורה. חלוקתן בין הברכות מלמדת הלכה זו, נוסף על מניעת טירחת ציבור.
+- **EN** — The author explains the early custom through Rav Hai Gaon’s view that every teruah form is valid by Torah law. Assigning one to each blessing teaches this ruling in addition to sparing the congregation a burden.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יחיד אינו שומע תקיעה בתוך הברכות אף כשאחר יכול לתקוע לו. תוקע או שומע קודם מוסף, ופעם אחת מספיקה. אחר תקיעות כל ברכה אומרים היום הרת עולם וארשת שפתינו. בשבת אומרים היום הרת עולם בלבד, שאין ״קול תקיעתנו״.**
+- **EN** — **An individual does not hear the blasts within the blessings even if someone else could blow. Blow or hear them once before Musaf. After the blasts at each blessing say Hayom Haras Olam and Areshes Sefaseinu. On Shabbos say only Hayom Haras Olam, since there are no blasts to mention.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — ״היום הרת עולם״ רומז לאדם שנברא בראש השנה, ביום השישי מתחילת הבריאה בכ״ה באלול, וחטא ונידון אז ויצא בדימוס. במדרש זה סימן לבניו הנידונים ביום זה. ״אם כבנים אם כעבדים״ מבקש רחמים בכל מעמד, שבנים נקראים בעשיית רצון אביהם שבשמים.
+- **EN** — “Hayom Haras Olam” recalls Adam’s creation on Rosh Hashanah, the sixth day from 25 Elul, and his sin, judgment and reprieve on that day. The Midrash sees this as a sign for his descendants, who are judged then. “Whether as children or as servants” asks for mercy in either standing, since we are called children when we do our Father’s will.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ראוי שהמתחיל בתקיעות מיושב יגמור במוסף, והרשות לחלק מראש בין תוקעים, ואף בין מלכיות, זכרונות ושופרות. אין להחליף באמצע משום פגם הראשון. בתקיעות הראשונות תוקע אחד אלא אם קשה עליו לגמור.**
+- **EN** — **Preferably the person who began with the preliminary blasts continues at Musaf. One may arrange separate blowers in advance, even for Malchuyos, Zichronos and Shofaros. Do not replace a person midway, as it disparages him. One blower should perform all preliminary blasts unless unable to finish comfortably.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התוקע והשומעים לא ידברו שלא מענין תפילה או תקיעות בין מיושב למעומד, ואם שחו אין חוזרים לברך. בין הברכה לתקיעה דיבור זר, אף מענין תפילה, מחייב ברכה חדשה. גם לצורך התקיעה אין להפסיק לכתחילה אלא כשנצרך, כגון להביא שופר.**
+- **EN** — **The blower and listeners should avoid talk unrelated to prayer or shofar between the preliminary and Musaf blasts. If they spoke, they do not repeat the blessing. Between the blessing and the first blast, unrelated speech, including about prayer, requires a new blessing. Even speech about blowing should be avoided unless necessary, such as asking for the shofar.**
+
+### טעם הדין / Rationale
+
+- **HE** — שהייה בדיבור בין התקיעות הראשונות עצמן תלויה בטעמים: מצוה אחת היא, אבל עדיין לא יצא ידי תקיעות תורה.
+- **EN** — Whether speech amid the preliminary blasts themselves requires blessing again depends on the reason: they are one mitzvah, but the original Torah obligation may not yet have been fulfilled.
