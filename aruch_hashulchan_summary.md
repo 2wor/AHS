@@ -66885,3 +66885,41 @@
 
 - **HE** — יש דוחים קידוש לבנה לאחר יום הכיפורים, ומנהגנו קודם כדי להוסיף מצוה. אין בית דין מקללים או משביעים עד אחר יום הכיפורים.
 - **EN** — Some postpone Kiddush Levanah until after Yom Kippur. Our custom is to gain the additional mitzvah beforehand. Courts refrain from curses and administering oaths until after Yom Kippur.
+
+# Orach Chaim — סימן 603
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף מי שאינו נזהר כל השנה מפת נכרי, נכון שייזהר בעשרת ימי תשובה.**
+- **EN** — **Even someone who does not avoid gentile-baked bread all year should take care to avoid it in the Ten Days of Repentance.**
+
+### טעם הדין / Rationale
+
+- **HE** — הראבי״ה פירש ששבעת ימי אכילה בטהרה בירושלמי הם הימים שבין ראש השנה ליום הכיפורים. בראש השנה ממילא נוהגים בטהרה כדין הרגל.
+- **EN** — Raavyah identifies the Yerushalmi’s seven days of eating in purity as the days between Rosh Hashanah and Yom Kippur. Rosh Hashanah already calls for festival purity.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר חומרת הימים בדבר שעיקרו הידור, אבל אין להחמיר זמנית בדבר שנוהגים להתיר כדעת מקצת פוסקים ואחרים אוסרים מעיקר הדין, כגון חדש בחוץ לארץ או בשר בסירכה. החמרה שם נראית כקבלת האיסור, ואיך יחזור להיתר.**
+- **EN** — **The author limits temporary stringency to matters of enhanced observance. Where some authorities forbid something outright and the practice follows those who permit it, such as chadash outside Eretz Yisrael or meat affected by a pulmonary adhesion, adopting the stricter rule even temporarily appears to accept the prohibition and puts returning to the leniency in question.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בפת נכרי ישתתף לכל הפחות בהשלכת קיסם, ולא יפריש חלה מעיסת נכרי. הובאה קבלת תשובה באסון לילד או לשליח שנשלח, והמחבר מפקפק בחיוב מעיקר הדין.
+- **EN** — For gentile-baked bread participate at least by adding a stick to the oven. Do not take challah from a non-Jew’s dough. The author cites penitential practice after the death of a child found beside a woman or of a messenger one sent, while questioning whether it is strictly required.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יפשפש במעשיו וישוב בעשרת ימי תשובה. על ספק עבירה צריך התאמצות יתרה, שקשה להתחרט כשאינו בטוח, והיצר מפתה לומר שלא חטא.**
+- **EN** — **During the Ten Days of Repentance, examine one’s conduct and repent. A doubtful offense needs extra effort because uncertainty makes regret harder and one is tempted to assume nothing wrong occurred.**
+
+### טעם הדין / Rationale
+
+- **HE** — אשם תלוי יקר מאשם ודאי, והבא לטהר מסייעין אותו.
+- **EN** — The offering for a doubtful offense costs more than the one for a definite offense. One who comes to purify himself is aided.
