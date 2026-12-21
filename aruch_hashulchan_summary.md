@@ -65737,3 +65737,88 @@
 
 - **HE** — **מותר לצחצח שופר במים, חומץ או יין לשפר תקיעתו, שאין זה תיקון כלי. במי רגלים אסור אף בחול מפני הכבוד. שופר שהובא מחוץ לתחום אין מוציאים בטלטול.**
 - **EN** — **One may clean a shofar with water, vinegar or wine to improve its tone, as this does not constitute vessel repair. Using urine is forbidden even on a weekday out of respect. A shofar brought from outside the techum may not be carried out.**
+
+# Orach Chaim — סימן 587
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **צריך לשמוע קול שופר ברור. השומע הברה בלבד או הברה מעורבת בקול שופר, כגון בתקיעה לתוך בור, דות או חבית, לא יצא.**
+- **EN** — **One must hear the shofar’s clear sound. An echo alone or mixed with the shofar, such as when the horn is blown into a pit, underground chamber or barrel, does not fulfill the mitzvah.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י, רמב״ם ושולחן ערוך, בבור או מערה הנמצאים בפנים יוצאים, והעומדים בחוץ יוצאים רק בקול ברור. בחבית גדולה אף בפנים תלוי בשמיעה ברורה.**
+- **EN** — **For Rashi, Rambam and Shulchan Aruch, those inside a pit or cave fulfill the mitzvah, and those outside do so only if the sound is clear. In a large barrel even those inside need to verify clarity.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — דות הוא בניין מתחת לקרקע. רובו למעלה, דינו כבית.
+- **EN** — A dos is an underground structure. If most of it is above ground, it is treated as a house.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש תמה מה שיעור ההבחנה בין קול להברה. לשיטתו השומעים בתוך הבור יוצאים, והעומדים על שפתו שומעים רק הברה ואינם יוצאים.
+- **EN** — Rosh questions how to distinguish clear sound from an echo. In his view those in the pit fulfill the mitzvah, while those on its edge hear only an echo and do not.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הטור פוסל לשומע מבחוץ אף סמוך לבור או לחבית, והתוקע עצמו יוצא. המחבר בשולחן ערוך פסק כרמב״ם ורש״י, שאפשר להבחין בקול ברור.**
+- **EN** — **Tur disqualifies the sound for a listener outside, even close to the pit or barrel, while the blower himself fulfills the mitzvah. Shulchan Aruch follows Rambam and Rashi that a listener can distinguish a clear sound.**
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר ההבחנה אם שומע תקיעה, שברים ותרועה כל אחד בצורתו, או שפרטיהם נבלעים בקול מעורב.
+- **EN** — The author’s test is whether the listener can make out the distinct forms of tekiah, shevarim and teruah or hears them blurred together.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוקע בחוץ ושומע בבור, לטור אינו יוצא ולרמב״ם תלוי בבהירות. הב״ח ומגן אברהם מכשירים לכל הדעות, שקול היוצא מבחוץ אינו מתבלבל בבור.**
+- **EN** — **If the blower is outside and the listener inside the pit, Tur disqualifies and Rambam depends on clarity. Bach and Magen Avraham validate according to all views because sound produced outside is not blurred for those inside.**
+
+## סעיף 6 / Se’if 6
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם עירוב הקול בבור תלוי בכיסוי, ומסתימת הפוסקים אפשר גם בבור מגולה. השומע ברור מחוץ לבית או לבית הכנסת יוצא. המחבר מסתפק אם סגירת כל הפתחים מבלבלת את הקול, ומסתימת הפוסקים משמע שלא, אלא שהקול נשמע לפחות מרחק.
+- **EN** — The author asks whether blurring in a pit requires a cover. The unqualified rulings suggest it may occur even when open. Anyone hearing clearly outside a house or synagogue fulfills the mitzvah. The author asks whether closing every opening blurs the sound. The authorities’ silence suggests it only limits how far the sound carries.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר העומד בחוץ ותוקע לתוך הבור צריך להבחין בקולו, שהעומק יכול לבלבל אף לתוקע. ואפילו לרא״ש וטור אפשר שהתוקע עצמו ישמע קול ברור, כי השופר בפיו, אף שאין השומע האחר יוצא.**
+- **EN** — **The author requires a person blowing from outside into a pit to distinguish the sound, since depth may blur even what the blower hears. Even for Rosh and Tur the blower may hear clearly, since the horn is at his mouth, though another listener outside does not fulfill the mitzvah.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **התחיל לתקוע בבור ועלה וגמר בחוץ, יצא כשכל הקול ברור. הוציא אוזניו לפני השופר, לטור אינו יוצא ולרמב״ם תלוי בקול, ואפשר שאף לטור יש להבחין בתוקע עצמו. טוב להוציא השופר תחילה.**
+- **EN** — **If the blower begins in a pit and finishes outside, he fulfills the mitzvah when the whole sound was clear. If his ears emerged before the horn, Tur disqualifies and Rambam depends on clarity. The author suggests even Tur may assess the blower separately. Preferably bring the horn out first.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנשארים בבור יוצאים לדעה המכשירה תקיעה מבחוץ, ולדעה הראשונה בסעיף ה צריך שכל התקיעה כשירה, ועיין להלן בשיעור במקצתה.
+- **EN** — Those remaining in the pit fulfill the mitzvah under the view validating sound from outside. Under the first position in se’if 5 the entire blast must be valid, subject to the following dispute about a valid part of sufficient length.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **העיקר שצריך לשמוע כל התקיעה בכשרות. מקצת קודם היום, במתעסק בלי כוונה, או בהברה, פוסל אף אם שארה כשיעור. יש מכשירים כששמע שיעור שלם בחיוב.**
+- **EN** — **The main ruling requires hearing the entire blast validly. A portion before daybreak, blown casually without intent, or heard as an echo invalidates it even if the rest reaches the minimum. Some validate a full minimum duration heard under the obligation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשעת התקיעות שותקים ונמנעים מהמולה, כחכוח ושיעול כדי שלא לערבב את הקולות.
+- **EN** — Keep quiet during the blasts and avoid noise, clearing the throat or coughing that might obscure the sounds.
