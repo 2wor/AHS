@@ -72468,3 +72468,24 @@
 
 - **HE** — ****מנהגנו כפסק השולחן ערוך לומר שהחיינו לפני סוכה בליל שני**. מהרש״ל וב״ח ואחרים הקדימו סוכה כבלילה הראשון. אם לא אכל בסוכה בראשון, מברך בשני סוכה ואחר כך שהחיינו.**
 - **EN** — ****Our custom follows Shulchan Aruch and says Shehecheyanu before the sukkah blessing on the second night**. Maharshal, Bach and other authorities put sukkah first, as on the first night. One who did not eat in the sukkah on the first night blesses over the sukkah first on the second night, and then says Shehecheyanu.**
+
+# Orach Chaim — סימן 662
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ביום השני מתפללים כבראשון, ומברכים ״על נטילת לולב״ בכל יום שנוטלים**, גם כשהחיוב מדרבנן. אין חוזרים על שהחיינו ביום השני, שהברכה מאתמול מועילה אפילו אילו היה חול, כשם שמועילה זמן בשעת ההכנה לפני החג. יש חולקים כי אתמול אינו שעת עשייה או נטילה אם היה חול.**
+- **EN** — ****The second day's prayer follows the first day's service, and “al netilat lulav” is said each day it is taken**, even when the duty is rabbinic. Do not repeat Shehecheyanu on day two, since yesterday's blessing counts even had it been an ordinary day, as the blessing at preparation before the festival would. Some disagree because if yesterday were ordinary, it would be neither the time of preparation nor of taking.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **חל יום ראשון בשבת, מברך שהחיינו בשני**, שזו נטילתו הראשונה, כבשופר.
+- **EN** — **If day one fell on Shabbat, say Shehecheyanu on day two**, the first taking, as with shofar.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מוציאים שני ספרים; חמישה ב״שור או כשב״ ומפטיר במוספי פינחס**, כמו בראשון. ההפטרה ״ויקהלו״ במלכים א ח, ב–כא, שבה שבעת ימי החג. מוסף וברכת כהנים כבראשון.**
+- **EN** — ****Take out two scrolls, with five readers for “Shor o kesev” and maftir for the additional offerings in Pinchas**, as on the first day. The haftarah is “Vayikahalu,” I Kings 8:2–21, which mentions the seven days of the festival. Musaf and the priestly blessing are as on day one.**
