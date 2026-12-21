@@ -65391,3 +65391,349 @@
 
 - **HE** — שכר תקיעה, תפילה או תרגום בשבת ויום טוב במקום שנוהגים אינו אסור, אך אין בו סימן ברכה. עיקר הכוונה לתוקע ולשומעים לצאת במצות ה׳, וסתמן כלשמן. אין להפוך השופר ולומר ״ויהי נועם״ בין הברכה לתקיעות הראשונות משום הפסק.
 - **EN** — Payment for blowing, leading prayers or translating the Torah on Shabbos or Yom Tov where customary is permitted but brings no sign of blessing. The essential intent of the blower and listeners is to fulfill Hashem’s mitzvah, and ordinary intent is presumed. Do not turn the shofar and say “Vihi No’am” between the blessing and first blasts, as it interrupts.
+
+# Orach Chaim — סימן 586
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם בראש השנה וביובל כשר רק שופר כפוף של איל. רבי יהודה מצריך זכרים כפופים, וכן פסק רבי לוי, ולא כתנא המכשיר שופרות אחרים או המעדיף יעל פשוט.**
+- **EN** — **For Rambam only a curved ram’s horn is valid on Rosh Hashanah and in the Jubilee. Rabbi Yehudah requires curved horns of rams, as Rabbi Levi rules, in contrast to the views validating other horns or preferring a straight ibex horn.**
+
+### טעם הדין / Rationale
+
+- **HE** — שופר איל מזכיר עקידת יצחק. קרן האיל דרכה בכפיפה, ולדברי המחבר לכן נאמר במשנה ״זכרים״ בלי לפרש ״כפופים״.
+- **EN** — A ram’s horn recalls the binding of Yitzchak. It is characteristically curved, which the author says explains why the Mishnah refers to rams without specifying curvature.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — רבי לוי שאמר ״כפופין״ מתפרש באיל כדעת רבי יהודה. לרש״י הכפיפה הולמת הכנעת המתפלל, והאיל מזכיר את העקידה. המחבר רואה בלשונות השונות סיוע לרמב״ם.
+- **EN** — The author understands Rabbi Levi’s “curved horns” as referring to rams in line with Rabbi Yehudah. For Rashi, the curve is fitting when the worshipper bows in submission, and the ram recalls the binding of Yitzchak. The author finds support for Rambam in the different formulations.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר יש לחוש לדעה שרק איל כפוף כשר, בפרט במצות תורה, וכן המנהג. הוא מונה עם הרמב״ם את רש״י, תוספות, סמ״ג, הגהות מיימוניות ויראים, אף שבשולחן ערוך לא הביאו דעה זו.**
+- **EN** — **The author takes seriously the view that only a curved ram’s horn is valid, especially for a Torah commandment, and reports this as the custom. He reads Rashi, Tosafos, Semag, Hagahos Maimoniyos and Yere’im as agreeing with Rambam, though Shulchan Aruch did not cite the view.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ן, ראב״ד, רא״ש, ר״ן וטור, בדיעבד כשרים גם שאר שופרות, פשוטים או כפופים, חוץ משל פרה שהוא קרן. לכתחילה בכפוף, ומן המובחר באיל זכר לעקידה.**
+- **EN** — **Ramban, Raavad, Rosh, Ran and Tur validate other shofaros after the fact, straight or curved, except a cow’s horn, which is a keren. Prefer a curved horn, ideally from a ram to remember the binding of Yitzchak.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לשולחן ערוך המובחר איל כפוף, ובדיעבד גם שאר שופרות פשוטים וכפופים. פרה פסולה, וכן קרן שהיא עצם אחד בלי זכרות בפנים. איל שנטרף או נתנבל כשר, שמינו טהור.**
+- **EN** — **Shulchan Aruch prefers a curved ram’s horn and accepts other straight or curved shofaros after the fact. A cow’s horn and any horn formed of solid bone without an internal core are invalid. A ram’s horn remains valid if the ram was a tereifah or died without valid slaughter because the species is kosher.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מציע שתי דרכים להבין אם עדיפות כפוף גדולה משל איל או להיפך, ומזכיר את החולקים הפוסלים בלא איל כפוף אף בדיעבד.
+- **EN** — The author offers two readings of whether curvature or ram’s horn takes priority, and recalls the authorities who disqualify other horns even after the fact.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א שופר מבהמה טמאה פסול גם לדעה המכשירה שאר מינים.**
+- **EN** — **Rema disqualifies a shofar from a non-kosher animal even under the view allowing other species.**
+
+### טעם הדין / Rationale
+
+- **HE** — כשגוף המצוה טעון דבר מן החי, למלאכת שמים נדרש מין טהור. בדופן סוכה, שאפשר לעשותה גם מעץ ואבן, אפשר להשתמש אף בפיל.
+- **EN** — Where the mitzvah requires an animal product, only a kosher species is fit for sacred use. A sukkah wall may be made from wood or stone and may therefore also be formed by an elephant.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקע בשופר גזול או גנוב יצא אף לפני ייאוש הבעלים, שאין גזל בקול. לכתחילה אסור ולא יברך. מותר ליטול שופר חבירו שלא מדעתו כשאין לו הפסד, שחזקתו נוח לו במצוה.**
+- **EN** — **Blowing a stolen shofar fulfills the mitzvah even before its owner gives up hope of recovering it, since the sound cannot be stolen. Using it is forbidden from the outset, and one may not bless over it. One may borrow another person’s shofar without express permission if it causes no loss, since the owner is presumed to welcome its use for a mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״לכם״ בשופר מוסב על יום התרועה, ובלולב הוא מוסב על הלקיחה ומצריך משלכם בראשון.
+- **EN** — In the shofar verse “for you” describes the day of sounding. For lulav it describes taking and requires ownership on the first day.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תוקעים בשופר של עולה או שלמים לכתחילה. תקע יצא, שמצוות לא ניתנו להנאה.**
+- **EN** — **Do not use a shofar from a burnt offering or peace offering initially. If one did, the mitzvah is fulfilled, because mitzvos were not given for benefit.**
+
+### טעם הדין / Rationale
+
+- **HE** — גם אם קול הקדש אינו בכלל מעילה, נטילת כלי הקדש להשתמש בו שונה, והמחבר מבאר שלקיום המצוה יש שימוש שאדם היה משלם עליו פרוטה.
+- **EN** — Although hearing the sound of consecrated property does not entail misuse, taking consecrated property to use it differs. The author explains that this use can be worth a perutah to someone seeking to fulfill the mitzvah.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין תוקעים בשופר שנעבד או שימש לעבודה זרה, שמאוס לגבוה. בדיעבד בשל נכרי יצא לדעה זו אף קודם ביטול, כי ניתן לביטול ואין קיום מצוה נחשב הנאה. בשל ישראל אינו יוצא, שטעון שריפה ואין לו שיעור.**
+- **EN** — **Do not blow a horn worshipped or used in idolatry, as it is unfit for sacred use. On this view a gentile’s horn suffices after the fact before nullification because nullification is possible and fulfillment of a mitzvah is not benefit. A Jew’s horn does not suffice because it must be burned and is treated as lacking the required size.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המתכוון לזכות בשופר הנכרי נידון כבעליו לענין זה אף שהיה גזל, ולכן פסול. הב״ח מצמצם לשופר הפקר, והמחבר חולק.
+- **EN** — One who intends to acquire the gentile’s horn is treated as its owner for this purpose even if the taking is theft, and the horn is invalid. Bach limits this to ownerless horns, and the author disagrees.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הרמ״א מביא מחמירים כרבינו תם שאין יוצאים אף בשל נכרי אלא אם נתבטל מערב יום טוב.**
+- **EN** — **Rema cites Rabbeinu Tam’s stricter view that even a gentile’s horn does not suffice unless nullified before Yom Tov.**
+
+### טעם הדין / Rationale
+
+- **HE** — קודם ביטול דינו ככתות, ודחייתו בתחילת הזמן אינה מתוקנת בו ביום מספק, מפני שאין הביטול בידו כדוגמת מיעוט ענבי הדס.
+- **EN** — Before nullification it is treated as crushed. There is doubt whether fitness can return once it was rejected at the start of the mitzvah time because the person cannot effect nullification independently, unlike removing excess berries from a myrtle.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שופר של תקרובת עבודה זרה או עיר הנידחת פסול אף בדיעבד. לדעת המחבר השתחווה לאיל חי אינו אוסר את השופר, וכן ביטול בליל יום טוב קודם זמן התקיעות כמערב יום טוב.**
+- **EN** — **A shofar offered to an idol or belonging to a condemned city is invalid even after the fact. In the author’s view, bowing to a live ram does not prohibit its horn. Nullification on Yom Tov night before the time of the blasts counts like nullification beforehand.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המודר מהנאת שופר רשאי לשמוע בו תקיעת מצוה מאחר, וטוב שלא יתקע בעצמו מחמת הנאת התקיעה. באין אחר יתקע. אמר ״קונם שופר זה לתקיעתו עלי״, אסור הן לתקוע הן לשמוע גם לשם מצוה.**
+- **EN** — **One who vowed against benefiting from a shofar may hear the mitzvah blasts from another person. Preferably avoid blowing personally because some enjoy blowing, but do so if nobody else is available. If one said, “This shofar is forbidden to me for its blasts as konam,” both blowing and listening are forbidden even for the mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — נדר על חפץ חל על מצוה, ונדר על התקיעה בלבד אין בו ממש. שבועה שלא לתקוע אינה חלה על מצוה, ולוקה ותוקע.
+- **EN** — A vow on an object applies to a mitzvah. A vow on the sound alone lacks a tangible object. An oath against blowing does not override a mitzvah, and one is liable to lashes and blows.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קול שופר עב, דק או יבש כשר. לדעת המחבר קול לחש אינו כשר אף אם הקרוב שמע, שאין זה קול תרועה.**
+- **EN** — **A shofar tone may be very deep, thin or dry. The author disqualifies a whisper even when someone nearby hears it, as it lacks the sound of a teruah.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור שופר טפח, ארבעה גודלים, כדי שייראה משני צדי יד בינונית, ולא לפי יד התוקע. יש מצריכים טפח שוחק, ולטור ולשולחן ערוך טפח מצומצם מספיק.**
+- **EN** — **The minimum shofar length is a tefach, four thumbbreadths, so it projects beyond an average hand on both sides. It does not vary with the blower’s hand. Some require a generous tefach, while Tur and Shulchan Aruch accept an exact tefach.**
+
+### טעם הדין / Rationale
+
+- **HE** — בארבע אצבעות האוחז פחות מארבעה גודלים, ויראה משהו בשני הצדדים שלא יאמרו שלתוך ידו תוקע.
+- **EN** — The span of four gripping fingers is less than four thumbbreadths. The visible ends prevent people from thinking the blower is sounding into the hand.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש פוסלים סדק לאורך אף שאורכו מועט ואינו מעכב את התקיעה, אם הגיע בכל עובי הדופן לחלל.**
+- **EN** — **Some disqualify a lengthwise crack even if short and not affecting the blast, provided it goes through the full thickness into the cavity.**
+
+### טעם הדין / Rationale
+
+- **HE** — עוצמת התקיעה עלולה להרחיבו עד שייסדק כולו. לדעת המחבר הפסול לשיטה זו מדרבנן, שמא ייסדק בשעת התקיעות ולא ירגיש.
+- **EN** — Blowing may extend the crack through the full length. The author considers this view’s disqualification rabbinic, lest the crack spread during the blasts unnoticed.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור ולרא״ש גם סדק אורך כלשהו פוסל, ואם דבקו במינו כשר. לרא״ש דבק שאינו ניכר מחזירו לכמות שהיה, אבל חומר אחר הניכר פוסל. לרמב״ן אינו במינו אלא אם חימם את השופר וחיבר קצותיו.**
+- **EN** — **For Tur and Rosh, even a short lengthwise crack disqualifies it unless joined with its own material. Rosh treats inconspicuous glue as restoring the original horn, but a visible foreign substance disqualifies it. Ramban requires heating the horn and fusing its edges to qualify as its own material.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מכשירים בהידוק רב בחוט אף שאינו במינו, ולרמ״א אם נשאר שיעור תקיעה מן הקשר לצד פיו. המחבר מיישב שבנשאר שיעור אף הרא״ש מודה, כי ההידוק מונע התבקעות. בלא שיעור צריך חיבור במינו, שאפשר שהפסול מן התורה.**
+- **EN** — **Some validate a horn bound tightly with cord even though the cord is another material. Rema requires the minimum length between the binding and the mouthpiece. The author understands Rosh to agree where that length remains, because the binding prevents splitting. With less than the minimum, joining requires its own material because the disqualification may be by Torah law.**
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם לפי המחבר, וכן לרש״י ותוספות, אין סדק אורך פוסל אלא מראשו ועד סופו. כולו סדוק פסול אף אם דבקו במינו, שנעשה כשני שופרות והתורה הצריכה אחד.**
+- **EN** — **The author reads Rambam, Rashi and Tosafos as disqualifying a lengthwise crack only when it extends from end to end. A fully split horn remains invalid even if fused with its own material, because it is like two shofaros and the Torah requires one.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש פוסלים בנסדק רוב אורכו ומכשירים כשדבקו, ויש מצריכים חיבור בחימום, ולמגיד משנה דיבוק אינו מועיל אף ברובו. כולו סדוק מצד אחד פסול אף בחיבור קצותיו בחימום.**
+- **EN** — **Some disqualify a crack through most of the horn’s length but allow glue. Others require heat fusion, and Maggid Mishneh considers joining ineffective even when only most is cracked. A crack the entire length on one side is invalid even if the edges are fused.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — כל סדק אורך שאינו מגיע עד החלל כשר בלא תיקון, אפילו נמשך לכל אורכו.
+- **EN** — Any lengthwise crack that does not reach the cavity is valid without repair, even along the entire length.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסדק לרוחב ההיקף צריך שיישאר שיעור תקיעה מעבר לסדק כשנסדק כולו לרש״י, או רובו לרא״ש ולטור. לדעת המחבר אף מחצה לחומרא אם מגיע לחלל. סדק במיעוט ההיקף כשר בלא תיקון.**
+- **EN** — **For a circumferential crack, the required blowing length must remain beyond it if the crack covers the whole circumference according to Rashi, or most according to Rosh and Tur. The author is stringent even at half if the crack reaches the cavity. A crack around a minority is valid without repair.**
+
+### טעם הדין / Rationale
+
+- **HE** — סדק רוחב אינו מוסיף להיקרע בכוח התקיעה כסדק אורך.
+- **EN** — A crosswise crack does not spread from blowing as a lengthwise crack can.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נסדק לרוחב ברובו, כשר כשנשארו לצד הפה ארבעה גודלים, אף אם הסדק מעכב התקיעה, וכן עיקר. יש מכשירים כשנשאר השיעור בצד השני, ולדעת המחבר רק כשאינו מעכב. מודדים רוחב אגודל באמצעו.**
+- **EN** — **A crack around most of the circumference is valid if four thumbbreadths remain on the mouthpiece side, even if the crack impairs the blast. This is the primary ruling. Some allow the required length on the other side, provided in the author’s view that the crack does not impair the blast. Measure a thumb at its middle.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם, רי״ף וגאונים, שופר שניקב ונסתם כשר רק במינו, כשנשאר רובו שלם והקול שאחר הסתימה לא נחלש מכפי שהיה קודם הנקב. שינוי הקול לפני הסתימה אינו קובע.**
+- **EN** — **For Rambam, Rif and the Geonim, a plugged hole is valid only when plugged with the horn’s own material, most of the horn remains intact, and the sound after plugging is no weaker than before the hole developed. The sound before plugging is irrelevant.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ורא״ש כשנשאר רוב שלם, במינו כשר אף כשקולו השתנה, ושלא במינו כשר רק אם חזר לקול שלפני הנקב. המחבר מחמיר כרמב״ם ורי״ף, ובאין שופר אחר סומך על המקילים ומברך.**
+- **EN** — **For Tosafos and Rosh, where most remains intact, a repair of the same material is valid even if the tone changes. Another material is acceptable only if the original tone returns. The author follows Rambam and Rif but relies on the lenient authorities with a blessing when no other shofar is available.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נקב פתוח כשר כשאפשר לתקוע, אף אם השתנה קולו ואף כשאין שיעור מעל הנקב. הרמ״א מעדיף אחר כשיש, והמחבר תמה על ההחמרה, בעיקר בנקב קטן.
+- **EN** — An open hole is valid if the horn can be sounded, even with a new tone and without the required length above the hole. Rema prefers another horn when available. The author questions the stringency, especially for a small hole.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שופר העשוי משברים מודבקים פסול, ששופר אחד אמרה תורה ולא שניים ושלושה. מותר לתקוע בשופרות נפרדים בזה אחר זה.**
+- **EN** — **A shofar made of glued fragments is invalid because the Torah calls for a single shofar. One may sound separate shofaros in succession.**
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תוספת כלשהי לאורך פוסלת בין במינו בין שלא במינו, למעלה או למטה, אף כשכבר יש שיעור לצד הפה. סתימת נקב אינה תוספת, שהיא ממלאת את החסר ובטלה לשופר.**
+- **EN** — **Any extension invalidates the horn, of the same or a different material, at either end, even if the mouthpiece side already has the required length. A plug filling a hole is not an extension, since it fills a deficiency and becomes subordinate to the horn.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקע בצד הרחב, או הפך פנים לחוץ, או הרחיב את הצר והצר את הרחב, פסול משום דרך העברתו. קיצר מן הצר או ממקצת הרחב ונשאר שיעור, כשר. לדעת המחבר חתך כל הרחב פסול. גרדו מבפנים או מבחוץ אף עד שנעשה דק כגלד, כשר.**
+- **EN** — **Blowing from the wide end, turning the horn inside out, or widening the narrow end and narrowing the wide one invalidates it because it must be used in its natural orientation. Shortening the narrow end or part of the wide end is valid if enough remains. The author disqualifies removing the entire wide part. Scraping inside or outside is valid even if the horn becomes as thin as a skin.**
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קדח את העצם שבתוך הקרן כשהיא במקומה, כשר אף לכתחילה, שמין במינו אינו חוצץ ודרך ברייתו בכך. מהודר להוציאה וכן המנהג. הוציא את העצם וקדח ותקע בה לבדה, פסול שאינה שופר חלול.**
+- **EN** — **Drilling through the bony core while it is still inside the horn is valid even initially, because it naturally belongs there and does not intervene. Removing it is preferable and customary. Removing the core and drilling and blowing through it alone is invalid because it is not a naturally hollow shofar.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ציפוי זהב במקום הנחת הפה או בתוך השופר פוסל, ומבחוץ פוסל אם השתנה הקול. לר״ן מקום הפה הוא עובי השפה לצד החלל שהזהב חוצץ בו.**
+- **EN** — **Gold coating at the mouthpiece or inside the shofar invalidates it. Outside, it invalidates only if it changes the sound. Ran locates the mouth contact on the inner part of the rim, where the gold intervenes.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרבינו יונה ציפוי במחצית הקרובה לפה עשוי להכשיר אף בשינוי קול מועט, שעיקר התפשטות הקול ברחב. קשה לסמוך על כך.
+- **EN** — Rabbeinu Yonah allows a slight tonal change from coating the half near the mouthpiece because the sound chiefly expands at the wider end. The author finds it difficult to rely on this.
+
+## סעיף 29 / Se’if 29
+
+### טעם הדין / Rationale
+
+- **HE** — הרא״ש מבחין בין ציפוי חיצוני, שאינו שופר בתוך שופר, ובין שינוי קול שפוסל. לרמב״ם וכן בירושלמי, ״שלא במקום הנחת פה״ הוא ציפוי מבחוץ הכשר בלי שינוי קול.
+- **EN** — Rosh distinguishes an external coating, which is not one shofar inside another, from an actual tonal change, which disqualifies. For Rambam and in the Yerushalmi, “away from the mouth contact” is external coating, valid without a change in tone.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר יש לפסול תקיעה כשיש אוויר בין פיו לשופר משום הפסק. לטעם שהקול יוצא מן הזהב אין מזה ראיה. ציפוי אינו תוספת לאורכו, אבל זהב על עובי אחד הקצוות המאריך אותו פוסל, ובקצר גם משום הפסק.**
+- **EN** — **The author disqualifies blowing with an air gap between the mouth and shofar. On the explanation that sound from gold is the problem, the case does not establish that rule. A coating is not a length extension, but gold applied to either rim so as to extend the horn invalidates it. At the narrow end it also intervenes at the mouth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמב״ן מסתייג מציור בצבע, אפילו במקצת השופר, שמא ישתנה הקול. מותר לחקוק לנוי בלי צבע.
+- **EN** — Ramban objects to painted decoration even on part of the horn because it might change the tone. Engraved decoration without paint is permitted.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שופר בתוך שופר כשר כשהפנימי בולט לצד הפה וקולו לבדו נשמע בלי שינוי, אף כשהם שווים בצד הרחב. אם החיצון בולט שם, או הפנימי אינו בולט לצד הפה, פסול מחשש קול שניהם. קול החיצון בלבד או קול פנימי שנשתנה מחמת החיצון פסול.**
+- **EN** — **One shofar inside another is valid when the inner one projects at the mouth and only its unaltered tone is heard, even if the wide ends align. If the outer horn projects at the wide end or the inner one does not project at the mouth, it is invalid because both may be heard. Hearing only the outer horn or hearing the inner tone altered by the outer one is invalid.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מחללים יום טוב לשופר אפילו באיסור מדברי סופרים. מצות שופר אינה דוחה עשה ולא תעשה של יום טוב, ואף במקום שאין עשה העמידו חכמים איסורם בשב ואל תעשה.**
+- **EN** — **Do not violate Yom Tov for the shofar even through a rabbinic prohibition. The shofar mitzvah cannot override both a positive and a negative Yom Tov commandment. Even where the positive command does not apply, the Sages maintained their prohibition through passive omission of the mitzvah.**
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אף כשאין שופר אחר, אין עולים באילן, שטים, מזיזים גל אבנים, יוצאים מהתחום לשמוע או מביאים שופר משם. אין חותכים שופר בכלי כדרכו, שהוא תיקון כלי מן התורה, ואף ביד או במגל כלאחר יד אסור מדרבנן.**
+- **EN** — **Even with no other shofar, do not climb a tree, cross the water by floating, move a pile of stones, go beyond the techum to hear it or bring it from outside. Cutting in the usual manner with a tool is Torah-prohibited vessel repair. Cutting atypically by hand or with a sickle is rabbinically prohibited.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לנכרי מותר לומר לעשות איסור דרבנן להבאת שופר, כגון לעלות באילן או לעבור אלפיים אמה, משום שבות דשבות במקום מצוה. איסור תורה אין מבקשים. מעבר לי״ב מיל אסור לרי״ף ורמב״ם, והמחבר מצדד לסמוך על הרוב שהוא דרבנן.**
+- **EN** — **One may ask a non-Jew to perform a rabbinically prohibited act to obtain a shofar, such as climbing a tree or going beyond two thousand amos. This is a double rabbinic restriction for a mitzvah. One may not request a Torah-prohibited act. Rif and Rambam treat going beyond twelve mil as Torah-prohibited, but the author favors relying on most authorities who treat it as rabbinic.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — היתר שבות דשבות לדעת המחבר גם ביום שני של ראש השנה, שמצוה דרבנן בכלל ההיתר.
+- **EN** — The author extends the double-rabbinic allowance to the second day of Rosh Hashanah because a rabbinic mitzvah also qualifies.
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכרי שעשה מלאכה מעצמו ועשה שופר ביום טוב, מותר לתקוע בו אף שעשאו בשביל ישראל, בכפוף לדיני מוקצה להלן.**
+- **EN** — **If a non-Jew on his own initiative made a shofar on Yom Tov through full-fledged labor, it may be sounded even if made for a Jew, subject to the muktzeh rules below.**
+
+### טעם הדין / Rationale
+
+- **HE** — מצוות לא ניתנו להנאה, ובדבר שאין בו הנאה גשמית לא גזרו שמא יאמר לנכרי לעשות.
+- **EN** — Mitzvos were not given for benefit. Where no physical benefit is involved, the Sages did not impose a restriction lest one ask a non-Jew to do the work.
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשה הנכרי מקרן שלו מותר, שאין מוקצה ברשותו וכאן סומכים על המתירים נולד ביום טוב. עשה מקרן ישראל, לדעת המחבר אסור מפני שהוקצה בבין השמשות ונשאר מוקצה כל היום, וגם משום נולד. יש המקילים בנולד גם בזה, והמחבר מקשה ממוקצה.**
+- **EN** — **If the non-Jew used his own horn, the shofar is permitted. Muktzeh does not attach to his property here, and one relies on those permitting newly made objects on Yom Tov. If the horn belonged to a Jew, the author forbids it because it was muktzeh at twilight and remains so all day, and also because it is nolad. Some are lenient about nolad even here, and the author raises the separate muktzeh concern.**
+
+## סעיף 37 / Se’if 37
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לצחצח שופר במים, חומץ או יין לשפר תקיעתו, שאין זה תיקון כלי. במי רגלים אסור אף בחול מפני הכבוד. שופר שהובא מחוץ לתחום אין מוציאים בטלטול.**
+- **EN** — **One may clean a shofar with water, vinegar or wine to improve its tone, as this does not constitute vessel repair. Using urine is forbidden even on a weekday out of respect. A shofar brought from outside the techum may not be carried out.**
