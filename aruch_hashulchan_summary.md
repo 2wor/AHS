@@ -73862,3 +73862,33 @@
 
 - **HE** — ****בשעת הדחק אפשר לסמוך על מגן אברהם להדליק נר חנוכה בפנים ולהשתמש באורו לסעודת שבת** כשאין דרך אחרת, שהסעודה מצוה ויש מתירים תשמיש מצוה. אליה רבה חולק.**
 - **EN** — ****In pressing circumstances one may rely on Magen Avraham to light a Chanukah lamp indoors and use its light for the Shabbat meal** when there is no alternative. The meal is a mitzvah and some permit mitzvah use. Eliyah Rabbah disagrees.**
+
+# Orach Chaim — סימן 679
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בערב שבת מקדים נר חנוכה לנר שבת**. אם קיבל שבת בהדלקה אינו יכול עוד להדליק. גם לתוספות שמותר מן הדין כשאינו מקבל שבת, ראוי לסיים את המלאכה בנר שבת.**
+- **EN** — ****On Friday light Chanukah lamps before Shabbat lamps**. Accepting Shabbat at the lighting rules out further lighting. Even under Tosafot's view permitting the reverse if Shabbat is not accepted, Shabbat candles should conclude the day's work.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — לרשב״א שבת קודמת משום תדיר. פרסום הנס דוחה תדיר כשאחד יתבטל, ואפשר שאינו דוחה לענין הקדמה, ובעוד היום גדול עדיין אינו ניכר.
+- **EN** — Rashba prioritizes Shabbat because it is more frequent. Publicizing the miracle can override frequency where one mitzvah would be lost, while the order may be different. In broad daylight the publicity is also not yet evident.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג כל ישראל חנוכה תחילה**, אף באיש שאינו מקבל שבת בהדלקה. אם הקדים שבת ולא קיבלה, מדליק חנוכה בברכה. אם קיבל, ובסתם באשה שהדליקה, אחר מדליק והיא שומעת ועונה אמן.**
+- **EN** — ****The general custom is Chanukah first**, even for a man who does not accept Shabbat with lighting. If he lit Shabbat candles first without accepting Shabbat, he then lights Chanukah candles with a blessing. If Shabbat was accepted, as normally occurs when a woman lights, another lights while she listens and answers Amen.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מברך בערב שבת אף כשמדליק מבעוד יום, אך לא קודם פלג המנחה**, ונותן שמן שידלק בלילה חצי שעה. זמן החיוב הוקדם בהכרח, ולפחות דינו כהכנת מצוה שמצינו עליה ברכה בסוכה.**
+- **EN** — ****Bless on Friday even though lighting before night, but do not light before plag haminchah**. Provide oil to burn for half an hour into the night. Necessity advances the obligation, and at minimum it resembles preparing a mitzvah for which a blessing is found in sukkah.**
