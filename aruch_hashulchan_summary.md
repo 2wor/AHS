@@ -66698,3 +66698,17 @@
 
 - **HE** — השולחן ערוך פסק לברך בקידוש אך לא בשופר, אלא כשיום ראשון חל בשבת. המחבר תמה על ההבדל.
 - **EN** — Shulchan Aruch requires Shehecheyanu at Kiddush but omits it at shofar unless the first day fell on Shabbos. The author questions the distinction.
+
+# Orach Chaim — סימן 601
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ביום שני התפילה והתקיעות כראשון. קוראים העקדה עד סוף הפרשה ומפטירים ״מצא חן במדבר״ בירמיה עד ״הבן יקיר לי אפרים״, שבו ״זכור אזכרנו״. בראשון קוראים בפקידת שרה ומפטירים בחנה, שנפקדו בראש השנה.**
+- **EN** — **On the second day the prayers and blasts are as on the first. Read the binding of Yitzchak through the end of the passage. The haftarah is “Matza Chen Bamidbar” in Yirmeyahu through “Haben Yakir Li Ephraim,” which includes “Zachor Ezkerenu.” The first day reads about Sarah and has the haftarah about Channah, both remembered on Rosh Hashanah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חל בחמישי ושישי והשופר הגיע אחר קבלת שבת בעוד יום גדול, לט״ז ואליה רבה תוקעים בלא ברכה.
+- **EN** — If Rosh Hashanah fell on Thursday and Friday and a shofar arrived after accepting Shabbos while ample daylight remained, Taz and Eliyah Rabbah have the shofar sounded without a blessing.
