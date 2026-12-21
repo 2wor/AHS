@@ -65068,3 +65068,158 @@
 
 - **HE** — לענין י״ג מידות ביחיד כתב להתחיל ״אל רחום״ כדעת האריז״ל, והביא אמירת שני השמות בחילוף אתב״ש ״מצפץ מצפץ״.
 - **EN** — For the Thirteen Attributes when alone, he records beginning at “El Rachum” following the Ari, and cites substituting the two names with “Matzpatz Matzpatz” using the Atbash letter exchange.
+
+# Orach Chaim — סימן 582
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערבית קוראים שמע בברכותיה וחותמים ״ופרוס״. יש אומרים ״תקעו בחודש שופר״, ואומרים חצי קדיש בניגון. נהגו להתפלל בקול רם אף שאין דעת חכמים נוחה. חותמים ״המלך הקדוש״ ו״המלך המשפט״. טעה ב״האל הקדוש״ חוזר לראש, וב״המלך המשפט״ דיני החזרה בסימן קיז.**
+- **EN** — **At Maariv recite Shema and its blessings, ending with “Uferos.” Some say “Tik’u Vachodesh Shofar,” and Half Kaddish is chanted. The custom is to pray aloud despite the Sages’ disapproval. Conclude with “Hamelech Hakadosh” and “Hamelech Hamishpat.” Saying “Ha’el Hakadosh” requires starting the Amidah again. For an error in “Hamelech Hamishpat,” see Siman 117.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מוסיפים באבות ״זכרנו לחיים״, בלמ״ד בשווא כדי שלא יישמע ״לא לחיים״. בגבורות ״מי כמוך אב הרחמים״, במודים ״וכתוב לחיים טובים״ ובשים שלום ״בספר חיים ברכה ושלום״. תחילה מבקשים חיים, ואחר כך חיים טובים.
+- **EN** — Add “Zochreinu Lechayim” in Avos, with a sheva under the lamed so it does not sound like “not for life.” Add “Mi Chamocha Av Harachamim” in Gevuros, “Uchesov Lechayim Tovim” in Modim and “Besefer Chayim Berachah Veshalom” in Sim Shalom. First request life, then a good life.
+
+### טעם הדין / Rationale
+
+- **HE** — בזכרנו אחת עשרה תיבות כנגד ״החפץ אחפוץ מות רשע״ וחמישים אותיות כנגד שערי בינה. במי כמוך שמונה תיבות כנגד ״ויזכור כי בשר המה״.
+- **EN** — Zochreinu has eleven words corresponding to the verse “Do I desire the death of a wicked person?” and fifty letters corresponding to the gates of understanding. Mi Chamocha has eight words corresponding to “He remembered that they were flesh.”
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — זכרנו, מי כמוך, וכתוב ובספר מקבלת הגאונים ואינם מוזכרים בגמרא. בשלוש ראשונות ואחרונות האיסור לבקש הוא בצרכי יחיד, ולא בצרכי רבים. במסכת סופרים יש יסוד להזכרת זכרונות, כגון ״זכרנו לחיים״ ו״זוכר יצוריו לחיים ברחמים״, בנוסח המיוחד לראש השנה ויום הכיפורים.
+- **EN** — Zochreinu, Mi Chamocha, Uchesov and Uvesefer come from Geonic tradition and are not mentioned in the Gemara. The restriction on requests in the first and last three blessings concerns individual needs and permits communal needs. Maseches Sofrim provides a basis for remembrance phrases such as “Zochreinu Lechayim” and “Zocher Yetzurav Lechayim Berachamim” in the special text for Rosh Hashanah and Yom Kippur.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לר״י חוזרים על השמטת ארבע ההוספות כמו על המלך הקדוש, ויסודו במסכת סופרים לדעת המחבר. למעשה אין מחזירים על השמטתן, כהרא״ש ורוב הפוסקים וכן משמע מרמב״ם, מפני שלא הוזכרו בגמרא.**
+- **EN** — **Ri requires repeating the prayer when the four additions are omitted, as for Hamelech Hakadosh. The author finds support for Ri in Maseches Sofrim. In practice an omission does not require repetition, following Rosh and most authorities and as implied by Rambam, because the additions are not mentioned in the Gemara.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עיקר חתימת שים שלום ״המברך את עמו ישראל בשלום״ כבשאר השנה, וכן מנהג ספרדים ורבים מן הגדולים. באשכנז נהגו בעשרת ימי תשובה ״עושה השלום״, ואין לגעור בהם.**
+- **EN** — **The usual conclusion of Sim Shalom, “Who blesses His people Israel with peace,” remains the primary text. Sephardim and many leading authorities retain it. Ashkenazim customarily conclude “Oseh Hashalom” in the Ten Days of Repentance, and the author advises against rebuking them.**
+
+### טעם הדין / Rationale
+
+- **HE** — הקדמונים הזכירו ״עושה השלום״ לסוף העמידה והקדיש, אך יש סמך גם לחתימת הברכה ממסכת דרך ארץ, ונוסח ״המברך״ אינו מפורש בש״ס.
+- **EN** — Earlier sources referred to “Oseh Hashalom” at the end of the Amidah and Kaddish. Using it to conclude the blessing also has support in Maseches Derech Eretz, while the Gemara does not explicitly give the wording “Hamevarech.”
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא אמר המלך הקדוש או נסתפק, חוזר לראש, שחזקתו כלשונו הרגיל. אין מועילה חזרה תשעים פעמים מפני שאינו אומר את השם. לא אמר המלך המשפט או נסתפק, חוזר להשיבה קודם עקירת רגליים, ולאחריה לראש.**
+- **EN** — **If one omitted Hamelech Hakadosh or is unsure, restart the Amidah because the usual wording is presumed. Ninety practice repetitions do not establish a new habit here because the divine name is omitted in practice. If Hamelech Hamishpat was omitted or is in doubt, return to Hashivah before stepping back, or restart afterward.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אמר ״מלך אוהב צדקה ומשפט״, יש אומרים שיצא כי הזכיר מלך ויש מחזירים. טוב לחזור בתורת נדבה, כמבואר בסימן קיח.
+- **EN** — If one said “Melech Ohev Tzedakah Umishpat,” some rule that mentioning “King” suffices and others require repetition. Preferably pray again as a voluntary Amidah, as explained in Siman 118.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תיקן להמלך הקדוש או המלך המשפט תוך כדי דיבור יצא, אף אם רק אז נודע לו שהם ימי תשובה. במגן אבות בשבת שבימים אלו אומר המלך הקדוש, ואם אמר האל הקדוש יצא. חותם בשל שבת בלבד.**
+- **EN** — **One who corrects to Hamelech Hakadosh or Hamelech Hamishpat within toch kedei dibbur fulfills the obligation, even if one only then learned it was the Days of Repentance. In Magen Avos on Shabbos during these days, say Hamelech Hakadosh. Ha’el Hakadosh suffices after the fact. Conclude with Shabbos alone.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שכח אחת מארבע ההוספות ונזכר קודם הזכרת ה׳ בחתימה, חוזר להוספה וממשיך כסדר, אף שכבר אמר ״ברוך אתה״. משאמר את השם אסור לחזור. ההקפדה על למ״ד בשווא ב״לחיים״ בראש השנה בלבד.**
+- **EN** — **If one forgot any of the four additions and remembered before saying Hashem’s name in the conclusion, go back to the addition and continue in order, even after saying “Baruch Atah.” Once the name was said, do not go back. The particular care to pronounce the lamed in “lechayim” with a sheva applies on Rosh Hashanah alone.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **המתפלל בכריעה בראש השנה ויום הכיפורים יזקוף לפני ״ברוך״ בסוף כל ברכה, שאין כורעים במקום שלא תיקנו. ספרדים אומרים ״ממעמקים״ בין ישתבח ליוצר בעשרת ימי תשובה ו״לדוד מזמור״ אחר עמידת ערבית בראש השנה ויום הכיפורים. אשכנזים לא נהגו כן.**
+- **EN** — **If praying bowed on Rosh Hashanah or Yom Kippur, straighten before “Baruch” at each blessing’s conclusion, since bowing is restricted to prescribed places. Sephardim say “Mima’amakim” between Yishtabach and Yotzer during the Ten Days of Repentance, and “Ledavid Mizmor” after the evening Amidah on Rosh Hashanah and Yom Kippur. Ashkenazim do not follow these customs.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בקדיש ״לעילא לעילא״ בלי וי״ו, ובסופו ובעקירת רגליים ״עושה השלום״. שי״ן שנייה ב״שהשלטן״ בקמץ. אומרים ״זכרון תרועה מקרא קדש״ בלי ״באהבה״ מחמת הדין, ו״ודברך אמת״ בלי ״מלכנו״.
+- **EN** — In Kaddish say “le’eila le’eila” without a conjunction, and say Oseh Hashalom at its conclusion and when stepping back from the Amidah. The second shin of “shehasholtan” takes a kamatz. Say “zichron teruah mikra kodesh” without “be’ahavah” because these are days of judgment, and “udevarcha emes” without “Malkeinu.”
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש השנה ויום הכיפורים מוסיפים באתה קדוש ״ובכן תן פחדך״, ״ובכן תן כבוד״ ו״ובכן צדיקים״.**
+- **EN** — **On Rosh Hashanah and Yom Kippur add “Uvechein Ten Pachdecha,” “Uvechein Ten Kavod” and “Uvechein Tzaddikim” in Atah Kadosh.**
+
+### טעם הדין / Rationale
+
+- **HE** — העולם נברא בכ״ה באלול והאדם בראש השנה כדי לקדש שם ה׳. חטא עץ הדעת והעגל קלקלו את התיקון, שמילואו לאחר ביאת הגואל. לכך מתפללים ״יתגדל ויתקדש״.
+- **EN** — The world was created on 25 Elul and humanity on Rosh Hashanah to sanctify Hashem’s name. The sins of the Tree of Knowledge and the Golden Calf disrupted that purpose, which will be fulfilled after redemption. This is the aim of “Yisgadal Veyiskadash.”
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — עיקר תפילת הימים הוא גילוי מלכות ה׳ וקידוש שמו, כ״מלוך על כל העולם כולו״ בברכה האמצעית. לכך חותמים ״המלך הקדוש״ ואומרים ״ובכן תן פחדך״, שכולם יעשו רצונו בלב שלם, כתכלית הבריאה.
+- **EN** — The prayers center on revealing Hashem’s kingship and sanctifying His name, as in “Reign over the entire world” in the middle blessing. Hence the conclusion Hamelech Hakadosh and the request in Uvechein Ten Pachdecha that all unite to do His will wholeheartedly, fulfilling the purpose of creation.
+
+## סעיף 11 / Se’if 11
+
+### טעם הדין / Rationale
+
+- **HE** — ״ובכן תן כבוד״ מבקש הרמת קרן התורה וישראל, ואז ״צדיקים יראו וישמחו״. לטור ״ובכן״ כלשון ״ובכן אבא אל המלך״ ביום הדין. ״בכן״ בגימטריא ע״ב, רמז לשם הנדרש משלושה פסוקים ישר והפוך וישר, כנגד שלוש אמירות.
+- **EN** — “Uvechein Ten Kavod” asks that Torah and Israel be restored to honor, after which the righteous will rejoice. Tur links “uvechein” to “and thus I will come before the king” on the day of judgment. “Bechein” has the numerical value seventy-two, alluding to the name derived from three verses read forward, backward and forward, corresponding to the three repetitions.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הספרדים מוסיפים ״ובכן יתקדש״. המחבר מציע רמז נוסף מארבע פעמים ע״ב.
+- **EN** — Sephardim add “Uvechein Yiskadash.” The author suggests a further numerical allusion involving four times seventy-two.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אומרים ״את יום הזכרון הזה״ בתפילה ובקידוש, ואין מזכירים ראש חודש בגלוי. הוא כלול ברמז ״יום הזכרון״ ובלשון זכרון שביעלה ויבוא.**
+- **EN** — **Say “this Day of Remembrance” in prayer and Kiddush, without explicitly mentioning Rosh Chodesh. It is included implicitly in “Day of Remembrance” and the remembrance language of Ya’aleh Veyavo.**
+
+### טעם הדין / Rationale
+
+- **HE** — התקיעות והתרועות מעלות זכרוננו לפני ה׳ לטובה, וגם ראש חודש בכלל ״והיו לכם לזכרון״. הלבנה מכוסה, כרמז ״בכסה ליום חגנו״.
+- **EN** — The blasts bring favorable remembrance before Hashem, and Rosh Chodesh is included in “they shall be a remembrance for you.” The moon is concealed, as suggested by “at the concealed time for our festival.”
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול ״יום תרועה״ ובשבת שאין תוקעים ״זכרון תרועה״. בשבת אומרים ״רצה במנוחתנו״ ומזכירים שבת כבשאר יום טוב. אין אומרים ״מועדים לשמחה חגים וזמנים לששון״ ביום הדין, ולא ״והשיאנו״ ששייך לרגלים.**
+- **EN** — **On a weekday say “Yom Teruah,” and on Shabbos, when the shofar is not sounded, say “Zichron Teruah.” On Shabbos say “Retzei Vimnuchaseinu” and mention Shabbos as on other festivals. Omit the phrases about joyful festivals on a day of judgment, and omit “Vehasi’einu,” which belongs to the pilgrimage festivals.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — במוסף אומרים ״ואין אנו יכולים לעשות חובותינו״ ולא ״לעלות ולראות״. בתפילה ובקידוש ״ודברך אמת״ וחותם ״מלך על כל הארץ״.
+- **EN** — In Musaf say “we cannot perform our obligations” in place of “we cannot go up and appear.” In prayer and Kiddush say “udevarcha emes” and conclude “King over all the earth.”
+
+### טעם הדין / Rationale
+
+- **HE** — קדושת היום ומלכיות משולבות במוסף, ומכאן חתימה אחידה בכל התפילות ובקידוש. אמת היא כמלכות ומעין החתימה, ולכן ״מלכנו״ מיותר.
+- **EN** — Musaf combines the sanctity of the day with Malchuyos, giving the prayers and Kiddush a common conclusion. Truth reflects kingship and anticipates the conclusion, so “Malkeinu” is redundant.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהג להתפלל בקול בראש השנה ויום הכיפורים, ולמחבר בשולחן ערוך אין חוששים לבלבול כשמצויים מחזורים. רבים מן הגדולים מעדיפים תפילה בלחש.**
+- **EN** — **The custom is to pray aloud on Rosh Hashanah and Yom Kippur. Shulchan Aruch sees little risk of confusion when machzorim are available. Many leading authorities favor praying quietly.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בלילה הראשון אחר ערבית מברכים ״לשנה טובה תכתב ותחתם״, והלה משיב כן או ״גם אתם״.
+- **EN** — After Maariv on the first night, greet another with “May you be written and sealed for a good year.” The other responds in kind or says “And you as well.”
