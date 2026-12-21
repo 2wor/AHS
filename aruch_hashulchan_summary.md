@@ -74817,3 +74817,81 @@
 
 - **HE** — כשאין מגילה כשרה קורא מחומש בלי ברכה, ולמחבר גם מדפוס לזכר הנס. **במגילה גזולה יצא שאין גזל בקול, ועיקר שלא לברך**.
 - **EN** — With no valid scroll, read from a Chumash without a blessing. The author includes a printed book for remembering the miracle. **Reading a stolen Megillah fulfills the obligation because sound cannot be stolen, but the operative view omits the blessings**.
+
+# Orach Chaim — סימן 692
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לפני המגילה מברך ״על מקרא מגילה״, ״שעשה נסים״ ו״שהחיינו״**, והקהל עונה אמן בלי ״ברוך הוא וברוך שמו״ משום הפסק. מברך על הקריאה ששומע כעונה, ושלא כשופר קריאה שלא השמיע לאזנו כשרה.**
+- **EN** — ****Before Megillah say “al mikra Megillah,” “She’asah nissim,” and “Shehecheyanu”**. The congregation answers Amen and omits “Baruch hu uvaruch shemo” to avoid interruption. The blessing addresses reading, which listening counts as. Unlike shofar, reading without hearing oneself is valid.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהגנו לברך שהחיינו גם ביום**, כרבנו תם שעיקר הנס וקריאת המגילה ביום. לרמב״ם ברכת הלילה מספיקה. יכוון בברכת היום גם למשלוח מנות וסעודת פורים, שלא תיקנו להן ברכה בפני עצמן.**
+- **EN** — ****Our custom repeats Shehecheyanu by day**, following Rabbeinu Tam because the principal miracle and reading are daytime. Rambam suffices with the night blessing. During the daytime blessing have the food gifts and Purim meal in mind as well, as no separate blessing was instituted for them.**
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — **ברכה שלאחריה ברכת הודאה בפני עצמה ותלויה במנהג** (ר״ן), ולכן פותחת בברוך גם אחרי ברכה שלפניה. שיחה בין הקריאה לברכה אינה מעכבת.
+- **EN** — **The closing blessing is independent thanksgiving and depends on custom** (Ran). It therefore begins with “Baruch” despite the prior blessing. Speaking between the reading and this blessing does not invalidate.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מברך ״הרב את ריבנו״ וחותם ״הנפרע לעמו ישראל מכל צריהם, האל המושיע״**. פתיחה וחתימה בברוך כארוכה, ושני לשונות החתימה ענין תשועה אחד.**
+- **EN** — ****Say “Harav et riveinu” and conclude with Hashem avenging Israel against its enemies and bringing deliverance**. As a long blessing it opens and closes with “Baruch.” The two closing phrases express one deliverance.**
+
+### טעם הדין / Rationale
+
+- **HE** — הטור מזכיר בתחילה את שם החסד זכר לתפילת אסתר באילת השחר, והרי״ף מתחיל ״הרב״. לרמב״ם אותו שם מופיע גם בתחילת החתימה.
+- **EN** — Tur adds a designation of divine mercy, recalling Esther's appeal in Ayelet Hashachar. Rif begins directly with “Harav.” Rambam also uses that designation at the start of the closing formula.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אומרים בלילה ״אשר הניא״ ו״שושנת יעקב״, וביום רק ״שושנת יעקב״** אחר שכבר אמרו פיוטים. הברכות אינן מעכבות, ואחד יכול לברך ואחר לקרוא.**
+- **EN** — ****At night say “Asher heni” and “Shoshanat Yaakov,” and by day only “Shoshanat Yaakov”** after the preceding liturgical poems. The blessings do not prevent fulfillment, and one person may bless while another reads.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — רמ״א מגביל ברכה אחרונה לציבור. המחבר לא מצא את מקורה המצוין בירושלמי, ומביא מנהג שתי ישיבות לברך גם ביחיד, וכמדומה שכך נהגו.
+- **EN** — Rema limits the closing blessing to a congregation. The author did not find its cited source in Yerushalmi and cites two academies that blessed even in private, which he believes is customary.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****נשתתק הקורא, עיקר שהשני ממשיך ממקום שפסק בלי ברכה חדשה**, כשופר, שקריאת הראשון היתה לכולם. יש מצריכים לחזור לראש תוך הסתמכות על ברכת הראשון.**
+- **EN** — ****If the reader loses his voice, the operative view has a replacement continue where he stopped without another blessing**, as with shofar, since the first read for all. Some require starting again while relying on his blessing.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אף מי שיצא יכול לקרוא ולברך לאחרים**. לנשים בלבד מברך ״לשמוע מקרא מגילה״ לשיטה שחייבות בשמיעה. למחבר מוטב לקרוא להן מתחילה ולצאת עמהן ב״על מקרא מגילה״, ויש מעדיפים שיצא בציבור קודם.**
+- **EN** — ****One who already fulfilled the obligation may read and bless for others**. When reading only for women, say “lishmoa mikra Megillah” under the view that their duty is listening. The author prefers reading for them at one's first reading with “al mikra Megillah,” while others prefer fulfilling it first in synagogue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין לשוח בקריאה או להפסיק לברכה. השומע שהחסיר תיבות לא יצא, והקורא שסח יצא אם המשיך כסדר.
+- **EN** — Avoid talking during the reading or interrupting between reading and blessing. A listener who missed words did not fulfill it, while a reader who spoke fulfilled it by continuing in order.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****יש מתירים לאנוס שקשה לו בצום לשמוע מפלג המנחה**, אבל המחבר כפרי חדש והגר״א דוחה זאת, שקריאת לילה אחרי צאת הכוכבים בלבד. ביום לכתחילה אחר הנץ, ובאונס אחר עמוד השחר.**
+- **EN** — ****Some allow a person in difficulty from fasting to hear the night reading from plag haminchah**, but the author follows Pri Chadash and Gra and rejects this, since the night reading starts at nightfall. By day read after sunrise initially, or after dawn if necessary.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין אוכלים מחצי שעה לפני הזמן עד הקריאה אף לאחר ערבית, ובצורך טעימה מותרת. לימוד מותר מפני שחביבותה מונעת שכחה.
+- **EN** — Do not eat from half an hour before the reading time until hearing it, even after Maariv. A taste is permitted when necessary. Study is permitted because a beloved mitzvah will not be forgotten.
