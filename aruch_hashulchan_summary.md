@@ -66541,3 +66541,24 @@
 
 - **HE** — שופר אינו דוחה שבות, אבל שבות דשבות על ידי נכרי מותר במקום מצוה.
 - **EN** — Shofar does not override a rabbinic restriction, but a double rabbinic restriction through a non-Jew is permitted for the mitzvah.
+
+# Orach Chaim — סימן 596
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מנהגנו להשלים אחר התפילה מאה קולות, כנגד מאה פעיות של אם סיסרא כדברי הערוך. רב עמרם כתב להריע תרועה גדולה לבדה אחר התפילה לערבב השטן, ואין מנהגנו כן.**
+- **EN** — **Our custom adds blasts after prayer to reach one hundred, corresponding to the hundred cries of Sisera’s mother as cited by the Aruch. Rav Amram prescribes one great teruah alone after prayer to confound the accuser. Our custom differs.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אחר שיצאו אין תוקעים עוד בחינם, ויש חולק כרב האי גאון. לקטן אף שהגיע לחינוך הרמ״א מתיר לומר שיתקע כל היום, ועיין בסימן תקפט.**
+- **EN** — **Rema forbids gratuitous blowing after the obligation has been fulfilled. Rav Hai Gaon takes a different view. Rema allows telling a child, even at the age of chinuch, to blow throughout the day. See Siman 589.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מניח לעיון את האיסור לטלטל כשאינו צריך לתקוע עוד, ובפרט מיום ראשון לשני.
+- **EN** — The author questions whether the shofar becomes muktzeh when no further blowing is needed, including the treatment of the first day in relation to the second.
