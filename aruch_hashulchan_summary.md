@@ -72142,3 +72142,232 @@
 
 - **HE** — ****המחבר מסתפק אם בנים גדולים וחתנים הסמוכים על שולחן האב צריכים קנין בלולבו ביום הראשון**. נוטה שכולם יוצאים, שכסמוכים עליו נחשבים עמו וקרינא ״לכם״, ומשאיר הדבר לעיון.**
 - **EN** — ****The author is unsure whether adult sons and sons-in-law maintained by the father must acquire his lulav on day one**. He inclines to validating the taking for all, since their dependence makes them part of his household for “your own,” but leaves the matter open.**
+
+# Orach Chaim — סימן 658
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מן התורה לולב במדינה ביום הראשון בלבד, ובמקדש שבעה ימים**. ״ולקחתם לכם ביום הראשון״ למדינה, ו״ושמחתם לפני ה׳ שבעת ימים״ לנטילת לולב במקדש.**
+- **EN** — ****By Torah law lulav is taken outside the Temple only on day one, and in the Temple all seven days**. “Take for yourselves on the first day” addresses the country at large, and “rejoice before Hashem for seven days” refers to lulav in the Temple.**
+
+### טעם הדין / Rationale
+
+- **HE** — אין לפרש ״ושמחתם״ בשלמי שמחה כבפרשת ראה, ששם נאמר גם בשבועות, בלשון יחיד ובלא ״לפני ה׳״. בירושלמי יש מחלוקת.
+- **EN** — The author reads this rejoicing as referring to lulav, since the command of festive offerings in Re’eh also appears for Shavuot, in the singular and without “before Hashem.” Yerushalmi records a dispute.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****רבן יוחנן בן זכאי ובית דינו ביבנה התקינו לאחר החורבן ליטול שבעה במדינה זכר למקדש ולברך בכל יום ״על נטילת לולב״**. ״דורש אין לה״ מחייב דרישת ציון, ומברכים על תקנה מדרבנן מכוח ״לא תסור״, כנר חנוכה.**
+- **EN** — ****After the destruction Rabban Yochanan ben Zakkai and his court at Yavneh instituted taking lulav all seven days outside the Temple in its memory, with “al netilat lulav” each day**. The verse about no one seeking Zion implies that it should be sought. The command not to turn aside from the Sages' rulings supports a blessing even for a rabbinic mitzvah, as with Chanukah lights.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם כשתיבנה המקדש חוזרות התקנות לקדמותן. המחבר אינו יודע מקור לכך, שבכרם רבעי הוצרכו להתנות על חזרת התקנה כדי לעטר שוקי ירושלים, ומשאיר בצ״ע.
+- **EN** — Rambam says the enactments revert to the former practice when the Temple is rebuilt. The author leaves the source for this unresolved, since the rule on fourth-year vineyard produce had to stipulate a return to the former practice to adorn the markets of Jerusalem.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בזמן המקדש נטלו בשבת שחלה ביום ראשון, ובשאר ימי החג לא נטלו אף במקדש**, שמא יעביר ארבע אמות ברשות הרבים. לא גזרו בראשון שחיובו גם במדינה.**
+- **EN** — ****In Temple times, they took lulav on Shabbat when it was day one, but on later festival days they did not even in the Temple**, lest one carry it four cubits in the public domain. No such decree applied on day one, when the obligation extended outside the Temple.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרמב״ם אף במדינה נטלו אז בשבת ביום ראשון אם באו שלוחי בית דין וידעו שהוא יום טוב. הרחוקים שעשו שני ימים מספק לא נטלו בשבת אפילו בראשון.
+- **EN** — According to Rambam they also took lulav outside the Temple on the first day on Shabbat where court messengers gave reliable notice of Yom Tov. Those far away who observed two days out of doubt did not take it on Shabbat even on day one.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אחר החורבן אין לולב ניטל בשבת אף בראשון, בארץ ישראל ובחוץ לארץ**, אף כשהכל יודעים את קביעת החודש.**
+- **EN** — ****Since the destruction lulav is not taken on Shabbat even on day one, in Eretz Yisrael or outside it**, even though the calendar is now known everywhere.**
+
+### טעם הדין / Rationale
+
+- **HE** — חכמים השוו את בני הארץ לרחוקים שלא ידעו בקביעת החודש, משאין מקדש שחיובו שונה לתלות בו. גם היום מנהג חוץ לארץ בשני ימים עומד כזמן הספק.
+- **EN** — The Sages made the practice of Eretz Yisrael uniform with that of outlying places that could not determine the date, once there was no Temple with a distinct obligation. The diaspora still observes two days according to the practice adopted when dates were uncertain.
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — יום טוב שני בחוץ לארץ נשאר כמנהג אבות ואין מחייבים את בני הארץ להוסיף יום שלם בשבילם. **בלולב השוו בשב ואל תעשה**. לא תיקנו ליטול לפני בית דין כבשוֹפר, שיש עוד ימי נטילה, ושופר יום אחד ולא רצו לבטל העלאת זכרון ישראל לגמרי. כיום שניהם אינם נוהגים בשבת בשום מקום.
+- **EN** — The second festival day abroad follows ancestral practice, and Eretz Yisrael is not made to observe a whole extra day on its account. **For lulav the Sages could achieve uniformity by requiring inaction**. They did not provide for taking before a court as with shofar, since there are other days for lulav. Shofar has one day, and the Sages did not want to eliminate altogether its role in bringing Israel into remembrance. Today neither is performed on Shabbat anywhere.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לולב מוקצה בשבת**, ולמחבר אסור אף לצורך גופו ומקומו, נגד הט״ז, כי הוקצה למצוה לכל שבעה ואינו כשופר. אתרוג מותר בטלטול שראוי להריח בו, ובספק הברכה יכול לברך על ריח פרי אחר ולהריח גם בו.**
+- **EN** — ****A lulav is muktzeh on Shabbat**. Against Taz, the author forbids handling even to use its body or place, because unlike shofar it is set aside for the mitzvah all seven days. An etrog may be handled because it can be smelled. To resolve doubt about the blessing, one can bless over another fragrant fruit and smell the etrog as well.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לא יניח אתרוג על בגד אף ביום טוב משום מוליד ריח. יש מתירים כשאינו מתכוון, שאינו כגחלים שיש בהן הבערה וכיבוי, ולמעשה יש להחמיר.
+- **EN** — Do not place an etrog on fabric even on Yom Tov because it imparts fragrance. Some allow it without intent, distinguishing it from coals, which involve burning and extinguishing. In practice one should be stringent.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ביום הראשון צריך מתנה גמורה של כל המינים; מתנה על מנת להחזיר מועילה**. כך קונה גוף הדבר ולא רק פירותיו (חו״מ רמא), וההשבה תנאי במתנה. לא החזיר, לא יצא. כן בשאר תנאים, כגון שילך למקום פלוני, שבלעדיהם המתנה בטלה.**
+- **EN** — ****On day one all the species must be given as an outright gift; a gift conditional on return is effective**. It conveys ownership of the object itself, not only its use (Choshen Mishpat 241). Return is a condition of the gift. If he fails to return it, he did not fulfill the mitzvah. The same holds for any other condition, such as going to a particular place.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****יאמר שנותן במתנה על מנת להחזיר**. ״יהא שלך עד שתצא ואחר כך תחזיר״ לשון שאלה. אפילו ״במתנה עד שתצא״ לדעת המחבר אינו מועיל, שמתנה לשעה כשאלה. אם נאנס ולא החזיר, אף אם משלם דמיו או שמת מחמת מלאכה, לא יצא, שהתנאי לא נתקיים.**
+- **EN** — ****Say that he gives it as a gift on condition of return**. “It is yours until you fulfill the mitzvah and then return it” describes a loan. The author would reject even “as a gift until you fulfill the mitzvah,” since a time-limited gift functions as a loan. Failure to return due to unavoidable loss invalidates fulfillment even if he pays for it, or if it broke through ordinary use, because the condition went unmet.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חיוב התשלומים באונס שנוי במחלוקת בחו״מ רמא, ואין הדבר משנה את ביטול המתנה.
+- **EN** — Liability for payment after unavoidable loss is disputed in Choshen Mishpat 241. That dispute does not affect the lapse of the gift.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בתנאי החזרה סתם בדרך כלל מחזיר מתי שירצה (חו״מ רמא). **באתרוג יום ראשון, אף מתנה סתם יש בה אומדנא שיחזירו בזמן שנצרך לנותן, ואם לא החזיר לא יצא** (טור), וכל שכן כשהתנה בפירוש.**
+- **EN** — **An unspecified return condition ordinarily permits return whenever he wishes (Choshen Mishpat 241). **With a first-day etrog even an unspecified gift implies return when the donor needs it, and failure to return defeats fulfillment** (Tur), all the more so when there is an express condition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מלשון הטור היה ניתן להבין שאין אומדנא אחר שיצא הנותן, כך שאף בהתניה יכול להחזיר בכל זמן. המחבר דוחה זאת בסעיף הבא.
+- **EN** — Tur's wording could suggest there is no such inference once the donor has fulfilled the mitzvah, so even an express condition could be met at any time. The author rejects this reading in the next se’if.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חזקת מתנה על מנת להחזיר ביום ראשון אף כשהנותן כבר יצא**, שאינו מתרוקן ממצותו לשאר היום. כך מפרש המחבר הטור ושולחן ערוך.**
+- **EN** — ****A first-day gift is presumed conditional on return even after the donor has fulfilled the mitzvah**, since he does not relinquish his mitzvah for the rest of the day. This is the author's reading of Tur and Shulchan Aruch.**
+
+### טעם הדין / Rationale
+
+- **HE** — העיטור והר״ן למדו ממעשה הספינה, שרבן גמליאל נתן את המינים אחר שיצא, ועברו לר׳ יהושע, ר׳ אלעזר בן עזריה ור׳ עקיבא, והאחרון החזירם לרבן גמליאל.
+- **EN** — Ittur and Ran derive this from the incident on the ship. Rabban Gamliel gave the species after fulfilling the mitzvah. They passed to R. Yehoshua, R. Elazar ben Azariah, and R. Akiva, who returned them to Rabban Gamliel.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מתנה על מנת שתחזיר לי, מחזיר מיד לכתחילה**. השיב לאחר זמן מצותו של הנותן, לא יצא. החזיר בתוך זמן מצותו אך השהה מעבר לנדרש, יצא בדיעבד ולא עשה כהוגן.**
+- **EN** — ****With a gift conditional on return to the donor, return it immediately in the first instance**. If returned after the donor's time for the mitzvah ran out, the recipient did not fulfill the mitzvah. If returned in time but unnecessarily delayed, he fulfilled it after the fact but acted improperly.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **למגן אברהם על פי רמ״א בחו״מ, **״על מנת שתחזירנו״ בלי ״לי״ מועיל גם כשהחזיר לאחר זמן המצוה**, שגילה שאינו מקפיד על הזמן. המחבר מתקשה שלשון זו מקילה יותר ממתנה סתם, ולפי הטור נוטה לחייב החזרה בו ביום גם כך, ומשאיר בצ״ע.**
+- **EN** — **According to Magen Avraham, following Rema in Choshen Mishpat, **“on condition that you return it,” without “to me,” is effective even if returned after the mitzvah's time**, since the donor has shown he does not insist on a deadline. The author questions why this wording would be more lenient than a plain gift. On Tur's view he inclines to require same-day return in this case too, but leaves the point unresolved.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****צריך לחזור ולהקנות לבעלים במתנה**, בין בנתינה סתם ובין בהתנה שיחזיר. כיוון שנקנה לו הגוף, בהשבה בלא קנין אין הדבר יוצא מרשותו.**
+- **EN** — ****The recipient must convey it back to the owner as a gift**, whether the original gift was unstated as to return or explicitly conditional on return. Since the recipient acquired the item itself, physical return alone does not remove it from his ownership.**
+
+### טעם הדין / Rationale
+
+- **HE** — בתנאי מפורש ההקנאה מצילה את קיום המצוה למקבל, שהבעלים חוזרים לבעלותם גם בביטול התנאי. בסתם היא גם לתקנת הבעלים כרמ״א, שמא לא היתה לנותן כוונת תנאי כלל.
+- **EN** — With an express condition, the transfer secures the recipient's fulfillment, since lapse of the condition itself would restore the owner's title. With an unstated condition it also protects the owner, as Rema says, because the original donor may never have intended any condition.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****במתנה סתם יכול להעביר מאחד לאחר והאחרון מקנה בחזרה לבעלים**, כמעשה דרבן גמליאל. המחבר מעיר שבספינה כולם היו יחד וכוונת הנותן לזכות את כולם, ולכן אין משם ראיה להתנאה מפורשת.**
+- **EN** — ****With a plain gift the item may pass from person to person and the last may convey it back to the owner**, as in Rabban Gamliel's case. The author notes that everyone was together on the ship and the giver wanted them all to fulfill the mitzvah, so it establishes no precedent for an express condition.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרשב״א מועיל גם ב״על מנת שתחזירנו לי״. המחבר מעדיף שבמפורש יחזיר המקבל בעצמו לכתחילה, ומפרש ההיתר בדיעבד.
+- **EN** — Rashba also validates the chain where the donor said “on condition that you return it to me.” The author prefers the recipient himself to return it when the condition was express, reading the allowance as after the fact.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מועילה מתנת אתרוג בתנאי שלא יקדישנו** (רמ״א), כמו מתנה על מנת להחזיר שאף היא אינה מאפשרת הקדש בלי ביטול המתנה.**
+- **EN** — ****An etrog gift on condition that the recipient not consecrate it is effective** (Rema), just as a gift on condition of return prevents consecration without undoing the gift.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגבלת המתנה כשהיא נועדה רק לטובת הנותן עלולה לבטלה, אבל כאן נתכוון לזכותו במצוה בכל אופן שיועיל.
+- **EN** — Conditions imposed solely for the donor's benefit can invalidate a gift. Here the donor means to enable the recipient to fulfill the mitzvah by whichever means works.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מכשירים כשאמר ״השאילני״ וקיבל בסתם, כאילו נתנו במתנה אם שאלה אינה מועילה. **המחבר פוסל כדלעיל בסימן תרמט**, ואינו מדמה לטלית או טבעת קידושין.**
+- **EN** — **Some validate an etrog handed over without further words in response to “lend me yours,” inferring a gift if a loan would not work. **The author invalidates it as in siman 649**, distinguishing the cases of a tallit and a betrothal ring.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש מפקפק בנתינת אשתו כשהבעל אינו בבית, שמא התכוון למכור. במקום שאין דרכו למכור כך, יכולה לתת ויוצא. יש מחמירים לשלם על אתרוג קודם החג מפני שמשיכה מדרבנן, ולמחבר קנין דרבנן מועיל מן התורה.
+- **EN** — Some question a gift made by the owner's wife in his absence because he might intend to sell the set. Where such sales are not customary, she can give it and the recipient fulfills the mitzvah. Some require payment before the festival because taking possession is a rabbinic mode of acquisition. The author holds that rabbinic acquisition is effective for a Torah obligation.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין להקנות לקטן ביום הראשון קודם שיצאו הגדולים**, שהוא קונה ואינו יכול להקנות חזרה מן התורה. ואף במתנה על מנת להחזיר, התנאי שאינו יכול לקיימו בטל והמתנה קיימת (ר״ן).**
+- **EN** — ****Do not convey the species to a minor on the first day before the adults have fulfilled the mitzvah**. He acquires but cannot transfer ownership back under Torah law. Even if made conditional on return, the condition he cannot fulfill lapses and the gift stands (Ran).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש אומרים שעונת הפעוטות מגיל שש מאפשרת הקנאה, ולשון רמב״ם וטור אינה מחלקת. טוב לומר לקטן לברך בלי לשון קנין, וכל שכן שהגדול אוחז במינים יחד עמו, שאין יוצאים מרשותו.
+- **EN** — Some say a child from the age of six, the stage of pe’utot, can transfer ownership. Rambam and Tur use the term minor without qualification. Preferably tell the child to bless without using language of acquisition. Certainly the adult may hold the species with him, keeping ownership.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרשב״ם באחים שירשו אתרוג או שקנאוהו מכספי תפוסת הבית, אחד מהם יוצא בו אם יכול לאוכלו בלי רשותם**, כגון שיש אחרים בעיזבון או בעיר, או שכבר יצאו ואינם צריכים אותו. אם מקפידים, צריך שיתנו חלקם במתנה, שמקצת בעלות אינה ״לכם״. כן נראה בטור.**
+- **EN** — ****According to Rashbam, if brothers inherit an etrog or buy one from undivided estate funds, a brother fulfills the mitzvah if he may eat it without asking the others**. Examples are when the estate or town has other etrogim, or the brothers have already fulfilled the mitzvah and do not need this one. If they object, he needs a gift of their shares, since partial ownership does not satisfy “your own.” Tur appears to follow this view.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרי״ף ורמב״ם צריך גם שלא יקפידו על אכילתו וגם שיהיו להם אתרוגים אחרים**, אף אם זה מהודר יותר. חלקו של אחר בפרי אחר בלבד, כגון פריש או רימון, אינו מספיק אף אם אינו מקפיד. צריך שיקנה את חלקו באתרוג.**
+- **EN** — ****Rif and Rambam require both that the brothers would not mind him eating it and that they have other etrogim**, even if his is more beautiful. Having a share in a different fruit such as a quince or pomegranate does not suffice for the other brother, even if he would not object. He must convey his share of the etrog.**
+
+### טעם הדין / Rationale
+
+- **HE** — שמא גם הם צריכים אתרוג דווקא. שולחן ערוך השמיט את הדעה המקילה משום חומרת תורה.
+- **EN** — They may also specifically need an etrog. Shulchan Aruch omits the lenient view because the first-day requirement is Torah law.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לולב או אתרוג של שותפים שלא קנאוהו למצוה צריך הקנאת חלק האחר**. קנאוהו לצאת בו, אפילו כל הקהל, יוצאים באומדנא שכל אחד מקנה את חלקו לנוטל על מנת להחזיר. לרשב״א מועיל משום ברירה בחפץ שאינו בר חלוקה, כחצר כזו (יו״ד רכו).**
+- **EN** — ****With a lulav or etrog bought jointly for another purpose, each user needs the other owners' shares conveyed to him**. When purchased to fulfill the mitzvah, even for a whole congregation, it is valid on the understanding that each gives his share to the taker on condition of return. Rashba explains it through retrospective clarification of one's rights in indivisible property, as with a courtyard that cannot be divided (Yoreh De’ah 226).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — טוב להכריז על נתינת החלקים, שאין הכל מודים בברירה זו. נהגו בלי הכרזה, שסתם כוונת כולם שיהיה כדין.
+- **EN** — Preferably announce that the shares are conveyed, since not everyone accepts this application of retrospective determination. The customary practice omits the announcement because everyone is understood to intend a valid arrangement.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****גובים דמי אתרוג לפי ממון**, שהידור מוטל יותר על העשיר, ויש אומרים חצי לפי ממון וחצי לפי נפשות. אצלנו קונים מכספי הקהל ונותנים מרצון בהושענא רבה. אשה פטורה מן התשלום, אבל נשים הנוהגות לברך נותנות. בעל אתרוג לעצמו פטור.**
+- **EN** — ****Collect the etrog cost according to means**, since enhancement weighs more heavily on the wealthy. Some assess half according to means and half per person. Our custom buys from common funds and takes voluntary contributions on Hoshana Rabbah. Women are exempt from the charge, while women who customarily bless contribute. An owner of his own etrog is exempt.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יהדר לקנות לעצמו. למגן אברהם, אם עיר אחרת חסרת אתרוג מוטב לשלוח לשם את שלו ולצאת בשל הקהל, ולשערי תשובה אפילו בשביל יחיד בכפר. המחבר לא שמע שנוהגים כן במקומו, שהאתרוג ניתן להשגה אף ביוקר.
+- **EN** — Preferably buy one's own set. According to Magen Avraham it is preferable to send one's etrog to a town lacking one and use the communal set. Shaarei Teshuvah extends that to one person in a village. The author has not heard of such a practice locally, where etrogim are obtainable though expensive.
