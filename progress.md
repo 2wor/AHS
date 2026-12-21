@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 644
+- **Target:** Orach Chaim, Siman 645
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–643 passed editorial and structural review, totaling 7625 se’ifim.
+- **Review status:** Simanim 1–644 passed editorial and structural review, totaling 7629 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 644 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 645 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1427,3 +1427,5 @@ Siman 641 is complete. All 4 se’ifim passed Hebrew source, bilingual, and stru
 Siman 642 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked festival Maariv, the Shabbos piyyut change, and the second-night fruit custom. Next is Orach Chaim 643:1.
 
 Siman 643 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked order of Kiddush, dwelling and time blessings, meal placement, and posture. Next is Orach Chaim 644:1.
+
+Siman 644 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Shacharis, lulav before Hallel, Shehecheyanu timing, and full Hallel and its interruptions. Next is Orach Chaim 645:1.

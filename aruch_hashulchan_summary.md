@@ -70482,3 +70482,38 @@
 
 - **HE** — גם לרמב״ם ישיבה אינה תנאי לקיום, אלא אות לקביעות, ולכן מקדים ברכה לה.
 - **EN** — For Rambam sitting itself is not a condition of fulfillment but signals settling in the sukkah, so the blessing precedes it.
+
+# Orach Chaim — סימן 644
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משכימים לשחרית ביום טוב, ומתפללים עד ברכו כבשבת, שמע בברכותיה ועמידת יום טוב וחזרה. פיוטים כמנהג, וביום ראשון אין ״אל נא לעולם תוערץ״, שאין בו הפיוט המזכיר ״חי וקיים״.**
+- **EN** — **Come early for festival Shacharis. Pray through Barchu as on Shabbos, followed by Shema with blessings, the festival Amidah and repetition. Say customary piyyutim. Omit “El Na Le’olam Tu’aratz” on the first day because its piyyut does not mention “Chai Vekayam.”**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוטלים ארבעה מינים לפני הלל כדי לנענע בו. מברכים על נטילת לולב ושהחיינו ביום ראשון. ביום שני אין שהחיינו ללולב, שכבר אפשר לצאת בברכתו אף לפני החג, בשונה משופר. אם לא בירך שהחיינו של הרגל בראשון, מברך במשך החג.**
+- **EN** — **Take the four species before Hallel so they can be waved during it. Say Al Netilas Lulav and Shehecheyanu on the first day. Do not repeat Shehecheyanu on the lulav the second day because it can already be discharged even before the festival, unlike the shofar. If one omitted the festival Shehecheyanu on the first day, say it later in the festival.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גומרים הלל בכל שמונת הימים, שקרבנותיהם חלוקים, ביחיד ובציבור. עיקר הנוסח לגמור את ההלל, ומנהגנו לקרוא את ההלל שמא ידלג תיבה. אומרים פרקים עם החזן או ברצף עד הודו, כמנהג.**
+- **EN** — **Say full Hallel on all eight days, individually and communally, since their offerings differ. The basic blessing says “to complete Hallel,” but our custom says “to read Hallel” in case a word is omitted. Follow local practice of pausing with the leader by section or continuing until Hodu.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין משיחים אפילו בין פרקים. באמצע שואל מפני היראה ומשיב מפני הכבוד, ובין פרקים שואל מפני הכבוד ומשיב לכל אדם. שהה אף כדי לגמור כולו או שח, חוזר למקום שפסק.
+- **EN** — Do not converse even between sections. Within a section initiate a greeting out of fear and respond out of honor. Between sections initiate out of honor and respond to anyone. Even after speaking or waiting long enough to read all of Hallel, resume where one stopped.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שומע כעונה בהלל, והבקי מוציא את שאינו בקי כששומע מלה במלה. אף עשרה קוראים יחד יכול לשמוע, מפני חביבות הלל.**
+- **EN** — **Listening counts as reciting in Hallel. A proficient reader discharges someone who is not proficient when the listener hears each word. Even reading by ten at once can be heard because Hallel draws close attention.**
