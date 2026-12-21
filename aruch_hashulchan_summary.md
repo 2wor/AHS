@@ -67414,3 +67414,76 @@
 
 - **HE** — נר החיים שכבה, המנהג להדליק במוצאי היום ולהניחו עד שיכלה, ולקבל כן להבא. נוהגים פתילות עבות לריבוי אור. המחבר לא הכיר מנהג הצעת בגדים נאים בבית הכנסת, ורק תלו פרוכת לבנה.
 - **EN** — If a candle for the living went out, the custom is to relight it after Yom Kippur, let it burn down and undertake to do that in future. Thick wicks increase the light. The author did not know the custom of setting out fine cloths in the synagogue, beyond hanging a white paroches.
+
+# Orach Chaim — סימן 611
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חמשת עינויי יום הכיפורים נוהגים בלילה וביום: אכילה ושתייה, רחיצה, סיכה, נעילת הסנדל ותשמיש המטה. מכל אלה כרת רק על אכילה ושתייה, ולכמה פוסקים כולם מן התורה.**
+- **EN** — **The five Yom Kippur afflictions apply by night and day: eating and drinking, washing, anointing, wearing shoes and marital relations. Of these only eating and drinking carry kares, although several authorities treat all as Torah law.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם הצום מקיים עשה ״תענו את נפשותיכם״. האוכל או שותה מבטל עשה ועובר על לא תעשה, במזיד כרת ובשוגג חטאת קבועה.**
+- **EN** — **For Rambam, fasting fulfills “afflict yourselves.” Eating or drinking violates a positive command and a prohibition, with kares for deliberate violation and a fixed sin offering for inadvertent violation.**
+
+### טעם הדין / Rationale
+
+- **HE** — העונש מלמד על אזהרה, שאין התורה מענישה בלא אזהרה.
+- **EN** — The penalty implies a prohibition because the Torah does not punish without warning.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם רחיצה, סיכה, נעילת הסנדל ותשמיש אסורים בעשה של שביתה מ״שבתון״, בלי לאו, כרת או קרבן, ומכים מכת מרדות.**
+- **EN** — **For Rambam washing, anointing, wearing shoes and marital relations violate the positive duty of abstention derived from Shabbason. They have no separate negative prohibition, kares or offering, and incur disciplinary lashes.**
+
+## סעיף 4 / Se’if 4
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרא״ש ארבעת העינויים האחרים מדרבנן, והקלות שבהם ראיה לכך. לרמב״ם מסרה תורה את פרטיהם לחכמים. בספק לרמב״ם לחומרא ולרא״ש לקולא, והמחבר סבור שרוב הדעות כרמב״ם.
+- **EN** — Rosh considers the other four afflictions rabbinic, citing the leniencies governing them. For Rambam the Torah left their details to the Sages. Rambam’s view calls for stringency in doubt and Rosh’s for leniency. The author believes most authorities follow Rambam.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שביתה ממלאכה ביום הכיפורים עשה ולא תעשה. העושה מלאכה במזיד חייב כרת, ובשוגג חטאת קבועה.**
+- **EN** — **Resting from work on Yom Kippur is both a positive command and a prohibition. Deliberate prohibited work incurs kares and inadvertent work a fixed sin offering.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **דיני מלאכה, שבות, מכת מרדות, טלטול, הוצאה ועירוב ביום הכיפורים כבַשבת, אלא שמלאכה במזיד בשבת בסקילה וביום הכיפורים בכרת. חטאת בשוגג בשניהם.**
+- **EN** — **Work, rabbinic restrictions, disciplinary lashes, handling, carrying and eruv follow Shabbos rules on Yom Kippur. Deliberate work on Shabbos incurs stoning and on Yom Kippur kares. Both incur a sin offering when inadvertent.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אוכל, משקה וכליהם אינם מוקצים, שראויים לקטנים. כרת אינו פוטר מממון מדין קם ליה בדרבה מיניה, בניגוד לחיוב סקילה.
+- **EN** — Food, drink and their utensils are not muktzeh because they are usable for children. Kares does not displace monetary liability under the rule of the greater punishment, unlike liability to stoning.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הבערה בכלל מלאכה, ולהלכה חייב עליה גם בשבת כשאר מלאכות. שביתת עבד, בהמה ומחמר שווים ביום הכיפורים ובשבת.**
+- **EN** — **Kindling is included in prohibited work and has the same liability as other Shabbos labors. The duties regarding servants’ and animals’ rest and driving a burdened animal apply equally on Yom Kippur and Shabbos.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מן הדין התירו מן המנחה ביום הכיפורים שאינו שבת לקנב ירק, לפצח אגוזים ולפרך רימונים משום עגמת נפש, שאין כאן אלא טורח ולא ברירה, שכולו אוכל. בשבת אסור כל היום. מנהגנו לאסור גם בחול ולמחות בקטנים המשחקים באגוזים.**
+- **EN** — **The basic rule on weekday Yom Kippur allowed trimming vegetables, cracking nuts and breaking apart pomegranates from Minchah onward. Seeing the food adds to the distress. This is mere exertion rather than sorting because all is food. On Shabbos these acts are forbidden all day. Our custom forbids them on weekdays as well and stops children from playing with nuts.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדליקה מצילים סעודה אחת לצורך הלילה, ושאר דיני הצלה בסימן שלד.
+- **EN** — In a fire one may save one meal for the following night. See Siman 334 for other rescue rules.

@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 611
+- **Target:** Orach Chaim, Siman 612
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–610 passed editorial and structural review, totaling 7274 se’ifim.
+- **Review status:** Simanim 1–611 passed editorial and structural review, totaling 7282 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 611 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 612 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1355,3 +1355,5 @@ Siman 608 is complete. All 9 se’ifim passed Hebrew source, bilingual, and stru
 Siman 609 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked advance insulation, the Geonic restraint, and proposed explanations. Next is Orach Chaim 610:1.
 
 Siman 610 is complete. All 7 se’ifim passed Hebrew source, bilingual, and structural QA. Checked honor and lighting, conflicting bedroom customs, blessings, and safety and memorial-candle practices. Next is Orach Chaim 611:1.
+
+Siman 611 is complete. All 8 se’ifim passed Hebrew source, bilingual, and structural QA. Checked the five afflictions, gradations of liability, Shabbos comparison, and the narrow food-preparation exception and custom. Next is Orach Chaim 612:1.
