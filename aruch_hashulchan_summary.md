@@ -68328,3 +68328,76 @@
 
 - **HE** — חדלו מלשטוח עשבים על הרצפה מפני אבק המזיק, ובמקומנו אין רצפת אבן.
 - **EN** — The custom of spreading grass on the floor was discontinued because of harmful dust. In the author’s community the floors were not stone.
+
+# Orach Chaim — סימן 624
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ממתינים מעט אחר צאת הכוכבים לתוספת ביציאה, ומתפללים ערבית בפני עצמה אף אחר נעילה, עם הבדלה בחונן הדעת. מבדילים על הכוס גם בבית הכנסת להוציא את מי שאינו מבדיל בביתו.**
+- **EN** — **Wait a little after nightfall to extend Yom Kippur, then pray a separate Maariv even after Ne’ilah and include Havdalah in Chonen Hada’as. Say Havdalah over a cup in synagogue for those who will not say it at home.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחול אין בשמים. יש פוטרים אף כשחל בשבת מפני שאין סעודת שבת, ומנהגנו כדעה המברכת בשבת ואין לשנות.
+- **EN** — Omit spices when Yom Kippur falls on a weekday. Some omit them even on Shabbos because there was no Shabbos meal. Our custom is to bless over spices when it falls on Shabbos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי יום הכיפורים מברכים על אור ששבת, כגון נר הדולק מערב היום או שהודלק בהיתר לחולה או ליולדת, ולא על אש חדשה. אף כשחל בשבת מחפשים אור ששבת משום קדושת יום הכיפורים.**
+- **EN** — **After Yom Kippur bless over a flame that rested, such as one burning since before the fast or lit permissibly for a sick person or woman who gave birth. Do not use a newly made flame. Even when Yom Kippur falls on Shabbos, seek a flame that rested to mark Yom Kippur itself.**
+
+### טעם הדין / Rationale
+
+- **HE** — מוצאי שבת מזכיר בריאת האש, ומוצאי יום הכיפורים את חזרת היתר ההדלקה אחר ששבתנו ממנה.
+- **EN** — After Shabbos the blessing recalls the creation of fire. After Yom Kippur it marks renewed permission to kindle after abstaining.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שהודלק מאור ששבת כשר. מאש חדשה אין מברכים לדעה הראשונה, ויש מכשירים מנר שני שהודלק ממנה ולא מהאש החדשה עצמה. המחבר תמה שעדיין לא שבת.**
+- **EN** — **A candle lit from a flame that rested is valid. The first view disallows a flame derived from newly kindled fire. Some permit the second flame lit from it, though not the newly kindled flame itself. The author questions this because it still did not rest.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נר שהודלק ביום הכיפורים בידי נכרי, או שנר ישראל הודלק ממנו, אינו אור ששבת. להבדיל, אור שהודלק לפיקוח נפש שבת מאיסור. בנרות בית הכנסת יש פוסלים מפני שנעשו לכבוד, אך מברכים על נר שהודלק מהם, ויש מכשירים את נרות בית הכנסת עצמם.**
+- **EN** — **A flame kindled by a non-Jew on Yom Kippur does not qualify, nor does a flame derived from it. A flame lit to save life qualifies because no prohibited labor occurred. Some disqualify synagogue candles because they were lit for honor, though a candle ignited from them qualifies. Others allow the synagogue candles themselves.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש לו נר ששבת בביתו מברך עליו. בהעדרו מברך על נר בית הכנסת או היוצא ממנו. לרמ״א נכון לצרף נר בית הכנסת ונר שהודלק ממנו, ואם אי אפשר עדיף השני לבדו. מנהג לברך גם על נר בית הכנסת לבדו, שאצלנו נעשה גם להאיר.**
+- **EN** — **Use a flame that rested at home if available. Otherwise use a synagogue flame or one lit from it. Rema prefers combining the synagogue flame with one lit from it, and if that is impossible the second flame alone is preferable. The common custom also allows the synagogue flame alone, since locally it serves for lighting as well.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **באין אור ששבת או היוצא ממנו, במוצאי שבת מברכים על אש חדשה מדין שבת. בחול מסתימת הפוסקים אין מברכים. המחבר מציע בשעת הדחק לסמוך על הדעה המברכת על נר שנדלק מאש חדשה.**
+- **EN** — **Without a flame that rested or a flame lit from one, bless over new fire on Saturday night under the Shabbos rule. On a weekday the authorities’ wording suggests omitting the blessing. In pressing circumstances the author proposes using a candle lit from newly kindled fire.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במוצאי יום הכיפורים אוכלים ושותים בשמחה, וקצת יום טוב הוא. אין תחנון וצדקתך עד סוכות. מתחילים בהכנת הסוכה מיד, ואם אין בידו לעשות ילמד במסכת או בדיני סוכה ויתחיל למחרת. משכימים לשחרית למחרת.**
+- **EN** — **Eat and drink joyfully after Yom Kippur, which has some festival character. Omit Tachanun and Tzidkascha until Sukkos. Begin preparing the sukkah immediately, or if unable, study the tractate or laws and begin the next day. Rise early for Shacharis the next morning.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המתענה תענית חלום במוצאי יום הכיפורים אינו צריך צום אחר לכפר עליה.
+- **EN** — A bad-dream fast after Yom Kippur does not require another fast to atone for it.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים שני ימי צום, שקביעת אלול ידועה ולא נהגו שניים מחמת סכנה. יש מחסידים קדמונים שנהגו, והנוהג פעם אחת צריך התרה. המחבר לא הכיר מי שנוהג כן.**
+- **EN** — **There is no second fast day because Elul’s calendar is known and a second fast was not adopted due to danger. Some early pietists practiced it, and one who adopted it even once requires annulment. The author did not know anyone who practiced it.**
