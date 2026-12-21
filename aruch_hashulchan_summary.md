@@ -67784,3 +67784,19 @@
 
 - **HE** — יש מצריכים להחליף ימין ושמאל או מנעל בלי עקב, ולא נהגו כן במנעלים שלנו.
 - **EN** — Some require swapping right and left shoes or wearing a heelless shoe. The author’s community did not follow this with its footwear.
+
+# Orach Chaim — סימן 615
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תשמיש אסור מצד עינוי גם במקום שאין טובלים לקרי. יתרחק מאשתו כנידה לעניין מיטה אחת ונגיעה בלילה. לט״ז ביום אין חשש בנגיעה, ומגן אברהם אוסר גם ביום, ולא נראה למחבר שנהגו כן. לא ירבה לדבר עמה.**
+- **EN** — **Marital relations are prohibited as an affliction even where immersion after a seminal emission is not practiced. Observe separation as during niddah regarding sharing a bed and touching at night. Taz does not extend the concern about touch to daytime. Magen Avraham does, though the author does not think this was customary. Avoid prolonged conversation.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — הרואה קרי ביום הכיפורים ידאג כל השנה. לטור דומה לעבד שנשפך קיתונו בפניו, ואם עלתה לו שנה הרי זכויותיו הגינו עליו ומובטח לו שהוא בן העולם הבא, כרמז ״יראה זרע יאריך ימים״.
+- **EN** — The Talmud says that someone who experiences a seminal emission on Yom Kippur should be concerned throughout the year. Tur compares this to a servant whose pitcher is thrown back at him. If he lives out the year, his merits protected him and he is assured a share in the World to Come, as suggested by “he shall see offspring and live long.”
