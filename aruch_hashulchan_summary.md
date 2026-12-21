@@ -65822,3 +65822,85 @@
 
 - **HE** — בשעת התקיעות שותקים ונמנעים מהמולה, כחכוח ושיעול כדי שלא לערבב את הקולות.
 - **EN** — Keep quiet during the blasts and avoid noise, clearing the throat or coughing that might obscure the sounds.
+
+# Orach Chaim — סימן 588
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקיעת שופר ביום ולא בלילה. המילה היתרה ״יום״ ב״יום תרועה יהיה לכם״ מלמדת על שעות היום.**
+- **EN** — **The shofar is sounded by day. The extra word “day” in “it shall be a day of teruah for you” limits it to daylight hours.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה מהנץ החמה ועד השקיעה, ובדיעבד כשר מעלות השחר. בבין השמשות תוקע בלא ברכה. התחיל קודם עלות השחר לא יצא אף אם נשמע שיעור לאחריו, ויש חולקים.**
+- **EN** — **Preferably sound the shofar from sunrise until sunset. After the fact dawn suffices. In twilight sound without a blessing. A blast that began before dawn is invalid even if the portion after dawn reaches the minimum, though some disagree.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חייב לשמוע תשעה קולות, שלוש תרועות שלכל אחת תקיעה לפניה ולאחריה. אפילו בתשע שעות ומתשעה תוקעים יצא, ובלבד ששמעם כסדרם.**
+- **EN** — **One must hear nine blasts, three teruos with a tekiah before and after each. Even blasts spaced over nine hours or heard from nine different blowers count if heard in order.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמיעת תרועה ואחריה שתי תקיעות אינה כסדר. שמע תקיעה, שתי תרועות ותקיעה, ללבוש ומגן אברהם התרועה הנוספת אינה הפסק לשומע אף שהיא מפסקת לתוקע. לט״ז גם לשומע מפסקת, שעיקר המצוה שמיעה.**
+- **EN** — **Hearing a teruah followed by two tekios does not follow the required order. If one hears tekiah, two teruos and tekiah, Levush and Magen Avraham disregard the extra teruah for a listener, although it interrupts for the blower. Taz considers it an interruption for a listener too because hearing is the mitzvah.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שמע את כל הקולות יחד לא יצא כי צריך סדר, אף שרש״י חולק. תקעו כמה תוקעים יחד אותו קול וכל קבוצה באה כסדרה, יצא.**
+- **EN** — **Hearing all the required blasts simultaneously does not fulfill the mitzvah because order is necessary, though Rashi disagrees. If several people simultaneously sound the same blast and each group follows in order, one fulfills the mitzvah.**
+
+### טעם הדין / Rationale
+
+- **HE** — אף שבדרך כלל אין מבחינים בשני קולות יחד, שופר חביב ומכוונים לשומעו.
+- **EN** — Although simultaneous sounds are usually hard to distinguish, listeners pay special attention to the shofar.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקיעה אחת עולה לזה כפשוטה שלפניה ולזה כשלאחריה, וכן בין סדרים שונים. אף אם התוקע צריך אחת מהן ומתכוון לעצמו אליה, השני יוצא בתפקיד אחר כל שהתוקע מכוון להוציאו.**
+- **EN** — **A single tekiah may serve one person before a teruah and another afterward, or serve different sequences. Even if the blower needs and intends it for one position, the listener may use it for another provided the blower intends to discharge the listener’s obligation.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש השנה שחל בשבת אין תוקעים, גזירה שמא יוליך שופר לבקי ויעביר ארבע אמות ברשות הרבים או יוציא מרשות לרשות.**
+- **EN** — **Do not sound the shofar on Rosh Hashanah that falls on Shabbos, lest someone carry it to an expert and carry it four amos in the public domain or transfer it between domains.**
+
+### טעם הדין / Rationale
+
+- **HE** — שבות התקיעה עצמה נדחית ביום טוב כדי שתתקיים המצוה, אבל שבות מזדמנת כגון הבאה מחוץ לתחום אינה נדחית. בשבת גזרו על התקיעה מפני חשש הוצאה.
+- **EN** — The rabbinic restriction on sounding itself yields on Yom Tov so the mitzvah can be observed, while incidental restrictions such as bringing it from outside the techum do not. On Shabbos the Sages prohibited blowing because of the carrying concern.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת שופר מוקצה, אך כשהוא ראוי לשימוש מותר, כגון השקאת תינוק, מטלטלים לצורך גופו או מקומו. ביום טוב מטלטלים לתקיעה, ואין משתמשים בשופר המיועד למצוה לשימוש חול. לדעת המחבר שופר אחר שלא הוכן לתקיעה אינו מוקצה למצוה.**
+- **EN** — **On Shabbos the shofar is muktzeh, but if fit for a permitted use such as giving an infant water, it may be moved for that use or its place. On Yom Tov one may move it for blowing, but not use a designated shofar for an ordinary purpose. The author considers an extra shofar not selected for blowing to be undesignated.**
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — האיסור לתקוע בשבת מדרבנן, ורמזו בתורה ב״זכרון תרועה״ לעומת ״יום תרועה״. המחבר מוסיף רמז לפי חשבונו שראש השנה בשנה השנייה ליציאת מצרים היה בשבת.
+- **EN** — The Shabbos prohibition is rabbinic, alluded to by the Torah’s “remembrance of teruah” as distinct from “day of teruah.” The author adds an allusion based on his calculation that Rosh Hashanah in the second year after the Exodus fell on Shabbos.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במקדש תקעו בראש השנה בשבת. אחר החורבן התקין רבן יוחנן בן זכאי שיתקעו במקום בית דין סמוכים, שהם זריזים ואין חשש חילול שבת. בזמננו אין תוקעים בשום מקום אף בארץ ישראל. הרי״ף ביקש להכשיר בבית דין הגדול שבדור, ולא נתקבל.**
+- **EN** — **In the Temple the shofar was sounded on Shabbos Rosh Hashanah. After the destruction Rabban Yochanan ben Zakkai instituted sounding it where there was an ordained court, whose vigilance removed the carrying concern. Today it is not sounded anywhere, including Eretz Yisrael. Rif allowed it before the foremost court of the generation, a view that was not adopted.**
