@@ -73908,3 +73908,24 @@
 
 - **HE** — ****אין קובעים נרות חנוכה בדלת עצמה בערב שבת**, ויש מתירים. אין חילוק בין צדי הדלת, והדין תלוי בחשש כיבוי בסימן רעז.**
 - **EN** — ****Do not fix the Chanukah lights on the door itself before Shabbat**, though some permit it. Either side of the door is treated alike, according to the extinguishing rules in siman 277.**
+
+# Orach Chaim — סימן 681
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין מברכים ״בורא מאורי האש״ על נר חנוכה**, שאין משתמשים לאורו, וברכת האש טעונה אור הראוי להנאה. כשמבדיל תחילה, עדיף להשתמש בנר להבדלה, לכבותו ולהדליק בו לחנוכה, לעשות בו שתי מצוות.**
+- **EN** — ****Do not bless “borei me’orei ha’esh” over a Chanukah light**, since its light cannot be used and the blessing requires usable light. Where Havdalah precedes lighting, preferably use a lamp for Havdalah, extinguish it and relight it for Chanukah, thus using it for two mitzvot.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בבית הכנסת מדליקים קודם הבדלה, ובבית מנהג המחבר להבדיל תחילה**, כדעת ט״ז ומהר״ל, אלא אם שמע הבדלה בבית הכנסת. יש מקדימים גם בבית, ויש אומרים שאם שכח ״אתה חוננתנו״ מבדיל תחילה.**
+- **EN** — ****In synagogue light before Havdalah. At home the author's custom is Havdalah first**, as in Taz and Maharal, unless he heard Havdalah in synagogue. Some light first at home too, and some say one who omitted “Atah chonantanu” first recites Havdalah.**
+
+### טעם הדין / Rationale
+
+- **HE** — בבית הכנסת הפרסום מרובה. בבית הבדלה תדירה ושייכת ליציאת שבת, וקשה לברך על האור אחרי שכבר השתמש באש ובשמש. הדלקה עצמה מורה שכבר יצאה שבת ואינה מאריכה אותה.
+- **EN** — Synagogue lighting has greater publicity. At home Havdalah is more frequent and marks Shabbat's end. It is also difficult to bless over fire after already using it for lighting and benefiting from the shamash. Lighting already shows Shabbat has ended.
