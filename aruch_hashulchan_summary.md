@@ -10191,36 +10191,36 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — התחילו מי רגליו לשתות על ברכיו בתפילה, פוסק עד שיכלו. שהה כשיעור כולה חוזר לראש, ואם לאו למקום שפסק (ברכות כ״ב ע״ב). לרי״ף ורמב״ם כך בתפילה בלבד, ולתוספות ורא״ש אף בשמע, כשההפסק מוכרח (סימן ס״ה).
-- **EN** — If urine begins running onto one’s knees during the Amidah, stop until the flow ends. Resume where interrupted unless the pause lasted long enough to finish the whole prayer, in which case restart (Berachot 22b). Rif and Rambam limit restarting to prayer, while Tosafot and Rosh apply it to Shema as well for forced interruptions (Siman 65).
+- **HE** — התחילו מי רגליו לרדת על ברכיו בתפילה, פוסק עד שיכלו. שהה כשיעור כולה חוזר לראש, ואם לאו למקום שפסק (ברכות כ״ב ע״ב). לרי״ף ורמב״ם כך בתפילה בלבד, ולתוספות ורא״ש אף בשמע, כשההפסק מוכרח. רבי יוסף קארו פוסק כרי״ף ורמב״ם, והטור והרמ״א כתוספות ורא״ש (סימן ס״ה).
+- **EN** — If urine begins running onto one’s knees during the Amidah, stop until the flow ends. Resume where interrupted unless the pause lasted long enough to finish the whole prayer, in which case restart (Berachot 22b). Rif and Rambam limit restarting to prayer, while Tosafot and Rosh apply it to Shema as well for forced interruptions. Rabbi Yosef Karo follows Rif and Rambam, while Tur and Rema follow Tosafot and Rosh (Siman 65).
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בקריאת שמע פוסק עד שיכלו המים. לבית יוסף תמיד ממשיך ממקום שפסק. לטור ולרמ״א, וכן עיקר, בשהייה כשיעור לגמור כולה חוזר לראש, ומשערים לפי הקורא עצמו.**
-- **EN** — **During Shema, stop until the flow ends. Beit Yosef always resumes where interrupted. Tur and Rema require restarting after a pause long enough for the full recitation, measured at that reader’s own pace. The author follows them.**
+- **HE** — **בקריאת שמע פוסק עד שיכלו המים. לרבי יוסף קארו בשולחן ערוך ממשיך ממקום שפסק אף כשההפסק ארך כשיעור כל הקריאה. לטור ולרמ״א, וכן עיקר, בשהייה כשיעור לגמור כולה חוזר לראש, ומשערים לפי הקורא עצמו.**
+- **EN** — **During Shema, stop until the flow ends. Rabbi Yosef Karo in the Shulchan Aruch has the reader resume where interrupted even after enough time for the entire recitation. Tur and Rema require restarting after a pause long enough for the full recitation, measured at that reader’s own pace. The author follows them.**
 
 ## סעיף 3 / Se’if 3
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **נפלו על הארץ, יתרחק ארבע אמות או ייכנס לחדר אחר, אף באמצע העמידה. לחלוחית מועטה על ברכיו אינה מעכבת. בשמע אפשר להמתין שייבלעו בקרקע רכה עד שלא יהא טופח להטפיח, אבל עדיף להרחיק. בעמידה ובברכות שמע מתרחק וממשיך מיד, שמא יצטרך לחזור ולגרום ברכות שאינן צריכות.**
-- **EN** — **If the urine fell to the ground, move four amot away or enter another room even during the Amidah. Slight dampness on the knees does not prevent resuming. For Shema one may wait for soft soil to absorb the urine below the moisture threshold, but moving is preferable. In the Amidah or Shema blessings one moves and resumes promptly to avoid a wait requiring unnecessary repeated blessings.**
+- **HE** — **נפלו על הארץ כשהוא בלא מכנסיים, יתרחק ארבע אמות או ייכנס לחדר אחר, אף באמצע העמידה. לחלוחית מועטה על ברכיו אינה מעכבת. בשמע אפשר להמתין שייבלעו בקרקע רכה עד שלא יהא טופח להטפיח, ואם יצטרך לשוב לראש אין בכך חשש ברכה, כי זו קריאה בתורה. בכל זאת עדיף להרחיק. בעמידה ובברכות שמע מתרחק וממשיך מיד, שמא יצטרך לחזור ולגרום ברכות שאינן צריכות.**
+- **EN** — **If urine fell onto the ground while the person had no trousers on, move four amot away or enter another room even during the Amidah. Slight dampness on the knees does not prevent resuming. For Shema one may wait for soft soil to absorb the urine below the moisture threshold, because restarting Shema would still be Torah reading. Moving is preferable even then. In the Amidah or Shema blessings one moves and resumes promptly to avoid a wait requiring unnecessary repeated blessings.**
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בגד לח כשיעור טופח להטפיח המכוסה בבגד נקי אינו אוסר. אם הוא גלוי או שגם העליון נרטב, מסירו לשמע. באמצע העמידה מותר להמשיך בלי להסירו אף שהוא גלוי, כשההסרה מחייבת הפסק גדול, כי לאחר נפילה האיסור מדרבנן.**
-- **EN** — **A garment wet enough to transfer moisture does not prohibit recitation when covered by a clean garment. If exposed or if the outer garment is wet too, remove it for Shema. During the Amidah one may continue even with it exposed when removing it would make an undue interruption, since wet clothing is a rabbinic restriction.**
+- **HE** — **בגד שנרטב ממי הרגליים כשיעור טופח להטפיח (ע״ז:א׳) המכוסה בבגד נקי אינו אוסר. אם הוא גלוי או שגם העליון נרטב, מסירו לשמע. באמצע העמידה מותר להמשיך בלי להסירו אף שהוא גלוי, כשההסרה מחייבת הפסק גדול, כי לאחר נפילת המים האיסור מדרבנן, והתירו כאן כשאי אפשר בענין אחר.**
+- **EN** — **A garment wet with urine at the moisture threshold defined in 77:1 does not prohibit recitation when covered by a clean garment. If exposed or if the outer garment is wet too, remove it for Shema. During the Amidah one may continue even with it exposed when removing it would make an undue interruption, since the restriction after urine has fallen is rabbinic and the person cannot proceed otherwise without such an interruption.**
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בהטפה תדירה מחמת חולי, הרמ״א מתיר לשים בגד סופג באופן שהבגדים החיצוניים יישארו נקיים וללכת לבית הכנסת. מתחיל להתפלל בין הטיפות אף שיודע שיפסיק, ובשעת ההטפה פוסק וממשיך לאחריה (שו״ת רמ״א צ״ח).**
-- **EN** — **For involuntary recurrent leakage, Rema allows placing cloth so outer garments remain clean and attending synagogue. One may start prayer between episodes even if another interruption is expected. Stop during the leakage and resume afterward (Rema, responsum 98).**
+- **HE** — **לחולה שמטפטף תדיר הרמ״א מתיר ללכת לבית הכנסת בבגד החוצץ ושומר על ניקיון בגדיו החיצוניים. מתחיל להתפלל בין הטיפות אף שצפוי להפסיק, ופוסק בזמן ההטפה עד שתיפסק (שו״ת רמ״א צ״ח).**
+- **EN** — **For chronic involuntary leakage, Rema permits attending synagogue with a cloth barrier that keeps outer garments clean. One may begin praying between episodes despite expecting another pause. During leakage, pause and resume afterward (Rema, responsum 98).**
 
 # Orach Chaim — סימן 79
 

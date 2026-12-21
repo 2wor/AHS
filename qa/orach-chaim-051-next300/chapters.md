@@ -203,3 +203,9 @@ Reconciled visible exposure with covering, odor and physical location. Checked a
 4 reviewed. 4 revised. Hebrew 143 → 161 words against 309 source words. English 188 → 205.
 
 Checked the biblical/rabbinic distinction against Siman 76. Distinguished the ordinary measure and case of a small quantity from the competing approaches to multiple instances. Kept the designated vessel and odor as separate restrictions and verified the practical moisture threshold.
+
+## Siman 78
+
+5 reviewed. 5 revised. Hebrew 176 → 218 words against 558 source words. English 255 → 315.
+
+Reconciled mandatory interruption during a flow with the distinct rules for resuming afterward. Checked the forced-pause dispute against Siman 65. Distinguished urine on the ground from wet clothing and reciting Shema from repeating blessings. Confirmed the chronic-condition accommodation and the limit of the complete siman at 78:5.
