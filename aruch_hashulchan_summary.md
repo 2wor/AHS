@@ -69620,3 +69620,104 @@
 
 - **HE** — אין מצרפים קורה מן השיפוע להחמיר כשנדרשים גם חבוט וגם לבוד, ולדעה שאין לבוד לחומרא גם בלי חבוט אין מצרפים.
 - **EN** — Do not combine a beam with the sloped roof to impose stringency when both projection downward and lavud would be required. The view rejecting stringent lavud also rejects combination without downward projection.
+
+# Orach Chaim — סימן 633
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכה שחללה למעלה מעשרים אמה פסולה, גדולה או קטנה, בין שדפנותיה מגיעות לסכך ובין לאו. מעל גובה זה אינה ראויה לדירת עראי.**
+- **EN** — **A sukkah with interior height above twenty amos is invalid, whether large or small and whether its walls reach the roof or not. Above that height it is unfit for temporary construction.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מותר לעשות דפנות חזקות, אף מברזל. צריך שתהא ראויה להיעשות עראי, ולא שתהא רעועה. המחבר אינו רואה הידור בסוכה שמפרקים כל שנה לעומת סוכה בחדר קבוע שגגו נפתח.**
+- **EN** — **Sturdy walls, even iron ones, are allowed. The structure must be capable of temporary construction, without needing to be flimsy. The author sees no added preference for one dismantled every year over a sukkah in a permanent room with a retractable roof.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עשרים אמה נמדדות באמות מצומצמות של שישה טפחים, פחות כחצי אצבע לאמה מן המרווחות. מודדים חלל בלבד, ועובי הסכך יכול להיות למעלה מעשרים.**
+- **EN** — **Measure the height in exact amos of six tefachim, about half a fingerbreadth per amah shorter than generous amos. Measure the interior space alone. The roofing thickness may rise above twenty.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכך גבוה והוצין יורדים עד חלל עשרים, כשר אם ההוצין עצמם צילתם מרובה מחמתם. לרובד שהוא עיקר הסכך אין צורך שצלו ירבה דווקא בקצה גובה עשרים.**
+- **EN** — **When the main sechach is high and protruding leaves or branches descend to the twenty-amah space, the sukkah qualifies if the protrusions themselves provide more shade than sun. For the main roofing itself, there is no separate requirement to produce most shade specifically at the boundary of twenty.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרא״ש וטור די בהוצין המגיעים לעשרים. לרמב״ם כפי שנתבאר בר״ן וכסף משנה צריכים להיכנס לתוך עשרים ממש, שאינם עיקר הסכך. השולחן ערוך סתם.
+- **EN** — Rosh and Tur count protrusions reaching the twenty-amah level. For Rambam as explained by Ran and Kesef Mishneh they must hang below twenty, since they are secondary roofing. Shulchan Aruch leaves its wording general.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נוי שתלה תחת הסכך אינו ממעט חלל אף שחומרו כשר, שנעשה לנוי ולא לצל. כרים וכסתות על הקרקע אינם בטלים אפילו בפירוש. תבן בביטול מפורש, וכל שכן עפר שביטלו לעולם, ממעטים. בסתם אפילו עפר אינו ממעט.**
+- **EN** — **A decoration hanging under the roof does not lower the interior height even if made of valid roofing material, since it is for ornament rather than shade. Cushions and bedding on the floor do not count even if expressly left in place. Straw expressly made part of the floor, and all the more earth permanently designated, reduce height. Even earth without express designation does not.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מכשיר עצים המונחים כרצפה כשביטלם, ואפשר שרצפה בטלה בסתם. אין ממעטים ביום טוב משום בניין.
+- **EN** — The author allows wood installed as a floor when made permanent, and suggests a floor may count without express designation. Do not lower the effective height in this way on Yom Tov because it resembles construction.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנה איצטבא של שבעה על שבעה הממעטת מעשרים, לכל רוחב דופן האמצע, מכשירה את כל הסוכה לדעת הטור והשולחן ערוך. לר״ן ורבי ישעיה רק על האיצטבא.**
+- **EN** — **A platform at least seven by seven that reduces the height to twenty and spans the full width against the center wall validates the whole sukkah according to Tur and Shulchan Aruch. Ran and Rabbi Yeshayah allow only the area over the platform.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרוב הפוסקים השאר מצטרף כקנים הבולטים מסוכה כשרה, שהחומר כשר אף שמקומו גבוה.
+- **EN** — For most authorities the rest joins like projecting sechach from a valid sukkah, because the roofing material is sound although the airspace beneath it is too high.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בנה איצטבא בצד, אם הרחק ממנה לכותל שמולה ארבע אמות או יותר פסולה, שאין לה שלוש דפנות. בפחות מארבע כשרה על האיצטבא בלבד מדופן עקומה. אין מעלים דפנות האיצטבא מדין גוד אסיק, שאינן ניכרות כדפנות בית.**
+- **EN** — **For a side platform, four amos or more to the opposite wall leaves the sukkah invalid for lack of three walls. At less than four it is valid only on the platform by the bent-wall rule. Do not project the platform sides upward, as they are unlike recognizable house walls.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **איצטבא באמצע כשרה עליה כשהיא תוך ארבע אמות לשלוש מחיצות לפחות, אפילו גבוהה מעשרה. בארבע אמות אין דופן עקומה, ואין מכשירים בגוד אסיק של שפת האיצטבא.**
+- **EN** — **A central platform qualifies on its surface if it is less than four amos from at least three walls, even if higher than ten tefachim. At four amos no bent wall applies, and projecting the platform edge upward does not validate.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חלל סוכה פחות מעשרה טפחים פסול, שאינו ראוי לדירת אדם. הוצין היורדים לתוך עשרה פוסלים אף שחמתם מרובה, שממעטים את האוהל. נוי התלוי לתוך עשרה אינו פוסל, שהוא מתשמישי הסוכה.**
+- **EN** — **A sukkah with less than ten tefachim of interior height is invalid because it is not habitable. Roofing protrusions into the first ten invalidate even if they produce more sun than shade, because they reduce the shelter. Decorations hanging below ten do not, since they are furnishings.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חפר את כל קרקע הסוכה עד שיש עשרה, כשרה בלי להרים את הסכך לפי המחבר, שאין הפסול בגוף הסכך. יש פוסלים כשנעשו הדפנות לאחר הסכך, ועיין סימן תרלה.**
+- **EN** — **Digging the entire floor down to make ten tefachim validates without lifting the roof in the author’s view because the defect was not in the sechach. Some disqualify when walls are made after the sechach. See Siman 635.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **חקק שבעה על שבעה בלבד להשלים עשרה, אם רחוק שלושה מן הכותל פסול, ובפחות משלושה כשר בלבוד, רק בתוך החקק. אין דופן עקומה יוצרת דופן שחסר בגובה שיעור. כן אפשר להסיר מעובי הסכך מלמטה להשלים עשרה.**
+- **EN** — **If only a seven-by-seven area is dug to provide ten tefachim, it is invalid at a gap of three from the wall and valid through lavud at less than three, only within the excavation. A bent wall does not create a partition whose height is deficient. Likewise one may remove roofing from below to leave ten tefachim.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר פוסל בור עמוק עשרה עם סכך על עמודים בשפתו, שאין להעלות מחיצות שאינן ניכרות מבחוץ.
+- **EN** — The author disqualifies a ten-tefach pit roofed on posts at its edge because walls visible only inside cannot be projected upward.
