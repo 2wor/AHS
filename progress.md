@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 650
+- **Target:** Orach Chaim, Siman 651
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–649 passed editorial and structural review, totaling 7742 se’ifim.
+- **Review status:** Simanim 1–650 passed editorial and structural review, totaling 7745 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 650 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 651 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1445,3 +1445,5 @@ Siman 647 is complete. All 8 se’ifim passed Hebrew source, bilingual, and stru
 Siman 648 is complete. All 45 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled completeness and hadar for holes, cracks, the crown and stalk, visible blemishes and nose, and the independent grafting and ripeness criteria. Next is Orach Chaim 649:1.
 
 Siman 649 is complete. All 25 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled shared, borrowed and stolen ownership, pre-mitzvah acquisition, festival day distinctions, and emergency use with and without a blessing. Next is Orach Chaim 650:1.
+
+Siman 650 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked measurement boundaries, competing minimums and the extra handbreadth of spine. Next is Orach Chaim 651:1.

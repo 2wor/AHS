@@ -71578,3 +71578,31 @@
 
 - **HE** — נראה שהרמ״א התיר נטילת פסולים בלי ברכה גם באתרוג וערבה יבשים, ומודה בכך לבית יוסף. המחבר תמה על המרחיבים היתר זה לשאינם מינם.
 - **EN** — The author understands Rema's allowance to take defective species without a blessing as including a dried etrog or willow, agreeing to that extent with Beit Yosef. He questions extending the allowance to the wrong species.
+
+# Orach Chaim — סימן 650
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בלולב מודדים מתחתית העץ עד סוף השדרה שהעלים מחוברים בה**, בלי קצות העלים הבולטים. **בהדס ובערבה מודדים עד סוף העץ**, ואף בהם אין מודדים עלים שעולים מעל העץ.**
+- **EN** — ****Measure the lulav from the base to the end of the spine to which the leaves attach**, excluding protruding leaf tips. **Measure the myrtle and willow to the tip of the woody branch**, likewise excluding leaves extending above it.**
+
+### טעם הדין / Rationale
+
+- **HE** — מודדים גם את הקצה התחתון החשוף, שכן רוב האורך מכוסה עלים, ו״עץ עבות״ מלמד שהעץ עיקר.
+- **EN** — The bare lower end counts because most of the length is leafy, and “a leafy tree” shows that the woody part is primary.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ורמב״ם **שדרת הלולב ארבעה טפחים, ט״ז גודלים, והדס וערבה שלושה טפחים, י״ב גודלים**. עיקר כדעת הרא״ש, הטור והראב״ד, שמודדים באמה בת חמישה טפחים, והלולב י״ג גודלים ושליש והדס וערבה עשרה. לרמב״ן הדס וערבה עשרה, אבל תוספת טפח הלולב טפח רגיל בן ארבעה גודלים, ולולב י״ד.**
+- **EN** — **For Rif and Rambam **the lulav spine measures four handbreadths, sixteen thumbbreadths, and myrtle and willow three handbreadths, twelve thumbbreadths**. The operative view is that of Rosh, Tur, and Raavad, using a five-handbreadth cubit, yielding thirteen and one-third thumbbreadths for the lulav and ten for myrtle and willow. Ramban measures myrtle and willow at ten, but the lulav's extra handbreadth is a regular four-thumbbreadth handbreadth, yielding fourteen.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****כשאפשר טוב להדר בשיעור הרי״ף והרמב״ם**, והעיקר לדינא כשיעור רוב הפוסקים. אפילו הדס וערבה ארוכים ביותר, שדרת הלולב צריכה לבלוט עליהם טפח. אין שיעור מרבי לאורכם.**
+- **EN** — ****When possible it is preferable to meet Rif and Rambam's measurements**, though the majority's measurements govern in practice. Even with unusually long myrtles and willows, the lulav spine must extend a handbreadth above them. There is no maximum length.**
