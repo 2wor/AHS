@@ -69721,3 +69721,45 @@
 
 - **HE** — המחבר פוסל בור עמוק עשרה עם סכך על עמודים בשפתו, שאין להעלות מחיצות שאינן ניכרות מבחוץ.
 - **EN** — The author disqualifies a ten-tefach pit roofed on posts at its edge because walls visible only inside cannot be projected upward.
+
+# Orach Chaim — סימן 634
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **שיעור סוכה שבעה על שבעה טפחים, כדי ראשו ורוב גופו ושולחן קטן של טפח על טפח. אף שבית טעון ארבע אמות על ארבע אמות לדינים רבים, לסוכה שהיא דירת עראי די בשיעור זה.**
+- **EN** — **A sukkah must measure seven by seven tefachim, enough for a person’s head and most of the body and a small one-by-one-tefach table. Many laws require a house to measure four by four amos, but this smaller measure suffices for the temporary dwelling.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר לישן בה בישיבה בהישענות לכותל. פחות משבע באורך או ברוחב אינו מועיל אף כשהשטח הכולל גדול יותר. אין שיעור מרבי לאורך ורוחב, אף שיש לגובה.**
+- **EN** — **One may sleep seated against the wall. Less than seven in either dimension is invalid even if the total area is greater. There is no maximum length or width, although height is limited.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה עגולה היקף עשרים ותשעה טפחים ושני חומשים לשיעור מרובע שבעה על שבעה. גם בסוכה גדולה אין לשבת בבליטה צרה שאין בה שבעה על שבעה. צריך שטח זה פנוי מלבד שולחן קטן, ואפילו נוי הממעטו פוסל.**
+- **EN** — **A round sukkah requires a circumference of twenty-nine and two fifths tefachim to contain a seven-by-seven square. Even in a large sukkah do not sit in a narrow projection lacking seven by seven. The minimum area must be unobstructed apart from a small table. Even decorations that reduce it invalidate.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף, רמב״ם ושולחן ערוך, ראשו ורובו בפנים ושולחנו בחוץ לא קיים אכילת סוכה אף בגדולה, שמא יימשך אחר שולחנו. לרא״ש וטור וכמה גאונים הדבר מותר בגדולה.**
+- **EN** — **For Rif, Rambam and Shulchan Aruch, eating with one’s head and most of the body inside and the table outside does not fulfill the mitzvah even in a large sukkah, lest one follow the table. Rosh, Tur and several Geonim allow this in a large sukkah.**
+
+## סעיף 5 / Se’if 5
+
+### טעם הדין / Rationale
+
+- **HE** — האיסור מדרבנן, וחכמים החשיבו אותו כאילו לא אכל בסוכה אף לענין מצות תורה, מפני שהקלקול קרוב.
+- **EN** — The prohibition is rabbinic, and the Sages treated it as if one had not eaten in the sukkah even for the Torah obligation, because the risk is immediate.
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מקצת השולחן בסוכה ומקצתו בחוץ, מותר.
+- **EN** — If part of the table is inside and part outside, the arrangement is permitted.
