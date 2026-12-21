@@ -46,3 +46,25 @@ Checked all Kaddish wording and endpoints against the distinction between Kaddis
 
 Reconciled the timing in 57:2 with 54:2–4 and 56:9. Checked the different kinds of vocal and bodily response, distinguishing the leader’s words from his melody and the prayer custom from Torah reading. Structural QA passed.
 
+## Cross-type review at 58:10
+
+Compared a compact argument in 58:5 with expanded reasoning in 55:14 and 58:6, detailed timing and partitions in 55:20 and 58:10, a verified unchanged objection in 58:7, alternatives among authorities in 55:5 and 56:4–6, the historical financing practice in 55:25–26, and the explanatory passages in 56:1 and 56:8. The comparisons confirmed which expressions are tentative, which regional details need attribution, and which numeric rules need both a unit and a governing condition. Tested how the same time can be eligible for a daily or nightly duty without being available to satisfy both at once.
+
+The first 100 reviewed entries were 91 revised and 9 accepted unchanged. The baseline and current values below are restricted to these entries, with ratios calculated before rounding.
+
+| Coverage | Entries | Source Hebrew | Edition Hebrew | Edition English | Retention | Median | Below / within / above 35–55% |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Baseline | 100 | 13,977 | 5,280 | 8,027 | 37.78% | 38.01% | 31 / 62 / 7 |
+| Checked | 100 | 13,977 | 6,300 | 9,489 | 45.07% | 45.41% | 9 / 71 / 20 |
+
+### Siman 58 partial review
+
+Se’ifim 1–10 passed individual source, bilingual, and structural checks. The entire siman still needs reconciliation after reviewing 58:11–21. Preserve the distinction between the initial morning threshold, the preferred practice of the vatikin, and the after-the-fact end time. Review the later questions about calculating proportional hours with the regional examples in 58:10.
+
+The revised-text keyword check flagged 51:5 (authority tags), 55:6, 55:13, 55:16 and 55:18 (force, disagreement or exceptions), and 58:8–9 (authority tags and disagreement). Source and bilingual review confirmed the operative content survives. At 51:5 the rulings remain attributed to the Shulchan Aruch, Tur and Ari. At 58:8 the codified position is identified by work and the questioned proposal by its source, Milchamot. Magen Avraham is the intermediary for the cited positions. The remaining flags reflect synonymous wording, such as “יש חולקים” for “יש אומרים” where the latter introduces the opposing view.
+## Siman 58
+
+21 reviewed. 20 revised. Hebrew 1046 → 1340 words against 3529 source words. English 1542 → 1919.
+
+Reconciled dawn, the preferred sunrise practice, recognition of an acquaintance and the fourth-hour limit on blessings across 58:1–21. Separated individual late recitation, congregational practice after an earlier reading and compensation at the next Shema. Confirmed the argument behind the first-quarter standard, the dawn/sunrise calculation dispute and local calendar examples. Preserved the separate uncertainty about blessings after deliberate delay and the evidence concerning summer lateness.
+
