@@ -65263,3 +65263,43 @@
 
 - **HE** — **יש נמנעים משינה ביום ראשון של ראש השנה, ולאריז״ל אחר חצות והתקיעות מותר. ישיבה בבטלה כשינה. יש הולכים לנהר לומר ״ותשליך במצולות ים״. המחבר מורה שלא ילכו נשים, ובמקום שהן הולכות עדיף שהאנשים ימנעו, ורבים נמנעים ממנהג זה.**
 - **EN** — **Some avoid daytime sleep on the first day of Rosh Hashanah. The Ari allows it after midday and after the shofar blasts. Sitting idle counts as sleeping. Some go to a river to say “Cast into the depths of the sea.” The author directs that women not go and prefers that men stay away where women go. Many refrain from the custom.**
+
+# Orach Chaim — סימן 584
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **משכימים לשחרית ומסדרים זמירות כביום טוב. מנהגנו שיר היחוד, אנעים זמירות ושיר של יום קודם התפילה. שליח הציבור בקיטל מנגן בניגון הימים הנוראים מאדון עולם עד ״המלך יושב״, ואחר פותח ״המלך״ בקול וניגש לעמוד. פיוטים כמנהג המקום.**
+- **EN** — **Come early for Shacharis and say the verses of praise as on Yom Tov. Our custom places Shir Hayichud, An’im Zemiros and the daily psalm before prayer. A leader in a kittel chants in the High Holy Day melody from Adon Olam to “Hamelech Yoshev.” Another intones “Hamelech” and approaches the lectern. Piyyutim follow local custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אחר החזרה פותחים ארון ואומרים אבינו מלכנו בחול, ומשמיטים ״חטאנו לפניך״, ״כתבנו בספר סליחה״ ו״כי אין בנו מעשים״, ואחר כך קדיש שלם. בשבת אין אבינו מלכנו, ובראש השנה ויום הכיפורים אין הלל מפני הדין.
+- **EN** — After the repetition, open the ark and recite Avinu Malkeinu on weekdays, omitting “chatanu lefanecha,” “kosveinu besefer selichah” and “ki ein banu ma’asim.” Then say Full Kaddish. Omit Avinu Malkeinu on Shabbos and Hallel on Rosh Hashanah and Yom Kippur because they are days of judgment.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **עומדים באבינו מלכנו. ״כלה״ בכ״ף פתוחה ולמ״ד בצירי, ״סלח ומחל״ שמחילה גדולה, ו״מחה והעבר חטאינו ופשענו״. למגן אברהם מחברים ״קרע רוע״, ולדעת המחבר עיקר כט״ז לחבר ״רוע גזר״. נכון להאריך בתפילה ובפיוטים עד חצות.**
+- **EN** — **Stand for Avinu Malkeinu. Pronounce “kaleh” with a patach under the kaf and a tzeirei under the lamed. Say “selach umechal,” with the greater pardon last, and “mecheh veha’aver chata’einu ufsha’einu.” Magen Avraham joins “kera ro’a,” while the author favors Taz’s grouping “ro’a gezar.” It is proper to continue prayers and piyyutim until midday.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קוראים ״וה׳ פקד את שרה״ בניגון ימים נוראים לחמישה, ובשבת לשבעה. למפטיר ״ובחודש השביעי״ בפינחס, ומפטירים מתחילת שמואל עד ״וירם קרן משיחו״. יש מעלים התוקע או שליח הציבור, ובמקומנו אין עושים כן מפני הכנסות הציבור.**
+- **EN** — **Read “Vahashem pakad es Sarah” in the High Holy Day melody with five aliyos, or seven on Shabbos. For maftir read “Uvachodesh Hashevi’i” in Pinchas, with the haftarah from the start of Shmuel through “Veyarem keren meshicho.” Some call the shofar blower or prayer leader. Our local practice did not, for reasons of synagogue revenue.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אין מביאים ספר תורה לאסירים אף בראש השנה ויום הכיפורים, ועיין סימן קלה סעיף ל.
+- **EN** — Do not bring a Torah scroll to prisoners even on Rosh Hashanah or Yom Kippur. See Siman 135, se’if 30.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מילה אחר קריאת התורה וקודם תקיעות, שברית קודמת לשופר ומילה תדירה יותר. יש נוהגים שמוהל שהוא תוקע אינו מקנח דם המציצה מפיו קודם התקיעה. אם אי אפשר להביא את התינוק ואין העם ממתינים למילה בביתו, מלין אחר היציאה מבית הכנסת.**
+- **EN** — **Perform a bris after the Torah reading and before the shofar, since the covenant precedes shofar and circumcision is more frequent. Some have a mohel who blows the shofar leave the blood from metzitzah on his lips for the blast. If the infant cannot be brought and the congregation will not wait for a bris at home, perform it after leaving the synagogue.**
