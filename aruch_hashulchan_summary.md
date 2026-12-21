@@ -66923,3 +66923,99 @@
 
 - **HE** — אשם תלוי יקר מאשם ודאי, והבא לטהר מסייעין אותו.
 - **EN** — The offering for a doubtful offense costs more than the one for a definite offense. One who comes to purify himself is aided.
+
+# Orach Chaim — סימן 604
+
+## סעיף 1 / Se’if 1
+
+### טעם הדין / Rationale
+
+- **HE** — דרשו ביומא מ״ועניתם את נפשותיכם בתשעה לחודש בערב״ שהאוכל ושותה בתשיעי נחשב כמתענה תשיעי ועשירי. העשירי כבר נאמר לחוד, ובשאר מועדים יום שנאמר כולל ממילא את הלילה שלפניו.
+- **EN** — Yoma derives from “afflict yourselves on the ninth of the month in the evening” that eating and drinking on the ninth counts as fasting both the ninth and tenth. The tenth was already specified, and on other festivals the stated day already includes its preceding night.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — באכילת מצה נאמר ״בערב תאכלו״, שחיובה בלילה הראשון בלבד, ולשון ״עד״ צריכה לומר שהיום האחרון בכלל. כאן ״ועניתם״ קודם ״בערב״, ולילה ויום שווים בעיקר החיוב, ואין צורך רגיל בכתוב.
+- **EN** — For matzah, “in the evening you shall eat” specifies the first night alone, and “until” must clarify that the last day is included. Here “afflict yourselves” precedes “in the evening,” and both night and day are subject to the same duty, so the phrasing needs another purpose.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — ״בתשעה בערב״ מלמד להתענות מערב עד ערב, ולא ביום התשיעי. אכילת התשיעי מכינה כוח לצום העשירי, ונחשבת לפני ה׳ כקיום עינוי בשני הימים.
+- **EN** — “On the ninth in the evening” teaches fasting from evening to evening, leaving the daytime of the ninth for eating. Eating then builds strength for fasting on the tenth and counts before Hashem as observing affliction on both days.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — אהבת ה׳ לישראל מתבטאת בכך שציווה לאכול ולשתות קודם הצום כדי לחזקם. אף על פי שהכוח רב יותר, המעבר הפתאומי מעונג לצום מקשה, כטעם שאנשי מעמד לא צמו ביום ראשון.
+- **EN** — Hashem’s love for Israel is expressed by prescribing food and drink before the fast to give them strength. Even with greater strength, the sudden change from enjoyment to fasting makes it harder, as with the Temple representatives’ avoidance of Sunday fasts.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מצוה לאכול, לשתות ולשמוח בערב יום הכיפורים, בדגים ובשר כביום טוב, ולבטוח בסליחה ובשנה טובה. לדעת המחבר המצוה ביום ערב יום הכיפורים ולא בלילה שלפניו. ממעט בלימוד לצורך האכילה והשתייה.**
+- **EN** — **It is a mitzvah to eat, drink and rejoice on Erev Yom Kippur with fish and meat as on Yom Tov, confident of forgiveness and a good year. The author limits the mitzvah to daytime because it prepares for the fast. Reduce study time as needed to eat and drink.**
+
+## סעיף 6 / Se’if 6
+
+### טעם הדין / Rationale
+
+- **HE** — הרמב״ם לא הזכיר אכילת תשיעי בהלכות שביתת עשור, ודרש מאותו פסוק להוסיף מחול על הקודש ולהתחיל לצום מבעוד יום. בגמרא הדרשה לאכילה הובאה למי שלומד תוספת ממקור אחר.
+- **EN** — Rambam omits eating on the ninth in Hilchos Shevisas Asor and derives from that verse the duty to add to the holy day and start fasting before nightfall. The Gemara assigns the eating derashah to the authority who derives the addition elsewhere.
+
+## סעיף 7 / Se’if 7
+
+### טעם הדין / Rationale
+
+- **HE** — בהלכות נדרים הרמב״ם מחייב לקיים נדר צום בערב יום הכיפורים, כמו ביום טוב, וחנוכה ופורים דוחים נדר לחיזוק דברי סופרים. יש מבינים מכאן איסור תורה לצום בערב יום הכיפורים. כסף משנה רואה בדרשה אסמכתא, ולחם משנה דרשה גמורה.
+- **EN** — In Hilchos Nedarim Rambam requires keeping a vow to fast on Erev Yom Kippur as on Yom Tov. Chanukah and Purim override it to strengthen rabbinic observance. Some infer a Torah prohibition on fasting on Erev Yom Kippur. Kesef Mishneh considers the derashah a scriptural support and Lechem Mishneh a full derivation.
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — לדעת המחבר הרמב״ם דחה את דרשת האכילה מן ההלכה, וכן משמע מהשמטת הרי״ף וסמ״ג. לכן הנדר חל, והזכירו מפני מנהג ריבוי סעודה שהיה עשוי להתפרש כחיוב דרבנן כדוגמת פורים.
+- **EN** — The author reads Rambam as rejecting the eating derashah as law, as the omission by Rif and Semag also suggests. Thus a vow binds. Rambam mentions the day because its established festive meal might otherwise be taken as a rabbinic duty comparable to Purim.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש, טור ושולחן ערוך מצוה לאכול בערב יום הכיפורים, וכן המנהג. אפשר שהמצוה מן התורה ותוספת נלמדת ממקום אחר, או שהאכילה מדרבנן והפסוק אסמכתא.**
+- **EN** — **Rosh, Tur and Shulchan Aruch rule that eating on Erev Yom Kippur is a mitzvah, and so is the custom. It may be a Torah mitzvah with the duty of adding time derived elsewhere, or rabbinic with the verse serving as support.**
+
+### טעם הדין / Rationale
+
+- **HE** — ריבוי סעודה נזכר בגליל, ולתוספות בשאר מקומות הרבו בבשר עוף. גם כתובות משמע שנהגו כן בכל מקום.
+- **EN** — The Talmud refers to abundant meals in Galilee. Tosafos explains that elsewhere the meal featured poultry. Kesubos likewise implies the custom was widespread.
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין צמים בערב יום הכיפורים אף תענית חלום, שהאכילה עצמה נחשבת צום. הרוצה רשאי לצום עד סעודה המפסקת ולאכול אז, שאין שיעור לאכילה. לנדר תענית עיין סימן תקע.**
+- **EN** — **Rema prohibits fasting on Erev Yom Kippur even for a bad dream, because eating itself counts as fasting. One may fast until the final meal and eat then, since the eating mitzvah has no fixed measure. For a vowed fast see Siman 570.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נדר לאכול בשר רק בשבת ויום טוב, מותר לאכול בערב יום הכיפורים ביום, שנקרא יום טוב בלשון בני אדם. יש מתירים למי שנוהג לאכול בשר בימים שאין בהם תחנון גם בלילה, אף שאומרים תחנון במנחה שלפניו.**
+- **EN** — **A vow to eat meat only on Shabbos and Yom Tov permits meat by day on Erev Yom Kippur, which ordinary speech calls Yom Tov. Some allow meat even the preceding night for someone who eats meat on days without Tachanun, although Tachanun was said at the prior Minchah.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בערב יום הכיפורים אין תחנון, למנצח יענך או מזמור לתודה, שלא הקריבו תודה בזמן קצר לאכילתה. בסליחות מנהגנו ״לך ה׳ הצדקה״ עד שומע תפילה, שתי סליחות, פזמון ״ירצה צום עמך״, שמע קולנו ווידוי אחד, ויש מאריכים כמנהגם.**
+- **EN** — **On Erev Yom Kippur omit Tachanun, “Lamenatzeiach Ya’ancha” and Mizmor Lesodah, since the thanksgiving offering was not brought when there was so little time to eat it. Our Selichos begins “Lecha Hashem Hatzedakah” through Shomea Tefillah, followed by two Selichos, the refrain “Yirtzeh Tzom Amecha,” Shema Koleinu and one confession. Other communities follow a longer custom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מנהגנו להשמיט אבינו מלכנו, אלא כשיום הכיפורים בשבת, שאומרים אותו בערבו בשחרית ולא במנחה.
+- **EN** — Our custom omits Avinu Malkeinu unless Yom Kippur is on Shabbos, in which case it is said at Shacharis on its eve but omitted at Minchah.
