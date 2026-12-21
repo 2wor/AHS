@@ -67227,3 +67227,98 @@
 
 - **HE** — יום הכיפורים מכפר לשבים המאמינים בכפרתו. המבעט בכפרתו או המאמין ואינו שב, אינו מתכפר.
 - **EN** — Yom Kippur atones for those who believe in its atonement and repent. Rejecting its atonement, or believing without repentance, leaves the person without atonement.
+
+# Orach Chaim — סימן 608
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם מוסיפים על עינוי יום הכיפורים בכניסתו קודם הלילה וביציאתו מעט בליל י״א, מ״בתשעה לחדש בערב״ ומ״מערב עד ערב״.**
+- **EN** — **Rambam requires adding to the Yom Kippur fast before nightfall and continuing briefly into the night of the eleventh, from “on the ninth of the month in the evening” and “from evening to evening.”**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם התוספת מן התורה היא בעינוי בלבד, מצות עשה בלי לאו וכרת. אין תוספת מלאכה ביום הכיפורים, שבת ויום טוב לשיטתו.**
+- **EN** — **For Rambam the Torah addition concerns fasting alone, as a positive commandment without the ordinary prohibition or kares. He does not extend the work prohibition on Yom Kippur, Shabbos or Yom Tov.**
+
+### טעם הדין / Rationale
+
+- **HE** — המגיד משנה מפרש כן, והמחבר מיישב שנפסקה הדרשה לענין עינוי, ולא לענין מלאכה.
+- **EN** — Maggid Mishneh reads him this way. The author explains that the derivation was accepted for fasting but not for work.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרי״ף ורא״ש מוסיפים גם במלאכה ובשבת ויום טוב. הטור מחייב הפסק אכילה ומלאכה לפני בין השמשות, שזמנו מהלך אלף וחמש מאות אמה קודם הלילה, ומוסיף מעט מן החול.**
+- **EN** — **Rif and Rosh extend the work prohibition, including on Shabbos and Yom Tov. Tur requires stopping eating and working before twilight, which begins one thousand five hundred amos of walking time before night, leaving some additional weekday time.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרא״ש ור״ן שיעור התוספת אינו משהו גרידא, ולא נודע כמה. נזהרים להפסיק כשחמה נראית היטב. אין מוחים במי שלא יקבל את איסור התוספת מבעוד יום, אבל בבין השמשות מוחים.**
+- **EN** — **Rosh and Ran require more than a moment for the addition, although its duration is unknown. Stop while the sun is still clearly visible. Do not protest the daylight extension to someone certain to reject it, but protest eating at twilight itself.**
+
+### טעם הדין / Rationale
+
+- **HE** — ״מוטב שיהיו שוגגין״ שבגמרא נאמר על התוספת, ולא על חשיכה או בין השמשות.
+- **EN** — The Talmudic preference to leave people unaware concerns the added time, without extending to twilight or night.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשיש ספק שיקבלו צריך למחות, ואם רואה שאינם מקבלים לא ירבה. לרמ״א מוטב שיהיו שוגגים באיסור שאינו מפורש בתורה, אף שהוא מן התורה, אם ודאי לא ישמעו. במפורש בתורה מוחים.**
+- **EN** — **If they might accept correction, one must intervene. When it becomes clear they will not, do not persist under the ordinary rule. Rema applies the preference to leave people unaware even to Torah prohibitions not explicit in the text when rejection is certain. Protest a prohibition explicitly stated in the Torah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרמ״א מבחין בתוכחה לרבים פעם אחת וליחיד עד שיכה או יקלל. המחבר מבאר להלן שסוף דבריו במזיד.
+- **EN** — Rema distinguishes a single rebuke to the public from rebuking an individual until struck or cursed. The author explains below that the latter discussion concerns deliberate violation.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בטועים ובאפשרות שיקבלו מוחים אף באיסור דרבנן. ודאי לא יקבלו או שכבר מיחה ולא הועיל, שותק באיסור שאינו מפורש. במפורש בתורה מוכיח שוגגים כמה פעמים ומראה להם את האיסור, ואם לא פעל שותק.**
+- **EN** — **When people are mistaken and correction may be accepted, protest even a rabbinic violation. If it is certain they will not accept it or a protest already failed, refrain where the prohibition is not explicit in the Torah. Where it is explicit, repeatedly show the unknowing offenders the prohibition, and stop if this has no effect.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **במזידים מוכיח את הרבים פעם אחת אף כשברור שלא יקבלו, ולא יותר. ליחיד חוזר עד שיכה או יקלל כדעות שבסימן קנו. עבירה בסתר מוכיח בסתר, ובגלוי מיד מפני חילול השם.**
+- **EN** — **For deliberate offenders rebuke a group once even if rejection is certain, and do not repeat. Rebuke an individual until they strike or curse, according to the views in Siman 156. Address private wrongdoing privately and public wrongdoing immediately because of desecration of Hashem’s name.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הדין במאמין שיצרו גבר עליו. לדעת המחבר אין להתווכח עם הכופרים בדברי חכמים.
+- **EN** — This addresses a believer overcome by inclination. The author says not to argue with those who reject the authority of the Sages.
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הפסיק סעודתו מבעוד יום רשאי לחזור לאכול כל עוד לא קיבל תענית. קבלת יום הכיפורים לפני פלג המנחה אינה כלום, אבל קיבל שלא יאכל עוד מחויב לקיים נדרו.**
+- **EN** — **After ending the meal while still daylight, one may eat again until accepting the fast. Accepting Yom Kippur before plag haminchah does not take effect. Undertaking independently to eat nothing more binds like an ordinary vow.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — קבלה בלב אינה קבלה לדעת המחבר ויש מחמירים. טוב לומר בפירוש קודם השקיעה שמקבל מצות תענית וחמשת העינויים; אז המחשבה הקודמת אינה קבלה.
+- **EN** — The author does not treat mental acceptance alone as binding, though some do. Preferably accept the fast and all five afflictions aloud before sunset, so earlier thoughts do not constitute acceptance.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסעודה מפסקת אוכלים דברים קלים לעיכול כגון עוף, בלי שובע יתיר שיפריע לתפילה. נמנעים ממחממים וממאכלי חלב מרבי זרע, ומדברים המרבים ליחה ומעלים גרה כגון שומשמין.**
+- **EN** — **At the final meal eat easily digested foods such as poultry, avoiding excess fullness that interferes with prayer, food said to heat the body or dairy thought to increase seminal emissions, and foods such as sesame that increase phlegm and regurgitation.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ההגבלה למאכלים קלים בסעודה מפסקת ולא בשחרית. יש אוכלים חלב בשחרית ומנהגנו להימנע.
+- **EN** — The restriction to light food applies to the final meal, not breakfast. Some eat dairy in the morning, while the author’s community avoided it.
