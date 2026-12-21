@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 684
+- **Target:** Orach Chaim, Siman 685
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–683 passed editorial and structural review, totaling 7973 se’ifim.
+- **Review status:** Simanim 1–684 passed editorial and structural review, totaling 7978 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 684 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 685 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1517,3 +1517,5 @@ Siman 681 is complete. All 2 se’ifim passed Hebrew source, bilingual, and stru
 Siman 682 is complete. All 3 se’ifim passed Hebrew source, bilingual, and structural QA. Checked alternate customs, conditions and the sequence of the liturgy or readings. Next is Orach Chaim 683:1.
 
 Siman 683 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked alternate customs, conditions and the sequence of the liturgy or readings. Next is Orach Chaim 684:1.
+
+Siman 684 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked alternate customs, conditions and the sequence of the liturgy or readings. Next is Orach Chaim 685:1.

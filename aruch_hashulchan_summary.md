@@ -73983,3 +73983,50 @@
 
 - **HE** — ****בחנוכה אין אומרים תחנון, צדקתך צדק, יענך או צידוק הדין**, ובמנחת ערב חנוכה אין תחנון. אין מתענים, ומרבים קצת בסעודה עם שירות ותשבחות כדלעיל.**
 - **EN** — ****On Chanukah omit Tachanun, Tzidkatecha Tzedek, Ya’ancha, and Tzidduk Hadin**. Omit Tachanun also at Minchah on its eve. Do not fast, and add some festivity to meals with songs and praises, as above.**
+
+# Orach Chaim — סימן 684
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קוראים בחנוכה קרבנות הנשיאים בנשא, מ״ויהי ביום כלות משה״**, שמלאכת המשכן נגמרה בכ״ה בכסלו. יש מתחילים בברכת כהנים לזכר החשמונאים הכהנים, ומנהגנו להתחיל בענין הקרבנות.**
+- **EN** — ****On Chanukah read the chieftains' offerings in Naso, beginning “Vayehi beyom kalot Moshe,”** since the Mishkan's work was finished on 25 Kislev. Some begin with the priestly blessing to recall the Hasmonean kohanim. Our custom begins with the offerings.**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בראשון כהן קורא הקדמת ״ויהי ביום כלות״ ולוי וישראל בנשיא יהודה**, כדי שרובם יקראו בנשיא. יש מחלקים את ההקדמה לשניים והשלישי קורא ביהודה.**
+- **EN** — ****On day one the kohen reads the introductory passage and the Levi and Yisrael read Yehudah's offering**, so most read the chieftain's portion. Some split the introduction between two readers and assign the third to Yehudah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בשני ובדומים לו כהן קורא מתחילת היום עד ״פר אחד״ והלוי משם עד הבא. השלישי חוזר על אותו יום או, כמנהגנו, קורא את הבא. בשמיני כהן ולוי קוראים בשמיני והשלישי מתשיעי עד סוף הנשיאים, ״זאת חנוכת המזבח״ ובהעלותך עד ״כן עשה את המנורה״, להשלים הענין.
+- **EN** — On day two and the corresponding days, the kohen reads to “par echad” and the Levi from there to the next day. The third repeats the day's reading or, as we do, reads the next day's. On day eight, kohen and Levi read the eighth day and the third reads from the ninth through all the offerings, then “Zot chanukat hamizbe’ach” and Beha’alotecha through “ken asah et hamenorah” to finish the subject.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשבת שני ספרים, לפרשת השבוע ולמפטיר של חנוכה לפי היום**, והפטרה ״רני ושמחי״ בזכריה. כשיש שתי שבתות, בשנייה ״ויעש חירום״ בנרות שלמה. לרמ״א אף בשבת חתן מפטירים של חנוכה במקום ״שוש אשיש״.**
+- **EN** — ****On Shabbat use two scrolls, one for the weekly portion and one for the day's Chanukah maftir**, followed by “Roni vesimchi” in Zechariah. If there are two Shabbatot, on the second read “Vaya’as Chiram,” about Solomon's lamps. Rema retains the Chanukah haftarah even when the wedding custom would use “Sos asis.”**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****שבת ראש חודש טבת בשלושה ספרים**, שישה בפרשת השבוע, שביעי בראש חודש מ״וביום השבת״ משום תדיר, ומפטיר בשל חנוכה והפטרת ״רני ושמחי״ לפרסום הנס. בחול שני ספרים, שלושה בראש חודש והרביעי בחנוכה.**
+- **EN** — ****When Rosh Chodesh Tevet falls on Shabbat, use three scrolls**, six readers in the weekly portion, the seventh for Rosh Chodesh starting “Uveyom haShabbat” because it is more frequent, and maftir and “Roni vesimchi” for Chanukah publicity. On a weekday use two scrolls, three for Rosh Chodesh and a fourth for Chanukah.**
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****קרא רביעי בראש חודש, גומר אף שנזכר באמצע. אם לא הוציאו ספר שני אין מוסיפים**, שחנוכה בלי מוסף. הוציאו, קורא חמישי בחנוכה שלא לפגום בספר, ואומר קדיש אלא אם כבר אמר אחר הרביעי.**
+- **EN** — ****If the fourth reader started Rosh Chodesh, finish even if the error is noticed midway. If no second scroll was taken out, add nothing**, since Chanukah has no Musaf. If a second scroll was taken out, call a fifth for Chanukah to avoid casting doubt on it. Say Kaddish unless already said after the fourth.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — התחיל בשל חנוכה, לרמ״א מפסיק לראש חודש, אבל אם קרא שלושה פסוקים עולה למניין וקוראים אחריו שלושה בראש חודש. עיקר למעשה כדעה שגומר בחנוכה ואחריו ראש חודש משום פגם הספר, וכן בשבת.
+- **EN** — If he began with Chanukah, Rema has him switch to Rosh Chodesh. If he already read three verses, the reader counts and three follow for Rosh Chodesh. In practice follow the view that he finishes Chanukah and then reads Rosh Chodesh to avoid casting doubt on the scroll. The same principle applies on Shabbat.
