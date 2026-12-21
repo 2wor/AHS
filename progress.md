@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 583
+- **Target:** Orach Chaim, Siman 584
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–582 passed editorial and structural review, totaling 7049 se’ifim.
+- **Review status:** Simanim 1–583 passed editorial and structural review, totaling 7053 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 583 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 584 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1299,3 +1299,5 @@ This session completed 300 new se’ifim from 548:3 through 582:3 using the offi
 The existing continuation was verified active for December 21, 2026 at 03:39:42 UTC, five hours after scheduling, with the same chat and Cloud environment. The next run resumes at Orach Chaim 582:4 and uses the 300-entry checkpoint.
 
 Siman 582 is complete. All 14 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled required conclusions and correction windows with the four Geonic additions, and checked the Rosh Hashanah, Shabbos, and regional prayer variants. Next is Orach Chaim 583:1.
+
+Siman 583 is complete. All 4 se’ifim passed Hebrew source, bilingual, and structural QA. Checked local food signs, blessing sequence, food exclusions, daytime sleep and Tashlich customs. Next is Orach Chaim 584:1.

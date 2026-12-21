@@ -65223,3 +65223,43 @@
 
 - **HE** — בלילה הראשון אחר ערבית מברכים ״לשנה טובה תכתב ותחתם״, והלה משיב כן או ״גם אתם״.
 - **EN** — After Maariv on the first night, greet another with “May you be written and sealed for a good year.” The other responds in kind or says “And you as well.”
+
+# Orach Chaim — סימן 583
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בראש השנה אוכלים לסימן רוביא שירבו זכויותינו, כרתי שייכרתו שונאינו, סילקי שיסתלקו אויבינו, תמרי שייתמו שונאינו וקרא שייקרע גזר דיננו וייקראו זכויותינו.**
+- **EN** — **On Rosh Hashanah eat rubya as a sign that our merits should increase, leeks that our enemies be cut off, greens that our foes depart, dates that our enemies come to an end, and gourd that our decree be torn up and our merits read.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הולכים אחר לשון ומנהג המקום, כגון ירקות מקומיים או דג הקרוי ״כרת״. סימן טוב אומרים על עצמנו והפכו על שונאינו.
+- **EN** — Follow local language and custom, including local vegetables or a fish called karet. Direct a favorable sign toward ourselves and its opposite toward our enemies.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש אוכלים תפוח מתוק בדבש לשנה טובה ומתוקה. מברכים בורא פרי העץ, שאין המוציא פוטרו, ואומרים יהי רצון קודם הברכה או אחר טעימה. יש אוכלים רימון לריבוי זכויות, ובמקומנו בשר שמן ומיני מתיקה לחלק שמן ומתוק.**
+- **EN** — **Some eat a sweet apple with honey for a good, sweet year. Say Borei Pri Ha’etz since Hamotzi does not cover it. Say the request before the blessing or after tasting. Some eat pomegranate for abundant merits. Where pomegranates were uncommon, the local custom was rich meat and sweets for a rich, sweet portion.**
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אוכלים ראש כבש שנהיה לראש ולא לזנב ולזכר איל יצחק, ולסימן הראשון גם ראש דג. טובלים המוציא בדבש. יש נמנעים מאגוזים בגימטריא חטא, ויש נמנעים בלילה הראשון מחומץ ומחמוץ או מר, אבל פלפל המתקן מאכל מותר.**
+- **EN** — **Eat a lamb’s head to be a head and not a tail and to recall Yitzchak’s ram. A fish head serves the first purpose. Dip the bread in honey. Some avoid nuts because egoz has the numerical value of sin, and some avoid vinegar and sour or bitter foods the first night. Pepper used to season a dish is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נמנעים מאגוזים ולוזים וכדומה שמרבים ליחה ומפריעים בתפילה.
+- **EN** — Avoid nuts and hazelnuts and similar foods that increase phlegm and interrupt prayer.
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש נמנעים משינה ביום ראשון של ראש השנה, ולאריז״ל אחר חצות והתקיעות מותר. ישיבה בבטלה כשינה. יש הולכים לנהר לומר ״ותשליך במצולות ים״. המחבר מורה שלא ילכו נשים, ובמקום שהן הולכות עדיף שהאנשים ימנעו, ורבים נמנעים ממנהג זה.**
+- **EN** — **Some avoid daytime sleep on the first day of Rosh Hashanah. The Ari allows it after midday and after the shofar blasts. Sitting idle counts as sleeping. Some go to a river to say “Cast into the depths of the sea.” The author directs that women not go and prefers that men stay away where women go. Many refrain from the custom.**
