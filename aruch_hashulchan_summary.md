@@ -71316,3 +71316,265 @@
 
 - **HE** — פחות מכביצה אינו פרי גמור כדרך רוב האתרוגים, ואף אם לא היה גדל יותר אינו פרי חשוב. יש אתרוגים ששיעור כביצה הוא גמר גידולם.
 - **EN** — An etrog below an egg's volume has not reached the normal size of a finished fruit and is insignificant even if it would not grow further. Some etrogim reach their full size at an egg's volume.
+
+# Orach Chaim — סימן 649
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ביום הראשון כל אחד צריך ליטול מינים שלו, ולא שאולים, גזולים או של שותפות**. הרשב״ם דורש ״לכם״ כולו שלו, ו״ולקחתם״ לכל אחד. בציצית, חלה ותרומה נתרבתה שותפות מלשון הרבים של גוף החפץ.**
+- **EN** — ****On the first day each person must take species that are his own. Borrowed, stolen, and jointly owned species do not suffice**. Rashbam reads “for you” as requiring sole ownership, and “you shall take” as applying to each person. In tzitzit, challah, and terumah, the plural possessive of the object includes shared ownership.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה ממזוזה, ש״ימיכם״ בלשון רבים מרבה בית שותפים אף שנאמר ״ביתך״, ולמה לא ירבה כן ״לכם״.
+- **EN** — The author asks why “for you” does not include joint ownership just as the plural “your days” includes a jointly owned house for mezuzah, despite the singular “your house.”
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מקשה גם מה צורך לדרוש ״ולקחתם״ לחייב כל אחד בארבעת המינים, שהרי כל מצות עשה מוטלת על כל אחד, כסוכה, מצה ותפילין.
+- **EN** — The author also asks why “you shall take” is needed to obligate each person in the four species, since every positive mitzvah is incumbent on each person, as with sukkah, matzah, and tefillin.
+
+## סעיף 3 / Se’if 3
+
+### טעם הדין / Rationale
+
+- **HE** — לגירסת הרי״ף ״ולקחתם״ מלמד לקיחה תמה ביד כל אחד, ולכן ממעט שותפות, שאין כל המינים בשלמות לכל אחד. כך מפרש המחבר גם את נוסח הבבלי שלפנינו ואת התורת כהנים. לאחר שנתמעטה שותפות, **״לכם״ ממעט שאול וגזול**, שאף שלשעתו נוטל את כולם, אין הם שלו בעיקרם.
+- **EN** — In Rif's text “you shall take” requires a complete taking by each person, excluding joint ownership because each person lacks full ownership of all four. The author reads the usual Bavli text and Torat Kohanim the same way. Once joint ownership is excluded, **“for you” excludes borrowed and stolen items**, which are not his own even if he takes them all at the time.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — הקשו מדין טלית מצויצת שאולה בסימן יד. לרא״ש מברך עליה כי המשאיל נתכוון לאפשר ברכה, ואומדים שנתן במתנה על מנת להחזיר אם בעלות נצרכת. כך גם בטבעת קידושין שאולה (אה״ע כח). מדוע לא נאמר כן בלולב, שמתנה כזו מועילה בו?
+- **EN** — The authorities ask about the borrowed fringed tallit of siman 14. Rosh permits a blessing since the lender intended to enable it, so the loan implies a gift on condition of return if ownership is needed. The same inference can apply to a borrowed betrothal ring (Even HaEzer 28). Why not infer the same with a lulav, where such a gift works?
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מגן אברהם מצדד לברך בהשאלה סתם, אבל **לדעת המחבר השאלה סתם אינה מתנה**, וביום ראשון צריך שיפרש מתנה על מנת להחזיר, המועילה כדלהלן בסימן תרנח.**
+- **EN** — **Magen Avraham inclines toward permitting a blessing on an unspecified loan, but **the author rules that an unspecified loan does not imply a gift**. On day one the lender should expressly make a gift on condition of return, as explained in siman 658.**
+
+### טעם הדין / Rationale
+
+- **HE** — בסתם אינו מוותר על רשותו לכל היום ועל הידור נשיאת הלולב כל היום כאנשי ירושלים. ועוד, בטלית וטבעת ניתן לאמוד שנתן מקצת בעלות, אבל במינים אין שותפות מועילה ואין אומדים שהוציאם מרשותו לגמרי.
+- **EN** — An ordinary lender does not relinquish control for the whole day and give up the enhancement observed in Jerusalem of carrying the lulav all day. Also, a tallit or ring can be understood as partly transferred, but joint ownership of the species does not suffice, so a full transfer of ownership is not presumed.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אם אחד המינים שאול, גזול או גנוב, אינו יוצא מן התורה ביום ראשון**, מיהודי או מנכרי, לפני יאוש או לאחריו. מציאה לפני יאוש פסולה ולאחר יאוש יוצא, שיאוש קונה מציאה ואינו קונה לבדו בגניבה ובגזילה (חו״מ רנט, שנג).**
+- **EN** — ****If one species is borrowed, robbed, or stolen, the Torah obligation on day one is unfulfilled**, whether the owner is Jewish or non-Jewish and whether or not the owner despaired of recovery. A found item is invalid before that despair and valid afterward, since despair acquires a lost item but does not by itself acquire stolen property (Choshen Mishpat 259, 353).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אף במקום קנין כגון יאוש ושינוי רשות, יש לדון משום מצוה הבאה בעבירה כפי שיתבאר.
+- **EN** — Even where acquisition occurs, as through the owner's despair and a change of possession, the question of a mitzvah enabled by wrongdoing remains, as explained below.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אם **הקנין בא על ידי המצוה**, כגון שהשינוי נעשה בשעת ההכנה למצוה, זו מצוה הבאה בעבירה. אם קנה קודם המצוה בשינוי מעשה או שינוי השם כדינו, וחייב דמים בלבד, **יוצא בו**. יש מתירים לברך ויש אוסרים מפני שהיה גזול או גנוב מעיקרו, ויש לחוש לספק ברכות.**
+- **EN** — **If **the mitzvah itself effects the acquisition**, as when the change occurs in preparing the item for the mitzvah, it is a mitzvah enabled by wrongdoing. If a qualifying change in form or name effects acquisition beforehand and he owes only payment, **he fulfills the mitzvah with it**. Some allow a blessing, and others prohibit it because the item originally was stolen. The author applies the lenient rule for a doubtful blessing and omits it.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אחר שקנה או קיבל מתנה גמורה לאחר יאוש הבעלים יוצא ומברך**, שקנה ביאוש ושינוי רשות ואינו חייב בהשבה, והוא עצמו לא גזל. לפני יאוש לא יצא אפילו בשאר החג, שהחפץ עוד בחזקת הנגזל והשימוש בעבירה, וחייב להחזירו.**
+- **EN** — ****A third party who buys it or receives an outright gift after the owner's despair fulfills the mitzvah and may bless**. He acquires it by despair and change of possession, owes no restitution, and did not steal it. Before the owner's despair he does not fulfill the mitzvah even later in the festival. The item is still the owner's, using it is wrongful, and he must return it.**
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****השאיל הגזלן או נתן על מנת להחזיר לאחר יאוש, אין המקבל יוצא ביום הראשון**, שאין שינוי רשות כשהוא חייב להחזיר לגזלן. **בשאר הימים יוצא כדין שאול**, שכבר נתייאשו קודם ההשאלה ואין עבירה לשואל. בגזלן עצמו שייך פסול מצוה הבאה בעבירה.**
+- **EN** — ****If the thief loans the item or gives it on condition of return after the owner's despair, the recipient does not fulfill the mitzvah on day one**. Returning it to the thief is required, so it did not change possession for acquisition. **On later days it is valid like other borrowed items**, since the owner despaired before the loan and the borrower commits no wrongdoing. The thief himself remains subject to the rule of a mitzvah enabled by wrongdoing.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****ישראל הקונה מין מקרקע נכרי לא יקצצנו לעצמו לכתחילה**, שמא הקרקע גזולה, וקרקע אינה יוצאת מרשות הנגזל אפילו ביאוש, ונמצא שהישראל גוזל בקציצה. יקצוץ המוכר וימסור לו ביאוש ושינוי רשות. יכול ישראל לקצוץ בשביל ישראל אחר שיהא אצלו שינוי רשות.**
+- **EN** — ****A Jew purchasing one of the species growing on a non-Jew's land should not initially cut it for himself**. The land may have been seized, and land remains the true owner's despite despair, so the Jew would be the one taking the item. Let the seller cut it and hand it over after despair so that it changes possession. A Jew may cut it for a different Jew, for whom there will be a change of possession.**
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בדיעבד קצץ לעצמו יוצא ומברך**, שאין כאן אלא חשש. אם הקרקע מוחזקת בדינא דמלכותא, וכל שכן שקיבלה מהמלך, מותר לקצוץ גם לעצמו לכתחילה.**
+- **EN** — ****If he already cut it for himself, he fulfills the mitzvah and blesses**, since the concern about the land is only a possibility. If the land is held under the law of the kingdom, certainly if received from the king himself, he may cut it for himself even initially.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בארץ ישראל יש בקציצת אתרוג לעצמו חשש חיוב תרומה, ואם הוא טבל אינו יוצא (יו״ד שלא).
+- **EN** — In Eretz Yisrael, cutting an etrog oneself raises a separate concern about liability for terumah. If it is tevel, he does not fulfill the mitzvah (Yoreh De’ah 331).
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בלולב או הדס מגינת השר, **אם השר או אשתו נתנו לו מותר לקצוץ בעצמו**. נתן בן בית או גנן, יקצצו הם ויתנו, שמא נתנו בלי רשות והרי זה גזל.**
+- **EN** — **For a lulav or myrtle from a lord's garden, **one may cut it oneself if the lord or his wife gave it**. If a household member or gardener gave it, they should cut and hand it over, since they might be giving without permission, which would constitute theft.**
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מין של אשרה שעובדים אותה, וקנאה ישראל, פסול כל שבעה**. אין לה ביטול ועומדת לשריפה, ולכן שיעורה נחשב כתות. באשרה של נכרי שנטל על מנת להשיב בלי כוונה לקנות, לא יטול לכתחילה משום מיאוס, אף באילן שניטע שלא לעבודה ונעבד אחר כך ומותר להדיוט.**
+- **EN** — ****A species from a worshipped asherah that a Jew acquired is invalid all seven days**. Its idolatrous status cannot be annulled, so it must be burned and its minimum size is deemed destroyed. One should not initially use a non-Jew's asherah with intent to return it and no intent to acquire it. It is unfit for a mitzvah even if planted for an ordinary purpose and only worshipped later, so ordinary benefit is permitted.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בדיעבד **יוצא באשרת נכרי כזו בשאר הימים**, שאפשר לבטלה ושיעורה אינו כתות, ומצות לאו ליהנות ניתנו. ביום הראשון אינה שלו. אחר שביטלה הנכרי יכול ישראל לזכות בה ולצאת אף בראשון.
+- **EN** — After the fact **he fulfills the mitzvah with such a non-Jewish asherah on later days**. Its status can be annulled, so its size is not deemed destroyed, and mitzvot were not given for personal enjoyment. On the first day it is not his. Once the non-Jew annuls its status, the Jew may acquire it and use it even on day one.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילן שלא נעבד ונטעוהו לפרי או לנוי החצר מותר. **העמידוהו לנוי עבודה זרה אסור** (יו״ד קמג). ערלה, טבל ותרומה נתבארו בסימן הקודם.**
+- **EN** — **A tree planted and used for fruit or courtyard decoration, and never worshipped, is permitted. **One placed to adorn idolatry is forbidden** (Yoreh De’ah 143). Orlah, tevel, and terumah were covered in the preceding siman.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הנודר הנאה מלולבו או משל אחר, **לא יצא בו בראשון כל עוד לא הותר הנדר**, שאינו ״לכם״ לכל הנאותיו. נראה שאם הותר לאחר הנטילה יצא, שהחכם עוקר למפרע. בשאר הימים יוצא, שאין צריך שלו ומצות לאו ליהנות ניתנו.
+- **EN** — One who vows not to benefit from his own or another person's lulav **does not fulfill the mitzvah with it on day one while the vow stands**, since it is unavailable for his use. The author would validate the taking if a sage later releases him, since the release uproots the vow retroactively. On later days he fulfills the mitzvah, since he need not own it and mitzvot were not given for personal enjoyment.
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם **מומי המינים, גזל וגניבה פוסלים בראשון בלבד**, ובכלל זה יבש, חזזית, קטום וסדוק. פסול עבודה זרה ואתרוג האסור באכילה פוסלים בכל הימים.**
+- **EN** — **According to Rambam, **defects, robbery, and theft invalidate only on day one**, including drying, chazazit, a severed tip, and cracking. Disqualification for idolatry or because the etrog cannot be eaten applies throughout.**
+
+### טעם הדין / Rationale
+
+- **HE** — יום טוב שני כשאר הימים לדעת הרמב״ם, שמאחר שאנו בקיאים בקביעת החודש חיובו מדרבנן אף שתיקנוהו מספק. וכן משמע בירושלמי שפסולי המומים בראשון בלבד.
+- **EN** — Rambam treats the second festival day like later days. Although established for doubt, its present observance is rabbinic because the calendar is known. Yerushalmi likewise implies that the physical defects invalidate only on day one.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד **גזול ויבש פסולים כל שבעה**, גזול משום מצוה הבאה בעבירה ויבש כמת, כדרשת הירושלמי. לתוספות ולרא״ש עיקר הלקיחה והדר נוהגים גם בשאר הימים, ולר׳ יוחנן אף גזול משום עבירה. לפי זה חזזית וקטום שפסולם משום הדר פוסלים כל שבעה.**
+- **EN** — **According to Raavad, **stolen and dried species are invalid all seven days**. Theft makes this a mitzvah enabled by wrongdoing, and a dried specimen is like the dead, as Yerushalmi explains. Tosafot and Rosh say the taking and its requirement of beauty apply on later days too, and R. Yochanan likewise invalidates stolen species because of the wrongdoing. On that view chazazit and a tip severed in a way that impairs beauty invalidate all seven days.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — חסר ושאול לא תיקנו בשאר ימים. יש פוסלים חסר על ידי נקירת עכברים גם אז משום מיאוס.
+- **EN** — Completeness and ownership were not imposed on later days. Some invalidate an etrog gnawed by mice then too, because it is repulsive.
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בית יוסף פוסק כרמב״ם שמום, גזל וגניבה פוסלים ביום ראשון בלבד. עבודה זרה, אתרוג שאסור באכילה, מין שאינו כהלכה כגון הדס שוטה וצפצפה, וחסרון שיעור פוסלים כל שבעה**.**
+- **EN** — ****Beit Yosef rules like Rambam that defects, robbery, and theft invalidate only on day one. Disqualification for idolatry, an inedible etrog, the wrong species such as a non-threefold myrtle or a tzaftzafah, and insufficient size applies all seven days**.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יום טוב שני כשאר הימים לעיקר הדין, אבל **נוטלים בו פסולי ראשון בלי ברכה**, לחשוש לספק ראשון, והברכה אינה מעכבת. לרמב״ם מין פסול וחסרון שיעור פשוטים. למגן אברהם איסור אכילה מיוחד לאתרוג, ובשאר מינים איסור הנאה אינו פוסל בלי כתותי מיכתת שיעוריה. היתר ערלת חוץ לארץ בשאר ימים שכתב טעון עיון.
+- **EN** — Day two follows the later days in operative law, but **one takes items invalid on day one without a blessing on day two**, to allow for possible first-day status. The blessing does not prevent fulfillment. The wrong species and insufficient size go without saying for Rambam. Magen Avraham limits the eating requirement to the etrog. Benefit restrictions on other species invalidate only when the requisite size is deemed destroyed. The author questions his allowance of orlah fruit from outside the Land on later days.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****מנהג הרמ״א לפסול גזול כל שבעה ולהכשיר שאול וחסר לאחר הראשון**, לרבות ניטלה פיטמתו או עוקצו. נקירת עכברים מאוסה גם בשאר ימים עד שיסיר מקום הניקור. יבש ומנומר פסולים אף לאחר חיתוך מקום הפסול, וחזזית פוסלת כל שבעה.**
+- **EN** — ****Rema's custom invalidates stolen species all seven days and validates borrowed or deficient ones after day one**, including loss of the pitom or stalk. Mouse damage is repulsive even on later days until the gnawed portion is removed. Dryness and mottling invalidate even after the defective part is cut away, and chazazit invalidates all seven days.**
+
+### טעם הדין / Rationale
+
+- **HE** — מגן אברהם מחמיר בפיטמא משום הדר, ויש מקילים אף בחזזית. המחבר עומד על פסק הרמ״א, ומצרף דעת הרמב״ם להקל בהדר כשניטלה הפיטמא. הסרת ניקור מועילה משום שמיאוס אינו פסול גמור.
+- **EN** — Magen Avraham is stringent about the pitom as a matter of beauty, while some validate even chazazit. The author adheres to Rema, supported in the case of the pitom by Rambam's general leniency on beauty. Removing mouse damage works because repulsiveness is not an intrinsic disqualification.
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכלבו כרמב״ם חסר, יבש, חזזית, תפוח, שלוק, ניטלו הפיטמא והעוקץ, נפרצו עלי לולב, נסדק, כווץ ועקום, וענבי הדס שחורים או אדומים כשרים בשאר ימים. הדס שוטה, צפצפה, אתרוג כושי הפסול, אתרוג ששונה בדפוס לבריה אחרת וחריות שאינן לולב פסולים תמיד.**
+- **EN** — **Kol Bo follows Rambam in validating on later days a deficient, dried, blistered, swollen, boiled etrog or one lacking the pitom or stalk, a lulav with detached leaves or one that is split, shriveled or bent, and myrtles with black or red berries. A non-threefold myrtle, tzaftzafah, the disqualified dark etrog, an etrog molded into another shape, and palm branches that are not lulavim are always invalid.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — **לרמ״א נסדק לולב כשר אחר הראשון**, מפני שפסולו בלוקח לקיחה שאינה תמה. בענבי הדס, תפוח, שלוק, נפרצו, כווץ ועקום נראה שהרמ״א פוסל משום הדר.
+- **EN** — **Under Rema a split lulav is valid after day one**, since the defect is incomplete taking. The author would treat the myrtle berries, swelling, boiling, detached leaves, shriveling, and bending as defects of beauty that invalidate under Rema.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשאר הימים מותר ליטול לולב חברו שלא מדעתו במקום שהוא**, שנוח לו שיעשו מצוה בממונו בלי לקלקלו. אין להוציאו מביתו אף לבית הכנסת בלי רשות, וביום ראשון אינו יוצא בשאול.**
+- **EN** — ****On later days one may take another person's lulav where it stands without asking**, since an owner welcomes a mitzvah with his property when it is unharmed. One may not take it out of the owner's home without permission, even to the synagogue. A borrowed lulav is invalid on day one.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ביום טוב שני ראוי שלא ליטול בלא דעתו. כשיש לאחר מינים כשרים לגמרי, כדאי לבקש מתנה על מנת להחזיר, לברך עליהם וליטול את שלו אחר כך אם ירצה. המחבר סבור שהמנהג להקל בשני לגמרי כשאר ימים כדעת הרמב״ם, הטור ובית יוסף.
+- **EN** — On day two one should obtain consent. When someone has fully valid species, preferably request a gift on condition of return, bless over them, and then take one's own if desired. The author believes the customary practice follows Rambam, Tur, and Beit Yosef and treats day two like the later days.
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אתרוג מוקצה למצוה כל החג. מעיקר הדין **יכול להתנות שיהא כולו ליום ראשון ושאינו בודל ממנו בין השמשות שבין ראשון לשני**, ואז אוכל ממנו בליל שני או ביום שני ונוטל את השאר כשיש בו כביצה. למעשה אין לעשות תנאי זה, שאין אנו בקיאים בתנאים (סימן תרלח).**
+- **EN** — **An etrog is set aside for the mitzvah throughout the festival. In principle, **one may stipulate that the whole fruit is reserved for the first day and that he does not refrain from it during the twilight before day two**. He may then eat some on the second night or day and use the remainder, provided it has an egg's volume. In practice one should avoid such a stipulation because of uncertainty in formulating it (siman 638).**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לתנאי המתיר אכילה באותו יום יש אומרים שמועיל, ועיקר הדעה שאינו מועיל.
+- **EN** — Some hold that a stipulation allows eating on the same day, while the primary view rejects it.
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****לרמב״ם בשעת הדחק או הסכנה מכשירים רק לולב יבש**, ולא יבש בשאר המינים או שאר פסולים בלולב. לגאונים ולטור יוצאים אף בקטום ושאר פסולים בשעת הדחק.**
+- **EN** — ****Rambam validates only a dried lulav in pressing circumstances or danger**. He does not extend this to other dried species or other lulav defects. The Geonim and Tur validate a cut tip and the other defects in such circumstances too.**
+
+### טעם הדין / Rationale
+
+- **HE** — ר׳ יהודה הביא ראיה מבני כרכים שהורישו לולביהם, וחכמים השיבו שאין ראיה משעת הדחק. הרמב״ם מגביל את ההיתר למעשה שנאמר בלולב יבש.
+- **EN** — R. Yehudah cited townspeople who passed their lulavim down to their children. The Sages replied that pressing circumstances establish no general precedent. Rambam limits the allowance to the case reported, a dried lulav.
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לראב״ד בשעת הדחק נוטלים לזכר בלבד, בלי קיום מצוה וברכה. רוב הראשונים כגאונים שמכשירים, אך **באין מינים כשרים נוטל פסולים בלא ברכה** (בית יוסף), שאין הברכה מעכבת.**
+- **EN** — **Raavad permits taking defective species only as a remembrance in pressing circumstances, without fulfillment or blessing. Most early authorities follow the Geonim and validate them. Still, **if no valid species are available, take the defective ones without a blessing** (Beit Yosef), because the blessing does not prevent fulfillment.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אינם מינם, כגון מורכב, גזול או חסרי שיעור, פסולים אף בשעת הדחק.
+- **EN** — Items of the wrong kind, such as a grafted etrog, stolen items, and those below minimum size remain invalid even in pressing circumstances.
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **רמ״א מביא מנהג לברך על לולב יבש גם כשיש לאחרים לחים, אבל פירש מגן אברהם שהלחים אינם לחים גמורים. **כשמצויים לחים גמורים אין לברך על יבש**, וכל שכן על הדס יבש. במקום שאין לחים מצויים אפשר לסמוך על הגאונים והרמ״א לברך על לולב יבש ואף על הדס יבש בשעת הדחק.**
+- **EN** — **Rema records a custom to bless on a dried lulav even when others have fresh ones. Magen Avraham explains that those other lulavim are not fully fresh. **If fully fresh specimens are available, do not bless over a dried one**, all the more so over a dried myrtle. Where fresh ones are unavailable, one may rely on the Geonim and Rema to bless over a dried lulav and, in pressing circumstances, even a dried myrtle.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אתרוג יבש פסול בכל ענין, וכל שכן ערבה יבשה שבנקל למצוא לחה.
+- **EN** — A dried etrog is invalid in every case, and so is a dried willow, for which a fresh one is especially easy to find.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****חסר כשר בשאר הימים כשרוב האתרוג קיים וניטל ממנו מעט**. אין לחלקו לשניים או שלושה ולצאת בחתיכות, אפילו בשעת הדחק וכל חתיכה כביצה, שזו חתיכה ולא אתרוג חסר.**
+- **EN** — ****A deficient etrog is valid on later days when most of the fruit remains and only a little was cut away**. It cannot be divided into two or three pieces and used piece by piece, even in pressing circumstances and when each is an egg's volume. Each is a piece of etrog.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — נראה שהרמ״א התיר נטילת פסולים בלי ברכה גם באתרוג וערבה יבשים, ומודה בכך לבית יוסף. המחבר תמה על המרחיבים היתר זה לשאינם מינם.
+- **EN** — The author understands Rema's allowance to take defective species without a blessing as including a dried etrog or willow, agreeing to that extent with Beit Yosef. He questions extending the allowance to the wrong species.
