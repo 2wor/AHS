@@ -197,3 +197,9 @@ Reconciled the measure, active looking, usual exposure and the subjects involved
 21 reviewed. 17 revised. Hebrew 735 → 825 words against 2015 source words. English 1087 → 1226.
 
 Reconciled visible exposure with covering, odor and physical location. Checked actual waste, traces, garment covering and a shoe against the separate rabbinic rules. Reconciled 76:12–19 as inquiry, textual evidence and final distinction between prior doubt and doubt after a permitted start. Confirmed that the last two passages distinguish a biblical doubt from a rabbinic one, and checked the separate relevance of a proven discovery.
+
+## Siman 77
+
+4 reviewed. 4 revised. Hebrew 143 → 161 words against 309 source words. English 188 → 205.
+
+Checked the biblical/rabbinic distinction against Siman 76. Distinguished the ordinary measure and case of a small quantity from the competing approaches to multiple instances. Kept the designated vessel and odor as separate restrictions and verified the practical moisture threshold.
