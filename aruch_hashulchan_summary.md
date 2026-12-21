@@ -73892,3 +73892,19 @@
 
 - **HE** — ****מברך בערב שבת אף כשמדליק מבעוד יום, אך לא קודם פלג המנחה**, ונותן שמן שידלק בלילה חצי שעה. זמן החיוב הוקדם בהכרח, ולפחות דינו כהכנת מצוה שמצינו עליה ברכה בסוכה.**
 - **EN** — ****Bless on Friday even though lighting before night, but do not light before plag haminchah**. Provide oil to burn for half an hour into the night. Necessity advances the obligation, and at minimum it resembles preparing a mitzvah for which a blessing is found in sukkah.**
+
+# Orach Chaim — סימן 680
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשבת חוצץ בין נרות הסמוכים לפתח לבין הדלת**, שלא תכבם הרוח בפתיחתה. בחדרים פנימיים בלי חשש זה אין צריך. גם כשאין ודאות שיכבו ולכן ראויים להדלקה בחול, חוששים בשבת (סימן רעז).**
+- **EN** — ****On Shabbat protect lights near a doorway so opening the door does not extinguish them**. Interior rooms without this concern need no barrier. Even where extinguishment is uncertain and the location valid on a weekday, take precautions for Shabbat (siman 277).**
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין קובעים נרות חנוכה בדלת עצמה בערב שבת**, ויש מתירים. אין חילוק בין צדי הדלת, והדין תלוי בחשש כיבוי בסימן רעז.**
+- **EN** — ****Do not fix the Chanukah lights on the door itself before Shabbat**, though some permit it. Either side of the door is treated alike, according to the extinguishing rules in siman 277.**
