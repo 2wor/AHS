@@ -70393,3 +70393,38 @@
 
 - **HE** — עושי יין אצל נכרי פטורים כשחייבים לשמור שלא יגע ביין. באין חובת שמירה, או כשאפשר לשמור מן הסוכה בחצר, חייבים.
 - **EN** — Workers making wine on non-Jewish premises are exempt when they must watch it against contact. They are obligated when guarding is unnecessary or can be done from the sukkah in the courtyard.
+
+# Orach Chaim — סימן 641
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין מברכים לעשות סוכה בשעת עשייה, אלא לישב בסוכה בקיום המצוה.**
+- **EN** — **Do not say a blessing over making the sukkah. Say Leshev BaSukkah when fulfilling the mitzvah of dwelling.**
+
+### טעם הדין / Rationale
+
+- **HE** — לא תיקנו שתי ברכות למצוה אחת. בגמרא ביארו שסוכות שנעשו שלא למצוה כשרות, וכן שהעשייה אינה גמר המצוה.
+- **EN** — The Sages did not institute two blessings for one mitzvah. The Gemara explains that shelters made without mitzvah intent are valid and that construction does not complete the mitzvah.
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — בירושלמי מברכים לעשות סוכה, ולאחר ״לעשות סוכה לשמו״, ואז לישב בשעת ישיבה. המחבר קושר זאת לצורך חידוש לשם מצוה בירושלמי. הלכה כבבלי שאין ברכה על עשייה.
+- **EN** — The Yerushalmi has a blessing for making a sukkah, with “to make a sukkah for him” when building for another, and Leshev when dwelling. The author connects this with the Yerushalmi’s required renewal for the mitzvah. The ruling follows the Bavli to omit a construction blessing.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **מעיקר הדין מברכים שהחיינו בעשייה, שהיא בדרך כלל בכל שנה, שלא כשופר המתקיים שנים. מנהגנו לסדר שהחיינו על קידוש של יום טוב והוא פוטר גם את הסוכה.**
+- **EN** — **Shehecheyanu is basically said upon construction because a sukkah is usually made annually, unlike a durable shofar. Our custom includes Shehecheyanu at festival Kiddush, which covers the sukkah too.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות ורא״ש, בירך שהחיינו בעשייה אינו חוזר בקידוש, שכבר בירך בהכנת הסוכה לחג. קידש בבית ולא אכל בסוכה בלילה הראשון, כשאוכל בה ביום יברך שהחיינו לסוכה אם לא בירך בעשייה, ויש חולק. אם נכנס לראשונה בליל שני, מברך סוכה ואחר כך זמן, ועיין סימן תרסא.**
+- **EN** — **For Tosafos and Rosh, Shehecheyanu at construction removes the need to repeat it at Kiddush because building prepared for the festival. If one made Kiddush indoors and did not eat in the sukkah the first night, say Shehecheyanu for it on eating there by day if none was said at construction. Some disagree. If the first use is on the second night, bless over the sukkah before Shehecheyanu. See Siman 661.**
