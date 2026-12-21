@@ -69067,3 +69067,307 @@
 
 - **HE** — אם הגשם נוטף ואי אפשר לאכול בסוכה, מוטב לפרוס סדין ולאכול שם מלצאת. אינו מברך לישב בסוכה, שהגשם פוטרו, ולרש״י ורמב״ם הסדין מפסיק.
 - **EN** — If dripping rain makes eating in the sukkah impossible, it is preferable to hang a sheet and eat there than to leave. Omit Leshev BaSukkah because rain exempts the occupant and, for Rashi and Rambam, the sheet intervenes.
+
+# Orach Chaim — סימן 630
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פסולי חומר הסכך אינם בדפנות, וכשרות מכל דבר ואף כשחמה מרובה מצדן. אור זרוע והגהות אשרי חששו על פי הירושלמי לדבר המקבל טומאה או שאינו גידול קרקע, והמחבר דוחה מכשרות אילנות מחוברים לדפנות.**
+- **EN** — **The restrictions on roofing material do not apply to walls. Walls can be made from any material and remain valid if they admit more sun than shade. Or Zarua and Hagahos Ashri question using material that contracts impurity or does not grow from the ground, based on the Yerushalmi. The author rejects this from the Mishnah permitting attached trees as walls.**
+
+## סעיף 2 / Se’if 2
+
+### טעם הדין / Rationale
+
+- **HE** — גירסת האור זרוע בירושלמי ״שאינו מקבל טומאה״ נראית עיקרית. המחבר מסבירה כרבי יאשיה הדורש ״וסכות״ על הפרוכת וקורא למחיצה סכך. חכמים חולקים והלכה כמותם.
+- **EN** — The author favors Or Zarua’s Yerushalmi reading “that does not contract impurity.” He assigns it to Rabbi Yoshiyah, who derives from the verse describing the curtain as shelter that a partition is treated as sechach. The ruling follows the Sages who disagree.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א אין לעשות דפנות מריח רע או מדבר שיתייבש תוך שבעה ולא יישאר שיעור מחיצה.**
+- **EN** — **Rema directs against walls that smell offensive, or walls that dry within seven days and will no longer have the required dimensions.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר שואל מדוע דרושה עמידה לשבעה, שהרי הלכה כחכמים שמותר לבנות סוכה בחול המועד. כן שאל על סכך המתייבש.
+- **EN** — The author asks why seven-day durability is required when the ruling follows the Sages who permit building a sukkah on Chol Hamoed. The same question applies to sechach that dries out.
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — בסוכה על בהמה, רבי יהודה פוסל מצד שאינה ראויה לשבעה ורבי מאיר מכשיר כי ראויה מן התורה. המחבר מקשה ששניהם מניחים צורך בראויה לשבעה, אף שהלכה כחכמים נגד רבי אליעזר.
+- **EN** — Rabbi Yehudah disqualifies a sukkah on an animal because it is not fit for seven days, while Rabbi Meir validates because it is fit under Torah law. The author asks why both assume seven-day fitness even though the ruling follows the Sages against Rabbi Eliezer.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר סוכה שבונים לפני החג צריכה להתקיים שבעה לכו״ע, כדירת עראי הראויה ל״בסוכות תשבו שבעת ימים״. המחלוקת אם בונים גם בחול המועד, והלכה שבונים.**
+- **EN** — **The author holds that everyone requires a sukkah built before the festival to last seven days, as a temporary dwelling fit for the seven-day requirement. The dispute concerns whether one may build during Chol Hamoed. The ruling permits it.**
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים דפנות וכל שכן סכך מעצי אשרה. באשרה הטעונה שריפה חסר השיעור, ובאחרת אסור ליהנות לכתחילה, ובסוכה יש גם הנאת הגוף. בדיעבד המחבר מציע שאפשר שיצא כשאין פסול שיעור.**
+- **EN** — **Do not use idolatrous asherah wood for walls, let alone sechach. Where burning is required it is treated as lacking the requisite dimension. Otherwise deriving benefit is forbidden initially, and sitting in a sukkah also gives bodily benefit. The author suggests possible fulfillment after the fact where the dimensional defect does not apply.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מדקדקים להעמיד קני דופן דרך גדילתן. לטור ורמ״א אין צריך, שהדפנות כשרות אף מאבן ומתכת, ודין דרך גדילה שייך כשמין צומח נדרש למצוה כגון לולב.**
+- **EN** — **Some place wall reeds in their natural growing orientation. Tur and Rema do not require this, since walls may even be stone or metal. Orientation matters where a plant is required, as with lulav.**
+
+## סעיף 8 / Se’if 8
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה למשה מסיני שתי דפנות כהלכתן ושלישית אפילו טפח. בסמוכות מעמיד טפח שוחק תוך שלושה אצל דופן, ונעשה ארבעה שהם רוב דופן של שבעה, ומוסיף צורת הפתח כדלהלן.**
+- **EN** — **The tradition from Sinai requires two full walls and a third as small as a tefach. With adjacent walls put a generous tefach within three of the existing wall, making four by lavud, the majority of a seven-tefach wall, and add a doorway form as explained below.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מעיין במקור הפרטים, ומבאר שלפי הבבלי עיקר הטפח מן התורה, שלא כמשמעות הירושלמי.
+- **EN** — The author examines the source of these details. For the Bavli the tefach itself is a Torah requirement, unlike what the Yerushalmi implies.
+
+## סעיף 9 / Se’if 9
+
+### טעם הדין / Rationale
+
+- **HE** — המשנה קוראת להן שלוש דפנות, שכן אף דירת עראי צריכה שם דירה ושלוש מחיצות כרשות היחיד. הלכת טפח מלמדת כיצד מחיצה שלישית זו מתקיימת בסוכה.
+- **EN** — The Mishnah calls for three walls because even a temporary dwelling must count as a dwelling, with three partitions like a private domain. The tefach rule determines how this third wall is achieved in a sukkah.
+
+## סעיף 10 / Se’if 10
+
+### טעם הדין / Rationale
+
+- **HE** — לר״ן צורת הפתח מועילה בשבת וכלאים אך אינה מחיצה גמורה לדפנות סוכה. הלכת דופן שלישית מצריכה טפח ממש, והשאר נשלם בצורת הפתח. לכן יש שלוש דפנות לענין רשות היחיד, אך רק שתיים גמורות בסוכה.
+- **EN** — For Ran a doorway form counts as a partition for Shabbos and forbidden mixtures but cannot replace a complete sukkah wall. The third-wall rule requires a solid tefach, with the rest supplied by a doorway form. This yields three walls for a private domain, with only two full sukkah walls.
+
+## סעיף 11 / Se’if 11
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשתי דפנות כסדר דל״ת, מעמיד טפח שוחק תוך שלושה לאחת מהן ומעמיד קנה כנגדו בקצה הצד השלישי. מניח קנה עליון כנגד שניהם לצורת הפתח. הצדדים גבוהים עשרה ואין צורך שיגע בהם העליון.**
+- **EN** — **With two adjacent walls in an L, put a generous tefach within three of one wall and place a post opposite it at the third side’s far end. Position an upper crosspiece directly over both for a doorway form. The sides are ten tefachim high, and the crosspiece need not touch them.**
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמ״א כשהקנה והטפח מגיעים לסכך, הסכך במקום קנה עליון. עיגול צורת הפתח הוא לנוי בלבד.**
+- **EN** — **For Rema, when the post and the tefach panel reach the sechach, it serves as the crosspiece. A rounded doorway form is ornamental only.**
+
+### טעם הדין / Rationale
+
+- **HE** — המחבר מיישב שאף לדרישה לעשות לשם צורת הפתח, סיכוך לשם סוכה מספיק כאן.
+- **EN** — The author explains that even if the crosspiece must be installed as a doorway form, placing sechach for the sukkah suffices here.
+
+## סעיף 13 / Se’if 13
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשתי דפנות זו כנגד זו והסוכה מפולשת, צריך שלישית בשיעור שבעה: פס יותר מארבעה תוך שלושה לאחת הדפנות. אין צריך שיהיה סמוך גם לשנייה, שהסכך מחברן. המגן אברהם הסתפק והמחבר מכשיר.**
+- **EN** — **With two opposite walls and a passage through, the third wall must span seven tefachim. Place a panel more than four within three of one wall. It need not be close to the other wall because the roof joins them. Magen Avraham questions this and the author validates it.**
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם גם בדפנות מפולשות מוסיף צורת הפתח מן הפס לדופן השנייה, ולרש״י ותוספות אינו צריך. לדעת המחבר, אם הפס תוך שלושה גם לשנייה, או שיש דופן ממש של שבעה אף מרוחקת, לדברי הכל לא צריך צורת הפתח.**
+- **EN** — **For Rambam opposite walls also require a doorway form from the panel to the second wall, while Rashi and Tosafos do not. The author says none require it if the panel lies within three of the second wall as well, or if there is an actual seven-tefach wall even at a distance.**
+
+## סעיף 15 / Se’if 15
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לטור מותר לטלטל בשבת סוכות בסוכה זו עם צורת הפתח, שמיגו שהיא מחיצה לסוכה מועילה לשבת אף בלא לחי וקורה. המחבר מציין שהשולחן ערוך לא הביאו, אך אינו רואה הוכחה שרי״ף ורמב״ם חולקים בדין דרבנן.**
+- **EN** — **Tur permits carrying on Shabbos of Sukkos in such a sukkah with a doorway form, because partitions effective for the sukkah also count for Shabbos even without an additional sidepost or crossbeam. Shulchan Aruch omits this. The author finds no proof Rif and Rambam disagree on the rabbinic issue.**
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **יש מחשיבים דופן רחוקה של החצר לבטל דין מפולש ומסתפקים בפס יותר מטפח תוך שלושה. המחבר מחמיר כמי שאינו מחשיבה מרחוק. אם שתי דפנות הסוכה סמוכות לחצר בפחות משלושה, אין צריך להוסיף.**
+- **EN** — **Some count a distant courtyard wall as removing the through-passage condition and suffice with a panel just over a tefach within three. The author follows the stricter view that an enclosure wall too far away does not count. When the sukkah walls are within three of the courtyard wall, nothing need be added.**
+
+## סעיף 17 / Se’if 17
+
+### טעם הדין / Rationale
+
+- **HE** — תוספות שואלים למה צריך פס רצוף של יותר מארבעה, ואי אפשר שני פסים צרים היוצרים שבעה בכמה רווחים של פחות משלושה. אין האוויר מבטל את הפס כשיש לבוד.
+- **EN** — Tosafos asks why a single continuous panel more than four tefachim is needed, rather than two narrow panels spanning seven with gaps of less than three. With lavud, open space on either side does not cancel the panel.
+
+## סעיף 18 / Se’if 18
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לדעת המחבר בתירוץ תוספות, כשהסוכה עומדת על שתי דפנות שלימות ושלישית מקוצרת, ההלכה דורשת פס ממש של טפח או של ארבעה, ולא צירוף קנים צרים בלבוד.**
+- **EN** — **The author reads Tosafos as requiring an actual tefach-wide or four-tefach panel when two complete walls are joined by the abbreviated third wall. Separate narrow reeds combined by lavud do not substitute.**
+
+## סעיף 19 / Se’if 19
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בסוכה מותר פרוץ מרובה על העומד בכלל המחיצות, אף בלי צורות הפתח, אבל בשתי הדפנות העיקריות צריך עומד מרובה. פתח יתר מעשר אמות צריך צורת הפתח, ולרמב״ם אפילו בכך אינו מועיל בלי עומד מרובה.**
+- **EN** — **In a sukkah the total open space may exceed the solid portions, even without doorway forms, though the two principal walls must have more solid than open space. An opening over ten amos requires a doorway form. Rambam still requires more solid than open space.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לדעת המחבר מקום צורת הפתח אינו נחשב עומד בשתי דפנות הסוכה, אף שהוא מחיצה לשבת וכלאים.
+- **EN** — In the author’s view the space under a doorway form does not count as solid in the two principal sukkah walls, although it counts as a partition for Shabbos and forbidden mixtures.
+
+## סעיף 20 / Se’if 20
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לא יפרוץ פתחים בשתי קרנות, כדי שיישאר חיבור בין שתי הדפנות. קנים הנמצאים תוך שלושה זה לזה נחשבים עומד בלבוד. פס הטפח או הארבעה של הדופן המקוצרת צריך להיות ממש, ובלבדו אין משלימים בלבוד של קנים.**
+- **EN** — **Do not place openings at both corners, so two walls remain joined. Reeds spaced less than three tefachim apart count as solid through lavud. The tefach or four-tefach panel of the abbreviated wall must itself be solid and cannot be made by joining individual reeds through lavud.**
+
+## סעיף 21 / Se’if 21
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נהגו לעשות דפנות שלמות מפני שקשה לדקדק. כשאין כדי ארבע עדיף שלוש שלמות משתי שלמות ומקצת בשני הצדדים. מקרבים הדפנות לסכך. באין אפשרות לשלוש שלמות עושים לפי שיעורי הדפנות.**
+- **EN** — **The custom is to build full walls because the precise rules are difficult. Where four full walls are unavailable, prefer three full walls to two full and fragments on two sides. Bring walls close to the roof. When three full walls are impossible, use the rules for abbreviated walls.**
+
+## סעיף 22 / Se’if 22
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **ארבעה עמודים וסכך עליהם אינם סוכה. אף על שפת גג שמחיצות הבית ניכרות מתחתיה, יש פוסלים שאין אומרים גוד אסיק בסוכה, ויש מכשירים. מחמירים בדין תורה. באמצע הגג אין גוד אסיק לכל הדעות.**
+- **EN** — **Four poles with sechach on top do not form a sukkah. Even at a roof edge with the house walls visibly aligned below, some disqualify because the walls are not projected upward for a sukkah, and others validate. Be stringent in Torah law. In the middle of a roof there is no projection under either view.**
+
+## סעיף 23 / Se’if 23
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת שבחג, סיכוך על מבוי שיש בו לחי כשר מכוח מחיצת שבת. לרש״י, רמב״ם ורא״ש גם במבוי מפולש שלחי מכשירו מן התורה, ולתוספות רק במבוי סתום שמותר לטלטל בו. מדובר כשסיכך סמוך ללחי ולא הגיע לדופן הסתומה.**
+- **EN** — **On Shabbos of Sukkos, a roof over an alley with a sidepost can qualify by virtue of its Shabbos partition. Rashi, Rambam and Rosh include a through alley where the sidepost creates a private domain by Torah law. Tosafos limits it to a closed alley where carrying is permitted, with sechach near the sidepost and short of the solid end wall.**
+
+## סעיף 24 / Se’if 24
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשבת שבחג סיכוך על פסי ביראות כשר מכוח היתר המחיצות לשבת. הן ארבע פינות של אמה לכל צד, שהותרו לעולי רגלים. הרמ״א מצריך שלחי ופסין יהיו במקום שמתירים בהם טלטול בשבת.**
+- **EN** — **On Shabbos of Sukkos roofing over well partitions is valid by virtue of their Shabbos status. These are four corners with an amah per side, permitted for pilgrims. Rema requires the sidepost or well partitions to be in a place where they permit Shabbos carrying.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מפרש בלחי מבוי סתום כתוספות, ובפסי ביראות דווקא במקום שהותרו, כגון בארץ ישראל.
+- **EN** — The author reads this as requiring a closed alley for a sidepost under Tosafos, and a place where the well partitions are authorized, such as Eretz Yisrael.
+
+## סעיף 25 / Se’if 25
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרש״י בסכך בחצר מחוץ לקירוי אכסדרה הרחב מארבע אמות, אין קירות הבית מועילים מדופן עקומה. עמודים בשפת הקירוי בפחות משלושה זה מזה בשלוש רוחות מצטרפים בלבוד. בלי עמודים אין פי תקרה מועיל, שנעשה לחלל שמתחת לקירוי ולא לסוכה שמחוצה לו.**
+- **EN** — **For Rashi, where sechach lies outside a portico roofing more than four amos wide, the house walls are too far away for a bent wall. Posts at the roof edge under three tefachim apart on three sides join through lavud. Without posts, the descending roof-edge fiction cannot enclose the exterior sukkah because the roof edge serves the interior.**
+
+## סעיף 26 / Se’if 26
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לתוספות, רא״ש וטור יש לסוכה שתי דפנות שלמות סמוכות, וסכך נוגע בפי האכסדרה בצד השלישי. עמודים תוך שלושה מצטרפים אף בלי טפח בכל אחד, ובלי עמודים אין פי תקרה לסוכה החיצונית. עמודים הניכרים רק מבפנים או מבחוץ מועילים.**
+- **EN** — **For Tosafos, Rosh and Tur the sukkah has two adjacent full walls, and the sechach meets the portico on the third side. Posts under three tefachim apart join even if each is narrower than a tefach. With none, the roof edge does not count for the exterior sukkah. Posts identifiable from only inside or only outside count.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרא״ש מצריך צורת הפתח בנראה מבחוץ בלבד, והב״ח ומגן אברהם נחלקו בפרטי הנראה מבפנים ובשיעור קורת פי תקרה.
+- **EN** — Rosh requires a doorway form when the posts are discernible only from outside. Bach and Magen Avraham disagree about details for posts discernible from within and the width of the roof-edge beam.
+
+## סעיף 27 / Se’if 27
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם כפי שביאר המגיד משנה, שתי דפנות האכסדרה זו כנגד זו. שני עמודים בקצות הצד השלישי גורמים שפי תקרה יורד וסותם שם, אף כשהעמודים ניכרים רק מצד אחד. בלי עמודים פסול כמבוי מפולש.**
+- **EN** — **For Rambam as explained by Maggid Mishneh, the portico has opposing walls. Two posts at the ends of the third side allow the roof edge to act as a partition there, even if the posts can be made out from only one side. Without posts it is invalid like a through alley.**
+
+## סעיף 28 / Se’if 28
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **השולחן ערוך הביא דין אכסדרה כרמב״ם, והרמ״א פוסק שלא לעשות כן. לדעת המחבר אין להקל אף בדיעבד, כי פי תקרה מועיל בשתי דפנות סמוכות כדל״ת, ולא במקבילות כמו כאן. יש שהקלו בדיעבד.**
+- **EN** — **Shulchan Aruch cites Rambam’s portico arrangement and Rema directs avoiding it. The author is stringent even after the fact, because a roof edge joins two adjacent walls in an L, whereas here the walls are opposite. Some are lenient after the fact.**
+
+## סעיף 29 / Se’if 29
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **פרץ גגו ליד שני כתלים סמוכים וסיכך שם, וקורה ארבעה טפחים בקצה, פי תקרה נחשב דופן שלישית. יש מצריכים קנים לצורת הפתח, והמחבר אינו מצריך.**
+- **EN** — **If a roof is opened by two adjacent walls and sechach placed there, a beam four tefachim wide at the edge counts as a third wall. Some also require posts to form a doorway. The author does not.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — מהרי״ל מסמן קרשי סוכה לחזור למקומם בשנה הבאה כדוגמת קרשי המשכן. המחבר רואה בזה מנהג ראוי.
+- **EN** — Maharil marked sukkah boards to return them to the same positions the following year, following the Mishkan boards. The author considers this a proper custom.
+
+## סעיף 30 / Se’if 30
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גובה מחיצה עשרה. דופן שבעה ומשהו בפחות משלושה מן הארץ כשרה אף כשהסכך גבוה בהרבה, אם היא כנגדו או תוך שלושה ממנו לרוחב. בסוכה בגובה עשרה, דופן ארבעה ושני משהויין מועילה כששני רווחיה פחות משלושה, למעלה ולמטה.**
+- **EN** — **A wall needs ten tefachim of height. A panel of seven plus a little within three of the ground is valid even under a much higher roof, if aligned with it or within three horizontally. In a ten-tefach-high sukkah, a panel of four plus two small increments suffices with gaps below three at the top and bottom.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ראוי לעשות מחיצות גמורות כשאפשר. רווח של שלושה מן הארץ פוסל כי גדיים בוקעים בו.
+- **EN** — Use complete walls when possible. Three tefachim of open space at the bottom invalidates the partition because young goats can pass through.
+
+## סעיף 31 / Se’if 31
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אילנות יכולים לשמש דפנות כשהסכך נשען על עמודים. מחזקים וקושרים ענפים או ממלאים בתבן וקש שלא ינודו ברוח מצויה, או סומכים על רוב ענפים חזקים שאינם זזים. מחיצה שאינה עומדת ברוח מצויה פסולה אף במקום מוגן בפועל.**
+- **EN** — **Trees may provide walls with the roof supported on posts. Secure and tie branches, or fill gaps with straw and stalks, so they do not sway in ordinary wind. A majority of rigid, stable branches also suffices. A wall unable to withstand ordinary wind is invalid even in a sheltered location.**
+
+## סעיף 32 / Se’if 32
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אין עושים לכתחילה דפנות מיריעות פשתן או מחצלות דקות, אף בקשירה שמא ישתחררו בלי שירגיש. בדיעבד כשהן קשורות כשרות. יש מתיר דופן אחת לכתחילה וסומכים בעת הצורך.**
+- **EN** — **Avoid linen sheets or thin mats for walls initially, even when tied, because they may loosen unnoticed. If secured, they are valid after the fact. Some allow one such wall initially, which may be relied on when needed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — הרוצה יריעות בכל הדפנות יארוג בהן קנים בפחות משלושה זה מזה ליצור מחיצה בלבוד.
+- **EN** — To use sheets for all the walls, weave in reeds spaced under three tefachim to form partitions through lavud.
+
+## סעיף 33 / Se’if 33
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **אפשר להעמיד בהמה אף טמאה כדופן אחת, בגובה עשרה ובקשירה שלא תלך. סוגר חלל בין רגליה כשיש שלושה סמוך לארץ. תהיה גבוהה עשרה אף אם תמות, או ימתחנה שלא תיפול. יש מקילים בחשש מיתה, והמחבר חולק.**
+- **EN** — **An animal, even a non-kosher one, may serve as one wall if ten tefachim high and secured against leaving. Fill any gap of three tefachim near the ground between its legs. It must remain ten high even if it dies, or be secured upright. Some disregard the possibility of death, and the author disagrees.**
+
+## סעיף 34 / Se’if 34
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בחול המועד אדם יכול לשמש דופן אף שיודע. ביום טוב אין מעמידים אותו ביודע בדופן הדרושה להכשר, ורק באינו יודע מותר. בדופן רביעית שאינה נצרכת מותר אף ביודע. אין מעמידים בהמה כמחיצה ביום טוב.**
+- **EN** — **On Chol Hamoed a person may serve as a wall even knowingly. On Yom Tov, use a person for a required wall only if unaware of being used for that purpose. For an unnecessary fourth wall even the person’s knowledge is permitted. Do not set up an animal as a wall on Yom Tov.**
+
+## סעיף 35 / Se’if 35
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סמך סכך על דפנות מיטה המקיפות אותה, מודד עשרה מן המצע לסכך, ולא מן הארץ. כשיש עשרה כשרה. המחבר אינו פוסל משום מעמיד בדבר המקבל טומאה.**
+- **EN** — **If the roof rests on surrounding bed walls, measure ten tefachim from the bed surface to the roof, rather than from the ground. With ten it is valid. The author does not invalidate because the support can contract impurity.**
+
+## סעיף 36 / Se’if 36
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכך על עמודים עצמאיים ודופני מיטה משמשים דפנות, מודדים עשרה מן הקרקע. המיטה אינה ממעטת כשאר כלים מיטלטלים אף שהיא נצרכת לדפנות.**
+- **EN** — **If independent posts support the sechach and the bed provides only walls, measure ten from the ground. Like movable furniture, the bed does not reduce the usable height even though its walls are needed.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש נזהרים שלא לקבוע מסמרים בסכך משום מעמיד בדבר המקבל טומאה, ונכון, אבל בדיעבד לא נפסל.
+- **EN** — Some avoid fixing sechach with nails because its support can contract impurity. This is a proper precaution, though it is valid after the fact.

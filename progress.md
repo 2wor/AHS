@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 630
+- **Target:** Orach Chaim, Siman 631
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–629 passed editorial and structural review, totaling 7459 se’ifim.
+- **Review status:** Simanim 1–630 passed editorial and structural review, totaling 7495 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 630 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 631 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1399,3 +1399,5 @@ Siman 627 is complete. All 7 se’ifim passed Hebrew source, bilingual, and stru
 Siman 628 is complete. All 5 se’ifim passed Hebrew source, bilingual, and structural QA. Checked upper layer fitness and load, combined shade, wind resistance, and Yom Tov access restrictions. Next is Orach Chaim 629:1.
 
 Siman 629 is complete. All 35 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled impurity and support, attached and mixed materials, boards and bundles, durability, and the disputed use of sheets. Next is Orach Chaim 630:1.
+
+Siman 630 is complete. All 36 se’ifim passed Hebrew source, bilingual, and structural QA. Checked wall dimensions and lavud, opening geometry, temporary construction, Shabbos linkages and support versus floor height. Next is Orach Chaim 631:1.
