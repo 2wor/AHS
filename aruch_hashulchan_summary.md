@@ -69371,3 +69371,134 @@
 
 - **HE** — יש נזהרים שלא לקבוע מסמרים בסכך משום מעמיד בדבר המקבל טומאה, ונכון, אבל בדיעבד לא נפסל.
 - **EN** — Some avoid fixing sechach with nails because its support can contract impurity. This is a proper precaution, though it is valid after the fact.
+
+# Orach Chaim — סימן 631
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה למשה מסיני שצל הסכך מרובה מחמתו. סכך ואוויר שווים למעלה פסול לרש״י ורוב הפוסקים, שהחמה מתפשטת למטה ונעשית מרובה.**
+- **EN** — **The requirement from Sinai is for sechach to provide more shade than sun. Equal roofing and open space at roof level is invalid for Rashi and most authorities, because sunlight spreads and predominates below.**
+
+## סעיף 2 / Se’if 2
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לרבינו תם, רא״ם ובעל המאור סכך ואוויר בשווה למעלה כשר כדין פרוץ כעומד. אם במבט מלמטה הם נראים שווים, פסול, שהאוויר נראה קטן יותר מרחוק ובאמת מרובה.
+- **EN** — For Rabbeinu Tam, R. Eliezer of Metz and Ba’al Hamaor, equal roofing and open space at roof level is valid as with equal open and solid partitions. If they look equal from below it is invalid, because openings look smaller at a distance and are actually greater.
+
+## סעיף 3 / Se’if 3
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **הלכה כרוב. במדידה למעלה צריך די סכך כדי שלמטה ירבה הצל, ובמבט מלמטה צריך שהסכך ייראה מרובה בהרבה מן האוויר. במדידת הצל למטה הוא צריך להיות מרובה מן החמה.**
+- **EN** — **The ruling follows the majority. At roof level there must be enough sechach to produce more shade below. Viewed from below, the roof material must look substantially greater than the openings. Directly measuring below, shade must exceed sun.**
+
+## סעיף 4 / Se’if 4
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **כשרוב הסוכה צלו מרובה, ובכלל הסוכה הצל עדיין מרובה, מותר לשבת גם במיעוט שחמתו מרובה. אם בכלל הסוכה הצל שווה לחמה, או שברוב הסוכה חמה מרובה או שווה, פסולה אף כשמיעוט מוצל מביא לרוב צל בכללה.**
+- **EN** — **If most of the sukkah has more shade and shade still predominates overall, one may sit even in the sunnier minority. If the total shade equals the sunlight, or most of the area has equal or greater sun, the sukkah is invalid even if a heavily shaded minority brings the total shade above half.**
+
+## סעיף 5 / Se’if 5
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — ר״ן מסתפק בסוכה גדולה אם מקום שבעה על שבעה שחמתו מרובה טעון דין לעצמו. הרמ״א מביא מחמירים. המחבר מצדד שאף בגדולה הולכים אחר כל הסוכה.
+- **EN** — Ran questions whether a seven-by-seven-tefach area of greater sun is treated independently in a large sukkah. Rema cites a stringent view. The author inclines to following the overall sukkah even if large.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לכתחילה סכך קל שייראו ניצוצי חמה וגם כוכבי לילה. מעובה כבית שאין רואים דרכו כשר בדיעבד. לרבינו תם אם אין הגשם יכול לחדור פסול, ויש מחמירים כמותו. בשעת הדחק המחבר סומך על הרא״ש ומכשיר.**
+- **EN** — **Preferably lay light sechach so sunlight glints and nighttime stars are visible. A house-like thick covering through which they are not visible is valid after the fact. Rabbeinu Tam disqualifies roofing that will not admit rain, and some follow him. In pressing circumstances the author relies on Rosh to validate it.**
+
+### טעם הדין / Rationale
+
+- **HE** — לרבינו תם הגשם כסימן קללה והיציאה מפניו מלמדים שאינו אטום. המחבר מבאר לרא״ש שאמרו על רוב סוכות, ונסרים כשרים ו״מחסה מזרם וממטר״ מורים שאטום אפשרי.
+- **EN** — Rabbeinu Tam infers from rain being an ill sign and grounds to leave that a sukkah cannot be rainproof. The author reads Rosh as applying those statements to ordinary sukkos. Valid boards and “shelter from storm and rain” allow a roof that excludes rain.
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכך דק כשר כשצלו מרובה בסך הכל ואין שלושה טפחים אוויר במקום אחד. סכך מדורג כשר בהפרש פחות משלושה. בהפרש שלושה ומעלה, כשיש טפח ברוחב הקנה העליון וחלל טפח מכוון כנגדו למטה, מחשיבים אותו כיורד למקומו מדין חבוט רמי.**
+- **EN** — **Light sechach qualifies if it provides more shade overall and has no single three-tefach gap. Uneven roofing is valid with a level difference under three. At three or more, where the upper piece is at least a tefach wide and a matching space below aligns with it, treat the upper piece as lowered under chavot rami.**
+
+## סעיף 8 / Se’if 8
+
+### טעם הדין / Rationale
+
+- **HE** — בסכך מדורג כשר אין חוששים לחמה הבאה מן הצד, כי אילו הושפלו הקנים היה הצל מרובה, ואף כשהחמה מכה ישר מלמעלה הצל מרובה.
+- **EN** — Valid stepped roofing need not account for side sunlight. If the pieces were lowered shade would predominate, and it also predominates when the sun shines straight down.
+
+## סעיף 9 / Se’if 9
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **קנים הבולטים מאחורי הדופן האמצעית כשרים אם בהם שיעור סוכה וצל מרובה ויש להם שלוש דפנות, כגון שהדפנות הצדדיות נמשכות מעבר לאמצעית. אף שהאמצעית נעשתה לעיקר הסוכה, רואים את הסכך החיצון כעשוי לצל.**
+- **EN** — **Sechach projecting behind the center wall is valid if it covers the minimum sukkah area, gives more shade and has three walls, for instance where the side walls extend beyond the center wall. Though the center wall was made for the main sukkah, the exterior roofing is still treated as laid for shade.**
+
+## סעיף 10 / Se’if 10
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכך הבולט לצד הרביעי הפרוץ ודופן אחת נמשכת עמו, מותר לשבת תחתיו כחלק מהסוכה אף בלי דופן מולו. כן גם כשהדופן הקצרה יתרה על שבעה טפחים אך אינה מגיעה לסוף הארוכה.**
+- **EN** — **When sechach projects into the open fourth side and one wall extends with it, one may sit there as part of the sukkah even without an opposite wall. This applies also if the shorter wall is longer than seven tefachim but does not reach the end of the longer wall.**
+
+## סעיף 11 / Se’if 11
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — המחבר מסתפק אם הדבר תלוי בעשייה בהמשך אחד, ומכריע שאף אם הוסיף דופן אחת תחת הסכך הבולט לאחר שעשה דפנות שוות, נחשב חלק מאותה סוכה.
+- **EN** — The author asks whether this requires building it all together, and concludes that even if one wall was extended beneath the projecting sechach after the original walls were made equal, the extension is part of the same sukkah.
+
+## סעיף 12 / Se’if 12
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סכך כשר ופסול בשווה כשר מעיקר הדין, אבל למעשה אי אפשר לצמצם. בין שפודי ברזל שאין מהם פסול ארבעה טפחים במקום אחד יניח רווח מעט רחב מהם וימלאנו בכשר, או יניח הכשר לרוחב הפסול כך שקצותיו נשענים עליו וממלא את כל החלל.**
+- **EN** — **Equal valid and invalid sechach is basically valid but exact equality is impracticable. With iron spits that do not form four tefachim of invalid material in one place, leave openings slightly wider than the spits and fill them, or lay the valid material crosswise with its ends resting on the spits so all gaps are covered.**
+
+## סעיף 13 / Se’if 13
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — שיעור ארבעה לסכך פסול בסוכה גדולה. בסוכה קטנה של שבעה על שבעה, שלושה טפחים פסולים במקום אחד פוסלים.
+- **EN** — Four tefachim of invalid sechach applies in a large sukkah. In a minimum seven-by-seven sukkah, three tefachim in one place invalidate.
+
+## סעיף 14 / Se’if 14
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **תקרת נסרים בלי מעזיבה, לטור ושולחן ערוך מבטלה מתורת תקרה אף בנסרים רחבים ארבעה: מסיר המסמרים ומגביה ומניח כל נסר לשם סוכה, או מסיר אחד מכל שניים ומניח במקומו סכך כשר.**
+- **EN** — **For Tur and Shulchan Aruch, a board roof without plaster or gravel can be converted even if its boards are four tefachim wide. Remove the nails and lift and replace each board for the sukkah, or remove every other board and fill the spaces with valid sechach.**
+
+## סעיף 15 / Se’if 15
+
+### טעם הדין / Rationale
+
+- **HE** — שני המעשים מתקנים תעשה ולא מן העשוי. לרא״ש הפינוי לסירוגין מכשיר את כל התקרה, ולרש״י המקומות החדשים בלבד והנסרים הנשארים בפסולם. גזירת תקרה אינה נאמרת כרגיל במי שמתקן תקרה זו לשם סוכה.
+- **EN** — Both acts resolve the problem of using an already constructed roof. For Rosh alternate removal validates the whole roof. For Rashi only the new spaces qualify and the old boards remain invalid. The usual ceiling decree does not apply when one actively converts the roof into a sukkah.
+
+## סעיף 16 / Se’if 16
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **לרמב״ם ורי״ף פקפוק המסמרים לשם סוכה או הסרת נסר מבינתיים מועילים בנסרים פחותים מארבעה. המחבר דוחה פירוש המגן אברהם המתיר בארבעה כשנוטל מבינתיים.**
+- **EN** — **For Rambam and Rif, loosening the nails for the sukkah or removing alternate boards works when the boards are narrower than four tefachim. The author rejects Magen Avraham’s reading permitting four-tefach boards through alternate removal.**
+
+## סעיף 17 / Se’if 17
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **סוכה מחודדת שכולה שיפוע, או שיפוע הנשען לכותל בלי גג, פסולה. גג טפח, או רוחב טפח בתוך שלושה מהראש, מכשיר. גם דופן זקופה טפח בתחתית השיפוע מכשירה, ולרש״י אף רווח אוויר טפח.**
+- **EN** — **A peaked sukkah with only sloping sides, or a sloped shelter leaning against a wall without a roof, is invalid. A roof a tefach wide, or a width of one tefach within three of the peak, qualifies. A vertical tefach at the base also qualifies, even as a tefach of open space according to Rashi.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — השיפוע משמש סכך וצריך חומר כשר, ואפשר לישן תחתיו. צריך שבעה על שבעה בגובה עשרה, הנמדד ביושר ולא באלכסון. לדעת המחבר גם מעל גובה עשרה צריך שבעה טפחים, ויש חולקים.
+- **EN** — The slope functions as sechach and requires valid material, and one may sleep beneath it. A seven-by-seven space at ten tefachim high is required, measured vertically. The author also requires seven tefachim above that height, while some disagree.
