@@ -1,11 +1,11 @@
 # Aruch HaShulchan Kitzur progress
 
-- **Target:** Orach Chaim, Siman 620
+- **Target:** Orach Chaim, Siman 621
 - **Se’if:** 1, pending drafting
-- **Review status:** Simanim 1–619 passed editorial and structural review, totaling 7355 se’ifim.
+- **Review status:** Simanim 1–620 passed editorial and structural review, totaling 7357 se’ifim.
 - **Source:** Official Sefaria merged Hebrew export, documented below.
 - **API access:** The Cloud environment returned HTTP 403 and its enforced allowlist lacks `www.sefaria.org`.
-- **Next action:** Draft Siman 620 from se’if 1 in the local Hebrew export.
+- **Next action:** Draft Siman 621 from se’if 1 in the local Hebrew export.
 
 ## GitHub source acquired
 
@@ -1379,3 +1379,5 @@ The existing continuation was verified active for December 21, 2026 at 09:08:51 
 Siman 618 is complete. All 17 se’ifim passed Hebrew source, bilingual, and structural QA. Reconciled conflicting assessments, greater expertise and uncertainty, thresholds only when sufficient, emergency feeding, and disputed meal liturgy. Next is Orach Chaim 619:1.
 
 Siman 619 is complete. All 9 se’ifim passed Hebrew source, bilingual, and structural QA. Checked Kol Nidrei scope and formulas, lighting-day timing, Shabbos, and service customs. Next is Orach Chaim 620:1.
+
+Siman 620 is complete. All 2 se’ifim passed Hebrew source, bilingual, and structural QA. Checked morning liturgy variants and the timing and precedence of Musaf. Next is Orach Chaim 621:1.

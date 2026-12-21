@@ -68144,3 +68144,24 @@
 
 - **HE** — לשולחן ערוך אחד עומד מכל צד של שליח הציבור כדוגמת אהרן וחור, ומנהגנו רק עד ברכו.
 - **EN** — Shulchan Aruch stations someone on each side of the prayer leader like Aharon and Chur. In our custom they remain only through Barchu.
+
+# Orach Chaim — סימן 620
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **בשחרית נוהגים שיר היחוד של היום, אנעים זמירות ושיר של יום קודם התפילה, ופיוטים כמנהג. אין אומרים שעשה לי כל צרכי, וכן נראה מרמב״ם, והרא״ש, ר״ן וטור חולקים, וכל אחד רשאי כמנהגו.**
+- **EN** — **The Shacharis custom places that day’s Shir Hayichud, An’im Zemiros and the daily psalm before prayer. Piyyutim follow local custom. She’asah Li Kol Tzorki is omitted, as Rambam appears to hold. Rosh, Ran and Tur disagree, and one may follow one’s practice.**
+
+### טעם הדין / Rationale
+
+- **HE** — הגאונים נהגו ויעבור חמש, שלוש עשרה או שבע פעמים בשחרית, ויש שבע גם במוסף ומנחה. המחבר מצטער שבמקומו ביטלוהו מפני אריכות הניגונים שלא הותירה זמן לסליחות.
+- **EN** — The Geonim said Vaya’avor five, thirteen or seven times at Shacharis, and some said seven also at Musaf and Minchah. The author laments its local omission because lengthy melodies left no time for Selichos.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **נכון לקצר בפיוטים כדי להתפלל מוסף לפני שבע שעות, שלא יצטרכו להקדים מנחה. הרא״ש היה מתפלל מוסף ביחידות כשהציבור האריך. בדיעבד המחבר מקל, בפרט לדעה שהקדמת מנחה משום אכילה שאינה שייכת ביום הכיפורים.**
+- **EN** — **Preferably shorten piyyutim so Musaf is prayed before the end of seven hours, avoiding a requirement to precede it with Minchah. Rosh prayed Musaf alone if the congregation took too long. The author is lenient after the fact, especially according to the view that Minchah’s priority relates to eating, which does not apply here.**
