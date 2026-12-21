@@ -72773,3 +72773,79 @@
 
 - **HE** — יש אומרים ביציאה ״כשם שזכינו לישב בסוכה זו כן נזכה לישב בסוכת עורו של לויתן״. למהרי״ל אין לחפש מקום הקריאה בספר תורה משבת ליום טוב משום הכנה. נראה למחבר שאמירת פסוקים שם עושה זאת לימוד לשעתו.
 - **EN** — Some say on leaving, “As we merited to sit in this sukkah, may we merit to sit in the sukkah of Leviathan's skin.” Maharil prohibits finding the Torah reading on Shabbat for Yom Tov as preparation. The author suggests saying verses there, making it study for the present.
+
+# Orach Chaim — סימן 668
+
+## סעיף 1 / Se’if 1
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בשמיני עצרת שלוש ראשונות ושלוש אחרונות וקדושת היום באמצע**. לטור ושולחן ערוך ״את יום השמיני חג העצרת הזה״, וכן הכריעו רבים וכסידור רב עמרם, שהוא רגל בפני עצמו. לרמ״א ״יום שמיני עצרת הזה״ בלי חג, שלא נקרא כך במפורש. המנהג הנדפס ״את יום שמיני עצרת החג הזה״, שחג מתייחס לחג הסוכות שעצרתו הוא.**
+- **EN** — ****On Shemini Atzeret say the first and last three blessings of the Amidah with the festival blessing between them**. Tur and Shulchan Aruch use “this eighth day, the festival of Atzeret,” followed by many and by Rav Amram's siddur, since it is a festival in its own right. Rema omits “festival,” since it is not explicitly called that. The prevailing printed wording places “festival” afterward, referring to Sukkot of which it is the Atzeret.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — אם אמר ״חג הסוכות״, נראה למחבר שאינו חוזר.
+- **EN** — If he said “the festival of Sukkot,” the author would not require repeating the prayer.
+
+## סעיף 2 / Se’if 2
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בחוץ לארץ אוכלים בסוכה בשמיני עצרת לילה ויום בלי ״לישב בסוכה״**, מפני ספק שביעי, ומקדשים ומברכים שהחיינו שהוא רגל בפני עצמו.**
+- **EN** — ****Outside Eretz Yisrael eat in the sukkah on Shemini Atzeret by night and day without “leishev basukkah”**, because it may be day seven. Say Kiddush and Shehecheyanu because it is an independent festival.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — לראבי״ה אין ישנים בסוכה, שאין בשינה היכר כאכילה בלא ברכה ונראה כבל תוסיף. אף שבל תוסיף שלא בזמנו טעון כוונה, הישיבה כאן לשם מצוה מספק, וצריך היכר שאנו בקיאים בקביעת החודש.
+- **EN** — Raavyah forbids sleeping in the sukkah because it has no distinguishing omission of a blessing as eating does and looks like adding to the mitzvah. Although adding outside its time requires intent, the sitting is motivated by possible obligation and therefore needs a distinction under the known calendar.
+
+## סעיף 3 / Se’if 3
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש יוצאים מיד מן הסוכה אחר סעודת שחרית, ויש יושבים ביום ולא בלילה, או מקדשים וטועמים בסוכה וגומרים בבית. הטור דחה ביטול הישיבה בלילה.
+- **EN** — Some leave the sukkah as soon as the morning meal is finished. Some sit only by day, or say Kiddush and taste food in the sukkah, then finish eating indoors. Tur rejects omitting the nighttime sitting.
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — **גדולים רבים הקפידו שדין הגמרא **מצריך אכילה ושינה בסוכה כל הלילה והיום כמו בכל החג**.**
+- **EN** — **Many authorities insist that **the Talmudic ruling requires eating and sleeping in the sukkah throughout night and day as on the rest of the festival**.**
+
+## סעיף 4 / Se’if 4
+
+### טעם הדין / Rationale
+
+- **HE** — לתוספות לא תיקנו לולב בשמיני מספק, שמוקצה לטלטול וניכר שנוהג בו כחול. **ישיבת סוכה מותרת משום שפעמים נוח לאדם לשבת בה שלא לשם מצוה**, כדברי הטור. כשניכר שהוא עושה רק למצוה, אין ראוי לעשות כך.
+- **EN** — Tosafot explains that the Sages did not institute taking lulav on day eight out of doubt, because handling it as though it were a weekday would be conspicuous. **Sitting in a sukkah is permitted because people sometimes choose to sit there for pleasure**, as Tur says. Where it is evident that he is doing so only as a mitzvah, the author considers that inappropriate.
+
+## סעיף 5 / Se’if 5
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בארצות חמות שאוויר הסוכה נוח, אוכלים וישנים בשמיני כבשאר החג**. בארצות קרות הישיבה ניכרת כמצוה, ולכן צריך היכר בלי לבטל את תקנת הישיבה. מי שישן כל החג בסוכה לא יישן בה בשמיני להיכר. למי שכבר נמנע משינה מחמת הקור השינה בבית אינה היכר.**
+- **EN** — ****In warm places where the sukkah is comfortable, eat and sleep in it on day eight as throughout the festival**. In cold places sitting there visibly serves the mitzvah, so observe a distinction while retaining the required sukkah use. If he slept there throughout Sukkot, he refrains on day eight as a distinction. Sleeping at home makes no distinction for someone who already avoided sleeping there because of cold.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — יש עושים היכר באי אכילה בלילה או במקצת סעודה ביום מחוץ לסוכה, ושניהם פגומים. **ההיכר המועדף לצאת מיד לאחר סעודת הבוקר**, וכך מיישב המחבר את המנהגים.
+- **EN** — Some distinguish the day by omitting the nighttime meal in the sukkah or eating part of the daytime meal outside it, both deficient arrangements. **The preferable distinction is to leave immediately after the morning meal**. In this way the author accounts for the different customs.
+
+## סעיף 6 / Se’if 6
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****אין לאכול סעודת שמיני עצרת בערב עד הלילה**. הקדים אחר ערבית מבעוד יום, לא יברך ״לישב בסוכה״, שכבר קיבל את החג אף שעדיין יום. לט״ז רשאי להקדים לכתחילה, ואין המנהג כן, ואף בשאר יום טוב אנו ממתינים ללילה.**
+- **EN** — ****Do not begin the Shemini Atzeret evening meal before nightfall**. If he already began after Maariv while it was still day, omit “leishev basukkah,” since he accepted the new festival. Taz permits an early start even initially. Our custom waits for nightfall here as on other festivals.**
+
+## סעיף 7 / Se’if 7
+
+### הלכה למעשה / Halacha L’Ma’aseh
+
+- **HE** — ****בארץ ישראל מסיימים בשמיני ״וזאת הברכה״ ומתחילים בראשית עד ״לעשות״**, שלא ייראה שסיימו ללמוד תורה, ועושים הקפות. מפטיר ״ביום השמיני עצרת״, והפטרה ״ויהי אחרי מות משה״.**
+- **EN** — ****In Eretz Yisrael on Shemini Atzeret complete “Vezot haberachah” and begin Bereishit through “la’asot”**, so the completion does not suggest that Torah study has ended. Perform the circuits. Read “Bayom hashemini atzeret” as maftir and “Vayehi acharei mot Moshe” as haftarah.**
+
+### תנאים ויוצאים מן הכלל / Conditions & Exceptions
+
+- **HE** — בחוץ לארץ ״כל הבכור״, ובשבת מתחילים ״עשר תעשר״, ויש נוהגים כן גם בחול משום עונת המעשרות. מפטיר כנ״ל והפטרה ״ויהי ככלות שלמה״ במלכים. מחזירים ספרים ואומרים קדיש ומכריזים ״משיב הרוח ומוריד הגשם״ (סימן קיד). מנהג ספרד להקיף גם אחר ערבית בשמיני.
+- **EN** — Abroad read “Kol habechor,” beginning instead at “Aser te’aser” on Shabbat. Some start there on a weekday too, because it is tithing season. Maftir is the same, with “Vayehi kechalot Shelomo” in Kings for haftarah. Return the scrolls, say Kaddish and announce “Mashiv haruach umorid hageshem” (siman 114). Sephardic custom includes circuits after Maariv on Shemini Atzeret.
