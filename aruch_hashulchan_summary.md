@@ -10356,29 +10356,29 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לטור ולשולחן ערוך, כשאינו יכול לגמור שמע ותפילה בלי הפחה, עדיף שיעבור הזמן מתפילה בלא גוף נקי. עבר זמן תפילה, משלים במנחה פעמיים כאנוס. יכול להיזהר בשמע, יניח תפילין בברכה בין אהבה לשמע (שו״ת הרא״ש).**
-- **EN** — **Tur and Shulchan Aruch prefer letting the time pass rather than praying without bodily cleanliness if one cannot finish Shema and prayer without passing wind. A missed prayer in these circumstances is made up by praying twice at Minchah. If able to maintain cleanliness during Shema, put on tefillin with a blessing between Ahavah and Shema (Rosh’s responsum).**
+- **HE** — **לטור ולשולחן ערוך, מי שנאלץ להפיח ואינו יכול לגמור קריאת שמע ותפילה בלא הפחה, מוטב שיעבור זמן שתיהן משיתפלל בלא גוף נקי. עבר זמן תפילה, אנוס הוא ומתפלל מנחה שתיים. אם נראה לו שיוכל להעמיד עצמו בשעת שמע, יניח תפילין בברכה בין אהבה לשמע (תשובת הרא״ש; ראו סעיף ד׳).**
+- **EN** — **Tur and Shulchan Aruch state that if one is forced to pass wind and cannot finish Shema and prayer without doing so, it is preferable to let both deadlines pass rather than pray without bodily cleanliness. If the prayer deadline has passed, one is considered prevented by circumstances beyond one’s control and prays the Minchah Amidah twice. If one expects to be able to restrain oneself during Shema, put on tefillin with a blessing between Ahavah and Shema (Rosh’s responsum; see se’if 4).**
 
 ## סעיף 2 / Se’if 2
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הגר״א חולק על הדחייה. לפרי חדש נכון לדחות במקרה חולף כגון קלקול קיבה כשהוא יכול להתפלל בערב. בחולי תדיר יתפלל וישהה בשתיקה בעת ההפחה עד שיכלה הריח. בשהייה כשיעור כולה חוזר לראש.
-- **EN** — The Vilna Gaon disputes the delay. Pri Chadash limits it to a temporary condition, such as an upset stomach, when prayer can be said later. With a chronic condition, pray and pause silently when passing wind until the odor clears. If the pause lasts long enough to complete the whole, restart.
+- **HE** — הגר״א חולק על הדין. הפרי חדש מסביר שאף שהגמרא אמרה רק שהנצרך לנקביו לא יתפלל, משום שהוצרכה לומר שתפילתו תועבה, גם בהפחה מוטב לדחות תפילה. זאת במקרה חולף, כגון קלקול קיבה ממאכל, כשוודאי יוכל להתפלל בגוף נקי בערב. בחולי תדיר יתפלל, ובשעת ההפחה ישתוק עד כלות הריח; אם שהה כדי לגמור את כולה יחזור לראש.
+- **EN** — The Vilna Gaon disagrees with this rule. The Pri Chadash explains that the Talmud singles out a person needing to relieve himself because it must state that such prayer is an abomination; even with passing wind, postponing prayer is preferable. This applies to a temporary condition, such as food-induced stomach upset, when one will certainly be able to pray in bodily cleanliness in the evening. A person with a chronic condition should pray, pausing silently when passing wind until the odor clears; if the pause lasts long enough to complete the whole prayer, restart.
 
 ## סעיף 3 / Se’if 3
 
 ### טעם הדין / Rationale
 
-- **HE** — הרמ״א (שו״ת צ״ח) מתיר לרגיל בכך כדי שלא ייפטר לעולם, שאין איסור דרבנן דוחה חיוב תורה או תפילת רבים. המחבר מקשה שגם אם יש תשלומים לתפילה, בשמע הדבר שנוי במחלוקת, והרא״ש לא דיבר אלא בתפילה.
-- **EN** — Rema (responsum 98) allows regular sufferers to pray so that they are not permanently exempt. A rabbinic restriction does not displace a Torah obligation or a public prayer mitzvah. The author notes that although prayer can be made up, make-up Shema is disputed, and Rosh addressed only prayer.
+- **HE** — הרמ״א (שו״ת צ״ח) מדייק שלא נאמר איסור להתפלל בלא גוף נקי במצב זה, אלא שמוטב להמתין כשיכול להשלים במנחה. ברגיל בכך מותר להתפלל, שאיסור דרבנן אינו דוחה חיוב דאורייתא או תפילה שהיא מצוה דרבים. בעל ערוך השולחן תמה על הטור והשולחן ערוך: בתפילה מועילים תשלומים, אבל בשמע הדבר שנוי במחלוקת (סימן נ״ח), ובתשובת הרא״ש כלל לא הוזכרה קריאת שמע.
+- **EN** — The Rema (responsum 98) infers that praying without bodily cleanliness in this situation is not stated to be prohibited; waiting is preferable when make-up prayer at Minchah is possible. A regular sufferer may pray, since a rabbinic restriction does not displace a Torah obligation or prayer, a communal mitzvah. The Aruch HaShulchan questions Tur and Shulchan Aruch: prayer can be made up, but make-up Shema is disputed (Siman 58), and Rosh’s responsum did not mention Shema at all.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **להלכה במקרה חולף דוחה תפילה ופסוקי דזמרה, אבל קורא שמע וברכותיה ומברך ברכות השחר. אין דוחים שמע מפני שאין יכול להניח תפילין. אם יכול להניחן בין אהבה לשמע, יברך. טלית מניח בברכה אף כך. בחולי תדיר ודאי מתפלל כדלעיל.**
-- **EN** — **In a temporary case, defer the Amidah and Pesukei DeZimrah, but recite Shema with its blessings and the morning blessings. Do not delay Shema because tefillin cannot be worn. If able to put them on between Ahavah and Shema, bless then. A tallit may still be worn with a blessing. With a chronic condition, pray as explained above.**
+- **HE** — **בעל ערוך השולחן מורה כשיטת הגר״ז: במקרה חולף לא יתפלל תפילת העמידה ולא יאמר פסוקי דזמרה שנתקנו מחמתה, אבל יקרא שמע וברכותיה אף בלא גוף נקי ובלא תפילין אם אינו יכול להניחן, ויברך ברכות השחר. אם יכול להניח תפילין בין אהבה לשמע, יניח בברכה. טלית מניח בברכה. בחולי תדיר ודאי מתפלל כאמור לעיל.** תפילה כעומד לפני המלך, שלא כשמע; טלית מותרת אף בבית הכיסא. גם את לשון הטור והשולחן ערוך הוא מפרש כמתייחסת לדחיית התפילה בלבד, עד שאף זמן שמע ותפילה יעבור, ולא לדחיית שמע עצמה.
+- **EN** — **The Aruch HaShulchan adopts the ruling of Rabbi Shneur Zalman: in a temporary case omit the Amidah and Pesukei DeZimrah, instituted for prayer, but recite Shema and its blessings even without bodily cleanliness and without tefillin if unable to wear them; recite the morning blessings as well. If able to put on tefillin between Ahavah and Shema, do so with a blessing. Wear a tallit with a blessing. With a chronic condition, one certainly prays as explained above.** Prayer is like standing before the King, unlike Shema; a tallit may even be worn in a lavatory. He interprets Tur and Shulchan Aruch as postponing prayer alone, even beyond the deadlines for Shema and prayer, not postponing Shema itself.
 
 # Orach Chaim — סימן 81
 

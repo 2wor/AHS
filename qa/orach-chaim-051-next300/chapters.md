@@ -219,3 +219,7 @@ The revised-text keyword scan produced six changes for the final 100 entries. At
 ## Siman 79 — authorized 400-entry extension
 
 18 reviewed, 17 revised, 1 unchanged. Reconciled behind/sides/front measures (1–4, 6), congregational participation and amen (5–6), separate domain and sight versus odor (7–11), pig-mouth illustration (12), classification of droppings (13–17), and the rabbinic odor exemption specifically for Torah study (18). Checked the side-distance argument in 3 against the relocation distinction cited in 81, and 9 against 18. Preserved the Aruch HaShulchan’s qualified interpretations and uncertainty, particularly 6, 9, 14 and 16. Source defect: duplicated עשרה in 7, without changing the ten-tefach measure. All HE/EN pairs compared and numbering checked.
+
+## Siman 80 — extension
+
+4 reviewed, 4 revised. Reconciled temporary and chronic cases, and the apparent Tur/Shulchan Aruch delay of both deadlines with author’s final distinction. Checked 58:21 on disputed Shema makeup; prior 79:18 separates odor restrictions. Preserved the Rema’s preference vs prohibition and Pri Chadash’s definite evening recovery premise. All pairs audited against source; chapter-level reconciliation complete.
