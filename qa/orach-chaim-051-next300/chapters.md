@@ -119,6 +119,9 @@ Compared interruption length, voluntary delay, legally compelled delay and the s
 
 Reviewed the initial greeting categories against revised historical practice and the permission to answer urgent questions between sections. Checked the difference between joining required sanctifications, ordinary amen and the disputed exceptional amens. Verified interruption points for tallit and tefillin, aliyah and resuming after Emet. Distinguished the several opinions before Ga’al Yisrael from those after it, and preserved outstanding questions about prayers and blessings. The discussion in 59:7 resolves the internal reference in 66:17.
 
+
+**REOPENED — major approval failure (2026-12-22).** The preceding historical review claims do not stand for 66:7, 8, 14, 15 or 16. See the production ledger and pending-66-review.md. 66:15 changes absence of obligation to absence of invalidation and omits the operative act; four adjacent entries have force, uncertainty or attribution defects. All five remain unapproved until canonical remediation and independent chapter reconciliation. Historical metrics above are not post-remediation counts.
+
 ### Cross-type review at 67:4
 
 Checked compact explanations at 63:3 and 65:2, extended objections at 62:4 and 66:8, timing and strict location rules at 63:6 and 64:3–4, local practice at 65:6 and 66:4, an unchanged pronunciation ruling at 62:5, and the evolving argument at 67:1–4. Checked the difference between uncertain fulfillment of an obligation and uncertainty whether it applies. The revised-text diagnostic flagged three wording changes. At 58:17, the ruling remains identified by the title Shulchan Aruch, and the treatment attributed to Rambam remains explicit. Magen Avraham transmits the supporting note. At 60:7, the subject of the ruling is established in 60:6 and both later positions are named. At 66:4, the operative prohibitions and urgent exception survive in equivalent language.

@@ -1,5 +1,7 @@
 # Completion audit for Orach Chaim 51–78
 
+**Historical report only — clearance withdrawn for five entries in Siman 66 (2026-12-22).** See the current 400-entry checkpoint and production ledger for the reopened major findings; this earlier report is not present-day approval.
+
 The 300-se’if review from **51:1 through 78:5** passed the editorial gate. The endpoint is the last entry in Siman 78. The next wave begins at **79:1**.
 
 Baseline main commit `700a39dd5099b074572fd0186ded2814d6761ed9`. Pinned Sefaria-Export revision `3f1013631fdfe452e953a93a2c5f921319e394ed` has SHA-256 `61ab70a5bf2c67cf04b3eb48d637d2d00324a3babfde911c9c77be2f259e11ce`. The 28 editorial commits end at `e1c0f0a692d04e1ae717bc1c1923c71c49935af8`, verified on the primary QA branch.
