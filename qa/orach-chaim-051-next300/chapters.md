@@ -227,3 +227,7 @@ The revised-text keyword scan produced six changes for the final 100 entries. At
 ## Siman 81 — extension
 
 7 reviewed, 6 revised. Reconciled grain consumption threshold, age versus personal ability, and actual consumption dispute with the author’s Yerushalmi proof. Distinguished known feces at the anal opening from suspicion involving a clothed infant. Matched 81:5–7 to 79:3 and the source’s pause requirement; kept resumption and restarts separate. All pairs audited against source; chapter-level reconciliation complete.
+
+## Siman 82 — extension
+
+3 reviewed, 2 revised. Reconciled opposing crumbling tests and interpretations of Rambam, actual crumbling versus splitting, freezing versus drying, and odorless waste with front/side distinctions of 79:6. Checked both urine wetness views and the rabbinic rationale. All pairs audited against source; chapter-level reconciliation complete.

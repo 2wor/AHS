@@ -10462,20 +10462,20 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **צואה יבשה כחרס אסורה. לבית יוסף מותר לקרות כנגדה אם היא מתפוררת בזריקה, ולרמ״א כדעת הטור אינה מותרת עד שתתפורר בגלילה ותהיה כעפר.**
-- **EN** — **Feces dry like earthenware is still prohibited. The Beit Yosef permits reciting opposite it if it crumbles when thrown. The Rema follows the Tur and permits it only if it crumbles when rolled and has the status of dust.**
+- **HE** — **צואה יבשה כחרס אסורה. רבי יוסף קארו בשולחן ערוך פוסק כרמב״ם שמותר לקרות כנגדה כשהיא יבשה עד שמתפוררת בזריקה. הרמ״א פוסק כטור שאינה מותרת עד שתתפורר בגלילה ותהיה כעפר.**
+- **EN** — **Feces dry like earthenware is prohibited. Rabbi Yosef Karo in the Shulchan Aruch follows Rambam in permitting recitation opposite feces so dry that it crumbles when thrown. The Rema follows Tur: it is permitted only when it crumbles when rolled and is considered dust.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הרמב״ם כתב זריקה. המגן אברהם מפרשו לחומרא כרבינו יונה, שלדעתו גלילה מפוררת בקלות מזריקה.
-- **EN** — Rambam specifies throwing. The Magen Avraham reads this as the stringent position, following Rabbeinu Yonah’s view that rolling breaks it up more easily than throwing.
+- **HE** — לטור זריקה מפוררת ביתר קלות מגלילה. לרבנו יונה גלילה מפוררת ביתר קלות, והמגן אברהם מפרש שגם הרמב״ם סובר כרבנו יונה לעניין זה, ובהתאם גם דעתו לחומרא.
+- **EN** — For Tur, throwing breaks it up more easily than rolling. Rabbeinu Yonah holds that rolling breaks it up more easily; the Magen Avraham interprets Rambam as agreeing with Rabbeinu Yonah on this point, so that Rambam too takes the stringent position.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **שבירה לשניים אינה מועילה. צואה שאינה מתפוררת אסורה אף בלי ריח, אלא שמרחיקים ממנה ארבע אמות כמבואר בסימן ע״ט סעיף ו׳. צואה שקפאה כאבן דינה כצואה לחה.**
-- **EN** — **Breaking in two does not suffice. Feces that does not crumble remains prohibited even if odorless, with a distance of four cubits as explained in 79:6. Feces frozen solid retains the status of moist feces.**
+- **HE** — **שבירה לשניים אינה מועילה (מגן אברהם). צואה שאינה מתפוררת אסורה אף בלי ריח, אלא שמאחוריו ולצדדיו די בארבע אמות ממנה; מלפניו עדיין כמלא עיניו (סימן ע״ט סעיף ו׳). צואה שקפאה כאבן דינה כצואה לחה.**
+- **EN** — **Breaking in two does not suffice (Magen Avraham). Feces that does not crumble remains prohibited even if odorless; behind or to the sides, four amot from it suffice, but in front the full sight distance still applies (79:6). Feces frozen solid retains the status of moist feces.**
 
 ### טעם הדין / Rationale
 
