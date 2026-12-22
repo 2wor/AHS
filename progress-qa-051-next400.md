@@ -1,25 +1,11 @@
-# Orach Chaim 51–90 (400-entry extension) checkpoint
+# Orach Chaim 51–90 — 400-entry QA checkpoint
 
-- Baseline on main: `700a39dd5099b074572fd0186ded2814d6761ed9`.
-- Branch: `qa/orach-chaim-051-next300` (unchanged historical branch name).
-- Prior verified 300-entry milestone: `3cc72e390d405c6a9ff10414ec04a8eddc710ce4`; historical checkpoint `progress-qa-051-next300.md`.
-- Source: Sefaria-Export `3f1013631fdfe452e953a93a2c5f921319e394ed`; SHA-256 `61ab70a5bf2c67cf04b3eb48d637d2d00324a3babfde911c9c77be2f259e11ce`.
-- Authorized expanded lock: 51:1–90:6, 400 consecutive entries, 39 complete simanim plus 6 entries of Siman 90 (31 source entries). Final handoff 90:7.
-- Count map: 51:9, 52:8, 53:32, 54:4, 55:26, 56:9, 57:2, 58:21, 59:15, 60:9, 61:14, 62:8, 63:9, 64:5, 65:7, 66:18, 67:7, 68:4, 69:15, 70:8, 71:4, 72:4, 73:5, 74:16, 75:11, 76:21, 77:4, 78:5, 79:18, 80:4, 81:7, 82:3, 83:11, 84:3, 85:2, 86:3, 87:7, 88:4, 89:32, 90:6.
-- Reviewed: 332/400; revised 295; accepted unchanged 37; 68 remaining.
-- Last fully verified: 82:3; next: 83:1.
-- Pending: 83–89 and partial 90. Final extension audit, examples and cross-type calibration remain outstanding.
-- Siman 79: attribution, legal force, uncertainty, scope, historical context and scope-determining rationale corrected; 79:7 repeated source word and 79:16 authorial uncertainty logged.
-- Publication: siman 82 checkpoint included in its editorial commit; verify branch HEAD after publication. Do not merge without approval.
+- **Branch:** `qa/orach-chaim-051-next400`; created from predecessor `284f47502e3f0671bdc7a8ac761960ae587f22fb` (old branch `qa/orach-chaim-051-next300` unchanged). Migrated authorized earlier work descended from original main baseline `700a39dd5099b074572fd0186ded2814d6761ed9`. Current main untouched.
+- **Pinned source:** Sefaria-Export `3f1013631fdfe452e953a93a2c5f921319e394ed`. SHA-256 freshly recomputed from all 33,465,211 bytes: `61ab70a5bf2c67cf04b3eb48d637d2d00324a3babfde911c9c77be2f259e11ce` — match. Source blob `c9485f1b75d369b5cca43a0a97918d449de63f54`.
+- **Lock:** 51:1–90:6, exactly 400, 39 complete simanim plus six of Siman 90 (31 total), final handoff 90:7. Exact count map: 51:9, 52:8, 53:32, 54:4, 55:26, 56:9, 57:2, 58:21, 59:15, 60:9, 61:14, 62:8, 63:9, 64:5, 65:7, 66:18, 67:7, 68:4, 69:15, 70:8, 71:4, 72:4, 73:5, 74:16, 75:11, 76:21, 77:4, 78:5, 79:18, 80:4, 81:7, 82:3, 83:11, 84:3, 85:2, 86:3, 87:7, 88:4, 89:32, 90:6. Numbering, pairings and exact exterior preservation checked.
+- **Status, not completion:** 332 historical review records (295 previously revised, 37 previously unchanged); all 18 in Siman 66 chapter approvals withdrawn following fresh review (17 revised candidates, one retained). 314 other historical records not reopened, not independently re-certified in this run. 68 beyond 82 unintegrated (11 predecessor pending drafts in 83, 57 awaiting initial review). Wave ledger accounts for 400, separates pending from historical status. No new canonical approvals. Contiguous historical review segment ends 65:7. Earliest unverified **66:1**; earliest unintegrated new chapter **83:1**; next new review **84:1**. Final calibration, wave gate and final deliverables outstanding.
+- **Material findings:** 66:9,14,15 critical under saved rubric; 66:4,5,7,8,13,16,17,18 major. Full candidate and verified patch in `qa/orach-chaim-051-next400/`. Source discrepancy 66:15 vs 111:3 (Yom Tov) preserved; 66:17 broken source reference logged.
+- **Publication:** canonical unchanged blob `8a5f4cc2059cfda4a47a88e7c7ce4a82d5ae5b8b`. Full-blob/inline-tree/contents API writes failed (HTTP/2 body-read error); direct Git unavailable (DNS failure, no AHS checkout). Only checkpoint artifacts committed; remote commit verified in branch history. No final approval or merge.
+- **Resume gate:** functioning authorized checkout/write path required. Verify source hash and branch, apply/check exact pending chapter patch, independently review and reconcile, update actual ledger and report, commit separately. No new approvals until major/critical findings resolved. No main edits or backup retry. Reasoning tier and local workspace serialization cannot independently be switched/certified.
 
-## Pending follow-up checkpoint — 2026-12-22
-
-- Parent verified remotely: `4fbb693421b0b2bcffac8c7025fbe8ecdb40f4e2`. Canonical file unchanged; no new chapter approved. Historical count remains 332 recorded reviewed, with 66:15 reopened (331 not reopened), 68 unintegrated entries including 11 pending draft reviews at Siman 83. Earliest unresolved: 66:15; earliest unintegrated: 83:1; next new source review: 84:1. Full wave calibration and final audit remain pending.
-- Independently confirmed 400-entry range and count map, baseline/current 1:1 numbering, and exact pre/post-window text equality. Source blob identity matches earlier SHA-256-verified blob; full independent SHA-256 recomputation unavailable this session due connector limits.
-- Canonical write failed with HTTP/2 body-read error. Pending files and review notes are in `qa/orach-chaim-051-next300/`. No merge, force-push or backup attempted.
-
-## Approval withdrawal and tightened gate — 2026-12-22
-
-- OC 66:15 is a major failed approval; 66:7, 8, 14, 16 also reopened following targeted neighboring source review. Five production ledger rows explicitly reopened. Historical reviewed count 332, of which 327 are not currently reopened (not independently re-certified); 68 canonical unintegrated including 11 reviewed pending drafts in Siman 83; 57 awaiting initial review. No further approvals until all reopened major findings are resolved.
-- Corrected source-driven bilingual replacement for 66:15 and exact contextual patch saved; verified patch changes only that entry. Canonical write via inline tree also failed (HTTP/2 body-read error); canonical remains unchanged. No release, merge, or claim of integration.
-- See pending-66-review.md, pending-66-neighbors.md, pending-66-15.md and pending-66-15.patch in the wave directory. Mandatory modality, operative-act, speaker, timing, exception and uncertainty gate added to style.md. Targeted scan of all 332 entries for the exact nonrequirement/validity pattern checked five candidates; only 66:15 was the identified identical substitution. Broader review remains outstanding.
+Prior 300-named reports remain in predecessor history, not substitutes for independent approval. Wave files in `qa/orach-chaim-051-next400/`.
