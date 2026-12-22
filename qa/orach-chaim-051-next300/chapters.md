@@ -234,3 +234,7 @@ The revised-text keyword scan produced six changes for the final 100 entries. At
 ## Siman 82 — extension
 
 3 reviewed, 2 revised. Reconciled opposing crumbling tests and interpretations of Rambam, actual crumbling versus splitting, freezing versus drying, and odorless waste with front/side distinctions of 79:6. Checked both urine wetness views and the rabbinic rationale. All pairs audited against source; chapter-level reconciliation complete.
+
+## Siman 66 — five reopened findings resolved
+
+Rechecked 66:7–8 and 66:14–16 against the Hebrew source and read the full chapter. Ordinary amen, exceptional amens and obligatory communal responses remain distinct. The waiting point before Ga’al Yisrael is reconciled with the usual bar on interruption after it, the separate tefillin exception and the tentative Shabbat or festival amen. The earlier withdrawal notice describes a superseded state. The five production ledger rows now record the corrected canonical text.
