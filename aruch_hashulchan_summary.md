@@ -10228,85 +10228,85 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לשולחן ערוך, צואת אדם מאחוריו מחייבת ארבע אמות ממקום שכלה ריחה, אף לחסר חוש ריח, לפי אדם המריח. מלפניו כמלא עיניו אף בלילה או בסומא, כשיעור ראיית יום. מצדדיו כמאחוריו. לרמב״ם מאחוריו די בארבע אמות ממנה ובכלות הריח, ורוב הפוסקים חולקים.**
-- **EN** — **Shulchan Aruch measures four amot behind the reader from where the odor ends, even for someone who cannot smell, by ordinary detection. In front keep the full daytime sight distance even at night or when blind. The sides follow the rule for behind. Rambam requires four amot behind from the waste itself and absence of odor. Most authorities require more.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך, צואת אדם מאחוריו מחייבת הרחקה ארבע אמות ממקום שכלה הריח, אף למי שאינו מריח, לפי חוש הריח של אחרים. לפנים – כמלא עיניו, כשיעור ראייה ביום אף בלילה או בסומא. מצדדיו כמאחוריו. לדעת הרמב״ם מאחוריו די בארבע אמות מן הצואה ובכלות הריח; רוב הפוסקים חולקים.** גם הרמב״ם מצריך מלוא עיניו לפנים (הלכות קריאת שמע ג:ח, יב).
+- **EN** — **Rabbi Yosef Karo in the Shulchan Aruch requires four amot from where the odor of human excrement behind the reader ends, even for someone unable to smell, measured by others’ sense of smell. In front, the full daytime sight distance is required even at night or for a blind reader; the sides follow the rule for behind. Rambam requires four amot from the waste itself behind the reader and that the odor have ended; most authorities disagree.** Rambam also requires full sight distance in front (Laws of Shema 3:8, 12).
 
 ## סעיף 2 / Se’if 2
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — הרמב״ם וסמ״ג דנים צדדים כלאחריו. רבנו מנוח משווה לפניו כשאפשר להתרחק לאחור, ומקל כשאי אפשר, בדומה ללולב. מגן אברהם מחלק בין צדי פניו לצדי אחוריו בדומה לברכת כוהנים.
-- **EN** — Rambam and Semag treat the sides as behind. Rabbeinu Manoach compares the sides to the front when one can move back, and is lenient when one cannot, by analogy to lulav. Magen Avraham distinguishes the forward-facing sides from the rearward sides, by analogy to the priestly blessing.
+- **HE** — הרמב״ם וסמ״ג דנים צדדים כלאחריו. רבנו מנוח משווה צדדים לפניו כשאפשר להעמיד את הצואה מאחוריו, ומקל כשאי אפשר, בדומה ללולב עקום. המגן אברהם דן את הצדדים שלפניו כלפניו ואת הצדדים שלאחריו כלאחריו, בדומה לברכת כוהנים.
+- **EN** — Rambam and Semag treat the sides as behind. Rabbeinu Manoach treats the sides as in front when the waste can be positioned behind the reader, and as behind when it cannot, by analogy to a curved lulav. The Magen Avraham treats the forward sides as in front and the rearward sides as behind, by analogy to the priestly blessing.
 
 ## סעיף 3 / Se’if 3
 
 ### טעם הדין / Rationale
 
-- **HE** — המחבר דוחה: בלולב משום הדר ובכוהנים משום חשיבות הברכה, וכאן תלוי בראייה, שאינה הכרחית בצדדים. לכן הצדדים כלאחריו. בסימן פ״א כשכבר חייב לעקור ממקומו, עדיף להתרחק לאחור אם אפשר.
-- **EN** — The author rejects the analogies: lulav concerns beauty and the priestly blessing concerns treating it with importance. Here sight is decisive, and a side is not necessarily visible. Treat the sides as behind. In Siman 81 one already has to move, and should place the waste behind if possible.
+- **HE** — בעל ערוך השולחן דוחה את ההשוואות: בלולב הטעם משום הדר ובברכת כוהנים משום חשיבות הברכה בעיניו, ואילו כאן האיסור תלוי בראייה, שאינה הכרחית בצדדים. אף לעניין מעבר לפני המתפלל דנים צדדים כלאחריו (סימן ק״ב). בסימן פ״א, כשכבר חייב לעקור ממקומו, עדיף להעמיד את הצואה מאחוריו אם אפשר. לכן נראה לו שהעיקר לדינא כדעת השולחן ערוך, שהצדדים כלאחריו; וכן חולקים הפרי חדש והאליה רבה על הדעות המחמירות.
+- **EN** — The Aruch HaShulchan rejects the analogies: the lulav rule concerns beauty and the priestly blessing concerns the recipient's regard for the blessing, whereas here the restriction depends on sight, which is not inevitable at the sides. The sides also count as behind when passing a person at prayer (Siman 102). In Siman 81, where the reader must already move, it is preferable to place the waste behind if possible. He therefore considers the Shulchan Aruch’s rule, treating the sides as behind, correct in practice; the Pri Chadash and Eliyah Rabbah likewise disagree with the stricter views.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **שיעורי הרחקה שווים ברחוב, בחצר, בשדה ובחדר אחד. אין מחשיבים את כל החדר כארבע אמות, כדעת הרי״ץ גיאות היחיד. הרוצה לחשוש יֵצא מן החדר או יסיר את הצואה.**
-- **EN** — **The distances are the same outdoors and within one room. The whole room is not treated as four amot, contrary to Ritz Gi’at’s isolated opinion. One wishing to follow it must leave the room or remove the waste.**
+- **HE** — **שיעורי ההרחקה שווים ברחוב, בחצר, בשדה ובחדר אחד.** במחלוקת התנאים פסקו הרי״ף, הרמב״ם, הטור והשולחן ערוך שאין כל החדר נחשב ארבע אמות (סימן פ״ז), שלא כדעת הרי״ץ גיאות היחיד. הרוצה לחשוש לדעתו צריך לצאת מהחדר לגמרי או להוציא את הצואה.
+- **EN** — **The required distances are the same in the street, courtyard, field and within one room.** In the dispute among the Tannaim, Rif, Rambam, Tur and Shulchan Aruch rule that the whole room is not treated as four amot (Siman 87), unlike Ritz Gi’at’s isolated opinion. One wishing to follow that opinion must leave the room entirely or remove the waste.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **חזן שצואה בבית הכנסת צריך לשתוק עד שיוציאוה אם מקצת הקהל בתוך ארבע אמות מכלות הריח, אף שהוא עצמו רחוק והיא מאחוריו. אם היא בין הקהל לחזן, אסור אף כשהם רחוקים, מפני עניית אמן. בזמירות רשאי לקרוא כשהוא עצמו במרחק הראוי והצואה מאחוריו. במי רגליים די כשכל הקהל רחוק ארבע אמות.**
-- **EN** — **A leader must pause until excrement is removed if some congregants are within four amot beyond its odor, even when it is behind him and he is far enough away. If it intervenes between leader and congregation, it blocks even at a distance because they must answer amen. In Pesukei DeZimrah the leader may continue if it is behind him and he is personally at the required distance. For urine, four amot for everyone suffice.**
+- **HE** — **הרמ״א פוסק שחזן המתפלל בבית או בבית הכנסת שיש בו צואה חייב לשתוק עד שיוציאוה אם מקצת הקהל בתוך ארבע אמות ממקום שכלה הריח, אף שהוא עצמו רחוק והצואה מאחוריו, שהרי הוא מוציא רבים ידי חובתם. אם הצואה מפסקת בין הקהל לחזן, אסור בכל מרחק, אף בזמנו של ערוך השולחן שכל יחיד מתפלל לעצמו, מפני עניית אמן (סימן נ״ה). בפסוקי דזמרה, שאינו מוציאם ואין עניית אמן, מותר לחזן לקרוא כשהצואה מאחוריו במרחק הנדרש. במי רגליים די שכל הקהל רחוק ארבע אמות (ט״ז).**
+- **EN** — **The Rema rules that a prayer leader in a house or synagogue containing excrement must pause until it is removed if some congregants are within four amot of where the odor ends, even if he is personally far enough away and the waste is behind him, because he discharges their obligations. If the waste intervenes between congregation and leader, it prohibits regardless of distance, even in the Aruch HaShulchan’s time when each person prayed individually, because they must answer amen (Siman 55). During Pesukei DeZimrah, when he neither discharges their obligations nor elicits amen, he may recite if the waste is behind him at the required distance. With urine, four amot for the entire congregation suffice (Taz).**
 
 ## סעיף 6 / Se’if 6
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — צואה יבשה כחרס בלי ריח אסורה, אך לאחוריו ולצדדיו די בארבע אמות מן הצואה. לפנים עדיין כמלא עיניו. חזן רשאי להתפלל כשהיא מאחורי כל הקהל וכל אחד רחוק ארבע אמות, כמו במי רגליים.
-- **EN** — Even dried excrement without odor is prohibited. Behind and to the sides, four amot from it suffice. In front it still requires full sight distance. If it is behind all the congregants and each is four amot away, the leader may pray as in the urine case.
+- **HE** — בעל ערוך השולחן סובר שצואה יבשה כחרס בלי ריח, האסורה כמבואר בסימן פ״ב, מצריכה מאחוריו ולצדדיו רק ארבע אמות ממנה. מלפניו עדיין צריך כמלא עיניו, מפני הראייה. וכן נראה לו שחזן רשאי להתפלל כשהיא מאחורי כל הקהל וכל אחד רחוק ארבע אמות, כבמי רגליים.
+- **EN** — The Aruch HaShulchan suggests that dry, odorless excrement, hard as pottery and still prohibited as explained in Siman 82, requires only four amot from it behind and to the sides. In front it still requires full sight distance because it is visible. He likewise considers it permissible for the leader to pray if it is behind the whole congregation and everyone is four amot away, as with urine.
 
 ## סעיף 7 / Se’if 7
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **צואה ברשות אחרת אינה מחייבת הרחקה אם אין הריח מגיע. בכלל זה מקום גבוה או עמוק עשרה טפחים ורחב ארבעה, וגם חדר אחר אף כשהקורא על יד הפתח. הט״ז מתיר בגובה עשרה בלי רוחב ארבעה, ורוב הגדולים והמחבר מצריכים רוחב.**
-- **EN** — **Excrement in a separate domain needs no distance if its odor does not reach the reader. This includes a place at least ten tefachim high or deep and four wide, or another room even when the reader sits by the doorway. Taz permits ten in height without four in width. The author and most authorities require the width.**
+- **HE** — **צואה ברשות אחרת אינה מחייבת הרחקה אם אין ריחה מגיע לקורא, כגון מקום גבוה או עמוק עשרה טפחים ורחב ארבעה, או בחדר אחר אף כשהקורא סמוך לפתח.** הט״ז מתיר בגובה עשרה אף בלא רוחב ארבעה, אך לדעת בעל ערוך השולחן ורוב הגדולים אין זו רשות נפרדת בלי רוחב ארבעה. ברשות אחרת מתקיים ״והיה מחניך קדוש״.
+- **EN** — **Excrement in a separate domain requires no distance if its odor does not reach the reader, such as a place ten tefachim high or deep and four wide, or another room even when the reader sits near the doorway.** The Taz permits ten in height without four in width, but the Aruch HaShulchan and most authorities do not regard this as a separate domain without the four-tefach width. In a separate domain the requirement that one's camp be holy is fulfilled.
 
 ## סעיף 8 / Se’if 8
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לרא״ש ולשולחן ערוך מותר אף שרואה צואה שברשות אחרת, שכתוב ״מחניך קדוש״ ואין בה לאו של ראייה. לרשב״א אסור בראייה. העיקר כרא״ש, וטוב להפוך פניו לחוש לרשב״א. מגן אברהם מקל בעצימה או בחושך ברשות נפרדת, ואליה רבה חולק בדעת הרשב״א.**
-- **EN** — **Rosh and Shulchan Aruch permit even seeing waste in another domain, because the requirement is a holy camp rather than a ban on sight. Rashba forbids seeing it. Rosh governs, but turning away is preferable to accommodate Rashba. Magen Avraham allows closing the eyes or darkness in separate domains. Eliyah Rabbah disagrees about Rashba’s view.**
+- **HE** — **לרא״ש, לטור ולשולחן ערוך מותר לקרוא אף כשרואה צואה ברשות אחרת, כי בצואה נאמר העשה ״מחניך קדוש״ ולא הלאו ״ולא יראה בך ערות דבר״. הרשב״א סובר שאף בצואה חל הלאו ואוסר בראייתה. העיקר כרא״ש, ומכל מקום יש לחוש לרשב״א.** המגן אברהם סובר שגם לרשב״א מועילות עצימת עיניים או חשכת לילה ברשות אחרת, והאליה רבה חולק. לכן טוב להחזיר פניו.
+- **EN** — **Rosh, Tur and Shulchan Aruch permit recitation even while seeing waste in a separate domain: they apply the positive requirement of a holy camp to excrement but not the prohibition of seeing an indecent thing. Rashba applies that prohibition to waste as well and forbids reciting while seeing it. Rosh’s view governs, but one should accommodate Rashba.** The Magen Avraham understands Rashba as accepting closing the eyes or night darkness in a separate domain; Eliyah Rabbah disagrees. Turning away is therefore preferable.
 
 ## סעיף 9 / Se’if 9
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לרמב״ם וטור רשות נפרדת אינה מתרת ריח שמגיע, אך אין צריך ארבע אמות נוספות מכלות הריח. לרא״ש ורבני צרפת מועילה, ולמחבר פירושו כריח שאין לו עיקר, המותר בלימוד. הוציא צואה מחדרו ונשאר ריח, אסור לכולי עלמא עד שיפסוק, ומי שאינו מריח מותר. כל שכן שאינו מריח כשהצואה ברשות אחרת מותר.
-- **EN** — For Rambam and Tur, a separate domain does not permit odor that reaches the reader, though no extra four amot beyond its end are needed. Rosh and the French authorities allow it. The author reads them as treating it like odor without a source, which permits study. If waste was removed from the room but odor remains, all prohibit until it stops, except for one who cannot smell. Such a person is certainly permitted when the waste remains in another domain.
+- **HE** — לרמב״ם ולטור רשות נפרדת אינה מתרת ריח רע המגיע לקורא. לרא״ש ולרבני צרפת הפסקת רשות מועילה גם לריח; בעל ערוך השולחן תמה ומציע שכוונתם לדונו כריח שאין לו עיקר, המותר בלימוד תורה בלבד (סעיף י״ח). ונראה לו שגם לדעה הראשונה אין צריך ארבע אמות נוספות ממקום שכלה הריח. אם הצואה היתה בחדר והוציאוה ועדיין יש ריח, אסור לכל הדעות עד שיפסוק; מי שאינו מריח מותר, וכל שכן כשהצואה ברשות אחרת (מגן אברהם).
+- **EN** — For Rambam and Tur, separation into another domain does not permit an offensive odor that reaches the reader. Rosh and the French authorities hold that the separation helps even with odor; the Aruch HaShulchan questions this and suggests that they treat it like odor without a source, permitted only for Torah study (se’if 18). He considers it likely that even the first view does not require an additional four amot from where the odor ends. If the waste was removed from the room and the odor remains, all prohibit until it stops; someone unable to smell is permitted, all the more so when the waste is in another domain (Magen Avraham).
 
 ## סעיף 10 / Se’if 10
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **בחצר קטנה הפתוחה במלואה לגדולה שיש לה כתפיים, צואה בגדולה אוסרת בקטנה כשיעורי הרחקה הרגילים. צואה בקטנה אינה אוסרת בגדולה בלי ריח שמצער בני אדם. קובעים לפי רשות הצואה, ולא מושכים אותה אחר העומד בגדולה (סימן נ״ה).**
-- **EN** — **Where a small courtyard opens in full onto a larger one retaining wall projections, waste in the larger requires ordinary distances in the smaller. Waste in the smaller does not prohibit in the larger absent an odor people find distressing. The waste’s location governs and is not drawn after a reader in the larger yard (Siman 55).**
+- **HE** — **בחצר קטנה הפתוחה במלואה לגדולה שכותליה עודפים משני הצדדים, צואה בגדולה אוסרת בקטנה עד להרחקה הנדרשת. צואה בקטנה אינה אוסרת בגדולה בלי ריח שמצער בני אדם.** הקטנה אינה רשות נפרדת והגדולה נפרדת; הולכים אחר רשות הצואה ולא אחר הקורא (בדומה להליכה אחר הרוב בצירוף מניין, סימן נ״ה). המגן אברהם מתיר לדעה המקילה בריח גם כשהריח מגיע; לבעל ערוך השולחן ההיתר לדעה זו הוא רק בלימוד תורה (סעיף ט׳).
+- **EN** — **Where a small courtyard opens in full onto a larger one whose walls extend on both sides, waste in the larger requires ordinary distances in the smaller. Waste in the smaller does not prohibit in the larger unless an odor typically distressing to people reaches the reader.** The smaller yard is not a separate domain, but the larger is; the waste’s domain governs, not the reader’s (analogous to following the majority when forming a minyan, Siman 55). For the lenient view on odor, the Magen Avraham permits even if the odor reaches the reader; the Aruch HaShulchan limits that view’s permission to Torah study (se’if 9).
 
 ## סעיף 11 / Se’if 11
 
 ### טעם הדין / Rationale
 
-- **HE** — הסוגיה בעירובין נראית כמחשיבה את הקטנה עצמה כפתח הגדולה. למחבר זה לא מונע הרחקה, שההלכה אינה מחשיבה כל חדר כארבע אמות. כך מתיישב השולחן ערוך.
-- **EN** — Eruvin appears to treat the whole smaller yard as the larger one’s doorway. The author says that does not prevent keeping the required distance, because a whole room is not treated as four amot. This explains Shulchan Aruch.
+- **HE** — מסוגיית עירובין (צב ע״ב) משמע שכל הקטנה נחשבת מקום פתח הגדולה, ולכאורה לא תועיל הרחקה בקטנה. בעל ערוך השולחן מיישב את קושיית המשנה ברורה על השולחן ערוך: משמעות זו מתאימה לדעה שכל הבית כארבע אמות, אולם להלכה אין כל הבית כארבע אמות (סעיף ד׳), ולכן השיעורים מועילים.
+- **EN** — Eruvin (92b) appears to treat the whole smaller courtyard as the larger one's doorway, so keeping the required distance there would seem ineffective. The Aruch HaShulchan answers the Mishnah Berurah’s difficulty with the Shulchan Aruch: that reading accords with the view treating a whole room as four amot, which is not the accepted law (se’if 4). The ordinary distances therefore suffice.
 
 ## סעיף 12 / Se’if 12
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — חזיר שעובר מחוץ לחלון פתוח בעת תפילה אינו מחייב מרחק ברשות אחרת, ויעצים עיניו ויוודא שאין ריח. בקידוש לבנה כשהוא לפניו באותה רשות, יהפוך פניו ויתרחק ארבע אמות, או יתרחק כמלא עיניו.
-- **EN** — A pig passing outside an open window during prayer requires no distance in a separate domain. Close one’s eyes and ensure no odor reaches. If it passes in front in the same domain during Kiddush Levanah, turn away and keep four amot, or keep the full sight distance.
+- **HE** — חזיר העובר מחוץ לחלון פתוח בעת תפילה אינו מחייב הרחקה ברשות אחרת, ויעצים עיניו ובלבד שאין ריח רע מגיע אליו. בקידוש לבנה כשחזיר עובר לפניו באותה רשות, יהפוך פניו ויתרחק ארבע אמות או יתרחק כמלא עיניו, שפי חזיר כצואה עוברת (סימן ע״ו).
+- **EN** — A pig passing outside an open window during prayer requires no distance in a separate domain; close one's eyes, provided no offensive odor reaches the reader. If a pig passes in front in the same domain during Kiddush Levanah, turn away and keep four amot, or keep the full sight distance, since a pig’s mouth is treated as moving excrement (Siman 76).
 
 ## סעיף 13 / Se’if 13
 
@@ -10319,36 +10319,36 @@
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **צואה רכה של חמור הבא מהדרך, צואת חתול ונמייה ונבלה מסרחת כצואת אדם, אף כשאין ריח במקרה. המחבר נוקט הרחקת ארבע אמות מכלות הריח לאחור ומלא עיניו לפנים. בדרך בלי ריח אין חוששים שמא היא של חמור, ובסמוך לעיר שרוב הבהמות חמורים יש חוששים.**
-- **EN** — **Soft droppings of a donkey returning from a journey, cat and mongoose droppings, and a foul carcass are treated like human waste even when an individual instance lacks odor. The author applies four amot beyond the odor behind, and the full sight distance in front. An odorless sighting of droppings on the road does not raise a presumption of donkey waste. Some are concerned near a town where donkeys predominate.**
+- **HE** — **צואת חמור רכה לאחר בואו מן הדרך, צואת חתול ונמייה ונבלה מסרחת דינן כצואת אדם מחמת ריחן הרע על פי רוב, אף כשאין ריח במקרה.** נראה לבעל ערוך השולחן שהדין כן לכל הפרטים: מאחוריו ארבע אמות ממקום שכלה הריח ולפנים כמלא עיניו. בשולחן ערוך נפסק שבדרך אם רואה צואת בהמה ואין הריח מגיע אליו אינו חושש למיעוט שמא היא של חמור; בסמוך לעיר יש חוששים במקום שרוב הבהמות המצויות שם חמורים.
+- **EN** — **Soft donkey droppings after a journey, cat and mongoose droppings, and a foul carcass are treated like human waste because they ordinarily smell foul, even if an individual instance lacks odor.** The Aruch HaShulchan considers it likely that all the rules apply: four amot beyond the odor behind and the full sight distance in front. The Shulchan Aruch rules that a traveler seeing animal droppings whose odor does not reach him need not suspect the minority possibility of donkey droppings; near a town, some authorities are concerned where most animals present are donkeys.
 
 ## סעיף 15 / Se’if 15
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — ״אין הריח בא לו״ פירושו שאינו צריך לחשוש שמא יש ריח, לא שריח ידוע מותר בלי ארבע אמות. הטור מסתפק עד כלות הריח בצואת בהמה שריחה רע, ומכל מקום המחבר מתקשה להקל נגד הבית יוסף.
-- **EN** — “The odor does not reach him” means he need not suspect an odor in the first place, rather than permitting known odor without four amot beyond it. Tur requires only reaching the end of the odor for foul animal droppings. The author is reluctant to act against Beit Yosef.
+- **HE** — ״אין הריח בא לו״ פירושו לדעת בעל ערוך השולחן שאינו צריך לחשוש שמא יש ריח, שהרי נאמר שאינו חושש שמא הצואה של חמור. אין הכוונה שמותר עד כלות הריח הידוע בלי הרחקת ארבע אמות (מגן אברהם). לטור די בצואת בהמה עד כלות הריח, ולשיטתו אף אם יש ריח שאינו מגיע אליו אין לחוש. אולם למעשה קשה להקל נגד רבי יוסף קארו בשולחן ערוך.
+- **EN** — The Aruch HaShulchan explains that “the odor does not reach him” means one need not suspect an odor, as the ruling concerns whether to suspect donkey droppings. It does not mean that known odor requires only reaching the point where it ends without four further amot (Magen Avraham). Tur does require only reaching the end of the odor of animal droppings, and accordingly need not be concerned about odor that does not reach the reader. In practice, however, the Aruch HaShulchan is reluctant to rule leniently against Rabbi Yosef Karo in the Shulchan Aruch.
 
 ## סעיף 16 / Se’if 16
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — בירושלמי אוסרים מי רגלי חמור מן הדרך וצואת תרנגולים אדומה. נחלקו אם אדמומית בצואה, בעוף כגון אינדיק, או בתרנגולי אדום האוכלים שעורים. יש תולים בריח כל בהמה, חיה ועוף, ויש באכילת פת כגון כלב וחזיר. אין הכרעה בזיהוי ונכון להחמיר בריח משוקץ.
-- **EN** — The Yerushalmi restricts urine of a donkey returning from the road and red chicken droppings. The redness may describe the droppings, the bird, identified locally with a turkey, or fowl from Edom that eat barley. Some use any offensive animal or bird odor as the test, and others use a diet including bread, such as dogs and pigs. The identification is unsettled. Be stringent with a repugnant odor.
+- **HE** — בירושלמי אוסרים מי רגלי חמור הבא מן הדרך וצואת תרנגולים אדומה. נחלקו אם אדמומית הצואה, התרנגולים האדומים המכונים בלשונו של ערוך השולחן אינדיק, או תרנגולי אדום האוכלים שעורים שצואתם מסרחת. יש אוסרים צואת כל בהמה, חיה ועוף שריחה רע; ויש אוסרים צואת אוכלי פת, כגון כלב וחזיר, ומתירים של מי שאין דרכו לאכול פת. אין לערוך השולחן הוראה ברורה בעניין, אך נכון להחמיר כשריחה משוקץ.
+- **EN** — The Yerushalmi prohibits recitation facing urine of a donkey returning from a journey and red chicken droppings. Interpretations identify the redness with the droppings, red fowl called indik (turkey) in the Aruch HaShulchan’s language, or fowl of Edom eating barley whose droppings smell foul. Some prohibit any foul-smelling animal or bird droppings; others prohibit droppings of animals that eat bread, such as dogs and pigs, and permit those not accustomed to eating bread. The Aruch HaShulchan has no clear ruling on this matter, but considers stringency appropriate when the odor is repugnant.
 
 ## סעיף 17 / Se’if 17
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **צואת תרנגולים המהלכים בבית כשאר עופות, אבל לול המסריח כצואת אדם. כך רפת שנצטברה בה צואה הרבה, שלא כדעת המקילים. אפילו אשפה שאין בה צואה אסורה בריח רע.**
-- **EN** — **Droppings of chickens walking about a house follow the ordinary bird rule, but a foul coop is like human waste. Likewise a cattle shed with accumulated waste, despite a lenient view. Even a refuse heap without feces prohibits recitation when foul.**
+- **HE** — **בשולחן ערוך נפסק שצואת תרנגולים המהלכים בבית כשאר עופות, אבל לול המסריח כצואת אדם.** בעל ערוך השולחן אוסר גם ברפת שנצטברה בה צואת בהמה הרבה, כדעת חיי אדם, ודוחה את המקילים: אפילו אשפה שאין בה צואה אסורה בריח רע, וכל שכן רפת.
+- **EN** — **The Shulchan Aruch treats droppings of chickens walking about a house like other bird droppings, but a foul coop like human waste.** The Aruch HaShulchan follows Chayei Adam in prohibiting recitation in a cattle shed with much accumulated animal waste, rejecting the lenient view: even a refuse heap without excrement prohibits recitation when foul, and a cattle shed is no better.
 
 ## סעיף 18 / Se’if 18
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **ריח מצואה יש לו עיקר, וריח הפחה אין לו עיקר. בהפחת חברו ממתין לכלות הריח לשמע, תפילה וברכות בלי ארבע אמות נוספות, וללימוד מותר אף בעוד הריח משום ביטול תורה. בהפחת עצמו ממתין אף ללימוד.**
-- **EN** — **Odor from excrement has a source. Odor from passing wind does not. When it comes from another person, wait for it to clear before Shema, prayer, or blessings, with no additional four amot. Study may continue to avoid lost Torah learning. When it comes from oneself, wait even for study.**
+- **HE** — **ריח מצואה יש לו עיקר, וריח הפחה אין לו עיקר. בהפחת חברו שיש בה ריח רע ממתין לכלות הריח לשמע, תפילה וברכות בלי ארבע אמות נוספות; ללימוד תורה מותר אף בעוד הריח, שהאיסור מדרבנן והקלו מפני ביטול תורה. בהפחת עצמו שיש בה ריח רע ממתין אף ללימוד.**
+- **EN** — **Odor from excrement has a source; odor from passing wind does not. When another person's wind smells foul, wait for the odor to clear before Shema, prayer or blessings, with no additional four amot. Torah study may continue even while the odor persists, because the restriction is rabbinic and leniency avoids lost Torah learning. When one's own wind smells foul, wait even for study.**
 
 # Orach Chaim — סימן 80
 

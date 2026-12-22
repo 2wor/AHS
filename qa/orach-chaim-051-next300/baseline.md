@@ -60,3 +60,26 @@ Exact-marker scanning found 241 potential loss candidates. The queue also flags 
 - above60 (6)
 
 Carry forward earlier findings on scope, attribution, unsettled rulings, historical custom, and disagreements across adjacent se’ifim. Check both languages against the source, including entries without automated flags.
+
+## Authorized extension to 400 se’ifim
+
+The original audit above remains historical. The source hash and baseline remain unchanged. The expanded lock is 51:1–90:6 (39 complete simanim and the first six of Siman 90; handoff 90:7).
+
+| Coverage | Entries | Source Hebrew | Prior Hebrew | Prior English | Overall retention | Median retention | Below / within / above 35–55% |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 400 total | 400 | 51,717 | 17,624 | 26,552 | 34.08% | 34.98% | 200 / 178 / 22 |
+| Additional 100 | 100 | 12,076 | 4,439 | 6,763 | 36.76% | 37.67% | 41 / 50 / 9 |
+| Entries 301–350 | 50 | 5,552 | 2,136 | 3,284 | 38.47% | 37.90% | 18 / 27 / 5 |
+| Entries 351–400 | 50 | 6,524 | 2,303 | 3,479 | 35.30% | 37.11% | 23 / 23 / 4 |
+| Siman 79 | 18 | 1,901 | 649 | 977 | 34.14% | 36.70% | 7 / 11 / 0 |
+| Siman 80 | 4 | 425 | 141 | 215 | 33.18% | 33.49% | 3 / 1 / 0 |
+| Siman 81 | 7 | 768 | 315 | 513 | 41.02% | 44.29% | 2 / 4 / 1 |
+| Siman 82 | 3 | 257 | 101 | 154 | 39.30% | 47.76% | 1 / 1 / 1 |
+| Siman 83 | 11 | 1,386 | 496 | 763 | 35.79% | 35.80% | 5 / 5 / 1 |
+| Siman 84 | 3 | 374 | 192 | 295 | 51.34% | 48.04% | 0 / 2 / 1 |
+| Siman 85 | 2 | 262 | 152 | 232 | 58.02% | 55.47% | 0 / 1 / 1 |
+| Siman 86 | 3 | 248 | 119 | 178 | 47.98% | 48.24% | 0 / 3 / 0 |
+| Siman 87 | 7 | 766 | 344 | 517 | 44.91% | 47.92% | 1 / 4 / 2 |
+| Siman 88 | 4 | 482 | 228 | 352 | 47.30% | 47.77% | 0 / 4 / 0 |
+| Siman 89 | 32 | 4,453 | 1,459 | 2,216 | 32.76% | 33.07% | 18 / 12 / 2 |
+| Siman 90 | 6 | 754 | 243 | 351 | 32.23% | 32.49% | 4 / 2 / 0 |
