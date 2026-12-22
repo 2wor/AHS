@@ -10391,15 +10391,15 @@
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
-- **HE** — לרש״י אף דגן יבש, לח, שרוי או מבושל בכלל. פרס הוא ארבע ביצים לאדם בינוני, ולרמב״ם שלוש. חלקי כזית שנאכלו במשך זמן ארוך מזה אינם מצטרפים, בהלכה למשה מסיני.
-- **EN** — Rashi includes grain eaten dry, moist, soaked or cooked. A peras is four eggs for an average person, or three according to Rambam. Under the law transmitted to Moshe at Sinai, portions eaten over a longer interval do not combine.
+- **HE** — לרש״י דגן כולל חיטים, שעורים, כוסמין, שיבולת שועל ושיפון, בין יבשים, לחים, שרויים או מבושלים, כגון מאכל דגן לתינוק (מגן אברהם). פרס הוא כשיעור ארבע ביצים לאדם בינוני, ולרמב״ם שלוש. חלקי כזית הנאכלים במשך זמן ארוך מזה אינם מצטרפים, מהלכה למשה מסיני.
+- **EN** — Rashi includes wheat, barley, spelt, oats and rye, whether dry, moist, soaked or cooked, such as an infant’s grain porridge (Magen Avraham). A peras is the amount of four eggs for an average person, or three according to Rambam. Parts of an olive’s bulk eaten over a longer interval do not combine, by a law transmitted to Moshe at Sinai.
 
 ## סעיף 2 / Se’if 2
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **לבית יוסף די שהגיע לגיל שבו בני גילו יכולים לאכול כזית דגן בכדי אכילת פרס, גם אם הוא חלוש ואינו יכול. כמה פוסקים מצריכים שיוכל בעצמו, ואף אם יכול, מקילים כשעברו כמה ימים בלי שאכל כזית דגן.**
-- **EN** — **For the Beit Yosef, it suffices that the child is at an age when peers can eat an olive’s bulk of grain within the time needed to eat a peras, even if the child is too weak to do so. Several authorities require the child’s own ability and are lenient even then if several days have passed without the child eating an olive’s bulk of grain.**
+- **HE** — **לרבי יוסף קארו בשולחן ערוך די שהקטן הגיע לגיל שבני גילו יכולים לאכול כזית דגן בכדי אכילת פרס, גם אם הוא חלש ואינו יכול. הב״ח, המגן אברהם, האליה רבה והפרי חדש מצריכים שיוכל בעצמו, ואף אם יכול מקילים בצואתו ובמי רגליו כשעברו כמה ימים בלי שאכל כזית דגן.**
+- **EN** — **Rabbi Yosef Karo in the Shulchan Aruch considers it sufficient that the child has reached the age at which peers can eat an olive’s bulk of grain within the time needed to eat a peras, even if personally too weak to do so. Bach, Magen Avraham, Eliyah Rabbah and Pri Chadash require the child’s own ability and, even then, are lenient regarding the child’s feces and urine if several days have passed without eating an olive’s bulk of grain.**
 
 ### תנאים ויוצאים מן הכלל / Conditions & Exceptions
 
@@ -10410,39 +10410,39 @@
 
 ### טעם הדין / Rationale
 
-- **HE** — הירושלמי מסייע לבית יוסף. לאחר שנזכרה היכולת לאכול שאלו למה פורשים מצואתו, ורבי אבהו השיב שמחשבותיו רעות כבר מנעוריו. השאלה מובנת אם פורשים אף כשלא אכל או אינו יכול בעצמו: משהגיע לשלב זה גם שאר מאכליו גורמים לצואתו להסריח.
-- **EN** — The Yerushalmi supports the Beit Yosef. After the ability to eat was stated, the students asked why one keeps away from the child’s feces. Rabbi Abbahu answered that the child’s thoughts are already wicked from youth. The question makes sense if the rule applies even when the child has eaten no grain or cannot eat the required amount. Once the child reaches this stage, other foods also cause the feces to smell foul.
+- **HE** — בעל ערוך השולחן מביא ראיה לשולחן ערוך מן הירושלמי: לאחר שנזכרה היכולת לאכול שאלו מדוע פורשים מצואתו, ורבי אבהו השיב שמחשבותיו רעות כבר מנעוריו, אף שהוא קטן. השאלה מובנת אם פורשים גם כשלא אכל, וממילא אף כשבני גילו יכולים והוא אינו יכול. כך מפרש בעל ערוך השולחן: משהגיע לשלב זה, גם שאר מאכליו גורמים לצואתו להסריח, כמאמר ״יוסיף דעת יוסיף מכאוב״.
+- **EN** — The Aruch HaShulchan adduces support for the Shulchan Aruch from the Yerushalmi: after the ability to eat was stated, the students asked why one keeps away from the child’s feces. Rabbi Abbahu answered that the child’s thoughts are wicked from youth, despite being young. The question is intelligible if the rule applies even when the child has eaten no grain and consequently also when peers can eat the required amount but the child cannot. The Aruch HaShulchan explains that once the child reaches this stage, other foods also cause the feces to smell foul, in line with the saying that increased knowledge increases pain.
 
 ## סעיף 4 / Se’if 4
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **כשהתינוק לבוש בכתונת וידיו נראות נקיות, אין חשש לקרות קריאת שמע אצלו. יש שהמליצו להרחיק אף מצואת בן שמונה ימים, אך ניקוי התינוק לברכת המילה הוא הידור במצוה הנעשית בו ואינו ראיה לקורא לידו.**
-- **EN** — **Shema may be recited near an infant who is clothed and whose hands appear clean. Some recommend keeping away even from the feces of an eight-day-old infant, but cleaning the infant before the circumcision blessing enhances the mitzvah performed on the infant and does not establish a rule for someone reciting nearby.**
+- **HE** — **בעל ערוך השולחן מורה שכשהתינוק לבוש בכתונת וידיו נראות נקיות, אין חשש לקרות קריאת שמע אצלו.** המגן אברהם המליץ להרחיק אף מצואת בן שמונה ימים, אך בעל ערוך השולחן דוחה את ראייתו מניקוי התינוק לברכת המילה, שהוא הידור במצוה הנעשית בתינוק (יו״ד רס״ה; וכן משמע בבית יוסף).
+- **EN** — **The Aruch HaShulchan rules that when the infant wears a shirt and the hands appear clean, there is no concern about reciting Shema nearby.** The Magen Avraham recommended keeping away even from feces of an eight-day-old infant, but the Aruch HaShulchan rejects the proof from cleaning an infant before the circumcision blessing, since that enhances the mitzvah performed on the infant (Yoreh De’ah 265; the Beit Yosef likewise implies this).
 
 ### טעם הדין / Rationale
 
-- **HE** — חוששים שתינוק נגע באשפה ושלא קינחו אותו. כשהוא לבוש, הלכלוך בפי הטבעת מכוסה בבגד ודינו כצואה מכוסה.
-- **EN** — An infant may have touched refuse or may not have been wiped. When the infant is clothed, the garment covers any feces at the anal opening and gives it the status of covered feces.
+- **HE** — המגן אברהם בשם מהרש״ל חושש שתינוק נגע באשפה, ועוד שאין מקנחים את עצמם, וצואה בפי הטבעת אסורה אף כשהיא מכוסה (סימן ע״ו). לעניין חשש זה, כשהתינוק לבוש בכתונת דינו כצואה מכוסה ומותר, אם ידיו נקיות.
+- **EN** — The Magen Avraham cites Maharshal’s concern that an infant may have touched refuse; infants also do not wipe themselves, and feces at the anal opening is prohibited even when covered (Siman 76). For this concern, clothing the infant gives the suspected waste the status of covered feces and permits recitation if the hands are clean.
 
 ## סעיף 5 / Se’if 5
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקורא ורואה צואה כנגדו ילך עד שתהיה ארבע אמות מאחוריו. אם נהר או מעכב אחר אינו מניחו, ילך עד שתהיה ארבע אמות מצדו.**
-- **EN** — **Someone who sees feces ahead while reciting should walk until it is four cubits behind. If a river or another obstacle prevents this, one should walk until it is four cubits to the side.**
+- **HE** — **הטור והשולחן ערוך פוסקים שהקורא ורואה צואה כנגדו ילך עד שתהיה ארבע אמות מאחוריו. אם נהר או מעכב אחר אינו מניחו, ילך עד שתהיה ארבע אמות מצדו.**
+- **EN** — **Tur and Shulchan Aruch rule that one who sees feces ahead while reciting should walk until it is four amot behind. If a river or another obstacle prevents this, walk until it is four amot to the side.**
 
 ### טעם הדין / Rationale
 
-- **HE** — הצדדים דינם כלאחריו, אך מאחר שממילא עליו לזוז, עדיף שתהיה מאחוריו אם אפשר.
-- **EN** — The sides have the same status as behind, but since the reader must already move, leaving it behind is preferable when possible.
+- **HE** — הצדדים דינם כלאחריו (סימן ע״ט סעיף ג׳), אך מאחר שממילא עליו לזוז, עדיף שתהיה מאחוריו אם אפשר.
+- **EN** — The sides have the same status as behind (79:3), but since the reader must already move, leaving it behind is preferable when possible.
 
 ## סעיף 6 / Se’if 6
 
 ### הלכה למעשה / Halacha L’Ma’aseh
 
-- **HE** — **הקורא קריאת שמע בדרך ממשיך בדרכו עד שהצואה מאחוריו, או עד שירחיקנה לצד כשאין הדבר אפשרי. אין מחייבים אותו להפוך פניו ולעמוד מהליכתו.**
-- **EN** — **A traveler reciting Shema continues along the route until the feces is behind, or until it is far enough to the side when passing it is impossible. The traveler need not turn around and stop walking.**
+- **HE** — **הקורא קריאת שמע בדרך וראה צואה כנגדו יפסיק וילך לדרכו עד שתהיה מאחוריו, או עד שירחיקנה לצדו אם אי אפשר לעבור אותה.** המגן אברהם הקשה מדוע לא יהפוך פניו; בעל ערוך השולחן מיישב שחכמים לא הטילו עליו טורח להפוך פניו ולעמוד מהליכתו.
+- **EN** — **A traveler reciting Shema who sees feces ahead must interrupt and proceed along the route until the feces is behind, or until it is sufficiently distant to the side if passing it is impossible.** The Magen Avraham asks why the traveler does not turn away; the Aruch HaShulchan answers that the Sages did not burden the traveler with turning around and stopping.
 
 ## סעיף 7 / Se’if 7
 

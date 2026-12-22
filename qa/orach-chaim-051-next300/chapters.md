@@ -223,3 +223,7 @@ The revised-text keyword scan produced six changes for the final 100 entries. At
 ## Siman 80 — extension
 
 4 reviewed, 4 revised. Reconciled temporary and chronic cases, and the apparent Tur/Shulchan Aruch delay of both deadlines with author’s final distinction. Checked 58:21 on disputed Shema makeup; prior 79:18 separates odor restrictions. Preserved the Rema’s preference vs prohibition and Pri Chadash’s definite evening recovery premise. All pairs audited against source; chapter-level reconciliation complete.
+
+## Siman 81 — extension
+
+7 reviewed, 6 revised. Reconciled grain consumption threshold, age versus personal ability, and actual consumption dispute with the author’s Yerushalmi proof. Distinguished known feces at the anal opening from suspicion involving a clothed infant. Matched 81:5–7 to 79:3 and the source’s pause requirement; kept resumption and restarts separate. All pairs audited against source; chapter-level reconciliation complete.
