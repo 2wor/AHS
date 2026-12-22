@@ -11,3 +11,9 @@
 - Pending: 83–89 and partial 90. Final extension audit, examples and cross-type calibration remain outstanding.
 - Siman 79: attribution, legal force, uncertainty, scope, historical context and scope-determining rationale corrected; 79:7 repeated source word and 79:16 authorial uncertainty logged.
 - Publication: siman 82 checkpoint included in its editorial commit; verify branch HEAD after publication. Do not merge without approval.
+
+## Pending follow-up checkpoint — 2026-12-22
+
+- Parent verified remotely: `4fbb693421b0b2bcffac8c7025fbe8ecdb40f4e2`. Canonical file unchanged; no new chapter approved. Historical count remains 332 recorded reviewed, with 66:15 reopened (331 not reopened), 68 unintegrated entries including 11 pending draft reviews at Siman 83. Earliest unresolved: 66:15; earliest unintegrated: 83:1; next new source review: 84:1. Full wave calibration and final audit remain pending.
+- Independently confirmed 400-entry range and count map, baseline/current 1:1 numbering, and exact pre/post-window text equality. Source blob identity matches earlier SHA-256-verified blob; full independent SHA-256 recomputation unavailable this session due connector limits.
+- Canonical write failed with HTTP/2 body-read error. Pending files and review notes are in `qa/orach-chaim-051-next300/`. No merge, force-push or backup attempted.
